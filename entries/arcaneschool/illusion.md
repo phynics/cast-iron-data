@@ -125,7 +125,7 @@ but you must expend an equal amount of distance for each additional creature bro
 likewise re-enter off target (roll location for each creature) and are cloaked in shadow for 1
 round.
 
-## Qadira: Mage Of The Veil {#sec-qadira-mage-of-the-veil-school}
+## Qadira: Mage of the Veil {#sec-qadira-mage-of-the-veil-school}
 
 The city of Katheer is home to a great number of arcane colleges in the Qadiran tradition. Magic has
 a proud history in this land; its many schools compete with one another to find the best route to

@@ -895,6 +895,7 @@ def variant_section(blocks: list, bk2, e, missing: list, expected: list[str], li
             first, *rest = text.split("\n\n")
             parts += [f"**{fp.head_text(f.head)}:** {first}"] + rest
         title = re.sub(r"\s+", " ", blocks[i].plain()).strip().title()
+        title = re.sub(r"\bOf\b", "of", title)
         replaced = {}
         for f in missing:
             if f.name.startswith("Replacement "):
@@ -3010,6 +3011,8 @@ def self_test() -> int:
     STOP_TITLES.clear()
     got = variant_section(vb, bk2, VE, miss, ["Water Blast (Sp)"])
     eq((got[0], got[3], got[4]), ("Seaborn", 72, True), "ruling 65: the variant is the title whose section holds the power; the page is the printed one; another title ends it")
+    vb_title = [P("title", [("Qadira: Mage Of The Veil", True, False)], 72, 1, 18), P("para", [("Water Blast (Sp)", True, False), (": A bolt of water.", False, False)], 72, 1)]
+    eq(variant_section(vb_title, bk2, VE, miss, ["Water Blast (Sp)"])[0], "Qadira: Mage of the Veil", "variant title casing follows printed style for 'of'")
     eq(variant_section(vb[:2], bk2, VE, miss, ["Water Blast (Sp)"])[4], False, "a variant section with no end title says so")
     STOP_TITLES.update({"seaborn"})
     eq(variant_section(vb, bk2, VE, miss, ["Water Blast (Sp)"]), None, "a title that is another option of the corpus is no variant")

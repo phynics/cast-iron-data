@@ -68,7 +68,7 @@ wizard level you possess. Creating an object in this way is a standard action. T
 Creating an item to an exact specification might require a [Craft](ref/skill/craft-any) skill check,
 subject to GM discretion. The object must be made of simple materials, such as wood, stone, glass,
 or metal, and cannot contain any moving parts. You could use this ability to create a
-[dagger](ref/eq-weapon/dagger), but not a vial of [alchemist's fire.](ref/eq-weapon/alchemists-fire)
+[dagger](ref/eq-weapon/dagger), but not a vial of [alchemist's fire](ref/eq-weapon/alchemists-fire).
 You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
 
 **Creator's Will (Sp):** At 8th level, you can cast _minor creation_ as a
