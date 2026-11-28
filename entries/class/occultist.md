@@ -257,7 +257,7 @@ but doesn't require a skill check and can be used at will.
 
 At 4th level, an occultist gains the ability to shift his mental focus from one implement to
 another, though some of the focus is lost along the way. Shifting mental focus removes a number of
-points of mental focus from one implement and adds the same number - 1 to another implement; this
+points of mental focus from one implement and adds the same number – 1 to another implement; this
 takes 1 minute of quiet contemplation while touching both implements. The occultist can shift his
 mental focus only from one implement to another implement; he can't shift generic focus into an
 implement. Unlike expending focus normally, this shift can reduce the effect of a resonant power in
@@ -358,7 +358,7 @@ by an additional 20 as long as the item has at least 1 point of mental focus sto
 
 ### Implement Schools {#implement-schools}
 
-Occultists can chose from the following implement schools, each representing a school of magic. An
+Occultists can choose from the following implement schools, each representing a school of magic. An
 occultist can select an implement school more than once, as noted in the implements class feature.
 
 ### Alternate Capstones

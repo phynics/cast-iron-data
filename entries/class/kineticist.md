@@ -164,11 +164,10 @@ purpose of feats such as [Weapon Focus](ref/feat/weapon-focus). The kineticist i
 to be wielding or gripping the kinetic blast (regardless of effects from form infusions; see
 Infusion on page 12), and she can't use [Vital Strike](ref/feat/vital-strike) feats with kinetic
 blasts. Even the weakest kinetic blast involves a sizable mass of elemental matter or energy, so
-kinetic blasts always deal full damage to swarms of any size (though only area blasts deal Infusion
-specialization 6, omnikinesis, utility wild talent extra damage to swarms). A readied kinetic blast
-can be used to [counterspell](ref/rule/counterspells) any spell of equal or lower level that shares
-its descriptor. A kinetic blast that deals energy damage of any type (including force) has the
-corresponding descriptor.
+kinetic blasts always deal full damage to swarms of any size (though only area blasts deal extra
+damage to swarms). A readied kinetic blast can be used to [counterspell](ref/rule/counterspells) any
+spell of equal or lower level that shares its descriptor. A kinetic blast that deals energy damage
+of any type (including force) has the corresponding descriptor.
 
 The various kinetic blasts, as well as additional rules for simple blasts, are described on pages
 15–16.

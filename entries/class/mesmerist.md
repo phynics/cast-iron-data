@@ -150,10 +150,10 @@ At 5th level and every 3 levels thereafter, a mesmerist can choose to learn a ne
 one he already knows.
 
 In effect, the mesmerist loses the old spell in exchange for the new one. The new spell's level must
-be the same as that of Mesmerist trick, rule minds the spell being exchanged, and it must be at
-least 1 level lower than the highest-level mesmerist spell the mesmerist can cast. A mesmerist can
-swap only a single spell at any given level, and must choose whether or not to swap the spell at the
-same time that he gains new spells known for the level.
+be the same as that of the spell being exchanged, and it must be at least 1 level lower than the
+highest-level mesmerist spell the mesmerist can cast. A mesmerist can swap only a single spell at
+any given level, and must choose whether or not to swap the spell at the same time that he gains new
+spells known for the level.
 
 A mesmerist need not prepare his spells in advance. He can cast any mesmerist spell he knows at any
 time, assuming he has not yet used up his allotment of spells per day for the spell's level.

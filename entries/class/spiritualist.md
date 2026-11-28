@@ -27,8 +27,6 @@ features = [
   { anchor = "etheric-tether", level = 1 },
   { anchor = "bonded-senses", level = 2 },
   { anchor = "bonded-manifestation", level = 3 },
-  { anchor = "ectoplasmic-bonded-manifestation" },
-  { anchor = "incorporeal-bonded-manifestation" },
   { anchor = "spiritual-interference", level = 4 },
   { anchor = "detect-undead", level = 5 },
   { anchor = "phantom-recall", level = 6 },
@@ -221,7 +219,7 @@ starting on page 78 for more information.
 A phantom was once a sentient, living creature that experienced great turmoil in life or during
 death. The power of its emotional trauma ripped it from the flow of spirits rushing toward the
 Astral Plane and the fates beyond, pulling it through the Ethereal Plane and toward the Negative
-Energy Plane. During the decent to nothingness and undeath, the spirit was able to break free, and
+Energy Plane. During the descent to nothingness and undeath, the spirit was able to break free, and
 made its way back to the Material Plane to find shelter within the consciousness of a powerful
 psychic spellcaster. That fusion created a spiritualist.
 
@@ -255,11 +253,12 @@ mind-affecting effect.
 #### Etheric Tether (Su) {#etheric-tether}
 
 At 1st level, a spiritualist can force the phantom to manifest in an area around her by pushing the
-phantom's consciousness though the veil of ethereal essence, allowing it to fully manifest in either
-ectoplasmic or incorporeal form. Whenever her manifested phantom takes enough damage to send it back
-to the Ethereal Plane, as a reaction to the damage, the spiritualist can sacrifice any number of her
-hit points without using an action. Each hit point sacrificed in this way prevents 1 point of damage
-dealt to the phantom. This can prevent the phantom from being sent back to the Ethereal Plane.
+phantom's consciousness through the veil of ethereal essence, allowing it to fully manifest in
+either ectoplasmic or incorporeal form. Whenever her manifested phantom takes enough damage to send
+it back to the Ethereal Plane, as a reaction to the damage, the spiritualist can sacrifice any
+number of her hit points without using an action. Each hit point sacrificed in this way prevents 1
+point of damage dealt to the phantom. This can prevent the phantom from being sent back to the
+Ethereal Plane.
 
 This tether is limited. When the phantom is fully manifested, it and the spiritualist must remain
 within 50 feet of one another for the phantom's manifestation to stay stable with little to no
@@ -332,12 +331,13 @@ rather than critical threats.
 
 When a spiritualist uses this ability and chooses [incorporeal](ref/subtype/incorporeal) form, she
 becomes shrouded in a haze of insubstantial mist, granting her [concealment](ref/rule/concealment)
-against ranged attacks. At 8th level, the spiritualist can better affect incorporeal creatures with
-melee attacks; her unarmed strikes and melee weapon attacks are treated as if they had the _ghost
-touch_ magic weapon special ability. At 13th level, the spiritualist can take a standard action to
-become invisible (as the _invisibility_ spell) until the start of her next turn. At 18th level, the
-spiritualist gains the incorporeal subtype and a fly speed of 30 feet (good) while using this form
-of bonded manifestation.
+against ranged attacks. At 8th level, the spiritualist can better affect
+[incorporeal](ref/subtype/incorporeal) creatures with melee attacks; her unarmed strikes and melee
+weapon attacks are treated as if they had the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_
+magic weapon special ability. At 13th level, the spiritualist can take a standard action to become
+invisible (as the _[invisibility](ref/spell/invisibility)_ spell) until the start of her next turn.
+At 18th level, the spiritualist gains the [incorporeal](ref/subtype/incorporeal) subtype and a fly
+speed of 30 feet (good) while using this form of bonded manifestation.
 
 #### Spiritual Interference (Ex or Su) {#spiritual-interference}
 
