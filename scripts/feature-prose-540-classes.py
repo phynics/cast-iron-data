@@ -600,6 +600,11 @@ TABLE_LEAK = re.compile(r"\b(?:Spells|Extracts) per Day\s+(?:\d|1st|[\u2014\u201
 # (class entry, key) -> [(what the layer has, what the sentence says)], each checked against the page.
 # A paragraph that print sets behind a sub-head and that applies to the whole feature (the Unchained Rogue's Debilitating Injury: the rule on the penalties stands behind Hampered, the third
 # of three): it goes back to the feature (the manifest's `[[para_to_host]]`: class, key of the item whose text ends with it, marker (its first words), host).
+# A link that the text of a feature has lost where a box tail was set back (the Spiritualist's Incorporeal Bonded Manifestation: "invisibility", "ghost touch"): the manifest's
+# `[[text_link]]` (class, key of the feature, the words, the entry). It is placed at the first free occurrence of the words.
+TEXT_LINKS: dict[str, list[dict]] = {}
+for _l in MANIFEST.get("text_link", []):
+    TEXT_LINKS.setdefault(_l["class"], []).append(_l)
 PARA_TO_HOST: dict[str, list[dict]] = {}
 for _p in MANIFEST.get("para_to_host", []):
     PARA_TO_HOST.setdefault(_p["class"], []).append(_p)
@@ -777,10 +782,20 @@ def option_same_rule(corpus: Path, class_id: str, name: str, entry_id: str, prin
     path = corpus / "entries" / (entry_id.removeprefix("ref/") + ".md")
     if not path.exists() or not print_text.strip():
         return False
-    body = path.read_text(encoding="utf-8").split("\n+++\n", 1)[-1]
+    return same_words(print_text, path.read_text(encoding="utf-8").split("\n+++\n", 1)[-1])
+
+
+FREQUENCY = re.compile(r"\b(?:once|twice|times?|per|each|every|round|rounds|day|days|rage|encounter)\b")
+
+
+def same_words(print_text: str, body: str) -> bool:
+    """Whether an entry says print's words: 97% of the words in order, and every number and every word of frequency ("once", "per", "day", "rage", "times") the same: a changed number
+    or "once per rage" for "once per day" is a difference in a text of 34 words or more that the ratio alone lets through."""
     norm = lambda t: re.findall(r"[a-z0-9+/'-]+", re.sub(r"[*_`\\]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)).lower().replace("\u2019", "'").replace("\u2013", "-"))
     a, b = norm(print_text), norm(body)
-    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.97
+    digits = lambda ws: sorted(w for w in ws if re.search(r"\d", w))
+    freq = lambda ws: sorted(w for w in ws if FREQUENCY.fullmatch(w))
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.97 and digits(a) == digits(b) and freq(a) == freq(b)
 
 
 def class_decisions(corpus: Path, book: str) -> dict[tuple[str, str], tuple[str, str]]:
@@ -915,6 +930,41 @@ def covered_loosely(sentence: str, text: str) -> bool:
     return False
 
 
+def box_tail_split(box_print: str, marker: str, host_print: str, host_links: list | None = None) -> tuple[str, str]:
+    """A box that stands inside a paragraph of the class (`[[sidebar_tail]]`): (the box's text before the marker, the host's text with the end of its paragraph that the text layer
+    set at the end of the box). The tail goes on the host's last paragraph when that has no end yet, else it is a paragraph of its own; the links of the host's old text
+    stay where their words are."""
+    at = box_print.index(marker)
+    box_text, tail_text = box_print[:at].rstrip(), box_print[at:].strip()
+    if host_links:
+        tail_text, _ = fp.apply_links(tail_text, host_links)
+    joiner = " " if not co.paragraph_complete(host_print.strip().split("\n\n")[-1]) else "\n\n"
+    return box_text, host_print.rstrip() + joiner + tail_text
+
+
+def special_cells(body: str) -> list[str]:
+    """The Special cells of the class tables of a body (all rows, links out) that name more than one feature: "Mesmerist trick, rule minds"."""
+    out, col = [], None
+    for ln in body.split("\n"):
+        cells = [re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", c.strip()) for c in ln.strip().strip("|").split("|")]
+        if ln.startswith("|Level|") and "Special" in cells:
+            col = cells.index("Special")
+        elif col is not None and re.match(r"\|\d+(?:st|nd|rd|th)\|", ln) and col < len(cells):
+            c = cells[col].strip()
+            if c and c != "\u2014" and "," in c:                  # a cell of more than one feature: a single feature name ("Hide in plain sight") is a phrase of print's text too
+                out.append(c)
+        elif not ln.startswith("|"):
+            col = None
+    return out
+
+
+def spliced_cells(body: str, text: str) -> list[str]:
+    """The Special cells of the class table that stand in a feature's text as they are: the text layer sets the cells of a table inside a sentence that the table broke, and the
+    coverage check cannot see it (print's raw text has them too). A cell that is a phrase of the text by chance has more words than that."""
+    flat = " ".join(re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text).replace("_", "").replace("*", "").replace("\\", "").lower().replace("\u2019", "'").split())
+    return sorted({c for c in special_cells(body) if " ".join(c.lower().split()) in flat})
+
+
 def table_words(body: str) -> set[str]:
     """The words (four letters or more) of the rows of the Markdown tables of a class body."""
     return set(re.findall(r"[a-z]{4,}", " ".join(ln for ln in body.split("\n") if ln.startswith("|")).lower().replace("\u2019", "'")))
@@ -1017,9 +1067,9 @@ for _c in MANIFEST.get("class", []):
     if any(k in _c for k in ("lead_key", "lead_title", "lead_entry", "lead_ok")):
         _t = _c.get("gap_stop") or GAP_STOP.get(_c["id"])
         if _t:
-            LEADS.setdefault(_c["id"], []).append({"title": fp.squash(_t), "heading": _c.get("lead_title"), "key": _c.get("lead_key"), "entry": _c.get("lead_entry"), "ok": _c.get("lead_ok", [])})
+            LEADS.setdefault(_c["id"], []).append({"title": fp.squash(_t), "heading": _c.get("lead_title"), "key": _c.get("lead_key"), "entry": _c.get("lead_entry"), "ok": _c.get("lead_ok", []), "until": _c.get("lead_until", "")})
 for _l in MANIFEST.get("lead", []):
-    LEADS.setdefault(_l["class"], []).append({"title": fp.squash(_l["title"]), "heading": _l.get("heading"), "key": _l.get("key"), "entry": _l.get("entry"), "ok": _l.get("ok", [])})
+    LEADS.setdefault(_l["class"], []).append({"title": fp.squash(_l["title"]), "heading": _l.get("heading"), "key": _l.get("key"), "entry": _l.get("entry"), "ok": _l.get("ok", []), "until": _l.get("until", "")})
 
 
 # A list that print sets inside a feature and that a hub entry holds (the Hunter's animal foci: `ref/ability/animal-foci`): the class does not copy its items (ruling 52); the
@@ -1050,7 +1100,7 @@ def leads_of(class_id: str) -> list[dict]:
 SPELL_LIST_PARA = re.compile(r"^\s*(?:\d+(?:st|nd|rd|th)|0)-Level\b[^:\u2014]*[:\u2014]")                       # "1st-Level Alchemist Formulae\u2014ant haul*, ..." or "1st-Level Shaman Spells: ...": the spell lists are spell data, not text of the class
 
 
-def lead_in(blocks: list, win: list, stop_title: str) -> tuple[str, list] | None:
+def lead_in(blocks: list, win: list, stop_title: str, until: str = "") -> tuple[str, list] | None:
     """(title, [paragraphs]) of the section whose title ends the gap: the paragraphs between that title and the next title (the first of the list under it)."""
     last = end_index(blocks, win)
     out = None
@@ -1061,6 +1111,8 @@ def lead_in(blocks: list, win: list, stop_title: str) -> tuple[str, list] | None
             if fp.squash(b.plain()) == stop_title:
                 out = (" ".join(b.plain().split()), [])
         elif b.kind == "para" and out is not None and not is_table_para(b.plain()) and not SPELL_LIST_PARA.match(b.plain()):
+            if until and any(" ".join(x.plain().split()).endswith(until) for x in out[1]):
+                break                                         # `lead_until`: the last words of the lead-in; the cells of a table and the spell list behind them are not text of it
             out[1].append(b)
     return out
 
@@ -1080,7 +1132,7 @@ def section_rewrites(corpus: Path, e, bk, blocks: list, rwin0: list, lacking: se
     secs = gap_sections(blocks, rwin0, lacking | SECTIONS_BEHIND.get(e.id, set()), stops)
     lead_of: dict[int, dict] = {}                                  # the lead-ins that are written as sections: id of the paragraphs -> their lead
     for ld in leads_of(e.id):
-        li = lead_in(blocks, rwin0, ld["title"]) if ld["key"] else None
+        li = lead_in(blocks, rwin0, ld["title"], ld.get("until", "")) if ld["key"] else None
         if li and li[1]:
             secs = secs + [(ld["heading"] or li[0], li[1])]
             lead_of[id(li[1])] = ld
@@ -1090,6 +1142,7 @@ def section_rewrites(corpus: Path, e, bk, blocks: list, rwin0: list, lacking: se
         if at is None and paras and ld is not None:        # the lead-in is not in the entry yet: a new section before the capstones
             pf = fp.PrintFeature(title, [b.runs for b in paras], paras[0].page)
             text, _lost, _notes = fp.print_md(pf, [], vocab, e.id)
+            text = errata_fixed(e.id, ld["key"], text)             # a certain misprint of the lead-in (`[[errata]]`, owner ruling 9)
             before = next((i for i in range(region[1], len(lines)) if re.match(r"^### Alternate Capstones", lines[i])), None)
             if before is None:
                 before = next((i for i in range(region[1], len(lines)) if re.match(r"^### ", lines[i])), len(lines))
@@ -1102,12 +1155,15 @@ def section_rewrites(corpus: Path, e, bk, blocks: list, rwin0: list, lacking: se
         if not old or any(ln.startswith("|") for ln in lines[at + 1:end]):
             continue
         pf = fp.PrintFeature(title, [b.runs for b in paras], paras[0].page)
+        skey = (ld or {}).get("key") or fp.slugify(title)
         text, _lost, _notes = fp.print_md(pf, [], vocab, e.id)
+        text = errata_fixed(e.id, skey, text)                             # a certain misprint (`[[errata]]`)
         if section_plain(text) == section_plain(old):
             continue                                                  # print's words, hyphens and stops as the corpus has them (the sentences of the corpus that print lacks make it differ too)
         links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", old)
         if links:
             text, unplaced, _ = fp.print_md(pf, links, vocab, e.id)
+            text = errata_fixed(e.id, skey, text)
             fallback = []
             for label in unplaced:                                    # the words of the old link are not in print's sentence: the link goes on the title of its entry ("atones" -> "atonement")
                 target = next(t for l, t in links if l == label)
@@ -1117,6 +1173,7 @@ def section_rewrites(corpus: Path, e, bk, blocks: list, rwin0: list, lacking: se
                     fallback.append((tm.group(1).lower(), target))
             if fallback:
                 text, _, _ = fp.print_md(pf, [(l, t) for l, t in links if l not in unplaced] + fallback, vocab, e.id)
+                text = errata_fixed(e.id, skey, text)
         out.append({"head": lines[at], "line": at, "end": end, "old": old, "print": text.strip()})
     return out
 
@@ -1151,10 +1208,10 @@ def coverage_check(corpus: Path, e, items: list[dict], blocks: list, title, head
                              + " | ".join(s[:70] for s in gap_lost[:3]))
         host["lost"] = gap_lost
     for ld in leads_of(e.id):                                     # a gap stop must not swallow the lead-in of the section it stops at (review of #389)
-        lead = lead_in(blocks, rwin0, ld["title"])
+        lead = lead_in(blocks, rwin0, ld["title"], ld.get("until", ""))
         if lead and lead[1]:
             lead_union = union + ("\n" + (corpus / "entries" / (ld["entry"].removeprefix("ref/") + ".md")).read_text(encoding="utf-8") if ld["entry"] else "")
-            lead_lost = lost_sentences(" ".join(" ".join(b.plain().split()) for b in lead[1]), lead_union, cells)
+            lead_lost = lost_sentences(layout_fixed(e.id, ld["key"] or "", " ".join(" ".join(b.plain().split()) for b in lead[1])), lead_union, cells)
             lead_lost = [x for x in lead_lost if x not in ld["ok"]]
             if lead_lost and items:
                 host = next((x for x in items if not x.get("drop")), items[0])
@@ -1165,8 +1222,8 @@ def coverage_check(corpus: Path, e, items: list[dict], blocks: list, title, head
         name = fp.head_text(pf.head)
         if fp.namekey(fp.ABILITY_TAG.sub("", name)) in linked or fp.namekey(name) in linked:
             continue
-        it = next((x for x in items if not x.get("drop") and (fp.namekey(fp.ABILITY_TAG.sub("", x["head"])) == fp.namekey(fp.ABILITY_TAG.sub("", name))
-                                                             or stem(x["head"]) == stem(name))), None)
+        it = (next((x for x in items if not x.get("drop") and fp.namekey(fp.ABILITY_TAG.sub("", x["head"])) == fp.namekey(fp.ABILITY_TAG.sub("", name))), None)
+              or next((x for x in items if not x.get("drop") and stem(x["head"]) == stem(name)), None))        # the head of the same name first ("Phantoms" is the box, "Phantom" the feature)
         lost = lost_sentences(layout_fixed(e.id, it["key"] if it else fp.slugify(fp.ABILITY_TAG.sub("", name)), cut_tails(e.id, print_text(pf))), feature_text(it) if it else "", cells)
         if os.environ.get("COVDEBUG") and lost:
             print("COV", e.id, repr(name), "->", it["key"] if it else None, "|", [s[:90] for s in lost][:6])
@@ -1453,9 +1510,7 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
             if marker and host is not None and marker in sec["print"]:
                 # the marker names where the host's paragraph goes on; the box is what stands before it, and the section of the corpus is written from it (ruling 10: the
                 # corpus's sentences that print lacks go)
-                box_text, tail_text = sec["print"][:sec["print"].index(marker)].rstrip(), sec["print"][sec["print"].index(marker):].strip()
-                joiner = " " if not co.paragraph_complete(host["print"].strip().split("\n\n")[-1]) else "\n\n"
-                host["print"] = host["print"].rstrip() + joiner + tail_text
+                box_text, host["print"] = box_tail_split(sec["print"], marker, host["print"], re.findall(r"\[([^\]]+)\]\(([^)]+)\)", host.get("corpus", "")))
                 host["notes"].append(f"print sets the last sentences of this feature after the box `{sec['head']}`")
                 if host.get("pre_cut") and not co.incomplete_paragraph(host["print"]):
                     host["notes"] = [n for n in host["notes"] if not n.startswith("print text may be cut")]          # the tail completes the paragraph
@@ -1466,24 +1521,28 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                     box_text = errata_fixed(e.id, sec["key"], box_text)
                     box_text, _ = fp.apply_links(box_text, old_links) if old_links else (box_text, [])          # the links of the old text stay where their words are
                     box_rewrites.append({"head": e.body.split("\n")[at_line], "line": at_line, "end": at_line + sect.group(0).count("\n"), "old": sect.group(1).strip(), "print": box_text})
+                if sect:
+                    new_items.remove((after, sec))
+                    continue
+                sec["print"] = box_text                               # a box that the corpus has not: it stays an unlisted section, and the end of the host's paragraph is back with the host
+                sec["notes"].append(f"the last words of the box are the end of `{host['key']}`")
+            else:
+                if ratio < 0.97 or host is None:
+                    sec["status"] = "hold"
+                    sec["notes"].append(f"the box does not match the section `### {sec['head']}` of the corpus (ratio {ratio:.3f})")
+                    continue
+                tail = " ".join(sents[cut:])
+                host["print"] = host["print"].rstrip() + "\n\n" + tail
+                host["notes"].append(f"print sets the last sentences of this feature after the box `{sec['head']}`")
                 new_items.remove((after, sec))
                 continue
-            if ratio < 0.97 or host is None:
-                sec["status"] = "hold"
-                sec["notes"].append(f"the box does not match the section `### {sec['head']}` of the corpus (ratio {ratio:.3f})")
-                continue
-            tail = " ".join(sents[cut:])
-            host["print"] = host["print"].rstrip() + "\n\n" + tail
-            host["notes"].append(f"print sets the last sentences of this feature after the box `{sec['head']}`")
-            new_items.remove((after, sec))
-            continue
         placed = PLACE_UNDER.get((e.id, sec["key"]))
         if placed:
             after, sec["level"] = placed
         at = next((n for n, x in enumerate(items) if x["key"] == after), len(items) - 1)
         while at + 1 < len(items) and items[at + 1].get("unlisted"):
             at += 1                                              # after the sections that already follow the feature, in print order
-        sec["print"] = apply_layout(e.id, sec["key"], sec["print"], sec["notes"])        # the layout fixes of the manifest apply to an unlisted section as to a feature (after the box tails above took their markers)
+        sec["print"] = errata_fixed(e.id, sec["key"], apply_layout(e.id, sec["key"], sec["print"], sec["notes"]), sec["notes"])        # the layout fixes of the manifest apply to an unlisted section as to a feature (after the box tails above took their markers)
         items.insert(at + 1, sec)
     missing = [i["key"] for i in items if "head not printed" in i["notes"] and not i.get("drop") and not i.get("split_from")]      # a head that no rule resolved
     for it in items:
@@ -1506,6 +1565,19 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
         host["print"] = host["print"].rstrip() + joiner + tail_
         src["print"] = src["print"][:at_].rstrip()
         host["notes"].append(f"print sets this paragraph behind `{pm['key']}`; it applies to the whole feature")
+    for tl in TEXT_LINKS.get(e.id, []):
+        tgt = next((x for x in items if x["key"] == tl["key"]), None)
+        if tgt is None:
+            problems_extra.append(f"the text link `{tl['text']}` has no feature `{tl['key']}`")
+            continue
+        if f"]({tl['entry']})" not in tgt["print"]:
+            ital = re.compile(r"(?<![\w\[])_" + re.escape(tl["text"]) + r"_(?!\w)")                 # an italic name: the link goes inside the italics, as the corpus's other entries have it
+            if ital.search(tgt["print"]):
+                tgt["print"], lost_ = ital.sub(lambda m: f"_[{tl['text']}]({tl['entry']})_", tgt["print"], count=1), []
+            else:
+                tgt["print"], lost_ = fp.apply_links(tgt["print"], [(tl["text"], tl["entry"])])
+            if lost_:
+                problems_extra.append(f"the words `{tl['text']}` of the link to `{tl['entry']}` are not in `{tl['key']}`")
     rwin_keep = bold_option_heads(window(blocks, WINDOW_KEEP.get(e.id, frozenset()), raw=True, tail=table_tail(e.body), cell=table_last_cell(e.body)), set(option_names(options or {}, own)))
     rewrites = section_rewrites(corpus, e, bk, blocks, rwin_keep, lacking, lines, region) + box_rewrites
     for rw in sorted(rewrites, key=lambda x: -x["line"]):
@@ -1513,6 +1585,12 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
             lines[rw["line"]:rw["line"]] = [rw["head"], "", rw["print"], ""]
         else:
             lines[rw["line"] + 1:rw["end"]] = ["", rw["print"], ""]                  # the check reads the section as it is written
+    for it_ in items:
+        spliced = spliced_cells(e.body, feature_text(it_)) if not it_.get("drop") else []
+        if spliced:
+            it_["status"] = "hold"
+            it_["notes"].append(f"a Special cell of the class table stands in the text (a layout fix of the manifest must take it out): {spliced[0]!r}")
+            problems_extra.append(f"`{it_['key']}`: a Special cell of the class table stands in the text: {spliced[0]!r}")
     cov_problems = coverage_check(corpus, e, items, blocks, title, heads, lacking, region, lines, options or {}, own)
     opening = printed_opening(e, win)
     unresolved = {i["key"] for i in items if "head not printed" in i["notes"] and not i.get("drop") and not i.get("split_from")}
@@ -1871,11 +1949,31 @@ def self_test() -> int:
     eq(keys_that_move("ref/class/x", old, "#### A {#a}\n\ntext\n", {"items": [{"key": "b", "drop": True}]}), [], "a dropped head goes")
     eq(keys_that_move("ref/class/witch", "#### A {#a}\n\n##### Learn from a Scroll {#learn-from-a-scroll}\n", "#### A {#a}\n", {"items": []}), [], "the keys of a box that the corpus has as a section go")
     # references: trades, links, deep links, option groups
+    la_, lb_, lc_ = (fp.Para("para", [(t, False, False)], 1, 0, 0) for t in ("A last feature of the class, with some words.", "Gain access to the following spells; the lead-in of the section.", "Dex Cha Slam Bonus damage and the words of a table that the layout runs behind it."))
+    lt_ = fp.Para("title", [("Spiritualist Spells", True, False)], 1, 0, 18)
+    lead_all_, lead_cut_ = lead_in([la_, lt_, lb_, lc_], [la_], "spiritualistspells"), lead_in([la_, lt_, lb_, lc_], [la_], "spiritualistspells", "the lead-in of the section.")
+    eq([len(lead_all_[1]), len(lead_cut_[1])], [2, 1], "`lead_until` ends the lead-in after the paragraph with the last words; the table cells behind it are not text of it")
     pl_ = lambda t: fp.Para("para", [(t, False, False)], 1, 0, 0)
     tl_ = lambda t, size: fp.Para("title", [(t, True, False)], 1, 0, size)
     lo_ = lowercase_titles_as_paras([pl_("As a swift action, she can call upon"), tl_("the spirits' favor to increase any d20 roll", 16), pl_("rolling 1d6."), tl_("ex-Warpriests", 18)])
     eq([b.kind for b in lo_], ["para", "para", "para", "title"], "a small title in lower case after an unfinished paragraph is words of the sentence; a section title of 18 is not")
     eq([b.kind for b in lowercase_titles_as_paras([pl_("A finished paragraph."), tl_("the title", 16)])], ["para", "title"], "after a finished paragraph it stays a title")
+    box_, host_ = "A box about phantoms, with its own words. melee attacks; her unarmed strikes count as ghost touch.", "At 8th level, the spiritualist can better affect incorporeal creatures with"
+    eq(box_tail_split(box_, "melee attacks;", host_), ("A box about phantoms, with its own words.", host_ + " melee attacks; her unarmed strikes count as ghost touch."), "the end of the paragraph goes on the host's unfinished paragraph")
+    eq(box_tail_split(box_, "melee attacks;", "A finished host paragraph.")[1], "A finished host paragraph.\n\nmelee attacks; her unarmed strikes count as ghost touch.", "or a paragraph of its own when the host's is finished")
+    eq(box_tail_split(box_, "melee attacks;", host_, [("ghost touch", "ref/magic-enh/ghost-touch-weapon")])[1].endswith("count as [ghost touch](ref/magic-enh/ghost-touch-weapon)."), True, "the links of the host's old text stay where their words are")
+    tb_ = "|Level|Base Attack Bonus|Special|\n| --- | --- | --- |\n|1st|+0|Rage|\n|20th|+15|Infusion specialization 6, omnikinesis, utility wild talent|\n"
+    eq(spliced_cells(tb_, "(though only area blasts deal Infusion specialization 6, omnikinesis, utility wild talent extra damage to swarms)."),
+       ["Infusion specialization 6, omnikinesis, utility wild talent"], "a Special cell inside a sentence is found")
+    eq(spliced_cells(tb_, "(though only area blasts deal extra damage to swarms). A kineticist gains infusion specialization and omnikinesis."), [], "the words of the cell in another order are no cell; the text without it is clean")
+    eq(spliced_cells(tb_, "She can gain rage."), [], "a one-word cell is never searched")
+    eq(spliced_cells("|Level|Special|\n| --- | --- |\n|3rd|Hide in plain sight|\n", "She can use hide in plain sight at will."), [], "the name of one feature is a phrase of the text too: not a cell that was spliced in")
+    base_ = ("The barbarian can attack the floor around her as a full-round action. This attack automatically hits and deals damage normally. If the barbarian deals more damage than the "
+             "floor's hardness, the space she occupies and all of the squares adjacent to her become difficult terrain. Creatures in those squares must succeed at DC 15 Reflex saves or be knocked prone once per day.")
+    eq(same_words(base_, base_), True, "the same words are the same")
+    eq(same_words(base_, base_.replace("DC 15", "DC 20")), False, "one changed number in a text of 50 words is a difference")
+    eq(same_words(base_, base_.replace("once per day", "once per rage")), False, "once per rage for once per day is a difference")
+    eq(same_words(base_, base_.replace("squares adjacent", "squares next")), True, "a changed word that is no number and no frequency stays within the ratio")
     LAYOUT_FIXES[("ref/class/zz", "k")] = [("words that are not there", "")]
     apply_layout("ref/class/zz", "k", "A text without them.")
     eq(len(layout_unused("ref/class/zz")), 1, "a layout fix that finds no words is reported (the compare stops on it)")

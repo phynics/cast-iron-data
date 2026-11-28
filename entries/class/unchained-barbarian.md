@@ -148,7 +148,6 @@ until the rage ends.
 - [Calm Stance (Ex)](ref/ragepower/calm-stance)
 - [Elemental Stance (Su)](ref/ragepower/elemental-stance)
 - [Fearless Rage (Ex)](ref/ragepower/fearless-rage)
-- [Greater Ground Breaker (Ex)](ref/ragepower/greater-ground-breaker)
 - [Guarded Stance (Ex)](ref/ragepower/guarded-stance-stance)
 - [Internal Fortitude (Ex)](ref/ragepower/internal-fortitude)
 - [Knockdown Stance (Ex)](ref/ragepower/knockdown-stance)
@@ -287,6 +286,12 @@ and deals damage normally. If the barbarian deals more damage than the floor's h
 she occupies and all of the squares adjacent to her become difficult terrain. Creatures in those
 squares, except the barbarian, must succeed at DC 15 Reflex saves or be knocked prone. A barbarian
 must be at least 6th level to select this rage power.
+
+##### Greater Ground Breaker (Ex) {#greater-ground-breaker}
+
+When using the ground breaker rage power, the barbarian can extend the radius of the effect by 5
+feet. This rage power can be selected up to three times, and its effects stack. A barbarian must be
+at least 8th level and have the ground breaker rage power to select this rage power.
 
 ##### Increased Damage Reduction (Ex) {#increased-damage-reduction}
 

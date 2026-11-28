@@ -568,6 +568,67 @@ key_marks = ["vigilante-talent"]
 id = "ref/class/gunslinger"
 not_features = ["critical-hit-with-a-firearm", "killing-blow-with-a-firearm"]
 
+
+# Occult Adventures (phynics/cast-iron#540). The gap check of each class stops at the first section behind the class features; the lead-in of that section is a section of the class (the hubs
+# `ref/ability/elements`, `spirits`, `implements`, `disciplines` hold the import's words; the spell lists are spell data).
+[[class]]
+id = "ref/class/kineticist"
+gap_stop = "Elements"
+lead_key = "kineticist-elements"
+lead_title = "Elements"
+
+[[class]]
+id = "ref/class/medium"
+gap_stop = "Spirits"
+lead_key = "medium-spirits"
+lead_title = "Spirits"
+
+[[class]]
+id = "ref/class/mesmerist"
+gap_stop = "Mesmerist Spells"
+lead_key = "mesmerist-spells"
+lead_title = "Mesmerist Spells"
+
+[[class]]
+id = "ref/class/occultist"
+gap_stop = "Implement Schools"
+lead_key = "implement-schools"
+lead_title = "Implement Schools"
+
+[[class]]
+id = "ref/class/psychic"
+gap_stop = "Psychic Disciplines"
+lead_key = "psychic-disciplines"
+lead_title = "Psychic Disciplines"
+
+[[class]]
+id = "ref/class/spiritualist"
+gap_stop = "Spiritualist Spells"
+lead_key = "spiritualist-spells"
+lead_title = "Spiritualist Spells"
+# the cells of the phantom's table and the spell list follow the lead-in in the text layer (the spells are spell data; the table is the phantom's)
+lead_until = "The spiritualist casts all spells as psychic spells."
+
+# the last cell of the Occultist's table of spells per day stands in front of the sentence on swapping spells (p. 47)
+[[layout_fix]]
+class = "ref/class/occultist"
+key = "spells"
+find = "4 At 5th level and every 3 occultist levels thereafter"
+replace = "At 5th level and every 3 occultist levels thereafter"
+
+# The box "Phantoms" (p. 75) stands inside the paragraph of Incorporeal Bonded Manifestation ("... the spiritualist can better affect incorporeal creatures with" [box] "melee attacks; her unarmed strikes ..."): the box stays a section
+# of the Phantom feature, and the end of the paragraph goes back to its host.
+[[sidebar_tail]]
+class = "ref/class/spiritualist"
+key = "phantoms"
+host = "incorporeal-bonded-manifestation"
+marker = "melee attacks; her unarmed strikes"
+
+[[place_under]]
+class = "ref/class/spiritualist"
+key = "phantoms"
+under = "phantom"
+
 # The Swashbuckler's two ways to regain panache (Advanced Class Guide p. 56, in the Panache feature) are run-in sub-heads, as the Gunslinger's ways to regain grit are: the class table does not list them, so they are no features. Heads and keys stay.
 [[class]]
 id = "ref/class/swashbuckler"
@@ -780,7 +841,7 @@ end = ".*?\\bincrements\\."
 [[class]]
 id = "ref/class/unchained-barbarian"
 link_if_same = true
-same_rule = ["Scent", "Greater Ground Breaker", "Calm Stance", "Fearless Rage", "Internal Fortitude", "Low-Light Vision", "Quick Reflexes"]
+same_rule = ["Scent", "Calm Stance", "Fearless Rage", "Internal Fortitude", "Low-Light Vision", "Quick Reflexes"]
 
 [[class]]
 id = "ref/class/unchained-rogue"
@@ -805,3 +866,79 @@ class = "ref/class/unchained-rogue"
 key = "advanced-rogue-talents"
 find = "weapon snatcher. execute her defensive roll"
 replace = "weapon snatcher. Execute her defensive roll"
+
+
+# The 20th-level Special cells of the class tables run into the middle of a sentence (Occult Adventures: the Kineticist's Kinetic Blast, p. 11: "though only area blasts deal [cell] extra damage to
+# swarms"; the Mesmerist's Spells, p. 38: "the same as that of [cell] the spell being exchanged"). The writer stops when a Special cell stands in a feature's text.
+[[layout_fix]]
+class = "ref/class/kineticist"
+key = "kinetic-blast"
+find = "Infusion specialization 6, omnikinesis, utility wild talent "
+replace = ""
+
+[[layout_fix]]
+class = "ref/class/mesmerist"
+key = "spells"
+find = "Mesmerist trick, rule minds "
+replace = ""
+
+
+# The Spiritualist's two forms of Bonded Manifestation (p. 75) are run-in sub-heads of that feature, not features (the class table lists Bonded manifestation only). Heads and keys stay.
+[[class]]
+id = "ref/class/spiritualist"
+not_features = ["ectoplasmic-bonded-manifestation", "incorporeal-bonded-manifestation"]
+
+# Certain misprints of print (owner ruling 9), each with a `misprint-fix` row in `scripts/errata.tsv`; "A 14th level" (Mesmerist Touch Treatment) and "At 19th legend" (Medium) stay as printed.
+[[errata]]
+class = "ref/class/spiritualist"
+key = "phantoms"
+page = 75
+kind = "misprint"
+find = "During the decent to nothingness"
+replace = "During the descent to nothingness"
+
+[[errata]]
+class = "ref/class/spiritualist"
+key = "etheric-tether"
+page = 74
+kind = "misprint"
+find = "consciousness though the veil"
+replace = "consciousness through the veil"
+
+[[errata]]
+class = "ref/class/occultist"
+key = "implement-schools"
+page = 50
+kind = "misprint"
+find = "Occultists can chose from"
+replace = "Occultists can choose from"
+
+# The writer reads a spaced en dash before a digit as a minus operator ("druid level - 2"); Shift Focus (p. 49) prints "the same number – 1" with the en dash, and it stays.
+[[errata]]
+class = "ref/class/occultist"
+key = "shift-focus"
+page = 49
+kind = "typography"
+source = "print's en dash"
+find = "the same number - 1"
+replace = "the same number \u2013 1"
+
+# The coverage check reads the end of the Phantoms box and the end of the host's sentence as one sentence ("... in check. melee attacks; her unarmed strikes ..."): the end of the box is a sentence of its own.
+[[layout_fix]]
+class = "ref/class/spiritualist"
+key = "phantoms"
+find = "often-violent emotions in check. melee attacks;"
+replace = "often-violent emotions in check. Melee attacks;"
+
+# The links that the Incorporeal Bonded Manifestation had before the end of its paragraph was set back from the Phantoms box (p. 75): the spell invisibility and the weapon special ability ghost touch (both the rule that print names).
+[[text_link]]
+class = "ref/class/spiritualist"
+key = "incorporeal-bonded-manifestation"
+text = "invisibility"
+entry = "ref/spell/invisibility"
+
+[[text_link]]
+class = "ref/class/spiritualist"
+key = "incorporeal-bonded-manifestation"
+text = "ghost touch"
+entry = "ref/magic-enh/ghost-touch-weapon"
