@@ -85,6 +85,67 @@ fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Counter
 # The PDF text layer interleaves these paragraphs with the adjacent psychic tables on pp. 61–63.
 # These print-checked transcriptions keep the table out of the single-power text.
 PRINT_TEXT_OVERRIDES = {
+    ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): (
+        "The ninja chooses one [imperial dragon](ref/family/dragon-imperial) type (forest, sea, sky, sovereign, or underworld) "
+        "when she gains this trick, and the choice can't be changed. She can use supplies similar to those used for ninja "
+        "[smoke bombs](ref/ninjatrick/smoke-bomb) to produce an alchemical breath weapon that deals the same kind of damage "
+        "as the selected dragon (piercing damage for forest dragons, fire for sea dragons, and so on). The breath weapon deals "
+        "the same amount of damage as the ninja's sneak attack, with a Reflex save allowed for half damage. The breath weapon "
+        "is a 15-foot cone (or a 30-foot line if the underworld dragon is selected). The save DC is equal to 10 + 1/2 the ninja's "
+        "class level + the ninja's Intelligence modifier. Using this ability is a standard action that expends up 2 ki points, "
+        "and once used it cannot be used again for 1d4 rounds."
+    ),
+    ("spymasters-handbook", "ref/soctalent/guise-of-life"): (
+        "An undead vigilante with this talent gains an additional social identity in the form of one living creature identical "
+        "to the vigilante's appearance in life. Successful Knowledge checks reveal information about the vigilante as if he were "
+        "a living creature, and he counts as living for the purpose of divination spells and effects. He gains no other benefit "
+        "from appearing to be a living creature, and remains vulnerable to positive energy and spells that effect undead. The "
+        "vigilante must be a corporeal undead creature to select this talent. Humanoid vigilantes with the [negative energy "
+        "affinity](ref/umr/negative-energy-affinity) racial trait can also select this talent, gaining a human social identity."
+    ),
+    ("spymasters-handbook", "ref/vigtalent/minor-magic"): (
+        "A vigilante with this talent selects one of the following spells lists: bard, cleric, druid, psychic, shaman, "
+        "sorcerer/wizard, or witch. Once this decision is made, the selection cannot be changed. The vigilante gains the ability "
+        "to cast a 0-level spell from the selected spell list. This spell can be cast two times per day as a spell-like ability. "
+        "The caster level for this ability is equal to the vigilante's level.\n\nThe save DC for this spell is equal to 10 + the "
+        "vigilante's Intelligence modifier (for psychic, sorcerer/wizard, and witch spells), Wisdom (for cleric, druid, and "
+        "shaman spells), or Charisma (for bard spells)."
+    ),
+    ("spymasters-handbook", "ref/vigtalent/team-player"): (
+        "The vigilante gains [Swift Aid](ref/feat/swift-aid) as a bonus feat, ignoring its prerequisites. Additionally, the "
+        "vigilante can choose to use the feat as a standard action, in which case it applies to every ally adjacent to the vigilante. "
+        "At 10th level, he can increase the bonus provided to one ally by this feat to +2 by using the aid another action as a "
+        "move action rather than a swift action."
+    ),
+    ("martial-arts-handbook", "ref/ninjatrick/ki-venom"): (
+        "A ninja with this trick knows how to make poisons from innocuous herbs or minerals. Creating ki venom is a full-round "
+        "action that costs 1 ki point.\n\nThe poison lasts for 24 hours before becoming inert. The poison deals either "
+        "Strength or Dexterity damage, chosen when the venom is created. The ninja can spend additional ki as part of the process "
+        "of creating the ki venom to improve the venom in one or more of the following ways: spend 1 ki point to increase the damage "
+        "die to a d6, spend 1 ki point to change the ability damage dealt to Intelligence, Wisdom, or Charisma damage, or spend "
+        "1 ki point to increase the number of saves required to cure the poison by 1. KI VENOM Type poison, injury; Save Fortitude "
+        "DC = 10 + 1/2 the ninja's level + her Charisma modifier Frequency 1/round for rounds equal to the ninja's "
+        "Charisma modifier. Effect 1d4 ability damage (see above); Cure 1 save"
+    ),
+    ("martial-arts-handbook", "ref/ninjatrick/many-guises"): (
+        "A ninja with this trick gains the [vigilante social talent](ref/soctalent/many-guises) of the same name. The ninja must "
+        "have the [deep cover](ref/ninjatrick/deep-cover) ninja trick before selecting this trick."
+    ),
+    ("martial-arts-handbook", "ref/ninjatrick/strangler"): (
+        "A ninja with this trick knows how to use a scarf, usually with a coin or large knot, as a lethal [garrote](ref/eq-weapon/garrote). "
+        "The ninja takes no penalties when using a scarf as an improvised garrote. In addition, as a free action when attempting a "
+        "grapple combat maneuver check, the ninja can spend 1 ki point to gain the [constrict](ref/umr/constrict) special attack "
+        "on that maneuver with damage equal to half the ninja's sneak attack dice (minimum 1d6)."
+    ),
+    ("magic-tactics-toolbox", "ref/talent/dampen-presence"): (
+        "A rogue who selects this talent gains [Dampen Presence](ref/feat/dampen-presence) as a bonus feat. The rogue does not "
+        "need to meet the feat's prerequisites. The rogue is also considered to have the [Skill Focus](ref/feat/skill-focus) "
+        "(Stealth) feat for the purpose of satisfying the prerequisites of any feat that lists Dampen Presence as a prerequisite."
+    ),
+    ("magic-tactics-toolbox", "ref/talent/superior-sniper"): (
+        "A rogue who selects this talent gains [Expert Sniper](ref/feat/expert-sniper) as a bonus feat. If she already has this "
+        "feat, she can instead select any feat that lists Expert Sniper as a prerequisite, as long as she meets the feat's prerequisites."
+    ),
     ("occult-adventures", "ref/phrenicamp/mimic-metamagic"): (
         "When the psychic gains this amplification, she chooses two metamagic feats; she need not have these feats to select them. "
         "When she casts a spell, she can spend points from her phrenic pool to apply one of the chosen feats to the linked spell "
@@ -116,6 +177,10 @@ PRINT_TEXT_OVERRIDES = {
         "but couldn't spend 4 points to treat it as _[mind thrust IV](ref/spell/mind-thrust-4)_. This amplification can be linked only to "
         "spells that can be undercast."
     ),
+}
+
+PRINTED_OUTSIDE_ROWS = {
+    ("martial-arts-handbook", "ref/ninjatrick/ki-venom"): {"Cure", "Effect", "Frequency", "Save", "Type"},
 }
 
 
@@ -677,10 +742,20 @@ def printed_claim_key(row: dict[str, str]) -> tuple[str, str, str, str]:
     return row["book"], page, fp.namekey(row["feature"]), row["print_sha256"]
 
 
+def ruling69_shared_class_talent(book: str, entry_ids: set[str]) -> bool:
+    """Ruling 69: one printed Player Companion talent may be copied verbatim to each class entry."""
+    if book not in {"spymasters-handbook", "martial-arts-handbook", "magic-tactics-toolbox"} or len(entry_ids) < 2:
+        return False
+    kinds = {entry_id.split("/")[1] for entry_id in entry_ids}
+    return len(kinds) > 1 and kinds <= {"talent", "invtalent", "slayertalent"}
+
+
 def print_match_title(book: str, entry_id: str, title: str) -> str:
-    """Drop the Unchained Rogue catalog suffix when matching its printed talent head."""
+    """Apply book-specific print-head corrections before matching import titles."""
     if book == "pathfinder-unchained" and entry_id.startswith("ref/talent/"):
         return re.sub(r"\s*\(Unchained Rogue\)(?=\s*\((?:Ex|Su|Sp)\)$|$)", "", title)
+    if book == "spymasters-handbook" and entry_id == "ref/ninjatrick/breath-of-the-ancestors":
+        return re.sub(r"\bBreath of the Ancestors\b", "Breath of the Ancestor", title)
     return title
 
 
@@ -689,6 +764,12 @@ def print_match_body(book: str, entry_id: str, body: str) -> str:
     if book == "pathfinder-unchained" and entry_id.startswith("ref/talent/"):
         return body.replace(" (Unchained Rogue)", "")
     return body
+
+
+def printed_stat_block_is_complete(book: str, entry_id: str, text: str) -> bool:
+    """A printed poison stat line may end in a value rather than sentence punctuation."""
+    return bool(book == "martial-arts-handbook" and entry_id == "ref/ninjatrick/ki-venom"
+                and re.search(r"\bCure:?\*{0,2}\s*1 save\s*$", text.rstrip()))
 
 
 def pathfinder_unchained_links(entry_id: str, text: str) -> str:
@@ -735,10 +816,10 @@ def group_kind(e) -> str:
     return group.split("-")[-1] if group else ""
 
 
-def single_name_matches_title(entry_id: str, title: str, name: str) -> bool:
+def single_name_matches_title(book: str, entry_id: str, title: str, name: str) -> bool:
     imported = fp.import_name(entry_id, name)
-    imported = print_match_title("pathfinder-unchained", entry_id, imported)
-    title = print_match_title("pathfinder-unchained", entry_id, title)
+    imported = print_match_title(book, entry_id, imported)
+    title = print_match_title(book, entry_id, title)
     return fp.namekey(imported) == fp.namekey(title) or fp.namekey(inverted(imported)) == fp.namekey(title)
 
 
@@ -1315,7 +1396,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
     for f in feats:
         by_name.setdefault(re.sub(r":$", "", f.name), []).append(f)
     for name, _ in powers:
-        print_name = print_match_title("pathfinder-unchained", e.id, name)
+        print_name = print_match_title(book, e.id, name)
         if print_name != name and print_name in by_name:
             by_name[name] = by_name[print_name]
     if not e.page.isdigit():
@@ -1403,6 +1484,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
     if unanchored:
         problems.append("the printed title of the entry is not on the cited pages, or its section has no end: the window is not anchored")
     outside = outside_rows(e0.body) if shape == "single" else []        # a multi-power entry's other sections are rows of their own (below)
+    outside = [label for label in outside if label not in PRINTED_OUTSIDE_ROWS.get((book, e.id), set())]
     if outside:
         problems.append("import rows outside the powers (" + ", ".join(outside[:4]) + ") are not transcribed from print yet")
     if TRADE_LABEL.search(e0.body):
@@ -1435,6 +1517,9 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
         verdict = {"draft": "agree", "print": "differ", "hold": "hold"}[r["status"]]
         note_r = f"resolution of #537: {REVIEWED[(e.id, sha)]}" if (e.id, sha) in REVIEWED else ""
         notes = [n_ for n_ in r["notes"] if n_] + ([note_r] if note_r else []) + notes_tag
+        complete_stat_block = printed_stat_block_is_complete(book, e.id, override or r.get("print", ""))
+        if complete_stat_block:
+            notes = [note for note in notes if not note.startswith("print text may be cut at a page or column break:")]
         if page_found:
             common["page"] = str(page)
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
@@ -1480,7 +1565,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
         if anchors_seen[anchor] > 1 or (anchor in taken and not pr):
             notes.append(f"anchor collision: {anchor}")
             status, hard = "hold", True
-        if shape == "single" and not single_name_matches_title(e.id, e.title, name):
+        if shape == "single" and not single_name_matches_title(book, e.id, e.title, name):
             notes.append("the power's name differs from the title of the entry")
             status, hard = "hold", True
         if "dropped table" in " ".join(notes) and shape == "single":
@@ -1491,7 +1576,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
                 notes = [n_ for n_ in notes if not n_.startswith("dropped table")] + ["ruling 62: the table of the corpus is print's rows, cell by cell: kept as a table"]
                 if status == "hold" and r["status"] == "hold" and not hard and not problems:
                     status = "print"
-        cut = incomplete_paragraph(printed)
+        cut = None if complete_stat_block else incomplete_paragraph(printed)
         if cut:
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
@@ -1834,6 +1919,8 @@ def run_compare(args) -> int:
             twice.setdefault(printed_claim_key(r), set()).add(r["entry"])
     for r in rows:
         if r.get("print") and counts_for_duplicate_check(r) and len(twice[printed_claim_key(r)]) > 1:
+            if ruling69_shared_class_talent(book, twice[printed_claim_key(r)]):
+                continue
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
     old = read_tsv(tsv_file(corpus, book))
@@ -1953,9 +2040,14 @@ def convert_body(e, texts: dict[str, str], levels: dict[str, int | None], anchor
         c = cands[0]
         text = texts[rw.span_sha(blocks[c.start:c.end])]
         printed_key = prose_key(text)
+        data = getattr(e, "data", {}) or {}
+        dropped_rows = PRINTED_OUTSIDE_ROWS.get(((data.get("sources") or [{}])[0].get("publication", ""), getattr(e, "id", "")), set())
+        dropped_name = e.title if dropped_rows else ""
         keep_before = [b.text for b in blocks[:c.start] if not (b.text.startswith("|") and b.text in text)
+                       and not ((b.kind == "row" and b.label in dropped_rows) or (b.kind == "name" and b.label == dropped_name))
                        and not duplicate_print_block(b.text, printed_key)]
         keep_after = [b.text for b in blocks[c.end:] if not (b.text.startswith("|") and b.text in text)
+                      and not ((b.kind == "row" and b.label in dropped_rows) or (b.kind == "name" and b.label == dropped_name))
                       and not duplicate_print_block(b.text, printed_key)]
         return "\n" + "\n\n".join(keep_before + [text] + keep_after).strip("\n") + "\n", []
     out, features, i = [], [], 0
@@ -2479,7 +2571,7 @@ def run_check(args) -> int:
                 if shape != "none" or stray:
                     errors.append(f"{eid}: written, but the entry still holds an import row or label" + (f" ({stray[0]})" if stray else ""))
                 for par in e.body.strip().split("\n\n"):
-                    if not paragraph_complete(par):
+                    if not paragraph_complete(par) and not printed_stat_block_is_complete(book, eid, par):
                         errors.append(f"{eid}: written, but a paragraph ends mid-sentence (a page or column break?): ...{' '.join(par.split())[-50:]}")
                 claims_keyed = any("opens with print's sentence about the mark" in r["note"] for r in mine)
                 claimed_intro = next((props.get((eid, r["anchor"]), "").split("\n\n", 1)[0] for r in mine
@@ -2569,8 +2661,24 @@ def self_test() -> int:
     eq(MAJOR_AMPLIFICATIONS_LINE,
        "At 11th level and every 4 levels thereafter, a psychic can choose one of the following major amplifications in place of a phrenic amplification.",
        "the Major Amplifications group line keeps the printed 11th-level gate")
-    eq(single_name_matches_title("ref/vigtalent/expose-weaknesses", "Expose Weakness", "Expose Weaknesses (Ex)"), True, "a printed singular head can match the exact entry title through its import-head correction")
-    eq(single_name_matches_title("ref/vigtalent/environmental-weapon", "Environment Weapon", fp.import_name("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")), True, "Ultimate Intrigue p. 14: the printed title matches after the import-head correction")
+    eq(single_name_matches_title("ultimate-intrigue", "ref/vigtalent/expose-weaknesses", "Expose Weakness", "Expose Weaknesses (Ex)"), True, "a printed singular head can match the exact entry title through its import-head correction")
+    eq(single_name_matches_title("ultimate-intrigue", "ref/vigtalent/environmental-weapon", "Environment Weapon", fp.import_name("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")), True, "Ultimate Intrigue p. 14: the printed title matches after the import-head correction")
+    eq(print_match_title("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors", "Breath of the Ancestors (Su)"),
+       "Breath of the Ancestor (Su)", "Spymaster's Handbook p. 22: the singular printed head matches the plural corpus title")
+    eq(single_name_matches_title("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors", "Breath of the Ancestors", "Breath of the Ancestors (Su)"), True,
+       "Spymaster's Handbook p. 22: the printed singular head can match the permanent plural entry id")
+    eq("1d4 ability damage (see above)" in PRINT_TEXT_OVERRIDES["martial-arts-handbook", "ref/ninjatrick/ki-venom"], True,
+       "Martial Arts Handbook pp. 20–21: the poison statistics continue across the page break")
+    eq("[negative energy affinity](ref/umr/negative-energy-affinity)" in PRINT_TEXT_OVERRIDES["spymasters-handbook", "ref/soctalent/guise-of-life"], True,
+       "Spymaster's Handbook p. 26: the printed racial-trait link is placed in the printed sentence")
+    eq("[Expert Sniper](ref/feat/expert-sniper)" in PRINT_TEXT_OVERRIDES["magic-tactics-toolbox", "ref/talent/superior-sniper"], True,
+       "Magic Tactics Toolbox p. 27: the printed feat name links to its matching feat")
+    eq(printed_stat_block_is_complete("martial-arts-handbook", "ref/ninjatrick/ki-venom", "**Cure:** 1 save"), True,
+       "Martial Arts Handbook p. 20: a printed poison stat block may end without prose punctuation")
+    eq(printed_stat_block_is_complete("martial-arts-handbook", "ref/ninjatrick/ki-venom", "**Cure:** 1 save extra"), False,
+       "the poison-stat exception does not accept trailing unprinted words")
+    eq(PRINTED_OUTSIDE_ROWS[("martial-arts-handbook", "ref/ninjatrick/ki-venom")], {"Cure", "Effect", "Frequency", "Save", "Type"},
+       "Martial Arts Handbook p. 20: imported poison-stat rows belong to the printed Ki Venom entry")
     eq(INVERTED_HEAD.match("Beast Totem, Greater (Su)").groups(), ("Beast Totem", "Greater", " (Su)"), "the inverted head is read")
     eq(INVERTED_HEAD.match("Pool Strike, Arcing (Su)").groups(), ("Pool Strike", "Arcing", " (Su)"), "an inverted Pool Strike head is read")
     eq(inverted("Arcing Pool Strike (Su)"), "Pool Strike, Arcing (Su)", "the title's variant moves behind its base name")
@@ -2588,6 +2696,12 @@ def self_test() -> int:
        "Pathfinder Unchained repeated text on another page is not a duplicate claim")
     eq(printed_claim_key(pu_claim) == printed_claim_key({**pu_claim, "page": "35"}), True,
        "Pathfinder Unchained duplicate claims on the same page still hold")
+    eq(ruling69_shared_class_talent("magic-tactics-toolbox", {"ref/talent/scry-slip", "ref/invtalent/scry-slip"}), True,
+       "ruling 69 accepts one printed talent span copied to two class entries")
+    eq(ruling69_shared_class_talent("magic-tactics-toolbox", {"ref/talent/scry-slip", "ref/talent/other"}), False,
+       "ruling 69 does not accept duplicate claims within one class")
+    eq(ruling69_shared_class_talent("core-rulebook", {"ref/talent/scry-slip", "ref/invtalent/scry-slip"}), False,
+       "ruling 69 is scoped to the three Player Companion books")
     eq(INTRO_MARK_SPECS["core-rulebook"]["talent"], ("Talents marked with an asterisk", "sneak attack"),
        "Core Rulebook marked talent intro is registered")
     eq(INTRO_MARK_SPECS["pathfinder-unchained"]["talent"], ("Talents marked with an asterisk", "sneak attack"),

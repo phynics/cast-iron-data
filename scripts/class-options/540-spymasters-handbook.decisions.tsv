@@ -1,22 +1,22 @@
 entry	anchor	decision	note
-ref/arcanedisc/observant-illusion	observant-illusion	print	Printing evidence: owned copy credits page bears ©2016; it does not state a printing number. "rule 3: the prerequisite row ""9th-level wizard"" is print's ""must be at least 9th level"" (the same level)"
+ref/arcanedisc/observant-illusion	observant-illusion	print	"Printing evidence: owned copy credits page bears ©2016; it does not state a printing number. ""rule 3: the prerequisite row """"9th-level wizard"""" is print's """"must be at least 9th level"""" (the same level)"""
 ref/discovery/glimmering-infusion	glimmering-infusion	print	"rule 3: the prerequisite item ""Infusion"" is print's sentence that says the character must have it"
-ref/invtalent/one-of-those-faces	one-of-those-faces	print	label rows removed; wording unchanged
+ref/invtalent/one-of-those-faces	one-of-those-faces	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
 ref/invtalent/scrying-familiarity	scrying-familiarity	print	label rows removed; wording unchanged
-ref/ninjatrick/breath-of-the-ancestors	breath-of-the-ancestors	hold	head not printed
-ref/slayertalent/one-of-those-faces	one-of-those-faces	hold	rule word: corpus - / print ['additionally']; the print head matches more than one entry: ref/invtalent/one-of-those-faces, ref/slayertalent/one-of-those-faces, ref/talent/one-of-those-faces
+ref/ninjatrick/breath-of-the-ancestors	breath-of-the-ancestors	print	Print p. 22 has the singular head “Breath of the Ancestor”; copied its full text and dropped the Bestiary citation where the linked rule replaces it.
+ref/slayertalent/one-of-those-faces	one-of-those-faces	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
 ref/slayertalent/scrying-familiarity	scrying-familiarity	print	resolution of #537: Spymaster's Handbook p. 23
 ref/soctalent/entrepreneur	entrepreneur	print	Replaced the import effect rows with the printed paragraph wording.
-ref/soctalent/guise-of-life	guise-of-life	hold	rule word: corpus ['affinity', 'else', 'energy', 'negative', 'or', 'racial', 'trait'] / print ['select', 'talent']; link not placed: negative energy affinity
+ref/soctalent/guise-of-life	guise-of-life	print	Print p. 26 includes the humanoid negative energy affinity sentence as part of the talent; dropped the imported extra prerequisite and linked the named trait.
 ref/soctalent/guise-of-unlife	guise-of-unlife	print	"rule 3: the prerequisite item ""The vigilante must be a living"" is print's sentence that says the character must have it"
 ref/soctalent/intrigue-feats	intrigue-feats	print	label rows removed; wording unchanged
 ref/soctalent/well-known-expert	well-known-expert	print	label rows removed; wording unchanged
-ref/talent/one-of-those-faces	one-of-those-faces	hold	rule word: corpus - / print ['additionally']; the print head matches more than one entry: ref/invtalent/one-of-those-faces, ref/slayertalent/one-of-those-faces, ref/talent/one-of-those-faces
+ref/talent/one-of-those-faces	one-of-those-faces	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
 ref/talent/scrying-familiarity	scrying-familiarity	print	Replaced the import effect rows with the printed paragraph wording.
 ref/vigtalent/concealed-strike	concealed-strike	print	"rule 3: the prerequisite row ""6th-level vigilante"" is print's ""must be at least 6th level"" (the same level)"
-ref/vigtalent/fantastic-stride	fantastic-stride	hold	"rule word: corpus ['designated'] / print ['every', 'thereafter']; rule 3: the prerequisite row ""6th-level vigilante"" is print's ""must be at least 6th level"" (the same level)"
-ref/vigtalent/major-magic	major-magic	hold	"number: corpus ['equal', 'fourth', 'number', 'one', 'time'] / print ['1', '4', 'every']; rule 3: the prerequisite row ""4th-level vigilante, minor magic, a scor"" is print's ""must be at least 4th level"" (the same level); rule 3: the prerequisite item ""minor magic"" is print's sentence that says the character must have it; rule 3: the prerequisite item ""a score of at least 11 in the "" is print's sente"
-ref/vigtalent/minor-magic	minor-magic	hold	rule word: corpus ['list', 'spell'] / print -
+ref/vigtalent/fantastic-stride	fantastic-stride	print	Removed the imported 6th-level prerequisite row; print gives the full 6th-level and subsequent progression.
+ref/vigtalent/major-magic	major-magic	print	Dropped the imported 4th-level, Minor Magic, and Intelligence prerequisites; print gives the actual spell-use frequency and level wording.
+ref/vigtalent/minor-magic	minor-magic	print	Print p. 27 says “sorcerer/wizard,” not “sorcerer/wizard spell list”; copied print wording and removed the import Choice label.
 ref/vigtalent/mockery	mockery	print	label rows removed; wording unchanged
 ref/vigtalent/take-em-alive	take-em-alive	print	rule 1: the corpus rows and the printed values agree level by level; print's wording taken
-ref/vigtalent/team-player	team-player	hold	rule word: corpus ['vigilante'] / print ['choose']
+ref/vigtalent/team-player	team-player	print	Print p. 27 says the vigilante can choose to use Swift Aid as a standard action; copied that wording and removed import labels.

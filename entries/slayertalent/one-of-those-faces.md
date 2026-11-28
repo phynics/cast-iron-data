@@ -13,13 +13,11 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Sp"
 +++
 
-**One of Those Faces (Sp)**
-
-**Ability:** Each day, you can use [disguise self](ref/spell/disguise-self) as a
+Each day, you can use _[disguise self](ref/spell/disguise-self)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) for up to 10 minutes per character level. This
-duration need not be continuous, but it must be used in 10-minute increments.
-
-**Special:** Once you have used this ability, whenever you use it for the next 24 hours you must
-take the same alternate appearance.
+duration need not be continuous, but it must be used in 10-minute increments. Additionally, once you
+have used this ability, whenever you use it for the next 24 hours you must take the same alternate
+appearance.

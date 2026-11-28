@@ -15,8 +15,6 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Superior Sniper**
-
-**Ability:** A rogue who selects this talent gains [Expert Sniper](ref/feat/expert-sniper) as a
-bonus feat. If she already has this feat, she can instead select any feat that lists Expert Sniper
-as a prerequisite, as long as she meets the feat's prerequisites.
+A rogue who selects this talent gains [Expert Sniper](ref/feat/expert-sniper) as a bonus feat. If
+she already has this feat, she can instead select any feat that lists Expert Sniper as a
+prerequisite, as long as she meets the feat's prerequisites.

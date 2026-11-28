@@ -21,6 +21,11 @@ anchor = "scrying-familiarity"
 print = "You are well acquainted with scrying sensors. You can roll twice and take the better result on saving throws against divination (scrying) spells and effects, on [Perception](ref/skill/perception) checks to notice scrying sensors, and on caster level checks to overcome [spell resistance](ref/rule/spell-resistance) when you use a scrying spell or effect. If you notice a magical sensor, you can attempt a [Stealth](ref/skill/stealth) check opposed by the caster's caster level check to avoid being detected by the sensor."
 
 [[entry]]
+id = "ref/ninjatrick/breath-of-the-ancestors"
+anchor = "breath-of-the-ancestors"
+print = "The ninja chooses one [imperial dragon](ref/family/dragon-imperial) type (forest, sea, sky, sovereign, or underworld) when she gains this trick, and the choice can't be changed. She can use supplies similar to those used for ninja [smoke bombs](ref/ninjatrick/smoke-bomb) to produce an alchemical breath weapon that deals the same kind of damage as the selected dragon (piercing damage for forest dragons, fire for sea dragons, and so on). The breath weapon deals the same amount of damage as the ninja's sneak attack, with a Reflex save allowed for half damage. The breath weapon is a 15-foot cone (or a 30-foot line if the underworld dragon is selected). The save DC is equal to 10 + 1/2 the ninja's class level + the ninja's Intelligence modifier. Using this ability is a standard action that expends up 2 ki points, and once used it cannot be used again for 1d4 rounds."
+
+[[entry]]
 id = "ref/slayertalent/one-of-those-faces"
 anchor = "one-of-those-faces"
 print = "Each day, you can use _[disguise self](ref/spell/disguise-self)_ as a [spell-like ability](ref/umr/spell-like-abilities) for up to 10 minutes per character level. This duration need not be continuous, but it must be used in 10-minute increments. Additionally, once you have used this ability, whenever you use it for the next 24 hours you must take the same alternate appearance."
@@ -88,10 +93,7 @@ print = "A vigilante with this talent gains the ability to cast a 1st-level spel
 [[entry]]
 id = "ref/vigtalent/minor-magic"
 anchor = "minor-magic"
-print = '''
-A vigilante with this talent selects one of the following spells lists: bard, cleric, druid, psychic, shaman, sorcerer/wizard, or witch. Once this decision is made, the selection cannot be changed. The vigilante gains the ability to cast a 0-level spell from the selected spell list. This spell can be cast two times per day as a [spell-like ability](ref/umr/spell-like-abilities). The caster level for this ability is equal to the vigilante's level.
-
-The save DC for this spell is equal to 10 + the vigilante's Intelligence modifier (for psychic, sorcerer/wizard, and witch spells), Wisdom (for cleric, druid, and shaman spells), or Charisma (for bard spells).'''
+print = "A vigilante with this talent selects one of the following spells lists: bard, cleric, druid, psychic, shaman, sorcerer/wizard, or witch. Once this decision is made, the selection cannot be changed. The vigilante gains the ability to cast a 0-level spell from the selected spell list. This spell can be cast two times per day as a [spell-like ability](ref/umr/spell-like-abilities). The caster level for this ability is equal to the vigilante's level. The save DC for this spell is equal to 10 + the vigilante's Intelligence modifier (for psychic, sorcerer/wizard, and witch spells), Wisdom (for cleric, druid, and shaman spells), or Charisma (for bard spells)."
 
 [[entry]]
 id = "ref/vigtalent/mockery"
