@@ -13,12 +13,12 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Sp"
 +++
 
-**Innocent Facade (Sp)**
-
-**Ability:** Once per day, an investigator with this talent can use [innocence](ref/spell/innocence)
-as a [spell-like ability](ref/umr/spell-like-abilities), using her investigator level as the spell's
-caster level.
-
-**Prereq:** [Underworld inspiration](ref/invtalent/underworld-inspiration)
+Once per day, a rogue with this talent can use _[innocence](ref/spell/innocence)_ as a
+[spell-like ability](ref/umr/spell-like-abilities), using her rogue level as the spell's caster
+level. A rogue must have the minor magic talent before selecting this talent. An investigator can
+select the innocent facade rogue talent in place of an investigator talent. She must have the
+[underworld inspiration](ref/invtalent/underworld-inspiration) investigator talent before selecting
+this talent, instead of minor magic.

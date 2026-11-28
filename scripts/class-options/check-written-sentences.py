@@ -66,10 +66,16 @@ def printed_region_text(book: str, entry_id: str, extracted: str) -> str:
     return PRINT_REGION_TEXT.get((book, entry_id), extracted)
 
 
-def printed_head_names(ledger: list[dict], entries: dict, entry_id: str) -> list[str]:
+LINKED_CITATION_DROPS = {
+    ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): "; _Pathfinder RPG Bestiary 3_ 92–103",
+    ("magic-tactics-toolbox", "ref/talent/superior-sniper"): " (_Dirty Tactics Toolbox_ 10)",
+}
+
+
+def printed_head_names(book: str, ledger: list[dict], entries: dict, entry_id: str) -> list[str]:
     """Include titles of options outside the rewrite, so their printed heads still bound adjacent text."""
-    return ([row["feature"] for row in ledger]
-            + [entry.title for entry in entries.values()]
+    return ([CLASS_OPTIONS.print_match_title(book, row["entry"], row["feature"]) for row in ledger]
+            + [CLASS_OPTIONS.print_match_title(book, entry.id, entry.title) for entry in entries.values()]
             + CLASS_OPTIONS.fp.ITALIC_HEADS.get(entry_id, []))
 
 
@@ -183,7 +189,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
                     text = group[0] + "\n\n" + text
             texts[(row["entry"], row["anchor"])] = (text, row["feature"])
         return texts, entries, options
-    printed_names = printed_head_names(ledger, entries, "")
+    printed_names = printed_head_names(book, ledger, entries, "")
     options.install_split(printed_names)
 
     intro_specs = options.INTRO_MARK_SPECS.get(book, {})
@@ -201,8 +207,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)))
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
-        _, printed = fp.split_print(section, printed_head_names(ledger, entries, entry.id))
+        _, printed = fp.split_print(section, printed_head_names(book, ledger, entries, entry.id))
         wanted = fp.import_name(entry.id, row["feature"])
+        wanted = options.print_match_title(book, entry.id, wanted)
         wanted_key = fp.namekey(fp.ABILITY_TAG.sub("", wanted))
         matches = [feature for feature in printed
                    if fp.namekey(fp.ABILITY_TAG.sub("", fp.head_text(feature.head))) == wanted_key]
@@ -213,6 +220,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         vocab = source.vocab | {w.lower() for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", entry.body)}
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
         text = printed_region_text(book, entry.id, text)
+        linked_citation = LINKED_CITATION_DROPS.get((book, entry.id))
+        if linked_citation and linked_citation in text:
+            text = text.replace(linked_citation, "", 1)
         print_head = fp.head_text(feature.head)
         if book == "ultimate-wilderness":
             text, split_tag = options.strip_ultimate_wilderness_head_fragment(entry.id, text)
@@ -265,13 +275,22 @@ def self_test() -> int:
     ]:
         if not eq(sentences_match(left, right), expected, label):
             return 1
+    if not eq(LINKED_CITATION_DROPS[("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors")],
+              "; _Pathfinder RPG Bestiary 3_ 92–103", "ruling 26 drops only the linked Bestiary citation"):
+        return 1
 
     class Entry:
         def __init__(self, title):
             self.title = title
+            self.id = "x"
 
-    if not eq(printed_head_names([{"feature": "Free in Body"}], {"x": Entry("Greater Mask Misery")}, "x"),
+    if not eq(printed_head_names("core-rulebook", [{"entry": "ref/talent/free-in-body", "feature": "Free in Body"}], {"x": Entry("Greater Mask Misery")}, "x"),
               ["Free in Body", "Greater Mask Misery"], "printed heads include the title of an out-of-scope no-import option"):
+        return 1
+    if not eq("Breath of the Ancestor (Su)" in printed_head_names("spymasters-handbook",
+              [{"entry": "ref/ninjatrick/breath-of-the-ancestors", "feature": "Breath of the Ancestors (Su)"}],
+              {"ref/ninjatrick/breath-of-the-ancestors": Entry("Breath of the Ancestors")}, ""), True,
+              "Spymaster's Handbook p. 22: the audit matches the singular printed head to its permanent plural entry"):
         return 1
     if not eq(printed_region_text("occult-adventures", "ref/phrenicamp/mimic-metamagic", "a deliberately wrong proposal"),
               PRINT_REGION_TEXT[("occult-adventures", "ref/phrenicamp/mimic-metamagic")],

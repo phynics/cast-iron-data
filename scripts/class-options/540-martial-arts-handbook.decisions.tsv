@@ -1,0 +1,24 @@
+entry	anchor	decision	note
+ref/kipower/action-before-thought	action-before-thought	print	"Printing evidence: owned copy credits page bears ©2018; it does not state a printing number. ""rule 3: the prerequisite row """"6th-level monk"""" is print's """"must be at least 6th level"""" (the same level)"""
+ref/kipower/bare-hand-block	bare-hand-block	print	"rule 3: the prerequisite row ""8th-level monk, ki sunder"" is print's ""must be at least 8th level"" (the same level); rule 3: the prerequisite item ""ki sunder"" is print's sentence that says the character must have it"
+ref/kipower/breaking-down-koan	breaking-down-koan	print	"rule 3: the prerequisite row ""8th-level monk"" is print's ""must be at least 8th level"" (the same level)"
+ref/kipower/building-up-koan	building-up-koan	print	"rule 3: the prerequisite row ""8th-level monk"" is print's ""must be at least 8th level"" (the same level)"
+ref/kipower/ki-sunder	ki-sunder	print	Replaced the import effect rows with the printed paragraph wording.
+ref/kipower/master-thought-koan	master-thought-koan	print	"rule 3: the prerequisite row ""12th-level monk, either breaking-down ko"" is print's ""must be at least 12th level"" (the same level); rule 3: the prerequisite item ""either breaking-down koan or b"" is print's sentence that says the character must have it"
+ref/ninjatrick/deep-cover	deep-cover	print	label rows removed; wording unchanged
+ref/ninjatrick/greater-ki-venom	greater-ki-venom	print	"rule 3: the prerequisite item ""Ki venom"" is print's sentence that says the character must have it"
+ref/ninjatrick/herbal-compound	herbal-compound	print	Replaced the import effect rows with the printed paragraph wording.
+ref/ninjatrick/ki-venom	ki-venom	print	Print pp. 20–21 continues the poison statistics across the page break; copied the full prose and Type, Save, Frequency, Effect, and Cure values.
+ref/ninjatrick/many-guises	many-guises	print	Print p. 21 grants the vigilante social talent of the same name and requires Deep Cover; removed the imported mundane-identity text and linked both named options.
+ref/ninjatrick/occulted-soul	occulted-soul	print	Replaced the import effect rows with the printed paragraph wording.
+ref/ninjatrick/strangler	strangler	print	Print p. 21 also says the ninja takes no penalties using a scarf as an improvised garrote; retained this sentence and removed the linked-source citation.
+ref/ninjatrick/swift-poisoner	swift-poisoner	print	label rows removed; wording unchanged
+ref/slayertalent/eternal-opposition	eternal-opposition	print	"rule 3: the prerequisite row ""Samsaran"" only restates words that print has (the import wrote a row for them): dropped"
+ref/slayertalent/experience-across-ages	experience-across-ages	print	"rule 3: the prerequisite row ""Samsaran"" only restates words that print has (the import wrote a row for them): dropped"
+ref/slayertalent/inured-to-terror	inured-to-terror	print	"rule 3: the prerequisite row ""Samsaran"" only restates words that print has (the import wrote a row for them): dropped"
+ref/slayertalent/mountainside-ambush	mountainside-ambush	print	"rule 3: the prerequisite row ""Samsaran"" only restates words that print has (the import wrote a row for them): dropped"
+ref/slayertalent/mystic-veil	mystic-veil	print	Dropped the imported Samsaran and Intelligence 11+ prerequisite row; print states the Intelligence requirement.
+ref/slayertalent/recall-training	recall-training	print	Dropped the imported Samsaran prerequisite; it only repeats words printed with the option.
+ref/stylestrike/break	break	print	Replaced the import effect rows with the printed paragraph wording.
+ref/stylestrike/rabbit-punch	rabbit-punch	print	Replaced the import effect rows with the printed paragraph wording.
+ref/stylestrike/throat-crush	throat-crush	print	label rows removed; wording unchanged

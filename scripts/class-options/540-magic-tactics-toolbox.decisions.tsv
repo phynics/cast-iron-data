@@ -1,0 +1,38 @@
+entry	anchor	decision	note
+ref/arcanedisc/faith-magic	faith-magic	print	Dropped the imported “Worship a deity” prerequisite because print does not include it.
+ref/arcanedisc/psychic-preparation	psychic-preparation	print	label rows removed; wording unchanged
+ref/blessing/curse	deities	hold	multi-power: separate reviewed batch
+ref/blessing/curse	hexing-attack-minor	hold	multi-power: separate reviewed batch
+ref/blessing/curse	divine-scourge-cleric-archetype	hold	multi-power: separate reviewed batch
+ref/blessing/curse	curser	hold	multi-power: separate reviewed batch
+ref/blessing/curse	divine-hexes	hold	multi-power: separate reviewed batch
+ref/blessing/curse	overseer-sha-m-an-archetype	hold	multi-power: separate reviewed batch
+ref/blessing/curse	controlling-magic	hold	multi-power: separate reviewed batch
+ref/blessing/curse	spirit-surge	hold	multi-power: separate reviewed batch
+ref/blessing/curse	toxicologist-druid-archetype	hold	multi-power: separate reviewed batch
+ref/blessing/curse	expanded-repertoire	hold	multi-power: separate reviewed batch
+ref/blessing/curse	natural-poison-lore	hold	multi-power: separate reviewed batch
+ref/blessing/curse	expert-poisoner	hold	multi-power: separate reviewed batch
+ref/blessing/curse	toxic-shaper	hold	multi-power: separate reviewed batch
+ref/blessing/curse	retributive-curse-major	hold	multi-power: separate reviewed batch
+ref/discovery/alchemical-strike	alchemical-strike	hold	Listed in the feats table on p. 12 only; no descriptive entry or printed head appears in this book.
+ref/invtalent/eldritch-conduit	eldritch-conduit	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/invtalent/innocent-facade	innocent-facade	print	Dropped the imported Underworld Inspiration prerequisite; print states the prerequisite in its sentence.
+ref/invtalent/just-a-face-in-the-crowd	just-a-face-in-the-crowd	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/invtalent/occult-dungeoneer	occult-dungeoneer	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/invtalent/rapid-perception	rapid-perception	print	Dropped the imported Expanded Inspiration prerequisite; print states the prerequisite in its sentence.
+ref/invtalent/scry-slip	scry-slip	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/invtalent/spell-storing	spell-storing	print	Dropped the imported Trained in Use Magic Device prerequisite; print states the prerequisite in its sentence.
+ref/invtalent/the-whole-time	the-whole-time	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/talent/dampen-presence	dampen-presence	print	Print p. 27 names the Dampen Presence feat and Skill Focus (Stealth); retained both links and removed the source-book citation beside the feat name.
+ref/talent/eldritch-conduit	eldritch-conduit	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/talent/glib-facade	glib-facade	print	"rule 3: the prerequisite item ""Innocent facade"" is print's sentence that says the character must have it"
+ref/talent/innocent-facade	innocent-facade	print	Dropped the imported Minor Magic prerequisite; print states the prerequisite in its sentence.
+ref/talent/just-a-face-in-the-crowd	just-a-face-in-the-crowd	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/talent/occult-dungeoneer	occult-dungeoneer	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/talent/rapid-perception	rapid-perception	print	Dropped the imported Expanded Inspiration prerequisite; print states the prerequisite in its sentence.
+ref/talent/scry-slip	scry-slip	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/talent/spell-storing	spell-storing	print	Dropped the imported Trained in Use Magic Device prerequisite; print states the prerequisite in its sentence.
+ref/talent/superior-sniper	superior-sniper	print	Print p. 27 names Expert Sniper (Dirty Tactics Toolbox 10); retained the feat link and dropped the source-book citation beside it.
+ref/talent/the-whole-time	the-whole-time	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
+ref/talent/unlock-ki	unlock-ki	print	Dropped the imported Has a ki pool prerequisite; print states the prerequisite and the printed ability tag.

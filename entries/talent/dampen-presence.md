@@ -15,9 +15,7 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Dampen Presence**
-
-**Ability:** A rogue who selects this talent gains [Dampen Presence](ref/feat/dampen-presence) as a
-bonus feat. The rogue does not need to meet the feat's prerequisites. The rogue is also considered
-to have the [Skill Focus](ref/feat/skill-focus) (Stealth) feat for the purpose of satisfying the
-prerequisites of any feat that lists Dampen Presence as a prerequisite.
+A rogue who selects this talent gains [Dampen Presence](ref/feat/dampen-presence) as a bonus feat.
+The rogue does not need to meet the feat's prerequisites. The rogue is also considered to have the
+[Skill Focus](ref/feat/skill-focus) (Stealth) feat for the purpose of satisfying the prerequisites
+of any feat that lists Dampen Presence as a prerequisite.

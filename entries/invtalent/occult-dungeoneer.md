@@ -13,21 +13,16 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Su"
 +++
 
-**Occult Dungeoneer (Su)**
-
-**Flavor:** Street thieves in Absalom expect wares to be securely locked, and sometimes it takes
-high-quality tools and magic training to ensure there's a meal at the end of the day.
-
-**Ability:** An investigator with this ability can use [spell trigger](ref/misc/spell-trigger) and
-[spell completion](ref/misc/spell-completion) items as if the following spells were on a spell list
-to which he has access: [detect secret doors](ref/spell/detect-secret-doors),
-[find traps](ref/spell/find-traps), [knock](ref/spell/knock),
-[locate object](ref/spell/locate-object), and [obscure object](ref/spell/obscure-object).
-
-If the [spell-trigger](ref/misc/spell-trigger) device allows a wielder to apply his own caster level
-(such as with a staff), the investigator may use his class level as his caster level.
-
-**Special:** The investigator may also use _[knock](ref/spell/knock)_ as a supernatural ability once
-per day, using his investigator level as his caster level.
+Street thieves in Absalom expect wares to be securely locked, and sometimes it takes high-quality
+tools and magic training to ensure there's a meal at the end of the day. A rogue with this ability
+can use [spell-trigger](ref/misc/spell-trigger) and [spell-completion](ref/misc/spell-completion)
+items as if the following spells were on a spell list to which he has access:
+_[detect secret doors](ref/spell/detect-secret-doors)_, _detect traps_, _[knock](ref/spell/knock)_,
+_[locate object](ref/spell/locate-object)_, and _[obscure object](ref/spell/obscure-object)_. If the
+[spell-trigger](ref/misc/spell-trigger) device allows a wielder to apply his own caster level (such
+as with a staff), the rogue may use his class level as his caster level. The rogue may also use
+_[knock](ref/spell/knock)_ as a supernatural ability once per day, using his rogue level as his
+caster level.
