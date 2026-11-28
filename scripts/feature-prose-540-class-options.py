@@ -894,8 +894,8 @@ def variant_section(blocks: list, bk2, e, missing: list, expected: list[str], li
                 text = rp                          # the comparison of the second source placed the links of the corpus into the same printed words
             first, *rest = text.split("\n\n")
             parts += [f"**{fp.head_text(f.head)}:** {first}"] + rest
-        title = re.sub(r"\s+", " ", blocks[i].plain()).strip().title()
-        title = re.sub(r"\bOf\b", "of", title)
+        title = re.sub(r"\s+", " ", blocks[i].plain()).strip().title().split()
+        title = " ".join(word.lower() if i and word in {"Of", "The"} else word for i, word in enumerate(title))
         replaced = {}
         for f in missing:
             if f.name.startswith("Replacement "):
