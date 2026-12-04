@@ -435,11 +435,12 @@ def run_geometry_audit(args) -> int:
         for failure in failures:
             print("hold: " + failure)
         return 1
-    print(f"geometry audit: {verified_rows}/{spec['expected_rows']} Table 3–10 rows and all {damage['expected_rows']} Small/Large damage rows match the checked-in Monk entry")
     if held_rows:
-        print("hold: Table 3–10 rows whose extracted cells differ: " + ", ".join(map(str, held_rows)))
+        print(f"hold: {verified_rows}/{spec['expected_rows']} Table 3–10 rows match; differing rows: " + ", ".join(map(str, held_rows)))
+        return 1
+    print(f"geometry audit: {verified_rows}/{spec['expected_rows']} Table 3–10 rows and all {damage['expected_rows']} Small/Large damage rows match the checked-in Monk entry")
     print("feature-window removal: held; no page spans were removed")
-    return int(bool(held_rows))
+    return 0
 
 
 def word_table_words(spec: dict) -> list[str]:
