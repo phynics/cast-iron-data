@@ -138,17 +138,14 @@ in addition to your _flurry of blows_ attacks.
 
 **Action:** Ability
 
-**At 1st Level:** Your unarmed strike deals 1d4 (Small), 1d6 (Medium), or 1d8 (Large) damage.
-
-**At 12th Level:** Your unarmed strike now deals 1d10 (Small), 2d6 (Medium), or 3d6 (Large) damage.
-
-**At 16th Level:** Your unarmed strike now deals 2d6 (Small), 2d8 (Medium), or 3d8 (Large) damage.
-
-**At 20th Level:** Your unarmed strike now deals 2d8 (Small), 2d10 (Medium), or 4d8 (Large) damage.
-
-**At 4th Level:** Your unarmed strike now deals 1d6 (Small), 1d8 (Medium), or 2d6 (Large) damage.
-
-**At 8th Level:** Your unarmed strike now deals 1d8 (Small), 1d10 (Medium), or 2d8 (Large) damage.
+|Level|Damage (Small Monk)|Damage (Large Monk)|
+| --- | --- | --- |
+|1st–3rd|1d4|1d8|
+|4th–7th|1d6|2d6|
+|8th–11th|1d8|2d8|
+|12th–15th|1d10|3d6|
+|16th–19th|2d6|3d8|
+|20th|2d8|4d8|
 
 **Gained:** At 1st Level
 
@@ -291,7 +288,7 @@ for the purpose of overcoming [damage reduction](ref/rule/damage-reduction) and 
 **At 7th Level:** Your _ki strikes_ are also treated as cold iron and silver for the purpose of
 overcoming [damage reduction](ref/rule/damage-reduction).
 
-**Gained:** At 3rd Level
+**Gained:** At 4th Level
 
 **Passive:** As long as you have at least 1 point in your ki pool, you can make a _ki strike,_ which
 allows your unarmed attacks to be treated as magic weapons for the purpose of overcoming

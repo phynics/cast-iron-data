@@ -942,3 +942,6 @@ class = "ref/class/spiritualist"
 key = "incorporeal-bonded-manifestation"
 text = "ghost touch"
 entry = "ref/magic-enh/ghost-touch-weapon"
+
+# Monk review note (#390): the existing class table includes the verified second half of Table 3-10, and the Small or Large damage bands are in the Unarmed Strike feature.
+# Remaining conversion work: add page-region specs for both p. 58 tables, then verify the feature text boundaries around Unarmed Strike and Bonus Feat.

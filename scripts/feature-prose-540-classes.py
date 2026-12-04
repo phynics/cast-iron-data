@@ -28,8 +28,11 @@ import difflib
 import importlib.util
 import os
 import re
+import shutil
+import subprocess
 import sys
 import tomllib
+import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
@@ -292,6 +295,81 @@ def table_last_cell(body: str) -> str:
 # Tables that print sets in words under a title of their own inside the class features (the manifest's `[[word_table]]`): class entry -> specs, each with the token that
 # stands for the table in the text until the table is written.
 WORD_TABLES: dict[str, list[dict]] = {}              # filled where the manifest is read
+
+
+def geometry_table(words: list[tuple[str, float, float]], spec: dict) -> list[list[str]] | None:
+    """Read a rectangular table from positioned words, refusing partial or neighboring text.
+
+    `words` are (token, x, y) triples from one PDF page. The manifest supplies a
+    page-local region, row centers, column centers, and a boundary tolerance. The
+    caller must validate the returned dimensions and vocabulary before removing
+    any of the table's words from feature prose.
+    """
+    x0, y0, x1, y1 = spec["region"]
+    tolerance = float(spec["tolerance"])
+    rows = [float(y) for y in spec["rows"]]
+    cols = list(spec["columns"])
+    if len(rows) != int(spec["expected_rows"]) or len(cols) != int(spec["expected_columns"]):
+        return None
+    grid: list[list[list[str]]] = [[[] for _ in cols] for _ in rows]
+    for token, x, y in words:
+        if not (x0 <= x <= x1 and y0 <= y <= y1):
+            continue
+        ri = min(range(len(rows)), key=lambda i: abs(rows[i] - y))
+        ci = next((i for i, bounds in enumerate(cols) if bounds[0] <= x <= bounds[1]), None)
+        if abs(rows[ri] - y) > tolerance or ci is None:
+            return None
+        grid[ri][ci].append((x, token))
+    if any(not cell for row in grid for cell in row):
+        return None
+    return [[" ".join(token for _, token in sorted(cell)) for cell in row] for row in grid]
+
+
+def geometry_table_spans(words: list[tuple[str, float, float]], spec: dict) -> tuple[list[list[str]], set[int]] | None:
+    """Return a checked table and indexes of its source words; leave adjacent prose untouched."""
+    grid = geometry_table(words, spec)
+    if grid is None:
+        return None
+    x0, y0, x1, y1 = spec["region"]
+    tol = float(spec["tolerance"])
+    rows, cols = [float(y) for y in spec["rows"]], list(spec["columns"])
+    selected: set[int] = set()
+    for n, (token, x, y) in enumerate(words):
+        if x0 <= x <= x1 and y0 <= y <= y1:
+            ri = min(range(len(rows)), key=lambda i: abs(rows[i] - y))
+            ci = next((i for i, bounds in enumerate(cols) if bounds[0] <= x <= bounds[1]), None)
+            if abs(rows[ri] - y) <= tol and ci is not None:
+                selected.add(n)
+    expected = int(spec["expected_rows"]) * int(spec["expected_columns"])
+    occupied = sum(bool(cell) for row in grid for cell in row)
+    if occupied != expected:
+        return None
+    return grid, selected
+
+
+def poppler_words(pdf: Path, page: int) -> tuple[tuple[int, int], list[tuple[str, float, float]]]:
+    """Read positioned words for one 1-based PDF page using Poppler's bbox XML."""
+    exe = shutil.which("pdftotext") or "/nix/store/9ylxwa629rqcxg14i5rbv35mpyjk29zg-poppler-utils-26.11.0/bin/pdftotext"
+    result = subprocess.run([exe, "-bbox", "-f", str(page), "-l", str(page), str(pdf), "-"], check=True, capture_output=True, text=True)
+    root = ET.fromstring(result.stdout)
+    page_node = root.find(".//{*}page")
+    if page_node is None:
+        raise ValueError(f"Poppler returned no page {page}: {pdf}")
+    words = [(node.text or "", float(node.attrib["xMin"]), float(node.attrib["yMin"])) for node in page_node.findall("{*}word")]
+    return (round(float(page_node.attrib["width"])), round(float(page_node.attrib["height"]))), words
+
+
+def validate_geometry(pdf: Path, spec: dict, expected: list[list[str]]) -> bool:
+    """Validate a manifest-bounded table against expected cells; no cell is accepted on a near miss."""
+    dimensions, words = poppler_words(pdf, int(spec["pdf_page"]))
+    if dimensions != tuple(spec["page_dimensions"]):
+        return False
+    parsed = geometry_table(words, spec)
+    normalize = lambda s: re.sub(r"[‐‑‒–—−]", "-", " ".join(s.split())).casefold()
+    return parsed is not None and len(parsed) == len(expected) and all(
+        len(got) == len(want) and all(normalize(a) == normalize(b) for a, b in zip(got, want))
+        for got, want in zip(parsed, expected)
+    )
 
 
 def word_table_words(spec: dict) -> list[str]:
@@ -2073,6 +2151,12 @@ def self_test() -> int:
     eq(got_, ["One paragraph of the first feature.", "Optional Rule: Daring Act", "A paragraph of the box.", "Text after the tables."],
        "a title of 24 (a box; a table title is dropped) does not end the window, a title of 33 does")
     eq([b.plain() for b in window([ft_, para_("Text."), ttl_("Another Title", 32), para_("After.")])], ["Text.", "Another Title", "After."], "a title of 32 is no class title: it does not end the window")
+    geo = {"region": (0, 0, 20, 20), "rows": [5, 15], "columns": [5, 15], "expected_rows": 2, "expected_columns": 2, "tolerance": 1}
+    positioned = [("A", 5, 5), ("B", 15, 5), ("C", 5, 15), ("D", 15, 15), ("Bonus", 25, 15), ("Feat:", 30, 15)]
+    parsed_geo = geometry_table_spans(positioned, geo)
+    eq(parsed_geo, ([["A", "B"], ["C", "D"]], {0, 1, 2, 3}), "geometry table is bounded and leaves attached neighboring prose outside its spans")
+    near_miss = positioned[:3] + [("D", 17, 15)] + positioned[4:]
+    eq(geometry_table(near_miss, geo), None, "a coordinate outside the cell tolerance rejects the table")
     plan_ = {"region": (5, 7), "items": [{"key": "grit", "head": "Grit (Ex)", "print": "Text.", "status": "print", "notes": []}], "opening": ("Class Features", "The following are class features.")}
     body_ = "Intro.\n\n### Class Features\n\n|Level|\n| --- |\n|1st|\n\n#### Grit (Ex) {#grit}\n\nOld.\n\n### Alternate Capstones\n"
     out_ = converted_body(body_, {**plan_, "region": (7, 11)}).split("\n")
