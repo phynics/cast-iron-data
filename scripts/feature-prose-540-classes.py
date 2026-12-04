@@ -28,7 +28,6 @@ import difflib
 import importlib.util
 import os
 import re
-import shutil
 import subprocess
 import sys
 import tomllib
@@ -301,7 +300,7 @@ def geometry_table(words: list[tuple[str, float, float]], spec: dict) -> list[li
     """Read a rectangular table from positioned words, refusing partial or neighboring text.
 
     `words` are (token, x, y) triples from one PDF page. The manifest supplies a
-    page-local region, row centers, column centers, and a boundary tolerance. The
+    page-local region, row centers, column bounds, and a row tolerance. The
     caller must validate the returned dimensions and vocabulary before removing
     any of the table's words from feature prose.
     """
@@ -309,9 +308,9 @@ def geometry_table(words: list[tuple[str, float, float]], spec: dict) -> list[li
     tolerance = float(spec["tolerance"])
     rows = [float(y) for y in spec["rows"]]
     cols = list(spec["columns"])
-    if len(rows) != int(spec["expected_rows"]) or len(cols) != int(spec["expected_columns"]):
+    if not rows or not cols or len(rows) != int(spec["expected_rows"]) or len(cols) != int(spec["expected_columns"]):
         return None
-    grid: list[list[list[str]]] = [[[] for _ in cols] for _ in rows]
+    grid: list[list[list[tuple[float, str]]]] = [[[] for _ in cols] for _ in rows]
     for token, x, y in words:
         if not (x0 <= x <= x1 and y0 <= y <= y1):
             continue
@@ -349,8 +348,7 @@ def geometry_table_spans(words: list[tuple[str, float, float]], spec: dict) -> t
 
 def poppler_words(pdf: Path, page: int) -> tuple[tuple[int, int], list[tuple[str, float, float]]]:
     """Read positioned words for one 1-based PDF page using Poppler's bbox XML."""
-    exe = shutil.which("pdftotext") or "/nix/store/9ylxwa629rqcxg14i5rbv35mpyjk29zg-poppler-utils-26.11.0/bin/pdftotext"
-    result = subprocess.run([exe, "-bbox", "-f", str(page), "-l", str(page), str(pdf), "-"], check=True, capture_output=True, text=True)
+    result = subprocess.run(["pdftotext", "-bbox", "-f", str(page), "-l", str(page), str(pdf), "-"], check=True, capture_output=True, text=True)
     root = ET.fromstring(result.stdout)
     page_node = root.find(".//{*}page")
     if page_node is None:
@@ -2151,12 +2149,12 @@ def self_test() -> int:
     eq(got_, ["One paragraph of the first feature.", "Optional Rule: Daring Act", "A paragraph of the box.", "Text after the tables."],
        "a title of 24 (a box; a table title is dropped) does not end the window, a title of 33 does")
     eq([b.plain() for b in window([ft_, para_("Text."), ttl_("Another Title", 32), para_("After.")])], ["Text.", "Another Title", "After."], "a title of 32 is no class title: it does not end the window")
-    geo = {"region": (0, 0, 20, 20), "rows": [5, 15], "columns": [5, 15], "expected_rows": 2, "expected_columns": 2, "tolerance": 1}
+    geo = {"region": (0, 0, 20, 20), "rows": [5, 15], "columns": [[0, 10], [11, 20]], "expected_rows": 2, "expected_columns": 2, "tolerance": 1}
     positioned = [("A", 5, 5), ("B", 15, 5), ("C", 5, 15), ("D", 15, 15), ("Bonus", 25, 15), ("Feat:", 30, 15)]
     parsed_geo = geometry_table_spans(positioned, geo)
     eq(parsed_geo, ([["A", "B"], ["C", "D"]], {0, 1, 2, 3}), "geometry table is bounded and leaves attached neighboring prose outside its spans")
-    near_miss = positioned[:3] + [("D", 17, 15)] + positioned[4:]
-    eq(geometry_table(near_miss, geo), None, "a coordinate outside the cell tolerance rejects the table")
+    near_miss = positioned[:3] + [("D", 15, 17)] + positioned[4:]
+    eq(geometry_table(near_miss, geo), None, "a coordinate outside the row tolerance rejects the table")
     plan_ = {"region": (5, 7), "items": [{"key": "grit", "head": "Grit (Ex)", "print": "Text.", "status": "print", "notes": []}], "opening": ("Class Features", "The following are class features.")}
     body_ = "Intro.\n\n### Class Features\n\n|Level|\n| --- |\n|1st|\n\n#### Grit (Ex) {#grit}\n\nOld.\n\n### Alternate Capstones\n"
     out_ = converted_body(body_, {**plan_, "region": (7, 11)}).split("\n")
