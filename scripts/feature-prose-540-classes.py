@@ -28,8 +28,10 @@ import difflib
 import importlib.util
 import os
 import re
+import subprocess
 import sys
 import tomllib
+import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
@@ -292,6 +294,153 @@ def table_last_cell(body: str) -> str:
 # Tables that print sets in words under a title of their own inside the class features (the manifest's `[[word_table]]`): class entry -> specs, each with the token that
 # stands for the table in the text until the table is written.
 WORD_TABLES: dict[str, list[dict]] = {}              # filled where the manifest is read
+
+
+def geometry_table(words: list[tuple[str, float, float]], spec: dict) -> list[list[str]] | None:
+    """Read a rectangular table from positioned words, refusing partial or neighboring text.
+
+    `words` are (token, x, y) triples from one PDF page. The manifest supplies a
+    page-local region, row centers, column bounds, and a row tolerance. The
+    caller must validate the returned dimensions and vocabulary before removing
+    any of the table's words from feature prose.
+    """
+    x0, y0, x1, y1 = spec["region"]
+    tolerance = float(spec["tolerance"])
+    rows = [float(y) for y in spec["rows"]]
+    cols = list(spec["columns"])
+    if not rows or not cols or len(rows) != int(spec["expected_rows"]) or len(cols) != int(spec["expected_columns"]):
+        return None
+    grid: list[list[list[tuple[float, str]]]] = [[[] for _ in cols] for _ in rows]
+    for token, x, y in words:
+        if not (x0 <= x <= x1 and y0 <= y <= y1):
+            continue
+        ri = min(range(len(rows)), key=lambda i: abs(rows[i] - y))
+        ci = next((i for i, bounds in enumerate(cols) if bounds[0] <= x <= bounds[1]), None)
+        if abs(rows[ri] - y) > tolerance or ci is None:
+            return None
+        grid[ri][ci].append((x, token))
+    if any(not cell for row in grid for cell in row):
+        return None
+    return [[" ".join(token for _, token in sorted(cell)) for cell in row] for row in grid]
+
+
+def geometry_table_spans(words: list[tuple[str, float, float]], spec: dict) -> tuple[list[list[str]], set[int]] | None:
+    """Return a checked table and indexes of its source words; leave adjacent prose untouched."""
+    grid = geometry_table(words, spec)
+    if grid is None:
+        return None
+    x0, y0, x1, y1 = spec["region"]
+    tol = float(spec["tolerance"])
+    rows, cols = [float(y) for y in spec["rows"]], list(spec["columns"])
+    selected: set[int] = set()
+    for n, (token, x, y) in enumerate(words):
+        if x0 <= x <= x1 and y0 <= y <= y1:
+            ri = min(range(len(rows)), key=lambda i: abs(rows[i] - y))
+            ci = next((i for i, bounds in enumerate(cols) if bounds[0] <= x <= bounds[1]), None)
+            if abs(rows[ri] - y) <= tol and ci is not None:
+                selected.add(n)
+    expected = int(spec["expected_rows"]) * int(spec["expected_columns"])
+    occupied = sum(bool(cell) for row in grid for cell in row)
+    if occupied != expected:
+        return None
+    return grid, selected
+
+
+def poppler_words(pdf: Path, page: int) -> tuple[tuple[int, int], list[tuple[str, float, float]]]:
+    """Read positioned words for one 1-based PDF page using Poppler's bbox XML."""
+    result = subprocess.run(["pdftotext", "-bbox", "-f", str(page), "-l", str(page), str(pdf), "-"], check=True, capture_output=True, text=True)
+    root = ET.fromstring(result.stdout)
+    page_node = root.find(".//{*}page")
+    if page_node is None:
+        raise ValueError(f"Poppler returned no page {page}: {pdf}")
+    words = [(node.text or "", float(node.attrib["xMin"]), float(node.attrib["yMin"])) for node in page_node.findall("{*}word")]
+    return (round(float(page_node.attrib["width"])), round(float(page_node.attrib["height"]))), words
+
+
+def validate_geometry(pdf: Path, spec: dict, expected: list[list[str]]) -> bool:
+    """Validate a manifest-bounded table against expected cells; no cell is accepted on a near miss."""
+    dimensions, words = poppler_words(pdf, int(spec["pdf_page"]))
+    if dimensions != tuple(spec["page_dimensions"]):
+        return False
+    parsed = geometry_table(words, spec)
+    normalize = lambda s: re.sub(r"[‐‑‒–—−]", "-", " ".join(s.split())).casefold()
+    return parsed is not None and len(parsed) == len(expected) and all(
+        len(got) == len(want) and all(normalize(a) == normalize(b) for a, b in zip(got, want))
+        for got, want in zip(parsed, expected)
+    )
+
+
+def run_geometry_audit(args) -> int:
+    """Read-only comparison of the Monk table regions against its checked-in class table."""
+    corpus = Path(args.corpus).resolve()
+    pdf = fp.find_pdf(Path(args.books), fp.publication_title(corpus, "core-rulebook"))
+    if not pdf:
+        raise SystemExit("no copy of core-rulebook under --books")
+    specs = [x for x in MANIFEST.get("geometry_table", []) if x["class"] == "ref/class/monk"]
+    if len(specs) != 2:
+        raise SystemExit("geometry audit requires both Monk page regions")
+    entry = next((e for e in co.load_entries(corpus, "class", "core-rulebook") if e.id == "ref/class/monk"), None)
+    if entry is None:
+        raise SystemExit("Core Rulebook Monk entry not found")
+    table = []
+    for line in entry.body.splitlines():
+        if line.startswith("|1st|"):
+            table.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+        elif table and line.startswith("|") and re.match(r"\|\d+(?:st|nd|rd|th)\|", line):
+            table.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+            if line.startswith("|20th|"):
+                break
+    failures = []
+    held_rows = []
+    verified_rows = 0
+    def normalize(cell: str) -> str:
+        # Strip Markdown emphasis and layout whitespace, preserving numeric signs and separators.
+        cell = re.sub(r"_([^_]+)_", r"\1", cell)
+        return re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", cell)).casefold()
+    spec = specs[0]
+    dims, words = poppler_words(pdf, spec["pdf_page"])
+    if dims != tuple(spec["page_dimensions"]) or len(table) != len(spec["rows"]):
+        failures.append("class table dimensions or row count differ")
+    else:
+        ys = [float(y) for y in spec["rows"]]
+        bounds = [float(spec["region"][1])] + [(a+b)/2 for a,b in zip(ys, ys[1:])] + [float(spec["region"][3])]
+        for ri, expected in enumerate(table):
+            actual = []
+            for x0, x1 in spec["columns"]:
+                cell = [(y, x, t) for t,x,y in words if t.strip() and x0 <= x < x1 and bounds[ri] <= y < bounds[ri+1]]
+                actual.append(" ".join(t for _,_,t in sorted(cell)))
+            if len(expected) != len(actual) or any(normalize(a) != normalize(b) for a,b in zip(actual, expected)):
+                held_rows.append(ri + 1)
+            else:
+                verified_rows += 1
+    damage = specs[1]
+    damage_table = []
+    in_damage = False
+    for line in entry.body.splitlines():
+        if line.startswith("#### Unarmed Strike"):
+            in_damage = True
+        elif in_damage and line.startswith("#### "):
+            break
+        elif in_damage and re.match(r"\|\d", line):
+            damage_table.append([c.strip() for c in line.strip("|").split("|")])
+    expected_damage = damage_table[1:] if damage_table and damage_table[0][0].casefold() == "level" else damage_table
+    if not validate_geometry(pdf, damage, expected_damage):
+        failures.append("Small/Large damage table geometry or cells differ")
+    # Anchors prove both the heading and neighboring prose remain present in the source page.
+    page_text = subprocess.run(["pdftotext", "-f", "59", "-l", "59", str(pdf), "-"], check=True, capture_output=True, text=True).stdout
+    for phrase in ("Table 3–10: Monk", "Level Bonus Save Save Save Special", "Unarmed Strike:", "bonus feat", "Small or Large Monk Unarmed Damage", "(Small Monk)", "(Large Monk)"):
+        if phrase.casefold() not in page_text.casefold():
+            failures.append(f"page heading/prose boundary anchor missing: {phrase}")
+    if failures:
+        for failure in failures:
+            print("hold: " + failure)
+        return 1
+    if held_rows:
+        print(f"hold: {verified_rows}/{spec['expected_rows']} Table 3–10 rows match; differing rows: " + ", ".join(map(str, held_rows)))
+        return 1
+    print(f"geometry audit: {verified_rows}/{spec['expected_rows']} Table 3–10 rows and all {damage['expected_rows']} Small/Large damage rows match the checked-in Monk entry")
+    print("feature-window removal: held; no page spans were removed")
+    return 0
 
 
 def word_table_words(spec: dict) -> list[str]:
@@ -2073,6 +2222,12 @@ def self_test() -> int:
     eq(got_, ["One paragraph of the first feature.", "Optional Rule: Daring Act", "A paragraph of the box.", "Text after the tables."],
        "a title of 24 (a box; a table title is dropped) does not end the window, a title of 33 does")
     eq([b.plain() for b in window([ft_, para_("Text."), ttl_("Another Title", 32), para_("After.")])], ["Text.", "Another Title", "After."], "a title of 32 is no class title: it does not end the window")
+    geo = {"region": (0, 0, 20, 20), "rows": [5, 15], "columns": [[0, 10], [11, 20]], "expected_rows": 2, "expected_columns": 2, "tolerance": 1}
+    positioned = [("A", 5, 5), ("B", 15, 5), ("C", 5, 15), ("D", 15, 15), ("Bonus", 25, 15), ("Feat:", 30, 15)]
+    parsed_geo = geometry_table_spans(positioned, geo)
+    eq(parsed_geo, ([["A", "B"], ["C", "D"]], {0, 1, 2, 3}), "geometry table is bounded and leaves attached neighboring prose outside its spans")
+    near_miss = positioned[:3] + [("D", 15, 17)] + positioned[4:]
+    eq(geometry_table(near_miss, geo), None, "a coordinate outside the row tolerance rejects the table")
     plan_ = {"region": (5, 7), "items": [{"key": "grit", "head": "Grit (Ex)", "print": "Text.", "status": "print", "notes": []}], "opening": ("Class Features", "The following are class features.")}
     body_ = "Intro.\n\n### Class Features\n\n|Level|\n| --- |\n|1st|\n\n#### Grit (Ex) {#grit}\n\nOld.\n\n### Alternate Capstones\n"
     out_ = converted_body(body_, {**plan_, "region": (7, 11)}).split("\n")
@@ -2118,6 +2273,7 @@ def main() -> int:
     ap.add_argument("corpus", nargs="?", default=str(HERE.parent))
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--compare", action="store_true")
+    ap.add_argument("--geometry-audit", action="store_true", help="read-only compare of the Monk's checked Core Rulebook page regions")
     ap.add_argument("--book")
     ap.add_argument("--classes")
     ap.add_argument("--books")
@@ -2132,7 +2288,11 @@ def main() -> int:
         return run_features(args)
     if args.compare:
         return run_compare(args)
-    ap.error("one of --self-test, --compare, --features")
+    if args.geometry_audit:
+        if not args.books:
+            ap.error("--geometry-audit requires --books")
+        return run_geometry_audit(args)
+    ap.error("one of --self-test, --compare, --features, --geometry-audit")
 
 
 if __name__ == "__main__":
