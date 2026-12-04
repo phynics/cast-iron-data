@@ -393,7 +393,10 @@ def run_geometry_audit(args) -> int:
     failures = []
     held_rows = []
     verified_rows = 0
-    normalize = lambda s: re.sub(r"[^a-z0-9]+", "", re.sub(r"[‐‑‒–—−]", "-", s).casefold())
+    def normalize(cell: str) -> str:
+        # Strip Markdown emphasis and layout whitespace, preserving numeric signs and separators.
+        cell = re.sub(r"_([^_]+)_", r"\1", cell)
+        return re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", cell)).casefold()
     spec = specs[0]
     dims, words = poppler_words(pdf, spec["pdf_page"])
     if dims != tuple(spec["page_dimensions"]) or len(table) != len(spec["rows"]):
@@ -404,7 +407,7 @@ def run_geometry_audit(args) -> int:
         for ri, expected in enumerate(table):
             actual = []
             for x0, x1 in spec["columns"]:
-                cell = [(y, x, t) for t,x,y in words if x0 <= x < x1 and bounds[ri] <= y < bounds[ri+1]]
+                cell = [(y, x, t) for t,x,y in words if t.strip() and x0 <= x < x1 and bounds[ri] <= y < bounds[ri+1]]
                 actual.append(" ".join(t for _,_,t in sorted(cell)))
             if len(expected) != len(actual) or any(normalize(a) != normalize(b) for a,b in zip(actual, expected)):
                 held_rows.append(ri + 1)
@@ -432,11 +435,11 @@ def run_geometry_audit(args) -> int:
         for failure in failures:
             print("hold: " + failure)
         return 1
-    print(f"geometry audit: {verified_rows}/20 Table 3–10 rows and all 6 Small/Large damage rows match the checked-in Monk entry")
+    print(f"geometry audit: {verified_rows}/{spec['expected_rows']} Table 3–10 rows and all {damage['expected_rows']} Small/Large damage rows match the checked-in Monk entry")
     if held_rows:
-        print("hold: Table 3–10 rows with ambiguous column geometry: " + ", ".join(map(str, held_rows)))
+        print("hold: Table 3–10 rows whose extracted cells differ: " + ", ".join(map(str, held_rows)))
     print("feature-window removal: held; no page spans were removed")
-    return 0
+    return int(bool(held_rows))
 
 
 def word_table_words(spec: dict) -> list[str]:
@@ -2288,7 +2291,7 @@ def main() -> int:
         if not args.books:
             ap.error("--geometry-audit requires --books")
         return run_geometry_audit(args)
-    ap.error("one of --self-test, --compare, --features")
+    ap.error("one of --self-test, --compare, --features, --geometry-audit")
 
 
 if __name__ == "__main__":

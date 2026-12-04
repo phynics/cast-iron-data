@@ -291,7 +291,7 @@ page_dimensions = [603, 783]
 region = [80, 124, 531, 440]
 tolerance = 1.1
 rows = [130.0, 154.0, 166.0, 190.0, 202.0, 214.0, 226.0, 250.0, 262.0, 274.0, 298.0, 310.0, 322.0, 334.0, 346.0, 358.0, 382.0, 406.0, 418.0, 430.0]
-columns = [[80,105],[105,146],[146,170],[170,194],[194,217.9],[217.9,327.8],[327.8,409],[409,449],[449,483],[483,531]]
+columns = [[80,100],[100,143],[143,167],[167,191],[191,217.9],[217.9,327.8],[327.8,409],[409,449],[449,480],[480,531]]
 expected_columns = 10
 expected_rows = 20
 
@@ -970,4 +970,4 @@ text = "ghost touch"
 entry = "ref/magic-enh/ghost-touch-weapon"
 
 # Monk review note (#390): the existing class table includes the verified second half of Table 3-10, and the Small or Large damage bands are in the Unarmed Strike feature.
-# Remaining conversion work: add page-region specs for both p. 58 tables, then verify the feature text boundaries around Unarmed Strike and Bonus Feat.
+# The read-only geometry audit checks both tables on p. 58. Feature-window removal remains held until it can preserve attached prose.
