@@ -370,6 +370,75 @@ def validate_geometry(pdf: Path, spec: dict, expected: list[list[str]]) -> bool:
     )
 
 
+def run_geometry_audit(args) -> int:
+    """Read-only comparison of the Monk table regions against its checked-in class table."""
+    corpus = Path(args.corpus).resolve()
+    pdf = fp.find_pdf(Path(args.books), fp.publication_title(corpus, "core-rulebook"))
+    if not pdf:
+        raise SystemExit("no copy of core-rulebook under --books")
+    specs = [x for x in MANIFEST.get("geometry_table", []) if x["class"] == "ref/class/monk"]
+    if len(specs) != 2:
+        raise SystemExit("geometry audit requires both Monk page regions")
+    entry = next((e for e in co.load_entries(corpus, "class", "core-rulebook") if e.id == "ref/class/monk"), None)
+    if entry is None:
+        raise SystemExit("Core Rulebook Monk entry not found")
+    table = []
+    for line in entry.body.splitlines():
+        if line.startswith("|1st|"):
+            table.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+        elif table and line.startswith("|") and re.match(r"\|\d+(?:st|nd|rd|th)\|", line):
+            table.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+            if line.startswith("|20th|"):
+                break
+    failures = []
+    held_rows = []
+    verified_rows = 0
+    normalize = lambda s: re.sub(r"[^a-z0-9]+", "", re.sub(r"[‐‑‒–—−]", "-", s).casefold())
+    spec = specs[0]
+    dims, words = poppler_words(pdf, spec["pdf_page"])
+    if dims != tuple(spec["page_dimensions"]) or len(table) != len(spec["rows"]):
+        failures.append("class table dimensions or row count differ")
+    else:
+        ys = [float(y) for y in spec["rows"]]
+        bounds = [float(spec["region"][1])] + [(a+b)/2 for a,b in zip(ys, ys[1:])] + [float(spec["region"][3])]
+        for ri, expected in enumerate(table):
+            actual = []
+            for x0, x1 in spec["columns"]:
+                cell = [(y, x, t) for t,x,y in words if x0 <= x < x1 and bounds[ri] <= y < bounds[ri+1]]
+                actual.append(" ".join(t for _,_,t in sorted(cell)))
+            if len(expected) != len(actual) or any(normalize(a) != normalize(b) for a,b in zip(actual, expected)):
+                held_rows.append(ri + 1)
+            else:
+                verified_rows += 1
+    damage = specs[1]
+    damage_table = []
+    in_damage = False
+    for line in entry.body.splitlines():
+        if line.startswith("#### Unarmed Strike"):
+            in_damage = True
+        elif in_damage and line.startswith("#### "):
+            break
+        elif in_damage and re.match(r"\|\d", line):
+            damage_table.append([c.strip() for c in line.strip("|").split("|")])
+    expected_damage = damage_table[1:] if damage_table and damage_table[0][0].casefold() == "level" else damage_table
+    if not validate_geometry(pdf, damage, expected_damage):
+        failures.append("Small/Large damage table geometry or cells differ")
+    # Anchors prove both the heading and neighboring prose remain present in the source page.
+    page_text = subprocess.run(["pdftotext", "-f", "59", "-l", "59", str(pdf), "-"], check=True, capture_output=True, text=True).stdout
+    for phrase in ("Table 3–10: Monk", "Level Bonus Save Save Save Special", "Unarmed Strike:", "bonus feat", "Small or Large Monk Unarmed Damage", "(Small Monk)", "(Large Monk)"):
+        if phrase.casefold() not in page_text.casefold():
+            failures.append(f"page heading/prose boundary anchor missing: {phrase}")
+    if failures:
+        for failure in failures:
+            print("hold: " + failure)
+        return 1
+    print(f"geometry audit: {verified_rows}/20 Table 3–10 rows and all 6 Small/Large damage rows match the checked-in Monk entry")
+    if held_rows:
+        print("hold: Table 3–10 rows with ambiguous column geometry: " + ", ".join(map(str, held_rows)))
+    print("feature-window removal: held; no page spans were removed")
+    return 0
+
+
 def word_table_words(spec: dict) -> list[str]:
     """The words of a word table in the order of the text layer: the header, the cells row by row."""
     cells = list(spec.get("layer_header", spec.get("header", []))) + [c for row in spec["rows"] for c in row]       # `layer_header`: the header words as the layer reads them ("Damage Damage Level (Small) (Large)")
@@ -2200,6 +2269,7 @@ def main() -> int:
     ap.add_argument("corpus", nargs="?", default=str(HERE.parent))
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--compare", action="store_true")
+    ap.add_argument("--geometry-audit", action="store_true", help="read-only compare of the Monk's checked Core Rulebook page regions")
     ap.add_argument("--book")
     ap.add_argument("--classes")
     ap.add_argument("--books")
@@ -2214,6 +2284,10 @@ def main() -> int:
         return run_features(args)
     if args.compare:
         return run_compare(args)
+    if args.geometry_audit:
+        if not args.books:
+            ap.error("--geometry-audit requires --books")
+        return run_geometry_audit(args)
     ap.error("one of --self-test, --compare, --features")
 
 

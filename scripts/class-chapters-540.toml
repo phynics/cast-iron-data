@@ -281,6 +281,32 @@ header = ["Level", "Damage (Small)", "Damage (Large)"]
 layer_header = ["Damage", "Damage", "Level", "(Small)", "(Large)"]
 rows = [["1st–4th", "1d4", "1d8"], ["5th–9th", "1d6", "2d6"], ["10th–14th", "1d8", "2d8"], ["15th–19th", "1d10", "3d6"], ["20th", "2d6", "3d8"]]
 
+# Checked geometry for Monk, Core Rulebook printed p. 58. The 20 baselines account for
+# wrapped Special cells; the damage table follows the prose transition to Unarmed Strike.
+[[geometry_table]]
+class = "ref/class/monk"
+book = "core-rulebook"
+pdf_page = 59
+page_dimensions = [603, 783]
+region = [80, 124, 531, 440]
+tolerance = 1.1
+rows = [130.0, 154.0, 166.0, 190.0, 202.0, 214.0, 226.0, 250.0, 262.0, 274.0, 298.0, 310.0, 322.0, 334.0, 346.0, 358.0, 382.0, 406.0, 418.0, 430.0]
+columns = [[80,105],[105,146],[146,170],[170,194],[194,217.9],[217.9,327.8],[327.8,409],[409,449],[449,483],[483,531]]
+expected_columns = 10
+expected_rows = 20
+
+[[geometry_table]]
+class = "ref/class/monk"
+book = "core-rulebook"
+pdf_page = 59
+page_dimensions = [603, 783]
+region = [320, 603, 531, 676]
+tolerance = 1.1
+rows = [604.256, 616.256, 628.256, 640.256, 652.256, 664.256]
+columns = [[320,386],[386,461],[461,531]]
+expected_columns = 3
+expected_rows = 6
+
 # the last row of the Warpriest's class table and its footnote, set in the middle of the first sentence of Sacred Weapon (Advanced Class Guide p. 60)
 [[layout_fix]]
 class = "ref/class/warpriest"
