@@ -370,6 +370,64 @@ def validate_geometry(pdf: Path, spec: dict, expected: list[list[str]]) -> bool:
     )
 
 
+def table_fragment_indexes(items: list[tuple[int, int, int, str, int]], spec: dict) -> set[int] | None:
+    """Select whole text-layer boxes in a table band; reject every partial overlap."""
+    x0, y0, x1, y1 = map(float, spec["region"])
+    selected = set()
+    for i, (top, left, _font, raw, width) in enumerate(items):
+        y, x, right = top / 1.5, left / 1.5, (left + width) / 1.5
+        if y1 < y or y < y0 or right < x0 or x > x1:
+            continue
+        if x < x0 or right > x1:
+            return None
+        if ''.join(value for value, _, _ in fp.runs_of(raw)).strip():
+            selected.add(i)
+    return selected
+
+
+def monk_damage_page(book: fp.Book, pdf: Path, spec: dict, expected: list[list[str]]) -> fp.Book | None:
+    """Return a per-call Book copy with only the verified Small/Large table fragments removed.
+
+    Poppler word boxes prove every cell. The text-layer fragment boxes must contain exactly
+    those words, lie wholly inside the table region, and have no partial horizontal overlap.
+    A title, header, or adjacent prose therefore makes this pilot fail closed.
+    """
+    if not validate_geometry(pdf, spec, expected):
+        return None
+    _dims, words = poppler_words(pdf, int(spec["pdf_page"]))
+    parsed = geometry_table(words, spec)
+    if parsed is None:
+        return None
+    x0, y0, x1, y1 = map(float, spec["region"])
+    page_items = book.pages.get(int(spec["pdf_page"]))
+    if page_items is None:
+        return None
+    remove = table_fragment_indexes(page_items, spec)
+    if remove is None:
+        return None
+    found_words = []
+    for index in remove:
+        top, left, _font, raw, width = page_items[index]
+        y, x, right = top / 1.5, left / 1.5, (left + width) / 1.5
+        fragment = ''.join(value for value, _, _ in fp.runs_of(raw)).strip()
+        if not fragment:
+            return None
+        # Match tokens by bbox baseline and horizontal interval. This proves fragment
+        # contents geometrically without subtracting repeated tokens from prose.
+        contained = [(token, wx, wy) for token, wx, wy in words
+                     if x - 1.0 <= wx <= right + 1.0 and abs(wy - y) <= 2.0]
+        norm = lambda value: re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", value)).casefold()
+        if not contained or norm(' '.join(t for t, _, _ in contained)) != norm(fragment):
+            return None
+        found_words.extend(contained)
+    selected = [w for w in words if x0 <= w[1] <= x1 and y0 <= w[2] <= y1]
+    if len(remove) != 18 or geometry_table(found_words, spec) != parsed or geometry_table(selected, spec) != parsed:
+        return None
+    pages = dict(book.pages)
+    pages[int(spec["pdf_page"])] = [item for i, item in enumerate(page_items) if i not in remove]
+    return dataclasses.replace(book, pages=pages)
+
+
 def ordered_page_anchors(text: str, anchors: list[str]) -> list[int] | None:
     """Find each boundary regex exactly once and in order, or fail closed."""
     positions = []
@@ -437,6 +495,18 @@ def run_geometry_audit(args) -> int:
     expected_damage = damage_table[1:] if damage_table and damage_table[0][0].casefold() == "level" else damage_table
     if not validate_geometry(pdf, damage, expected_damage):
         failures.append("Small/Large damage table geometry or cells differ")
+    else:
+        filtered = monk_damage_page(bk := fp.load_book(fp.book_xml(pdf, Path(args.cache or "/tmp/cast-iron-geometry-cache"))), pdf, damage, expected_damage)
+        selected = table_fragment_indexes(bk.pages.get(int(damage["pdf_page"]), []), damage)
+        remaining = filtered.pages.get(int(damage["pdf_page"]), []) if filtered else []
+        before_text = [''.join(v for v, _, _ in fp.runs_of(raw)).strip() for _, _, _, raw, _ in bk.pages[int(damage["pdf_page"])] ]
+        after_text = [''.join(v for v, _, _ in fp.runs_of(raw)).strip() for _, _, _, raw, _ in remaining]
+        if filtered is None or selected is None or len(selected) != 18:
+            failures.append("body-fragment removal could not prove the exact 18-fragment table boundary")
+        elif any(text and text not in after_text for text in ("Usually a monk’s unarmed strikes deal lethal damage,", "thereafter, a monk may select a bonus feat. These feats must")):
+            failures.append("adjacent Monk prose changed during the damage-table removal")
+        elif [s for i, s in enumerate(before_text) if i not in selected] != after_text:
+            failures.append("a non-table text-layer fragment changed during damage-table removal")
     # Anchors prove both the heading and neighboring prose remain present in the source page.
     page_text = subprocess.run(["pdftotext", "-f", "59", "-l", "59", str(pdf), "-"], check=True, capture_output=True, text=True).stdout
     boundary_anchors = [r"^Table 3–10: Monk$", r"^Unarmed Strike:", r"^Small or Large Monk Unarmed Damage$", r"^Bonus Feat:"]
@@ -453,7 +523,7 @@ def run_geometry_audit(args) -> int:
         print(f"hold: {verified_rows}/{spec['expected_rows']} Table 3–10 rows match; differing rows: " + ", ".join(map(str, held_rows)))
         return 1
     print(f"geometry audit: {verified_rows}/{spec['expected_rows']} Table 3–10 rows and all {damage['expected_rows']} Small/Large damage rows match the checked-in Monk entry")
-    print("feature-window removal: held; no page spans were removed")
+    print("damage-table pilot: removed exactly 18 verified body fragments; adjacent prose and every non-table fragment retained")
     return 0
 
 
@@ -1417,13 +1487,28 @@ def printed_opening(e, win: list) -> tuple[str, str]:
     return title, text
 
 
-def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None, decisions: dict | None = None) -> dict:
+def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None, decisions: dict | None = None, pdf: Path | None = None) -> dict:
     """The comparison of one base class, as a plan for the writer: one item per `####` head of the class (its key, print's head text, print's text and
     status), the print heads that the corpus has no head for (`extra`), the heads that print does not have (`missing`), and the items of option lists
     (owner call 4: an item that has an entry of its own is a link, the feature keeps print's lead-in)."""
     region = feature_region(e.body)
     if region is None or not e.page.isdigit():
         return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["no `####` head, or no page"], "region": None}
+    if e.id == "ref/class/monk" and pdf is not None:
+        spec = next((s for s in MANIFEST.get("geometry_table", []) if s["class"] == e.id and s["book"] == "core-rulebook" and s["pdf_page"] == 59 and s["region"][1] > 500), None)
+        table, active = [], False
+        for line in e.body.splitlines():
+            if line.startswith("#### Unarmed Strike"):
+                active = True
+            elif active and line.startswith("#### "):
+                break
+            elif active and re.match(r"\|\d", line):
+                table.append([c.strip() for c in line.strip("|").split("|")])
+        if spec and table:
+            expected = table[1:] if table[0][0].casefold() == "level" else table
+            filtered = monk_damage_page(bk, pdf, spec, expected)
+            if filtered is not None:
+                bk = filtered
     lines = e.body.split("\n")
     heads = corpus_heads(lines, region)
     own = class_groups(corpus, e.id)
@@ -1908,7 +1993,7 @@ def run_compare(args) -> int:
     for e in co.load_entries(corpus, "class", book):
         if not e.id.startswith("ref/class/") or (wanted and e.id.rsplit("/", 1)[1] not in wanted):
             continue
-        plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book))))
+        plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book), pdf=pdf if book == "core-rulebook" and e.id == "ref/class/monk" else None)))
     # the other books are read after the class pages (reading another book first changes how the window of a class page is read)
     load_other_books(corpus, args.books, args.cache, book)
     for e, plan in plans:
@@ -2242,6 +2327,10 @@ def self_test() -> int:
     eq(parsed_geo, ([["A", "B"], ["C", "D"]], {0, 1, 2, 3}), "geometry table is bounded and leaves attached neighboring prose outside its spans")
     near_miss = positioned[:3] + [("D", 15, 17)] + positioned[4:]
     eq(geometry_table(near_miss, geo), None, "a coordinate outside the row tolerance rejects the table")
+    fragment_spec = {"region": [10, 10, 20, 20]}
+    eq(table_fragment_indexes([(15, 15, 1, "inside", 6)], fragment_spec), {0}, "a whole fragment inside the table region is selected")
+    eq(table_fragment_indexes([(15, 35, 1, "outside", 6), (15, 37, 1, "near miss", 6)], fragment_spec), set(), "fragments wholly beside the table remain prose")
+    eq(table_fragment_indexes([(15, 27, 1, "straddler", 6)], fragment_spec), None, "a fragment that straddles a table edge rejects removal")
     eq(ordered_page_anchors("first\nmiddle\nlast", [r"^first$", r"^middle$", r"^last$"]), [0, 6, 13], "page boundary anchors keep their order")
     eq(ordered_page_anchors("first\nmiddle\nmiddle\nlast", [r"^first$", r"^middle$", r"^last$"]), None, "a duplicate boundary anchor fails closed")
     eq(ordered_page_anchors("last\nmiddle\nfirst", [r"^first$", r"^middle$", r"^last$"]), None, "reordered boundary anchors fail closed")
