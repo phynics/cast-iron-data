@@ -521,6 +521,7 @@ def run_geometry_audit(args) -> int:
         return re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", cell)).casefold()
     spec = specs[0]
     dims, words = poppler_words(pdf, spec["pdf_page"])
+    main_remove = None
     if dims != tuple(spec["page_dimensions"]) or len(table) != len(spec["rows"]):
         failures.append("class table dimensions or row count differ")
     else:
