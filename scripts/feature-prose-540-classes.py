@@ -421,7 +421,7 @@ def verified_table_fragments(items: list[tuple[int, int, int, str, int]], words:
     if len(rows) != len(expected):
         return None
     bounds = [y0] + [(a + b) / 2 for a, b in zip(rows, rows[1:])] + [y1]
-    normalize = lambda s: re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", s)).casefold()
+    normalize = lambda s: re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", re.sub(r"_([^_]+)_", r"\1", s))).casefold()
     selected: set[int] = set()
     for ri, (lo, hi) in enumerate(zip(bounds, bounds[1:])):
         raw_row = []
@@ -441,6 +441,44 @@ def verified_table_fragments(items: list[tuple[int, int, int, str, int]], words:
         if normalize(raw_text) != normalize(bbox_text):
             return None
     return selected
+
+
+def verified_monk_main_fragments(book: fp.Book, pdf: Path, spec: dict, expected: list[list[str]]) -> set[int] | None:
+    """Return main-table XML indexes only when positioned cells and full XML rows agree."""
+    dimensions, words = poppler_words(pdf, int(spec["pdf_page"]))
+    if dimensions != tuple(spec["page_dimensions"]):
+        return None
+    normalize = lambda s: re.sub(r"\s+", "", re.sub(r"[‐‑‒–—−]", "-", re.sub(r"_([^_]+)_", r"\1", s))).casefold()
+    rows = [float(y) for y in spec["rows"]]
+    bounds = [float(spec["region"][1])] + [(a + b) / 2 for a, b in zip(rows, rows[1:])] + [float(spec["region"][3])]
+    actual_rows = []
+    for ri in range(len(rows)):
+        cells = []
+        for x0, x1 in spec["columns"]:
+            cell = [(y, x, token) for token, x, y in words if token.strip() and x0 <= x < x1 and bounds[ri] <= y < bounds[ri + 1]]
+            cells.append(" ".join(token for _, _, token in sorted(cell)))
+        actual_rows.append(cells)
+    if len(actual_rows) != len(expected) or any(
+        len(got) != len(want) or any(normalize(a) != normalize(b) for a, b in zip(got, want))
+        for got, want in zip(actual_rows, expected)
+    ):
+        return None
+    items = book.pages.get(int(spec["pdf_page"]))
+    if items is None:
+        return None
+    selected = verified_table_fragments(items, words, spec, expected)
+    return selected
+
+
+def monk_main_page(book: fp.Book, pdf: Path, spec: dict, expected: list[list[str]]) -> tuple[fp.Book, set[int]] | None:
+    """Return a per-call Book copy with only fully verified main-table body fragments removed."""
+    selected = verified_monk_main_fragments(book, pdf, spec, expected)
+    if selected is None:
+        return None
+    page = int(spec["pdf_page"])
+    pages = dict(book.pages)
+    pages[page] = [item for i, item in enumerate(book.pages[page]) if i not in selected]
+    return dataclasses.replace(book, pages=pages), selected
 
 
 def ordered_page_anchors(text: str, anchors: list[str]) -> list[int] | None:
@@ -499,7 +537,8 @@ def run_geometry_audit(args) -> int:
                 verified_rows += 1
         bk = fp.load_book(fp.book_xml(pdf, Path(args.cache or "/tmp/cast-iron-geometry-cache")))
         page_items = bk.pages.get(int(spec["pdf_page"]))
-        if page_items is None or verified_table_fragments(page_items, words, spec, table) is None:
+        main_remove = verified_monk_main_fragments(bk, pdf, spec, table)
+        if page_items is None or main_remove is None:
             failures.append("Table 3–10 raw XML fragments do not match the complete positioned row sequence")
     damage = specs[1]
     damage_table = []
@@ -528,10 +567,16 @@ def run_geometry_audit(args) -> int:
         for anchor in raw_anchors:
             if before_text.count(anchor) != 1 or after_text.count(anchor) != 1:
                 failures.append("a unique feature heading/boundary anchor was not retained: " + anchor)
+        main_result = monk_main_page(bk, pdf, spec, table) if main_remove is not None else None
+        main_count = len(main_remove) if main_remove is not None else 0
         if filtered is None or selected is None or len(selected) != 18:
             failures.append("body-fragment removal could not prove the exact 18-fragment table boundary")
         elif remaining != expected_remaining:
             failures.append("damage-table removal changed retained raw XML, coordinates, or fragment order")
+        if main_result is None:
+            failures.append("main-table body removal could not prove the complete 20-row boundary")
+        elif main_result[0].pages[int(spec["pdf_page"])] != [item for i, item in enumerate(page_items) if i not in main_remove]:
+            failures.append("main-table removal changed retained raw XML, coordinates, or fragment order")
     # Anchors prove both the heading and neighboring prose remain present in the source page.
     page_text = subprocess.run(["pdftotext", "-f", "59", "-l", "59", str(pdf), "-"], check=True, capture_output=True, text=True).stdout
     boundary_anchors = [r"^Table 3–10: Monk$", r"^Unarmed Strike:", r"^Small or Large Monk Unarmed Damage$", r"^Bonus Feat:"]
@@ -545,7 +590,7 @@ def run_geometry_audit(args) -> int:
         print(f"hold: {verified_rows}/{spec['expected_rows']} Table 3–10 rows match; differing rows: " + ", ".join(map(str, held_rows)))
         return 1
     print(f"geometry audit: {verified_rows}/{spec['expected_rows']} Table 3–10 rows and all {damage['expected_rows']} Small/Large damage rows match the checked-in Monk entry")
-    print("damage-table pilot: removed exactly 18 verified body fragments; adjacent prose and every non-table fragment retained")
+    print(f"main-table pilot: removed exactly {main_count} verified body fragments; damage-table pilot: removed exactly 18 verified body fragments; adjacent prose and every non-table fragment retained")
     return 0
 
 
@@ -1517,7 +1562,20 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
     if region is None or not e.page.isdigit():
         return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["no `####` head, or no page"], "region": None}
     if e.id == "ref/class/monk" and pdf is not None:
-        spec = next((s for s in MANIFEST.get("geometry_table", []) if s["class"] == e.id and s["book"] == "core-rulebook" and s["pdf_page"] == 59 and s["region"][1] > 500), None)
+        monk_removal_problem = ""
+        specs = [s for s in MANIFEST.get("geometry_table", []) if s["class"] == e.id and s["book"] == "core-rulebook" and s["pdf_page"] == 59]
+        spec = next((s for s in specs if s["region"][1] > 500), None)
+        main_spec = next((s for s in specs if s["region"][1] < 500), None)
+        main_table = []
+        reading_main = False
+        for line in e.body.splitlines():
+            if line.startswith("|1st|"):
+                reading_main = True
+                main_table.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+            elif reading_main and line.startswith("|") and re.match(r"\|\d+(?:st|nd|rd|th)\|", line):
+                main_table.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+                if line.startswith("|20th|"):
+                    break
         table, active = [], False
         for line in e.body.splitlines():
             if line.startswith("#### Unarmed Strike"):
@@ -1526,11 +1584,27 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 break
             elif active and re.match(r"\|\d", line):
                 table.append([c.strip() for c in line.strip("|").split("|")])
-        if spec and table:
+        if spec and main_spec and table and len(main_table) == int(main_spec["expected_rows"]):
             expected = table[1:] if table[0][0].casefold() == "level" else table
-            filtered = monk_damage_page(bk, pdf, spec, expected)
-            if filtered is not None:
-                bk = filtered
+            main_result = monk_main_page(bk, pdf, main_spec, main_table)
+            damage_result = monk_damage_page(bk, pdf, spec, expected)
+            # The title/header and both adjoining prose boundaries must remain uniquely identifiable.
+            raw = [''.join(v for v, _, _ in fp.runs_of(item[3])).strip() for item in bk.pages.get(59, [])]
+            if main_result is not None and damage_result is not None and all(raw.count(anchor) == 1 for anchor in ("Table 3–10: Monk", "Unarmed Strike", "Small or Large Monk Unarmed Damage", "Bonus Feat:")):
+                pages = dict(bk.pages)
+                page_items = bk.pages[59]
+                damage_remove = verified_table_fragments(page_items, poppler_words(pdf, 59)[1], spec, expected)
+                if damage_remove is None:
+                    return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["damage table became ambiguous during read-only comparison"], "region": region}
+                remove = main_result[1] | damage_remove
+                pages[59] = [item for i, item in enumerate(page_items) if i not in remove]
+                bk = dataclasses.replace(bk, pages=pages)
+            else:
+                monk_removal_problem = "hold: main and damage table regions or adjoining anchors were ambiguous; no Monk table body removed"
+        else:
+            monk_removal_problem = "hold: Monk table geometry or row count was not verified; no Monk table body removed"
+    else:
+        monk_removal_problem = ""
     lines = e.body.split("\n")
     heads = corpus_heads(lines, region)
     own = class_groups(corpus, e.id)
@@ -1577,7 +1651,10 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
     _, feats_all = fp.parse_import(pseudo, probe)
     feats = [f for f in feats_all if not f.pseudo]
     if len(feats) != len(heads):
-        return {"items": [], "extra": [], "missing": [], "window": len(win), "problems": [f"{len(heads)} heads but {len(feats)} features read from them"], "region": region}
+        problems = [f"{len(heads)} heads but {len(feats)} features read from them"]
+        if monk_removal_problem:
+            problems.append(monk_removal_problem)
+        return {"items": [], "extra": [], "missing": [], "window": len(win), "problems": problems, "region": region}
     e2 = dataclasses.replace(e, body=pseudo)
     old_heads = fp.ITALIC_HEADS.get(e.id)
     fp.ITALIC_HEADS[e.id] = list(old_heads or []) + option_names(options or {}, own) + EXTRA_HEADS.get(e.id, [])      # the options of the class's groups are heads even when print sets them in a plain run
@@ -1589,6 +1666,8 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
         else:
             fp.ITALIC_HEADS[e.id] = old_heads
     by_span = {r["span"]: r for r in res["rows"] if r["span"]}
+    if monk_removal_problem:
+        res.setdefault("problems", []).append(monk_removal_problem)
     items, missing = [], []
     all_spans = {f.span_sha() for f in feats_all}
     for (line, text, key), f in zip(heads, feats):
