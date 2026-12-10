@@ -969,5 +969,5 @@ key = "incorporeal-bonded-manifestation"
 text = "ghost touch"
 entry = "ref/magic-enh/ghost-touch-weapon"
 
-# Monk review note (#390): the existing class table includes the verified second half of Table 3-10, and the Small or Large damage bands are in the Unarmed Strike feature.
-# The read-only geometry audit checks both tables on p. 58. Feature-window removal remains held until it can preserve attached prose.
+# Monk review note (#390): the read-only geometry audit checks both tables on printed p. 58 and requires unique, ordered boundaries.
+# Feature-window removal remains held: bbox word spans cannot yet be mapped uniquely to the styled runs, whose repeated values also occur in adjacent prose.

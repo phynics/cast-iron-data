@@ -370,6 +370,17 @@ def validate_geometry(pdf: Path, spec: dict, expected: list[list[str]]) -> bool:
     )
 
 
+def ordered_page_anchors(text: str, anchors: list[str]) -> list[int] | None:
+    """Find each boundary regex exactly once and in order, or fail closed."""
+    positions = []
+    for anchor in anchors:
+        hits = [m.start() for m in re.finditer(anchor, text, re.I | re.M)]
+        if len(hits) != 1:
+            return None
+        positions.append(hits[0])
+    return positions if positions == sorted(positions) else None
+
+
 def run_geometry_audit(args) -> int:
     """Read-only comparison of the Monk table regions against its checked-in class table."""
     corpus = Path(args.corpus).resolve()
@@ -428,9 +439,12 @@ def run_geometry_audit(args) -> int:
         failures.append("Small/Large damage table geometry or cells differ")
     # Anchors prove both the heading and neighboring prose remain present in the source page.
     page_text = subprocess.run(["pdftotext", "-f", "59", "-l", "59", str(pdf), "-"], check=True, capture_output=True, text=True).stdout
-    for phrase in ("Table 3–10: Monk", "Level Bonus Save Save Save Special", "Unarmed Strike:", "bonus feat", "Small or Large Monk Unarmed Damage", "(Small Monk)", "(Large Monk)"):
+    boundary_anchors = [r"^Table 3–10: Monk$", r"^Unarmed Strike:", r"^Small or Large Monk Unarmed Damage$", r"^Bonus Feat:"]
+    if ordered_page_anchors(page_text, boundary_anchors) is None:
+        failures.append("page boundary anchors are missing, duplicated, or out of order")
+    for phrase in ("Level Bonus Save Save Save Special", "bonus feat", "(Small Monk)", "(Large Monk)"):
         if phrase.casefold() not in page_text.casefold():
-            failures.append(f"page heading/prose boundary anchor missing: {phrase}")
+            failures.append(f"page table/prose anchor missing: {phrase}")
     if failures:
         for failure in failures:
             print("hold: " + failure)
@@ -2228,6 +2242,9 @@ def self_test() -> int:
     eq(parsed_geo, ([["A", "B"], ["C", "D"]], {0, 1, 2, 3}), "geometry table is bounded and leaves attached neighboring prose outside its spans")
     near_miss = positioned[:3] + [("D", 15, 17)] + positioned[4:]
     eq(geometry_table(near_miss, geo), None, "a coordinate outside the row tolerance rejects the table")
+    eq(ordered_page_anchors("first\nmiddle\nlast", [r"^first$", r"^middle$", r"^last$"]), [0, 6, 13], "page boundary anchors keep their order")
+    eq(ordered_page_anchors("first\nmiddle\nmiddle\nlast", [r"^first$", r"^middle$", r"^last$"]), None, "a duplicate boundary anchor fails closed")
+    eq(ordered_page_anchors("last\nmiddle\nfirst", [r"^first$", r"^middle$", r"^last$"]), None, "reordered boundary anchors fail closed")
     plan_ = {"region": (5, 7), "items": [{"key": "grit", "head": "Grit (Ex)", "print": "Text.", "status": "print", "notes": []}], "opening": ("Class Features", "The following are class features.")}
     body_ = "Intro.\n\n### Class Features\n\n|Level|\n| --- |\n|1st|\n\n#### Grit (Ex) {#grit}\n\nOld.\n\n### Alternate Capstones\n"
     out_ = converted_body(body_, {**plan_, "region": (7, 11)}).split("\n")
