@@ -71,7 +71,7 @@ Linguistics
 
 **Class Skills (Cha):** Bluff, Diplomacy, Disguise, Intimidate, Perform (any), Use Magic Device
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |

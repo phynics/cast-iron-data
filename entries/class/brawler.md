@@ -63,7 +63,7 @@ lightly armored enemies, as well as quickly adapting to a rapidly changing battl
 
 **Class Skills (Cha):** Handle Animal, Intimidate
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Unarmed Damage|
 | --- | --- | --- | --- | --- | --- | --- |

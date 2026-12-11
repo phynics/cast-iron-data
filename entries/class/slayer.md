@@ -63,7 +63,7 @@ into combat, dealing with a target, and then getting back out again.
 
 **Class Skills (Cha):** Bluff, Disguise, Intimidate
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |
