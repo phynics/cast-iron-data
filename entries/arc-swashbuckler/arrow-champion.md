@@ -105,9 +105,9 @@ as with her melee weapons. Provided that her swashbuckler level is high enough, 
 [bleeding wound](ref/swashdeed/bleeding-wound), [deadly stab](ref/swashdeed/deadly-stab),
 [menacing swordplay](ref/swashdeed/menacing-swordplay),
 [perfect thrust](ref/swashdeed/perfect-thrust), [stunning stab](ref/swashdeed/stunning-stab), and
-targeted strike deeds when attacking with a bow, so long as her target is within 30 feet. If she
-spends a panache point to increase the range of her precise aim ability, the increased range applies
-to this ability as well.
+[targeted strike](ref/swashdeed/targeted-strike) deeds when attacking with a bow, so long as her
+target is within 30 feet. If she spends a panache point to increase the range of her precise aim
+ability, the increased range applies to this ability as well.
 
 This replaces swashbuckler weapon training.
 

@@ -78,9 +78,9 @@ penalties with that ranged attack. This deed replaces menacing swordplay.
 ## Targeted Throw (Ex) {#targeted-throw}
 
 At 7th level, a flying blade can target individual body parts. This deed functions as the
-swashbuckler's targeted strike deed, but the flying blade can also use this deed when making ranged
-attacks with either a dagger or a starknife as long as the target is within 60 feet of the flying
-blade. This deed replaces targeted strike.
+swashbuckler's [targeted strike](ref/swashdeed/targeted-strike) deed, but the flying blade can also
+use this deed when making ranged attacks with either a dagger or a starknife as long as the target
+is within 60 feet of the flying blade. This deed replaces targeted strike.
 
 ## Bleeding Wound (Ex) {#bleeding-wound}
 

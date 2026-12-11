@@ -63,9 +63,9 @@ crossbow. This ability modifies the grit class feature.
 
 A bolt ace can perform the following deeds with a crossbow instead of a firearm:
 [gunslinger initiative](ref/deed/gunslinger-initiative), [pistol-whip](ref/deed/pistol-whip),
-[dead shot](ref/deed/dead-shot), targeting, [bleeding wound](ref/deed/bleeding-wound),
-[death's shot](ref/deed/deaths-shot), and [stunning shot](ref/deed/stunning-shot). The bolt ace
-swaps the following deeds.
+[dead shot](ref/deed/dead-shot), [targeting](ref/deed/targeting),
+[bleeding wound](ref/deed/bleeding-wound), [death's shot](ref/deed/deaths-shot), and
+[stunning shot](ref/deed/stunning-shot). The bolt ace swaps the following deeds.
 
 ## Sharp Shoot (Ex) {#sharp-shoot}
 
