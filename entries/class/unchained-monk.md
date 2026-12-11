@@ -271,6 +271,23 @@ acrobatic prowess by expending points from his ki pool.
 **Special:** Some ki powers require you to be of a specific level or higher before they can be
 chosen. Unless otherwise noted, you cannot select an individual ki power more than once.
 
+**Options:** [Abundant Step](ref/kipower/abundant-step), [Cobra Breath](ref/kipower/cobra-breath),
+[Diamond Body](ref/kipower/diamond-body), [Diamond Mind](ref/kipower/diamond-mind),
+[Diamond Resilience](ref/kipower/diamond-resilience), [Diamond Soul](ref/kipower/diamond-soul),
+[Elemental Fury](ref/kipower/elemental-fury), [Elemental Burst](ref/kipower/elemental-burst),
+[Empty Body](ref/kipower/empty-body), [Feather Balance](ref/kipower/feather-balance),
+[Formless Mastery](ref/kipower/formless-mastery), [Furious Defense](ref/kipower/furious-defense),
+[High Jump](ref/kipower/high-jump), [Insightful Wisdom](ref/kipower/insightful-wisdom),
+[Ki Blocker](ref/kipower/ki-blocker), [Ki Guardian](ref/kipower/ki-guardian),
+[Ki Hurricane](ref/kipower/ki-hurricane), [Ki Metabolism](ref/kipower/ki-metabolism),
+[Ki Mount](ref/kipower/ki-mount), [Ki Range](ref/kipower/ki-range),
+[Ki Visions](ref/kipower/ki-visions), [Ki Volley](ref/kipower/ki-volley),
+[Light Steps](ref/kipower/light-steps), [One Touch](ref/kipower/one-touch),
+[Qinggong Power](ref/kipower/qinggong-power), [Quivering Palm](ref/kipower/quivering-palm),
+[Slow Fall](ref/kipower/slow-fall), [Sudden Speed](ref/kipower/sudden-speed),
+[Water Sprint](ref/kipower/water-sprint), [Wind Jump](ref/kipower/wind-jump),
+[Wholeness of Body](ref/kipower/wholeness-of-body)
+
 #### Still Mind (Ex) {#still-mind}
 
 **Gained:** At 4th Level
