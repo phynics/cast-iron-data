@@ -595,6 +595,75 @@ def run_geometry_audit(args) -> int:
     return 0
 
 
+def run_unchained_monk_geometry_audit(args) -> int:
+    """Fail-closed geometry and raw-fragment audit for Pathfinder Unchained p. 15."""
+    corpus = Path(args.corpus).resolve()
+    pdf = fp.find_pdf(Path(args.books), fp.publication_title(corpus, "pathfinder-unchained"))
+    if not pdf:
+        raise SystemExit("no copy of pathfinder-unchained under --books")
+    specs = [x for x in MANIFEST.get("geometry_table", []) if x["class"] == "ref/class/unchained-monk"]
+    if len(specs) != 2:
+        raise SystemExit("Unchained Monk geometry audit requires both page regions")
+    entry = next((e for e in co.load_entries(corpus, "class", "pathfinder-unchained") if e.id == "ref/class/unchained-monk"), None)
+    if entry is None:
+        raise SystemExit("Unchained Monk entry not found")
+    main, damage = sorted(specs, key=lambda s: s["region"][1])
+    rows, active = [], False
+    for line in entry.body.splitlines():
+        if line.startswith("|1st|"):
+            active = True
+        if active and re.match(r"\|\d+(?:st|nd|rd|th)\|", line):
+            rows.append([re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", c.strip()) for c in line.strip("|").split("|")])
+            if line.startswith("|20th|"):
+                break
+    failures = []
+    if len(rows) != int(main["expected_rows"]):
+        failures.append("main table row count differs")
+        main_fragments = None
+    else:
+        book = fp.load_book(fp.book_xml(pdf, Path(args.cache or "/tmp/cast-iron-geometry-cache")))
+        main_fragments = verified_monk_main_fragments(book, pdf, main, rows)
+        if main_fragments is None:
+            failures.append("Table 1–2 positioned cells or raw XML rows differ from the corpus")
+    small_table = next((w for w in WORD_TABLES.get(entry.id, []) if w["title"] == "Small or Large Monk Natural Damage"), None)
+    if small_table is None or not validate_geometry(pdf, damage, small_table["rows"]):
+        failures.append("Small/Large table geometry or cells differ")
+        damage_fragments = None
+    else:
+        book = fp.load_book(fp.book_xml(pdf, Path(args.cache or "/tmp/cast-iron-geometry-cache")))
+        _dims, words = poppler_words(pdf, int(damage["pdf_page"]))
+        damage_fragments = verified_table_fragments(book.pages.get(int(damage["pdf_page"]), []), words, damage, small_table["rows"])
+        if damage_fragments is None or len(damage_fragments) != 18:
+            failures.append("Small/Large raw XML fragments do not match the six complete rows")
+    page = int(main["pdf_page"])
+    book = fp.load_book(fp.book_xml(pdf, Path(args.cache or "/tmp/cast-iron-geometry-cache")))
+    page_items = book.pages.get(page, [])
+    before = [''.join(v for v, _, _ in fp.runs_of(item[3])).strip() for item in page_items]
+    anchors = ["Table 1–2: Monk", "Small or Large Monk Natural Damage", "Evasion (Ex): At 2nd level, a monk can avoid damage from"]
+    bad_anchors = [anchor for anchor in anchors if before.count(anchor) != 1]
+    if bad_anchors:
+        failures.append("a unique table or adjacent feature anchor is missing: " + ", ".join(f"{a} ({before.count(a)})" for a in bad_anchors))
+    if main_fragments is not None and damage_fragments is not None:
+        removed = main_fragments | damage_fragments
+        expected_remaining = [item for i, item in enumerate(page_items) if i not in removed]
+        pages = dict(book.pages)
+        pages[page] = expected_remaining
+        filtered = dataclasses.replace(book, pages=pages)
+        remaining = filtered.pages[page]
+        after = [''.join(v for v, _, _ in fp.runs_of(item[3])).strip() for item in remaining]
+        if any(after.count(anchor) != 1 for anchor in anchors):
+            failures.append("table filtering did not retain every adjacent anchor")
+        if remaining != expected_remaining:
+            failures.append("filtered raw XML changed retained fragments")
+    if failures:
+        for failure in failures:
+            print("hold: " + failure)
+        return 1
+    print("geometry audit: 20/20 Table 1–2 rows and 6/6 Small/Large rows match the checked-in Unchained Monk entry")
+    print("raw XML audit: selected complete table fragments; adjacent anchors retained")
+    return 0
+
+
 def word_table_words(spec: dict) -> list[str]:
     """The words of a word table in the order of the text layer: the header, the cells row by row."""
     cells = list(spec.get("layer_header", spec.get("header", []))) + [c for row in spec["rows"] for c in row]       # `layer_header`: the header words as the layer reads them ("Damage Damage Level (Small) (Large)")
@@ -1562,11 +1631,12 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
     region = feature_region(e.body)
     if region is None or not e.page.isdigit():
         return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["no `####` head, or no page"], "region": None}
-    if e.id == "ref/class/monk" and pdf is not None:
+    if e.id in {"ref/class/monk", "ref/class/unchained-monk"} and pdf is not None:
         monk_removal_problem = ""
-        specs = [s for s in MANIFEST.get("geometry_table", []) if s["class"] == e.id and s["book"] == "core-rulebook" and s["pdf_page"] == 59]
-        spec = next((s for s in specs if s["region"][1] > 500), None)
+        monk_book = "core-rulebook" if e.id == "ref/class/monk" else "pathfinder-unchained"
+        specs = [s for s in MANIFEST.get("geometry_table", []) if s["class"] == e.id and s["book"] == monk_book]
         main_spec = next((s for s in specs if s["region"][1] < 500), None)
+        spec = next((s for s in specs if s["region"][1] >= 500), None)
         main_table = []
         reading_main = False
         for line in e.body.splitlines():
@@ -1578,32 +1648,40 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 if line.startswith("|20th|"):
                     break
         table, active = [], False
-        for line in e.body.splitlines():
-            if line.startswith("#### Unarmed Strike"):
-                active = True
-            elif active and line.startswith("#### "):
-                break
-            elif active and re.match(r"\|\d", line):
-                table.append([c.strip() for c in line.strip("|").split("|")])
-        if spec and main_spec and table and len(main_table) == int(main_spec["expected_rows"]):
-            expected = table[1:] if table[0][0].casefold() == "level" else table
+        if e.id == "ref/class/monk":
+            for line in e.body.splitlines():
+                if line.startswith("#### Unarmed Strike"):
+                    active = True
+                elif active and line.startswith("#### "):
+                    break
+                elif active and re.match(r"\|\d", line):
+                    table.append([c.strip() for c in line.strip("|").split("|")])
+            expected = table[1:] if table and table[0][0].casefold() == "level" else table
+        else:
+            damage_spec = next((w for w in WORD_TABLES.get(e.id, []) if w["title"] == "Small or Large Monk Natural Damage"), None)
+            expected = damage_spec["rows"] if damage_spec else []
+        if spec and main_spec and expected and len(main_table) == int(main_spec["expected_rows"]):
             main_result = monk_main_page(bk, pdf, main_spec, main_table)
             damage_result = monk_damage_page(bk, pdf, spec, expected)
             # The title/header and both adjoining prose boundaries must remain uniquely identifiable.
-            raw = [''.join(v for v, _, _ in fp.runs_of(item[3])).strip() for item in bk.pages.get(59, [])]
-            if main_result is not None and damage_result is not None and all(raw.count(anchor) == 1 for anchor in ("Table 3–10: Monk", "Unarmed Strike", "Small or Large Monk Unarmed Damage", "Bonus Feat:")):
+            page = int(main_spec["pdf_page"])
+            raw = [''.join(v for v, _, _ in fp.runs_of(item[3])).strip() for item in bk.pages.get(page, [])]
+            anchors = (("Table 3–10: Monk", "Unarmed Strike", "Small or Large Monk Unarmed Damage", "Bonus Feat:")
+                       if e.id == "ref/class/monk" else
+                       ("Table 1–2: Monk", "Small or Large Monk Natural Damage", "Evasion (Ex): At 2nd level, a monk can avoid damage from"))
+            if main_result is not None and damage_result is not None and all(raw.count(anchor) == 1 for anchor in anchors):
                 pages = dict(bk.pages)
-                page_items = bk.pages[59]
-                damage_remove = verified_table_fragments(page_items, poppler_words(pdf, 59)[1], spec, expected)
+                page_items = bk.pages[page]
+                damage_remove = verified_table_fragments(page_items, poppler_words(pdf, page)[1], spec, expected)
                 if damage_remove is None:
                     return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["damage table became ambiguous during read-only comparison"], "region": region}
                 remove = main_result[1] | damage_remove
-                pages[59] = [item for i, item in enumerate(page_items) if i not in remove]
+                pages[page] = [item for i, item in enumerate(page_items) if i not in remove]
                 bk = dataclasses.replace(bk, pages=pages)
             else:
                 monk_removal_problem = "hold: main and damage table regions or adjoining anchors were ambiguous; no Monk table body removed"
         else:
-            monk_removal_problem = "hold: Monk table geometry or row count was not verified; no Monk table body removed"
+            monk_removal_problem = "hold: Monk table geometry or row count was not verified; no table body removed"
     else:
         monk_removal_problem = ""
     lines = e.body.split("\n")
@@ -2090,14 +2168,17 @@ def run_compare(args) -> int:
     co.install_split([x.title for x in co.load_class_options(corpus)])
     options = option_title_keys(corpus)
     wanted = set(args.classes.split(",")) if args.classes else None
-    if args.write and book == "core-rulebook" and (wanted is None or "monk" in wanted):
-        raise SystemExit("--write is held for the Core Rulebook Monk until full table preservation is verified")
+    if args.write and ((book == "core-rulebook" and (wanted is None or "monk" in wanted)) or
+                       (book == "pathfinder-unchained" and (wanted is None or "unchained-monk" in wanted))):
+        raise SystemExit("--write is held for Monk table classes; geometry filtering is read-only")
     total, cache, written = Counter(), {}, 0
     plans = []
     for e in co.load_entries(corpus, "class", book):
         if not e.id.startswith("ref/class/") or (wanted and e.id.rsplit("/", 1)[1] not in wanted):
             continue
-        plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book), pdf=pdf if not args.write and book == "core-rulebook" and e.id == "ref/class/monk" else None)))
+        geometry_class = ((book == "core-rulebook" and e.id == "ref/class/monk") or
+                          (book == "pathfinder-unchained" and e.id == "ref/class/unchained-monk"))
+        plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book), pdf=pdf if not args.write and geometry_class else None)))
     # the other books are read after the class pages (reading another book first changes how the window of a class page is read)
     load_other_books(corpus, args.books, args.cache, book)
     for e, plan in plans:
@@ -2484,6 +2565,7 @@ def main() -> int:
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--compare", action="store_true")
     ap.add_argument("--geometry-audit", action="store_true", help="read-only compare of the Monk's checked Core Rulebook page regions")
+    ap.add_argument("--unchained-monk-geometry-audit", action="store_true", help="read-only compare of the Pathfinder Unchained Monk page regions")
     ap.add_argument("--book")
     ap.add_argument("--classes")
     ap.add_argument("--books")
@@ -2502,6 +2584,10 @@ def main() -> int:
         if not args.books:
             ap.error("--geometry-audit requires --books")
         return run_geometry_audit(args)
+    if args.unchained_monk_geometry_audit:
+        if not args.books:
+            ap.error("--unchained-monk-geometry-audit requires --books")
+        return run_unchained_monk_geometry_audit(args)
     ap.error("one of --self-test, --compare, --features, --geometry-audit")
 
 

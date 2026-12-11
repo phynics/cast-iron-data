@@ -141,6 +141,9 @@ blows, but you do not gain any additional attacks beyond what's already granted 
 doing so. (You can still gain additional attacks from a high base attack bonus, from this ability,
 and from _[haste](ref/spell/haste)_ and similar effects).
 
+**Special:** When wearing armor, using a shield, or carrying a medium or heavy load, a monk loses
+his AC bonus, as well as his fast movement and flurry of blows abilities.
+
 **At 11th Level:** You can now make two additional attacks at your highest base attack bonus during
 your flurry of blows. This still stacks with _[haste](ref/spell/haste)_ and similar effects.
 
@@ -175,17 +178,16 @@ duration.
 
 **Action:** Ability
 
-**At 1st Level:** Your unarmed strike deals 1d4 (Small), 1d6 (Medium), or 1d8 (Large) damage.
+**Small or Large Monk Natural Damage:** The damage for Small or Large monks is listed below.
 
-**At 12th Level:** Your unarmed strike now deals 1d10 (Small), 2d6 (Medium), or 3d6 (Large) damage.
-
-**At 16th Level:** Your unarmed strike now deals 2d6 (Small), 2d8 (Medium), or 3d8 (Large) damage.
-
-**At 20th Level:** Your unarmed strike now deals 2d8 (Small), 2d10 (Medium), or 4d8 (Large) damage.
-
-**At 4th Level:** Your unarmed strike now deals 1d6 (Small), 1d8 (Medium), or 2d6 (Large) damage.
-
-**At 8th Level:** Your unarmed strike now deals 1d8 (Small), 1d10 (Medium), or 2d8 (Large) damage.
+|Level|Damage (Small Monk)|Damage (Large Monk)|
+| --- | --- | --- |
+|1st–3rd|1d4|1d8|
+|4th–7th|1d6|2d6|
+|8th–11th|1d8|2d8|
+|12th–15th|1d10|3d6|
+|16th–19th|2d6|3d8|
+|20th|2d8|4d8|
 
 **Gained:** At 1st Level
 
