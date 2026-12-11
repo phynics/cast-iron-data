@@ -443,6 +443,55 @@ def verified_table_fragments(items: list[tuple[int, int, int, str, int]], words:
     return selected
 
 
+def unchained_monk_table_header_fragments(items: list[tuple[int, int, int, str, int]]) -> set[int] | None:
+    """Select the residual Table 1–2 title and labels only when both prose joins remain at their audited XML coordinates.
+
+    The checked table geometry removes its body cells. Poppler's XML places its title and column labels outside those
+    row bands, where the paragraph assembler can join them to prose that continues around the table. Removing these
+    exact source fragments lets the existing assembler join the printed continuations while leaving every prose run
+    and its style untouched.
+    """
+    plain = lambda item: fp.squash(''.join(value for value, _, _ in fp.runs_of(item[3])))
+    at: dict[tuple[int, int, str], list[int]] = {}
+    for i, item in enumerate(items):
+        at.setdefault((item[0], item[1], plain(item)), []).append(i)
+
+    # These four feature boundaries and both continuation line sequences identify this one page layout. Coordinates
+    # are in pdftohtml XML units; they are deliberately separate from the pdftotext bbox units used for table geometry.
+    anchors = {
+        (582, 108), (600, 108), (618, 108), (636, 108), (654, 108), (672, 108),
+        (1032, 122), (1050, 108),
+        (582, 468), (600, 468), (618, 468), (636, 468), (654, 468),
+        (672, 482),
+    }
+    if any(sum(1 for item in items if (item[0], item[1]) == xy) != 1 for xy in anchors):
+        return None
+    heading_anchors = (
+        (846, 108, "Small or Large Monk Natural Damage"),
+        (1032, 122, "Evasion (Ex): At 2nd level, a monk can avoid damage from"),
+        (672, 482, "Fast Movement (Ex): At 3rd level, a monk gains an"),
+    )
+    if any(len(at.get((top, left, fp.squash(text)), [])) != 1 for top, left, text in heading_anchors):
+        return None
+
+    # Table title and labels, including the right-hand half of Table 1–2. The prose rows are not candidates here.
+    labels = (
+        (108, 108, "Table 1–2: Monk"),
+        (133, 152, "Base"),
+        (151, 152, "Attack"), (151, 252, "Fort"), (151, 293, "Ref"), (151, 332, "Will"),
+        (151, 616, "Unarmed"), (151, 694, "AC"), (151, 753, "Fast"),
+        (169, 108, "Level Bonus"), (169, 250, "Save Save Save"), (169, 380, "Special"),
+        (169, 618, "Damage"), (169, 684, "Bonus"), (169, 735, "Movement"),
+    )
+    found: set[int] = set()
+    for top, left, text in labels:
+        indexes = at.get((top, left, fp.squash(text)), [])
+        if len(indexes) != 1:
+            return None
+        found.add(indexes[0])
+    return found
+
+
 def verified_monk_main_fragments(book: fp.Book, pdf: Path, spec: dict, expected: list[list[str]]) -> set[int] | None:
     """Return main-table XML indexes only when positioned cells and full XML rows agree."""
     dimensions, words = poppler_words(pdf, int(spec["pdf_page"]))
@@ -1676,6 +1725,13 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 if damage_remove is None:
                     return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["damage table became ambiguous during read-only comparison"], "region": region}
                 remove = main_result[1] | damage_remove
+                if e.id == "ref/class/unchained-monk":
+                    header_remove = unchained_monk_table_header_fragments(page_items)
+                    if header_remove is None:
+                        return {"items": [], "extra": [], "missing": [], "window": 0,
+                                "problems": ["Unchained Monk continuation coordinates or residual table headers were ambiguous; no table fragments removed"],
+                                "region": region}
+                    remove |= header_remove
                 pages[page] = [item for i, item in enumerate(page_items) if i not in remove]
                 bk = dataclasses.replace(bk, pages=pages)
             else:
