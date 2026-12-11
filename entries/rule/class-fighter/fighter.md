@@ -54,7 +54,7 @@ variety of tactics, few can match fighters for sheer battle prowess.
 
 **Class Skills (Cha):** Handle Animal, Intimidate
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |
