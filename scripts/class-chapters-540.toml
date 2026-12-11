@@ -164,6 +164,7 @@ class = "ref/class/unchained-monk"
 title = "Small or Large Monk Natural Damage"
 kind = "table"
 header = ["Level", "Damage (Small Monk)", "Damage (Large Monk)"]
+layer_header = ["Damage", "Damage", "Level", "(Small Monk)", "(Large Monk)"]
 rows = [["1st–3rd", "1d4", "1d8"], ["4th–7th", "1d6", "2d6"], ["8th–11th", "1d8", "2d8"], ["12th–15th", "1d10", "3d6"], ["16th–19th", "2d6", "3d8"], ["20th", "2d8", "4d8"]]
 
 # The lead-in of the section where the gap of a class ends (`lead_key`: written as a `###` section of the class under print's title `lead_title`; `lead_entry`: an entry that

@@ -1724,14 +1724,17 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 damage_remove = verified_table_fragments(page_items, poppler_words(pdf, page)[1], spec, expected)
                 if damage_remove is None:
                     return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["damage table became ambiguous during read-only comparison"], "region": region}
-                remove = main_result[1] | damage_remove
                 if e.id == "ref/class/unchained-monk":
                     header_remove = unchained_monk_table_header_fragments(page_items)
                     if header_remove is None:
                         return {"items": [], "extra": [], "missing": [], "window": 0,
                                 "problems": ["Unchained Monk continuation coordinates or residual table headers were ambiguous; no table fragments removed"],
                                 "region": region}
-                    remove |= header_remove
+                    # Keep the verified Small/Large damage table intact in the page XML so `window` / `cut_word_table`
+                    # matches its full `layer_header + rows` sequence and substitutes its `WORDTABLE` Markdown table.
+                    remove = main_result[1] | header_remove
+                else:
+                    remove = main_result[1] | damage_remove
                 pages[page] = [item for i, item in enumerate(page_items) if i not in remove]
                 bk = dataclasses.replace(bk, pages=pages)
             else:
@@ -2224,17 +2227,17 @@ def run_compare(args) -> int:
     co.install_split([x.title for x in co.load_class_options(corpus)])
     options = option_title_keys(corpus)
     wanted = set(args.classes.split(",")) if args.classes else None
-    if args.write and ((book == "core-rulebook" and (wanted is None or "monk" in wanted)) or
-                       (book == "pathfinder-unchained" and (wanted is None or "unchained-monk" in wanted))):
-        raise SystemExit("--write is held for Monk table classes; geometry filtering is read-only")
+    if args.write and book == "core-rulebook" and (wanted is None or "monk" in wanted):
+        raise SystemExit("--write is held for the Core Rulebook Monk until full table preservation is verified")
     total, cache, written = Counter(), {}, 0
     plans = []
     for e in co.load_entries(corpus, "class", book):
         if not e.id.startswith("ref/class/") or (wanted and e.id.rsplit("/", 1)[1] not in wanted):
             continue
-        geometry_class = ((book == "core-rulebook" and e.id == "ref/class/monk") or
-                          (book == "pathfinder-unchained" and e.id == "ref/class/unchained-monk"))
-        plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book), pdf=pdf if not args.write and geometry_class else None)))
+        use_geometry_pdf = (book == "pathfinder-unchained" and e.id == "ref/class/unchained-monk") or (
+            not args.write and book == "core-rulebook" and e.id == "ref/class/monk"
+        )
+        plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book), pdf=pdf if use_geometry_pdf else None)))
     # the other books are read after the class pages (reading another book first changes how the window of a class page is read)
     load_other_books(corpus, args.books, args.cache, book)
     for e, plan in plans:
@@ -2361,6 +2364,21 @@ def self_test() -> int:
           P("para", [("Type Type Aberration Plant ", False, False), ("Track (Ex)", True, False), (": A ranger tracks.", False, False)], 64, 1)]
     eq([b.plain().strip() for b in window(ww, tables=[wt2])], ["Intro.", "WORDTABLE8Z.", "Track (Ex): A ranger tracks."], "a word table in the window is a paragraph of its token, the text behind it a paragraph of its own")
     eq([b.plain().strip() for b in window(ww, tables=[wt2], raw=True)], ["Intro.", "Track (Ex): A ranger tracks."], "the coverage reading leaves the table out")
+    wt3 = {"class": "x", "title": "Small or Large Monk Natural Damage", "kind": "table",
+           "header": ["Level", "Damage (Small Monk)", "Damage (Large Monk)"],
+           "layer_header": ["Damage", "Damage", "Level", "(Small Monk)", "(Large Monk)"],
+           "rows": [["1st\u20133rd", "1d4", "1d8"], ["20th", "2d8", "4d8"]], "token": "WORDTABLE7Z"}
+    ww3 = [P("title", [("Class Features", True, False)], 16, 0, 18),
+           P("para", [("Unarmed Strike (Ex)", True, False), (": The damage for Small or Large monks is listed below.", False, False)], 16, 0),
+           P("title", [("Small or Large Monk Natural Damage", True, False)], 16, 0, 21),
+           P("para", [(" Damage Damage Level (Small Monk) (Large Monk) 1st\u20133rd 1d4 1d8 20th 2d8 4d8", True, False)], 16, 0),
+           P("para", [("Evasion (Ex)", True, False), (": At 2nd level.", False, False)], 16, 0)]
+    eq([b.plain().strip() for b in window(ww3, tables=[wt3])],
+       ["Unarmed Strike (Ex): The damage for Small or Large monks is listed below.", "WORDTABLE7Z.", "Evasion (Ex): At 2nd level."],
+       "a word table with layer_header matches its bold PDF header and rows cleanly")
+    eq([b.plain().strip() for b in window(ww3, tables=[wt3], raw=True)],
+       ["Unarmed Strike (Ex): The damage for Small or Large monks is listed below.", "Evasion (Ex): At 2nd level."],
+       "raw mode drops the word table without leaving a bold header fragment")
     eq(with_word_tables("x", "A.\n\nWORDTABLE8Z.\n\nB."), "A.\n\nWORDTABLE8Z.\n\nB.", "no table of the class: the text stays")
     # the Advanced Class Guide's hybrid classes (phynics/cast-iron#540)
     eq([l["title"] for l in leads_of("ref/class/bloodrager")], ["bloodragerbloodlines", "bloodragerspells"], "a class has the lead-in of the title where its gap ends and the ones that follow")

@@ -19,6 +19,25 @@ kind = "class"
 class_type = "unchained"
 hit_die = "d10"
 skill_ranks = "4 + Int modifier"
+features = [
+  { anchor = "ac-bonus" },
+  { anchor = "bonus-feat", level = 1 },
+  { anchor = "flurry-of-blows", level = 1 },
+  { anchor = "stunning-fist", level = 1 },
+  { anchor = "unarmed-strike", level = 1 },
+  { anchor = "evasion", level = 2 },
+  { anchor = "fast-movement", level = 3 },
+  { anchor = "ki-pool", level = 3 },
+  { anchor = "ki-powers", level = 4 },
+  { anchor = "still-mind", level = 4 },
+  { anchor = "purity-of-body", level = 5 },
+  { anchor = "style-strike", level = 5 },
+  { anchor = "improved-evasion", level = 9 },
+  { anchor = "tongue-of-the-sun-and-moon", level = 13 },
+  { anchor = "timeless-body", level = 17 },
+  { anchor = "flawless-mind", level = 19 },
+  { anchor = "perfect-self", level = 20 },
+]
 +++
 
 Physical and mental perfection: that is the life goal of every monk. For these skilled warriors,
@@ -79,102 +98,89 @@ spend their entire lives perfecting these arts.
 |19th|+19/+14/+9/+4|+11|+11|+6|Flawless mind|2d8|+4|+60 ft.|
 |20th|+20/+15/+10/+5|+12|+12|+6|Ki power, perfect self|2d10|+5|+60 ft.|
 
-#### Weapon and Armor Proficiencies {#weapon-and-armor-proficiencies}
+All of the following are class features of the monk.
 
-**Weapons:** club, dagger, light crossbow, heavy crossbow, handaxe, javelin, kama, nunchaku,
-quarterstaff, sai, short sword, shortspear, shuriken, siangham, sling, spear, Any weapon with the
-[monk](ref/misc/monk) special weapon quality.
+#### Weapon and Armor Proficiency {#weapon-and-armor-proficiencies}
 
-**Armor:** No armor
+Monks are proficient with the club, crossbow (light or heavy), dagger, handaxe, javelin, kama,
+nunchaku, quarterstaff, sai, short sword, shortspear, shuriken, siangham, sling, spear, and any
+weapon with the [monk](ref/misc/monk) special weapon quality.
 
-**Shields:** No
+Monks are not proficient with any armor or shields.
 
-**Notes:** Wearing armor or using a shield can stifle some of your abilities.
+When wearing armor, using a shield, or carrying a medium or heavy load, a monk loses his AC bonus,
+as well as his fast movement and flurry of blows abilities.
 
 #### AC Bonus (Ex) {#ac-bonus}
 
-**At 4th Level:** You gain an additional bonus to AC and CMD equal to
-[one-fourth](ref/misc/fractions-and-rounding) of your monk level.
+When unarmored and unencumbered, the monk adds his Wisdom bonus (if any) to his AC and CMD. In
+addition, a monk gains a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every
+four monk levels thereafter, up to a maximum of +5 at 20th level.
 
-**Gained:** At 1st Level
-
-**Passive:** When unarmored and unencumbered, you add your Wisdom bonus (if any) to your AC and CMD.
-
-**Special:** These bonuses to AC apply even against touch attacks or when you're
-[flat-footed](ref/rule/flat-footed). You lose these bonuses when immobilized or helpless, when you
-wear any armor, when you carry a shield, or when you carry a medium or heavy load.
+These bonuses to AC apply even against touch attacks or when the monk is
+[flat-footed](ref/rule/flat-footed). He loses these bonuses when he is immobilized or helpless, when
+he wears any armor, when he carries a shield, or when he carries a medium or heavy load.
 
 #### Bonus Feat {#bonus-feat}
 
-**Ability:** You gain a bonus feat from the following list:
-[Catch Off-Guard](ref/feat/catch-off-guard), [Combat Reflexes](ref/feat/combat-reflexes),
-[Deflect Arrows](ref/feat/deflect-arrows), [Dodge](ref/feat/dodge),
-[Improved Grapple](ref/feat/improved-grapple), [Scorpion Style](ref/feat/scorpion-style), and
-[Throw Anything](ref/feat/throw-anything). You need not have any of the prerequisites normally
-required for these feats to select them.
-
-**At 6th Level:** You add these feats to the list: [Gorgon's Fist](ref/feat/gorgons-fist),
+At 1st level, 2nd level, and every 4 levels thereafter, a monk can select a bonus feat. These feats
+must be taken from the following list: [Catch Off-Guard](ref/feat/catch-off-guard),
+[Combat Reflexes](ref/feat/combat-reflexes), [Deflect Arrows](ref/feat/deflect-arrows),
+[Dodge](ref/feat/dodge), [Improved Grapple](ref/feat/improved-grapple),
+[Scorpion Style](ref/feat/scorpion-style), and [Throw Anything](ref/feat/throw-anything). At 6th
+level, the following feats are added to the list: [Gorgon's Fist](ref/feat/gorgons-fist),
 [Improved Bull Rush](ref/feat/improved-bull-rush), [Improved Disarm](ref/feat/improved-disarm),
 [Improved Feint](ref/feat/improved-feint), [Improved Trip](ref/feat/improved-trip), and
-[Mobility](ref/feat/mobility).
-
-**At 10th Level:** You add these feats to the list: [Improved Critical](ref/feat/improved-critical),
-[Medusa's Wrath](ref/feat/medusas-wrath), [Snatch Arrows](ref/feat/snatch-arrows), and
-[Spring Attack](ref/feat/spring-attack).
-
-**Gained:** At 1st Level
-
-**Repeat:** You gain another bonus feat from the list., 2, 4
+[Mobility](ref/feat/mobility). At 10th level, the following feats are added to the list:
+[Improved Critical](ref/feat/improved-critical), [Medusa's Wrath](ref/feat/medusas-wrath),
+[Snatch Arrows](ref/feat/snatch-arrows), and [Spring Attack](ref/feat/spring-attack). A monk need
+not have any of the prerequisites normally required for these feats to select them.
 
 #### Flurry of Blows (Ex) {#flurry-of-blows}
 
-**Fullround:** You can make a flurry of blows as a full-attack action. When doing this, you can make
-one additional attack at your highest base attack bonus. This additional attack stacks with the
-bonus attacks from [haste](ref/spell/haste) and other similar effects. When using this ability, you
-can make these attacks with any combination of your unarmed strikes and weapons that have the monk
-special weapon quality. You take no penalty for using multiple weapons when making a flurry of
-blows, but you do not gain any additional attacks beyond what's already granted by the flurry for
-doing so. (You can still gain additional attacks from a high base attack bonus, from this ability,
-and from _[haste](ref/spell/haste)_ and similar effects).
+At 1st level, a monk can make a flurry of blows as a full-attack action. When making a flurry of
+blows, the monk can make one additional attack at his highest base attack bonus. This additional
+attack stacks with the bonus attacks from _[haste](ref/spell/haste)_ and other similar effects. When
+using this ability, the monk can make these attacks with any combination of his unarmed strikes and
+weapons that have the monk special weapon quality. He takes no penalty for using multiple weapons
+when making a flurry of blows, but he does not gain any additional attacks beyond what's already
+granted by the flurry for doing so. (He can still gain additional attacks from a high base attack
+bonus, from this ability, and from _[haste](ref/spell/haste)_ and similar effects).
 
-**Special:** When wearing armor, using a shield, or carrying a medium or heavy load, a monk loses
-his AC bonus, as well as his fast movement and flurry of blows abilities.
-
-**At 11th Level:** You can now make two additional attacks at your highest base attack bonus during
-your flurry of blows. This still stacks with _[haste](ref/spell/haste)_ and similar effects.
-
-**Gained:** At 1st Level
+At 11th level, a monk can make an additional attack at his highest base attack bonus whenever he
+makes a flurry of blows. This stacks with the first attack from this ability and additional attacks
+from _[haste](ref/spell/haste)_ and similar effects.
 
 #### Stunning Fist (Ex) {#stunning-fist}
 
-**Ability:** You gain [Stunning Fist](ref/feat/stunning-fist) as a bonus feat, even if you don't
-meet the prerequisites.
-
-**At 12th Level:** You can make the target [staggered](ref/misc/staggered) for 1d6+1 rounds
-
-**At 16th Level:** You can permanently [blind](ref/misc/blinded) or [deafen](ref/misc/deafened) the
-target.
-
-**At 20th Level:** You can [paralyze](ref/rule/paralyzed) the target for 1d6+1 rounds.
-
-**At 4th Level:** You gain the ability to apply [fatigue](ref/misc/fatigued) to the target of your
-Stunning Fist. This condition replaces stunning the target for 1 round, and a successful saving
-throw still negates the effect.
-
-**At 8th Level:** You can now make the target [sickened](ref/misc/sickened) for 1 minute.
-
-**Gained:** At 1st Level
-
-**Special:** You must choose which condition will apply before the attack roll is made. These
-effects do not stack with themselves (a creature fatigued by Stunning Fist cannot become
-[exhausted](ref/misc/exhausted) if hit by Stunning Fist again), but additional hits do increase the
-duration.
+At 1st level, the monk gains [Stunning Fist](ref/feat/stunning-fist) as a bonus feat, even if he
+does not meet the prerequisites. At 4th level, and every 4 levels thereafter, the monk gains the
+ability to apply a new condition to the target of his Stunning Fist. This condition replaces
+stunning the target for 1 round, and a successful saving throw still negates the effect. At 4th
+level, the monk can choose to make the target fatigued. At 8th level, he can make the target
+[sickened](ref/misc/sickened) for 1 minute. At 12th level, he can make the target
+[staggered](ref/misc/staggered) for 1d6+1 rounds. At 16th level, he can permanently
+[blind](ref/misc/blinded) or [deafen](ref/misc/deafened) the target. At 20th level, he can
+[paralyze](ref/rule/paralyzed) the target for 1d6+1 rounds. The monk must choose which condition
+will apply before the attack roll is made. These effects do not stack with themselves (a creature
+fatigued by Stunning Fist cannot become [exhausted](ref/misc/exhausted) if hit by Stunning Fist
+again), but additional hits do increase the duration.
 
 #### Unarmed Strike (Ex) {#unarmed-strike}
 
-**Action:** Ability
+At 1st level, a monk gains [Improved Unarmed Strike](ref/feat/improved-unarmed-strike) as a bonus
+feat. A monk's attacks can be with fists, elbows, knees, and feet. This means that a monk can make
+unarmed strikes with his hands full. There is no such thing as an off-hand attack for a monk
+striking unarmed. A monk can apply his full Strength bonus on damage rolls for all his unarmed
+strikes. A monk's unarmed strikes deal lethal damage, although he can choose to deal nonlethal
+damage with no penalty on his attack roll. He can make this choice while grappling as well.
 
-**Small or Large Monk Natural Damage:** The damage for Small or Large monks is listed below.
+A monk's unarmed strike is treated as both a manufactured weapon and a natural weapon for the
+purpose of spells and effects that enhance or improve either manufactured weapons or natural
+weapons.
+
+The damage dealt by a monk's unarmed strike is determined by the unarmed damage column on Table 1–2:
+Monk. The damage listed is for Medium monks. The damage for Small or Large monks is listed below.
 
 |Level|Damage (Small Monk)|Damage (Large Monk)|
 | --- | --- | --- |
@@ -185,194 +191,143 @@ duration.
 |16th–19th|2d6|3d8|
 |20th|2d8|4d8|
 
-**Gained:** At 1st Level
-
-**Special:** Your unarmed strike is treated as both a manufactured weapon and a natural weapon for
-the purpose of spells and effects that enhance or improve either manufactured weapons or natural
-weapons.
-
-You gain [Improved Unarmed Strike](ref/feat/improved-unarmed-strike) as a bonus feat. Your attacks
-can be with fists, elbows, knees, and feet. This means that you can make unarmed strikes with your
-hands full. There is no such thing as an off-hand attack when you're striking unarmed. You can apply
-your full Strength bonus on damage rolls for all your unarmed strikes. Your unarmed strikes deal
-lethal damage, although you can choose to deal nonlethal damage with no penalty on the attack roll.
-You can make this choice while grappling as well.
-
-You also deal more damage with your unarmed strikes than a normal person would. The unarmed damage
-values listed on the table above are for Medium monks only.
-
 #### Evasion (Ex) {#evasion}
 
-**Flavor:** A monk can avoid damage from many area-effect attacks.
-
-**Gained:** At 2nd Level
-
-**Passive:** If you succeed at a Reflex saving throw against an attack that normally deals half
-damage on a successful save, you instead take no damage.
-
-**Special:** _Evasion_ can be used only if you are wearing light armor or no armor, and are also not
-[helpless](ref/misc/helpless).
+At 2nd level, a monk can avoid damage from many area-effect attacks. If a monk succeeds at a Reflex
+saving throw against an attack that normally deals half damage on a successful save, he instead
+takes no damage. Evasion can be used only if a monk is wearing light armor or no armor. A
+[helpless](ref/misc/helpless) monk does not gain the benefit of evasion.
 
 #### Fast Movement (Ex) {#fast-movement}
 
-**Gained:** At 3rd Level
-
-**Passive:** You gain an enhancement bonus to your land speed equal to
-[one-third](ref/misc/fractions-and-rounding) of your monk level × 10.
-
-**Special:** If you wear armor or are carrying a medium or heavy load, you lose this extra speed.
+At 3rd level, a monk gains an enhancement bonus to his land speed, as shown on Table 1–2. A monk in
+armor or carrying a medium or heavy load loses this extra speed.
 
 #### Ki Pool (Su) {#ki-pool}
 
-**Ability:** You gain a pool of ki points. The number of points in your ki pool is equal to 1/2 your
-monk level + your Wisdom modifier.
+At 3rd level, a monk gains a pool of ki points, supernatural energy he can use to accomplish amazing
+feats. The number of points in a monk's ki pool is equal to 1/2 his monk level + his Wisdom
+modifier. As long as he has at least 1 point in his ki pool, he can make a ki strike. At 3rd level,
+ki strike allows his unarmed attacks to be treated as magic weapons for the purpose of overcoming
+[damage reduction](ref/rule/damage-reduction). At 7th level, his unarmed attacks are also treated as
+cold iron and silver for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). At
+10th level, his unarmed attacks are also treated as lawful weapons for the purpose of overcoming
+[damage reduction](ref/rule/damage-reduction). At 16th level, his unarmed attacks are treated as
+[adamantine](ref/eq-material/adamantine) weapons for the purpose of overcoming
+[damage reduction](ref/rule/damage-reduction) and bypassing [hardness](ref/rule/breaking-things).
 
-**Flavor:** A monk gains supernatural energy he can use to accomplish amazing feats.
+By spending 1 point from his ki pool as a swift action, a monk can make one additional unarmed
+strike at his highest attack bonus when making a flurry of blows attack. This bonus attack stacks
+with all bonus attacks gained from flurry of blows, as well as those from _[haste](ref/spell/haste)_
+and similar effects. A monk gains additional powers that consume points from his ki pool as he gains
+levels.
 
-**At 10th Level:** Your _ki strikes_ are also treated as lawful weapons for the purpose of
-overcoming [damage reduction](ref/rule/damage-reduction).
-
-**At 16th Level:** Your _ki strikes_ are treated as [adamantine](ref/eq-material/adamantine) weapons
-for the purpose of overcoming [damage reduction](ref/rule/damage-reduction) and bypassing
-[hardness](ref/rule/breaking-things).
-
-**At 7th Level:** Your _ki strikes_ are also treated as cold iron and silver for the purpose of
-overcoming [damage reduction](ref/rule/damage-reduction).
-
-**Gained:** At 3rd Level
-
-**Passive:** As long as you have at least 1 point in your ki pool, you can make a _ki strike,_ which
-allows your unarmed attacks to be treated as magic weapons for the purpose of overcoming
-[damage reduction](ref/rule/damage-reduction).
-
-**Special:** You gain additional powers that consume points from your ki pool as you gain levels.
 The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need
 to be consecutive.
 
-**Swift:** By spending 1 point from your ki pool, you can make one additional unarmed strike at your
-highest attack bonus when making a flurry of blows attack. This bonus attack stacks with all bonus
-attacks gained from flurry of blows, as well as those from _[haste](ref/spell/haste)_ and similar
-effects.
-
 #### Ki Powers (Su) {#ki-powers}
 
-**Ability:** You gain one ki power of your choice. Once a ki power is selected, it cannot be
-changed.
+At 4th level and every 2 levels thereafter, a monk can select one ki power. These powers allow the
+monk to perform amazing feats of mystical power and acrobatic prowess by expending points from his
+ki pool. Once a ki power is selected, it cannot be changed. Some ki powers require the monk to be of
+a specific level or higher before they can be chosen. Unless otherwise noted, a monk cannot select
+an individual ki power more than once.
 
-**Flavor:** A monk gains powers that allow him to perform amazing feats of mystical power and
-acrobatic prowess by expending points from his ki pool.
-
-**Section:** Ki Powers and Still Mind
-
-**Gained:** At 4th Level
-
-**Repeat:** You gain another ki power., 6, 2
-
-**Special:** Some ki powers require you to be of a specific level or higher before they can be
-chosen. Unless otherwise noted, you cannot select an individual ki power more than once.
-
-**Options:** [Abundant Step](ref/kipower/abundant-step), [Cobra Breath](ref/kipower/cobra-breath),
-[Diamond Body](ref/kipower/diamond-body), [Diamond Mind](ref/kipower/diamond-mind),
-[Diamond Resilience](ref/kipower/diamond-resilience), [Diamond Soul](ref/kipower/diamond-soul),
-[Elemental Fury](ref/kipower/elemental-fury), [Elemental Burst](ref/kipower/elemental-burst),
-[Empty Body](ref/kipower/empty-body), [Feather Balance](ref/kipower/feather-balance),
-[Formless Mastery](ref/kipower/formless-mastery), [Furious Defense](ref/kipower/furious-defense),
-[High Jump](ref/kipower/high-jump), [Insightful Wisdom](ref/kipower/insightful-wisdom),
-[Ki Blocker](ref/kipower/ki-blocker), [Ki Guardian](ref/kipower/ki-guardian),
-[Ki Hurricane](ref/kipower/ki-hurricane), [Ki Metabolism](ref/kipower/ki-metabolism),
-[Ki Mount](ref/kipower/ki-mount), [Ki Range](ref/kipower/ki-range),
-[Ki Visions](ref/kipower/ki-visions), [Ki Volley](ref/kipower/ki-volley),
-[Light Steps](ref/kipower/light-steps), [One Touch](ref/kipower/one-touch),
-[Qinggong Power](ref/kipower/qinggong-power), [Quivering Palm](ref/kipower/quivering-palm),
-[Slow Fall](ref/kipower/slow-fall), [Sudden Speed](ref/kipower/sudden-speed),
-[Water Sprint](ref/kipower/water-sprint), [Wind Jump](ref/kipower/wind-jump),
-[Wholeness of Body](ref/kipower/wholeness-of-body)
+- [Abundant Step (Su)](ref/kipower/abundant-step)
+- [Cobra Breath (Su)](ref/kipower/cobra-breath)
+- [Diamond Body (Su)](ref/kipower/diamond-body)
+- [Diamond Mind (Su)](ref/kipower/diamond-mind)
+- [Diamond Resilience (Ex)](ref/kipower/diamond-resilience)
+- [Diamond Soul (Ex)](ref/kipower/diamond-soul)
+- [Elemental Fury (Su)](ref/kipower/elemental-fury)
+- [Elemental Burst (Su)](ref/kipower/elemental-burst)
+- [Empty Body (Su)](ref/kipower/empty-body)
+- [Feather Balance (Ex)](ref/kipower/feather-balance)
+- [Formless Mastery (Ex)](ref/kipower/formless-mastery)
+- [Furious Defense (Ex)](ref/kipower/furious-defense)
+- [High Jump (Ex)](ref/kipower/high-jump)
+- [Insightful Wisdom (Su)](ref/kipower/insightful-wisdom)
+- [Ki Blocker (Su)](ref/kipower/ki-blocker)
+- [Ki Guardian (Su)](ref/kipower/ki-guardian)
+- [Ki Hurricane (Ex)](ref/kipower/ki-hurricane)
+- [Ki Metabolism (Su)](ref/kipower/ki-metabolism)
+- [Ki Mount (Su)](ref/kipower/ki-mount)
+- [Ki Range (Su)](ref/kipower/ki-range)
+- [Ki Visions (Su)](ref/kipower/ki-visions)
+- [Ki Volley (Su)](ref/kipower/ki-volley)
+- [Light Steps (Ex)](ref/kipower/light-steps)
+- [One Touch (Ex)](ref/kipower/one-touch)
+- [Qinggong Power (Su)](ref/kipower/qinggong-power)
+- [Quivering Palm (Su)](ref/kipower/quivering-palm)
+- [Slow Fall (Su)](ref/kipower/slow-fall)
+- [Sudden Speed (Su)](ref/kipower/sudden-speed)
+- [Water Sprint (Su)](ref/kipower/water-sprint)
+- [Wind Jump (Su)](ref/kipower/wind-jump)
+- [Wholeness of Body (Su)](ref/kipower/wholeness-of-body)
 
 #### Still Mind (Ex) {#still-mind}
 
-**Gained:** At 4th Level
-
-**Passive:** You gain a +2 bonus on saving throws against enchantment spells and effects.
+At 4th level, a monk gains a +2 bonus on saving throws against enchantment spells and effects.
 
 #### Purity of Body (Ex) {#purity-of-body}
 
-**Section:** Purity of Body and Style Strikes
-
-**Gained:** At 5th Level
-
-**Passive:** You gain immunity to all diseases, including supernatural and magical diseases.
+At 5th level, a monk gains immunity to all diseases, including supernatural and magical diseases.
 
 #### Style Strike (Ex) {#style-strike}
 
-**Ability:** You learn one type of style strike. Whenever you make a flurry of blows, you can
-designate one of your unarmed strikes as a style strike. This attack is resolved as normal, but it
-has an additional effect depending on the type of strike chosen.
+At 5th level, a monk can learn one type of style strike. Whenever he makes a flurry of blows, he can
+designate one of his unarmed strikes as a style strike. This attack is resolved as normal, but it
+has an additional effect depending on the type of strike chosen. At 9th level, and every 4 levels
+thereafter, a monk learns an additional style strike. He must choose which style strike to apply
+before the attack roll is made. At 15th level, he can designate up to two of his unarmed strikes
+each round as a style strike, and each one can be a different type. The monk can choose from any of
+the following strikes.
 
-**At 15th Level:** You can designate up to two of your unarmed strikes each round as a style strike,
-and each one can be a different type.
-
-**Gained:** At 5th Level
-
-**Repeat:** You learn an additional style strike., 9, 4
-
-**Special:** You must choose which style strike to apply before the attack roll is made.
-
-**Options:** [Defensive Spin](ref/stylestrike/defensive-spin),
-[Elbow Smash](ref/stylestrike/elbow-smash), [Flying Kick](ref/stylestrike/flying-kick),
-[Foot Stomp](ref/stylestrike/foot-stomp), [Hammerblow](ref/stylestrike/hammerblow),
-[Head-Butt](ref/stylestrike/head-butt), [Knockback Kick](ref/stylestrike/knockback-kick),
-[Leg Sweep](ref/stylestrike/leg-sweep), [Shattering Punch](ref/stylestrike/shattering-punch), and
-[Spin Kick](ref/stylestrike/spin-kick).
+- [Defensive Spin](ref/stylestrike/defensive-spin)
+- [Elbow Smash](ref/stylestrike/elbow-smash)
+- [Flying Kick](ref/stylestrike/flying-kick)
+- [Foot Stomp](ref/stylestrike/foot-stomp)
+- [Hammerblow](ref/stylestrike/hammerblow)
+- [Head-Butt](ref/stylestrike/head-butt)
+- [Knockback Kick](ref/stylestrike/knockback-kick)
+- [Leg Sweep](ref/stylestrike/leg-sweep)
+- [Shattering Punch](ref/stylestrike/shattering-punch)
+- [Spin Kick](ref/stylestrike/spin-kick)
 
 #### Improved Evasion (Ex) {#improved-evasion}
 
-**Section:** Other Abilities
-
-**Gained:** At 9th Level
-
-**Passive:** Your _evasion_ improves. You still take no damage on successful Reflex saving throws
-against attacks, but henceforth you take only half damage on failed saves.
-
-**Special:** You do not gain the benefit of _improved evasion_ while helpless.
+At 9th level, a monk's evasion ability improves. He still takes no damage on successful Reflex
+saving throws against attacks, but henceforth he takes only half damage on failed saves. A helpless
+monk does not gain the benefit of improved evasion.
 
 #### Tongue of the Sun and Moon (Ex) {#tongue-of-the-sun-and-moon}
 
-**Gained:** At 13th Level
-
-**Passive:** You can understand and speak with any living creature, as if under a permanent
-[tongues](ref/spell/tongues) effect.
+At 13th level, a monk can understand and speak with any living creature, as if under a permanent
+_[tongues](ref/spell/tongues)_ effect.
 
 #### Timeless Body (Ex) {#timeless-body}
 
-**Gained:** At 17th Level
-
-**Passive:** You no longer take penalties to your ability scores for aging and cannot be magically
-[aged](ref/rule/age). Any such penalties that you have already taken, however, remain in place.
-
-**Special:** Age bonuses still accrue, and you still die of old age when your time is up.
+At 17th level, a monk no longer takes penalties to his ability scores for aging and cannot be
+magically [aged](ref/rule/age). Any such penalties that he has already taken, however, remain in
+place. Age bonuses still accrue, and the monk still dies of old age when his time is up.
 
 #### Flawless Mind {#flawless-mind}
 
-**Flavor:** A monk gains total control over his mental faculties.
-
-**Gained:** At 19th Level
-
-**Passive:** Whenever you attempt a Will save, you can roll twice and take the better result. If you
-fail a Will saving throw against a spell or effect that has a duration longer than 1 hour, you can
-attempt a new saving throw at the end of each hour to end the effect.
+At 19th level, a monk gains total control over his mental faculties. Whenever he attempts a Will
+save, he can roll twice and take the better result. If he fails a Will saving throw against a spell
+or effect that has a duration longer than 1 hour, the monk can attempt a new saving throw at the end
+of each hour to end the effect.
 
 #### Perfect Self {#perfect-self}
 
-**Ability:** You gain the ability to enter a state of perfect calm. During this time, you can take
-no actions, but you regain ki at the rate of 1 point per 10 minutes spent at calm. You cannot use
-this ability to gain an amount of ki in excess of your maximum.
-
-**Gained:** At 20th Level
-
-**Passive:** You become a magical creature. You are forevermore treated as an outsider rather than a
-humanoid (or whatever your original creature type was) for the purpose of spells and magical
-effects. You gain DR 10/chaotic. Unlike other outsiders, you can still be brought back from the dead
-as if you were a member of your previous creature type.
+At 20th level, a monk becomes a magical creature. He is forevermore treated as an outsider rather
+than a humanoid (or whatever his original creature type was) for the purpose of spells and magical
+effects. Additionally, the monk gains damage reduction 10/chaotic, which allows him to ignore the
+first 10 points of damage from any attack made by a nonchaotic weapon. Unlike other outsiders, the
+monk can still be brought back from the dead as if he were a member of his previous creature type.
+Finally, the monk gains the ability to enter a state of perfect calm. During this time, the monk can
+take no actions, but he does regain ki at the rate of 1 point per 10 minutes spent at calm. He
+cannot use this ability to gain an amount of ki in excess of his maximum.
 
 ### Ex-Monks
 
