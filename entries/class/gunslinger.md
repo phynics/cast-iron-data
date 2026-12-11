@@ -163,6 +163,7 @@ perform the deed.
 - [Utility Shot (Ex)](ref/deed/utility-shot)
 - [Dead Shot (Ex)](ref/deed/dead-shot)
 - [Startling Shot (Ex)](ref/deed/startling-shot)
+- [Targeting (Ex)](ref/deed/targeting)
 - [Bleeding Wound (Ex)](ref/deed/bleeding-wound)
 - [Expert Loading (Ex)](ref/deed/expert-loading)
 - [Lightning Reload (Ex)](ref/deed/lightning-reload)
@@ -172,24 +173,6 @@ perform the deed.
 - [Cheat Death (Ex)](ref/deed/cheat-death)
 - [Death's Shot (Ex)](ref/deed/deaths-shot)
 - [Stunning Shot (Ex)](ref/deed/stunning-shot)
-
-##### Targeting (Ex) {#targeting}
-
-At 7th level, as a full-round action, the gunslinger can make a single firearm attack and choose
-part of the body to target. She gains the following effects depending on the part of the body
-targeted. If a creature does not have one of the listed body locations, that part cannot be
-targeted. This deed costs 1 grit point to perform no matter which part of the creature she targets.
-Creatures that are immune to sneak attacks are immune to these effects.
-
-- Arms: On a hit, the target takes no damage from the hit but drops one carried item of the
-  gunslinger's choice, even if the item is wielded with two hands. Items held in a locked gauntlet
-  are not dropped on a hit.
-- Head: On a hit, the target is damaged normally, and is also confused for 1 round. This is a
-  mind-affecting effect.
-- Legs: On a hit, the target is damaged normally and knocked prone. Creatures that have four or more
-  legs or that are immune to trip attacks are immune to this effect.
-- Torso: Targeting the torso threatens a critical on a 19–20.
-- Wings: On a hit, the target is damaged normally, and must make a DC 20 Fly check or fall 20 ft.
 
 #### Nimble (Ex) {#nimble}
 

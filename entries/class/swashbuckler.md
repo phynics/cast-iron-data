@@ -142,6 +142,7 @@ required number of panache points to perform the deed.
 - [Swashbuckler Initiative (Ex)](ref/swashdeed/swashbuckler-initiative)
 - [Swashbuckler's Grace (Ex)](ref/swashdeed/swashbucklers-grace)
 - [Superior Feint (Ex)](ref/swashdeed/superior-feint)
+- [Targeted Strike (Ex)](ref/swashdeed/targeted-strike)
 - [Bleeding Wound (Ex)](ref/swashdeed/bleeding-wound)
 - [Evasive (Ex)](ref/swashdeed/evasive)
 - [Subtle Blade (Ex)](ref/swashdeed/subtle-blade)
@@ -151,25 +152,6 @@ required number of panache points to perform the deed.
 - [Cheat Death (Ex)](ref/swashdeed/cheat-death)
 - [Deadly Stab (Ex)](ref/swashdeed/deadly-stab)
 - [Stunning Stab (Ex)](ref/swashdeed/stunning-stab)
-
-##### Targeted Strike (Ex) {#targeted-strike}
-
-At 7th level, as a full-round action the swashbuckler can spend 1 panache point to make an attack
-with a single light or one-handed piercing melee weapon that cripples part of a foe's body.
-
-The swashbuckler chooses a part of the body to target. If the attack succeeds, in addition to the
-attack's normal damage, the target suffers one of the following effects based on the part of the
-body targeted. If a creature doesn't have one of the listed body locations, that body part cannot be
-targeted. Creatures that are immune to sneak attacks are also immune to targeted strikes. Items or
-abilities that protect a creature from critical hits also protect a creature from targeted strikes.
-
-- Arms: The target takes no damage from the attack, but it drops one carried item of the
-  swashbuckler's choice, even if the item is wielded with two hands. Items held in a locked gauntlet
-  cannot be chosen.
-- Head: The target is confused for 1 round. This is a mind-affecting effect.
-- Legs: The target is knocked prone. Creatures with four or more legs or that are immune to trip
-  attacks are immune to this effect.
-- Torso or Wings: The target is staggered for 1 round.
 
 #### Swashbuckler Finesse (Ex) {#swashbuckler-finesse}
 

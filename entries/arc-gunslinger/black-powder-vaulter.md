@@ -67,8 +67,8 @@ This deed replaces the gunslinger's dodge deed.
 
 At 3rd level, if the black powder vaulter has at least 1 grit point, she gains the benefits of the
 [Shot on the Run](ref/feat/shot-on-the-run) feat. She gains this benefit only when making an attack
-with a firearm with which she is proficient. At 7th level, she can use the targeting deed as part of
-the same full-round action as using Shot on the Run.
+with a firearm with which she is proficient. At 7th level, she can use the
+[targeting](ref/deed/targeting) deed as part of the same full-round action as using Shot on the Run.
 
 This deed replaces the gunslinger initiative deed.
 

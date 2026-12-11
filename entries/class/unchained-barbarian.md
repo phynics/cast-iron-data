@@ -156,18 +156,10 @@ until the rage ends.
 - [Reckless Stance (Ex)](ref/ragepower/reckless-stance)
 - [Regenerative Stance (Ex)](ref/ragepower/regenerative-stance)
 - [Scent (Ex)](ref/ragepower/scent)
+- [Shove Aside (Ex)](ref/ragepower/shove-aside)
+- [Greater Shove Aside (Ex)](ref/ragepower/greater-shove-aside)
 - [Strength Stance (Ex)](ref/ragepower/strength-stance)
 - [Taunting Stance (Ex)](ref/ragepower/taunting-stance)
-
-##### Shove Aside (Ex) {#shove-aside}
-
-Whenever the barbarian charges, she may push past one of her allies. That ally does not block the
-path of the charge as long as the ally is not adjacent to the target of the charge. This does not
-move the ally's position; it simply allows the barbarian to move past.
-
-_Shove Aside, Greater (Ex)_: This functions as shove aside, but it applies to any number of allies,
-so long as they are not adjacent to the target of the charge. A barbarian must have the shove aside
-rage power and be at least 8th level to select this rage power.
 
 ##### Unmodified Rage Powers {#unmodified-rage-powers}
 
