@@ -492,6 +492,64 @@ def unchained_monk_table_header_fragments(items: list[tuple[int, int, int, str, 
     return found
 
 
+def core_monk_table_header_fragments(items: list[tuple[int, int, int, str, int]]) -> set[int] | None:
+    """Select the residual Table 3–10 title, labels, footnote, and table-band blanks on Core Rulebook p. 58.
+
+    The checked table geometry removes Table 3–10's 20 data rows. Poppler's XML places the table title,
+    column headers, footnote, and wrapped-row column whitespace outside those row matches, which would
+    otherwise block `Flurry of Blows` and `Unarmed Strike` from joining across the page/column breaks.
+    """
+    plain = lambda item: fp.squash(''.join(value for value, _, _ in fp.runs_of(item[3])))
+    at: dict[tuple[int, int, str], list[int]] = {}
+    for i, item in enumerate(items):
+        at.setdefault((item[0], item[1], plain(item)), []).append(i)
+
+    anchors = {
+        (708, 108), (762, 122), (1050, 108),
+        (708, 468), (844, 482), (1032, 482),
+    }
+    if any(sum(1 for item in items if (item[0], item[1]) == xy) != 1 for xy in anchors):
+        return None
+    heading_anchors = (
+        (708, 108, "weapons cannot use such weapons as part of a f lurry of"),
+        (762, 122, "Unarmed Strike"),
+        (1050, 108, "strikes than a normal person would, as shown above on"),
+        (708, 468, "Table 3–10. The unarmed damage values listed on Table"),
+        (844, 482, "Small or Large Monk Unarmed Damage"),
+        (1032, 482, "Bonus Feat:"),
+    )
+    if any(len(at.get((top, left, fp.squash(text)), [])) != 1 for top, left, text in heading_anchors):
+        return None
+
+    labels = (
+        (108, 122, "Table 3–10: Monk"),
+        (133, 133, "Base"),
+        (151, 166, "Attack"),
+        (151, 216, "Fort Ref Will"),
+        (151, 492, "Flurry of Blows"),
+        (151, 614, "Unarmed"),
+        (151, 682, "AC"),
+        (151, 730, "Fast"),
+        (169, 122, "Level Bonus Save Save Save Special"),
+        (169, 492, "Attack"),
+        (169, 527, "Bonus"),
+        (169, 613, "Damage* Bonus Movement"),
+        (673, 122, "*The value shown is for Medium monks. See below for Small or Large monk damage."),
+    )
+    found: set[int] = set()
+    for top, left, text in labels:
+        indexes = at.get((top, left, fp.squash(text)), [])
+        if len(indexes) != 1:
+            return None
+        found.add(indexes[0])
+    # Include whitespace-only spacer fragments inside the Table 3–10 box (wrapped Special rows and header alignment)
+    # so `read_blocks` joins the split sentences around the table cleanly.
+    for i, item in enumerate(items):
+        if 108 <= item[0] <= 673 and 120 <= item[1] <= 770 and not plain(item):
+            found.add(i)
+    return found
+
+
 def verified_monk_main_fragments(book: fp.Book, pdf: Path, spec: dict, expected: list[list[str]]) -> set[int] | None:
     """Return main-table XML indexes only when positioned cells and full XML rows agree."""
     dimensions, words = poppler_words(pdf, int(spec["pdf_page"]))
@@ -627,6 +685,8 @@ def run_geometry_audit(args) -> int:
             failures.append("main-table body removal could not prove the complete 20-row boundary")
         elif main_result[0].pages[int(spec["pdf_page"])] != [item for i, item in enumerate(page_items) if i not in main_remove]:
             failures.append("main-table removal changed retained raw XML, coordinates, or fragment order")
+        if core_monk_table_header_fragments(page_items) is None:
+            failures.append("Table 3–10 header/footnote anchors or labels were ambiguous")
     # Anchors prove both the heading and neighboring prose remain present in the source page.
     page_text = subprocess.run(["pdftotext", "-f", "59", "-l", "59", str(pdf), "-"], check=True, capture_output=True, text=True).stdout
     boundary_anchors = [r"^Table 3–10: Monk$", r"^Unarmed Strike:", r"^Small or Large Monk Unarmed Damage$", r"^Bonus Feat:"]
@@ -1706,6 +1766,9 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 elif active and re.match(r"\|\d", line):
                     table.append([c.strip() for c in line.strip("|").split("|")])
             expected = table[1:] if table and table[0][0].casefold() == "level" else table
+            damage_spec = next((w for w in WORD_TABLES.get(e.id, []) if w["title"] == "Small or Large Monk Unarmed Damage"), None)
+            if not expected or damage_spec is None or expected != damage_spec["rows"]:
+                expected = []
         else:
             damage_spec = next((w for w in WORD_TABLES.get(e.id, []) if w["title"] == "Small or Large Monk Natural Damage"), None)
             expected = damage_spec["rows"] if damage_spec else []
@@ -1724,17 +1787,16 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 damage_remove = verified_table_fragments(page_items, poppler_words(pdf, page)[1], spec, expected)
                 if damage_remove is None:
                     return {"items": [], "extra": [], "missing": [], "window": 0, "problems": ["damage table became ambiguous during read-only comparison"], "region": region}
-                if e.id == "ref/class/unchained-monk":
-                    header_remove = unchained_monk_table_header_fragments(page_items)
-                    if header_remove is None:
-                        return {"items": [], "extra": [], "missing": [], "window": 0,
-                                "problems": ["Unchained Monk continuation coordinates or residual table headers were ambiguous; no table fragments removed"],
-                                "region": region}
-                    # Keep the verified Small/Large damage table intact in the page XML so `window` / `cut_word_table`
-                    # matches its full `layer_header + rows` sequence and substitutes its `WORDTABLE` Markdown table.
-                    remove = main_result[1] | header_remove
-                else:
-                    remove = main_result[1] | damage_remove
+                header_remove = (core_monk_table_header_fragments(page_items)
+                                 if e.id == "ref/class/monk" else
+                                 unchained_monk_table_header_fragments(page_items))
+                if header_remove is None:
+                    return {"items": [], "extra": [], "missing": [], "window": 0,
+                            "problems": [f"{e.title} continuation coordinates or residual table headers were ambiguous; no table fragments removed"],
+                            "region": region}
+                # Keep the verified Small/Large damage table intact in the page XML so `window` / `cut_word_table`
+                # matches its full `layer_header + rows` sequence and substitutes its `WORDTABLE` Markdown table.
+                remove = main_result[1] | header_remove
                 pages[page] = [item for i, item in enumerate(page_items) if i not in remove]
                 bk = dataclasses.replace(bk, pages=pages)
             else:
@@ -2227,15 +2289,13 @@ def run_compare(args) -> int:
     co.install_split([x.title for x in co.load_class_options(corpus)])
     options = option_title_keys(corpus)
     wanted = set(args.classes.split(",")) if args.classes else None
-    if args.write and book == "core-rulebook" and (wanted is None or "monk" in wanted):
-        raise SystemExit("--write is held for the Core Rulebook Monk until full table preservation is verified")
     total, cache, written = Counter(), {}, 0
     plans = []
     for e in co.load_entries(corpus, "class", book):
         if not e.id.startswith("ref/class/") or (wanted and e.id.rsplit("/", 1)[1] not in wanted):
             continue
         use_geometry_pdf = (book == "pathfinder-unchained" and e.id == "ref/class/unchained-monk") or (
-            not args.write and book == "core-rulebook" and e.id == "ref/class/monk"
+            book == "core-rulebook" and e.id == "ref/class/monk"
         )
         plans.append((e, compare_class(corpus, e, bk, cache, options, class_decisions(corpus, book), pdf=pdf if use_geometry_pdf else None)))
     # the other books are read after the class pages (reading another book first changes how the window of a class page is read)
@@ -2380,6 +2440,33 @@ def self_test() -> int:
        ["Unarmed Strike (Ex): The damage for Small or Large monks is listed below.", "Evasion (Ex): At 2nd level."],
        "raw mode drops the word table without leaving a bold header fragment")
     eq(with_word_tables("x", "A.\n\nWORDTABLE8Z.\n\nB."), "A.\n\nWORDTABLE8Z.\n\nB.", "no table of the class: the text stays")
+    _cm_items = [
+        (708, 108, 53, "weapons cannot use such weapons as part of a f lurry of ", 333),
+        (762, 122, 61, "<b>Unarmed Strike</b>", 93),
+        (1050, 108, 53, "strikes than a normal person would, as shown above on ", 333),
+        (708, 468, 53, "Table 3\u201310. The unarmed damage values listed on Table ", 333),
+        (844, 482, 69, "Small or Large Monk Unarmed Damage", 261),
+        (1032, 482, 61, "<b>Bonus Feat:</b>", 69),
+        (108, 122, 69, "Table 3\u201310: Monk", 117),
+        (133, 122, 70, "<b> </b>", 36),
+        (133, 133, 70, "<b> Base     </b>", 230),
+        (151, 166, 70, "<b>Attack </b>", 35),
+        (151, 216, 70, "<b>Fort  Ref  Will </b>", 96),
+        (151, 492, 70, "<b>Flurry of Blows </b>", 80),
+        (151, 614, 70, "<b>Unarmed </b>", 51),
+        (151, 682, 70, "<b>AC </b>", 17),
+        (151, 730, 70, "<b>Fast</b>", 21),
+        (169, 122, 70, "<b>Level  Bonus  Save Save Save  Special </b>", 254),
+        (169, 492, 70, "<b>Attack </b>", 45),
+        (169, 527, 70, "<b>Bonus </b>", 46),
+        (169, 613, 70, "<b>Damage* Bonus Movement</b>", 155),
+        (205, 122, 71, "   ", 14),
+        (673, 122, 71, "*The value shown is for Medium monks. See below for Small or Large monk damage.", 423),
+    ]
+    eq(core_monk_table_header_fragments(_cm_items), set(range(6, len(_cm_items))),
+       "Core Monk Table 3\u201310 header/footnote/blank filter selects only table-band fragments when anchors are unique")
+    eq(core_monk_table_header_fragments(_cm_items[:-1]), None,
+       "Core Monk Table 3\u201310 filter fails closed when the footnote is missing")
     # the Advanced Class Guide's hybrid classes (phynics/cast-iron#540)
     eq([l["title"] for l in leads_of("ref/class/bloodrager")], ["bloodragerbloodlines", "bloodragerspells"], "a class has the lead-in of the title where its gap ends and the ones that follow")
     eq(bool(SPELL_LIST_PARA.match("1st-Level Shaman Spells: Arcane mark, bleed.")) and bool(SPELL_LIST_PARA.match("0-Level Alchemist Formulae\u2014acid splash")) and not SPELL_LIST_PARA.match("Shamans gain access to the following spells."), True,
