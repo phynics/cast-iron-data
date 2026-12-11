@@ -109,22 +109,18 @@ wear any armor, when you carry a shield, or when you carry a medium or heavy loa
 **Ability:** You gain a bonus feat from the following list:
 [Catch Off-Guard](ref/feat/catch-off-guard), [Combat Reflexes](ref/feat/combat-reflexes),
 [Deflect Arrows](ref/feat/deflect-arrows), [Dodge](ref/feat/dodge),
-[Improved Grapple](ref/feat/improved-grapple), [Ki Diversity](ref/feat/ki-diversity),
-[Scorpion Style](ref/feat/scorpion-style), and [Throw Anything](ref/feat/throw-anything). You need
-not have any of the prerequisites normally required for these feats to select them.
-
-**At 10th Level:** You add these feats to the list: [Improved Critical](ref/feat/improved-critical),
-[Ki Throw](ref/feat/ki-throw), [Medusa's Wrath](ref/feat/medusas-wrath),
-[Snatch Arrows](ref/feat/snatch-arrows), and [Spring Attack](ref/feat/spring-attack).
-
-**At 14th Level:** You add these feats to the list: [Binding Throw](ref/feat/binding-throw) and
-[Improved Ki Throw](ref/feat/improved-ki-throw).
+[Improved Grapple](ref/feat/improved-grapple), [Scorpion Style](ref/feat/scorpion-style), and
+[Throw Anything](ref/feat/throw-anything). You need not have any of the prerequisites normally
+required for these feats to select them.
 
 **At 6th Level:** You add these feats to the list: [Gorgon's Fist](ref/feat/gorgons-fist),
-[Hamatulatsu](ref/feat/hamatulatsu), [Horn of the Criosphinx](ref/feat/horn-of-the-criosphinx),
 [Improved Bull Rush](ref/feat/improved-bull-rush), [Improved Disarm](ref/feat/improved-disarm),
 [Improved Feint](ref/feat/improved-feint), [Improved Trip](ref/feat/improved-trip), and
 [Mobility](ref/feat/mobility).
+
+**At 10th Level:** You add these feats to the list: [Improved Critical](ref/feat/improved-critical),
+[Medusa's Wrath](ref/feat/medusas-wrath), [Snatch Arrows](ref/feat/snatch-arrows), and
+[Spring Attack](ref/feat/spring-attack).
 
 **Gained:** At 1st Level
 
@@ -270,6 +266,8 @@ acrobatic prowess by expending points from his ki pool.
 
 **Gained:** At 4th Level
 
+**Repeat:** You gain another ki power., 6, 2
+
 **Special:** Some ki powers require you to be of a specific level or higher before they can be
 chosen. Unless otherwise noted, you cannot select an individual ki power more than once.
 
@@ -301,6 +299,13 @@ and each one can be a different type.
 **Repeat:** You learn an additional style strike., 9, 4
 
 **Special:** You must choose which style strike to apply before the attack roll is made.
+
+**Options:** [Defensive Spin](ref/stylestrike/defensive-spin),
+[Elbow Smash](ref/stylestrike/elbow-smash), [Flying Kick](ref/stylestrike/flying-kick),
+[Foot Stomp](ref/stylestrike/foot-stomp), [Hammerblow](ref/stylestrike/hammerblow),
+[Head-Butt](ref/stylestrike/head-butt), [Knockback Kick](ref/stylestrike/knockback-kick),
+[Leg Sweep](ref/stylestrike/leg-sweep), [Shattering Punch](ref/stylestrike/shattering-punch), and
+[Spin Kick](ref/stylestrike/spin-kick).
 
 #### Improved Evasion (Ex) {#improved-evasion}
 
