@@ -130,7 +130,7 @@ ability.
 **Ability:** A shaman surrounds herself with the spirit of battle. Allies within 30 feet of the
 shaman (including the shaman) receive a +1 morale bonus on attack rolls and weapon damage rolls.
 
-**Usage:** 3 + Charisma modifier rounds/day
+**Usage:** 3 + Charisma modifier rounds/day; these rounds need not be consecutive
 
 **At 8th level,** this bonus increases to +2.
 
