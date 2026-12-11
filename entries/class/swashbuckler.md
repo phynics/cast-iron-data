@@ -65,7 +65,7 @@ humor, mocking it with jabbing wit.
 
 **Class Skills (Cha):** Bluff, Diplomacy, Intimidate, Perform (any)
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |

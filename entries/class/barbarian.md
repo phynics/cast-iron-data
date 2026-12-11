@@ -71,7 +71,7 @@ way.
 
 **Class Skills (Cha):** Handle Animal, Intimidate
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |

@@ -67,7 +67,7 @@ intrigue and can hold his own in even the most delicate of social situations.
 
 **Class Skills (Cha):** Bluff, Diplomacy, Handle Animal, Intimidate
 
-### Class Features
+### Class Table {#sec-class-features}
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |
