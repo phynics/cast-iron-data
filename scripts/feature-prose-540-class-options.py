@@ -996,6 +996,16 @@ def variant_section(blocks: list, bk2, e, missing: list, expected: list[str], li
         if fp.squash(blocks[i].plain()) == fp.squash(e.title):
             return found or None
         parts = fp.join_wrapped([fp.clean_runs(r) for r in op], bk2.vocab)
+        raw_title = re.sub(r"\s+", " ", blocks[i].plain()).strip()
+        if len(raw_title) == 1 and raw_title.isalpha() and parts:
+            m = re.match(r"^([a-z]+)(?:\s+(?=[A-Z])|$)", parts[0])
+            if m:
+                raw_title += m.group(1)
+                rest0 = parts[0][m.end():].lstrip()
+                if rest0:
+                    parts[0] = rest0
+                else:
+                    parts.pop(0)
         for f in pfs:
             text, _, _ = fp.print_md(f, [], bk2.vocab, e.id)
             rp = (linked or {}).get(fp.namekey(fp.head_text(f.head))) if VARIANTS_ON else None
@@ -1004,8 +1014,8 @@ def variant_section(blocks: list, bk2, e, missing: list, expected: list[str], li
                 text = rp                          # the comparison of the second source placed the links of the corpus into the same printed words
             first, *rest = text.split("\n\n")
             parts += [f"**{fp.head_text(f.head)}:** {first}"] + rest
-        title = re.sub(r"\s+", " ", blocks[i].plain()).strip().title().split()
-        title = " ".join(word.lower() if i and word in {"Of", "The"} else word for i, word in enumerate(title))
+        title = raw_title.title().split()
+        title = " ".join(word.lower() if idx and word in {"Of", "The"} else word for idx, word in enumerate(title))
         replaced = {}
         for f in missing:
             if f.name.startswith("Replacement "):
@@ -1327,12 +1337,10 @@ def errata_fixes(corpus: Path, entry_id: str) -> list[tuple[str, str]]:
         rows: dict[str, list[tuple[str, str]]] = {}
         path = corpus / "scripts" / "errata.tsv"
         if path.exists():
-            lines = path.read_text(encoding="utf-8").split("\n")
-            head = lines[0].split("\t")
-            for ln in lines[1:]:
-                r = dict(zip(head, ln.split("\t")))
-                if r.get("decision") in ("misprint-fix", "keep") and r.get("kept_value") and r.get("printed_value"):
-                    rows.setdefault(r["entry"], []).append((r["printed_value"], r["kept_value"]))
+            with path.open(encoding="utf-8", newline="") as f:
+                for r in csv.DictReader(f, delimiter="\t"):
+                    if r.get("decision") in ("misprint-fix", "keep") and r.get("kept_value") and r.get("printed_value"):
+                        rows.setdefault(r["entry"], []).append((r["printed_value"], r["kept_value"]))
         ERRATA_ROWS[key] = rows
     return ERRATA_ROWS[key].get(entry_id, [])
 
@@ -1347,7 +1355,7 @@ def apply_fixes(text: str, fixes: list[tuple[str, str]]) -> str:
 
 
 def print_lost(printed: str, written: str, fixes: list[tuple[str, str]] | None = None) -> list[str]:
-    """Print-coverage check (review of #373): the printed sentences (at least 12 letters) of a power's span that the written text lacks. A sentence is there when
+    """Print-coverage check (review of #373, #384): the printed sentences of a power's span that the written text lacks. A sentence is there when
     its letters and digits stand in the written text, or when it is one written sentence up to noise (`near_exact`); runs of three numeric tokens in a printed
     sentence (cells of a table that the text layer set inside it) are not words of it; a short printed cross-reference is no difference; a citation of a book and
     a page in parentheses ("(Core Rulebook 443)") is no difference when the written sentence has a link in its place (owner ruling 26); the corrections of the
@@ -1365,8 +1373,6 @@ def print_lost(printed: str, written: str, fixes: list[tuple[str, str]] | None =
     citation = citation_re()
     out = []
     for s in SENTENCE_END.split(" ".join(strip_see(printed).split())):
-        if len(re.sub(r"[^A-Za-z]", "", s)) < 12:
-            continue
         s = re.sub(r"^\((?:Ex|Su|Sp)(?:(?:, or |, and |, | or | and )(?:Ex|Su|Sp))*\):\s*", "", s)
         toks, kept, run = s.split(), [], []
         for x in toks + [""]:
@@ -1379,6 +1385,8 @@ def print_lost(printed: str, written: str, fixes: list[tuple[str, str]] | None =
             if x:
                 kept.append(x)
         s = " ".join(kept)
+        if not any(not CELL.match(t) and re.search(r"[A-Za-z]", t) for t in s.split()):
+            continue
         if re.fullmatch(r"(?:Spells|Extracts|Formulae|Powers)\s+(?:per\s+Day|Known)", s.strip(), re.I):
             continue                                        # the title of the spell columns of a class table, its cells gone
         if stands_in(s, plain, sq_w) or near_exact(s, wsents):
@@ -1548,10 +1556,13 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
                     if not ended2:
                         noend.add(sp)
     rows, seen = [], Counter()
-    _, raw_pfs = fp.split_print(section, [f.name for f in feats])               # the printed span of each power, before the comparison cuts or joins anything
-    raw_text = {fp.namekey(fp.head_text(pf.head)): " ".join("".join(x[0] for x in para) for para in pf.paras) for pf in raw_pfs}
-    if book == "core-rulebook":
-        raw_text = {key: clean_core_rulebook_print(e.id, value) for key, value in raw_text.items()}
+    raw_text: dict[str, str] = {}
+    if not unanchored:
+        _, raw_pfs = fp.split_print(section, [f.name for f in feats])               # the printed span of each power, before the comparison cuts or joins anything
+        for pf in raw_pfs:
+            raw_text.setdefault(fp.namekey(fp.head_text(pf.head)), " ".join("".join(x[0] for x in para) for para in pf.paras))
+        if book == "core-rulebook":
+            raw_text = {key: clean_core_rulebook_print(e.id, value) for key, value in raw_text.items()}
     blocks_b = rw.parse_blocks(e0.body.split("\n"))
     cands = rw.candidates(blocks_b, True)
     promo = promoted(blocks_b, cands)
@@ -1658,7 +1669,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
         if cut:
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
-        lost_s = print_lost(raw_text.get(fp.namekey(fp.head_text(r["head"])), ""), printed) if r.get("head") else []
+        lost_s = print_lost(raw_text.get(fp.namekey(fp.head_text(r["head"])), ""), printed) if (not unanchored and r.get("head")) else []
         if lost_s:
             notes.append(f"print sentences that the written text lacks ({len(lost_s)}): " + " | ".join(x[:60] for x in lost_s[:2]))
             status = "hold"
@@ -2778,6 +2789,18 @@ def duplicate_print_block(block: str, printed_key: str) -> bool:
 def written_tag_error(entry_id: str, expected: str, actual: str) -> str | None:
     return f"{entry_id}: ability_type {actual!r} differs from the printed tag {expected!r}" if actual != expected else None
 
+
+RULING61_LINE_RE = re.compile(r"^[1-4]-Point Evolutions: The following evolutions cost [1-4] points? from the eidolon's evolution pool\.\s*")
+
+
+def single_body_matches_proposal(entry_id: str, proposal: str, body: str) -> bool:
+    """Whether a written single-power entry's plain text matches its complete print proposal (ignoring Markdown links, whitespace, and a retained ruling 61 group line on unchevolution)."""
+    family = entry_id.split("/")[1] if "/" in entry_id else ""
+    body_text = body.lstrip("\n")
+    if family in HEADING_FAMILIES and not RULING61_LINE_RE.match(proposal.lstrip()):
+        body_text = RULING61_LINE_RE.sub("", body_text, count=1)
+    return norm(proposal) == norm(body_text)
+
 def run_check(args) -> int:
     corpus = Path(args.corpus).resolve()
     books = [args.book] if args.book else sorted(p.name[len("540-"):-len(".tsv")] for p in (corpus / "scripts" / DIR).glob("540-*.tsv")
@@ -2823,9 +2846,8 @@ def run_check(args) -> int:
                         errors.append(f"{eid}: written, but the printed text of `{r['anchor']}` is not in the entry")
                 singles = [r for r in mine if r["shape"] == "single"]
                 if singles:
-                    compact = lambda value: re.sub(r"\s+", " ", value).strip()
                     proposal = props.get((eid, singles[0]["anchor"]))
-                    if args.book and proposal is not None and compact(proposal) != compact(e.body):
+                    if proposal is not None and not single_body_matches_proposal(eid, proposal, e.body):
                         errors.append(f"{eid}: written single-power body differs from its complete print proposal")
                     expected_tag = singles[0]["ability_tag"]
                     actual_tag = (e.data.get("fields") or {}).get("ability_type", "")
@@ -3200,6 +3222,10 @@ def self_test() -> int:
     eq((got[0], got[3], got[4]), ("Seaborn", 72, True), "ruling 65: the variant is the title whose section holds the power; the page is the printed one; another title ends it")
     vb_title = [P("title", [("Qadira: Mage Of The Veil", True, False)], 72, 1, 18), P("para", [("Water Blast (Sp)", True, False), (": A bolt of water.", False, False)], 72, 1)]
     eq(variant_section(vb_title, bk2, VE, miss, ["Water Blast (Sp)"])[0], "Qadira: Mage of the Veil", "variant title casing follows printed style for 'of'")
+    vb_drop = [P("title", [("S", True, False)], 15, 1, 18), P("para", [("hahzada You are descended from noble marids.", False, False)], 15, 1),
+               P("para", [("Bloodline Arcana", True, False), (": Swim speed.", False, False)], 15, 1)]
+    got_drop = variant_section(vb_drop, bk2, VE, [fp.ImportFeature("Replacement Bloodline Arcana")], ["Bloodline Arcana"])
+    eq((got_drop[0], got_drop[1].splitlines()[0]), ("Shahzada", "You are descended from noble marids."), "a drop-cap split of a variant title rejoins the title and leaves prose (#387)")
     eq(variant_section(vb[:2], bk2, VE, miss, ["Water Blast (Sp)"])[4], False, "a variant section with no end title says so")
     STOP_TITLES.update({"seaborn"})
     eq(variant_section(vb, bk2, VE, miss, ["Water Blast (Sp)"]), None, "a title that is another option of the corpus is no variant")
@@ -3603,8 +3629,6 @@ def self_test() -> int:
                f"a print decision cannot clear the {hard_reason} hard-hold row")
         CORPUS_ROOT = old_root
         GROUP_OF_TARGET.clear()
-    for line in bad:
-        print("FAIL", line)
     eq(print_lost("Whenever she uses it, she can invoke true judgment on a foe. Regardless of whether the save is made, the target is immune for 24 hours.", "Whenever she uses it, she can invoke true judgment on a foe."),
        ["Regardless of whether the save is made, the target is immune for 24 hours."], "the coverage check names a printed sentence that the written text lacks")
     eq(print_lost("The alchemist can brew an elixir of life once per day at sixteenth level.", "An elixir of life: the alchemist can brew once. The alchemist has per day sixteenth level."),
@@ -3675,6 +3699,59 @@ def self_test() -> int:
     eq(print_lost("(Su): The witch can create a magic sensor that she can see through.", "The [witch](ref/x) can create a magic sensor that she can see through."), [], "the tag of a head and a link are not differences")
     eq([bool(TABLE_HEAD_RE.match(x)) for x in ("1st 2nd 3rd 4th", "0 1st 2nd 3rd", "Spells per Day", "Extracts per Day", "2-Point Evolutions", "3rd-Level Spells", "1st-Level Witch Spells", "1 Point Evolutions", "4th Level")],
        [True, True, True, True, False, False, False, False, False], "the header of a class table is no head; a group heading that starts with a number or an ordinal is (near misses)")
+    eq(print_lost("The witch can cast this spell. It cannot.", "The witch can cast this spell."), ["It cannot."], "a dropped short sentence (< 12 letters) is a loss (#384)")
+    eq(print_lost("The witch can cast this spell. It cannot.", "The witch can cast this spell. It cannot."), [], "a short sentence present in written text is covered")
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        (root / "scripts" / DIR).mkdir(parents=True)
+        (root / "entries" / "evolution").mkdir(parents=True)
+        (root / "entries" / "unchevolution").mkdir(parents=True)
+        (root / "entries" / "ragepower").mkdir(parents=True)
+        (root / "scripts" / "errata.tsv").write_text(
+            'entry\tanchor\tbook\tpage\tprinting\tprinted_value\tkept_value\tclass\tbasis\tdecision\tsha\tnote\n'
+            '"ref/test/quoted"\ta\tb\t1\t1st\t"old\tphrase"\t"new\nphrase"\terr\tsrc\tkeep\t0\t"tab\tin\tnote"\n',
+            encoding="utf-8",
+        )
+        eq(errata_fixes(root, "ref/test/quoted"), [("old\tphrase", "new\nphrase")], "errata_fixes reads quoted tabs and newlines with csv (#384)")
+        linked_prop = "The eidolon must possess the claws evolution to select this evolution."
+        linked_body = "The eidolon must possess the [claws](ref/evolution/claws) evolution to select this evolution."
+        eq(single_body_matches_proposal("ref/evolution/rend", linked_prop, linked_body), True, "single-power comparison ignores Markdown links (#387)")
+        eq(single_body_matches_proposal("ref/evolution/rend", "1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.\n\n" + linked_prop, linked_body), False,
+           "evolution entry lacking a ruling 61 group line that its proposal has still differs")
+        eq(single_body_matches_proposal("ref/unchevolution/bite", linked_prop, "1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.\n\n" + linked_body), True,
+           "unchevolution entry keeps its ruling 61 group line when its proposal lacks it (#387)")
+        eq(single_body_matches_proposal("ref/ragepower/hurling", linked_prop, linked_body.replace("claws", "bite")), False, "a plain-text difference still fails")
+        (root / "entries" / "evolution" / "rend.md").write_text(
+            '+++\nid = "ref/evolution/rend"\nkind = "class_option"\ntitle = "Rend"\n[[sources]]\npublication = "advanced-players-guide"\npage = "61"\n[fields]\nkind = "class_option"\ngroup = "eidolon-evolution"\n+++\n' + linked_body + "\n",
+            encoding="utf-8",
+        )
+        (root / "scripts" / DIR / "540-advanced-players-guide.tsv").write_text(
+            "\t".join(HEADER) + "\n" + "\t".join(["ref/evolution/rend", "Rend", "rend", "single", "", "advanced-players-guide", "61", "", "", "", "", "agree", "", "written", "", "h1", "s1", ""]) + "\n",
+            encoding="utf-8",
+        )
+        (root / "scripts" / DIR / "540-advanced-players-guide.proposals.toml").write_text(
+            f'[[entry]]\nid = "ref/evolution/rend"\nanchor = "rend"\nprint = """{linked_prop}"""\n',
+            encoding="utf-8",
+        )
+        eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 0, "run_check --book passes when written single-power body differs only by Markdown links (#387)")
+        eq(run_check(argparse.Namespace(corpus=str(root), book=None)), 0, "run_check without --book checks and passes linked single-power entry")
+        (root / "entries" / "evolution" / "rend.md").write_text(
+            '+++\nid = "ref/evolution/rend"\nkind = "class_option"\ntitle = "Rend"\n[[sources]]\npublication = "advanced-players-guide"\npage = "61"\n[fields]\nkind = "class_option"\ngroup = "eidolon-evolution"\n+++\n' + linked_body.replace("claws", "bite") + "\n",
+            encoding="utf-8",
+        )
+        eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 1, "run_check --book fails when plain text differs from proposal")
+    _unanch_bk = fp.Book({"30": 13}, {
+        1: [(100, 120, 30, "<b>Eagle Domain</b>", 300),
+            (120, 120, 30, "<b>Familiar</b>: You gain a hawk familiar.", 300),
+            (140, 120, 30, "<b>Serpent Domain</b>", 300),
+            (160, 120, 30, "<b>Familiar</b>: You gain a viper familiar.", 300)],
+    }, {1: 13}, set())
+    _unanch_e = fp.Entry(Path("x"), "ref/druiddomain/eagle", "Eagle", "class_option", "",
+                         "\n**Familiar**\n\n**Ability:** You gain a hawk familiar.\n\n**Wing Blast**\n\n**Ability:** Gust of wind.\n",
+                         {"fields": {"kind": "class_option", "group": "druid-domain"}}, "ultimate-magic", "1", [])
+    fp.PAGE_OFFSET[0] = 0
+    _unanch_rows = [r for r in compare_one(_unanch_e, "ultimate-magic", _unanch_bk) if r["shape"] == "multi" and r["anchor"] == "familiar"]
+    eq(len(_unanch_rows) == 1 and "viper" not in _unanch_rows[0]["note"], True, "unanchored multi-power compare does not quote a neighbour's head via raw_text (#387)")
     for line in bad:
         print("FAIL", line)
     print(f"self-test: {ok} checks passed" if not bad else f"self-test: {len(bad)} failures")
