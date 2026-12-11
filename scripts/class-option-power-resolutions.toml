@@ -5449,11 +5449,11 @@ id = "ref/performance/inspire-competence"
 name = "Inspire Competence (Su)"
 occurrence = 1
 span_sha256 = "232bd9362b9dcaf9209210bcbb64e310a354b02d47b1c363d753907e1971a321"
-print = "Core Rulebook p. 36"
+print = "Core Rulebook p. 37"
 replacement = '''
 **Inspire Competence (Su)**
 
-**Gained:** At 1st Level
+**Gained:** At 3rd Level
 
 **Ability:** A bard can use his performance to help an ally succeed at a task. That ally must be within 30 feet and be able to hear the bard. The ally gets a +2 competence bonus on skill checks with a particular skill as long as she continues to hear the bard's performance.
 
@@ -5766,7 +5766,7 @@ replacement = '''
 
 **Ability:** A shaman surrounds herself with the spirit of battle. Allies within 30 feet of the shaman (including the shaman) receive a +1 morale bonus on attack rolls and weapon damage rolls.
 
-**Usage:** 3 + Charisma modifier rounds/day
+**Usage:** 3 + Charisma modifier rounds/day; these rounds need not be consecutive
 
 **At 8th level,** this bonus increases to +2.
 
