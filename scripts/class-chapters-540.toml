@@ -158,6 +158,15 @@ header = []
 rows = [["Cold (ice, glaciers, snow, and tundra)"], ["Desert (sand and wastelands)"], ["Forest (coniferous and deciduous)"], ["Jungle"], ["Mountain (including hills)"], ["Plains"], ["Planes (pick one, other than Material Plane)"], ["Swamp"], ["Underground (caves and dungeons)"], ["Urban (buildings, streets, and sewers)"], ["Water (above and below the surface)"]]
 after = "favored enemy, master hunter"
 
+# Core Rulebook p. 58: the Small/Large Monk damage table inside Unarmed Strike.
+[[word_table]]
+class = "ref/class/monk"
+title = "Small or Large Monk Unarmed Damage"
+kind = "table"
+header = ["Level", "Damage (Small Monk)", "Damage (Large Monk)"]
+layer_header = ["Damage", "Damage", "Level", "(Small Monk)", "(Large Monk)"]
+rows = [["1st–3rd", "1d4", "1d8"], ["4th–7th", "1d6", "2d6"], ["8th–11th", "1d8", "2d8"], ["12th–15th", "1d10", "3d6"], ["16th–19th", "2d6", "3d8"], ["20th", "2d8", "4d8"]]
+
 # Pathfinder Unchained p. 15: the Small/Large Monk damage table inside Unarmed Strike.
 [[word_table]]
 class = "ref/class/unchained-monk"
@@ -1004,5 +1013,6 @@ key = "incorporeal-bonded-manifestation"
 text = "ghost touch"
 entry = "ref/magic-enh/ghost-touch-weapon"
 
-# Monk review note (#390): the read-only geometry audit checks both tables on printed p. 58 and requires unique, ordered boundaries.
-# Feature-window removal remains held: bbox word spans cannot yet be mapped uniquely to the styled runs, whose repeated values also occur in adjacent prose.
+# Monk review note (#390): the geometry audit verifies both tables on printed p. 58 (PDF p. 59);
+# `core_monk_table_header_fragments` strips Table 3-10's title, column headers, footnote, and
+# wrapped-row whitespace while keeping Small or Large Monk Unarmed Damage intact for `[[word_table]]`.
