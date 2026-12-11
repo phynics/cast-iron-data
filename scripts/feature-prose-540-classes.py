@@ -1230,10 +1230,15 @@ SENTENCE_END = re.compile(r"(?<=[.!?])[\"\u201d\u2019)]*\s+(?=[A-Z\u201c\"(+\u20
 MARKDOWN = re.compile(r"\[([^\]]*)\]\([^)]*\)")
 
 
+def has_prose_word(text: str) -> bool:
+    """Whether `text` holds at least one word that is not a bare table cell or ordinal."""
+    return any(not NUMERIC.match(t) and re.search(r"[A-Za-z]", t) for t in text.split())
+
+
 def sentences(text: str) -> list[str]:
-    """The printed sentences of a text (at least 12 letters), for the coverage check."""
+    """The printed sentences of a text (containing at least one prose word, so short sentences like "It cannot." are checked), for the coverage check."""
     text = " ".join(text.split())
-    return [s for s in SENTENCE_END.split(text) if len(re.sub(r"[^A-Za-z]", "", s)) >= 12]
+    return [s for s in SENTENCE_END.split(text) if has_prose_word(s)]
 
 
 def plain_text(md: str) -> str:
@@ -1307,8 +1312,8 @@ def junk_free(sentence: str, table_words: frozenset | set) -> list[str]:
 
 def lost_sentences(printed: str, written: str, table_words: frozenset | set = frozenset()) -> list[str]:
     """The printed sentences that the written text lacks. A sentence is there when its letters and digits stand in the written text on word boundaries with the same number tokens (`co.stands_in`), or when it is one written
-    sentence up to a misprint (`co.near_exact`: the same words and numbers and negations, one word of six letters or more that differs by at most two letters). A sentence with a class table run into it is
-    there when the words before the table and the words after it each stand in the written text as they are, numbers included. No allowance is made by the
+    sentence up to a misprint (`co.near_exact`: the same words, numbers and negations, and one word of six letters or more that is `co.one_misprint` apart). A sentence with a class table run into it is
+    there when the words before the table and the words after it, joined in order, stand together in the written text as one stretch/sentence, numbers included. No allowance is made by the
     words of the whole text."""
     plain = co.strip_see(plain_text(written))                     # a short printed "(see ...)" cross-reference is kept in the text but the corpus may link the thing (ruling 16)
     sq_w = co.squash_map(plain)
@@ -1318,13 +1323,16 @@ def lost_sentences(printed: str, written: str, table_words: frozenset | set = fr
         s = re.sub(r"^\((?:Ex|Su|Sp)(?:(?:, or |, and |, | or | and )(?:Ex|Su|Sp))*\):\s*", "", s)       # the tag of a head stands in the head
         pieces = split_junk(s.split(), table_words)
         if pieces is not None:
-            if all(not piece or co.stands_in(" ".join(drop_cell_runs(" ".join(piece)).split()), plain, sq_w) for piece in pieces):
+            joined = " ".join(" ".join(drop_cell_runs(" ".join(piece)).split()) for piece in pieces if piece)
+            if not has_prose_word(joined) or co.stands_in(joined, plain, sq_w) or co.near_exact(joined, wsents) or not co.print_lost(joined, written):
                 continue
             out.append(s)
             continue
         if co.stands_in(s, plain, sq_w):
             continue                                              # a list of ordinals ("(6th, 9th, 12th, 15th, and 18th level)") is no table: it stands as printed
         s = drop_cell_runs(s)
+        if not has_prose_word(s):
+            continue
         if co.stands_in(s, plain, sq_w) or co.near_exact(s, wsents):
             continue
         if not co.print_lost(s, written):
@@ -1338,15 +1346,38 @@ def print_text(pf) -> str:
 
 
 def covered_loosely(sentence: str, text: str) -> bool:
-    """Whether the sentence is, in its words, one sentence of the text of an option that has an entry of its own (the entry still words it as the import did,
-    until the class-option pass of the book converts it): the best single sentence of that text shares at least four fifths of its words in order."""
+    """Whether the sentence is, in its words, one sentence of the text of an unconverted option that has an entry of its own (the entry still words it as the import did,
+    until the class-option pass of the book converts it): the best single sentence of that text shares at least four fifths of its words in order with the same number tokens and negations."""
     ws = re.findall(r"[a-z0-9']+", sentence.lower().replace("\u2019", "'"))
     for other in sentences(plain_text(text)):
         wo = re.findall(r"[a-z0-9']+", other.lower().replace("\u2019", "'"))
-        if (ws and wo and re.findall(r"\d+", sentence) == re.findall(r"\d+", other) and len(co.NEGATIONS.findall(sentence)) == len(co.NEGATIONS.findall(other))
+        if (ws and wo and co.number_tokens(sentence) == co.number_tokens(other) and len(co.NEGATIONS.findall(sentence)) == len(co.NEGATIONS.findall(other))
                 and difflib.SequenceMatcher(None, ws, wo, autojunk=False).ratio() >= 0.8):
             return True
     return False
+
+
+def sidebar_matches(box_text: str, sect_text: str) -> bool:
+    """Whether a sidebar's printed text matches its corpus section under the exact coverage rules (`stands_in` both ways, or sentence-by-sentence `stands_in` / `co.near_exact`)."""
+    box_plain = " ".join(co.strip_see(box_text).split())
+    sect_plain = " ".join(co.strip_see(plain_text(sect_text)).split())
+    if not box_plain or not sect_plain:
+        return False
+    if co.stands_in(box_plain, sect_plain) and co.stands_in(sect_plain, box_plain):
+        return True
+    bs = [x for x in SENTENCE_END.split(box_plain) if has_prose_word(x)]
+    ss = [x for x in SENTENCE_END.split(sect_plain) if has_prose_word(x)]
+    if len(bs) != len(ss) or not bs:
+        return False
+    return all((co.stands_in(b, s) and co.stands_in(s, b)) or co.near_exact(b, [s]) for b, s in zip(bs, ss))
+
+
+def sidebar_tail_cut(sents: list[str], sect_text: str) -> int | None:
+    """The sentence index where a sidebar's corpus text ends and the interrupted host feature's tail begins, or None when no prefix matches under `sidebar_matches`."""
+    for k in range(1, len(sents)):
+        if sidebar_matches(" ".join(sents[:k]), sect_text):
+            return k
+    return None
 
 
 def box_tail_split(box_print: str, marker: str, host_print: str, host_links: list | None = None) -> tuple[str, str]:
@@ -1597,6 +1628,19 @@ def section_rewrites(corpus: Path, e, bk, blocks: list, rwin0: list, lacking: se
     return out
 
 
+def written_options_of_book(corpus: Path, book: str | None) -> set[str]:
+    """Entry IDs of class options in `book` whose ledger rows are all `written` (already converted from print, so no `covered_loosely` allowance)."""
+    if not book:
+        return set()
+    tsv = co.tsv_file(corpus, book)
+    if not tsv.exists():
+        return set()
+    by_entry: dict[str, list[str]] = {}
+    for r in co.read_tsv(tsv):
+        by_entry.setdefault(r["entry"], []).append(r["status"])
+    return {eid for eid, statuses in by_entry.items() if statuses and all(s == co.LEDGER for s in statuses)}
+
+
 def coverage_check(corpus: Path, e, items: list[dict], blocks: list, title, heads: list, lacking: set[str], region: tuple[int, int], lines: list[str], options: dict, own: dict) -> list[str]:
     """Print-coverage check (independent of the comparison's own reading): every printed sentence of the span of a feature, read from the blocks of the page
     without the table handling of `window`, must stand in the written text of the class. The feature holds otherwise, with the sentences in its notes.
@@ -1605,12 +1649,17 @@ def coverage_check(corpus: Path, e, items: list[dict], blocks: list, title, head
     rwin0 = bold_option_heads(window(blocks, WINDOW_KEEP.get(e.id, frozenset()), raw=True, tail=table_tail(e.body), cell=table_last_cell(e.body), tables=WORD_TABLES.get(e.id, ())), set(option_names(options, own)))
     rwin = rwin0 + section_behind(blocks, rwin0, lacking | SECTIONS_BEHIND.get(e.id, set()))
     _, rpfs = fp.split_print([title] + rwin, [h for _, h, _ in heads] + option_names(options, own) + EXTRA_HEADS.get(e.id, []))
+    written_opts = written_options_of_book(corpus, getattr(e, "book", None))
     linked_text = []
+    unconverted_linked_text = []
     for x in items:
         for _, eid in x.get("links", []):                       # the text of a linked option is the text of its entry
             path = corpus / "entries" / (eid.removeprefix("ref/") + ".md")
             if path.exists():
-                linked_text.append(path.read_text(encoding="utf-8").split("\n+++\n", 1)[-1])
+                body_text = path.read_text(encoding="utf-8").split("\n+++\n", 1)[-1]
+                linked_text.append(body_text)
+                if eid not in written_opts:
+                    unconverted_linked_text.append(body_text)
     union = "\n".join([feature_text(x) for x in items if not x.get("drop")] + lines[:region[0]] + lines[region[1]:] + linked_text + [hub_text(corpus, e.id)])
     cells = table_words(e.body)
     linked = {fp.namekey(n) for x in items for n, _ in x.get("links", [])}      # an item of an option list that has an entry of its own: its text is that entry's
@@ -1647,7 +1696,7 @@ def coverage_check(corpus: Path, e, items: list[dict], blocks: list, title, head
         if os.environ.get("COVDEBUG") and lost:
             print("COV", e.id, repr(name), "->", it["key"] if it else None, "|", [s[:90] for s in lost][:6])
         lost = lost_sentences(" ".join(lost), union, cells) if it is None else [s for s in lost if s in lost_sentences(s, union, cells)]
-        lost = [s for x in lost for s in (junk_free(x, cells) or [x]) if not covered_loosely(s, " ".join(linked_text))]      # the entry of a linked option words its text as the import did
+        lost = [s for x in lost for s in [(" ".join(junk_free(x, cells)) or x)] if not covered_loosely(s, " ".join(unconverted_linked_text))]      # only unconverted linked options keep import wording
         if lost:
             if it is None:
                 it = next((x for x in items if x.get("unlisted")), items[0] if items else None)
@@ -1988,11 +2037,8 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
             # a sidebar that the corpus has as a section of its own after the class features (`### Fall from Grace`): not a second copy. The paragraph after
             # the box in the text layer is the end of the feature that the box interrupts; it goes back there. The rest of the box must be the section's text.
             sect = re.search(r"^### " + re.escape(sec["head"]) + r"\s*\n(.*?)(?=^### |\Z)", e.body, re.M | re.S | re.I)
-            want = fp.squash(re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", sect.group(1))) if sect else ""
-            sents = re.split(r"(?<=[.!?])\s+", sec["print"].strip())
+            sents = re.split(r"(?<=[.!?])[\"\u201d\u2019)]*\s+", sec["print"].strip())
             host = next((x for x in items if x["key"] == tail_to), None)
-            scored = [(difflib.SequenceMatcher(None, fp.squash(" ".join(sents[:k])), want).ratio(), k) for k in range(1, len(sents))]
-            ratio, cut = max(scored, default=(0.0, 0))             # the end of the box that fits the section's text best
             marker = SIDEBAR_MARKERS.get((e.id, sec["key"]))
             if marker and host is not None and marker in sec["print"]:
                 # the marker names where the host's paragraph goes on; the box is what stands before it, and the section of the corpus is written from it (ruling 10: the
@@ -2014,9 +2060,10 @@ def compare_class(corpus: Path, e, bk, cache: dict, options: dict | None = None,
                 sec["print"] = box_text                               # a box that the corpus has not: it stays an unlisted section, and the end of the host's paragraph is back with the host
                 sec["notes"].append(f"the last words of the box are the end of `{host['key']}`")
             else:
-                if ratio < 0.97 or host is None:
+                cut = sidebar_tail_cut(sents, sect.group(1)) if sect else None
+                if cut is None or host is None:
                     sec["status"] = "hold"
-                    sec["notes"].append(f"the box does not match the section `### {sec['head']}` of the corpus (ratio {ratio:.3f})")
+                    sec["notes"].append(f"the box does not match the section `### {sec['head']}` of the corpus")
                     continue
                 tail = " ".join(sents[cut:])
                 host["print"] = host["print"].rstrip() + "\n\n" + tail
@@ -2417,9 +2464,11 @@ def self_test() -> int:
     eq(split_table_runs(P("para", [("Plain: text.", False, False)], 1, 0)), None, "a paragraph without a table header run is left")
     eq((is_table_para("6 6 6 6 6 6 6 6 6"), is_table_para("1st +0 +0 +0 +2 Mystery, oracle's curse, orisons 3 \u2014 \u2014 \u2014"), is_table_para("Base Attack Fort Ref Will Level Bonus Save Save Save Special"),
         is_table_para("An oracle casts divine spells drawn from the cleric spell lists.")), (True, True, True, False), "the cells of a class table are no text of a feature")
-    # the coverage check and the table handling (review of #373)
-    eq(sentences("Short one. This sentence has enough letters to count. Another long enough sentence follows here."),
-       ["This sentence has enough letters to count.", "Another long enough sentence follows here."], "sentences of at least twelve letters")
+    # the coverage check and the table handling (review of #373, #384)
+    eq(sentences("Short one. 1st. 4 4 3 3. It cannot. This sentence has enough letters to count."),
+       ["Short one.", "It cannot.", "This sentence has enough letters to count."], "short prose sentences are checked; bare ordinals and cell runs are not")
+    eq(lost_sentences("The character can use this ability. It cannot.", "The character can use this ability."), ["It cannot."], "a dropped short sentence is a loss (#384)")
+    eq(lost_sentences("The character can use this ability. It cannot.", "The character can use this ability. It cannot."), [], "a short sentence that stands in the written text is covered")
     eq(lost_sentences("Whenever an inquisitor uses her judgment ability, she can invoke true judgment. Regardless of whether the save is made, the target is immune for 24 hours.",
                       "Whenever an inquisitor uses her judgment ability, she can invoke true judgment."),
        ["Regardless of whether the save is made, the target is immune for 24 hours."], "a sentence that the written text lacks is lost (a cut in the middle of a paragraph)")
@@ -2536,6 +2585,14 @@ def self_test() -> int:
        ["The character gains a 6 bonus on checks " + table + " purpose of overcoming damage."], "a number before a class table in the sentence is compared too")
     eq(lost_sentences("The character gains a 3 bonus on checks " + table + " purpose of overcoming damage.", "The character gains a 3 bonus on checks. Purpose of overcoming damage.", {"aura", "true", "judgment"}), [],
        "the words before and after a class table stand in the text: the sentence is there")
+    eq(lost_sentences("The character gains a 3 bonus on checks " + table + " purpose of overcoming damage.",
+                      "The character gains a 3 bonus on checks against poison. Another sentence intervenes. Purpose of overcoming damage.", {"aura", "true", "judgment"}),
+       ["The character gains a 3 bonus on checks " + table + " purpose of overcoming damage."],
+       "table pieces in separate non-adjacent sentences do not pass (#384)")
+    eq(lost_sentences("The character gains a 3 bonus on checks " + table + " purpose of overcoming damage.",
+                      "Purpose of overcoming damage. The character gains a 3 bonus on checks.", {"aura", "true", "judgment"}),
+       ["The character gains a 3 bonus on checks " + table + " purpose of overcoming damage."],
+       "table pieces in reversed order do not pass (#384)")
     eq(lost_sentences("The character gains a bonus " + table + " the end.", "The character gains a bonus."), ["The character gains a bonus " + table + " the end."], "a short run after the table must stand too")
     # prose that says "base attack bonus" is no class table (review of #380)
     bab = "The bonus is equal to her base attack bonus plus half her class level, and it applies to all attacks made with the weapon she holds."
@@ -2604,6 +2661,16 @@ def self_test() -> int:
         (Path(td) / "entries" / "arcana" / "reflection.md").write_text('+++\nid = "ref/arcana/reflection"\ntitle = "Reflection"\n+++\n', encoding="utf-8")
         eq([repair_ligature(Path(td), n, "ref/arcana/reflection") for n in ("Ref lection (Su)", "Reflection (Su)", "Shield of Blades")],
            ["Reflection (Su)", "Reflection (Su)", "Shield of Blades"], "a gap at a ligature in the name of a link is repaired from the title of the entry; other names stay")
+    eq(covered_loosely("The creature gains a +2 bonus on saving throws against poison.", "The creature gets a +2 bonus on saving throws against poison."), True, "unconverted option sentence with matching number tokens and negations passes covered_loosely")
+    eq(covered_loosely("The creature gains a +2 bonus on saving throws against poison.", "The creature gets a -2 bonus on saving throws against poison."), False, "covered_loosely compares signed number tokens (+2 vs -2)")
+    eq(covered_loosely("The creature gains a 1/2 bonus on saving throws against poison.", "The creature gets a 12 bonus on saving throws against poison."), False, "covered_loosely compares slash number tokens (1/2 vs 12)")
+    sb_sect = "Paladins rarely fall from grace. This path is hard. It cannot be reversed easily."
+    sb_tail = "Through 3rd level, an antipaladin has no caster level."
+    eq(sidebar_tail_cut([s for s in SENTENCE_END.split(sb_sect + " " + sb_tail)], sb_sect), 3, "sidebar_tail_cut finds the exact cut before the host tail")
+    eq(sidebar_tail_cut([s for s in SENTENCE_END.split(sb_sect.replace("rarely", "raerly") + " " + sb_tail)], sb_sect), 3, "sidebar_tail_cut allows one near_exact misprint in a >=6 letter word")
+    eq(sidebar_tail_cut([s for s in SENTENCE_END.split(sb_sect.replace("It cannot be reversed easily.", "") + " " + sb_tail)], sb_sect), None, "sidebar_tail_cut rejects a dropped short sentence")
+    eq(sidebar_tail_cut([s for s in SENTENCE_END.split(sb_sect.replace("rarely", "often") + " " + sb_tail)], sb_sect), None, "sidebar_tail_cut rejects a changed word (#384)")
+    eq(sidebar_tail_cut([s for s in SENTENCE_END.split("Paladins rarely fall from grace for 2 days. This path is hard. " + sb_tail)], "Paladins rarely fall from grace for 3 days. This path is hard."), None, "sidebar_tail_cut rejects a changed digit (#384)")
     eq(("ref/class/gunslinger", "optional-rule-daring-act") in BOX_HEADS and ("ref/class/gunslinger", "optional-rule-daring-act") in NOT_CLASS_FEATURES, True, "a box head of the manifest is no class feature")
     for line in bad:
         print("FAIL", line)
