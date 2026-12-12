@@ -280,7 +280,8 @@ def split_lines(lines: list[str]) -> list[tuple[int, int]]:
             i += 1
             continue
         j = i
-        while j < n and lines[j].strip(" \t") != "":
+        while (j < n and lines[j].strip(" \t") != ""
+               and not re.match(r"^#{1,6} .+$", lines[j])):
             j += 1
         out.append((i, j))
         i = j
@@ -839,9 +840,9 @@ def resolution_matches_applied(blocks: list[Block], candidate: Candidate, res: R
     at = actual.index(candidate)
     if at + len(expected) > len(actual):
         return False
-    return all(span_text(blocks[source.start:source.end]) ==
-               span_text(expected_blocks[wanted.start:wanted.end])
-               for source, wanted in zip(actual[at:at + len(expected)], expected))
+    actual_span = blocks[actual[at].start:actual[at + len(expected) - 1].end]
+    expected_span = expected_blocks[expected[0].start:expected[-1].end]
+    return span_text(actual_span) == span_text(expected_span)
 
 
 def check_resolution(res: Resolution) -> list[str]:
@@ -986,7 +987,16 @@ def unused_resolutions(resolutions, outcomes: list[Outcome]):
     orphaned, obsolete = [], []
     for key in sorted(set(resolutions) - used):
         res = resolutions[key]
-        applied = (key[0], hashlib.sha256(resolution_power_text(res).encode()).hexdigest()) in present
+        expected_blocks = resolution_blocks(res)
+        expected_candidates = candidates(expected_blocks)
+        if len(expected_candidates) > 1:
+            expected_hashes = {
+                hashlib.sha256(span_text(expected_blocks[c.start:c.end]).encode()).hexdigest()
+                for c in expected_candidates
+            }
+            applied = all((key[0], digest) in present for digest in expected_hashes)
+        else:
+            applied = (key[0], hashlib.sha256(resolution_power_text(res).encode()).hexdigest()) in present
         if applied:
             continue
         (obsolete if is_non_power_label(key[1]) else orphaned).append(key)
@@ -1278,8 +1288,9 @@ def self_test() -> int:
     expect(candidates(parse_blocks(unrelated.split("\n")), legacy_names=True) == [],
            "an unrelated label after a heading is not a legacy power name")
     adjacent_heading = "## Heading\n**Real Power (Su)**\n\n**Ability:** text."
+    paragraph_heading = "Opening paragraph.\n## Heading\n**Real Power (Su)**\n\n**Ability:** text."
     adjacent_tagged = "## Heading\n**Real Power (Su):**\n\n**Ability:** text."
-    for headed_power in (adjacent_heading, adjacent_tagged):
+    for headed_power in (adjacent_heading, adjacent_tagged, paragraph_heading):
         expect([c.name for c in candidates(parse_blocks(headed_power.split("\n")), True)] ==
                ["Real Power (Su)" if "**Real Power (Su)**" in headed_power else "Real Power (Su):"],
                f"heading does not swallow following tagged power: {headed_power}")
@@ -1346,6 +1357,27 @@ def self_test() -> int:
     new, outs = process_body(res.id, full_multi, {(res.id, res.name, 1): partial})
     expect(new == full_multi and outs[0].status == "resolution-noop",
            f"fully applied multi-power replacement is a no-op: {outs}")
+    sectioned = (text + "\n## Expected section\n\n" +
+                 "**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    sectioned_res = Resolution(res.id, res.name, 1, res.span_sha256, "x", sectioned)
+    sectioned_lines = sectioned.split("\n")
+    new, outs = process_body(res.id, sectioned_lines,
+                             {(res.id, res.name, 1): sectioned_res})
+    expect(outs[0].status == "resolution-noop",
+           f"an exact expected intervening heading matches the full span: {outs}")
+    unexpected = (text + "\n## Unrelated\n\n" +
+                  "**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    unexpected_lines = unexpected.split("\n")
+    new, outs = process_body(res.id, unexpected_lines,
+                             {(res.id, res.name, 1): sectioned_res})
+    expect(outs[0].status == "stale" and outs[1].status == "queued",
+           f"an unexpected intervening heading keeps a multi-power resolution stale: {outs}")
+    unexpected_list = (text + "\n- an unexpected list\n\n" +
+                       "**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    new, outs = process_body(res.id, unexpected_list.split("\n"),
+                             {(res.id, res.name, 1): sectioned_res})
+    expect(outs[0].status == "stale" and outs[1].status == "queued",
+           f"an unexpected intervening list keeps a multi-power resolution stale: {outs}")
     reordered = ("**Second Power (Su)**\n\n**Ability:** Another power.\n\n" + text).split("\n")
     new, outs = process_body(res.id, reordered, {(res.id, res.name, 1): partial})
     expect(new == reordered and any(o.status == "stale" for o in outs),
@@ -1410,6 +1442,15 @@ def self_test() -> int:
     expect(outs[0].status == "resolved" and after[0] == "**Pool Ray**", f"the rename applies: {outs}")
     again, outs = process_body("ref/arcana/pool-ray", after, keyed)
     expect(unused_resolutions(keyed, outs) == ([], []), "an applied, renamed resolution is not orphaned")
+    renamed_multi = Resolution("ref/arcana/pool-ray", "Pool Ray:", 1, renamed.span_sha256, "x",
+                               "**Pool Ray**\n\n**Standard:** Infuse.\n\n"
+                               "## Another power\n\n**Second Power (Su)**\n\n**Ability:** More.\n")
+    renamed_keyed = {("ref/arcana/pool-ray", "Pool Ray:", 1): renamed_multi}
+    partial_renamed = "**Pool Ray**\n\n**Standard:** Infuse.\n"
+    _, partial_outs = process_body("ref/arcana/pool-ray", partial_renamed.split("\n"), renamed_keyed)
+    expect(unused_resolutions(renamed_keyed, partial_outs) ==
+           ([ ("ref/arcana/pool-ray", "Pool Ray:", 1) ], []),
+           "a renamed first power alone does not mark a multi-power resolution applied")
 
     # The upgrade level is checked against the first `Gained` row that parses.
     expect("upgrade-not-above-gained" in slugs(
