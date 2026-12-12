@@ -170,7 +170,7 @@ At 10th level and every 2 levels thereafter, a slayer can select one of the foll
 talents in place of a slayer talent.
 
 - [Assassinate (Ex)](ref/slayertalent/assassinate)
-- [Rogue and Ninja Advanced Talents](ref/slayertalent/rogue-and-ninja-advanced-talents)
+- [Rogue Advanced Talents and Ninja Master Tricks](ref/slayertalent/rogue-and-ninja-advanced-talents)
 - [Woodland Stride (Ex)](ref/slayertalent/woodland-stride)
 
 #### Swift Tracker (Ex) {#swift-tracker}
