@@ -63,7 +63,9 @@ he deals with that weapon is nonlethal damage. This ability modifies sacred weap
 The proselytizer always gains the conversion bonus upon converting an NPC, rather than only the
 first time he does so each level. The bonuses overlap their durations, and do not stack. The
 proselytizer does not gain access to the minor blessings granted by his blessing class feature until
-3rd level. This ability modifies blessings.
+3rd level. This ability modifies blessings. See
+[Converting NPCs](ref/rule/converting-npcs#successful-conversion) for the conversion rules and
+typical deity bonuses.
 
 ## Voice of the Faithful (Ex) {#voice-of-the-faithful}
 
