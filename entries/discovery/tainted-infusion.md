@@ -15,16 +15,11 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Tainted Infusion**
-
-**Flavor:** The alchemist can mask murder behind beneficence.
-
-**Ability:** When preparing an extract with the _infusion_ discovery, he can lace the extract with
-one of his bombs as long as the extract has a duration greater than instantaneous. If he chooses,
-the alchemist can reduce the duration of the extract to 1 round. As soon as the extract's duration
-expires, it detonates, dealing 150% of the alchemist's bomb damage to the drinker. This effect does
-not produce a splash radius.
-
-**Prereq:** [Delayed bomb](ref/discovery/delayed-bomb), [infusion](ref/discovery/infusion)
-
-**Special:** Producing a tainted extract consumes both an infusion slot and a daily bomb use.
+The alchemist can mask murder behind beneficence. When preparing an extract with the
+[infusion](ref/discovery/infusion) discovery, he can lace the extract with one of his bombs as long
+as the extract has a duration greater than instantaneous. If he chooses, the alchemist can reduce
+the duration of the extract to 1 round. As soon as the extract's duration expires, it detonates,
+dealing 150% of the alchemist's bomb damage to the drinker. This effect does not produce a splash
+radius. Producing a tainted extract consumes both an infusion slot and a daily bomb use. An
+alchemist must know both the [delayed bomb](ref/discovery/delayed-bomb) and
+[infusion](ref/discovery/infusion) discoveries to select this discovery.
