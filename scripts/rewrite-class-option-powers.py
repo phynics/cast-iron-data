@@ -51,7 +51,8 @@ Files
     `span_sha256`, `print` (book and page) and `replacement`: a power that passes validation,
     then any blocks that belong after it (a list that print sets as bullets). A resolution
     applies only when the current span hashes to `span_sha256`. A span that already equals the
-    replacement is left alone. Any other span is a stale resolution, and `--check` and `--write`
+    replacement's powers in order is left alone (trailing free-list blocks are ignored). Any other
+    span is a stale resolution, and `--check` and `--write`
     fail until it is removed or redone. If that span fails validation, the power is queued again
     with the reason `stale-resolution` and the automatic rewrite does not touch it; a stale span
     that already validates stays valid, and the stale resolution is only reported. A resolution
@@ -272,8 +273,15 @@ def split_lines(lines: list[str]) -> list[tuple[int, int]]:
             out.append((i, j))
             i = j
             continue
+        # Markdown headings are independent blocks even when no blank line follows. This
+        # matches the corpus reader's typed heading node and keeps the following label separate.
+        if re.match(r"^#{1,6} .+$", line):
+            out.append((i, i + 1))
+            i += 1
+            continue
         j = i
-        while j < n and lines[j].strip(" \t") != "":
+        while (j < n and lines[j].strip(" \t") != ""
+               and not re.match(r"^#{1,6} .+$", lines[j])):
             j += 1
         out.append((i, j))
         i = j
@@ -344,9 +352,12 @@ class Candidate:
 
 def legacy_name(blocks: list[Block], i: int) -> bool:
     """For the rewrite only: an empty row that is the first block of the body or whose label ends
-    in an ability tag is a name written with a colon (the magus arcana)."""
+    in an ability tag is a name written with a colon (the magus arcana). A heading can also start
+    a body section whose first name is followed immediately by its power rows."""
     b = blocks[i]
-    return b.empty and (i == 0 or ABILITY_TAG.search(b.label) is not None)
+    if not b.empty or not b.label.strip():
+        return False
+    return i == 0 or ABILITY_TAG.search(b.label) is not None
 
 
 def written_name(b: Block) -> str:
@@ -371,7 +382,9 @@ def candidates(blocks: list[Block], legacy_names: bool = False) -> list[Candidat
         if (named and not is_non_power_label(blocks[i].label)
                 and i + 1 < len(blocks) and blocks[i + 1].kind in ("row", "lead", "legacy")):
             j = i + 1
-            while j < len(blocks) and blocks[j].kind not in ("boundary", "name"):
+            while j < len(blocks) and blocks[j].kind != "boundary":
+                if blocks[j].kind == "name" or (legacy_names and legacy_name(blocks, j)):
+                    break
                 j += 1
             if any(is_power_marker(b) for b in blocks[i + 1:j]):
                 name = written_name(blocks[i])
@@ -662,7 +675,8 @@ def rewrite_run(run: list[Block]) -> tuple[list[tuple[str, ...]] | None, list[st
         e = effects[0]
         if len(loose) != 1 or loose[0][0] < e:
             q.append("action-without-one-group")
-        elif any(not (items[k].kind == "row" and items[k].label in CROSSABLE)
+        elif any(not (items[k].block is not None and items[k].block.kind == "row"
+                      and items[k].block.label in CROSSABLE)
                  for k in range(e + 1, loose[0][0])):
             q.append("action-group-crosses-row")
         else:
@@ -816,6 +830,21 @@ def resolution_power_text(res: Resolution) -> str:
     return span_text(blocks[cands[0].start:cands[0].end]) if cands else span_text(blocks)
 
 
+def resolution_matches_applied(blocks: list[Block], candidate: Candidate, res: Resolution) -> bool:
+    """Whether this candidate begins every replacement power, in order."""
+    expected_blocks = resolution_blocks(res)
+    expected = candidates(expected_blocks)
+    actual = candidates(blocks)
+    if not expected or candidate not in actual:
+        return False
+    at = actual.index(candidate)
+    if at + len(expected) > len(actual):
+        return False
+    actual_span = blocks[actual[at].start:actual[at + len(expected) - 1].end]
+    expected_span = expected_blocks[expected[0].start:expected[-1].end]
+    return span_text(actual_span) == span_text(expected_span)
+
+
 def check_resolution(res: Resolution) -> list[str]:
     """A replacement starts with a candidate, and every candidate in it passes validation. Blocks
     after the last candidate's boundary are free: a power that print sets as a bulleted list keeps
@@ -854,12 +883,17 @@ def action_first_pair(run: list[Block]) -> bool:
 
 
 def process_body(entry_id: str, lines: list[str], resolutions,
-                 rewrite: bool = True, exceptions=None) -> tuple[list[str], list[Outcome]]:
+                 rewrite: bool = True, exceptions=None, applied_renamed=None) -> tuple[list[str], list[Outcome]]:
     """The new body lines and one outcome per candidate. With `rewrite` off, only resolutions
     change the text; the outcomes still say what the rewrite would do."""
     blocks = parse_blocks(lines)
     outcomes: list[Outcome] = []
     out: list[str] = []
+    renamed_resolutions = {}
+    for res_key, candidate_res in resolutions.items():
+        expected = candidates(resolution_blocks(candidate_res))
+        if len(expected) > 1 and expected[0].name != res_key[1]:
+            renamed_resolutions[(expected[0].name, expected[0].occurrence)] = (res_key, candidate_res)
     cursor = 0   # the next source line not yet copied
     for c in candidates(blocks, legacy_names=True):
         run = blocks[c.start:c.end]
@@ -867,7 +901,8 @@ def process_body(entry_id: str, lines: list[str], resolutions,
         key = (entry_id, c.name, c.occurrence)
         replacement: list[tuple[str, ...]] | None = None
         status, reasons = "valid", []
-        res = resolutions.get(key)
+        renamed_match = renamed_resolutions.get((c.name, c.occurrence))
+        res = resolutions.get(key) or (renamed_match[1] if renamed_match else None)
         exc = (exceptions or {}).get(key)
         if exc and res:
             status, reasons = "queued", ["both-exception-and-resolution"]
@@ -883,22 +918,24 @@ def process_body(entry_id: str, lines: list[str], resolutions,
         elif res and res.span_sha256 == sha:
             replacement = [tuple(b.lines) for b in resolution_blocks(res)]
             status = "resolved"
-        elif res and span_text(run) == resolution_power_text(res):
+        elif res and resolution_matches_applied(blocks, c, res):
+            if renamed_match and res is renamed_match[1] and applied_renamed is not None:
+                applied_renamed.add(renamed_match[0])
             status = "resolution-noop"
         else:
             if res:
                 # A stale resolution: the span is not the one the resolution was made for. Report
                 # it, and queue the power again; the automatic rewrite does not touch it.
                 outcomes.append(Outcome(entry_id, c.name, c.occurrence, "stale", ["stale-resolution"], sha))
-            if not validate(run):
+            if key in PRINT_ITEMS:
+                status, reasons = "queued", ["print-review: " + PRINT_ITEMS[key]]
+            elif not validate(run):
                 if action_first_pair(run):
                     status, reasons = "queued", ["action-first-pair: print decides the order"]
                 else:
                     status = "valid"
             elif res:
                 status, reasons = "queued", ["stale-resolution"]
-            elif key in PRINT_ITEMS:
-                status, reasons = "queued", ["print-review: " + PRINT_ITEMS[key]]
             else:
                 new, reasons = rewrite_run(run)
                 if reasons:
@@ -936,29 +973,38 @@ def class_option_entries(corpus: Path):
 def run_corpus(corpus: Path, resolutions, families=None, write=False, rewrite=True, exceptions=None):
     outcomes: list[Outcome] = []
     changed: list[Path] = []
+    applied_renamed = set()
+    resolutions_by_entry = {}
+    for key, res in resolutions.items():
+        resolutions_by_entry.setdefault(key[0], {})[key] = res
     for entry_id, path, parts in class_option_entries(corpus):
         body = parts[2].split("\n")
-        new, found = process_body(entry_id, body, resolutions, rewrite, exceptions)
+        entry_resolutions = resolutions_by_entry.get(entry_id, {})
+        new, found = process_body(entry_id, body, entry_resolutions, rewrite, exceptions, applied_renamed)
         outcomes.extend(found)
         family = entry_id.split("/")[1]
         if new != body and (families is None or family in families):
             changed.append(path)
             if write:
                 path.write_text(parts[0] + "+++\n" + parts[1] + "+++\n" + "\n".join(new))
-    return outcomes, changed
+    return outcomes, changed, applied_renamed
 
 
-def unused_resolutions(resolutions, outcomes: list[Outcome]):
+def unused_resolutions(resolutions, outcomes: list[Outcome], applied_renamed=frozenset()):
     """(orphaned, obsolete): the resolutions whose key matches no candidate. A resolution that is
     already applied counts as used even when it renamed its power (a legacy name loses its colon):
     the entry then holds a candidate with the span of the replacement. A resolution for a
     section label (`NON_POWER_LABELS`), which is no candidate any more, is obsolete."""
     used = {(o.entry_id, o.name, o.occurrence) for o in outcomes}
-    present = {(o.entry_id, o.sha) for o in outcomes}
     orphaned, obsolete = [], []
     for key in sorted(set(resolutions) - used):
         res = resolutions[key]
-        applied = (key[0], hashlib.sha256(resolution_power_text(res).encode()).hexdigest()) in present
+        expected = candidates(resolution_blocks(res))
+        if len(expected) == 1:
+            digest = hashlib.sha256(resolution_power_text(res).encode()).hexdigest()
+            applied = any(o.entry_id == key[0] and o.sha == digest for o in outcomes)
+        else:
+            applied = key in applied_renamed
         if applied:
             continue
         (obsolete if is_non_power_label(key[1]) else orphaned).append(key)
@@ -1235,6 +1281,41 @@ def self_test() -> int:
             expect(again == new, f"{label}: a second pass changed the text")
             expect(outs[index].status == "valid", f"{label}: the second pass must find it valid")
 
+    # Legacy colon names after headings and in consecutive tagged runs remain separate candidates.
+    headed = "## Arcana\n\n**First (Ex):**\n\n**Ability:** first.\n\n**Second (Su):**\n\n**Ability:** second.\n"
+    headed_blocks = parse_blocks(headed.split("\n"))
+    headed_candidates = candidates(headed_blocks, legacy_names=True)
+    expect([c.name for c in headed_candidates] == ["First (Ex):", "Second (Su):"],
+           f"heading and consecutive colon names are discovered separately: {headed_candidates}")
+    expect([c.occurrence for c in headed_candidates] == [1, 1],
+           f"distinct colon names have independent occurrences: {headed_candidates}")
+    empty_label = "## Heading\n\n**:**\n\n**Ability:** not a power name.\n"
+    expect(candidates(parse_blocks(empty_label.split("\n")), legacy_names=True) == [],
+           "an arbitrary empty label is not a colon-style name")
+    unrelated = "## Heading\n\n**Unrecognized:**\n\n**Ability:** text."
+    expect(candidates(parse_blocks(unrelated.split("\n")), legacy_names=True) == [],
+           "an unrelated label after a heading is not a legacy power name")
+    adjacent_heading = "## Heading\n**Real Power (Su)**\n\n**Ability:** text."
+    paragraph_heading = "Opening paragraph.\n## Heading\n**Real Power (Su)**\n\n**Ability:** text."
+    adjacent_tagged = "## Heading\n**Real Power (Su):**\n\n**Ability:** text."
+    for headed_power in (adjacent_heading, adjacent_tagged, paragraph_heading):
+        expect([c.name for c in candidates(parse_blocks(headed_power.split("\n")), True)] ==
+               ["Real Power (Su)" if "**Real Power (Su)**" in headed_power else "Real Power (Su):"],
+               f"heading does not swallow following tagged power: {headed_power}")
+
+    # Crossability belongs to the original row: converting Action At Nth Level to Gained does not
+    # turn that row into a crossable Gained row. An original Gained row remains crossable.
+    action_crossing = ("**P (Su)**\n\n**Action:** Ability\n\n**Action:** At 5th Level\n\n"
+                       "The effect text.\n")
+    out, outcomes = process_body("x", action_crossing.split("\n"), {})
+    expect(outcomes[0].status == "queued" and "action-group-crosses-row" in outcomes[0].reasons,
+           f"original Action row is not made crossable by conversion: {outcomes}")
+    gained_crossing = ("**P (Su)**\n\n**Action:** Ability\n\n**Gained:** At 5th Level\n\n"
+                       "The effect text.\n")
+    out, outcomes = process_body("x", gained_crossing.split("\n"), {})
+    expect(outcomes[0].status == "rewritten" and "**Ability:** The effect text." in out,
+           f"original Gained row remains crossable: {outcomes}")
+
     # The lowercase list: a listed first word is lowercased, `Anytime` is not listed (Forewarned).
     new, _ = process_body("x", "**P (Su)**\n\n**Passive:** Text.\n\nAt 5th level: You gain a bonus.\n".split("\n"), {})
     expect("**At 5th level,** you gain a bonus." in new, f"lowercase list: {new}")
@@ -1273,6 +1354,47 @@ def self_test() -> int:
     expect(check_resolution(listed) == [], "a valid power followed by a list is accepted")
     new, outs = process_body(res.id, (listed.replacement.strip("\n")).split("\n"), {(res.id, res.name, 1): listed})
     expect([o.status for o in outs] == ["resolution-noop"], f"an applied list resolution is a no-op: {outs}")
+    partial = Resolution(res.id, res.name, 1, res.span_sha256, "x",
+                         text + "\n**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    first_only = text.split("\n")
+    new, outs = process_body(res.id, first_only,
+                             {(res.id, res.name, 1): partial})
+    expect(new == first_only and [o.status for o in outs] == ["stale", "queued"],
+           f"matching only the first of multiple replacement powers is not a no-op: {outs}")
+    full_multi = partial.replacement.strip("\n").split("\n")
+    new, outs = process_body(res.id, full_multi, {(res.id, res.name, 1): partial})
+    expect(new == full_multi and outs[0].status == "resolution-noop",
+           f"fully applied multi-power replacement is a no-op: {outs}")
+    sectioned = (text + "\n## Expected section\n\n" +
+                 "**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    sectioned_res = Resolution(res.id, res.name, 1, res.span_sha256, "x", sectioned)
+    sectioned_lines = sectioned.split("\n")
+    new, outs = process_body(res.id, sectioned_lines,
+                             {(res.id, res.name, 1): sectioned_res})
+    expect(outs[0].status == "resolution-noop",
+           f"an exact expected intervening heading matches the full span: {outs}")
+    unexpected = (text + "\n## Unrelated\n\n" +
+                  "**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    unexpected_lines = unexpected.split("\n")
+    new, outs = process_body(res.id, unexpected_lines,
+                             {(res.id, res.name, 1): sectioned_res})
+    expect(outs[0].status == "stale" and outs[1].status == "queued",
+           f"an unexpected intervening heading keeps a multi-power resolution stale: {outs}")
+    unexpected_list = (text + "\n- an unexpected list\n\n" +
+                       "**Second Power (Su)**\n\n**Ability:** Another power.\n")
+    new, outs = process_body(res.id, unexpected_list.split("\n"),
+                             {(res.id, res.name, 1): sectioned_res})
+    expect(outs[0].status == "stale" and outs[1].status == "queued",
+           f"an unexpected intervening list keeps a multi-power resolution stale: {outs}")
+    reordered = ("**Second Power (Su)**\n\n**Ability:** Another power.\n\n" + text).split("\n")
+    new, outs = process_body(res.id, reordered, {(res.id, res.name, 1): partial})
+    expect(new == reordered and any(o.status == "stale" for o in outs),
+           f"reordered replacement powers remain stale: {outs}")
+    valid_seed = "**Foretell (Su)**\n\n**Standard:** You foretell.\n\n**Usage:** Rounds per day equal to your level\n"
+    new, outs = process_body(res.id, valid_seed.split("\n"), {})
+    expect(new == valid_seed.split("\n") and outs[0].status == "queued"
+           and outs[0].reasons[0].startswith("print-review:"),
+           f"a valid seeded Foretell still queues without a resolution: {outs}")
     bare = Resolution(res.id, res.name, 1, res.span_sha256, "x", "A paragraph.\n\n" + text)
     expect(check_resolution(bare) != [], "a replacement must start with a power")
 
@@ -1328,6 +1450,44 @@ def self_test() -> int:
     expect(outs[0].status == "resolved" and after[0] == "**Pool Ray**", f"the rename applies: {outs}")
     again, outs = process_body("ref/arcana/pool-ray", after, keyed)
     expect(unused_resolutions(keyed, outs) == ([], []), "an applied, renamed resolution is not orphaned")
+    renamed_multi = Resolution("ref/arcana/pool-ray", "Pool Ray:", 1, renamed.span_sha256, "x",
+                               "**Pool Ray**\n\n**Standard:** Infuse.\n\n"
+                               "## Another power\n\n**Second Power (Su)**\n\n**Ability:** More.\n")
+    renamed_keyed = {("ref/arcana/pool-ray", "Pool Ray:", 1): renamed_multi}
+    exact_multi = "**Pool Ray**\n\n**Standard:** Infuse.\n\n## Another power\n\n**Second Power (Su)**\n\n**Ability:** More.\n"
+    exact_applied = set()
+    _, exact_outs = process_body("ref/arcana/pool-ray", exact_multi.split("\n"), renamed_keyed,
+                                 applied_renamed=exact_applied)
+    expect(exact_applied == set(renamed_keyed), "the exact renamed full span is applied across a heading")
+    expect(unused_resolutions(renamed_keyed, exact_outs, exact_applied) == ([], []),
+           "the exact renamed full span is not orphaned")
+    exact_key = (renamed.id, "Pool Ray", 1)
+    exact_replacement = exact_multi.replace("**Ability:** More.", "**Ability:** Different.")
+    exact = Resolution(*exact_key, "0" * 64, "x", exact_replacement)
+    competing = {**renamed_keyed, exact_key: exact}
+    competing_applied = set()
+    competing_lines = exact_replacement.split("\n")
+    unchanged, competing_outs = process_body(renamed.id, competing_lines, competing,
+                                             applied_renamed=competing_applied)
+    expect(unchanged == competing_lines and competing_outs[0].status == "resolution-noop"
+           and unused_resolutions(competing, competing_outs, competing_applied) == (list(renamed_keyed), []),
+           "an exact-key no-op does not satisfy a different renamed resolution")
+    for label, invalid in (
+        ("reordered", "**Second Power (Su)**\n\n**Ability:** More.\n\n**Pool Ray**\n\n**Standard:** Infuse.\n"),
+        ("disjoint", "**Pool Ray**\n\n**Standard:** Infuse.\n\n## Another power\n\nA heading intervenes.\n\n**Second Power (Su)**\n\n**Ability:** More.\n"),
+    ):
+        invalid_applied = set()
+        _, invalid_outs = process_body("ref/arcana/pool-ray", invalid.split("\n"), renamed_keyed,
+                                       applied_renamed=invalid_applied)
+        expect(not invalid_applied and unused_resolutions(renamed_keyed, invalid_outs, invalid_applied)[0]
+               == list(renamed_keyed), f"a {label} renamed multi span is orphaned")
+    partial_renamed = "**Pool Ray**\n\n**Standard:** Infuse.\n"
+    partial_applied = set()
+    _, partial_outs = process_body("ref/arcana/pool-ray", partial_renamed.split("\n"), renamed_keyed,
+                                   applied_renamed=partial_applied)
+    expect(unused_resolutions(renamed_keyed, partial_outs, partial_applied) ==
+           ([ ("ref/arcana/pool-ray", "Pool Ray:", 1) ], []),
+           "a renamed first power alone does not mark a multi-power resolution applied")
 
     # The upgrade level is checked against the first `Gained` row that parses.
     expect("upgrade-not-above-gained" in slugs(
@@ -1468,11 +1628,11 @@ def main() -> int:
         print("\n".join("invalid resolution: " + b for b in bad))
         return 1
     # Dry run first: nothing is written while a resolution is stale, orphaned or obsolete.
-    outcomes, changed = run_corpus(corpus, resolutions, families, write=False,
+    outcomes, changed, applied_renamed = run_corpus(corpus, resolutions, families, write=False,
                                    rewrite=not args.resolutions_only, exceptions=exceptions)
     print(summarize(outcomes, changed))
     stale = [o for o in outcomes if o.status == "stale"]
-    orphaned, obsolete = unused_resolutions(resolutions, outcomes)
+    orphaned, obsolete = unused_resolutions(resolutions, outcomes, applied_renamed)
     retired = retired_entries(corpus)
     orphaned, retired_resolutions = split_retired(orphaned, retired)
     obsolete, dropped_obsolete = split_retired(obsolete, retired)
