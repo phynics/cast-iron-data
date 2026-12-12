@@ -2704,6 +2704,20 @@ The balance of law is paramount to you, and you ensure that transgressions are p
 **Chastisement (Su):** As a standard action, you can cast a'''
 
 [[entry]]
+id = "ref/domain/law"
+anchor = "loyalty-subdomain"
+print = '''
+Nothing can dissuade you and your allies from fulfilling your sworn duty.
+
+**Associated Domain:** Law.
+
+**Replacement Power:** The following granted power replaces the touch of law power of the Law domain.
+
+**Touch of Loyalty (Su):** As a standard action, you can touch a willing creature, granting it a +4 sacred bonus on saving throws to resist charm, compulsion, and fear effects for 1 hour. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[remove fear](ref/spell/remove-fear)_, 5th—_[greater command](ref/spell/command-greater)_.'''
+
+[[entry]]
 id = "ref/domain/liberation"
 anchor = "deity"
 print = "Desna."
