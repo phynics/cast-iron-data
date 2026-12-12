@@ -5661,31 +5661,6 @@ Once per _rage,_ a bite that hits can deliver an injury [toxin](ref/rule/poison)
 '''
 
 [[resolution]]
-id = "ref/ragepower/penetrating-bite"
-name = "Penetrating Bite (Ex)"
-occurrence = 1
-span_sha256 = "4646c32271e7d5531b571342af7af1deba940089ab30ccb4457cb9cc02ede5a8"
-print = "Champions of Corruption p. 27"
-replacement = '''
-**Penetrating Bite (Ex)**
-
-**Gained:** At 4th Level
-
-**Flavor:** When using the _animal fury_ rage power while _raging,_ the barbarian's bite is able to
-pierce most resistances.
-
-**Ability:** Her bite is treated as a magic weapon for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
-
-**At 7th level,** her bite is also treated as cold iron and silver for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
-
-**At 10th level,** her bite is also treated as a chaotic weapon for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
-
-**At 16th level,** her bite is treated as an [adamantine](ref/eq-material/adamantine) weapon for the purpose of overcoming [damage reduction](ref/rule/damage-reduction) and bypassing [hardness](ref/umr/hardness).
-
-**Prereq:** 4th-level barbarian, [animal fury](ref/ragepower/animal-fury)
-'''
-
-[[resolution]]
 id = "ref/ragepower/renewed-life"
 name = "Renewed Life (Ex)"
 occurrence = 1

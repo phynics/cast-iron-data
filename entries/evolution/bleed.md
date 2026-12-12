@@ -13,14 +13,12 @@ page = "25"
 [fields]
 kind = "class_option"
 group = "summoner-evolution"
+ability_type = "Ex"
 +++
 
-**Bleed (Ex)**
+1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
 
-**Flavor:** An eidolon gains the ability to inflict bleeding wounds.
-
-**Ability:** Select one type of attack. Attacks of that type deal 1d6 points of
-[bleed](ref/rule/bleed) damage.
-
-**Special:** This evolution can be selected more than once. Each time an eidolon selects this
-evolution, it applies to a different attack. The bleed effect doesn't stack.
+An eidolon gains the ability to inflict bleeding wounds. Select one type of attack. Attacks of that
+type deal 1d6 points of [bleed](ref/rule/bleed) damage. This evolution can be selected more than
+once. Each time an eidolon selects this evolution, it applies to a different attack. The bleed
+effect doesn't stack.

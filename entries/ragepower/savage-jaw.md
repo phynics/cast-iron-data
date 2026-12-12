@@ -13,16 +13,11 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Savage Jaw (Ex)**
-
-**Flavor:** While _raging,_ the barbarian can open her jaw wide and latch her teeth firmly onto her
-opponent.
-
-**Free:** While using the _animal fury_ power, the barbarian can activate this power and gain the
-[grab](ref/umr/grab) ability with her bite attack until the start of her next turn.
-
-**Usage:** Once per _rage_
-
-**Prereq:** [Animal fury](ref/ragepower/animal-fury)
+While raging, the barbarian can open her jaw wide and latch her teeth firmly onto her opponent.
+While using the [animal fury](ref/ragepower/animal-fury) power, the barbarian can activate this
+power as a free action and gain the [grab](ref/umr/grab) ability with her bite attack until the
+start of her next turn. This power can be used only once per rage. A barbarian must have the
+[animal fury](ref/ragepower/animal-fury) rage power to select this rage power.
