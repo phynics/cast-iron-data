@@ -57490,3 +57490,8 @@ reason = "The five exemplar traits of Chronicle of Legends pp. 2-3 now ship as t
 path = "json/feat11.json#pantheistic_blessing"
 entries = ["ref/feat/polytheistic-blessing"]
 reason = "Pantheistic Blessing, the earlier title of the feat that ships as `ref/feat/polytheistic-blessing`, now has its eleven pantheons of Faiths and Philosophies p. 21 in a section of that entry, written from print in the corpus format (the converter rejected the page for unsupported `::h4` attributes). Refs phynics/cast-iron-data#333."
+
+[[resolved]]
+path = "json/archetypes_witch.json#vellemancer"
+entries = ["ref/arc-witch/vellemancer"]
+reason = "The Vellemancer now ships as `ref/arc-witch/vellemancer`, written from Blood of the Coven p. 17 in the corpus format. The converter rejected the record for an unsupported `@free_action` directive. Refs phynics/cast-iron-data#345."
