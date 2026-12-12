@@ -13,11 +13,9 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Greater Animal Fury (Ex)**
-
-**Ability:** This power works as _animal fury,_ but the barbarian's bite attack deals damage as if
-she were [one size category larger](ref/misc/damage-die-adjustments).
-
-**Prereq:** [Animal fury](ref/ragepower/animal-fury)
+This power works as [animal fury](ref/ragepower/animal-fury), but the barbarian's bite attack deals
+damage as if she were one size larger. A barbarian must have the
+[animal fury](ref/ragepower/animal-fury) rage power to select this rage power.
