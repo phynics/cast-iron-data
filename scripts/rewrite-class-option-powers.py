@@ -883,12 +883,17 @@ def action_first_pair(run: list[Block]) -> bool:
 
 
 def process_body(entry_id: str, lines: list[str], resolutions,
-                 rewrite: bool = True, exceptions=None) -> tuple[list[str], list[Outcome]]:
+                 rewrite: bool = True, exceptions=None, applied_renamed=None) -> tuple[list[str], list[Outcome]]:
     """The new body lines and one outcome per candidate. With `rewrite` off, only resolutions
     change the text; the outcomes still say what the rewrite would do."""
     blocks = parse_blocks(lines)
     outcomes: list[Outcome] = []
     out: list[str] = []
+    renamed_resolutions = {}
+    for res_key, candidate_res in resolutions.items():
+        expected = candidates(resolution_blocks(candidate_res))
+        if len(expected) > 1 and expected[0].name != res_key[1]:
+            renamed_resolutions[(expected[0].name, expected[0].occurrence)] = (res_key, candidate_res)
     cursor = 0   # the next source line not yet copied
     for c in candidates(blocks, legacy_names=True):
         run = blocks[c.start:c.end]
@@ -896,7 +901,8 @@ def process_body(entry_id: str, lines: list[str], resolutions,
         key = (entry_id, c.name, c.occurrence)
         replacement: list[tuple[str, ...]] | None = None
         status, reasons = "valid", []
-        res = resolutions.get(key)
+        renamed_match = renamed_resolutions.get((c.name, c.occurrence))
+        res = resolutions.get(key) or (renamed_match[1] if renamed_match else None)
         exc = (exceptions or {}).get(key)
         if exc and res:
             status, reasons = "queued", ["both-exception-and-resolution"]
@@ -913,6 +919,9 @@ def process_body(entry_id: str, lines: list[str], resolutions,
             replacement = [tuple(b.lines) for b in resolution_blocks(res)]
             status = "resolved"
         elif res and resolution_matches_applied(blocks, c, res):
+            expected = candidates(resolution_blocks(res))
+            if len(expected) > 1 and renamed_match and applied_renamed is not None:
+                applied_renamed.add(renamed_match[0])
             status = "resolution-noop"
         else:
             if res:
@@ -965,38 +974,38 @@ def class_option_entries(corpus: Path):
 def run_corpus(corpus: Path, resolutions, families=None, write=False, rewrite=True, exceptions=None):
     outcomes: list[Outcome] = []
     changed: list[Path] = []
+    applied_renamed = set()
+    resolutions_by_entry = {}
+    for key, res in resolutions.items():
+        resolutions_by_entry.setdefault(key[0], {})[key] = res
     for entry_id, path, parts in class_option_entries(corpus):
         body = parts[2].split("\n")
-        new, found = process_body(entry_id, body, resolutions, rewrite, exceptions)
+        entry_resolutions = resolutions_by_entry.get(entry_id, {})
+        new, found = process_body(entry_id, body, entry_resolutions, rewrite, exceptions, applied_renamed)
         outcomes.extend(found)
         family = entry_id.split("/")[1]
         if new != body and (families is None or family in families):
             changed.append(path)
             if write:
                 path.write_text(parts[0] + "+++\n" + parts[1] + "+++\n" + "\n".join(new))
-    return outcomes, changed
+    return outcomes, changed, applied_renamed
 
 
-def unused_resolutions(resolutions, outcomes: list[Outcome]):
+def unused_resolutions(resolutions, outcomes: list[Outcome], applied_renamed=frozenset()):
     """(orphaned, obsolete): the resolutions whose key matches no candidate. A resolution that is
     already applied counts as used even when it renamed its power (a legacy name loses its colon):
     the entry then holds a candidate with the span of the replacement. A resolution for a
     section label (`NON_POWER_LABELS`), which is no candidate any more, is obsolete."""
     used = {(o.entry_id, o.name, o.occurrence) for o in outcomes}
-    present = {(o.entry_id, o.sha) for o in outcomes}
     orphaned, obsolete = [], []
     for key in sorted(set(resolutions) - used):
         res = resolutions[key]
-        expected_blocks = resolution_blocks(res)
-        expected_candidates = candidates(expected_blocks)
-        if len(expected_candidates) > 1:
-            expected_hashes = {
-                hashlib.sha256(span_text(expected_blocks[c.start:c.end]).encode()).hexdigest()
-                for c in expected_candidates
-            }
-            applied = all((key[0], digest) in present for digest in expected_hashes)
+        expected = candidates(resolution_blocks(res))
+        if len(expected) == 1:
+            digest = hashlib.sha256(resolution_power_text(res).encode()).hexdigest()
+            applied = any(o.entry_id == key[0] and o.sha == digest for o in outcomes)
         else:
-            applied = (key[0], hashlib.sha256(resolution_power_text(res).encode()).hexdigest()) in present
+            applied = key in applied_renamed
         if applied:
             continue
         (obsolete if is_non_power_label(key[1]) else orphaned).append(key)
@@ -1446,9 +1455,27 @@ def self_test() -> int:
                                "**Pool Ray**\n\n**Standard:** Infuse.\n\n"
                                "## Another power\n\n**Second Power (Su)**\n\n**Ability:** More.\n")
     renamed_keyed = {("ref/arcana/pool-ray", "Pool Ray:", 1): renamed_multi}
+    exact_multi = "**Pool Ray**\n\n**Standard:** Infuse.\n\n## Another power\n\n**Second Power (Su)**\n\n**Ability:** More.\n"
+    exact_applied = set()
+    _, exact_outs = process_body("ref/arcana/pool-ray", exact_multi.split("\n"), renamed_keyed,
+                                 applied_renamed=exact_applied)
+    expect(exact_applied == set(renamed_keyed), "the exact renamed full span is applied across a heading")
+    expect(unused_resolutions(renamed_keyed, exact_outs, exact_applied) == ([], []),
+           "the exact renamed full span is not orphaned")
+    for label, invalid in (
+        ("reordered", "**Second Power (Su)**\n\n**Ability:** More.\n\n**Pool Ray**\n\n**Standard:** Infuse.\n"),
+        ("disjoint", "**Pool Ray**\n\n**Standard:** Infuse.\n\n## Another power\n\nA heading intervenes.\n\n**Second Power (Su)**\n\n**Ability:** More.\n"),
+    ):
+        invalid_applied = set()
+        _, invalid_outs = process_body("ref/arcana/pool-ray", invalid.split("\n"), renamed_keyed,
+                                       applied_renamed=invalid_applied)
+        expect(not invalid_applied and unused_resolutions(renamed_keyed, invalid_outs, invalid_applied)[0]
+               == list(renamed_keyed), f"a {label} renamed multi span is orphaned")
     partial_renamed = "**Pool Ray**\n\n**Standard:** Infuse.\n"
-    _, partial_outs = process_body("ref/arcana/pool-ray", partial_renamed.split("\n"), renamed_keyed)
-    expect(unused_resolutions(renamed_keyed, partial_outs) ==
+    partial_applied = set()
+    _, partial_outs = process_body("ref/arcana/pool-ray", partial_renamed.split("\n"), renamed_keyed,
+                                   applied_renamed=partial_applied)
+    expect(unused_resolutions(renamed_keyed, partial_outs, partial_applied) ==
            ([ ("ref/arcana/pool-ray", "Pool Ray:", 1) ], []),
            "a renamed first power alone does not mark a multi-power resolution applied")
 
@@ -1591,11 +1618,11 @@ def main() -> int:
         print("\n".join("invalid resolution: " + b for b in bad))
         return 1
     # Dry run first: nothing is written while a resolution is stale, orphaned or obsolete.
-    outcomes, changed = run_corpus(corpus, resolutions, families, write=False,
+    outcomes, changed, applied_renamed = run_corpus(corpus, resolutions, families, write=False,
                                    rewrite=not args.resolutions_only, exceptions=exceptions)
     print(summarize(outcomes, changed))
     stale = [o for o in outcomes if o.status == "stale"]
-    orphaned, obsolete = unused_resolutions(resolutions, outcomes)
+    orphaned, obsolete = unused_resolutions(resolutions, outcomes, applied_renamed)
     retired = retired_entries(corpus)
     orphaned, retired_resolutions = split_retired(orphaned, retired)
     obsolete, dropped_obsolete = split_retired(obsolete, retired)
