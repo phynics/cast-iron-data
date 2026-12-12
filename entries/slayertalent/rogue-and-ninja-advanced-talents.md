@@ -1,7 +1,7 @@
 +++
 id = "ref/slayertalent/rogue-and-ninja-advanced-talents"
 kind = "class_option"
-title = "Rogue and Ninja Advanced Talents"
+title = "Rogue Advanced Talents and Ninja Master Tricks"
 source_ids = ["advanced-class-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rogue_and_ninja_advanced_talents", path = "json/class_ability_slayer_talents.json" },
