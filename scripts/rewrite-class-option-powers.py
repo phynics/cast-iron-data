@@ -51,7 +51,8 @@ Files
     `span_sha256`, `print` (book and page) and `replacement`: a power that passes validation,
     then any blocks that belong after it (a list that print sets as bullets). A resolution
     applies only when the current span hashes to `span_sha256`. A span that already equals the
-    replacement is left alone. Any other span is a stale resolution, and `--check` and `--write`
+    replacement's powers in order is left alone (trailing free-list blocks are ignored). Any other
+    span is a stale resolution, and `--check` and `--write`
     fail until it is removed or redone. If that span fails validation, the power is queued again
     with the reason `stale-resolution` and the automatic rewrite does not touch it; a stale span
     that already validates stays valid, and the stale resolution is only reported. A resolution
@@ -272,6 +273,12 @@ def split_lines(lines: list[str]) -> list[tuple[int, int]]:
             out.append((i, j))
             i = j
             continue
+        # Markdown headings are independent blocks even when no blank line follows. This
+        # matches the corpus reader's typed heading node and keeps the following label separate.
+        if re.match(r"^#{1,6} .+$", line):
+            out.append((i, i + 1))
+            i += 1
+            continue
         j = i
         while j < n and lines[j].strip(" \t") != "":
             j += 1
@@ -349,8 +356,7 @@ def legacy_name(blocks: list[Block], i: int) -> bool:
     b = blocks[i]
     if not b.empty or not b.label.strip():
         return False
-    prior_boundary = i > 0 and blocks[i - 1].kind == "boundary"
-    return (i == 0 or prior_boundary or ABILITY_TAG.search(b.label) is not None)
+    return i == 0 or ABILITY_TAG.search(b.label) is not None
 
 
 def written_name(b: Block) -> str:
@@ -823,6 +829,21 @@ def resolution_power_text(res: Resolution) -> str:
     return span_text(blocks[cands[0].start:cands[0].end]) if cands else span_text(blocks)
 
 
+def resolution_matches_applied(blocks: list[Block], candidate: Candidate, res: Resolution) -> bool:
+    """Whether this candidate begins every replacement power, in order."""
+    expected_blocks = resolution_blocks(res)
+    expected = candidates(expected_blocks)
+    actual = candidates(blocks)
+    if not expected or candidate not in actual:
+        return False
+    at = actual.index(candidate)
+    if at + len(expected) > len(actual):
+        return False
+    return all(span_text(blocks[source.start:source.end]) ==
+               span_text(expected_blocks[wanted.start:wanted.end])
+               for source, wanted in zip(actual[at:at + len(expected)], expected))
+
+
 def check_resolution(res: Resolution) -> list[str]:
     """A replacement starts with a candidate, and every candidate in it passes validation. Blocks
     after the last candidate's boundary are free: a power that print sets as a bulleted list keeps
@@ -890,7 +911,7 @@ def process_body(entry_id: str, lines: list[str], resolutions,
         elif res and res.span_sha256 == sha:
             replacement = [tuple(b.lines) for b in resolution_blocks(res)]
             status = "resolved"
-        elif res and len(candidates(resolution_blocks(res))) == 1 and span_text(run) == resolution_power_text(res):
+        elif res and resolution_matches_applied(blocks, c, res):
             status = "resolution-noop"
         else:
             if res:
@@ -1253,6 +1274,15 @@ def self_test() -> int:
     empty_label = "## Heading\n\n**:**\n\n**Ability:** not a power name.\n"
     expect(candidates(parse_blocks(empty_label.split("\n")), legacy_names=True) == [],
            "an arbitrary empty label is not a colon-style name")
+    unrelated = "## Heading\n\n**Unrecognized:**\n\n**Ability:** text."
+    expect(candidates(parse_blocks(unrelated.split("\n")), legacy_names=True) == [],
+           "an unrelated label after a heading is not a legacy power name")
+    adjacent_heading = "## Heading\n**Real Power (Su)**\n\n**Ability:** text."
+    adjacent_tagged = "## Heading\n**Real Power (Su):**\n\n**Ability:** text."
+    for headed_power in (adjacent_heading, adjacent_tagged):
+        expect([c.name for c in candidates(parse_blocks(headed_power.split("\n")), True)] ==
+               ["Real Power (Su)" if "**Real Power (Su)**" in headed_power else "Real Power (Su):"],
+               f"heading does not swallow following tagged power: {headed_power}")
 
     # Crossability belongs to the original row: converting Action At Nth Level to Gained does not
     # turn that row into a crossable Gained row. An original Gained row remains crossable.
@@ -1312,6 +1342,14 @@ def self_test() -> int:
                              {(res.id, res.name, 1): partial})
     expect(new == first_only and [o.status for o in outs] == ["stale", "queued"],
            f"matching only the first of multiple replacement powers is not a no-op: {outs}")
+    full_multi = partial.replacement.strip("\n").split("\n")
+    new, outs = process_body(res.id, full_multi, {(res.id, res.name, 1): partial})
+    expect(new == full_multi and outs[0].status == "resolution-noop",
+           f"fully applied multi-power replacement is a no-op: {outs}")
+    reordered = ("**Second Power (Su)**\n\n**Ability:** Another power.\n\n" + text).split("\n")
+    new, outs = process_body(res.id, reordered, {(res.id, res.name, 1): partial})
+    expect(new == reordered and any(o.status == "stale" for o in outs),
+           f"reordered replacement powers remain stale: {outs}")
     valid_seed = "**Foretell (Su)**\n\n**Standard:** You foretell.\n\n**Usage:** Rounds per day equal to your level\n"
     new, outs = process_body(res.id, valid_seed.split("\n"), {})
     expect(new == valid_seed.split("\n") and outs[0].status == "queued"
