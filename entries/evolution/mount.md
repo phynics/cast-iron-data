@@ -20,11 +20,8 @@ group = "summoner-evolution"
 
 **Mount (Ex)**
 
-**Advanced Player's Guide:** An eidolon is properly skilled and formed to serve as a
+**Ability:** An eidolon is properly skilled and formed to serve as a
 [combat-trained](ref/rule/mounted-combat) mount.
 
-**Prereq:** Eidolon is at least one size category larger than its rider; must be of the quadruped or
-serpentine base form.
-
-**Later erratum:** An eidolon with the aquatic base form can select the Mount evolution (Ultimate
-Magic p. 74).
+**Prereq:** Eidolon is at least one size category larger than its rider; must be of the aquatic,
+quadruped, or serpentine base form

@@ -29,15 +29,9 @@ group = "witch-hex"
 
 **Cackle (Su)**
 
-**Advanced Player's Guide:** A witch can cackle madly as a move action. Any creature within 30 feet
-that is under the effects of an [agony](ref/hex/agony), [charm](ref/hex/charm),
-[evil eye](ref/hex/evil-eye), [fortune](ref/hex/fortune), or [misfortune](ref/hex/misfortune) hex
-caused by the witch has the duration of that hex extended by 1 round.
-
-**Later additions:** The duration of [discord](ref/hex/discord) can be extended with Cackle
-(_Magical Marketplace_ p. 28). Cackle extends the duration of
-[disrupt connection](ref/hex/disrupt-connection) (_Monster Summoner's Handbook_ p. 9). Hexes that
-affect misfortune, such as Cackle, also affect [distraction](ref/hex/distraction), and hexes that
-affect fortune, such as Cackle, also affect [protective luck](ref/hex/protective-luck) (_Heroes of
-the High Court_ p. 9). The duration of [sink](ref/hex/sink) can be extended with Cackle (_People of
-the Wastes_ p. 21).
+**Move:** A witch can cackle madly. Any creature that is within 30 feet that is under the effects of
+an [agony](ref/hex/agony) hex, [charm](ref/hex/charm) hex, [discord](ref/hex/discord) hex,
+[disrupt connection](ref/hex/disrupt-connection) hex, [distraction](ref/hex/distraction) hex,
+[evil eye](ref/hex/evil-eye) hex, [fortune](ref/hex/fortune) hex, [misfortune](ref/hex/misfortune)
+hex, [protective luck](ref/hex/protective-luck) hex, or [sink](ref/hex/sink) hex caused by the witch
+has the duration of that hex extended by 1 round.
