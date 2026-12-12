@@ -919,8 +919,7 @@ def process_body(entry_id: str, lines: list[str], resolutions,
             replacement = [tuple(b.lines) for b in resolution_blocks(res)]
             status = "resolved"
         elif res and resolution_matches_applied(blocks, c, res):
-            expected = candidates(resolution_blocks(res))
-            if len(expected) > 1 and renamed_match and applied_renamed is not None:
+            if renamed_match and res is renamed_match[1] and applied_renamed is not None:
                 applied_renamed.add(renamed_match[0])
             status = "resolution-noop"
         else:
@@ -1462,6 +1461,17 @@ def self_test() -> int:
     expect(exact_applied == set(renamed_keyed), "the exact renamed full span is applied across a heading")
     expect(unused_resolutions(renamed_keyed, exact_outs, exact_applied) == ([], []),
            "the exact renamed full span is not orphaned")
+    exact_key = (renamed.id, "Pool Ray", 1)
+    exact_replacement = exact_multi.replace("**Ability:** More.", "**Ability:** Different.")
+    exact = Resolution(*exact_key, "0" * 64, "x", exact_replacement)
+    competing = {**renamed_keyed, exact_key: exact}
+    competing_applied = set()
+    competing_lines = exact_replacement.split("\n")
+    unchanged, competing_outs = process_body(renamed.id, competing_lines, competing,
+                                             applied_renamed=competing_applied)
+    expect(unchanged == competing_lines and competing_outs[0].status == "resolution-noop"
+           and unused_resolutions(competing, competing_outs, competing_applied) == (list(renamed_keyed), []),
+           "an exact-key no-op does not satisfy a different renamed resolution")
     for label, invalid in (
         ("reordered", "**Second Power (Su)**\n\n**Ability:** More.\n\n**Pool Ray**\n\n**Standard:** Infuse.\n"),
         ("disjoint", "**Pool Ray**\n\n**Standard:** Infuse.\n\n## Another power\n\nA heading intervenes.\n\n**Second Power (Su)**\n\n**Ability:** More.\n"),
