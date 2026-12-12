@@ -243,24 +243,25 @@ ends. This is a language-dependent effect.
 
 **9th:** mass hold monster
 
-### Loyalty Subdomain
+### Loyalty Subdomain {#loyalty-subdomain}
+
+Nothing can dissuade you and your allies from fulfilling your sworn duty.
+
+**Associated Domain:** Law.
 
 **Associated Deities:** Aesocar, Ghenshau, Grundinnar, Kols, Matravash, Sicva, Winlas
 
-**Touch of Loyalty (Su)**
+**Replacement Power:** The following granted power replaces the touch of law power of the Law
+domain.
 
-**Standard:** You can touch a willing creature, granting it a +4 sacred bonus on saving throws to
-resist charm, compulsion, and fear effects for 1 hour.
+#### Touch of Loyalty (Su) {#touch-of-loyalty}
 
-**Usage:** 3 + Wisdom modifier times/day
+As a standard action, you can touch a willing creature, granting it a +4 sacred bonus on saving
+throws to resist charm, compulsion, and fear effects for 1 hour. You can use this ability a number
+of times per day equal to 3 + your Wisdom modifier.
 
-**Replaces:** The touch of law power of the Law domain
-
-**Replacement Domain Spells**
-
-**1st:** remove fear
-
-**5th:** greater command
+**Replacement Domain Spells:** 1st—_[remove fear](ref/spell/remove-fear)_,
+5th—_[greater command](ref/spell/command-greater)_.
 
 ### Slavery Subdomain
 
