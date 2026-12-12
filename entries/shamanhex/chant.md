@@ -13,7 +13,7 @@ page = "36"
 [fields]
 kind = "class_option"
 group = "shaman-hex"
-ability_type = "Ex"
+ability_type = "Su"
 +++
 
 A shaman can chant as a move action. Any creature that is within 30 feet that is under the effects

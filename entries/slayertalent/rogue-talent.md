@@ -39,11 +39,8 @@ group = "slayer-talent"
 [weapon training](ref/talent/weapon-training).
 
 Any talent effects based on rogue level use the slayer's class level. If the rogue talent has a
-prerequisite, the slayer must meet the prerequisite before taking that rogue talent.
+prerequisite, the slayer must fulfill the prerequisite before taking that rogue talent.
 
 If the talent is marked with an asterisk (\*), the talent is considered a Primary Sneak Attack
 Talent (only one Primary Sneak Attack Talent can be applied to an individual attack, and the
 decision must be made before the attack roll is made).
-
-**Special:** This talent can be selected multiple times; each time, it grants the slayer a new rogue
-talent.

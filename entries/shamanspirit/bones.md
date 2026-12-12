@@ -68,8 +68,7 @@ AC for a number of rounds equal to the shaman's level.
 
 **At 16th level,** the bonus increases to +4 and lasts for 1 hour.
 
-**Special:** Once the _bone ward_ ends, the creature cannot be the target of the hex again for 24
-hours.
+**Special:** A creature affected by this hex cannot be affected by it again for 24 hours.
 
 **Deathly Being (Su)**
 
