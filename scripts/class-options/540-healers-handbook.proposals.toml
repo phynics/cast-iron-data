@@ -1,0 +1,119 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/neutralizing-bomb"
+anchor = "neutralizing-bomb"
+print = "When the alchemist creates a bomb, he can choose to give it the potential to end certain ongoing effects instead of dealing damage. Each creature in the splash radius can attempt a new saving throw against any poison afflicting it and any ongoing conditions or ongoing acid, cold, electricity, fire, or sonic damage. (If an effect did not allow a saving throw, this bomb doesn't allow affected creatures to attempt one.) Success counts as one successful save toward ending poison and immediately ends other conditions. Exposed poison in the splash radius is also rendered harmless. A creature with poison abilities that is directly struck by the bomb finds those abilities useless for 1d4 rounds unless it succeeds at a Fortitude saving throw. This discovery doesn't stack with any other that modifies bombs."
+
+[[entry]]
+id = "ref/discovery/purging-mutagen"
+anchor = "purging-mutagen"
+print = "The alchemist's mutagen combines ipecac and other purgative components. A non-alchemist who consumes the mutagen is [nauseated](ref/misc/nauseated) for only 1 round, during which time her body rapidly metabolizes or expels all extant toxins, granting her an immediate second saving throw against each ongoing disease and poison currently affecting her. Each successful save counts as two consecutive successful saving throws for the purpose of curing the affliction. Any failed saving throws do not result in additional damage or other effects. A non-alchemist who consumes a second purging mutagen in a 24-hour period is instead nauseated for 1 hour. When an alchemist drinks the mutagen, he can choose whether or not to also be affected by this discovery in addition to the mutagen's other effects."
+
+[[entry]]
+id = "ref/discovery/remedy-extract"
+anchor = "remedy-extract"
+print = "When the alchemist creates an extract, he can add one nonmagical alchemical remedy (such as an [antitoxin](ref/eq-misc/antitoxin)) to it. When the extract is consumed, both the formula and the alchemical remedy take effect. The extract has a level 1 higher than normal. This discovery cannot be combined with other methods of combining multiple consumed items or extracts into one. An alchemist must be at least 4th level before selecting this discovery."
+
+[[entry]]
+id = "ref/hex/ameliorating"
+anchor = "ameliorating"
+print = "The witch can touch a creature to suppress or protect it from negative conditions. The witch chooses one of the following conditions each time she uses this hex: dazzled, fatigued, shaken, or sickened. If the target is or later becomes afflicted with the chosen condition, that condition is suppressed for a number of minutes equal to the witch's level. Alternatively, the witch can grant her target a +4 circumstance bonus on saving throws against effects that cause any two of the listed conditions (which condition is always the witch's choice) for 24 hours. Once a creature has benefited from this hex, it cannot benefit from the hex again for 24 hours."
+
+[[entry]]
+id = "ref/hex/death-interrupted"
+anchor = "death-interrupted"
+print = "A witch with this grand hex can pluck a dead creature's soul from the River of Souls and store it in her familiar for safekeeping and eventual resurrection. In order to use this ability, the witch must be adjacent to the target dead creature and her own familiar, and the ally's soul must be free and willing to return at the witch's behest. When the witch touches the creature's remains (some small portion of the creature's body must still exist, and it may have been dead for any amount of time), its soul enters the body of the witch's familiar as per _[familiar melding](ref/spell/familiar-melding)_, as if the witch's familiar were the target's familiar. The creature's soul can remain within the witch's familiar for up to 1 hour per class level the witch has. During this time, the witch can telepathically communicate with the creature's soul (though the soul cannot do anything else), and the witch can return the ally to life. Doing so is a standard action that returns the creature's soul to its body, brings it back to life with a number of hit points equal to 5d8 + 1 hit point per the witch's caster level. The witch must be within 300 feet of the creature's body to return it to life. If a creature's soul is in the witch's familiar and this effect expires, or if the witch attempts to return the creature to life but is out of range, the creature remains dead. Once a creature has benefited from this hex, it cannot benefit from it again for 24 hours."
+
+[[entry]]
+id = "ref/hex/major-ameliorating"
+anchor = "major-ameliorating"
+print = "The witch can touch a creature to suppress or protect it from more debilitating negative conditions. Each time she uses this hex, the witch either chooses the blinded or deafened condition, or chooses a type of effect: curse, disease, or poison. If the target is or later becomes afflicted with the chosen condition or effect, that condition or effect is suppressed for a number of minutes equal to the witch's level. Alternatively, for 24 hours the witch can grant her target a +4 circumstance bonus on saving throws against effects that cause any two of the above conditions or effects (witch's choice; she can choose any combination of conditions or effects, as long as she chooses only two total). At 15th level, the witch can choose up to two total conditions or types of effects to suppress or three total conditions or types of effects to grant a circumstance bonus against each time she uses the major ameliorating hex. Once a creature has benefited from this hex, it cannot benefit from it again for 24 hours."
+
+[[entry]]
+id = "ref/hex/regenerative-sinew"
+anchor = "regenerative-sinew"
+print = "The witch can cause the debilitating wounds of a creature she touches to quickly close, helping it heal rapidly. The target either gains [fast healing](ref/umr/fast-healing) 5 for a number of rounds equal to 1/2 the witch's class level or it heals up to 4 points of ability score damage from any two ability scores (witch's choice). At 15th level, in addition to the chosen effect, the target's severed body members, broken bones, and ruined organs grow back, as per _[regenerate](ref/spell/regenerate)_. Once a creature has benefited from this hex, it cannot benefit from it again for 24 hours."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "deities"
+print = "[Milani](ref/faith/milani), [Pharasma](ref/faith/pharasma), [Qi Zhong](ref/faith/qi-zhong), [Sarenrae](ref/faith/sarenrae)."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "class-skills"
+print = "An oracle with the succor mystery adds Handle Animal, Knowledge (nature), and Survival to her list of class skills."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (2nd), _shield of fortification_ (4th), _coordinated effort_ (6th), _greater shield of fortification_ (8th), _stoneskin_ (10th), _greater heroism_ (12th), _expend_ (14th), _greater spellcrash_ (16th), _wall of suppression_ (18th)."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "revelations"
+print = "An oracle with the succor mystery can choose from any of the following revelations."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "combat-healer"
+print = "As per the [battle](ref/mystery/battle) mystery revelation of the same name (_Pathfinder RPG Advanced Player's Guide_ 45)."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "curse-of-dampening"
+print = "You diminish one target within 30 feet as a standard action, making its attacks weaker. Whenever the target would roll to deal damage with an attack or spell, it deals the minimum amount of damage. This curse lasts for 1 round per 2 oracle levels you have (minimum 1). A successful Will saving throw negates this effect. This is a mind-affecting curse effect. You can use this revelation once per day, plus one additional time at 11th level and 15th level. You must be at least 7th level before selecting this revelation."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "enhanced-cures"
+print = "As per the [life](ref/mystery/life) oracle mystery revelation of the same name (_Advanced Player's Guide_ 49)."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "enhanced-inflictions"
+print = "You recognize that harming your enemies is sometimes the only way to help your allies, and so your wrath is particularly fierce. Whenever you cast an inflict spell (a spell with the word \"inflict\" in the name), the maximum amount of damage dealt by the spell is based on your oracle level, not the limit based on the spell. For example, an 11th-level oracle of succor with this revelation can cast _[inflict light wounds](ref/spell/inflict-light-wounds)_ to deal 1d8+11 points of damage instead of the normal 1d8+5 maximum."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "perfect-aid"
+print = "You can effortlessly give aid to your allies, whether that means providing them with help attacking or defending them in the heat of combat. You gain [Bodyguard](ref/feat/bodyguard) as a bonus feat, and whenever you use the [aid another](ref/rule/aid-another-2) action to provide a bonus on attack rolls or to AC to one of your allies, the bonus you provide increases by 1. This bonus increases by 1 at 4th level and every 5 oracle levels thereafter (to a maximum of +5 at 19th level). It doesn't stack with other feats or class features that improve the bonus you provide when using the aid another action. This revelation also counts as the [Combat Expertise](ref/feat/combat-expertise) feat, but only for the purpose of meeting the prerequisites of the [Swift Aid](ref/feat/swift-aid) feat and any feat that lists Swift Aid as a prerequisite."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "pitiful-foe"
+print = "You can temporarily curse one target within 30 feet as a standard action, making it pitiful and ineffective in battle. While this ability is in effect, the target is never considered to be threatening you or your allies, even if it is armed and you or your allies are standing in a square into which it can make a melee attack. If the target rolls a natural 20 on an attack roll or saving throw, the attack or saving throw is not an automatic success (as would be normal) and whether it is successful is instead determined normally. Additionally, the target automatically fails all rolls to confirm critical hits. This curse lasts for 1 round per 2 oracle levels you have (minimum 1). A successful Will saving throw negates this effect. This is a mind-affecting curse effect. You can use this revelation once per day, plus one additional time at 7th and 15th levels."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "shell-of-succor"
+print = '''
+You can surround an ally with bolstering energies that supplement its health and grant it extra vigor. With a touch from you (a standard action), one creature gains a ward of restorative energy, granting it a number of [temporary hit points](ref/rule/temporary-hit-points) equal to your Charisma bonus + 1d6 per 2 oracle levels you have (maximum 10d6). These temporary hit points last 1 minute per oracle level you have.
+
+The target always loses these temporary hit points first, even before other temporary hit points (including those from, for example, the _[purify body](ref/spell/purify-body)_ spell on page 9 or a kineticist's [force ward](ref/kinetic/force-ward) defense wild talent). If an attack deals fewer points of damage than the target has as temporary hit points from shell of succor, it still reduces those temporary hit points but otherwise counts as a miss for the purpose of abilities that trigger on a hit or a miss.
+
+You can use this revelation once per day, plus one additional time at 11th and 19th levels. You must be at least 3rd level before selecting this revelation.'''
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "soul-siphon"
+print = "As per the [bones](ref/mystery/bones) oracle mystery revelation of the same name (_Advanced Player's Guide_ 46)."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "spirit-boost"
+print = "As per the [life](ref/mystery/life) oracle mystery revelation of the same name (_Advanced Player's Guide_ 49)."
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "teamwork-mastery"
+print = '''
+You are an immaculate team player and can distribute your team-based insights to your allies with a touch. This revelation grants you a bonus teamwork feat. You must meet the teamwork feat's prerequisites, if any.
+
+Additionally, you can touch an ally as a standard action to confer upon it the benefits of any one teamwork feat that you have. This effect persists for a number of rounds equal to 1/2 your oracle level (minimum 1). You can confer the benefits of a teamwork feat you have a number of times per day equal to 3 + your Charisma modifier.'''
+
+[[entry]]
+id = "ref/mystery/succor"
+anchor = "sec-final-revelation"
+print = "You become a beacon of aid and assistance to your allies and those you deem worthy of receiving your succoring magical benefits. You can apply any one of the following metamagic feats to any spell you cast that targets one or more of your allies without increasing the level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. You do not need to have these feats to use this ability, and you can use this ability any number of times per day on any spell that can be affected by the listed metamagic feats."
