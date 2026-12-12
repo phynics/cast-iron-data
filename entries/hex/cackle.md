@@ -2,13 +2,25 @@
 id = "ref/hex/cackle"
 kind = "class_option"
 title = "Cackle"
-source_ids = ["advanced-players-guide"]
+source_ids = ["advanced-players-guide", "magical-marketplace", "monster-summoners-handbook", "heroes-of-the-high-court", "people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cackle", path = "json/class_ability_hexes.json" },
 ]
 [[sources]]
 publication = "advanced-players-guide"
 page = "66"
+[[sources]]
+publication = "magical-marketplace"
+page = "28"
+[[sources]]
+publication = "monster-summoners-handbook"
+page = "9"
+[[sources]]
+publication = "heroes-of-the-high-court"
+page = "9"
+[[sources]]
+publication = "people-of-the-wastes"
+page = "21"
 
 [fields]
 kind = "class_option"

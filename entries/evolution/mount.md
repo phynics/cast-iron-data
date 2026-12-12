@@ -2,13 +2,16 @@
 id = "ref/evolution/mount"
 kind = "class_option"
 title = "Mount"
-source_ids = ["advanced-players-guide"]
+source_ids = ["advanced-players-guide", "ultimate-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mount", path = "json/class_ability_evolutions.json" },
 ]
 [[sources]]
 publication = "advanced-players-guide"
 page = "60"
+[[sources]]
+publication = "ultimate-magic"
+page = "74"
 
 [fields]
 kind = "class_option"
