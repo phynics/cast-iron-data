@@ -90,28 +90,6 @@ fp.IMPORT_HEAD_FIXES[("ref/kipower/improvised-weapon-proficiency", "Improvised W
 # The PDF text layer interleaves these paragraphs with the adjacent psychic tables on pp. 61–63.
 # These print-checked transcriptions keep the table out of the single-power text.
 PRINT_TEXT_OVERRIDES = {
-    # Chronicle of Legends p. 6's two-column text layer interleaves the familiar list with the
-    # following Slayer Advanced Talents heading. This page-reviewed transcript keeps that heading
-    # out of Spiritual Companion and preserves the four printed familiar choices.
-    ("chronicle-of-legends", "ref/ninjatrick/spiritual-companion"): (
-        "While ninjas are accustomed to solitude, some form pacts with magical beings to seek aid and advice. "
-        "A ninja with this trick gains an [improved familiar](ref/feat/improved-familiar), treating her ninja level as her wizard level. "
-        "The ninja can select any of the following as her familiar: [calligraphy wyrm](ref/monster/calligraphy-wyrm), "
-        "[pipefox](ref/monster/pipefox), [shikigami kami](ref/monster/kami-shikigami), or [spirit oni](ref/monster/oni-spirit-oni). "
-        "The ninja must have an alignment compatible with the chosen familiar."
-    ),
-    ("chronicle-of-legends", "ref/slayertalent/swallow-reversal"): (
-        "This technique, a creation of a legendary Minkaian duelist, mimics the movement of a bird in flight to pierce an opponent's defenses. "
-        "As an attack action, the slayer can make a single melee attack against his studied target at his highest base attack bonus. "
-        "When attempting a swallow reversal, the slayer rolls two attack rolls and uses the highest result. "
-        "If the attack is a critical threat, the slayer attempts to confirm the critical hit as normal. "
-        "The slayer can use swallow reversal at will, but it can only be used against a given target once per day."
-    ),
-    ("chronicle-of-legends", "ref/soctalent/morphic-mask"): (
-        "The vigilante's physical form in his vigilante identity can differ significantly from that of his social identity, within the norms for his race—this can include changes to the vigilante's proportions, coloration, gender characteristics, and other physical characteristics. "
-        "This increases the vigilante's bonus from seamless guise by 2 for every significant change, as per the [Disguise](ref/skill/disguise) skill. "
-        "The vigilante always assumes the same form when using this ability. A vigilante with multiple natural forms, such as a [kitsune](ref/race/kitsune), can alter each of his forms using this talent."
-    ),
     ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): (
         "The ninja chooses one [imperial dragon](ref/family/dragon-imperial) type (forest, sea, sky, sovereign, or underworld) "
         "when she gains this trick, and the choice can't be changed. She can use supplies similar to those used for ninja "
@@ -1623,6 +1601,17 @@ def source_pages(pg: str) -> list[int]:
     return out
 
 
+def chronicle_group_boundary(entry_id: str, text: str) -> str:
+    """End the affected Chronicle p. 6–7 spans at their next printed group heading."""
+    boundaries = {
+        "ref/ninjatrick/spiritual-companion": "Slayer Advanced Talents The following advanced talents are available for slayers.",
+        "ref/slayertalent/swallow-reversal": "Vigilante Social Talents The following social talents are available for vigilantes.",
+        "ref/soctalent/morphic-mask": "Vigilante Talents The following talents are available for vigilantes.",
+    }
+    boundary = boundaries.get(entry_id)
+    return text.split(boundary, 1)[0].strip() if boundary else text
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
@@ -1775,6 +1764,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if page_found:
             common["page"] = str(page)
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
+        if book == "chronicle-of-legends":
+            printed = chronicle_group_boundary(e.id, printed)
+            if e.id == "ref/ninjatrick/spiritual-companion":
+                printed = printed.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
         uw_key_mark = False
         if book == "ultimate-wilderness":
             printed, split_tag = strip_ultimate_wilderness_head_fragment(e.id, printed)
@@ -1838,15 +1831,13 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
         raw_region = raw_text.get(fp.namekey(fp.head_text(r["head"])), "") if (not unanchored and r.get("head")) else ""
-        if (book, e.id) in PRINT_TEXT_OVERRIDES:
-            # The printed-page transcript above is the reviewed source when the PDF layer mixes
-            # two columns; audit that complete transcript against the entry without adjacent heads.
-            raw_region = printed
+        if book == "chronicle-of-legends":
+            raw_region = chronicle_group_boundary(e.id, raw_region)
+            if e.id == "ref/ninjatrick/spiritual-companion":
+                raw_region = raw_region.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             raw_region = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
-        # This transcript is the reviewed print source for an interleaved two-column text layer.
-        # The proposal is checked against the written entry by --check after conversion.
-        lost_s = [] if (book, e.id) in PRINT_TEXT_OVERRIDES and book == "chronicle-of-legends" else print_lost(raw_region, printed)
+        lost_s = print_lost(raw_region, printed)
         if lost_s:
             notes.append(f"print sentences that the written text lacks ({len(lost_s)}): " + " | ".join(x[:60] for x in lost_s[:2]))
             status = "hold"
@@ -2061,16 +2052,6 @@ def run_audit(args) -> int:
         page = first_page(e.page)
         if e.id not in written or page is None:
             continue
-        if (book, e.id) in PRINT_TEXT_OVERRIDES:
-            n += 1
-            printed = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", PRINT_TEXT_OVERRIDES[(book, e.id)])
-            lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
-            if lost:
-                held += 1
-                print(f"{e.id} ({book} p. {e.page}), reviewed page transcription: {len(lost)} printed sentences that the entry lacks")
-                for sentence in lost[:4]:
-                    print("    " + sentence[:240])
-            continue
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             n += 1
             printed = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
@@ -2120,6 +2101,10 @@ def run_audit(args) -> int:
             continue
         for pf in mine:
             printed = " ".join("".join(x[0] for x in para) for para in pf.paras)
+            if book == "chronicle-of-legends":
+                printed = chronicle_group_boundary(e.id, printed)
+                if e.id == "ref/ninjatrick/spiritual-companion":
+                    printed = printed.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
             printed = sentence_audit.printed_region_text(book, e.id, printed)
             if book == "core-rulebook":
                 printed = clean_core_rulebook_print(e.id, printed)
@@ -3114,6 +3099,17 @@ def self_test() -> int:
             ok += 1
         else:
             bad.append(f"{what}: {a!r} != {b!r}")
+
+    for entry_id, heading, adjacent in (
+        ("ref/ninjatrick/spiritual-companion", "Slayer Advanced Talents The following advanced talents are available for slayers.", "Armored Marauder"),
+        ("ref/slayertalent/swallow-reversal", "Vigilante Social Talents The following social talents are available for vigilantes.", "Always Prepared"),
+        ("ref/soctalent/morphic-mask", "Vigilante Talents The following talents are available for vigilantes.", "Leap and Bound"),
+    ):
+        span = f"Printed rule text. {heading} {adjacent} remains available to its own entry."
+        clipped = chronicle_group_boundary(entry_id, span)
+        eq(clipped, "Printed rule text.", f"{entry_id} ends before the next group and retains adjacent prose for its own entry")
+        eq(chronicle_group_boundary("ref/vigtalent/adjacent-entry", span), span,
+           f"a neighboring entry keeps its complete Chronicle prose after {entry_id}")
 
     graceful_blocks = [
         fp.Para("title", [("Graceful Athlete", False, False)], 6, 1),
