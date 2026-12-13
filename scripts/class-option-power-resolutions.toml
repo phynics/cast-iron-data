@@ -7704,39 +7704,6 @@ shadow.
 '''
 
 [[resolution]]
-id = "ref/mystery/succor"
-name = "Enhanced Cures (Su)"
-occurrence = 1
-span_sha256 = "f91cadc7850a09dd92687fb625968deea260fe2a74d477ec470d4637e951ac24"
-print = "Healer's Handbook p. 21"
-replacement = '''
-**Enhanced Cures (Su)**
-
-**Flavor:** As per the [life](ref/mystery/life) oracle mystery revelation of the same name.
-
-**Ability:** Whenever you cast a _cure_ spell, the maximum number of hit points healed is based on
-your oracle level, not the limit based on the spell. For example, an 11th-level oracle with this
-revelation may cast [cure light wounds](ref/spell/cure-light-wounds) to heal 1d8+11 hit points
-instead of the normal 1d8+5 maximum.
-'''
-
-[[resolution]]
-id = "ref/mystery/succor"
-name = "Spirit Boost (Su)"
-occurrence = 1
-span_sha256 = "b15e7c79eb7b0f21867a32fb52b7cfbef9e2f0ee579e26c16038d8dd9c869d1e"
-print = "Healer's Handbook p. 21"
-replacement = '''
-**Spirit Boost (Su)**
-
-**Flavor:** As per the [life](ref/mystery/life) oracle mystery revelation of the same name.
-
-**Ability:** Whenever your healing spells heal a target up to its maximum hit points, any excess
-points persist for 1 round per level as [temporary hit points](ref/rule/temporary-hit-points) (up to
-a maximum number of temporary hit points equal to your oracle level).
-'''
-
-[[resolution]]
 id = "ref/order/order-of-vengeance"
 name = "Retribution (Ex)"
 occurrence = 1

@@ -31,8 +31,9 @@ features = [
 Deities: [Milani](ref/faith/milani), [Pharasma](ref/faith/pharasma), [Qi Zhong](ref/faith/qi-zhong),
 [Sarenrae](ref/faith/sarenrae).
 
-**Class Skills:** An oracle with the succor mystery adds Handle Animal, Knowledge (nature), and
-Survival to her list of class skills.
+**Class Skills:** An oracle with the succor mystery adds [Handle Animal](ref/skill/handle-animal),
+[Knowledge (nature)](ref/skill/knowledge-nature), and [Survival](ref/skill/survival) to her list of
+class skills.
 
 **Bonus Spells:** _Ray of enfeeblement_ (2nd), _shield of fortification_ (4th), _coordinated effort_
 (6th), _greater shield of fortification_ (8th), _stoneskin_ (10th), _greater heroism_ (12th),
@@ -129,9 +130,9 @@ touch. This revelation grants you a bonus teamwork feat. You must meet the teamw
 prerequisites, if any.
 
 Additionally, you can touch an ally as a standard action to confer upon it the benefits of any one
-teamwork feat that you have. This effect persists for a number of rounds equal to 1/2 your oracle
-level (minimum 1). You can confer the benefits of a teamwork feat you have a number of times per day
-equal to 3 + your Charisma modifier.
+teamwork feat that you have. This effect persists for a number of rounds equal to
+[1/2](ref/misc/fractions-and-rounding) your oracle level (minimum 1). You can confer the benefits of
+a teamwork feat you have a number of times per day equal to 3 + your Charisma modifier.
 
 ## Final Revelation {#sec-final-revelation}
 
