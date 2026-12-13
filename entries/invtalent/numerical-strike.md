@@ -16,6 +16,10 @@ group = "investigator-talent"
 ability_type = "Ex"
 +++
 
+A talent marked with an asterisk (\*) adds effects to an investigator’s studied combat or studied
+strike class feature. Only one of these talents can be applied to an individual attack, but the
+choice can be made when the damage is dealt.
+
 Once per day when the investigator has confirmed a critical hit with a studied strike, he can deal
 average damage instead of rolling damage as normal. This includes the damage dealt by the successful
 attack as well as the additional damage from the studied strike. He can expend a use of inspiration

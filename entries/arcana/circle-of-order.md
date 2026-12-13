@@ -13,15 +13,13 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Su"
 +++
 
-**Circle of Order (Su)**
-
-**Swift:** The magus can spend 1 point from his arcane pool to fortify his defenses against chaotic
-attacks. This grants him a dodge bonus to his AC equal to [half](ref/misc/fractions-and-rounding)
-his magus level against chaotic-aligned attacks and effects and outsiders with the chaotic subtype
-until the beginning of his next turn. (For example, the magus would gain the dodge bonus against
-attacks from an [anarchic](ref/magic-enh/anarchic) weapon or a
-[glabrezu's](ref/monster/demon-glabrezu) pincers.)
-
-**Prereq:** 9th-level magus
+As a swift action, the magus can spend 1 point from his arcane pool to fortify his defenses against
+chaotic attacks. This grants him a dodge bonus to his AC equal to
+[half](ref/misc/fractions-and-rounding) his magus level (maximum +10 at 20th level) against
+chaotic-aligned attacks and effects and outsiders with the chaotic subtype until the beginning of
+his next turn. (For example, the magus would gain the dodge bonus against attacks from an
+_[anarchic](ref/magic-enh/anarchic)_ weapon or a [glabrezu's](ref/monster/demon-glabrezu) pincers.)
+The magus must be at least 9th level to select this arcana.

@@ -292,12 +292,35 @@ anchor = "kalistocrat-spells"
 print = "The Prophets of Kalistrade often use the following spells. FASTIDIOUSNESS School abjuration; Level bard 1, cleric 1, mesmerist 1, occultist 1, paladin 1, psychic 1, sorcerer/wizard 1 Casting Time 1 standard action Components V, S Range personal Target you Duration 24 hours While protected by _fastidiousness_, your person and your equipment stay clean and dry. Dust and moisture slough off immediately; even when you are completely soiled, your appearance reverts to a pristine state over the course of 1 minute. While this spell offers no protection against most attacks, staying constantly sanitary grants you a +2 circumstance bonus on Fortitude saving throws against inhaled and ingested diseases.\n\nMembers of the Prophet of Kalistrade prestige class (_Paths of Prestige_ 42) can cast this spell, even though it is not a divination or enchantment. HALLUCINATORY DECOR School illusion (glamer); Level bard 3, mesmerist 3, psychic 3, sorcerer/wizard 3, witch 3 Casting Time 1 minute Components V, S Range medium (100 ft. + 10 ft./level) Area one 10-ft. cube/level (S) Duration 1 hour/level (D) Saving Throw Will disbelief (if interacted with); Spell Resistance no You transform the decor of a courtyard, structure, or other edifice to meet your highest standards and personal tastes. Objects and architectural elements remain in the same configuration—a chair remains a chair—but can look, sound, and smell like a different physical material and artistic style. You cannot change the appearance of natural terrain, but landscaped areas such as a garden or orchard can be affected. This spell functions in all other ways as _hallucinatory terrain._\n\nMembers of the Prophet of Kalistrade prestige class (_Paths of Prestige_ 42) can cast this spell, even though it is not a divination or enchantment. UNFLAPPABLE MIEN School evocation \\[force\\]; Level bard 3, mesmerist 3, occultist 3, psychic 3, sorcerer/wizard 3 Casting Time 1 standard action Components V, S, F (a diamond clasp, brooch, or pin worth at least 100 gp) Range personal Target you Duration 10 minutes/level or until discharged; see text When a creature attempts to touch you with an attack (such as a touch attack, an unarmed strike, an attack with a natural weapon, or a grapple), it feels a field of force blocking its way. It can choose to abandon the attempt, losing its action, or to push through the ward. If it pushes through, you can trigger a wave of force against that creature. This discharges the spell, deals 1d4 points of force damage per caster level (maximum 10d4), and pushes the creature back 5 feet. If the creature cannot be pushed back 5 feet (if a solid surface is directly behind it, for example), it takes 2d4 additional points of force damage. A successful Fortitude saving throw halves the total amount of force damage the creature takes.\n\nMembers of the Prophet of Kalistrade prestige class (_Paths of Prestige_ 42) can cast this spell, even though it is not a divination or enchantment."
 
 [[entry]]
+id = "ref/exploit/armored-mask"
+anchor = "armored-mask"
+print = "By expending 1 point from her arcane reservoir as a standard action, the arcanist grants herself an effective illusion of armor. She gains the benefits of _[mage armor](ref/spell/mage-armor)_ with a caster level that's equal to her arcanist level and appears to be wearing light or medium armor of whatever design she chooses when activating this ability. At any time while this effect is active, she can expend 1 additional point from her arcane reservoir as an immediate action to also gain the benefits of _[shield of faith](ref/spell/shield-of-faith)_ with a caster level equal to her arcanist level."
+
+[[entry]]
+id = "ref/exploit/aspect-of-innocence"
+anchor = "aspect-of-innocence"
+print = "An arcanist can expend 1 point from her arcane reservoir as an immediate action to gain the benefits of _[innocence](ref/spell/innocence)_, with a caster level equal to her arcanist level."
+
+[[entry]]
+id = "ref/exploit/charmer"
+anchor = "charmer"
+print = "An arcanist can expend 1 point from her arcane reservoir as a standard action to gain the benefits of _[glibness](ref/spell/glibness),_ with a caster level equal to her arcanist level. The arcanist must have the [aspect of innocence](ref/exploit/aspect-of-innocence) exploit (see above) to take this exploit."
+
+[[entry]]
 id = "ref/exploit/convert-wand"
 anchor = "convert-wand"
 print = '''
 An arcanist can spend 1 point from her arcane reservoir as a full-round action to convert one wand that is in her possession into a wand of a cure spell with the same spell level and caster level (a cure spell is any spell with "cure" in its name). For example, she could convert a _[wand of stone shape](ref/spell/stone-shape)_ into a _[wand of cure serious wounds](ref/spell/cure-serious-wounds)_. This alteration lasts for 1 minute, after which the wand reverts to its original function.
 
 Charges expended while the wand was altered are still expended when it reverts.'''
+
+[[entry]]
+id = "ref/exploit/mending-flesh"
+anchor = "mending-flesh"
+print = '''
+The arcanist can expend 1 point from her arcane reservoir as a standard action and touch a target to grant superficial healing. This stops any [bleed](ref/rule/bleed) effects the target is suffering and grants a number of [temporary hit points](ref/rule/temporary-hit-points) equal to 1d8 + the arcanist's Charisma modifier, lasting for a number of hours equal to the arcanist's level.
+
+At 6th level, the number of hit points granted increases to 2d8 + the arcanist's Charisma modifier. A creature can benefit from mending flesh only once per day.'''
 
 [[entry]]
 id = "ref/invtalent/greater-numerical-alchemy"
@@ -307,7 +330,12 @@ print = "The investigator can calculate his movements and account for his reacti
 [[entry]]
 id = "ref/invtalent/greater-numerical-strike"
 anchor = "greater-numerical-strike"
-print = "Once per day, when the investigator has confirmed a critical hit with a studied strike, he can deal the strike's maximum damage instead of rolling damage as normal. This includes the damage dealt by the successful attack as well as the additional damage from the studied strike. He can expend a use of inspiration to use this ability a second time per day. Using this ability doesn't require an action. The investigator must have the [numerical strike](ref/invtalent/numerical-strike) talent and be at least 13th level to select this talent."
+print = "A talent marked with an asterisk (\\*) adds effects to an investigator’s studied combat or studied strike class feature. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nOnce per day, when the investigator has confirmed a critical hit with a studied strike, he can deal the strike's maximum damage instead of rolling damage as normal. This includes the damage dealt by the successful attack as well as the additional damage from the studied strike. He can expend a use of inspiration to use this ability a second time per day. Using this ability doesn't require an action. The investigator must have the [numerical strike](ref/invtalent/numerical-strike) talent and be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/invtalent/masterful-numerical-strike"
+anchor = "masterful-numerical-strike"
+print = "A talent marked with an asterisk (\\*) adds effects to an investigator’s studied combat or studied strike class feature. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nThe investigator can use both [numerical strike](ref/invtalent/numerical-strike) and [greater numerical strike](ref/invtalent/greater-numerical-strike) three times per day. The investigator doesn't need to expend uses of inspiration to use either ability, but he can never use either more than three times per day each. The investigator must have the [numerical strike](ref/invtalent/numerical-strike) and [greater numerical strike](ref/invtalent/greater-numerical-strike) talents and be at least 17th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/numerical-alchemy"
@@ -317,7 +345,7 @@ print = "The investigator's skill with mental mathematics allows him to know exa
 [[entry]]
 id = "ref/invtalent/numerical-strike"
 anchor = "numerical-strike"
-print = "Once per day when the investigator has confirmed a critical hit with a studied strike, he can deal average damage instead of rolling damage as normal. This includes the damage dealt by the successful attack as well as the additional damage from the studied strike. He can expend a use of inspiration to use this ability a second time per day. Using this ability doesn't require an action. The investigator must be at least 5th level to select this talent."
+print = "A talent marked with an asterisk (\\*) adds effects to an investigator’s studied combat or studied strike class feature. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nOnce per day when the investigator has confirmed a critical hit with a studied strike, he can deal average damage instead of rolling damage as normal. This includes the damage dealt by the successful attack as well as the additional damage from the studied strike. He can expend a use of inspiration to use this ability a second time per day. Using this ability doesn't require an action. The investigator must be at least 5th level to select this talent."
 
 [[entry]]
 id = "ref/order/order-of-the-monument"
