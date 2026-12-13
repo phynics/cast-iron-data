@@ -13,11 +13,9 @@ page = "31"
 [fields]
 kind = "class_option"
 group = "ki-power"
+ability_type = "Su"
 +++
 
-**Freedom of Movement (Su)**
-
-**Swift:** A monk with this ability can spend 1 ki point to gain the effects of
-[freedom of movement](ref/spell/freedom-of-movement) for 1 round.
-
-**Prereq:** 8th-level monk
+A monk with this ability can spend 1 ki point as a swift action to gain the effects of
+_[freedom of movement](ref/spell/freedom-of-movement)_ for 1 round. The monk must be at least 8th
+level before selecting this ki power.

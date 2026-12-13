@@ -235,6 +235,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         page_numbers = [int(n) for n in re.findall(r"\d+", row["page"])]
         if entry is None or not page_numbers:
             continue
+        if book == "blood-of-the-beast" and entry.id in options.GRACEFUL_ATHLETE_CLASS_OPTIONS:
+            texts[(entry.id, row["anchor"])] = (options.graceful_athlete_special(source), "Graceful Athlete")
+            continue
         if (book, entry.id) == ("elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance"):
             # Elemental Imbalance’s heading wraps across two lines in the right column, so
             # the generic title splitter cannot bind that page region to this permanent entry.

@@ -13,12 +13,10 @@ page = "30"
 [fields]
 kind = "class_option"
 group = "ki-power"
+ability_type = "Ex, Su"
 +++
 
-**Branch Runner (Ex, Su)**
-
-**Passive:** A monk with this ability adds half the base speed bonus from his _fast movement_
-ability to his racial climb speed. In addition, when he uses the _sudden speed_ ki power, he adds
-the base speed bonus from that ki power to his racial climb speed for 1 round.
-
-**Prereq:** [Sudden speed](ref/kipower/sudden-speed)
+A monk with this ability adds half the base speed bonus from his fast movement ability to his racial
+climb speed. In addition, when he uses the [sudden speed](ref/kipower/sudden-speed) ki power, he
+adds the base speed bonus from that ki power to his racial climb speed for 1 round. The monk must
+have the [sudden speed](ref/kipower/sudden-speed) ki power before selecting branch runner.
