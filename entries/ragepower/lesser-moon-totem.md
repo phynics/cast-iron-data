@@ -13,10 +13,9 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Lesser Moon Totem (Su)**
-
-**Ability:** While _raging,_ the barbarian gains [darkvision](ref/rule/darkvision) with a range of
-30 feet. If the barbarian already has darkvision, the range of her darkvision increases by 30 feet
-while she is _raging._
+While raging, the barbarian gains [darkvision](ref/rule/darkvision) with a range of 30 feet. If the
+barbarian already has darkvision, the range of her darkvision increases by 30 feet while she is
+raging.

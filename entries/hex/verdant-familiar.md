@@ -13,9 +13,8 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Ex"
 +++
 
-**Verdant Familiar (Ex)**
-
-**Ability:** The witch's familiar's creature type changes to plant, gaining all respective
+The witch's familiar's creature type changes to plant, gaining all respective
 [plant traits](ref/type/plant).

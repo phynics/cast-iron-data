@@ -13,9 +13,8 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Lesser Spire Totem (Su)**
-
-**Passive:** While _raging,_ the barbarian gains a +1 morale bonus on attacks against any creature
-that has targeted one of her allies with an attack or a harmful spell within the last round.
+While raging, the barbarian gains a +1 morale bonus on attacks against any creature that has
+targeted one of her allies with an attack or a harmful spell within the last round.
