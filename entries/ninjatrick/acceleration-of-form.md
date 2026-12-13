@@ -13,9 +13,9 @@ page = "6"
 [fields]
 kind = "class_option"
 group = "ninja-trick"
+ability_type = "Su"
 +++
 
-**Acceleration of Form (Su)**
-
-**Standard:** A ninja with this trick can spend 1 ki point to gain the benefits of
-[displacement](ref/spell/displacement) and [haste](ref/spell/haste) for 1 round per 2 ninja levels.
+A ninja with this trick can spend 1 ki point as a standard action to gain the benefits of
+_[displacement](ref/spell/displacement)_ and _[haste](ref/spell/haste)_ for 1 round per 2 ninja
+levels.

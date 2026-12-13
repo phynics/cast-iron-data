@@ -1,0 +1,803 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/ninjatrick/acceleration-of-form"
+anchor = "acceleration-of-form"
+print = "A ninja with this trick can spend 1 ki point as a standard action to gain the benefits of _[displacement](ref/spell/displacement)_ and _[haste](ref/spell/haste)_ for 1 round per 2 ninja levels."
+
+[[entry]]
+id = "ref/ninjatrick/all-the-stars-in-the-sky"
+anchor = "all-the-stars-in-the-sky"
+print = "Certain master ninjas possess a seemingly limitless supply of their trusted weapons. Whenever a ninja with this trick buys a set of 50 identical magic [shuriken](ref/eq-weapon/shuriken), she thereafter replenishes them at no cost and never runs out. This stock of magical shuriken can be upgraded as though it were a normal magic weapon, and shuriken upgraded this way likewise never run out."
+
+[[entry]]
+id = "ref/ninjatrick/false-face"
+anchor = "false-face"
+print = "Like [oni](ref/family/oni) who take mortal shapes to infiltrate society, some ninjas can mold their flesh to pass unsuspected. A ninja with this trick gains the [change shape](ref/umr/change-shape) (any Small or Medium humanoid, _[alter self](ref/spell/alter-self)_) universal monster rule as long as she has at least 1 ki point."
+
+[[entry]]
+id = "ref/ninjatrick/fractured-mirror"
+anchor = "fractured-mirror"
+print = "By sending phantom selves across the battlefield, one may fight as many. When a ninja with this trick uses the [shadow clone](ref/ninjatrick/shadow-clone) ninja trick, she gains an additional clone for every 3 ninja levels she has, to a maximum of eight clones. In addition, while she has shadow clones deployed, the ninja can cause any number of her clones to split from herself as part of a move action. The shadow clones move up to the ninja's speed at her will each time she uses a move action to move. Shadow clones separated in this way are not considered part of the shadow clone trick until they return to the ninja's square, though they can still be destroyed while separated. Shadow clones separated from the ninja have an AC equal to the ninja's AC - 5 and cannot take any actions, though they can provide [flanking](ref/rule/flanking). Shadow clones do not occupy any space and a creature can freely enter a shadow clone's square. The ninja must have the [shadow clone](ref/ninjatrick/shadow-clone) ninja trick to select this trick."
+
+[[entry]]
+id = "ref/ninjatrick/kami-warden"
+anchor = "kami-warden"
+print = "Ninjas can act as bodyguards as well as assassins or spies; some mystically emulate the relationship between [kami](ref/family/kami) and their wards when protecting their charges. A ninja with this trick gains [Bodyguard](ref/feat/bodyguard) and [In Harm's Way](ref/feat/in-harms-way) as bonus feats, ignoring their prerequisites. When using In Harm's Way to intercept an attack, the ninja can spend 1 ki point to gains DR 10/cold iron and resistance 10 to acid, electricity, and fire for that attack."
+
+[[entry]]
+id = "ref/ninjatrick/spiritual-companion"
+anchor = "spiritual-companion"
+print = "While ninjas are accustomed to solitude, some form pacts with magical beings to seek aid and advice. A ninja with this trick gains an [improved familiar](ref/feat/improved-familiar), treating her ninja level as her wizard level. The ninja can select any of the following as her familiar: [calligraphy wyrm](ref/monster/calligraphy-wyrm), [pipefox](ref/monster/pipefox), [shikigami kami](ref/monster/kami-shikigami), or [spirit oni](ref/monster/oni-spirit-oni). The ninja must have an alignment compatible with the chosen familiar. Slayer Advanced Talents The following advanced talents are available for slayers."
+
+[[entry]]
+id = "ref/slayertalent/armored-marauder"
+anchor = "armored-marauder"
+print = "Some elite slayers exchange leather and chain for plate when stalking prey. A slayer with this talent gains proficiency with heavy armor. In addition, the armor check penalty of any heavy armor the slayer wears is reduced by 1 for every 6 class levels he has."
+
+[[entry]]
+id = "ref/slayertalent/armored-swiftness"
+anchor = "armored-swiftness"
+print = "In time, the heaviest armor can become like a second skin. A slayer with this talent can move at full speed in heavy armor. In addition, the maximum Dexterity bonus of heavy armor the slayer wears increases by 1 for every 6 class levels he has. A slayer must have the [armored marauder](ref/slayertalent/armored-marauder) slayer talent to select this talent."
+
+[[entry]]
+id = "ref/slayertalent/marksmans-shot"
+anchor = "marksman-s-shot"
+print = "Those who seek to slay with a single shot must have keen eyes and perfect poise. As an attack action, the slayer makes a single ranged attack at his highest attack bonus with a ranged weapon he wields. The target of the attack must be the slayer's studied target. On a successful hit, the slayer doubles the number of sneak attack dice applied to the attack; if the attack was not a sneak attack, this benefit does not apply."
+
+[[entry]]
+id = "ref/slayertalent/reaping-stalker"
+anchor = "reaping-stalker"
+print = "Some slayers prefer weapons with grim symbolism of lives cut short and can wield such weapons with unparalleled lethality. A slayer with this talent treats any [sickle](ref/eq-weapon/sickle) or [scythe](ref/eq-weapon/scythe) he wields as though it were one size larger for the purpose of determining its damage dice. In addition, the slayer increases the critical threat range of any sickle or scythe he wields by 1; this does not stack with other effects that alter a weapon's threat range."
+
+[[entry]]
+id = "ref/slayertalent/swallow-reversal"
+anchor = "swallow-reversal"
+print = "This technique, a creation of a legendary Minkaian duelist, mimics the movement of a bird in flight to pierce an opponent's defenses. As an attack action, the slayer can make a single melee attack against his studied target at his highest base attack bonus. When attempting a swallow reversal, the slayer rolls two attack rolls and uses the highest result. If the attack is a critical threat, the slayer attempts to confirm the critical hit as normal. The slayer can use swallow reversal at will, but it can only be used against a given target once per day. Vigilante Social Talents The following social talents are available for vigilantes."
+
+[[entry]]
+id = "ref/soctalent/always-prepared"
+anchor = "always-prepared"
+print = "The vigilante can set aside resources to plan for future contingencies. The vigilante gains the [Brilliant Planner](ref/feat/brilliant-planner) feat except he can spend up to 100 gp per character level for his brilliant plan fund and only requires 1 minute to enact his brilliant plan. In addition, while in a settlement for at least 1 week, he can spend 24 hours and up to 500 gp per character level to create a stash somewhere within the settlement. Once per day, the vigilante can take 1 hour to retrieve a stash, retrieving any number of items that would have been available in a settlement he visited at the time of making the stash, regardless of the weight of the items. Once he retrieves a stash in this way, he subtracts the price of the items from the stash's value and the stash is exhausted and lost, regardless if he used the full value of the stash. The vigilante can maintain any number of stashes, but a stash is lost if he does not spend 1 hour to maintain the stash at least once per month. A vigilante's stash is well-hidden and only the vigilante knows the location of a stash he creates."
+
+[[entry]]
+id = "ref/soctalent/morphic-mask"
+anchor = "morphic-mask"
+print = "The vigilante's physical form in his vigilante identity can differ significantly from that of his social identity, within the norms for his race—this can include changes to the vigilante's proportions, coloration, gender characteristics, and other physical characteristics. This increases the vigilante's bonus from seamless guise by 2 for every significant change, as per the [Disguise](ref/skill/disguise) skill. The vigilante always assumes the same form when using this ability. A vigilante with multiple natural forms, such as a [kitsune](ref/race/kitsune), can alter each of his forms using this talent. Vigilante Talents The following talents are available for vigilantes."
+
+[[entry]]
+id = "ref/vigtalent/leap-and-bound"
+anchor = "leap-and-bound"
+print = "A vigilante with this talent adds his Strength bonus on [Acrobatics](ref/skill/acrobatics) checks in addition to his Dexterity modifier. He is always treated as having a running start when jumping, and his high jumps are treated as long jumps when determining the DC. When the vigilante jumps, he does not fall until the end of his turn, allowing him to attack or perform other actions in midair. If the vigilante grapples a creature capable of bearing his weight, he does not fall, instead remaining adjacent to the creature as it moves. A vigilante must be at least 10th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/malleable-flesh"
+anchor = "malleable-flesh"
+print = "Whether through mutation or alchemy, some vigilantes have flesh that is as moldable as clay and as fluid as ink. A vigilante with this talent gains the [shapechanger](ref/subtype/shapechanger) subtype and the [compression](ref/umr/compression) universal monster rule. In addition, the vigilante can alter his appearance as _[disguise self](ref/spell/disguise-self)_, except that the changes are physical rather than illusory. However, aspects of the vigilante's aesthetic persist in all forms, halving the bonus on Disguise checks gained from this effect and from seamless guise. At 12th level, the vigilante can pass through narrow openings, even mere cracks, along with any item he wears or carries (to a maximum of his light load)."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "opening"
+print = "the triggering attack, and she can make a single melee attack with a slashing or piercing weapon against the creature that attacked her; if this melee attack hits, it is considered to be a critical threat. This deed replaces the dead shot deed and one other 7th-level deed."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "lethal-patience"
+print = "While wild flurries of bullets are certainly effective at felling foes, veteran gunslingers appreciate the value of lining up the perfect shot. At 15th level, the gunslinger can spend 1 grit point to line up a shot against a target as a full-round action. On her next turn, she can make an attack against the target as a standard action, and if the attack hits, the attack is treated as a critical threat. This deed replaces the slinger's luck deed and one other 15th-level deed. Swashbuckler Renowned Deeds The following renowned deeds are available for swashbucklers."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "vengeful-heart"
+print = "Some swashbucklers are driven by vengeance above all else. At 1st level, the swashbuckler gains the samurai's resolve class feature, treating her swashbuckler level as her samurai level. Whenever the swashbuckler spends a use of resolve, she must also spend a point of panache or a use of charmed life, or the use of resolve has no effect. This deed replaces the derring-do deed and one other 1st-level deed."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "hilt-hammer"
+print = "Precise strikes with a slender blade do little to hinder amorphous or incorporeal creatures; when encountering such threats, some swashbucklers abandon precision in favor of brutish strikes. At 3rd level, the swashbuckler can activate this deed before rolling the attack roll when making an attack that would benefit from precise strike. An attack altered this way deals only half the normal damage from precise strike, but this damage is not treated as precision damage. This deed alters (but does not replace) the precise strike deed and replaces one other 3rd-level deed."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "dodging-dance"
+print = "The swashbuckler moves around her opponents' attacks to open them up for strikes. At 7th level, a swashbuckler can spend 1 panache point to move up to half her speed as a move action. If a creature makes an attack of opportunity against her due to this movement, she can attempt an Acrobatics check with a DC equal to the attacking creature's CMD. If she succeeds, the attack of opportunity misses, and the swashbuckler can make an attack of opportunity against the attacking creature instead. She can attempt to evade multiple attacks of opportunity during this movement, but the DC of the Acrobatics check increases by 2 for each additional opponent that makes an attack of opportunity against her during this movement. If the swashbuckler has an ability that grants her additional attacks of opportunity, she can use them to respond to multiple missed attacks of opportunity with her own attacks. This deed replaces the swashbuckler's grace deed and one other 7th-level deed."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "vengeful-soul"
+print = "Sometimes vengeance can take years or even decades, forcing the aggrieved swashbuckler to push the limits of her endurance. At 11th level, the swashbuckler gains the samurai's greater resolve class feature. At 19th level, the swashbuckler gains the samurai's true resolve class feature. The swashbuckler must have the vengeful heart renowned deed to select this deed. This deed replaces the subtle blade and cheat death deeds, plus an additional 11th-level deed. MYSTICS, MASKS, AND MURDER Not all warriors choose to fight face-to-face. Ninjas, slayers, and vigilantes use deadly tricks and sly talents to achieve their goals. Ninja Advanced Tricks The following advanced tricks are available for ninjas."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "acceleration-of-form"
+print = "A ninja with this trick can spend 1 ki point as a standard action to gain the benefits of _displacement_ and _haste_ for 1 round per 2 ninja levels."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "all-the-stars-in-the-sky"
+print = "Certain master ninjas possess a seemingly limitless supply of their trusted weapons. Whenever a ninja with this trick buys a set of 50 identical magic shuriken, she thereafter replenishes them at no cost and never runs out. This stock of magical shuriken can be upgraded as though it were a normal magic weapon, and shuriken upgraded this way likewise never run out."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "false-face"
+print = "Like oni who take mortal shapes to infiltrate society, some ninjas can mold their flesh to pass unsuspected. A ninja with this trick gains the change shape (any Small or Medium humanoid, _alter self_) universal monster rule as long as she has at least 1 ki point."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "fractured-mirror"
+print = "By sending phantom selves across the battlefield, one may fight as many. When a ninja with this trick uses the shadow clone ninja trick, she gains an additional clone for every 3 ninja levels she has, to a maximum of eight clones. In addition, while she has shadow clones deployed, the ninja can cause any number of her clones to split from herself as part of a move action. The shadow clones move up to the ninja's speed at her will each time she uses a move action to move. Shadow clones separated in this way are not considered part of the shadow clone trick until they return to the ninja's square, though they can still be destroyed while separated. Shadow clones separated from the ninja have an AC equal to the ninja's AC - 5 and cannot take any actions, though they can provide flanking. Shadow clones do not occupy any space and a creature can freely enter a shadow clone's square. The ninja must have the shadow clone ninja trick to select this trick."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "kami-warden"
+print = "Ninjas can act as bodyguards as well as assassins or spies; some mystically emulate the relationship between kami and their wards when protecting their charges. A ninja with this trick gains Bodyguard and In Harm's Way as bonus feats, ignoring their prerequisites. When using In Harm's Way to intercept an attack, the ninja can spend 1 ki point to gains DR 10/cold iron and resistance 10 to acid, electricity, and fire for that attack."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "spiritual-companion"
+print = "While ninjas are accustomed to solitude, some form pacts with magical beings to seek aid and advice. A ninja with this trick gains an improved familiar, treating her ninja level as her wizard level. The ninja can select any of the following as her familiar: calligraphy wyrm (_Pathfinder Player Companion: Legacy of Dragons_ 26), pipefox, shikigami kami, or spirit oni. The ninja must have an alignment compatible with the chosen familiar. Slayer Advanced Talents The following advanced talents are available for slayers."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "armored-marauder"
+print = "Some elite slayers exchange leather and chain for plate when stalking prey. A slayer with this talent gains proficiency with heavy armor. In addition, the armor check penalty of any heavy armor the slayer wears is reduced by 1 for every 6 class levels he has."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "armored-swiftness"
+print = "In time, the heaviest armor can become like a second skin. A slayer with this talent can move at full speed in heavy armor. In addition, the maximum Dexterity bonus of heavy armor the slayer wears increases by 1 for every 6 class levels he has. A slayer must have the armored marauder slayer talent to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "marksman-s-shot"
+print = "Those who seek to slay with a single shot must have keen eyes and perfect poise. As an attack action, the slayer makes a single ranged attack at his highest attack bonus with a ranged weapon he wields. The target of the attack must be the slayer's studied target. On a successful hit, the slayer doubles the number of sneak attack dice applied to the attack; if the attack was not a sneak attack, this benefit does not apply."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "reaping-stalker"
+print = "Some slayers prefer weapons with grim symbolism of lives cut short and can wield such weapons with unparalleled lethality. A slayer with this talent treats any sickle or scythe he wields as though it were one size larger for the purpose of determining its damage dice. In addition, the slayer increases the critical threat range of any sickle or scythe he wields by 1; this does not stack with other effects that alter a weapon's threat range."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "swallow-reversal"
+print = "This technique, a creation of a legendary Minkaian duelist, mimics the movement of a bird in flight to pierce an opponent's defenses. As an attack action, the slayer can make a single melee attack against his studied target at his highest base attack bonus. When attempting a swallow reversal, the slayer rolls two attack rolls and uses the highest result. If the attack is a critical threat, the slayer attempts to confirm the critical hit as normal. The slayer can use swallow reversal at will, but it can only be used against a given target once per day. Vigilante Social Talents The following social talents are available for vigilantes."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "always-prepared"
+print = "The vigilante can set aside resources to plan for future contingencies. The vigilante gains the Brilliant Planner feat (_Pathfinder RPG Ultimate Intrigue_ 75) except he can spend up to 100 gp per character level for his brilliant plan fund and only requires 1 minute to enact his brilliant plan. In addition, while in a settlement for at least 1 week, he can spend 24 hours and up to 500 gp per character level to create a stash somewhere within the settlement. Once per day, the vigilante can take 1 hour to retrieve a stash, retrieving any number of items that would have been available in a settlement he visited at the time of making the stash, regardless of the weight of the items. Once he retrieves a stash in this way, he subtracts the price of the items from the stash's value and the stash is exhausted and lost, regardless if he used the full value of the stash. The vigilante can maintain any number of stashes, but a stash is lost if he does not spend 1 hour to maintain the stash at least once per month. A vigilante's stash is well-hidden and only the vigilante knows the location of a stash he creates."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "morphic-mask"
+print = "The vigilante's physical form in his vigilante identity can differ significantly from that of his social identity, within the norms for his race—this can include changes to the vigilante's proportions, coloration, gender characteristics, and other physical characteristics. This increases the vigilante's bonus from seamless guise by 2 for every significant change, as per the Disguise skill. The vigilante always assumes the same form when using this ability. A vigilante with multiple natural forms, such as a kitsune, can alter each of his forms using this talent. Vigilante Talents The following talents are available for vigilantes."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "leap-and-bound"
+print = "A vigilante with this talent adds his Strength bonus on Acrobatics checks in addition to his Dexterity modifier. He is always treated as having a running start when jumping, and his high jumps are treated as long jumps when determining the DC. When the vigilante jumps, he does not fall until the end of his turn, allowing him to attack or perform other actions in midair. If the vigilante grapples a creature capable of bearing his weight, he does not fall, instead remaining adjacent to the creature as it moves. A vigilante must be at least 10th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "malleable-flesh"
+print = "Whether through mutation or alchemy, some vigilantes have flesh that is as moldable as clay and as fluid as ink. A vigilante with this talent gains the shapechanger subtype and the compression universal monster rule. In addition, the vigilante can alter his appearance as _disguise self_, except that the changes are physical rather than illusory. However, aspects of the vigilante's aesthetic persist in all forms, halving the bonus on Disguise checks gained from this effect and from seamless guise. At 12th level, the vigilante can pass through narrow openings, even mere cracks, along with any item he wears or carries (to a maximum of his light load)."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "morphic-weaponry"
+print = "The vigilante can shape his body into weaponry. This acts as the [oozemorph](ref/arc-shifter/oozemorph) shifter's morphic weaponry ability, treating the vigilante's level as his shifter level. The vigilante must have the [shapechanger](ref/subtype/shapechanger) subtype to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "steel-soldier"
+print = "Some vigilantes ceaselessly tinker with their armor until the two seem inseparable; masked maidens are particularly prone to developing this obsession. The vigilante can spend 1 day and 100 gp per class level modifying a set of armor with which he is proficient. The vigilante can conceal one set of unworn modified armor on his person as though it were an extraordinarily small object, as per Sleight of Hand, and can don modified armor without aid. The armor skin talent also applies to armor with this ability. At 8th level, the vigilante treats modified armor's enhancement bonus (if any) as a weapon enhancement bonus when making attacks with the armor's gauntlets, if the armor has any. Only an avenger vigilante can select this talent."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "volatile-arrows"
+print = "A vigilante with this talent gains the ability to attach an alchemist bomb to a ranged attack he makes with a bow or crossbow as part of firing the attack. If the attack hits, it deals an additional amount of damage equal to that of an alchemist bomb, using the vigilante's level as his alchemist level to determine the bomb's damage. He can use this ability a number of times per day equal to 3 + his Intelligence modifier. The vigilante can takes this talent multiple times. Each time he does, he can use the ability one additional time per day and he gains one alchemist discovery that can modify bombs, treating his vigilante level as his alchemist level for any prerequisites. He can apply these discoveries to his bombs as normal."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "hroniclesofrestige"
+print = "\"Since the gods gave us legs, we've been running, and we're only getting faster. It's what set us apart from the divine—our continuous efforts to change and improve ourselves. I've seen Andoren country boys with crackling power in one hand and a sword in the other, Tians covering the world in fire, a halfling bravo shatter an orc battleaxe with a single thrust. The gods gave us the potential, but it's on us to discover that potential, reach new heights, and inspire the next generation to surpass us.\" —from the _Pathfinder Chronicles_ issue \"On Legends of Golarion\" by Disdemona \"Dizzy\" Locke Some characters become truly exceptional, capable of feats beyond those of typical adventurers. These characters have achieved high prestige and have unique abilities. This section presents new feats for characters with levels in a prestige class from the _Pathfinder RPG Core Rulebook_. FEATS OF PRESTIGE The following feats are suitable for any character with levels in a prestige class."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "arcing-weapon-combat"
+print = "You can send magical blasts through your weapon."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Diverse training class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = '''
+As a standard action, you can cast a ray spell that requires a ranged touch attack and deliver the effect through your melee weapon, either through a melee attack or as a ranged attack. If you deliver this spell as a melee attack, this functions as the magus spellstrike ability. If you deliver the spell as a ranged attack, the spell is a ranged touch attack that discharges from your weapon and applies the weapon's enhancement bonus to the spell's damage.
+
+When fired in this way, the spell uses the weapon's critical threat range, but the spell effect deals only ×2 damage on a successful critical hit. You can use a ranged touch attack spell that targets more than one creature (such as _scorching ray_), but you make only one attack through your weapon to deliver one ranged touch effect; additional ranged touch attacks from the spell are wasted and have no effect.'''
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "battle-planner"
+print = "Your study of heroes and combat has made you exceptionally suited for directing allies to their most advantageous positions."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Inspire action class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "When using the inspire action ability to grant an extra move action, you can affect all allies within 30 feet."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "expanded-enhance-arrows"
+print = "Your magical arrows produce a wider range of powers."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Enhance arrows class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = '''
+You add _corrosive_ to the list of special properties you can grant your nonmagical arrows with your enhance arrows ability at 3rd level. At 5th level, you can add the _ghost touch_, _limning_, or _planar_ special ability instead of _distance_.
+
+At 7th level, you can add the _corrosive burst_ special ability.'''
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "explosive-weapon-combat"
+print = "You can channel magical power through your weapon to devastating effect."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisites"
+print = "Arcing Weapon, diverse training class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "As a standard action, you can cast a spell with an area of effect and a duration of instantaneous, such as _fireball_, and release it through your melee weapon as part of a melee attack. This functions as the magus spellstrike ability, except the spell damage does not multiply on a critical hit, the spell effect is centered on you, and you are excluded from its effects."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "extra-hail-of-arrows-combat"
+print = "You are a master at raining arrows upon your foes."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Hail of arrows class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "You can use your hail of arrows ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "special"
+print = "You can select this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "extra-spell-synthesis"
+print = "You push your combination of magic to greater heights."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Spell synthesis class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "You can perform one additional spell synthesis per day."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "special"
+print = "You can select this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "lesser-spell-synthesis"
+print = "Your skill in two different branches of magic allows you to combine your powers in unorthodox ways."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Combined spells class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "Once per day as a full-round action, you can cast two spells, each from a different spellcasting class. Both spells must have a casting time of 1 standard action and must be a spell level equal to or lower than the level of spells you can prepare with the combined spells ability. You can make any decisions concerning the spells, such as the spells' targets, independently."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "special"
+print = "You can gain this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "lingering-breath"
+print = "Your powerful draconic breath coats the battlefield."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Drag0n disciple level 3rd."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "A creature that fails its save against your breath weapon is covered in a clinging effect that deals a number of points of damage equal to 1d6 × the number of times per day you can use your breath weapon. This lingering damage is of the same energy type as your breath weapon. The lingering breath effect remains for a number of rounds equal to your dragon disciple level, but in each subsequent round, a creature can spend a standard action to attempt another save against your breath weapon DC to remove the effect."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "mind-strike-combat"
+print = "Your sneak attacks strike not only your target's body but also their willpower."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Ranged legerdemain class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "Whenever you deal sneak attack damage, you fluster your foe, causing your target to take a penalty on Will saves equal to the number of sneak attack dice you rolled on the attack for 1 round. This penalty does not stack with itself, but each time you deal sneak attack damage to an affected target, the duration is extended by 1 round."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "murderous-sniper-combat"
+print = "Your study of death allows you to pinpoint weaknesses from afar."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Death attack class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "You can make a death attack using a ranged weapon. Your target must be within 30 feet when attempting the death attack. For every additional round you spend studying the target, you can extend the range from which you can make a ranged death attack by 10 feet."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "secret-of-magical-discipline"
+print = "Your study and devotion to magic allows you to access spells beyond your ken."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Secret class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "Once per day, you can cast any spell as if it were one of your prepared spells or spells known. This action expends either a spell slot or a prepared spell of the same spell level. Casting a spell this way always has a minimum casting time of 1 full round."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "special"
+print = "You can gain this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "shadow-s-embrace"
+print = "Shadows rise and fall at your whim."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Shadow illusion class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "Your shadow illusion ability can encase you in shadows as the _darkness_ spell, using your shadow dancer level as the caster level. As a standard action, you can raise or lower the illumination level of the effect, from darkness up to normal light."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "storm-of-arrows-combat"
+print = "You can rain arrows upon a greater number of foes."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Hail of arrows class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "When using hail of arrows, you can target up to two targets for every arcane archer level you have."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "surprising-strategy-combat"
+print = "Your quick swordsmanship leaves your opponents struggling to predict your moves."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "prerequisite"
+print = "Riposte class feature."
+
+[[entry]]
+id = "ref/vigtalent/morphic-weaponry"
+anchor = "benefit"
+print = "In addition to the attack of opportunity you can make when you successfully parry an attack, you can attempt a dirty trick, disarm, or sunder combat maneuver with a +2 morale bonus without provoking an attack of opportunity against the creature whose attack you parry, so long as the creature is within reach."
+
+[[entry]]
+id = "ref/vigtalent/steel-soldier"
+anchor = "steel-soldier"
+print = "Some vigilantes ceaselessly tinker with their armor until the two seem inseparable; [masked maidens](ref/arc-vigilante/masked-maiden) are particularly prone to developing this obsession. The vigilante can spend 1 day and 100 gp per class level modifying a set of armor with which he is proficient. The vigilante can conceal one set of unworn modified armor on his person as though it were an extraordinarily small object, as per [Sleight of Hand](ref/skill/sleight-of-hand), and can [don modified armor](ref/rule/getting-into-and-out-of-armor) without aid. The [armor skin](ref/vigtalent/armor-skin) talent also applies to armor with this ability. At 8th level, the vigilante treats modified armor's enhancement bonus (if any) as a weapon enhancement bonus when making attacks with the armor's gauntlets, if the armor has any. Only an avenger vigilante can select this talent."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "opening"
+print = "the triggering attack, and she can make a single melee attack with a slashing or piercing weapon against the creature that attacked her; if this melee attack hits, it is considered to be a critical threat. This deed replaces the dead shot deed and one other 7th-level deed."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "lethal-patience"
+print = "While wild flurries of bullets are certainly effective at felling foes, veteran gunslingers appreciate the value of lining up the perfect shot. At 15th level, the gunslinger can spend 1 grit point to line up a shot against a target as a full-round action. On her next turn, she can make an attack against the target as a standard action, and if the attack hits, the attack is treated as a critical threat. This deed replaces the slinger's luck deed and one other 15th-level deed. Swashbuckler Renowned Deeds The following renowned deeds are available for swashbucklers."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "vengeful-heart"
+print = "Some swashbucklers are driven by vengeance above all else. At 1st level, the swashbuckler gains the samurai's resolve class feature, treating her swashbuckler level as her samurai level. Whenever the swashbuckler spends a use of resolve, she must also spend a point of panache or a use of charmed life, or the use of resolve has no effect. This deed replaces the derring-do deed and one other 1st-level deed."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "hilt-hammer"
+print = "Precise strikes with a slender blade do little to hinder amorphous or incorporeal creatures; when encountering such threats, some swashbucklers abandon precision in favor of brutish strikes. At 3rd level, the swashbuckler can activate this deed before rolling the attack roll when making an attack that would benefit from precise strike. An attack altered this way deals only half the normal damage from precise strike, but this damage is not treated as precision damage. This deed alters (but does not replace) the precise strike deed and replaces one other 3rd-level deed."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "dodging-dance"
+print = "The swashbuckler moves around her opponents' attacks to open them up for strikes. At 7th level, a swashbuckler can spend 1 panache point to move up to half her speed as a move action. If a creature makes an attack of opportunity against her due to this movement, she can attempt an Acrobatics check with a DC equal to the attacking creature's CMD. If she succeeds, the attack of opportunity misses, and the swashbuckler can make an attack of opportunity against the attacking creature instead. She can attempt to evade multiple attacks of opportunity during this movement, but the DC of the Acrobatics check increases by 2 for each additional opponent that makes an attack of opportunity against her during this movement. If the swashbuckler has an ability that grants her additional attacks of opportunity, she can use them to respond to multiple missed attacks of opportunity with her own attacks. This deed replaces the swashbuckler's grace deed and one other 7th-level deed."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "vengeful-soul"
+print = "Sometimes vengeance can take years or even decades, forcing the aggrieved swashbuckler to push the limits of her endurance. At 11th level, the swashbuckler gains the samurai's greater resolve class feature. At 19th level, the swashbuckler gains the samurai's true resolve class feature. The swashbuckler must have the vengeful heart renowned deed to select this deed. This deed replaces the subtle blade and cheat death deeds, plus an additional 11th-level deed. MYSTICS, MASKS, AND MURDER Not all warriors choose to fight face-to-face. Ninjas, slayers, and vigilantes use deadly tricks and sly talents to achieve their goals. Ninja Advanced Tricks The following advanced tricks are available for ninjas."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "acceleration-of-form"
+print = "A ninja with this trick can spend 1 ki point as a standard action to gain the benefits of _displacement_ and _haste_ for 1 round per 2 ninja levels."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "all-the-stars-in-the-sky"
+print = "Certain master ninjas possess a seemingly limitless supply of their trusted weapons. Whenever a ninja with this trick buys a set of 50 identical magic shuriken, she thereafter replenishes them at no cost and never runs out. This stock of magical shuriken can be upgraded as though it were a normal magic weapon, and shuriken upgraded this way likewise never run out."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "false-face"
+print = "Like oni who take mortal shapes to infiltrate society, some ninjas can mold their flesh to pass unsuspected. A ninja with this trick gains the change shape (any Small or Medium humanoid, _alter self_) universal monster rule as long as she has at least 1 ki point."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "fractured-mirror"
+print = "By sending phantom selves across the battlefield, one may fight as many. When a ninja with this trick uses the shadow clone ninja trick, she gains an additional clone for every 3 ninja levels she has, to a maximum of eight clones. In addition, while she has shadow clones deployed, the ninja can cause any number of her clones to split from herself as part of a move action. The shadow clones move up to the ninja's speed at her will each time she uses a move action to move. Shadow clones separated in this way are not considered part of the shadow clone trick until they return to the ninja's square, though they can still be destroyed while separated. Shadow clones separated from the ninja have an AC equal to the ninja's AC - 5 and cannot take any actions, though they can provide flanking. Shadow clones do not occupy any space and a creature can freely enter a shadow clone's square. The ninja must have the shadow clone ninja trick to select this trick."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "kami-warden"
+print = "Ninjas can act as bodyguards as well as assassins or spies; some mystically emulate the relationship between kami and their wards when protecting their charges. A ninja with this trick gains Bodyguard and In Harm's Way as bonus feats, ignoring their prerequisites. When using In Harm's Way to intercept an attack, the ninja can spend 1 ki point to gains DR 10/cold iron and resistance 10 to acid, electricity, and fire for that attack."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "spiritual-companion"
+print = "While ninjas are accustomed to solitude, some form pacts with magical beings to seek aid and advice. A ninja with this trick gains an improved familiar, treating her ninja level as her wizard level. The ninja can select any of the following as her familiar: calligraphy wyrm (_Pathfinder Player Companion: Legacy of Dragons_ 26), pipefox, shikigami kami, or spirit oni. The ninja must have an alignment compatible with the chosen familiar. Slayer Advanced Talents The following advanced talents are available for slayers."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "armored-marauder"
+print = "Some elite slayers exchange leather and chain for plate when stalking prey. A slayer with this talent gains proficiency with heavy armor. In addition, the armor check penalty of any heavy armor the slayer wears is reduced by 1 for every 6 class levels he has."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "armored-swiftness"
+print = "In time, the heaviest armor can become like a second skin. A slayer with this talent can move at full speed in heavy armor. In addition, the maximum Dexterity bonus of heavy armor the slayer wears increases by 1 for every 6 class levels he has. A slayer must have the armored marauder slayer talent to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "marksman-s-shot"
+print = "Those who seek to slay with a single shot must have keen eyes and perfect poise. As an attack action, the slayer makes a single ranged attack at his highest attack bonus with a ranged weapon he wields. The target of the attack must be the slayer's studied target. On a successful hit, the slayer doubles the number of sneak attack dice applied to the attack; if the attack was not a sneak attack, this benefit does not apply."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "reaping-stalker"
+print = "Some slayers prefer weapons with grim symbolism of lives cut short and can wield such weapons with unparalleled lethality. A slayer with this talent treats any sickle or scythe he wields as though it were one size larger for the purpose of determining its damage dice. In addition, the slayer increases the critical threat range of any sickle or scythe he wields by 1; this does not stack with other effects that alter a weapon's threat range."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "swallow-reversal"
+print = "This technique, a creation of a legendary Minkaian duelist, mimics the movement of a bird in flight to pierce an opponent's defenses. As an attack action, the slayer can make a single melee attack against his studied target at his highest base attack bonus. When attempting a swallow reversal, the slayer rolls two attack rolls and uses the highest result. If the attack is a critical threat, the slayer attempts to confirm the critical hit as normal. The slayer can use swallow reversal at will, but it can only be used against a given target once per day. Vigilante Social Talents The following social talents are available for vigilantes."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "always-prepared"
+print = "The vigilante can set aside resources to plan for future contingencies. The vigilante gains the Brilliant Planner feat (_Pathfinder RPG Ultimate Intrigue_ 75) except he can spend up to 100 gp per character level for his brilliant plan fund and only requires 1 minute to enact his brilliant plan. In addition, while in a settlement for at least 1 week, he can spend 24 hours and up to 500 gp per character level to create a stash somewhere within the settlement. Once per day, the vigilante can take 1 hour to retrieve a stash, retrieving any number of items that would have been available in a settlement he visited at the time of making the stash, regardless of the weight of the items. Once he retrieves a stash in this way, he subtracts the price of the items from the stash's value and the stash is exhausted and lost, regardless if he used the full value of the stash. The vigilante can maintain any number of stashes, but a stash is lost if he does not spend 1 hour to maintain the stash at least once per month. A vigilante's stash is well-hidden and only the vigilante knows the location of a stash he creates."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "morphic-mask"
+print = "The vigilante's physical form in his vigilante identity can differ significantly from that of his social identity, within the norms for his race—this can include changes to the vigilante's proportions, coloration, gender characteristics, and other physical characteristics. This increases the vigilante's bonus from seamless guise by 2 for every significant change, as per the Disguise skill. The vigilante always assumes the same form when using this ability. A vigilante with multiple natural forms, such as a kitsune, can alter each of his forms using this talent. Vigilante Talents The following talents are available for vigilantes."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "leap-and-bound"
+print = "A vigilante with this talent adds his Strength bonus on Acrobatics checks in addition to his Dexterity modifier. He is always treated as having a running start when jumping, and his high jumps are treated as long jumps when determining the DC. When the vigilante jumps, he does not fall until the end of his turn, allowing him to attack or perform other actions in midair. If the vigilante grapples a creature capable of bearing his weight, he does not fall, instead remaining adjacent to the creature as it moves. A vigilante must be at least 10th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "malleable-flesh"
+print = "Whether through mutation or alchemy, some vigilantes have flesh that is as moldable as clay and as fluid as ink. A vigilante with this talent gains the shapechanger subtype and the compression universal monster rule. In addition, the vigilante can alter his appearance as _disguise self_, except that the changes are physical rather than illusory. However, aspects of the vigilante's aesthetic persist in all forms, halving the bonus on Disguise checks gained from this effect and from seamless guise. At 12th level, the vigilante can pass through narrow openings, even mere cracks, along with any item he wears or carries (to a maximum of his light load)."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "morphic-weaponry"
+print = "The vigilante can shape his body into weaponry. This acts as the oozemorph (_Pathfinder RPG Ultimate Wilderness_ 81) shifter's morphic weaponry ability, treating the vigilante's level as his shifter level. The vigilante must have the shapechanger subtype to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "steel-soldier"
+print = "Some vigilantes ceaselessly tinker with their armor until the two seem inseparable; masked maidens are particularly prone to developing this obsession. The vigilante can spend 1 day and 100 gp per class level modifying a set of armor with which he is proficient. The vigilante can conceal one set of unworn modified armor on his person as though it were an extraordinarily small object, as per Sleight of Hand, and can don modified armor without aid. The armor skin talent also applies to armor with this ability. At 8th level, the vigilante treats modified armor's enhancement bonus (if any) as a weapon enhancement bonus when making attacks with the armor's gauntlets, if the armor has any. Only an avenger vigilante can select this talent."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "volatile-arrows"
+print = "A vigilante with this talent gains the ability to attach an [alchemist](ref/class/alchemist) bomb to a ranged attack he makes with a bow or crossbow as part of firing the attack. If the attack hits, it deals an additional amount of damage equal to that of an alchemist bomb, using the vigilante's level as his alchemist level to determine the bomb's damage. He can use this ability a number of times per day equal to 3 + his Intelligence modifier. The vigilante can takes this talent multiple times. Each time he does, he can use the ability one additional time per day and he gains one alchemist discovery that can modify bombs, treating his vigilante level as his alchemist level for any prerequisites. He can apply these discoveries to his bombs as normal."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "hroniclesofrestige"
+print = "\"Since the gods gave us legs, we've been running, and we're only getting faster. It's what set us apart from the divine—our continuous efforts to change and improve ourselves. I've seen Andoren country boys with crackling power in one hand and a sword in the other, Tians covering the world in fire, a halfling bravo shatter an orc battleaxe with a single thrust. The gods gave us the potential, but it's on us to discover that potential, reach new heights, and inspire the next generation to surpass us.\" —from the _Pathfinder Chronicles_ issue \"On Legends of Golarion\" by Disdemona \"Dizzy\" Locke Some characters become truly exceptional, capable of feats beyond those of typical adventurers. These characters have achieved high prestige and have unique abilities. This section presents new feats for characters with levels in a prestige class from the _Pathfinder RPG Core Rulebook_. FEATS OF PRESTIGE The following feats are suitable for any character with levels in a prestige class."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "arcing-weapon-combat"
+print = "You can send magical blasts through your weapon."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Diverse training class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = '''
+As a standard action, you can cast a ray spell that requires a ranged touch attack and deliver the effect through your melee weapon, either through a melee attack or as a ranged attack. If you deliver this spell as a melee attack, this functions as the magus spellstrike ability. If you deliver the spell as a ranged attack, the spell is a ranged touch attack that discharges from your weapon and applies the weapon's enhancement bonus to the spell's damage.
+
+When fired in this way, the spell uses the weapon's critical threat range, but the spell effect deals only ×2 damage on a successful critical hit. You can use a ranged touch attack spell that targets more than one creature (such as _scorching ray_), but you make only one attack through your weapon to deliver one ranged touch effect; additional ranged touch attacks from the spell are wasted and have no effect.'''
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "battle-planner"
+print = "Your study of heroes and combat has made you exceptionally suited for directing allies to their most advantageous positions."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Inspire action class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "When using the inspire action ability to grant an extra move action, you can affect all allies within 30 feet."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "expanded-enhance-arrows"
+print = "Your magical arrows produce a wider range of powers."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Enhance arrows class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = '''
+You add _corrosive_ to the list of special properties you can grant your nonmagical arrows with your enhance arrows ability at 3rd level. At 5th level, you can add the _ghost touch_, _limning_, or _planar_ special ability instead of _distance_.
+
+At 7th level, you can add the _corrosive burst_ special ability.'''
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "explosive-weapon-combat"
+print = "You can channel magical power through your weapon to devastating effect."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisites"
+print = "Arcing Weapon, diverse training class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "As a standard action, you can cast a spell with an area of effect and a duration of instantaneous, such as _fireball_, and release it through your melee weapon as part of a melee attack. This functions as the magus spellstrike ability, except the spell damage does not multiply on a critical hit, the spell effect is centered on you, and you are excluded from its effects."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "extra-hail-of-arrows-combat"
+print = "You are a master at raining arrows upon your foes."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Hail of arrows class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "You can use your hail of arrows ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "special"
+print = "You can select this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "extra-spell-synthesis"
+print = "You push your combination of magic to greater heights."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Spell synthesis class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "You can perform one additional spell synthesis per day."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "special"
+print = "You can select this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "lesser-spell-synthesis"
+print = "Your skill in two different branches of magic allows you to combine your powers in unorthodox ways."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Combined spells class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "Once per day as a full-round action, you can cast two spells, each from a different spellcasting class. Both spells must have a casting time of 1 standard action and must be a spell level equal to or lower than the level of spells you can prepare with the combined spells ability. You can make any decisions concerning the spells, such as the spells' targets, independently."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "special"
+print = "You can gain this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "lingering-breath"
+print = "Your powerful draconic breath coats the battlefield."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Drag0n disciple level 3rd."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "A creature that fails its save against your breath weapon is covered in a clinging effect that deals a number of points of damage equal to 1d6 × the number of times per day you can use your breath weapon. This lingering damage is of the same energy type as your breath weapon. The lingering breath effect remains for a number of rounds equal to your dragon disciple level, but in each subsequent round, a creature can spend a standard action to attempt another save against your breath weapon DC to remove the effect."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "mind-strike-combat"
+print = "Your sneak attacks strike not only your target's body but also their willpower."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Ranged legerdemain class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "Whenever you deal sneak attack damage, you fluster your foe, causing your target to take a penalty on Will saves equal to the number of sneak attack dice you rolled on the attack for 1 round. This penalty does not stack with itself, but each time you deal sneak attack damage to an affected target, the duration is extended by 1 round."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "murderous-sniper-combat"
+print = "Your study of death allows you to pinpoint weaknesses from afar."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Death attack class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "You can make a death attack using a ranged weapon. Your target must be within 30 feet when attempting the death attack. For every additional round you spend studying the target, you can extend the range from which you can make a ranged death attack by 10 feet."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "secret-of-magical-discipline"
+print = "Your study and devotion to magic allows you to access spells beyond your ken."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Secret class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "Once per day, you can cast any spell as if it were one of your prepared spells or spells known. This action expends either a spell slot or a prepared spell of the same spell level. Casting a spell this way always has a minimum casting time of 1 full round."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "special"
+print = "You can gain this feat multiple times. Each time you take the feat, you can use this ability one additional time per day."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "shadow-s-embrace"
+print = "Shadows rise and fall at your whim."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Shadow illusion class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "Your shadow illusion ability can encase you in shadows as the _darkness_ spell, using your shadow dancer level as the caster level. As a standard action, you can raise or lower the illumination level of the effect, from darkness up to normal light."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "storm-of-arrows-combat"
+print = "You can rain arrows upon a greater number of foes."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Hail of arrows class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "When using hail of arrows, you can target up to two targets for every arcane archer level you have."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "surprising-strategy-combat"
+print = "Your quick swordsmanship leaves your opponents struggling to predict your moves."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "prerequisite"
+print = "Riposte class feature."
+
+[[entry]]
+id = "ref/vigtalent/volatile-arrows"
+anchor = "benefit"
+print = "In addition to the attack of opportunity you can make when you successfully parry an attack, you can attempt a dirty trick, disarm, or sunder combat maneuver with a +2 morale bonus without provoking an attack of opportunity against the creature whose attack you parry, so long as the creature is within reach."

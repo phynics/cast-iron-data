@@ -13,18 +13,14 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Su"
 +++
 
-**Malleable Flesh (Su)**
-
-**Flavor:** Whether through mutation or alchemy, some vigilantes have flesh that is as moldable as
-clay and as fluid as ink.
-
-**Ability:** A vigilante with this talent gains the [shapechanger](ref/subtype/shapechanger) subtype
-and the [compression](ref/umr/compression) universal monster rule. In addition, the vigilante can
-alter his appearance as [disguise self](ref/spell/disguise-self), except that the changes are
-physical rather than illusory. However, aspects of the vigilante's aesthetic persist in all forms,
-halving the bonus on Disguise checks gained from this effect and from _seamless guise._
-
-**At 12th level,** the vigilante can pass through narrow openings, even mere cracks, along with any
-item he wears or carries (to a maximum of his light load).
+Whether through mutation or alchemy, some vigilantes have flesh that is as moldable as clay and as
+fluid as ink. A vigilante with this talent gains the [shapechanger](ref/subtype/shapechanger)
+subtype and the [compression](ref/umr/compression) universal monster rule. In addition, the
+vigilante can alter his appearance as _[disguise self](ref/spell/disguise-self)_, except that the
+changes are physical rather than illusory. However, aspects of the vigilante's aesthetic persist in
+all forms, halving the bonus on Disguise checks gained from this effect and from seamless guise. At
+12th level, the vigilante can pass through narrow openings, even mere cracks, along with any item he
+wears or carries (to a maximum of his light load).
