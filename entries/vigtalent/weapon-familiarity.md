@@ -13,12 +13,10 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Weapon Familiarity (Ex)**
-
-**Ability:** The vigilante selects either two simple or martial weapons or one exotic weapon when he
-gains this talent. He gains proficiency with his chosen weapon or weapons.
-
-**At 8th level,** he also gains [Weapon Focus](ref/feat/weapon-focus) as a bonus feat for his
-selected weapon or weapons.
+The vigilante selects either two simple or martial weapons or one exotic weapon when he gains this
+talent. He gains proficiency with his chosen weapon or weapons. At 8th level, he also gains
+[Weapon Focus](ref/feat/weapon-focus) as a bonus feat for his selected weapon or weapons. Only an
+avenger vigilante can select this talent.

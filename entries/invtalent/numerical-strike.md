@@ -13,15 +13,15 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Numerical Strike (Ex)**
+A talent marked with an asterisk (\*) adds effects to an investigator’s studied combat or studied
+strike class feature. Only one of these talents can be applied to an individual attack, but the
+choice can be made when the damage is dealt.
 
-**Ability:** Once per day when the investigator has confirmed a critical hit with a _studied
-strike,_ he can deal average damage instead of rolling damage as normal. This includes the damage
-dealt by the successful attack as well as the additional damage from the _studied strike._
-
-**Prereq:** 5th-level investigator
-
-**Special:** He can expend a use of _inspiration_ to use this ability a second time per day. Using
-this ability doesn't require an action.
+Once per day when the investigator has confirmed a critical hit with a studied strike, he can deal
+average damage instead of rolling damage as normal. This includes the damage dealt by the successful
+attack as well as the additional damage from the studied strike. He can expend a use of inspiration
+to use this ability a second time per day. Using this ability doesn't require an action. The
+investigator must be at least 5th level to select this talent.

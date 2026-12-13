@@ -13,12 +13,10 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Sp"
 +++
 
-**Tabris's Step (Sp)**
-
-**Swift:** A magus can spend 1 point from his arcane pool and gain the effects of a
-[water walk](ref/spell/water-walk) spell for 10 minutes per magus level. If he expends 2 points from
-his arcane pool, he can affect a total number of touched creatures equal to his magus level.
-
-**Prereq:** 6th-level magus
+As a swift action, a magus can spend 1 point from his arcane pool and gain the effects of a
+_[water walk](ref/spell/water-walk)_ spell for 10 minutes per magus level. If he expends 2 points
+from his arcane pool, he can affect a total number of touched creatures equal to his magus level.
+The magus must be at least 6th level to select this arcana.

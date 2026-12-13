@@ -13,13 +13,17 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Masterful Numerical Strike (Ex)**
+A talent marked with an asterisk (\*) adds effects to an investigator’s studied combat or studied
+strike class feature. Only one of these talents can be applied to an individual attack, but the
+choice can be made when the damage is dealt.
 
-**Ability:** The investigator can use both _numerical strike_ and _greater numerical strike_ three
-times per day. The investigator doesn't need to expend uses of _inspiration_ to use either ability,
-but he can never use either more than three times per day each.
-
-**Prereq:** [Numerical strike](ref/invtalent/numerical-strike),
-[greater numerical strike](ref/invtalent/greater-numerical-strike), 17th-level investigator
+The investigator can use both [numerical strike](ref/invtalent/numerical-strike) and
+[greater numerical strike](ref/invtalent/greater-numerical-strike) three times per day. The
+investigator doesn't need to expend uses of inspiration to use either ability, but he can never use
+either more than three times per day each. The investigator must have the
+[numerical strike](ref/invtalent/numerical-strike) and
+[greater numerical strike](ref/invtalent/greater-numerical-strike) talents and be at least 17th
+level to select this talent.
