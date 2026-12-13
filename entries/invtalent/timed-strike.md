@@ -16,6 +16,10 @@ group = "investigator-talent"
 ability_type = "Ex"
 +++
 
+Investigator talents marked with an asterisk (\*) add effects to an investigator’s studied combat or
+studied strike. Only one of these talents can be applied to an individual attack, but the decision
+can be made when the damage is dealt.
+
 The longer the investigator studies his opponent, the greater the damage he ultimately deals with
 his studied strike. When the investigator makes a studied strike, he deal a number of points of
 additional damage equal to the number of consecutive rounds he studied the target with studied

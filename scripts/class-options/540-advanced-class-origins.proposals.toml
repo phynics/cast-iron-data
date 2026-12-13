@@ -1028,7 +1028,7 @@ print = "At 20th level, you gain [immunity](ref/umr/immunity) to cold and DR 10/
 [[entry]]
 id = "ref/exploit/eldritch-aid"
 anchor = "eldritch-aid"
-print = "You have been trained to expend your own spell energy to boost the effects of an ally's spell."
+print = "You have been trained to expend your own spell energy to boost the effects of an ally’s spell. An arcanist can select Eldritch Aid as an exploit."
 
 [[entry]]
 id = "ref/invtalent/applied-engineering"
@@ -1038,22 +1038,22 @@ print = "The investigator can leverage his knowledge of engineering to solve tas
 [[entry]]
 id = "ref/invtalent/domino-effect"
 anchor = "domino-effect"
-print = "When the investigator uses studied strike, he uses his opponents against each other and sets himself up for his next move. Whenever he successfully deals damage to an opponent with studied strike, as a free action the investigator can apply the effects of studied combat to an opponent adjacent to the first. An investigator must be at least 5th level to select this talent."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nWhen the investigator uses studied strike, he uses his opponents against each other and sets himself up for his next move. Whenever he successfully deals damage to an opponent with studied strike, as a free action the investigator can apply the effects of studied combat to an opponent adjacent to the first. An investigator must be at least 5th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/prolonged-study"
 anchor = "prolonged-study"
-print = "The investigator can study his opponents for long periods of time. The effects of his studied combat ability last for a number of rounds equal to twice his Intelligence modifier (minimum 2) or until he deals damage with a studied strike, whichever comes first. The investigator must be at least 13th level to select this talent."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nThe investigator can study his opponents for long periods of time. The effects of his studied combat ability last for a number of rounds equal to twice his Intelligence modifier (minimum 2) or until he deals damage with a studied strike, whichever comes first. The investigator must be at least 13th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/slowing-strike"
 anchor = "slowing-strike"
-print = "When the investigator deals damage with studied strike, the opponent must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + his Intelligence modifier) or be slowed by the crippling blow. A slowed opponent's movement speeds are each reduced by 5 feet (to a minimum of 5 feet) until the creature is healed through the application of any spell that cures hit point damage or with a successful DC 15 Heal check. Multiple slowing strikes stack, to a minimum of 5 feet. An investigator must be at least 7th level to select this talent."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nWhen the investigator deals damage with studied strike, the opponent must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + his Intelligence modifier) or be slowed by the crippling blow. A slowed opponent's movement speeds are each reduced by 5 feet (to a minimum of 5 feet) until the creature is healed through the application of any spell that cures hit point damage or with a successful DC 15 Heal check. Multiple slowing strikes stack, to a minimum of 5 feet. An investigator must be at least 7th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/timed-strike"
 anchor = "timed-strike"
-print = "The longer the investigator studies his opponent, the greater the damage he ultimately deals with his studied strike. When the investigator makes a studied strike, he deal a number of points of additional damage equal to the number of consecutive rounds he studied the target with studied combat."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nThe longer the investigator studies his opponent, the greater the damage he ultimately deals with his studied strike. When the investigator makes a studied strike, he deal a number of points of additional damage equal to the number of consecutive rounds he studied the target with studied combat."
 
 [[entry]]
 id = "ref/slayertalent/blood-reader"
@@ -1064,3 +1064,31 @@ print = "While able to see a studied target, a slayer with this talent knows exa
 id = "ref/slayertalent/studied-ally"
 anchor = "studied-ally"
 print = "The slayer can study an ally or friendly creature he can see as a move action. The slayer gains a +1 bonus on checks and attack rolls to use the [aid another](ref/rule/aid-another-2) action to help with that ally's skill checks, attacks, or AC. This bonus increases at the same rate as a slayer's studied target bonus. At 7th level, a slayer can study an ally as a move or swift action. A slayer's studied ally counts against the number of studied targets he can have active at once."
+[[entry]]
+id = "ref/exploit/first-world-illusion-catcher"
+anchor = "first-world-illusion-catcher"
+print = "The arcanist gains a +2 bonus on saving throws against illusions. If the arcanist successfully disbelieves an illusion, she can expend 1 point from her arcane reservoir to try to negate or steal control of the illusion. The arcanist attempts a caster level check as if she were dispelling the effect with dispel magic. If she succeeds, she can either end the effect or alter it as if she were the spell's caster. If the spell's duration is concentration, the arcanist must concentrate on the new effect or it ends. The arcanist must have the first-world face thief exploit to select this exploit."
+[[entry]]
+id = "ref/exploit/lepidstadt-shifter"
+anchor = "lepidstadt-shifter"
+print = "The arcanist can expend 1 point from her arcane reservoir to cast a spell while under the effects of a polymorph spell. This ability works like Natural Spell, except the arcanist uses the ability to cast while under the effects of a spell instead of wild shape."
+[[entry]]
+id = "ref/exploit/nidalese-shadow-veil"
+anchor = "nidalese-shadow-veil"
+print = "By expending 1 point from her arcane reservoir, an arcanist can pull a veil of shadows around her, making her more difficult to spot and strike. The arcanist gains concealment (20% miss chance) and a +5 bonus on Stealth checks. This effect lasts a number of rounds equal to 1 + the arcanist's Charisma bonus."
+[[entry]]
+id = "ref/exploit/sonic-blast"
+anchor = "sonic-blast"
+print = "The arcanist can loose a deafening blast of sonic energy by expending 1 point from her arcane reservoir and succeeding at a ranged touch attack against any one target within 30 feet. The blast deals an amount of sonic damage equal to 1d6 + the arcanist's Charisma modifier, plus an additional 1d6 points of sonic damage for every 2 levels beyond 1st (to a maximum of 10d6 at 19th level). The target is also deafened for 1 minute. The target can attempt a Fortitude save to halve the damage and negate the deafness."
+[[entry]]
+id = "ref/exploit/first-world-face-thief"
+anchor = "first-world-face-thief"
+print = "The arcanist can expend 1 point from her arcane reservoir to assume an illusory disguise as disguise self. If she expends 2 points from her arcane reservoir instead of 1, the duration of the effect increases to 10 minutes per level."
+[[entry]]
+id = "ref/exploit/third-eye"
+anchor = "third-eye"
+print = "The arcanist can open her eye of the Arclord one additional time each day by expending 1 point from her arcane reservoir. She can gain more uses, but each subsequent use costs 1 additional point from her reservoir (2 points for the second additional use, 3 points for the third use, and so on). The arcanist must have the Eye of the Arclord feat (Pathfinder Campaign Setting: The Inner Sea World Guide 286) to select this exploit."
+[[entry]]
+id = "ref/exploit/altered-shifting"
+anchor = "altered-shifting"
+print = "When the arcanist is under the effect of a spell of the polymorph subschool that she cast, she can expend 1 point from her arcane reservoir to change to another valid form allowed by the spell. This reduces the spell's caster level by 1, which can take the spell's caster level below the minimum caster level necessary to cast the spell, and reduces the spell's duration if applicable. The arcanist must have the Lepidstadt shifter exploit to select this exploit."

@@ -16,6 +16,10 @@ group = "investigator-talent"
 ability_type = "Ex"
 +++
 
+Investigator talents marked with an asterisk (\*) add effects to an investigator’s studied combat or
+studied strike. Only one of these talents can be applied to an individual attack, but the decision
+can be made when the damage is dealt.
+
 When the investigator deals damage with studied strike, the opponent must succeed at a Fortitude
 save (DC = 10 + 1/2 the investigator's class level + his Intelligence modifier) or be slowed by the
 crippling blow. A slowed opponent's movement speeds are each reduced by 5 feet (to a minimum of 5
