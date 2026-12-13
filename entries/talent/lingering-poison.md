@@ -13,12 +13,11 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Lingering Poison (Ex)**
-
-**Ability:** A rogue with this talent can have a poison remain inert until a later time. When she
-delivers a contact or injury poison, instead of the poison's normal onset time, the rogue can delay
-the poison's effects until up to 1 day from when it is delivered (minimum 1 round). The delayed
-poison can be detected as normal by spells such as [detect poison](ref/spell/detect-poison) and
-similar abilities.
+A rogue with this talent can have a poison remain inert until a later time. When she delivers a
+contact or injury poison, instead of the poison's normal onset time, the rogue can delay the
+poison's effects until up to 1 day from when it is delivered (minimum 1 round). The delayed poison
+can be detected as normal by spells such as _[detect poison](ref/spell/detect-poison)_ and similar
+abilities.

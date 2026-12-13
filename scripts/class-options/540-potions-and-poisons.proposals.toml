@@ -1,0 +1,149 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/designer-poison"
+anchor = "designer-poison"
+print = "The alchemist can create special poisons that are more effective against certain creatures. When crafting a poison, the alchemist can choose a single creature type (and subtype, if appropriate) from the ranger's [favored enemy](ref/ability/favored-enemy) list. Against creatures of the chosen type, the poison's saving throw DC is increased by 4. Against all other creatures, it is reduced by 2. The alchemist must choose the creature type and subtype (if appropriate) while crafting the poison and afterward cannot change this choice."
+
+[[entry]]
+id = "ref/discovery/enduring-toxin"
+anchor = "enduring-toxin"
+print = "The alchemist can alter the properties of a poison, causing it to persist longer in the victim's body. Altering a dose of poison in the way takes 1 hour, requires the expenditure of raw materials worth half the poison's market price, and exposes the alchemist to the poison, thereby affecting him if he is not immune. This doubles the poison's maximum duration. An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/lasting-tinctures"
+anchor = "lasting-tinctures"
+print = "The alchemist knows how to make tinctures that last much longer than normal. The durations of the effects of any tinctures the alchemist brews using the [Craft](ref/skill/craft-any) skill are doubled. When the alchemist uses this discovery to brew a longer-lasting tincture, the tincture imposes its normal penalties on the alchemist even if the alchemist has an ability that reduces tinctures' penalties (such as the substance tolerance ability of the [fermenter alchemist archetype](ref/arc-alchemist/fermenter) presented in this section). An alchemist with this discovery can brew tinctures with normal durations."
+
+[[entry]]
+id = "ref/hex/gift-of-consumption"
+anchor = "gift-of-consumption"
+print = "The witch curses a creature to share any effects that target her vitality. Whenever the witch is exposed to an effect that requires her to attempt a Fortitude save, as an immediate action she can curse a creature within 30 feet to share the effect. The hexed creature must also attempt a Fortitude save at the same DC as the witch's, and on a failure it is subject to the same effects as the witch. Regardless of the outcome of the saving throw, the creature can't be targeted by this hex again for 1 day. This hex does not function with effects that require additional types of saves, such as _[phantasmal killer](ref/spell/phantasmal-killer)_."
+
+[[entry]]
+id = "ref/hex/greater-gift-of-consumption"
+anchor = "greater-gift-of-consumption"
+print = "The witch can more effectively redirect effects to her proxy chosen by the [gift of consumption](ref/hex/gift-of-consumption) hex. When the witch succeeds at her Fortitude save against an effect that she has redirected to a proxy, the hexed creature takes a -4 penalty on its Fortitude save against the redirected effect. If the witch ever fails a Fortitude save or intentionally exposes herself to an effect that requires a Fortitude save, such as by ingesting a poison, she can redirect that effect to affect only the hexed creature, though the hexed creature can still attempt a saving throw to resist the effects. Once she has redirected an effect to another creature in this way, that creature cannot be affected by the [gift of consumption](ref/hex/gift-of-consumption) hex again for 24 hours. The witch must have the [gift of consumption](ref/hex/gift-of-consumption) hex to select this hex."
+
+[[entry]]
+id = "ref/hex/poison-touch"
+anchor = "poison-touch"
+print = "The witch empowers herself or an ally within 30 feet with poisonous nails. The affected creature gains a [claw attack](ref/umr/natural-attacks) as a secondary attack that deals 1d3 points of damage (1d2 for Small creatures) and has the following poison ability: _Witch Toxin:_ Claw—injury; _save_ Fort DC 10 + half the witch's level + the witch's Intelligence modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Str; _cure_ 1 save. The creature gains this claw attack for a number of minutes equal to the witch's level. If the target already has a claw attack, that attack gains the poison ability listed above, but the DC is 1 higher. Once a creature has benefited from this hex, it cannot benefit from it again for 24 hours."
+
+[[entry]]
+id = "ref/hex/restless-slumber"
+anchor = "restless-slumber"
+print = "The witch causes a creature within 30 feet to fall into a sleep riddled with nightmares. This functions as the [slumber](ref/hex/slumber) hex. Additionally, the restless nature of the sleep causes the creature to violently toss and turn, dealing 1d10 points of damage to itself each turn. This damage does not wake the creature. When it wakes, the creature's addled state causes it to be [confused](ref/misc/confused) for a number of rounds equal to half the witch's level. The witch must have the [slumber](ref/hex/slumber) hex to select this hex."
+
+[[entry]]
+id = "ref/hex/withering"
+anchor = "withering"
+print = "The witch causes a creature within 30 feet to age rapidly, empowering the witch in the process. The target ages to the next [age category](ref/rule/age) (adult to middle-aged, and so on). The witch gains a number of [temporary hit points](ref/rule/temporary-hit-points) equal to 1d10 + her witch level and a +2 enhancement bonus to either Strength, Dexterity, or Constitution for a number of hours equal to her Intelligence modifier. These effects last for a number of hours equal to the witch's level. A creature cannot be aged past venerable age by this hex, and it can attempt a Fortitude save to negate the effect altogether. Once a creature has successfully saved against the withering hex, it cannot be affected by it again."
+
+[[entry]]
+id = "ref/invtalent/anathema"
+anchor = "anathema"
+print = '''
+When an investigator creates or prepares a poison, including poisons derived from racial or class abilities, he can spend one use of inspiration to create an anathema instead. Anathemas count as poisons, but they can affect creatures that are normally immune to poison, as they exploit vulnerabilities in their very nature rather than their biology. When an anathema is created, select a creature type (and subtype, if applicable) from the ranger [favored enemy](ref/ability/favored-enemy) list; the anathema functions only against this chosen type. The investigator also chooses one of the following special abilities for the anathema to affect: [damage reduction](ref/rule/damage-reduction) (except DR/—), energy resistance (one type chosen by the investigator), [fast healing](ref/umr/fast-healing), movement speed, or [spell resistance](ref/rule/spell-resistance).
+
+The method of delivery (contact, ingested, inhaled, or injury) and the DC of the anathema's save are identical to those of the poison used to make the anathema. If the target fails its save against the anathema (even if the enemy is normally immune to effects that require a specific save, such as undead's immunity to effects that require a Fortitude save), the value of the chosen ability is lowered by 5 (minimum 0) for 1 round per investigator level.'''
+
+[[entry]]
+id = "ref/invtalent/greater-anathema"
+anchor = "greater-anathema"
+print = "The ability reduction of the investigator's anathemas increases to 10, and he adds DR/— and regeneration to the list of abilities he can lower with an [anathema](ref/invtalent/anathema). In addition, when an investigator creates an anathema, he can designate a specific kind of creature (such as [vampires](ref/template/vampire)) in addition to the creature type. When used against this specific foe, the DC of the save against the anathema is 2 higher than the component poison. An investigator must have the [anathema](ref/invtalent/anathema) investigator talent to select this talent."
+
+[[entry]]
+id = "ref/invtalent/lingering-venom"
+anchor = "lingering-venom"
+print = "Poisons that the investigator personally applies to weapons and traps, or otherwise inflicts upon foes, require one additional successful save to cure. An investigator must be at least 5th level to select this talent."
+
+[[entry]]
+id = "ref/slayertalent/focused-poison"
+anchor = "focused-poison"
+print = "The slayer can focus his poison delivery to be especially deadly to his studied target. When the slayer studies a target, he can immediately reduce the number of additional studied targets he can maintain. Reducing this number does not require an action. For each target reduced in this way, the DC of poisons used against his studied target increases by 1. The slayer must be at least 6th level and have the [poison use](ref/slayertalent/poison-use) talent to select this talent."
+
+[[entry]]
+id = "ref/slayertalent/redirect-poison"
+anchor = "redirect-poison"
+print = "The slayer can divert poisoned attacks against him. When a creature unsuccessfully attacks the slayer with a poisoned weapon or a natural weapon that would poison him, the slayer can attempt to redirect the attack to a creature within his reach (including, possibly, the creature that unsuccessfully attacked the slayer). As an immediate action, the slayer can make an attack roll against the creature to which he would redirect the poison. On a success, the poison is redirected to the target, and the target must attempt a saving throw against the poison as normal. This attack only redirects the poison and does not otherwise damage the targeted creature. This ability cannot affect a creature that attacked the slayer with a poisoned natural weapon, but it can affect a creature that attacked him with a poisoned manufactured weapon."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "opening"
+print = "Whether your ancestors served a scorpion goddess or simply worked closely with more mundane members of the species, the venom from these arachnids has seeped down through generations into your blood."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "class-skill"
+print = "Climb."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "bonus-spells"
+print = "_Thorn javelin_ (3rd), _spider climb_ (5th), _poison_ (7th), _giant vermin_ (scorpions only) (9th), _vermin shape II_ (11th), _sirocco_ (13th), _creeping doom_ (15th), _horrid wilting_ (17th), _transmute blood to acid_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "bonus-feats"
+print = "[Arcane Strike](ref/feat/arcane-strike), [Blind-Fight](ref/feat/blind-fight), [Combat Reflexes](ref/feat/combat-reflexes), [Disruptive Spell](ref/feat/disruptive-spell), [Improved Initiative](ref/feat/improved-initiative), [Nimble Moves](ref/feat/nimble-moves), [Skill Focus](ref/feat/skill-focus) (Climb), [Stealthy](ref/feat/stealthy)."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "bloodline-arcana"
+print = "You are trained in the use of poison and cannot accidentally poison yourself when applying poison to a weapon."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "bloodline-powers"
+print = "Wherever your lineage hails from now, the desert is in your blood. Your ancestors may have worshiped the power of the scorpion or learned to channel it to survive."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "progenitor-s-sting"
+print = "You can magically apply your toxic essence onto your weapon or onto the weapon of a willing ally within 30 feet as a standard action. (Poison—injury; _save_ Fort DC 10 + half your sorcerer level + your Charisma modifier; _frequency_ 1/round for 6 rounds; _effect_ 1 Str, Dex, or Con damage \\[chosen when this ability is used\\]; _cure_ 1 save). You can use this ability a number of times per day equal to 3 + your Charisma modifier.\n\nAt 5th level, the ability damage of your poison increases to 1d3.\n\nAt 7th level, each time you apply your progenitor's sting, you can choose two ability scores for your bloodline poison to affect.\n\nAt 11th level, whenever you apply your progenitor's sting to a weapon, you can magically apply it onto all willing allies' weapons within 20 feet as well. This counts as one use of your bloodline ability."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "modify-onset"
+print = "At 3rd level, you can increase the onset time of poisons you use by up to 1 hour per level. At 9th level, you can alter a poison so that it does not have an onset time, but you can trigger it as a swift action to take effect at any time, regardless of distance. If you do not trigger this poison within 1 week of poisoning a target, the poison dissipates harmlessly. The poison can be detected and removed before it is triggered using any normal methods of detecting and removing poison."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "sudden-sting"
+print = "At 9th level, when you are able to act in the surprise round, you can take a full round's worth of actions rather than just a single standard action. You can also cast _[accelerate poison](ref/spell/accelerate-poison)_ and _[delay poison](ref/spell/delay-poison)_ as [spell-like abilities](ref/umr/spell-like-abilities) a total of three times per day."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "sandwalker"
+print = "At 15th level, you gain you gain a burrow speed of 30 feet and [tremorsense](ref/umr/tremorsense) with a range of 60 feet."
+
+[[entry]]
+id = "ref/sorcbloodline/scorpion"
+anchor = "it-is-my-nature"
+print = "At 20th level, your poisoned blood protects you, reflexively conjuring an ethereal stinger to lash out at foes who come too close. Three times per day when an enemy moves into a square adjacent to you, you can make a melee touch attack against the creature as an immediate action. On a hit, the creature must succeed at a Fortitude save (DC = 10 + half your sorcerer level + your Charisma modifier) or die. A creature that succeeds at this Fortitude save is immune to this effect for 24 hours. This is a poison and death effect (_Pathfinder RPG Ultimate Magic_ 138, 137). You can use this ability even when you are surprised or flat-footed."
+
+[[entry]]
+id = "ref/talent/accurate-poisoner"
+anchor = "accurate-poisoner"
+print = "A rogue with this talent delivers poisons with deadly precision. When the rogue successfully hits an opponent with a poisoned weapon and would deal sneak attack damage, she can forgo the sneak attack damage and increase the poison's potency. If she does, the poison's duration increases by 2 (for example, [large scorpion venom](ref/eq-poison/large-scorpion-venom) lasts for 8 rounds instead of 6 rounds, and [drow poison](ref/eq-poison/drow-poison) lasts for 4 minutes instead of 2 minutes)."
+
+[[entry]]
+id = "ref/talent/lingering-poison"
+anchor = "lingering-poison"
+print = "A rogue with this talent can have a poison remain inert until a later time. When she delivers a contact or injury poison, instead of the poison's normal onset time, the rogue can delay the poison's effects until up to 1 day from when it is delivered (minimum 1 round). The delayed poison can be detected as normal by spells such as _[detect poison](ref/spell/detect-poison)_ and similar abilities."
+
+[[entry]]
+id = "ref/talent/signature-poison"
+anchor = "signature-poison"
+print = "A rogue with this talent chooses one poison (such as [bloodroot](ref/eq-poison/bloodroot) or [oil of taggit](ref/eq-poison/oil-of-taggit)) as her signature poison. When she uses the chosen poison, the poison's saving throw DC increases by +2. A rogue can take this talent multiple times, each time applying it to a new poison."
+
+[[entry]]
+id = "ref/talent/suppress-poison"
+anchor = "suppress-poison"
+print = "A rogue with this talent can stave off the effects of a poison. As an immediate action when she fails a saving throw against a poison, the rogue can attempt the saving throw a second time. If she succeeds at this second saving throw, the poison does not affect her for a number of rounds equal to her Constitution modifier (minimum 1 round), but this time it counts against the poison's duration. This talent has no effect on poisons with an onset longer than immediate."
+
+[[entry]]
+id = "ref/talent/toxic-regurgitation"
+anchor = "toxic-regurgitation"
+print = "A rogue with this talent can drink a noninhaled poison as a standard action and suspend it within her body. She is not affected by the poison while it is suspended within her, and she doesn't need to attempt saving throws against it. She can suspend a poison within herself in this way for a number of hours equal to her Constitution modifier (minimum 1), after which she must immediately expel the poison or be affected by it as normal. At any time while the poison is suspended within her, the rogue can spit up the poison as a ranged touch attack at any creature within 10 feet. This does not provoke attacks of opportunity. On a successful hit, the struck creature is exposed to the poison as if it were a contact poison. The rogue can maintain only a single suspended poison at a time. If she suspends a new poison, any older suspended poison immediately affects her as normal."

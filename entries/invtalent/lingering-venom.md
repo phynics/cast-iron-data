@@ -13,11 +13,9 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Lingering Venom (Ex)**
-
-**Ability:** Poisons that the investigator personally applies to weapons and traps, or otherwise
-inflicts upon foes, require one additional successful save to cure.
-
-**Prereq:** 5th-level investigator
+Poisons that the investigator personally applies to weapons and traps, or otherwise inflicts upon
+foes, require one additional successful save to cure. An investigator must be at least 5th level to
+select this talent.
