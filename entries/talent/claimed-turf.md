@@ -13,22 +13,19 @@ page = "32"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Claimed Turf (Ex)**
-
-**Ability:** The rogue is well known in a specific community in which she gains the benefits of
-_renown._ She gains the [renown](ref/soctalent/renown) vigilante social talent. This community can
-be an entire settlement or portions of a settlement (such as a particular district or neighborhood),
-depending on the population as allowed by the _renown_ social talent.
-
-Anytime she could select another rogue talent, the rogue can also select from the following list of
-social talents, using her rogue level as her vigilante level for the purpose meeting of
-prerequisites: [celebrity discount](ref/soctalent/celebrity-discount),
+The rogue is well known in a specific community in which she gains the benefits of
+[renown](ref/soctalent/renown). She gains the renown vigilante social talent (_Pathfinder RPG
+Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such
+as a particular district or neighborhood), depending on the population as allowed by the renown
+social talent. Anytime she could select another rogue talent, the rogue can also select from the
+following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as
+her vigilante level for the purpose meeting of prerequisites:
+[celebrity discount](ref/soctalent/celebrity-discount),
 [celebrity perks](ref/soctalent/celebrity-perks),
 [gossip collector](ref/soctalent/gossip-collector), [great renown](ref/soctalent/great-renown),
 [incredible renown](ref/soctalent/incredible-renown), [loyal aid](ref/soctalent/loyal-aid), and
-[safe house](ref/soctalent/safe-house).
-
-**Special:** For the purposes of vigilante social talents, the rogue does not have a vigilante
-identity and is always considered to be in her social identity.
+[safe house](ref/soctalent/safe-house). For the purposes of vigilante social talents, the rogue does
+not have a vigilante identity and is always considered to be in her social identity.

@@ -13,12 +13,11 @@ page = "31"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Twilight Talon Improvisation (Ex)**
-
-**Free:** Whenever the investigator deals _studied strike_ damage with an
+Whenever the investigator deals studied strike damage with an
 [improvised weapon](ref/misc/improvised-weapons), she can perform a
-[dirty trick](ref/rule/dirty-trick) combat maneuver targeting that foe. This combat maneuver
-provokes attacks of opportunity as normal unless the investigator has a feat or other ability to
-prevent it.
+[dirty trick](ref/rule/dirty-trick) combat maneuver targeting that foe as a free action. This combat
+maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other
+ability to prevent it.

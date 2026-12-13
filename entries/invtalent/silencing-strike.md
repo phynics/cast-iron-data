@@ -13,15 +13,11 @@ page = "31"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Silencing Strike (Ex)**
-
-**Ability:** When the investigator deals damage with a _studied strike,_ the target must succeed at
-a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be
-unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the
-duration to 1 round.
-
-**Prereq:** 15th-level investigator
-
-**Special:** This talent has no effect on creatures immune to critical hits.
+When the investigator deals damage with a studied strike, the target must succeed at a Fortitude
+save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to
+speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1
+round. This talent has no effect on creatures immune to critical hits. An investigator must be at
+least 15th level to select this talent.
