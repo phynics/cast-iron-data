@@ -16,6 +16,10 @@ group = "investigator-talent"
 ability_type = "Ex"
 +++
 
+Investigator talents marked with an asterisk (\*) add effects to an investigator’s studied combat or
+studied strike. Only one of these talents can be applied to an individual attack, but the choice can
+be made when the damage is dealt.
+
 Whenever the investigator deals studied strike damage with an
 [improvised weapon](ref/misc/improvised-weapons), she can perform a
 [dirty trick](ref/rule/dirty-trick) combat maneuver targeting that foe as a free action. This combat

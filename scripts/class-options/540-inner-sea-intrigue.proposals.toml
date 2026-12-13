@@ -1216,9 +1216,14 @@ anchor = "favored-beat"
 print = "The investigator is familiar with a specific community in which she gains the benefits of [renown](ref/soctalent/renown). She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: [celebrity discount](ref/soctalent/celebrity-discount), [celebrity perks](ref/soctalent/celebrity-perks), [gossip collector](ref/soctalent/gossip-collector), [great renown](ref/soctalent/great-renown), [incredible renown](ref/soctalent/incredible-renown), and [loyal aid](ref/soctalent/loyal-aid). For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
 
 [[entry]]
+id = "ref/invtalent/iconclastic-strike"
+anchor = "iconoclastic-strike"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nWhen the investigator deals damage with a studied strike, she can perform a [sunder](ref/rule/sunder) combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
 id = "ref/invtalent/silencing-strike"
 anchor = "silencing-strike"
-print = "When the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nWhen the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/sustained-inspirational-expertise"
@@ -1228,7 +1233,7 @@ print = "When granting a bonus to allies via the [inspirational expertise](ref/i
 [[entry]]
 id = "ref/invtalent/twilight-talon-improvisation"
 anchor = "twilight-talon-improvisation"
-print = "Whenever the investigator deals studied strike damage with an [improvised weapon](ref/misc/improvised-weapons), she can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nWhenever the investigator deals studied strike damage with an [improvised weapon](ref/misc/improvised-weapons), she can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
 
 [[entry]]
 id = "ref/soctalent/bellflower-innuendo"
