@@ -995,11 +995,6 @@ Upon reaching 20th level, your body becomes permanently suffused with the essenc
 The drow divide "surface seekers" into two categories. Rejects flee the Darklands in search of an easier life. Unable to stomach the hard truths of survival among a master race, they abandon their families to find peace and shelter. Only marginally more respected are the upstarts, who see opportunity in the soft underbellies of surface civilizations. To upstart drow, humans and other common races weigh themselves down with laws and moral structures, expanding the gap in power between themselves and the drow who take advantage of their vulnerabilities.'''
 
 [[entry]]
-id = "ref/slayertalent/poison-use"
-anchor = "poison-use"
-print = "The rogue is trained in the use of poison, and can't accidentally poison herself when applying poison to a weapon."
-
-[[entry]]
 id = "ref/talent/aligned-disguise"
 anchor = "aligned-disguise"
 print = "When a rogue with this talent uses the _[disguise self](ref/spell/disguise-self)_ [spell-like ability](ref/umr/spell-like-abilities), she can also alter her alignment aura to deceive spells that discern alignment (such as _[detect evil](ref/spell/detect-evil)_) for the duration of the _[disguise self](ref/spell/disguise-self)_ effect. She can choose to detect as any specific alignment, or to detect as no alignment at all. This ability does not protect against spells or effects that cause harm based on alignment. The rogue must have _disguise self_ as a [spell-like ability](ref/umr/spell-like-abilities) before choosing this talent."
@@ -1022,12 +1017,12 @@ print = "A rogue with this talent can attempt a [Perform](ref/skill/perform-any)
 [[entry]]
 id = "ref/talent/emboldening-strike"
 anchor = "emboldening-strike"
-print = "When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, she gains a +1 circumstance bonus on saving throws for every 2 sneak attack dice rolled (minimum +1) for 1 round."
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, she gains a +1 circumstance bonus on saving throws for every 2 sneak attack dice rolled (minimum +1) for 1 round."
 
 [[entry]]
 id = "ref/talent/extinguishing-strike"
 anchor = "extinguishing-strike"
-print = "When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, any nonmagical light sources worn or carried by the creature (such as lit torches, lanterns, or sunrods) are automatically extinguished. Once per day, the rogue can use this ability to also attempt a dispel check (as per _[dispel magic](ref/spell/dispel-magic)_) against any magical sources of light a target carries, using her rogue level as the caster level."
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, any nonmagical light sources worn or carried by the creature (such as lit torches, lanterns, or sunrods) are automatically extinguished. Once per day, the rogue can use this ability to also attempt a dispel check (as per _[dispel magic](ref/spell/dispel-magic)_) against any magical sources of light a target carries, using her rogue level as the caster level."
 
 [[entry]]
 id = "ref/talent/feint-from-shadows"
@@ -1037,7 +1032,7 @@ print = "A rogue with this talent can [feint](ref/skill/bluff) in combat using a
 [[entry]]
 id = "ref/talent/focusing-attack"
 anchor = "focusing-attack"
-print = "When a rogue selects this talent, she must choose the [confused](ref/misc/confused), [shaken](ref/misc/shaken), or [sickened](ref/misc/sickened) condition. When the rogue has the selected condition and hits a creature with a melee attack that deals sneak attack damage, the rogue no longer has that condition. A rogue can take this talent up to three times. Each time, she must select a different condition that she is able to remove from herself with a melee attack that deals sneak attack damage. Even if the rogue has taken this talent multiple times, she can remove only a single effect on herself with each melee attack that deals sneak attack damage."
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue selects this talent, she must choose the [confused](ref/misc/confused), [shaken](ref/misc/shaken), or [sickened](ref/misc/sickened) condition. When the rogue has the selected condition and hits a creature with a melee attack that deals sneak attack damage, the rogue no longer has that condition. A rogue can take this talent up to three times. Each time, she must select a different condition that she is able to remove from herself with a melee attack that deals sneak attack damage. Even if the rogue has taken this talent multiple times, she can remove only a single effect on herself with each melee attack that deals sneak attack damage."
 
 [[entry]]
 id = "ref/talent/gloom-magic"
@@ -1052,7 +1047,7 @@ print = "A rogue with this talent gains the ability to cast _[deeper darkness](r
 [[entry]]
 id = "ref/talent/improved-shadows-chill"
 anchor = "improved-shadow-s-chill"
-print = "When a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage, the sneak attack damage is cold damage. Normal weapon damage is unaffected. The rogue must have cold [resistance](ref/umr/resistance) from a racial trait and the [shadow's chill](ref/talent/shadows-chill) rogue talent before choosing this talent."
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage, the sneak attack damage is cold damage. Normal weapon damage is unaffected. The rogue must have cold [resistance](ref/umr/resistance) from a racial trait and the [shadow's chill](ref/talent/shadows-chill) rogue talent before choosing this talent."
 
 [[entry]]
 id = "ref/talent/mien-of-despair"
@@ -1062,7 +1057,7 @@ print = "When a rogue with this talent successfully demoralizes an opponent usin
 [[entry]]
 id = "ref/talent/obscuring-blow"
 anchor = "obscuring-blow"
-print = "Once per day, the rogue can forgo her potential to deal sneak attack damage to attempt to cloud an opponent's vision. She must declare the use of obscuring blow before she makes the attack. If the attack hits, it does normal damage but, instead of dealing sneak attack damage (and any effect that triggers when the rogue deals sneak attack damage), the target treats all other creatures as if they had [concealment](ref/rule/concealment), suffering a 20% miss chance on all attack rolls for a number of rounds equal to half the rogue's level. A successful Fortitude saving throw reduces this effect to 1 round. The DC of this saving throw is equal to 10 + 1/2 the rogue's level + the rogue's Intelligence modifier."
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nOnce per day, the rogue can forgo her potential to deal sneak attack damage to attempt to cloud an opponent's vision. She must declare the use of obscuring blow before she makes the attack. If the attack hits, it does normal damage but, instead of dealing sneak attack damage (and any effect that triggers when the rogue deals sneak attack damage), the target treats all other creatures as if they had [concealment](ref/rule/concealment), suffering a 20% miss chance on all attack rolls for a number of rounds equal to half the rogue's level. A successful Fortitude saving throw reduces this effect to 1 round. The DC of this saving throw is equal to 10 + 1/2 the rogue's level + the rogue's Intelligence modifier."
 
 [[entry]]
 id = "ref/talent/poison-use"
@@ -1087,7 +1082,7 @@ print = "Once per day as an immediate action when the rogue is hit, the rogue ca
 [[entry]]
 id = "ref/talent/shadows-chill"
 anchor = "shadow-s-chill"
-print = "When a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage, a number of points of the damage dealt equal to the number of sneak attack dice rolled is cold damage. The remainder of the sneak attack damage and the normal weapon damage are unaffected. The rogue must have cold [resistance](ref/umr/resistance) from a racial trait before selecting this talent."
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage, a number of points of the damage dealt equal to the number of sneak attack dice rolled is cold damage. The remainder of the sneak attack damage and the normal weapon damage are unaffected. The rogue must have cold [resistance](ref/umr/resistance) from a racial trait before selecting this talent."
 
 [[entry]]
 id = "ref/talent/umbral-gear"

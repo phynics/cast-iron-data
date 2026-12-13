@@ -13,9 +13,8 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Poison Use (Ex)**
-
-**Ability:** The rogue is trained in the use of poison, and can't accidentally poison herself when
-applying poison to a weapon.
+The rogue is trained in the use of poison, and can't accidentally poison herself when applying
+poison to a weapon.

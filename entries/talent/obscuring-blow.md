@@ -8,13 +8,20 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-shadows"
-page = "8"
+page = "7-8"
 
 [fields]
 kind = "class_option"
 group = "rogue-talent"
 ability_type = "Ex"
 +++
+
+A character cannot take a talent more than once, unless the talent states otherwise. If a
+character’s class offers a talent with the same name as one of these talents (such as slayers and
+the poison use slayer talent), the character cannot take the relevant talent listed here. Talents
+marked with an asterisk (\*) add effects to a character’s sneak attack. Only one of these talents
+can be applied to an individual attack, and the decision must be made before the roll is made. A
+character lacking the sneak attack class feature cannot select these talents.
 
 Once per day, the rogue can forgo her potential to deal sneak attack damage to attempt to cloud an
 opponent's vision. She must declare the use of obscuring blow before she makes the attack. If the
