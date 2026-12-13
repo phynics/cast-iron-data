@@ -13,13 +13,10 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Timed Strike (Ex)**
-
-**Flavor:** The longer the investigator studies his opponent, the greater the damage he ultimately
-deals with his _studied strike._
-
-**Ability:** When the investigator makes a _studied strike,_ he deal a number of points of
-additional damage equal to the number of consecutive rounds he studied the target with _studied
-combat._
+The longer the investigator studies his opponent, the greater the damage he ultimately deals with
+his studied strike. When the investigator makes a studied strike, he deal a number of points of
+additional damage equal to the number of consecutive rounds he studied the target with studied
+combat.

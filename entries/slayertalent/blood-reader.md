@@ -13,9 +13,8 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Ex"
 +++
 
-**Blood Reader (Ex)**
-
-**Ability:** While able to see a _studied target,_ a slayer with this talent knows exactly how many
-hit points his opponent has remaining. This only works against living targets.
+While able to see a studied target, a slayer with this talent knows exactly how many hit points his
+opponent has remaining. This only works against living targets.
