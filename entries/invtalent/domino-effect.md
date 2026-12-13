@@ -13,14 +13,14 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Domino Effect (Ex)**
+Investigator talents marked with an asterisk (\*) add effects to an investigator’s studied combat or
+studied strike. Only one of these talents can be applied to an individual attack, but the decision
+can be made when the damage is dealt.
 
-**Flavor:** When the investigator uses _studied strike,_ he uses his opponents against each other
-and sets himself up for his next move.
-
-**Free:** Whenever he successfully deals damage to an opponent with _studied strike,_ the
-investigator can apply the effects of _studied combat_ to an opponent adjacent to the first.
-
-**Prereq:** 5th-level investigator
+When the investigator uses studied strike, he uses his opponents against each other and sets himself
+up for his next move. Whenever he successfully deals damage to an opponent with studied strike, as a
+free action the investigator can apply the effects of studied combat to an opponent adjacent to the
+first. An investigator must be at least 5th level to select this talent.

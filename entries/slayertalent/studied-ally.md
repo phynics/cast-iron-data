@@ -13,16 +13,11 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Ex"
 +++
 
-**Studied Ally (Ex)**
-
-**Move:** The slayer can study an ally or friendly creature he can see. The slayer gains a +1 bonus
-on checks and attack rolls to use the [aid another](ref/rule/aid-another-2) action to help with that
-ally's skill checks, attacks, or AC. This bonus increases at the same rate as a slayer's _studied
-target_ bonus.
-
-**At 7th level,** a slayer can study an ally as a move or **swift action**.
-
-**Special:** A slayer's _studied ally_ counts against the number of _studied targets_ he can have
-active at once.
+The slayer can study an ally or friendly creature he can see as a move action. The slayer gains a +1
+bonus on checks and attack rolls to use the [aid another](ref/rule/aid-another-2) action to help
+with that ally's skill checks, attacks, or AC. This bonus increases at the same rate as a slayer's
+studied target bonus. At 7th level, a slayer can study an ally as a move or swift action. A slayer's
+studied ally counts against the number of studied targets he can have active at once.

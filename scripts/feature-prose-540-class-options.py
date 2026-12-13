@@ -499,6 +499,9 @@ def ability_tag_for_option(book: str, imported_head: str, printed_head: str) -> 
 INTRO_MARK_SPECS = {
     "ultimate-wilderness": {"discovery": ("Discoveries marked with a dagger (†)", "do not stack")},
     "ultimate-magic": {"discovery": ("Discoveries that modify bombs and are marked with a single asterisk", "stack")},
+    "advanced-class-origins": {
+        "invtalent": ("Investigator talents marked with an asterisk (*)", "damage is dealt"),
+    },
     "advanced-class-guide": {
         "invtalent": ("Investigator talents marked with an asterisk", "damage is dealt"),
     },
