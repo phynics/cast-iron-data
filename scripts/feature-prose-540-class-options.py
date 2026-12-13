@@ -1792,7 +1792,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if notes_tag:
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
-        anchor = fp.anchor_of(name) if (e.id, name) in fp.IMPORT_HEAD_FIXES else (pr[1] if pr else r["anchor"])
+        anchor = pr[1] if pr else r["anchor"]
+        if book == "blood-of-the-beast" and (e.id, name) in fp.IMPORT_HEAD_FIXES:
+            anchor = fp.anchor_of(name)
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
         if anchors_seen[anchor] > 1 or (anchor in taken and not pr):
