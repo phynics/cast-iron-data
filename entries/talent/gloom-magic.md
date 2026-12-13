@@ -13,13 +13,11 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Sp"
 +++
 
-**Gloom Magic (Sp)**
-
-**Ability:** A rogue with this talent gains the ability to cast [darkness](ref/spell/darkness) two
-times per day as a [spell-like ability](ref/umr/spell-like-abilities). The darkness created by this
-ability does not impair the rogue's vision. The caster level for this ability is equal to the
-rogue's level.
-
-**Prereq:** Intelligence 12+, [minor magic](ref/talent/minor-magic)
+A rogue with this talent gains the ability to cast _[darkness](ref/spell/darkness)_ two times per
+day as a [spell-like ability](ref/umr/spell-like-abilities). The darkness created by this ability
+does not impair the rogue's vision. The caster level for this ability is equal to the rogue's level.
+A rogue must have an Intelligence score of at least 12 and the [minor magic](ref/talent/minor-magic)
+rogue talent before choosing this talent.

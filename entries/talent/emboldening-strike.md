@@ -13,10 +13,9 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Emboldening Strike (Ex)**
-
-**Ability:** When a rogue with this talent hits a creature with a melee attack that deals sneak
-attack damage, she gains a +1 circumstance bonus on saving throws for every 2 sneak attack dice
-rolled (minimum +1) for 1 round.
+When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage,
+she gains a +1 circumstance bonus on saving throws for every 2 sneak attack dice rolled (minimum +1)
+for 1 round.

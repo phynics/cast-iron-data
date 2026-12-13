@@ -13,10 +13,8 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**See in Darkness (Su)**
-
-**Ability:** The rogue gains the [see in darkness](ref/umr/see-in-darkness) ability.
-
-**Prereq:** [Darkvision](ref/rule/darkvision)
+The rogue gains the [see in darkness](ref/umr/see-in-darkness) ability. A rogue must have
+[darkvision](ref/rule/darkvision) before choosing this talent.

@@ -13,12 +13,10 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Improved Shadow's Chill (Su)**
-
-**Ability:** When a rogue with this talent hits a creature with a melee weapon that deals sneak
-attack damage, the sneak attack damage is cold damage. Normal weapon damage is unaffected.
-
-**Prereq:** Has cold [resistance](ref/umr/resistance) from a racial trait,
-[shadow's chill](ref/talent/shadows-chill)
+When a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage,
+the sneak attack damage is cold damage. Normal weapon damage is unaffected. The rogue must have cold
+[resistance](ref/umr/resistance) from a racial trait and the
+[shadow's chill](ref/talent/shadows-chill) rogue talent before choosing this talent.

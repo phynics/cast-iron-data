@@ -13,16 +13,13 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Sp"
 +++
 
-**Aligned Disguise (Sp)**
-
-**Ability:** When a rogue with this talent uses the [disguise self](ref/spell/disguise-self)
+When a rogue with this talent uses the _[disguise self](ref/spell/disguise-self)_
 [spell-like ability](ref/umr/spell-like-abilities), she can also alter her alignment aura to deceive
-spells that discern alignment (such as [detect evil](ref/spell/detect-evil)) for the duration of the
-disguise self effect. She can choose to detect as any specific alignment, or to detect as no
-alignment at all. This ability does not protect against spells or effects that cause harm based on
-alignment.
-
-**Prereq:** Has _[disguise self](ref/spell/disguise-self)_ as a
-[spell-like ability](ref/umr/spell-like-abilities)
+spells that discern alignment (such as _[detect evil](ref/spell/detect-evil)_) for the duration of
+the _[disguise self](ref/spell/disguise-self)_ effect. She can choose to detect as any specific
+alignment, or to detect as no alignment at all. This ability does not protect against spells or
+effects that cause harm based on alignment. The rogue must have _disguise self_ as a
+[spell-like ability](ref/umr/spell-like-abilities) before choosing this talent.
