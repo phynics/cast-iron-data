@@ -344,7 +344,7 @@ def level_of(text: str) -> int | None:
 EXTRA_NAMES: list[str] = []          # the names of every class option of the book: an italic head of a neighbour ends a power's text
 
 
-INVERTED_HEAD = re.compile(r"^(.+?),\s*(Lesser|Greater|Improved|Mass|Arcing|Clinging|Thunderous)(\s*\([A-Za-z]{2}\))?\s*:?$")
+INVERTED_HEAD = re.compile(r"^(.+?),\s*(Lesser|Greater|Improved|Masterful|Mass|Arcing|Clinging|Thunderous)(\s*\([A-Za-z]{2}\))?\s*:?$")
 INVERTED_SUFFIX_VARIANTS = {"Arcing", "Clinging", "Thunderous"}
 
 
@@ -352,7 +352,7 @@ VARIANT_FIRST = re.compile(r"^(Lesser|Greater|Improved|Mass) ")
 
 
 def inverted(name: str) -> str:
-    m = re.match(r"^(Lesser|Greater|Improved|Mass|Arcing|Clinging|Thunderous) (.+?)(\s*\([A-Za-z]{2}\))?$", name)
+    m = re.match(r"^(Lesser|Greater|Improved|Masterful|Mass|Arcing|Clinging|Thunderous) (.+?)(\s*\([A-Za-z]{2}\))?$", name)
     return f"{m.group(2)}, {m.group(1)}{m.group(3) or ''}" if m else name
 
 
@@ -460,6 +460,9 @@ INTRO_MARK_SPECS = {
     },
     "inner-sea-intrigue": {
         "invtalent": ("Investigator talents marked with an asterisk (*)", "choice can be made when the damage is dealt"),
+    },
+    "disciples-doctrine": {
+        "invtalent": ("A talent marked with an asterisk (*)", "damage is dealt"),
     },
     "blood-of-shadows": {
         "talent": ("A character cannot take a talent more than once", "cannot select these talents"),

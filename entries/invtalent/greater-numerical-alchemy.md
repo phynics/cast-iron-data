@@ -13,13 +13,10 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Su"
 +++
 
-**Greater Numerical Alchemy (Su)**
-
-**Flavor:** The investigator can calculate his movements and account for his reactions to danger or
-unexpected situations with lightning speed.
-
-**Ability:** He can expend a use of _inspiration_ to mix an extract as a **standard action**.
-
-**Prereq:** [Numerical alchemy](ref/invtalent/numerical-alchemy), 11th-level investigator
+The investigator can calculate his movements and account for his reactions to danger or unexpected
+situations with lightning speed. He can expend a use of inspiration to mix an extract as a standard
+action. The investigator must have the [numerical alchemy](ref/invtalent/numerical-alchemy) talent
+and be at least 11th level to select this talent.
