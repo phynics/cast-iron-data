@@ -1117,13 +1117,28 @@ def page_lines(book: Book, num: int, class_option_names: set[str] | None = None)
             # baseline. A gap or separated table cells end the run until another named head.
             previous_top = None
             kept = []
+            # On the Advanced Race Guide's class-option pages, ordinary serif
+            # prose around the table face belongs to neighboring racial-rule
+            # boxes. Keep only the bounded sans-serif group (which includes
+            # shared eligibility/mark paragraphs printed above its option heads).
             for ln in cur:
+                if book.printed.get(num) == 111 and ln["col"] != 0:
+                    continue
+                if book.printed.get(num) == 111 and ln["col"] == 0 and ln["top"] > 726:
+                    continue
                 sans_line = all(font in book.sans and book.fonts[font] <= 13 for font in ln["font_ids"])
                 separated = any(b[0] - (a[0] + a[2]) > 8 for a, b in zip(ln["parts"], ln["parts"][1:]))
                 follows = previous_top is not None and 17 <= ln["top"] - previous_top <= 19
-                active = sans_line and not separated and (follows or _race_option_head(ln, class_option_names))
+                named = _race_option_head(ln, class_option_names)
+                active = sans_line and not separated and (follows or named)
                 previous_top = ln["top"] if active else None
-                if not sans_line or active:
+                # Advanced Race Guide p. 111 places the shared evolution rule,
+                # group headings, and two named evolutions in one bounded
+                # column. Preserve that complete source group through the last
+                # evolution paragraph, stopping before NEW RACIAL RULES.
+                shared_evolutions = (book.printed.get(num) == 111 and 452 <= ln["top"] <= 726
+                                     and not separated)
+                if active or shared_evolutions:
                     kept.append(ln)
             # Preserve a group title only when a named option follows it before another title.
             for at, ln in enumerate(cur):
@@ -6923,6 +6938,21 @@ def self_test() -> int:
         "table cell" in _race_text, "unrelated introductory" in _race_text),
        ([], ["title", "para", "para", "para"], True, True, True, True, True, False, False),
        "Advanced Race Guide class-option reader restores a named italic span without table text")
+    _race_evolutions = Book({"1": 13, "2": 18}, {1: [
+        (452, 108, 2, "New Evolutions", 116),
+        (474, 108, 1, "The following evolutions are available to all summoners.", 320),
+        (509, 108, 2, "2-Point Evolutions", 110),
+        (528, 108, 1, "<i>Shadow Blend (Su)</i>: In dim light the eidolon blends in.", 320),
+        (636, 108, 1, "<i>Shadow Form (Su)</i>: The eidolon becomes indistinct.", 320),
+        (758, 108, 2, "NEW RACIAL RULES", 176),
+        (780, 108, 1, "The following options are available to fetchlings.", 320),
+    ]}, {1: 111}, set())
+    _race_evo_text = " ".join("".join(t for t, _, _ in ln["runs"]) for ln in page_lines(
+        _race_evolutions, 1, {"shadowblend", "shadowform"}))
+    eq(("New Evolutions" in _race_evo_text, "following evolutions" in _race_evo_text,
+        "Shadow Blend" in _race_evo_text, "Shadow Form" in _race_evo_text,
+        "fetchlings" in _race_evo_text), (True, True, True, True, False),
+       "Advanced Race Guide p. 111 keeps the complete bounded shared evolution group")
     SKIP_TABLES["on"] = _race_skip_tables
     # a class-option prerequisite may take an article ("must be at least a 5th-level wizard"), an archetype's stays as it was (review of #374)
     eq((bool(PRINT_AT_LEAST.search("The magus must be at least 13th level and have X.")),
