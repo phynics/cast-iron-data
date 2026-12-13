@@ -28,9 +28,21 @@ def load(name: str, path: Path):
 CLASS_OPTIONS = load("class_options_for_sentence_audit", HERE.parent / "feature-prose-540-class-options.py")
 
 
-# Direct page-region transcriptions for the three heads whose PDF text layer mixes neighboring
+# Direct page-region transcriptions for heads whose PDF text layer splits titles or mixes neighboring
 # tables into the prose. These are checked against print separately from the writer's corrections.
 PRINT_REGION_TEXT = {
+    ("elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance"): (
+        "You wield an element’s might, but you are vulnerable to its opposite. Choose air, earth, fire, or water. "
+        "If you select air, you gain vulnerability to acid, cannot benefit from any acid resistance or immunity, and cannot cast spells with the acid or earth descriptors. "
+        "If you select earth, you gain vulnerability to electricity, cannot benefit from any electricity resistance or immunity, and cannot cast spells with the air or electricity descriptors. "
+        "If you select fire, you gain vulnerability to cold, cannot benefit from any cold resistance or immunity, and cannot cast spells with the cold or water descriptors. "
+        "If you select water, you gain vulnerability to fire, cannot benefit from any fire resistance or immunity, and cannot cast spells with the fire descriptor. "
+        "As you advance in level, add the following spells to your oracle spells known based on your chosen element. "
+        "At 1st level, add burning hands (fire), grease (earth), hydraulic push (water), or shocking grasp (air) to your spells known. "
+        "At 5th level, add frigid touch (water), glitterdust (earth), levitate (air), or scorching ray (fire) to your spells known. "
+        "At 10th level, add ball lightning (air), calcific touch (earth), ice storm (water), or wall of fire (fire) to your spells known. "
+        "At 15th level, add chain lightning (air), contagious flame (fire), flesh to stone (earth), or freezing sphere (water) to your spells known."
+    ),
     ("occult-adventures", "ref/phrenicamp/mimic-metamagic"): (
         "When the psychic gains this amplification, she chooses two metamagic feats; she need not have these feats to select them. "
         "When she casts a spell, she can spend points from her phrenic pool to apply one of the chosen feats to the linked spell "
@@ -63,6 +75,25 @@ PRINT_REGION_TEXT = {
 
 def printed_region_text(book: str, entry_id: str, extracted: str) -> str:
     """Return a direct transcription of the printed region when the PDF text layer interleaves tables."""
+    if book == "elemental-masters-handbook":
+        family_slug = entry_id.split("/", 2)[1:] if entry_id.count("/") >= 2 else []
+        if len(family_slug) == 2 and family_slug[0] in {"invtalent", "slayertalent"} and family_slug[1] in {
+            "castling", "extra-earthcraft", "fortified-position", "unbalancing-trick"
+        }:
+            # The Rogue Talents introduction on p. 9 explicitly licenses these class mappings.
+            cls = "investigator" if family_slug[0] == "invtalent" else "slayer"
+            extracted = re.sub(r"\brogue\b", cls, extracted, flags=re.I)
+    if book == "elemental-masters-handbook" and entry_id in {
+        "ref/talent/petrifying-strike", "ref/talent/resonating-rumbles"
+    }:
+        # The asterisked Rogue talents share this paragraph before the talent heads on p. 9.
+        shared = (
+            "Talents marked with an asterisk (*) add effects to a character’s sneak attack. "
+            "Only one of these talents can be applied to an individual attack, and the decision "
+            "must be made before the attack roll is made. A character lacking the sneak attack "
+            "class feature cannot select talents that add effects to a sneak attack."
+        )
+        return shared + " " + extracted
     return PRINT_REGION_TEXT.get((book, entry_id), extracted)
 
 
@@ -202,6 +233,11 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         entry = entries.get(row["entry"])
         page_numbers = [int(n) for n in re.findall(r"\d+", row["page"])]
         if entry is None or not page_numbers:
+            continue
+        if (book, entry.id) == ("elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance"):
+            # Elemental Imbalance’s heading wraps across two lines in the right column, so
+            # the generic title splitter cannot bind that page region to this permanent entry.
+            texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
@@ -431,6 +467,19 @@ def self_test() -> int:
     if not eq(printed_region_text("occult-adventures", "ref/phrenicamp/mimic-metamagic", "a deliberately wrong proposal"),
               PRINT_REGION_TEXT[("occult-adventures", "ref/phrenicamp/mimic-metamagic")],
               "the sentence audit uses its own Occult Adventures p. 63 print transcription"):
+        return 1
+    if not eq(printed_region_text("elemental-masters-handbook", "ref/invtalent/castling", "The rogue acts."),
+              "The investigator acts.", "the four named Investigator talent slugs receive the printed class mapping"):
+        return 1
+    if not eq(printed_region_text("elemental-masters-handbook", "ref/invtalent/other-power", "The rogue acts."),
+              "The rogue acts.", "the Investigator mapping does not apply to other talent slugs"):
+        return 1
+    if not eq(printed_region_text("elemental-masters-handbook", "ref/talent/castling", "The rogue acts."),
+              "The rogue acts.", "the class mapping does not apply outside Investigator and Slayer families"):
+        return 1
+    if not eq("You wield an element’s might" in printed_region_text(
+            "elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance", "wrong extracted region"), True,
+              "Elemental Masters p. 29 split-heading region is transcribed directly"):
         return 1
     if not eq("quicken" in words(printed_region_text("occult-adventures", "ref/phrenicamp/mimic-metamagic", "")), True,
               "the direct print transcription includes roman quicken, independent of the writer's override"):

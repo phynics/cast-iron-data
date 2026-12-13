@@ -15,7 +15,5 @@ kind = "class_option"
 group = "investigator-talent"
 +++
 
-**Extra Earthcraft**
-
-**Ability:** The investigator gains 2 additional earthcraft points each day. The investigator must
-have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent.
+The investigator gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The
+investigator must have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent.

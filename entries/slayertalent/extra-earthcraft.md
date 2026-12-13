@@ -15,8 +15,5 @@ kind = "class_option"
 group = "slayer-talent"
 +++
 
-**Extra Earthcraft**
-
-**Ability:** The slayer gains 2 additional earthcraft points each day.
-
-**Prereq:** [Earthcraft](ref/arc-rogue/earthshadow) ability
+The slayer gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The slayer
+must have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent.

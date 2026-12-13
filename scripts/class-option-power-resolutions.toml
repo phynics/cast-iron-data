@@ -4478,30 +4478,6 @@ such a saving throw, you are [staggered](ref/misc/staggered) for 1 round.
 '''
 
 [[resolution]]
-id = "ref/oraclecurse/elemental-imbalance"
-name = "Elemental Imbalance"
-occurrence = 1
-span_sha256 = "f9c96fefb0729d40ee807112df8c160b7087a3589cb4d07748a84ec5ac86824e"
-print = "Elemental Master's Handbook p. 29"
-replacement = '''
-**Elemental Imbalance**
-
-**Flavor:** You wield an element's might, but you are vulnerable to its opposite.
-
-**Choice:** Choose air, earth, fire, or water.
-
-**Ability:** If you select air, you gain [vulnerability](ref/umr/vulnerabilities) to acid, cannot benefit from any acid [resistance](ref/umr/resistance) or [immunity](ref/umr/immunity), and cannot cast spells with the acid or earth descriptors.
-
-If you select earth, you gain vulnerability to electricity, cannot benefit from any electricity resistance or immunity, and cannot cast spells with the air or electricity descriptors.
-
-If you select fire, you gain vulnerability to cold, cannot benefit from any cold resistance or immunity, and cannot cast spells with the cold or water descriptors.
-
-If you select water, you gain vulnerability to fire, cannot benefit from any fire resistance or immunity, and cannot cast spells with the fire descriptor.
-
-As you advance in level, add the following spells to your oracle spells known based on your chosen element.
-'''
-
-[[resolution]]
 id = "ref/oraclecurse/god-meddled"
 name = "God-Meddled"
 occurrence = 1

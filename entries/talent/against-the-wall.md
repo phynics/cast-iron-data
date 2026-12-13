@@ -13,9 +13,8 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Against the Wall (Ex)**
-
-**Ability:** A rogue with this talent is considered to be [flanking](ref/rule/flanking) any opponent
-adjacent to a stone wall (whether the stone is worked or unworked).
+A rogue with this talent is considered to be [flanking](ref/rule/flanking) any opponent adjacent to
+a stone wall (whether the stone is worked or unworked).
