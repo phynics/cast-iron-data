@@ -991,6 +991,50 @@ def advanced_race_guide_evolution_group(bk) -> tuple[str, int]:
     return "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions", 111
 
 
+ADVANCED_RACE_GUIDE_DISCOVERY_PAGES = {
+    116: ("left", {"ref/discovery/fire-brand", "ref/discovery/rag-doll-mutagen", "ref/discovery/rocket-bomb", "ref/discovery/scrap-bomb"}),
+    153: ("right", {"ref/discovery/greater-plague-bomb", "ref/discovery/lingering-plague"}),
+    191: ("right", {"ref/discovery/chameleon", "ref/discovery/deadly-excretions", "ref/discovery/underwater-demolition"}),
+    205: ("right", {"ref/discovery/darkness-bomb", "ref/discovery/glassfoot-bomb"}),
+}
+
+
+def advanced_race_guide_discovery_intro(bk, page: int) -> tuple[str, int]:
+    """Read the shared discovery intro from the top of its printed column."""
+    import html
+
+    if page not in ADVANCED_RACE_GUIDE_DISCOVERY_PAGES:
+        raise ValueError(f"Advanced Race Guide p. {page} is not a discovery intro page")
+    column, _entries = ADVANCED_RACE_GUIDE_DISCOVERY_PAGES[page]
+    pdf_page = page + 1
+    if pdf_page not in bk.pages:
+        raise ValueError(f"Advanced Race Guide p. {page} maps outside the cached PDF pages")
+    rows = [(top, left, raw) for top, left, _font, raw, _width in bk.pages[pdf_page]
+            if (left < 450 if column == "left" else left >= 450) and 130 <= top < 450]
+    rows.sort(key=lambda row: (row[0], row[1]))
+    # These section intros begin at top 148, continue in 18-point line steps,
+    # and end at the first styled option head. Check each boundary against XML.
+    lines: list[str] = []
+    expected_top = 148
+    for top, _left, raw in rows:
+        if top < expected_top:
+            continue
+        if top > expected_top:
+            break
+        if re.search(r"<(?:i|b)>", raw):
+            break
+        text = re.sub(r"</?[bi]>", "", html.unescape(raw)).strip()
+        if text:
+            lines.append(text)
+        expected_top += 18
+    if not lines:
+        raise ValueError(f"Advanced Race Guide p. {page} discovery intro is missing at top 148")
+    # The source column must stop at a styled option head, not drift into body text.
+    if not any(top == expected_top and re.search(r"<(?:i|b)>", raw) for top, _left, raw in rows):
+        raise ValueError(f"Advanced Race Guide p. {page} discovery intro has no styled option head at top {expected_top}")
+    return re.sub(r"\s+", " ", " ".join(lines)).strip(), page
+
+
 def group_heading(e, blocks) -> tuple[str, int] | None:
     """The group heading of a power from a list of blocks (a window of print): the last title above the head of the entry and the paragraph
     under it when that starts "The following", or a recognized run-in group line. `GroupMap` is the same for a whole book."""
@@ -1745,6 +1789,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 status, hard = "hold", True
             common["links_lost"] = "|".join(lost)
             printed = drop_unkeyed_link_marks(e.id, printed)
+        if (book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.get(page, (None, set()))[1]):
+            intro, intro_page = advanced_race_guide_discovery_intro(bk, page)
+            printed = intro + "\n\n" + printed
+            common["page"] = f"{intro_page}-{page}"
         if blood_intro and not hard:
             prerequisite_only = ("number: corpus", "rule 3: the prerequisite row", "link not placed:")
             if notes and all(note.startswith(prerequisite_only) for note in notes):
@@ -2966,6 +3014,20 @@ def self_test() -> int:
     except ValueError:
         _arg_duplicate = True
     eq(_arg_duplicate, True, "Advanced Race Guide p. 111 rejects duplicate group boundaries")
+    _arg_intro_bk = fp.Book({}, {117: [(148, 122, 40, "The following discoveries can be taken by", 300),
+                                       (166, 122, 40, "alchemists. Discoveries marked with a single", 300),
+                                       (184, 122, 40, "asterisk (*) do not stack.", 300),
+                                       (202, 135, 56, "<i>First Bomb (Su)</i>: The alchemist", 300)]}, {117: 116}, set())
+    eq(advanced_race_guide_discovery_intro(_arg_intro_bk, 116),
+       ("The following discoveries can be taken by alchemists. Discoveries marked with a single asterisk (*) do not stack.", 116),
+       "Advanced Race Guide discovery intro reads contiguous print lines and stops at the styled option")
+    _arg_intro_bk.pages[117][-1] = (220, 496, 56, "<i>First Bomb (Su)</i>: The alchemist", 300)
+    try:
+        advanced_race_guide_discovery_intro(_arg_intro_bk, 116)
+        _arg_boundary_rejected = False
+    except ValueError:
+        _arg_boundary_rejected = True
+    eq(_arg_boundary_rejected, True, "Advanced Race Guide discovery intro rejects a changed source boundary")
     eq(counts_for_duplicate_check({"book": "ultimate-intrigue", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Ultimate Intrigue's unanchored held multi-power section cannot claim a single head")
     eq(counts_for_duplicate_check({"shape": "multi", "status": "hold", "note": "a printed window is anchored"}), True, "an anchored multi-power hold still claims its print text")
     eq(counts_for_duplicate_check({"book": "ultimate-magic", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other books keep their prior duplicate-window behavior")

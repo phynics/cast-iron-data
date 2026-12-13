@@ -16,8 +16,8 @@ group = "alchemist-discovery"
 +++
 
 The following new discoveries can be taken by any alchemist who meets the prerequisites, but are
-more common among svirfneblin. Discoveries that modify bombs are marked with an asterisk (\*) and do
-not stack.
+more common among svirfneblin. Discoveries that modify bombs are marked with a single asterisk (\*)
+and do not stack.
 
 When the alchemist creates a bomb, he can choose to have it cover the ground in volatile jagged
 crystals in addition to its normal effects. These crystals act like

@@ -257,6 +257,12 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         vocab = source.vocab | {w.lower() for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", entry.body)}
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
         text = printed_region_text(book, entry.id, text)
+        if book == "advanced-race-guide":
+            for intro_page, (_column, discovery_entries) in options.ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.items():
+                if entry.id in discovery_entries and page == intro_page:
+                    intro, _ = options.advanced_race_guide_discovery_intro(source, intro_page)
+                    text = intro + "\n\n" + text
+                    break
         linked_citation = LINKED_CITATION_DROPS.get((book, entry.id))
         if linked_citation and linked_citation in text:
             text = text.replace(linked_citation, "", 1)

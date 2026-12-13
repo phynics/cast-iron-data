@@ -16,8 +16,8 @@ group = "alchemist-discovery"
 +++
 
 The following new discoveries can be taken by any alchemist who meets the prerequisites, but are
-more common among svirfneblin. Discoveries that modify bombs are marked with an asterisk (\*) and do
-not stack.
+more common among svirfneblin. Discoveries that modify bombs are marked with a single asterisk (\*)
+and do not stack.
 
 When the alchemist creates a bomb, he can choose to have it suppress light sources on the target.
 This extinguishes nonmagical light sources carried by the target and dispels magical light sources
