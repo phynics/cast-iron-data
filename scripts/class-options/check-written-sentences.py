@@ -114,8 +114,6 @@ def printed_head_names(book: str, ledger: list[dict], entries: dict, entry_id: s
 def plain(text: str) -> str:
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = re.sub(r"\\([*])", r"\1", text)
-    text = " ".join(text.split())
-    text = CLASS_OPTIONS.fp.strip_citations(text)
     return " ".join(text.replace("**", "").replace("_", "").split()).casefold()
 
 
@@ -590,10 +588,6 @@ def self_test() -> int:
     if not eq(squashed("def lection, 3rd\u2014 f ly") , squashed("deflection 3rd\u2014fly"), "the squashed text ignores blanks and marks"):
         return 1
     CLASS_OPTIONS.fp.configure_book("advanced-class-origins")
-    if not eq(plain("Eye of the Arclord feat (Pathfinder Campaign Setting: The Inner Sea World Guide 286)"),
-              "eye of the arclord feat", "printed bibliographic parentheticals follow the corpus comparison convention"):
-        return 1
-
     class PrintBlock:
         def __init__(self, kind, value, bold=False):
             self.kind, self.page, self.runs = kind, 26, [(value, bold, False)]
