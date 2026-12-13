@@ -13,12 +13,11 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "phrenic-amplification"
+ability_type = "Su"
 +++
 
-**Telepathic Targeting (Su)**
-
-**Ability:** By spending 2 points from her phrenic pool, the psychic can target any creature with
-which she is in telepathic communication (whether via her
-_[telepathic bond](ref/spell/telepathic-bond)_ ability, a creature's telepathy ability, or another
-effect) with the linked spell, even if the creature would normally be out of range. The linked spell
-must have the mind-affecting descriptor and must have a range of touch or greater.
+By spending 2 points from her phrenic pool, the psychic can target any creature with which she is in
+telepathic communication (whether via her _[telepathic bond](ref/spell/telepathic-bond)_ ability, a
+creature's telepathy ability, or another effect) with the linked spell, even if the creature would
+normally be out of range. The linked spell must have the mind-affecting descriptor and must have a
+range of touch or greater.

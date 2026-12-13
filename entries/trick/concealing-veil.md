@@ -15,7 +15,5 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Concealing Veil**
-
-**Passive:** When this trick is triggered, the subject is affected by a
-[nondetection](ref/spell/nondetection) spell for 1 round per mesmerist level.
+When this trick is triggered, the subject is affected by a _[nondetection](ref/spell/nondetection)_
+spell for 1 round per mesmerist level.
