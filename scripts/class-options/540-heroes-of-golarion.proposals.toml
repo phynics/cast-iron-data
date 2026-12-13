@@ -923,6 +923,21 @@ The arcanist can twist the magic of an area, forcing [primal magic](ref/rule/pri
 The primal magic effect remains for 1 minute.'''
 
 [[entry]]
+id = "ref/exploit/invoke-primal-magic"
+anchor = "invoke-primal-magic"
+print = "When an event within 30 feet of the arcanist would trigger a chance for a [primal magic](ref/rule/primal-magic) effect, the arcanist can spend 1 point from her arcane reservoir as an immediate action to increase the chance to 100%."
+
+[[entry]]
+id = "ref/exploit/redirect-primal-magic"
+anchor = "redirect-primal-magic"
+print = "If the arcanist triggers a [primal magic](ref/rule/primal-magic) event, she can spend 1 point from her arcane reservoir as an immediate action to redirect the event. The event occurs at a location of the arcanist's choosing within a 20-foot radius. This radius expands by 5 feet for every 2 arcanist levels she has."
+
+[[entry]]
+id = "ref/exploit/resist-primal-magic"
+anchor = "resist-primal-magic"
+print = "When attempting to cast spells in an area infused by [primal magic](ref/rule/primal-magic), the arcanist can spend 1 point from her arcane reservoir as part of the casting to gain a bonus equal to half her arcanist level on Spellcraft checks to avoid triggering a primal magic effect."
+
+[[entry]]
 id = "ref/hex/animal-servant"
 anchor = "animal-servant"
 print = "The witch can use this hex to turn a humanoid enemy into an animal and rob it of its free will. The transformation works as _[beast shape II](ref/spell/beast-shape-2)_ and is negated by a successful Will save. The transformed creature retains its Intelligence score and known languages, if any, but the witch controls its mind. This effect functions as _[dominate monster](ref/spell/dominate-monster)_, except the creature does not receive further saving throws to resist the hex. The effect can be removed only with _[wish](ref/spell/wish)_ or similar magic, although slaying the witch also ends the effect. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
@@ -3625,6 +3640,11 @@ print = "The vigilante gains the benefits of one [minor shifter aspect](ref/clas
 id = "ref/vigtalent/monkeys-paws"
 anchor = "monkey-s-paws"
 print = "The vigilante gains a climb speed equal to his base speed and a +4 competence bonus on [Escape Artist](ref/skill/escape-artist) checks. The vigilante must have the [rooftop infiltrator](ref/vigtalent/rooftop-infiltrator) talent and be at least 5th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/one-with-the-wild"
+anchor = "one-with-the-wilds"
+print = "The vigilante must have the [environmental weapon](ref/vigtalent/environmental-weapon) talent to select this talent. In the same terrain for which he selected that talent, he gains a +4 competence bonus on Stealth, Survival, and Perception checks."
 
 [[entry]]
 id = "ref/vigtalent/tigers-claws"

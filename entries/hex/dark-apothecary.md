@@ -13,11 +13,8 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Ex"
 +++
 
-**Dark Apothecary (Ex)**
-
-**Flavor:** The witches of ancient Iblydos were masters of herbalism, crafting potent drugs and
-poisons.
-
-**Passive:** The witch receives a +4 insight bonus on checks to craft and apply poison.
+The witches of ancient Iblydos were masters of herbalism, crafting potent drugs and poisons. The
+witch receives a +4 insight bonus on checks to craft and apply poison.

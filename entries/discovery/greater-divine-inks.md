@@ -15,11 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Greater Divine Inks**
-
-**Ability:** The alchemist's unique dyes allow him to create lifelike images. If he expends an
-additional daily use of his bombs, the image he creates with the divine inks discovery also produces
-sound, smell, and heat, as [major image](ref/spell/major-image).
-
-**Prereq:** 6th-level alchemist, [divine inks](ref/discovery/divine-inks),
-[improved divine inks](ref/discovery/improved-divine-inks)
+The alchemist's unique dyes allow him to create lifelike images. If he expends an additional daily
+use of his bombs, the image he creates with the [divine inks](ref/discovery/divine-inks) discovery
+also produces sound, smell, and heat, as _[major image](ref/spell/major-image)_. The alchemist must
+be at least 6th level and must have the [divine inks](ref/discovery/divine-inks) and
+[improved divine inks](ref/discovery/improved-divine-inks) discoveries before selecting this
+discovery.
