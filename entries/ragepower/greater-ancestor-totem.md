@@ -13,13 +13,11 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Greater Ancestor Totem (Su)**
-
-**Passive:** The barbarian's insight bonus to her chosen skill increases to +6.
-
-**Immediate:** Once per _rage,_ she can spend one round of _rage_ to reroll a skill check in the
-chosen skill. She must take the result of the second roll, even if it is lower.
-
-**Prereq:** [Ancestor totem](ref/ragepower/ancestor-totem), 10th-level barbarian
+The barbarian's insight bonus to her chosen skill increases to +6. Once per rage, she can spend one
+round of rage as an immediate action to reroll a skill check in the chosen skill. She must take the
+result of the second roll, even if it is lower. A barbarian must have the
+[ancestor totem](ref/ragepower/ancestor-totem) rage power and be at least 10th level to select this
+rage power.

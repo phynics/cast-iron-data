@@ -13,10 +13,9 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Lesser Ancestor Totem (Su)**
-
-**Passive:** When she enters a _rage,_ the barbarian selects a skill of her choice, which must be
-one she can use while _raging,_ such as Climb or Intimidate. While _raging,_ she gains a +2 insight
-bonus to the chosen skill.
+When she enters a rage, the barbarian selects a skill of her choice, which must be one she can use
+while raging, such as Climb or Intimidate. While raging, she gains a +2 insight bonus to the chosen
+skill.

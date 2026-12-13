@@ -13,12 +13,10 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Greater Spire Totem (Su)**
-
-**Passive:** While the barbarian is _raging,_ all allies within 30 feet gain a +2 morale bonus on
-Will saves. When attempting a Will save against a fear effect, all allies within this area can roll
-twice and use the better result.
-
-**Prereq:** 10th-level barbarian, [spire totem](ref/ragepower/spire-totem)
+While the barbarian is raging, all allies within 30 feet gain a +2 morale bonus on Will saves. When
+attempting a Will save against a fear effect, all allies within this area can roll twice and use the
+better result. A barbarian must have the [spire totem](ref/ragepower/spire-totem) rage power and be
+at least 10th level to select this rage power.

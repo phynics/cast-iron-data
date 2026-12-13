@@ -13,12 +13,10 @@ page = "31"
 [fields]
 kind = "class_option"
 group = "ki-power"
+ability_type = "Su"
 +++
 
-**Racing Current (Su)**
-
-**Move:** A monk with this ki power can create a wave to help him maneuver allies upon the
-battlefield, as if using the spell [slipstream](ref/spell/slipstream). Using this ability costs 2 ki
-points, and the ability remains in effect for 1 minute.
-
-**Prereq:** 6th-level monk
+A monk with this ki power can create a wave to help him maneuver allies upon the battlefield, as if
+using the spell _[slipstream](ref/spell/slipstream)_. Using this ability is a move action that costs
+2 ki points, and the ability remains in effect for 1 minute. A monk must be 6th level to select this
+ki power.

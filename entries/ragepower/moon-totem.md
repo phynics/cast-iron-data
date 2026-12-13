@@ -13,12 +13,11 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Moon Totem (Su)**
-
-**Passive:** While _raging,_ the barbarian gains a bonus equal to
-[half](ref/misc/fractions-and-rounding) her level on Perception checks to pinpoint the location of
-an unseen creature, and unseen attackers gain no bonus on attacks against the barbarian.
-
-**Prereq:** 6th-level barbarian, [lesser moon totem](ref/ragepower/lesser-moon-totem)
+While raging, the barbarian gains a bonus equal to [half](ref/misc/fractions-and-rounding) her level
+on Perception checks to pinpoint the location of an unseen creature, and unseen attackers gain no
+bonus on attacks against the barbarian. A barbarian must have the
+[lesser moon totem](ref/ragepower/lesser-moon-totem) rage power and be at least 6th level to select
+this rage power.

@@ -1,0 +1,432 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/aspect/boar"
+anchor = "opening"
+print = "Those with the aspect of the boar are famously stubborn."
+
+[[entry]]
+id = "ref/aspect/boar"
+anchor = "minor-form"
+print = "You gain [Diehard](ref/feat/diehard) as a bonus feat. At 8th level, you add your Hit Dice to your Constitution when determining the negative number of hit points at which you die."
+
+[[entry]]
+id = "ref/aspect/boar"
+anchor = "major-form"
+print = "Your shape changes to that of a [dire boar](ref/monster/boar-dire-boar-daeodon). While in this form, you gain [low-light vision](ref/rule/low-light-vision), the [scent](ref/umr/scent) ability, a [gore attack](ref/umr/natural-attacks) (1d8), and a base speed of 40 feet. At 8th level you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your gore attack, and you gain [powerful charge](ref/umr/powerful-charge) (+1d8 on your gore attack). At 15th level, you gain 1 additional hit point per Hit Die you have, and you gain [Awesome Blow](ref/feat/awesome-blow) as a bonus feat."
+
+[[entry]]
+id = "ref/aspect/crocodile"
+anchor = "opening"
+print = "The crocodile lurks in the water, unseen until it lunges forth with its powerful jaws."
+
+[[entry]]
+id = "ref/aspect/crocodile"
+anchor = "minor-form"
+print = "You gain a +2 competence bonus on Swim checks and [grapple](ref/rule/grapple) combat maneuver checks. This bonus increases to +4 at 8th level and +6 at 15th level."
+
+[[entry]]
+id = "ref/aspect/crocodile"
+anchor = "major-form"
+print = "Your shape changes to that of a [crocodile](ref/monster/crocodile). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d8) with the [grab](ref/umr/grab) ability, and a tail slap attack (a secondary natural attack that deals 1d12 points of damage). At 8th level, once per minute as a free action, you can increase your land speed by 20 feet for 1 round. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your bite attack, and when you successfully grapple a foe, you can knock your grappled foe [prone](ref/rule/prone)."
+
+[[entry]]
+id = "ref/aspect/dolphin"
+anchor = "opening"
+print = "The aspect of the dolphin imparts clever mastery of the seas. Shifters with this aspect also embody the size and ferociousness of large dolphins, such as orcas."
+
+[[entry]]
+id = "ref/aspect/dolphin"
+anchor = "minor-form"
+print = "You gain a +4 competence bonus on Knowledge checks to identify creatures' abilities and weaknesses. This bonus increases to +6 at 8th level and +8 at 15th level."
+
+[[entry]]
+id = "ref/aspect/dolphin"
+anchor = "major-form"
+print = "Your shape changes to that of a Large [dolphin](ref/monster/dolphin), but your space is 10 feet instead of 5 feet. While in this form, you gain a swim speed of 60 feet, [blindsense](ref/umr/blindsense) with a range of 10 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d8), and the ability to [hold your breath](ref/misc/hold-your-breath) for a number of minutes equal to 6 times your Constitution score before you risk drowning. At 8th level, the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 20 feet. At 15th level, the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 60 feet and your swim speed increases to 80 feet."
+
+[[entry]]
+id = "ref/aspect/dragonfly"
+anchor = "opening"
+print = "The aspect of the dragonfly offers the ability to make quick, darting attacks at foes."
+
+[[entry]]
+id = "ref/aspect/dragonfly"
+anchor = "minor-form"
+print = "You gain an enhancement bonus of +10 feet to your base speed when [charging](ref/rule/charge). This bonus increases to +20 feet at 8th level and +30 feet at 15th level."
+
+[[entry]]
+id = "ref/aspect/dragonfly"
+anchor = "major-form"
+print = "Your shape changes to that of a [giant dragonfly](ref/monster/giant-dragonfly). While in this form, you gain a fly speed of 60 feet (average), [darkvision](ref/rule/darkvision) with a range of 60 feet, and a [bite attack](ref/umr/natural-attacks) (2d6) with the [grab](ref/umr/grab) ability. At 8th level, you gain [Flyby Attack](ref/feat/flyby-attack) as a bonus feat, and your fly speed improves to 60 feet (good). At 15th level, your fly speed increases to 80 feet (perfect), and if you [charge](ref/rule/charge) while flying, you gain a +4 bonus on [grapple](ref/rule/grapple) combat maneuver checks for 1 round."
+
+[[entry]]
+id = "ref/aspect/electric-eel"
+anchor = "opening"
+print = "The aspect of the electric eel imparts the ability to charge attacks with electricity and to slip effortlessly out of danger."
+
+[[entry]]
+id = "ref/aspect/electric-eel"
+anchor = "minor-form"
+print = "Your attacks deal 1 point of electricity damage in addition to their normal damage. This additional electricity damage increases to 1d3 at 8th level and 1d6 at 15th level."
+
+[[entry]]
+id = "ref/aspect/electric-eel"
+anchor = "major-form"
+print = "Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), electricity [resistance](ref/umr/resistance) 5, a [bite attack](ref/umr/natural-attacks) (1d6), and a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage). At 8th level, your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist checks. At 15th level, on a critical hit with your tail attack, the creature struck must succeed at a Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be [stunned](ref/misc/stunned) for 1d4 rounds."
+
+[[entry]]
+id = "ref/aspect/mantis"
+anchor = "opening"
+print = "The aspect of the mantis imparts uncanny patience and unsettling speed."
+
+[[entry]]
+id = "ref/aspect/mantis"
+anchor = "minor-form"
+print = "You gain [Lunge](ref/feat/lunge) as a bonus feat. At 12th level, your reach increases by 5 feet."
+
+[[entry]]
+id = "ref/aspect/mantis"
+anchor = "major-form"
+print = "Your shape changes to that of a [giant mantis](ref/monster/mantis-giant-mantis). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, a +2 racial bonus on initiative checks, and two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability. At 8th level, you can always act in the surprise round, but if you fail to notice your foes, you act last, regardless of your initiative result (you act in the normal order in subsequent rounds). At 15th level, whenever you roll for initiative, you can roll three times and use any one of the results."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "opening"
+print = "The octopus is a cunning hunter, able to contort its malleable body with ease."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "minor-form"
+print = "You gain a +4 competence bonus on Escape Artist checks. It increases to +6 at 8th level and +8 at 15th level."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "major-form"
+print = '''
+Your shape changes to that of an [octopus](ref/monster/octopus). While in this form, you gain the [aquatic](ref/subtype/aquatic) subtype, a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d3), a tentacles attack (no damage) with the [grab](ref/umr/grab) ability, and [Multiattack](ref/feat/multiattack) as a bonus feat. At 8th level, you gain the [jet](ref/umr/jet) ability (20o feet). At 15th level, you gain the ability to produce an ink cloud (see below) and deal an amount of bludgeoning damage with your tentacles attack equal to the damage dealt by your shifter claws.
+
+_Ink Cloud (Ex):_ While within water, you can emit a 10-foot-radius sphere of ink once per minute as a swift action. This ink provides [total concealment](ref/rule/concealment) and persists for 1 minute.'''
+
+[[entry]]
+id = "ref/aspect/scorpion"
+anchor = "opening"
+print = "The aspect of the scorpion invokes a hidden menace with a poisonous sting."
+
+[[entry]]
+id = "ref/aspect/scorpion"
+anchor = "minor-form"
+print = "You gain a +2 competence bonus on Stealth checks and [grapple](ref/rule/grapple) combat maneuver checks. This bonus increases to +4 at 8th level and +6 at 15th level."
+
+[[entry]]
+id = "ref/aspect/scorpion"
+anchor = "major-form"
+print = "Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, [tremorsense](ref/umr/tremorsense) with a range of 10 feet, two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability, and a secondary sting attack (1d6). At 8th level, the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet, and you gain a +4 racial bonus on Climb and Perception checks. At 15th level, when you make an attack of opportunity with your sting attack or maintain a grapple and deal damage with your sting attack, that attack also applies the following poison."
+
+[[entry]]
+id = "ref/aspect/scorpion"
+anchor = "poison"
+print = "Sting—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Strength damage; _cure_ 2 consecutive saves."
+
+[[entry]]
+id = "ref/aspect/spider"
+anchor = "opening"
+print = "The spider is a patient hunter, sensing foes that struggle in its webs."
+
+[[entry]]
+id = "ref/aspect/spider"
+anchor = "minor-form"
+print = "You gain a +2 competence bonus on Climb checks, Stealth checks, saving throws against [web](ref/spell/web) effects (magical or otherwise), and checks to break free of webs. This bonus increases to +4 at 8th level and +6 at 15th level."
+
+[[entry]]
+id = "ref/aspect/spider"
+anchor = "major-form"
+print = "Your shape changes to that of a [giant spider](ref/monster/spider-giant-spider). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, [tremorsense](ref/umr/tremorsense) with a range of 10 feet, a climb speed of 30 feet, the [web](ref/umr/web) special attack, and a [bite attack](ref/umr/natural-attacks) (1d6). At 8th level, you gain a +4 racial bonus on Perception checks, and the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), and the range of your [tremorsense](ref/umr/tremorsense) increases to 30 feet."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "opening"
+print = "Kami eidolons are spirits of nature bound to an unchained summoner (_Pathfinder RPG Pathfinder Unchained_ 25). They seek to protect their wards, but because of their summoner's bond, they have more flexibility choosing their wards than most of their kind."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "alignment"
+print = "Any non-evil. Kami eidolons do not have an alignment subtype, instead having the [native](ref/subtype/native) subtype."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam))."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "base-evolutions"
+print = '''
+At 1st level, a kami eidolon gains the [resistance](ref/unchevolution/resistance) (fire) evolution and the 4-point [weapon training](ref/unchevolution/weapon-training) evolution (proficiency in martial weapons).
+
+At 4th level, a kami eidolon gains acid resistance 10 and cold resistance 10.
+
+At 8th level, a kami eidolon can declare a ward once per day as a standard action. Its ward must be an object, a plant, or a creature with an Intelligence score of 2 or less, and the ward maintains the designation for 1 hour. So long as a kami eidolon is within 60 feet of its ward, it and its ward gain a +2 sacred bonus on saving throws.
+
+At 12th level, a kami eidolon gains the 4-point version of the [fast healing](ref/unchevolution/fast-healing) evolution and the merge with ward ability (as the [kami subtype](ref/subtype/kami) ability). A kami eidolon automatically emerges from its ward if they are merged when that object or creature ceases to be the eidolon's ward.
+
+At 16th level, kami eidolons are immune to bleed, mind-affecting, petrification, and polymorph effects.
+
+At 20th level, a kami eidolon increases the [fast healing](ref/umr/fast-healing) from its [fast healing](ref/umr/fast-healing) evolution by 2 points whenever it is within 30 feet of its ward; while the kami is merged with its ward, the ward gains the same amount of [fast healing](ref/umr/fast-healing).'''
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "ward-aspects"
+print = '''
+When a character in tune with nature comes upon an area that a kami could ward but that is lacking a guardian, she has the option of making that area her ward in a symbiotic relationship. Whenever a character with the animal focus (_Pathfinder RPG Advanced Class Guide_ 27) class feature is within 100 feet per class level of one of the wards listed below, she can use the associated ward aspect instead of one of the normal options for her animal focus class feature. Hunters can apply the benefits of a ward aspect to themselves, but not to their animal companions.
+
+If a character with the animal focus class feature spends 30 minutes meditating while within 10 feet per class level of the ward, she attunes herself to that ward. A character attuned to a ward can use the associated ward aspect while within 1 mile per class level. A character can be attuned to only one ward at a time, but depending on her surroundings, she could choose from among multiple wards. A character with the second animal focus class feature can still only use one ward aspect at a time, no matter how many aspects she has available to her.
+
+The following ward aspects are available to characters who meet the conditions described above.
+
+_Road:_ The creature gains a +10-foot enhancement bonus to its base speed while running, charging, or withdrawing. This bonus increases to +20 feet at 8th level and +30 feet at 15th level.
+
+_Shrine:_ The creature gains a +2 enhancement bonus to Wisdom. This bonus increases to +4 at 8th level and +6 at 15th level.
+
+_Tree:_ The creature gains a +4 competence bonus on saving throws against death effects and effects that deal negative energy damage. This bonus increases to +6 at 8th level and +8 at 15th level.
+
+_Waymarker:_ The creature gains a +4 competence bonus on attack rolls with improvised weapons. This bonus increases to +6 at 8th level and +8 at 15th level.
+
+_Well:_ The creature gains a +2 shield bonus to AC. This bonus increases to +4 at 8th level and +6 at 15th level.'''
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "ward-spiritualist-spiritualist-archetype"
+print = "While many spiritualists are bound to a departed spirit, a condition more likely to be the result of chance or tragedy than a career choice, there are some individuals who seek out this life. A ward spiritualist ventures into the wilderness and petitions a kami to help her in her travels, either taking an existing ward with her or becoming the kami's new ward."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "kami-phantom"
+print = '''
+The ward spiritualist's phantom is less powerful than most, but it has an innate connection to its ward. The ward spiritualist's phantom is a kami phantom, functioning as normal for a phantom, except that its base attack bonus is equal to three-quarters its Hit Dice (as a rogue) and its Hit Dice are d8s instead of d10s. Additionally, a kami phantom cannot manifest as incorporeal, only ectoplasmic.
+
+This alters phantom.'''
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "ward-implement"
+print = '''
+The ward spiritualist gains a single implement school of her choice, as an occultist (_Pathfinder RPG Occult Adventures_ 46), along with its resonant focus power and base focus power. The ward spiritualist does not gain additional spells from her ward implement, and it always starts each day with mental focus invested equal to half her class level (minimum 1).
+
+When she gains her ward implement, the ward spiritualist must choose either to have a physical implement or to be the implement herself. If she chooses to have a physical implement, her spiritualist spells include it as a focus component, and she can change what item is her implement when she regains her spells at the start of each day. Her implement must be an item that can be held in one hand, and it cannot be a manufactured weapon. If the ward spiritualist chooses to be her own ward implement, her spiritualist spells always have a somatic component in addition to their other components; this component does not become an emotion component.
+
+She can remove the focus or somatic component of her spells, but this requires a concentration check with a DC equal to 15 + twice the spell level, which is increased for a thought component as normal.
+
+She gains a focus power for her implement school at 2nd level, and again at 6th level and 12th level. She must meet the prerequisites of these focus powers, treating her spiritualist level as her occultist level for focus power prerequisites. She also treats her spiritualist level as her occultist level for feat prerequisites.
+
+This alters spellcasting and replaces bonded senses, phantom recall, and greater spiritual interference.'''
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "merged-manifestation"
+print = '''
+At 3rd level, the ward spiritualist learns how to merge her kami phantom with her ward implement. This functions as bonded manifestation, except that she does not choose ectoplasmic or incorporeal. Instead, she gains different benefits depending on whether she has a physical implement or is her own implement.
+
+If she has a physical implement, when using her merged manifestation, her implement functions as a one-handed improvised weapon of appropriate size, and she does not take the usual penalties associated with wielding an improvised weapon. Additionally, it is considered to have a +1 enhancement bonus for the duration of the merged manifestation. This enhancement bonus increases by 1 at 8th level, and again at 13th level and 18th level. At 8th level, and again at 18th level, it deals damage as a weapon one size category larger. At 13th level, her implement also gains the benefits of _spirit-bound blade_ (_Pathfinder RPG Occult Adventures_ 186) for the duration of the merged manifestation.
+
+If she is her own implement, when using her merged manifestation, she gains the unarmed strike class feature as a 1st level unchained monk (_Pathfinder RPG Pathfinder Unchained_ 14). At 8th level, her unarmed strike damage is that of a 4th-level unchained monk, and she gains flurry of blows as a 1st-level unchained monk. At 13th level, her unarmed damage is that of an 8th-level unchained monk, and her unarmed strikes gain the benefits of _spirit-bound blade_ for the duration of the merged manifestation. At 18th level, her unarmed damage is that of a 12th level unchained monk, and she can use flurry of blows as an 11th-level unchained monk.'''
+
+[[entry]]
+id = "ref/exploit/feral-shifting"
+anchor = "feral-shifting"
+print = "As a swift action, the arcanist can spend 1 point from her arcane reservoir to gain either a bite attack that deals 1d6 points of damage (1d4 points of damage if she is Small) or two claw attacks that deal 1d4 points of damage (1d3 points of damage if she is Small) for a number of minutes equal to her Charisma modifier (minimum 1). These are primary [natural attacks](ref/umr/natural-attacks)."
+
+[[entry]]
+id = "ref/exploit/flame-control"
+anchor = "flame-control"
+print = "The arcanist can spend 1 point from her arcane reservoir to move or extinguish one 5-foot square per arcanist level of an ongoing nonmagical fire. If she chooses to move a portion of the fire, it must be moved to a square contiguous with that fire. If she also expends a spell slot of at least 3rd level when activating this ability, she can attempt to dispel a magical fire effect, as _[dispel magic](ref/spell/dispel-magic)_."
+
+[[entry]]
+id = "ref/exploit/weather-sage"
+anchor = "weather-sage"
+print = "If she spends 1 point from her arcane reservoir, the arcanist can predict the weather in her current location for the next 24 hours. The arcanist's prediction is always accurate, but it cannot account for spells or supernatural effects that might alter conditions. In addition, she gains a bonus equal to [half](ref/misc/fractions-and-rounding) her arcanist level on Fortitude saves against severe weather for the next 24 hours. She can share this benefit with a number of allies equal to her Charisma bonus."
+
+[[entry]]
+id = "ref/exploit/wild-stride"
+anchor = "wild-stride"
+print = "The arcanist can spend 1 point from her arcane reservoir to ignore impediments to her movement and vision in natural growth. For 1 minute per level, the arcanist gains the druid's [woodland stride](ref/ability/woodland-stride) ability and can see through plant material as if she had [greensight](ref/umr/greensight) with a range of 60 feet (see the universal monster rule on page 295 of _Pathfinder RPG Bestiary 4_) ."
+
+[[entry]]
+id = "ref/exploit/wooden-flesh"
+anchor = "wooden-flesh"
+print = "The arcanist infuses herself with the toughness of the plant life that she studies. The arcanist can spend 1 point from her arcane reservoir to gain a +2 natural armor bonus and DR/slashing equal to her Charisma modifier (minimum 1) for 1 minute per arcanist level. While this ability is in effect, she counts as both her original creature type and a plant creature for the purpose of abilities and spells."
+
+[[entry]]
+id = "ref/hex/floating-lotus"
+anchor = "floating-lotus"
+print = "The witch can conjure a large lotus flower that floats by her side for a number of minutes per day equal to her level. This duration doesn't need to be consecutive, but must be spent in 1-minute increments. While summoned, the witch can use the lotus to cross water as if she was affected by _[water walk](ref/spell/water-walk)_. She can also use the flower for short bursts of flight, gaining a +10 enhancement bonus on Acrobatics checks when attempting high jumps and long jumps. This bonus increases by 10 at 5th level, and again at 9th level."
+
+[[entry]]
+id = "ref/hex/heralding-bloom"
+anchor = "heralding-bloom"
+print = "A witch can compel a plant within 30 feet to spread a message, which must be 25 words or fewer and in a language the witch speaks. This message can't contain verbal spell components, command words, or other magical effects. An intelligent plant that's targeted can attempt a Will save to negate the effect. If the save fails, the plant is magically compelled to \"speak\" this message in an audible voice, repeating it each time one or more intelligent creatures to whom the message has not yet been repeated comes within range, until 24 hours after the hex has been placed. The plant under the effect of the hex does not gain any special intelligence from this hex or gain any ability to understand the message if it does not normally understand the language the message is delivered in, and it is in no way otherwise compelled to act in any way it would not normally. A witch can have a number of heralding blooms active equal to her witch level + her Charisma modifier."
+
+[[entry]]
+id = "ref/hex/iceplant"
+anchor = "iceplant"
+print = "This hex grants the witch and her familiar a +2 natural armor bonus and the constant effects of _[endure elements](ref/spell/endure-elements)_. The effect leaves the witch's skin thick and stiff to the touch."
+
+[[entry]]
+id = "ref/hex/leshy-summoning"
+anchor = "leshy-summoning"
+print = "The witch counts as a plant creature for the purpose of growing [leshys](ref/family/leshy). She adds [leaf leshys](ref/monster/leshy-leaf-leshy), [gourd leshys](ref/monster/leshy-gourd-leshy), [fungus leshys](ref/monster/leshy-fungus-leshy), [seaweed leshys](ref/monster/leshy-seaweed-leshy), and [lotus leshys](ref/monster/leshy-lotus-leshy) to the list of creatures she can summon with _summon monster I_, _II_, _III_, _IV_, and _V_, respectively."
+
+[[entry]]
+id = "ref/hex/verdant-familiar"
+anchor = "verdant-familiar"
+print = "The witch's familiar's creature type changes to plant, gaining all respective [plant traits](ref/type/plant)."
+
+[[entry]]
+id = "ref/kipower/floating-breath"
+anchor = "floating-breath"
+print = "A monk with this ki power can spend 1 point from his ki pool as a swift action to balance on the air, hovering in place, until the end of his next turn. This power does not allow the monk to fly or otherwise move into the air; he must jump or use some other ability to reach his position. This otherwise functions as _[air walk](ref/spell/air-walk)._ A monk must be 8th level before selecting this power."
+
+[[entry]]
+id = "ref/kipower/racing-current"
+anchor = "racing-current"
+print = "A monk with this ki power can create a wave to help him maneuver allies upon the battlefield, as if using the spell _[slipstream](ref/spell/slipstream)_. Using this ability is a move action that costs 2 ki points, and the ability remains in effect for 1 minute. A monk must be 6th level to select this ki power."
+
+[[entry]]
+id = "ref/kipower/zephyr-blow"
+anchor = "zephyr-blow"
+print = "By spending 1 ki point as a standard action, a monk with this power can disrupt the wind and create a sharp blast of air, as if using the spell _[gust of wind](ref/spell/gust-of-wind)_. The monk's caster level for this effect is equal to his monk level."
+
+[[entry]]
+id = "ref/oraclecurse/putrid"
+anchor = "putrid"
+print = "Your presence stagnates water and befouls all liquids carried on your person, including magical items such as potions, and unattended sources of still water within 10 feet. Creatures who drink such a liquid are [nauseated](ref/misc/nauseated) for 1 round (though potions and similar liquids still convey their usual benefits as well). Affected liquids remain stagnant for 1 hour after leaving your presence. _[Purify food and drink](ref/spell/purify-food-and-drink)_ can cleanse a stagnant potion or water with a successful caster level check (DC = 15 + double the potion's caster level). At 5th level, you become immune to the nauseated effects created by liquids your presence has befouled. At 10th level, your body is covered in noxious slime, and each creature adjacent to you at the beginning of its turn must succeed at a Fortitude save (DC = 10 + half your oracle level + your Charisma modifier) or become [sickened](ref/misc/sickened) for 1 round. At 15th level, your slime coating grants you DR 10/—."
+
+[[entry]]
+id = "ref/oraclecurse/scourge"
+anchor = "scourge"
+print = "You are a blight on the natural world. Bizarre natural hazards develop within a 300-ft radius around you whenever you linger in a natural area for more than 10 minutes, as _[lesser curse terrain](ref/spell/curse-terrain-lesser)_. You cannot choose the hazards or their locations. However, your movement is unimpeded by undergrowth, as a druid's [woodland stride](ref/ability/woodland-stride) ability, as plants wither away in your footsteps. At 5th level, add _[feast of ashes](ref/spell/feast-of-ashes)_ to your list of 2nd-level oracle spells known. At 10th level, add _[explosion of rot](ref/spell/explosion-of-rot)_ to your list of 4th-level oracle spells known. At 15th level, add _[swarm skin](ref/spell/swarm-skin)_ to your list of 6th-level oracle spells known."
+
+[[entry]]
+id = "ref/ragepower/ancestor-totem"
+anchor = "ancestor-totem"
+print = "The barbarian's insight bonus to her chosen skill increases to +4. The barbarian can now select any skill to receive this bonus, even a Charisma-, Dexterity-, or Intelligence-based skill or a skill that requires patience or concentration; if she selects such a skill, she can use it even while raging. A barbarian must have the [lesser ancestor totem](ref/ragepower/lesser-ancestor-totem) rage power and be at least 6th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/greater-ancestor-totem"
+anchor = "greater-ancestor-totem"
+print = "The barbarian's insight bonus to her chosen skill increases to +6. Once per rage, she can spend one round of rage as an immediate action to reroll a skill check in the chosen skill. She must take the result of the second roll, even if it is lower. A barbarian must have the [ancestor totem](ref/ragepower/ancestor-totem) rage power and be at least 10th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/greater-moon-totem"
+anchor = "greater-moon-totem"
+print = "While raging, the barbarian ignores the miss chance for [concealment](ref/rule/concealment) and treats total concealment as concealment. She must have the [moon totem](ref/ragepower/moon-totem) rage power and be at least 10th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/greater-spire-totem"
+anchor = "greater-spire-totem"
+print = "While the barbarian is raging, all allies within 30 feet gain a +2 morale bonus on Will saves. When attempting a Will save against a fear effect, all allies within this area can roll twice and use the better result. A barbarian must have the [spire totem](ref/ragepower/spire-totem) rage power and be at least 10th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/lesser-ancestor-totem"
+anchor = "lesser-ancestor-totem"
+print = "When she enters a rage, the barbarian selects a skill of her choice, which must be one she can use while raging, such as Climb or Intimidate. While raging, she gains a +2 insight bonus to the chosen skill."
+
+[[entry]]
+id = "ref/ragepower/lesser-moon-totem"
+anchor = "lesser-moon-totem"
+print = "While raging, the barbarian gains [darkvision](ref/rule/darkvision) with a range of 30 feet. If the barbarian already has darkvision, the range of her darkvision increases by 30 feet while she is raging."
+
+[[entry]]
+id = "ref/ragepower/lesser-spire-totem"
+anchor = "lesser-spire-totem"
+print = "While raging, the barbarian gains a +1 morale bonus on attacks against any creature that has targeted one of her allies with an attack or a harmful spell within the last round."
+
+[[entry]]
+id = "ref/ragepower/moon-totem"
+anchor = "moon-totem"
+print = "While raging, the barbarian gains a bonus equal to [half](ref/misc/fractions-and-rounding) her level on Perception checks to pinpoint the location of an unseen creature, and unseen attackers gain no bonus on attacks against the barbarian. A barbarian must have the [lesser moon totem](ref/ragepower/lesser-moon-totem) rage power and be at least 6th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/spire-totem"
+anchor = "spire-totem"
+print = "While raging, the barbarian takes no penalties for using a weapon to deal nonlethal damage. When dealing nonlethal damage, the barbarian adds a bonus equal to half her barbarian level on her damage rolls. A barbarian must have the [lesser spire totem](ref/ragepower/lesser-spire-totem) rage power and be at least 6th level to select this rage power."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "opening"
+print = "A shaman who selects the tribe spirit strives to protect her allies, whether they be a traditional tribal unit or a chosen group of adventuring companions."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "spirit-magic-spells"
+print = "_bless_ (1st), _shield other_ (2nd), _create food and water_ (3rd), _spiritual ally_ (4th), _life bubble_ (5th), _battlemind link_ (6th), _vision_ (7th), _discern location_ (8th), _mass heal_ (9th)."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "hexes"
+print = "A shaman who chooses the tribe spirit can select from the following hexes."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "curse-of-faltering"
+print = "As an immediate action when an enemy within 30 feet threatens a critical hit, the shaman can force the creature to reroll its original attack roll with a penalty equal to the shaman's Charisma modifier. The target can attempt a Will save to negate this ability. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours. This is a curse effect."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "curse-of-isolation"
+print = "The shaman makes an enemy within 30 feet keenly feel its status outside the tribe. For a number of rounds equal to the shaman's level, the target gains no benefit from [flanking](ref/rule/flanking) or the [aid another](ref/rule/aid-another-2) action, and it doesn't benefit from morale bonuses. The target can attempt a Will save to negate this ability. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours. This is a curse effect."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "steadfast-example"
+print = "The shaman touches a willing creature and bolsters its mental and emotional defenses. The next time the target attempts a Will saving throw, the subject can use the shaman's Will saving throw bonus instead of his own. The shaman can have only one creature under the effect of this hex at a time, and a creature affected by this hex cannot be affected by it again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "threatening-coordination-hex"
+print = "The shaman causes a creature within 30 feet to view the shaman's allies as obstacles. The target treats squares adjacent to the shaman's allies as [difficult terrain](ref/rule/terrain-and-obstacles) for a number of rounds equal to the shaman's level, or for 1 round if the target succeeds at a Will saving throw. Whether or not the save is successful, a creature affected by this hex cannot be the target of it again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "touch-of-succor"
+print = "The shaman can touch a willing creature as a standard action to remove one of the following conditions: fatigued, shaken, or sickened. At 8th level, she adds confused and frightened to the list of conditions she can remove. At 12th level, she also adds dazed, nauseated, and panicked. The shaman can use this ability a number of times per day equal to her shaman level."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "sec-spirit-animal"
+print = "The shaman's spirit animal has colorations or markings that resemble a totem or important symbol for the shaman's tribe. When the spirit animal successfully performs the aid another action, the bonus it provides increases by 1."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "spirit-ability"
+print = "A shaman who chooses the tribe spirit as her spirit or wandering spirit gains the following ability."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "tribal-cooperation"
+print = "The shaman gains a teamwork feat as a bonus feat. She must meet the feat's prerequisites. As a standard action, the shaman can grant one of her teamwork feats to all allies within 30 feet who can see and hear her. Allies retain the use of this bonus feat for 3 rounds plus 1 round for every 2 levels the shaman has. Allies do not need to meet the prerequisites of this bonus feat. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "greater-spirit-ability"
+print = "A shaman who chooses the tribe spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "tribal-bond"
+print = "The shaman and her tribe share a transcendent bond. Once per day when she communes with her spirit animal to regain spells, the shaman can select a number of creatures equal to half her shaman level to serve as her honorary tribe. These creatures can constantly communicate with each other, as _[telepathic bond](ref/spell/telepathic-bond)_."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "true-spirit-ability"
+print = "A shaman who chooses the tribe spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "guardian-of-the-tribe"
+print = "The shaman can cast a harmless spell with a range of touch on a member of her tribal bond as long as that creature is within 30 feet. The shaman can use this ability a number of times per day equal to her Charisma modifier (minimum 1). In addition, she is constantly aware of the condition of all members of her tribal bond ability, as _[status](ref/spell/status)_."
+
+[[entry]]
+id = "ref/shamanspirit/tribe"
+anchor = "sec-manifestation"
+print = "Upon reaching 20th level, the shaman embodies the strength and unity of her tribe. She gains a bonus on all of her saving throws equal to her Charisma modifier and becomes immune to compulsion spells and spell-like abilities. Once per day as a standard action, she can attempt to revive a creature connected to her by her tribal bond ability who has died within 1 round as _breath of life_, except that the spell can be cast at any range as long as the target is on the same plane, and the target regains a number of hit points equal to 10 × the shaman's level (maximum 200)."
