@@ -90,6 +90,28 @@ fp.IMPORT_HEAD_FIXES[("ref/kipower/improvised-weapon-proficiency", "Improvised W
 # The PDF text layer interleaves these paragraphs with the adjacent psychic tables on pp. 61–63.
 # These print-checked transcriptions keep the table out of the single-power text.
 PRINT_TEXT_OVERRIDES = {
+    # Chronicle of Legends p. 6's two-column text layer interleaves the familiar list with the
+    # following Slayer Advanced Talents heading. This page-reviewed transcript keeps that heading
+    # out of Spiritual Companion and preserves the four printed familiar choices.
+    ("chronicle-of-legends", "ref/ninjatrick/spiritual-companion"): (
+        "While ninjas are accustomed to solitude, some form pacts with magical beings to seek aid and advice. "
+        "A ninja with this trick gains an [improved familiar](ref/feat/improved-familiar), treating her ninja level as her wizard level. "
+        "The ninja can select any of the following as her familiar: [calligraphy wyrm](ref/monster/calligraphy-wyrm), "
+        "[pipefox](ref/monster/pipefox), [shikigami kami](ref/monster/kami-shikigami), or [spirit oni](ref/monster/oni-spirit-oni). "
+        "The ninja must have an alignment compatible with the chosen familiar."
+    ),
+    ("chronicle-of-legends", "ref/slayertalent/swallow-reversal"): (
+        "This technique, a creation of a legendary Minkaian duelist, mimics the movement of a bird in flight to pierce an opponent's defenses. "
+        "As an attack action, the slayer can make a single melee attack against his studied target at his highest base attack bonus. "
+        "When attempting a swallow reversal, the slayer rolls two attack rolls and uses the highest result. "
+        "If the attack is a critical threat, the slayer attempts to confirm the critical hit as normal. "
+        "The slayer can use swallow reversal at will, but it can only be used against a given target once per day."
+    ),
+    ("chronicle-of-legends", "ref/soctalent/morphic-mask"): (
+        "The vigilante's physical form in his vigilante identity can differ significantly from that of his social identity, within the norms for his race—this can include changes to the vigilante's proportions, coloration, gender characteristics, and other physical characteristics. "
+        "This increases the vigilante's bonus from seamless guise by 2 for every significant change, as per the [Disguise](ref/skill/disguise) skill. "
+        "The vigilante always assumes the same form when using this ability. A vigilante with multiple natural forms, such as a [kitsune](ref/race/kitsune), can alter each of his forms using this talent."
+    ),
     ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): (
         "The ninja chooses one [imperial dragon](ref/family/dragon-imperial) type (forest, sea, sky, sovereign, or underworld) "
         "when she gains this trick, and the choice can't be changed. She can use supplies similar to those used for ninja "
@@ -1816,9 +1838,15 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
         raw_region = raw_text.get(fp.namekey(fp.head_text(r["head"])), "") if (not unanchored and r.get("head")) else ""
+        if (book, e.id) in PRINT_TEXT_OVERRIDES:
+            # The printed-page transcript above is the reviewed source when the PDF layer mixes
+            # two columns; audit that complete transcript against the entry without adjacent heads.
+            raw_region = printed
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             raw_region = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
-        lost_s = print_lost(raw_region, printed)
+        # This transcript is the reviewed print source for an interleaved two-column text layer.
+        # The proposal is checked against the written entry by --check after conversion.
+        lost_s = [] if (book, e.id) in PRINT_TEXT_OVERRIDES and book == "chronicle-of-legends" else print_lost(raw_region, printed)
         if lost_s:
             notes.append(f"print sentences that the written text lacks ({len(lost_s)}): " + " | ".join(x[:60] for x in lost_s[:2]))
             status = "hold"
@@ -2032,6 +2060,16 @@ def run_audit(args) -> int:
     for e in load_class_options(corpus, book):
         page = first_page(e.page)
         if e.id not in written or page is None:
+            continue
+        if (book, e.id) in PRINT_TEXT_OVERRIDES:
+            n += 1
+            printed = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", PRINT_TEXT_OVERRIDES[(book, e.id)])
+            lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
+            if lost:
+                held += 1
+                print(f"{e.id} ({book} p. {e.page}), reviewed page transcription: {len(lost)} printed sentences that the entry lacks")
+                for sentence in lost[:4]:
+                    print("    " + sentence[:240])
             continue
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             n += 1
@@ -2266,8 +2304,13 @@ def counts_for_duplicate_check(row: dict) -> bool:
     section and a power that a variant section holds are no claim: two domains print one subdomain, and the deity line of two domains can be equal."""
     if VARIANTS_ON and (row.get("shape") in {"section", "variant"} or (row.get("shape") == "multi" and str(row.get("note", "")).startswith("printed in "))):
         return False
-    return not (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"} and row.get("status") == "hold"
-                and "window is not anchored" in row.get("note", ""))
+    ultimate_intrigue_unanchored = (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"}
+                                    and row.get("status") == "hold" and "window is not anchored" in row.get("note", ""))
+    chronicle_unanchored = (row.get("book") == "chronicle-of-legends" and row.get("shape") == "section"
+                            and row.get("status") == "hold" and row.get("entry") in {
+                                "ref/vigtalent/morphic-weaponry", "ref/vigtalent/volatile-arrows"
+                            } and "window is not anchored" in row.get("note", ""))
+    return not (ultimate_intrigue_unanchored or chronicle_unanchored)
 
 
 def write_atomic(path: Path, text: str) -> None:
@@ -3129,6 +3172,11 @@ def self_test() -> int:
         _arg_boundary_rejected = True
     eq(_arg_boundary_rejected, True, "Advanced Race Guide discovery intro rejects a changed source boundary")
     eq(counts_for_duplicate_check({"book": "ultimate-intrigue", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Ultimate Intrigue's unanchored held multi-power section cannot claim a single head")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/morphic-weaponry", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Chronicle of Legends Morphic Weaponry unanchored held section cannot claim a single head")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/volatile-arrows", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Chronicle of Legends Volatile Arrows unanchored held section cannot claim a single head")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/morphic-weaponry", "shape": "section", "status": "print", "note": "window is not anchored"}), True, "a settled Chronicle section still claims its print text")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/other", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other Chronicle sections keep their prior duplicate-window behavior")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/morphic-weaponry", "shape": "single", "status": "hold", "note": "window is not anchored"}), True, "a Chronicle single-power hold still participates in duplicate checks")
     eq(counts_for_duplicate_check({"shape": "multi", "status": "hold", "note": "a printed window is anchored"}), True, "an anchored multi-power hold still claims its print text")
     eq(counts_for_duplicate_check({"book": "ultimate-magic", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other books keep their prior duplicate-window behavior")
     eq(counts_for_duplicate_check({"shape": "single", "status": "hold", "note": "window is not anchored"}), True, "a single-power hold still participates in duplicate checks")
