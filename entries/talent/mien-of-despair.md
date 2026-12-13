@@ -13,11 +13,10 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Mien of Despair (Su)**
-
-**Ability:** When a rogue with this talent successfully demoralizes an opponent using the
+When a rogue with this talent successfully demoralizes an opponent using the
 [Intimidate](ref/skill/intimidate) skill or performs a successful [feint](ref/rule/feint) against an
 opponent, the opponent loses any morale bonuses and cannot benefit from any morale bonuses for 1d4+1
 rounds.

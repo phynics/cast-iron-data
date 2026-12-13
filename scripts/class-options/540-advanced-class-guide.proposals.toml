@@ -19750,6 +19750,12 @@ anchor = "foil-scrutiny"
 print = "A slayer with this talent is able to obscure his thoughts and intentions. He gains a +2 bonus on all Bluff and Disguise checks, as well as on Will saving throws to resist mind-reading spells and effects (such as _[detect thoughts](ref/spell/detect-thoughts)_ and _[discern lies](ref/spell/discern-lies)_)."
 
 [[entry]]
+id = "ref/slayertalent/poison-use"
+anchor = "poison-use"
+print = "The slayer is trained in the use of poison, and cannot accidentally poison himself when applying poison to a weapon."
+
+
+[[entry]]
 id = "ref/slayertalent/ranger-combat-style"
 anchor = "ranger-combat-style"
 print = "The slayer selects a ranger [combat style](ref/ability/combat-styles) (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites. At 6th level, he may select this talent again and add the 6th-level ranger combat feats from his chosen style to the list. At 10th level, he may select this talent again and add the 10th-level ranger combat feats from his chosen style to the list."

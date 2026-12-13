@@ -13,14 +13,12 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Sp"
 +++
 
-**Greater Gloom Magic (Sp)**
-
-**Ability:** A rogue with this talent gains the ability to cast
-[deeper darkness](ref/spell/deeper-darkness) once each day as a
-[spell-like ability](ref/umr/spell-like-abilities). The darkness created by this ability does not
-impair the rogue's vision. The caster level for this ability is equal to the rogue's level.
-
-**Prereq:** Intelligence 13+, [gloom magic](ref/talent/gloom-magic),
-[minor magic](ref/talent/minor-magic)
+A rogue with this talent gains the ability to cast _[deeper darkness](ref/spell/deeper-darkness)_
+once each day as a [spell-like ability](ref/umr/spell-like-abilities). The darkness created by this
+ability does not impair the rogue's vision. The caster level for this ability is equal to the
+rogue's level. A rogue must have an Intelligence score of at least 13 and the
+[gloom magic](ref/talent/gloom-magic) and [minor magic](ref/talent/minor-magic) rogue talents before
+choosing this talent.
