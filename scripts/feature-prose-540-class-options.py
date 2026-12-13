@@ -966,6 +966,31 @@ def group_map(bk) -> GroupMap:
     return GMAPS[id(bk)]
 
 
+ADVANCED_RACE_GUIDE_EVOLUTIONS = {
+    "ref/evolution/shadow-blend", "ref/evolution/shadow-form",
+}
+
+
+def advanced_race_guide_evolution_group(bk) -> tuple[str, int]:
+    """Read the two evolution group boundaries from the left column of printed p. 111."""
+    import html
+
+    runs = [(top, left, raw) for top, left, _font, raw, _width in bk.pages[112]
+            if left < 450 and 440 <= top <= 520]
+    expected = ["New Evolutions", "The following evolutions are available to all summoners.", "2-Point Evolutions"]
+    lines = [(top, re.sub(r"\s+", " ", html.unescape(re.sub(r"</?[bi]>", "", raw))).strip())
+             for top, _left, raw in runs]
+    boundaries = []
+    for title in expected:
+        found = [(top, text) for top, text in lines if text == title]
+        if len(found) != 1:
+            raise ValueError(f"Advanced Race Guide p. 111 expected one {title!r} group boundary, found {len(found)}")
+        boundaries.append(found[0])
+    if not (boundaries[0][0] < boundaries[1][0] < boundaries[2][0]):
+        raise ValueError(f"Advanced Race Guide p. 111 evolution group boundaries changed: {boundaries!r}")
+    return "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions", 111
+
+
 def group_heading(e, blocks) -> tuple[str, int] | None:
     """The group heading of a power from a list of blocks (a window of print): the last title above the head of the entry and the paragraph
     under it when that starts "The following", or a recognized run-in group line. `GroupMap` is the same for a whole book."""
@@ -1726,7 +1751,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes = ["opens with print's section-intro prerequisite (Advanced Class Guide p. 80)"]
                 status = "print"
         if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or e.id in GROUP_LINE_ENTRIES):
-            gh = group_map(bk).of(e.title, page)
+            gh = (advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
+                  else group_map(bk).of(e.title, page))
             if gh is None:
                 notes.append("no group heading found above the head")
                 status, hard = "hold", True
@@ -2925,6 +2951,21 @@ def self_test() -> int:
     eq(norm(r"A literal \_ mark"), r"A literal \_ mark",
        "proposal comparison leaves unrelated escaped marks unchanged")
     eq(inverted("Beast Totem"), "Beast Totem", "a name without a variant stays")
+    _arg_group_page = [
+        (452, 108, 59, "New Evolutions", 116),
+        (474, 108, 41, "The following evolutions are available to all summoners.", 321),
+        (509, 108, 61, "2-Point Evolutions", 110),
+    ]
+    _arg_group_bk = fp.Book({}, {112: _arg_group_page}, {112: 111}, set())
+    eq(advanced_race_guide_evolution_group(_arg_group_bk),
+       ("## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions", 111),
+       "Advanced Race Guide p. 111 reads its ordered left-column evolution group")
+    try:
+        advanced_race_guide_evolution_group(fp.Book({}, {112: _arg_group_page + [_arg_group_page[0]]}, {112: 111}, set()))
+        _arg_duplicate = False
+    except ValueError:
+        _arg_duplicate = True
+    eq(_arg_duplicate, True, "Advanced Race Guide p. 111 rejects duplicate group boundaries")
     eq(counts_for_duplicate_check({"book": "ultimate-intrigue", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Ultimate Intrigue's unanchored held multi-power section cannot claim a single head")
     eq(counts_for_duplicate_check({"shape": "multi", "status": "hold", "note": "a printed window is anchored"}), True, "an anchored multi-power hold still claims its print text")
     eq(counts_for_duplicate_check({"book": "ultimate-magic", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other books keep their prior duplicate-window behavior")
