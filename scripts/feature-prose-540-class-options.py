@@ -272,6 +272,20 @@ def load_class_options(corpus: Path, book: str | None = None, families: set[str]
     return load_entries(corpus, "class_option", book, families)
 
 
+def reader_names_for_book(corpus: Path, book: str) -> set[str] | None:
+    """Names needed to recover only Advanced Race Guide option runs from its table face."""
+    if book != "advanced-race-guide":
+        return None
+    names = set()
+    for entry in load_class_options(corpus, book):
+        names.add(fp.namekey(print_match_title(book, entry.id, entry.title)))
+        _, powers = fp.parse_import(entry.body, set())
+        names.update(fp.namekey(power.name) for power in powers)
+        names.update(fp.namekey(head) for head in re.findall(r"^#{2,6}\s+(.*?)(?:\s*\{#[^}]*\})?\s*$", entry.body, re.M))
+        names.update(fp.namekey(head) for head in re.findall(r"^\*\*([^*\n]{2,60}?):?\*\*", entry.body, re.M))
+    return names
+
+
 @dataclass
 class Power:
     """One power of an entry, whatever the kind: where it is in the body, what it is called, and where print has it."""
@@ -1460,7 +1474,7 @@ def source_pages(pg: str) -> list[int]:
     return out
 
 
-def compare_one(e, book, bk, other=None) -> list[dict]:
+def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
@@ -1492,7 +1506,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
         page = int(e.page)
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
-    blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)))
+    blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
     if book == "core-rulebook":
         blocks = core_rulebook_table_heads(blocks)
         if shape == "multi" and VARIANTS_ON:
@@ -1869,6 +1883,7 @@ def run_audit(args) -> int:
     pdf = fp.find_pdf(Path(args.books), fp.publication_title(corpus, book))
     bk = fp.load_book(fp.book_xml(pdf, Path(args.cache)))
     install_split([x.title for x in load_class_options(corpus)] + (["Master Strike (Ex)"] if book == "core-rulebook" else []), book)
+    class_option_names = reader_names_for_book(corpus, book)
     held, n, skipped = 0, 0, 0
     others = [print_match_title(book, x.id, x.title) for x in load_class_options(corpus, book)]  # a printed head of another option ends the span
     rows = read_tsv(tsv_file(corpus, book))
@@ -1882,7 +1897,7 @@ def run_audit(args) -> int:
         heads = [print_title] + re.findall(r"^#{2,6}\s+(.*?)(?:\s*\{#[^}]*\})?\s*$", e.body, re.M) + re.findall(r"^\*\*([^*\n]{2,60}?):?\*\*", e.body, re.M)
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
-        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)))
+        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
         if book == "core-rulebook":
             blocks = core_rulebook_table_heads(blocks)
         if multi:
@@ -1956,6 +1971,7 @@ def run_compare(args) -> int:
             INTRO_MARK_TEXT[(book, family)] = ("Discoveries marked with a dagger (†) modify bombs and do not stack.", 34)
     families = set(args.families.split(",")) if args.families else None
     everything = load_class_options(corpus, book)
+    class_option_names = reader_names_for_book(corpus, book)
     MARKED_HEAD_ENTRIES.clear()
     for entry in everything:
         family = entry.id.split("/")[1]
@@ -1965,7 +1981,7 @@ def run_compare(args) -> int:
         if not page_match:
             continue
         page = int(page_match.group())
-        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(page + 2 + fp.PAGE_OFFSET[0], max(bk.pages)))
+        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(page + 2 + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
         _, printed_heads = fp.split_print(section, [entry.title])
         title_key = fp.namekey(entry.title)
@@ -2020,7 +2036,8 @@ def run_compare(args) -> int:
         fp.configure_book(pub)
         try:
             last2 = pg + (3 if shape == "multi" else 1)
-            blocks2 = fp.read_blocks(bk2, max(1, pg + fp.PAGE_OFFSET[0] - 1), min(last2 + fp.PAGE_OFFSET[0], max(bk2.pages)))
+            blocks2 = fp.read_blocks(bk2, max(1, pg + fp.PAGE_OFFSET[0] - 1), min(last2 + fp.PAGE_OFFSET[0], max(bk2.pages)),
+                                     class_option_names if pub == book else None)
             if VARIANTS_ON and pub in TABLE_ENDS:
                 blocks2 = core_rulebook_class_tables(blocks2, pub)
             anchored2 = anchor_section(blocks2, e.title, {fp.squash(fp.ABILITY_TAG.sub("", n_)) for n_ in expected}, group_kind(e))
@@ -2037,7 +2054,7 @@ def run_compare(args) -> int:
     for e in entries:
         if shape_of(e.body)[0] == "none":
             continue
-        for r in compare_one(e, book, bk, other):
+        for r in compare_one(e, book, bk, other, class_option_names):
             if r.get("print"):
                 r["print"] = proposal_print(book, r["print"])
                 props.setdefault(e.id, {"id": e.id, "feature": []})["feature"].append(

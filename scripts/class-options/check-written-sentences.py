@@ -198,6 +198,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         ledger = list(csv.DictReader(f, delimiter="\t"))
     written = [row for row in ledger if row["status"] == "written" and row["shape"] == "single"]
     entries = {entry.id: entry for entry in options.load_class_options(corpus, book)}
+    class_option_names = options.reader_names_for_book(corpus, book)
     if book == "pathfinder-unchained":
         # The shared splitter cannot isolate this book's run-in heads in raw page
         # text. Its print-derived proposals are hash-bound to the compared spans.
@@ -241,7 +242,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
-                                min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)))
+                                min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
         _, printed = fp.split_print(section, printed_head_names(book, ledger, entries, entry.id))
         wanted = fp.import_name(entry.id, row["feature"])
@@ -326,6 +327,7 @@ def multi_audit(args) -> int:
     corpus, book = args.corpus.resolve(), args.book
     options.VARIANTS_ON = True
     fp.configure_book(book)
+    class_option_names = options.reader_names_for_book(corpus, book)
     rows = list(csv.DictReader((corpus / "scripts/class-options" / f"540-{book}.tsv").open(encoding="utf-8"), delimiter="\t"))
     entries = {e.id: e for e in options.load_class_options(corpus, book)}
     options.STOP_TITLES.clear()
@@ -346,7 +348,8 @@ def multi_audit(args) -> int:
         source = load_pub(pub)
         fp.configure_book(pub)
         try:
-            blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(source.pages)))
+            blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(source.pages)),
+                                    class_option_names if pub == book else None)
             if pub == "core-rulebook":
                 blocks = options.core_rulebook_table_heads(blocks)
             if pub in options.TABLE_ENDS:

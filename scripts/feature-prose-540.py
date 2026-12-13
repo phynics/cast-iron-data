@@ -993,7 +993,17 @@ def page_geometry(book: Book, num: int) -> tuple[int, tuple[int, int]]:
     return l1 - 8, (l0, l1)
 
 
-def page_lines(book: Book, num: int) -> list[dict]:
+def _race_option_head(ln: dict, names: set[str]) -> bool:
+    """Whether a line starts one of the named styled Advanced Race Guide class-option heads."""
+    para = Para("para", list(ln["runs"]), 0, ln["col"], ln["size"])
+    cand = head_candidate(para)
+    return bool(cand and cand[1] and
+                (cand[1][0][0].lstrip().startswith(":") or SOURCE_MARK_TAIL.match(cand[1][0][0]))
+                and namekey(cand[0]) in names)
+
+
+def page_lines(book: Book, num: int, class_option_names: set[str] | None = None,
+               class_option_state: list[bool] | None = None) -> list[dict]:
     by_col: dict[int, list] = {0: [], 1: []}
     split, col_left = page_geometry(book, num)
     parts = book.pages.get(num, [])
@@ -1018,7 +1028,7 @@ def page_lines(book: Book, num: int) -> list[dict]:
             continue        # the name banner of a Pathfinder Society master ("Kreighton Shaine", in the title face) that the art puts in the middle of the text: its letters are no title and no text
         if SKIP_FAMILY["fam"] and SKIP_FAMILY["fam"] in book.fams.get(str(font), "") and book.fonts[str(font)] <= 13:
             continue        # the cells of a table in the face that the book sets its tables in (Heroes of Golarion: "Dax"): a table that stands at the foot of the page across both columns is no text of the archetype
-        if SKIP_TABLES["on"] and str(font) in book.sans and book.fonts[str(font)] <= 13:
+        if SKIP_TABLES["on"] and str(font) in book.sans and book.fonts[str(font)] <= 13 and not class_option_names:
             continue        # a table of the race chapter that stands on the page of the archetype: its cells are not the text
         if PAGE_GEOMETRY["on"] and (left > col_left[1] + 340 or left < col_left[0] - 30) and book.fonts[str(font)] <= 14 and book.fonts[str(font)] != 13:
             continue        # the chapter tab in the outer margin ("AVENUES OF INTRIGUE" in small bold capitals, Inner Sea Intrigue)
@@ -1039,9 +1049,11 @@ def page_lines(book: Book, num: int) -> list[dict]:
             if cur and (abs(cur[-1]["top"] - top) <= 4 or (SMALL_CAP_TITLES["on"] and abs(cur[-1]["top"] - top) <= SMALL_CAP_JOIN["gap"]
                                                            and cur[-1]["size"] >= TAB_LEFT["title"] and book.fams.get(str(font)) == cur[-1]["fam"])):
                 cur[-1]["parts"].append((left, raw, width))
+                cur[-1]["font_ids"].append(str(font))
                 cur[-1]["size"] = max(cur[-1]["size"], book.fonts[str(font)])
             else:
                 cur.append({"col": col, "top": top, "size": book.fonts[str(font)], "parts": [(left, raw, width)],
+                            "font_ids": [str(font)],
                             "fam": book.fams.get(str(font))})
         for ln in cur:
             ln["parts"].sort()
@@ -1099,7 +1111,35 @@ def page_lines(book: Book, num: int) -> list[dict]:
                 ta, tb = ("".join(t for t, _, _ in x["runs"]).strip() for x in (a, b))
                 if a["size"] in (14, 15, 16) and CAPS_TITLE_HEAD.fullmatch(ta) and CAPS_TITLE_TAIL.fullmatch(tb):
                     a["size"] = b["size"] = 18
-        lines += [ln for ln in cur if ln["runs"]]
+        cur = [ln for ln in cur if ln["runs"]]
+        if SKIP_TABLES["on"] and class_option_names:
+            # The Advanced Race Guide uses the table face for its option-list run-in heads and
+            # paragraphs. Keep named heads and their text until a printed title closes the group.
+            active = bool(class_option_state and class_option_state[0])
+            kept = []
+            for ln in cur:
+                if _race_option_head(ln, class_option_names):
+                    active = True
+                elif ln["size"] >= 16:
+                    active = False
+                sans_line = all(font in book.sans and book.fonts[font] <= 13 for font in ln["font_ids"])
+                if not sans_line or active:
+                    kept.append(ln)
+            # Preserve a group title only when a named option follows it before another title.
+            for at, ln in enumerate(cur):
+                if ln["size"] < 16 or CLASS_SUFFIX.search("".join(t for t, _, _ in ln["runs"])):
+                    continue
+                for later in cur[at + 1:]:
+                    if later["size"] >= 16:
+                        break
+                    if _race_option_head(later, class_option_names):
+                        if ln not in kept:
+                            kept.append(ln)
+                        break
+            cur = sorted(kept, key=lambda ln: (ln["top"], ln["left"]))
+            if class_option_state is not None:
+                class_option_state[0] = active
+        lines += cur
     return lines
 
 
@@ -1149,17 +1189,18 @@ def page_skipped(printed: int | None) -> bool:
     return printed is not None and any(a <= printed <= b for a, b in PAGE_SKIP)
 
 
-def read_blocks(book: Book, first: int, last: int) -> list[Para]:
+def read_blocks(book: Book, first: int, last: int, class_option_names: set[str] | None = None) -> list[Para]:
     """Paragraphs and titles of the PDF pages `first`..`last`, columns in reading order."""
     items, boxes = [], []
     if CHAPTER_END[0]:
         last = min(last, CHAPTER_END[0] + PAGE_OFFSET[0])            # the pages after the chapter hold other text (Inner Sea Combat p. 47: the magic items)
+    class_option_state = [False]
     for num in range(first, last + 1):
         if num not in book.pages:
             continue
         if page_skipped(book.printed.get(num)):
             continue
-        plines = page_lines(book, num)
+        plines = page_lines(book, num, class_option_names, class_option_state)
         if BOX_TITLES["titles"] or BOX_LORE["titles"]:
             plines, box = split_boxes(plines)
             if box and squash("".join(t for t, _, _ in box[0]["runs"])) in BOX_LORE["titles"]:
@@ -1167,7 +1208,7 @@ def read_blocks(book: Book, first: int, last: int) -> list[Para]:
             if box:
                 boxes.append((num, box))
         items.append((num, plines))
-    out = _assemble(book, items)
+    out = _assemble(book, items, class_option_names)
     for num, box in boxes:
         shown = book.printed.get(num, num - PAGE_OFFSET[0])
         bpar = _assemble(book, [(num, box)])
@@ -1191,7 +1232,7 @@ HEAD_TAG_TAIL = re.compile(r"^\s*\((?:Ex|Su|Sp)(?:\s*,\s*(?:Ex|Su|Sp))*\)\s*:")
 FRAGMENT_TITLES = {"on": False}
 
 
-def _assemble(book: Book, items: list[tuple[int, list[dict]]]) -> list[Para]:
+def _assemble(book: Book, items: list[tuple[int, list[dict]]], class_option_names: set[str] | None = None) -> list[Para]:
     out: list[Para] = []
     insets: dict[int, int | None] = {}
     seen_big: list[str] = []
@@ -1205,7 +1246,17 @@ def _assemble(book: Book, items: list[tuple[int, list[dict]]]) -> list[Para]:
                 # chapter's new rules: the text of the archetype goes on below it
                 ttl = "".join(t for t, _, _ in ln["runs"])
                 two = nxt is not None and nxt["col"] == ln["col"] and nxt["size"] >= 16 and CLASS_SUFFIX.search("".join(t for t, _, _ in nxt["runs"]))
-                if not CLASS_SUFFIX.search(ttl) and not two and squash(ttl) != "newracialrules":
+                race_group = False
+                if class_option_names and not CLASS_SUFFIX.search(ttl) and not two and squash(ttl) != "newracialrules":
+                    for later in plines[li + 1:]:
+                        if later["col"] != ln["col"]:
+                            continue
+                        if later["size"] >= 16:
+                            break
+                        if _race_option_head(later, class_option_names):
+                            race_group = True
+                            break
+                if not CLASS_SUFFIX.search(ttl) and not two and squash(ttl) != "newracialrules" and not race_group:
                     continue
             if SMALL_CAP_TITLES["on"] and ln["size"] >= 60:
                 # a chapter title that the page repeats unseen (Blood of the Ancients p. 21: "Imperial Lung Wa" again, in a
@@ -6843,6 +6894,32 @@ def self_test() -> int:
     eq([b.kind for b in read_blocks(_hk, 1, 1)], ["para", "para"], "an italic head with its tag after it starts a paragraph")
     eq([b.kind for b in read_blocks(_hk2, 1, 1)], ["para"], "an italic spell name at a line start is no head")
     ILLUSTRATED["on"] = False
+    # The Advanced Race Guide sets class-option heads and bodies in the table face. The
+    # opt-in reader restores only a named italic span and its immediately bounded group.
+    _race_skip_tables = SKIP_TABLES["on"]
+    SKIP_TABLES["on"] = True
+    _race_book = Book({"1": 13, "2": 24}, {1: [
+        (100, 108, 2, "Grippli Discoveries", 240),
+        (118, 108, 1, "unrelated introductory table text", 300),
+        (136, 122, 1, "<i>Chameleon (Su):</i> The alchemist changes color.", 300),
+        (154, 108, 1, "The option continues in this paragraph.", 300),
+        (172, 122, 1, "<b>Deadly Scratch (Ex):</b> A bold option head.", 300),
+        (190, 122, 1, "<i>Greater Plague Bomb</i>*: An option with a source mark.", 300),
+        (208, 108, 2, "Unrelated Table", 160),
+        (226, 108, 1, "table cell that must stay skipped", 300),
+    ]}, {1: 1}, set(), frozenset({"1"}))
+    _race_plain = read_blocks(_race_book, 1, 1)
+    _race_named = read_blocks(_race_book, 1, 1, {namekey("Chameleon (Su)"), namekey("Deadly Scratch (Ex)"),
+                                                  namekey("Greater Plague Bomb")})
+    _race_text = " ".join(block.plain() for block in _race_named)
+    eq((_race_plain, [block.kind for block in _race_named], "Chameleon (Su)" in _race_text,
+        "continues in this paragraph" in _race_text, "Grippli Discoveries" in _race_text,
+        "Deadly Scratch (Ex)" in _race_text,
+        "Greater Plague Bomb" in _race_text,
+        "table cell" in _race_text, "unrelated introductory" in _race_text),
+       ([], ["title", "para", "para", "para"], True, True, True, True, True, False, False),
+       "Advanced Race Guide class-option reader restores a named italic span without table text")
+    SKIP_TABLES["on"] = _race_skip_tables
     # a class-option prerequisite may take an article ("must be at least a 5th-level wizard"), an archetype's stays as it was (review of #374)
     eq((bool(PRINT_AT_LEAST.search("The magus must be at least 13th level and have X.")),
         bool(PRINT_AT_LEAST.search("You must be at least a 5th-level wizard to select this discovery.")),
