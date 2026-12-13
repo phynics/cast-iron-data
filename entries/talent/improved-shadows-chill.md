@@ -8,17 +8,22 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-shadows"
-page = "9"
+page = "7-9"
 
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Improved Shadow's Chill (Su)**
+A character cannot take a talent more than once, unless the talent states otherwise. If a
+character’s class offers a talent with the same name as one of these talents (such as slayers and
+the poison use slayer talent), the character cannot take the relevant talent listed here. Talents
+marked with an asterisk (\*) add effects to a character’s sneak attack. Only one of these talents
+can be applied to an individual attack, and the decision must be made before the roll is made. A
+character lacking the sneak attack class feature cannot select these talents.
 
-**Ability:** When a rogue with this talent hits a creature with a melee weapon that deals sneak
-attack damage, the sneak attack damage is cold damage. Normal weapon damage is unaffected.
-
-**Prereq:** Has cold [resistance](ref/umr/resistance) from a racial trait,
-[shadow's chill](ref/talent/shadows-chill)
+When a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage,
+the sneak attack damage is cold damage. Normal weapon damage is unaffected. The rogue must have cold
+[resistance](ref/umr/resistance) from a racial trait and the
+[shadow's chill](ref/talent/shadows-chill) rogue talent before choosing this talent.

@@ -457,6 +457,9 @@ INTRO_MARK_SPECS = {
     "advanced-class-guide": {
         "invtalent": ("Investigator talents marked with an asterisk", "damage is dealt"),
     },
+    "blood-of-shadows": {
+        "talent": ("A character cannot take a talent more than once", "cannot select these talents"),
+    },
     "ultimate-combat": {
         "discovery": ("Discoveries that modify bombs and are marked with a single asterisk", "stack"),
         "talent": ("Talents marked with an asterisk", "sneak attack"),
@@ -515,6 +518,8 @@ def marked_head_intro(book: str, entry_id: str) -> str:
     text = text.replace("(*)", r"(\*)")
     if book in {"ultimate-intrigue", "pathfinder-unchained"}:
         return text.replace("’", "'")
+    if book == "blood-of-shadows":
+        text = re.sub(r"\s+([.,;:!?])", r"\1", text)
     return text
 
 
@@ -3104,6 +3109,9 @@ def self_test() -> int:
        "Core Rulebook marked talent intro is registered")
     eq(INTRO_MARK_SPECS["pathfinder-unchained"]["talent"], ("Talents marked with an asterisk", "sneak attack"),
        "Pathfinder Unchained marked talent intro is registered")
+    eq(INTRO_MARK_SPECS["blood-of-shadows"]["talent"],
+       ("A character cannot take a talent more than once", "cannot select these talents"),
+       "Blood of Shadows shared rogue talent restrictions are registered")
     eq(INTRO_MARK_SPECS["ultimate-wilderness"]["discovery"], ("Discoveries marked with a dagger (†)", "do not stack"),
        "Ultimate Wilderness dagger-marked discovery intro is registered")
     eq(leaked_head_fragment("†(Su): The alchemist's bomb applies residue."), True,
@@ -3131,6 +3139,14 @@ def self_test() -> int:
         INTRO_MARK_TEXT.pop(("core-rulebook", "talent"), None)
     else:
         INTRO_MARK_TEXT[("core-rulebook", "talent")] = old_intro
+    old_intro = INTRO_MARK_TEXT.get(("blood-of-shadows", "talent"))
+    INTRO_MARK_TEXT[("blood-of-shadows", "talent")] = ("A character cannot take a talent more than once .", 7)
+    eq(marked_head_intro("blood-of-shadows", "ref/talent/emboldening-strike"),
+       "A character cannot take a talent more than once.", "Blood of Shadows intro removes OCR spacing before punctuation")
+    if old_intro is None:
+        INTRO_MARK_TEXT.pop(("blood-of-shadows", "talent"), None)
+    else:
+        INTRO_MARK_TEXT[("blood-of-shadows", "talent")] = old_intro
     old_intro = INTRO_MARK_TEXT.get(("pathfinder-unchained", "talent"))
     INTRO_MARK_TEXT[("pathfinder-unchained", "talent")] = ("Talents marked with an asterisk add effects to a rogue's sneak attack.", 20)
     eq(marked_head_intro("pathfinder-unchained", "ref/talent/bleeding-attack-unchained-rogue"),

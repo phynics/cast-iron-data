@@ -15,9 +15,7 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Blinding Strike**
-
-**Ability:** A rogue who selects this talent gains [Blinding Critical](ref/feat/blinding-critical)
-as a bonus feat, even if she doesn't meet the prerequisites.
-
-**Prereq:** 15th-level rogue, [obscuring blow](ref/talent/obscuring-blow)
+A rogue who selects this talent gains [Blinding Critical](ref/feat/blinding-critical) as a bonus
+feat, even if she doesn't meet the prerequisites. The rogue must have the
+[obscuring blow](ref/talent/obscuring-blow) rogue talent and be at least 15th level before choosing
+this talent.

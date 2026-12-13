@@ -7195,20 +7195,6 @@ The rogue can choose to add her Intelligence modifier to her Use Magic Device sk
 '''
 
 [[resolution]]
-id = "ref/talent/extinguishing-strike"
-name = "Extinguishing Strike (Ex)"
-occurrence = 1
-span_sha256 = "72741f9e7b5a18b36ef4400c1d8b2af3fb9def91891fe5d7327abbd2971ee4be"
-print = "Blood of Shadows p. 8"
-replacement = '''
-**Extinguishing Strike (Ex)**
-
-**Ability:** When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, any nonmagical light sources worn or carried by the creature (such as lit torches, lanterns, or sunrods) are automatically extinguished.
-
-Once per day, the rogue can use this ability to also attempt a dispel check (as per [dispel magic](ref/spell/dispel-magic)) against any magical sources of light a target carries, using her rogue level as the caster level.
-'''
-
-[[resolution]]
 id = "ref/talent/ki-pool"
 name = "Ki Pool (Ex)"
 occurrence = 1
@@ -7278,28 +7264,6 @@ replacement = '''
 She can use this reroll once per chase or once per day during a pursuit.
 
 Additionally, she gains [Run](ref/feat/run) as a bonus feat.
-'''
-
-[[resolution]]
-id = "ref/talent/umbral-gear"
-name = "Umbral Gear (Su)"
-occurrence = 1
-span_sha256 = "5482826208f1212e2fa865b4cfd08098cfb8b00d5b06829899566512243a7967"
-print = "Blood of Shadows p. 8"
-replacement = '''
-**Umbral Gear (Su)**
-
-**Standard:** While in an area of [dim light](ref/rule/vision-and-light) or darkness, a rogue with this talent can coalesce wisps of shadow into a quasi-real, functional item. The rogue must choose whether to make a [crowbar](ref/eq-misc/crowbar), 50 feet of [silk rope](ref/eq-misc/silk-rope-50-ft), a [glass cutter](ref/eq-misc/glass-cutter), a light melee weapon with which she is proficient, a [reversible cloak](ref/eq-misc/reversible-cloak), [thieves' tools](ref/eq-misc/thieves-tools), or a [wire saw](ref/eq-misc/wire-saw-common); the GM may allow other similar items. The rogue can use such items for a number of minutes per day equal to 10 plus her rogue level. This duration does not need to be consecutive, but it must be used in 1-minute increments.
-
-An item created with this ability remains until the rogue is no longer touching it, or until the
-rogue runs out of duration for this talent, at which time it dissolves.
-
-**Special:** A rogue can select this talent more than once, gaining an additional 10 minutes of
-duration each time this talent is selected. If a rogue has selected this talent at least twice, she
-adds 50 feet of silk rope with a [grappling hook](ref/eq-misc/grappling-hook), a
-[masterwork](ref/rule/masterwork-armor) light melee weapon with which she is proficient, and
-[masterwork thieves' tools](ref/eq-misc/thieves-tools-masterwork) to the list of things she can
-create.
 '''
 
 [[resolution]]

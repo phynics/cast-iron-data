@@ -1,0 +1,1098 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "opening"
+print = "The caster level for these effects is equal to the user's character level. This racial trait replaces adaptability and multitalented."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "psychic-sensitivity"
+print = "The Darklands is full of strange energies, and the drow or half-drow who live there practice bloody rituals in exchange for favor and power. Drow or half-elves with this trait gain the Psychic Sensitivity feat (_Pathfinder Roleplaying Game Occult Adventures_ 138), gaining access to occult skill unlocks normally only available to psychic spellcasters. This racial trait replaces keen senses for drow and half-elves and drow immunities for drow or elven immunities for half-elves."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shade-magic"
+print = "Drow with this trait can cast _cloak of shade_, _dust of twilight_, and _ghost sound_ as spell-like abilities each once per day. This racial trait replaces a drow's normal spell-like abilities."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-sorcery"
+print = "Drow with this trait have a supernatural affinity for shadow. A drow sorcerer with the shadow bloodline treats her Charisma score as 2 points higher for all sorcerer class abilities and for spells with the shadow descriptor she casts. This racial trait replaces poison use."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "spell-resistance"
+print = "Some drow-blooded half-elves share the drow resistance to magic. A half-elf with this racial trait gains spell resistance equal to 6 + her character level. This racial trait replaces adaptability and keen senses."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "drow-favored-class-options"
+print = "With omnipresent peril and a long list of talents, drow pursue a wide variety of adventuring occupations both above- and belowground. The rules below allow drow to take alternate rewards when they gain a level in one of the following classes."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bard"
+print = "Add +1/2 to Bluff and Disguise checks to appear as an elf or half-elf."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bloodrager"
+print = "Add a +1/2 bonus to concentration checks to cast or maintain spells when taking damage."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "druid"
+print = "Add a +1 bonus to wild empathy checks to influence animals and magical beasts that live underground."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "inquisitor"
+print = "Gain 1/4 of a teamwork feat."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "paladin"
+print = "Add a +1/2 sacred bonus to saving throws against spells of the shadow subschool or that have the darkness or shadow descriptor."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "psychic"
+print = "Gain 1/6 of a phrenic amplification (or a major amplification if the psychic is at least 11th level)."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "ranger"
+print = "Add +1/3 to initiative checks in one of the ranger's favored terrains."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "summoner"
+print = "Add 1 hit point or 1 skill rank to the summoner's eidolon."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "warpriest"
+print = "Add 1/2 point to the amount of damage dealt or healed by the warpriest's fervor ability."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "drow-or-half-elf-feats"
+print = "The following drow and half-elf feats remain most common in drow societies."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "drow-spirit"
+print = "Although you are of mixed heritage, the magic of your drow relatives flows freely through your veins."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "prerequisite"
+print = "Half-elf."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "benefit"
+print = "You gain the ability to cast _dancing lights_, _darkness_, and _faerie fire_ each once per day as a spell-like ability. You use your character level as your caster level for these abilities. Alternatively, you can instead gain any one racial trait that elves can exchange for the elven magic racial trait."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "special"
+print = "You can take this feat only at 1st level. If you take this feat, you cannot take the Human Spirit or Elven Spirit feat."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "surface-scout"
+print = "You were trained from youth to infiltrate and ambush aboveground settlements."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "prerequisites"
+print = "Drow, spell-like abilities drow racial trait."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "benefit"
+print = "You can use _fear the sun_ and _ignoble form_ (see below) each once per day as a spell-like ability. Your caster level is equal to your character level."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "drow-spells"
+print = "Drow magic relies on shadow and stealth, but also employs necromantic and transformational magic. The following spells were developed by drow, but have since made their way into spellbooks across the surface world. DARKVAULT School abjuration; Level alchemist 3, cleric 5, druid 5, psychic 5, shaman 5, sorcerer/wizard 5, witch 5 Casting Time 1 standard action Components V, S, M (a stone that has never seen sunlight) Range close (25 ft. + 5 ft./2 levels) Area 30-ft.-radius emanation Duration 24 hours Saving Throw none; Spell Resistance no You ward an area's shadows such that light cannot penetrate them. The illumination level in the affected area no longer changes when nonmagical light enters it. Any magical effect must succeed at a caster level check (DC = 10 + your caster level) in order to change the light level within the spell's radius. _Darkvault_ has no effect on spells or effects that would make the spell's area darker. The spell must be cast on an area, such as a cave or room. A spellcaster of 11th level or higher can make _darkvault_ permanent with a _permanency_ spell, at a cost of 7,500 gp. FEAR THE SUN School transmutation; Level antipaladin 1, bloodrager 1, cleric 2, druid 2, inquisitor 2, occultist 2, psychic 2, shaman 2, sorcerer/wizard 2, witch 2 Casting Time 1 standard action Components V, S, M (a drow eyelash) Range medium (100 ft. + 10 ft./level) Target up to one creature/level, no two of which can be more than 30 ft. apart Duration 1 round/level Saving Throw Fortitude negates; Spell Resistance yes Each target that fails its saving throw gains light blindness, as per the universal monster rule. When exposed to bright light, affected targets are blinded for 1 full round and are dazzled in successive rounds. If you cast this spell in the presence of bright light, any target that fails its save is blinded immediately, and dazzled starting at the beginning of its first turn. IGNOBLE FORM School transmutation (polymorph); Level alchemist 2, antipaladin 2, bard 2, druid 3, medium 2, ranger 2, sorcerer/wizard 4, witch 4 Casting Time 1 standard action Components V, S, M (a half-elf ear) Range touch Target one drow Duration 24 hours Saving Throw Fortitude negates (harmless); Spell Resistance no The target takes on the form of a half-elf from the surface world. Its skin, hair, and eyes change to match a specific human ethnicity. You can even change the target's facial features or produce light facial hair or stubble. The target loses its darkvision, light blindness, and light sensitivity traits, if it normally has them. The target gains low-light vision; a +3 racial bonus on a single Craft, Knowledge, Perform, or Profession skill of its choice; and both a +4 bonus on Bluff checks and a +10 bonus on Disguise checks to pass itself off as a half-elf. SHADOWMIND School illusion \\[phantasm\\]; Level antipaladin 2, cleric 3, druid 3, inquisitor 2, mesmerist 3, occultist 3, psychic 3, shaman 3, sorcerer/wizard 3, witch 2 Casting Time 1 standard action Components V, S, M (a small square of black silk) Range medium (100 ft. + 10 ft./level) Target up to one creature/level, no two of which can be more than 30 ft. apart Duration 1 minute/level Saving Throw Will negates; Spell Resistance yes You dim your targets' perceptions of light and shadow, convincing them the space they occupy is dark. Each creature that fails its save perceives the world around it as one light level darker than its true illumination level. The spell does not change the light level outside of the targets' perception, and does not create magical darkness. However, the spell creates an illusion of darkness rather than actual darkness, so low-light and darkvision don't allow a target to see in the conditions created by the spell. Even targets that see normally through magical darkness suffer a loss of vision from this spell. UMBRAL STRIKE School necromancy (shadow) \\[darkness\\]; Level cleric 7, druid 7, inquisitor 6, magus 6, occultist 6, psychic 7, shaman 7, sorcerer/wizard 7, spiritualist 6, witch 7 Casting Time 1 standard action Components V, S, M (a black crossbow bolt) Range medium (100 ft. + 10 ft./level) Target 1 creature Duration 1 round/level Saving Throw Fortitude partial; Spell Resistance yes You create a bolt of dark energy and use it to make a ranged touch attack that ignores concealment (but not total concealment). If you hit, the target takes 1d6 points of damage per caster level (maximum 20d6). Half of this damage is cold damage and half of it is negative energy. The bolt's shadow expands and covers the target, rendering him blind for the duration of the spell. A successful Fortitude save halves the damage and negates the blind condition."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "other-class-options"
+print = "Drow societies exist in realms of endless gloom, making the power of darkness an obvious choice for exploration. Though the following class options are most common among the drow, any creature adopted by or born into shadow can choose them."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-bloodrager-bloodline"
+print = "Because of your heritage, you can move and see through shadows as if you are part of them. Your fury absorbs light, warmth, and strength."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bonus-feats"
+print = "Blind-Fight, Combat Reflexes, Improved Initiative, Lightning Reflexes, Quick Draw, Step Up."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (7th), _darkvision_ (10th), _deeper darkness_ (13th), _shadow conjuration_ (16th)."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bloodline-powers"
+print = "Your bloodline gives you powers over light and darkness."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-vision"
+print = "While bloodraging, you gain low-light vision if you don't already have it. If you already have low-light vision, you gain darkvision to a distance of 30 feet. At 10th level, you gain darkvision with a range of 30 feet, or add 30 feet to the range of your darkvision if you already have it."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shades-of-rage"
+print = "At 4th level, whenever you enter a bloodrage, the light level within 30 feet of you decreases by one step. Natural light is always affected, but magical illumination dispels this ability if the caster of the light effect succeeds at a caster level check against a DC equal to 10 + your class level."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "strength-of-shadows"
+print = "At 8th level, you gain cold resistance 10. Your melee attacks deal additional cold damage equal to the critical multiplier of the weapon you use. At 13th level, your cold resistance increases to 20. At 18th level, you become immune to cold damage."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "strike-through-shadow"
+print = "At 12th level, you can declare a single melee attack as a strike through shadow. This attack moves through its target's shadow and strikes from below or inside its armor. You make this attack against the target's touch AC. You can use this ability once per day, plus an additional time per day each at 15th and 18th levels."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-door"
+print = "At 16th level, you can take any part of your movement through shadows, teleporting to another location within 60 feet. This ability functions as _dimension door_, except you can't use shadow door in brightly lit areas. You can teleport in this manner a total of 10 feet per class level each day."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-warrior"
+print = "At 20th level, you become shadow and fury personified. You see perfectly in natural and magical darkness. Whenever you deal hit point damage with a spell or attack, you also deal 2 points of Strength damage to each creature that took damage."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "associated-domains"
+print = "Darkness, Death."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "deities"
+print = "Nocticula, Norgorber, Urgathoa, Zon-Kuthon."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "granted-powers"
+print = "The following granted power replaces the touch of darkness ability of the Darkness domain or the bleeding touch ability of the Death domain."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "whispering-shadows"
+print = "You can darken the shadows around you and cause them to hiss, confounding and distracting your enemies. As an immediate action, you can force a target within 30 feet to reroll a miss chance due to concealment or a saving throw against an illusion or necromancy spell. The target of this ability must keep the result of the second roll, even if it is worse than the original roll. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "replacement-domain-spells"
+print = "1st—_ray of enfeeblement_, 4th—_phantasmal killer_, 8th—_orb of the void_"
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-psychic-discipline"
+print = "You perceive the space between light and darkness, and draw power from it. Shadows conceal and protect you, while revealing the locations of those who dare to hide within them. Over time, you develop the ability to deny the warmth of light or life to your enemies."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "phrenic-pool-ability"
+print = "Wisdom."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bonus-spells"
+print = "_blurred movement_ (2nd), _fear the sun_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _shadow evocation_ (10th), _shadow walk_ (12th), _lunar veil_ (14th), _umbral strike_ (16th), _polar midnight_ (18th)."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "discipline-powers"
+print = "Your powers give you authority over light and shadow."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "twilight-influence"
+print = "You can channel spell energy into spells drawn from the Darkness cleric domain. This ability functions similarly to the cleric's ability to spontaneously cast cure or inflict spells, but you instead spontaneously cast Darkness domain spells. The domain spells don't count as being on your psychic spell list for the purposes of any other effects (unless they are independently on your psychic spell list, such as _blindness/deafness_). Each day, you can convert up to one spell from each spell level you can cast. Each time you use this ability to convert a spell, you regain 1 point in your phrenic pool. The maximum number of points you can regain in this way per day is equal to your Wisdom modifier."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "dark-defense"
+print = "At 5th level, light and darkness become your allies, moving around you to protect you from your enemies. You gain a +2 deflection bonus to Armor Class against any attack while you benefit from concealment against that attack. If you have full concealment from that attack, this deflection bonus increases to +4."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "adumbration"
+print = "At 13th level, shadows move to conceal you. You gain a bonus on Stealth checks equal to half your level. In addition, you can use the Stealth skill even while being observed and without cover or concealment, as long as you are within 10 feet of a shadow other than your own. You gain no benefit from adumbration in areas of bright light."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "deities"
+print = "Nocticula, Norgorber, Zon-Kuthon."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "flicker-of-shadows-minor"
+print = "At 1st level, you can cause a weapon you touch to warp and become insubstantial for a split second before an attack. The first attack made with this weapon each round ignores any shield bonus to Armor Class, as well as bonuses from [cover](ref/rule/cover). Total cover still provides a creature its full benefit. This effect lasts for 1 minute."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "swift-as-shadow-major"
+print = "At 10th level, you can spend a swift action to empower yourself or an ally within 30 feet to move over the ground as easily as its shadow. The subject's land speed increases by 10 feet and it takes no movement penalties for darkness, difficult terrain, or slickness. The creature can safely move over areas of ice and even those affected by a _[grease](ref/spell/grease)_ spell. When a creature affected by this ability hits with a [charge](ref/rule/charge) attack, that attack deals an amount of additional cold damage equal to your level. Many heroes delve into dark locales, which might be to their detriment if they lack proper preparations. However, rather than be impeded by these environments, some adventurers embrace the shadows and add them to their arsenal. These individuals learn to fight with this powerful tool and triumph over those who try to do the same."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "dusk-knight-paladin-archetype"
+print = "Some paladins focus their training to combat the shadows and use darkness to their advantage. Known as dusk knights, these paladins are primarily worshipers of Abadar, but dusk knights who serve Iomedae and Irori, though rare, do exist."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "skills"
+print = '''
+A dusk knight adds Stealth to her list of class skills, instead of Sense Motive.
+
+This alters the paladin's class skills.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-smite"
+print = '''
+A dusk knight gains concealment for 1 round per paladin level against the target of her smite evil ability in addition to its other effects. The dusk knight doesn't deal additional damage with her smite evil ability.
+
+This ability alters smite evil.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "illuminating-zeal"
+print = '''
+At 4th level, a dusk knight gains the ability to grant darkvision to her allies. As a standard action, the dusk knight grants one target touched darkvision with a range of 60 feet for 1 hour. If the target already has darkvision, the range increases by 60 feet instead. If the dusk knight targets herself, using this ability is a swift action. Using this ability consumes two uses of her lay on hands ability.
+
+This ability replaces channel positive energy.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shadow-s-embrace"
+print = '''
+At 5th level, a dusk knight learns to fight effectively in areas of darkness. She gains Blind-Fight as a bonus feat and darkvision with a range of 60 feet. If she already has darkvision, the range increases by 30 feet instead. At 10th level, a dusk knight gains Improved Blind-Fight as a bonus feat. At 15th level, a dusk knight gains the see in darkness ability.
+
+This ability replaces divine bond.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "cloak-of-shadow"
+print = '''
+At 8th level, a dusk knight becomes adept at moving through darkness. She ignores her armor penalty when attempting Stealth checks and gains a bonus on Stealth checks equal to half her paladin level while in areas of dim light or darkness.
+
+This ability replaces aura of resolve.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "clouding-smite"
+print = '''
+At 11th level, a dusk knight's smite impairs her foe's abilities in the dark. When a dusk knight successfully smites a foe, she reduces the target's darkvision by 60 feet for the duration of the smite. If the target has the see in darkness ability, it must succeed at a Fortitude save or lose this ability for the duration of the smite. The save DC is equal to 10 + 1/2 the dusk knight's paladin level + her Charisma modifier.
+
+This ability replaces aura of justice.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "gloom-chymist-alchemist-archetype"
+print = "A breakthrough in Nidalese alchemy led to the creation of glooms, magical fields of darkness from the Shadow Plane that can be momentarily animated with the use of strange compounds. These mixtures are quite efficacious, leading to the spread of their use throughout the rest of the Inner Sea region."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "gloom"
+print = '''
+A gloom chymist is skilled at mixing potent concoctions known as glooms, which are infused with shadow energy. A gloom is identical to a bomb except that it deals 1d6 points of cold damage + additional damage equal to the gloom chymist's Intelligence modifier. This damage increases by 1d6 for every 2 alchemist levels beyond 1st the gloom chymist has. A gloom does not qualify as a bomb for the purposes of feats or discoveries.
+
+This ability replaces bomb.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "umbral-gloom"
+print = '''
+At 2nd level, whenever a gloom chymist makes a gloom, he can have it increase or decrease the light level by one step within its splash radius, in addition to its other effects. This change lasts for a number of rounds equal to the gloom chymist's Intelligence modifier. At 8th level, the gloom chymist expend two uses of his daily glooms to increase or decrease light levels as per _daylight_ or _deeper darkness_, respectively, using his alchemist level as the caster level.
+
+This ability replaces poison resistance, poison use, and swift poisoning.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "discoveries"
+print = "The following new discoveries can be taken by any alchemist who meets the prerequisites and has the gloom class feature. Discoveries that modify glooms are marked with a single asterisk (\\*) and do not stack. Only one such discovery can be applied to an individual gloom."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bounding-gloom"
+print = "The alchemist gains the ability to travel between shadows as if by means of a _dimension door_ spell. The limitation is that the alchemist's beginning and ending locations must be areas of dim light or darker, or within the radius of an umbral gloom that is lowering the light level. The alchemist can travel up to a total of 100 feet each day in this way. This distance must be used in 10-foot increments; for example, the alchemist can make a single jump of 100 feet or 10 jumps of 10 feet each. For every 2 levels beyond 10th, the distance the alchemist can jump each day doubles (200 feet at 12th level, 400 feet at 14th level, and so on). An alchemist must be at least 10th level before selecting this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "debilitating-gloom"
+print = "A creature struck by the gloom must make a successful Fortitude save or take a penalty to its Strength equal to 1d4 + 1 per 2 alchemist levels (maximum of 1d4+5) for 1 round per alchemist level. A target's Strength score cannot drop below 1. This penalty does not stack with itself. An alchemist must be at least 6th level before selecting this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "draining-gloom"
+print = "A creature struck by a direct hit with the gloom must make a successful Fortitude save or gain 1 negative level. An alchemist must be at least 8th level and must have the debilitating gloom discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "glutinous-gloom"
+print = "The gloom creates an area in its splash radius that functions as _web_. The webbing lasts for a number of rounds equal to 1/2 the alchemist's level. An alchemist must be at least 6th level before selecting this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "grasping-gloom"
+print = "The gloom creates an area equal to double its splash radius that functions as _black tentacles_. The effect lasts for a number of rounds equal to half the alchemist's level. An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "greater-draining-gloom"
+print = "A creature struck by the gloom must succeed at a Fortitude save or gain 1d4 negative levels. An alchemist must be at least 12th level and must have the debilitating gloom and draining gloom discoveries before selecting this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "mucilaginous-gloom"
+print = "The gloom leaves a chilly gray residue that turns each square in its splash radius into difficult terrain. This effect lasts for a number of rounds equal to the alchemist's level."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "rime-bound-gloom"
+print = "The gloom creates an area of freezing shadow in its splash radius that deals 2d6 points of cold damage to all creatures in the area each turn. This effect lasts 1 round for every 2 alchemist levels. An alchemist must be at least 6th level to select this discovery."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "umbral-scion-sorcerer-archetype"
+print = "Umbral scions are sorcerers who are able to expertly control their especially potent shadow heritage. The majority of umbral sorcerers hail from the Darklands."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "bloodline"
+print = "An umbral scion must have the shadow bloodline."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "diminished-spellcasting"
+print = '''
+An umbral scion can cast one fewer spell per day of each level than normal. If this reduces the number to 0, she can cast spells of that level only if her Charisma score grants her bonus spells of that level.
+
+This ability alters the sorcerer's spellcasting.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "shrouded-spells"
+print = "An umbral scion is enveloped by wisps of shadow whenever she casts a spell. The DC to identify spells cast by an umbral scion increases by 2. If the spell is being cast within an area of dim light or darkness, the DC increases by 5 instead."
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "encroaching-darkness"
+print = '''
+An umbral scion is capable of influencing light around her. As a standard action, she can produce a 10-foot-radius veil centered on a creature or object within 30 feet. This veil decreases the light level by one step and remains for a number of rounds equal to the sorcerer's Charisma modifier. At 7th level, the veil increases to a 30-foot radius. At 8th level, the veil decreases the light level by two steps. If the light level is decreased past darkness, the veil is treated as _deeper darkness_. At 14th level, the veil increases to 60 feet and grants any creature within it cover (even against senses normally able to penetrate total darkness, such as the see in darkness ability). An umbral scion can use this ability a number of times per day equal to 3 + her Charisma modifier.
+
+This ability replaces the shadowstrike bloodline power.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "potent-shadows"
+print = '''
+At 7th level, when an umbral scion casts a spell of the shadow subschool or a spell with the darkness or shadow descriptor within an area of dim light or darkness, she treats her caster level as 1 higher. Only the sorcerer herself needs to be in dim light or darkness. This bonus increases by 1 every 4 sorcerer levels beyond 7th she has to a maximum of +4 at 19th level.
+
+This ability replaces the 7th-level bloodline feat.'''
+
+[[entry]]
+id = "ref/blessing/shadow"
+anchor = "crippling-darkness"
+print = '''
+At 13th level, when an umbral scion targets a creature within an area of dim light or darkness with a spell of the shadow subschool or a spell with the darkness or shadow descriptor, the DC for the spell increases by 1. This bonus increases by 1 at 18th level.
+
+This ability replaces the 13th-level bloodline feat.'''
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "opening"
+print = "Because of your heritage, you can move and see through shadows as if you are part of them. Your fury absorbs light, warmth, and strength."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "bonus-feats"
+print = "[Blind-Fight](ref/feat/blind-fight), [Combat Reflexes](ref/feat/combat-reflexes), [Improved Initiative](ref/feat/improved-initiative), [Lightning Reflexes](ref/feat/lightning-reflexes), [Quick Draw](ref/feat/quick-draw), [Step Up](ref/feat/step-up)."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (7th), _darkvision_ (10th), _deeper darkness_ (13th), _shadow conjuration_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "bloodline-powers"
+print = "Your bloodline gives you powers over light and darkness."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "shadow-vision"
+print = "While bloodraging, you gain [low-light vision](ref/rule/low-light-vision) if you don't already have it. If you already have low-light vision, you gain [darkvision](ref/rule/darkvision) to a distance of 30 feet. At 10th level, you gain [darkvision](ref/rule/darkvision) with a range of 30 feet, or add 30 feet to the range of your darkvision if you already have it."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "shades-of-rage"
+print = "At 4th level, whenever you enter a bloodrage, the [light level](ref/rule/vision-and-light) within 30 feet of you decreases by one step. Natural light is always affected, but magical illumination dispels this ability if the caster of the light effect succeeds at a caster level check against a DC equal to 10 + your class level."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "strength-of-shadows"
+print = "At 8th level, you gain cold [resistance](ref/umr/resistance) 10. Your melee attacks deal additional cold damage equal to the critical multiplier of the weapon you use. At 13th level, your cold resistance increases to 20. At 18th level, you become [immune](ref/umr/immunity) to cold damage."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "strike-through-shadow"
+print = "At 12th level, you can declare a single melee attack as a strike through shadow. This attack moves through its target's shadow and strikes from below or inside its armor. You make this attack against the target's touch AC. You can use this ability once per day, plus an additional time per day each at 15th and 18th levels."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "shadow-door"
+print = "At 16th level, you can take any part of your movement through shadows, teleporting to another location within 60 feet. This ability functions as _[dimension door](ref/spell/dimension-door)_, except you can't use shadow door in brightly lit areas. You can teleport in this manner a total of 10 feet per class level each day."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "shadow-warrior"
+print = "At 20th level, you become shadow and fury personified. You see perfectly in natural and magical darkness. Whenever you deal hit point damage with a spell or attack, you also deal 2 points of [Strength damage](ref/rule/ability-damage-drain) to each creature that took damage."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "associated-domains"
+print = "Darkness, Death."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "deities"
+print = "Nocticula, Norgorber, Urgathoa, Zon-Kuthon."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "granted-powers"
+print = "The following granted power replaces the touch of darkness ability of the Darkness domain or the bleeding touch ability of the Death domain."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "whispering-shadows"
+print = "You can darken the shadows around you and cause them to hiss, confounding and distracting your enemies. As an immediate action, you can force a target within 30 feet to reroll a miss chance due to concealment or a saving throw against an illusion or necromancy spell. The target of this ability must keep the result of the second roll, even if it is worse than the original roll. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "replacement-domain-spells"
+print = "1st—_ray of enfeeblement_, 4th—_phantasmal killer_, 8th—_orb of the void_"
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "shadow-psychic-discipline"
+print = "You perceive the space between light and darkness, and draw power from it. Shadows conceal and protect you, while revealing the locations of those who dare to hide within them. Over time, you develop the ability to deny the warmth of light or life to your enemies."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "phrenic-pool-ability"
+print = "Wisdom."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "bonus-spells"
+print = "_blurred movement_ (2nd), _fear the sun_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _shadow evocation_ (10th), _shadow walk_ (12th), _lunar veil_ (14th), _umbral strike_ (16th), _polar midnight_ (18th)."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "discipline-powers"
+print = "Your powers give you authority over light and shadow."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "twilight-influence"
+print = "You can channel spell energy into spells drawn from the Darkness cleric domain. This ability functions similarly to the cleric's ability to spontaneously cast cure or inflict spells, but you instead spontaneously cast Darkness domain spells. The domain spells don't count as being on your psychic spell list for the purposes of any other effects (unless they are independently on your psychic spell list, such as _blindness/deafness_). Each day, you can convert up to one spell from each spell level you can cast. Each time you use this ability to convert a spell, you regain 1 point in your phrenic pool. The maximum number of points you can regain in this way per day is equal to your Wisdom modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "dark-defense"
+print = "At 5th level, light and darkness become your allies, moving around you to protect you from your enemies. You gain a +2 deflection bonus to Armor Class against any attack while you benefit from concealment against that attack. If you have full concealment from that attack, this deflection bonus increases to +4."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "adumbration"
+print = "At 13th level, shadows move to conceal you. You gain a bonus on Stealth checks equal to half your level. In addition, you can use the Stealth skill even while being observed and without cover or concealment, as long as you are within 10 feet of a shadow other than your own. You gain no benefit from adumbration in areas of bright light."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "deities"
+print = "Nocticula, Norgorber, Zon-Kuthon."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "flicker-of-shadows-minor"
+print = "At 1st level, you can cause a weapon you touch to warp and become insubstantial for a split second before an attack. The first attack made with this weapon each round ignores any shield bonus to Armor Class, as well as bonuses from cover. Total cover still provides a creature its full benefit. This effect lasts for 1 minute."
+
+[[entry]]
+id = "ref/blrgbloodline/shadow"
+anchor = "swift-as-shadow-major"
+print = "At 10th level, you can spend a swift action to empower yourself or an ally within 30 feet to move over the ground as easily as its shadow. The subject's land speed increases by 10 feet and it takes no movement penalties for darkness, difficult terrain, or slickness. The creature can safely move over areas of ice and even those affected by a _grease_ spell. When a creature affected by this ability hits with a charge attack, that attack deals an amount of additional cold damage equal to your level. Many heroes delve into dark locales, which might be to their detriment if they lack proper preparations. However, rather than be impeded by these environments, some adventurers embrace the shadows and add them to their arsenal. These individuals learn to fight with this powerful tool and triumph over those who try to do the same."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "opening"
+print = "You perceive the space between light and darkness, and draw power from it. Shadows conceal and protect you, while revealing the locations of those who dare to hide within them. Over time, you develop the ability to deny the warmth of light or life to your enemies."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "phrenic-pool-ability"
+print = "Wisdom."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "bonus-spells"
+print = "_blurred movement_ (2nd), _fear the sun_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _shadow evocation_ (10th), _shadow walk_ (12th), _lunar veil_ (14th), _umbral strike_ (16th), _polar midnight_ (18th)."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "discipline-powers"
+print = "Your powers give you authority over light and shadow."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "twilight-influence"
+print = "You can channel spell energy into spells drawn from the Darkness cleric domain. This ability functions similarly to the [cleric's](ref/class/cleric) ability to spontaneously cast cure or inflict spells, but you instead spontaneously cast Darkness domain spells. The domain spells don't count as being on your psychic spell list for the purposes of any other effects (unless they are independently on your psychic spell list, such as _[blindness/deafness](ref/spell/blindness-deafness)_). Each day, you can convert up to one spell from each spell level you can cast. Each time you use this ability to convert a spell, you regain 1 point in your phrenic pool. The maximum number of points you can regain in this way per day is equal to your Wisdom modifier."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "dark-defense"
+print = "At 5th level, light and darkness become your allies, moving around you to protect you from your enemies. You gain a +2 deflection bonus to Armor Class against any attack while you benefit from [concealment](ref/rule/concealment) against that attack. If you have full concealment from that attack, this deflection bonus increases to +4."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "adumbration"
+print = "At 13th level, shadows move to conceal you. You gain a bonus on [Stealth](ref/skill/stealth) checks equal to half your level. In addition, you can use the Stealth skill even while being observed and without [cover](ref/rule/cover) or concealment, as long as you are within 10 feet of a shadow other than your own. You gain no benefit from adumbration in areas of [bright light](ref/rule/vision-and-light)."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "deities"
+print = "Nocticula, Norgorber, Zon-Kuthon."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "flicker-of-shadows-minor"
+print = "At 1st level, you can cause a weapon you touch to warp and become insubstantial for a split second before an attack. The first attack made with this weapon each round ignores any shield bonus to Armor Class, as well as bonuses from cover. Total cover still provides a creature its full benefit. This effect lasts for 1 minute."
+
+[[entry]]
+id = "ref/discipline/shadow"
+anchor = "swift-as-shadow-major"
+print = "At 10th level, you can spend a swift action to empower yourself or an ally within 30 feet to move over the ground as easily as its shadow. The subject's land speed increases by 10 feet and it takes no movement penalties for darkness, difficult terrain, or slickness. The creature can safely move over areas of ice and even those affected by a _grease_ spell. When a creature affected by this ability hits with a charge attack, that attack deals an amount of additional cold damage equal to your level. Many heroes delve into dark locales, which might be to their detriment if they lack proper preparations. However, rather than be impeded by these environments, some adventurers embrace the shadows and add them to their arsenal. These individuals learn to fight with this powerful tool and triumph over those who try to do the same."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "opening"
+print = "Wayang history has been stained with forlorn sorrow since the end of the Age of Darkness, when the sun's return dissolved the interplanar corridors their kind used to trespass on Golarion from the Shadow Plane. Now trapped on the Material Plane, mostly in Tian Xia, wayangs toil on Golarion by night, only to scurry away to hidden villages when the sun rises. Despite centuries of existence in their new home, wayangs still think of themselves as creatures of shadow, and some are still able to hear the faint whispers of shadowy patrons present in their original home. Generations of being trapped on a world of inhospitable brightness has left most wayangs with dour attitudes toward life, culminating with a philosophy known as \"The Dissolution,\" assuring wayangs that, upon their passing, their souls will finally escape the Material Plane by forever dissolving into the Shadow Plane. But while many wayangs are content to endure until the day they join their ancestors in endless night, others are drawn to leave their communes in exploration of the bright unknown, perhaps following the same otherworldly call that brought the first wayangs to Golarion millennia ago."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wayang-alternate-racial-traits"
+print = "The following racial traits can be selected instead of existing wayang racial traits."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "scion-of-shadows"
+print = "Some wayangs retain an uncommonly powerful connection to the Plane of Shadow. A wayang with this racial trait counts as an outsider (native) and a humanoid (wayang) for any effect related to race, including feat prerequisites and spells that affect humanoids. In addition, attacks made against such a wayang in dim light have a 50% miss chance instead of the normal 20% miss chance. This ability doesn't grant total concealment; it only increases the miss chance. This racial trait replaces light and dark and shadow resistance."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-inheritor"
+print = "Wayangs with exceptional ties to their shadowy heritage have great skill at manipulating shadows. A wayang with this trait treats his caster level as being 1 higher for all level-based calculations of illusion spells he casts with the darkness or shadow descriptor, powers of the Darkness domain, bloodline powers of the shadow bloodline, and revelations of the oracle's shadow mystery (see page 12). This trait doesn't give wayangs early access to level-based powers; it affects their effective level only for powers they could already use without this trait. This racial trait replaces shadow magic."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-speaker"
+print = "Countless whispers of powerful beings from the Shadow Plane—long since dead or deeply dreaming—echo in the minds of wayangs with strong spiritual connections to the darkness. These faint voices hint at revelations of things to come and suggest actions for receptive listeners to undertake. Three times per day as a free action, but no more than once per turn, a wayang with this racial trait can heed these uncanny whispers to gain a +2 insight bonus on an ability check, attack roll, caster level check, concentration check, saving throw, or skill check. The wayang must choose to use this ability before making the appropriate die roll. This racial trait replaces shadow magic."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wayang-favored-class-options"
+print = "The following options are available to all wayangs who have the listed favored class, and, unless otherwise stated, the bonus applies each time you select the favored class reward."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "barbarian"
+print = "Add a +1/4 bonus to weapon damage rolls that the barbarian makes against opponents that are within dim light or darkness."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "cleric"
+print = "Add a +1/2 bonus to damage rolls the cleric makes when using channel energy and casting spells that deal negative energy damage or positive energy damage, including cure and inflict spells. This bonus does not apply to healing via negative energy effects or positive energy effects."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "druid"
+print = "Select one domain power granted at 1st level that is normally usable a number of times per day equal to 3 + the druid's Wisdom modifier. The druid adds +1/2 to the number of uses per day of that domain power. In addition, a druid that selects this bonus at 1st level can choose the Darkness domain with her natural bond ability."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "fighter"
+print = "Add a +1/4 bonus on Stealth checks and on weapon damage rolls against flat-footed opponents."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "kineticist"
+print = "Add 1/4 to the save DC of the kineticist's void infusions and wild talents (_Pathfinder Player Companion: Occult Origins_ 6)."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "medium"
+print = "When gaining a taboo, the medium can use spirit surge without incurring influence an additional 1/4 time per day."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "monk"
+print = "Add 1/6 to the monk's AC bonus."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "paladin"
+print = "Add 1/3 hit point to the paladin's channel energy and lay on hands abilities (whether using it to heal or harm)."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "ranger"
+print = "Gain 1/6 of an additional favored terrain. Gaining a favored terrain in this manner does not increase the bonuses provided by his other favored terrains."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "rogue"
+print = "The rogue gains 1/6 of a new rogue talent."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shaman"
+print = "Add one spell from the sorcerer/wizard spell list that isn't on the shaman spell list to the list of spells the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can cast and be of the illusion (shadow) subschool or have the darkness descriptor."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "slayer"
+print = "Add 1/4 to the studied target bonus on Bluff and Perception checks. When the slayer gains the stalker class feature, he also adds this amount to the studied target bonus on Stealth checks."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "spiritualist"
+print = "Add 1/4 to the number of rounds that the spiritualist's incorporeal phantom can be out of sight and line of effect before being sent back to the Ethereal Plane."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "witch"
+print = "Add one spell from the sorcerer/wizard spell list that isn't on the witch spell list to the list of spells the witch knows. This spell must be at least 1 level below the highest spell level the witch can cast and be of the illusion (shadow) subschool or have the darkness descriptor."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wizard"
+print = "Add one spell from the wizard spell list to the wizard's spellbook. The spell must be an illusion spell of the shadow subschool or have the darkness descriptor."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wayang-feats"
+print = "As trespassers upon the Material Plane, wayangs possess a variety of strange traits and features that are absent from Golarion's other inhabitants. The following feats represent wayang command over shadows and darkness, and can be taken by any wayang character that meets the prerequisites."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "extra-light-and-dark"
+print = "You can twist the effects of positive and negative energy for longer periods of time."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "prerequisite"
+print = "Light and dark racial trait, wayang."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "benefit"
+print = "Your light and dark ability lasts 1 additional minute per day."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "special"
+print = "You can take this feat multiple times. Its effects stack."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wayang-soothsayer"
+print = "You embody the ideals of wayang society and culture."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "prerequisite"
+print = "Wayang."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "benefit"
+print = "You gain the shadow speaker racial trait (see page 10). If you already have the shadow speaker racial trait, you can increase the number of times per day that you can use shadow speaker by 1, and increase the insight bonus granted from each type of use by 1."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "special"
+print = "This feat can be taken once at 1st level, and again at 11th level."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wayang-spells"
+print = "Wayangs have access to the following spell. Because it draws on the wayangs' unique physiology, spellcasters of other races cannot cast this spell. FIRST WORLD REVISIONS School transmutation (polymorph); Level alchemist 2, antipaladin 3, cleric 2, medium 2, psychic 2, sorcerer/wizard 3, witch 2 Target willing wayang touched This spell functions as _ancestral regression_, except as noted above and as follows. The wayang loses her darkvision racial trait and gains the low-light vision racial trait in its place. The alignment and personality of the wayang are not affected by the transformation, but the spell conceals her alignment as per _undetectable alignment_. Unlike _ancestral regression_, this spell grants the target a +20 bonus on Disguise checks to pass as a gnome; even though the wayang appears as a gnomish analog of herself, the differences between gnomes and wayangs are great enough that she cannot be mistaken for a gnome by other wayangs who know her."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "other-character-options"
+print = "The following options were pioneered by wayang oracles and summoners, but thousand of years of adapting them to the inhospitable brightness has enabled characters of any race to select them."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-eidolon-unchained-summoner"
+print = "Shadow is a new eidolon subtype available to the variant of the summoner class presented in _Pathfinder RPG Pathfinder Unchained_. Summoned from the dreary shadowscapes of the Shadow Plane, shadow eidolons are grim, colorless mockeries of creatures that inhabit the Material Plane. Shadow eidolons resent being pulled into the unbearable brightness of the Material Plane. Despite this, shadow eidolons serve their summoners with somberness, acknowledging that shadow cannot exist without light."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "alignment"
+print = "Any nongood."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "base-form"
+print = "Biped ([claws](ref/unchevolution/claws), [limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\]), quadruped (limbs \\[legs, 2\\], [bite](ref/unchevolution/bite)), or serpentine (bite, [improved natural armor](ref/unchevolution/improved-natural-armor), [reach](ref/unchevolution/reach) \\[bite\\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap))."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "base-evolutions"
+print = '''
+At 1st level, shadow eidolons gain the [resistance](ref/unchevolution/resistance) (cold) and resistance (electricity) evolutions. They also gain the ability to cast _[darkness](ref/spell/darkness)_ as a [spell-like ability](ref/umr/spell-like-abilities) three times per day. The caster level for this [spell-like ability](ref/umr/spell-like-abilities) is equal to the eidolon's Hit Dice.
+
+At 4th level, shadow eidolons effortlessly blend into the shadows, giving them [concealment](ref/rule/concealment) (20% miss chance) in any illumination other than bright light. In [dim light](ref/rule/vision-and-light) or [darkness](ref/spell/darkness), shadow eidolons have a 50% miss chance instead of the normal 20% miss chance; this doesn't grant the eidolons total concealment. A shadow eidolon can suspend or resume this ability as a free action.
+
+At 8th level, shadow eidolons gain DR 5/magic and increase the range of their [darkvision](ref/rule/darkvision) to 90 feet. In addition, they add 1 point to their evolution pools.
+
+At 12th level, shadow eidolons lose the ability to cast _darkness_ as a [spell-like ability](ref/umr/spell-like-abilities) and instead gain the ability to cast _[deeper darkness](ref/spell/deeper-darkness)_ as a spell-like ability three times per day. In addition, they gain the [see in darkness](ref/umr/see-in-darkness) universal monster ability.
+
+At 16th level, shadow eidolons' [damage reduction](ref/rule/damage-reduction) increases to DR 10/magic and they gain the [spell resistance](ref/unchevolution/spell-resistance) evolution.
+
+At 20th level, shadow eidolons increase the range of their [darkvision](ref/rule/darkvision) to 120 feet and gain the ability to cast _[shadow step](ref/spell/shadow-step)_ as a spell-like ability at will. Three times per day, a shadow eidolon can quicken this spell-like ability, functioning as the [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) feat.'''
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-ink-tattoos"
+print = "Wayangs are known for ritualistically scarring themselves, and this form of artistic expression has led to the widespread use of the following magical tattoos across Tian Xia and beyond."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "mesmerizing-tattooprice"
+print = '''
+10,800 GP SLOT noneCL 5thWEIGHT — AURA faint enchantment This shadowy tattoo is drawn in a spiraling pattern down one of the bearer's arms. If the tattoo is visible, the wearer gains a +2 circumstance bonus on Diplomacy checks.
+
+Whenever the bearer uses the hypnotism occult skill unlock, casts an enchantment spell that targets a single creature, or uses the hypnotic stare class feature, her target takes a -1 penalty on Will saving throws for the ability's duration and the DC to affect the target with the hypnotism occult skill unlock is reduced by 1. This is a mind-affecting effect. CONSTRUCTION REQUIREMENTSCOST 5,400 GP Inscribe Magical Tattoo (_Pathfinder Campaign Setting: Inner Sea Magic_ 16), _suggestion_'''
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "penumbra-tattooprice"
+print = "24,000 GP SLOT noneCL 3rdWEIGHT — AURA faint evocation This ritualistic scar is infused with shadowstuff that shifts and writhes within the bearer's skin. Whenever the bearer is exposed to illumination brighter than dim light, the tattoo emits a vapor, shrouding the bearer in a dusky haze that provides the benefits of _protective penumbra_. CONSTRUCTION REQUIREMENTSCOST 12,000 GP Inscribe Magical Tattoo (_Inner Sea Magic_ 16), _protective penumbra_"
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "swirling-smoke-tattooprice"
+print = "12,500 GP SLOT noneCL 5thWEIGHT — AURA faint enchantment This simple tattoo emits a constant haze of odorless, shadowy smoke around the limbs of its bearer that she can animate with a thought, hiding herself behind a screen of smoke. If the tattoo is visible when the bearer is hit by a melee or ranged attack or when the bearer fails a Reflex save, the wearer can activate the tattoo to shroud herself in mist as an immediate action. This imposes a 20% miss chance on attacks made against the bearer. On a failed Reflex save, it grants the ability to reroll the Reflex save and gain a +4 bonus. The bearer can use this ability three times per day. CONSTRUCTION REQUIREMENTSCOST 6,250 GP Inscribe Magical Tattoo (_Inner Sea Magic_ 16), _blur_"
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "deities"
+print = "Groetus, Lao Shu Po, Tsukiyo, Zon-Kuthon."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "class-skills"
+print = "An oracle with this mystery adds Bluff, Disguise, Knowledge (dungeoneering), and Stealth to her list of class skills."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "bonus-spells"
+print = "_Blurred movement_ (2nd), _invisibility_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _vampiric shadow shield_ (10th), _shadow walk_ (12th), _mass invisibility_ (14th), _greater shadow evocation_ (16th), _shades_ (18th)."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "revelations"
+print = "An oracle with the shadow mystery can choose from any of the following revelations."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "army-of-darkness"
+print = "Whenever you cast a _summon monster_ spell and summon a creature that normally has the celestial or fiendish template, you can instead summon it with the shadow creature template (_Pathfinder RPG Bestiary 4_ 238). This revelation counts as having the Spell Focus (conjuration) feat for the purpose of meeting the prerequisites of the Augment Summoning feat, as well as any feat that lists Augment Summoning as a prerequisite."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "cloak-of-darkness"
+print = "This ability functions as the dark tapestry mystery revelation of the same name."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "dark-secrets"
+print = "You learn the hidden secrets surrounding the casting of shadow spells. You can add a number of spells from the sorcerer/wizard spell list equal to your Charisma modifier (minimum 1, maximum equal to half your oracle level) to your spell list and your list of spells known as divine spells. These have a spell level equal to their sorcerer/wizard spell level. You can add only illusion spells from the shadow subschool or spells with the darkness descriptor to your list of spells known in this manner. Each time you gain an oracle level after taking this revelation, you can choose to replace one of these spells for a new appropriate spell on the sorcerer/wizard spell list."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "living-shadow"
+print = "Your body dissolves, and you become a living shadow. This ability functions as _gaseous form_. At 14th level, this ability functions as _shadow body_ instead, except you also gain DR 10/magic and become immune to poison, sneak attacks, and critical hits as if also using _gaseous form_. You can use this ability a number of minutes per day equal to your oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to choose this revelation."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "pierce-the-shadows"
+print = "The shadows step aside from your baleful gaze, affording you sight in even the deepest darkness. You gain darkvision 60 feet. If you already have darkvision, increase your existing darkvision by 60 feet instead. At 11th level, you can see perfectly in darkness of any kind, even in absolute darkness or the darkness created by a _deeper darkness_ spell."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-armament"
+print = "You can create a quasi-real simple or martial masterwork weapon appropriate for your current size. You are considered proficient with this weapon. The first time you hit a creature with this weapon, that creature can attempt a Will save to disbelieve; failure means the weapon deals damage normally, while success means the creature takes only 1 point of damage from the weapon's attacks. The weapon deals only 1 point of damage to objects. At 3rd level, and again at 11th level and 19th level, the weapon gains a cumulative +1 enhancement bonus. At 7th level, the weapon gains either the _frost_ or _keen_ weapon special ability, chosen when the weapon is created. These abilities don't function against a target that succeeds at its Will save. At 15th level, the weapon deals minimum damage (as if it had rolled a 1 on each of its damage dice) against targets that succeed at their saves instead of 1 point of damage. You can use this ability for a number of minutes per day equal to your oracle level. This duration does not need to be consecutive, but it must be used in 1-minute increments. The weapon disappears after 1 round if it leaves your grasp."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-mastery"
+print = "Whenever you cast an illusion spell from the shadow subschool, increase the strength of such spells by 1% per oracle level you have. You must be at least 7th level to choose this revelation."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "shadow-projection"
+print = "You infuse your life force and psyche into your shadow, causing it to separate from your body and act as an independent creature. This ability functions as _shadow projection_ except as follows. Your shadow has the outsider type and the phantom subtype instead of the undead type. As a result, this ability does not have the evil descriptor and your shadow cannot be turned or affected as undead (though it can be affected as an outsider). You can use this ability for a number of hours per day equal to half your oracle level. These hours don't need to be consecutive, but they must be spent in 1-hour increments. Your shadow's hit points are not replenished between uses, although your shadow can be healed in the same manner as any other outsider. When this ability isn't in use, any healing done to you also heals your shadow for an equal amount. You must be at least 7th level to choose this revelation."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "stealth-mastery"
+print = "You gain Skill Focus with the Stealth skill. At 8th level, you gain Signature Skill with the Stealth skill, even if you don't meet the feat's prerequisites. At 16th level, you gain the hide in plain sight shadowdancer class feature."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "wings-of-darkness"
+print = "This ability functions as the dark tapestry mystery revelation of the same name. You must be at least 7th level to select this revelation."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "final-revelation"
+print = '''
+Upon reaching 20th level, your body becomes permanently suffused with the essence of the Shadow Plane. You gain regeneration 5 while in dim light or darkness and immunity to cold, critical hits, and sneak attacks. Your regeneration is suppressed while in any level of illumination brighter than dim light. In addition, any spells you cast of the shadow subschool or with the darkness descriptor are automatically enlarged without affecting their spell level. For millennia, the drow have reigned as one of the most powerful races of the Darklands. As the ancient elves fled the destruction of Earthfall, the inhospitable darkness of their new subterranean home left them vulnerable to divine and demonic influences. Over time, the surviving elves adapted to their lightless refuge, bodies and souls warped by powerful magic as they embraced barbarism and slavery. Deep below the sunlit world, vast cities like Zirnakaynin now occupy immense caverns in Sekamina, the middle layer of the Darklands. Today, a dark elf that ascends to the surface of Golarion hails from a culture that sacrificed its elven heritage on the brutal, bloody altar of survival.
+
+The drow divide "surface seekers" into two categories. Rejects flee the Darklands in search of an easier life. Unable to stomach the hard truths of survival among a master race, they abandon their families to find peace and shelter. Only marginally more respected are the upstarts, who see opportunity in the soft underbellies of surface civilizations. To upstart drow, humans and other common races weigh themselves down with laws and moral structures, expanding the gap in power between themselves and the drow who take advantage of their vulnerabilities.'''
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "drow-or-half-elf-alternate-racial-traits"
+print = '''
+There is perhaps no lonelier creature than a half-elf with a drow parent. Viewed as an insult to family by the drow and as alien and villainous to humans, half-drow are as likely as any to flee their homes and traverse the Darklands (in either direction) in search of a place to call home. The majority of these are regarded by drow as upstarts—runts lacking the natural superiority of their purebred siblings. Unfortunately, half-drow find little solace under the sun, frequently greeted as precursors to slave raids or pitied as if their elven heritages were a disease.
+
+Drow or half-elves can select from among the following racial traits instead of existing drow or half-elf racial traits, either to represent drow with non-drow influences in their physiology or half-elves with drow lineages.'''
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "daylight-adaptation"
+print = "Some drow with a hint of other racial heritages spend significant time on the surface and maintain their darkvision, but no longer have the light blindness trait. This racial trait replaces spell resistance."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "drow-heritage"
+print = "Half-elves with this trait count as drow for the purposes of any effect related to race, including prerequisites. This racial trait replaces the ability to choose any language as a bonus language, instead limiting the character to the bonus languages offered to drow."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "flexible-half-breed"
+print = "Once per day, half-elves with this trait can use _alter self_ as a spell-like ability to appear as humans, drow, or elves. The half-elf can change the race of this form each time she uses this ability, but the specific form for each race is static. She gains a +10 bonus to Disguise checks to appear as a member of the chosen race. The caster level for this ability is equal to the character's Hit Dice. This racial trait replaces multitalented."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "hidden-half-breed"
+print = "In benign communities, half-elves endure assumptions and bigotry based on ignorance and suspicion. In drow society, public knowledge of one's mixed ancestry can mean a cruel death. Half-elves with this trait gain a +2 bonus on Bluff and Disguise checks to pass as full-blooded drow, elves, or humans. This racial trait replaces the ability to choose any language as a bonus language, instead limiting the character to the bonus languages offered to drow."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "lesser-spell-like-abilities"
+print = "Half-elves with this trait can cast _dancing lights_, _darkness_, and _faerie fire_ once each per day."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "deities"
+print = "[Groetus](ref/faith/groetus), [Lao Shu Po](ref/faith/lao-shu-po), [Tsukiyo](ref/faith/tsukiyo), [Zon-Kuthon](ref/faith/zon-kuthon)."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "class-skills"
+print = "An oracle with this mystery adds Bluff, Disguise, Knowledge (dungeoneering), and Stealth to her list of class skills."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "bonus-spells"
+print = "_Blurred movement_ (2nd), _invisibility_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _vampiric shadow shield_ (10th), _shadow walk_ (12th), _mass invisibility_ (14th), _greater shadow evocation_ (16th), _shades_ (18th)."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "revelations"
+print = "An oracle with the shadow mystery can choose from any of the following revelations."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "army-of-darkness"
+print = "Whenever you cast a _[summon monster](ref/spell/summon-monster)_ spell and summon a creature that normally has the [celestial](ref/template/celestial) or [fiendish](ref/template/fiendish) template, you can instead summon it with the [shadow creature](ref/template/shadow) template. This revelation counts as having the [Spell Focus](ref/feat/spell-focus) (conjuration) feat for the purpose of meeting the prerequisites of the [Augment Summoning](ref/feat/augment-summoning) feat, as well as any feat that lists Augment Summoning as a prerequisite."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "cloak-of-darkness"
+print = "This ability functions as the [dark tapestry](ref/mystery/dark-tapestry) mystery revelation of the same name."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "dark-secrets"
+print = "You learn the hidden secrets surrounding the casting of shadow spells. You can add a number of spells from the sorcerer/wizard spell list equal to your Charisma modifier (minimum 1, maximum equal to half your oracle level) to your spell list and your list of spells known as divine spells. These have a spell level equal to their sorcerer/wizard spell level. You can add only illusion spells from the shadow subschool or spells with the darkness descriptor to your list of spells known in this manner. Each time you gain an oracle level after taking this revelation, you can choose to replace one of these spells for a new appropriate spell on the sorcerer/wizard spell list."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "living-shadow"
+print = "Your body dissolves, and you become a living shadow. This ability functions as _[gaseous form](ref/spell/gaseous-form)_. At 14th level, this ability functions as _[shadow body](ref/spell/shadow-body)_ instead, except you also gain DR 10/magic and become immune to poison, sneak attacks, and critical hits as if also using _[gaseous form](ref/spell/gaseous-form)_. You can use this ability a number of minutes per day equal to your oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to choose this revelation."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "pierce-the-shadows"
+print = "The shadows step aside from your baleful gaze, affording you sight in even the deepest darkness. You gain [darkvision](ref/rule/darkvision) 60 feet. If you already have darkvision, increase your existing darkvision by 60 feet instead. At 11th level, you can see perfectly in darkness of any kind, even in absolute darkness or the darkness created by a _[deeper darkness](ref/spell/deeper-darkness)_ spell."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "shadow-armament"
+print = "You can create a quasi-real simple or martial masterwork weapon appropriate for your current size. You are considered proficient with this weapon. The first time you hit a creature with this weapon, that creature can attempt a Will save to disbelieve; failure means the weapon deals damage normally, while success means the creature takes only 1 point of damage from the weapon's attacks. The weapon deals only 1 point of damage to objects. At 3rd level, and again at 11th level and 19th level, the weapon gains a cumulative +1 enhancement bonus. At 7th level, the weapon gains either the _[frost](ref/magic-enh/frost)_ or _[keen](ref/magic-enh/keen)_ weapon special ability, chosen when the weapon is created. These abilities don't function against a target that succeeds at its Will save. At 15th level, the weapon deals minimum damage (as if it had rolled a 1 on each of its damage dice) against targets that succeed at their saves instead of 1 point of damage. You can use this ability for a number of minutes per day equal to your oracle level. This duration does not need to be consecutive, but it must be used in 1-minute increments. The weapon disappears after 1 round if it leaves your grasp."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "shadow-mastery"
+print = "Whenever you cast an illusion spell from the shadow subschool, increase the strength of such spells by 1% per oracle level you have. You must be at least 7th level to choose this revelation."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "shadow-projection"
+print = "You infuse your life force and psyche into your shadow, causing it to separate from your body and act as an independent creature. This ability functions as _[shadow projection](ref/spell/shadow-projection)_ except as follows. Your shadow has the [outsider](ref/type/outsider) type and the [phantom](ref/subtype/phantom) subtype instead of the undead type. As a result, this ability does not have the evil descriptor and your shadow cannot be [turned](ref/feat/turn-undead) or affected as undead (though it can be affected as an outsider). You can use this ability for a number of hours per day equal to half your oracle level. These hours don't need to be consecutive, but they must be spent in 1-hour increments. Your shadow's hit points are not replenished between uses, although your shadow can be healed in the same manner as any other outsider. When this ability isn't in use, any healing done to you also heals your shadow for an equal amount. You must be at least 7th level to choose this revelation."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "stealth-mastery"
+print = "You gain [Skill Focus](ref/feat/skill-focus) with the [Stealth](ref/skill/stealth) skill. At 8th level, you gain [Signature Skill](ref/feat/signature-skill) with the Stealth skill, even if you don't meet the feat's prerequisites. At 16th level, you gain the hide in plain sight [shadowdancer](ref/pclass/shadowdancer) class feature."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "wings-of-darkness"
+print = "This ability functions as the [dark tapestry](ref/mystery/dark-tapestry) mystery revelation of the same name. You must be at least 7th level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/shadow"
+anchor = "sec-final-revelation"
+print = '''
+Upon reaching 20th level, your body becomes permanently suffused with the essence of the Shadow Plane. You gain regeneration 5 while in dim light or darkness and immunity to cold, critical hits, and sneak attacks. Your regeneration is suppressed while in any level of illumination brighter than dim light. In addition, any spells you cast of the shadow subschool or with the darkness descriptor are automatically enlarged without affecting their spell level. For millennia, the drow have reigned as one of the most powerful races of the Darklands. As the ancient elves fled the destruction of Earthfall, the inhospitable darkness of their new subterranean home left them vulnerable to divine and demonic influences. Over time, the surviving elves adapted to their lightless refuge, bodies and souls warped by powerful magic as they embraced barbarism and slavery. Deep below the sunlit world, vast cities like Zirnakaynin now occupy immense caverns in Sekamina, the middle layer of the Darklands. Today, a dark elf that ascends to the surface of Golarion hails from a culture that sacrificed its elven heritage on the brutal, bloody altar of survival.
+
+The drow divide "surface seekers" into two categories. Rejects flee the Darklands in search of an easier life. Unable to stomach the hard truths of survival among a master race, they abandon their families to find peace and shelter. Only marginally more respected are the upstarts, who see opportunity in the soft underbellies of surface civilizations. To upstart drow, humans and other common races weigh themselves down with laws and moral structures, expanding the gap in power between themselves and the drow who take advantage of their vulnerabilities.'''
+
+[[entry]]
+id = "ref/talent/aligned-disguise"
+anchor = "aligned-disguise"
+print = "When a rogue with this talent uses the _[disguise self](ref/spell/disguise-self)_ [spell-like ability](ref/umr/spell-like-abilities), she can also alter her alignment aura to deceive spells that discern alignment (such as _[detect evil](ref/spell/detect-evil)_) for the duration of the _[disguise self](ref/spell/disguise-self)_ effect. She can choose to detect as any specific alignment, or to detect as no alignment at all. This ability does not protect against spells or effects that cause harm based on alignment. The rogue must have _disguise self_ as a [spell-like ability](ref/umr/spell-like-abilities) before choosing this talent."
+
+[[entry]]
+id = "ref/talent/blinding-strike"
+anchor = "blinding-strike"
+print = "A rogue who selects this talent gains [Blinding Critical](ref/feat/blinding-critical) as a bonus feat, even if she doesn't meet the prerequisites. The rogue must have the [obscuring blow](ref/talent/obscuring-blow) rogue talent and be at least 15th level before choosing this talent."
+
+[[entry]]
+id = "ref/talent/cloying-shades"
+anchor = "cloying-shades"
+print = "When a rogue with this talent uses _[dimension door](ref/spell/dimension-door)_ as a spell or [spell-like ability](ref/umr/spell-like-abilities), including the abundant step or shadow jump class feature, then all creatures adjacent to the rogue at the start and end of her teleportation are [entangled](ref/rule/entangled) by grasping shadows for 1 round (although the creatures are not anchored in place). A successful Reflex saving throw negates this effect. The DC of this saving throw is equal to 10 + 1/2 the rogue's level + the rogue's Intelligence or Charisma modifier (whichever is higher). The rogue must have _[dimension door](ref/spell/dimension-door)_ as a spell or [spell-like ability](ref/umr/spell-like-abilities) (including the abundant step or shadow jump class feature) before choosing this talent."
+
+[[entry]]
+id = "ref/talent/dance-of-disorienting-shadows"
+anchor = "dance-of-disorienting-shadows"
+print = "A rogue with this talent can attempt a [Perform](ref/skill/perform-any) (dance) check in place of a combat maneuver check when attempting a [reposition](ref/rule/reposition) combat maneuver."
+
+[[entry]]
+id = "ref/talent/emboldening-strike"
+anchor = "emboldening-strike"
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, she gains a +1 circumstance bonus on saving throws for every 2 sneak attack dice rolled (minimum +1) for 1 round."
+
+[[entry]]
+id = "ref/talent/extinguishing-strike"
+anchor = "extinguishing-strike"
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, any nonmagical light sources worn or carried by the creature (such as lit torches, lanterns, or sunrods) are automatically extinguished. Once per day, the rogue can use this ability to also attempt a dispel check (as per _[dispel magic](ref/spell/dispel-magic)_) against any magical sources of light a target carries, using her rogue level as the caster level."
+
+[[entry]]
+id = "ref/talent/feint-from-shadows"
+anchor = "feint-from-shadows"
+print = "A rogue with this talent can [feint](ref/skill/bluff) in combat using a ranged weapon against a target within 30 feet and cause the opponent to lose his Dexterity modifier against her next melee or ranged attack. The rogue must have [concealment](ref/rule/concealment) (but not full concealment) from the target of the feint."
+
+[[entry]]
+id = "ref/talent/focusing-attack"
+anchor = "focusing-attack"
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue selects this talent, she must choose the [confused](ref/misc/confused), [shaken](ref/misc/shaken), or [sickened](ref/misc/sickened) condition. When the rogue has the selected condition and hits a creature with a melee attack that deals sneak attack damage, the rogue no longer has that condition. A rogue can take this talent up to three times. Each time, she must select a different condition that she is able to remove from herself with a melee attack that deals sneak attack damage. Even if the rogue has taken this talent multiple times, she can remove only a single effect on herself with each melee attack that deals sneak attack damage."
+
+[[entry]]
+id = "ref/talent/gloom-magic"
+anchor = "gloom-magic"
+print = "A rogue with this talent gains the ability to cast _[darkness](ref/spell/darkness)_ two times per day as a [spell-like ability](ref/umr/spell-like-abilities). The darkness created by this ability does not impair the rogue's vision. The caster level for this ability is equal to the rogue's level. A rogue must have an Intelligence score of at least 12 and the [minor magic](ref/talent/minor-magic) rogue talent before choosing this talent."
+
+[[entry]]
+id = "ref/talent/greater-gloom-magic"
+anchor = "greater-gloom-magic"
+print = "A rogue with this talent gains the ability to cast _[deeper darkness](ref/spell/deeper-darkness)_ once each day as a [spell-like ability](ref/umr/spell-like-abilities). The darkness created by this ability does not impair the rogue's vision. The caster level for this ability is equal to the rogue's level. A rogue must have an Intelligence score of at least 13 and the [gloom magic](ref/talent/gloom-magic) and [minor magic](ref/talent/minor-magic) rogue talents before choosing this talent."
+
+[[entry]]
+id = "ref/talent/improved-shadows-chill"
+anchor = "improved-shadow-s-chill"
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage, the sneak attack damage is cold damage. Normal weapon damage is unaffected. The rogue must have cold [resistance](ref/umr/resistance) from a racial trait and the [shadow's chill](ref/talent/shadows-chill) rogue talent before choosing this talent."
+
+[[entry]]
+id = "ref/talent/mien-of-despair"
+anchor = "mien-of-despair"
+print = "When a rogue with this talent successfully demoralizes an opponent using the [Intimidate](ref/skill/intimidate) skill or performs a successful [feint](ref/rule/feint) against an opponent, the opponent loses any morale bonuses and cannot benefit from any morale bonuses for 1d4+1 rounds."
+
+[[entry]]
+id = "ref/talent/obscuring-blow"
+anchor = "obscuring-blow"
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nOnce per day, the rogue can forgo her potential to deal sneak attack damage to attempt to cloud an opponent's vision. She must declare the use of obscuring blow before she makes the attack. If the attack hits, it does normal damage but, instead of dealing sneak attack damage (and any effect that triggers when the rogue deals sneak attack damage), the target treats all other creatures as if they had [concealment](ref/rule/concealment), suffering a 20% miss chance on all attack rolls for a number of rounds equal to half the rogue's level. A successful Fortitude saving throw reduces this effect to 1 round. The DC of this saving throw is equal to 10 + 1/2 the rogue's level + the rogue's Intelligence modifier."
+
+[[entry]]
+id = "ref/talent/poison-use"
+anchor = "poison-use"
+print = "The rogue is trained in the use of poison, and can't accidentally poison herself when applying poison to a weapon."
+
+[[entry]]
+id = "ref/talent/reflexive-shadow-shield"
+anchor = "reflexive-shadow-shield"
+print = "Once per day as an immediate action, the rogue can gain an amount of cold [resistance](ref/umr/resistance) or electricity resistance equal to half the rogue's level. This resistance lasts for 1 round. If the rogue has the shadowy resistance racial trait, the cold or electricity resistance stacks with the resistance that trait grants; otherwise, the energy resistance does not stack with any cold or electricity resistance the rogue has. The rogue must have the [resiliency](ref/talent/resiliency) rogue talent before choosing this talent."
+
+[[entry]]
+id = "ref/talent/see-in-darkness"
+anchor = "see-in-darkness"
+print = "The rogue gains the [see in darkness](ref/umr/see-in-darkness) ability. A rogue must have [darkvision](ref/rule/darkvision) before choosing this talent."
+
+[[entry]]
+id = "ref/talent/shadow-duplicate"
+anchor = "shadow-duplicate"
+print = "Once per day as an immediate action when the rogue is hit, the rogue can create a single shadow duplicate of herself, as per _[mirror image](ref/spell/mirror-image)_. The GM randomly determines whether the attack hit the rogue or the shadow duplicate. The shadow duplicate lasts for a number of rounds equal to the rogue's level, or until the shadow duplicate is dispelled or destroyed. This ability does not stack with the _[mirror image](ref/spell/mirror-image)_ spell. The caster level for this ability is equal to the rogue's level. A rogue can use this ability one additional time per day for every 5 rogue levels she has."
+
+[[entry]]
+id = "ref/talent/shadows-chill"
+anchor = "shadow-s-chill"
+print = "A character cannot take a talent more than once, unless the talent states otherwise. If a character’s class offers a talent with the same name as one of these talents (such as slayers and the poison use slayer talent), the character cannot take the relevant talent listed here. Talents marked with an asterisk (\\*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the roll is made. A character lacking the sneak attack class feature cannot select these talents.\n\nWhen a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage, a number of points of the damage dealt equal to the number of sneak attack dice rolled is cold damage. The remainder of the sneak attack damage and the normal weapon damage are unaffected. The rogue must have cold [resistance](ref/umr/resistance) from a racial trait before selecting this talent."
+
+[[entry]]
+id = "ref/talent/umbral-gear"
+anchor = "umbral-gear"
+print = '''
+As a standard action while in an area of [dim light](ref/rule/vision-and-light) or darkness, a rogue with this talent can coalesce wisps of shadow into a quasi-real, functional item. The rogue must choose whether to make a [crowbar](ref/eq-misc/crowbar), 50 feet of [silk rope](ref/eq-misc/silk-rope-50-ft), a [glass cutter](ref/eq-misc/glass-cutter), a light melee weapon with which she is proficient, a [reversible cloak](ref/eq-misc/reversible-cloak), [thieves' tools](ref/eq-misc/thieves-tools), or a [wire saw](ref/eq-misc/wire-saw-common); the GM may allow other similar items. The rogue can use such items for a number of minutes per day equal to 10 plus her rogue level. This duration does not need to be consecutive, but it must be used in 1-minute increments.
+
+An item created with this ability remains until the rogue is no longer touching it, or until the rogue runs out of duration for this talent, at which time it dissolves. A rogue can select this talent more than once, gaining an additional 10 minutes of duration each time this talent is selected. If a rogue has selected this talent at least twice, she adds 50 feet of silk rope with a [grappling hook](ref/eq-misc/grappling-hook), a [masterwork](ref/rule/masterwork-armor) light melee weapon with which she is proficient, and [masterwork thieves' tools](ref/eq-misc/thieves-tools-masterwork) to the list of things she can create.'''
+
+[[entry]]
+id = "ref/talent/underhanded-trick"
+anchor = "underhanded-trick"
+print = "A rogue who selects this talent gains [Improved Dirty Trick](ref/feat/improved-dirty-trick) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites for [Greater Dirty Trick](ref/feat/greater-dirty-trick) (although she must take the feat as normal). If she succeeds in giving her target the [blinded](ref/misc/blinded) condition, the target cannot remove the condition during the first round of blindness."
