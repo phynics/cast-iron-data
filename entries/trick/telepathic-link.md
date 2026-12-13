@@ -15,14 +15,9 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Telepathic Link**
-
-**Flavor:** The subject can communicate telepathically with the mesmerist during a crisis.
-
-**Ability:** The mesmerist can trigger this trick when the subject and her allies are outnumbered in
-combat. For 1 minute per mesmerist level, the subject and the mesmerist can communicate
-telepathically.
-
-**Special:** If the subject and the mesmerist are more than a medium distance (100 feet + 10 feet
-per level) apart, the telepathic connection is severed and cannot be regained unless the trick is
-implanted again. The mesmerist and the subject must share a language to be able to communicate.
+The subject can communicate telepathically with the mesmerist during a crisis. The mesmerist can
+trigger this trick when the subject and her allies are outnumbered in combat. For 1 minute per
+mesmerist level, the subject and the mesmerist can communicate telepathically. If the subject and
+the mesmerist are more than a medium distance (100 feet + 10 feet per level) apart, the telepathic
+connection is severed and cannot be regained unless the trick is implanted again. The mesmerist and
+the subject must share a language to be able to communicate.

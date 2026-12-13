@@ -13,12 +13,9 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "social-talent"
+ability_type = "Su"
 +++
 
-**Songbird (Su)**
-
-**Info:** He also gains [Handle Animal](ref/skill/handle-animal) as a class skill.
-
-**Ability:** The vigilante gains the use of [animal messenger](ref/spell/animal-messenger) once per
-day as a [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his
-character level.
+The vigilante gains the use of _[animal messenger](ref/spell/animal-messenger)_ once per day as a
+[spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his character
+level. He also gains [Handle Animal](ref/skill/handle-animal) as a class skill.

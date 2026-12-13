@@ -13,12 +13,9 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Ex"
 +++
 
-**Jaguar's Grace (Ex)**
-
-**Passive:** A slayer with this talent does not take the normal -4 penalty when dealing nonlethal
-damage using a weapon that normally deals lethal damage. Attacks made this way can apply nonlethal
-sneak attack damage.
-
-**Prereq:** 4th-level slayer
+A slayer with this talent does not take the normal -4 penalty when dealing nonlethal damage using a
+weapon that normally deals lethal damage. Attacks made this way can apply nonlethal sneak attack
+damage. The slayer must be at least 4th level to select this talent.
