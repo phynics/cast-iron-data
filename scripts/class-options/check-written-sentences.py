@@ -322,7 +322,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
                 print_head = f"{entry.title}† ({split_tag})"
         family = entry.id.split("/")[1]
         if family in options.HEADING_FAMILIES or entry.id in options.GROUP_LINE_ENTRIES:
-            group = (options.advanced_race_guide_evolution_group(source)
+            group = (options.legacy_first_world_unchevolution_group(source, entry.id)
+                     if book == "legacy-of-the-first-world" and entry.id in options.LEGACY_FIRST_WORLD_UNCHEVOLUTIONS
+                     else options.advanced_race_guide_evolution_group(source)
                      if book == "advanced-race-guide" and entry.id in options.ADVANCED_RACE_GUIDE_EVOLUTIONS
                      else options.group_map(source).of(entry.title, page))
             if group:
