@@ -90,27 +90,6 @@ fp.IMPORT_HEAD_FIXES[("ref/kipower/improvised-weapon-proficiency", "Improvised W
 # The PDF text layer interleaves these paragraphs with the adjacent psychic tables on pp. 61–63.
 # These print-checked transcriptions keep the table out of the single-power text.
 PRINT_TEXT_OVERRIDES = {
-    # Blood of the Beast p. 6: the shared feat's Special paragraph is the printed text of each
-    # class-option record. Keep the feat body in its own feat entry; these overrides read only
-    # the printed heading and this selection sentence for the three talent records.
-    ("blood-of-the-beast", "ref/invtalent/graceful-athlete"): (
-        "Investigators, rogues (including unchained rogues), and slayers can select "
-        "[Graceful Athlete](ref/feat/graceful-athlete) in "
-        "place of an investigator talent, a rogue talent, or a slayer talent, respectively, if "
-        "they meet the prerequisites."
-    ),
-    ("blood-of-the-beast", "ref/slayertalent/graceful-athlete"): (
-        "Investigators, rogues (including unchained rogues), and slayers can select "
-        "[Graceful Athlete](ref/feat/graceful-athlete) in "
-        "place of an investigator talent, a rogue talent, or a slayer talent, respectively, if "
-        "they meet the prerequisites."
-    ),
-    ("blood-of-the-beast", "ref/talent/graceful-athlete"): (
-        "Investigators, rogues (including unchained rogues), and slayers can select "
-        "[Graceful Athlete](ref/feat/graceful-athlete) in "
-        "place of an investigator talent, a rogue talent, or a slayer talent, respectively, if "
-        "they meet the prerequisites."
-    ),
     ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): (
         "The ninja chooses one [imperial dragon](ref/family/dragon-imperial) type (forest, sea, sky, sovereign, or underworld) "
         "when she gains this trick, and the choice can't be changed. She can use supplies similar to those used for ninja "
@@ -204,6 +183,46 @@ PRINT_TEXT_OVERRIDES = {
         "spells that can be undercast."
     ),
 }
+
+GRACEFUL_ATHLETE_CLASS_OPTIONS = {
+    "ref/invtalent/graceful-athlete",
+    "ref/talent/graceful-athlete",
+    "ref/slayertalent/graceful-athlete",
+}
+
+
+def extract_graceful_athlete_special(blocks) -> str:
+    """Extract the feat's own Special paragraph from its bounded page blocks."""
+    headings = [i for i, block in enumerate(blocks)
+                if block.kind == "title" and block.page == 6
+                and fp.namekey(block.plain()) == fp.namekey("Graceful Athlete")]
+    if len(headings) != 1:
+        raise ValueError(f"Blood of the Beast p. 6: expected one Graceful Athlete heading, found {len(headings)}")
+    following = []
+    for block in blocks[headings[0] + 1:]:
+        if block.kind == "title":
+            break
+        if block.kind == "para":
+            following.append(block)
+    special = [block for block in following
+               if re.match(r"^\s*Special\s*:", block.plain(), re.I)
+               and block.runs and block.runs[0][1]]
+    if len(special) != 1:
+        raise ValueError(f"Blood of the Beast p. 6 Graceful Athlete: expected one following Special paragraph, found {len(special)}")
+    text = special[0].plain()
+    text = re.sub(re.escape(fp.SUPERSCRIPT) + r"\s*PU\b", "", text, flags=re.I)
+    text = re.sub(r"^\s*Special\s*:\s*", "", text, count=1, flags=re.I)
+    for class_name in ("investigators", "rogues", "slayers"):
+        if not re.search(rf"\b{class_name}\b", text, re.I):
+            raise ValueError(f"Blood of the Beast p. 6 Graceful Athlete Special lacks {class_name}")
+    if len(re.findall(r"\bthis feat\b", text, re.I)) != 1:
+        raise ValueError("Blood of the Beast p. 6 Graceful Athlete Special must contain one 'this feat' reference")
+    return re.sub(r"\bthis feat\b", "[Graceful Athlete](ref/feat/graceful-athlete)", text, count=1, flags=re.I)
+
+
+def graceful_athlete_special(book) -> str:
+    """Read Blood of the Beast p. 6 (PDF page 8) and extract the feat's Special paragraph."""
+    return extract_graceful_athlete_special(fp.read_blocks(book, 8, 8))
 
 PRINTED_OUTSIDE_ROWS = {
     ("martial-arts-handbook", "ref/ninjatrick/ki-venom"): {"Cure", "Effect", "Frequency", "Save", "Type"},
@@ -797,6 +816,8 @@ def ruling69_shared_class_talent(book: str, entry_ids: set[str]) -> bool:
     """Ruling 69: one printed Player Companion talent may be copied verbatim to each class entry."""
     if book not in {"spymasters-handbook", "martial-arts-handbook", "magic-tactics-toolbox", "blood-of-the-beast"} or len(entry_ids) < 2:
         return False
+    if book == "blood-of-the-beast":
+        return entry_ids == GRACEFUL_ATHLETE_CLASS_OPTIONS
     kinds = {entry_id.split("/")[1] for entry_id in entry_ids}
     return len(kinds) > 1 and kinds <= {"talent", "invtalent", "slayertalent"}
 
@@ -1629,6 +1650,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     TABLE_HEADS.update(fp.squash(" ".join(c.strip() for c in tab[0].strip().strip("|").split("|"))) for tab in corpus_tables(e0.body))
     res = fp.compare_entry(e, section, bk)
     override = PRINT_TEXT_OVERRIDES.get((book, e.id))
+    if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
+        override = graceful_athlete_special(bk)
     if override is not None and shape == "single":
         # Re-run the shared comparison with a page-reviewed transcription before tag, number,
         # link, decision, and completeness checks. This replaces only the damaged PDF text run.
@@ -1791,12 +1814,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
         raw_region = raw_text.get(fp.namekey(fp.head_text(r["head"])), "") if (not unanchored and r.get("head")) else ""
-        if book == "blood-of-the-beast" and e.id in {
-            "ref/invtalent/graceful-athlete", "ref/slayertalent/graceful-athlete", "ref/talent/graceful-athlete"
-        } and override is not None:
-            # The talent records map to the feat's Special paragraph only; do not audit the feat
-            # benefit paragraph as though it belonged to each class-option entry.
-            raw_region = override
+        if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
+            raw_region = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
         lost_s = print_lost(raw_region, printed)
         if lost_s:
             notes.append(f"print sentences that the written text lacks ({len(lost_s)}): " + " | ".join(x[:60] for x in lost_s[:2]))
@@ -2011,6 +2030,16 @@ def run_audit(args) -> int:
     for e in load_class_options(corpus, book):
         page = first_page(e.page)
         if e.id not in written or page is None:
+            continue
+        if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
+            n += 1
+            printed = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
+            lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
+            if lost:
+                held += 1
+                print(f"{e.id} (blood-of-the-beast p. 6), shared Graceful Athlete Special: {len(lost)} printed sentences that the entry lacks")
+                for sentence in lost[:4]:
+                    print("    " + sentence[:240])
             continue
         head_page = last_page(e.page) or page
         print_title = print_match_title(book, e.id, e.title)
@@ -3041,6 +3070,27 @@ def self_test() -> int:
         else:
             bad.append(f"{what}: {a!r} != {b!r}")
 
+    graceful_blocks = [
+        fp.Para("title", [("Graceful Athlete", False, False)], 6, 1),
+        fp.Para("para", [("Benefit: unrelated feat text", True, False)], 6, 1),
+        fp.Para("para", [("Special", True, False), (": Investigators, rogues (including unchained rogues), and slayers can select this feat" + fp.SUPERSCRIPT + "PU.", False, False)], 6, 1),
+        fp.Para("title", [("Lucky", False, False)], 6, 1),
+    ]
+    eq(extract_graceful_athlete_special(graceful_blocks),
+       "Investigators, rogues (including unchained rogues), and slayers can select [Graceful Athlete](ref/feat/graceful-athlete).",
+       "Graceful Athlete extraction reads only its following Special paragraph and normalizes its self-reference")
+    for bad_blocks, label in (
+        ([graceful_blocks[0], graceful_blocks[1], graceful_blocks[3]], "missing Special paragraph"),
+        ([*graceful_blocks[:1], *graceful_blocks[:1], *graceful_blocks[1:]], "ambiguous feat heading"),
+        ([graceful_blocks[0], fp.Para("para", [("Special", True, False), (": Investigators and rogues can select this feat.", False, False)], 6, 1)], "missing class evidence"),
+    ):
+        try:
+            extract_graceful_athlete_special(bad_blocks)
+        except ValueError:
+            eq(True, True, f"Graceful Athlete extraction fails closed on {label}")
+        else:
+            eq(False, True, f"Graceful Athlete extraction fails closed on {label}")
+
     eq(inverted("Greater Beast Totem (Su)"), "Beast Totem, Greater (Su)", "print sets the variant behind the name")
     eq(norm(r"Talents marked with an asterisk (\*)"), "Talents marked with an asterisk (*)",
        "proposal comparison normalizes escaped literal asterisks")
@@ -3142,6 +3192,12 @@ def self_test() -> int:
        "Pathfinder Unchained duplicate claims on the same page still hold")
     eq(ruling69_shared_class_talent("magic-tactics-toolbox", {"ref/talent/scry-slip", "ref/invtalent/scry-slip"}), True,
        "ruling 69 accepts one printed talent span copied to two class entries")
+    eq(ruling69_shared_class_talent("blood-of-the-beast", GRACEFUL_ATHLETE_CLASS_OPTIONS), True,
+       "Blood of the Beast accepts the exact three Graceful Athlete class-option claims")
+    eq(ruling69_shared_class_talent("blood-of-the-beast", {"ref/talent/other", "ref/invtalent/other"}), False,
+       "Blood of the Beast shared-claim allowance rejects other entries")
+    eq(ruling69_shared_class_talent("blood-of-the-beast", GRACEFUL_ATHLETE_CLASS_OPTIONS | {"ref/feat/graceful-athlete"}), False,
+       "Blood of the Beast shared-claim allowance excludes the feat entry")
     eq(ruling69_shared_class_talent("magic-tactics-toolbox", {"ref/talent/scry-slip", "ref/talent/other"}), False,
        "ruling 69 does not accept duplicate claims within one class")
     eq(ruling69_shared_class_talent("core-rulebook", {"ref/talent/scry-slip", "ref/invtalent/scry-slip"}), False,
