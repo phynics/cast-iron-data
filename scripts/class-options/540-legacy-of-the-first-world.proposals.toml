@@ -8,17 +8,17 @@ print = "The blood of doppelgangers, faceless stalkers, lycanthropes, or other s
 [[entry]]
 id = "ref/blrgbloodline/shapechanger"
 anchor = "bonus-feats"
-print = "[Dodge](ref/feat/dodge), [Fleet](ref/feat/fleet), [Improved Initiative](ref/feat/improved-initiative), [Improved Unarmed Strike](ref/feat/improved-unarmed-strike), [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack), [Weapon Focus](ref/feat/weapon-focus)."
+print = "Combat Casting, Dodge, Extend Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Skill Focus (Disguise), Toughness."
 
 [[entry]]
 id = "ref/blrgbloodline/shapechanger"
 anchor = "bonus-spells"
-print = "_Enlarge person_ (7th), _alter self_ (10th), _fly_ (13th), _stoneskin_ (16th)."
+print = "_Disguise self_ (3rd), _alter self_ (5th), _fly_ (7th), _beast shape II_ (9th), _polymorph_ (11th), _transformation_ (13th), _greater polymorph_ (15th), _frightful aspect_ (17th), _shapechange_ (19th)."
 
 [[entry]]
 id = "ref/blrgbloodline/shapechanger"
 anchor = "bloodline-powers"
-print = "Transformative powers in your blood emerge when you bloodrage."
+print = "Your bloodline grants you the following powers."
 
 [[entry]]
 id = "ref/blrgbloodline/shapechanger"
@@ -302,10 +302,7 @@ print = "The twinned summoner's eidolon is restricted to the biped base form. An
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "teamwork-feats"
-print = '''
-At 4th level and at 12th level, a twinned summoner gains a bonus teamwork feat. He must meet the prerequisites of the selected teamwork feat. The twinned summoner automatically grants all of his teamwork feats to his eidolon. The eidolon doesn't need to meet the prerequisites of these teamwork feats.
-
-This ability replaces shield ally and greater shield ally.'''
+print = "The following new teamwork feats are useful to twinned summoners, cavaliers, hunters, and other characters who favor teamwork tactics."
 
 [[entry]]
 id = "ref/eidolon/twinned"
@@ -359,7 +356,7 @@ At 20th level, a twinned eidolon gains [fast healing](ref/umr/fast-healing) 5.''
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "evolutions"
-print = "Any eidolon that serves a twinned summoner and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability."
+print = "Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability."
 
 [[entry]]
 id = "ref/eidolon/twinned"
@@ -399,15 +396,12 @@ print = "Your magic flows through your ally."
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "prerequisite"
-print = "Spellcraft 3 ranks."
+print = "Spellcraft 5 ranks."
 
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "benefit"
-print = '''
-Whenever you are within 30 feet of an ally who also has this feat, you can channel your magic through her when casting a spell or using a spell-like ability, provided that she has the spell on her class list or has the ability to cast it as a spell-like ability. The spell cannot have a range of personal. When you finish casting the spell, the ally may spend an immediate action to act as your conduit. Your ally must concentrate to act as the conduit for the spell, just as if she were casting the spell, and the spell is lost if a concentration check is required and she fails (such as from damage, or to cast the spell defensively).
-
-If successfully cast, the spell originates from the ally's space instead of yours. You remain the spell's caster for the purpose of determining the caster level, saving throw DC, and so on, but your ally selects the targets or area affected and makes any required attack rolls for the spell.'''
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
 
 [[entry]]
 id = "ref/eidolon/twinned"
@@ -417,12 +411,12 @@ print = "You can easily find openings in your enemies' defenses."
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "prerequisites"
-print = "Outflank, base attack bonus +6."
+print = "Dex 13, Precise Strike, base attack bonus +4."
 
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "benefit"
-print = "Whenever you and an ally who also has this feat are threatening the same foe, you are considered to be flanking that foe if you are adjacent to an unoccupied square from which you would be able to flank the foe with your ally."
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
 
 [[entry]]
 id = "ref/eidolon/twinned"
@@ -442,7 +436,7 @@ print = "Dex 13, Precise Strike, base attack bonus +4."
 [[entry]]
 id = "ref/eidolon/twinned"
 anchor = "benefit"
-print = "Whenever you deal additional damage with Precise Strike, you also deal 1 point of bleed damage. This bleed damage does not stack with itself."
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
 
 [[entry]]
 id = "ref/eidolon/twinned"
@@ -742,17 +736,17 @@ print = "The blood of doppelgangers, faceless stalkers, lycanthropes, or other s
 [[entry]]
 id = "ref/sorcbloodline/shapechanger"
 anchor = "bonus-feats"
-print = "[Dodge](ref/feat/dodge), Fleet, [Improved Initiative](ref/feat/improved-initiative), Improved Unarmed Strike, [Lightning Reflexes](ref/feat/lightning-reflexes), Power Attack, Weapon Focus."
+print = "Combat Casting, Dodge, Extend Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Skill Focus (Disguise), Toughness."
 
 [[entry]]
 id = "ref/sorcbloodline/shapechanger"
 anchor = "bonus-spells"
-print = "_Enlarge person_ (7th), _alter self_ (10th), _fly_ (13th), _stoneskin_ (16th)."
+print = "_Disguise self_ (3rd), _alter self_ (5th), _fly_ (7th), _beast shape II_ (9th), _polymorph_ (11th), _transformation_ (13th), _greater polymorph_ (15th), _frightful aspect_ (17th), _shapechange_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/shapechanger"
 anchor = "bloodline-powers"
-print = "Transformative powers in your blood emerge when you bloodrage."
+print = "Your bloodline grants you the following powers."
 
 [[entry]]
 id = "ref/sorcbloodline/shapechanger"
@@ -846,7 +840,13 @@ print = "At 20th level, your vital organs shift position, and as a rule they are
 id = "ref/unchevolution/extra-feat"
 anchor = "extra-feat"
 print = '''
-2-point evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
+## Evolutions
+
+Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability.
+
+## 2-Point Evolutions
+
+The following evolutions cost 2 points from the eidolon’s evolution pool.
 
 The eidolon gains an extra feat. It must meet the prerequisites of the feat.'''
 
@@ -854,6 +854,12 @@ The eidolon gains an extra feat. It must meet the prerequisites of the feat.'''
 id = "ref/unchevolution/shared-evolution"
 anchor = "shared-evolution"
 print = '''
-1-point evolution: The following evolution costs 1 point from the eidolon's evolution pool.
+## Evolutions
+
+Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability.
+
+## 1-Point Evolution
+
+The following evolution costs 1 point from the eidolon’s evolution pool.
 
 Select a 1-point or 2-point evolution the eidolon has. As a standard action, the eidolon can touch the summoner and transfer the selected evolution to him. This functions as the [summoner's aspect](ref/class/unchained-summoner) ability, and the same limitations apply. The summoner can touch the eidolon as a standard action to return the evolution. The evolution returns to the eidolon automatically if the eidolon is dismissed by the summoner or sent back to its home plane.'''

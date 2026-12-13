@@ -15,14 +15,16 @@ kind = "class_option"
 group = "unchained-summoner-evolution"
 +++
 
-2-point evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
+**2-Point Evolutions:** The following evolutions cost 2 points from the eidolon's evolution pool.
 
 **Shared Slot (Su)**
 
 **Choice:** Select a magic item slot. A magic item worn by the eidolon in that slot remains active
 even if the summoner is also wearing a magic item in that slot.
 
-**Prereq:** [Twinned](ref/eidolon/twinned) eidolon
+Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets
+the prerequisites can take this evolution. This evolution cannot be selected with the aspect
+ability.
 
 **Special:** This evolution can be selected more than once. Each time an eidolon selects this
 evolution, it applies to a new slot.

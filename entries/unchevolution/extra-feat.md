@@ -13,10 +13,17 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "unchained-summoner-evolution"
+ability_type = "Ex"
 +++
 
-**Extra Feat (Ex)**
+## Evolutions
 
-**Ability:** The eidolon gains an extra feat. It must meet the prerequisites of the feat.
+Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets
+the prerequisites can take the following new evolutions. These evolutions cannot be selected with
+the aspect ability.
 
-**Prereq:** [Twinned](ref/eidolon/twinned) eidolon
+## 2-Point Evolutions
+
+The following evolutions cost 2 points from the eidolon’s evolution pool.
+
+The eidolon gains an extra feat. It must meet the prerequisites of the feat.
