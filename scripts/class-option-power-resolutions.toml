@@ -5524,23 +5524,6 @@ to the list of metamagic feats she can apply using this amplification each time.
 '''
 
 [[resolution]]
-id = "ref/ragepower/greater-ancestor-totem"
-name = "Greater Ancestor Totem (Su)"
-occurrence = 1
-span_sha256 = "3251977b26011c0c1935ea8940531db66110e2b495e8c6d1041487a38b7d300e"
-print = "Wilderness Origins p. 24"
-replacement = '''
-**Greater Ancestor Totem (Su)**
-
-**Passive:** The barbarian's insight bonus to her chosen skill increases to +6.
-
-**Immediate:** Once per _rage,_ she can spend one round of _rage_ to reroll a skill check in the
-chosen skill. She must take the result of the second roll, even if it is lower.
-
-**Prereq:** [Ancestor totem](ref/ragepower/ancestor-totem), 10th-level barbarian
-'''
-
-[[resolution]]
 id = "ref/ragepower/hive-totem-toxicity"
 name = "Hive Totem Toxicity (Su)"
 occurrence = 1

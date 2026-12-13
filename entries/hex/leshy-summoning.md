@@ -20,4 +20,4 @@ The witch counts as a plant creature for the purpose of growing [leshys](ref/fam
 [leaf leshys](ref/monster/leshy-leaf-leshy), [gourd leshys](ref/monster/leshy-gourd-leshy),
 [fungus leshys](ref/monster/leshy-fungus-leshy), [seaweed leshys](ref/monster/leshy-seaweed-leshy),
 and [lotus leshys](ref/monster/leshy-lotus-leshy) to the list of creatures she can summon with
-_summon monster I_, _II_, _III_, _IV_, and _V_, respectively.
+_[summon monster](ref/spell/summon-monster) I_, _II_, _III_, _IV_, and _V_, respectively.
