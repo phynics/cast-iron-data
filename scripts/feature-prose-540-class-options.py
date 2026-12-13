@@ -83,6 +83,7 @@ fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapo
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
 fp.IMPORT_HEAD_FIXES[("ref/invtalent/iconclastic-strike", "Iconclastic Strike (Ex)")] = "Iconoclastic Strike (Ex)"  # Inner Sea Intrigue p. 31; preserve the public id while matching print's corrected title
 fp.IMPORT_HEAD_FIXES[("ref/soctalent/seemless-shapechanger", "Seemless Shapechanger (Ex)")] = "Seamless Shapechanger (Ex)"  # Blood of the Beast p. 15; preserve the public id and historical anchor
+fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/dragons-breath", "Dragon's Breath (Su)")] = "Dragon's Breath Focus (Su)"  # Occult Origins p. 16; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/trick/life-revier", "Life Revier")] = "Life Review"  # Blood of the Beast p. 19; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/stylestrike/dirty-strikes", "Dirty Strikes")] = "Dirty Strike"  # Blood of the Beast p. 31; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/kipower/improvised-weapon-proficiency", "Improvised Weapon Proficiency (Ex, Su)")] = "Improvised Weapon Affinity (Ex, Su)"  # Blood of the Beast p. 31; retain both ability types and the historical identifier
@@ -1811,7 +1812,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
         anchor = pr[1] if pr else r["anchor"]
-        if book == "blood-of-the-beast" and (e.id, name) in fp.IMPORT_HEAD_FIXES:
+        if book in {"blood-of-the-beast", "occult-origins"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
             anchor = fp.anchor_of(name)
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
@@ -2256,12 +2257,13 @@ def run_compare(args) -> int:
     old = read_tsv(tsv_file(corpus, book))
     old_props = read_props(proposals_file(corpus, book))
     compared = {r["entry"] for r in rows}
-    kept = [r for r in old if r["status"] == LEDGER and r["entry"] not in compared]       # the ledger of the entries written already
+    kept = [r for r in old if r["entry"] not in compared]       # retain unselected entries too (including deferred review rows)
     for r in kept:
         original = old_props.get((r["entry"], r["anchor"]))
         if original is None:
             continue
-        printed = refresh_written_proposal(corpus, book, r, original, bk, entries_by_id)
+        printed = (refresh_written_proposal(corpus, book, r, original, bk, entries_by_id)
+                   if r["status"] == LEDGER else original)
         props.setdefault(r["entry"], {"id": r["entry"], "feature": []})["feature"].append(
             {"anchor": r["anchor"], "print": printed})
     write_tsv(tsv_file(corpus, book), sorted(kept + rows, key=lambda r: r["entry"]))

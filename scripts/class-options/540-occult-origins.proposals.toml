@@ -126,6 +126,11 @@ anchor = "deflection-field"
 print = "Whenever the psychic casts a linked spell that grants her a deflection bonus to AC, she can spend 2 points from her phrenic pool to automatically reflect the first ranged attack that misses her (as long as the linked spell remains active) back at the attacker. This reflected attack uses the original attack roll plus a circumstance bonus equal to the psychic's caster level."
 
 [[entry]]
+id = "ref/phrenicamp/dragons-breath"
+anchor = "dragon-s-breath"
+print = "The psychic can spend 2 points from her phrenic pool to change a linked spell that has a line or burst area of effect into a 30-foot cone that emanates from the psychic's mouth as a breath weapon."
+
+[[entry]]
 id = "ref/phrenicamp/phrenic-strike"
 anchor = "phrenic-strike"
 print = "As long as the psychic has at least 1 point in her phrenic pool, she can attempt an unarmed strike in place of a touch attack as part of casting a spell with a range of touch. This unarmed attack still provokes attacks of opportunity as normal unless the psychic can otherwise make unarmed attacks without provoking attacks of opportunity."

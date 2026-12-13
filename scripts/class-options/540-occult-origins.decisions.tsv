@@ -1,3 +1,3 @@
 entry	anchor	decision	note
-ref/phrenicamp/dragons-breath	dragon-s-breath	hold	Occult Origins p. 16 prints “Dragon’s Breath Focus (Su)” while the imported power head is “Dragon’s Breath (Su)”; keep the existing public ID and anchor held until the title mapping can be resolved without changing identity.
+ref/phrenicamp/dragons-breath	dragon-s-breath	print	Occult Origins p. 16 prints “Dragon’s Breath Focus (Su)”; map the imported “Dragon’s Breath (Su)” head to the printed feature name while preserving its public ID, path, links, and historical anchor.
 ref/trick/slip-bonds	slip-bonds	print	Occult Origins p. 12 prints “If the mesmerist is 12th level”; the corpus wording matches print. The old #537 replacement’s “At 12th level” is unsupported by the printed page and is retired.
