@@ -2242,8 +2242,13 @@ def run_compare(args) -> int:
     ledger_before = read_tsv(tsv_file(corpus, book))
     ledger_props = read_props(proposals_file(corpus, book))
     entries_by_id = {entry.id: entry for entry in everything}
-    for r in ledger_before:                         # the written entries count too: a paragraph that one of them has is claimed
-        if counts_for_duplicate_check(r) and r["status"] == LEDGER and r["entry"] not in {x["entry"] for x in rows} and ledger_props.get((r["entry"], r["anchor"])):
+    compared = {r["entry"] for r in rows}
+    selected = {e.id for e in entries}
+    # Preserve pending reviews only for families outside this comparison.
+    kept = [r for r in ledger_before if r["entry"] not in compared and
+            (r["status"] == LEDGER or (families and r["entry"] in entries_by_id and r["entry"] not in selected))]
+    for r in kept:
+        if counts_for_duplicate_check(r) and ledger_props.get((r["entry"], r["anchor"])):
             twice.setdefault(printed_claim_key(r), set()).add(r["entry"])
     for r in rows:                                  # one printed paragraph claimed by two entries holds both: an owner decides whose it is
         if r.get("print") and counts_for_duplicate_check(r):
@@ -2254,12 +2259,8 @@ def run_compare(args) -> int:
                 continue
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
-    old = read_tsv(tsv_file(corpus, book))
-    old_props = read_props(proposals_file(corpus, book))
-    compared = {r["entry"] for r in rows}
-    kept = [r for r in old if r["entry"] not in compared]       # retain unselected entries too (including deferred review rows)
     for r in kept:
-        original = old_props.get((r["entry"], r["anchor"]))
+        original = ledger_props.get((r["entry"], r["anchor"]))
         if original is None:
             continue
         printed = (refresh_written_proposal(corpus, book, r, original, bk, entries_by_id)
@@ -2269,7 +2270,7 @@ def run_compare(args) -> int:
     write_tsv(tsv_file(corpus, book), sorted(kept + rows, key=lambda r: r["entry"]))
     write_props(proposals_file(corpus, book), dict(sorted(props.items())))
     print(report(rows, cen))
-    print(f"ledger: {len({r['entry'] for r in kept})} entries written before and kept")
+    print(f"ledger: {len({r['entry'] for r in kept})} previously recorded entries retained")
     return 0
 
 
