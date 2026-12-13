@@ -15,17 +15,10 @@ kind = "class_option"
 group = "oracle-curse"
 +++
 
-**Vampirism**
+You crave the taste of fresh, warm blood. You take damage from positive energy and heal from
+negative energy as if you were undead. At 5th level, you gain
+[channel resistance](ref/umr/channel-resistance) +4.
 
-**Flavor:** You crave the taste of fresh, warm blood.
-
-**Ability:** You take damage from positive energy and heal from negative energy as if you were
-undead.
-
-**At 5th level,** you gain [channel resistance](ref/umr/channel-resistance) +4.
-
-**At 10th level,** you add [vampiric touch](ref/spell/vampiric-touch) to your list of 3rd-level
-oracle spells known and [undead anatomy II](ref/spell/undead-anatomy-2) to your list of 5th-level
-oracle spells known.
-
-**At 15th level,** you gain [damage reduction](ref/rule/damage-reduction) 5/magic.
+At 10th level, you add _[vampiric touch](ref/spell/vampiric-touch)_ to your list of 3rd-level oracle
+spells known and _[undead anatomy II](ref/spell/undead-anatomy-2)_ to your list of 5th-level oracle
+spells known. At 15th level, you gain [damage reduction](ref/rule/damage-reduction) 5/magic.

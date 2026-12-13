@@ -264,11 +264,11 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             text, split_tag = options.strip_ultimate_wilderness_head_fragment(entry.id, text)
             if split_tag:
                 print_head = f"{entry.title}† ({split_tag})"
-        if entry.id in options.GROUP_LINE_ENTRIES:
+        family = entry.id.split("/")[1]
+        if family in options.HEADING_FAMILIES or entry.id in options.GROUP_LINE_ENTRIES:
             group = options.group_map(source).of(entry.title, page)
             if group:
                 text = group[0] + "\n\n" + text
-        family = entry.id.split("/")[1]
         if row["note"] and "opens with print's sentence about the mark" in row["note"]:
             intro = options.marked_head_intro(book, entry.id)
             if intro and not text.startswith(intro):
