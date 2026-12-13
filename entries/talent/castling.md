@@ -13,10 +13,9 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Castling (Ex)**
-
-**Passive:** The rogue treats soft cover granted by creatures of her size or larger as though it
-were [cover](ref/rule/cover) instead. Cover the rogue gains from this talent does not allow her to
-attempt Stealth checks.
+The rogue treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though
+it were cover instead. Cover the rogue gains from this talent does not allow her to attempt Stealth
+checks.

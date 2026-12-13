@@ -16,5 +16,10 @@ group = "rogue-talent"
 ability_type = "Su"
 +++
 
+Talents marked with an asterisk (\*) add effects to a character’s sneak attack. Only one of these
+talents can be applied to an individual attack, and the decision must be made before the attack roll
+is made. A character lacking the sneak attack class feature cannot select talents that add effects
+to a sneak attack.
+
 Whenever the rogue damages a creature with one of her sneak attacks, she also deals 2 points of
 [Dexterity damage](ref/rule/ability-damage-drain) to that creature as its body petrifies.

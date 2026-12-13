@@ -831,22 +831,22 @@ print = "You are treated as two sizes larger than your actual size when calculat
 [[entry]]
 id = "ref/invtalent/castling"
 anchor = "castling"
-print = "The rogue treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the rogue gains from this talent does not allow her to attempt Stealth checks."
+print = "The investigator treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the investigator gains from this talent does not allow her to attempt Stealth checks."
 
 [[entry]]
 id = "ref/invtalent/extra-earthcraft"
 anchor = "extra-earthcraft"
-print = "The rogue gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The rogue must have the earthcraft ability to select this talent."
+print = "The investigator gains 2 additional [earthcraft](ref/arc-investigator/earthshadow) points each day. The investigator must have the earthcraft ability to select this talent."
 
 [[entry]]
 id = "ref/invtalent/fortified-position"
 anchor = "fortified-position"
-print = "Whenever the rogue gains a bonus on Reflex saves due to cover, she gains an equal bonus on Fortitude saves."
+print = "Whenever the investigator gains a bonus on Reflex saves due to cover, she gains an equal bonus on Fortitude saves."
 
 [[entry]]
 id = "ref/invtalent/unbalancing-trick"
 anchor = "unbalancing-trick"
-print = "The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
+print = "The investigator gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
 
 [[entry]]
 id = "ref/mystery/elemental"
@@ -945,22 +945,22 @@ As you advance in level, add the following spells to your oracle spells known ba
 [[entry]]
 id = "ref/slayertalent/castling"
 anchor = "castling"
-print = "The rogue treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the rogue gains from this talent does not allow her to attempt Stealth checks."
+print = "The slayer treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the slayer gains from this talent does not allow her to attempt Stealth checks."
 
 [[entry]]
 id = "ref/slayertalent/extra-earthcraft"
 anchor = "extra-earthcraft"
-print = "The rogue gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The rogue must have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent."
+print = "The slayer gains 2 additional [earthcraft](ref/arc-slayer/earthshadow) points each day. The slayer must have the [earthcraft](ref/arc-slayer/earthshadow) ability to select this talent."
 
 [[entry]]
 id = "ref/slayertalent/fortified-position"
 anchor = "fortified-position"
-print = "Whenever the rogue gains a bonus on Reflex saves due to cover, she gains an equal bonus on Fortitude saves."
+print = "Whenever the slayer gains a bonus on Reflex saves due to cover, she gains an equal bonus on Fortitude saves."
 
 [[entry]]
 id = "ref/slayertalent/unbalancing-trick"
 anchor = "unbalancing-trick"
-print = "The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
+print = "The slayer gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
 
 [[entry]]
 id = "ref/sorcbloodline/salamander"
@@ -1171,12 +1171,12 @@ print = "Whenever the rogue gains a bonus on Reflex saves due to [cover](ref/rul
 [[entry]]
 id = "ref/talent/petrifying-strike"
 anchor = "petrifying-strike"
-print = "Whenever the rogue damages a creature with one of her sneak attacks, she also deals 2 points of [Dexterity damage](ref/rule/ability-damage-drain) to that creature as its body petrifies."
+print = "Talents marked with an asterisk (*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made. A character lacking the sneak attack class feature cannot select talents that add effects to a sneak attack.\n\nWhenever the rogue damages a creature with one of her sneak attacks, she also deals 2 points of [Dexterity damage](ref/rule/ability-damage-drain) to that creature as its body petrifies."
 
 [[entry]]
 id = "ref/talent/resonating-rumbles"
 anchor = "resonating-rumbles"
-print = "When a rogue with this talent makes a successful sneak attack against a creature with [tremorsense](ref/umr/tremorsense), the rogue can subtract 3 dice from her sneak attack damage to prevent the target from using tremorsense for a number of rounds equal to half her rogue level."
+print = "Talents marked with an asterisk (*) add effects to a character’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made. A character lacking the sneak attack class feature cannot select talents that add effects to a sneak attack.\n\nWhen a rogue with this talent makes a successful sneak attack against a creature with [tremorsense](ref/umr/tremorsense), the rogue can subtract 3 dice from her sneak attack damage to prevent the target from using tremorsense for a number of rounds equal to half her rogue level."
 
 [[entry]]
 id = "ref/talent/stony-skin"

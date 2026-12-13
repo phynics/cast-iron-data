@@ -63,6 +63,23 @@ PRINT_REGION_TEXT = {
 
 def printed_region_text(book: str, entry_id: str, extracted: str) -> str:
     """Return a direct transcription of the printed region when the PDF text layer interleaves tables."""
+    if book == "elemental-masters-handbook":
+        family = entry_id.split("/", 2)[1] if entry_id.count("/") >= 2 else ""
+        if family in {"invtalent", "slayertalent"}:
+            # The Rogue Talents introduction on p. 9 explicitly licenses these class mappings.
+            cls = "investigator" if family == "invtalent" else "slayer"
+            extracted = re.sub(r"\brogue\b", cls, extracted, flags=re.I)
+    if book == "elemental-masters-handbook" and entry_id in {
+        "ref/talent/petrifying-strike", "ref/talent/resonating-rumbles"
+    }:
+        # The asterisked Rogue talents share this paragraph before the talent heads on p. 9.
+        shared = (
+            "Talents marked with an asterisk (*) add effects to a character’s sneak attack. "
+            "Only one of these talents can be applied to an individual attack, and the decision "
+            "must be made before the attack roll is made. A character lacking the sneak attack "
+            "class feature cannot select talents that add effects to a sneak attack."
+        )
+        return shared + " " + extracted
     return PRINT_REGION_TEXT.get((book, entry_id), extracted)
 
 

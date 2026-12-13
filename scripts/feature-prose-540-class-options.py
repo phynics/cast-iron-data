@@ -2772,6 +2772,7 @@ def run_ability_type(args) -> int:
 # ---- the check -----------------------------------------------------------------------------------
 
 def norm(text: str) -> str:
+    text = re.sub(r"\\([*_`])", r"\1", text)
     return re.sub(r"\s+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)).strip()
 
 
