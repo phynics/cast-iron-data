@@ -13,14 +13,12 @@ page = "31"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Sustained Inspirational Expertise (Ex)**
-
-**Swift:** When granting a bonus to allies via the _inspirational expertise_ investigator talent,
-the investigator can spend one use of _inspiration_ the following round to extend the duration of
-the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this
-ability is used.
-
-**Prereq:** 11th-level investigator,
-[inspirational expertise](ref/invtalent/inspirational-expertise)
+When granting a bonus to allies via the
+[inspirational expertise](ref/invtalent/inspirational-expertise) investigator talent, the
+investigator can spend one use of inspiration as a swift action the following round to extend the
+duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each
+round this ability is used. The investigator must be at least 11th level and have the inspirational
+expertise talent to select this talent.

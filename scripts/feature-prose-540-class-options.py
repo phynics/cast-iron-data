@@ -81,6 +81,7 @@ fp.LOOSE_ITEMS["on"] = True      # ruling 60: the loose reading of a prerequisit
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/expose-weaknesses", "Expose Weaknesses (Ex)")] = "Expose Weakness (Ex)"  # print p. 14; the entry title agrees with print
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")] = "Environment Weapon (Ex)"  # print p. 14; the import head has an extra syllable
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
+fp.IMPORT_HEAD_FIXES[("ref/invtalent/iconclastic-strike", "Iconclastic Strike (Ex)")] = "Iconoclastic Strike (Ex)"  # Inner Sea Intrigue p. 31; preserve the public id while matching print's corrected title
 
 # The PDF text layer interleaves these paragraphs with the adjacent psychic tables on pp. 61–63.
 # These print-checked transcriptions keep the table out of the single-power text.
@@ -456,6 +457,9 @@ INTRO_MARK_SPECS = {
     "ultimate-magic": {"discovery": ("Discoveries that modify bombs and are marked with a single asterisk", "stack")},
     "advanced-class-guide": {
         "invtalent": ("Investigator talents marked with an asterisk", "damage is dealt"),
+    },
+    "inner-sea-intrigue": {
+        "invtalent": ("Investigator talents marked with an asterisk (*)", "choice can be made when the damage is dealt"),
     },
     "blood-of-shadows": {
         "talent": ("A character cannot take a talent more than once", "cannot select these talents"),
@@ -3043,6 +3047,7 @@ def self_test() -> int:
     eq(fp.import_name("ref/vigtalent/expose-weaknesses", "Expose Weaknesses (Ex)"), "Expose Weakness (Ex)", "Ultimate Intrigue p. 14: printed singular head matches its entry title")
     eq(fp.import_name("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)"), "Environment Weapon (Ex)", "Ultimate Intrigue p. 14: the misspelled import head matches the entry title")
     eq(fp.import_name("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)"), "Complex Countermeasure (Ex)", "Occult Adventures p. 60: printed singular head matches its entry title")
+    eq(fp.import_name("ref/invtalent/iconclastic-strike", "Iconclastic Strike (Ex)"), "Iconoclastic Strike (Ex)", "Inner Sea Intrigue p. 31: the legacy head spelling maps only for this stable entry id")
     eq(PRINT_TEXT_OVERRIDES["occult-adventures", "ref/phrenicamp/mimic-metamagic"].startswith("When the psychic gains this amplification"), True,
        "Occult Adventures p. 63 table interruption is replaced with the printed prose")
     eq("Table 1–8" in PRINT_TEXT_OVERRIDES["occult-adventures", "ref/phrenicamp/mimic-metamagic"], False,

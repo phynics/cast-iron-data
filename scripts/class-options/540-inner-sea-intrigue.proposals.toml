@@ -1,0 +1,1301 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "p"
+print = "_athfinder RPG Ultimate Intrigue_ presents numerous archetypes that allow players and GMs to customize characters in ways that encourage subtlety and elusiveness. Throughout the Inner Sea region, there are myriad examples of intrigue-themed characters that fit into varied roles in the campaign setting. In recognition of this diversity, this chapter expands upon those options, presenting a slew of archetypes, two new prestige classes, several new inquisitions, and various other character options for classes geared toward intrigue."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "intrigue-themed-classes"
+print = "The following presents suggestions for how many of the archetypes from _Ultimate Intrigue_ and other sources might fit into the Inner Sea region. Archetypes from _Ultimate Intrigue_ that are not mentioned here either are relatively rare or do not have a specific association because their themes are relatively universal (such as ringleader bards, cloaked wolf inquisitors, or conspirator investigators). Unless otherwise stated, the archetypes listed below can be found in _Pathfinder RPG Ultimate Intrigue_."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "bard"
+print = "Impervious messengers keep the secrets of operatives of the Bellflower Network and the suspicious nobles of Taldor. Masked performers are common in Cheliax, Taldor, and the Mwangi Expanse. Sorrowsouls are most often inspired by the cruelties of Cheliax, Geb, and Nidal."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "cavalier"
+print = "Courtly knights are common among the bluebloods of Cheliax, Taldor, and Qadira. Hussars often arise among the people of Qadira."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "inquisitor"
+print = "Mendev employs faith hunters to root out insidious demon cultists. Traceless operatives and umbral stalkers are common where murderous religions (like those of Achaekek, Norgorber, and Zon-Kuthon) practice secret assassination, such as in Absalom, on Mediogalti Island, and in Nidal."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "investigator"
+print = "Investigators are most common in Thuvia, Ustalav, and other urbanized nations that have a strong tradition of alchemy and mystery. Cipher investigators are most prevalent in places where rulers abuse their power, such as Cheliax, Galt, and Razmiran. Forensic physicians are rare except in places that emphasize the study of nonmagical healing arts, such as Rahadoum, Qadira, and Ustalav. Hallucinists primarily operate in places with the open sale of many strange drugs, such as Katapesh. Psychic investigators might appear in Jalmeray, Katapesh, and Nex. Spiritualist investigators often contend with undead criminals in Geb and Ustalav. Infiltrators are trained in Absalom, Andoran, Galt, Nex, and Qadira."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "ranger"
+print = "Code runners are often called upon to deliver encrypted messages between hidden camps of Nirmathi rebels. Guildbreakers might ply their skills in Andoran for the greedy Lumber Consortium. Both the Bellflower Network and the Twilight Talons employ transporters to move freed slaves across borders."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "rogue"
+print = "Consiglieres are usually associated with powerful Chelish or Varisian crime families in Cheliax, Ustalav, and Varisia. Poisoners are especially common among assassins' guilds, particularly the Daggermark Poisoners' Guild. Swashbuckler rogues find their talents useful on ships that ply the waters of the Inner Sea, Obari Ocean, and Arcadian Ocean, and often seek out a life of adventure in the pirate isles of the Shackles."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "slayer"
+print = "With their talent for studying foes, slayers are notoriously dangerous throughout many lands. Bounty hunters operate everywhere but are employed in greatest number by the authorities and bankers of Andoran and Druma. Cleaners are most prolific in areas with strong law enforcement that possess relatively little magical backup, such as Galt and Rahadoum. Stygian slayers serve the Umbral Court of Nidal and countless factions of Nex and Osirion."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "swashbuckler"
+print = "Swashbucklers are common along the Inner Sea coast, as well as in Brevoy and along the western coast of Garund. Mysterious avengers, like vigilantes, are prevalent in Cheliax, Galt, the Mwangi Expanse, Nidal, Razmiran, Taldor, and the Varisian city of Korvosa. Daring infiltrators could be encountered in Cheliax, Galt, Qadira, and Taldor. Veiled blades often work in places that eschew open violence, such as Nex and Razmiran."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "vigilante"
+print = "Vigilantes are never common, but they are found where the general populace weathers the abuses of an unpopular or unjust regime, including in Cheliax, Galt, Korvosa, the Mwangi Expanse, Nidal, Razmiran, and Taldor. Brutes and wildsouls have been encountered in Nex, Ustalav, and Varisia. Cabalists are a source of paranoia in lands with deep fears of necromancy or evil cults, such as Lastwall, Mendev, Nex, and Ustalav. Because gun-users outside the Grand Duchy of Alkenstar are sometimes hunted by the agents of that city-state, some take on the mantle of the gunmaster for the afforded anonymity, especially in Geb, Nex, and the Mana Wastes. Mounted furies are most often sighted in Qadira and spacious lands such as Thuvia, Varisia, and the fringes of other nations. Psychometrists are found in Jalmeray, Nex, and Numeria. Zealots often appear in Galt (most often as Gray Gardeners) and Rahadoum, as well as in lands such as Cheliax, Nidal, Taldor, and anywhere that bans the worship of popular deities or philosophies."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "warpriest"
+print = "Cult leaders notoriously promulgate the worship of Besmara in every port, while those serving Norgorber, Sivanah, and other lesser known deities—such as empyreal lords or demon lords—infiltrate the quiet corners of polite society wherever they think they can quietly spread their faiths. Disenchanters are employed in religious nations beset by magic-item-wielding infiltrators, including Mendev and Nidal."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "inquisitor-inquisitions"
+print = "The following inquisitions are used by inquisitors across the Inner Sea region, but their most common users are those who resist religious persecution and those who (like Galt's Gray Gardeners or Razmir's acolytes) are acting on behalf of violent governments."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "deities"
+print = "Achaekek, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn, Sivanah."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "granted-powers"
+print = "Secrecy is required of the faithful in lands where your deity's worshipers are hunted. [Sleight of Hand](ref/skill/sleight-of-hand) is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "disappear"
+print = "You can become _invisible_ as per [the spell](ref/spell/invisibility) as a standard action. The invisibility lasts for 1 round per inquisitor level or until you attack. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "blessed-secrecy"
+print = "At 4th level, when you attempt a [Bluff](ref/skill/bluff), [Disguise](ref/skill/disguise), Sleight of Hand, or [Stealth](ref/skill/stealth) skill check, you can roll twice and take the more favorable result. You can use this ability a number of times per day equal to your Wisdom bonus."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "delayed-spells"
+print = "At 8th level, you can delay the effects of a spell you cast by up to 1 round per inquisitor level. You choose the duration of the delay when you cast the spell and can cause the spell to take effect immediately during the period of delay by concentrating as a standard action. You can use this ability once per day plus an additional time per day for every 4 inquisitor levels you have beyond 8th."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "deities"
+print = "Abadar, Achaekek, Calistria, Norgorber, Pharasma."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "granted-powers"
+print = "Your deity guides you when you deliver death to your chosen targets."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "chosen-victim"
+print = "Once per day, you can designate a creature as your chosen victim. You gain a +2 bonus on Diplomacy checks to gather information about your target, on Bluff and Intimidate checks against your target, and on Survival checks to track your target. The benefits of your destruction, piercing, purity, and smiting judgments against your chosen victim increase as if your inquisitor level were 3 higher."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "executioner-s-strike"
+print = "At 8th level, your precision in combat has become incredible, and you can strike a lethal blow if your target cannot defend itself properly. Once per day, you can make an attack as a standard action against your chosen victim. If the attack hits and the victim is denied its Dexterity bonus to AC against you, any critical threats are automatically confirmed."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "deities"
+print = "Abadar, Asmodeus, Calistria, Norgorber."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "granted-powers"
+print = "Your divine guidance twists agreements, laws, and policies to suit the interests of the faith."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "labyrinthine-words"
+print = "You add your Wisdom modifier in addition to your Charisma modifier on Bluff checks to lie and Diplomacy checks to influence other creatures."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "heart-s-desire"
+print = "At 8th level, you receive divine guidance on the goals of your political allies and rivals. Once per day, you can use _commune_ as a spell-like ability using your inquisitor level as your caster level, but only to ask questions about others' goals."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "deities"
+print = "Cayden Cailean, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "granted-powers"
+print = "Your deity calls you to cast down a hostile government. Stealth is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "undermine-authority"
+print = "A number of times per day equal to your Wisdom bonus, you can worsen the attitude of a character toward any governmental officer or leader acting against your religion. This likewise reduces that officer's or leader's influence with that character. The persuasion requires enough conversation to attempt a Diplomacy check (usually 1 minute) and you attempt a Diplomacy check as normal to influence the target's attitude. However, if you fail the check, the target is subject to a mind-affecting compulsion that alters its attitude for a number of days equal to your inquisitor level. The target can resist the compulsion with a successful Will saving throw (DC = 10 + 1/2 your inquisitor level + your Wisdom modifier). If the target is under a mind-affecting effect from that officer or leader, the effect is automatically suppressed for 1 minute."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "rebel-leader"
+print = "At 8th level, you gain Leadership as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "deities"
+print = "Arshea, Calistria, Cayden Cailean, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "granted-powers"
+print = "Your deity blesses your attempts to use sex and love for a higher purpose."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "disarming-flirtation"
+print = "You can attempt a Charisma check to entice a target that could be sexually attracted to you into letting you speak for up to 1 minute when it would otherwise be unwilling to consider your words. The DC of this Charisma check is equal to 10 + the target's Wisdom modifier. If successfully used in combat, this ability instead functions as a successful feint and the target cannot take any actions that would attack you as long as it is denied its Dexterity bonus against you."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "inspire-devotion"
+print = "By spending at least 1 hour engaged in acts of physical pleasure with a willing partner, you can attempt a Diplomacy check to improve that partner's attitude or increase your influence with that partner (or reduce a rival's influence with that partner) with no maximum on the number of steps by which you can change that partner's attitude or disposition."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "investigator-talents"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator's studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "atheist-inspiration"
+print = "The investigator can use her inspiration on saving throws against divine spells without expending uses of inspiration. This talent counts as the Divine Defiance feat (_Pathfinder Player Companion: Faiths & Philosophies_ 7) for the purpose of meeting the prerequisites of other feats."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "false-spellcaster"
+print = "The investigator can modify her extracts to be delivered as oils she can apply covertly to her skin. She can fake verbal or somatic components as she uses an extract this way to trick observers into thinking she cast a spell to produce the extract's effect. She attempts a Bluff check to determine how convincing the ruse is. If observers attempt to determine the spell she is casting, those who succeed at a Spellcraft check opposed by her Bluff check realize the truth. Whether or not an observer recognizes what is going on, the DC to identify the effect of the extract is equal to 20 + the extract's spell level. If the investigator has the infusion alchemist discovery, she can deliver her infusions with a range of touch, but the hint of residue grants targets a +2 bonus on the opposed Spellcraft check to realize she is not truly casting spells."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "favored-beat"
+print = "The investigator is familiar with a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, and loyal aid. For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "iconoclastic-strike"
+print = "When the investigator deals damage with a studied strike, she can perform a sunder combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "silencing-strike"
+print = "When the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "sustained-inspirational-expertise"
+print = "When granting a bonus to allies via the inspirational expertise investigator talent (_Pathfinder RPG Advanced Class Guide_ 33), the investigator can spend one use of inspiration as a swift action the following round to extend the duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this ability is used. The investigator must be at least 11th level and have the inspirational expertise talent to select this talent."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "twilight-talon-improvisation"
+print = "Whenever the investigator deals studied strike damage with an improvised weapon, she can perform a dirty trick combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "rogue-talents"
+print = "The following rogue talents can be chosen by any rogue (including the rogue from _Pathfinder RPG Pathfinder Unchained_). Note that rogue talents marked with an asterisk (\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the choice must be made before the attack roll is made."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "claimed-turf"
+print = "The rogue is well known in a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood), depending on the population as allowed by the renown social talent. Anytime she could select another rogue talent, the rogue can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as her vigilante level for the purpose meeting of prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, loyal aid, and safe house. For the purposes of vigilante social talents, the rogue does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "innocuous-servant"
+print = "The rogue is an expert at appearing to be an unimportant servant, be it an attaché, bodyguard, driver, maid, kitchen assistant, or similar staff member. The rogue gains a +2 bonus on Disguise checks to appear to be a servant, but not to impersonate a particular servant. She also gains a +2 bonus on Bluff checks to lie to maintain this guise. While disguised as a servant, she gains a +2 bonus on Diplomacy checks to gather information among servants. Because she is easily overlooked as a servant, she can gather information from those she serves without asking them questions directly or alerting them to her interest. Doing so takes 1d4 days and requires a successful Bluff check instead of a Diplomacy check. At 8th level, the bonuses granted by this talent increase to +4."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "maneuvering-dodge"
+print = "Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "sczarni-smuggler"
+print = "The rogue has picked up Sczarni tricks for making masterful forgeries and using bribery to evade trade rules. The rogue needs to learn only the approximate appearance of a document that doesn't require a particular person's signature to accurately forge the document with Linguistics (gaining a +8 bonus on the check to create the forgery, as if she had seen a similar document before). The rogue needs only a small sample of a person's handwriting to make a convincing forgery of great length in that person's handwriting. The rogue can always take 10 on Diplomacy checks to offer bribes. In addition, the rogue automatically gains an extra advantage at the start of a pursuit (_Ultimate Intrigue_ 142) in an urban environment."
+
+[[entry]]
+id = "ref/inquisition/clandestine"
+anchor = "thrill-of-the-chase"
+print = "The rogue revels in the thrill and adrenaline rush of a challenging chase. When engaged in a chase (_Pathfinder RPG GameMastery Guide_ 232) or pursuit (_Ultimate Intrigue_ 142), the rogue gains one d20 reroll which she can use at any time after the original roll is made but before the results of the roll are revealed; she must take the second result, even if it is lower. She can use this reroll once per chase or once per day during a pursuit. Additionally, she gains Run as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "p"
+print = "_athfinder RPG Ultimate Intrigue_ presents numerous archetypes that allow players and GMs to customize characters in ways that encourage subtlety and elusiveness. Throughout the Inner Sea region, there are myriad examples of intrigue-themed characters that fit into varied roles in the campaign setting. In recognition of this diversity, this chapter expands upon those options, presenting a slew of archetypes, two new prestige classes, several new inquisitions, and various other character options for classes geared toward intrigue."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "intrigue-themed-classes"
+print = "The following presents suggestions for how many of the archetypes from _Ultimate Intrigue_ and other sources might fit into the Inner Sea region. Archetypes from _Ultimate Intrigue_ that are not mentioned here either are relatively rare or do not have a specific association because their themes are relatively universal (such as ringleader bards, cloaked wolf inquisitors, or conspirator investigators). Unless otherwise stated, the archetypes listed below can be found in _Pathfinder RPG Ultimate Intrigue_."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "bard"
+print = "Impervious messengers keep the secrets of operatives of the Bellflower Network and the suspicious nobles of Taldor. Masked performers are common in Cheliax, Taldor, and the Mwangi Expanse. Sorrowsouls are most often inspired by the cruelties of Cheliax, Geb, and Nidal."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "cavalier"
+print = "Courtly knights are common among the bluebloods of Cheliax, Taldor, and Qadira. Hussars often arise among the people of Qadira."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "inquisitor"
+print = "Mendev employs faith hunters to root out insidious demon cultists. Traceless operatives and umbral stalkers are common where murderous religions (like those of Achaekek, Norgorber, and Zon-Kuthon) practice secret assassination, such as in Absalom, on Mediogalti Island, and in Nidal."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "investigator"
+print = "Investigators are most common in Thuvia, Ustalav, and other urbanized nations that have a strong tradition of alchemy and mystery. Cipher investigators are most prevalent in places where rulers abuse their power, such as Cheliax, Galt, and Razmiran. Forensic physicians are rare except in places that emphasize the study of nonmagical healing arts, such as Rahadoum, Qadira, and Ustalav. Hallucinists primarily operate in places with the open sale of many strange drugs, such as Katapesh. Psychic investigators might appear in Jalmeray, Katapesh, and Nex. Spiritualist investigators often contend with undead criminals in Geb and Ustalav. Infiltrators are trained in Absalom, Andoran, Galt, Nex, and Qadira."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "ranger"
+print = "Code runners are often called upon to deliver encrypted messages between hidden camps of Nirmathi rebels. Guildbreakers might ply their skills in Andoran for the greedy Lumber Consortium. Both the Bellflower Network and the Twilight Talons employ transporters to move freed slaves across borders."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "rogue"
+print = "Consiglieres are usually associated with powerful Chelish or Varisian crime families in Cheliax, Ustalav, and Varisia. Poisoners are especially common among assassins' guilds, particularly the Daggermark Poisoners' Guild. Swashbuckler rogues find their talents useful on ships that ply the waters of the Inner Sea, Obari Ocean, and Arcadian Ocean, and often seek out a life of adventure in the pirate isles of the Shackles."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "slayer"
+print = "With their talent for studying foes, slayers are notoriously dangerous throughout many lands. Bounty hunters operate everywhere but are employed in greatest number by the authorities and bankers of Andoran and Druma. Cleaners are most prolific in areas with strong law enforcement that possess relatively little magical backup, such as Galt and Rahadoum. Stygian slayers serve the Umbral Court of Nidal and countless factions of Nex and Osirion."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "swashbuckler"
+print = "Swashbucklers are common along the Inner Sea coast, as well as in Brevoy and along the western coast of Garund. Mysterious avengers, like vigilantes, are prevalent in Cheliax, Galt, the Mwangi Expanse, Nidal, Razmiran, Taldor, and the Varisian city of Korvosa. Daring infiltrators could be encountered in Cheliax, Galt, Qadira, and Taldor. Veiled blades often work in places that eschew open violence, such as Nex and Razmiran."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "vigilante"
+print = "Vigilantes are never common, but they are found where the general populace weathers the abuses of an unpopular or unjust regime, including in Cheliax, Galt, Korvosa, the Mwangi Expanse, Nidal, Razmiran, and Taldor. Brutes and wildsouls have been encountered in Nex, Ustalav, and Varisia. Cabalists are a source of paranoia in lands with deep fears of necromancy or evil cults, such as Lastwall, Mendev, Nex, and Ustalav. Because gun-users outside the Grand Duchy of Alkenstar are sometimes hunted by the agents of that city-state, some take on the mantle of the gunmaster for the afforded anonymity, especially in Geb, Nex, and the Mana Wastes. Mounted furies are most often sighted in Qadira and spacious lands such as Thuvia, Varisia, and the fringes of other nations. Psychometrists are found in Jalmeray, Nex, and Numeria. Zealots often appear in Galt (most often as Gray Gardeners) and Rahadoum, as well as in lands such as Cheliax, Nidal, Taldor, and anywhere that bans the worship of popular deities or philosophies."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "warpriest"
+print = "Cult leaders notoriously promulgate the worship of Besmara in every port, while those serving Norgorber, Sivanah, and other lesser known deities—such as empyreal lords or demon lords—infiltrate the quiet corners of polite society wherever they think they can quietly spread their faiths. Disenchanters are employed in religious nations beset by magic-item-wielding infiltrators, including Mendev and Nidal."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "inquisitor-inquisitions"
+print = "The following inquisitions are used by inquisitors across the Inner Sea region, but their most common users are those who resist religious persecution and those who (like Galt's Gray Gardeners or Razmir's acolytes) are acting on behalf of violent governments."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "deities"
+print = "Achaekek, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn, Sivanah."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "granted-powers"
+print = "Secrecy is required of the faithful in lands where your deity's worshipers are hunted. Sleight of Hand is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "disappear"
+print = "You can become _invisible_ as per the spell as a standard action. The invisibility lasts for 1 round per inquisitor level or until you attack. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "blessed-secrecy"
+print = "At 4th level, when you attempt a Bluff, Disguise, Sleight of Hand, or Stealth skill check, you can roll twice and take the more favorable result. You can use this ability a number of times per day equal to your Wisdom bonus."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "delayed-spells"
+print = "At 8th level, you can delay the effects of a spell you cast by up to 1 round per inquisitor level. You choose the duration of the delay when you cast the spell and can cause the spell to take effect immediately during the period of delay by concentrating as a standard action. You can use this ability once per day plus an additional time per day for every 4 inquisitor levels you have beyond 8th."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "deities"
+print = "Abadar, Achaekek, Calistria, Norgorber, Pharasma."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "granted-powers"
+print = "Your deity guides you when you deliver death to your chosen targets."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "chosen-victim"
+print = "Once per day, you can designate a creature as your chosen victim. You gain a +2 bonus on [Diplomacy](ref/skill/diplomacy) checks to gather information about your target, on [Bluff](ref/skill/bluff) and [Intimidate](ref/skill/intimidate) checks against your target, and on [Survival](ref/skill/survival) checks to track your target. The benefits of your destruction, piercing, purity, and smiting judgments against your chosen victim increase as if your inquisitor level were 3 higher."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "executioner-s-strike"
+print = "At 8th level, your precision in combat has become incredible, and you can strike a lethal blow if your target cannot defend itself properly. Once per day, you can make an attack as a standard action against your chosen victim. If the attack hits and the victim is denied its Dexterity bonus to AC against you, any critical threats are automatically confirmed."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "deities"
+print = "Abadar, Asmodeus, Calistria, Norgorber."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "granted-powers"
+print = "Your divine guidance twists agreements, laws, and policies to suit the interests of the faith."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "labyrinthine-words"
+print = "You add your Wisdom modifier in addition to your Charisma modifier on Bluff checks to lie and Diplomacy checks to influence other creatures."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "heart-s-desire"
+print = "At 8th level, you receive divine guidance on the goals of your political allies and rivals. Once per day, you can use _commune_ as a spell-like ability using your inquisitor level as your caster level, but only to ask questions about others' goals."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "deities"
+print = "Cayden Cailean, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "granted-powers"
+print = "Your deity calls you to cast down a hostile government. Stealth is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "undermine-authority"
+print = "A number of times per day equal to your Wisdom bonus, you can worsen the attitude of a character toward any governmental officer or leader acting against your religion. This likewise reduces that officer's or leader's influence with that character. The persuasion requires enough conversation to attempt a Diplomacy check (usually 1 minute) and you attempt a Diplomacy check as normal to influence the target's attitude. However, if you fail the check, the target is subject to a mind-affecting compulsion that alters its attitude for a number of days equal to your inquisitor level. The target can resist the compulsion with a successful Will saving throw (DC = 10 + 1/2 your inquisitor level + your Wisdom modifier). If the target is under a mind-affecting effect from that officer or leader, the effect is automatically suppressed for 1 minute."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "rebel-leader"
+print = "At 8th level, you gain Leadership as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "deities"
+print = "Arshea, Calistria, Cayden Cailean, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "granted-powers"
+print = "Your deity blesses your attempts to use sex and love for a higher purpose."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "disarming-flirtation"
+print = "You can attempt a Charisma check to entice a target that could be sexually attracted to you into letting you speak for up to 1 minute when it would otherwise be unwilling to consider your words. The DC of this Charisma check is equal to 10 + the target's Wisdom modifier. If successfully used in combat, this ability instead functions as a successful feint and the target cannot take any actions that would attack you as long as it is denied its Dexterity bonus against you."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "inspire-devotion"
+print = "By spending at least 1 hour engaged in acts of physical pleasure with a willing partner, you can attempt a Diplomacy check to improve that partner's attitude or increase your influence with that partner (or reduce a rival's influence with that partner) with no maximum on the number of steps by which you can change that partner's attitude or disposition."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "investigator-talents"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator's studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "atheist-inspiration"
+print = "The investigator can use her inspiration on saving throws against divine spells without expending uses of inspiration. This talent counts as the Divine Defiance feat (_Pathfinder Player Companion: Faiths & Philosophies_ 7) for the purpose of meeting the prerequisites of other feats."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "false-spellcaster"
+print = "The investigator can modify her extracts to be delivered as oils she can apply covertly to her skin. She can fake verbal or somatic components as she uses an extract this way to trick observers into thinking she cast a spell to produce the extract's effect. She attempts a Bluff check to determine how convincing the ruse is. If observers attempt to determine the spell she is casting, those who succeed at a Spellcraft check opposed by her Bluff check realize the truth. Whether or not an observer recognizes what is going on, the DC to identify the effect of the extract is equal to 20 + the extract's spell level. If the investigator has the infusion alchemist discovery, she can deliver her infusions with a range of touch, but the hint of residue grants targets a +2 bonus on the opposed Spellcraft check to realize she is not truly casting spells."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "favored-beat"
+print = "The investigator is familiar with a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, and loyal aid. For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "iconoclastic-strike"
+print = "When the investigator deals damage with a studied strike, she can perform a sunder combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "silencing-strike"
+print = "When the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "sustained-inspirational-expertise"
+print = "When granting a bonus to allies via the inspirational expertise investigator talent (_Pathfinder RPG Advanced Class Guide_ 33), the investigator can spend one use of inspiration as a swift action the following round to extend the duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this ability is used. The investigator must be at least 11th level and have the inspirational expertise talent to select this talent."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "twilight-talon-improvisation"
+print = "Whenever the investigator deals studied strike damage with an improvised weapon, she can perform a dirty trick combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "rogue-talents"
+print = "The following rogue talents can be chosen by any rogue (including the rogue from _Pathfinder RPG Pathfinder Unchained_). Note that rogue talents marked with an asterisk (\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the choice must be made before the attack roll is made."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "claimed-turf"
+print = "The rogue is well known in a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood), depending on the population as allowed by the renown social talent. Anytime she could select another rogue talent, the rogue can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as her vigilante level for the purpose meeting of prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, loyal aid, and safe house. For the purposes of vigilante social talents, the rogue does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "innocuous-servant"
+print = "The rogue is an expert at appearing to be an unimportant servant, be it an attaché, bodyguard, driver, maid, kitchen assistant, or similar staff member. The rogue gains a +2 bonus on Disguise checks to appear to be a servant, but not to impersonate a particular servant. She also gains a +2 bonus on Bluff checks to lie to maintain this guise. While disguised as a servant, she gains a +2 bonus on Diplomacy checks to gather information among servants. Because she is easily overlooked as a servant, she can gather information from those she serves without asking them questions directly or alerting them to her interest. Doing so takes 1d4 days and requires a successful Bluff check instead of a Diplomacy check. At 8th level, the bonuses granted by this talent increase to +4."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "maneuvering-dodge"
+print = "Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "sczarni-smuggler"
+print = "The rogue has picked up Sczarni tricks for making masterful forgeries and using bribery to evade trade rules. The rogue needs to learn only the approximate appearance of a document that doesn't require a particular person's signature to accurately forge the document with Linguistics (gaining a +8 bonus on the check to create the forgery, as if she had seen a similar document before). The rogue needs only a small sample of a person's handwriting to make a convincing forgery of great length in that person's handwriting. The rogue can always take 10 on Diplomacy checks to offer bribes. In addition, the rogue automatically gains an extra advantage at the start of a pursuit (_Ultimate Intrigue_ 142) in an urban environment."
+
+[[entry]]
+id = "ref/inquisition/execution"
+anchor = "thrill-of-the-chase"
+print = "The rogue revels in the thrill and adrenaline rush of a challenging chase. When engaged in a chase (_Pathfinder RPG GameMastery Guide_ 232) or pursuit (_Ultimate Intrigue_ 142), the rogue gains one d20 reroll which she can use at any time after the original roll is made but before the results of the roll are revealed; she must take the second result, even if it is lower. She can use this reroll once per chase or once per day during a pursuit. Additionally, she gains Run as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "p"
+print = "_athfinder RPG Ultimate Intrigue_ presents numerous archetypes that allow players and GMs to customize characters in ways that encourage subtlety and elusiveness. Throughout the Inner Sea region, there are myriad examples of intrigue-themed characters that fit into varied roles in the campaign setting. In recognition of this diversity, this chapter expands upon those options, presenting a slew of archetypes, two new prestige classes, several new inquisitions, and various other character options for classes geared toward intrigue."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "intrigue-themed-classes"
+print = "The following presents suggestions for how many of the archetypes from _Ultimate Intrigue_ and other sources might fit into the Inner Sea region. Archetypes from _Ultimate Intrigue_ that are not mentioned here either are relatively rare or do not have a specific association because their themes are relatively universal (such as ringleader bards, cloaked wolf inquisitors, or conspirator investigators). Unless otherwise stated, the archetypes listed below can be found in _Pathfinder RPG Ultimate Intrigue_."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "bard"
+print = "Impervious messengers keep the secrets of operatives of the Bellflower Network and the suspicious nobles of Taldor. Masked performers are common in Cheliax, Taldor, and the Mwangi Expanse. Sorrowsouls are most often inspired by the cruelties of Cheliax, Geb, and Nidal."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "cavalier"
+print = "Courtly knights are common among the bluebloods of Cheliax, Taldor, and Qadira. Hussars often arise among the people of Qadira."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "inquisitor"
+print = "Mendev employs faith hunters to root out insidious demon cultists. Traceless operatives and umbral stalkers are common where murderous religions (like those of Achaekek, Norgorber, and Zon-Kuthon) practice secret assassination, such as in Absalom, on Mediogalti Island, and in Nidal."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "investigator"
+print = "Investigators are most common in Thuvia, Ustalav, and other urbanized nations that have a strong tradition of alchemy and mystery. Cipher investigators are most prevalent in places where rulers abuse their power, such as Cheliax, Galt, and Razmiran. Forensic physicians are rare except in places that emphasize the study of nonmagical healing arts, such as Rahadoum, Qadira, and Ustalav. Hallucinists primarily operate in places with the open sale of many strange drugs, such as Katapesh. Psychic investigators might appear in Jalmeray, Katapesh, and Nex. Spiritualist investigators often contend with undead criminals in Geb and Ustalav. Infiltrators are trained in Absalom, Andoran, Galt, Nex, and Qadira."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "ranger"
+print = "Code runners are often called upon to deliver encrypted messages between hidden camps of Nirmathi rebels. Guildbreakers might ply their skills in Andoran for the greedy Lumber Consortium. Both the Bellflower Network and the Twilight Talons employ transporters to move freed slaves across borders."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "rogue"
+print = "Consiglieres are usually associated with powerful Chelish or Varisian crime families in Cheliax, Ustalav, and Varisia. Poisoners are especially common among assassins' guilds, particularly the Daggermark Poisoners' Guild. Swashbuckler rogues find their talents useful on ships that ply the waters of the Inner Sea, Obari Ocean, and Arcadian Ocean, and often seek out a life of adventure in the pirate isles of the Shackles."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "slayer"
+print = "With their talent for studying foes, slayers are notoriously dangerous throughout many lands. Bounty hunters operate everywhere but are employed in greatest number by the authorities and bankers of Andoran and Druma. Cleaners are most prolific in areas with strong law enforcement that possess relatively little magical backup, such as Galt and Rahadoum. Stygian slayers serve the Umbral Court of Nidal and countless factions of Nex and Osirion."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "swashbuckler"
+print = "Swashbucklers are common along the Inner Sea coast, as well as in Brevoy and along the western coast of Garund. Mysterious avengers, like vigilantes, are prevalent in Cheliax, Galt, the Mwangi Expanse, Nidal, Razmiran, Taldor, and the Varisian city of Korvosa. Daring infiltrators could be encountered in Cheliax, Galt, Qadira, and Taldor. Veiled blades often work in places that eschew open violence, such as Nex and Razmiran."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "vigilante"
+print = "Vigilantes are never common, but they are found where the general populace weathers the abuses of an unpopular or unjust regime, including in Cheliax, Galt, Korvosa, the Mwangi Expanse, Nidal, Razmiran, and Taldor. Brutes and wildsouls have been encountered in Nex, Ustalav, and Varisia. Cabalists are a source of paranoia in lands with deep fears of necromancy or evil cults, such as Lastwall, Mendev, Nex, and Ustalav. Because gun-users outside the Grand Duchy of Alkenstar are sometimes hunted by the agents of that city-state, some take on the mantle of the gunmaster for the afforded anonymity, especially in Geb, Nex, and the Mana Wastes. Mounted furies are most often sighted in Qadira and spacious lands such as Thuvia, Varisia, and the fringes of other nations. Psychometrists are found in Jalmeray, Nex, and Numeria. Zealots often appear in Galt (most often as Gray Gardeners) and Rahadoum, as well as in lands such as Cheliax, Nidal, Taldor, and anywhere that bans the worship of popular deities or philosophies."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "warpriest"
+print = "Cult leaders notoriously promulgate the worship of Besmara in every port, while those serving Norgorber, Sivanah, and other lesser known deities—such as empyreal lords or demon lords—infiltrate the quiet corners of polite society wherever they think they can quietly spread their faiths. Disenchanters are employed in religious nations beset by magic-item-wielding infiltrators, including Mendev and Nidal."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "inquisitor-inquisitions"
+print = "The following inquisitions are used by inquisitors across the Inner Sea region, but their most common users are those who resist religious persecution and those who (like Galt's Gray Gardeners or Razmir's acolytes) are acting on behalf of violent governments."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "deities"
+print = "Achaekek, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn, Sivanah."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "granted-powers"
+print = "Secrecy is required of the faithful in lands where your deity's worshipers are hunted. Sleight of Hand is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "disappear"
+print = "You can become _invisible_ as per the spell as a standard action. The invisibility lasts for 1 round per inquisitor level or until you attack. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "blessed-secrecy"
+print = "At 4th level, when you attempt a Bluff, Disguise, Sleight of Hand, or Stealth skill check, you can roll twice and take the more favorable result. You can use this ability a number of times per day equal to your Wisdom bonus."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "delayed-spells"
+print = "At 8th level, you can delay the effects of a spell you cast by up to 1 round per inquisitor level. You choose the duration of the delay when you cast the spell and can cause the spell to take effect immediately during the period of delay by concentrating as a standard action. You can use this ability once per day plus an additional time per day for every 4 inquisitor levels you have beyond 8th."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "deities"
+print = "Abadar, Achaekek, Calistria, Norgorber, Pharasma."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "granted-powers"
+print = "Your deity guides you when you deliver death to your chosen targets."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "chosen-victim"
+print = "Once per day, you can designate a creature as your chosen victim. You gain a +2 bonus on Diplomacy checks to gather information about your target, on Bluff and Intimidate checks against your target, and on Survival checks to track your target. The benefits of your destruction, piercing, purity, and smiting judgments against your chosen victim increase as if your inquisitor level were 3 higher."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "executioner-s-strike"
+print = "At 8th level, your precision in combat has become incredible, and you can strike a lethal blow if your target cannot defend itself properly. Once per day, you can make an attack as a standard action against your chosen victim. If the attack hits and the victim is denied its Dexterity bonus to AC against you, any critical threats are automatically confirmed."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "deities"
+print = "Abadar, Asmodeus, Calistria, Norgorber."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "granted-powers"
+print = "Your divine guidance twists agreements, laws, and policies to suit the interests of the faith."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "labyrinthine-words"
+print = "You add your Wisdom modifier in addition to your Charisma modifier on [Bluff](ref/skill/bluff) checks to lie and [Diplomacy](ref/skill/diplomacy) checks to influence other creatures."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "heart-s-desire"
+print = "At 8th level, you receive divine guidance on the goals of your political allies and rivals. Once per day, you can use _[commune](ref/spell/commune)_ as a [spell-like ability](ref/umr/spell-like-abilities) using your inquisitor level as your caster level, but only to ask questions about others' goals."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "deities"
+print = "Cayden Cailean, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "granted-powers"
+print = "Your deity calls you to cast down a hostile government. Stealth is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "undermine-authority"
+print = "A number of times per day equal to your Wisdom bonus, you can worsen the attitude of a character toward any governmental officer or leader acting against your religion. This likewise reduces that officer's or leader's influence with that character. The persuasion requires enough conversation to attempt a Diplomacy check (usually 1 minute) and you attempt a Diplomacy check as normal to influence the target's attitude. However, if you fail the check, the target is subject to a mind-affecting compulsion that alters its attitude for a number of days equal to your inquisitor level. The target can resist the compulsion with a successful Will saving throw (DC = 10 + 1/2 your inquisitor level + your Wisdom modifier). If the target is under a mind-affecting effect from that officer or leader, the effect is automatically suppressed for 1 minute."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "rebel-leader"
+print = "At 8th level, you gain Leadership as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "deities"
+print = "Arshea, Calistria, Cayden Cailean, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "granted-powers"
+print = "Your deity blesses your attempts to use sex and love for a higher purpose."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "disarming-flirtation"
+print = "You can attempt a Charisma check to entice a target that could be sexually attracted to you into letting you speak for up to 1 minute when it would otherwise be unwilling to consider your words. The DC of this Charisma check is equal to 10 + the target's Wisdom modifier. If successfully used in combat, this ability instead functions as a successful feint and the target cannot take any actions that would attack you as long as it is denied its Dexterity bonus against you."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "inspire-devotion"
+print = "By spending at least 1 hour engaged in acts of physical pleasure with a willing partner, you can attempt a Diplomacy check to improve that partner's attitude or increase your influence with that partner (or reduce a rival's influence with that partner) with no maximum on the number of steps by which you can change that partner's attitude or disposition."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "investigator-talents"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator's studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "atheist-inspiration"
+print = "The investigator can use her inspiration on saving throws against divine spells without expending uses of inspiration. This talent counts as the Divine Defiance feat (_Pathfinder Player Companion: Faiths & Philosophies_ 7) for the purpose of meeting the prerequisites of other feats."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "false-spellcaster"
+print = "The investigator can modify her extracts to be delivered as oils she can apply covertly to her skin. She can fake verbal or somatic components as she uses an extract this way to trick observers into thinking she cast a spell to produce the extract's effect. She attempts a Bluff check to determine how convincing the ruse is. If observers attempt to determine the spell she is casting, those who succeed at a Spellcraft check opposed by her Bluff check realize the truth. Whether or not an observer recognizes what is going on, the DC to identify the effect of the extract is equal to 20 + the extract's spell level. If the investigator has the infusion alchemist discovery, she can deliver her infusions with a range of touch, but the hint of residue grants targets a +2 bonus on the opposed Spellcraft check to realize she is not truly casting spells."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "favored-beat"
+print = "The investigator is familiar with a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, and loyal aid. For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "iconoclastic-strike"
+print = "When the investigator deals damage with a studied strike, she can perform a sunder combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "silencing-strike"
+print = "When the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "sustained-inspirational-expertise"
+print = "When granting a bonus to allies via the inspirational expertise investigator talent (_Pathfinder RPG Advanced Class Guide_ 33), the investigator can spend one use of inspiration as a swift action the following round to extend the duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this ability is used. The investigator must be at least 11th level and have the inspirational expertise talent to select this talent."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "twilight-talon-improvisation"
+print = "Whenever the investigator deals studied strike damage with an improvised weapon, she can perform a dirty trick combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "rogue-talents"
+print = "The following rogue talents can be chosen by any rogue (including the rogue from _Pathfinder RPG Pathfinder Unchained_). Note that rogue talents marked with an asterisk (\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the choice must be made before the attack roll is made."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "claimed-turf"
+print = "The rogue is well known in a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood), depending on the population as allowed by the renown social talent. Anytime she could select another rogue talent, the rogue can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as her vigilante level for the purpose meeting of prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, loyal aid, and safe house. For the purposes of vigilante social talents, the rogue does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "innocuous-servant"
+print = "The rogue is an expert at appearing to be an unimportant servant, be it an attaché, bodyguard, driver, maid, kitchen assistant, or similar staff member. The rogue gains a +2 bonus on Disguise checks to appear to be a servant, but not to impersonate a particular servant. She also gains a +2 bonus on Bluff checks to lie to maintain this guise. While disguised as a servant, she gains a +2 bonus on Diplomacy checks to gather information among servants. Because she is easily overlooked as a servant, she can gather information from those she serves without asking them questions directly or alerting them to her interest. Doing so takes 1d4 days and requires a successful Bluff check instead of a Diplomacy check. At 8th level, the bonuses granted by this talent increase to +4."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "maneuvering-dodge"
+print = "Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "sczarni-smuggler"
+print = "The rogue has picked up Sczarni tricks for making masterful forgeries and using bribery to evade trade rules. The rogue needs to learn only the approximate appearance of a document that doesn't require a particular person's signature to accurately forge the document with Linguistics (gaining a +8 bonus on the check to create the forgery, as if she had seen a similar document before). The rogue needs only a small sample of a person's handwriting to make a convincing forgery of great length in that person's handwriting. The rogue can always take 10 on Diplomacy checks to offer bribes. In addition, the rogue automatically gains an extra advantage at the start of a pursuit (_Ultimate Intrigue_ 142) in an urban environment."
+
+[[entry]]
+id = "ref/inquisition/politics"
+anchor = "thrill-of-the-chase"
+print = "The rogue revels in the thrill and adrenaline rush of a challenging chase. When engaged in a chase (_Pathfinder RPG GameMastery Guide_ 232) or pursuit (_Ultimate Intrigue_ 142), the rogue gains one d20 reroll which she can use at any time after the original roll is made but before the results of the roll are revealed; she must take the second result, even if it is lower. She can use this reroll once per chase or once per day during a pursuit. Additionally, she gains Run as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "p"
+print = "_athfinder RPG Ultimate Intrigue_ presents numerous archetypes that allow players and GMs to customize characters in ways that encourage subtlety and elusiveness. Throughout the Inner Sea region, there are myriad examples of intrigue-themed characters that fit into varied roles in the campaign setting. In recognition of this diversity, this chapter expands upon those options, presenting a slew of archetypes, two new prestige classes, several new inquisitions, and various other character options for classes geared toward intrigue."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "intrigue-themed-classes"
+print = "The following presents suggestions for how many of the archetypes from _Ultimate Intrigue_ and other sources might fit into the Inner Sea region. Archetypes from _Ultimate Intrigue_ that are not mentioned here either are relatively rare or do not have a specific association because their themes are relatively universal (such as ringleader bards, cloaked wolf inquisitors, or conspirator investigators). Unless otherwise stated, the archetypes listed below can be found in _Pathfinder RPG Ultimate Intrigue_."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "bard"
+print = "Impervious messengers keep the secrets of operatives of the Bellflower Network and the suspicious nobles of Taldor. Masked performers are common in Cheliax, Taldor, and the Mwangi Expanse. Sorrowsouls are most often inspired by the cruelties of Cheliax, Geb, and Nidal."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "cavalier"
+print = "Courtly knights are common among the bluebloods of Cheliax, Taldor, and Qadira. Hussars often arise among the people of Qadira."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "inquisitor"
+print = "Mendev employs faith hunters to root out insidious demon cultists. Traceless operatives and umbral stalkers are common where murderous religions (like those of Achaekek, Norgorber, and Zon-Kuthon) practice secret assassination, such as in Absalom, on Mediogalti Island, and in Nidal."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "investigator"
+print = "Investigators are most common in Thuvia, Ustalav, and other urbanized nations that have a strong tradition of alchemy and mystery. Cipher investigators are most prevalent in places where rulers abuse their power, such as Cheliax, Galt, and Razmiran. Forensic physicians are rare except in places that emphasize the study of nonmagical healing arts, such as Rahadoum, Qadira, and Ustalav. Hallucinists primarily operate in places with the open sale of many strange drugs, such as Katapesh. Psychic investigators might appear in Jalmeray, Katapesh, and Nex. Spiritualist investigators often contend with undead criminals in Geb and Ustalav. Infiltrators are trained in Absalom, Andoran, Galt, Nex, and Qadira."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "ranger"
+print = "Code runners are often called upon to deliver encrypted messages between hidden camps of Nirmathi rebels. Guildbreakers might ply their skills in Andoran for the greedy Lumber Consortium. Both the Bellflower Network and the Twilight Talons employ transporters to move freed slaves across borders."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "rogue"
+print = "Consiglieres are usually associated with powerful Chelish or Varisian crime families in Cheliax, Ustalav, and Varisia. Poisoners are especially common among assassins' guilds, particularly the Daggermark Poisoners' Guild. Swashbuckler rogues find their talents useful on ships that ply the waters of the Inner Sea, Obari Ocean, and Arcadian Ocean, and often seek out a life of adventure in the pirate isles of the Shackles."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "slayer"
+print = "With their talent for studying foes, slayers are notoriously dangerous throughout many lands. Bounty hunters operate everywhere but are employed in greatest number by the authorities and bankers of Andoran and Druma. Cleaners are most prolific in areas with strong law enforcement that possess relatively little magical backup, such as Galt and Rahadoum. Stygian slayers serve the Umbral Court of Nidal and countless factions of Nex and Osirion."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "swashbuckler"
+print = "Swashbucklers are common along the Inner Sea coast, as well as in Brevoy and along the western coast of Garund. Mysterious avengers, like vigilantes, are prevalent in Cheliax, Galt, the Mwangi Expanse, Nidal, Razmiran, Taldor, and the Varisian city of Korvosa. Daring infiltrators could be encountered in Cheliax, Galt, Qadira, and Taldor. Veiled blades often work in places that eschew open violence, such as Nex and Razmiran."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "vigilante"
+print = "Vigilantes are never common, but they are found where the general populace weathers the abuses of an unpopular or unjust regime, including in Cheliax, Galt, Korvosa, the Mwangi Expanse, Nidal, Razmiran, and Taldor. Brutes and wildsouls have been encountered in Nex, Ustalav, and Varisia. Cabalists are a source of paranoia in lands with deep fears of necromancy or evil cults, such as Lastwall, Mendev, Nex, and Ustalav. Because gun-users outside the Grand Duchy of Alkenstar are sometimes hunted by the agents of that city-state, some take on the mantle of the gunmaster for the afforded anonymity, especially in Geb, Nex, and the Mana Wastes. Mounted furies are most often sighted in Qadira and spacious lands such as Thuvia, Varisia, and the fringes of other nations. Psychometrists are found in Jalmeray, Nex, and Numeria. Zealots often appear in Galt (most often as Gray Gardeners) and Rahadoum, as well as in lands such as Cheliax, Nidal, Taldor, and anywhere that bans the worship of popular deities or philosophies."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "warpriest"
+print = "Cult leaders notoriously promulgate the worship of Besmara in every port, while those serving Norgorber, Sivanah, and other lesser known deities—such as empyreal lords or demon lords—infiltrate the quiet corners of polite society wherever they think they can quietly spread their faiths. Disenchanters are employed in religious nations beset by magic-item-wielding infiltrators, including Mendev and Nidal."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "inquisitor-inquisitions"
+print = "The following inquisitions are used by inquisitors across the Inner Sea region, but their most common users are those who resist religious persecution and those who (like Galt's Gray Gardeners or Razmir's acolytes) are acting on behalf of violent governments."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "deities"
+print = "Achaekek, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn, Sivanah."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "granted-powers"
+print = "Secrecy is required of the faithful in lands where your deity's worshipers are hunted. Sleight of Hand is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "disappear"
+print = "You can become _invisible_ as per the spell as a standard action. The invisibility lasts for 1 round per inquisitor level or until you attack. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "blessed-secrecy"
+print = "At 4th level, when you attempt a Bluff, Disguise, Sleight of Hand, or Stealth skill check, you can roll twice and take the more favorable result. You can use this ability a number of times per day equal to your Wisdom bonus."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "delayed-spells"
+print = "At 8th level, you can delay the effects of a spell you cast by up to 1 round per inquisitor level. You choose the duration of the delay when you cast the spell and can cause the spell to take effect immediately during the period of delay by concentrating as a standard action. You can use this ability once per day plus an additional time per day for every 4 inquisitor levels you have beyond 8th."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "deities"
+print = "Abadar, Achaekek, Calistria, Norgorber, Pharasma."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "granted-powers"
+print = "Your deity guides you when you deliver death to your chosen targets."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "chosen-victim"
+print = "Once per day, you can designate a creature as your chosen victim. You gain a +2 bonus on Diplomacy checks to gather information about your target, on Bluff and Intimidate checks against your target, and on Survival checks to track your target. The benefits of your destruction, piercing, purity, and smiting judgments against your chosen victim increase as if your inquisitor level were 3 higher."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "executioner-s-strike"
+print = "At 8th level, your precision in combat has become incredible, and you can strike a lethal blow if your target cannot defend itself properly. Once per day, you can make an attack as a standard action against your chosen victim. If the attack hits and the victim is denied its Dexterity bonus to AC against you, any critical threats are automatically confirmed."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "deities"
+print = "Abadar, Asmodeus, Calistria, Norgorber."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "granted-powers"
+print = "Your divine guidance twists agreements, laws, and policies to suit the interests of the faith."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "labyrinthine-words"
+print = "You add your Wisdom modifier in addition to your Charisma modifier on Bluff checks to lie and Diplomacy checks to influence other creatures."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "heart-s-desire"
+print = "At 8th level, you receive divine guidance on the goals of your political allies and rivals. Once per day, you can use _commune_ as a spell-like ability using your inquisitor level as your caster level, but only to ask questions about others' goals."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "deities"
+print = "Cayden Cailean, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "granted-powers"
+print = "Your deity calls you to cast down a hostile government. Stealth is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "undermine-authority"
+print = "A number of times per day equal to your Wisdom bonus, you can worsen the attitude of a character toward any governmental officer or leader acting against your religion. This likewise reduces that officer's or leader's influence with that character. The persuasion requires enough conversation to attempt a [Diplomacy](ref/skill/diplomacy) check (usually 1 minute) and you attempt a Diplomacy check as normal to influence the target's attitude. However, if you fail the check, the target is subject to a mind-affecting compulsion that alters its attitude for a number of days equal to your inquisitor level. The target can resist the compulsion with a successful Will saving throw (DC = 10 + 1/2 your inquisitor level + your Wisdom modifier). If the target is under a mind-affecting effect from that officer or leader, the effect is automatically suppressed for 1 minute."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "rebel-leader"
+print = "At 8th level, you gain [Leadership](ref/feat/leadership) as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "deities"
+print = "Arshea, Calistria, Cayden Cailean, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "granted-powers"
+print = "Your deity blesses your attempts to use sex and love for a higher purpose."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "disarming-flirtation"
+print = "You can attempt a Charisma check to entice a target that could be sexually attracted to you into letting you speak for up to 1 minute when it would otherwise be unwilling to consider your words. The DC of this Charisma check is equal to 10 + the target's Wisdom modifier. If successfully used in combat, this ability instead functions as a successful feint and the target cannot take any actions that would attack you as long as it is denied its Dexterity bonus against you."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "inspire-devotion"
+print = "By spending at least 1 hour engaged in acts of physical pleasure with a willing partner, you can attempt a Diplomacy check to improve that partner's attitude or increase your influence with that partner (or reduce a rival's influence with that partner) with no maximum on the number of steps by which you can change that partner's attitude or disposition."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "investigator-talents"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator's studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "atheist-inspiration"
+print = "The investigator can use her inspiration on saving throws against divine spells without expending uses of inspiration. This talent counts as the Divine Defiance feat (_Pathfinder Player Companion: Faiths & Philosophies_ 7) for the purpose of meeting the prerequisites of other feats."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "false-spellcaster"
+print = "The investigator can modify her extracts to be delivered as oils she can apply covertly to her skin. She can fake verbal or somatic components as she uses an extract this way to trick observers into thinking she cast a spell to produce the extract's effect. She attempts a Bluff check to determine how convincing the ruse is. If observers attempt to determine the spell she is casting, those who succeed at a Spellcraft check opposed by her Bluff check realize the truth. Whether or not an observer recognizes what is going on, the DC to identify the effect of the extract is equal to 20 + the extract's spell level. If the investigator has the infusion alchemist discovery, she can deliver her infusions with a range of touch, but the hint of residue grants targets a +2 bonus on the opposed Spellcraft check to realize she is not truly casting spells."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "favored-beat"
+print = "The investigator is familiar with a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, and loyal aid. For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "iconoclastic-strike"
+print = "When the investigator deals damage with a studied strike, she can perform a sunder combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "silencing-strike"
+print = "When the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "sustained-inspirational-expertise"
+print = "When granting a bonus to allies via the inspirational expertise investigator talent (_Pathfinder RPG Advanced Class Guide_ 33), the investigator can spend one use of inspiration as a swift action the following round to extend the duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this ability is used. The investigator must be at least 11th level and have the inspirational expertise talent to select this talent."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "twilight-talon-improvisation"
+print = "Whenever the investigator deals studied strike damage with an improvised weapon, she can perform a dirty trick combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "rogue-talents"
+print = "The following rogue talents can be chosen by any rogue (including the rogue from _Pathfinder RPG Pathfinder Unchained_). Note that rogue talents marked with an asterisk (\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the choice must be made before the attack roll is made."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "claimed-turf"
+print = "The rogue is well known in a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood), depending on the population as allowed by the renown social talent. Anytime she could select another rogue talent, the rogue can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as her vigilante level for the purpose meeting of prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, loyal aid, and safe house. For the purposes of vigilante social talents, the rogue does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "innocuous-servant"
+print = "The rogue is an expert at appearing to be an unimportant servant, be it an attaché, bodyguard, driver, maid, kitchen assistant, or similar staff member. The rogue gains a +2 bonus on Disguise checks to appear to be a servant, but not to impersonate a particular servant. She also gains a +2 bonus on Bluff checks to lie to maintain this guise. While disguised as a servant, she gains a +2 bonus on Diplomacy checks to gather information among servants. Because she is easily overlooked as a servant, she can gather information from those she serves without asking them questions directly or alerting them to her interest. Doing so takes 1d4 days and requires a successful Bluff check instead of a Diplomacy check. At 8th level, the bonuses granted by this talent increase to +4."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "maneuvering-dodge"
+print = "Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "sczarni-smuggler"
+print = "The rogue has picked up Sczarni tricks for making masterful forgeries and using bribery to evade trade rules. The rogue needs to learn only the approximate appearance of a document that doesn't require a particular person's signature to accurately forge the document with Linguistics (gaining a +8 bonus on the check to create the forgery, as if she had seen a similar document before). The rogue needs only a small sample of a person's handwriting to make a convincing forgery of great length in that person's handwriting. The rogue can always take 10 on Diplomacy checks to offer bribes. In addition, the rogue automatically gains an extra advantage at the start of a pursuit (_Ultimate Intrigue_ 142) in an urban environment."
+
+[[entry]]
+id = "ref/inquisition/sedition"
+anchor = "thrill-of-the-chase"
+print = "The rogue revels in the thrill and adrenaline rush of a challenging chase. When engaged in a chase (_Pathfinder RPG GameMastery Guide_ 232) or pursuit (_Ultimate Intrigue_ 142), the rogue gains one d20 reroll which she can use at any time after the original roll is made but before the results of the roll are revealed; she must take the second result, even if it is lower. She can use this reroll once per chase or once per day during a pursuit. Additionally, she gains Run as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "p"
+print = "_athfinder RPG Ultimate Intrigue_ presents numerous archetypes that allow players and GMs to customize characters in ways that encourage subtlety and elusiveness. Throughout the Inner Sea region, there are myriad examples of intrigue-themed characters that fit into varied roles in the campaign setting. In recognition of this diversity, this chapter expands upon those options, presenting a slew of archetypes, two new prestige classes, several new inquisitions, and various other character options for classes geared toward intrigue."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "intrigue-themed-classes"
+print = "The following presents suggestions for how many of the archetypes from _Ultimate Intrigue_ and other sources might fit into the Inner Sea region. Archetypes from _Ultimate Intrigue_ that are not mentioned here either are relatively rare or do not have a specific association because their themes are relatively universal (such as ringleader bards, cloaked wolf inquisitors, or conspirator investigators). Unless otherwise stated, the archetypes listed below can be found in _Pathfinder RPG Ultimate Intrigue_."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "bard"
+print = "Impervious messengers keep the secrets of operatives of the Bellflower Network and the suspicious nobles of Taldor. Masked performers are common in Cheliax, Taldor, and the Mwangi Expanse. Sorrowsouls are most often inspired by the cruelties of Cheliax, Geb, and Nidal."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "cavalier"
+print = "Courtly knights are common among the bluebloods of Cheliax, Taldor, and Qadira. Hussars often arise among the people of Qadira."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "inquisitor"
+print = "Mendev employs faith hunters to root out insidious demon cultists. Traceless operatives and umbral stalkers are common where murderous religions (like those of Achaekek, Norgorber, and Zon-Kuthon) practice secret assassination, such as in Absalom, on Mediogalti Island, and in Nidal."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "investigator"
+print = "Investigators are most common in Thuvia, Ustalav, and other urbanized nations that have a strong tradition of alchemy and mystery. Cipher investigators are most prevalent in places where rulers abuse their power, such as Cheliax, Galt, and Razmiran. Forensic physicians are rare except in places that emphasize the study of nonmagical healing arts, such as Rahadoum, Qadira, and Ustalav. Hallucinists primarily operate in places with the open sale of many strange drugs, such as Katapesh. Psychic investigators might appear in Jalmeray, Katapesh, and Nex. Spiritualist investigators often contend with undead criminals in Geb and Ustalav. Infiltrators are trained in Absalom, Andoran, Galt, Nex, and Qadira."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "ranger"
+print = "Code runners are often called upon to deliver encrypted messages between hidden camps of Nirmathi rebels. Guildbreakers might ply their skills in Andoran for the greedy Lumber Consortium. Both the Bellflower Network and the Twilight Talons employ transporters to move freed slaves across borders."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "rogue"
+print = "Consiglieres are usually associated with powerful Chelish or Varisian crime families in Cheliax, Ustalav, and Varisia. Poisoners are especially common among assassins' guilds, particularly the Daggermark Poisoners' Guild. Swashbuckler rogues find their talents useful on ships that ply the waters of the Inner Sea, Obari Ocean, and Arcadian Ocean, and often seek out a life of adventure in the pirate isles of the Shackles."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "slayer"
+print = "With their talent for studying foes, slayers are notoriously dangerous throughout many lands. Bounty hunters operate everywhere but are employed in greatest number by the authorities and bankers of Andoran and Druma. Cleaners are most prolific in areas with strong law enforcement that possess relatively little magical backup, such as Galt and Rahadoum. Stygian slayers serve the Umbral Court of Nidal and countless factions of Nex and Osirion."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "swashbuckler"
+print = "Swashbucklers are common along the Inner Sea coast, as well as in Brevoy and along the western coast of Garund. Mysterious avengers, like vigilantes, are prevalent in Cheliax, Galt, the Mwangi Expanse, Nidal, Razmiran, Taldor, and the Varisian city of Korvosa. Daring infiltrators could be encountered in Cheliax, Galt, Qadira, and Taldor. Veiled blades often work in places that eschew open violence, such as Nex and Razmiran."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "vigilante"
+print = "Vigilantes are never common, but they are found where the general populace weathers the abuses of an unpopular or unjust regime, including in Cheliax, Galt, Korvosa, the Mwangi Expanse, Nidal, Razmiran, and Taldor. Brutes and wildsouls have been encountered in Nex, Ustalav, and Varisia. Cabalists are a source of paranoia in lands with deep fears of necromancy or evil cults, such as Lastwall, Mendev, Nex, and Ustalav. Because gun-users outside the Grand Duchy of Alkenstar are sometimes hunted by the agents of that city-state, some take on the mantle of the gunmaster for the afforded anonymity, especially in Geb, Nex, and the Mana Wastes. Mounted furies are most often sighted in Qadira and spacious lands such as Thuvia, Varisia, and the fringes of other nations. Psychometrists are found in Jalmeray, Nex, and Numeria. Zealots often appear in Galt (most often as Gray Gardeners) and Rahadoum, as well as in lands such as Cheliax, Nidal, Taldor, and anywhere that bans the worship of popular deities or philosophies."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "warpriest"
+print = "Cult leaders notoriously promulgate the worship of Besmara in every port, while those serving Norgorber, Sivanah, and other lesser known deities—such as empyreal lords or demon lords—infiltrate the quiet corners of polite society wherever they think they can quietly spread their faiths. Disenchanters are employed in religious nations beset by magic-item-wielding infiltrators, including Mendev and Nidal."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "inquisitor-inquisitions"
+print = "The following inquisitions are used by inquisitors across the Inner Sea region, but their most common users are those who resist religious persecution and those who (like Galt's Gray Gardeners or Razmir's acolytes) are acting on behalf of violent governments."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "deities"
+print = "Achaekek, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn, Sivanah."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "granted-powers"
+print = "Secrecy is required of the faithful in lands where your deity's worshipers are hunted. Sleight of Hand is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "disappear"
+print = "You can become _invisible_ as per the spell as a standard action. The invisibility lasts for 1 round per inquisitor level or until you attack. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "blessed-secrecy"
+print = "At 4th level, when you attempt a Bluff, Disguise, Sleight of Hand, or Stealth skill check, you can roll twice and take the more favorable result. You can use this ability a number of times per day equal to your Wisdom bonus."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "delayed-spells"
+print = "At 8th level, you can delay the effects of a spell you cast by up to 1 round per inquisitor level. You choose the duration of the delay when you cast the spell and can cause the spell to take effect immediately during the period of delay by concentrating as a standard action. You can use this ability once per day plus an additional time per day for every 4 inquisitor levels you have beyond 8th."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "deities"
+print = "Abadar, Achaekek, Calistria, Norgorber, Pharasma."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "granted-powers"
+print = "Your deity guides you when you deliver death to your chosen targets."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "chosen-victim"
+print = "Once per day, you can designate a creature as your chosen victim. You gain a +2 bonus on Diplomacy checks to gather information about your target, on Bluff and Intimidate checks against your target, and on Survival checks to track your target. The benefits of your destruction, piercing, purity, and smiting judgments against your chosen victim increase as if your inquisitor level were 3 higher."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "executioner-s-strike"
+print = "At 8th level, your precision in combat has become incredible, and you can strike a lethal blow if your target cannot defend itself properly. Once per day, you can make an attack as a standard action against your chosen victim. If the attack hits and the victim is denied its Dexterity bonus to AC against you, any critical threats are automatically confirmed."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "deities"
+print = "Abadar, Asmodeus, Calistria, Norgorber."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "granted-powers"
+print = "Your divine guidance twists agreements, laws, and policies to suit the interests of the faith."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "labyrinthine-words"
+print = "You add your Wisdom modifier in addition to your Charisma modifier on Bluff checks to lie and Diplomacy checks to influence other creatures."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "heart-s-desire"
+print = "At 8th level, you receive divine guidance on the goals of your political allies and rivals. Once per day, you can use _commune_ as a spell-like ability using your inquisitor level as your caster level, but only to ask questions about others' goals."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "deities"
+print = "Cayden Cailean, Desna, Iomedae, Milani, Nethys, Norgorber, Sarenrae, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "granted-powers"
+print = "Your deity calls you to cast down a hostile government. Stealth is a class skill for you."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "undermine-authority"
+print = "A number of times per day equal to your Wisdom bonus, you can worsen the attitude of a character toward any governmental officer or leader acting against your religion. This likewise reduces that officer's or leader's influence with that character. The persuasion requires enough conversation to attempt a Diplomacy check (usually 1 minute) and you attempt a Diplomacy check as normal to influence the target's attitude. However, if you fail the check, the target is subject to a mind-affecting compulsion that alters its attitude for a number of days equal to your inquisitor level. The target can resist the compulsion with a successful Will saving throw (DC = 10 + 1/2 your inquisitor level + your Wisdom modifier). If the target is under a mind-affecting effect from that officer or leader, the effect is automatically suppressed for 1 minute."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "rebel-leader"
+print = "At 8th level, you gain Leadership as a bonus feat."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "deities"
+print = "Arshea, Calistria, Cayden Cailean, Shelyn."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "granted-powers"
+print = "Your deity blesses your attempts to use sex and love for a higher purpose."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "disarming-flirtation"
+print = "You can attempt a Charisma check to entice a target that could be sexually attracted to you into letting you speak for up to 1 minute when it would otherwise be unwilling to consider your words. The DC of this Charisma check is equal to 10 + the target's Wisdom modifier. If successfully used in combat, this ability instead functions as a successful [feint](ref/skill/bluff) and the target cannot take any actions that would attack you as long as it is denied its Dexterity bonus against you."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "inspire-devotion"
+print = "By spending at least 1 hour engaged in acts of physical pleasure with a willing partner, you can attempt a [Diplomacy](ref/skill/diplomacy) check to improve that partner's attitude or increase your influence with that partner (or reduce a rival's influence with that partner) with no maximum on the number of steps by which you can change that partner's attitude or disposition."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "investigator-talents"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator's studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "atheist-inspiration"
+print = "The investigator can use her inspiration on saving throws against divine spells without expending uses of inspiration. This talent counts as the Divine Defiance feat (_Pathfinder Player Companion: Faiths & Philosophies_ 7) for the purpose of meeting the prerequisites of other feats."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "false-spellcaster"
+print = "The investigator can modify her extracts to be delivered as oils she can apply covertly to her skin. She can fake verbal or somatic components as she uses an extract this way to trick observers into thinking she cast a spell to produce the extract's effect. She attempts a Bluff check to determine how convincing the ruse is. If observers attempt to determine the spell she is casting, those who succeed at a Spellcraft check opposed by her Bluff check realize the truth. Whether or not an observer recognizes what is going on, the DC to identify the effect of the extract is equal to 20 + the extract's spell level. If the investigator has the infusion alchemist discovery, she can deliver her infusions with a range of touch, but the hint of residue grants targets a +2 bonus on the opposed Spellcraft check to realize she is not truly casting spells."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "favored-beat"
+print = "The investigator is familiar with a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, and loyal aid. For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "iconoclastic-strike"
+print = "When the investigator deals damage with a studied strike, she can perform a sunder combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "silencing-strike"
+print = "When the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "sustained-inspirational-expertise"
+print = "When granting a bonus to allies via the inspirational expertise investigator talent (_Pathfinder RPG Advanced Class Guide_ 33), the investigator can spend one use of inspiration as a swift action the following round to extend the duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this ability is used. The investigator must be at least 11th level and have the inspirational expertise talent to select this talent."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "twilight-talon-improvisation"
+print = "Whenever the investigator deals studied strike damage with an improvised weapon, she can perform a dirty trick combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "rogue-talents"
+print = "The following rogue talents can be chosen by any rogue (including the rogue from _Pathfinder RPG Pathfinder Unchained_). Note that rogue talents marked with an asterisk (\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the choice must be made before the attack roll is made."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "claimed-turf"
+print = "The rogue is well known in a specific community in which she gains the benefits of renown. She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood), depending on the population as allowed by the renown social talent. Anytime she could select another rogue talent, the rogue can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as her vigilante level for the purpose meeting of prerequisites: celebrity discount, celebrity perks, gossip collector, great renown, incredible renown, loyal aid, and safe house. For the purposes of vigilante social talents, the rogue does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "innocuous-servant"
+print = "The rogue is an expert at appearing to be an unimportant servant, be it an attaché, bodyguard, driver, maid, kitchen assistant, or similar staff member. The rogue gains a +2 bonus on Disguise checks to appear to be a servant, but not to impersonate a particular servant. She also gains a +2 bonus on Bluff checks to lie to maintain this guise. While disguised as a servant, she gains a +2 bonus on Diplomacy checks to gather information among servants. Because she is easily overlooked as a servant, she can gather information from those she serves without asking them questions directly or alerting them to her interest. Doing so takes 1d4 days and requires a successful Bluff check instead of a Diplomacy check. At 8th level, the bonuses granted by this talent increase to +4."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "maneuvering-dodge"
+print = "Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "sczarni-smuggler"
+print = "The rogue has picked up Sczarni tricks for making masterful forgeries and using bribery to evade trade rules. The rogue needs to learn only the approximate appearance of a document that doesn't require a particular person's signature to accurately forge the document with Linguistics (gaining a +8 bonus on the check to create the forgery, as if she had seen a similar document before). The rogue needs only a small sample of a person's handwriting to make a convincing forgery of great length in that person's handwriting. The rogue can always take 10 on Diplomacy checks to offer bribes. In addition, the rogue automatically gains an extra advantage at the start of a pursuit (_Ultimate Intrigue_ 142) in an urban environment."
+
+[[entry]]
+id = "ref/inquisition/seduction"
+anchor = "thrill-of-the-chase"
+print = "The rogue revels in the thrill and adrenaline rush of a challenging chase. When engaged in a chase (_Pathfinder RPG GameMastery Guide_ 232) or pursuit (_Ultimate Intrigue_ 142), the rogue gains one d20 reroll which she can use at any time after the original roll is made but before the results of the roll are revealed; she must take the second result, even if it is lower. She can use this reroll once per chase or once per day during a pursuit. Additionally, she gains Run as a bonus feat."
+
+[[entry]]
+id = "ref/invtalent/atheist-inspiration"
+anchor = "atheist-inspiration"
+print = "The investigator can use her inspiration on saving throws against divine spells without expending uses of inspiration. This talent counts as the [Divine Defiance](ref/feat/divine-defiance) feat (_Pathfinder Player Companion: Faiths & Philosophies_ 7) for the purpose of meeting the prerequisites of other feats."
+
+[[entry]]
+id = "ref/invtalent/false-spellcaster"
+anchor = "false-spellcaster"
+print = "The investigator can modify her extracts to be delivered as oils she can apply covertly to her skin. She can fake verbal or somatic components as she uses an extract this way to trick observers into thinking she cast a spell to produce the extract's effect. She attempts a [Bluff](ref/skill/bluff) check to determine how convincing the ruse is. If observers attempt to determine the spell she is casting, those who succeed at a [Spellcraft](ref/skill/spellcraft) check opposed by her Bluff check realize the truth. Whether or not an observer recognizes what is going on, the DC to identify the effect of the extract is equal to 20 + the extract's spell level. If the investigator has the [infusion](ref/discovery/infusion) alchemist discovery, she can deliver her infusions with a range of touch, but the hint of residue grants targets a +2 bonus on the opposed Spellcraft check to realize she is not truly casting spells."
+
+[[entry]]
+id = "ref/invtalent/favored-beat"
+anchor = "favored-beat"
+print = "The investigator is familiar with a specific community in which she gains the benefits of [renown](ref/soctalent/renown). She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood) depending on the population, as allowed by the renown social talent. Anytime she could select another investigator talent, the investigator can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her investigator level as her vigilante level for the purposes of meeting prerequisites: [celebrity discount](ref/soctalent/celebrity-discount), [celebrity perks](ref/soctalent/celebrity-perks), [gossip collector](ref/soctalent/gossip-collector), [great renown](ref/soctalent/great-renown), [incredible renown](ref/soctalent/incredible-renown), and [loyal aid](ref/soctalent/loyal-aid). For the purpose of vigilante social talents, the investigator does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/invtalent/iconclastic-strike"
+anchor = "iconoclastic-strike"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nWhen the investigator deals damage with a studied strike, she can perform a [sunder](ref/rule/sunder) combat maneuver as a free action against the creature the studied strike damaged. If the object targeted is a holy symbol or divine scroll, this sunder does not provoke attacks of opportunity and deals maximum damage on a successful check. An investigator must be at least 13th level to select this talent."
+
+[[entry]]
+id = "ref/invtalent/silencing-strike"
+anchor = "silencing-strike"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nWhen the investigator deals damage with a studied strike, the target must succeed at a Fortitude save (DC = 10 + 1/2 the investigator's class level + her Intelligence modifier) or be unable to speak (even for verbal components) for 1d4+1 rounds. A successful save reduces the duration to 1 round. This talent has no effect on creatures immune to critical hits. An investigator must be at least 15th level to select this talent."
+
+[[entry]]
+id = "ref/invtalent/sustained-inspirational-expertise"
+anchor = "sustained-inspirational-expertise"
+print = "When granting a bonus to allies via the [inspirational expertise](ref/invtalent/inspirational-expertise) investigator talent, the investigator can spend one use of inspiration as a swift action the following round to extend the duration of the granted bonus for 1 additional round. The insight bonus granted decreases by 1 each round this ability is used. The investigator must be at least 11th level and have the inspirational expertise talent to select this talent."
+
+[[entry]]
+id = "ref/invtalent/twilight-talon-improvisation"
+anchor = "twilight-talon-improvisation"
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nWhenever the investigator deals studied strike damage with an [improvised weapon](ref/misc/improvised-weapons), she can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver targeting that foe as a free action. This combat maneuver provokes attacks of opportunity as normal unless the investigator has a feat or other ability to prevent it."
+
+[[entry]]
+id = "ref/soctalent/bellflower-innuendo"
+anchor = "bellflower-innuendo"
+print = "A vigilante with this talent has learned to pass secret messages more efficiently by observing the coded messages of the [Bellflower Network](ref/rule/aff-antislavery) or another secret organization. He can pass a secret message with [Bluff](ref/skill/bluff) in the same amount of time it would normally take to convey the message without encryption. The words and meaning of his secret messages cannot be gleaned from him or those he directly delivered the message to by divinations unless the caster succeeds at a caster level check (DC = 15 + the vigilante's level)."
+
+[[entry]]
+id = "ref/soctalent/companion-to-the-lonely"
+anchor = "companion-to-the-lonely"
+print = "Whether religiously motivated, as are followers of [Arshea](ref/faith/arshea), [Calistria](ref/faith/calistria), or [Shelyn](ref/faith/shelyn), or for purely carnal reasons, physical intimacy helps the vigilante cope with the loneliness of his double life. Once per day, the vigilante can spend at least 1 hour engaged in acts of physical pleasure with a willing partner to gain a pool of morale points equal to his Charisma bonus or his partner's Charisma bonus, whichever is higher. For the next 24 hours, the vigilante can spend a morale point as an immediate action to roll a Charisma-based skill check or a Will saving throw again after rolling the die but before learning the consequences; he must take the second result even if it is lower."
+
+[[entry]]
+id = "ref/soctalent/discreet-inquiries"
+anchor = "discreet-inquiries"
+print = "The vigilante can attempt Diplomacy checks to gather information without being obvious he is seeking any, whether by buying the silence of informants or by talking foes into revealing information without realizing they are doing so. While the vigilante is in his area of [renown](ref/soctalent/renown), gathering information in this way takes 2d4 hours and costs 2d4 gp. Anyone who might take notice of the information gathering does not notice unless she succeeds at a Sense Motive check opposed by the vigilante's Bluff check. The vigilante gains a +4 bonus on this Bluff check."
+
+[[entry]]
+id = "ref/soctalent/kalistocrats-acumen"
+anchor = "kalistocrat-s-acumen"
+print = "A vigilante with this talent must follow the dietary and sexual prohibitions of [the Prophecies of Kalistrade](ref/eq-misc/the-prophecies-of-kalistrade) (_Pathfinder Campaign Setting: The Inner Sea World Guide_ 237) in his social identity or he loses the talent's benefit until he [atones](ref/spell/atonement). He can treat [settlements](ref/rule/the-settlement-stat-block) as one size category larger when determining their base values and purchase limits. At 9th level, the vigilante can treat settlements as two size categories larger for the above purposes. At 15th level, the vigilante can treat settlements as four size categories larger for the above purposes."
+
+[[entry]]
+id = "ref/talent/claimed-turf"
+anchor = "claimed-turf"
+print = "The rogue is well known in a specific community in which she gains the benefits of [renown](ref/soctalent/renown). She gains the renown vigilante social talent (_Pathfinder RPG Ultimate Intrigue_ 12). This community can be an entire settlement or portions of a settlement (such as a particular district or neighborhood), depending on the population as allowed by the renown social talent. Anytime she could select another rogue talent, the rogue can also select from the following list of social talents (from pages 10–13 of _Ultimate Intrigue_), using her rogue level as her vigilante level for the purpose meeting of prerequisites: [celebrity discount](ref/soctalent/celebrity-discount), [celebrity perks](ref/soctalent/celebrity-perks), [gossip collector](ref/soctalent/gossip-collector), [great renown](ref/soctalent/great-renown), [incredible renown](ref/soctalent/incredible-renown), [loyal aid](ref/soctalent/loyal-aid), and [safe house](ref/soctalent/safe-house). For the purposes of vigilante social talents, the rogue does not have a vigilante identity and is always considered to be in her social identity."
+
+[[entry]]
+id = "ref/talent/innocuous-servant"
+anchor = "innocuous-servant"
+print = "The rogue is an expert at appearing to be an unimportant servant, be it an attaché, bodyguard, driver, maid, kitchen assistant, or similar staff member. The rogue gains a +2 bonus on [Disguise](ref/skill/disguise) checks to appear to be a servant, but not to impersonate a particular servant. She also gains a +2 bonus on [Bluff](ref/skill/bluff) checks to lie to maintain this guise. While disguised as a servant, she gains a +2 bonus on [Diplomacy](ref/skill/diplomacy) checks to gather information among servants. Because she is easily overlooked as a servant, she can gather information from those she serves without asking them questions directly or alerting them to her interest. Doing so takes 1d4 days and requires a successful Bluff check instead of a Diplomacy check. At 8th level, the bonuses granted by this talent increase to +4."
+
+[[entry]]
+id = "ref/talent/maneuvering-dodge"
+anchor = "maneuvering-dodge"
+print = "Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/talent/sczarni-smuggler"
+anchor = "sczarni-smuggler"
+print = "The rogue has picked up Sczarni tricks for making masterful forgeries and using bribery to evade trade rules. The rogue needs to learn only the approximate appearance of a document that doesn't require a particular person's signature to accurately forge the document with [Linguistics](ref/skill/linguistics) (gaining a +8 bonus on the check to create the forgery, as if she had seen a similar document before). The rogue needs only a small sample of a person's handwriting to make a convincing forgery of great length in that person's handwriting. The rogue can always take 10 on [Diplomacy](ref/skill/diplomacy) checks to offer bribes. In addition, the rogue automatically gains an extra advantage at the start of a [pursuit](ref/rule/pursuit) in an urban environment."
+
+[[entry]]
+id = "ref/talent/thrill-of-the-chase"
+anchor = "thrill-of-the-chase"
+print = "The rogue revels in the thrill and adrenaline rush of a challenging chase. When engaged in [a chase](ref/rule/chases) or [pursuit](ref/rule/pursuit), the rogue gains one d20 reroll which she can use at any time after the original roll is made but before the results of the roll are revealed; she must take the second result, even if it is lower. She can use this reroll once per chase or once per day during a pursuit. Additionally, she gains [Run](ref/feat/run) as a bonus feat."
+
+[[entry]]
+id = "ref/vigtalent/instant-plan"
+anchor = "instant-plan"
+print = "The vigilante can quickly manage a situation that seems to be spiraling out of control. Once per day, the vigilante can state a plan of action. All allies within 30 feet that can hear him gain a +2 morale bonus on saving throws against fear effects and are immune to being demoralized. They also gain a +1 morale bonus on skill checks or combat maneuver checks of the vigilante's choice. The benefits last for 1 round per vigilante level."
+
+[[entry]]
+id = "ref/vigtalent/shackle-smash"
+anchor = "shackle-smash"
+print = "Perhaps trained to remove or destroy restraints from slaves and prisoners by the Twilight Talons or [Bellflower Network](ref/rule/aff-antislavery), a vigilante with this talent can choose to make no more noise than people talking when he attempts a [sunder](ref/rule/sunder) combat maneuver check or attempts a Strength check to break an object. He ignores half an object's [hardness](ref/umr/hardness) when attempting sunder combat maneuver checks and when attacking nonmagical objects."
+
+[[entry]]
+id = "ref/vigtalent/turnabout"
+anchor = "turnabout"
+print = "A vigilante with this talent can capitalize on any opportunities in combat. Whenever a foe provokes an attack of opportunity from the vigilante by attacking or casting a spell, the vigilante can attempt a [dirty trick](ref/rule/dirty-trick) combat maneuver check in place of the attack of opportunity. If he succeeds at the check, in addition to the usual options, the vigilante can redirect the attack or spell to a new target or area the foe could have chosen."
+
+[[entry]]
+id = "ref/vigtalent/whip-of-vengeance"
+anchor = "whip-of-vengeance"
+print = "The vigilante gains [Whip Mastery](ref/feat/whip-mastery) as a bonus feat. If he already has the Whip Mastery feat, he can immediately swap it for another feat he qualified for at the level when he chose Whip Mastery. In addition, if he is at least 6th level, he also gains the [Improved Whip Mastery](ref/feat/improved-whip-mastery) feat. He treats his vigilante level as his vigilante base attack bonus for the purpose of meeting prerequisites of feats and abilities that have Whip Mastery as a prerequisite."
