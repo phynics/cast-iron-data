@@ -1,0 +1,1101 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/evolution/shadow-blend"
+anchor = "shadow-blend"
+print = '''
+NEW RACIAL RULES: The following options are available to drow. At the GM's discretion, other appropriate races may make use of some of these new rules. Drow have access to the following equipment.
+
+In any condition of [illumination](ref/rule/vision-and-light) other than bright light, the eidolon disappears into the shadows, giving it [concealment](ref/rule/concealment) (20% miss chance). If it has the [shadow form](ref/evolution/shadow-form) evolution, it instead gains total concealment (50% miss chance). The eidolon can suspend or resume this ability as a free action.'''
+
+[[entry]]
+id = "ref/evolution/shadow-form"
+anchor = "shadow-form"
+print = '''
+NEW RACIAL RULES: The following options are available to drow. At the GM's discretion, other appropriate races may make use of some of these new rules. Drow have access to the following equipment.
+
+The eidolon's body becomes shadowy and more indistinct. This shadow form grants the eidolon constant [concealment](ref/rule/concealment) (20% miss chance), and its melee attacks affect incorporeal creatures as if it had the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon property. The eidolon's melee attacks deal only half damage to corporeal creatures.'''
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "opening"
+print = "free themselves, the weight of slavery still bears down on their souls, making them eager to please and prone to sudden fits of fear. These halflings have the craven and ingratiating alternate racial traits. The following favored options are available to all halflings who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the class reward."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "alchemist"
+print = "Add one extract formula from the alchemist's list to the alchemist's formula book. This formula must be at least one level below the highest formula level the alchemist can create."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "barbarian"
+print = "Add a +1/2 bonus to trap sense or +1/3 to the bonus from the surprise accuracy rage power."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "bard"
+print = "Add +1/2 on Bluff checks to pass secret messages, +1/2 on Diplomacy checks to gather information, and +1/2 on Disguise checks to appear as an elven, half-elven, or human child."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "cavalier"
+print = "Add +1/2 to the cavalier's effective class level for the purposes of determining the damage he deals when making an attack of opportunity against a challenged foe."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "cleric"
+print = "Select one domain power granted at 1st level that is normally usable a number of times per day equal to 3 + the cleric's Wisdom modifier. The cleric adds +1/2 to the number of uses per day of that domain power."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "druid"
+print = "Add a +1/4 luck bonus on the saving throws of the druid's animal companion."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "fighter"
+print = "Add +1 to the fighter's CMD when resisting a trip or grapple attempt."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "gunslinger"
+print = "Add +1/4 to the dodge bonus to AC granted by the nimble class feature (maximum +2) or +1/4 to the AC bonus gained when using the gunslinger's dodge deed."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "inquisitor"
+print = "Add +1/4 to the number of times per day that an inquisitor can change her most recent teamwork feat."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "magus"
+print = "The magus gains 1/6 of a new magus arcana."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "monk"
+print = "Add +1 to the monk's CMD when resisting a grapple and +1/2 to the number of stunning attacks he can attempt per day."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "oracle"
+print = "Add +1/2 to the oracle's level for the purpose of determining the effects of the oracle's curse ability."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "paladin"
+print = "Add +1/2 hit point to the paladin's lay on hands ability (whether using it to heal or harm)."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "ranger"
+print = "Add a +1/4 dodge bonus to Armor Class against the ranger's favored enemies."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "rogue"
+print = "Choose a weapon from the following list: sling, dagger, or any weapon with \"halfling\" in its name. Add a +1/2 bonus on critical hit confirmation rolls with that weapon (maximum bonus +4). This bonus does not stack with Critical Focus."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "sorcerer"
+print = "Select one bloodline power at 1st level that is normally usable a number of times per day equal to 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that bloodline power."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "summoner"
+print = "Add +1 skill rank to the summoner's eidolon."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "witch"
+print = "Add +1/4 to the witch's caster level when determining the effects of the spells granted to her by her patron."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "wizard"
+print = "Add +1/2 to the wizard's effective class level for the purposes of determining his familiar's natural armor adjustment, Intelligence, and special abilities. The following racial order and racial archetypes are available to halflings."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "community-guardian-oracle"
+print = "The community guardian is chosen to protect and succor the weak and innocent within her community. Her calling also allows her to draw upon and focus the collective will in order to achieve those goals. A community guardian has the following class features."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "alignment"
+print = "Any good."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "recommended-mysteries"
+print = "ancestor (_Ultimate Magic_ 53), life, lore, nature."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "class-skills"
+print = "A community guardian adds Knowledge (local), Linguistics, Perception, and Survival to her list of class skills. These replace the additional class skills from her mystery."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "bonus-spells"
+print = "_bless water_ (2nd), _consecrate_ (4th), _remove disease_ (6th), _hallow_ (10th), _heroes' feast_ (12th). These bonus spells replace the oracle's mystery bonus spells from these levels."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "revelations"
+print = '''
+A community guardian must take the following revelations at the listed levels.
+
+_Spirit of Community (Ex)_: As a move action, you call upon the spirits of community. For the next round, you grant every ally within 30 feet a +1 competence bonus on a single skill check (of the ally's choice) that it makes before the end of this revelation's duration. Furthermore, allies within 30 feet can, as a free action, choose to forgo this bonus, and instead grant a single ally a +1 increase to its competence bonus granted by this ability (maximum +5). You can use this ability a number of times per day equal to 3 + your Charisma modifier. You must take this revelation at 1st level.
+
+_Renewing Radiance (Su)_: Once per day you can produce a burst of swirling white light that provides a measure of protection and renewal to allies within 30 feet for 1 round. On their turn, the allies can choose either to gain a +1 sacred bonus to AC for 1 round or to heal a number of hit points equal to 1d6 + your Charisma bonus (their choice). If an ally is dying, it is stabilized instead. At 7th level, the bonus to AC increases to +2, and the healing increases to 2d6 + your Charisma bonus hit points, and at 14th level the bonus to AC increases to +3, and the healing increases to 3d6 + your Charisma bonus hit points. You must take this revelation at 3rd level.'''
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "filcher-rogue"
+print = "A filcher steals valuables without their owners even realizing it. Whether cutting purses in the midst of combat or replacing prized items with fakes under the noses of their owners, the filcher is the master of the quick and quiet steal. A filcher has the following class features."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "quicker-than-the-eye"
+print = "At 2nd level, a filcher develops an amazingly swift and delicate touch. When she uses Sleight of Hand, creatures take a penalty on their Perception checks to notice the attempt equal to half the filcher's class level. The filcher also subtracts her class level from the normal -20 penalty when attempting to make a Sleight of Hand check as a move action instead of as a standard action. Lastly, the filcher can withdraw an object hidden on her person, including a weapon, as a move action instead of the usual standard action. This ability replaces evasion."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "rummage"
+print = '''
+At 3rd level, a filcher learns how to assess the value of items at the quickest glance. She can even make startlingly accurate guesses about particular items merely by observing the bulges they make in pouches, backpacks, or similar containers. She gains a +1 bonus on Appraise checks and an additional +1 bonus every three levels thereafter.
+
+As a swift action, a filcher can make an Appraise check in order to determine the relative value of each object carried by her target (DC = 10 + 1 for every object the filcher is trying to ascertain the relative value of). Though she never learns the actual prices of items when using rummage, she does gain enough information to list these items in order, from the most valuable to the least valuable. She can, by taking a -20 penalty on the check, add to this assessment any items carried by her target that she cannot see. This ability replaces trap sense +1, +2, +3, +4, +5, and +6.'''
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "filch"
+print = "At 4th level, a filcher learns how pluck items off her opponents even in combat. She gains Improved Steal (_Advanced Player's Guide_ 163) as a bonus feat and can use her Sleight of Hand bonus instead of her CMB when performing a steal combat maneuver (_Advanced Player's Guide_ 322). If the filcher gains bonuses on combat maneuver checks from any feats, spells, magic items, or similar effects, they are added to the Sleight of Hand bonus when using the steal maneuver. This ability replaces uncanny dodge."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "superior-filching"
+print = "At 8th level, a filcher becomes a master at separating owners from their property. She gains Greater Steal as a bonus feat, and opponents do not gain a +5 bonus to their CMD when she tries to remove items fastened to them. This ability replaces improved uncanny dodge."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "rogue-talents"
+print = "The following rogue talents complement the filcher archetype: fast stealth, slow reactions (_Core Rulebook_); fast fingers, fast getaway (_Advanced Player's Guide_); black market connections, deft palm (_Ultimate Combat_)."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "advanced-talents"
+print = "The following advanced rogue talents complement the filcher archetype: skill mastery (_Core Rulebook_); fast tumble (_Advanced Player's Guide_); weapon snatcher (_Ultimate Combat_)."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "order-of-the-paw-cavalier"
+print = "Only dog- or wolf-riding halflings are eligible to join this order of cavaliers. When they do, they pledge to defend halflings, halfling settlements, and other innocent folks by patrolling the wilderness and seeking out possible threats to both individuals and whole communities. These cavaliers hunt down potential danger with a ruthless efficiency and determination that non-halflings find surprising and even somewhat alarming."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "edicts"
+print = "The cavalier must strive to protect his community from rampaging monsters and fearsome conquers alike. His first priority is to aid halfling communities, but he also is sworn to protect those who cannot protect themselves from such threats in the wild. He must never take any action that would put a halfling community or an innocent creature in jeopardy. An order of the paw cavalier must take either a [wolf](ref/companion/wolf) or a [dog](ref/companion/dog) as his mount."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "challenge"
+print = "Whenever an order of the paw cavalier issues a challenge, his mount gains a +1 dodge bonus to AC as long it is threatening the target of the cavalier's challenge and the cavalier is riding the mount. This bonus increases by +1 for every four levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "skills"
+print = "An order of the paw cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature) and [Survival](ref/skill/survival) to his list of class skills. He can make Knowledge (nature) checks untrained. Also, an order of the paw cavalier is adept at following tracks while mounted, using his mount's speed rather than his own to determine the penalty for tracking while moving, whether he is mounted or not."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the paw gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "danger-ward"
+print = "At 2nd level, the cavalier can ready his allies for impending danger. As a standard action, he can ready all allies within 30 feet of the danger ahead, granting a bonus on a single type of saving throw (Fortitude, Reflex or Will) that he chooses when he grants this boon. At any point in the next minute, when these allies fail a saving throw of that type, they can choose to reroll the saving throw with a +4 competence bonus as an immediate action, but must take the results of the reroll even if it is worse. He can use this ability up to three times per day, once for each type of saving throw."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "canine-ferocity"
+print = "At 8th level, when the cavalier uses his wolf or dog mount to perform a [bull rush](ref/rule/bull-rush) or [overrun](ref/rule/overrun) maneuver, the mount is considered to be one size category larger for the purposes of determining the size of creature it is maneuvering against and the mount's CMB. He also receives a bonus feat, chosen from the following list: [Mounted Combat](ref/feat/mounted-combat), [Ride-By Attack](ref/feat/ride-by-attack), [Skill Focus](ref/feat/skill-focus) (Ride), [Spirited Charge](ref/feat/spirited-charge), [Trample](ref/feat/trample) (the mount can make a bite attack in place of a hoof attack), or [Unseat](ref/feat/unseat). He must qualify for the feat selected."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "giant-slayer"
+print = "At 15th level, when the cavalier hits the target of his challenge with a melee attack, and that target is at least two size categories larger than the cavalier, he gains a bonus on damage rolls equal to 1/2 his cavalier level. This damage is multiplied on a critical hit."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "underfoot-adept-monk"
+print = "An underfoot adept turns his diminutive stature and unorthodox footwork into a powerful weapon. Effortlessly moving across the battlefield, he ducks under the legs of larger creatures and then topples them with surprising attacks. An underfoot adept has the following class features."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "underfoot-grace"
+print = "At 1st level, an underfoot adept uses his size and grace to avoid the attacks of those he passes. When using the Acrobatics skill to avoid attacks of opportunity by moving through a threatened area or an enemy's space, he only takes a -5 penalty when doing so at full speed, instead of the normal -10 penalty. This ability replaces the bonus feat gained at 1st level."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "underfoot-trip"
+print = "At 1st level, an underfoot adept learns a number of maneuvers and grabs that can cause even the largest opponents to stumble and fall. He gains Improved Trip as a bonus feat, even if he does not meet the requirements. At 4th level, and every four levels thereafter, he acts as if he is one size larger for the purposes of determining the maximum size of creatures he can trip and when determining his CMB and CMD for purposes of a trip combat maneuver. This ability replaces stunning fist."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "improved-underfoot-grace"
+print = "At 5th level, an underfoot adept's ability to avoid attacks of opportunity against those he passes improves. When using the Acrobatics skill to avoid attacks of opportunity, while moving through a threatened area or through an enemy's space, he takes no penalty when doing so at full speed. This ability replaces high jump."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "new-racial-rules"
+print = "The following options are available to halflings. At the GM's discretion, other appropriate races may also make use of some of these. Halflings have access to the following equipment."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "alchemical-preserves"
+print = "Each small tin of this specially treated jam contains just enough of the gooey stuff to provide a halfling with a single serving of revitalizing nourishment. While any creature can eat these preserves as a standard action, it only affects halflings in a beneficial way. Halflings who eat the preserves recover from fatigue. Non-halflings who eat alchemical preserves become sickened for 1 round."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "billow-cape"
+print = "This silk cape is constructed of many carefully arranged overlapping layers that are loosely stitched together. When exposed to a sudden inf lux of air, like that caused by falling, the cloak unfolds like a crude parachute. When falling, a creature wearing a billow cape is treated as if he had deliberately jumped from the height (_Core Rulebook_ 443). When worn in areas of strong wind or greater (_Core Rulebook_ 439), a billow cape hampers movement. In such wind conditions, the wearer treats all terrain as difficult terrain and takes a -4 penalty on Fly checks. Because of the strange and somewhat fragile construction of this cape, only Small or smaller billow capes function properly. Larger billow capes take all the penalties resulting from high winds, but grant none of the benefits when the wearer falls."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "halfling-jugglesticks"
+print = "This group of four brightly colored sticks is adorned with colorful streamers that can be juggled and manipulated to create displays and patterns. Halflings use them to even greater effect, gaining a +2 circumstance bonus on Perform (comedy) checks."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "roar-cord"
+print = "This thin length of rope has many oddly shaped bits of hollow metal fixed along its length. As a standard action, a creature can swing a roar cord over its head to generate a variety of eerie noises. For the next round, any creature within 60 feet of the roar cord takes a -2 penalty on Perception checks that rely on sound and a -1 penalty on saving throws against fear effects. The roar cord can be used as a bardic instrument (string instrument) that grants the bard a +2 bonus on Perform checks when using the countersong bardic performance. Halfling Equipment Halflings have access to the following feats. Adaptive Fortune Your luck takes on almost legendary proportions."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Fortunate One, adaptable luck racial trait, character level 10th, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "Increase the number of times per day you can use the adaptable luck racial trait by 1. Furthermore, when you use adaptable luck, increase the luck bonus for each type of use by 2. Blundering Defense (Combat) Your feverish and sometimes comical defensive techniques offer enough distraction to aid allies."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Cautious Fighter, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "Whenever you fight defensively or use the total defense action, allies gain a luck bonus to AC and CMD equal to 1/2 the dodge bonus you gain from the action you are taking. Allies only gain this bonus while they are adjacent to you. Cautious Fighter (Combat) You care more about survival than victory."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisite"
+print = "Halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "When fighting defensively or using total defense, your dodge bonus to AC increases by 2. Courageous Resolve Even when others run, you tend to stand your ground."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Craven racial trait or fearless racial trait, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "If you have the fearless racial trait, your racial bonus on saving throws against fear effects increases to +4. If you have the craven racial trait, you still take the -2 penalty on fear saves, but you can gain the benefit of morale bonuses on saving throws against fear effects. Desperate Swing (Combat) You land your most telling blows in desperate situations."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Cautious Fighter, base attack bonus +1, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "Once per day, you can make a single melee attack while taking the total defense action. You take a -4 penalty on attack rolls when making this attack. You also gain a +4 bonus on critical confirmation rolls made while fighting defensively or making an attack of opportunity using this feat. Fortunate One You have an even greater knack than most halflings for adaptable luck."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Adaptable luck racial trait, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "The number of times per day you can use the adaptable luck racial trait increases by 1. Improved Low Blow (Combat) You are adept at hitting larger opponents where it hurts."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Base attack bonus +4, halfling, low-blow racial trait."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "Your bonus to confirm critical hits against opponents larger than yourself improves to +2. Furthermore, once per day, after you fail to hit with a critical hit confirmation roll, you can reroll the confirmation roll, but must take the new result even if it is worse. Lucky Healer Your luck allows you to draw from magical healing far more efficiently than most."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Adaptive luck racial trait, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "When a magical healing effect (such as a spell with \"cure\" in the title or channel energy) cures you, you can spend one use of your adaptable luck racial trait to reroll the amount of damage cured. You regain a number of hit points equal to the new roll or the original roll, whichever is greater. Other creatures healed by the effect do not gain this benefit. Lucky Strike (Combat) Your luck increases the potency of your weapon attacks."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Base attack bonus +5, adaptive luck racial trait, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "Spend a use of your adaptive luck racial trait to reroll the damage from a single weapon attack. You deal damage equal to the new damage roll, or the original roll, whichever is greater. Risky Striker (Combat) You can make yourself a little more vulnerable to larger creatures in order to land a devastating blow."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Base attack bonus +1, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "You can choose to take a -1 penalty to AC to gain a +2 bonus on melee damage rolls against creatures two or more size categories larger than you. When your base attack bonus reaches +4 and every 4 levels thereafter, the penalty increases by -1 and the damage bonus increases by 2. The bonus damage is multiplied in the case of a critical hit. You can only choose to use this feat when you declare that you are making an attack action or a full-attack action with a melee weapon. The effects last until your next turn. Sure and Fleet You are both fast and careful."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Fleet of foot racial trait, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "You gain a +2 racial bonus on Acrobatics and Climb checks. Surprise Strike (Combat) You actually seem to do more damage when frantically trying to avoid your enemies."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Cautious Fighter, Desperate Swing, base attack bonus +6, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "Once per day, when fighting defensively or making an attack of opportunity while taking the total defense action with the Desperate Swing feat, you take no penalty on the attack roll. Uncanny Defense (Combat) Your instinct for self-preservation gives you many advantages."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "prerequisites"
+print = "Cautious Fighter, base attack bonus +3, halfling."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "benefit"
+print = "While fighting defensively or taking the total defense action, you gain a bonus on your Reflex saving throws and to your CMD equal to 1/2 of the dodge bonus to AC you gained from taking that action. Halflings have access to the following magic items."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "opening"
+print = '''
+while climbing or swinging on a rope does not provoke attacks of opportunity. This replaces the dead shot deed.
+
+_Captain's Curse (Sp):_ At 11th level, a buccaneer can spend 2 grit points to use _old salt's curse_ as a spell-like ability. At 15th level, she may use _black mark_ instead. The caster level for these spell-like abilities is equal to the buccaneer's class level, and the save DC is equal to 10 + her buccaneer level + her Charisma modifier. This replaces the lightning reload deed.'''
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "grit"
+print = "Like the sea itself, a buccaneer is a force of nature. Instead of using her Wisdom modifier to determine the number of grit points she gains at the start of each day, she uses her Charisma modifier. This ability works in all other ways like the gunslinger's grit class feature."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "liquid-courage"
+print = "At 2nd level, a buccaneer gains the ability to fortify her grit with strong drink. The act of drinking is a standard action that provokes attacks of opportunity, and each drink provides 1 grog point. Grog points can be used in place of grit points to fuel deeds or grit feats (including those requiring a minimum of 1 grit point to use). The buccaneer can gain a maximum number of grog points each day equal to her Constitution modifier (minimum 1), and they last for 1 hour or until used, whichever comes first. She gains a morale bonus on saves against fear and a dodge bonus to AC against attacks of opportunity equal to her current grog point total. This ability replaces the nimble ability."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "bonus-feat"
+print = "In addition to combat and grit feats, a buccaneer can select from the following feats as her bonus feats: Expert Driver (water vehicles only; _Ultimate Combat_ 100), Master Siege Engineer (_Ultimate Combat_ 109), Siege Engineer (_Ultimate Combat_ 118), Siege Gunner (_Ultimate Combat_ 118), Skilled Driver (water vehicles only; _Ultimate Combat_ 119)."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "exotic-pet"
+print = "At 5th level, a buccaneer gains a familiar as a wizard of half the buccaneer's class level (though the exotic pet never gains the ability to deliver touch spells or share spells). This pet is typically a monkey or parrot (use the stats for a raven familiar). Such animals are useful scouts, even in the thick of combat. As long as the pet is within 30 feet of the buccaneer, the buccaneer also gains the benefit of evasion. This ability replaces gun training 1."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "sword-and-pistol"
+print = "At 9th level, a buccaneer gains Sword and Pistol (_Ultimate Combat_ 117) as a bonus feat even if she does not meet the prerequisites. This ability replaces gun training 2."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "gun-training"
+print = "A buccaneer gains this ability only at 13th level with a single type of firearm."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "raider-s-riposte"
+print = "At 17th level, whenever an enemy misses a buccaneer with an attack of opportunity, it provokes an attack of opportunity from the buccaneer. This ability replaces gun training 4."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "feral-child-druid"
+print = "Some youths, abandoned in the wilderness and then raised by animals, are so connected with their adoptive home and family that they become feral. Suspicious of civilized society, these foundlings often choose allegiance to the wild over their human forebears. A feral child has the following class features."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "weapon-and-armor-proficiency"
+print = "A feral child loses proficiency with the scimitar, scythe, and sickle and with shields."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "class-skills"
+print = "A feral child adds Acrobatics to her list of class skills and removes Fly and Profession from her list of class skills."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "illiteracy"
+print = "At 1st level, a feral child is unable to read and write, though she may learn by taking 1 rank of Linguistics. She does not gain Druidic as a free language and cannot select Sylvan as a bonus language."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "improved-unarmed-strike"
+print = "At 1st level, a feral child gains Improved Unarmed Strike as a bonus feat."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "beast-family"
+print = "At 1st level, a feral child may choose one specific type of animal as the type that raised her. She gains a +2 circumstance bonus on Handle Animal and wild empathy checks with animals of that type, and she can communicate with them as if using a continual _speak with animals_ spell-like ability, but this ability is nonmagical."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "nature-bond"
+print = "At 1st level, a feral child must select an animal companion as her nature bond."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "favored-terrain"
+print = "At 3rd level, a feral child gains the favored terrain ability as a ranger of her class level. A feral child may not choose urban as a favored terrain. This ability replaces trackless step and a thousand faces."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "native-cunning"
+print = "At 3rd level, a feral child gains trap sense as a barbarian of equal level, and in her favored terrain, she immediately receives a Perception check to notice traps within 10 feet, as the trap spotter rogue talent. In addition, at 3rd level and every three levels thereafter, she may choose one combat maneuver, and gains a bonus equal to her trap sense bonus to her CMD against that maneuver. This ability replaces wild shape."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "native-fortitude"
+print = "At 4th level, a feral child gains a +1 bonus on saving throws against disease, exhaustion, fatigue, fear, and poison. When she is in her favored terrain, she instead applies her favored terrain bonus on such saving throws. She also recovers from ability damage, exhaustion, and fatigue at twice the normal rate. This ability replaces resist nature's lure."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "native-call"
+print = '''
+At 9th level, when in her favored terrain, for any _summon nature's ally_ spells a feral child uses to summon animals that are native to that terrain, she treats the duration of the spell as if she were 2 levels higher.
+
+At 17th level, when the feral child uses _summon nature's ally_ spells to summon such animals, those animals gain a +2 bonus to both their Strength and Constitution ability scores. This stacks with the effects of the Augmented Summoning feat.
+
+This ability replaces venom immunity and timeless body.'''
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "imperious-bloodline-sorcerer"
+print = "A scion of forgotten kings, with a lineage rich with the dust of ancient empires spanning every golden age of humanity's history, an imperious embodies the apex of human potential, as well as human temerity and uninhibited hubris."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "class-skill"
+print = "Perform (oratory)."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "bonus-spells"
+print = "_moment of greatness_ (3rd; _Ultimate Combat_ 237), _eagle's splendor_ (5th), _heroism_ (7th), _threefold aspect_ (9th; _Advanced Player's Guide_ 249), _greater command_ (11th), _repulsion_ (13th), _greater age resistance_ (15th; _Ultimate Magic_ 205), _prediction of failure_ (17th; _Ultimate Magic_ 232), _overwhelming presence_ (19th; _Ultimate Magic_ 230)."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "bonus-feats"
+print = "[Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance), [Heroic Defiance](ref/feat/heroic-defiance), [Heroic Recovery](ref/feat/heroic-recovery), [Improved Initiative](ref/feat/improved-initiative), [Lingering Spell](ref/feat/lingering-spell), [Magical Aptitude](ref/feat/magical-aptitude), [Persuasive](ref/feat/persuasive)."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "bloodline-arcana"
+print = "Whenever you cast a harmful spell, you gain a bonus equal to the spell's level on [Intimidate](ref/skill/intimidate) checks made against any creature adversely effected by that spell until the end of your next turn. Adversely effected typically means damage, but it can also mean debilitating effects or conditions."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "bloodline-powers"
+print = "You draw upon ancestors both legendary and forgotten."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "student-of-humanity"
+print = "At 1st level, you gain [Diplomacy](ref/skill/diplomacy), [Knowledge (history)](ref/skill/knowledge-history), [Knowledge (local)](ref/skill/knowledge-local), [Knowledge (nobility)](ref/skill/knowledge-nobility), and [Linguistics](ref/skill/linguistics) as class skills. In addition, when using these skills to learn, study, or gather information about humans, you add an insight bonus equal to your Charisma bonus on such checks."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "heroic-echo"
+print = "At 3rd level, when you receive a morale bonus from any spell, [spell-like ability](ref/umr/spell-like-abilities), or magic item, including those you cast on yourself, that bonus increases by +1. At 9th level, this ability also applies to competence bonuses. If you receive a morale effect (or a competence effect at 9th level) that affects an area or multiple targets, as an immediate action you can share your increased bonus with all other recipients. This increase to other participants lasts a number of rounds equal to your Charisma bonus. You can use this ability once per day, plus one time per three levels after 3rd."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "take-your-best-shot"
+print = '''
+At 9th level, if you are targeted by a harmful spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability and suffer no harm from it, whether because of a successful saving throw, [spell resistance](ref/rule/spell-resistance), the attack missing, or some other protection, as an immediate action you can make an Intimidate check to demoralize the creature that produced the effect, but only if the creature that used the harmful effect is within 30 feet and can clearly see and hear you.
+
+At 13th level, you can use this ability after succeeding at a saving throw to reduce the effects of an attack (if no save is allowed, you cannot use this ability).'''
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "heroic-legends"
+print = "At 15th level, you may [inspire greatness](ref/performance/inspire-greatness) or [inspire heroics](ref/performance/inspire-heroics) as a [bard](ref/class/bard) of your sorcerer level by sacrificing a spell slot as a swift or move action. The effect lasts a number of rounds equal to the sacrificed spell's level; this duration is doubled for human recipients."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "immortal-legend"
+print = "At 20th level, you cease aging; no longer need to eat, drink, or sleep; and gain immunity to death effects and energy drain."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "wanderer-monk"
+print = "Some monks wander the world in humility to learn and to share wisdom and philosophy from their teachers with those they meet, often aiding those who are in need. A wanderer has the following class features."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "class-skills"
+print = "The wanderer adds Diplomacy, Knowledge (geography), Knowledge (local), Linguistics, and Survival to his list of class skills."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "far-traveler"
+print = "At 1st level, the wanderer gains either one additional language known or proficiency in one exotic or martial weapon. At 4th level and every four levels thereafter, the wanderer may gain an additional language known or may retrain her weapon proficiency from this ability to a different exotic or martial weapon. This ability replaces the bonus feat gained at 1st level."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "long-walk"
+print = "At 3rd level, the wanderer gains Endurance as a bonus feat, and the feat bonus doubles when he makes Constitution checks because of a forced march. In addition, a wanderer gains a +2 bonus on saving throws against spells and effects that cause exhaustion and fatigue. This ability replaces still mind."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "light-step"
+print = "At 5th level, a wanderer leaves no trail and cannot be tracked, though he can leave a trail if desired. By spending 1 point from his ki pool, he can use _ant haul_ (_Advanced Player's Guide_ 202), _feather step_ (_Advanced Player's Guide_ 221), _pass without trace_, or _tireless pursuit_ (_Advanced Player's Guide_ 249) as a spell-like ability (with a caster level equal to his monk level). This ability replaces slow fall."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "inscrutable"
+print = "At 5th level, the wanderer gains a supernatural air of mystery. The DC to gain information or insight into the wanderer with Diplomacy, Knowledge skills, or Sense Motive increases by 5. In addition, by spending 1 point from his ki pool, the wanderer gains _nondetection_ for 24 hours with a caster level equal to his monk level. This ability replaces high jump."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "wanderer-s-wisdom"
+print = "At 7th level, the wanderer can dispense excellent advice in the form of philosophical proverbs and parables. As a swift action, the wanderer can inspire courage or inspire competence as a bard of his monk level by spending 2 points from his ki pool. This affects one creature within 30 feet and lasts a number of rounds equal to the wanderer's Wisdom modifier (minimum 1 round). This ability is language-dependent. This ability replaces wholeness of body."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "disappear-unnoticed"
+print = "At 12th level, the wanderer may use Stealth to hide even while being directly observed or when no cover or concealment is available, as long as he is adjacent to at least one creature of his size or larger, by spending 1 point from his ki pool. This effect lasts until the beginning of the wanderer's next turn and may be continued in consecutive rounds by spending 1 ki point each round. This ability replaces abundant step."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "free-step"
+print = "At 13th level, the wanderer gains continuous _freedom of movement_ as a continuous spell-like ability. This ability replaces diamond soul."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "new-racial-rules"
+print = "The following options are available to humans. At the GM's discretion, other appropriate races may also make use of some of these. Humans have access to the following equipment."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "training-harness"
+print = "This specialized gear must be tailored to a specific type of animal, using Table 6–8 on page 153 of the _Core Rulebook_. A training harness provides a +2 bonus on Handle Animal checks made with an animal wearing it."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "whip-training-flails-group"
+print = "This short lash has a reach of only 10 feet, but is otherwise identical to a normal whip (_Core Rulebook_ 149). The wielder gains a +2 circumstance bonus on Handle Animal checks to push a trained animal and on Intimidate checks made to demoralize any animal as long as the animal is within the whip's reach. When using the whip to demoralize a trained animal, the wielder may choose to fascinate the animal rather than causing it to become shaken for the same duration as the shaken condition, but the fascinate effect ends if line of sight between the wielder and the animal is broken. Human Equipment Humans have access to the following feats. Bestow Luck You are extremely lucky and sometimes your allies are as well."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Defiant Luck, Inexplicable Luck, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "You gain an extra use per day of your Defiant Luck ability. You can also use your Inexplicable Luck ability to grant an ally that can see and hear its benefit as an immediate action. Critical Versatility (Combat) An open mind and combat training grant versatility to your critical hits."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Fighter level 11th, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Once per day, you can spend 1 hour practicing maneuvers to gain one single critical feat that you meet the prerequisites for. You gain the benefits of the chosen critical feat until you choose to practice a different critical feat. Dauntless Destiny Your ability to avert disaster is impressive."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Cha 13, Fearless Curiosity, Intimidate 10 ranks, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "You gain a +1 bonus on saving throws against effects with the emotion descriptor; this bonus stacks with those granted by Fearless Curiosity and Intimidating Confidence. In addition, once per day you may reroll a natural 1 on a saving throw or an attack roll. If your reroll results in a successful saving throw or attack roll, as a free action you can make an Intimidate check to demoralize the target of your attack or the creature that forced you to make a saving throw, as long as the creature is within 30 feet and can see and hear you. This effect does not apply on saving throws against traps or other objects. This does not stack with other effects that allow you to reroll a saving throw or an attack roll. You may only make one reroll. Defiant Luck You can sometimes defiantly shrug off spells and attacks that would kill a lesser creature."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisite"
+print = "Human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Once per day, after you roll a natural 1 on a saving throw or a critical hit is confirmed against you, you can either reroll that saving throw, or force the creature that confirmed the critical hit against you to reroll the critical confirmation roll. This does not stack with other effects that allow you to reroll a saving throw or an attack roll. You may only make one reroll."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "special"
+print = "If you are using the optional hero point system (_Advanced Player's Guide_ 322–324), you can also spend 1 hero point when a critical hit is confirmed against you to have the opponent reroll the critical hit confirmation roll. Fast Learner You possess extra versatility."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Int 13, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "When you gain a level in a favored class, you gain both +1 hit point and +1 skill rank instead of choosing either one or the other benefit or you can choose an alternate class reward. Fearless Curiosity Your desire to see and experience the world overrides healthy caution."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Cha 13, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "You gain a +1 bonus on saving throws against effects with the emotion descriptor. In addition, for any round in which you begin your turn affected by a fear effect, you gain a new save at the beginning of your turn to reduce the severity of the fear effect, from panicked to frightened, frightened to shaken, and shaken to unaffected. Heroic Will Your indomitable will breaks free from mental shackles."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Iron Will, base Will save +4, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Once per day as a standard action, you may attempt a new saving throw against a harmful condition requiring a Will save that is affecting you. If you are dominated, controlled, or cannot take an action because of the effect against which you are trying to make a new saving throw, you can make this saving throw at the start of the turn as no action, but on a success, your turn ends. You cannot use this feat to remove instantaneous effects, effects that do not require a Will save, or effects that do not allow a saving throw. Huntmaster You are an expert trainer of horses, hounds, falcons, or hunting cats."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Handle Animal 1 rank; either the animal companion, divine bond (mount), or mount class feature; human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = '''
+If you have the animal companion class feature, pick one of the following types of animal companions that this feat affects: bird, dog, small cat, or horse. If you have the divine bond (mount) or mount class feature, this feat always affects horses.
+
+You gain a +2 bonus on Handle Animal and Knowledge (nature) checks with creatures of that type of animal. Furthermore, you are treated as one level higher when determining the abilities of your animal companion or mount, as long as it is of the chosen type. Improved Improvisation You are masterful in your improvisation.'''
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Int 13, Fast Learner, Improvisation, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Your nonproficiency penalty with weapons, armor, and shields is halved. In addition, the bonus on all skill checks for skills you have no ranks in increases to +4 instead of +2. Improvisation You can figure out how to do almost anything."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Int 13, Fast Learner, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "You gain a +2 bonus on all skill checks for skills you have no ranks in. Furthermore, you can use all skills designated \"trained only\" untrained. Inexplicable Luck Others are often dumfounded by your luck."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Defiant Luck, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Once per day, as a free action before a roll is made, you gain a +8 bonus on any single d20 roll. You can also use this ability after the roll is made, but if you do, this bonus is reduced to +4. Intimidating Confidence You have boundless faith in your success."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Cha 13, Fearless Curiosity, Intimidate 5 ranks, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "You gain a +1 bonus on saving throws against effects with the emotion descriptor; this bonus stacks with the bonus granted by Fearless Curiosity. When you confirm a critical hit, as a free action you can make an Intimidate check to demoralize one creature you threaten. If you have the Dazzling Display feat, you can make Intimidate checks to demoralize all creatures you threaten instead. You gain a +2 bonus on this check if your weapon has a 3 critical modifier, or +4 if it has a 4 critical modifier. Martial Mastery (Combat) You broaden your study of weapons to encompass multiple similar weapons."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Martial Versatility, fighter level 16th, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Each combat feat you have that applies to a specific weapon (e.g., Weapon Focus) can be used with all weapons in the same weapon group (_Ultimate Combat_ 45). Martial Versatility (Combat) You further broaden your study of weapons to encompass multiple similar weapons."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisites"
+print = "Fighter level 4th, human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "Choose one combat feat you know that applies to a specific weapon (e.g., Weapon Focus). You can use that feat with any weapon within the same weapon group."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "special"
+print = "You may take this feat more than once. Each time it applies to a different feat. Surge of Success Your success drives your further actions."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "prerequisite"
+print = "Human."
+
+[[entry]]
+id = "ref/sorcbloodline/imperious"
+anchor = "benefit"
+print = "When you confirm a critical hit or roll a natural 20 on a saving throw, you gain a +2 circumstance bonus on a single attack roll, saving throw, skill check, or ability check of your choice before the end of your next turn. You must choose to use this bonus before you make the attack roll, saving throw, skill check, or ability check. Humans have access to the following magic items."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "opening"
+print = "acid resistance 5. Blue-scaled kobolds with this racial trait gain electricity resistance 5. Red-scaled kobolds with this racial trait gain fire resistance 5. White-scaled kobolds with this racial trait gain cold resistance 5. This racial trait replaces the armor racial trait."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "gliding-wings"
+print = "Some kobolds are born with wings that, while too weak for actual flying, do allow them to fall at a very slow and safe pace. A kobold with wings can use them to glide. It can make a DC 15 Fly check to fall safely from any height without taking falling damage, as if using _feather fall_. When falling safely, it may make an additional DC 15 Fly check to glide, moving 5 feet laterally for every 20 feet it falls. This racial trait replaces crafty."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "jester"
+print = "Some kobolds swallow their pride and survive by groveling, placating, and amusing the powerful. Kobolds with this racial trait gain a +2 racial bonus on Diplomacy and Perform checks. Diplomacy and Perform are always class skills for them. This racial trait replaces crafty. The following options are available to all kobolds who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "alchemist"
+print = "Add +1/2 to the number of bombs per day the alchemist can create."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "bard"
+print = "Treat the bard's level as +1/2 level higher for the purpose of determining the effect of the fascinate bardic performance."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "cavalier"
+print = "Add 5 feet (up to 15 feet maximum) to the cavalier's mount's speed when it uses the charge or withdraw action."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "cleric"
+print = "Add +1 to channel energy damage dealt to creatures denied their Dexterity bonus to AC (whether or not the creature has a Dexterity bonus to AC)."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "druid"
+print = "Add +1/2 to the druid's wild empathy bonus."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "fighter"
+print = "Add +1/2 to damage rolls the fighter makes with weapon attacks against an opponent he is flanking or an opponent that is denied its Dexterity bonus to AC."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "gunslinger"
+print = "Add +1/4 to the dodge bonus to AC granted by the nimble class feature (maximum +4)."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "magus"
+print = "Add a +1/2 bonus on concentration checks made to cast defensively."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "monk"
+print = "Add +1/3 to the monk's AC bonus class ability."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "oracle"
+print = "Add +1/4 to the armor or natural armor bonus granted by oracle spells she casts on herself."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "ranger"
+print = "Add +1/4 to the number of opponents the ranger may select when using hunter's bond to grant a bonus to allies. All selected creatures must be of the same type."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "rogue"
+print = "Add +1/2 to the rogue's trap sense bonus to AC."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "sorcerer"
+print = "Choose acid, cold, electricity, or fire damage. Add +1/2 point of the chosen energy damage to spells that deal the chosen energy damage cast by the sorcerer."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "summoner"
+print = "Add +1/4 to the summoner's shield ally bonus (maximum +2)."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "witch"
+print = "Add +5 feet to the distance at which her familiar grants the Alertness feat (maximum +20 feet). The following racial archetype and racial bloodline are available to kobolds."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "bushwhacker-gunslinger"
+print = "The bushwhacker specializes in the art of the ambush. For her, gunplay works best when it comes from a concealed position and is directed against a target that falls with the very first volley and is dead before the smoke clears. A bushwhacker has the following class features."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "trembling-grit"
+print = "At 1st level, at the start of each day, a bushwhacker gains grit points equal to her Wisdom modifier - 1 (minimum of 1). In addition to all the ways any gunslinger can regain grit, a bushwhacker who reduces a helpless or unaware opponent to 0 hit points or fewer also regains 1 grit point. This expands the way in which the bushwhacker gains grit points, so a bushwhacker who gains grit points in this way only gains 1 grit point for reducing a helpless or unaware opponent, not 2 grit points. This otherwise works like the gunslinger's grit ability and alters that ability."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "craven-deeds"
+print = '''
+A bushwhacker replaces some of her deeds with the following deeds. This ability otherwise works like the gunslinger's deed ability and alters that ability.
+
+_Shifty Shot (Ex)_: At 3rd level, a bushwhacker with at least 1 grit point deals 1d6 points of extra damage when using her firearm to attack opponents denied their Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not). Except for the requirement that she must use a firearm and must have at least 1 grit point to use it, this deed otherwise works identically to a rogue's sneak attack class feature (including the requirement that she must be within 30 feet of her target to deal this extra damage), and stacks with the sneak shot ability (see below) and sneak attack. This deed replaces the utility shot deed.
+
+_Long Range Shifty Shot (Ex)_: At 7th level, a bushwhacker can double the range at which she deals extra damage from a sneak attack or shifty shot (from 30 feet to 60 feet) with a firearm by spending 1 grit point. When she spends this grit point, she must still have at least 1 grit point left to deal extra damage from shifty shot if she is using this deed. This deed replaces the targeting deed.'''
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "sneak-shot"
+print = "At 4th level and every four levels thereafter, a bushwhacker deals 1d6 points of extra damage when using a firearm to attack opponents who are unable to properly defend themselves. Unlike with the shifty shot ability, she deals this extra damage regardless of whether or not she has any grit points when making the attack. Except for the requirement that she makes a firearm attack, this works identically to a rogue's sneak attack class feature. This extra damage stacks with sneak attack and the damage from shifty shot. This ability replaces the bonus feats the gunslinger gains at 4th, 8th, 12th, 16th, and 20th level. While many kobold sorcerers tout their purely draconic bloodline, over generations of eldritch training, some such spellcasters have created a bloodline that, while tinged with some draconic magic, is the embodiment of the race's virtue distilled into arcane form. Many practitioners of this bloodline go on to lead powerful kobold tribes."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "class-skill"
+print = "Disable Device."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "bonus-spells"
+print = "_alarm_ (3rd), _create pit_ (5th), _explosive runes_ (7th), _dragon's breath_ (9th), _transmute rock to mud_ (11th), _guards and wards_ (13th), _delayed blast fireball_ (15th), _form of the dragon III_ (17th), _imprisonment_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), [Defensive Combat Training](ref/feat/defensive-combat-training), [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative), [Lightning Reflexes](ref/feat/lightning-reflexes), [Silent Spell](ref/feat/silent-spell)."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "bloodline-arcana"
+print = "Whenever you cast a spell against a creature that is denied its Dexterity bonus to AC, increase that spell's DC by +2."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "bloodline-powers"
+print = "Like all kobolds, you have a natural talent for ambushing, creating traps, and mining. As your power increases, you discover ever more useful ways to blend your magic with these instinctive talents."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "trap-rune"
+print = "At 1st level, as a standard action, you can sketch a single, nearly invisible magical rune on any 5-foot-square solid surface. When you create a rune, pick one of the following energy types: acid, cold, electricity, or fire. While the rune is active, the next creature other than you who steps on or touches the rune's area causes the rune to explode. The rune's explosion deals a number of points of energy damage equal to 1d8 + 1 per sorcerer level you possess to anything in its square. A Reflex saving throw halves the damage (DC 10 + 1/2 your sorcerer level + your Charisma modifier). The rune is considered a magical trap for the purpose of perceiving it or disabling it. The DC for both [Perception](ref/skill/perception) and Disable Device checks is the same as the Reflex saving throw to halve the damage. You can use this ability a number of times per day equal to 3 + your Charisma modifier. Each rune lasts for 24 hours or until discharged."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "trap-sense"
+print = "At 3rd level, you develop a sixth sense that helps you avoid traps. You gain a +2 bonus on Perception checks made to notice traps. You also gain a +1 bonus on Reflex saves to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses increase by +1 at 7th level and for every four sorcerer levels you gain thereafter (to a maximum of +5 at 19th level). This bonus stacks with that provided by a [rogue's](ref/class/rogue) trap sense and similar abilities."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "arcane-ambush"
+print = "At 9th level, as a swift action, you can expend a spell slot in order to grant you and your allies a bonus on attack and damage rolls. This bonus lasts 1 round, is equal to the level of the spell expended, and only applies to opponents your allies are [flanking](ref/rule/flanking) or opponents denied their Dexterity bonus against your allies. You grant this bonus to yourself plus up to one ally for every four sorcerer levels you possess (to a maximum of five allies at 20th level). The allies must be within 30 feet of you and you must have line of effect to each affected ally."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "earth-glide"
+print = "At 15th level, you gain the [earth glide](ref/umr/earth-glide) universal monster ability with a speed equal to your base speed. This does not give you the ability to breathe while passing through earth, so you must [hold your breath](ref/misc/hold-your-breath) or use some alternate method to breathe while using this ability."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "nimble-walker"
+print = "At 20th level, you gain a +5 racial bonus on Reflex saving throws and on [Acrobatics](ref/skill/acrobatics) checks made to move through a creature's threatened area or through its space. You also gain the ability to breathe while passing through earth using your [earth glide](ref/spell/earth-glide) ability."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "new-racial-rules"
+print = "The following options are available to kobolds. At the GM's discretion, other appropriate races may make use of some of these new rules. Kobolds have access to the following equipment."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "alchemical-coal"
+print = '''
+A kobold who chews and swallows this alchemically treated piece of coal (a full-round action) can make one breath weapon attack during the next minute. If the kobold fails to make a breath attack before this minute expires, it is sickened for 1 hour. Other humanoid creatures that eat alchemical coal are sickened for 1 hour (though certain other creatures may be able to use them, at the GM's discretion). Creatures that are immune to poison are immune to the sickened effect. The type of breath × × × × × weapon depends on the type of alchemical coal that is chewed by the kobold.
+
+_Blinding Cinders_: This jagged bit of dusty red coal allows a kobold to breathe a 30-foot line of coarse cinders. The breath weapon deals 1d6 points of fire damage and blinds creatures in the area for 1 round. A creature that succeeds at a DC 15 Reflex saving throw takes half damage and is not blinded.
+
+_Choking Smoke_: This crumbling chunk of chalky white coal allows a kobold to breathe a 15-foot cone of foul vapor that deals 1d6 points of acid damage and sickens a creature for 1d4 rounds. A creature that succeeds at a DC 15 Reflex saving throw takes half damage and is not sickened.'''
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "cave-whistle"
+print = "Fashioned from the spongy stem of a rare mushroom, this whistle produces a sound that only kobolds and dragons can hear. Kobolds often create complicated codes made up of notes that they use to coordinate ambushes and raids."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "kobold-tail-attachments"
+print = '''
+A kobold with the Tail Terror feat (see below) can slip this device over the tip of his tail to augment his natural attack. Each tail attachment provides just enough weight, balance, and striking power to increase the damage of his tail slap. It takes a full-round action to slip on a kobold tail attachment, and the kobold gains a +4 bonus against disarm attempts made to remove his tail attachment.
+
+While a kobold is wearing a kobold tail attachment, the attack deals the tail attachment damage, and some attachments gain a special feature. Tail attachments are light weapons and can be improved by feats that can improve weapon attacks (such as Weapon Focus and Weapon Specialization). All kobold tail attachments make up a kobold tail attachment weapon group that can be improved by the fighter's weapon training class ability. Tail attachments can be constructed of special material and made into masterwork or magic items. There are five types of common tail attachments.
+
+_Long Lash_: This slender cord has tiny bits of glass and stone embedded in its length.
+
+_Pounder_: This squat ball is made from some sort of dull metal.
+
+_Razored_: This metal wedge has a prickly edge on one of its sides.
+
+_Spiked_: This narrow spike tapers to a sharp point.
+
+_Sweeper_: When properly used, this sharply curved piece of metal can knock opponents off their feet. Unlike most trip weapons, you cannot drop it if you are tripped during your own trip attempt. Kobold Equipment Kobolds have access to the following feats. Draconic Aspect You possess some of the qualities of your dragon ancestors.'''
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisite"
+print = "Kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = "Your scales take on the color and some of the resistances of one of the chromatic dragons. Choose one of the following chromatic dragon types: black (acid), blue (electricity), green (acid), red (fire), or white (cold). Your scales take on the color of that dragon, and you gain resistance 5 to the dragon color's corresponding energy type."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "special"
+print = "If you have the dragon-scaled racial trait, your scale color does not change and you gain a +1 natural armor bonus instead. Draconic Breath You possess draconic defenses and a breath weapon."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisites"
+print = "Draconic Aspect, kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = '''
+You gain a +2 bonus against sleep and paralysis effects. You gain a breath weapon that is determined by your scale coloration by either the Draconic Aspect feat or the dragon-scaled racial trait. Using a breath weapon is a standard action that does not provoke attacks of opportunity. You can use your breath weapon once per day. Creatures within the area of your breath weapon who succeed at a Reflex saving throw (DC 10 + your character level + your Constitution modifier) take only half damage.
+
+_Black (Su)_: You breathe a 30-foot line of acid that deals 2d6 points of acid damage.
+
+_Blue (Su)_: You breathe a 30-foot line of electricity that deals 2d6 points of electricity damage.
+
+_Green (Su)_: You breathe a 15-foot cone of acid that deals 2d6 points of acid damage.
+
+_Red (Su)_: You breathe a 15-foot cone of fire that deals 2d6 points of fire damage.
+
+_White (Su)_: You breathe a 15-foot cone of cold that deals 2d6 points of cold damage.'''
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "special"
+print = '''
+Kobold sorcerers with either the draconic or kobold bloodline can use their Charisma modifier instead of their Constitution to determine the DC of this breath weapon.
+
+Draconic Glide You possess draconic defenses and wings that allow you to glide.'''
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisites"
+print = "Draconic Aspect, kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = "You gain a +2 bonus against sleep and paralysis effects. You grow a pair of wings that you can use to fall and glide at a safe pace. You can make a DC 15 Fly check to fall safely from any height without taking falling damage, as if using _feather fall_. When falling safely, you may make an additional DC 15 Fly check to glide, moving 5 feet laterally for every 20 feet you fall."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "special"
+print = "If you have the gliding wings racial trait, you don't need to make a Fly check to glide, and you can move 10 feet laterally for every 20 feet you fall. Draconic Paragon You can shrug off sleep and paralysis effects as well as any dragon, and your draconic aspects improve."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisites"
+print = "Draconic Aspect, Draconic Breath, Draconic Glide, character level 10th, kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = "You gain a +2 bonus against sleep and paralysis effects. You can use your breath weapon twice per day and your breath weapon damage increases to 4d6 points of energy damage. Your wings from the Draconic Glide feat grow stronger, granting you a fly speed of 20 feet (average maneuverability). Kobold Ambusher (Combat) You are adept at moving fast and staying hidden."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisites"
+print = "Stealth 4 ranks, kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = "You take no penalty on Stealth checks when you move up to your full speed. You can use the run or charge action and remain hidden, taking a -10 penalty on the check to do so."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "normal"
+print = "When moving greater than half speed up to your full speed, you take a -5 penalty on Stealth checks. Kobold Sniper (Combat) You snipe quickly, making it harder for others to find the location of your attack."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisites"
+print = "Stealth 1 rank, kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = "When you are sniping, you only take a -10 penalty on your Stealth checks to stay hidden."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "normal"
+print = "You take a -20 penalty on your Stealth check to maintain your obscured location while sniping. Tail Terror (Combat) You have strengthened your tail enough to make slap attacks with it."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "prerequisites"
+print = "Base attack bonus +1, kobold."
+
+[[entry]]
+id = "ref/sorcbloodline/kobold-sorcerer"
+anchor = "benefit"
+print = "You can make a tail slap attack with your tail. This is a secondary natural attack that deals 1d4 points of bludgeoning damage. Furthermore, you can augment your tail slap attack with a kobold tail attachment. For the purpose of weapon feats, you are considered proficient with all kobold tail attachments. Kobolds have access to the following magic items. Kobolds have access to the following spell."
