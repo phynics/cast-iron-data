@@ -1792,7 +1792,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if (book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.get(page, (None, set()))[1]):
             intro, intro_page = advanced_race_guide_discovery_intro(bk, page)
             printed = intro + "\n\n" + printed
-            common["page"] = f"{intro_page}-{page}"
+            if intro_page < page:
+                common["page"] = f"{intro_page}-{page}"
         if blood_intro and not hard:
             prerequisite_only = ("number: corpus", "rule 3: the prerequisite row", "link not placed:")
             if notes and all(note.startswith(prerequisite_only) for note in notes):

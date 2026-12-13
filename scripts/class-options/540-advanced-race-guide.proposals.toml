@@ -1093,3 +1093,143 @@ print = "Base attack bonus +1, kobold."
 id = "ref/sorcbloodline/kobold-sorcerer"
 anchor = "benefit"
 print = "You can make a tail slap attack with your tail. This is a secondary natural attack that deals 1d4 points of bludgeoning damage. Furthermore, you can augment your tail slap attack with a kobold tail attachment. For the purpose of weapon feats, you are considered proficient with all kobold tail attachments. Kobolds have access to the following magic items. Kobolds have access to the following spell."
+[[entry]]
+id = "ref/discovery/chameleon"
+anchor = "chameleon"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among gripplis.
+
+An alchemist with this discovery can shift the colors of his skin and equipment to blend in with the surrounding terrain. He gains a +4 enhancement bonus on Stealth checks. At 10th level, the bonus on Stealth checks increases to +8.'''
+
+[[entry]]
+id = "ref/discovery/darkness-bomb"
+anchor = "darkness-bomb"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among svirfneblin. Discoveries that modify bombs are marked with a single asterisk (*) and do not stack.
+
+When the alchemist creates a bomb, he can choose to have it suppress light sources on the target. This extinguishes nonmagical light sources carried by the target and dispels magical light sources for 1 round/level as _[deeper darkness](ref/spell/deeper-darkness)_.'''
+
+[[entry]]
+id = "ref/discovery/deadly-excretions"
+anchor = "deadly-excretions"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among gripplis.
+
+When using his toxic skin ability, the alchemist can choose to excrete a Constitution poison instead of a Dexterity poison. This poison works the same as the normal [grippli](ref/race/grippli) toxic skin poison except that a failed save deals 1 point of [Constitution damage](ref/rule/ability-damage-drain). The alchemist must be at least 8th level and must have the toxic skin racial trait before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/defoliant-bomb"
+anchor = "defoliant-bomb"
+print = '''
+These poisonous bombs clear away foliage, dealing extra damage to plant creatures.
+
+When the alchemist creates a bomb, he can choose to have it deal extra damage against plant creatures but less damage against other creatures. Against creatures with the plant type, a defoliant bomb deals 1d8 points of damage, plus 1d8 points of damage for every odd-numbered level the alchemist possesses, instead of 1d6. Against all other creatures, the defoliant bomb only deals 1d4 points of damage, plus 1d4 points of damage for every odd-numbered level, instead of 1d6. This is a poison effect. A defoliant bomb kills all normal vegetation in the target's square and its splash area; any plant-based [difficult terrain](ref/rule/terrain-and-obstacles) in the affected area becomes normal terrain.'''
+
+[[entry]]
+id = "ref/discovery/fire-brand"
+anchor = "fire-brand"
+print = '''
+The following alchemist discoveries can be taken only by goblins. Discoveries that modify bombs are marked with a single asterisk (*) and do not stack.
+
+An alchemist with this discovery can expend one daily bomb use to apply the bomb reagents to his weapon as a swift action. A weapon treated this way deals fire damage as if it had the _[flaming](ref/magic-enh/flaming)_ weapon special ability. At 10th level, the weapon is treated as if it had the _[flaming burst](ref/magic-enh/flaming-burst)_ weapon special ability. The bomb reagents continue burning for 1 minute or until extinguished by dousing the weapon in water. An alchemist can use this ability with natural weapons, but he takes 1d6 points of fire damage per round for each natural weapon treated.'''
+
+[[entry]]
+id = "ref/discovery/glassfoot-bomb"
+anchor = "glassfoot-bomb"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among svirfneblin. Discoveries that modify bombs are marked with a single asterisk (*) and do not stack.
+
+When the alchemist creates a bomb, he can choose to have it cover the ground in volatile jagged crystals in addition to its normal effects. These crystals act like [caltrops](ref/eq-misc/caltrops), evaporating into a smelly but harmless gas in 2d6 rounds.'''
+
+[[entry]]
+id = "ref/discovery/greater-plague-bomb"
+anchor = "greater-plague-bomb"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among ratfolk. Discoveries that modify bombs are marked with an asterisk (*) and do not stack.
+
+The effects of the smoke created by an alchemist's bomb duplicates the effects of _[greater contagion](ref/spell/contagion-greater)_ (see _Ultimate Magic_) instead of _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round per level. An alchemist must be at least 16th level and must possess the [plague bomb](ref/discovery/plague-bomb) (see _Ultimate Magic_) and [smoke bomb](ref/discovery/smoke-bomb) discoveries before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/lingering-plague"
+anchor = "lingering-plague"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among ratfolk. Discoveries that modify bombs are marked with an asterisk (*) and do not stack.
+
+Any creature that must make a save against a disease caused by the alchemist's extract or other class ability must make a second save 1 round later to avoid doubling the duration of the disease effect. If the disease doesn't have a duration, this discovery reduces its onset time and frequencies by half. An alchemist must be at least 8th level before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/rag-doll-mutagen"
+anchor = "rag-doll-mutagen"
+print = '''
+The following alchemist discoveries can be taken only by goblins. Discoveries that modify bombs are marked with a single asterisk (*) and do not stack.
+
+When the alchemist imbibes a mutagen, his body and bones become rubbery and easy to contort. The alchemist gains a bonus equal to his class level on Escape Artist checks, can [squeeze](ref/misc/squeezing) through places as if he were one size category smaller, and can make a Reflex save (DC equal to 15 + 1 for every 10 feet fallen) to take half damage from falling. At 10th level, all falling damage is considered nonlethal damage, and the alchemist can squeeze through places as if he were two size categories smaller than his size while under the effects of this mutagen.'''
+
+[[entry]]
+id = "ref/discovery/rocket-bomb"
+anchor = "rocket-bomb"
+print = '''
+The following alchemist discoveries can be taken only by goblins. Discoveries that modify bombs are marked with a single asterisk (*) and do not stack.
+
+Alchemists with this discovery can prepare rockets to deliver their bombs. Rocket bombs dont’ target a creature, instead exploding in a 20-foot radius, and all creatures in that area take the alchemist's normal splash damage. The range increment on a rocket bomb is 50 feet. Rocket bombs cannot be used with the [fast bombs](ref/discovery/fast-bombs), precise bomb, or strafe bomb discoveries. An alchemist must be at least 6th level before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/scrap-bomb"
+anchor = "scrap-bomb"
+print = '''
+The following alchemist discoveries can be taken only by goblins. Discoveries that modify bombs are marked with a single asterisk (*) and do not stack.
+
+When the alchemist creates a bomb, he can choose to have it explode into shards of shrapnel that deal piercing damage. A creature that takes a direct hit from a scrap bomb takes 1 point of [bleed](ref/rule/bleed) damage per die of bomb damage unless it succeeds at a Reflex save.'''
+
+[[entry]]
+id = "ref/discovery/underwater-demolition"
+anchor = "underwater-demolition"
+print = '''
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are more common among gripplis.
+
+The alchemist gains the ability to throw bombs underwater (normally, thrown weapons cannot be used underwater), including throwing from the air into the water. If the bomb travels through water, the range increment is reduced to 5 feet.'''
+
+[[entry]]
+id = "ref/talent/deadly-scratch"
+anchor = "deadly-scratch"
+print = "A [catfolk](ref/race/catfolk) rogue with this talent can apply poison to her claws without accidentally poisoning herself. A [catfolk](ref/race/catfolk) rogue must have the cat's claws racial trait and the [poison use](ref/ability/poison-use) class feature before taking this talent."
+
+[[entry]]
+id = "ref/talent/disarming-luck"
+anchor = "disarming-luck"
+print = "Once per day, when a [catfolk](ref/race/catfolk) rogue attempts to disable a device and fails by 5 or more, she can reroll the check as a free action. She must take the result of the reroll, even if it's worse than the original roll."
+
+[[entry]]
+id = "ref/talent/false-friend"
+anchor = "false-friend"
+print = "A rogue with this talent gains a +4 bonus when making Bluff checks to convince someone she has never met or who doesn't know her well that they are previously acquainted or know each other well."
+
+[[entry]]
+id = "ref/talent/graceful-faller"
+anchor = "graceful-faller"
+print = "A [catfolk](ref/race/catfolk) rogue with this talent lands on her feet even when she takes lethal damage from a fall. If the [catfolk](ref/race/catfolk) rogue also has the nimble faller racial trait, she takes damage from any fall as if it were 20 feet shorter than it actually is."
+
+[[entry]]
+id = "ref/talent/nimble-climber-catfolk"
+anchor = "nimble-climber"
+print = "A [catfolk](ref/race/catfolk) rogue with this talent gains a +4 bonus on Climb checks. If she has the climber racial trait, she can take 10 on her Climb checks even when in immediate danger or distracted."
+
+[[entry]]
+id = "ref/talent/obfuscate-story"
+anchor = "obfuscate-story"
+print = "While another individual attempts to give an account of an event, the rogue makes an opposed [Diplomacy](ref/skill/diplomacy) check to deftly interject comments or statements over the course of the storytelling that cause the individual to muddle his ability to recall accurate or specific details. If the rogue succeeds, her target remains unaware that the rogue's interjections caused the confusion. However, if she fails, the target is allowed a [Sense Motive](ref/skill/sense-motive) check (DC equal to the rogue's failed Diplomacy check) to figure out that she made deliberate attempts to confuse the story."
+
+[[entry]]
+id = "ref/talent/single-minded-appraiser"
+anchor = "single-minded-appraiser"
+print = "A [catfolk](ref/race/catfolk) rogue with this talent is skilled at determining the value of sparkly things. She can always take 10 when appraising gems and jewelry."
+
+[[entry]]
+id = "ref/talent/steal-the-story"
+anchor = "steal-the-story"
+print = "After muddling another's account using [obfuscate story](ref/talent/obfuscate-story), the rogue may make another opposed [Diplomacy](ref/skill/diplomacy) check to alter the details further in order to discredit, insult, or humiliate the target. If the check succeeds, the target takes a penalty on Diplomacy and Intimidate checks against anyone who heard the altered story. This penalty is equal to the rogue's Intelligence, Wisdom, or Charisma bonus (whichever is highest), and lasts until the target is able to repair his reputation or discredit the rogue. The rogue must have the [obfuscate story](ref/talent/obfuscate-story) talent to select this talent."
+
+[[entry]]
+id = "ref/talent/vicious-claws"
+anchor = "vicious-claws"
+print = "A [catfolk](ref/race/catfolk) with this talent uses d8s to roll sneak attack damage instead of d6s, but only when she uses her claws to make the sneak attack. A [catfolk](ref/race/catfolk) rogue must have the cat's claws racial trait before taking this talent."
