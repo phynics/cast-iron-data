@@ -13,14 +13,9 @@ page = "92"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Graceful Faller (Ex)**
-
-**Ability:** A catfolk rogue with this talent lands on her feet even when she takes lethal damage
-from a fall.
-
-**Prereq:** [Catfolk](ref/race/catfolk)
-
-**Special:** If the catfolk rogue also has the _nimble faller_ racial trait, she takes damage from
-any fall as if it were 20 feet shorter than it actually is.
+A [catfolk](ref/race/catfolk) rogue with this talent lands on her feet even when she takes lethal
+damage from a fall. If the [catfolk](ref/race/catfolk) rogue also has the nimble faller racial
+trait, she takes damage from any fall as if it were 20 feet shorter than it actually is.

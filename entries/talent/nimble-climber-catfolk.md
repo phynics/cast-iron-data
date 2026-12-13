@@ -13,13 +13,9 @@ page = "92"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Nimble Climber (Ex)**
-
-**Passive:** A catfolk rogue with this talent gains a +4 bonus on Climb checks.
-
-**Prereq:** [Catfolk](ref/race/catfolk)
-
-**Special:** If she has the _climber racial_ trait, she can take 10 on her Climb checks even when in
-immediate danger or distracted.
+A [catfolk](ref/race/catfolk) rogue with this talent gains a +4 bonus on Climb checks. If she has
+the climber racial trait, she can take 10 on her Climb checks even when in immediate danger or
+distracted.

@@ -13,10 +13,8 @@ page = "193"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**False Friend (Ex)**
-
-**Passive:** A rogue with this talent gains a +4 bonus when making Bluff checks to convince someone
-she has never met or who doesn't know her well that they are previously acquainted or know each
-other well.
+A rogue with this talent gains a +4 bonus when making Bluff checks to convince someone she has never
+met or who doesn't know her well that they are previously acquainted or know each other well.

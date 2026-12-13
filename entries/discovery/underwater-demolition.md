@@ -13,10 +13,12 @@ page = "191"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Ex"
 +++
 
-**Underwater Demolition**
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are
+more common among gripplis.
 
-**Ability:** The alchemist gains the ability to throw bombs underwater (normally, thrown weapons
-cannot be used underwater), including throwing from the air into the water. If the bomb travels
-through water, the range increment is reduced to 5 feet.
+The alchemist gains the ability to throw bombs underwater (normally, thrown weapons cannot be used
+underwater), including throwing from the air into the water. If the bomb travels through water, the
+range increment is reduced to 5 feet.

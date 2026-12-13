@@ -198,6 +198,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         ledger = list(csv.DictReader(f, delimiter="\t"))
     written = [row for row in ledger if row["status"] == "written" and row["shape"] == "single"]
     entries = {entry.id: entry for entry in options.load_class_options(corpus, book)}
+    class_option_names = options.reader_names_for_book(corpus, book)
     if book == "pathfinder-unchained":
         # The shared splitter cannot isolate this book's run-in heads in raw page
         # text. Its print-derived proposals are hash-bound to the compared spans.
@@ -241,7 +242,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
-                                min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)))
+                                min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
         _, printed = fp.split_print(section, printed_head_names(book, ledger, entries, entry.id))
         wanted = fp.import_name(entry.id, row["feature"])
@@ -256,6 +257,12 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         vocab = source.vocab | {w.lower() for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", entry.body)}
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
         text = printed_region_text(book, entry.id, text)
+        if book == "advanced-race-guide":
+            for intro_page, (_column, discovery_entries) in options.ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.items():
+                if entry.id in discovery_entries and page == intro_page:
+                    intro, _ = options.advanced_race_guide_discovery_intro(source, intro_page)
+                    text = intro + "\n\n" + text
+                    break
         linked_citation = LINKED_CITATION_DROPS.get((book, entry.id))
         if linked_citation and linked_citation in text:
             text = text.replace(linked_citation, "", 1)
@@ -266,7 +273,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
                 print_head = f"{entry.title}† ({split_tag})"
         family = entry.id.split("/")[1]
         if family in options.HEADING_FAMILIES or entry.id in options.GROUP_LINE_ENTRIES:
-            group = options.group_map(source).of(entry.title, page)
+            group = (options.advanced_race_guide_evolution_group(source)
+                     if book == "advanced-race-guide" and entry.id in options.ADVANCED_RACE_GUIDE_EVOLUTIONS
+                     else options.group_map(source).of(entry.title, page))
             if group:
                 text = group[0] + "\n\n" + text
         if row["note"] and "opens with print's sentence about the mark" in row["note"]:
@@ -326,6 +335,7 @@ def multi_audit(args) -> int:
     corpus, book = args.corpus.resolve(), args.book
     options.VARIANTS_ON = True
     fp.configure_book(book)
+    class_option_names = options.reader_names_for_book(corpus, book)
     rows = list(csv.DictReader((corpus / "scripts/class-options" / f"540-{book}.tsv").open(encoding="utf-8"), delimiter="\t"))
     entries = {e.id: e for e in options.load_class_options(corpus, book)}
     options.STOP_TITLES.clear()
@@ -346,7 +356,8 @@ def multi_audit(args) -> int:
         source = load_pub(pub)
         fp.configure_book(pub)
         try:
-            blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(source.pages)))
+            blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(source.pages)),
+                                    class_option_names if pub == book else None)
             if pub == "core-rulebook":
                 blocks = options.core_rulebook_table_heads(blocks)
             if pub in options.TABLE_ENDS:

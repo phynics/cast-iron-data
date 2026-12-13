@@ -272,6 +272,20 @@ def load_class_options(corpus: Path, book: str | None = None, families: set[str]
     return load_entries(corpus, "class_option", book, families)
 
 
+def reader_names_for_book(corpus: Path, book: str) -> set[str] | None:
+    """Names needed to recover only Advanced Race Guide option runs from its table face."""
+    if book != "advanced-race-guide":
+        return None
+    names = set()
+    for entry in load_class_options(corpus, book):
+        names.add(fp.namekey(print_match_title(book, entry.id, entry.title)))
+        _, powers = fp.parse_import(entry.body, set())
+        names.update(fp.namekey(power.name) for power in powers)
+        names.update(fp.namekey(head) for head in re.findall(r"^#{2,6}\s+(.*?)(?:\s*\{#[^}]*\})?\s*$", entry.body, re.M))
+        names.update(fp.namekey(head) for head in re.findall(r"^\*\*([^*\n]{2,60}?):?\*\*", entry.body, re.M))
+    return names
+
+
 @dataclass
 class Power:
     """One power of an entry, whatever the kind: where it is in the body, what it is called, and where print has it."""
@@ -952,6 +966,75 @@ def group_map(bk) -> GroupMap:
     return GMAPS[id(bk)]
 
 
+ADVANCED_RACE_GUIDE_EVOLUTIONS = {
+    "ref/evolution/shadow-blend", "ref/evolution/shadow-form",
+}
+
+
+def advanced_race_guide_evolution_group(bk) -> tuple[str, int]:
+    """Read the two evolution group boundaries from the left column of printed p. 111."""
+    import html
+
+    runs = [(top, left, raw) for top, left, _font, raw, _width in bk.pages[112]
+            if left < 450 and 440 <= top <= 520]
+    expected = ["New Evolutions", "The following evolutions are available to all summoners.", "2-Point Evolutions"]
+    lines = [(top, re.sub(r"\s+", " ", html.unescape(re.sub(r"</?[bi]>", "", raw))).strip())
+             for top, _left, raw in runs]
+    boundaries = []
+    for title in expected:
+        found = [(top, text) for top, text in lines if text == title]
+        if len(found) != 1:
+            raise ValueError(f"Advanced Race Guide p. 111 expected one {title!r} group boundary, found {len(found)}")
+        boundaries.append(found[0])
+    if not (boundaries[0][0] < boundaries[1][0] < boundaries[2][0]):
+        raise ValueError(f"Advanced Race Guide p. 111 evolution group boundaries changed: {boundaries!r}")
+    return "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions", 111
+
+
+ADVANCED_RACE_GUIDE_DISCOVERY_PAGES = {
+    116: ("left", {"ref/discovery/fire-brand", "ref/discovery/rag-doll-mutagen", "ref/discovery/rocket-bomb", "ref/discovery/scrap-bomb"}),
+    153: ("right", {"ref/discovery/greater-plague-bomb", "ref/discovery/lingering-plague"}),
+    191: ("right", {"ref/discovery/chameleon", "ref/discovery/deadly-excretions", "ref/discovery/underwater-demolition"}),
+    205: ("right", {"ref/discovery/darkness-bomb", "ref/discovery/glassfoot-bomb"}),
+}
+
+
+def advanced_race_guide_discovery_intro(bk, page: int) -> tuple[str, int]:
+    """Read the shared discovery intro from the top of its printed column."""
+    import html
+
+    if page not in ADVANCED_RACE_GUIDE_DISCOVERY_PAGES:
+        raise ValueError(f"Advanced Race Guide p. {page} is not a discovery intro page")
+    column, _entries = ADVANCED_RACE_GUIDE_DISCOVERY_PAGES[page]
+    pdf_page = page + 1
+    if pdf_page not in bk.pages:
+        raise ValueError(f"Advanced Race Guide p. {page} maps outside the cached PDF pages")
+    rows = [(top, left, raw) for top, left, _font, raw, _width in bk.pages[pdf_page]
+            if (left < 450 if column == "left" else left >= 450) and 130 <= top < 450]
+    rows.sort(key=lambda row: (row[0], row[1]))
+    # These section intros begin at top 148, continue in 18-point line steps,
+    # and end at the first styled option head. Check each boundary against XML.
+    lines: list[str] = []
+    expected_top = 148
+    for top, _left, raw in rows:
+        if top < expected_top:
+            continue
+        if top > expected_top:
+            break
+        if re.search(r"<(?:i|b)>", raw):
+            break
+        text = re.sub(r"</?[bi]>", "", html.unescape(raw)).strip()
+        if text:
+            lines.append(text)
+        expected_top += 18
+    if not lines:
+        raise ValueError(f"Advanced Race Guide p. {page} discovery intro is missing at top 148")
+    # The source column must stop at a styled option head, not drift into body text.
+    if not any(top == expected_top and re.search(r"<(?:i|b)>", raw) for top, _left, raw in rows):
+        raise ValueError(f"Advanced Race Guide p. {page} discovery intro has no styled option head at top {expected_top}")
+    return re.sub(r"\s+", " ", " ".join(lines)).strip(), page
+
+
 def group_heading(e, blocks) -> tuple[str, int] | None:
     """The group heading of a power from a list of blocks (a window of print): the last title above the head of the entry and the paragraph
     under it when that starts "The following", or a recognized run-in group line. `GroupMap` is the same for a whole book."""
@@ -1460,7 +1543,7 @@ def source_pages(pg: str) -> list[int]:
     return out
 
 
-def compare_one(e, book, bk, other=None) -> list[dict]:
+def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
@@ -1492,7 +1575,7 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
         page = int(e.page)
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
-    blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)))
+    blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
     if book == "core-rulebook":
         blocks = core_rulebook_table_heads(blocks)
         if shape == "multi" and VARIANTS_ON:
@@ -1706,13 +1789,19 @@ def compare_one(e, book, bk, other=None) -> list[dict]:
                 status, hard = "hold", True
             common["links_lost"] = "|".join(lost)
             printed = drop_unkeyed_link_marks(e.id, printed)
+        if (book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.get(page, (None, set()))[1]):
+            intro, intro_page = advanced_race_guide_discovery_intro(bk, page)
+            printed = intro + "\n\n" + printed
+            if intro_page < page:
+                common["page"] = f"{intro_page}-{page}"
         if blood_intro and not hard:
             prerequisite_only = ("number: corpus", "rule 3: the prerequisite row", "link not placed:")
             if notes and all(note.startswith(prerequisite_only) for note in notes):
                 notes = ["opens with print's section-intro prerequisite (Advanced Class Guide p. 80)"]
                 status = "print"
         if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or e.id in GROUP_LINE_ENTRIES):
-            gh = group_map(bk).of(e.title, page)
+            gh = (advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
+                  else group_map(bk).of(e.title, page))
             if gh is None:
                 notes.append("no group heading found above the head")
                 status, hard = "hold", True
@@ -1869,6 +1958,7 @@ def run_audit(args) -> int:
     pdf = fp.find_pdf(Path(args.books), fp.publication_title(corpus, book))
     bk = fp.load_book(fp.book_xml(pdf, Path(args.cache)))
     install_split([x.title for x in load_class_options(corpus)] + (["Master Strike (Ex)"] if book == "core-rulebook" else []), book)
+    class_option_names = reader_names_for_book(corpus, book)
     held, n, skipped = 0, 0, 0
     others = [print_match_title(book, x.id, x.title) for x in load_class_options(corpus, book)]  # a printed head of another option ends the span
     rows = read_tsv(tsv_file(corpus, book))
@@ -1882,7 +1972,7 @@ def run_audit(args) -> int:
         heads = [print_title] + re.findall(r"^#{2,6}\s+(.*?)(?:\s*\{#[^}]*\})?\s*$", e.body, re.M) + re.findall(r"^\*\*([^*\n]{2,60}?):?\*\*", e.body, re.M)
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
-        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)))
+        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
         if book == "core-rulebook":
             blocks = core_rulebook_table_heads(blocks)
         if multi:
@@ -1956,6 +2046,7 @@ def run_compare(args) -> int:
             INTRO_MARK_TEXT[(book, family)] = ("Discoveries marked with a dagger (†) modify bombs and do not stack.", 34)
     families = set(args.families.split(",")) if args.families else None
     everything = load_class_options(corpus, book)
+    class_option_names = reader_names_for_book(corpus, book)
     MARKED_HEAD_ENTRIES.clear()
     for entry in everything:
         family = entry.id.split("/")[1]
@@ -1965,7 +2056,7 @@ def run_compare(args) -> int:
         if not page_match:
             continue
         page = int(page_match.group())
-        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(page + 2 + fp.PAGE_OFFSET[0], max(bk.pages)))
+        blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(page + 2 + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
         _, printed_heads = fp.split_print(section, [entry.title])
         title_key = fp.namekey(entry.title)
@@ -2020,7 +2111,8 @@ def run_compare(args) -> int:
         fp.configure_book(pub)
         try:
             last2 = pg + (3 if shape == "multi" else 1)
-            blocks2 = fp.read_blocks(bk2, max(1, pg + fp.PAGE_OFFSET[0] - 1), min(last2 + fp.PAGE_OFFSET[0], max(bk2.pages)))
+            blocks2 = fp.read_blocks(bk2, max(1, pg + fp.PAGE_OFFSET[0] - 1), min(last2 + fp.PAGE_OFFSET[0], max(bk2.pages)),
+                                     class_option_names if pub == book else None)
             if VARIANTS_ON and pub in TABLE_ENDS:
                 blocks2 = core_rulebook_class_tables(blocks2, pub)
             anchored2 = anchor_section(blocks2, e.title, {fp.squash(fp.ABILITY_TAG.sub("", n_)) for n_ in expected}, group_kind(e))
@@ -2037,7 +2129,7 @@ def run_compare(args) -> int:
     for e in entries:
         if shape_of(e.body)[0] == "none":
             continue
-        for r in compare_one(e, book, bk, other):
+        for r in compare_one(e, book, bk, other, class_option_names):
             if r.get("print"):
                 r["print"] = proposal_print(book, r["print"])
                 props.setdefault(e.id, {"id": e.id, "feature": []})["feature"].append(
@@ -2860,7 +2952,9 @@ def run_check(args) -> int:
                 singles = [r for r in mine if r["shape"] == "single"]
                 if singles:
                     proposal = props.get((eid, singles[0]["anchor"]))
-                    if proposal is not None and not single_body_matches_proposal(eid, proposal, e.body):
+                    if not proposal or not proposal.strip():
+                        errors.append(f"{eid}: written single-power entry has no print proposal")
+                    elif not single_body_matches_proposal(eid, proposal, e.body):
                         errors.append(f"{eid}: written single-power body differs from its complete print proposal")
                     expected_tag = singles[0]["ability_tag"]
                     actual_tag = (e.data.get("fields") or {}).get("ability_type", "")
@@ -2908,6 +3002,35 @@ def self_test() -> int:
     eq(norm(r"A literal \_ mark"), r"A literal \_ mark",
        "proposal comparison leaves unrelated escaped marks unchanged")
     eq(inverted("Beast Totem"), "Beast Totem", "a name without a variant stays")
+    _arg_group_page = [
+        (452, 108, 59, "New Evolutions", 116),
+        (474, 108, 41, "The following evolutions are available to all summoners.", 321),
+        (509, 108, 61, "2-Point Evolutions", 110),
+    ]
+    _arg_group_bk = fp.Book({}, {112: _arg_group_page}, {112: 111}, set())
+    eq(advanced_race_guide_evolution_group(_arg_group_bk),
+       ("## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions", 111),
+       "Advanced Race Guide p. 111 reads its ordered left-column evolution group")
+    try:
+        advanced_race_guide_evolution_group(fp.Book({}, {112: _arg_group_page + [_arg_group_page[0]]}, {112: 111}, set()))
+        _arg_duplicate = False
+    except ValueError:
+        _arg_duplicate = True
+    eq(_arg_duplicate, True, "Advanced Race Guide p. 111 rejects duplicate group boundaries")
+    _arg_intro_bk = fp.Book({}, {117: [(148, 122, 40, "The following discoveries can be taken by", 300),
+                                       (166, 122, 40, "alchemists. Discoveries marked with a single", 300),
+                                       (184, 122, 40, "asterisk (*) do not stack.", 300),
+                                       (202, 135, 56, "<i>First Bomb (Su)</i>: The alchemist", 300)]}, {117: 116}, set())
+    eq(advanced_race_guide_discovery_intro(_arg_intro_bk, 116),
+       ("The following discoveries can be taken by alchemists. Discoveries marked with a single asterisk (*) do not stack.", 116),
+       "Advanced Race Guide discovery intro reads contiguous print lines and stops at the styled option")
+    _arg_intro_bk.pages[117][-1] = (220, 496, 56, "<i>First Bomb (Su)</i>: The alchemist", 300)
+    try:
+        advanced_race_guide_discovery_intro(_arg_intro_bk, 116)
+        _arg_boundary_rejected = False
+    except ValueError:
+        _arg_boundary_rejected = True
+    eq(_arg_boundary_rejected, True, "Advanced Race Guide discovery intro rejects a changed source boundary")
     eq(counts_for_duplicate_check({"book": "ultimate-intrigue", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Ultimate Intrigue's unanchored held multi-power section cannot claim a single head")
     eq(counts_for_duplicate_check({"shape": "multi", "status": "hold", "note": "a printed window is anchored"}), True, "an anchored multi-power hold still claims its print text")
     eq(counts_for_duplicate_check({"book": "ultimate-magic", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other books keep their prior duplicate-window behavior")
@@ -3746,6 +3869,8 @@ def self_test() -> int:
             "\t".join(HEADER) + "\n" + "\t".join(["ref/evolution/rend", "Rend", "rend", "single", "", "advanced-players-guide", "61", "", "", "", "", "agree", "", "written", "", "h1", "s1", ""]) + "\n",
             encoding="utf-8",
         )
+        eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 1,
+           "a written single power requires a matching print proposal")
         (root / "scripts" / DIR / "540-advanced-players-guide.proposals.toml").write_text(
             f'[[entry]]\nid = "ref/evolution/rend"\nanchor = "rend"\nprint = """{linked_prop}"""\n',
             encoding="utf-8",

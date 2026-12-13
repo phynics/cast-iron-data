@@ -13,12 +13,9 @@ page = "92"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Deadly Scratch (Ex)**
-
-**Ability:** A catfolk rogue with this talent can apply poison to her claws without accidentally
-poisoning herself.
-
-**Prereq:** [Catfolk](ref/race/catfolk), _cat's claws_ racial trait,
-[poison use](ref/ability/poison-use) class feature
+A [catfolk](ref/race/catfolk) rogue with this talent can apply poison to her claws without
+accidentally poisoning herself. A [catfolk](ref/race/catfolk) rogue must have the cat's claws racial
+trait and the [poison use](ref/ability/poison-use) class feature before taking this talent.

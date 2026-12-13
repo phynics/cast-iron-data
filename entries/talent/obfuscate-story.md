@@ -13,14 +13,13 @@ page = "193"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Obfuscate Story (Ex)**
-
-**Ability:** While another individual attempts to give an account of an event, the rogue makes an
-opposed [Diplomacy](ref/skill/diplomacy) check to deftly interject comments or statements over the
-course of the storytelling that cause the individual to muddle his ability to recall accurate or
-specific details. If the rogue succeeds, her target remains unaware that the rogue's interjections
-caused the confusion. However, if she fails, the target is allowed a
-[Sense Motive](ref/skill/sense-motive) check (DC equal to the rogue's failed Diplomacy check) to
-figure out that she made deliberate attempts to confuse the story.
+While another individual attempts to give an account of an event, the rogue makes an opposed
+[Diplomacy](ref/skill/diplomacy) check to deftly interject comments or statements over the course of
+the storytelling that cause the individual to muddle his ability to recall accurate or specific
+details. If the rogue succeeds, her target remains unaware that the rogue's interjections caused the
+confusion. However, if she fails, the target is allowed a [Sense Motive](ref/skill/sense-motive)
+check (DC equal to the rogue's failed Diplomacy check) to figure out that she made deliberate
+attempts to confuse the story.
