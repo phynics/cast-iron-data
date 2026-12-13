@@ -13,11 +13,9 @@ page = "32"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Maneuvering Dodge (Ex)**
-
-**Passive:** Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the
-rogue gains a +2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round.
-
-**At 8th level,** this bonus increases to +4.
+Whenever a foe of the rogue's size or larger misses the rogue with a melee attack, the rogue gains a
++2 bonus on any Acrobatics, Climb, Fly, and Swim checks she attempts for 1 round. At 8th level, this
+bonus increases to +4.
