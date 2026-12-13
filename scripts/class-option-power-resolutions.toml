@@ -3044,21 +3044,6 @@ whatever design she chooses when activating this ability.
 At any time while this effect is active, she can expend 1 additional point from her arcane reservoir as an **immediate action** to also gain the benefits of [shield of faith](ref/spell/shield-of-faith) with a caster level equal to her arcanist level.
 '''
 
-[[resolution]]
-id = "ref/exploit/first-world-illusion-catcher"
-name = "First-World Illusion Catcher (Su)"
-occurrence = 1
-span_sha256 = "820fb4b215cff4a69dd3f6cb0b8d9b7fc9062db3dbdc1302b2aaa7424d8686a3"
-print = "Advanced Class Origins p. 7"
-replacement = '''
-**First-World Illusion Catcher (Su)**
-
-**Passive:** The arcanist gains a +2 bonus on saving throws against illusions.
-
-If the arcanist successfully disbelieves an illusion, she can expend 1 point from her arcane reservoir to try to negate or steal control of the illusion. The arcanist attempts a caster level check as if she were dispelling the effect with [dispel magic](ref/spell/dispel-magic). If she succeeds, she can either end the effect or alter it as if she were the spell's caster. If the spell's duration is concentration, the arcanist must concentrate on the new effect or it ends.
-
-**Prereq:** [First-world face thief](ref/exploit/first-world-face-thief)
-'''
 
 [[resolution]]
 id = "ref/exploit/greater-metamagic-knowledge"

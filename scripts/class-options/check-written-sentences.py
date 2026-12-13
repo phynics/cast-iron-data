@@ -179,6 +179,46 @@ def hash_bound_print(row: dict[str, str], proposals: dict[tuple[str, str], str])
     return text
 
 
+def eldritch_aid_print(source) -> str:
+    """Extract only Eldritch Aid's opening and arcanist-selection sentence from its printed feat."""
+    fp = CLASS_OPTIONS.fp
+    printed_pages = [pdf_page for pdf_page in source.pages
+                     if source.printed.get(pdf_page, pdf_page - fp.PAGE_OFFSET[0]) == 26]
+    if len(printed_pages) != 1:
+        raise ValueError(f"Advanced Class Origins p. 26: expected one mapped PDF page, found {len(printed_pages)}")
+    blocks = fp.read_blocks(source, printed_pages[0], printed_pages[0])
+    headings = [i for i, block in enumerate(blocks)
+                if block.kind == "title" and block.page == 26
+                and fp.namekey(block.plain()) == fp.namekey("Eldritch Aid")]
+    if len(headings) != 1:
+        raise ValueError(f"Advanced Class Origins p. 26: expected one Eldritch Aid heading, found {len(headings)}")
+    following = []
+    for block in blocks[headings[0] + 1:]:
+        if block.kind == "title":
+            break
+        if block.kind == "para":
+            following.append(block)
+    openings = [block for block in following if block.runs and not block.runs[0][1]
+                and not re.match(r"^\s*(?:Prerequisites?|Benefit|Special)\s*:", block.plain(), re.I)]
+    specials = [block for block in following
+                if re.match(r"^\s*Special\s*:", block.plain(), re.I)
+                and block.runs and block.runs[0][1]]
+    if len(openings) != 1:
+        raise ValueError(f"Advanced Class Origins p. 26 Eldritch Aid: expected one opening paragraph, found {len(openings)}")
+    if len(specials) != 1:
+        raise ValueError(f"Advanced Class Origins p. 26 Eldritch Aid: expected one Special paragraph, found {len(specials)}")
+    opening = openings[0].plain().strip()
+    special = re.sub(r"^\s*Special\s*:\s*", "", specials[0].plain(), count=1, flags=re.I)
+    selections = [sentence for sentence in sentences(special)
+                  if re.search(r"\barcanist can select this feat as an exploit\b", sentence, re.I)]
+    if not opening or len(sentences(opening)) != 1:
+        raise ValueError("Advanced Class Origins p. 26 Eldritch Aid: opening must be one sentence")
+    if len(selections) != 1 or len(re.findall(r"\bthis feat\b", selections[0], re.I)) != 1:
+        raise ValueError("Advanced Class Origins p. 26 Eldritch Aid: expected one arcanist selection sentence with one 'this feat'")
+    linked = re.sub(r"\bthis feat\b", "[Eldritch Aid](ref/feat/eldritch-aid)", selections[0], count=1, flags=re.I)
+    return opening + " " + linked
+
+
 def source_page(front: str, book: str) -> str:
     match = re.search(rf'publication = "{re.escape(book)}"[^\n]*\npage = "([^"]+)"', front)
     return match.group(1) if match else ""
@@ -245,6 +285,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
+        if (book, entry.id) == ("advanced-class-origins", "ref/exploit/eldritch-aid"):
+            texts[(entry.id, row["anchor"])] = (eldritch_aid_print(source), entry.title)
+            continue
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
@@ -544,6 +587,52 @@ def self_test() -> int:
         return 1
     if not eq(squashed("def lection, 3rd\u2014 f ly") , squashed("deflection 3rd\u2014fly"), "the squashed text ignores blanks and marks"):
         return 1
+    CLASS_OPTIONS.fp.configure_book("advanced-class-origins")
+    class PrintBlock:
+        def __init__(self, kind, value, bold=False):
+            self.kind, self.page, self.runs = kind, 26, [(value, bold, False)]
+
+        def plain(self):
+            return self.runs[0][0]
+
+    class PrintSource:
+        pages = [28]
+        printed = {28: 26}
+
+        def __init__(self, blocks):
+            self.blocks = blocks
+
+    blocks = [PrintBlock("title", "Eldritch Aid"),
+              PrintBlock("para", "You have been trained to expend your own spell energy."),
+              PrintBlock("para", "Prerequisite: Caster level 1st.", True),
+              PrintBlock("para", "Special: An arcanist can select this feat as an exploit. A wizard can select this feat as a bonus feat.", True),
+              PrintBlock("title", "Expanded Spell Kenning")]
+    original_read_blocks = CLASS_OPTIONS.fp.read_blocks
+    CLASS_OPTIONS.fp.read_blocks = lambda source, _first, _last: source.blocks
+    try:
+        fixture = PrintSource(blocks)
+        if not eq(eldritch_aid_print(fixture),
+                  "You have been trained to expend your own spell energy. an arcanist can select [Eldritch Aid](ref/feat/eldritch-aid) as an exploit.",
+                  "Eldritch Aid extraction keeps only the opening and arcanist selection sentence"):
+            return 1
+        try:
+            fixture.blocks = [PrintBlock("title", "Other Feat")]
+            eldritch_aid_print(fixture)
+            if not eq("accepted", "rejected", "Eldritch Aid extraction rejects an absent heading"):
+                return 1
+            return 1
+        except ValueError:
+            checks += 1
+        fixture.blocks = [PrintBlock("title", "Eldritch Aid"), PrintBlock("title", "Eldritch Aid")]
+        try:
+            eldritch_aid_print(fixture)
+            if not eq("accepted", "rejected", "Eldritch Aid extraction rejects ambiguous headings"):
+                return 1
+            return 1
+        except ValueError:
+            checks += 1
+    finally:
+        CLASS_OPTIONS.fp.read_blocks = original_read_blocks
     print(f"self-test: {checks} checks passed")
     return 0
 
@@ -565,6 +654,7 @@ def main() -> int:
         return multi_audit(args)
 
     rows = list(csv.DictReader((args.corpus / "scripts/class-options" / f"540-{args.book}.tsv").open(encoding="utf-8"), delimiter="\t"))
+    CLASS_OPTIONS.fp.configure_book(args.book)
     entries = {}
     pages = {}
     fronts = {}
