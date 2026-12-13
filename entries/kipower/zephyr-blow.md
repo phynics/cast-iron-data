@@ -13,10 +13,9 @@ page = "31"
 [fields]
 kind = "class_option"
 group = "ki-power"
+ability_type = "Su"
 +++
 
-**Zephyr Blow (Su)**
-
-**Standard:** By spending 1 ki point, a monk with this power can disrupt the wind and create a sharp
-blast of air, as if using the spell [gust of wind](ref/spell/gust-of-wind). The monk's caster level
-for this effect is equal to his monk level.
+By spending 1 ki point as a standard action, a monk with this power can disrupt the wind and create
+a sharp blast of air, as if using the spell _[gust of wind](ref/spell/gust-of-wind)_. The monk's
+caster level for this effect is equal to his monk level.

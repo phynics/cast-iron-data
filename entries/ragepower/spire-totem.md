@@ -13,12 +13,10 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Spire Totem (Su)**
-
-**Passive:** While _raging,_ the barbarian takes no penalties for using a weapon to deal nonlethal
-damage. When dealing nonlethal damage, the barbarian adds a bonus equal to half her barbarian level
-on her damage rolls.
-
-**Prereq:** 6th-level barbarian, [lesser spire totem](ref/ragepower/lesser-spire-totem)
+While raging, the barbarian takes no penalties for using a weapon to deal nonlethal damage. When
+dealing nonlethal damage, the barbarian adds a bonus equal to half her barbarian level on her damage
+rolls. A barbarian must have the [lesser spire totem](ref/ragepower/lesser-spire-totem) rage power
+and be at least 6th level to select this rage power.

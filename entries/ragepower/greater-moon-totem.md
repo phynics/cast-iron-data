@@ -13,11 +13,9 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Greater Moon Totem (Su)**
-
-**Passive:** While _raging,_ the barbarian ignores the miss chance for
-[concealment](ref/rule/concealment) and treats total concealment as concealment.
-
-**Prereq:** [Moon totem](ref/ragepower/moon-totem), 10th-level barbarian
+While raging, the barbarian ignores the miss chance for [concealment](ref/rule/concealment) and
+treats total concealment as concealment. She must have the [moon totem](ref/ragepower/moon-totem)
+rage power and be at least 10th level to select this rage power.

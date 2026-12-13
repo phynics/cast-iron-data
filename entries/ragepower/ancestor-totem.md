@@ -13,13 +13,11 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Ancestor Totem (Su)**
-
-**Passive:** The barbarian's insight bonus to her chosen skill increases to +4. The barbarian can
-now select any skill to receive this bonus, even a Charisma-, Dexterity-, or Intelligence-based
-skill or a skill that requires patience or concentration; if she selects such a skill, she can use
-it even while _raging._
-
-**Prereq:** [Lesser ancestor totem](ref/ragepower/lesser-ancestor-totem), 6th-level barbarian
+The barbarian's insight bonus to her chosen skill increases to +4. The barbarian can now select any
+skill to receive this bonus, even a Charisma-, Dexterity-, or Intelligence-based skill or a skill
+that requires patience or concentration; if she selects such a skill, she can use it even while
+raging. A barbarian must have the [lesser ancestor totem](ref/ragepower/lesser-ancestor-totem) rage
+power and be at least 6th level to select this rage power.
