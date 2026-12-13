@@ -13,23 +13,17 @@ page = "6"
 [fields]
 kind = "class_option"
 group = "ninja-trick"
+ability_type = "Su"
 +++
 
-**Fractured Mirror (Su)**
-
-**Flavor:** By sending phantom selves across the battlefield, one may fight as many.
-
-**Ability:** When a ninja with this trick uses the _shadow clone_ ninja trick, she gains an
-additional clone for every 3 ninja levels she has, to a maximum of eight clones.
-
-In addition, while she has _shadow clones_ deployed, the ninja can cause any number of her clones to
-split from herself as part of a **move action**. The _shadow clones_ move up to the ninja's speed at
-her will each time she uses a move action to move. _Shadow clones_ separated in this way are not
-considered part of the _shadow clone_ trick until they return to the ninja's square, though they can
-still be destroyed while separated.
-
-**Prereq:** [Shadow clone](ref/ninjatrick/shadow-clone)
-
-**Special:** _Shadow clones_ separated from the ninja have an AC equal to the ninja's AC - 5 and
-cannot take any actions, though they can provide [flanking](ref/rule/flanking). _Shadow clones_ do
-not occupy any space and a creature can freely enter a _shadow clone's_ square.
+By sending phantom selves across the battlefield, one may fight as many. When a ninja with this
+trick uses the [shadow clone](ref/ninjatrick/shadow-clone) ninja trick, she gains an additional
+clone for every 3 ninja levels she has, to a maximum of eight clones. In addition, while she has
+shadow clones deployed, the ninja can cause any number of her clones to split from herself as part
+of a move action. The shadow clones move up to the ninja's speed at her will each time she uses a
+move action to move. Shadow clones separated in this way are not considered part of the shadow clone
+trick until they return to the ninja's square, though they can still be destroyed while separated.
+Shadow clones separated from the ninja have an AC equal to the ninja's AC - 5 and cannot take any
+actions, though they can provide [flanking](ref/rule/flanking). Shadow clones do not occupy any
+space and a creature can freely enter a shadow clone's square. The ninja must have the
+[shadow clone](ref/ninjatrick/shadow-clone) ninja trick to select this trick.

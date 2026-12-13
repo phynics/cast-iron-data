@@ -100,6 +100,7 @@ def printed_region_text(book: str, entry_id: str, extracted: str) -> str:
 LINKED_CITATION_DROPS = {
     ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): "; _Pathfinder RPG Bestiary 3_ 92–103",
     ("magic-tactics-toolbox", "ref/talent/superior-sniper"): " (_Dirty Tactics Toolbox_ 10)",
+    ("chronicle-of-legends", "ref/ninjatrick/spiritual-companion"): " (Pathfinder Player Companion: Legacy of Dragons 26)",
 }
 
 
@@ -259,6 +260,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
         vocab = source.vocab | {w.lower() for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", entry.body)}
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
+        if book == "chronicle-of-legends":
+            text = options.chronicle_group_boundary(entry.id, text)
         text = printed_region_text(book, entry.id, text)
         if book == "advanced-race-guide":
             for intro_page, (_column, discovery_entries) in options.ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.items():

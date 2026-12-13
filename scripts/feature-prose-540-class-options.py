@@ -1601,6 +1601,17 @@ def source_pages(pg: str) -> list[int]:
     return out
 
 
+def chronicle_group_boundary(entry_id: str, text: str) -> str:
+    """End the affected Chronicle p. 6–7 spans at their next printed group heading."""
+    boundaries = {
+        "ref/ninjatrick/spiritual-companion": "Slayer Advanced Talents The following advanced talents are available for slayers.",
+        "ref/slayertalent/swallow-reversal": "Vigilante Social Talents The following social talents are available for vigilantes.",
+        "ref/soctalent/morphic-mask": "Vigilante Talents The following talents are available for vigilantes.",
+    }
+    boundary = boundaries.get(entry_id)
+    return text.split(boundary, 1)[0].strip() if boundary else text
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
@@ -1753,6 +1764,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if page_found:
             common["page"] = str(page)
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
+        if book == "chronicle-of-legends":
+            printed = chronicle_group_boundary(e.id, printed)
+            if e.id == "ref/ninjatrick/spiritual-companion":
+                printed = printed.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
         uw_key_mark = False
         if book == "ultimate-wilderness":
             printed, split_tag = strip_ultimate_wilderness_head_fragment(e.id, printed)
@@ -1816,6 +1831,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
         raw_region = raw_text.get(fp.namekey(fp.head_text(r["head"])), "") if (not unanchored and r.get("head")) else ""
+        if book == "chronicle-of-legends":
+            raw_region = chronicle_group_boundary(e.id, raw_region)
+            if e.id == "ref/ninjatrick/spiritual-companion":
+                raw_region = raw_region.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             raw_region = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
         lost_s = print_lost(raw_region, printed)
@@ -2082,6 +2101,10 @@ def run_audit(args) -> int:
             continue
         for pf in mine:
             printed = " ".join("".join(x[0] for x in para) for para in pf.paras)
+            if book == "chronicle-of-legends":
+                printed = chronicle_group_boundary(e.id, printed)
+                if e.id == "ref/ninjatrick/spiritual-companion":
+                    printed = printed.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
             printed = sentence_audit.printed_region_text(book, e.id, printed)
             if book == "core-rulebook":
                 printed = clean_core_rulebook_print(e.id, printed)
@@ -2266,8 +2289,13 @@ def counts_for_duplicate_check(row: dict) -> bool:
     section and a power that a variant section holds are no claim: two domains print one subdomain, and the deity line of two domains can be equal."""
     if VARIANTS_ON and (row.get("shape") in {"section", "variant"} or (row.get("shape") == "multi" and str(row.get("note", "")).startswith("printed in "))):
         return False
-    return not (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"} and row.get("status") == "hold"
-                and "window is not anchored" in row.get("note", ""))
+    ultimate_intrigue_unanchored = (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"}
+                                    and row.get("status") == "hold" and "window is not anchored" in row.get("note", ""))
+    chronicle_unanchored = (row.get("book") == "chronicle-of-legends" and row.get("shape") == "section"
+                            and row.get("status") == "hold" and row.get("entry") in {
+                                "ref/vigtalent/morphic-weaponry", "ref/vigtalent/volatile-arrows"
+                            } and "window is not anchored" in row.get("note", ""))
+    return not (ultimate_intrigue_unanchored or chronicle_unanchored)
 
 
 def write_atomic(path: Path, text: str) -> None:
@@ -3072,6 +3100,17 @@ def self_test() -> int:
         else:
             bad.append(f"{what}: {a!r} != {b!r}")
 
+    for entry_id, heading, adjacent in (
+        ("ref/ninjatrick/spiritual-companion", "Slayer Advanced Talents The following advanced talents are available for slayers.", "Armored Marauder"),
+        ("ref/slayertalent/swallow-reversal", "Vigilante Social Talents The following social talents are available for vigilantes.", "Always Prepared"),
+        ("ref/soctalent/morphic-mask", "Vigilante Talents The following talents are available for vigilantes.", "Leap and Bound"),
+    ):
+        span = f"Printed rule text. {heading} {adjacent} remains available to its own entry."
+        clipped = chronicle_group_boundary(entry_id, span)
+        eq(clipped, "Printed rule text.", f"{entry_id} ends before the next group and retains adjacent prose for its own entry")
+        eq(chronicle_group_boundary("ref/vigtalent/adjacent-entry", span), span,
+           f"a neighboring entry keeps its complete Chronicle prose after {entry_id}")
+
     graceful_blocks = [
         fp.Para("title", [("Graceful Athlete", False, False)], 6, 1),
         fp.Para("para", [("Benefit: unrelated feat text", True, False)], 6, 1),
@@ -3129,6 +3168,11 @@ def self_test() -> int:
         _arg_boundary_rejected = True
     eq(_arg_boundary_rejected, True, "Advanced Race Guide discovery intro rejects a changed source boundary")
     eq(counts_for_duplicate_check({"book": "ultimate-intrigue", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Ultimate Intrigue's unanchored held multi-power section cannot claim a single head")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/morphic-weaponry", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Chronicle of Legends Morphic Weaponry unanchored held section cannot claim a single head")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/volatile-arrows", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Chronicle of Legends Volatile Arrows unanchored held section cannot claim a single head")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/morphic-weaponry", "shape": "section", "status": "print", "note": "window is not anchored"}), True, "a settled Chronicle section still claims its print text")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/other", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other Chronicle sections keep their prior duplicate-window behavior")
+    eq(counts_for_duplicate_check({"book": "chronicle-of-legends", "entry": "ref/vigtalent/morphic-weaponry", "shape": "single", "status": "hold", "note": "window is not anchored"}), True, "a Chronicle single-power hold still participates in duplicate checks")
     eq(counts_for_duplicate_check({"shape": "multi", "status": "hold", "note": "a printed window is anchored"}), True, "an anchored multi-power hold still claims its print text")
     eq(counts_for_duplicate_check({"book": "ultimate-magic", "shape": "section", "status": "hold", "note": "window is not anchored"}), True, "other books keep their prior duplicate-window behavior")
     eq(counts_for_duplicate_check({"shape": "single", "status": "hold", "note": "window is not anchored"}), True, "a single-power hold still participates in duplicate checks")
