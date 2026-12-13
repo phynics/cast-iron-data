@@ -13,10 +13,9 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "phrenic-amplification"
+ability_type = "Su"
 +++
 
-**Transfer Fear (Su)**
-
-**Ability:** When the psychic successfully affects a target with a fear effect, she can spend 1
-point from her phrenic pool to remove a fear effect from herself or one ally with whom she is in
-telepathic contact.
+When the psychic successfully affects a target with a fear effect, she can spend 1 point from her
+phrenic pool to remove a fear effect from herself or one ally with whom she is in telepathic
+contact.

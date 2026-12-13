@@ -83,6 +83,7 @@ fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapo
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
 fp.IMPORT_HEAD_FIXES[("ref/invtalent/iconclastic-strike", "Iconclastic Strike (Ex)")] = "Iconoclastic Strike (Ex)"  # Inner Sea Intrigue p. 31; preserve the public id while matching print's corrected title
 fp.IMPORT_HEAD_FIXES[("ref/soctalent/seemless-shapechanger", "Seemless Shapechanger (Ex)")] = "Seamless Shapechanger (Ex)"  # Blood of the Beast p. 15; preserve the public id and historical anchor
+fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/dragons-breath", "Dragon's Breath (Su)")] = "Dragon's Breath Focus (Su)"  # Occult Origins p. 16; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/trick/life-revier", "Life Revier")] = "Life Review"  # Blood of the Beast p. 19; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/stylestrike/dirty-strikes", "Dirty Strikes")] = "Dirty Strike"  # Blood of the Beast p. 31; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/kipower/improvised-weapon-proficiency", "Improvised Weapon Proficiency (Ex, Su)")] = "Improvised Weapon Affinity (Ex, Su)"  # Blood of the Beast p. 31; retain both ability types and the historical identifier
@@ -1811,7 +1812,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
         anchor = pr[1] if pr else r["anchor"]
-        if book == "blood-of-the-beast" and (e.id, name) in fp.IMPORT_HEAD_FIXES:
+        if book in {"blood-of-the-beast", "occult-origins"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
             anchor = fp.anchor_of(name)
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
@@ -2241,8 +2242,13 @@ def run_compare(args) -> int:
     ledger_before = read_tsv(tsv_file(corpus, book))
     ledger_props = read_props(proposals_file(corpus, book))
     entries_by_id = {entry.id: entry for entry in everything}
-    for r in ledger_before:                         # the written entries count too: a paragraph that one of them has is claimed
-        if counts_for_duplicate_check(r) and r["status"] == LEDGER and r["entry"] not in {x["entry"] for x in rows} and ledger_props.get((r["entry"], r["anchor"])):
+    compared = {r["entry"] for r in rows}
+    selected = {e.id for e in entries}
+    # Preserve pending reviews only for families outside this comparison.
+    kept = [r for r in ledger_before if r["entry"] not in compared and
+            (r["status"] == LEDGER or (families and r["entry"] in entries_by_id and r["entry"] not in selected))]
+    for r in kept:
+        if counts_for_duplicate_check(r) and ledger_props.get((r["entry"], r["anchor"])):
             twice.setdefault(printed_claim_key(r), set()).add(r["entry"])
     for r in rows:                                  # one printed paragraph claimed by two entries holds both: an owner decides whose it is
         if r.get("print") and counts_for_duplicate_check(r):
@@ -2253,21 +2259,18 @@ def run_compare(args) -> int:
                 continue
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
-    old = read_tsv(tsv_file(corpus, book))
-    old_props = read_props(proposals_file(corpus, book))
-    compared = {r["entry"] for r in rows}
-    kept = [r for r in old if r["status"] == LEDGER and r["entry"] not in compared]       # the ledger of the entries written already
     for r in kept:
-        original = old_props.get((r["entry"], r["anchor"]))
+        original = ledger_props.get((r["entry"], r["anchor"]))
         if original is None:
             continue
-        printed = refresh_written_proposal(corpus, book, r, original, bk, entries_by_id)
+        printed = (refresh_written_proposal(corpus, book, r, original, bk, entries_by_id)
+                   if r["status"] == LEDGER else original)
         props.setdefault(r["entry"], {"id": r["entry"], "feature": []})["feature"].append(
             {"anchor": r["anchor"], "print": printed})
     write_tsv(tsv_file(corpus, book), sorted(kept + rows, key=lambda r: r["entry"]))
     write_props(proposals_file(corpus, book), dict(sorted(props.items())))
     print(report(rows, cen))
-    print(f"ledger: {len({r['entry'] for r in kept})} entries written before and kept")
+    print(f"ledger: {len({r['entry'] for r in kept})} previously recorded entries retained")
     return 0
 
 

@@ -13,11 +13,10 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "phrenic-amplification"
+ability_type = "Su"
 +++
 
-**Phrenic Strike (Su)**
-
-**Ability:** As long as the psychic has at least 1 point in her phrenic pool, she can attempt an
-unarmed strike in place of a touch attack as part of casting a spell with a range of touch. This
-unarmed attack still provokes attacks of opportunity as normal unless the psychic can otherwise make
-unarmed attacks without provoking attacks of opportunity.
+As long as the psychic has at least 1 point in her phrenic pool, she can attempt an unarmed strike
+in place of a touch attack as part of casting a spell with a range of touch. This unarmed attack
+still provokes attacks of opportunity as normal unless the psychic can otherwise make unarmed
+attacks without provoking attacks of opportunity.
