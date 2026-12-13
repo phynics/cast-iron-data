@@ -13,11 +13,10 @@ page = "18"
 [fields]
 kind = "class_option"
 group = "ninja-trick"
+ability_type = "Ex"
 +++
 
-**Redirect Force (Ex)**
-
-**Ability:** If the ninja has a feat that allows her to attempt a combat maneuver without provoking
-attacks of opportunity, she can choose to provoke them anyway when she performs that maneuver. If
-she does so and takes damage from the attack of opportunity, the ninja adds the damage as a bonus on
-her attack roll instead of as a penalty.
+If the ninja has a feat that allows her to attempt a combat maneuver without provoking attacks of
+opportunity, she can choose to provoke them anyway when she performs that maneuver. If she does so
+and takes damage from the attack of opportunity, the ninja adds the damage as a bonus on her attack
+roll instead of as a penalty.

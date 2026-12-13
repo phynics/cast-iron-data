@@ -1,0 +1,436 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcanedisc/balanced-summoning"
+anchor = "balanced-summoning"
+print = "You maintain balance by calling on opposing forces when summoning. Whenever you cast a [summon monster](ref/spell/summon-monster) spell, you can summon two creatures from a single list 1 or more levels lower than the level of the spell. The two creatures must have alignments that are opposite along at least one axis (chaotic and lawful or evil and good). For example, if you cast [summon monster III](ref/spell/summon-monster-3), you could summon a [celestial](ref/template/celestial) wolf and a [fiendish](ref/template/fiendish) hyena from the 2nd-level list."
+
+[[entry]]
+id = "ref/arcanedisc/beyond-morality"
+anchor = "beyond-morality"
+print = "As long as you are neutral, you may choose to be treated as the most favorable alignment when affected by spells whose effects vary based on alignment (such as [holy word](ref/spell/holy-word)). If you are neutral in relation to evil and good, you may choose to be treated as good or evil. If you are neutral in relation to chaos and law, you may choose to be treated as lawful or chaotic. You may only choose to be treated as one alignment type along a single axis at a time (for instance, if you were within the area of both a ma9ic circle a9ainst evil spell and an unholy bli9ht spell, you would have to choose to be either evil, good, or neutral for the purpose of determining the spells' effects). You must be at least an 9th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/arcanedisc/creative-destruction"
+anchor = "creative-destruction"
+print = "You have learned how to use destructive energy to empower yourself. When you cast an evocation spell that deals damage, you gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the total number of dice used to determine the damage caused by the spell. Temporary hit points gained from this discovery do not stack and disappear after 1 hour."
+
+[[entry]]
+id = "ref/arcanedisc/defensive-feedback"
+anchor = "defensive-feedback"
+print = "Rather than dissipate damaging energy, you can redirect some ofit back to its source. When an abjuration spell you cast prevents damage (with [damage reduction](ref/rule/damage-reduction) or energy resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage for every 10 points of damage prevented."
+
+[[entry]]
+id = "ref/arcanedisc/idealize"
+anchor = "idealize"
+print = "In your quest for self-perfection, you have discovered a way to further enhance yourself and others. When a transmutation spell you cast grants an enhancement bonus to an ability score, that bonus increases by 2. At 20th level, the bonus increases by 4. You must be at least a 10th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/discovery/collective-memory"
+anchor = "collective-memory"
+print = "While under the effects of a [cognatogen](ref/discovery/cognatogen) (Pathfinder RPG Ultimate Ma,gic is), the alchemist adds halfhis class level on all Knowledge skill checks and may attempt all Knowledge skill checks untrained. This bonus does not stack with the second Intelligence bonus granted by the [mindchemist](ref/arc-alchemist/mindchemist) archetype's perfect recall class feature. An alchemist must have the [cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/intuitive-understanding"
+anchor = "intuitive-understanding"
+print = "If the alchemist drinks an extract of the [divination](ref/spell/divination) school while under the effects of a [cognatogen](ref/discovery/cognatogen) (Ultimate Ma,gic is), his effective caster level temporarily increases by 2. In addition, while under the effects of a cognatogen, the alchemist may use au,gury once as a [spell-like ability](ref/umr/spell-like-abilities) (caster level equal to his alchemist level). At 10th level, he can use divination instead. An alchemist must be at least 4th level and must have the [cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/ninjatrick/blood-debt"
+anchor = "blood-debt"
+print = "A ninja with this ability gains [In Harm's Way](ref/feat/in-harms-way) as a bonus feat, even if she doesn't meet the prerequisites. When the ninja intercepts an attack using this feat, she can spend 1 ki point to impose a blood debt on the aided ally. The ninja's ki pool is reduced by 1 until she ends this effect, which she may do as an immediate action. If the ninja ends the blood debt in response to a successful attack against her by a creature the indebted ally threatens, the ally (who must be willing) takes full damage from that attack and any associated effects instead of the ninja."
+
+[[entry]]
+id = "ref/ninjatrick/kamikaze"
+anchor = "kamikaze"
+print = "A ninja with this ability strikes without concern for her own well-being. The ninja can spend 1 point from her ki pool to give her unarmed strikes and any weapons she wields the [vicious](ref/magic-enh/vicious) weapon special ability for 1 round per level. The ninja can spend 1 ki point to dismiss this effect."
+
+[[entry]]
+id = "ref/ninjatrick/kawarimi"
+anchor = "kawarimi"
+print = "Once per day when a successful attack is made against a ninja with this ability, as an immediate action she can spend 1 ki point to attempt a [Stealth](ref/skill/stealth) check opposed by the attacker's [Perception](ref/skill/perception) check. The ninja can attempt this check while being observed as long as she has [cover](ref/rule/cover) or [concealment](ref/rule/concealment) (or an ability that allows her to attempt Stealth checks without cover or concealment). If she's successful, the opponent's attack hits an inanimate object that the attacker mistook for the ninja, and the ninja may move into an adjacent square and is hidden from the attacker."
+
+[[entry]]
+id = "ref/ninjatrick/redirect-force"
+anchor = "redirect-force"
+print = "If the ninja has a feat that allows her to attempt a combat maneuver without provoking attacks of opportunity, she can choose to provoke them anyway when she performs that maneuver. If she does so and takes damage from the attack of opportunity, the ninja adds the damage as a bonus on her attack roll instead of as a penalty."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "opening"
+print = "Members of this cavalier order serve the cause of legal integrity. Many order of the scales cavaliers track and apprehend fleeing lawbreakers so that these vagrants may answer for their crimes and make good on their debts. They often serve as judges or stakeholders, and work to ensure that wherever a bargain is made-whether it is monetary, a life debt, or an oath to be upheld-both ends make good on their promises."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "edicts"
+print = "The cavalier must fulfill all binding agreements he makes with others. If a bargain becomes impossible to fulfill, he must satisfactorily compensate all aggrieved or adversely affected parties involved in the bargain. When serving as a judge or arbiter, the cavalier must make fair, impartial judgments, and if unable to do so, must recuse himself at the earliest possibility. If authorized to enforce an agreement, the cavalier must wholeheartedly strive to accomplish this, remaining unswayed by threats, bribery, and other deterrents."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "challenge"
+print = "Whenever an order of the scales cavalier issues a challenge, he receives a +1 morale bonus on combat maneuvers and attacks of opportunity made against the target of his challenge. This bonus increases by 1 for every 4 levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "skills"
+print = "An order of the scales cavalier adds [Knowledge (local)](ref/skill/knowledge-local) (Int) and [Linguistics](ref/skill/linguistics) (Int) to his list of class skills. He gains a bonus equal to [half](ref/misc/fractions-and-rounding) his level (minimum +1) on [Sense Motive](ref/skill/sense-motive) checks to determine whether someone bluffing and to determine whether a creature's behavior is being influenced by an enchantment."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the scales gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "mobile-wall"
+print = "At 2nd level, the cavalier receives [Step Up](ref/feat/step-up) as a bonus feat. He can use this feat while mounted by succeeding at a DC 15 [Ride](ref/skill/ride) check, directing his mount to move rather than himself. The cavalier gains a +1 bonus to his CMD against attempts to tumble through squares he threatens. At 6th level, and every 4 levels thereafter, this bonus increases by an additional +1."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "seek-retribution"
+print = "At 8th level, once per day after receiving a request for aid from a legal authority or an aggrieved party regarding the breaking of an oath, whenever the cavalier encounters the oath-breaking creature, he can choose to vehemently exact retribution. As a swift action, the cavalier can grant himself a competence bonus equal to his Charisma modifier on all attack rolls, weapon damage rolls, and opposed checks against the oath-breaking creature. These bonuses last for 1 round per level."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "sworn-oathkeeper"
+print = "At 15th level, the cavalier can formally witness an oath or agreement between two creatures. If either creature breaks or reneges on the agreement and the cavalier becomes aware of this, he gains the bonuses from his seek retribution ability against that creature at all times. This ability ends when the creature fulfills the conditions of the oath or receives just punishment for breaking the oath. The maximum number of witnessed oaths cavalier can have active at a time is equal to his Charisma modifier (minimum 1)."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "r-age-powers"
+print = "A neutral barbarian may rage in hopes ofinspiring change, for the hedonistic thrill ofit, or simply because such anger is all she has ever known. The following new rage powers are well suited for neutral barbarians."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "impellin9-disarm"
+print = "Once per rage, the barbarian can make a disarm attempt against a target in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the barbarian sends the target's weapon flying-either straight at the target, or spinning away to strike another foe up to 20 feet away. This ranged attack counts as throwing a weapon that isn't designed to be thrown (Pathfinder RPG Core Rulebook 141), even if the weapon disarmed is a thrown weapon. The barbarian makes a ranged attack, which doesn't provoke attacks of opportunity, at either the target of his disarm maneuver or another creature within 20 feet. If the barbarian is aiming for the disarmed creature, the foe doesn't count as being in melee for determining any penalty on the ranged attack from throwing a ranged weapon into melee. If the ranged attack hits, the disarmed weapon deals damage as if the barbarian had thrown it. The barbarian can choose to aim the disarmed weapon at a square rather than at a foe. A barbarian must be at least 4th level to select this rage power."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "sava9e-dirty-trick"
+print = '''
+Once per round while raging, the barbarian can attempt a dirty trick combat maneuver (Pathfinder RPG Advanced Player's Guide 320) in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the target takes an amount of damage equal to the barbarian's Strength modifier and must succeed at a Fortitude save (DC 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or take an additional penalty from the dirty trick based on the type of dirty trick performed and the following table. Initial Penalty Additional Penalty B l 1 n d e d Sta g g e re d Dazzled Dazed Deafe n e d Sta g g e re d Enta n g l e d A n c h 0 re d 1 n p l a ce a n d u n a b l e to m ove f r 0 m t h a t s q u a re S 1 c ke n e d N a useated On a failed Fortitude save, the opponent takes this additional penalty on top of the dirty trick's original effect. The additional penalty lasts for 1 round (though the initial penalty lasts as long as normal), and can be removed with a move action. The initial effect cannot be removed via mundane means until the additional penalty is removed (though magical effects like remove blindness/deafness work). Removing the initial effect also removes the additional penalty. If the target is immune to the initial penalty, then it is unaffected by the additional penalty.
+
+For example, a barbarian using this rage power attempts a dirty trick combat maneuver against her opponent to blind him. She succeeds and her opponent fails his MERCENARY'S CREED Mercenaries a re a l most a l ways neutra l - a l 1 g ned, s 1 nce their f 1 g h t-for-pay l ifestyl e u s u a l l y req u 1 res some l evel of moral fl exi b 1 l ity. This holds espec 1 a l l y true for merce n a ries w h 0 accept a w 1 d e variety of jobs from m u l t 1 p l e e m p l oyers. 1 n order to m a ke sense of t h e 1 r v e n a l, b l ood-soake d w 0 r l d, m a n y lawful n e u tral, n e u t ra l, a n d even chaotic neutral m e rcena ries a d 0 pt a perso n a l creed 0 r c 0 d e by w h 1 c h t h e y a b 1 d e . T h e fo l l ow 1 n g ten ets a re some of the most freq uently a d 0 pted aspects of a merce n a ry's pers 0 n a l cre e d .
+
+Getting Paid 1 s Winning: Fight hard to w 1 n . The victors seize the spoi ls, and it's much h a rder to extract payment from a defeated or dead employer. Some battles cannot be won, so retreat 0 r even su rrender s h 0 u l d not be discounted a s viable options. If captu red, give your parole and seek another contra ct-after a l l, it 1 s better to be a meagerly paid soldier than a prisoner of war earning noth 1 n g .
+
+Respect t h e Contract: Once y 0 u accept a contra ct, you d 0 the work. 1 f the situation c h a n g e s d ra m atica l l y f r 0 m what w a s n e g otiated 0 r circumsta n ces a r 1 s e t h a t g 0 a g a 1 n s t your other p r 1 n c 1 p les, you can l eave t h e contract by ret u r n 1 n g a n y payment along with a n e x p l a n a t 1 0 n .
+
+Tu r n 0 n yo u r e m p l oyers 0 n l y if they a t t e m p t to d eceive 0 r betray you. It may be tem pting to ta ke a conf l 1 c t 1 n g contract f r 0 m a n 0 p p 0 s 1 n g s 1 d e if it p a y s better t h a n your original j 0 b, but a n a ccepted contract should be respected until co m p l et 1 0 n, s 1 n ce few prospective e m p l oyers wo u l d h 1 re a known tu rncoat. C h a n g 1 n g e m p l oyers between contracts, however, 1 s perfectly rea s 0 n a b l e, even if t h 1 s means you e n d u p f 1 g h t 1 n g 0 n both sides of a co nflict.'''
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "uphold-your-reputation"
+print = '''
+Yo u r worth a s a s 0 l d 1 e r-a n d what potential e m p l oyers w 1 l l pay-rests f 1 r m l y 0 n yo u r reputati 0 n . D e f e n d yo u r re putation a n d h 0 n 0 r a g a 1 n s t a n y w h 0 a t t e m p t to s l a n d e r yo u . Treat 1 n g worthy e n e m 1 e s with respect 1 m p roves yo u r reputation, a n d re m e m b e r t h a t 0 n e d a y y 0 u m a y n e e d t 0 f 1 g h t a l 0 n g s 1 d e t h e m . D 1 s re p u ta b l e actions s u c h a s d e m a n d 1 n g extra payment j ust before (0 r even d u ri n g) a battle, betrayi n g a n e m p l oyer, 0 r, w 0 r s t of a l l, fa 1 l 1 n g to co m p l ete a contract may pay off 1 n t h e short term, but t h e resu l t 1 n g d a m a g e to your re putation co u l d negatively affect yo u r future p rospects. Fortitude save, so he becomes staggered as well as blinded. Regardless of whether he had succeeded at his saving throw, the opponent still takes an amount of damage from the barbarian's combat maneuver equal to the barbarian's Strength modifier (unless he has damage reduction or would otherwise be able to prevent this damage). Likewise, if her opponent were immune to blinding effects, he would not suffer from the blindness or the staggering effect, regardless of his saving throw.
+
+This power can only be used once per opponent per rage. A barbarian must be at least 6th level to select this rage power. For some, neutrality isn't a matter of moral impartiality or philosophical stoicism-it's strictly a means of survival, a way oflife that's forced upon one. In harsh and unforgiving regions like the frostbitten Realm of the Mammoth Lords or the sweltering Mwangi Expanse, every day is yet another fight against the odds, a struggle to subsist in a place where mere hesitation over morality or ethics can mean the difference between life and death.'''
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "surv1vor-coru10-archet-ype"
+print = "The survivor embodies the neutral aspect of the natural world and eschews druidic magic in favor of more pragmatic and worldly survival methods."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "class-skills"
+print = "A survivor adds Stealth to her list of class skills."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "weapon-proficiencies"
+print = "In addition to the normal druid weapon proficiencies, a survivor is proficient with the shortbow and longbow."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "diminished-spellcasting"
+print = "A survivor's number of spells per day for each spell level is one less than normal (for example, a 4th-level survivor can cast three cantrips, two 2nd-level spells, and one 1st-level spell per day). If this reduces the number of spells for a level to 0, she gains only the bonus spells for that level she would be entitled to based on her Wisdom score."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "nature-bond"
+print = "At 1st level, a survivor must select an animal companion as her nature bond."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "element-of-surprise"
+print = '''
+At 4th level, if a survivor makes a successful attack during a surprise round against a target that is unaware of her, her victim takes a penalty on its initiative check during the following round equal to half the damage dealt by the survivor's attack (minimum 0, maximum equal to the survivor's class level).
+
+This cannot reduce an initiative result below 1.
+
+This ability replaces resist nature's lure.'''
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "trap"
+print = "At 4th level, a survivor learns how to create a snare trap (Pathfinder RPG Ultimate Magic 65) and one other ranger trap of her choice (see page 25 or _Ultimate Magic_ 64). At 6th level and every 2 levels thereafter, she learns another trap. The survivor can use these traps a total number of times per day equal to 1/2 her druid level + her Wisdom modifier. Once a trap is learned, it can't be unlearned and replaced with a different type of trap. The survivor cannot select an individual trap more than once. This ability replaces wild shape."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "launch-trap"
+print = "At 9th level, a survivor can affix a magical ranger trap to an arrow or thrown weapon, allowing her to set the trap remotely or use it as a direct attack. Attaching the trap to the projectile is part of the full-round action of creating a new trap. The trapped projectile is fired or thrown in the normal manner. If the projectile is fired at a square, the trap is treated as if the survivor had set the trap in that square, except the DC is 5 lower than normal. If the projectile is fired at a creature, the target takes damage from the ranged weapon and is treated as if it had triggered the trap (saving throw applies, if any). The attack has a"
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "binding-contract"
+print = "At 9th level, the negotiator can bind another creature's promise to the negotiator with a geas. This acts as _lesser geas_, except the creature must have Hit Dice equal to or less than the negotiator's level. The target can negate this effect with a successful Will save (DC = 10 + 1/2 the negotiator's level + the negotiator's Charisma modifier). The geas is discharged if the negotiator breaks his end of the bargain. Using this ability requires 3 rounds of continuous performance, and the target must be able to see and hear the bard throughout the performance. At 18th level, this effect acts as _geas/quest_ (no HD limit, and the target cannot attempt a saving throw). Binding contract is an enchantment (compulsion), mind-affecting, language-dependent ability that relies on audible components. This performance replaces inspire greatness."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "rogue-talents"
+print = "At 2nd level, a negotiator gains a rogue talent, as the rogue class feature of the same name. At 6th level and every 4 levels thereafter, the negotiator gains an additional rogue talent. A negotiator cannot select a rogue talent that modifies the sneak attack ability. This ability replaces versatile performance."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "master-of-rhetoric"
+print = "At 5th level, the negotiator can take 10 on any Bluff, Diplomacy, Intimidate, Knowledge (local), or Sense Motive check if he has ranks in that skill. A negotiator can choose not to take 10 and can instead roll normally. In addition, the negotiator can take 20 on one of those skill checks (without spending any additional time). The negotiator can do this once per day at 5th level, twice per day at 11th level, and three times per day at 17th level. This ability replaces lore master."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "advanced-talents"
+print = "At 10th level and every 4 levels thereafter, a negotiator can select an advanced rogue talent in place of a rogue talent. A negotiator cannot select an advanced talent that modifies the sneak attack ability."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "new-gr1t-fe-ats"
+print = "Many legendary gunslingers exemplify neutrality. Grit feats interact with the gunslinger's grit class ability or the grit granted by the Amateur Gunslinger feat (Pathfinder RPG Ultimate Combat 89)."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "fabuust-grit"
+print = "You enjoy telling tall tales and gain confidence when others believe them."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "prerequisite"
+print = "Amateur Gunslinger feat or grit class feature."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "benefit"
+print = "You gain a +1 bonus on Perform (act, comedy, oratory, and sing) skill checks, and Perform is a class skill for you. In addition, each time you make a successful Bluff check to convince someone of a far-fetched or impossible story, you regain 1 grit point. Successfully lying to a friendly or helpful creature, or a creature that has fewer Hit Dice than half your character level, doesn't restore grit."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "gun-tw1rung-grit"
+print = '''
+You can spin and juggle a small firearm, making it difficult to predict where you will shoot.
+
+ALLIES OF CONVENIENCE Player cha racters a re l 1 kely to have many a l l ies in the cou rse of their adventures. Some a re temporary a l lies who provide assista nce for a single adventure, while others (l 1 ke cohorts or h 1 re l 1 n g s) a re more long-term. Yet a t h 1 rd type of a l l y exists as wel l-those who acco m pany the PCs only 1 ntermittently, b rea king off a n d later rej 0 1 n 1 n g the pa rty many times throughout the cou rse of a campaign.
+
+T h e s e a l l 1 es of conve n 1 e nce present a n u m be r of 1 nterest 1 n g opportu n ities for GMs and p l ayers. Sometimes a p l ayer, for whatever reason, can't m a ke it to every g a m e sessi 0 n . Rather than have his cha racter become an NPC 0 r else 1 n e x p l 1 c a b l y vanish, the p l ayer m 1 g h t work with t h e GM to create a n 1 n - g a m e explanation for t h e cha racte r's a bsences. S u c h cha racters m 1 g ht h a v e 0 t h e r d u t 1 es, s u c h a s a d r u 1 d w h 0 needs to reg u l a rly a t t e n d h e r sacred g rove, 0 r other w a y s of serving t h e p a rty, s u c h as a wizard w h 0 l eaves to d 0 research 0 r craft magic items.
+
+T h ey m 1 g ht be m e rcena ry, l 1 ke a thief w h 0 joins a pa rty a s a tra psmith when h e needs to get out of town and l 1 e l ow, 0 r capricio u s, l 1 ke a n 0 r a c l e w h 0 c 0 m e s a n d goes as t h e s p 1 rits m ove h e r.
+
+1 ntermittent a l lies a re often morally neutra l . Some care little whether the pa rty fig hts for good or evil as l 0 n g as they get their s h a re of the loot. Oth ers support the pa rty's q u est, but co nsider it 0 n l y part of a g reater p l a n . Perhaps such a c h a racter has h 1 s own tangential g 0 a l, but aids t h e pa rty when it h e l ps h 1 m . The cha racte r's side busi ness might even provide p l ot hooks for the pa rty-in fact, he may get h 1 s fe l l ow pa rty mem bers 1 nto tro u b l e a s often as h e h e l p s them 0 u t .'''
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "prerequisites"
+print = "Amateur Gunslinger feat 0 r grit class feature, Dazzling Display, Weapon Focus."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "benefit"
+print = '''
+You can spend 1 grit point to make a feint attempt using a one-handed firearm for which you have Weapon Focus (instead of a melee weapon). The target of this feint must be within 30 feet of you and be able to see you.
+
+If you have the Quick Draw feat, you can holster a one-handed firearm as a free action as long as you have at least 1 grit point.'''
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "named-bullet-grit"
+print = "You can craft ammunition intended to kill specific foes."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "prerequisites"
+print = "Amateur Gunslinger feat or grit class feature, Gunsmithing, base attack bonus +s."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "benefit"
+print = "Whenever you craft ammunition using Gunsmithing, you may inscribe a bullet or alchemical cartridge with the name of its intended target. The ammunition gains the bane weapon special ability against the chosen creature only. If the ammunition is used to attack any other target, the attack roll is instead made with a -2 penalty. Crafting a named bullet costs 1 grit point and reduces your maximum grit points by 1 until the named bullet is fired or destroyed. Disciples of the arcane arts with a neutral alignment often walk the fine line between genius and insanity. Many realize too late that to attempt to understand everything is to be assured of nothing."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "atchemlst-01scover1es"
+print = "Alchemists with a neutral alignment are credited with making the following discoveries. Discoveries marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb. The DC of any saving throw called for by a discovery is equal to 10 + 1/2 the alchemist's level + the alchemist's Intelligence modifier.\n\nAnarchic Bombs\\*: When the alchemist creates a bomb, he can choose to have it deal chaotic divine damage. Lawful creatures that take a direct hit from an anarchic bomb must succeed at a Fortitude save or be staggered on their next turn. Against neutral creatures, anarchic bombs deal half damage, and such targets are not affected by their staggering effect. Anarchic bombs have no effect on chaotic-aligned creatures. An alchemist must be at least 8th level before selecting this discovery.\n\nAxiomatic Bombs\\*: When the alchemist creates a bomb, he can choose to have it deal lawful divine damage. Chaotic creatures that take a direct hit from an axiomatic bomb must succeed at a Fortitude save or be staggered on their next turn. Against neutral creatures, axiomatic bombs deal half damage, and such targets are not affected by their staggering effect. Axiomatic bombs have no effect on lawful creatures. An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "collective-memory"
+print = "While under the effects of a cognatogen (Pathfinder RPG Ultimate Ma,gic is), the alchemist adds halfhis class level on all Knowledge skill checks and may attempt all Knowledge skill checks untrained. This bonus does not stack with the second Intelligence bonus granted by the mindchemist archetype's perfect recall class feature. An alchemist must have the cognatogen discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "intuitive-understanding"
+print = "If the alchemist drinks an extract of the divination school while under the effects of a cognatogen (Ultimate Ma,gic is), his effective caster level temporarily increases by 2. In addition, while under the effects of a cognatogen, the alchemist may use au,gury once as a spell-like ability (caster level equal to his alchemist level). At 10th level, he can use divination instead. An alchemist must be at least 4th level and must have the cognatogen discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "arcane-01scover1es"
+print = "A wizard can learn one of the following arcane discoveries (Ultimate Ma,gic 86) in place of a regular feat or wizard bonus feat."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "balanced-summoning"
+print = "You maintain balance by calling on opposing forces when summoning. Whenever you cast a summon monster spell, you can summon two creatures from a single list 1 or more levels lower than the level of the spell. The two creatures must have alignments that are opposite along at least one axis (chaotic and lawful or evil and good). For example, if you cast summon monster III, you could summon a celestial wolf and a fiendish hyena from the 2nd-level list."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "beyond-morality"
+print = "As long as you are neutral, you may choose to be treated as the most favorable alignment when affected by spells whose effects vary based on alignment (such as holy word). If you are neutral in relation to evil and good, you may choose to be treated as good or evil. If you are neutral in relation to chaos and law, you may choose to be treated as lawful or chaotic. You may only choose to be treated as one alignment type along a single axis at a time (for instance, if you were within the area of both a ma9ic circle a9ainst evil spell and an unholy bli9ht spell, you would have to choose to be either evil, good, or neutral for the purpose of determining the spells' effects). You must be at least an 9th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "creative-destruction"
+print = "You have learned how to use destructive energy to empower yourself. When you cast an evocation spell that deals damage, you gain a number of temporary hit points equal to the total number of dice used to determine the damage caused by the spell. Temporary hit points gained from this discovery do not stack and disappear after 1 hour."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "defensive-feedback"
+print = "Rather than dissipate damaging energy, you can redirect some ofit back to its source. When an abjuration spell you cast prevents damage (with damage reduction or energy resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage for every 10 points of damage prevented."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "idealize"
+print = "In your quest for self-perfection, you have discovered a way to further enhance yourself and others. When a transmutation spell you cast grants an enhancement bonus to an ability score, that bonus increases by 2. At 20th level, the bonus increases by 4. You must be at least a 10th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "1mposs1ble-sorcerer-blooou-n-e"
+print = "You can see beyond the mundane, and are capable of visualizing the improbable, and even the impossible. This ability derives from an equally unlikely source, such as the godmind of the axiomites or the monad of aeons. If this expanded perception doesn't drive you mad, you may learn to make the impossible into reality."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "class-skill"
+print = "Knowledge (engineering)."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "bonus-spells"
+print = "lesser confusion (3rd), make whole (5th), shrink item (7th), confusion (9th), fabricate (11th), animate objects (13th), insanity (15th), polymorph any object (17th), wish (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "bonus-feats"
+print = "[Craft Construct](ref/feat/craft-construct), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Deft Hands](ref/feat/deft-hands), [Exotic Weapon Proficiency](ref/feat/exotic-weapon-proficiency), [Far Shot](ref/feat/far-shot), [Iron Will](ref/feat/iron-will), [Point-Blank Shot](ref/feat/point-blank-shot), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[engineering\\])."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "bloodline-arcana"
+print = "Constructs are susceptible to your enchantment (compulsion) spells as if they were not mind-affecting. Constructs are treated as living creatures for the purposes of determining which spells affect them."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "bloodline-powers"
+print = '''
+You see the world differently from others, and can mold it to suit your needs.
+
+NEUTRAL AS ARBITER Those looking for an 0 bjective viewpoint often turn to neutra l -aligned intellectuals for t h e 1 r 0 p 1 n 1 0 n . Whether called to act as judges a n d med iators 0 r merely to record as disi nterested observers, neutral cha racters have certa 1 n advantages over those w h 0 assert a moral stance. U n l 1 ke evil cha racters, neutral cha racters a re a b l e to defer their own self-i nterest for the 1 nterests of others. O n the other h a n d, they d 0 not suffer the sentimental ity that causes good cha racters to be overly mercifu l .
+
+F 0 r many, lawful neutral is the q u 1 ntessential a l 1 g n ment of bu rea u crats, j u d g es, and lawyers. Sworn to u p h 0 l d the letter of the law, they 1 nterpret and apply contracts a n d reg u l ations w 1 t h m 1 n 1 m a l variance.
+
+Neutral cha racters m a ke exce l l e n t mediato rs, whether between 1 n d ividuals 0 r whole nations. Able to see many sides of a situation, yet favo ring none, these cha racters are often peacemakers between extreme p h 1 l osophies.
+
+Chaotic n eutra l cha racters va l u e freedom of conscience, a n d thus they too can se rve as med iators between d iffering pa rties. Their solutions a re often ad h oc, favoring flexi b 1 l 1 ty over consistency.'''
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "disorientin-j-touch"
+print = "At 1st level, as a melee touch attack, you can cause a creature to doubt its sense of depth and direction. The target is sickened for a number of rounds equal to 1/2 your sorcerer level (minimum 1). Multiple touches do not stack, but they do add to the duration. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "spontaneous-generation"
+print = "At 3rd level, you gain [Craft Wondrous Item](ref/feat/craft-wondrous-item) as a bonus feat. In addition, when you craft a magic item (except a potion, a spell-trigger item, or a spell-completion item), you may ignore one spell prerequisite without increasing the creation DC. You can ignore an additional spell prerequisite at 9th, 15th, and 20th levels."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "distracting-pattern"
+print = "At 9th level, you can distort the scenery around you for a number of rounds equal to your sorcerer level. This ability provides a 20% miss chance on ranged attacks made against you and grants you a bonus on [Stealth](ref/skill/stealth) checks equal to 1/2 your sorcerer level. You can use this ability once per day at 9th level, twice per day at 17th level, and three times per day at 20th level."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "relativity"
+print = "At 15th level, you can traverse vertical surfaces as easily as you walk on the ground. When climbing, you move at your normal land speed and take none of the penalties associated with climbing. The surface must be able to support your weight, and [difficult terrain](ref/rule/terrain-and-obstacles) affects your speed as normal. You are also immune to reverse 9ravity and similar effects."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "living-paradox"
+print = "At 20th level, your outward appearance remains the same, but beneath your skin lies not flesh and blood but clockwork gears, miniature galaxies, or something equally uncanny. You gain immunity to disease and poison. You take no additional damage from bleed effects, critical hits, and sneak attacks. Brawlers, duelists, and champions who follow the path of neutrality may fight for coin, for even-handed justice, or for some inscrutable reason all their own. Some may attempt to create a sense of order around the principles of balance, while others might act out the tenets of their alignment with reckless zealousness."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "ord-er-of-the-scales"
+print = "Members of this cavalier order serve the cause of legal integrity. Many order of the scales cavaliers track and apprehend fleeing lawbreakers so that these vagrants may answer for their crimes and make good on their debts. They often serve as judges or stakeholders, and work to ensure that wherever a bargain is made-whether it is monetary, a life debt, or an oath to be upheld-both ends make good on their promises."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "edicts"
+print = "The cavalier must fulfill all binding agreements he makes with others. If a bargain becomes impossible to fulfill, he must satisfactorily compensate all aggrieved or adversely affected parties involved in the bargain. When serving as a judge or arbiter, the cavalier must make fair, impartial judgments, and if unable to do so, must recuse himself at the earliest possibility. If authorized to enforce an agreement, the cavalier must wholeheartedly strive to accomplish this, remaining unswayed by threats, bribery, and other deterrents."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "challenge"
+print = "Whenever an order of the scales cavalier issues a challenge, he receives a +1 morale bonus on combat maneuvers and attacks of opportunity made against the target of his challenge. This bonus increases by 1 for every 4 levels the cavalier possesses."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "skills"
+print = "An order of the scales cavalier adds Knowledge (local) (Int) and Linguistics (Int) to his list of class skills. He gains a bonus equal to half his level (minimum +1) on Sense Motive checks to determine whether someone bluffing and to determine whether a creature's behavior is being influenced by an enchantment."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the scales gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "mobile-wall"
+print = "At 2nd level, the cavalier receives Step Up as a bonus feat. He can use this feat while mounted by succeeding at a DC 15 Ride check, directing his mount to move rather than himself. The cavalier gains a +1 bonus to his CMD against attempts to tumble through squares he threatens. At 6th level, and every 4 levels thereafter, this bonus increases by an additional +1."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "seek-retribution"
+print = "At 8th level, once per day after receiving a request for aid from a legal authority or an aggrieved party regarding the breaking of an oath, whenever the cavalier encounters the oath-breaking creature, he can choose to vehemently exact retribution. As a swift action, the cavalier can grant himself a competence bonus equal to his Charisma modifier on all attack rolls, weapon damage rolls, and opposed checks against the oath-breaking creature. These bonuses last for 1 round per level."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "sworn-oathkeeper"
+print = "At 15th level, the cavalier can formally witness an oath or agreement between two creatures. If either creature breaks or reneges on the agreement and the cavalier becomes aware of this, he gains the bonuses from his seek retribution ability against that creature at all times. This ability ends when the creature fulfills the conditions of the oath or receives just punishment for breaking the oath. The maximum number of witnessed oaths cavalier can have active at a time is equal to his Charisma modifier (minimum 1)."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "r-age-powers"
+print = "A neutral barbarian may rage in hopes ofinspiring change, for the hedonistic thrill ofit, or simply because such anger is all she has ever known. The following new rage powers are well suited for neutral barbarians."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "impellin9-disarm"
+print = "Once per rage, the barbarian can make a disarm attempt against a target in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the barbarian sends the target's weapon flying-either straight at the target, or spinning away to strike another foe up to 20 feet away. This ranged attack counts as throwing a weapon that isn't designed to be thrown (Pathfinder RPG Core Rulebook 141), even if the weapon disarmed is a thrown weapon. The barbarian makes a ranged attack, which doesn't provoke attacks of opportunity, at either the target of his disarm maneuver or another creature within 20 feet. If the barbarian is aiming for the disarmed creature, the foe doesn't count as being in melee for determining any penalty on the ranged attack from throwing a ranged weapon into melee. If the ranged attack hits, the disarmed weapon deals damage as if the barbarian had thrown it. The barbarian can choose to aim the disarmed weapon at a square rather than at a foe. A barbarian must be at least 4th level to select this rage power."
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "sava9e-dirty-trick"
+print = '''
+Once per round while raging, the barbarian can attempt a dirty trick combat maneuver (Pathfinder RPG Advanced Player's Guide 320) in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the target takes an amount of damage equal to the barbarian's Strength modifier and must succeed at a Fortitude save (DC 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or take an additional penalty from the dirty trick based on the type of dirty trick performed and the following table. Initial Penalty Additional Penalty B l 1 n d e d Sta g g e re d Dazzled Dazed Deafe n e d Sta g g e re d Enta n g l e d A n c h 0 re d 1 n p l a ce a n d u n a b l e to m ove f r 0 m t h a t s q u a re S 1 c ke n e d N a useated On a failed Fortitude save, the opponent takes this additional penalty on top of the dirty trick's original effect. The additional penalty lasts for 1 round (though the initial penalty lasts as long as normal), and can be removed with a move action. The initial effect cannot be removed via mundane means until the additional penalty is removed (though magical effects like remove blindness/deafness work). Removing the initial effect also removes the additional penalty. If the target is immune to the initial penalty, then it is unaffected by the additional penalty.
+
+For example, a barbarian using this rage power attempts a dirty trick combat maneuver against her opponent to blind him. She succeeds and her opponent fails his MERCENARY'S CREED Mercenaries a re a l most a l ways neutra l - a l 1 g ned, s 1 nce their f 1 g h t-for-pay l ifestyl e u s u a l l y req u 1 res some l evel of moral fl exi b 1 l ity. This holds espec 1 a l l y true for merce n a ries w h 0 accept a w 1 d e variety of jobs from m u l t 1 p l e e m p l oyers. 1 n order to m a ke sense of t h e 1 r v e n a l, b l ood-soake d w 0 r l d, m a n y lawful n e u tral, n e u t ra l, a n d even chaotic neutral m e rcena ries a d 0 pt a perso n a l creed 0 r c 0 d e by w h 1 c h t h e y a b 1 d e . T h e fo l l ow 1 n g ten ets a re some of the most freq uently a d 0 pted aspects of a merce n a ry's pers 0 n a l cre e d .
+
+Getting Paid 1 s Winning: Fight hard to w 1 n . The victors seize the spoi ls, and it's much h a rder to extract payment from a defeated or dead employer. Some battles cannot be won, so retreat 0 r even su rrender s h 0 u l d not be discounted a s viable options. If captu red, give your parole and seek another contra ct-after a l l, it 1 s better to be a meagerly paid soldier than a prisoner of war earning noth 1 n g .
+
+Respect t h e Contract: Once y 0 u accept a contra ct, you d 0 the work. 1 f the situation c h a n g e s d ra m atica l l y f r 0 m what w a s n e g otiated 0 r circumsta n ces a r 1 s e t h a t g 0 a g a 1 n s t your other p r 1 n c 1 p les, you can l eave t h e contract by ret u r n 1 n g a n y payment along with a n e x p l a n a t 1 0 n .
+
+Tu r n 0 n yo u r e m p l oyers 0 n l y if they a t t e m p t to d eceive 0 r betray you. It may be tem pting to ta ke a conf l 1 c t 1 n g contract f r 0 m a n 0 p p 0 s 1 n g s 1 d e if it p a y s better t h a n your original j 0 b, but a n a ccepted contract should be respected until co m p l et 1 0 n, s 1 n ce few prospective e m p l oyers wo u l d h 1 re a known tu rncoat. C h a n g 1 n g e m p l oyers between contracts, however, 1 s perfectly rea s 0 n a b l e, even if t h 1 s means you e n d u p f 1 g h t 1 n g 0 n both sides of a co nflict.'''
+
+[[entry]]
+id = "ref/sorcbloodline/impossible"
+anchor = "uphold-your-reputation"
+print = '''
+Yo u r worth a s a s 0 l d 1 e r-a n d what potential e m p l oyers w 1 l l pay-rests f 1 r m l y 0 n yo u r reputati 0 n . D e f e n d yo u r re putation a n d h 0 n 0 r a g a 1 n s t a n y w h 0 a t t e m p t to s l a n d e r yo u . Treat 1 n g worthy e n e m 1 e s with respect 1 m p roves yo u r reputation, a n d re m e m b e r t h a t 0 n e d a y y 0 u m a y n e e d t 0 f 1 g h t a l 0 n g s 1 d e t h e m . D 1 s re p u ta b l e actions s u c h a s d e m a n d 1 n g extra payment j ust before (0 r even d u ri n g) a battle, betrayi n g a n e m p l oyer, 0 r, w 0 r s t of a l l, fa 1 l 1 n g to co m p l ete a contract may pay off 1 n t h e short term, but t h e resu l t 1 n g d a m a g e to your re putation co u l d negatively affect yo u r future p rospects. Fortitude save, so he becomes staggered as well as blinded. Regardless of whether he had succeeded at his saving throw, the opponent still takes an amount of damage from the barbarian's combat maneuver equal to the barbarian's Strength modifier (unless he has damage reduction or would otherwise be able to prevent this damage). Likewise, if her opponent were immune to blinding effects, he would not suffer from the blindness or the staggering effect, regardless of his saving throw.
+
+This power can only be used once per opponent per rage. A barbarian must be at least 6th level to select this rage power.'''
