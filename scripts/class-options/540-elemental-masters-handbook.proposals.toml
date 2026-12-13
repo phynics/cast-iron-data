@@ -1,0 +1,1189 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "opening"
+print = "speeds is +20 feet (if applicable, your temporary fly speed is 20 feet with average maneuverability). If your caster level is 15th or higher, the enhancement bonus to these speeds is +30 feet (if applicable, your temporary fly speed is 30 feet with average maneuverability). LIGHTNING CONDUCTOR School transmutation \\[air\\]; Level bloodrager 2, druid 3, magus 3, sorcerer/wizard 3 Casting Time 1 standard action Components V, S, M/DF (a miniature metal rod) Range personal Target you Duration 1 minute/level (D) You become capable of absorbing electricity with your body. For the duration, you absorb all electricity damage dealt to you until you have stored a total of 18 points of damage. Any excess damage affects you as normally. The energy remains stored until it is expended or the spell expires.\n\nIf you have at least 6 points of damage stored, you can expend all the energy stored in you as a swift action, charging your hand or a metal weapon in your hand. As a standard action while your hand is charged, you can make a melee touch attack that doesn't provoke attacks of opportunity, or you can shoot the energy as a ray with a range of 30 feet. If the attack hits, you deal 1d6 points of electricity damage for every 6 points stored and the energy is expended (any remaining points are wasted). A weapon charged with this energy deals the damage as extra damage the first time you score a hit with the weapon. If your hand or weapon is still charged at the end of your turn, or if the charged weapon leaves your hand before the end of the turn, the energy dissipates harmlessly.\n\nOnce you have spent the absorbed energy, or if the absorbed energy dissipates, you can absorb more electricity damage. The maximum amount of damage you can store in your body at a time increases by 6 points for every 2 levels beyond 5th (to a maximum of 60 points of damage at 19th level).\n\nIf you are immune to electricity or have any amount of electricity resistance, you cannot absorb or expend energy with this spell. SECOND WIND School conjuration (healing) \\[air\\]; Level antipaladin 3, cleric 3, inquisitor 3, paladin 3, ranger 3 Casting Time 1 swift action or immediate action; see text Components V Range personal Target you Duration instantaneous You can cast this spell only when you have fewer than one-quarter of your total hit points. With a gasping utterance, you summon invigorating air to fill your lungs. You heal 2d8 points of damage + 1 point per caster level (maximum +10). You can cast this spell either as a swift action on your turn or as an immediate action when you are brought to below 0 hit points. If you do not breathe, you can't benefit from this spell. WALL OF MIST School conjuration (creation) \\[air\\]; Level magus 3, shaman 3, sorcerer/wizard 3 Casting Time 1 standard action Components V, S Range medium (100 ft. + 10 ft./level) Effect wall of thin fog 10 ft. long/level or dense fog 5 ft. long/level; either form 20 ft. high Duration 1 minute/level Saving Throw none; Spell Resistance no With a whispered incantation, you conjure a stationary vertical wall of misty vapor. The wall is straight, is 1 foot thick, and has a length up to 10 feet per caster level. The wall obscures vision, granting concealment (20% miss chance) against creatures on the other side of the wall. A creature that shares a square with the wall counts as being on neither side of the wall and neither benefits nor suffers from the concealment.\n\nAlternatively, you can create a wall with increased density, but doing so reduces the maximum length of the wall to 5 feet per caster level.\n\nIn addition to granting concealment, this denser wall also hinders movement. Any creature moving into or attempting to pass through the wall must succeed at a DC 15 Strength check or be entangled (and unable to move) until the start of its next turn. A creature that starts its turn in the wall can freely move within it or move out of the wall in either direction.\n\nOnly a severe or stronger wind (31+ mph) disperses the wall, and it does so in 1 round."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "lands-of-air"
+print = "The element of air is present nearly everywhere on Golarion, from windswept deserts to mist-shrouded mountaintops. The following are examples of regions closely connected to the element of air, and each section contains a new feat intended for characters traveling to or originating from that region."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "crown-of-the-world"
+print = "Blizzards and storms are common in the Crown of the World, Golarion's frozen northern continent. Much of the continent, particularly the region surrounding Golarion's north pole, is frozen tundra or covered in glacial ice, and there is little to shelter travelers against the cold, biting wind. Nonetheless, many cultures thrive on the cold continent, such as the snowcaster elves and the Erutaki humans. Many merchants and explorers also weather the arctic storms in order to travel from Tian Xia to Avistan and vice versa."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "tundra-stride"
+print = "Whether as predator or prey, you have learned to move like the arctic wind when survival is at stake."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "prerequisite"
+print = "Acrobatics 5 ranks."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "benefit"
+print = "While charging, running, or withdrawing, you gain a +10-foot enhancement bonus to your base speed. This bonus also applies to your speed when calculating overland movement in any plains terrain. You lose the benefits of this feat while you are wearing heavy armor or carrying a heavy load."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "katapesh"
+print = "The canyons, deserts, and mountains of Katapesh are home to many strange wind-related phenomena. Near the border with Nex, a vast sandstorm rages throughout the year, sometimes reaching intensities capable of peeling skin from those unprotected from the flying sand. Within the Barrier Wall mountains in western Katapesh, a great canyon called the Painted Flutes contains wind-carved pillars that create hauntingly beautiful piping music when the wind blows around them. This unique feature attracts air elementals, bards, and jann."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "wind-song"
+print = "You have learned to play haunting, captivating melodies similar to those of the eerie Painted Flutes canyon. Like an echo, the wind carries the sound and magic of your music much farther than it would normally reach."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "prerequisites"
+print = "Perform (wind instruments) 5 ranks; bardic performance or raging song class feature."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "benefit"
+print = "Three times per day while you are using a wind instrument to play a bardic performance or raging song, you can spend an extra round of performance at the start of your performance and choose a square within 120 feet. Strange echoes carry your music, and for the purpose of determining which creatures are affected by your performance, your performance counts as originating from that square rather than from your location. You cannot change the square from which the music originates until you end your performance. If you move beyond 120 feet from the chosen square, the performance immediately ends."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "mindspin-mountains"
+print = "The windswept Mindspin Mountains in western Avistan stretch more than 600 miles south from the Storval Plateau in eastern Varisia, nearly reaching the Menador Mountains, and as such, they form a natural barrier between many nations. A group of seers devoted to Gozreh known as the Windwatchers study wind patterns in the mountains, believing their observations can be used to divine the future. Because of this sacred significance, the Windwatchers intervene whenever travelers in the mountains use magic to manipulate weather."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "mountain-eyes"
+print = "Your gaze cuts through vapors with ease."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "prerequisites"
+print = "Blind-Fight, Perception 5 ranks."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "benefit"
+print = "You ignore concealment (but not total concealment) caused by fog, rain, smoke, wind, and other gases or weather effects (including magical effects like _obscuring mist_), and you ignore up to -4 in penalties on Perception checks from such effects. You treat total concealment resulting from any such gas or weather effects within 10 feet of you as concealment (20% miss chance)."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "niswan"
+print = "Ocean winds sweep over the bustling port city of Niswan, the capital of the Impossible Kingdom of Jalmeray. The many-tiered metropolis is known for its pagodas, silk banners, and numerous shrines, statues, and temples dedicated to the hundreds of Vudrani deities. One of Niswan's three prestigious Houses of Perfection, the Monastery of Unfolding Wind, is famous for training its monks in secret techniques that allow them to move like the wind and to fight like djinn."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "hurricane-punch-combat"
+print = "Your fast strikes hit with the force of a hurricane, pushing your foes away."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "prerequisites"
+print = "Str 13, Improved Bull Rush, Improved Unarmed Strike, Power Attack."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "benefit"
+print = "When you hit the same creature with unarmed strikes at least twice in the same round, you can attempt a bull rush combat maneuver against that creature as a swift action. You can also move with the target even if you have no movement remaining, but the distance you move can't exceed half your speed."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "scholars-of-esoteric-elements"
+print = "Some wizards who study the elements delve into obscure lore to tease out powerful secrets of the multiverse."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "aether-elemental-school"
+print = '''
+Aether is a strange and complex substance that occurs where the Elemental Planes touch the Ethereal Plane. Wizards who study aether use it to manipulate objects on the Material Plane. The aether elemental school is an elemental arcane school a wizard can specialize in instead of one of the standard schools of magic.
+
+Like a normal arcane school, the aether elemental school grants a number of school powers, as well as one bonus spell slot of each level the wizard can cast, from 1st on up. This bonus spell slot must be used to prepare a spell from the aether elemental school's spell list (see below). Unlike a normal arcane school, the aether elemental school requires the wizard to select a single element as his opposition school (air, earth, fire, or water, from pages 142–143 of the _Pathfinder RPG Advanced Player's Guide_, for example). The wizard does not need to select a second opposition school. He must expend two spell slots to prepare a spell from his opposed elemental school as normal.'''
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "aether-magic"
+print = "Add the following spells to your wizard spell list at the listed spell level: 0—_telekinetic projectile_, 2nd—_spiritual weapon_, 4th—_spiritual ally_, 5th—_ethereal envelope_, 6th—_animate objects_, 7th—_ectoplasmic eruption_, 9th—_telekinetic storm_."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "aether-supremacy"
+print = "You gain a +2 enhancement bonus on Sleight of Hand checks. This bonus increases by 1 for every 5 wizard levels you have. In addition, you can cast _[mage hand](ref/spell/mage-hand)_ at will as a [spell-like ability](ref/umr/spell-like-abilities) that uses your caster level. At 5th level, you can attempt Sleight of Hand checks against a target within 30 feet, though the skill check DC increases by 5, and any creature within line of sight of either you or the target can attempt an opposed Perception check to notice the attempt. At 10th level, you can attempt a Sleight of Hand check as a move action with only a -10 penalty. At 20th level, whenever you attempt a Sleight of Hand check, assume the roll resulted in a natural 20."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "telekinetic-protection"
+print = "As a swift action, you can grant yourself protection against nonmagical attacks by forming a field to telekinetically deflect them. You gain DR 5/magic for 1 round. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "receptive-vibrations"
+print = "At 8th level, you are constantly surrounded by ephemeral and invisible strands of aether, increasing your awareness of your surroundings. You are never denied your Dexterity bonus to AC against attacks made within 30 feet of you because you are flat-footed or because your assailant is unseen. In addition, you gain a bonus on Perception checks to avoid being surprised equal to half your wizard level."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "aether-elementalist-wizard-spells"
+print = "0—_telekinetic projectile_; 1st—_floating disk_, _magic missile_, _unseen servant_; 2nd—_blur_, _pilfering hand_, _spiritual weapon_; 3rd—_ablative barrier_, _blink_, _ectoplasmic snare_, _force punch_, _tiny hut_; 4th—_resilient sphere_, _spiritual ally_, _telekinetic charge_, _telekinetic maneuver_; 5th—_condensed ether_, _ethereal envelope_, _interposing hand_, _mage's faithful hound_, _secret chest_, _telekinesis_, _wall of ectoplasm_; 6th—_animate objects_, _enemy hammer_, _forceful hand_, _leashed shackles_; 7th—_ectoplasmic eruption_, _ethereal jaunt_, _grasping hand_, _phase door_; 8th—_clenched fist_, _telekinetic sphere_; 9th—_etherealness_, _telekinetic storm_."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "focused-arcane-schools"
+print = "Wizards who specialize in an elemental arcane school can further refine their studies by choosing a focused school. Wizards who choose a focused school keep the bonus spells from their elemental school and must select an opposition elemental school as normal, but a focused school replaces some of the powers granted by their elemental school. Once a focused school is chosen, it can't be changed."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "associated-schools"
+print = "Air, water."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "replacement-powers"
+print = "The following school powers replace the lightning flash and cyclone powers of the air school and the cold blast and wave powers of the water school."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "freezing-shards"
+print = "As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for every 2 wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is difficult terrain. You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "icy-shackles"
+print = "At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, hardness 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "associated-schools"
+print = "Earth, fire."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "replacement-powers"
+print = "The following school powers replace the acid cloud and earth glide powers of the earth school and the fire jet and dancing flame powers of the fire school."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "magma-furrow"
+print = "As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for every 2 wizard levels you have. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "lava-shield"
+print = "At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total cover from attacks that pass through this edge, and you gain the benefits of _fire shield_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to half your wizard level."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "associated-schools"
+print = "Earth, water."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "replacement-powers"
+print = "The following school powers replace the acid cloud and earth glide powers of the earth school and the cold blast and wave powers of the water school."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "hindering-muck"
+print = "As a standard action, you can create a 15-foot cone of sticky mud. Any creature in the cone must succeed at a Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) or become entangled for 1 round for every wizard level you have. An affected creature can take a standard action that provokes attacks of opportunity to wipe off enough of the mud to remove the entangled condition. Jumping into a large body of water or being subject to an effect that creates a substantial amount of water (such as a casting of _create water_) removes all the mud on a creature. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "mud-missile"
+print = "At 8th level, you can fling a ball of hardened mud at a foe within 30 feet as a standard action. If you succeed at a ranged touch attack, the mud slams into the target's face, dealing 1d6 points of bludgeoning damage for every 2 wizard levels you have and blinding the target for 1d4 rounds. A creature can remove the blinding mud from itself or another creature with a successful Strength check (DC = 10 + half your wizard level) as a standard action. You can use this ability a number of times per day equal to half your wizard level."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "associated-schools"
+print = "Air, fire."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "replacement-powers"
+print = "The following school powers replace the lightning flash and cyclone powers of the air school and the fire jet and dancing flame powers of the fire school."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "smokesight"
+print = "You can see normally through natural fog and smoke, as well as any fog and smoke that you (but not others) magically create. A number of times per day equal to 3 + your Intelligence bonus, you can touch another creature as a standard action to grant it this vision for 1 hour."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "body-of-smoke"
+print = "At 8th level, you can assume a gaseous form (as per the spell of that name) as a swift action for a number of minutes per day equal to your wizard level. This duration does not need to be consecutive, but it must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "wielders-of-elemental-power"
+print = "This section presents new options to expand a kineticist's elemental mastery. Several refer to the void and wood elements presented in _Pathfinder Player Companion: Occult Origins_ and _Pathfinder RPG Ultimate Wilderness_."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "infusions"
+print = "The following add new tricks to a kineticist's repertoire. DAMPENING INFUSION Element void; Type substance infusion; Level 1; Burn 1 Associated Blasts negative, void Saving Throw Will negates Your kinetic blast swirls with darkness, making it harder for your foes to see. This otherwise functions as dazzling infusion. DAZZLING INFUSION Element fire or wood; Type substance infusion; Level 1; Burn 1 Associated Blasts blue flame, fire, plasma, positive, verdant Saving Throw Will negates Your kinetic blast shines brightly, making it harder for your foes to see. If your blast hits a foe (and penetrates SR if applicable), that foe must succeed at a Will save or be dazzled for 1 minute, whether or not it takes damage from the blast. You can reduce the blast's damage by half to increase the DC of this save by 2. ENERGIZE WEAPON Element air, fire, void, or water; Type form infusion; Level 1; Burn 1 Associated Blasts blue flame, cold, electric, fire, negative Saving Throw none Choose a manufactured weapon in your hand (not an unarmed strike or natural attack); if the weapon is a double weapon, you must choose one of its ends to receive this benefit. You imbue the chosen weapon with your elemental energy as part of an attack action, charge action, or full-attack action to add extra damage to each of your attacks with that weapon until the beginning of your next turn. Your attacks with the chosen weapon during that action deal 1d6 additional points of damage. At 7th level and every 6 levels thereafter, this bonus damage increases by 1d6 points. Blue flame blasts deal double this additional damage. The additional damage is of the same type as the infused blast's damage. This additional damage ignores spell resistance and doesn't apply any modifiers to your kinetic blast's damage (such as your Constitution modifier). PENETRATING INFUSION Element air, fire, or water; Type substance infusion; Level 2; Burn 2 Associated Blasts blue flame, cold, electric, fire Saving Throw none The intensity of your blasts allows you to break through your foes' resistances. Treat your foe's cold, electricity, or fire resistance as if it were 5 lower for the purpose of determining the infused blast's damage; this doesn't stack with the reduction from searing flame. You can increase the burn cost of this infusion to further reduce the foe's resistance against the infused blast by 5 per additional point of burn accepted. This has no effect on creatures with immunity. SPINDLE Element universal; Type form infusion; Level 2; Burn 2 Associated Blasts any Saving Throw Reflex negates (see text) You throw a long, roughly 5-foot-by-10-foot spindle of elemental matter or energy (or nearby unattended objects in the case of telekineticists) up to 30 feet away, damaging all creatures and objects within any two adjacent 5-foot squares unless they succeed at a Reflex save. An energy blast infused with spindle deals its normal damage to each target, while a physical blast infused with spindle deals half its normal damage to each target. The saving throw DC is Dexterity-based. UNNERVING INFUSION Element void; Type substance infusion; Level 3; Burn 2 Associated Blasts negative, void Saving Throw Will negates Your kinetic blast sends the fear of oblivion into your foes. Whenever an infused blast deals negative energy damage to a living foe, it is shaken for 1 round. This shaken condition doesn't stack with itself. VAMPIRIC INFUSION Element void; Type substance infusion; Level 5; Burn 3 Prerequisite void healer Associated Blasts negative, void Saving Throw none Your kinetic blast can drain your foes' vitality to replenish your own. If your blast hits (or the enemy fails its saving throw against a blast without an attack roll), you can activate the void healer utility wild talent on yourself by accepting its burn cost; you don't need to take an action to do so. The void healer utility wild talent heals you when used in this way even if you are a living creature."
+
+[[entry]]
+id = "ref/arcaneschool/aether"
+anchor = "utility-wild-talents"
+print = "The following new utility wild talents allow a kineticist to use magnetism advantageously or raise a pillar of elemental matter. MAGNETISM Element air or earth; Type utility (Sp); Level 3; Burn 0 Prerequisite magnetic infusion Saving Throw none; Spell Resistance yes You can push and pull metal objects using magnetism. This functions as _telekinetic maneuvers_ but you can make only bull rush and drag combat maneuvers, and can do so only against metal objects or creatures. If you use this ability on an attended metal object, you must exceed the creature's CMD as normal, and if it's holding the object, it must drop it or this ability pushes or pulls the creature. MAGNETISM, GREATER Element air or earth; Type utility (Sp); Level 9; Burn 0"
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "opening"
+print = "Salamanders are fierce warriors and master smiths, and you wield their might and mastery of metal by birthright."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bonus-feats"
+print = "[Cleave](ref/feat/cleave), [Improved Grapple](ref/feat/improved-grapple), [Improved Iron Will](ref/feat/improved-iron-will), [Iron Will](ref/feat/iron-will), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Perception), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bonus-spells"
+print = "_Lead blades_ (7th), _make whole_ (10th), _versatile weapon_ (13th), _fire shield_ (warm only) (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bloodline-powers"
+print = "When you bloodrage, you gain the form and flame of the [salamander](ref/monster/salamander) and the following powers."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "serpent-s-tail"
+print = "At 1st level, your legs twist together into a slithering serpentine tail. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be [tripped](ref/rule/trip). Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap [natural attack](ref/umr/natural-attacks) that deals 1d6 points of damage (1d4 if you are Small) + your Strength modifier. At 4th level, your speed is no longer reduced by 10 feet. At 8th level, your tail slap's damage increases to 1d8 (1d6 if you are Small) + your Strength modifier. At 12th level, your reach with your tail slap increases by 5 feet."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "salamander-scales"
+print = "At 4th level, you gain fire [resistance](ref/umr/resistance) 5 and a +1 natural armor bonus to AC. At 8th level, your fire resistance increases to 10 and your natural armor bonus increases to +2. At 16th level, your fire resistance increases to 20 and your natural armor bonus increases to +3."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bloodsmith"
+print = "At 8th level, when entering a bloodrage, you can choose one manufactured weapon you wield, shield you wield, or piece of armor you wear to gain the benefit of _[greater magic weapon](ref/spell/magic-weapon-greater)_ (weapon) or _[magic vestment](ref/spell/magic-vestment)_ (shield or armor). The caster level of this effect is equal to your bloodrager level, and its effects end when your bloodrage ends or when you no longer wear or wield the weapon, shield, or armor."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "scorching-heat"
+print = "At 12th level, your weapons conduct heat. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. You also deal 2d6 points of fire damage per round to any creature you [grapple](ref/rule/grapple). This does not damage your equipment."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "master-bloodsmith"
+print = "At 16th level, you can affect up to two items simultaneously with your bloodsmith bloodline power. At 20th level, you can affect up to three items."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "essence-of-fire"
+print = "At 20th level, you become [immune](ref/umr/immunity) to fire damage. In addition, your bloodrager [damage reduction](ref/rule/damage-reduction) increases by 5. If you don't have bloodrager damage reduction, you gain DR 10/magic instead. You have these benefits constantly, even while you are not bloodraging."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "salamander-sorcerer-bloodline"
+print = "You are descended from the elemental outsiders known as salamanders. You wield flame as a weapon and a tool, and your smithing skills are unrivaled."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "class-skill"
+print = "Acrobatics."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bonus-spells"
+print = "_Magic weapon_ (3rd), _molten orb_ (5th), _magic vestment_ (7th), _fire shield_ (warm shield) (9th), _fire snake_ (11th), _tar pool_ (13th), _firebrand_ (15th), _wall of lava_ (17th), _meteor swarm_ (19th)."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bonus-feats"
+print = "Cleave, Craft Wondrous Item, Iron Will, Power Attack, Prodigy, Skill Focus (Acrobatics), Skill Focus (Perception), Toughness."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bloodline-arcana"
+print = "The DCs of your sorcerer spells increase by 2 against creatures that are suffering ongoing fire damage."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bloodline-powers"
+print = "Your salamander blood gives you great skill at crafting, even as it reshapes your form."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "ember"
+print = "At 1st level, when making a Craft check involving metal, you can expend any number of uses of this ability (up to half your sorcerer level, minimum one use) to gain a circumstance bonus on the check equal to twice the number of uses expended. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "forge-and-fire"
+print = "At 3rd level, you gain Craft Magic Arms and Armor as a bonus feat. In addition, whenever you cast a nonpermanent, noninstantaneous spell that improves or enhances a manufactured weapon, you can also give that weapon the _flaming_ special ability for the spell's duration. (This has no effect if the weapon already has the _flaming_ special ability.)"
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "serpent-s-tail"
+print = "At 9th level, you can transform your legs into a slithering serpentine tail as a free action. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap natural attack that deals 1d8 points of damage (1d6 if you are Small) + your Strength modifier. At 15th level, your reach with your tail slap increases by 5 feet. These effects last a number of minutes per day equal to your sorcerer level; the duration does not need to be consecutive, but it must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "searing-heat"
+print = "At 15th level, your body becomes as hot as a salamander's. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. In addition, you deal 2d6 points of fire damage per round to any creature you grapple. This heat does not damage your equipment. You can activate or deactivate this effect as a free action."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "reforged-flesh"
+print = "At 20th level, you become immune to fire damage and gain DR 10/adamantine and magic."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "lands-of-fire"
+print = "Some parts of Golarion are imbued with fire's power, and natives of these lands learn to draw upon the elemental legacy of their homes. Each region presented below includes a new feat suitable for characters who hail from or are inspired by those regions."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "asuulek-s-mouth"
+print = "The mighty volcano known as Asuulek's Mouth stands in southwestern Osirion. Eruptions are frequent and powerful, raining volcanic bombs for miles around the peak. The wide caldera contains a lava lake engulfed by poisonous, superheated air. The powerful red dragon Asuulek ranges from his home in the peak to scour the land. Despite the volcano's activity and Asuulek's rampages, the area around Asuulek's Mouth is far from lifeless; small communities work its fertile soil while keeping a wary eye on the skies."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "growth-in-ash"
+print = "You're aware that when fire passes, growth can begin."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "benefit"
+print = "When you succeed at a Reflex save to avoid catching on fire, or when you cease taking ongoing fire damage from a spell or effect, you can smear ash on yourself as an immediate action to gain fast healing 1 for 3 rounds. For every Hit Die you have beyond 3, extend the duration of this fast healing by an additional round."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "droskar-s-crag"
+print = '''
+Golarion's highest known volcano, Droskar's Crag, exploded in a catastrophic eruption called the Rending in 3980 ar. Before, the volcano had only a single peak, but now it has two separate peaks called the Hammer and the Anvil. Although many dwarves lived within the mountain prior to the Rending, dwarves today shun the peaks, and its caves are inhabited by monsters. Most of these creatures, such as azers and fire mephits, enjoy the volcano's heat.
+
+Although Droskar's Crag hasn't erupted since the Rending, it still vents gas and smoke, and earthquakes occasionally shake the area. The volcano's flanks are high and cold enough that several glaciers cling to its sides, their constant chill masking the violent heat that still lurks within.'''
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "hammer-guards-the-anvil-teamwork"
+print = "Your allies cover you when your guard is down."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "benefit"
+print = "Creatures threatened by an ally with this feat cannot make attacks of opportunity against you when you pick up an item from the ground, retrieve a stored item, sheathe a weapon, or stand up from prone."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "flume-warrens"
+print = "Nestled in the Darklands below eastern Varisia's rugged Cinderlands is a fiery reach of caverns known as the Flume Warrens—a region that serves as home to warring tribes of azers and salamanders. Explorers have long sought out the Flume Warrens to ferret out hidden secrets of elemental fire, particularly since certain rune-carved stones within can reveal potent methods of both enhancing fire magic and bolstering the fire that makes the blood boil in the veins of a furious bloodrager."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "flumefire-rage"
+print = "Your meditation before a rune-engraved stone in the Flume Warrens unlocks the secret of its blazing flame."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "prerequisites"
+print = "Cha 15; bloodrage class feature, elemental focus class feature, or Varisian Tattoo (evocation) (_Pathfinder Campaign Setting: The Inner Sea World Guide_ 289)."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "benefit"
+print = '''
+When casting an evocation spell that deals fire damage, you can deal +1 point of fire damage per die. If you do, you must succeed at a Fortitude save (DC = 15 + the spell or blast's level) or become fatigued. You cannot use this feat while fatigued or if you cannot become fatigued.
+
+If you are raging (such as when using bloodrage or affected by the _rage_ spell), this damage increases to +2 points per die and you roll twice when attempting the Fortitude save and take the better result. This feat does not otherwise grant you the ability to cast spells while raging.'''
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "osirian-desert"
+print = "One of the largest and least hospitable deserts in the Inner Sea region is the Osirian Desert. The desert's scouring winds and shifting dunes conceal ancient ruins. Although humanoid settlements in the region are rare—mostly sheltering in the desert's few rocky outcroppings—the deep desert is the home of warring clans of savage elementals. Seekers of wisdom leverage ancient pacts between these clans to learn of hidden treasures and eldritch secrets."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "sunblade"
+print = "You can channel your deity's solar wrath through your blade."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "prerequisites"
+print = "Word of Healing, paladin level 5th, worshiper of a deity that grants the Fire or Sun domain."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "benefit"
+print = "You can expend a use of lay on hands as a standard action to launch a blast of flame from your weapon. This acts as the kineticist's fire blast (_Pathfinder RPG Occult Adventures_ 15), with an effective kineticist level equal to your paladin level - 4. You do not need a free hand to use this ability, but you must be wielding a manufactured melee weapon. You use your Charisma modifier instead of your Constitution modifier to determine the blast's damage. This blast cannot be modified by infusions or other effects that specifically improve a kineticist's blast, even if you have them from other classes."
+
+[[entry]]
+id = "ref/discovery/elemental-destabilizers"
+anchor = "elemental-destabilizers"
+print = "The alchemist is able to concoct reactive chemical compounds that affect elementals like poisons. The alchemist can craft poisons that affect only outsiders with the elemental subtype, bypassing their inherent immunity. Magical effects that negate poisons still apply. If a creature fails its saving throw, the poison acts as normal, but it may have no effect on the creature depending on the effect of the poison (such as dealing fire damage to a [fire elemental](ref/monster/fire-elemental)). An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "opening"
+print = "CONSTRUCTION REQUIREMENTSCOST 8,000 GP Craft Wondrous Item, _fireball_ or _flame strike_, creator must have 10 ranks in Knowledge (planes)"
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "hoarfrost-bones-price"
+print = '''
+85,000 GP SLOT noneCL 13thWEIGHT — AURA strong transmutation The recipient's bones are frozen with elemental rime. She gains fast healing 1 in cold weather (below 40° Fahrenheit) or when submerged at least knee deep in water, and she gains a +1 bonus to her caster level when casting spells with the cold descriptor.
+
+The recipient cannot heal naturally, regardless of the surrounding climate, other than the fast healing provided by the _hoarfrost bones_, although she can still benefit from magical healing as normal. Additionally, the recipient gains vulnerability to sonic damage.
+
+The recipient must have a skeletal structure to receive this elemental augmentation. CONSTRUCTION REQUIREMENTSCOST 42,500 GP Craft Wondrous Item, _ice body_, _simulacrum_, creator must have 13 ranks in Knowledge (planes)'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "quicksilver-blood-price"
+print = '''
+62,000 GP SLOT noneCL 9thWEIGHT — AURA moderate transmutation The recipient's blood is infused with liquid metal that is magically bound to the recipient's system. When the recipient bleeds, the metal clings to itself and turns a bright silver color. The recipient automatically stabilizes when at negative hit points and is immune to continuous damage from bleed attacks (including weapons with the _wounding_ special ability) and ability damage from blood drain. The recipient is considered a ferrous creature for the purposes of spells and effects such as _rusting grasp_ and a rust monster's attack.
+
+This elemental augmentation cannot be applied to a creature without blood. CONSTRUCTION REQUIREMENTSCOST 31,000 GP Craft Wondrous Item, _adhesive blood_, _lesser restoration_, creator must have 9 ranks in Knowledge (planes)'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "smoldering-blood-price"
+print = '''
+8,000 GP SLOT noneCL 7thWEIGHT — AURA moderate abjuration The recipient's blood is infused with elemental fire. Anyone within 5 feet of the recipient who strikes him with a piercing or slashing weapon takes 1d6 points of fire damage from the recipient's molten blood. The recipient suffers no harm from hot and cold environments as per _endure elements_, but he takes a -4 penalty on saving throws against effects that cause fatigue or exhaustion.
+
+This elemental augmentation cannot be applied to a creature without blood. CONSTRUCTION REQUIREMENTSCOST 4,000 GP Craft Wondrous Item, _endure elements, fire shield_, creator must have 7 ranks in Knowledge (planes)'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "vaporous-lungs-price"
+print = '''
+10,800 GP SLOT noneCL 7thWEIGHT — AURA moderate abjuration The recipient's lungs are imbued with tiny pockets that contain elemental air, and his mouth and nose constantly leak thin trails of mist or smoke. Once per day as a standard action, the user can inhale all nonmagical cloud and fog effects within a 20-foot radius, negating their effects. Mundane clouds and fogs in this area are automatically removed when the user inhales. Although prevailing weather conditions may refill the area over time, they rarely do so immediately. The recipient also removes any magical cloud or fog spells in the area, so long as the spell's entire area is within 20 feet of the recipient, though he must succeed at a dispel check (and thus roll 1d20+7) against each spell (DC = 11 + the caster level of the spell). Any cloud or fog effect that provides a penalty or deals damage (such as _acid fog_) does not harm the recipient when inhaled. The effect's normal duration continues while it is inhaled, and if the duration of the effect expires while inhaled, the effect dissipates inside the recipient's lungs.
+
+The recipient must hold his breath to contain the inhaled vapors. Inhaled vapors are expelled, centered on the recipient, when the recipient can no longer hold his breath, when he ceases holding his breath as a free action, or when the effect of _vaporous lungs_ is suppressed or dispelled.
+
+This elemental augmentation cannot be applied to a creature that does not breathe. CONSTRUCTION REQUIREMENTSCOST 5,400 GP Craft Wondrous Item, _gust of wind_, creator must have 7 ranks in Knowledge (planes)'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "whirlpool-maw-price"
+print = '''
+19,000 GP SLOT noneCL 7thWEIGHT — AURA moderate conjuration The user's mouth and throat are linked to an extradimensional whirlpool of water. As a full-round action, the user can swallow an adjacent unattended object up to 10 cubic feet in size. The swallowed object causes no damage to the user and has no weight; while it is swallowed, the object is stored within a nondimensional space similar to that of a _bag of holding_. The user can spend a full-round action to retrieve the object, which is unharmed except for being waterlogged. The recipient can store only one item at a time in his maw. If the _whirlpool maw_'s effect is suppressed or dispelled, the stored item appears instantly. The recipient constantly dribbles water when his mouth is open and halves the duration he can normally hold his breath.
+
+This elemental augmentation cannot be applied to a creature without a mouth. CONSTRUCTION REQUIREMENTSCOST 9,500 GP Craft Wondrous Item, _aqueous orb_, _shrink item_, creator must have 7 ranks in Knowledge (planes)'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "binding-genies"
+print = "Especially powerful conjurers compel genies into service as often as they pay them fairly in treasures or favors."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "genie-binder-prestige-class"
+print = "While genies chafe at being bound and bottled, they respect power—especially masters of the art of genie binding. The greatest of these conjurers was Sulesh the Great, a Keleshite spellcaster who refined the art of genie seals; his students continue to perfect his methods."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "hit-die"
+print = "d6."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "requirements"
+print = "To qualify to become a genie binder, a character must fulfill the following criteria."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "alignment"
+print = "Any nongood."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "feats"
+print = "Persuasive, Spell Focus (conjuration)."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "skills"
+print = "Diplomacy 4 ranks, Knowledge (nobility) 4 ranks, Knowledge (planes) 11 ranks."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "special"
+print = "Able to cast either _planar ally_ or _planar binding_, or able to cast _summon monster VI_ as a spell-like ability."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "class-skills"
+print = "The genie binder's class skills (and the key ability for each skill) are Bluff (Cha), Diplomacy (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (nobility) (Int), Knowledge (planes) (Int), Sense Motive (Wis), and Spellcraft (Int)."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "skill-ranks-at-each-level"
+print = "2 + Int modifier."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "class-features"
+print = "The following are class features of the genie binder prestige class."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "weapon-and-armor-proficiency"
+print = "A genie binder gains no additional weapon or armor proficiencies."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "binding-pool"
+print = "Using a combination of blackmail, contracts, magical finesse, and negotiation, a genie binder can command genies and channel their magic. A genie binder has a binding pool equal to twice her genie binder class level, and the pool recharges each day, typically after she gets a restful night's sleep. As a free action before attempting a Charisma check or Charisma-based skill check to interact with a genie, the genie binder can expend 1 point from her binding pool to add 1d6 to the result."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "genie-binder"
+print = "Level Base Attack Bonus Fort Save Ref Save Will Save 1st +0 +0 +0 +1 2nd +1 +0 +0 +1 3rd +1 +1 +1 +2 4th +2 +1 +1 +2 5th +2 +1 +1 +3"
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-seal"
+print = '''
+By expending 1 point from her binding pool, a genie binder can touch a creature or solid surface to create a powerful rune known as an elemental seal. At 1st level, a genie binder can create a seal of air. At 2nd, 3rd, and 4th levels, she learns how to create seals of earth, fire, and water, respectively. Creating an elemental seal requires a standard action, and placing it on an unwilling target requires a successful melee touch attack. An elemental seal is a writing-based magical effect whose caster level is equal to the genie binder's character level, and any associated saving throw is equal to 10 + the genie binder's class level + the genie binder's Charisma modifier.
+
+At 1st level, a genie binder can maintain only one elemental seal at a time. If she creates another seal beyond that limit, she chooses one of her seals to end immediately. Otherwise, an elemental seal lasts for 24 hours, and a genie binder can expend 1 point from her binding pool each day to extend the duration of an existing seal by 24 hours.
+
+An elemental seal has a different effect depending on whether it's placed on a genie, a non-genie creature, or a solid surface. If a genie binder places an elemental seal on a genie with a matching subtype (such as a seal of air on a djinni), the genie must succeed at a Will save or be affected by _charm monster_ as long as the seal lasts.
+
+If a genie binder places an elemental seal on a non-genie creature, that creature gains several constant benefits, including resistance 10 to one energy type based on the seal's element. A seal of air grants electricity resistance and _feather fall_. A seal of earth grants acid resistance and _barkskin_. A seal of fire grants fire resistance and causes one weapon the creature wields to gain the _flaming_ weapon special ability. A seal of water grants cold resistance, _freedom of movement_, and _water breathing_. At 5th level, the granted energy resistance increases to 20.
+
+When placed on a solid surface, an elemental seal functions as a _glyph of warding_. The seal can duplicate only the effects of a blast glyph and deals a specific type of damage based on the seal: acid (seal of earth), cold (seal of water), electricity (seal of air), or fire (seal of fire).'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "genie-mastery"
+print = "At 1st level, a genie binder must decide whether to bind a genie minion or pursue spellcasting power. Once this decision is made, it can't be changed. If she selects a genie minion, she gains an eidolon with the genie subtype,"
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "special"
+print = "Binding pool, elemental seal (seal of air), genie mastery +1 level of existing spellcasting class, elemental seal (seal of earth), genie summoner Elemental seal (seal of fire), extra seal 1 +1 level of existing spellcasting class, elemental seal (seal of water) +1 level of existing spellcasting class, extra seal 2, unstoppable seal treating her genie binder level as her effective summoner level; her genie binder levels stack with any summoner levels she has for this purpose, but only for an eidolon with the genie subtype. If she selects spellcasting, she gains the benefits of her aligned spellcasting class feature (see below) at 3rd level, in addition to the other indicated levels."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "spells-per-day"
+print = "At the indicated levels, a genie binder gains new spells per day as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class. She does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if she is a spontaneous spellcaster), and an increased effective level of spellcasting. If a character had more than one spellcasting class before becoming a genie binder, she must decide to which class she adds the new level for the purposes of determining spells per day."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "genie-summoner"
+print = "At 2nd level, a genie binder adds several types of genie to the creatures she can summon using the indicated _summon monster_ spells: djinni (_summon monster V_), efreeti or shaitan (_summon monster VI_), or marid (_summon monster VII_). Each time she summons a genie in this way, she must expend 1 point from her binding pool, and summoned genies cannot cast _wish_."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "extra-seal"
+print = "At 3rd level, a geniebinder can maintain up to two elemental seals at a time. At 5th level, she can maintain up to three elemental seals."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "unstoppable-seal"
+print = "At 5th level, when placing an elemental seal on a genie, the genie binder can expend 1 point from her binding pool to increase the saving throw DC to resist the effect by 2."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "genie-eidolon-eidolon-subtype"
+print = '''
+Genies are elemental beings that take humanoid forms, and genie eidolons often vacillate between humble kowtowing and biting observations about the summoner's foibles that make the eidolon look superior.
+
+The following rules are designed for the unchained summoner—see _Pathfinder RPG Pathfinder Unchained_ for more details on this optional variant of the summoner class.'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "alignment"
+print = "Chaotic good, chaotic neutral, lawful evil, lawful neutral, or neutral."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam))."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "base-evolutions"
+print = '''
+At 1st level, genie eidolons gain the 4-point [weapon training](ref/unchevolution/weapon-training) evolution as well as the [resistance](ref/unchevolution/resistance) evolution for any one energy type.
+
+At 4th level, genie eidolons gain the ability to grow in size twice per day as a full-round action. This grants them the [large](ref/unchevolution/large) evolution for 1 round per Hit Die they have, increases the size of their equipment for the duration, and does not stack with other size-changing effects. Genie eidolons who later purchase the large evolution lose this ability, but they add 1 point to their evolution pools.
+
+At 8th level, genie eidolons gain either the [flight](ref/unchevolution/flight) evolution (using magic) with a speed equal to their base speed; the [burrow](ref/unchevolution/burrow) evolution; or the [gills](ref/unchevolution/gills) evolution, plus the [swim](ref/unchevolution/swim) evolution twice, gaining a swim speed equal to their base speed + 20 feet.
+
+At 12th level, genie eidolons lose the resistance evolution gained at 1st level and instead gain the [immunity](ref/unchevolution/immunity) evolution to the selected energy type. They can also cast _[plane shift](ref/spell/plane-shift)_ as a [spell-like ability](ref/umr/spell-like-abilities) once per day (CL 12th), but only to transport willing targets to the Astral Plane, Elemental Planes, or Material Plane.
+
+At 16th level, once per day as a standard action, genie eidolons can cast _[cleanse](ref/spell/cleanse)_ or _[greater evolution surge](ref/spell/evolution-surge-greater)_ (CL 16th) on themselves as a [spell-like ability](ref/umr/spell-like-abilities), but only in response to their masters' spoken wish (such as "I wish you were stronger"). The master can make such a wish as a free action.
+
+At 20th level, genie eidolons gain the 20th-level base evolutions of an [elemental](ref/eidolon/elemental) eidolon of any one element.'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-balance"
+print = "Oracles are legendary for their association with otherworldly forces, including the four classical elements. While an oracle typically channels only a single element, occasionally one arises that acts as a vessel for all four elements in concert. Such oracles often draw upon the elemental oracle mystery."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-oracle-mystery"
+print = "Elemental oracles gain their powers from forces that balance or blend elements together."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "deities"
+print = "Elemental Lords, Gozreh, Nethys, Yamatsumi."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "class-skills"
+print = "An oracle with the elemental mystery adds Acrobatics, Climb, Stealth, and Swim to her list of class skills."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "bonus-spells"
+print = "_Endure elements_ (2nd), _resist energy_ (4th), _elemental aura_ (6th), _elemental body I_ (8th), _elemental body II_ (10th), _elemental body III_ (12th), _elemental body IV_ (14th), _create demiplane_ (16th), _elemental swarm_ (18th)."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "revelations"
+print = "An oracle with the elemental mystery can choose from the following revelations."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "dance-of-whirling-water"
+print = "You dance through the battlefield with all the grace and power of the waves, sweeping up enemies and tossing them away with the powers of air and water entwined. Whenever you succeed at an Acrobatics check to move through an enemy's square, you gain a competence bonus equal to half your oracle level (minimum +1) on trip combat maneuvers against that creature until the start of your next turn. At 11th level, you gain Whirlwind Attack as a bonus feat, and you can make bull rush combat maneuvers in place of any of the attacks granted by Whirlwind Attack; you cannot move with enemies bull rushed this way."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "desert-mirage"
+print = "Air and fire shroud you from your enemies' vision and superheat your strikes in combat. You can surround yourself with heated air as a swift action, gaining concealment (as per the _blur_ spell). At 7th level while you are using this ability, your melee attacks each deal an additional 2 points of fire damage. You can use this ability for 1 minute per oracle level per day; this duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 3rd level to select this revelation."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-aegis"
+print = '''
+When you take this revelation, choose one element: air, earth, fire, or water. You can conjure an enveloping, protective force made of this element that grants you a +4 armor bonus to AC (this manifests as a solid rush of air over your body, rocky plates covering your skin, and the like). At 7th level, and every 4 levels thereafter, this bonus increases by 2. You can use this armor for 1 hour per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-hour increments.
+
+At 13th level, you receive an additional boon depending on the element you chose. If you chose air, you gain a +2 bonus on Reflex saving throws. If you chose earth, you gain a +2 bonus to CMD. If you chose fire, you gain fire resistance 2 (this stacks with any other fire resistance you have). If you chose water, you gain a +4 bonus on Swim checks.'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-allies"
+print = '''
+The beings tied to the fundamental elements can hear your calls plainly when you seek aid from them. When casting _summon monster_ spells to summon elementals with the air, earth, fire, or water subtype, you can cast the spell as a standard action instead of a casting time of 1 round.
+
+You can use this ability a number of times per day equal to your oracle level. You must be at least 7th level to select this revelation.'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-channeling"
+print = "You can heal and harm elemental beings. You gain Elemental Channel (your choice of air, earth, fire, or water) as a bonus feat. You gain the cleric's channel energy ability, as a cleric of your oracle level, but only to use Elemental Channel. The DC for this effect is 10 + half your oracle level + your Charisma modifier. At 5th, 10th, and 15th level, you gain Elemental Channel with one of the remaining elemental subtypes as a bonus feat. You can take other feats to add to this ability, such as Improved Channeling, but not feats that alter this ability, such as Alignment Channel. This revelation's effects do not stack with levels in other classes that grant the channel energy ability."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-resistance"
+print = "The forces of the Elemental Planes envelop and inure your flesh against hostile energy. You gain resistance 2 to acid, cold, electricity, and fire (this stacks with any other resistance you have of that type). This resistance increases to 5 at 7th level, 10 at 11th level, and 20 at 17th level."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "flowing-step"
+print = "Fire's hunger and water's flow grant you swiftness and elegance, and you move with breathtaking purpose and grace. You can increase your base speed by 10 feet. At 7th level, while using this ability, you can use Acrobatics to move at full speed through threatened squares or other creatures' squares without increasing the DC by 10. At 11th level, while using this ability, you can walk on liquid as if using _water walk_, and you are immune to damage caused by proximity to (but not immersion in) lava, magma, and similarly heated stone. You can use this ability for 1 hour per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-hour increments. Oracles with the lame oracle curse cannot select this revelation."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "reforged-arms"
+print = "The forge's fire turns earthen ore into useful metal, and you can hone weapons in the same way. As a standard action, you can touch a metal or stone weapon and transform it into a masterwork equivalent if it is not already a masterwork or magical weapon. At 3rd level, you can also have the weapon act as if it were made of alchemical silver or cold iron (your choice when you activate this ability) for the purpose of bypassing damage reduction. At 7th level, 15th level, and 19th level, the weapon gains a cumulative +1 enhancement bonus, though this bonus does not stack with any enhancement bonus the weapon already has. At 11th level, you can have the weapon act as if it were made of adamantine rather than of alchemical silver or cold iron. This effect lasts for 1 minute per oracle level, and you can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "roiling-soil"
+print = "Combining your mastery of earth and water, you shape the battlefield in your favor, bending the terrain to benefit you and your allies and hinder any who might oppose you. The ground within 5 feet per 2 oracle levels you have shifts and rolls unpredictably; if you use this ability underwater, the surrounding waters churn. This area moves with you, and you and your allies are unaffected by the roiling terrain. Other creatures can move within the area at half speed with a successful DC 10 Acrobatics check. Failure means they stop moving for the round, while failure by 5 or more causes them to fall prone; if underwater, creatures gain the effects of being off-balance (_Pathfinder RPG Core Rulebook_ 433) instead of falling prone. This effect lasts a number of rounds equal to your oracle level, and you can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "sweeping-impact"
+print = "You can shake the earth and buffet foes with the roaring force of wind you draw from the Elemental Plane of Air. When performing a bull rush as part of a charge, if you push the target at least 5 feet, you can attempt a trip combat maneuver against that creature as a free action. You are not tripped if you fail this check by 10 or more. At 7th level, you can bull rush or trip creatures two size categories larger than you; for every 4 levels you gain beyond 7th, you can bull rush or trip creatures an additional size category larger."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "final-revelation"
+print = "Upon reaching 20th level, your body undergoes an internal elemental shift, and you become a living conduit of the Elemental Planes. Your external appearance remains the same, although you may take on certain cosmetic elemental traits (such as smoldering hair or pebble-like skin). You become immune to critical hits and precision damage such as from sneak attacks. You no longer need to breathe, eat, or sleep."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "elemental-imbalance-oracle-curse"
+print = '''
+You wield an element's might, but you are vulnerable to its opposite. Choose air, earth, fire, or water. If you select air, you gain vulnerability to acid, cannot benefit from any acid resistance or immunity, and cannot cast spells with the acid or earth descriptors. If you select earth, you gain vulnerability to electricity, cannot benefit from any electricity resistance or immunity, and cannot cast spells with the air or electricity descriptors. If you select fire, you gain vulnerability to cold, cannot benefit from any cold resistance or immunity, and cannot cast spells with the cold or water descriptors. If you select water, you gain vulnerability to fire, cannot benefit from any fire resistance or immunity, and cannot cast spells with the fire descriptor.
+
+As you advance in level, add the following spells to your oracle spells known based on your chosen element. At 1st level, add _burning hands_ (fire), _grease_ (earth), _hydraulic push_ (water), or _shocking grasp_ (air) to your spells known. At 5th level, add _frigid touch_ (water), _glitterdust_ (earth), _levitate_ (air), or _scorching ray_ (fire) to your spells known. At 10th level, add _ball lightning_ (air), _calcific touch_ (earth), _ice storm_ (water), or _wall of fire_ (fire) to your spells known. At 15th level, add _chain lightning_ (air), _contagious flame_ (fire), _flesh to stone_ (earth), or _freezing sphere_ (water) to your spells known.'''
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "opening"
+print = "A phantom with this emotional focus died desperate and panicking—a victim of drowning, suffocation, or some other inexorable and traumatic death. The phantom relives its horrific demise over and over, futilely clawing at its foes to save itself and dragging them down with it. Desperation phantoms often hold power over water, though a phantom that died in a cave-in might display powers that are reminiscent of pressing rock instead. Desperation phantoms eschew coherent forms, usually appearing as a cloud of grasping hands and screaming faces. A blue-gray aura tends to surround these phantoms when they manifest."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and [Escape Artist](ref/skill/escape-artist) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, such a phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "good-saves"
+print = "Reflex and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "combat-reflexes"
+print = "The phantom gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. Furthermore, when the phantom is within its master's consciousness, it grants the benefits of Combat Reflexes to its master (if its master doesn't have that feat)."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "frantic-grip"
+print = "The phantom can add its Dexterity modifier instead of its Strength modifier to its combat maneuver bonus when attempting to [grapple](ref/rule/grapple). When the phantom is below half its total hit points, it gains a +4 bonus on grapple attempts and to its CMD against grapple combat maneuvers."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "aura-of-desperation"
+print = "When the spiritualist reaches 7th level, the phantom can emit a 10-foot-radius aura that fills its foes with the sensation of drowning, suffocation, or another terrible impending death. It can activate this aura as a swift action. Enemies attempting to cast a spell with a verbal component within the aura must succeed at a [concentration](ref/rule/concentration) check (DC = 10 + half the phantom's Hit Dice + the level of the spell being cast) or lose the spell. This is a mind-affecting effect. Deactivating the aura is a free action."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "clutch-of-terror"
+print = "When the spiritualist reaches 12th level, the phantom can summon a mass of hands to grapple an enemy within 60 feet as a standard action. The hands immediately attempt a grapple combat maneuver against the target using the phantom's statistics (including the phantom's CMB), except the hands are collectively considered to be the same size as the target. On following rounds, the hands attempt to maintain the grapple (the hands cannot pin the target, however). Each round that the hands successfully grapple a target, the hands also deal the phantom's normal slam damage to the target. The hands immediately disappear and the effect ends if the hands fail to grapple their target, if the target escapes the grapple or dies, or if the phantom ceases to be manifested. The effect also ends if the phantom uses this ability against a different target. The phantom can use this ability three times per day."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "burst-of-desperation"
+print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can affect itself and the spiritualist with the effects of _[haste](ref/spell/haste)_. The caster level of this effect is equal to the spiritualist's caster level. The phantom or the spiritualist can dismiss this effect as a free action. The duration of this ability must be used all at once, and any of the effect's remaining rounds per day are lost after this ability is dismissed."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "spells-of-water"
+print = "The following new spells are intended for masters of water. The sorcerer/wizard spells below also belong to the water elemental school, which is described on page 143 of the _Pathfinder RPG Advanced Player's Guide_; elementalist wizard spell lists are on pages 194–196 of the _Advanced Player's Guide._ EXPEL BLOOD School conjuration \\[evil, water\\]; Level sorcerer/wizard 7, summoner 6, witch 7 Casting Time 1 round Components V, S, M (a drop of blood from each of three different creatures) Range close (25 ft. + 5 ft./2 levels) Target one Small or larger living creature Duration instantaneous and 1 round/level; see text Saving Throw Fortitude negates; Spell Resistance yes You animate a portion of the target's blood, causing it to force itself out of the victim's body and form a corrupted water elemental. The target takes 2d4 points of Constitution damage unless it succeeds at a Fortitude saving throw. Additionally, if the target fails the saving throw, blood (or an analogous internal fluid, such as ichor) pours from the target's body and pools in an empty adjacent square of your choice. The fluids immediately form into a fiendish water elemental (_Pathfinder RPG Bestiary_ 294, 126) of the same size as the target (but not larger than a Large fiendish water elemental). This fiendish water elemental does not have the vortex ability, but it has the blood drain special attack (_Pathfinder RPG Bestiary 2_ 294), which deals 1d3 points of Constitution damage at the end of the water elemental's turn if it grapples a foe. The elemental gains Improved Grapple as a bonus feat. You have no control over the fiendish water elemental once it is summoned, though the water elemental does not attack you under any circumstances.\n\nThis spell does not affect creatures that are Small or smaller or those that don't have blood or some analogous internal fluid. RISING WATER School conjuration \\[water\\]; Level bloodrager 3, druid 4, magus 4, occultist 4, psychic 4, ranger 3, shaman 4, sorcerer/wizard 4, summoner 4 Casting Time 1 standard action Components V, S, M (a lily pad) Range medium (100 ft. + 10 ft./level) Area cylinder (20-ft. radius, 10 ft. high) Duration 1 round/level (D) Saving Throw none; Spell Resistance no You conjure a cylinder of calm water on an area of solid ground or on top of a body of water. The water forms quickly but displaces only air; it doesn't push away objects or creatures, though anything in the area when the spell is cast is submerged. Unconscious air-breathing creatures caught in the area immediately begin to drown, but other air-breathing creatures can hold their breath while in the cylinder. Movement through the cylinder at normal speed requires a successful DC 10 Swim check (otherwise, creatures move at one-quarter speed). If conjured in an area with insufficient room for the entire cylinder, the cylinder attains its maximum possible size. It retains its shape in defiance of gravity for the spell's duration, and any creature can enter or exit the cylinder's sides as easily as stepping into or out of a pool of ordinary water.\n\nThe water disappears at the end of the spell's duration, so creatures swimming in the water immediately fall to the ground. SPEAK WITH WAVES School divination \\[water\\]; Level druid 6, shaman 7 Casting Time 10 minutes Components V, S, DF Range personal Target you Duration 1 minute/level This spell functions as _stone tell_ but allows conversations only with a body of standing or flowing fresh water at least as large as you are. Flowing water can generally speak about events happening upstream but not events happening downstream. SPINDRIFT SPRITZ School conjuration (healing) \\[water\\]; Level cleric 2, druid 2, inquisitor 2, paladin 1, ranger 1, shaman 2, spiritualist 2 Casting Time 1 immediate action Components V, S Range close (25 ft. + 5 ft./2 levels) Target one creature Duration instantaneous Saving Throw Will negates (harmless); Spell Resistance yes (harmless) You can cast this spell only as a response to a target attempting a saving throw against an effect that would cause the fatigued, shaken, sickened, or staggered conditions. The target can roll its saving throw twice and take the higher result. SPINDRIFT SPRITZ, MASS School conjuration (healing) \\[water\\]; Level cleric 4, druid 4, inquisitor 4, paladin 3, ranger 3, shaman 4, spiritualist 4 Range close (25 ft. + 5 ft./2 levels) Targets one creature/level, no two of which can be more than 20 ft. apart This spell functions as _spindrift spritz_, except as noted above. WATERPROOF School abjuration \\[water\\]; Level alchemist 1, bard 1, bloodrager 1, cleric 1, druid 1, magus 1, ranger 1, shaman 1, sorcerer/wizard 1, witch 1 Casting Time 1 standard action Components V, S Range touch Target one touched creature, or one touched object of up to 10 lbs/level Duration 24 hours Saving Throw Will negates (harmless); Spell Resistance yes (harmless) This spell renders a touched object waterproof for the duration of the spell. The object must be no larger than 10 pounds per caster level. The spell protects the object from any mundane liquids (such as alcohol or oil) but not from magically created liquids.\n\nIf this spell is cast on a creature, all of that creature's equipment is rendered waterproof as long as it is carried by the target creature. If the creature drops or discards an item, the item is no longer protected by this spell, even if the targeted creature picks it up later.\n\nMundane combustibles under the effects of this spell still need exposure to air in order to ignite."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "lands-of-water"
+print = "Certain regions of Golarion have a strong connection with water, requiring those who live there to connect with or combat the element. The following are examples of regions closely connected to the element of water, and each presents a new feat intended for characters hailing from or traveling through that region."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "arcadian-ocean"
+print = "The wide Arcadian Ocean is bordered by the continents of Arcadia to the west and Avistan and Garund to the east. Between these distant coasts is the shattered continent of Azlant, which draws explorers and treasure hunters from all over the world. Hurricanes are fierce on the Arcadian Ocean; as a result, spellcasters who can control water and the tides are in high demand. The unending Eye of Abendego remains the fiercest hurricane on the Arcadian Ocean, having proven wholly resistant to magical attempts to tame it."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "benthic-spell-metamagic"
+print = "Explorers in the depths of the Arcadian Ocean have learned that deadly pressure can be just as lethal as any flame."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "benefit"
+print = '''
+You can modify a spell that deals acid, cold, electricity, or fire damage to deal damage through high-pressure water instead. The spell gains the water descriptor, and you can either replace the spell's normal damage with bludgeoning damage or split the spell's damage so that half is bludgeoning and half is of its normal type. Creatures with damage reduction apply their damage reduction to bludgeoning damage from a benthic spell, but the spell counts as bludgeoning and magic for the purposes of bypassing damage reduction.
+
+A benthic spell uses up a spell slot one level higher than the spell's actual level.'''
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "outsea"
+print = "Outsea is a saltwater expanse in a freshwater river of the River Kingdoms, maintained by cunning engineering, an intricate series of locks and gates, and magical spells. Its underwater inhabitants are the descendants of two great aquatic armies once forced to parlay with each other to survive. Merfolk, nagas, sahuagin, tritons, and other aquatic races live in peace alongside one another in Outsea, having shed their racial animosities over centuries of working together to preserve their unusual home."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "brackish-spell-metamagic"
+print = "You can conjure a seawater orb to protect yourself."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "benefit"
+print = "This feat can be applied only to spells with the water descriptor. You can modify the spell to surround you with a thin sheath of brackish salt water in addition to the spell's normal effect. You gain DR/piercing equal to the spell's level for 1 round after you finish casting the spell. After this round, the water collapses into a briny puddle and the effect ends. A brackish spell does not use up a higher-level spell slot than the spell's actual level."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "the-shackles"
+print = "The Shackles consists of a stretch of land and nearby islands in western Garund. Though little is known of the early history of this region, the Shackles is now a haven for pirates. Originally drawn to the area to prey upon trade between Sargava and Cheliax, the corsairs now raid merchant ships, using their familiarity with the islands and the strange local currents to escape pursuit."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "bilge-rat"
+print = "Keeping a sailing vessel afloat means moving constantly between bright sunlight and darkened holds. You wear an eye patch, out of convenience rather than necessity, to make one of your eyes used to the dark and the other to the light."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "benefit"
+print = "If you are wearing an eye patch when you are dazzled or blinded as a result of eye damage or a visual stimulus (such as from fireworks or a _glitterdust_ spell), you can remove or switch your eye patch as a move action to favor the eye you had kept covered. Switching your eye patch allows you to ignore the dazzled condition or to reduce the blinded condition to dazzled until the effect ends, at which time you regain the ability to use this feat."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "the-sodden-lands"
+print = "The nations of Lirgen and Yamasa were destroyed by the Eye of Abendego, the massive hurricane that appeared upon Aroden's death more than a century ago. The resulting Sodden Lands are now dominated by boggards, lizardfolk, and other monsters, but ruins of the ancient civilizations that once lived in the region have not been completely erased. Scavengers and treasure hunters remain in the region, eking out a living in the scarred and brutal land in the shadow of the hurricane."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "storm-breaker"
+print = "After the Eye of Abendego, no other storm, magic or mundane, can faze you."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "benefit"
+print = "You are treated as two sizes larger than your actual size when calculating whether you can be moved by wind or currents, including the vortex and whirlwind special abilities of monsters. If you have at least 11 Hit Dice, you cannot be moved by nonmagical wind unless you so choose."
+
+[[entry]]
+id = "ref/invtalent/castling"
+anchor = "castling"
+print = "The rogue treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the rogue gains from this talent does not allow her to attempt Stealth checks."
+
+[[entry]]
+id = "ref/invtalent/extra-earthcraft"
+anchor = "extra-earthcraft"
+print = "The rogue gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The rogue must have the earthcraft ability to select this talent."
+
+[[entry]]
+id = "ref/invtalent/fortified-position"
+anchor = "fortified-position"
+print = "Whenever the rogue gains a bonus on Reflex saves due to cover, she gains an equal bonus on Fortitude saves."
+
+[[entry]]
+id = "ref/invtalent/unbalancing-trick"
+anchor = "unbalancing-trick"
+print = "The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "opening"
+print = "Elemental oracles gain their powers from forces that balance or blend elements together."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "deities"
+print = "Elemental Lords, [Gozreh](ref/faith/gozreh), [Nethys](ref/faith/nethys), [Yamatsumi](ref/faith/yamatsumi)."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "class-skills"
+print = "An oracle with the elemental mystery adds Acrobatics, Climb, Stealth, and Swim to her list of class skills."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "bonus-spells"
+print = "_Endure elements_ (2nd), _resist energy_ (4th), _elemental aura_ (6th), _elemental body I_ (8th), _elemental body II_ (10th), _elemental body III_ (12th), _elemental body IV_ (14th), _create demiplane_ (16th), _elemental swarm_ (18th)."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "revelations"
+print = "An oracle with the elemental mystery can choose from the following revelations."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "dance-of-whirling-water"
+print = "You dance through the battlefield with all the grace and power of the waves, sweeping up enemies and tossing them away with the powers of air and water entwined. Whenever you succeed at an [Acrobatics](ref/skill/acrobatics) check to move through an enemy's square, you gain a competence bonus equal to half your oracle level (minimum +1) on [trip](ref/rule/trip) combat maneuvers against that creature until the start of your next turn. At 11th level, you gain [Whirlwind Attack](ref/feat/whirlwind-attack) as a bonus feat, and you can make [bull rush](ref/rule/bull-rush) combat maneuvers in place of any of the attacks granted by Whirlwind Attack; you cannot move with enemies bull rushed this way."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "desert-mirage"
+print = "Air and fire shroud you from your enemies' vision and superheat your strikes in combat. You can surround yourself with heated air as a swift action, gaining [concealment](ref/rule/concealment) (as per the _[blur](ref/spell/blur)_ spell). At 7th level while you are using this ability, your melee attacks each deal an additional 2 points of fire damage. You can use this ability for 1 minute per oracle level per day; this duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 3rd level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "elemental-aegis"
+print = '''
+When you take this revelation, choose one element: air, earth, fire, or water. You can conjure an enveloping, protective force made of this element that grants you a +4 armor bonus to AC (this manifests as a solid rush of air over your body, rocky plates covering your skin, and the like). At 7th level, and every 4 levels thereafter, this bonus increases by 2. You can use this armor for 1 hour per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-hour increments.
+
+At 13th level, you receive an additional boon depending on the element you chose. If you chose air, you gain a +2 bonus on Reflex saving throws. If you chose earth, you gain a +2 bonus to CMD. If you chose fire, you gain fire [resistance](ref/umr/resistance) 2 (this stacks with any other fire resistance you have). If you chose water, you gain a +4 bonus on [Swim](ref/skill/swim) checks.'''
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "elemental-allies"
+print = '''
+The beings tied to the fundamental elements can hear your calls plainly when you seek aid from them. When casting _[summon monster](ref/spell/summon-monster)_ spells to summon elementals with the air, earth, fire, or water subtype, you can cast the spell as a standard action instead of a casting time of 1 round.
+
+You can use this ability a number of times per day equal to your oracle level. You must be at least 7th level to select this revelation.'''
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "elemental-channeling"
+print = "You can heal and harm elemental beings. You gain [Elemental Channel](ref/feat/elemental-channel) (your choice of air, earth, fire, or water) as a bonus feat. You gain the cleric's [channel energy](ref/ability/channel-energy) ability, as a cleric of your oracle level, but only to use Elemental Channel. The DC for this effect is 10 + half your oracle level + your Charisma modifier. At 5th, 10th, and 15th level, you gain Elemental Channel with one of the remaining elemental subtypes as a bonus feat. You can take other feats to add to this ability, such as Improved Channeling, but not feats that alter this ability, such as [Alignment Channel](ref/feat/alignment-channel). This revelation's effects do not stack with levels in other classes that grant the channel energy ability."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "elemental-resistance"
+print = "The forces of the Elemental Planes envelop and inure your flesh against hostile energy. You gain [resistance](ref/umr/resistance) 2 to acid, cold, electricity, and fire (this stacks with any other resistance you have of that type). This resistance increases to 5 at 7th level, 10 at 11th level, and 20 at 17th level."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "flowing-step"
+print = "Fire's hunger and water's flow grant you swiftness and elegance, and you move with breathtaking purpose and grace. You can increase your base speed by 10 feet. At 7th level, while using this ability, you can use [Acrobatics](ref/skill/acrobatics) to move at full speed through threatened squares or other creatures' squares without increasing the DC by 10. At 11th level, while using this ability, you can walk on liquid as if using _[water walk](ref/spell/water-walk)_, and you are immune to damage caused by proximity to (but not immersion in) lava, magma, and similarly heated stone. You can use this ability for 1 hour per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-hour increments. Oracles with the [lame](ref/oraclecurse/lame) oracle curse cannot select this revelation."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "reforged-arms"
+print = "The forge's fire turns earthen ore into useful metal, and you can hone weapons in the same way. As a standard action, you can touch a metal or stone weapon and transform it into a [masterwork](ref/rule/masterwork-weapons) equivalent if it is not already a masterwork or magical weapon. At 3rd level, you can also have the weapon act as if it were made of alchemical silver or cold iron (your choice when you activate this ability) for the purpose of bypassing [damage reduction](ref/rule/damage-reduction). At 7th level, 15th level, and 19th level, the weapon gains a cumulative +1 enhancement bonus, though this bonus does not stack with any enhancement bonus the weapon already has. At 11th level, you can have the weapon act as if it were made of [adamantine](ref/eq-material/adamantine) rather than of alchemical silver or cold iron. This effect lasts for 1 minute per oracle level, and you can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "roiling-soil"
+print = "Combining your mastery of earth and water, you shape the battlefield in your favor, bending the terrain to benefit you and your allies and hinder any who might oppose you. The ground within 5 feet per 2 oracle levels you have shifts and rolls unpredictably; if you use this ability underwater, the surrounding waters churn. This area moves with you, and you and your allies are unaffected by the roiling terrain. Other creatures can move within the area at half speed with a successful DC 10 [Acrobatics](ref/skill/acrobatics) check. Failure means they stop moving for the round, while failure by 5 or more causes them to fall [prone](ref/rule/prone); if underwater, creatures gain the effects of being [off-balance](ref/rule/off-balance-and-prone-underwater) instead of falling prone. This effect lasts a number of rounds equal to your oracle level, and you can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "sweeping-impact"
+print = "You can shake the earth and buffet foes with the roaring force of wind you draw from the Elemental Plane of Air. When performing a [bull rush](ref/rule/bull-rush) as part of a [charge](ref/rule/charge), if you push the target at least 5 feet, you can attempt a [trip](ref/rule/trip) combat maneuver against that creature as a free action. You are not tripped if you fail this check by 10 or more. At 7th level, you can bull rush or trip creatures two size categories larger than you; for every 4 levels you gain beyond 7th, you can bull rush or trip creatures an additional size category larger."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "sec-final-revelation"
+print = "Upon reaching 20th level, your body undergoes an internal elemental shift, and you become a living conduit of the Elemental Planes. Your external appearance remains the same, although you may take on certain cosmetic elemental traits (such as smoldering hair or pebble-like skin). You become immune to critical hits and precision damage such as from sneak attacks. You no longer need to breathe, eat, or sleep."
+
+[[entry]]
+id = "ref/mystery/elemental"
+anchor = "elemental-imbalance-oracle-curse"
+print = '''
+You wield an element's might, but you are vulnerable to its opposite. Choose air, earth, fire, or water. If you select air, you gain vulnerability to acid, cannot benefit from any acid resistance or immunity, and cannot cast spells with the acid or earth descriptors. If you select earth, you gain vulnerability to electricity, cannot benefit from any electricity resistance or immunity, and cannot cast spells with the air or electricity descriptors. If you select fire, you gain vulnerability to cold, cannot benefit from any cold resistance or immunity, and cannot cast spells with the cold or water descriptors. If you select water, you gain vulnerability to fire, cannot benefit from any fire resistance or immunity, and cannot cast spells with the fire descriptor.
+
+As you advance in level, add the following spells to your oracle spells known based on your chosen element. At 1st level, add _burning hands_ (fire), _grease_ (earth), _hydraulic push_ (water), or _shocking grasp_ (air) to your spells known. At 5th level, add _frigid touch_ (water), _glitterdust_ (earth), _levitate_ (air), or _scorching ray_ (fire) to your spells known. At 10th level, add _ball lightning_ (air), _calcific touch_ (earth), _ice storm_ (water), or _wall of fire_ (fire) to your spells known. At 15th level, add _chain lightning_ (air), _contagious flame_ (fire), _flesh to stone_ (earth), or _freezing sphere_ (water) to your spells known.'''
+
+[[entry]]
+id = "ref/slayertalent/castling"
+anchor = "castling"
+print = "The rogue treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the rogue gains from this talent does not allow her to attempt Stealth checks."
+
+[[entry]]
+id = "ref/slayertalent/extra-earthcraft"
+anchor = "extra-earthcraft"
+print = "The rogue gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The rogue must have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent."
+
+[[entry]]
+id = "ref/slayertalent/fortified-position"
+anchor = "fortified-position"
+print = "Whenever the rogue gains a bonus on Reflex saves due to cover, she gains an equal bonus on Fortitude saves."
+
+[[entry]]
+id = "ref/slayertalent/unbalancing-trick"
+anchor = "unbalancing-trick"
+print = "The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "opening"
+print = "Salamanders are fierce warriors and master smiths, and you wield their might and mastery of metal by birthright."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bonus-feats"
+print = "[Cleave](ref/feat/cleave), Improved Grapple, Improved [Iron Will](ref/feat/iron-will), Iron Will, [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Perception), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bonus-spells"
+print = "_Lead blades_ (7th), _make whole_ (10th), _versatile weapon_ (13th), _fire shield_ (warm only) (16th)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bloodline-powers"
+print = "When you bloodrage, you gain the form and flame of the salamander and the following powers."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "serpent-s-tail"
+print = "At 1st level, your legs twist together into a slithering serpentine tail. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a [tail slap](ref/umr/natural-attacks) natural attack that deals 1d6 points of damage (1d4 if you are Small) + your Strength modifier. At 4th level, your speed is no longer reduced by 10 feet. At 8th level, your tail slap's damage increases to 1d8 (1d6 if you are Small) + your Strength modifier. At 12th level, your reach with your tail slap increases by 5 feet."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "salamander-scales"
+print = "At 4th level, you gain fire resistance 5 and a +1 natural armor bonus to AC. At 8th level, your fire resistance increases to 10 and your natural armor bonus increases to +2. At 16th level, your fire resistance increases to 20 and your natural armor bonus increases to +3."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bloodsmith"
+print = "At 8th level, when entering a bloodrage, you can choose one manufactured weapon you wield, shield you wield, or piece of armor you wear to gain the benefit of _greater magic weapon_ (weapon) or _magic vestment_ (shield or armor). The caster level of this effect is equal to your bloodrager level, and its effects end when your bloodrage ends or when you no longer wear or wield the weapon, shield, or armor."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "scorching-heat"
+print = "At 12th level, your weapons conduct heat. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. You also deal 2d6 points of fire damage per round to any creature you grapple. This does not damage your equipment."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "master-bloodsmith"
+print = "At 16th level, you can affect up to two items simultaneously with your bloodsmith bloodline power. At 20th level, you can affect up to three items."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "essence-of-fire"
+print = "At 20th level, you become immune to fire damage. In addition, your bloodrager damage reduction increases by 5. If you don't have bloodrager damage reduction, you gain DR 10/magic instead. You have these benefits constantly, even while you are not bloodraging."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "salamander-sorcerer-bloodline"
+print = "You are descended from the elemental outsiders known as salamanders. You wield flame as a weapon and a tool, and your smithing skills are unrivaled."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "class-skill"
+print = "Acrobatics."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bonus-spells"
+print = "_Magic weapon_ (3rd), _molten orb_ (5th), _magic vestment_ (7th), _fire shield_ (warm shield) (9th), _fire snake_ (11th), _tar pool_ (13th), _firebrand_ (15th), _wall of lava_ (17th), _meteor swarm_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bonus-feats"
+print = "Cleave, Craft Wondrous Item, Iron Will, Power Attack, Prodigy, Skill Focus (Acrobatics), Skill Focus (Perception), Toughness."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bloodline-arcana"
+print = "The DCs of your sorcerer spells increase by 2 against creatures that are suffering ongoing fire damage."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bloodline-powers"
+print = "Your salamander blood gives you great skill at crafting, even as it reshapes your form."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "ember"
+print = "At 1st level, when making a [Craft](ref/skill/craft-any) check involving metal, you can expend any number of uses of this ability (up to half your sorcerer level, minimum one use) to gain a circumstance bonus on the check equal to twice the number of uses expended. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "forge-and-fire"
+print = "At 3rd level, you gain [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) as a bonus feat. In addition, whenever you cast a nonpermanent, noninstantaneous spell that improves or enhances a manufactured weapon, you can also give that weapon the _[flaming](ref/magic-enh/flaming)_ special ability for the spell's duration. (This has no effect if the weapon already has the _flaming_ special ability.)"
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "serpent-s-tail"
+print = "At 9th level, you can transform your legs into a slithering serpentine tail as a free action. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap natural attack that deals 1d8 points of damage (1d6 if you are Small) + your Strength modifier. At 15th level, your reach with your tail slap increases by 5 feet. These effects last a number of minutes per day equal to your sorcerer level; the duration does not need to be consecutive, but it must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "searing-heat"
+print = "At 15th level, your body becomes as hot as a salamander's. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. In addition, you deal 2d6 points of fire damage per round to any creature you [grapple](ref/rule/grapple). This heat does not damage your equipment. You can activate or deactivate this effect as a free action."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "reforged-flesh"
+print = "At 20th level, you become immune to fire damage and gain DR 10/adamantine and magic."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "lands-of-fire"
+print = "Some parts of Golarion are imbued with fire's power, and natives of these lands learn to draw upon the elemental legacy of their homes. Each region presented below includes a new feat suitable for characters who hail from or are inspired by those regions."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "asuulek-s-mouth"
+print = "The mighty volcano known as Asuulek's Mouth stands in southwestern Osirion. Eruptions are frequent and powerful, raining volcanic bombs for miles around the peak. The wide caldera contains a lava lake engulfed by poisonous, superheated air. The powerful red dragon Asuulek ranges from his home in the peak to scour the land. Despite the volcano's activity and Asuulek's rampages, the area around Asuulek's Mouth is far from lifeless; small communities work its fertile soil while keeping a wary eye on the skies."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "growth-in-ash"
+print = "You're aware that when fire passes, growth can begin."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "benefit"
+print = "When you succeed at a Reflex save to avoid catching on fire, or when you cease taking ongoing fire damage from a spell or effect, you can smear ash on yourself as an immediate action to gain fast healing 1 for 3 rounds. For every Hit Die you have beyond 3, extend the duration of this fast healing by an additional round."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "droskar-s-crag"
+print = '''
+Golarion's highest known volcano, Droskar's Crag, exploded in a catastrophic eruption called the Rending in 3980 ar. Before, the volcano had only a single peak, but now it has two separate peaks called the Hammer and the Anvil. Although many dwarves lived within the mountain prior to the Rending, dwarves today shun the peaks, and its caves are inhabited by monsters. Most of these creatures, such as azers and fire mephits, enjoy the volcano's heat.
+
+Although Droskar's Crag hasn't erupted since the Rending, it still vents gas and smoke, and earthquakes occasionally shake the area. The volcano's flanks are high and cold enough that several glaciers cling to its sides, their constant chill masking the violent heat that still lurks within.'''
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "hammer-guards-the-anvil-teamwork"
+print = "Your allies cover you when your guard is down."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "benefit"
+print = "Creatures threatened by an ally with this feat cannot make attacks of opportunity against you when you pick up an item from the ground, retrieve a stored item, sheathe a weapon, or stand up from prone."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "flume-warrens"
+print = "Nestled in the Darklands below eastern Varisia's rugged Cinderlands is a fiery reach of caverns known as the Flume Warrens—a region that serves as home to warring tribes of azers and salamanders. Explorers have long sought out the Flume Warrens to ferret out hidden secrets of elemental fire, particularly since certain rune-carved stones within can reveal potent methods of both enhancing fire magic and bolstering the fire that makes the blood boil in the veins of a furious bloodrager."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "flumefire-rage"
+print = "Your meditation before a rune-engraved stone in the Flume Warrens unlocks the secret of its blazing flame."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "prerequisites"
+print = "Cha 15; bloodrage class feature, elemental focus class feature, or Varisian Tattoo (evocation) (_Pathfinder Campaign Setting: The Inner Sea World Guide_ 289)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "benefit"
+print = '''
+When casting an evocation spell that deals fire damage, you can deal +1 point of fire damage per die. If you do, you must succeed at a Fortitude save (DC = 15 + the spell or blast's level) or become fatigued. You cannot use this feat while fatigued or if you cannot become fatigued.
+
+If you are raging (such as when using bloodrage or affected by the _rage_ spell), this damage increases to +2 points per die and you roll twice when attempting the Fortitude save and take the better result. This feat does not otherwise grant you the ability to cast spells while raging.'''
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "osirian-desert"
+print = "One of the largest and least hospitable deserts in the Inner Sea region is the Osirian Desert. The desert's scouring winds and shifting dunes conceal ancient ruins. Although humanoid settlements in the region are rare—mostly sheltering in the desert's few rocky outcroppings—the deep desert is the home of warring clans of savage elementals. Seekers of wisdom leverage ancient pacts between these clans to learn of hidden treasures and eldritch secrets."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "sunblade"
+print = "You can channel your deity's solar wrath through your blade."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "prerequisites"
+print = "Word of Healing, paladin level 5th, worshiper of a deity that grants the Fire or Sun domain."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "benefit"
+print = "You can expend a use of lay on hands as a standard action to launch a blast of flame from your weapon. This acts as the kineticist's fire blast (_Pathfinder RPG Occult Adventures_ 15), with an effective kineticist level equal to your paladin level - 4. You do not need a free hand to use this ability, but you must be wielding a manufactured melee weapon. You use your Charisma modifier instead of your Constitution modifier to determine the blast's damage. This blast cannot be modified by infusions or other effects that specifically improve a kineticist's blast, even if you have them from other classes."
+
+[[entry]]
+id = "ref/talent/against-the-wall"
+anchor = "against-the-wall"
+print = "A rogue with this talent is considered to be [flanking](ref/rule/flanking) any opponent adjacent to a stone wall (whether the stone is worked or unworked)."
+
+[[entry]]
+id = "ref/talent/castling"
+anchor = "castling"
+print = "The rogue treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the rogue gains from this talent does not allow her to attempt Stealth checks."
+
+[[entry]]
+id = "ref/talent/extra-earthcraft"
+anchor = "extra-earthcraft"
+print = "The rogue gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The rogue must have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent."
+
+[[entry]]
+id = "ref/talent/fortified-position"
+anchor = "fortified-position"
+print = "Whenever the rogue gains a bonus on Reflex saves due to [cover](ref/rule/cover), she gains an equal bonus on Fortitude saves."
+
+[[entry]]
+id = "ref/talent/petrifying-strike"
+anchor = "petrifying-strike"
+print = "Whenever the rogue damages a creature with one of her sneak attacks, she also deals 2 points of [Dexterity damage](ref/rule/ability-damage-drain) to that creature as its body petrifies."
+
+[[entry]]
+id = "ref/talent/resonating-rumbles"
+anchor = "resonating-rumbles"
+print = "When a rogue with this talent makes a successful sneak attack against a creature with [tremorsense](ref/umr/tremorsense), the rogue can subtract 3 dice from her sneak attack damage to prevent the target from using tremorsense for a number of rounds equal to half her rogue level."
+
+[[entry]]
+id = "ref/talent/stony-skin"
+anchor = "stony-skin"
+print = "A rogue with this talent gains DR 2/adamantine. A rogue can select this talent up to three times; each additional time the rogue selects this talent, the DR granted by this talent increases by 1."
+
+[[entry]]
+id = "ref/talent/unbalancing-trick"
+anchor = "unbalancing-trick"
+print = "The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."

@@ -13,11 +13,8 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Stony Skin (Ex)**
-
-**Ability:** A rogue with this talent gains DR 2/adamantine.
-
-**Special:** A rogue can select this talent up to three times; each additional time the rogue
-selects this talent, the DR granted by this talent increases by 1.
+A rogue with this talent gains DR 2/adamantine. A rogue can select this talent up to three times;
+each additional time the rogue selects this talent, the DR granted by this talent increases by 1.

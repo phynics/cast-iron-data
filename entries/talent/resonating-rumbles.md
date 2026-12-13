@@ -13,10 +13,9 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Resonating Rumbles (Su)**
-
-**Ability:** When a rogue with this talent makes a successful sneak attack against a creature with
+When a rogue with this talent makes a successful sneak attack against a creature with
 [tremorsense](ref/umr/tremorsense), the rogue can subtract 3 dice from her sneak attack damage to
 prevent the target from using tremorsense for a number of rounds equal to half her rogue level.
