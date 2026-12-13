@@ -28,7 +28,7 @@ def load(name: str, path: Path):
 CLASS_OPTIONS = load("class_options_for_sentence_audit", HERE.parent / "feature-prose-540-class-options.py")
 
 
-# Direct page-region transcriptions for the three heads whose PDF text layer mixes neighboring
+# Direct page-region transcriptions for heads whose PDF text layer splits titles or mixes neighboring
 # tables into the prose. These are checked against print separately from the writer's corrections.
 PRINT_REGION_TEXT = {
     ("elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance"): (
@@ -234,10 +234,10 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         page_numbers = [int(n) for n in re.findall(r"\d+", row["page"])]
         if entry is None or not page_numbers:
             continue
-        if (book, entry.id) in PRINT_REGION_TEXT:
+        if (book, entry.id) == ("elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance"):
             # Elemental Imbalance’s heading wraps across two lines in the right column, so
             # the generic title splitter cannot bind that page region to this permanent entry.
-            texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], entry.title)
+            texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
