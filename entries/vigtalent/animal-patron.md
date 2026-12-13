@@ -13,12 +13,9 @@ page = "20"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Animal Patron (Ex)**
-
-**Ability:** The vigilante gains the benefits of one [minor shifter aspect](ref/class/shifter) for a
-number of minutes per day equal to 1 + half his vigilante level. He can shift into this minor aspect
-as a **swift action**.
-
-**Prereq:** 5th-level vigilante
+The vigilante gains the benefits of one [minor shifter aspect](ref/class/shifter) for a number of
+minutes per day equal to 1 + half his vigilante level. He can shift into this minor aspect as a
+swift action. The vigilante must be at least 5th level to select this talent.

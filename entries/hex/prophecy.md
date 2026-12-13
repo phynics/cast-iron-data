@@ -13,10 +13,9 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Su"
 +++
 
-**Prophecy (Su)**
-
-**Ability:** The witch can call on her prophetic ancestors and cast
-[divination](ref/spell/divination) once per day. She can spend a full hour casting the spell in
-place of providing the usual material components.
+The witch can call on her prophetic ancestors and cast _[divination](ref/spell/divination)_ once per
+day. She can spend a full hour casting the spell in place of providing the usual material
+components.

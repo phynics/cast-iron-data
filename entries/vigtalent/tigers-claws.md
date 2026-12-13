@@ -13,13 +13,10 @@ page = "20"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Tiger's Claws (Ex)**
-
-**Ability:** The vigilante gains the ability to grow claws similar to a
-[shifter's](ref/class/shifter). These claws are [natural weapons](ref/umr/natural-attacks) that can
-be extended at will and deal 1d4 points of piercing and slashing damage (1d3 if the vigilante is
-Small).
-
-**At 11th level,** the damage increases to 1d6 (1d4 if Small).
+The vigilante gains the ability to grow claws similar to a [shifter's](ref/class/shifter). These
+claws are [natural weapons](ref/umr/natural-attacks) that can be extended at will and deal 1d4
+points of piercing and slashing damage (1d3 if the vigilante is Small). At 11th level, the damage
+increases to 1d6 (1d4 if Small).

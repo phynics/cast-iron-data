@@ -15,11 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Greater Constructive Dyes**
-
-**Ability:** The alchemist expands the set of objects he can create with his constructive dyes. The
-alchemist can expend one additional use of his daily bombs when using his constructive dyes
-discovery to create objects, as [major creation](ref/spell/major-creation).
-
-**Prereq:** 10th-level alchemist, [divine inks](ref/discovery/divine-inks),
-[constructive dyes](ref/discovery/constructive-dyes)
+The alchemist expands the set of objects he can create with his
+[constructive dyes](ref/discovery/constructive-dyes). The alchemist can expend one additional use of
+his daily bombs when using his constructive dyes discovery to create objects, as
+_[major creation](ref/spell/major-creation)_. The alchemist must be at least 10th level and have the
+constructive dyes and [divine inks](ref/discovery/divine-inks) discoveries before selecting this
+discovery.

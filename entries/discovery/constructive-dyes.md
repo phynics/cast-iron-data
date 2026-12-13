@@ -15,10 +15,8 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Constructive Dyes**
-
-**Ability:** The alchemist's dyes congeal and solidify, allowing him to make physical objects from
-them. The alchemist can expend two uses of his daily bombs to create a nonmagical object, as
-[minor creation](ref/spell/minor-creation), using his alchemist level as the spell's caster level.
-
-**Prereq:** 8th-level alchemist, [divine inks](ref/discovery/divine-inks)
+The alchemist's dyes congeal and solidify, allowing him to make physical objects from them. The
+alchemist can expend two uses of his daily bombs to create a nonmagical object, as
+_[minor creation](ref/spell/minor-creation)_, using his alchemist level as the spell's caster level.
+The alchemist must be at least 8th level and have the [divine inks](ref/discovery/divine-inks)
+discovery before selecting this discovery.

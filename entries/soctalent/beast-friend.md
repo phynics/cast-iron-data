@@ -13,11 +13,9 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "social-talent"
+ability_type = "Su"
 +++
 
-**Beast Friend (Su)**
-
-**Ability:** The vigilante can cast [charm animal](ref/spell/charm-animal) once per day as a
-[spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his level.
-
-**Prereq:** [Songbird](ref/soctalent/songbird)
+The vigilante can cast _[charm animal](ref/spell/charm-animal)_ once per day as a
+[spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his level. The
+vigilante must have the [songbird](ref/soctalent/songbird) talent to select this talent.
