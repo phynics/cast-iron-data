@@ -4498,51 +4498,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/oraclecurse/lich"
-name = "Lich"
-occurrence = 1
-span_sha256 = "7474651dac68c06160a4376342f299e2d3979d5625c16a189ab7cf7071dbe53d"
-print = "Horror Realms p. 14"
-replacement = '''
-**Lich**
-
-**Flavor:** You have (unknowingly) fulfilled most (but not all) of the ritualistic components to achieve lichdom. You have yet to turn into an undead creature, but you are close.
-
-**Info:** Every living spellcaster hides a secret in their flesh - a unique, personalized set of conditions that, when all are fulfilled in the correct order, can trigger the transformation into a [lich](ref/template/lich). Normally, one must expend years and tens of thousands of gold pieces to research this deeply personalized method of attaining immortality. Yet, in a rare few cases, chance and ill fortune can conspire against an unsuspecting spellcaster.
-
-**Ability:** You take damage from positive energy and heal from negative energy as if you were undead.
-
-**At 5th level,** add [control undead](ref/spell/control-undead) to your list of 2nd-level oracle spells known.
-
-**At 10th level,** add [undead anatomy I](ref/spell/undead-anatomy-1) to your list of 3rd-level oracle spells known and [undead anatomy II](ref/spell/undead-anatomy-2) to your list of 5th-level oracle spells known.
-
-**At 15th level,** you are immune to death effects.
-'''
-
-[[resolution]]
-id = "ref/oraclecurse/plagued"
-name = "Plagued"
-occurrence = 1
-span_sha256 = "cb0d622026e997596c4ded134b715c4fc74782c73a6a123d281397db269f9d2a"
-print = "Horror Realms p. 15"
-replacement = '''
-**Plagued**
-
-**Flavor:** You suffer from minor ailments and sicknesses. While you struggle to resist new
-diseases, you have grown accustomed to the many inconveniences of sickness.
-
-**Benefit:** You are immune to the [sickened](ref/misc/sickened) condition.
-
-**At 5th level,** add [pox pustules](ref/spell/pox-pustules) to your list of 2nd-level oracle spells known.
-
-**At 10th level,** increase the save DC of any disease effect you create by +2, and you raise the number of saves required to recover naturally from these diseases by 1.
-
-**At 15th level,** you are immune to the effects of disease and [infestations](ref/rule/infestations), but you can still function as a carrier for sickness.
-
-**Penalty:** You take a -1 penalty on all saving throws against disease or infestation effects.
-'''
-
-[[resolution]]
 id = "ref/oraclecurse/tongues"
 name = "Tongues"
 occurrence = 1
@@ -4592,26 +4547,6 @@ ongoing poison. You lose any immunity to poison you have upon receiving this cur
 immune to [delay poison](ref/spell/delay-poison) and
 [neutralize poison](ref/spell/neutralize-poison), as well as other attempts to suppress or remove
 the poison from which you are suffering.
-'''
-
-[[resolution]]
-id = "ref/oraclecurse/vampirism"
-name = "Vampirism"
-occurrence = 1
-span_sha256 = "fabf0d3b4eb793c06dc2e33b23c4a468609ffb42eb0ec0f4bbe02874d7ec245b"
-print = "Horror Realms p. 15"
-replacement = '''
-**Vampirism**
-
-**Flavor:** You crave the taste of fresh, warm blood.
-
-**Ability:** You take damage from positive energy and heal from negative energy as if you were undead.
-
-**At 5th level,** you gain [channel resistance](ref/umr/channel-resistance) +4.
-
-**At 10th level,** you add [vampiric touch](ref/spell/vampiric-touch) to your list of 3rd-level oracle spells known and [undead anatomy II](ref/spell/undead-anatomy-2) to your list of 5th-level oracle spells known.
-
-**At 15th level,** you gain [damage reduction](ref/rule/damage-reduction) 5/magic.
 '''
 
 [[resolution]]

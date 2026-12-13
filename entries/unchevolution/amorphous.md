@@ -13,12 +13,11 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "unchained-summoner-evolution"
+ability_type = "Ex"
 +++
 
-**Amorphous (Ex)**
+4-point evolutions: The following evolutions cost 4 points from the eidolon's evolution pool.
 
-**Passive:** The eidolon's biology lacks discernible weak points. It is not subject to critical hits
-and sneak attacks.
-
-**Prereq:** 9th-level unchained summoner, [aberrant](ref/eidolon/aberrant) or
-[elemental](ref/eidolon/elemental) subtype
+The eidolon's biology lacks discernible weak points. It is not subject to critical hits and sneak
+attacks. _Requirements_: [Aberrant](ref/eidolon/aberrant) or [elemental](ref/eidolon/elemental)
+subtype; summoner level 9th.
