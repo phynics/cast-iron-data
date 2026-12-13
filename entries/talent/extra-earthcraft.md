@@ -15,8 +15,5 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Extra Earthcraft**
-
-**Passive:** The rogue gains 2 additional earthcraft points each day.
-
-**Prereq:** The [earthcraft](ref/arc-rogue/earthshadow) ability
+The rogue gains 2 additional [earthcraft](ref/arc-rogue/earthshadow) points each day. The rogue must
+have the [earthcraft](ref/arc-rogue/earthshadow) ability to select this talent.

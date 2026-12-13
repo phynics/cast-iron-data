@@ -13,13 +13,10 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Unbalancing Trick (Ex)**
-
-**Ability:** The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she
-does not meet the prerequisites.
-
-**At 6th level,** she is treated as if she meets all the prerequisites of
+The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet
+the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of
 [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its
 benefits).

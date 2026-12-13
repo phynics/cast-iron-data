@@ -13,9 +13,8 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Ex"
 +++
 
-**Fortified Position (Ex)**
-
-**Passive:** Whenever the slayer gains a bonus on Reflex saves due to cover, she gains an equal
+Whenever the slayer gains a bonus on Reflex saves due to [cover](ref/rule/cover), she gains an equal
 bonus on Fortitude saves.

@@ -13,17 +13,13 @@ page = "30"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Su"
 +++
 
-**Elemental Destabilizers**
-
-**Flavor:** The alchemist is able to concoct reactive chemical compounds that affect elementals like
-poisons.
-
-**Ability:** The alchemist can craft poisons that affect only outsiders with the elemental subtype,
-bypassing their inherent immunity. Magical effects that negate poisons still apply. If a creature
-fails its saving throw, the poison acts as normal, but it may have no effect on the creature
-depending on the effect of the poison (such as dealing fire damage to a
-[fire elemental](ref/monster/fire-elemental)).
-
-**Prereq:** 8th-level alchemist
+The alchemist is able to concoct reactive chemical compounds that affect elementals like poisons.
+The alchemist can craft poisons that affect only outsiders with the elemental subtype, bypassing
+their inherent immunity. Magical effects that negate poisons still apply. If a creature fails its
+saving throw, the poison acts as normal, but it may have no effect on the creature depending on the
+effect of the poison (such as dealing fire damage to a
+[fire elemental](ref/monster/fire-elemental)). An alchemist must be at least 8th level before
+selecting this discovery.

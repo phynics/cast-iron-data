@@ -13,10 +13,14 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Resonating Rumbles (Su)**
+Talents marked with an asterisk (\*) add effects to a character’s sneak attack. Only one of these
+talents can be applied to an individual attack, and the decision must be made before the attack roll
+is made. A character lacking the sneak attack class feature cannot select talents that add effects
+to a sneak attack.
 
-**Ability:** When a rogue with this talent makes a successful sneak attack against a creature with
+When a rogue with this talent makes a successful sneak attack against a creature with
 [tremorsense](ref/umr/tremorsense), the rogue can subtract 3 dice from her sneak attack damage to
 prevent the target from using tremorsense for a number of rounds equal to half her rogue level.
