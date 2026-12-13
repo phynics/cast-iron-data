@@ -13,11 +13,9 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "social-talent"
+ability_type = "Ex"
 +++
 
-**Ancestral Enlightenment (Ex)**
-
-**Ability:** The vigilante can attempt any [Knowledge](ref/skill/knowledge-all) check untrained. If
-he already has ranks in a particular Knowledge skill, he gains a +4 bonus on checks with that skill.
-
-**Prereq:** 5th-level vigilante
+The vigilante can attempt any [Knowledge](ref/skill/knowledge-all) check untrained. If he already
+has ranks in a particular Knowledge skill, he gains a +4 bonus on checks with that skill. A
+vigilante must be at least 5th level to select this talent.
