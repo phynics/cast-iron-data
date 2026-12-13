@@ -15,12 +15,9 @@ kind = "class_option"
 group = "vigilante-talent"
 +++
 
-**Deceitful Trick**
-
-**Ability:** The vigilante can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver in
-place of his first attack during a full attack. He can take a -4 penalty on his check in order to
-inflict two different conditions on his foe if he succeeds at his check. If the vigilante is
-successful, the target can remove both conditions as a **standard action**.
-
-**Prereq:** [Greater Dirty Trick](ref/feat/greater-dirty-trick),
-[Improved Dirty Trick](ref/feat/improved-dirty-trick)
+The vigilante can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver in place of his
+first attack during a full attack. He can take a -4 penalty on his check in order to inflict two
+different conditions on his foe if he succeeds at his check. If the vigilante is successful, the
+target can remove both conditions as a standard action. A vigilante must have
+[Greater Dirty Trick](ref/feat/greater-dirty-trick) and
+[Improved Dirty Trick](ref/feat/improved-dirty-trick) in order to select this vigilante talent.
