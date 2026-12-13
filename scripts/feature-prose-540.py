@@ -1002,8 +1002,7 @@ def _race_option_head(ln: dict, names: set[str]) -> bool:
                 and namekey(cand[0]) in names)
 
 
-def page_lines(book: Book, num: int, class_option_names: set[str] | None = None,
-               class_option_state: list[bool] | None = None) -> list[dict]:
+def page_lines(book: Book, num: int, class_option_names: set[str] | None = None) -> list[dict]:
     by_col: dict[int, list] = {0: [], 1: []}
     split, col_left = page_geometry(book, num)
     parts = book.pages.get(num, [])
@@ -1114,15 +1113,16 @@ def page_lines(book: Book, num: int, class_option_names: set[str] | None = None,
         cur = [ln for ln in cur if ln["runs"]]
         if SKIP_TABLES["on"] and class_option_names:
             # The Advanced Race Guide uses the table face for its option-list run-in heads and
-            # paragraphs. Keep named heads and their text until a printed title closes the group.
-            active = bool(class_option_state and class_option_state[0])
+            # paragraphs. On these pages each option stays in one column on an 18-unit
+            # baseline. A gap or separated table cells end the run until another named head.
+            previous_top = None
             kept = []
             for ln in cur:
-                if _race_option_head(ln, class_option_names):
-                    active = True
-                elif ln["size"] >= 16:
-                    active = False
                 sans_line = all(font in book.sans and book.fonts[font] <= 13 for font in ln["font_ids"])
+                separated = any(b[0] - (a[0] + a[2]) > 8 for a, b in zip(ln["parts"], ln["parts"][1:]))
+                follows = previous_top is not None and 17 <= ln["top"] - previous_top <= 19
+                active = sans_line and not separated and (follows or _race_option_head(ln, class_option_names))
+                previous_top = ln["top"] if active else None
                 if not sans_line or active:
                     kept.append(ln)
             # Preserve a group title only when a named option follows it before another title.
@@ -1137,8 +1137,6 @@ def page_lines(book: Book, num: int, class_option_names: set[str] | None = None,
                             kept.append(ln)
                         break
             cur = sorted(kept, key=lambda ln: (ln["top"], ln["left"]))
-            if class_option_state is not None:
-                class_option_state[0] = active
         lines += cur
     return lines
 
@@ -1194,13 +1192,12 @@ def read_blocks(book: Book, first: int, last: int, class_option_names: set[str] 
     items, boxes = [], []
     if CHAPTER_END[0]:
         last = min(last, CHAPTER_END[0] + PAGE_OFFSET[0])            # the pages after the chapter hold other text (Inner Sea Combat p. 47: the magic items)
-    class_option_state = [False]
     for num in range(first, last + 1):
         if num not in book.pages:
             continue
         if page_skipped(book.printed.get(num)):
             continue
-        plines = page_lines(book, num, class_option_names, class_option_state)
+        plines = page_lines(book, num, class_option_names)
         if BOX_TITLES["titles"] or BOX_LORE["titles"]:
             plines, box = split_boxes(plines)
             if box and squash("".join(t for t, _, _ in box[0]["runs"])) in BOX_LORE["titles"]:
@@ -6903,15 +6900,22 @@ def self_test() -> int:
         (118, 108, 1, "unrelated introductory table text", 300),
         (136, 122, 1, "<i>Chameleon (Su):</i> The alchemist changes color.", 300),
         (154, 108, 1, "The option continues in this paragraph.", 300),
-        (172, 122, 1, "<b>Deadly Scratch (Ex):</b> A bold option head.", 300),
-        (190, 122, 1, "<i>Greater Plague Bomb</i>*: An option with a source mark.", 300),
-        (208, 108, 2, "Unrelated Table", 160),
-        (226, 108, 1, "table cell that must stay skipped", 300),
+        (172, 108, 1, "unrelated cell", 80),
+        (172, 260, 1, "second cell", 80),
+        (190, 108, 1, "unrelated table continuation", 200),
+        (226, 122, 1, "<b>Deadly Scratch (Ex):</b> A bold option head.", 300),
+        (252, 108, 1, "detached table row", 200),
+        (280, 122, 1, "<i>Greater Plague Bomb</i>*: An option with a source mark.", 300),
+        (298, 108, 2, "Unrelated Table", 160),
+        (316, 108, 1, "table cell that must stay skipped", 300),
     ]}, {1: 1}, set(), frozenset({"1"}))
     _race_plain = read_blocks(_race_book, 1, 1)
     _race_named = read_blocks(_race_book, 1, 1, {namekey("Chameleon (Su)"), namekey("Deadly Scratch (Ex)"),
                                                   namekey("Greater Plague Bomb")})
     _race_text = " ".join(block.plain() for block in _race_named)
+    eq("detached table row" in _race_text, False, "a baseline gap ends a named option run")
+    eq("unrelated cell" in _race_text or "second cell" in _race_text or "unrelated table continuation" in _race_text,
+       False, "table cells between named options end the preceding run")
     eq((_race_plain, [block.kind for block in _race_named], "Chameleon (Su)" in _race_text,
         "continues in this paragraph" in _race_text, "Grippli Discoveries" in _race_text,
         "Deadly Scratch (Ex)" in _race_text,
