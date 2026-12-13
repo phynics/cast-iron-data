@@ -1,0 +1,9 @@
+entry	anchor	decision	note
+ref/mystery/succor	combat-healer	print	Healer’s Handbook pp. 20–21: the revelation is a cross-reference to the battle mystery; use the printed cross-reference, without the imported mechanics from #537.
+ref/mystery/succor	curse-of-dampening	print	Healer’s Handbook p. 20: use the printed duration of 1 round per 2 oracle levels and usage progression of 1/day, plus one at 11th and 15th; retain the 7th-level prerequisite.
+ref/mystery/succor	perfect-aid	print	Healer’s Handbook p. 21: the bonus starts at +1, increases by +1 at 4th level and every 5 oracle levels thereafter, to +5 at 19th; replace the imported 6th/11th/16th progression.
+ref/mystery/succor	pitiful-foe	print	Healer’s Handbook p. 21: use the printed duration of 1 round per 2 oracle levels and usage progression of 1/day, plus one at 7th and 15th.
+ref/mystery/succor	shell-of-succor	print	Healer’s Handbook p. 21: the touch is a standard action; use the printed use progression of 1/day, plus one at 11th and 19th, and retain the 3rd-level prerequisite.
+ref/mystery/succor	soul-siphon	print	Healer’s Handbook p. 21: the revelation is a cross-reference to the bones mystery; use the printed cross-reference, without the imported mechanics from #537.
+ref/mystery/succor	teamwork-mastery	print	Healer’s Handbook p. 21: preserve the printed “Additionally” transition and the standard action for conferring the feat; use the printed duration and daily usage text.
+ref/mystery/succor	sec-final-revelation	print	Healer’s Handbook p. 21: transcribe the printed final revelation under the existing sec-final-revelation anchor and retain its linked feat references.
