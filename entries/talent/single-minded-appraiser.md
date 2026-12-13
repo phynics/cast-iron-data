@@ -13,11 +13,8 @@ page = "92"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Single-Minded Appraiser (Ex)**
-
-**Ability:** A catfolk rogue with this talent is skilled at determining the value of sparkly things.
-She can always take 10 when appraising gems and jewelry.
-
-**Prereq:** [Catfolk](ref/race/catfolk)
+A [catfolk](ref/race/catfolk) rogue with this talent is skilled at determining the value of sparkly
+things. She can always take 10 when appraising gems and jewelry.

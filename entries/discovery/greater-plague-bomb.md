@@ -15,11 +15,13 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Greater Plague Bomb**
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are
+more common among ratfolk. Discoveries that modify bombs are marked with an asterisk (\*) and do not
+stack.
 
-**Ability:** The effects of the smoke created by an alchemist's bomb duplicates the effects of
-[greater contagion](ref/spell/contagion-greater) instead of [fog cloud](ref/spell/fog-cloud),
-filling an area equal to twice the bomb's splash radius for 1 round per level.
-
-**Prereq:** 16th-level alchemist, [smoke bomb](ref/discovery/smoke-bomb),
-[plague bomb](ref/discovery/plague-bomb)
+The effects of the smoke created by an alchemist's bomb duplicates the effects of
+_[greater contagion](ref/spell/contagion-greater)_ (see _Ultimate Magic_) instead of
+_[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1
+round per level. An alchemist must be at least 16th level and must possess the
+[plague bomb](ref/discovery/plague-bomb) (see _Ultimate Magic_) and
+[smoke bomb](ref/discovery/smoke-bomb) discoveries before selecting this discovery.
