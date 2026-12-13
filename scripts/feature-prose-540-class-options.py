@@ -2952,7 +2952,9 @@ def run_check(args) -> int:
                 singles = [r for r in mine if r["shape"] == "single"]
                 if singles:
                     proposal = props.get((eid, singles[0]["anchor"]))
-                    if proposal is not None and not single_body_matches_proposal(eid, proposal, e.body):
+                    if not proposal or not proposal.strip():
+                        errors.append(f"{eid}: written single-power entry has no print proposal")
+                    elif not single_body_matches_proposal(eid, proposal, e.body):
                         errors.append(f"{eid}: written single-power body differs from its complete print proposal")
                     expected_tag = singles[0]["ability_tag"]
                     actual_tag = (e.data.get("fields") or {}).get("ability_type", "")
@@ -3867,6 +3869,8 @@ def self_test() -> int:
             "\t".join(HEADER) + "\n" + "\t".join(["ref/evolution/rend", "Rend", "rend", "single", "", "advanced-players-guide", "61", "", "", "", "", "agree", "", "written", "", "h1", "s1", ""]) + "\n",
             encoding="utf-8",
         )
+        eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 1,
+           "a written single power requires a matching print proposal")
         (root / "scripts" / DIR / "540-advanced-players-guide.proposals.toml").write_text(
             f'[[entry]]\nid = "ref/evolution/rend"\nanchor = "rend"\nprint = """{linked_prop}"""\n',
             encoding="utf-8",
