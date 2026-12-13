@@ -15,10 +15,8 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Improved Divine Inks**
-
-**Ability:** The alchemist's unique dyes allow him to create images accompanied by sound. If he
-expends an additional daily use of his bombs, the image he creates with the divine inks discovery
-also produces minor sounds, as [minor image](ref/spell/minor-image).
-
-**Prereq:** 4th-level alchemist, [divine inks](ref/discovery/divine-inks)
+The alchemist's unique dyes allow him to create images accompanied by sound. If he expends an
+additional daily use of his bombs, the image he creates with the
+[divine inks](ref/discovery/divine-inks) discovery also produces minor sounds, as
+_[minor image](ref/spell/minor-image)_. The alchemist must be at least 4th level and must have the
+[divine inks](ref/discovery/divine-inks) discovery before selecting this discovery.

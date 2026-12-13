@@ -13,12 +13,10 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Ex"
 +++
 
-**Jaguar's Protection (Ex)**
-
-**Ability:** When a slayer with this talent deals sneak attack damage, he draws the target's
-attention away from his allies. The affected enemy takes a -2 penalty on attack rolls made against
-anyone other than the slayer for 1 minute.
-
-**Prereq:** [Jaguar's pounce](ref/slayertalent/jaguars-pounce)
+When a slayer with this talent deals sneak attack damage, he draws the target's attention away from
+his allies. The affected enemy takes a -2 penalty on attack rolls made against anyone other than the
+slayer for 1 minute. The slayer must have the [jaguar's pounce](ref/slayertalent/jaguars-pounce)
+talent to select this talent.

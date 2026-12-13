@@ -13,11 +13,10 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "social-talent"
+ability_type = "Ex"
 +++
 
-**Owl's Sight (Ex)**
-
-**Ability:** The vigilante gains [low-light vision](ref/rule/low-light-vision). If he already has
-low-light vision, he gains a +4 competence bonus on [Perception](ref/skill/perception) checks in low
-light. The vigilante also gains a +2 competence bonus on
-[Sleight of Hand](ref/skill/sleight-of-hand) and [Stealth](ref/skill/stealth) checks at night.
+The vigilante gains [low-light vision](ref/rule/low-light-vision). If he already has low-light
+vision, he gains a +4 competence bonus on [Perception](ref/skill/perception) checks in low light.
+The vigilante also gains a +2 competence bonus on [Sleight of Hand](ref/skill/sleight-of-hand) and
+[Stealth](ref/skill/stealth) checks at night.

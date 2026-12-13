@@ -13,12 +13,9 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "social-talent"
+ability_type = "Su"
 +++
 
-**Beast Speech (Su)**
-
-**Ability:** The vigilante can cast [speak with animals](ref/spell/speak-with-animals) once per day
-as a [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his character
-level.
-
-**Prereq:** [Songbird](ref/soctalent/songbird)
+The vigilante can cast _[speak with animals](ref/spell/speak-with-animals)_ once per day as a
+[spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his character
+level. The vigilante must have the [songbird](ref/soctalent/songbird) talent to select this talent.

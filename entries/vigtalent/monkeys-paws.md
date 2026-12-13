@@ -13,11 +13,10 @@ page = "20"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Monkey's Paws (Ex)**
-
-**Ability:** The vigilante gains a climb speed equal to his base speed and a +4 competence bonus on
-[Escape Artist](ref/skill/escape-artist) checks.
-
-**Prereq:** 5th-level vigilante, [rooftop infiltrator](ref/vigtalent/rooftop-infiltrator)
+The vigilante gains a climb speed equal to his base speed and a +4 competence bonus on
+[Escape Artist](ref/skill/escape-artist) checks. The vigilante must have the
+[rooftop infiltrator](ref/vigtalent/rooftop-infiltrator) talent and be at least 5th level to select
+this talent.
