@@ -1890,6 +1890,18 @@ def run_audit(args) -> int:
             if anchored is not None:
                 blocks = anchored[0]
         _, pfs = fp.split_print([fp.Para("title", [(print_title, True, False)], page, 0, 20)] + blocks, heads + others)
+        if e.id == "ref/oraclecurse/elemental-imbalance":
+            # The p. 29 right-column heading is split across two printed lines; use the
+            # reviewed region transcription instead of requiring a synthetic single-line head.
+            n += 1
+            printed = sentence_audit.PRINT_REGION_TEXT[(book, e.id)]
+            lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
+            if lost:
+                held += 1
+                print(f"{e.id} ({book} p. {e.page}), split printed head 'ELEMENTAL IMBALANCE (ORACLE CURSE)': {len(lost)} printed sentences that the entry lacks")
+                for sentence in lost[:4]:
+                    print("    " + sentence[:240])
+            continue
         want = {fp.namekey(fp.ABILITY_TAG.sub("", h)) for h in heads} | {fp.namekey(inverted(h)) for h in heads}
         mine, seen = [], set()
         for pf in pfs:
@@ -2772,7 +2784,7 @@ def run_ability_type(args) -> int:
 # ---- the check -----------------------------------------------------------------------------------
 
 def norm(text: str) -> str:
-    text = re.sub(r"\\([*_`])", r"\1", text)
+    text = text.replace(r"\*", "*")
     return re.sub(r"\s+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)).strip()
 
 
@@ -2891,6 +2903,10 @@ def self_test() -> int:
             bad.append(f"{what}: {a!r} != {b!r}")
 
     eq(inverted("Greater Beast Totem (Su)"), "Beast Totem, Greater (Su)", "print sets the variant behind the name")
+    eq(norm(r"Talents marked with an asterisk (\*)"), "Talents marked with an asterisk (*)",
+       "proposal comparison normalizes escaped literal asterisks")
+    eq(norm(r"A literal \_ mark"), r"A literal \_ mark",
+       "proposal comparison leaves unrelated escaped marks unchanged")
     eq(inverted("Beast Totem"), "Beast Totem", "a name without a variant stays")
     eq(counts_for_duplicate_check({"book": "ultimate-intrigue", "shape": "section", "status": "hold", "note": "window is not anchored"}), False, "Ultimate Intrigue's unanchored held multi-power section cannot claim a single head")
     eq(counts_for_duplicate_check({"shape": "multi", "status": "hold", "note": "a printed window is anchored"}), True, "an anchored multi-power hold still claims its print text")
