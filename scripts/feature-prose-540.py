@@ -1204,6 +1204,12 @@ def page_skipped(printed: int | None) -> bool:
 
 def read_blocks(book: Book, first: int, last: int, class_option_names: set[str] | None = None) -> list[Para]:
     """Paragraphs and titles of the PDF pages `first`..`last`, columns in reading order."""
+    # Only these Advanced Race Guide windows contain the boxed single options.
+    # The order and bloodline sections use ordinary serif paragraphs.
+    if SKIP_TABLES["on"] and class_option_names:
+        option_pages = {44, 92, 111, 116, 153, 191, 193, 205}
+        if not any(book.printed.get(n, n - PAGE_OFFSET[0]) in option_pages for n in range(first, last + 1)):
+            class_option_names = None
     items, boxes = [], []
     if CHAPTER_END[0]:
         last = min(last, CHAPTER_END[0] + PAGE_OFFSET[0])            # the pages after the chapter hold other text (Inner Sea Combat p. 47: the magic items)
@@ -6923,7 +6929,10 @@ def self_test() -> int:
         (280, 122, 1, "<i>Greater Plague Bomb</i>*: An option with a source mark.", 300),
         (298, 108, 2, "Unrelated Table", 160),
         (316, 108, 1, "table cell that must stay skipped", 300),
-    ]}, {1: 1}, set(), frozenset({"1"}))
+    ]}, {1: 191}, set(), frozenset({"1"}))
+    _race_serif = Book({"1": 14}, {1: [(120, 108, 1, "Ordinary order prose.", 300)]}, {1: 64}, set())
+    eq([b.plain() for b in read_blocks(_race_serif, 1, 1, {"chameleon"})], ["Ordinary order prose."],
+       "Advanced Race Guide multi-power windows retain ordinary prose")
     _race_plain = read_blocks(_race_book, 1, 1)
     _race_named = read_blocks(_race_book, 1, 1, {namekey("Chameleon (Su)"), namekey("Deadly Scratch (Ex)"),
                                                   namekey("Greater Plague Bomb")})
