@@ -82,10 +82,35 @@ fp.IMPORT_HEAD_FIXES[("ref/vigtalent/expose-weaknesses", "Expose Weaknesses (Ex)
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")] = "Environment Weapon (Ex)"  # print p. 14; the import head has an extra syllable
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
 fp.IMPORT_HEAD_FIXES[("ref/invtalent/iconclastic-strike", "Iconclastic Strike (Ex)")] = "Iconoclastic Strike (Ex)"  # Inner Sea Intrigue p. 31; preserve the public id while matching print's corrected title
+fp.IMPORT_HEAD_FIXES[("ref/soctalent/seemless-shapechanger", "Seemless Shapechanger (Ex)")] = "Seamless Shapechanger (Ex)"  # Blood of the Beast p. 15; preserve the public id and historical anchor
+fp.IMPORT_HEAD_FIXES[("ref/trick/life-revier", "Life Revier")] = "Life Review"  # Blood of the Beast p. 19; preserve the public id and historical anchor
+fp.IMPORT_HEAD_FIXES[("ref/stylestrike/dirty-strikes", "Dirty Strikes")] = "Dirty Strike"  # Blood of the Beast p. 31; preserve the public id and historical anchor
+fp.IMPORT_HEAD_FIXES[("ref/kipower/improvised-weapon-proficiency", "Improvised Weapon Proficiency (Ex, Su)")] = "Improvised Weapon Affinity (Ex, Su)"  # Blood of the Beast p. 31; retain both ability types and the historical identifier
 
 # The PDF text layer interleaves these paragraphs with the adjacent psychic tables on pp. 61–63.
 # These print-checked transcriptions keep the table out of the single-power text.
 PRINT_TEXT_OVERRIDES = {
+    # Blood of the Beast p. 6: the shared feat's Special paragraph is the printed text of each
+    # class-option record. Keep the feat body in its own feat entry; these overrides read only
+    # the printed heading and this selection sentence for the three talent records.
+    ("blood-of-the-beast", "ref/invtalent/graceful-athlete"): (
+        "Investigators, rogues (including unchained rogues), and slayers can select "
+        "[Graceful Athlete](ref/feat/graceful-athlete) in "
+        "place of an investigator talent, a rogue talent, or a slayer talent, respectively, if "
+        "they meet the prerequisites."
+    ),
+    ("blood-of-the-beast", "ref/slayertalent/graceful-athlete"): (
+        "Investigators, rogues (including unchained rogues), and slayers can select "
+        "[Graceful Athlete](ref/feat/graceful-athlete) in "
+        "place of an investigator talent, a rogue talent, or a slayer talent, respectively, if "
+        "they meet the prerequisites."
+    ),
+    ("blood-of-the-beast", "ref/talent/graceful-athlete"): (
+        "Investigators, rogues (including unchained rogues), and slayers can select "
+        "[Graceful Athlete](ref/feat/graceful-athlete) in "
+        "place of an investigator talent, a rogue talent, or a slayer talent, respectively, if "
+        "they meet the prerequisites."
+    ),
     ("spymasters-handbook", "ref/ninjatrick/breath-of-the-ancestors"): (
         "The ninja chooses one [imperial dragon](ref/family/dragon-imperial) type (forest, sea, sky, sovereign, or underworld) "
         "when she gains this trick, and the choice can't be changed. She can use supplies similar to those used for ninja "
@@ -770,7 +795,7 @@ def printed_claim_key(row: dict[str, str]) -> tuple[str, str, str, str]:
 
 def ruling69_shared_class_talent(book: str, entry_ids: set[str]) -> bool:
     """Ruling 69: one printed Player Companion talent may be copied verbatim to each class entry."""
-    if book not in {"spymasters-handbook", "martial-arts-handbook", "magic-tactics-toolbox"} or len(entry_ids) < 2:
+    if book not in {"spymasters-handbook", "martial-arts-handbook", "magic-tactics-toolbox", "blood-of-the-beast"} or len(entry_ids) < 2:
         return False
     kinds = {entry_id.split("/")[1] for entry_id in entry_ids}
     return len(kinds) > 1 and kinds <= {"talent", "invtalent", "slayertalent"}
@@ -1743,7 +1768,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 printed = blood_intro + "\n\n" + printed
         if notes_tag:
             status = "hold"
-        anchor = pr[1] if pr else r["anchor"]
+        # A corrected print head must not rename a historical class-option anchor.
+        anchor = fp.anchor_of(name) if (e.id, name) in fp.IMPORT_HEAD_FIXES else (pr[1] if pr else r["anchor"])
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
         if anchors_seen[anchor] > 1 or (anchor in taken and not pr):
@@ -1764,7 +1790,14 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if cut:
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
-        lost_s = print_lost(raw_text.get(fp.namekey(fp.head_text(r["head"])), ""), printed) if (not unanchored and r.get("head")) else []
+        raw_region = raw_text.get(fp.namekey(fp.head_text(r["head"])), "") if (not unanchored and r.get("head")) else ""
+        if book == "blood-of-the-beast" and e.id in {
+            "ref/invtalent/graceful-athlete", "ref/slayertalent/graceful-athlete", "ref/talent/graceful-athlete"
+        } and override is not None:
+            # The talent records map to the feat's Special paragraph only; do not audit the feat
+            # benefit paragraph as though it belonged to each class-option entry.
+            raw_region = override
+        lost_s = print_lost(raw_region, printed)
         if lost_s:
             notes.append(f"print sentences that the written text lacks ({len(lost_s)}): " + " | ".join(x[:60] for x in lost_s[:2]))
             status = "hold"

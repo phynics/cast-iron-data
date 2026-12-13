@@ -31,6 +31,20 @@ CLASS_OPTIONS = load("class_options_for_sentence_audit", HERE.parent / "feature-
 # Direct page-region transcriptions for heads whose PDF text layer splits titles or mixes neighboring
 # tables into the prose. These are checked against print separately from the writer's corrections.
 PRINT_REGION_TEXT = {
+    # Blood of the Beast p. 6: only the shared feat's Special sentence is the prose of these
+    # talent records. The feat's full text stays independently checked in ref/feat/graceful-athlete.
+    **{
+        ("blood-of-the-beast", entry_id): (
+            "Investigators, rogues (including unchained rogues), and slayers can select "
+            "Graceful Athlete in place of an investigator talent, "
+            "a rogue talent, or a slayer talent, respectively, if they meet the prerequisites."
+        )
+        for entry_id in (
+            "ref/invtalent/graceful-athlete",
+            "ref/slayertalent/graceful-athlete",
+            "ref/talent/graceful-athlete",
+        )
+    },
     ("elemental-masters-handbook", "ref/oraclecurse/elemental-imbalance"): (
         "You wield an element’s might, but you are vulnerable to its opposite. Choose air, earth, fire, or water. "
         "If you select air, you gain vulnerability to acid, cannot benefit from any acid resistance or immunity, and cannot cast spells with the acid or earth descriptors. "

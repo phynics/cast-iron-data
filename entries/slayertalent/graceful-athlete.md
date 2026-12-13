@@ -15,7 +15,6 @@ kind = "class_option"
 group = "slayer-talent"
 +++
 
-**Graceful Athlete**
-
-**Ability:** Gain [Graceful Athlete](ref/feat/graceful-athlete) as a bonus feat. You must meet the
-prerequisites for the feat.
+Investigators, rogues (including unchained rogues), and slayers can select
+[Graceful Athlete](ref/feat/graceful-athlete) in place of an investigator talent, a rogue talent, or
+a slayer talent, respectively, if they meet the prerequisites.

@@ -182,7 +182,7 @@ At 20th level, the ancestor eidolon gains the abilities noted under its chosen s
 [[entry]]
 id = "ref/invtalent/graceful-athlete"
 anchor = "graceful-athlete"
-print = "You can use your lean, agile body to scale tall heights."
+print = "Investigators, rogues (including unchained rogues), and slayers can select [Graceful Athlete](ref/feat/graceful-athlete) in place of an investigator talent, a rogue talent, or a slayer talent, respectively, if they meet the prerequisites."
 
 [[entry]]
 id = "ref/kipower/branch-runner"
@@ -195,6 +195,11 @@ anchor = "freedom-of-movement"
 print = "A monk with this ability can spend 1 ki point as a swift action to gain the effects of _[freedom of movement](ref/spell/freedom-of-movement)_ for 1 round. The monk must be at least 8th level before selecting this ki power."
 
 [[entry]]
+id = "ref/kipower/improvised-weapon-proficiency"
+anchor = "improvised-weapon-proficiency"
+print = "A monk with this ability does not take a penalty on attack rolls for using an [improvised weapon](ref/misc/improvised-weapons). By spending 1 ki point, the monk can fight with a [broken](ref/misc/broken) weapon without taking any penalties on attack rolls or damage rolls for 1 round."
+
+[[entry]]
 id = "ref/kipower/ki-meditation"
 anchor = "ki-meditation"
 print = "A monk with this ability can spend 2 ki points to meditate as a full-round action, as if using [Combat Meditation](ref/feat/combat-meditation). Alternatively, he can spend 4 ki points to meditate as a move action instead. Using these ki points does not count as one of the monk's daily uses of Combat Meditation, but it grants him the usual benefits he would gain from his meditation feats for doing so. The monk must have the [Combat Meditation](ref/feat/combat-meditation) feat before selecting this ki power."
@@ -202,12 +207,17 @@ print = "A monk with this ability can spend 2 ki points to meditate as a full-ro
 [[entry]]
 id = "ref/slayertalent/graceful-athlete"
 anchor = "graceful-athlete"
-print = "You can use your lean, agile body to scale tall heights."
+print = "Investigators, rogues (including unchained rogues), and slayers can select [Graceful Athlete](ref/feat/graceful-athlete) in place of an investigator talent, a rogue talent, or a slayer talent, respectively, if they meet the prerequisites."
 
 [[entry]]
 id = "ref/soctalent/obscurity"
 anchor = "obscurity"
 print = "The vigilante is relatively unknown socially. In fact, he makes a point of keeping the life of his social identity as ordinary as possible. This social talent functions exactly as the [renown](ref/soctalent/renown) social talent, but instead of improving the starting attitude of all NPCs within the community, it empowers the vigilante so that he no longer needs to succeed at Disguise checks to appear as his social identity while assuming that identity within his area of obscurity. He still has to attempt Disguise checks when NPCs within this settlement are confronted with indisputable proof that the vigilante could be more than he appears to be, such as when he uses a vigilante talent while in his social identity. This social talent counts as renown for the purpose of meeting the prerequisites of social talents that list renown as a prerequisite and can be improved by such talents. A vigilante with this talent cannot select renown, nor can he select any social talent that requires him to be famous (such as [celebrity discount](ref/soctalent/celebrity-discount) or [celebrity perks](ref/soctalent/celebrity-perks))."
+
+[[entry]]
+id = "ref/soctalent/seemless-shapechanger"
+anchor = "seemless-shapechanger"
+print = "The vigilante seamlessly adopts any persona he assumes with magic. The vigilante adds his seamless guise bonus to the bonus on [Disguise](ref/skill/disguise) checks that he gains to assume the shape of another creature with a [polymorph](ref/spelldef/polymorph) spell or effect. A vigilante must have the [shapechanger](ref/subtype/shapechanger) subtype to select this talent."
 
 [[entry]]
 id = "ref/soctalent/transformation-sequence"
@@ -320,6 +330,11 @@ anchor = "power-of-the-naga"
 print = "At 20th level, your form becomes enhanced by the power of the naga. You gain immunity to charm effects, mind-reading effects, and poison. In addition, you can also assume the shape of a naga at will as if using _[naga shape III](ref/spell/naga-shape-3)_ (see page 19)."
 
 [[entry]]
+id = "ref/stylestrike/dirty-strikes"
+anchor = "dirty-strikes"
+print = "The monk fights dirty with his style strike, attempting to strike in places where his attack will negatively impact his foes' performance in combat. If the attack hits, the monk can perform a free [dirty trick](ref/rule/dirty-trick) combat maneuver against the target of this strike (using the base attack bonus of the attack used to hit the foe) with a -5 penalty. This dirty trick combat maneuver does not provoke an attack of opportunity."
+
+[[entry]]
 id = "ref/stylestrike/overbearing-assault"
 anchor = "overbearing-assault"
 print = "The monk attacks relentlessly, backing his foe into a corner. If the attack hits, the monk can perform a free [reposition](ref/rule/reposition) combat maneuver against the target of the strike (using the base attack bonus of the attack used to hit the foe) with a -5 penalty. This reposition attempt does not provoke an attack of opportunity."
@@ -327,7 +342,7 @@ print = "The monk attacks relentlessly, backing his foe into a corner. If the at
 [[entry]]
 id = "ref/talent/graceful-athlete"
 anchor = "graceful-athlete"
-print = "You can use your lean, agile body to scale tall heights."
+print = "Investigators, rogues (including unchained rogues), and slayers can select [Graceful Athlete](ref/feat/graceful-athlete) in place of an investigator talent, a rogue talent, or a slayer talent, respectively, if they meet the prerequisites."
 
 [[entry]]
 id = "ref/trick/break-stupor"
@@ -338,6 +353,11 @@ print = "The mesmerist can trigger this trick whenever the subject is under an e
 id = "ref/trick/enchanting-words"
 anchor = "enchanting-words"
 print = "The mesmerist can trigger this trick whenever the subject attempts a Diplomacy or Intimidate check to adjust a creature's attitude. The subject can use the mesmerist's Charisma modifier instead of her own Charisma modifier on the check. If the subject uses Intimidate, the adjustment in attitude lasts an additional number of minutes equal to 10 × the mesmerist's Charisma modifier (minimum of 10 additional minutes)."
+
+[[entry]]
+id = "ref/trick/life-revier"
+anchor = "life-revier"
+print = "The mesmerist can trigger this trick when the subject attempts an Intelligence or Knowledge check to remember a previous experience. The subject receives flashes of her entire life up to this point. She can use the mesmerist's Charisma modifier in place of her Intelligence modifier on the check, and she can attempt the check untrained. The subject cannot learn information that she has not previously read, heard, or otherwise experienced at some point during her life when using this ability."
 
 [[entry]]
 id = "ref/vigtalent/brutal-maneuver"
