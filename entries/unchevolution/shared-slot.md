@@ -15,6 +15,8 @@ kind = "class_option"
 group = "unchained-summoner-evolution"
 +++
 
+2-point evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
+
 **Shared Slot (Su)**
 
 **Choice:** Select a magic item slot. A magic item worn by the eidolon in that slot remains active

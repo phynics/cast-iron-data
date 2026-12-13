@@ -13,12 +13,11 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Su"
 +++
 
-**Greater Fey Mutagen**
-
-**Passive:** The alchemist's _fey mutagen_ now grants a +4 alchemical bonus to Dexterity and
-Charisma, a -2 penalty to his Strength, DR 5/cold iron, and the druid's
-[woodland stride](ref/ability/woodland-stride) class feature.
-
-**Prereq:** 12th-level alchemist, [fey mutagen](ref/discovery/fey-mutagen)
+The alchemist's [fey mutagen](ref/discovery/fey-mutagen) now grants a +4 alchemical bonus to
+Dexterity and Charisma, a -2 penalty to his Strength, DR 5/cold iron, and the druid's
+[woodland stride](ref/ability/woodland-stride) class feature. An alchemist must be at least 12th
+level and must have the [fey mutagen](ref/discovery/fey-mutagen) discovery before selecting this
+discovery.
