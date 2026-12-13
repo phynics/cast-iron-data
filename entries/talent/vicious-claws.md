@@ -13,11 +13,9 @@ page = "92"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Vicious Claws (Ex)**
-
-**Ability:** A catfolk with this talent uses d8s to roll sneak attack damage instead of d6s, but
-only when she uses her claws to make the sneak attack.
-
-**Prereq:** [Catfolk](ref/race/catfolk), _cat's claws_ racial trait
+A [catfolk](ref/race/catfolk) with this talent uses d8s to roll sneak attack damage instead of d6s,
+but only when she uses her claws to make the sneak attack. A [catfolk](ref/race/catfolk) rogue must
+have the cat's claws racial trait before taking this talent.

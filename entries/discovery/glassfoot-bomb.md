@@ -15,8 +15,10 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Glassfoot Bomb**
+The following new discoveries can be taken by any alchemist who meets the prerequisites, but are
+more common among svirfneblin. Discoveries that modify bombs are marked with an asterisk (\*) and do
+not stack.
 
-**Ability:** When the alchemist creates a bomb, he can choose to have it cover the ground in
-volatile jagged crystals in addition to its normal effects. These crystals act like
+When the alchemist creates a bomb, he can choose to have it cover the ground in volatile jagged
+crystals in addition to its normal effects. These crystals act like
 [caltrops](ref/eq-misc/caltrops), evaporating into a smelly but harmless gas in 2d6 rounds.

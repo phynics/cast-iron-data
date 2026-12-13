@@ -13,15 +13,13 @@ page = "193"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Steal the Story (Ex)**
-
-**Ability:** After muddling another's account using _obfuscate story,_ the rogue may make another
-opposed [Diplomacy](ref/skill/diplomacy) check to alter the details further in order to discredit,
-insult, or humiliate the target. If the check succeeds, the target takes a penalty on Diplomacy and
-Intimidate checks against anyone who heard the altered story. This penalty is equal to the rogue's
-Intelligence, Wisdom, or Charisma bonus (whichever is highest), and lasts until the target is able
-to repair his reputation or discredit the rogue.
-
-**Prereq:** [Obfuscate story](ref/talent/obfuscate-story)
+After muddling another's account using [obfuscate story](ref/talent/obfuscate-story), the rogue may
+make another opposed [Diplomacy](ref/skill/diplomacy) check to alter the details further in order to
+discredit, insult, or humiliate the target. If the check succeeds, the target takes a penalty on
+Diplomacy and Intimidate checks against anyone who heard the altered story. This penalty is equal to
+the rogue's Intelligence, Wisdom, or Charisma bonus (whichever is highest), and lasts until the
+target is able to repair his reputation or discredit the rogue. The rogue must have the
+[obfuscate story](ref/talent/obfuscate-story) talent to select this talent.

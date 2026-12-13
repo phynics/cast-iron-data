@@ -13,16 +13,15 @@ page = "116"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Su"
 +++
 
-**Rocket Bomb**
+The following alchemist discoveries can be taken only by [goblins](ref/race/goblin). Discoveries
+that modify bombs are marked with a single asterisk (\*) and do not stack.
 
-**Ability:** Alchemists with this discovery can prepare special rockets to deliver their bombs.
-_Rocket bombs_ travel farther and explode bigger than normal bombs, but cannot target individual
-creatures. _Rocket bombs_ explode in a 20-foot radius, and all creatures in that area take the
-alchemist's normal splash damage. The range increment on a _rocket bomb_ is 50 feet.
-
-**Prereq:** [Goblin](ref/race/goblin), 6th-level alchemist
-
-**Special:** _Rocket bombs_ cannot be used with the [precise bombs](ref/discovery/precise-bombs) or
-[fast bombs](ref/discovery/fast-bombs) discoveries.
+Alchemists with this discovery can prepare rockets to deliver their bombs. Rocket bombs dont’ target
+a creature, instead exploding in a 20-foot radius, and all creatures in that area take the
+alchemist's normal splash damage. The range increment on a rocket bomb is 50 feet. Rocket bombs
+cannot be used with the [fast bombs](ref/discovery/fast-bombs),
+[precise bomb](ref/discovery/precise-bombs), or strafe bomb discoveries. An alchemist must be at
+least 6th level before selecting this discovery.

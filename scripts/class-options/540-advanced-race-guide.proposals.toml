@@ -3,18 +3,12 @@
 [[entry]]
 id = "ref/evolution/shadow-blend"
 anchor = "shadow-blend"
-print = '''
-NEW RACIAL RULES: The following options are available to drow. At the GM's discretion, other appropriate races may make use of some of these new rules. Drow have access to the following equipment.
-
-In any condition of [illumination](ref/rule/vision-and-light) other than bright light, the eidolon disappears into the shadows, giving it [concealment](ref/rule/concealment) (20% miss chance). If it has the [shadow form](ref/evolution/shadow-form) evolution, it instead gains total concealment (50% miss chance). The eidolon can suspend or resume this ability as a free action.'''
+print = "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions\n\nIn any condition of [illumination](ref/rule/vision-and-light) other than bright light, the eidolon\ndisappears into the shadows, giving it [concealment](ref/rule/concealment) (20% miss chance). If it\nhas the [shadow form](ref/evolution/shadow-form) evolution, it instead gains total concealment (50%\nmiss chance). The eidolon can suspend or resume this ability as a free action."
 
 [[entry]]
 id = "ref/evolution/shadow-form"
 anchor = "shadow-form"
-print = '''
-NEW RACIAL RULES: The following options are available to drow. At the GM's discretion, other appropriate races may make use of some of these new rules. Drow have access to the following equipment.
-
-The eidolon's body becomes shadowy and more indistinct. This shadow form grants the eidolon constant [concealment](ref/rule/concealment) (20% miss chance), and its melee attacks affect incorporeal creatures as if it had the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon property. The eidolon's melee attacks deal only half damage to corporeal creatures.'''
+print = "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions\n\nThe eidolon's body becomes shadowy and more indistinct. This shadow form grants the eidolon constant [concealment](ref/rule/concealment) (20% miss chance), and its melee attacks affect incorporeal creatures as if it had the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon property. The eidolon's melee attacks deal only half damage to corporeal creatures."
 
 [[entry]]
 id = "ref/order/order-of-the-paw"
