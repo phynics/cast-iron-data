@@ -1,0 +1,362 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "opening"
+print = "The blood of the powerful, serpentine aberrations known as nagas runs through your veins, fueling your bloodrage."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), [Combat Reflexes](ref/feat/combat-reflexes), [Dodge](ref/feat/dodge), [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack), [Stealthy](ref/feat/stealthy)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (7th), _invisibility_ (10th), _lightning bolt_ (13th), _poison_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bloodline-powers"
+print = "When you bloodrage, arcane power surges through your body, infusing you with the aberrant power and terrible strength of the nagas."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "serpent-fangs"
+print = "At 1st level, you grow serpentine fangs. These fangs are treated as a [natural weapon](ref/umr/natural-attacks), granting you a bite attack as a primary natural weapon. This attack deals damage equal to 1d8 (1d6 if you are Small) + your Strength modifier. At 4th level, your fangs are considered magic weapons for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). At 8th level, the damage increases to 1d10 (1d8 if you are Small) + your Strength modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "serpentine-swim"
+print = "At 4th level, you can swim sinuously, like a snake. You gain a swim speed equal to your base speed."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-defenses"
+print = "At 8th level, when entering a bloodrage, you gain a +2 enhancement bonus to your natural armor bonus and a +4 bonus on saves against poison. At 16th level, the bonus to your natural armor increases to +4 and the bonus on saves against poison increases to +8. At 20th level, the bonus to your natural armor increases to +6, and you gain immunity to poison."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "poison-fangs"
+print = "At 12th level, you gain the [poison](ref/umr/poison) special attack, tied to your bite attack. Your poison is as follows: bite—injury; _save_ Fort DC = 10 + 1/2 your bloodrager level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage; _cure_ 1 save."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-form"
+print = "At 16th level, when entering a bloodrage, you can assume the form of a naga (as per _[naga shape III](ref/spell/naga-shape-3)_; see page 19)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-thoughts"
+print = "At 20th level, when entering a bloodrage, you become immune to charm effects and all forms of mind reading, you gain a +2 bonus on saving throws against other mind-affecting effects, you gain the effects of the spell _[see invisibility](ref/spell/see-invisibility)_, and you can use _[detect thoughts](ref/spell/detect-thoughts)_ at will."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-sorcerer-bloodline"
+print = "Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "class-skill"
+print = "Knowledge (dungeoneering)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (3rd), _invisibility_ (5th), _lightning bolt_ (7th), _poison_ (9th), _dominate person_ (11th), _veil_ (13th), _limited wish_ (15th), _mass charm monster_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bonus-feats"
+print = "Alertness, Blind-Fight, Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Skill Focus (Knowledge \\[dungeoneering\\]), Stealthy."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bloodline-arcana"
+print = "Whenever you cast a spell with the poison descriptor, increase the spell's DC by 2."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bloodline-powers"
+print = "You can draw upon the ancient magic of the nagas to ensnare the minds of lesser creatures and destroy those who would defy your will."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "vanishing"
+print = "At 1st level, you can cloak yourself in illusory magic as a standard action, making you invisible (as per _invisibility_) for a number of rounds per day equal to your sorcerer level + your Charisma bonus (if any). These rounds need not be used consecutively."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-resistances"
+print = "At 3rd level, you gain a +2 bonus on saving throws against mind-affecting effects and poison effects. At 9th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "ensnaring-eyes"
+print = "At 9th level, add 2 to the save DC of any spell, spell-like ability, or supernatural ability you use that causes a target to become fascinated or that belongs to the charm subschool."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "cast-without-hands"
+print = "At 15th level, you learn to eschew the use of your hands when casting spells, as a naga would. Whenever you cast an arcane spell with a somatic component, you can do so even with your hands full, by twisting and gyrating your body. This doubles the arcane spell failure chance from your armor (if any), and you can't use this ability if you are pinned or immobile."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "power-of-the-naga"
+print = "At 20th level, your form becomes enhanced by the power of the naga. You gain immunity to charm effects, mind-reading effects, and poison. In addition, you can also assume the shape of a naga at will as if using _naga shape III_ (see page 19)."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "opening"
+print = "Ratfolk mythology claims they were appointed by the gods to sniff out the ragged edges of creation. Whether the art of ranatagi descended from this glorious role or formed the source of such myths, this psychic tradition among the ratfolk of Vudra and eastern Casmaron unlocks the psychic potential in trainees, teaching them to sniff out folds and tears in reality. Ancient practitioners of ranatagi even claimed that the art once allowed ratfolk to guide great caravans to the stars."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "phrenic-pool-ability"
+print = "Charisma."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "bonus-spells"
+print = "_Entropic shield_ (1st), _apport object_ (4th), _displacement_ (6th), _dimension door_ (8th), _dismissal_ (10th), _ethereal jaunt_ (12th), _greater teleport_ (14th), _dimensional lock_ (16th), _interplanetary teleport_ (18th)."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "discipline-powers"
+print = "Your powers allow you to sidestep obstacles, defend yourself, and assault others by tearing holes in reality."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "planar-scent"
+print = "You can intuitively sense disruptions in the cosmos. This ability functions as a constant _[detect magic](ref/spell/detect-magic)_, but only for effects of the conjuration (calling), conjuration (summoning), conjuration (teleport), and illusion (shadow) subschools. You gain a +2 insight bonus on [Spellcraft](ref/skill/spellcraft) checks to identify such effects."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "rift-reach"
+print = '''
+As a move action, you can tear open a small rent in reality just large enough to reach an arm through. The far end of this portal must be within 10 feet of you, but otherwise allows you to manipulate objects, perform melee attacks requiring a single hand, or even cast spells. If you cannot see your target, standard [concealment](ref/rule/concealment) penalties apply. You cannot move either end of the portal once it's created, and the opening collapses immediately when you leave your current space or withdraw your arm, but it otherwise lasts for 1 round per psychic level. Your disembodied hand uses your AC with a +4 size bonus, should opponents target it. This size bonus does not apply to [disarm](ref/rule/disarm) combat maneuver checks.
+
+You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, the range of your rift reach increases to 20 feet. At 15th level, your range increases to 30 feet.'''
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "sidestep"
+print = "You can push your way through holes in reality, crossing vast distances in a single stride. At 13th level, you can teleport up to 10 feet per psychic level per day as a move action. This teleportation must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You must have line of sight to your destination to use this ability. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature transported."
+
+[[entry]]
+id = "ref/discipline/warp"
+anchor = "turn-aside"
+print = "You can compress or inflate enough space around you to turn aside ranged attacks. At 5th level, you gain [Deflect Arrows](ref/feat/deflect-arrows) as a bonus feat. You can expend 1 point from your phrenic pool as an immediate action to gain a +4 deflection bonus against a single ranged attack."
+
+[[entry]]
+id = "ref/eidolon/ancestor"
+anchor = "opening"
+print = "Whether created by bonding with the soul of a petitioner that was the summoner's ancestor in life or calling upon the impressions of such a soul left behind on the Ethereal Plane or the Akashic Record, ancestor eidolons are outsiders cast in the mold of mortals, and exhibit extraordinary skill and talent. They usually appear as idealized versions of the bodies they possessed while still alive, but distinctive and proud. Ancestor eidolons lend whatever aid they can to their summoner, who typically has some form of familial connection with the eidolon, be it by blood, honor, or devotion."
+
+[[entry]]
+id = "ref/eidolon/ancestor"
+anchor = "alignment"
+print = "Any. Ancestor eidolons don't have any alignment subtypes."
+
+[[entry]]
+id = "ref/eidolon/ancestor"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\])."
+
+[[entry]]
+id = "ref/eidolon/ancestor"
+anchor = "base-evolutions"
+print = '''
+At 1st level, an ancestor eidolon gains all of the racial traits associated with its summoner's race; a summoner who isn't a 0-Hit Die creature must choose one 0-Hit Die race of his choice from the _Pathfinder RPG Core Rulebook_. For any effect dependent on class level, an ancestor eidolon uses its total Hit Dice instead (such as with the human's [skilled](ref/unchevolution/skilled) racial trait). An ancestor eidolon counts as a creature of its chosen race's type and subtype for all effects, except for the purpose of meeting feat prerequisite requirements. An ancestor eidolon gains only the standard racial traits of its race; it cannot select alternate racial traits.
+
+At 4th level, the ancestor eidolon chooses one of the following simple class templates (_Pathfinder RPG Monster Codex_ 246): [fighter](ref/template/fighter), [rogue](ref/template/rogue), or [sorcerer](ref/template/sorcerer). It gains the abilities noted under the template's quick rules as if it were a creature with 1 Hit Die. The eidolon does not gain any abilities that a character with 1 level in the class associated with the chosen template wouldn't have. For instance, a 1-HD creature with the rogue simple template would normally gain the evasion and uncanny dodge abilities, but an ancestor eidolon that chooses the rogue simple template does not gain these abilities since a 1st-level rogue would not have evasion or uncanny dodge.
+
+At 8th level, the ancestor eidolon gains the skilled evolution with two skills that are on the list of class skills of the class associated with the eidolon's chosen simple class template.
+
+At 12th level, the ancestor eidolon gains the abilities noted under its chosen simple class templates as if it were a creature with 5 Hit Dice, rather than 1 Hit Die. The eidolon doesn't gain any abilities that a character with 5 levels in the class associated with the chosen template wouldn't have.
+
+At 16th level, the ancestor eidolon gains a bonus feat, chosen from the following list: [Dodge](ref/feat/dodge), [Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative), [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes), [Toughness](ref/feat/toughness), or any feat that lists the eidolon's chosen race as a prerequisite. The eidolon must meet all of the chosen feat's prerequisites.
+
+At 20th level, the ancestor eidolon gains the abilities noted under its chosen simple class templates as if it were a creature with 10 Hit Dice, rather than 5 Hit Dice. The eidolon doesn't gain any abilities that a character with 10 levels in the class associated with the chosen template wouldn't have.'''
+
+[[entry]]
+id = "ref/invtalent/graceful-athlete"
+anchor = "graceful-athlete"
+print = "You can use your lean, agile body to scale tall heights."
+
+[[entry]]
+id = "ref/kipower/branch-runner"
+anchor = "branch-runner"
+print = "A monk with this ability adds half the base speed bonus from his fast movement ability to his racial climb speed. In addition, when he uses the [sudden speed](ref/kipower/sudden-speed) ki power, he adds the base speed bonus from that ki power to his racial climb speed for 1 round. The monk must have the [sudden speed](ref/kipower/sudden-speed) ki power before selecting branch runner."
+
+[[entry]]
+id = "ref/kipower/freedom-of-movement"
+anchor = "freedom-of-movement"
+print = "A monk with this ability can spend 1 ki point as a swift action to gain the effects of _[freedom of movement](ref/spell/freedom-of-movement)_ for 1 round. The monk must be at least 8th level before selecting this ki power."
+
+[[entry]]
+id = "ref/kipower/ki-meditation"
+anchor = "ki-meditation"
+print = "A monk with this ability can spend 2 ki points to meditate as a full-round action, as if using [Combat Meditation](ref/feat/combat-meditation). Alternatively, he can spend 4 ki points to meditate as a move action instead. Using these ki points does not count as one of the monk's daily uses of Combat Meditation, but it grants him the usual benefits he would gain from his meditation feats for doing so. The monk must have the [Combat Meditation](ref/feat/combat-meditation) feat before selecting this ki power."
+
+[[entry]]
+id = "ref/slayertalent/graceful-athlete"
+anchor = "graceful-athlete"
+print = "You can use your lean, agile body to scale tall heights."
+
+[[entry]]
+id = "ref/soctalent/obscurity"
+anchor = "obscurity"
+print = "The vigilante is relatively unknown socially. In fact, he makes a point of keeping the life of his social identity as ordinary as possible. This social talent functions exactly as the [renown](ref/soctalent/renown) social talent, but instead of improving the starting attitude of all NPCs within the community, it empowers the vigilante so that he no longer needs to succeed at Disguise checks to appear as his social identity while assuming that identity within his area of obscurity. He still has to attempt Disguise checks when NPCs within this settlement are confronted with indisputable proof that the vigilante could be more than he appears to be, such as when he uses a vigilante talent while in his social identity. This social talent counts as renown for the purpose of meeting the prerequisites of social talents that list renown as a prerequisite and can be improved by such talents. A vigilante with this talent cannot select renown, nor can he select any social talent that requires him to be famous (such as [celebrity discount](ref/soctalent/celebrity-discount) or [celebrity perks](ref/soctalent/celebrity-perks))."
+
+[[entry]]
+id = "ref/soctalent/transformation-sequence"
+anchor = "transformation-sequence"
+print = "The vigilante's transformation between identities is assisted by magic. This makes it faster than usual, but also more noticeable. The vigilante can complete the switch between his identities in 5 rounds, improving to a standard action if he has the [quick change](ref/soctalent/quick-change) social talent, and to a swift action if he has the [immediate change](ref/soctalent/immediate-change) social talent. However, the transformation causes quite a spectacle, involving loud sounds or music, brilliant colorful energies, and swift motions. A vigilante can select this talent only if he is able to cast spells or [spell-like abilities](ref/umr/spell-like-abilities) (this needn't be from his vigilante class). A vigilante with the [magical child](ref/arc-vigilante/magical-child) archetype effectively gets this social talent for free at 1st level."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "opening"
+print = "The blood of the powerful, serpentine aberrations known as nagas runs through your veins, fueling your bloodrage."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), Combat Reflexes, [Dodge](ref/feat/dodge), [Lightning Reflexes](ref/feat/lightning-reflexes), Power Attack, [Stealthy](ref/feat/stealthy)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (7th), _invisibility_ (10th), _lightning bolt_ (13th), _poison_ (16th)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bloodline-powers"
+print = "When you bloodrage, arcane power surges through your body, infusing you with the aberrant power and terrible strength of the nagas."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "serpent-fangs"
+print = "At 1st level, you grow serpentine fangs. These fangs are treated as a natural weapon, granting you a bite attack as a primary natural weapon. This attack deals damage equal to 1d8 (1d6 if you are Small) + your Strength modifier. At 4th level, your fangs are considered magic weapons for the purpose of overcoming damage reduction. At 8th level, the damage increases to 1d10 (1d8 if you are Small) + your Strength modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "serpentine-swim"
+print = "At 4th level, you can swim sinuously, like a snake. You gain a swim speed equal to your base speed."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "naga-defenses"
+print = "At 8th level, when entering a bloodrage, you gain a +2 enhancement bonus to your natural armor bonus and a +4 bonus on saves against poison. At 16th level, the bonus to your natural armor increases to +4 and the bonus on saves against poison increases to +8. At 20th level, the bonus to your natural armor increases to +6, and you gain immunity to poison."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "poison-fangs"
+print = "At 12th level, you gain the poison special attack, tied to your bite attack. Your poison is as follows: bite—injury; _save_ Fort DC = 10 + 1/2 your bloodrager level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage; _cure_ 1 save."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "naga-form"
+print = "At 16th level, when entering a bloodrage, you can assume the form of a naga (as per _naga shape III_; see page 19)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "naga-thoughts"
+print = "At 20th level, when entering a bloodrage, you become immune to charm effects and all forms of mind reading, you gain a +2 bonus on saving throws against other mind-affecting effects, you gain the effects of the spell _see invisibility_, and you can use _detect thoughts_ at will."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "naga-sorcerer-bloodline"
+print = "Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "class-skill"
+print = "Knowledge (dungeoneering)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (3rd), _invisibility_ (5th), _lightning bolt_ (7th), _poison_ (9th), _dominate person_ (11th), _veil_ (13th), _limited wish_ (15th), _mass charm monster_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bonus-feats"
+print = "Alertness, Blind-Fight, Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Skill Focus (Knowledge \\[dungeoneering\\]), Stealthy."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bloodline-arcana"
+print = "Whenever you cast a spell with the [poison descriptor](ref/spelldef/poison), increase the spell's DC by 2."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bloodline-powers"
+print = "You can draw upon the ancient magic of the nagas to ensnare the minds of lesser creatures and destroy those who would defy your will."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "vanishing"
+print = "At 1st level, you can cloak yourself in illusory magic as a standard action, making you invisible (as per _invisibility_) for a number of rounds per day equal to your sorcerer level + your Charisma bonus (if any). These rounds need not be used consecutively."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "naga-resistances"
+print = "At 3rd level, you gain a +2 bonus on saving throws against mind-affecting effects and poison effects. At 9th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "ensnaring-eyes"
+print = "At 9th level, add 2 to the save DC of any spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability you use that causes a target to become [fascinated](ref/misc/fascinated) or that belongs to the [charm subschool](ref/spelldef/charm)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "cast-without-hands"
+print = "At 15th level, you learn to eschew the use of your hands when casting spells, as a naga would. Whenever you cast an arcane spell with a somatic component, you can do so even with your hands full, by twisting and gyrating your body. This doubles the arcane spell failure chance from your armor (if any), and you can't use this ability if you are pinned or immobile."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "power-of-the-naga"
+print = "At 20th level, your form becomes enhanced by the power of the naga. You gain immunity to charm effects, mind-reading effects, and poison. In addition, you can also assume the shape of a naga at will as if using _[naga shape III](ref/spell/naga-shape-3)_ (see page 19)."
+
+[[entry]]
+id = "ref/stylestrike/overbearing-assault"
+anchor = "overbearing-assault"
+print = "The monk attacks relentlessly, backing his foe into a corner. If the attack hits, the monk can perform a free [reposition](ref/rule/reposition) combat maneuver against the target of the strike (using the base attack bonus of the attack used to hit the foe) with a -5 penalty. This reposition attempt does not provoke an attack of opportunity."
+
+[[entry]]
+id = "ref/talent/graceful-athlete"
+anchor = "graceful-athlete"
+print = "You can use your lean, agile body to scale tall heights."
+
+[[entry]]
+id = "ref/trick/break-stupor"
+anchor = "break-stupor"
+print = "The mesmerist can trigger this trick whenever the subject is under an effect such as the [fascinated](ref/misc/fascinated) condition or magical slumber as per the _[sleep](ref/spell/sleep)_ spell that would be ended by the subject taking damage or by an obvious threat. The trick sends a momentary phantom threat and sensation of pain, ending the effect. This ability works fast enough to prevent a sleeping creature from falling [prone](ref/rule/prone) or dropping what it is holding, if the mesmerist uses it immediately. The mesmerist can also trigger the trick if the subject becomes [confused](ref/misc/confused) as per _[confusion](ref/spell/confusion)_, but if he does so, the subject attacks the mesmerist on its next turn, as if the mesmerist attacked the subject."
+
+[[entry]]
+id = "ref/trick/enchanting-words"
+anchor = "enchanting-words"
+print = "The mesmerist can trigger this trick whenever the subject attempts a Diplomacy or Intimidate check to adjust a creature's attitude. The subject can use the mesmerist's Charisma modifier instead of her own Charisma modifier on the check. If the subject uses Intimidate, the adjustment in attitude lasts an additional number of minutes equal to 10 × the mesmerist's Charisma modifier (minimum of 10 additional minutes)."
+
+[[entry]]
+id = "ref/vigtalent/brutal-maneuver"
+anchor = "brutal-maneuver"
+print = "The first time each round that the vigilante uses a weapon, including a natural attack or unarmed strike, to perform a combat maneuver in place of making an attack (such as by performing a [disarm](ref/rule/disarm), [sunder](ref/rule/sunder), or [trip](ref/rule/trip) combat maneuver in place of making a melee attack), he can choose to take a -5 penalty on all his attack rolls during the round. If he does so and succeeds at his combat maneuver check, the vigilante deals damage to the target of his combat maneuver as if he had hit that target with a normal hit from his weapon."
+
+[[entry]]
+id = "ref/vigtalent/deceitful-trick"
+anchor = "deceitful-trick"
+print = "The vigilante can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver in place of his first attack during a full attack. He can take a -4 penalty on his check in order to inflict two different conditions on his foe if he succeeds at his check. If the vigilante is successful, the target can remove both conditions as a standard action. A vigilante must have [Greater Dirty Trick](ref/feat/greater-dirty-trick) and [Improved Dirty Trick](ref/feat/improved-dirty-trick) in order to select this vigilante talent."
+
+[[entry]]
+id = "ref/vigtalent/racial-paragon"
+anchor = "racial-paragon"
+print = '''
+The vigilante can take a move action to gain the benefit of a feat with a racial prerequisite he meets but doesn't have. This effect lasts for 1 minute. The vigilante must meet all the feat's prerequisites. He can use this ability a number of times per day equal to 3 + 1/2 his vigilante level (minimum four times per day).
+
+The vigilante can use this ability again before the duration expires to replace a previous racial feat with another choice.
+
+If a feat temporarily gained in this way has a daily use limitation, any uses of that feat while using this ability count toward that feat's daily limit.
+
+This vigilante talent can be selected multiple times. Each time it is selected after the first, the vigilante can use this ability to gain the benefits of one additional racial feat at the same time, or to reduce the action required to activate this talent by one step (a move action becomes a swift action, a swift action becomes a free action, and a free action becomes an immediate action). If the vigilante chooses to gain the benefits of multiple feats, the feats selected must share the same racial prerequisite. He can use one of these feats to meet a prerequisite of a second feat; doing so means he cannot replace a feat currently fulfilling another's prerequisite without also replacing those feats that require it. Each individual feat selected counts toward his daily uses of this ability.'''
