@@ -54,6 +54,7 @@ import csv
 import dataclasses
 import difflib
 import hashlib
+from functools import lru_cache
 import importlib.util
 import re
 import sys
@@ -2039,6 +2040,60 @@ def adventurers_guide_intro(entry_id, page, blocks):
     return matches[0].replace("’", "'").replace("(*)", r"(\*)")
 
 
+def class_option_pdf(books, title):
+    if title == "Pathfinder #123: The Flooded Cathedral":
+        title = "Pathfinder AP 123 The Flooded Cathedral Ruins of Azlant 3 of 6"
+    return fp.find_pdf(books, title)
+
+
+DISCOVERY_SIDEBARS = {
+    "dungeoneers-handbook": (27, ("Demolition Charge", "Grease Bomb", "Malignant Poison")),
+    "undead-slayers-handbook": (21, ("Boneshard Bomb", "Ectoplasmic Bomb", "Phantom Limb", "Psychokinetic Tincture")),
+    "pathfinder-123-the-flooded-cathedral": (52, ("Air Lung", "Gills", "Webbed Extremities", "Wet Coat")),
+}
+
+
+@lru_cache(maxsize=1)
+def dungeon_discovery_text(books):
+    """The printed p. 27 sidebar is an image. Read just that rectangle at 200 dpi."""
+    pdf = fp.find_pdf(books, "Dungeoneer's Handbook")
+    if pdf is None:
+        raise ValueError("missing Dungeoneer's Handbook")
+    image = subprocess.check_output(["pdftoppm", "-f", "29", "-l", "29", "-r", "200",
+                                     "-x", "830", "-y", "50", "-W", "845", "-H", "1250",
+                                     "-gray", "-singlefile", str(pdf)])
+    ocr = subprocess.check_output(["tesseract", "stdin", "stdout", "--psm", "6"], input=image)
+    return " ".join(ocr.decode().split())
+
+
+def discovery_sidebar(book, entry, bk, books):
+    """Read a single run-in entry and its applicable introduction from the printed sidebar."""
+    page, titles = DISCOVERY_SIDEBARS[book]
+    if page == 27:
+        text = dungeon_discovery_text(books)
+        # Printed p. 27 marks only Demolition Charge and Grease Bomb.
+        for title in titles:
+            suffix = "*:" if title in ("Demolition Charge", "Grease Bomb") else ":"
+            text = re.sub(re.escape(title) + r"[®*]?:", title + suffix, text)
+    else:
+        blocks = fp.read_blocks(bk, page + 2, page + 2)
+        text = " ".join(" ".join(block.plain() for block in blocks).split())
+    index = titles.index(entry.title)
+    start = re.escape(entry.title) + r"(\*)?:\s*"
+    stop = re.escape(titles[index + 1]) + r"\*?:" if index + 1 < len(titles) else (
+        "Development:" if page == 52 else "$")
+    (mark, body), = re.findall(start + r"(.+?)(?=" + stop + ")", text)
+    intro = ""
+    if mark and page == 27:
+        intro, = re.findall(r"Discoveries marked with an asterisk.+?single bomb\.", text)
+    elif mark:
+        intro, = re.findall(r"Discoveries that modify bombs.+?individual bomb\.", text)
+    elif page == 52:
+        intro, = re.findall(r"Studying the machine.+?following discoveries\.", text)
+    intro = intro.replace("(*)", r"(\*)")
+    return intro, [fp.Para("para", [(entry.title + ": ", True, False), (body.strip(), False, False)], page, 0)]
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None, books=None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
@@ -2081,6 +2136,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    sidebar_intro = ""
+    if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
+        sidebar_intro, blocks = discovery_sidebar(book, e, bk, books)
     if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
         blocks = world_guide_discipline_blocks(blocks, e.title, books, bk)
     if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
@@ -2434,6 +2492,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes.append(f"Includes the printed section introduction on p. {page}.")
         if book == "adventurers-guide":
             printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
+        printed = prepend_intro(printed, sidebar_intro)
+        if sidebar_intro and not notes:
+            notes.append(f"Includes the shared discovery rule on p. {page}.")
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -2614,7 +2675,7 @@ def run_audit(args) -> int:
     book = args.book
     fp.configure_book(book)
     sentence_audit = _load("written_sentence_audit_for_class_options", "class-options/check-written-sentences.py")
-    pdf = fp.find_pdf(Path(args.books), fp.publication_title(corpus, book))
+    pdf = class_option_pdf(Path(args.books), fp.publication_title(corpus, book))
     bk = fp.load_book(fp.book_xml(pdf, Path(args.cache)))
     install_split([x.title for x in load_class_options(corpus)] + (["Master Strike (Ex)"] if book == "core-rulebook" else []), book)
     class_option_names = reader_names_for_book(corpus, book)
@@ -2650,6 +2711,8 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
+            _, blocks = discovery_sidebar(book, e, bk, Path(args.books))
         if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
             blocks = world_guide_discipline_blocks(blocks, e.title, Path(args.books), bk)
         if book == "inner-sea-combat" and e.id.startswith("ref/talent/"):
@@ -2731,7 +2794,7 @@ def run_compare(args) -> int:
     book = args.book
     title = fp.publication_title(corpus, book)
     fp.configure_book(book)
-    pdf = fp.find_pdf(Path(args.books), title)
+    pdf = class_option_pdf(Path(args.books), title)
     if not pdf:
         raise SystemExit(f"no copy of {title!r} under {args.books}")
     bk = fp.load_book(fp.book_xml(pdf, Path(args.cache)))
@@ -3313,7 +3376,7 @@ def run_headings(args) -> int:
     book = args.book
     title = fp.publication_title(corpus, book)
     fp.configure_book(book)
-    pdf = fp.find_pdf(Path(args.books), title)
+    pdf = class_option_pdf(Path(args.books), title)
     if not pdf:
         raise SystemExit(f"no copy of {title!r} under {args.books}")
     bk = fp.load_book(fp.book_xml(pdf, Path(args.cache)))
@@ -3417,7 +3480,7 @@ def run_neighbours(args) -> int:
     book = args.book
     title = fp.publication_title(corpus, book)
     fp.configure_book(book)
-    pdf = fp.find_pdf(Path(args.books), title)
+    pdf = class_option_pdf(Path(args.books), title)
     if not pdf:
         raise SystemExit(f"no copy of {title!r} under {args.books}")
     bk = fp.load_book(fp.book_xml(pdf, Path(args.cache)))
