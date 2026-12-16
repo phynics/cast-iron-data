@@ -85,6 +85,7 @@ fp.IMPORT_HEAD_FIXES[("ref/vigtalent/expose-weaknesses", "Expose Weaknesses (Ex)
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")] = "Environment Weapon (Ex)"  # print p. 14; the import head has an extra syllable
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
 fp.IMPORT_HEAD_FIXES[("ref/invtalent/iconclastic-strike", "Iconclastic Strike (Ex)")] = "Iconoclastic Strike (Ex)"  # Inner Sea Intrigue p. 31; preserve the public id while matching print's corrected title
+fp.IMPORT_HEAD_FIXES[("ref/talent/expert-cypher", "Expert Cypher (Ex)")] = "Expert Cipher (Ex)"  # Divine Anthology p. 7
 fp.IMPORT_HEAD_FIXES[("ref/soctalent/seemless-shapechanger", "Seemless Shapechanger (Ex)")] = "Seamless Shapechanger (Ex)"  # Blood of the Beast p. 15; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/dragons-breath", "Dragon's Breath (Su)")] = "Dragon's Breath Focus (Su)"  # Occult Origins p. 16; preserve the public id and historical anchor
 fp.IMPORT_HEAD_FIXES[("ref/trick/life-revier", "Life Revier")] = "Life Review"  # Blood of the Beast p. 19; preserve the public id and historical anchor
@@ -1275,6 +1276,10 @@ def monster_and_dirty_blocks(bk, book, entry, blocks):
 
 
 def curse_intro(bk, book, entry_id):
+    if (book, entry_id) == ("divine-anthology", "ref/exploit/obfuscated-spellcasting"):
+        return curse_region(bk, 9, 0, 276, 312).replace("The Majestic Book of the Prime Ascended", "_The Majestic Book of the Prime Ascended_")
+    if (book, entry_id) == ("monster-summoners-handbook", "ref/hex/disrupt-connection"):
+        return curse_region(bk, 11, 1, 816, 816)
     intro = monster_and_dirty_intro(bk, book, entry_id)
     if intro:
         return intro
@@ -1306,6 +1311,23 @@ def angel_curse_blocks(bk, title):
 
 
 def curse_blocks(bk, book, entry, blocks):
+    if (book, entry.id) == ("monster-summoners-handbook", "ref/arcana/intuitive-protection"):
+        # Correct the transposition in the p. 9 text layer.
+        for block in blocks:
+            block.runs = [(text.replace("point form his arcane pool", "point from his arcane pool"), bold, italic)
+                          for text, bold, italic in block.runs]
+    if (book, entry.id) == ("monster-summoners-handbook", "ref/arcana/planar-hunter"):
+        # The left column ends mid-sentence. Drop the two superscript source keys.
+        lines = [(left, top, raw) for top, left, _, raw, _ in bk.pages[11]
+                 if (left < 450 and top in (1068, 1086))
+                 or (left >= 450 and top in (708, 726, 744, 762))]
+        text = " ".join("".join(t for t, _, _ in fp.runs_of(raw)) for _, _, raw in
+                        sorted(lines, key=lambda line: (line[0] >= 450, line[1], line[0])))
+        head, body = " ".join(text.split()).split(": ", 1)
+        if head != "Planar Hunter (Su)" or not body.endswith("before selecting this arcana."):
+            raise ValueError("Incomplete Planar Hunter column continuation")
+        body = body.replace("the planar special", "the _planar_ special").replace("the phase locking special", "the _phase locking_ special")
+        return [fp.Para("para", [(head + ": ", True, False), *print_override_runs(body)], 9, 0)]
     blocks = monster_and_dirty_blocks(bk, book, entry, blocks)
     if book == "blood-of-angels" and entry.id.startswith("ref/oraclecurse/"):
         return angel_curse_blocks(bk, entry.title)
@@ -2241,8 +2263,41 @@ def dungeon_discovery_text(books):
     return " ".join(ocr.decode().split())
 
 
+@lru_cache(maxsize=2)
+def sands_page(books, page):
+    """The sidebar lettering is absent from this scan's text layer."""
+    pdf = class_option_pdf(books, "People of the Sands")
+    number = str(page + 2)
+    image = subprocess.check_output(["pdftoppm", "-f", number, "-l", number, "-scale-to", "2200",
+                                     "-png", "-singlefile", str(pdf)])
+    ocr = subprocess.check_output(["tesseract", "stdin", "stdout"], input=image).decode()
+    return " ".join(ocr.split()).replace("‘but", "but").replace("‘As", "As").replace("‘or", "or").replace("a-5", "a -5").replace("feet x ", "feet × ").replace("extract, If", "extract. If")
+
+
+def sands_sidebar(entry, books):
+    page = int(entry.page)
+    text = sands_page(books, page)
+    discovery = page == 23
+    intro_pattern = (r"The following new alchemist discovery.*?meets the prerequisites\." if discovery
+                     else r"The following new rogue talents.*?can use rogue talents\.")
+    intro, = re.findall(intro_pattern, text)
+    head = entry.title + (" (Su)" if discovery else "")
+    end = {"Sandstone Solution": "reducing its hardness by double the level of the potion or extract.", "Last Ditch Effort": "result is lower.",
+           "Philologist": "text encountered."}[entry.title]
+    body, = re.findall(re.escape(head) + r": (.+?" + re.escape(end) + ")", text)
+    return intro, [fp.Para("para", [(head + ": ", True, False), (body, False, False)], page, 0)]
+
+
+def has_option_sidebar(book, entry_id):
+    if book == "people-of-the-sands":
+        return entry_id in {"ref/discovery/sandstone-solution", "ref/talent/last-ditch-effort", "ref/talent/philologist"}
+    return book in DISCOVERY_SIDEBARS and entry_id.startswith("ref/discovery/")
+
+
 def discovery_sidebar(book, entry, bk, books):
     """Read a single run-in entry and its applicable introduction from the printed sidebar."""
+    if book == "people-of-the-sands":
+        return sands_sidebar(entry, books)
     page, titles = DISCOVERY_SIDEBARS[book]
     if page == 27:
         text = dungeon_discovery_text(books)
@@ -2317,7 +2372,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     sidebar_intro = ""
     if book == "magical-marketplace" and shape == "single":
         sidebar_intro, blocks = marketplace_blocks(books, e)
-    if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
+    elif has_option_sidebar(book, e.id):
         sidebar_intro, blocks = discovery_sidebar(book, e, bk, books)
     if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
         blocks = world_guide_discipline_blocks(blocks, e.title, books, bk)
@@ -2463,6 +2518,12 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if book == "inner-sea-world-guide" and e.id in {"ref/hkdiscipline/censor", "ref/hkdiscipline/pentamic-faith"}:
             common["page"] = "278-279"
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
+        if e.id == "ref/arcana/intuitive-protection":
+            for spell, target in (("protection from chaos", "protection-from-chaos-evil-good-law"),
+                                  ("magic circle against chaos", "magic-circle-against-chaos-evil-good-law")):
+                phrase = f"_{spell}_, _evil_, _good_, or _law_"
+                printed = printed.replace(phrase, f"[{phrase}](ref/spell/{target})")
+            notes = [n for n in notes if not n.startswith("link not placed:")]
         if book == "cohorts-and-companions" and e.id == "ref/discovery/syringe-stirge":
             # The Bestiary citation identifies the stat block, not the construct.
             printed = printed.replace("syringe [stirge](ref/monster/stirge)", "syringe stirge", 1)
@@ -2525,7 +2586,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
         anchor = pr[1] if pr else r["anchor"]
-        if book in {"blood-of-the-beast", "occult-origins", "legacy-of-the-first-world"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
+        if book in {"blood-of-the-beast", "occult-origins", "legacy-of-the-first-world", "divine-anthology"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
             anchor = fp.anchor_of(name)
         if book == "horror-adventures" and e.id == "ref/ragepower/flight-response":
             anchor = fp.anchor_of(name)  # #291 keeps the historical spelling.
@@ -2590,6 +2651,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 if book == "heroes-of-the-high-court" and e.id.startswith("ref/discovery/"):
                     common["page"] = "10-11"
             printed = prepend_intro(printed, curse_intro(bk, book, e.id))
+            if (book, e.id) == ("divine-anthology", "ref/exploit/obfuscated-spellcasting"):
+                notes.append("Includes the printed introduction granting arcanists access to the exploit.")
             if e.id == "ref/oraclecurse/infested":
                 common["page"] = "104-105"
             if e.id == "ref/oraclecurse/song-bound":
@@ -2687,8 +2750,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
         printed = prepend_intro(printed, sidebar_intro)
         if sidebar_intro and not notes:
-            notes.append(f"Includes the shared section rule on p. {page}." if book == "magical-marketplace" else
-                         f"Includes the shared discovery rule on p. {page}.")
+            rule = {"magical-marketplace": "section", "people-of-the-sands": "eligibility"}.get(book, "discovery")
+            notes.append(f"Includes the shared {rule} rule on p. {page}.")
         if book == "magical-marketplace" and e.id == "ref/hex/discord":
             printed = printed.replace("the cackle hex", "the [cackle](ref/hex/cackle) hex")
         decided = DECISIONS.get((e.id, anchor))
@@ -2927,8 +2990,9 @@ def run_audit(args) -> int:
         if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
             blocks = demon_hunter_rage_blocks(blocks)
         blocks = curse_blocks(bk, book, e, blocks)
-        if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
-            _, blocks = discovery_sidebar(book, e, bk, Path(args.books))
+        sidebar_intro = ""
+        if has_option_sidebar(book, e.id):
+            sidebar_intro, blocks = discovery_sidebar(book, e, bk, Path(args.books))
         if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
             blocks = world_guide_discipline_blocks(blocks, e.title, Path(args.books), bk)
         if book == "inner-sea-combat" and e.id.startswith("ref/talent/"):
@@ -2990,6 +3054,7 @@ def run_audit(args) -> int:
             if book == "blood-of-the-coven" and e.id.startswith("ref/patron/"):
                 printed = coven_patron_eligibility(bk) + " " + printed
             printed = prepend_intro(printed, curse_intro(bk, book, e.id))
+            printed = prepend_intro(printed, sidebar_intro)
             body = e.body
             if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
                 body = " ".join(body.split()).replace(" " + SPELLSTRIKE_CLARIFICATION, "")

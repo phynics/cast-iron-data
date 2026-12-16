@@ -15,11 +15,10 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Philologist**
+The following new rogue talents are but some of the tricks Osirion’s bandits employ, and can be
+selected by any character who can use rogue talents.
 
-**Ability:** A rogue with this talent can reroll any [Linguistics](ref/skill/linguistics) skill
-check made to decipher writing in an unfamiliar language, and never risks drawing a false conclusion
-from a failed Wisdom check after a failed Linguistics check.
-
-**Special:** A rogue with this talent is allowed only one reroll per inscription, message, or text
-encountered.
+A rogue with this talent can reroll any [Linguistics](ref/skill/linguistics) skill check made to
+decipher writing in an unfamiliar language, and never risks drawing a false conclusion from a failed
+Wisdom check after a failed Linguistics check. A rogue with this talent is allowed only one reroll
+per inscription, message, or text encountered.

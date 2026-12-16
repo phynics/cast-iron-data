@@ -304,7 +304,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             blocks = options.demon_hunter_rage_blocks(blocks)
         blocks = options.curse_blocks(source, book, entry, blocks)
         sidebar_intro = ""
-        if book in options.DISCOVERY_SIDEBARS and entry.id.startswith("ref/discovery/"):
+        if options.has_option_sidebar(book, entry.id):
             sidebar_intro, blocks = options.discovery_sidebar(book, entry, source, books_dir)
         if book == "inner-sea-world-guide" and entry.id.startswith("ref/hkdiscipline/"):
             blocks = options.world_guide_discipline_blocks(blocks, entry.title, books_dir, source)
