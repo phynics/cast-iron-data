@@ -1175,6 +1175,79 @@ ADVANCED_RACE_GUIDE_DISCOVERY_PAGES = {
 }
 
 
+# These run-in powers cross a column, lack a styled colon, or end at the
+# bottom of the printed page. Read each bounded region in column order.
+COHORTS_REGIONS = {
+    "Spell Knowledge": (13, [(1, 420, 654)]),
+    "Syringe Stirge": (13, [(1, 672, 1086)]),
+    "Acrobatic Assist": (27, [(0, 1014, 1086), (1, 348, 420)]),
+    "Shove Aside": (27, [(1, 978, 1086)]),
+}
+
+
+def cohorts_runs(bk, page, regions):
+    number, = (n for n, folio in bk.printed.items() if folio == page)
+    runs = []
+    for column, first, last in regions:
+        rows = sorted((top, left, raw) for top, left, _, raw, _ in bk.pages[number]
+                      if first <= top <= last and (left >= 450) == column)
+        if not rows or (rows[0][0], rows[-1][0]) != (first, last):
+            raise ValueError(f"Cohorts and Companions p. {page}: incomplete region")
+        previous = None
+        for top, left, raw in rows:
+            if top != previous and runs:
+                runs.append((" ", False, False))
+            runs.extend(fp.runs_of(raw))
+            previous = top
+    return runs
+
+
+def cohorts_blocks(bk, title, blocks):
+    if title not in COHORTS_REGIONS:
+        return blocks
+    page, regions = COHORTS_REGIONS[title]
+    runs = cohorts_runs(bk, page, regions)
+    plain = "".join(text for text, _, _ in runs)
+    head = re.match(re.escape(title) + r"(?: [(](?:Su|Ex|Sp)[)])?:", plain)
+    if not head:
+        raise ValueError(f"Cohorts and Companions p. {page}: missing {title} head")
+    if title == "Syringe Stirge":
+        # Restore the sentence boundary and close the aside without changing styled runs.
+        for before, after, mark in (("deliver its payload", " A syringe stirge", "."),
+                                    ("splash damage", ". A syringe stirge", ")")):
+            plain = "".join(text for text, _, _ in runs)
+            if plain.count(before + after) != 1:
+                continue
+            offset = plain.index(before + after) + len(before)
+            for i, (text, bold, italic) in enumerate(runs):
+                if offset <= len(text):
+                    runs[i] = (text[:offset] + mark + text[offset:], bold, italic)
+                    break
+                offset -= len(text)
+    remaining = head.end()
+    body = []
+    for text, bold, italic in runs:
+        body.append((text[remaining:], bold, italic))
+        remaining = max(0, remaining - len(text))
+    return [fp.Para("para", [(head.group(), True, False), *body], page, 0)]
+
+
+def cohorts_eligibility(bk, entry_id):
+    family = entry_id.split("/")[1]
+    if family == "discovery":
+        region = (13, [(0, 960, 978)])
+    elif family == "evolution":
+        region = (9, [(0, 114, 150)])
+    elif family == "talent":
+        region = (27, [(0, 906, 996)])
+    else:
+        return ""
+    text = " ".join("".join(t for t, _, _ in cohorts_runs(bk, *region)).split())
+    sentences = re.split(r"(?<=\.) ", text)
+    title = entry_id.rsplit("/", 1)[1].replace("-", " ")
+    return " ".join([sentences[0]] + [s for s in sentences[1:] if family == "talent" and title in s])
+
+
 def coven_patron_eligibility(bk) -> str:
     pages = sorted(n for n, folio in bk.printed.items() if folio in (14, 15))
     if len(pages) != 2 or pages[1] != pages[0] + 1:
@@ -1820,6 +1893,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    if book == "cohorts-and-companions" and shape == "single":
+        blocks = cohorts_blocks(bk, e.title, blocks)
     if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
         blocks = legacy_first_world_curse_blocks(bk, e.id)
     if book == "core-rulebook":
@@ -1954,6 +2029,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if page_found:
             common["page"] = str(page)
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
+        if book == "cohorts-and-companions" and e.id == "ref/discovery/syringe-stirge":
+            # The Bestiary citation identifies the stat block, not the construct.
+            printed = printed.replace("syringe [stirge](ref/monster/stirge)", "syringe stirge", 1)
+            printed = printed.replace("statistics of a stirge", "statistics of a [stirge](ref/monster/stirge)", 1)
         if book == "chronicle-of-legends":
             printed = chronicle_group_boundary(e.id, printed)
             if e.id == "ref/ninjatrick/spiritual-companion":
@@ -2123,6 +2202,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                     common["page"] = f"{gh[1]}-{page}"           # the sentence is on the page before: the entry cites both (ruling 61)
         if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
             notes.append("bounded by the printed curse heading and the next title")
+        if book == "cohorts-and-companions" and shape == "single":
+            printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
+            if not notes:
+                notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -2302,6 +2385,8 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        if book == "cohorts-and-companions":
+            blocks = cohorts_blocks(bk, e.title, blocks)
         if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
             blocks = legacy_first_world_curse_blocks(bk, e.id)
         if book == "core-rulebook":
@@ -3343,6 +3428,17 @@ def self_test() -> int:
             ok += 1
         else:
             bad.append(f"{what}: {a!r} != {b!r}")
+
+    talent_page = fp.Book({}, {29: [
+        (906, 108, 1, "Rogues can select these talents.", 300),
+        (942, 108, 1, "Investigators can select acrobatic assist and demand attention.", 300),
+        (996, 108, 1, "Slayers can take demand attention.", 300),
+    ]}, {29: 27}, set())
+    for slug, investigator, slayer in (("demand-attention", True, True),
+                                      ("acrobatic-assist", True, False), ("heads-up", False, False)):
+        eligibility = cohorts_eligibility(talent_page, "ref/talent/" + slug)
+        eq(("Rogues" in eligibility, "Investigators" in eligibility, "Slayers" in eligibility),
+           (True, investigator, slayer), f"shared eligibility for {slug}")
 
     for entry_id, heading, adjacent in (
         ("ref/ninjatrick/spiritual-companion", "Slayer Advanced Talents The following advanced talents are available for slayers.", "Armored Marauder"),

@@ -13,10 +13,13 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Got Your Back (Ex)**
+Rogues can take any of the following rogue talents to increase their ability to aid and work with
+allies. Investigators can select the acrobatic assist, demand attention, and got your back rogue
+talents using their rogue talent option.
 
-**Immediate:** Once per round, you may expend an attack of opportunity to attempt an
+Once per round as an immediate action, you may expend an attack of opportunity to attempt an
 [aid another](ref/rule/aid-another-2) check to improve an ally's attack. You and your ally must both
 be [flanking](ref/rule/flanking) the same opponent. This counts as an attack of opportunity.

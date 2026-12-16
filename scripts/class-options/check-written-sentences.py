@@ -293,6 +293,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
+        if book == "cohorts-and-companions":
+            blocks = options.cohorts_blocks(source, entry.title, blocks)
         if book == "legacy-of-the-first-world" and entry.id in options.LEGACY_FIRST_WORLD_CURSES:
             blocks = options.legacy_first_world_curse_blocks(source, entry.id)
         if book == "villain-codex":
@@ -340,6 +342,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
                      else options.group_map(source).of(entry.title, page))
             if group:
                 text = group[0] + "\n\n" + text
+        if book == "cohorts-and-companions":
+            text = options.prepend_intro(text, options.cohorts_eligibility(source, entry.id))
         if row["note"] and "opens with print's sentence about the mark" in row["note"]:
             intro = options.marked_head_intro(book, entry.id)
             if intro and not text.startswith(intro):
