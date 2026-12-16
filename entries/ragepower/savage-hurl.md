@@ -13,15 +13,10 @@ page = "176"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Savage Hurl (Ex)**
-
-**Passive:** The barbarian gains a +1 bonus on ranged attack rolls with thrown weapons that add her
-Dexterity bonus to the attack roll.
-
-**At 4th level,** this bonus increases to +2 if the barbarian's Strength modifier is at least +4.
-
-**At 8th level,** it increases to +3 if her Strength modifier is at least +6.
-
-**At 12th level,** it becomes +4 at if her Strength modifier is at least +8.
+The barbarian gains a +1 bonus on ranged attack rolls with thrown weapons that add her Dexterity
+bonus to the attack roll. This bonus increases to +2 at 4th level if the barbarian's Strength
+modifier is at least +4, to +3 at 8th level if her Strength modifier is at least +6, and to +4 at
+12th level if her Strength modifier is at least +8.

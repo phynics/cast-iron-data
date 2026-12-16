@@ -13,9 +13,8 @@ page = "140"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Lesser Atavism Totem (Su)**
-
-**Ability:** The barbarian gains a [bite attack](ref/umr/natural-attacks); if she already has a bite
-attack, it deals damage as if the barbarian were one size larger.
+The barbarian gains a [bite attack](ref/umr/natural-attacks); if she already has a bite attack, it
+deals damage as if the barbarian were one size larger.

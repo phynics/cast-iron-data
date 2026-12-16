@@ -1,0 +1,13 @@
+entry	anchor	decision	note
+ref/discovery/incendiary-charge	incendiary-charge	print	Villain Codex p. 236 confirms the complete discovery and its 4th-level prerequisite.
+ref/discovery/penetrating-charge	penetrating-charge	print	Villain Codex p. 236 confirms the complete discovery, including the repair procedure.
+ref/oraclecurse/toxic-blood	toxic-blood	print	Villain Codex p. 105 confirms the opening, poison use, all three level benefits, and the complete penalty.
+ref/ragepower/atavism-totem	atavism-totem	hold	Villain Codex p. 140 confirms the level gate. The option, group introduction, and adjacent text do not establish the linked prior-totem prerequisite. Hold the existing entry and its link.
+ref/ragepower/erratic-charge	erratic-charge	print	Villain Codex p. 176 confirms the charge movement and resolution.
+ref/ragepower/furious-barrage	furious-barrage	print	Villain Codex p. 176 confirms the Rapid Shot restriction and the existing 4th-level prerequisite.
+ref/ragepower/furious-draw	furious-draw	print	Villain Codex p. 176 confirms the Quick Draw effect.
+ref/ragepower/greater-atavism-totem	greater-atavism-totem	hold	Villain Codex p. 140 confirms the level gate. The option, group introduction, and adjacent text do not establish the linked prior-totem prerequisite. Hold the existing entry and its link.
+ref/ragepower/greater-erratic-charge	greater-erratic-charge	print	Villain Codex p. 176 supplies the missing 8th-level barbarian prerequisite.
+ref/ragepower/lesser-atavism-totem	lesser-atavism-totem	print	Villain Codex p. 140 prints Atavism Totem, Lesser. Preserve the entry ID and anchor.
+ref/ragepower/savage-hurl	savage-hurl	print	Villain Codex p. 176 confirms the Strength thresholds and corrects the imported “at if” typo.
+ref/ragepower/two-fanged-pounce	two-fanged-pounce	print	Villain Codex p. 176 confirms the complete power.

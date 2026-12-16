@@ -13,11 +13,10 @@ page = "176"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Furious Barrage (Ex)**
-
-**Ability:** The barbarian is treated as having the [Rapid Shot](ref/feat/rapid-shot) feat, but only
-for the purpose of attacking with thrown weapons. She need not meet the feat's prerequisites.
-
-**Prereq:** 4th-level barbarian, [furious draw](ref/ragepower/furious-draw)
+The barbarian is treated as having the [Rapid Shot](ref/feat/rapid-shot) feat, but only for the
+purpose of attacking with thrown weapons. She need not meet the feat's prerequisites. A barbarian
+must be at least 4th level and must have the [furious draw](ref/ragepower/furious-draw) rage power
+before selecting this power.
