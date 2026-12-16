@@ -13,10 +13,11 @@ page = "8"
 [fields]
 kind = "class_option"
 group = "shaman-hex"
+ability_type = "Ex"
 +++
 
-**Intimidating Display (Ex)**
+The following hexes are available to shamans.
 
-**Ability:** The shaman can call upon some of the majesty and power of dragons to cow her enemies.
-The shaman gains [Dazzling Display](ref/feat/dazzling-display) as a bonus feat, even if she does not
-meet the prerequisites, and she can use it even when not wielding a weapon.
+The shaman can call upon some of the majesty and power of dragons to cow her enemies. The shaman
+gains [Dazzling Display](ref/feat/dazzling-display) as a bonus feat, even if she does not meet the
+prerequisites, and she can use it even when not wielding a weapon.
