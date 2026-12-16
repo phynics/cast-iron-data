@@ -15,10 +15,9 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Inured to the Dead**
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
 
-**Passive:** Once per _rage,_ when the barbarian fails a saving throw against an effect created by
-an undead creature, she can reroll the saving throw. She must use the second result, even if it is
-worse. This does not require spending an action.
-
-**Prereq:** 4th-level barbarian
+Once per rage, when the barbarian fails a saving throw against an effect created by an undead
+creature, she can reroll the saving throw. She must use the second result, even if it is worse. This
+does not require spending an action. A barbarian must be at least 4th level to select this rage
+power.

@@ -839,6 +839,8 @@ def ruling69_shared_class_talent(book: str, entry_ids: set[str]) -> bool:
 
 def print_match_title(book: str, entry_id: str, title: str) -> str:
     """Apply book-specific print-head corrections before matching import titles."""
+    if book == "horror-adventures" and entry_id == "ref/ragepower/flight-response":
+        return title.replace("Flight Response", "Fight Response")
     if book == "pathfinder-unchained" and entry_id.startswith("ref/talent/"):
         return re.sub(r"\s*\(Unchained Rogue\)(?=\s*\((?:Ex|Su|Sp)\)$|$)", "", title)
     if book == "spymasters-handbook" and entry_id == "ref/ninjatrick/breath-of-the-ancestors":
@@ -848,6 +850,8 @@ def print_match_title(book: str, entry_id: str, title: str) -> str:
 
 def print_match_body(book: str, entry_id: str, body: str) -> str:
     """Normalize the Unchained Rogue title suffix on imported power labels for print matching."""
+    if book == "horror-adventures" and entry_id == "ref/ragepower/flight-response":
+        return body.replace("**Flight Response**", "**Fight Response**", 1)
     if book == "pathfinder-unchained" and entry_id.startswith("ref/talent/"):
         return body.replace(" (Unchained Rogue)", "")
     return body
@@ -1953,6 +1957,24 @@ def inner_sea_stunt(blocks, title):
     return intro[0], [fp.Para("para", [(title + " (Ex): ", True, False), (body[0], False, False)], 16, 0)]
 
 
+def rage_power_intro(book, entry_id, blocks):
+    if not entry_id.startswith("ref/ragepower/"):
+        return ""
+    if book == "horror-adventures":
+        page, pattern = 46, r"Any barbarian \(or other character that gains rage powers\).*?following new rage powers\."
+        if "totem" in entry_id:
+            pattern += r" A character can select from only one group of totem rage powers\."
+    elif book == "pathfinder-139-the-dead-road":
+        page, pattern = 67, r"The following rage powers are available to any barbarian or skald who meets their prerequisites\."
+        if "totem" in entry_id:
+            pattern += r" Barbarians who select the psychopomp totem seek to guide souls to their last rest\."
+    else:
+        return ""
+    text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
+    intro, = re.findall(pattern, text)
+    return intro
+
+
 def fringe_hunter_intro(book, entry_id, page, blocks, marked):
     family = entry_id.split("/")[1]
     patterns = {
@@ -2235,6 +2257,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         anchor = pr[1] if pr else r["anchor"]
         if book in {"blood-of-the-beast", "occult-origins", "legacy-of-the-first-world"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
             anchor = fp.anchor_of(name)
+        if book == "horror-adventures" and e.id == "ref/ragepower/flight-response":
+            anchor = fp.anchor_of(name)  # #291 keeps the historical spelling.
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
         if anchors_seen[anchor] > 1 or (anchor in taken and not pr):
@@ -2355,6 +2379,11 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
         if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
             printed = prepend_intro(printed, stunt_intro)
+        if shape == "single":
+            intro = rage_power_intro(book, e.id, blocks)
+            printed = prepend_intro(printed, intro)
+            if intro and not notes:
+                notes.append(f"Includes the shared rage power rules on p. {page}.")
         if book in {"heroes-from-the-fringe", "monster-hunters-handbook"} and shape == "single":
             intro = fringe_hunter_intro(book, e.id, page, blocks, r.get("marked"))
             printed = prepend_intro(printed, intro)

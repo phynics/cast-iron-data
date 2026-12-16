@@ -15,12 +15,9 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Unrestrained Rage**
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
 
-**Immediate:** If the barbarian is targeted by an effect that would cause her to become
-[paralyzed](ref/rule/paralyzed), she can enter a _rage_ immediately, as long as she still has rounds
-of _rage_ remaining.
-
-**Passive:** While _raging,_ the barbarian is immune to paralysis.
-
-**Prereq:** 12th-level barbarian
+While raging, the barbarian is immune to paralysis. If the barbarian is targeted by an effect that
+would cause her to become [paralyzed](ref/rule/paralyzed), she can enter a rage as an immediate
+action, as long as she still has rounds of rage remaining. A barbarian must be at least 12th level
+to select this rage power.
