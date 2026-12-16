@@ -13,8 +13,13 @@ page = "35"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "familiar" },
+  { anchor = "slither" },
+  { anchor = "venom-immunity", level = 6 },
+]
 trades = [
-  { replaces = "Venom immunity", feature = "venom-immunity" },
+  { replaces = "Venom immunity", feature = "venom-immunity", by = ["venom-immunity"] },
 ]
 +++
 
@@ -22,41 +27,35 @@ trades = [
 
 **Granted Powers:** You serve ancient serpentine mysteries whose coils still encircle the world.
 
-**Familiar**
+### Familiar {#familiar}
 
-**Ability:** You gain a [viper](ref/monster/familiar-viper) [familiar](ref/sidekick/familiar). Your
-effective wizard level for this ability is equal to your druid level. Your druid level stacks with
-levels from other classes that grant familiars when determining the powers of your familiar.
+You gain a [viper](ref/monster/familiar-viper) [familiar](ref/sidekick/familiar) (see page 82 of the
+_Core Rulebook_). Your effective wizard level for this ability is equal to your druid level. Your
+druid level stacks with levels from other classes that grant familiars when determining the powers
+of your familiar.
 
-**Slither (Ex)**
+### Slither (Ex) {#slither}
 
-**Free:** You can distend and stretch your body to fit easily through narrow spaces for 1 round. You
-can move freely through a tight space that would normally require a creature of your size to
-[squeeze](ref/misc/squeezing) through. While slithering, you gain a +2 dodge bonus to Armor Class
+As a free action, you can distend and stretch your body to fit easily through narrow spaces for 1
+round. You can move freely through a tight space that would normally require a creature of your size
+to [squeeze](ref/misc/squeezing) through. While slithering, you gain a +2 dodge bonus to Armor Class
 against attacks of opportunity provoked by your movement and a +2 bonus on CMB and on
 [Escape Artist](ref/skill/escape-artist) checks made to escape from a [grapple](ref/rule/grapple).
+You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+### Venom Immunity (Ex) {#venom-immunity}
 
-**Venom Immunity (Ex)**
+At 6th level, you gain immunity to poisons from snakes, reptiles, and creatures with the reptilian
+subtype. At 12th level, you gain immunity to all poisons. This replaces venom immunity.
 
-**Gained:** At 6th Level
+**Domain Spells:**
 
-**Ability:** You gain immunity to poisons from snakes, reptiles, and creatures with the reptilian
-subtype.
-
-**At 12th level,** you gain immunity to all poisons.
-
-**Replaces:** Venom immunity
-
-**Domain Spells**
-
-1. charm animal
-1. animal trance
-1. poison
-1. strong jaw
-1. snake staff
-1. charm monster
-1. animal shapes (reptiles and snakes only)
-1. scintillating pattern
-1. crushing hand
+1. [charm animal](ref/spell/charm-animal)
+1. [animal trance](ref/spell/animal-trance)
+1. [poison](ref/spell/poison)
+1. [strong jaw](ref/spell/strong-jaw)
+1. [snakestaff](ref/spell/snake-staff)
+1. [charm monster](ref/spell/charm-monster)
+1. [animal shapes](ref/spell/animal-shapes) (reptiles and snakes only)
+1. [scintillating pattern](ref/spell/scintillating-pattern)
+1. [crushing hand](ref/spell/crushing-hand)

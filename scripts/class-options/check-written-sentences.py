@@ -490,7 +490,7 @@ def multi_audit(args) -> int:
             fp.configure_book(book)
 
     written = sorted({r["entry"] for r in rows if r["status"] == "written" and r["shape"] in ("multi", "variant")})
-    print_found = print_total = entry_found = entry_total = page_ok = 0
+    print_found = print_total = entry_found = entry_total = page_ok = domain_spells = 0
     exceptions = []
     for eid in written:
         entry = entries.get(eid)
@@ -510,6 +510,17 @@ def multi_audit(args) -> int:
                 continue
             window = anchored[0]
             head = blocks[blocks.index(window[0]) - 1] if window and window[0] in blocks else None
+        body_text = entry_text(entry.body)
+        if book == "ultimate-magic" and eid.startswith("ref/druiddomain/"):
+            listed = options.domain_spell_list(entry.body)
+            expected = options.linked_ultimate_magic_domain_spells(
+                eid, entry.body, window[-1].plain(), options.spell_targets_by_title(corpus))
+            if listed is None or expected is None or listed[1] != [line[3:] for line in expected.splitlines()]:
+                exceptions.append(f"{eid}: ordered domain spell names, qualifiers or links differ from print")
+                continue
+            domain_spells += len(listed[1])
+            body_text = entry_text(listed[0])
+            window = [head, *window[:-1]]
         printed_text = options.apply_fixes(window_text(window), options.errata_fixes(corpus, eid))
         if head is not None and head.kind == "title" and head.page != page:
             exceptions.append(f"PAGE {eid}: the entry cites p. {page}, its title is printed on p. {head.page}")
@@ -532,7 +543,6 @@ def multi_audit(args) -> int:
                 exceptions.append(f"{eid}#{r['anchor']}: the printed title {r['feature']!r} is not on {r['book']} p. {vp}")
                 continue
             printed_text += " " + window_text(found)
-        body_text = entry_text(entries[eid].body)
         printed, have = split_stream(printed_text), split_stream(body_text)
         printed_stream, have_stream = squashed(printed_text), squashed(body_text)
         for sentence in printed:
@@ -550,6 +560,8 @@ def multi_audit(args) -> int:
     print(f"Print -> entry: {print_found} of {print_total} sentences found in {len(written)} written multi-power entries")
     print(f"Entry -> print: {entry_found} of {entry_total} sentences found in printed page text")
     print(f"Page rows: {page_ok} of {len(written)} written multi-power entries cite the printed page of their title")
+    if domain_spells:
+        print(f"Domain spell rows: {domain_spells} match print in order and link to the canonical spells")
     for exc in exceptions:
         print(f"EXCEPTION: {exc}")
     return 1 if exceptions else 0

@@ -2762,92 +2762,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/druiddomain/aquatic"
-name = "Seastrike (Su)"
-occurrence = 1
-span_sha256 = "97bea72f82dd58e9b0cadf4038149c6114c94577cc9dede458258dcb12733f95"
-print = "Ultimate Magic p. 33"
-replacement = '''
-**Seastrike (Su)**
-
-**Gained:** At 6th Level
-
-**Free:** You may use natural and manufactured weapons in water as if you had continuous
-_[freedom of movement](ref/spell/freedom-of-movement)._
-
-As a **standard action**, you can throw a weapon underwater without the normal penalties for throwing weapons; if your target is in or under the water, the weapon also acts as a [returning](ref/magic-enh/returning) weapon for that attack.
-'''
-
-[[resolution]]
-id = "ref/druiddomain/cave"
-name = "Tremorsense (Ex)"
-occurrence = 1
-span_sha256 = "4e3f04fbcb48f9cd7091b81c243a7e97381e86bdcf7001d11034a9070063aa8e"
-print = "Ultimate Magic p. 33"
-replacement = '''
-**Tremorsense (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** You gain [tremorsense](ref/umr/tremorsense) 30 feet.
-
-**At 12th level,** you gain [tremorsense](ref/umr/tremorsense) 60 feet.
-'''
-
-[[resolution]]
-id = "ref/druiddomain/desert"
-name = "Servant of the Sands (Sp)"
-occurrence = 1
-span_sha256 = "7b496f85bff2db9ff7db5f35ea9b4d9119fb58c81d3aea8006ac10f5a957d6dc"
-print = "Ultimate Magic p. 34"
-replacement = '''
-**Servant of the Sands (Sp)**
-
-**Gained:** At 8th Level
-
-**Ability:** Once per day, you may call upon the aid of a [janni](ref/monster/genie-janni) as if using [lesser planar ally](ref/spell/planar-ally-lesser).
-
-**At 12th level,** you may call upon the aid of any type of common (non-noble) genie as if using [planar ally](ref/spell/planar-ally).
-
-**At 16th level,** you may call upon the aid of a noble genie as if using [greater planar ally](ref/spell/planar-ally-greater).
-
-**Special:** If you use this power while in desert terrain, you need not make an offering to call
-the creature(s), and the cost of any service is halved.
-'''
-
-[[resolution]]
-id = "ref/druiddomain/eagle"
-name = "Aerial evasion (Ex)"
-occurrence = 1
-span_sha256 = "19400fcc200c3f638dd27f1ebd7f7013e789a9300836d53012ef773f1ef2e4d6"
-print = "Ultimate Magic p. 34"
-replacement = '''
-**Aerial evasion (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** You gain the [evasion](ref/ability/evasion) ability (as a rogue) when you are flying.
-
-**At 12th level,** you gain [improved evasion](ref/talent/improved-evasion) while flying.
-'''
-
-[[resolution]]
-id = "ref/druiddomain/frog"
-name = "Webfoot (Ex)"
-occurrence = 1
-span_sha256 = "9dfcf2c2dec7db3edba5abac879a7615d69037732a1388128c98ca4edb0f045b"
-print = "Ultimate Magic p. 34"
-replacement = '''
-**Webfoot (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** You gain the [amphibious](ref/umr/amphibious) special quality and a swim speed equal to your land speed.
-
-**At 12th level,** you gain a climb speed equal to your land speed.
-'''
-
-[[resolution]]
 id = "ref/druiddomain/plane-of-fire"
 name = "Fire Hardened (Ex)"
 occurrence = 1
@@ -2861,40 +2775,6 @@ replacement = '''
 You can touch a willing creature to grant these benefits for 1 hour.
 
 **Usage:** 3 + Wisdom modifier times/day
-'''
-
-[[resolution]]
-id = "ref/druiddomain/serpent"
-name = "Venom Immunity (Ex)"
-occurrence = 1
-span_sha256 = "bc3c66ca931bbbfe9843eee20bcb8ad14f76cdc682da007d620cddaeee1f53f6"
-print = "Ultimate Magic p. 35"
-replacement = '''
-**Venom Immunity (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** You gain immunity to poisons from snakes, reptiles, and creatures with the reptilian subtype.
-
-**At 12th level,** you gain immunity to all poisons.
-
-**Replaces:** Venom immunity
-'''
-
-[[resolution]]
-id = "ref/druiddomain/swamp"
-name = "Reed Hunter (Ex)"
-occurrence = 1
-span_sha256 = "f5d17bafc54044c373685e39b90a40f43f67ab61bb61f58202183c3229b86acd"
-print = "Ultimate Magic p. 35"
-replacement = '''
-**Reed Hunter (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** You gain [blindsense](ref/umr/blindsense) 30 feet with respect to [concealment](ref/rule/concealment) and [cover](ref/rule/cover) from fog, vegetation, or water.
-
-**At 12th level,** this improves to [blindsight](ref/umr/blindsight) 30 feet with respect to these conditions.
 '''
 
 [[resolution]]
