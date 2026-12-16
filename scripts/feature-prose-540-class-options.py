@@ -1860,11 +1860,34 @@ def people_of_the_wastes_aquatic_action_blocks(blocks: list) -> list:
     return blocks[starts[0] + 1:] if len(starts) == 1 else []
 
 
+def adventurers_guide_intro(entry_id, page, blocks):
+    if entry_id == "ref/talent/silencing-strike":
+        pattern = r"The talent marked with an asterisk .*?before the attack roll\."
+    elif entry_id in {"ref/talent/founders-blessing", "ref/talent/shrinewalk"}:
+        pattern = r"These talents can be selected only once .*?\(10th level for rogues\)\."
+    else:
+        return ""
+    page_text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
+    matches = re.findall(pattern, page_text)
+    if page != 53 or len(matches) != 1:
+        raise ValueError(f"{entry_id}: expected one shared rule on Adventurer's Guide p. 53")
+    return matches[0].replace("’", "'").replace("(*)", r"(\*)")
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
     powers = powers_of(e)
+    if book == "adventurers-guide":
+        deferred = {
+            "ref/invtalent/chroniclers-insight": "Inline talent with seven skill groups; the printed head extraction lacks a tag.",
+            "ref/spirit/twice-damned-prince": "Master Duelist is nested within the complete spirit.",
+        }
+        if e.id in deferred:
+            return [dict(base, book=book, feature=name, anchor=fp.anchor_of(name), verdict="hold", status="hold",
+                         level_import="", level="", span_sha256=span, note="Deferred to #419: " + deferred[e.id])
+                    for name, span in powers]
     e0 = e                               # the entry as it is: its body is what the writer reads
     title = print_match_title(book, e.id, e.title)
     body = print_match_body(book, e.id, e.body)
@@ -2206,6 +2229,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
             if not notes:
                 notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
+        if book == "adventurers-guide":
+            printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -3018,6 +3043,10 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
             row["note"] = (row["note"] + "; " if row["note"] else "") + "opens with print's sentence about the mark (the section intro)"
     else:
         printed = drop_marked_intro(printed)
+    if book == "adventurers-guide" and entry_id == "ref/talent/silencing-strike":
+        page = int(row["page"])
+        blocks = fp.read_blocks(bk, page + fp.PAGE_OFFSET[0], page + fp.PAGE_OFFSET[0], set())
+        printed = prepend_intro(printed, adventurers_guide_intro(entry_id, page, blocks))
     row["print_sha256"] = hashlib.sha256(printed.encode()).hexdigest()
     return proposal_print(book, printed)
 
