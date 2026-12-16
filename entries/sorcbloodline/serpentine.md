@@ -106,7 +106,7 @@ level - 2 as your effective wizard level.
 **Gained:** At 9th Level
 
 **Passive:** You gain a +1 bonus to natural armor, a +2 racial bonus on saves against poison, and a
-+2 bonus on Escape Artist checks.
++2 bonus on Escape Artist checks. At 13th level and 17th level, these bonuses increase by +1.
 
 **Den of Vipers (Sp)**
 

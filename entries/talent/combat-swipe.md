@@ -15,9 +15,4 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Combat Swipe**
-
-**Ability:** A rogue who selects this talent gains [Improved Steal](ref/feat/improved-steal) as a
-bonus feat.
-
-This talent does not exist.
+A rogue who selects this talent gains [Improved Steal](ref/feat/improved-steal) as a bonus feat.

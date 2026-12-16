@@ -80,7 +80,7 @@ and saving throw DC increase by 2.
 
 **Force of Habit (Su)**
 
-**Gained:** At 13th Level
+**Gained:** At 5th Level
 
 **Flavor:** You are so accustomed to complex tasks that you can maintain focus on multiple mental
 foci simultaneously.

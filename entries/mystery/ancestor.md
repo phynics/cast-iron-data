@@ -144,25 +144,12 @@ you can end this effect prematurely as a **standard action**.
 
 **Ability:** You can summon the spirits of your ancestors to attack in a ghostly barrage - their
 fury creates physical wounds on creatures in the area. The _storm_ has a range of 100 feet and is a
-20-foot-radius [burst](ref/misc/burst). Objects and creatures in the area take 3d8 hit points of
-damage. Undead creatures in the area take 1d8 points of damage for every oracle level you possess. A
-successful Fortitude save reduces the damage to half.
+20-foot-radius [burst](ref/misc/burst). Objects and creatures in the area take 1d8 hit points of
+damage for every two oracle levels you possess. Undead creatures in the area take 1d8 points of
+damage for every oracle level you possess. A successful Fortitude save reduces the damage to half.
 
-**Usage:** 1 time/day + 1 per 4 oracle levels beyond 7th
-
-**At 8th level,** objects and non-undead creatures now take 4d6 damage.
-
-**At 10th level,** objects and non-undead creatures now take 5d6 damage.
-
-**At 12th level,** objects and non-undead creatures now take 6d6 damage.
-
-**At 14th level,** objects and non-undead creatures now take 7d6 damage.
-
-**At 16th level,** objects and non-undead creatures now take 8d6 damage.
-
-**At 18th level,** objects and non-undead creatures now take 9d6 damage.
-
-**At 20th level,** objects and non-undead creatures now take 10d6 damage.
+**Usage:** Once per day, plus one additional time per day at 11th level and every four levels
+thereafter.
 
 **Prereq:** 7th-level oracle
 

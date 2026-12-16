@@ -67,7 +67,8 @@ of the fey over your magic.
 
 **Ability:** You can cause a creature to burst out laughing for 1 round as a melee touch attack. A
 laughing creature can only take a **move action** but can defend itself normally. Once a creature
-has been affected by _laughing touch,_ it is immune to its effects for 24 hours.
+has been affected by _laughing touch,_ it is immune to its effects for 24 hours. This is a
+mind-affecting effect.
 
 **Usage:** 3 + Charisma modifier times/day
 

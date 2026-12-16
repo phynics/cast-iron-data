@@ -91,7 +91,8 @@ However, one side of the aurora designated by you [fascinates](ref/misc/fascinat
 10 feet, up to a maximum of 2 HD of creatures per sorcerer level. A Will save negates this fascinate
 effect. The save DC is equal to 10 + half your sorcerer level + your Charisma modifier.
 
-**Usage:** 1 time/day per sorcerer level
+**Usage:** A number of rounds per day equal to your sorcerer level. These rounds do not need to be
+consecutive.
 
 **Breaching the Gulf (Sp)**
 

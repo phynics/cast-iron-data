@@ -18074,7 +18074,7 @@ print = "The investigator can use [Perception](ref/skill/perception) instead of 
 [[entry]]
 id = "ref/invtalent/quick-study"
 anchor = "quick-study"
-print = "An investigator can use his studied combat ability as swift action instead of a standard action."
+print = "An investigator can use his studied combat ability as swift action instead of a move action."
 
 [[entry]]
 id = "ref/invtalent/repositioning-strike"
