@@ -8,18 +8,24 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-elements"
-page = "11"
+page = "10-11"
 
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Earth Totem (Ex)**
+All barbarians seeking to walk this path start by selecting the
+[lesser elemental totem](ref/ragepower/lesser-elemental-totem) rage power and choosing an element.
+To select a standard elemental totem power, the barbarian must be at least 6th level and must have
+selected the appropriate element when she gained the
+[lesser elemental totem](ref/ragepower/lesser-elemental-totem) rage power. In order to gain the
+greater elemental totem power, she must be 10th level and have already selected the standard
+elemental totem of that type. A barbarian cannot select from more than one group of totem rage
+powers (for example, a barbarian that selects the air totem rage power cannot later choose to gain
+any of the fire totem rage powers).
 
-**Ability:** While _raging,_ the barbarian can burrow through sand, loose soil, or gravel at a speed
-of 20 feet. This does not give the barbarian the ability to breathe underground. Loose material
-collapses behind the target 1 round after it leaves the area.
-
-**Prereq:** 6th-level barbarian, [lesser elemental totem](ref/ragepower/lesser-elemental-totem)
-(earth)
+While raging, the barbarian can burrow through sand, loose soil, or gravel at a speed of 20 feet.
+This does not give the barbarian the ability to breathe underground. Loose material collapses behind
+the target 1 round after it leaves the area.

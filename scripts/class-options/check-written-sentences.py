@@ -285,6 +285,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
+        if book == "blood-of-the-elements" and entry.id.startswith("ref/ragepower/"):
+            texts[(entry.id, row["anchor"])] = options.elemental_totem_print(source, entry)
+            continue
         if (book, entry.id) == ("advanced-class-origins", "ref/exploit/eldritch-aid"):
             texts[(entry.id, row["anchor"])] = (eldritch_aid_print(source), entry.title)
             continue
