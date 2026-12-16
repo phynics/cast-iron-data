@@ -1571,6 +1571,9 @@ TG_OCR: tuple = ([
     re.compile(r"cast (?P<i>make whole) and (?P<j>greater make whole) in place of (?P<k>cure/ ?inflict moderate wounds) and (?P<l>cure/ ?inflict critical wounds)"),
 ])           # Technology Guide
 HH_OCR: tuple = ([
+    (re.compile(r"Ma,gic"), "Magic"), (re.compile(r"Harrowin,g"), "Harrowing"), (re.compile(r"(Card +Sharp) +\{Su\)"), r"\1 (Su)"),
+    (re.compile(r"D +eadly"), "Deadly"), (re.compile(r"dancin3"), "dancing"), (re.compile(r"li3ht"), "light"),
+    (re.compile(r"j +oin"), "join"), (re.compile(r"grigjig"), "grig jig"),
     (re.compile(r"Smitin9"), "Smiting"), (re.compile(r"ali9nment"), "alignment"),
     (re.compile(r"\b(flamin|returnin|seekin|shockin)IJ\b"), lambda m: m.group(1) + "g"), (re.compile(r"\bretumin,g\b"), "returning"), (re.compile(r"\bener,gy\b"), "energy"),
     (re.compile(r"\bd2o\b"), "d20"), (re.compile(r"\(to a maximum of \+s at 20th level\)"), "(to a maximum of +5 at 20th level)"),

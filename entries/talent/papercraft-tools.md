@@ -13,14 +13,11 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Papercraft Tools (Ex)**
-
-**Flavor:** Traditional thieves' tools might be suspicious, but no guard looks twice at a common
-deck of cards.
-
-**Ability:** So long has the rogue has access to a [deck of cards](ref/eq-misc/cards), she can
+Traditional thieves' tools might be suspicious, but no guard looks twice at a common
+[deck of cards](ref/eq-misc/cards). So long has the rogue has access to a deck of cards, she can
 destroy one card to attempt a single [Disable Device](ref/skill/disable-device) check as if she had
 a set of [thieves tools](ref/eq-misc/thieves-tools). If she uses a
 [harrow card](ref/eq-misc/harrow-deck) for this purpose, she can treat the card as a set of
