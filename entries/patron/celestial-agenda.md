@@ -8,32 +8,24 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-coven"
-page = "15"
+page = "14-15"
 
 [fields]
 kind = "class_option"
 group = "witch-patron"
 +++
 
-**Celestial Agenda**
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme
+at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited
+in the patron themes they can provide; their witches must select from one of the four listed for
+each entry.
 
-**Info:** While good deities and empyreal lords have organized faiths to carry out their wills,
-powerfully ranked [agathions](ref/family/agathion), [angels](ref/family/angel), and
-[archons](ref/family/archon) - and occasional intersectional councils of good outsiders - sometimes
-invest white witches with celestial might to defend the weak and heal the sick.
-
-**Ability:** You gain the [ward](ref/hex/ward) hex at 1st level.
-
-Your patron holds you to a higher standard: you must be of good alignment, and you take a -2 penalty
-on Bluff, Intimidate, Sleight of Hand, and other skill checks to deceive or threaten others.
-
-**Spells:** Castigate (4th)
-
-**Spells:** Rebuke (10th)
-
-**Spells:** Greater planar ally (good outsiders only) (16th)
-
-**Available patron themes:** [Endurance](ref/patron/endurance), [Healing](ref/patron/healing),
-[Light](ref/patron/light), [Portents](ref/patron/portents)
-
-**Patron Spells:** This unique patron grants these alternate spells at the listed witch levels.
+While good deities and empyreal lords have organized faiths to carry out their wills, powerfully
+ranked [agathions](ref/family/agathion), [angels](ref/family/angel), and
+[archons](ref/family/archon)—and occasional intersectional councils of good outsiders—sometimes
+invest white witches with celestial might to defend the weak and heal the sick. You gain the
+[ward](ref/hex/ward) hex at 1st level, but your patron holds you to a higher standard: you must be
+of good alignment, and you take a -2 penalty on Bluff, Intimidate, Sleight of Hand, and other skill
+checks to deceive or threaten others. _Available Patron Themes:_ [Endurance](ref/patron/endurance),
+[Healing](ref/patron/healing), [Light](ref/patron/light), [Portents](ref/patron/portents);
+4th—_castigate_, 10th—_rebuke_, 16th—_greater planar ally_ (good outsiders only).

@@ -8,30 +8,22 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-coven"
-page = "15"
+page = "14-15"
 
 [fields]
 kind = "class_option"
 group = "witch-patron"
 +++
 
-**Touched by the Outer Gods**
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme
+at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited
+in the patron themes they can provide; their witches must select from one of the four listed for
+each entry.
 
-**Info:** Your powers hail from an incomprehensible being from beyond the stars, whose motivations
-and needs erode your psyche.
-
-**Ability:** You gain the [unnerve beasts](ref/hex/unnerve-beasts) hex at 1st level.
-
-You take a -2 penalty on saving throws against confusion and emotion effects and are affected by
-such effects for at least 1 round even on a successful saving throw.
-
-**Spells:** Lesser confusion (2nd)
-
-**Spells:** Dreadscape (8th)
-
-**Spells:** Compelling rant (10th)
-
-**Available patron themes:** [Insanity](ref/patron/insanity), [Occult](ref/patron/occult),
-[Stars](ref/patron/stars), [Transformation](ref/patron/transformation)
-
-**Patron Spells:** This unique patron grants these alternate spells at the listed witch levels.
+Your powers hail from an incomprehensible being from beyond the stars, whose motivations and needs
+erode your psyche. You gain the [unnerve beasts](ref/hex/unnerve-beasts) hex at 1st level, but you
+take a -2 penalty on saving throws against confusion and emotion effects and are affected by such
+effects for at least 1 round even on a successful saving throw. _Available Patron Themes:_
+[Insanity](ref/patron/insanity), [Occult](ref/patron/occult), [Stars](ref/patron/stars),
+[Transformation](ref/patron/transformation); 2nd—_lesser confusion_, 8th—_dreadscape_,
+10th—_compelling rant_.
