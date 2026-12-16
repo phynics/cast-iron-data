@@ -1211,6 +1211,19 @@ def cohorts_blocks(bk, title, blocks):
     head = re.match(re.escape(title) + r"(?: [(](?:Su|Ex|Sp)[)])?:", plain)
     if not head:
         raise ValueError(f"Cohorts and Companions p. {page}: missing {title} head")
+    if title == "Syringe Stirge":
+        # Restore the sentence boundary and close the aside without changing styled runs.
+        for before, after, mark in (("deliver its payload", " A syringe stirge", "."),
+                                    ("splash damage", ". A syringe stirge", ")")):
+            plain = "".join(text for text, _, _ in runs)
+            if plain.count(before + after) != 1:
+                continue
+            offset = plain.index(before + after) + len(before)
+            for i, (text, bold, italic) in enumerate(runs):
+                if offset <= len(text):
+                    runs[i] = (text[:offset] + mark + text[offset:], bold, italic)
+                    break
+                offset -= len(text)
     remaining = head.end()
     body = []
     for text, bold, italic in runs:
