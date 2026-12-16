@@ -496,13 +496,21 @@ def multi_audit(args) -> int:
         entry = entries.get(eid)
         mine = [r for r in rows if r["entry"] == eid]
         page = int(re.match(r"\d+", entry.page).group())
-        blocks = read(book, page, page + 3)
-        anchored = options.anchor_section(blocks, entry.title, set(), options.group_kind(entry))
-        if anchored is None:
-            exceptions.append(f"{eid}: its printed title is not on p. {page}")
-            continue
-        printed_text = window_text(anchored[0])
-        head = blocks[blocks.index(anchored[0][0]) - 1] if anchored[0] and anchored[0][0] in blocks else None
+        if options.ultimate_magic_bounded_option(book, eid):
+            try:
+                head, *window = options.ultimate_magic_option_section(load_pub(book), eid)
+            except ValueError as error:
+                exceptions.append(f"{eid}: {error}")
+                continue
+        else:
+            blocks = read(book, page, page + 3)
+            anchored = options.anchor_section(blocks, entry.title, set(), options.group_kind(entry))
+            if anchored is None:
+                exceptions.append(f"{eid}: its printed title is not on p. {page}")
+                continue
+            window = anchored[0]
+            head = blocks[blocks.index(window[0]) - 1] if window and window[0] in blocks else None
+        printed_text = window_text(window)
         if head is not None and head.kind == "title" and head.page != page:
             exceptions.append(f"PAGE {eid}: the entry cites p. {page}, its title is printed on p. {head.page}")
         else:

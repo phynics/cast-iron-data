@@ -13,28 +13,27 @@ page = "41"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "charm-of-wisdom" },
+  { anchor = "swaying-word", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** Any deity
+**Deities:** Any deity.
 
 ### Granted Powers
 
 You are a powerful persuader. A honeyed tongue empowered by divine argumentation sways the
 indifferent and adversarial to your side.
 
-**Charm of Wisdom (Ex)**
+## Charm of Wisdom (Ex) {#charm-of-wisdom}
 
-**Ability:** You use your Wisdom modifier instead of your Charisma modifier when making
-[Bluff](ref/skill/bluff), [Diplomacy](ref/skill/diplomacy), and [Intimidate](ref/skill/intimidate)
-checks.
+You use your Wisdom modifier instead of your Charisma modifier when making [Bluff](ref/skill/bluff),
+[Diplomacy](ref/skill/diplomacy), and [Intimidate](ref/skill/intimidate) checks.
 
-**Swaying Word (Sp)**
+## Swaying Word (Sp) {#swaying-word}
 
-**Gained:** At 8th Level
-
-**Ability:** Once per day you may speak a word of divinely inspired wisdom that causes a single
+At 8th level, once per day you may speak a word of divinely inspired wisdom that causes a single
 creature to switch its alliance to you. The target must be within line of sight and able to hear
-you. If he fails his Will save, he is affected by [dominate person](ref/spell/dominate-person),
+you. If he fails his Will save, he is affected by _[dominate person](ref/spell/dominate-person)_,
 except the duration is only 1 minute.
