@@ -24,20 +24,24 @@ eradication of mortal life.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Venedaemon](ref/monster/daemon-venedaemon)\~\~\~- **Lspirit
-Champion**: [Derghodaemon](ref/monster/daemon-derghodaemon)\~\~\~- **Lspirit Guardian**:
-[Ceustodaemon](ref/monster/daemon-ceustodaemon)\~\~\~- **Lspirit Hierophant**:
-[Astradaemon](ref/monster/daemon-astradaemon)\~\~\~- **Lspirit Marshal**:
-[Purrodaemon](ref/monster/daemon-purrodaemon)\~\~\~- **Lspirit Trickster**:
-[Phasmadaemon](ref/monster/daemon-phasmadaemon)\~\~\~
+**Details:**
+
+- **Archmage**: [Venedaemon](ref/monster/daemon-venedaemon)
+- **Champion**: [Derghodaemon](ref/monster/daemon-derghodaemon)
+- **Guardian**: [Ceustodaemon](ref/monster/daemon-ceustodaemon)
+- **Hierophant**: [Astradaemon](ref/monster/daemon-astradaemon)
+- **Marshal**: [Purrodaemon](ref/monster/daemon-purrodaemon)
+- **Trickster**: [Phasmadaemon](ref/monster/daemon-phasmadaemon)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must painfully end the life of a single
-mortal creature (with no fewer than half your Hit Dice) per day, provided that doing so does not
-jeopardize your own safety.\~\~\~- You must take every opportunity to manipulate and coerce others
-into performing self-deprecating and self-destructive actions.\~\~\~- You must consume a bit of
-every mortal creature you slay, be it flesh or soul.
+**Details:** Choose one of the following:
+
+- You must painfully end the life of a single mortal creature (with no fewer than half your Hit
+  Dice) per day, provided that doing so does not jeopardize your own safety.
+- You must take every opportunity to manipulate and coerce others into performing self-deprecating
+  and self-destructive actions.
+- You must consume a bit of every mortal creature you slay, be it flesh or soul.
 
 ### Intermediate Spirit Power
 

@@ -24,19 +24,23 @@ personified.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Codex archon](ref/monster/archon-codex-archon)\~\~\~-
-**Lspirit Champion**: [Hound archon](ref/monster/archon-hound-archon)\~\~\~- **Lspirit Guardian**:
-[Shield archon](ref/monster/archon-shield-archon)\~\~\~- **Lspirit Hierophant**:
-[Star archon](ref/monster/archon-star-archon)\~\~\~- **Lspirit Marshal**:
-[Trumpet archon](ref/monster/archon-trumpet-archon)\~\~\~- **Lspirit Trickster**:
-[Spyglass archon](ref/monster/archon-spyglass-archon)\~\~\~
+**Details:**
+
+- **Archmage**: [Codex archon](ref/monster/archon-codex-archon)
+- **Champion**: [Hound archon](ref/monster/archon-hound-archon)
+- **Guardian**: [Shield archon](ref/monster/archon-shield-archon)
+- **Hierophant**: [Star archon](ref/monster/archon-star-archon)
+- **Marshal**: [Trumpet archon](ref/monster/archon-trumpet-archon)
+- **Trickster**: [Spyglass archon](ref/monster/archon-spyglass-archon)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must promote and uphold the tenants of
-law and good, and may never willingly break a law that is fair and just.\~\~\~- You must act with
-honor and integrity at all times.\~\~\~- You must eschew all vices and sinful temptations or
-desires.
+**Details:** Choose one of the following:
+
+- You must promote and uphold the tenants of law and good, and may never willingly break a law that
+  is fair and just.
+- You must act with honor and integrity at all times.
+- You must eschew all vices and sinful temptations or desires.
 
 ### Intermediate Spirit Power
 

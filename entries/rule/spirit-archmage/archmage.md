@@ -41,12 +41,16 @@ attack rolls, and non-spell damage rolls.
 
 **Taboos**
 
-**Details:** Choose one:\~\~\~\~\~\~- You eschew all faith in the divine, so you must not be the
-willing target of divine spells or abilities and you must attempt a Will saving throw against even
-harmless divine spells and abilities.\~\~\~- You must not pass up the opportunity to learn something
-new and significant (a non-trivial piece of information with a Knowledge check of DC 20 or higher)
-when that opportunity is directly present.\~\~\~- You must use your own magical solution to a
-challenge if you can, even if a mundane solution that would require fewer resources is available.
+**Details:** Choose one:
+
+- You eschew all faith in the divine, so you must not be the willing target of divine spells or
+  abilities and you must attempt a Will saving throw against even harmless divine spells and
+  abilities.
+- You must not pass up the opportunity to learn something new and significant (a non-trivial piece
+  of information with a Knowledge check of DC 20 or higher) when that opportunity is directly
+  present.
+- You must use your own magical solution to a challenge if you can, even if a mundane solution that
+  would require fewer resources is available.
 
 ### Lesser Spirit Power
 

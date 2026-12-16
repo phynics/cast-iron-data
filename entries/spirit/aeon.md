@@ -24,19 +24,23 @@ balance to the multiverse.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Bythos](ref/monster/aeon-bythos)\~\~\~- **Lspirit Champion**:
-[Pleroma](ref/monster/aeon-pleroma)\~\~\~- **Lspirit Guardian**:
-[Akhana](ref/monster/aeon-akhana)\~\~\~- **Lspirit Hierophant**:
-[Lipika](ref/monster/aeon-lipika)\~\~\~- **Lspirit Marshal**:
-[Paracletus](ref/monster/aeon-paracletus)\~\~\~- **Lspirit Trickster**:
-[Theletos](ref/monster/aeon-theletos)\~\~\~
+**Details:**
+
+- **Archmage**: [Bythos](ref/monster/aeon-bythos)
+- **Champion**: [Pleroma](ref/monster/aeon-pleroma)
+- **Guardian**: [Akhana](ref/monster/aeon-akhana)
+- **Hierophant**: [Lipika](ref/monster/aeon-lipika)
+- **Marshal**: [Paracletus](ref/monster/aeon-paracletus)
+- **Trickster**: [Theletos](ref/monster/aeon-theletos)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must not be the willing target of a spell
-or ability that grants a morale bonus.\~\~\~- You must not consciously lie or attempt to
-deceive.\~\~\~- You must not purposefully end the life or stop the bleeding (through skill or magic)
-of a dying creature.
+**Details:** Choose one of the following:
+
+- You must not be the willing target of a spell or ability that grants a morale bonus.
+- You must not consciously lie or attempt to deceive.
+- You must not purposefully end the life or stop the bleeding (through skill or magic) of a dying
+  creature.
 
 ### Intermediate Spirit Power
 

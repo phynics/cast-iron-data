@@ -24,19 +24,24 @@ order incarnate.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Ayngavhaul](ref/monster/devil-heresy-devil-ayngavhaul)\~\~\~-
-**Lspirit Champion**: [Cornugon](ref/monster/devil-horned-devil-cornugon)\~\~\~- **Lspirit
-Guardian**: [Hamatula](ref/monster/devil-barbed-devil-hamatula)\~\~\~- **Lspirit Hierophant**:
-[Deimavigga](ref/monster/devil-apostate-devil-deimavigga)\~\~\~- **Lspirit Trickster**:
-[Osyluth](ref/monster/devil-bone-devil-osyluth)\~\~\~[Erinyes](ref/monster/devil-erinyes) (champion)
+**Details:**
+
+- **Archmage**: [Ayngavhaul](ref/monster/devil-heresy-devil-ayngavhaul)
+- **Champion**: [Cornugon](ref/monster/devil-horned-devil-cornugon)
+- **Guardian**: [Hamatula](ref/monster/devil-barbed-devil-hamatula)
+- **Hierophant**: [Deimavigga](ref/monster/devil-apostate-devil-deimavigga)
+- **Trickster**: [Osyluth](ref/monster/devil-bone-devil-osyluth)
+- **Champion**: [Erinyes](ref/monster/devil-erinyes)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must abide by any contracts you sign or
-verbally agree to, though you are only ever required to obey the letter of these agreements and may
-twist their intent to your favor.\~\~\~- You must tempt others whenever the opportunity
-arises.\~\~\~- You must destroy or despoil all holy sites and relics that you encounter, if doing so
-would not put you in obvious danger.
+**Details:** Choose one of the following:
+
+- You must abide by any contracts you sign or verbally agree to, though you are only ever required
+  to obey the letter of these agreements and may twist their intent to your favor.
+- You must tempt others whenever the opportunity arises.
+- You must destroy or despoil all holy sites and relics that you encounter, if doing so would not
+  put you in obvious danger.
 
 ### Intermediate Spirit Power
 
