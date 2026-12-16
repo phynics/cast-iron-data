@@ -230,7 +230,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
     fp = options.fp
     fp.configure_book(book)
     title = fp.publication_title(corpus, book)
-    pdf = fp.find_pdf(books_dir, title)
+    pdf = options.class_option_pdf(books_dir, title)
     if not pdf:
         raise SystemExit(f"no copy of {title!r} under {books_dir}")
     source = fp.load_book(fp.book_xml(pdf, cache_dir))
@@ -294,6 +294,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
         blocks = options.curse_blocks(source, book, entry, blocks)
+        sidebar_intro = ""
+        if book in options.DISCOVERY_SIDEBARS and entry.id.startswith("ref/discovery/"):
+            sidebar_intro, blocks = options.discovery_sidebar(book, entry, source, books_dir)
         if book == "inner-sea-world-guide" and entry.id.startswith("ref/hkdiscipline/"):
             blocks = options.world_guide_discipline_blocks(blocks, entry.title, books_dir, source)
         if book == "inner-sea-combat" and entry.id.startswith("ref/talent/"):
@@ -344,7 +347,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             intro = options.distant_realms_talent_intro(source, entry.id, feature.marked)
             if intro:
                 text = intro + "\n\n" + text
-        text = printed_region_text(book, entry.id, text)
+        text = options.prepend_intro(printed_region_text(book, entry.id, text), sidebar_intro)
         if book == "inner-sea-combat" and entry.id.startswith("ref/talent/"):
             text = options.prepend_intro(text, stunt_intro)
         if (book, entry.id.split("/")[1]) in options.COURT_EVIL_INTROS:

@@ -15,10 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Webbed Extremities**
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist
+could learn one or more of the following discoveries.
 
-**Flavor:** An alchemist with this discovery grows membranes between his fingers and toes, greatly
-improving his movement underwater.
-
-**Passive:** The alchemist gains a +4 alchemical bonus on Swim checks and can take 10 on a Swim
-check even if distracted or endangered while swimming.
+An alchemist with this discovery grows membranes between his fingers and toes, greatly improving his
+movement underwater. The alchemist gains a +4 alchemical bonus on Swim checks and can take 10 on a
+Swim check even if distracted or endangered while swimming.
