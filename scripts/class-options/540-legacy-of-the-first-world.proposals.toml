@@ -1,0 +1,890 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "opening"
+print = "The blood of doppelgangers, faceless stalkers, lycanthropes, or other shapechangers courses through your veins."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bonus-feats"
+print = "Combat Casting, Dodge, Extend Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Skill Focus (Disguise), Toughness."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bonus-spells"
+print = "_Disguise self_ (3rd), _alter self_ (5th), _fly_ (7th), _beast shape II_ (9th), _polymorph_ (11th), _transformation_ (13th), _greater polymorph_ (15th), _frightful aspect_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bloodline-powers"
+print = "Your bloodline grants you the following powers."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "shifting-aspect"
+print = "At 1st level, you gain the benefit of the [Aspect of the Beast](ref/feat/aspect-of-the-beast) feat while bloodraging. As part of the action to enter a bloodrage, you can choose any one of the four manifestations to affect you for the duration of your bloodrage."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "spontaneous-change"
+print = "At 4th level, when entering a bloodrage, you can cast a transmutation spell that affects only you as a swift action, provided that the spell's normal casting time is 1 round or shorter. The spell lasts for as long as you continue bloodraging, regardless of the spell's normal duration. You can use this ability only to cast bloodrager spells you know."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "evolving-aspect"
+print = "At 8th level, you gain Aspect of the Beast as a bonus feat even if you don't meet the prerequisites. As normal for the feat, you must choose one of the manifestations, and you gain its benefits even while not bloodraging. When you enter a bloodrage, you can choose a second manifestation to affect you simultaneously for the duration of your bloodrage."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "beastskin"
+print = "At 12th level, when entering a bloodrage, you can cause your skin to grow thicker and more bestial. Your [damage reduction](ref/rule/damage-reduction) from your bloodrager levels increases by 2, but it can be bypassed with silver weapons. Your natural attacks (including unarmed strikes) are then treated as silver for the purpose of overcoming damage reduction."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "shed-skin"
+print = '''
+At 16th level, when your bloodrage ends, you can choose one spell or [spell-like ability](ref/umr/spell-like-abilities) affecting you and attempt to shake it off as an immediate action. Attempt a dispel check (1d20 + your bloodrager level) as if you were casting _[dispel magic](ref/spell/dispel-magic)_. If you succeed, the effect is dispelled.
+
+_True Shapeshifter (Sp)_: At 20th level, you are immune to all transmutation spells and effects unless you are a willing target. You can also use _greater polymorph_ at will as a spell-like ability with a caster level equal to your bloodrager level targeting only yourself. These effects function even while you're not bloodraging.'''
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "shapechanger-sorcerer-bloodline"
+print = "Channeling the power of your shapeshifting ancestors that you carry in your blood, you gain powers that allow you to change your shape and alter your appearance and physical abilities."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "class-skill"
+print = "Disguise."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bonus-spells"
+print = "_Disguise self_ (3rd), _alter self_ (5th), _fly_ (7th), _beast shape II_ (9th), _polymorph_ (11th), _transformation_ (13th), _greater polymorph_ (15th), _frightful aspect_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bonus-feats"
+print = "Combat Casting, Dodge, Extend Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Skill Focus (Disguise), Toughness."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bloodline-arcana"
+print = "You are very skilled with magic that transforms you. Transmutation spells you cast only on yourself affect you as though your caster level were 1 higher."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "bloodline-powers"
+print = "Your bloodline grants you the following powers."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "hardened-fists"
+print = "At 1st level, you can make your fists grow large, callused, and gnarled as a free action. Your unarmed strikes deal damage as though you were one size category larger, deal lethal damage, and do not provoke attacks of opportunity. If you have claws, they are affected instead, and they deal damage as though you were one size category larger. You can use this ability for a number of rounds per day equal to 3 + your Charisma modifier. These rounds do not need to be consecutive."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "mutable-flesh"
+print = "At 3rd level, once per day when you cast a transmutation spell with a duration of 1 minute per level that affects only you, you can increase its duration to 10 minutes per level. At 9th level, you can increase the duration to 1 hour per level."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "vortex-of-flesh"
+print = "At 9th level, you can momentarily change into an amalgam of erratic geometric shapes once per day, lashing out at every creature in a 20-foot-radius spread around you as a standard action. This attack deals 1d6 points of bludgeoning, piercing, and slashing damage per sorcerer level. If you benefit from a spell or effect that allows you to overcome damage resistance with your natural attacks (such as _magic fang_), this attack ignores DR of the same type. Those caught in the area can attempt a Reflex saving throw (DC = 10 + half your sorcerer level + your Charisma modifier) for half damage. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day."
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "superior-transformation"
+print = '''
+At 15th level, you become master of your own shape and you fully understand the intricacies of all shapechanging magic.
+
+You are immune to polymorph effects unless you are a willing target.
+
+Once per day when you cast a polymorph spell on yourself, in addition to the normal effects of the spell, you can choose to gain a fly speed of 60 feet (average maneuverability), a swim speed of 60 feet, or an increase to your base land speed of 30 feet.'''
+
+[[entry]]
+id = "ref/blrgbloodline/shapechanger"
+anchor = "amorphous-anatomy"
+print = "At 20th level, your vital organs shift position, and as a rule they are constantly changing their shape and size to best protect you. You gain immunity to critical hits and sneak attacks. In addition, you gain blindsight with a range of 60 feet and damage reduction 5/—. You automatically recover from physical blindness or deafness after 1 round by growing new sensory organs to replace the compromised ones; you cannot otherwise regenerate lost body parts."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "opening"
+print = "You draw strength from deep feelings of abandonment, loneliness, and sadness, turning these emotions into a powerful weapon or a barrier that protects you."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "phrenic-pool-ability"
+print = "Charisma."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "bonus-spells"
+print = "_Sanctuary_ (1st), _silence_ (4th), _nondetection_ (6th), _crushing despair_ (8th), _mind fog_ (10th), _eyebite_ (12th), _sequester_ (14th), _maze_ (16th), _imprisonment_ (18th)."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "discipline-powers"
+print = "Through your powers, you can use overwhelming sorrow to protect yourself and weaken others."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "numb-to-the-pain"
+print = "You gain a morale bonus equal to your Charisma bonus on saving throws against mind-affecting spells and effects. This bonus cannot exceed your psychic level."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "despair"
+print = "When a creature within 30 feet rolls for an attack, a save against a fear effect, or a skill check, you can flood its mind with a feeling of hopelessness as an immediate action before the roll is made. The target takes a -1 penalty on the roll. The penalty increases by 1 for every 6 psychic levels you have beyond 1st, to a maximum of -4 at 19th level. If the target fails its attack roll, save, or skill check, you regain 1 point in your phrenic pool. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This is a mind-affecting emotion effect."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "wave-of-gloom"
+print = "At 5th level, by expending 1 use of your despair ability as a standard action, you can project a strong feeling of dejection. All creatures within 30 feet of you must succeed at a Will save or take a penalty on attack rolls, saves against fear effects, and skill checks for 1d4 minutes. The penalty is equal to (but doesn't stack with) the penalty provided by your despair ability. The DC of the saving throw equals 10 + half your psychic level + your Charisma modifier. You're immune to your own wave of gloom. This is a mind-affecting emotion effect."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "fortress-of-sorrow"
+print = "At 13th level, you can mentally construct an extraplanar retreat on the [Astral Plane](ref/rule/astral-plane). This ability functions as _[lesser create demiplane](ref/spell/create-demiplane-lesser)_ with a caster level equal to your psychic level, with the following adjustments: you need no focus to create the fortress of sorrow; the demiplane is permanent until dismissed by you; you cannot create more than one demiplane with this ability or add to the plane's area by casting the spell again; the light level on the demiplane is dim, though light sources affect it normally; and you cannot bring other creatures to your demiplane. Once per day, you can enter your demiplane (as _[plane shift](ref/spell/plane-shift)_), and once per day, you can return in a similar manner, arriving at the same spot you left from (or the nearest available space)."
+
+[[entry]]
+id = "ref/discipline/sorrow"
+anchor = "loner-feats"
+print = "The following new feats are intended for characters who have learned to survive on their own, giving them an advantage when no allies are nearby."
+
+[[entry]]
+id = "ref/discovery/fey-mutagen"
+anchor = "fey-mutagen"
+print = "The alchemist gains the ability to create a fey mutagen, a mixture that lends him some of the grace and power of [the First World](ref/rule/the-first-world). When imbibed, a fey mutagen grants a +2 alchemical bonus to the alchemist's Dexterity and Charisma, a -2 penalty to his Strength, and DR 2/cold iron. This otherwise works like the standard mutagen class feature and interacts with other effects as though it were a mutagen."
+
+[[entry]]
+id = "ref/discovery/grand-fey-mutagen"
+anchor = "grand-fey-mutagen"
+print = "The alchemist's [fey mutagen](ref/discovery/fey-mutagen) now grants a +6 alchemical bonus to Dexterity and Charisma, a -2 penalty to his Strength, DR 10/cold iron, and the druid's [woodland stride](ref/ability/woodland-stride) class feature. In addition, he can choose not to allow spells and effects to affect him if they would not be capable of affecting both his original creature type and the fey creature type. An alchemist must be at least 16th level and must have the [greater fey mutagen](ref/discovery/greater-fey-mutagen) discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/greater-fey-mutagen"
+anchor = "greater-fey-mutagen"
+print = "The alchemist's [fey mutagen](ref/discovery/fey-mutagen) now grants a +4 alchemical bonus to Dexterity and Charisma, a -2 penalty to his Strength, DR 5/cold iron, and the druid's [woodland stride](ref/ability/woodland-stride) class feature. An alchemist must be at least 12th level and must have the [fey mutagen](ref/discovery/fey-mutagen) discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "grown-of-the-feasting-flower"
+print = "For many mortals, danger holds an irresistible allure. The Green Mother embodies nature's attraction and the peril masked by this irresistible seduction. The Green Mother has been represented many ways: as temptress, information broker, and snare for the unwary. She holds no more malice than her sacred predatory plants, but neither is she forgiving. Concerns of morality hold little meaning for her, and she extends that same freedom to her worshipers. Her seductive prowess has littered the planes with her progeny over long millennia. Most of the Green Mother's descendants are unaware of their true heritage but nevertheless rely on their unmistakable allure and influence over growing things. Characters descended from or loyal to the Green Mother are most likely to make use of the following new rules."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "grasping-vine-shaman-archetype"
+print = "Grasping vine shamans are typically adherents of one of several scattered sects dedicated to the Green Mother. They revere plant life in all its forms, with a special fondness for poisonous or carnivorous plants. Unlike most shamans, a grasping vine is guided by a plantlike creature rather than a spirit animal."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "spirit"
+print = "Though a grasping vine is not limited to a particular choice of spirit, common selections are Life, Nature, or Wood (_Pathfinder Player Companion: Heroes of the Wild_ 26)."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "plant-spirit"
+print = '''
+A shaman's spirit animal is made of leaves and thorny vines. This plant spirit has the statistics and abilities as a shaman's spirit animal, but it is treated as a creature of the plant type rather than a native outsider.
+
+This ability alters the shaman's spirit animal.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "verdant-magic"
+print = '''
+A grasping vine adds the following spells to the list of spells she can cast using spirit magic: _entangle_ (1st), _barkskin_ (2nd), _thorny entanglement_ (3rd), _command plants_ (4th), _wall of thorns_ (5th), _fire seeds_ (6th), _animate plants_ (7th), _horrid wilting_ (8th), and _shambler_ (9th).
+
+This ability replaces the spirit magic spells granted by the shaman's spirit.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "greentongue"
+print = '''
+At 2nd level, as a standard action, a grasping vine can use _speak with plants_ as a spell-like ability. The grasping vine can use this ability a number of times per day equal to half her shaman level. In addition, while under the effects of _speak with plants_, the grasping vine can deliver a _suggestion_ (as per the spell) to a single plant creature within 30 feet, ignoring the plant's immunity to mind-affecting effects. The grasping vine can use this ability once per day at 2nd level, plus an additional time per day every 4 levels after 2nd level.
+
+This ability replaces the shaman's hex gained at 2nd level.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "flower-s-form"
+print = '''
+At 8th level, as a standard action, a grasping vine can assume the form of a Small or Medium plant creature, as per _plant shape I_. At 12th level, this ability functions as _plant shape II_. At 16th level, this ability functions as _plant shape III_. The grasping vine can use this ability for 1 minute per shaman level per day. This duration does not need to be used consecutively, but it must be spent in 1-minute increments.
+
+This ability replaces the shaman's hex gained at 8th level.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "seducer-witch-archetype"
+print = "These charismatic witches, often devotees of the Green Mother, rely on their otherworldly charms to achieve their aims. A seducer focuses on enchantments, turning enemies into friends and friends into toys for her amusement."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "patron"
+print = "A seducer must select deception, enchantment, plant (_Pathfinder Player Companion: Heroes of the Wild_ 11), thorns (_Heroes of the Wild_ 13), or trickery as her patron."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "otherworldly-allure"
+print = "A seducer's power comes from her allure. She uses her Charisma rather than her Intelligence score for the purpose of all class features and effects related to her witch class, such as bonus spells per day, the maximum spell level she can cast, and save DCs of her spells and hexes."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "fey-charm"
+print = '''
+A seducer gains the charm hex at 1st level. The save DC of this hex is increased by 1. If the target is (or could be) sexually attracted to the seducer, the save DC is instead increased by 2. If she and the target have had willing sexual relations in the past 24 hours, the save DC is instead increased by 3.
+
+This ability alters the hex gained at 1st level.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "seducer-s-kiss"
+print = '''
+At 6th level, a seducer can kiss another creature as a melee touch attack. The target must succeed at a Will save (DC 10 + half the seducer's level + her Charisma modifier) or be staggered for 1 round. If the target is (or could be) sexually attracted to the seducer, the save DC is increased by 2. If the seducer and the target have had willing sexual relations in the past 24 hours, the save DC is instead increased by 4. Whether or not the creature succeeds at this save, it cannot be the target of this ability again for 1 day. At 10th level, this ability causes the target to become stunned for 1 round, then staggered for an additional round. This is a mind-affecting charm effect.
+
+This ability replaces the hex gained at 6th level.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "garden-of-delight"
+print = '''
+At 8th level, the seducer can create a magical bower once per day. This functions as _tiny hut_ with a caster level equal to the seducer's witch level, but the interior is a lush garden. Those who rest for 8 hours within the garden heal at twice the usual rate. In addition, any creature engaging in willing sexual relations with the seducer in this garden gains a +2 morale bonus on saving throws for the next 24 hours. This bonus does not apply on saving throws against the seducer's spells or abilities.
+
+This replaces the hex gained at 8th level.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "witch-hexes"
+print = "These new witch hexes are suitable for devotees of the Green Mother, regardless of whether they have selected the seducer archetype."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "mother-s-eyes"
+print = "The witch can see through plant matter, as the greensight universal monster ability (_Pathfinder RPG Bestiary 4_ 295), for a number of minutes per day equal to her witch level. These minutes do not need to be consecutive, but must be spent in 1-minute increments."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "seduction"
+print = "The witch uses enthralling movements to fascinate a single creature within 60 feet that can see the witch. A Will save negates this effect. If the target is (or could be) sexually attracted to the witch, the save DC is increased by 2. The effect lasts for 1 round, but the witch can extend this effect for 1 additional round (up to a total number of rounds equal to her class level) by taking a standard action to continue her enthralling movements. Whether or not the target succeeds at its save, it cannot be the target of this ability again for 1 day. At 8th level, the fascination effect lasts for 2 additional rounds after the witch ceases taking a standard action to maintain it. This is a mind-affecting charm effect."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "shaman-hex"
+print = "The following new hex is appropriate for shaman devotees of the Feasting Flower."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "silkstring-snare"
+print = "The shaman causes ribbons of spider silk to erupt from the ground beneath a single creature. The target must succeed at a Reflex save or be entangled and anchored in place. The foe can escape the silk as a standard action with a successful Escape Artist or Strength check at the same DC, or by dealing an amount of damage to the silk equal to double the shaman's class level (the silk has hardness 0). This hex lasts a number of rounds equal to 3 + the shaman's Wisdom modifier. A creature affected by this hex cannot be affected by it again for 24 hours."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "verdant-spells"
+print = "The Green Mother's worshipers often use the following spells. ALLURING SPORES School conjuration (creation); Level druid 2, shaman 2, witch 2 Casting Time 1 standard action Components V, S, M/DF (a clump of pollen) Range medium (100 ft. + 10 ft./level) Area 20-ft.-radius spread Duration 1 minute/level Saving Throw Fortitude negates; Spell Resistance yes This spell creates a burst of spores that weaken the mind. Creatures within the area must succeed at a Fortitude save or take a -1 penalty on saving throws against your enchantment spells or effects for the duration of this spell. This penalty increases to -2 for any creature that is (or could be) sexually attracted to you. STRAND OF THE TANGLED KNOT School abjuration; Level cleric 1, inquisitor 1, shaman 1, witch 1 Casting Time 1 standard action Components V, S, M/DF (a small knot of twine) Range personal Target you Duration 1 round/level (D) You mimic tugging at the Green Mother's legendary Tangled Knot to subtly alter your fate. The next single attack made against you takes a -10 penalty. If that attack is a critical hit, it is instead treated as a normal hit. THIRSTING ENTANGLEMENT School transmutation; Level druid 4, ranger 4, shaman 4 This spell functions as _entangle_, except the plants latch on to targets and drain away their vitality. Any creature that fails a save to avoid becoming entangled or fails a check to break free takes 1d2 points of Constitution damage."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "beneath-the-towering-twins"
+print = "Standing several hundred feet tall, the Eldest called Imbrex takes the form of two identical statues of androgynous, vaguely reptilian humanoids clasping hands. Although the twin statues residing in the sprawling city of Anophaeus do not appear to be alive, the entity occasionally communicates using a booming psychic voice or strange dreams that take on physical forms. Rarely, the unborn carried by residents of Anophaeus are affected by coming into proximity with the statues. These \"children of the Twins\" often develop mysterious powers later in life. The following new rules are suited for characters descended from these children or loyal to Imbrex."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "twinned-summoner-summoner-archetype"
+print = "Reflecting the connected nature of Imbrex, a twinned summoner and his eidolon appear identical save for any obvious differences, such as evolutions or equipment."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "twinned-eidolon"
+print = "The twinned summoner's eidolon is restricted to the biped base form. An unchained summoner's eidolon is instead restricted to the twinned eidolon subtype (see below). If the summoner's natural size is smaller than Medium, the twinned summoner's eidolon must be Small. This ability may require a different base form or subtype to match the twinned summoner's natural form, at the GM's discretion, if the twinned summoner is not a bipedal creature."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "teamwork-feats"
+print = "The following new teamwork feats are useful to twinned summoners, cavaliers, hunters, and other characters who favor teamwork tactics."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "twinned-transposition"
+print = '''
+At 6th level, as a standard action, a twinned summoner can swap locations with his eidolon as if each were using _dimension door_, usinƒg the twinned summoner's caster level. If the eidolon is out of range, the ability is wasted. If either the twinned summoner or his eidolon occupies more squares than the other, each must occupy one or more squares that were occupied by the other if possible, or as close as possible if not. The twinned summoner can use this ability once per day at 6th level, plus one additional time per day for every 4 levels beyond 6th. At 8th level, he can use this ability as a swift action.
+
+This ability replaces maker's call and transposition.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "twin-summoner"
+print = '''
+At 16th level, a twinned summoner can touch his eidolon as a standard action, enhancing its similarity to the summoner. The eidolon loses any natural weapons or size increases gained from evolutions, and its Intelligence, Wisdom, and Charisma scores change to match the base scores of the summoner. The eidolon can cast any of the summoner's spells known using the summoner's caster level and spell slots. It doesn't gain the benefit of any of the summoner's items, feats, or other effects that affect spellcasting. The eidolon can keep this form for a number of minutes per day equal to the summoner's class level.
+
+This duration does not need to be consecutive, but it must be spent in 1-minute increments. The summoner can end this effect as a free action.
+
+This ability replaces the merge forms class feature.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "twinned-eidolon-eidolon-subtype"
+print = "Just like a summoner, a twinned eidolon learns to use weapons and magic. While twinned eidolons are ethically more flexible than most eidolons, they are quite adamant about being treated as equals and not as servants. They demonstrate an eerie consistency with the summoner's manner of thinking, providing similar answers to questions and reacting similarly to startling events. This subtype is restricted to twinned summoners."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "alignment"
+print = "Any."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\])."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "base-evolutions"
+print = '''
+A twinned eidolon gains the [weapon training](ref/unchevolution/weapon-training) evolution. The twinned eidolon also gains the [skilled](ref/unchevolution/skilled) (Disguise) evolution. The racial bonus provided by this evolution is doubled when the eidolon is impersonating the twinned summoner.
+
+At 4th level, a twinned eidolon can cast a summoner spell once per day as a [spell-like ability](ref/umr/spell-like-abilities). The spell must be one known by the eidolon's summoner and must be at least 1 level lower than the highest-level spell the summoner can cast. The eidolon must have a Charisma score of at least 10 + the spell level. The caster level for this spell-like ability is equal to the eidolon's Hit Dice minus 2. The save DC is 10 + half the eidolon's HD + the eidolon's Charisma modifier.
+
+At 8th level, a twinned eidolon gains the [shared slot](ref/unchevolution/shared-slot) evolution (see below).
+
+At 12th level, a twinned eidolon gains DR 5/magic. The eidolon also gains the [extra feat](ref/unchevolution/extra-feat) evolution (see below).
+
+At 16th level, a twinned eidolon gains the skilled evolution and the [ability increase](ref/unchevolution/ability-increase) evolution, applied to a skill and an ability score of the summoner's choice.
+
+At 20th level, a twinned eidolon gains [fast healing](ref/umr/fast-healing) 5.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "evolutions"
+print = "Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "1-point-evolution"
+print = "The following evolution costs 1 point from the eidolon's evolution pool."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "shared-evolution"
+print = "Select a 1-point or 2-point evolution the eidolon has. As a standard action, the eidolon can touch the summoner and transfer the selected evolution to him. This functions as the summoner's aspect ability, and the same limitations apply. The summoner can touch the eidolon as a standard action to return the evolution. The evolution returns to the eidolon automatically if the eidolon is dismissed by the summoner or sent back to its home plane."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "2-point-evolutions"
+print = "The following evolutions cost 2 points from the eidolon's evolution pool."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "extra-feat"
+print = "The eidolon gains an extra feat. It must meet the prerequisites of the feat."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "shared-slot"
+print = "Select a magic item slot. A magic item worn by the eidolon in that slot remains active even if the summoner is also wearing a magic item in that slot. This evolution can be selected more than once. Each time an eidolon selects this evolution, it applies to a new slot."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "teamwork-feats"
+print = "The following new teamwork feats are useful to twinned summoners, cavaliers, hunters, and other characters who favor teamwork tactics."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "conduit-casting-teamwork"
+print = "Your magic flows through your ally."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "prerequisite"
+print = "Spellcraft 5 ranks."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "benefit"
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "improved-outflank-combat-teamwork"
+print = "You can easily find openings in your enemies' defenses."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "prerequisites"
+print = "Dex 13, Precise Strike, base attack bonus +4."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "benefit"
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "normal"
+print = "You must be positioned opposite an ally to flank an opponent."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "improved-precise-strike-combat-teamwork"
+print = "Your precise timing and smooth teamwork allow you to strike a foe where it hurts."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "prerequisites"
+print = "Dex 13, Precise Strike, base attack bonus +4."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "benefit"
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "spell-synergy-teamwork"
+print = "You and an ally can amplify the effects of beneficial spells."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "prerequisite"
+print = "Spellcraft 5 ranks."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "benefit"
+print = "Whenever you are adjacent to an ally who also has this feat and both of you are affected by the same spell or spell-like ability, you may amplify the spell's effect on yourself. As an immediate action as the spell affects you and your ally, you can increase the effective caster level of the spell by 3. This increase in caster level doesn't affect the spell's duration or the effects for any target of the spell other than yourself. The increase doesn't stack with any other effects that might increase the spell's caster level."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "illuminated-by-the-lantern-king"
+print = "Though usually appearing as a ball of floating light with a booming, merry voice, the Lantern King assumes any form necessary for pursuing his many pranks. The Lantern King is not evil, but rather an agent of chaos and entropy; he insists that the sole purpose of his trickery is to make the First World a less boring place (though few but the Lantern King himself would ever describe the changeable plane in such terms). Nevertheless, his mischief may seem malicious to his victims, regardless of his claimed intent. Many of the Lantern King's followers are shapeshifters, tricksters, or both. Although the Lantern King cares little for his worshipers, he happily lends power to those who want to sow chaos and confusion, especially through deception, disguise, guile, and trickery. The following new rules are well-suited for followers of the Lantern King and descendants of his many shapeshifting acolytes in the First World and beyond."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "fey-prankster-bard-archetype"
+print = "Sly and mischievous like the Lantern King himself, fey pranksters learn supernatural tricks that can cause their victims to suffer mishaps and accidents."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "mischievous-talent"
+print = '''
+A fey prankster adds half her class level (minimum 1) on Bluff, Disguise, Sleight of Hand, and Stealth skill checks, and can attempt Sleight of Hand checks untrained.
+
+This ability replaces bardic knowledge.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "bardic-performance"
+print = '''
+A fey prankster gains the following types of bardic performance.
+
+_Song of Clumsiness (Su)_: A fey prankster can use this performance to cause enemies within 30 feet that can hear her to suffer seemingly random mishaps. Any enemy in this area that draws a weapon or retrieves an item from a backpack or similar container immediately drops it, and falls prone the first time it enters a square of difficult terrain during its turn. A creature can negate a specific effect with a successful Reflex saving throw (DC = 10 + half the fey prankster's bard level + her Charisma modifier), but an enemy must attempt a separate save for each potential effect during the song of clumsiness (for example, if it draws multiple weapons). Song of clumsiness is an enchantment (compulsion), mind-affecting ability that relies on audible components.
+
+This ability replaces countersong.
+
+_Incite Unreliability (Su)_: A fey prankster can use her performance to manipulate a single target into fighting erratically or haphazardly, as though affected by _lesser confusion_. To be affected, the target must be within 30 feet and able to hear the fey prankster's performance. The effect persists for as long as the target can hear the performance. A target that succeeds at a Will saving throw (DC = 10 + half the fey prankster's bard level + her Charisma modifier) negates the effect and becomes immune to incite unreliability from the same fey prankster for 24 hours. Incite unreliability is an enchantment (compulsion), mind-affecting ability that relies on audible components.
+
+This ability replaces inspire courage.
+
+_Embarrassing Satire (Su)_: At 8th level, a fey prankster's powerful satire raises painful blisters and ugly boils on the face of her target. The fey prankster selects one target within 30 feet to become sickened from the uncomfortable facial boils. The sickened effect continues for as long as the target is within 30 feet and the fey prankster continues the performance, though the boils remain for 1 day afterward. Embarrassing satire is a language-dependent, mind-affecting ability that relies on audible components.
+
+This ability replaces dirge of doom.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "dirty-trickster"
+print = '''
+At 2nd level, a fey prankster gains Improved Dirty Trick as a bonus feat and counts as having Combat Expertise for the purpose of meeting the prerequisites of feats that have Improved Dirty Trick as a prerequisite.
+
+This ability replaces well-versed.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "master-of-mischief"
+print = '''
+At 5th level, a fey prankster can take 10 on a Bluff, Disguise, Sleight of Hand, or Stealth skill check (if she has ranks in that skill), even if distracted or endangered. In addition, once per day, the fey prankster can take 20 on one these skill checks (if she has ranks in that skill). She can use this ability one additional time per day for every 6 bard levels she has beyond 5th, to a maximum of three times per day at 17th level.
+
+This ability replaces lore master.'''
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "shapechanger-bloodrager-bloodline"
+print = "The blood of doppelgangers, faceless stalkers, lycanthropes, or other shapechangers courses through your veins."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "bonus-feats"
+print = "Dodge, Fleet, Improved Initiative, Improved Unarmed Strike, Lightning Reflexes, Power Attack, Weapon Focus."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "bonus-spells"
+print = "_Enlarge person_ (7th), _alter self_ (10th), _fly_ (13th), _stoneskin_ (16th)."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "bloodline-powers"
+print = "Transformative powers in your blood emerge when you bloodrage."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "shifting-aspect"
+print = "At 1st level, you gain the benefit of the Aspect of the Beast feat while bloodraging. As part of the action to enter a bloodrage, you can choose any one of the four manifestations to affect you for the duration of your bloodrage."
+
+[[entry]]
+id = "ref/eidolon/twinned"
+anchor = "spontaneous-change"
+print = "At 4th level, when entering a bloodrage, you can cast a transmutation spell that affects only you as a swift action, provided that the spell's normal casting time is 1 round or shorter. The spell lasts for as long as you continue bloodraging, regardless of the spell's normal duration. You can use this ability only to cast bloodrager spells you know."
+
+[[entry]]
+id = "ref/hex/mothers-eye"
+anchor = "mother-s-eye"
+print = "The witch can see through plant matter, as the [greensight](ref/umr/greensight) universal monster ability, for a number of minutes per day equal to her witch level. These minutes do not need to be consecutive, but must be spent in 1-minute increments."
+
+[[entry]]
+id = "ref/hex/seduction"
+anchor = "seduction"
+print = "The witch uses enthralling movements to [fascinate](ref/misc/fascinated) a single creature within 60 feet that can see the witch. A Will save negates this effect. If the target is (or could be) sexually attracted to the witch, the save DC is increased by 2. The effect lasts for 1 round, but the witch can extend this effect for 1 additional round (up to a total number of rounds equal to her class level) by taking a standard action to continue her enthralling movements. Whether or not the target succeeds at its save, it cannot be the target of this ability again for 1 day. At 8th level, the fascination effect lasts for 2 additional rounds after the witch ceases taking a standard action to maintain it. This is a mind-affecting charm effect."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "opening"
+print = "Whimsy oracles gain powers from capricious fey tricksters."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "deities"
+print = "Green Mother, Lantern King, [Ng](ref/faith/ng), [Shyka](ref/faith/shyka)."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "class-skills"
+print = "An oracle with the whimsy mystery adds Bluff, Disguise, Perform, Sleight of Hand, and Stealth to her list of class skills."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "bonus-spells"
+print = "_faerie fire_ (2nd), _hideous laughter_ (4th), _shamefully overdressed_ (6th), _major image_ (8th), _lesser entice fey_ (10th), _mislead_ (12th), _entice fey_ (14th), _irresistible dance_ (16th), _greater entice fey_ (18th)."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "revelations"
+print = "An oracle with the whimsy mystery can choose from any of the following revelations."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "assumed-form"
+print = "You can change your appearance at will, as _[disguise self](ref/spell/disguise-self)_ with a caster level equal to your oracle level. At 7th level, you can instead physically transform, as _[alter self](ref/spell/alter-self)_. At 11th level, this ability lasts until you dismiss it or use it again, allowing you to keep it active while you sleep."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "capricious-misdirection"
+print = "Your ever-changing nature allows you to misdirect aura-reading divinations with ease. You are constantly under the effects of a _[misdirection](ref/spell/misdirection)_ spell, except that you can take a standard action to select a creature or object within 60 feet to serve as the target of detection spells used against you until you select a different creature or object. You must be at least 7th level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "feywise"
+print = "Your whimsy grants you protection from fey mischief. You gain the [resist nature's lure](ref/ability/resist-natures-lure) druid class feature. In addition, you gain a +2 bonus on [Perception](ref/skill/perception), [Sense Motive](ref/skill/sense-motive), and [Survival](ref/skill/survival) checks against fey. You must be at least 3rd level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "flicker"
+print = "You can flicker from sight for a short time, allowing you to escape or set up a prank. As a swift action, you can disappear for 1 round per oracle level. This ability functions as _[invisibility](ref/spell/invisibility)_. You can use this revelation a number of times per day equal to half your oracle level (minimum 1)."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "misdirection-mastery"
+print = "You gleefully evade attacks and confound foes with your capricious misdirection. You receive [Misdirection Tactics](ref/feat/misdirection-tactics) as a bonus feat. At 10th level, you receive [Misdirection Redirection](ref/feat/misdirection-redirection) as a bonus feat, and at 15th level you receive [Misdirection Attack](ref/feat/misdirection-attack) as a bonus feat. You do not need to meet the prerequisites to receive these feats. You must be at least 3rd level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "pure-whimsy"
+print = "Once per day, you can release a stream of errant chaos from the First World as a standard action. When you do so, identify a target within 90 feet and generate a random effect as from a _[rod of wonder](ref/magic-rod/rod-of-wonder)_ (or, at the GM's discretion, another random or unusual effect of similar power). The DC of any required saving throw is 10 + half your oracle level + your Charisma modifier, and no effect from this ability persists for more than 1 day. You can use this ability once per day at 7th level and one additional time per day for every 4 levels beyond 7th. You must be at least 7th level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "versatile-comedy"
+print = "The powers of whimsy infuse your comedy with the ability to awe and befuddle. You can use your total [Perform](ref/skill/perform-any) (comedy) bonus in place of your [Bluff](ref/skill/bluff) and [Intimidate](ref/skill/intimidate) bonuses."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "whimsical-prank"
+print = "As a standard action, you can call upon fey to play a prank on a creature within 30 feet as a [dirty trick](ref/rule/dirty-trick) combat maneuver. Resolve this attempt as normal, except that it doesn't provoke attacks of opportunity, you use your oracle level in place of your Combat Maneuver Bonus, and you add your Charisma modifier in place of your Strength or Dexterity modifier. No save is allowed against this attempt, but a creature affected by this revelation cannot be the target of this revelation again for 1 day."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "whimsical-step"
+print = "Once per day as a move action, you can teleport up to 10 feet per oracle level. You can use this ability once per day at 7th level and one additional time per day for every 4 levels beyond 7th. You must be at least 7th level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "woodland-caprice"
+print = "Your fey powers allow you to move easily through woodland environments. You gain [woodland stride](ref/ability/woodland-stride), as per the druid ability. At 7th level, you also gain the [trackless step](ref/ability/trackless-step) druid class feature and can similarly conceal the tracks of any allies within 30 feet that you choose."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "sec-final-revelation"
+print = "Upon reaching 20th level, you become a fey trickster in the flesh. Your type changes to fey and you gain low-light vision, immunity to poison, and DR 10/cold iron."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "first-world-minstrel-bard-archetype"
+print = "Most cultures tell stories of people stolen away by the fey, only to return years later, forever changed. The First World minstrel was changed in such a way by the fey, and his performances channel the mysterious powers of the First World."
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "fey-magic"
+print = '''
+A First World minstrel adds _summon nature's ally_ spells to his spell list instead of the equivalent _summon monster_ spells.
+
+This ability alters the First World minstrel's spell list.'''
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "wild-empathy"
+print = '''
+A First World minstrel gains the wild empathy druid class feature, using his bard level as his druid level for this ability.
+
+This ability replaces bardic knowledge.'''
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "bardic-performance"
+print = '''
+A First World minstrel gains the following types of bardic performance.
+
+_Echoes of the First World (Su)_: A First World minstrel infuses himself or a single willing ally within 30 feet with the strange magic of the First World, granting the target one of the special abilities from the fey creature template (see _Pathfinder RPG Bestiary 3_ 116) other than change shape for 1 round. For every 3 levels beyond 1st the First World minstrel has, he can target one additional ally or add an additional special ability to one of his targets. This is a polymorph effect that relies on audible components.
+
+This ability replaces inspire courage.
+
+_Gremlin's Luck (Su)_: A First World minstrel of 8th level or higher can use his performance to inflict bad luck on a target within 30 feet for 1 round. Whenever the target rolls an ability check, attack roll, saving throw, or skill check, it must roll twice and take the worse result. A target that succeeds at a Will save (DC 10 + half the First World minstrel's level + his Charisma modifier) negates the effect and is immune to this ability for 24 hours. This is a mind-affecting effect that relies on audible components.
+
+This ability replaces dirge of doom.'''
+
+[[entry]]
+id = "ref/mystery/whimsy"
+anchor = "resist-nature-s-lure"
+print = '''
+At 2nd level, a First World minstrel gains the resist nature's lure druid class feature.
+
+This ability replaces well-versed.'''
+
+[[entry]]
+id = "ref/oraclecurse/pranked"
+anchor = "pranked"
+print = '''
+Capricious fey constantly bedevil you, playing pranks on you such as tying your shoelaces together, hiding your gear, making inappropriate noises or smells at formal events, and mimicking your voice to tell embarrassing lies. In addition to any social consequences of such mischief, you take a -4 penalty on initiative checks. Furthermore, whenever you attempt to retrieve a stored item from your gear, there's a 25% chance that you fail to find it with that action. Add _[faerie fire](ref/spell/faerie-fire)_ and _[ghost sound](ref/spell/ghost-sound)_ to your list of spells known.
+
+At 5th level, add _[glitterdust](ref/spell/glitterdust)_ and _[minor image](ref/spell/minor-image)_ to your list of spells known. At 10th level, add _[confusion](ref/spell/confusion)_ to your list of spells known as a 5th-level spell. At 15th level, add _[project image](ref/spell/project-image)_ to your list of spells known. A [possessed oracle](ref/arc-oracle/possessed-oracle) can select this curse in place of the [haunted](ref/oraclecurse/haunted) curse.'''
+
+[[entry]]
+id = "ref/oraclecurse/reclusive"
+anchor = "reclusive"
+print = '''
+You are reclusive and paranoid to the point that your allies cannot easily help you in times of stress or unease. Whenever you are in combat, your allies must succeed at a melee touch attack to affect you with touch spells, and you must attempt saving throws to resist all spells cast by anyone other than yourself, even those cast by allies. Instantaneous spells you cast only on yourself affect you as though your caster level were 1 higher.
+
+At 5th level, any spells you cast only on yourself affect you as if they were modified by the [Extend Spell](ref/feat/extend-spell) feat. This does not increase their level or casting time.
+
+At 10th level, you are immune to charm spells and [spell-like abilities](ref/umr/spell-like-abilities).
+
+At 15th level, you gain [spell resistance](ref/rule/spell-resistance) equal to 10 + your oracle level.'''
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "opening"
+print = "Cavaliers of the order of the blossom dedicate their lives to protecting fey, especially those visiting the Material Plane from the First World. These cavaliers might be fey themselves, but even if they aren't, they exhibit the same whimsy and occasionally cruel sense of humor typical of most denizens of the First World."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "edicts"
+print = "The cavalier cannot refuse a fey's request for aid unless it will interfere with his existing duties, or he believes the fey seeks to directly oppose his other aims and goals. He must strive to prevent gates to the First World from being exploited or corrupted. If the cavalier encounters [blighted fey](ref/template/blighted-fey) or other corrupted fey, he must strive to destroy them."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "challenge"
+print = "Whenever an order of the blossom cavalier issues a challenge, the target of the challenge takes a -1 penalty on saving throws against spells and [spell-like abilities](ref/umr/spell-like-abilities) used by fey or by the cavalier. This penalty increases by 1 for every 4 levels the cavalier has. An order of the blossom cavalier can't issue a challenge against any creature of the fey type unless that creature has the blighted fey template."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "skills"
+print = "An order of the blossom cavalier adds [Disguise](ref/skill/disguise) and [Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills. An order of the blossom cavalier can attempt Knowledge (nature) skill checks untrained. Whenever an order of the blossom cavalier attempts a [Bluff](ref/skill/bluff) check to feint in combat, he receives a bonus on the check equal to half his cavalier level (minimum +1)."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the blossom gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "sneak-attack"
+print = "At 2nd level, an order of the blossom cavalier can make a [sneak attack](ref/ability/sneak-attack), as the rogue ability of the same name. At 2nd level, his sneak attack damage is +1d6. This damage increases by 1d6 at 8th level and every 6 levels thereafter. If the cavalier gets a sneak attack bonus from another source, the bonus damage stacks."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "fey-enchantments"
+print = "At 8th level, an order of the blossom cavalier learns to use the following [spell-like abilities](ref/umr/spell-like-abilities): _[animal messenger](ref/spell/animal-messenger)_, _[enthrall](ref/spell/enthrall)_, _[hideous laughter](ref/spell/hideous-laughter)_, and _[suggestion](ref/spell/suggestion)_, with a caster level equal to his cavalier level. He can use these [spell-like abilities](ref/umr/spell-like-abilities) a total of three times per day, in any combination (such as by casting _[enthrall](ref/spell/enthrall)_ three times, or _[animal messenger](ref/spell/animal-messenger)_ once and _[suggestion](ref/spell/suggestion)_ twice). The saving throw DC for these spell-like abilities is 10 + half the cavalier's level + his Charisma modifier. At 16th level, the cavalier can use his spell-like abilities seven times per day, and he adds _[charm monster](ref/spell/charm-monster)_ and _[terrible remorse](ref/spell/terrible-remorse)_ to the list."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "curse-of-the-first-world"
+print = "At 15th level, an order of the blossom cavalier channels pandemonium through his weapon. His melee attacks count as chaotic-aligned for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). In addition, whenever he confirms a critical hit against a target under an enchantment effect, that target is [confused](ref/misc/confused) for 1d6 rounds. Each round the confused creature rolls to determine its action, it rolls twice and the cavalier chooses which result to use. This is a mind-affecting effect."
+
+[[entry]]
+id = "ref/order/order-of-the-blossom"
+anchor = "secrecy-magic-items"
+print = "Those who venerate Ng the Hooded and others who trade in secrets find the following magic items useful."
+
+[[entry]]
+id = "ref/ragepower/greater-suffocating-grip"
+anchor = "greater-suffocating-grip"
+print = "When the barbarian is using the [suffocating grip](ref/ragepower/suffocating-grip) rage power, the grappled creature cannot hold its breath and immediately begins [suffocating](ref/rule/suffocation). A barbarian must be at least 12th level and have the [suffocating grip](ref/ragepower/suffocating-grip) rage power to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/master-of-the-deep"
+anchor = "master-of-the-deep"
+print = "As a standard action, the barbarian commands an aquatic creature to do her bidding. The barbarian selects a creature with the aquatic type within 30 feet and gives a terse [command](ref/spell/command) from those listed in the _command_ spell. Alternatively, if the creature has an Intelligence of 1 or 2, the barbarian may instead command the creature to attack the closest creature to it as a standard action. The creature must succeed at a Will save (DC equal to 10 + half the barbarian's level + her Strength modifier) or obey the command to the best of its ability on its next turn. Once a creature has attempted a saving throw against master of the deep (successful or not), it is immune to this power for 24 hours. This ability is a mind-affecting effect, but it is not language dependent; the creature need not understand the barbarian giving the command. A barbarian must be at least 8th level before selecting this power."
+
+[[entry]]
+id = "ref/ragepower/suffocating-grip"
+anchor = "suffocating-grip"
+print = "While raging, when the barbarian successfully maintains a grapple, she can choke her opponent instead of dealing damage to, moving, pinning, or tying up her opponent. The grappled opponent cannot speak or breathe and must [hold its breath](ref/misc/hold-your-breath) or begin [suffocating](ref/rule/suffocation). The grappled opponent can take a breath during any round in which the barbarian does not maintain the grapple. Creatures that do not breathe are not affected by this ability."
+
+[[entry]]
+id = "ref/shamanhex/silkstring-snare"
+anchor = "silkstring-snare"
+print = "The shaman causes ribbons of spider silk to erupt from the ground beneath a single creature. The target must succeed at a Reflex save or be [entangled](ref/rule/entangled) and anchored in place. The foe can escape the silk as a standard action with a successful [Escape Artist](ref/skill/escape-artist) or Strength check at the same DC, or by dealing an amount of damage to the silk equal to double the shaman's class level (the silk has [hardness](ref/umr/hardness) 0). This hex lasts a number of rounds equal to 3 + the shaman's Wisdom modifier. A creature affected by this hex cannot be affected by it again for 24 hours."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "opening"
+print = "The blood of doppelgangers, faceless stalkers, lycanthropes, or other shapechangers courses through your veins."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bonus-feats"
+print = "Combat Casting, Dodge, Extend Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Skill Focus (Disguise), Toughness."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bonus-spells"
+print = "_Disguise self_ (3rd), _alter self_ (5th), _fly_ (7th), _beast shape II_ (9th), _polymorph_ (11th), _transformation_ (13th), _greater polymorph_ (15th), _frightful aspect_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bloodline-powers"
+print = "Your bloodline grants you the following powers."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "shifting-aspect"
+print = "At 1st level, you gain the benefit of the Aspect of the Beast feat while bloodraging. As part of the action to enter a bloodrage, you can choose any one of the four manifestations to affect you for the duration of your bloodrage."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "spontaneous-change"
+print = "At 4th level, when entering a bloodrage, you can cast a transmutation spell that affects only you as a swift action, provided that the spell's normal casting time is 1 round or shorter. The spell lasts for as long as you continue bloodraging, regardless of the spell's normal duration. You can use this ability only to cast bloodrager spells you know."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "evolving-aspect"
+print = "At 8th level, you gain Aspect of the Beast as a bonus feat even if you don't meet the prerequisites. As normal for the feat, you must choose one of the manifestations, and you gain its benefits even while not bloodraging. When you enter a bloodrage, you can choose a second manifestation to affect you simultaneously for the duration of your bloodrage."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "beastskin"
+print = "At 12th level, when entering a bloodrage, you can cause your skin to grow thicker and more bestial. Your damage reduction from your bloodrager levels increases by 2, but it can be bypassed with silver weapons. Your natural attacks (including unarmed strikes) are then treated as silver for the purpose of overcoming damage reduction."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "shed-skin"
+print = '''
+At 16th level, when your bloodrage ends, you can choose one spell or spell-like ability affecting you and attempt to shake it off as an immediate action. Attempt a dispel check (1d20 + your bloodrager level) as if you were casting _dispel magic_. If you succeed, the effect is dispelled.
+
+_True Shapeshifter (Sp)_: At 20th level, you are immune to all transmutation spells and effects unless you are a willing target. You can also use _greater polymorph_ at will as a spell-like ability with a caster level equal to your bloodrager level targeting only yourself. These effects function even while you're not bloodraging.'''
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "shapechanger-sorcerer-bloodline"
+print = "Channeling the power of your shapeshifting ancestors that you carry in your blood, you gain powers that allow you to change your shape and alter your appearance and physical abilities."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "class-skill"
+print = "Disguise."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bonus-spells"
+print = "_Disguise self_ (3rd), _alter self_ (5th), _fly_ (7th), _beast shape II_ (9th), _polymorph_ (11th), _transformation_ (13th), _greater polymorph_ (15th), _frightful aspect_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bonus-feats"
+print = "Combat Casting, Dodge, Extend Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Skill Focus (Disguise), Toughness."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bloodline-arcana"
+print = "You are very skilled with magic that transforms you. Transmutation spells you cast only on yourself affect you as though your caster level were 1 higher."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "bloodline-powers"
+print = "Your bloodline grants you the following powers."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "hardened-fists"
+print = "At 1st level, you can make your fists grow large, callused, and gnarled as a free action. Your unarmed strikes deal damage as though you were [one size category larger](ref/misc/damage-die-adjustments), deal lethal damage, and do not provoke attacks of opportunity. If you have claws, they are affected instead, and they deal damage as though you were one size category larger. You can use this ability for a number of rounds per day equal to 3 + your Charisma modifier. These rounds do not need to be consecutive."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "mutable-flesh"
+print = "At 3rd level, once per day when you cast a transmutation spell with a duration of 1 minute per level that affects only you, you can increase its duration to 10 minutes per level. At 9th level, you can increase the duration to 1 hour per level."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "vortex-of-flesh"
+print = "At 9th level, you can momentarily change into an amalgam of erratic geometric shapes once per day, lashing out at every creature in a 20-foot-radius [spread](ref/misc/spread) around you as a standard action. This attack deals 1d6 points of bludgeoning, piercing, and slashing damage per sorcerer level. If you benefit from a spell or effect that allows you to overcome damage resistance with your natural attacks (such as _magic fang_), this attack ignores DR of the same type. Those caught in the area can attempt a Reflex saving throw (DC = 10 + half your sorcerer level + your Charisma modifier) for half damage. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day."
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "superior-transformation"
+print = '''
+At 15th level, you become master of your own shape and you fully understand the intricacies of all shapechanging magic.
+
+You are immune to polymorph effects unless you are a willing target.
+
+Once per day when you cast a polymorph spell on yourself, in addition to the normal effects of the spell, you can choose to gain a fly speed of 60 feet (average maneuverability), a swim speed of 60 feet, or an increase to your base land speed of 30 feet.'''
+
+[[entry]]
+id = "ref/sorcbloodline/shapechanger"
+anchor = "amorphous-anatomy"
+print = "At 20th level, your vital organs shift position, and as a rule they are constantly changing their shape and size to best protect you. You gain immunity to critical hits and sneak attacks. In addition, you gain [blindsight](ref/umr/blindsight) with a range of 60 feet and [damage reduction](ref/rule/damage-reduction) 5/—. You automatically recover from physical [blindness](ref/misc/blinded) or [deafness](ref/misc/deafened) after 1 round by growing new sensory organs to replace the compromised ones; you cannot otherwise regenerate lost body parts."
+
+[[entry]]
+id = "ref/unchevolution/extra-feat"
+anchor = "extra-feat"
+print = '''
+## Evolutions
+
+Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability.
+
+## 2-Point Evolutions
+
+The following evolutions cost 2 points from the eidolon’s evolution pool.
+
+The eidolon gains an extra feat. It must meet the prerequisites of the feat.'''
+
+[[entry]]
+id = "ref/unchevolution/shared-evolution"
+anchor = "shared-evolution"
+print = '''
+## Evolutions
+
+Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability.
+
+## 1-Point Evolution
+
+The following evolution costs 1 point from the eidolon’s evolution pool.
+
+Select a 1-point or 2-point evolution the eidolon has. As a standard action, the eidolon can touch the summoner and transfer the selected evolution to him. This functions as the [summoner's aspect](ref/class/unchained-summoner) ability, and the same limitations apply. The summoner can touch the eidolon as a standard action to return the evolution. The evolution returns to the eidolon automatically if the eidolon is dismissed by the summoner or sent back to its home plane.'''
