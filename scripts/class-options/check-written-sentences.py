@@ -243,7 +243,10 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
     if book == "pathfinder-unchained":
         # The shared splitter cannot isolate this book's run-in heads in raw page
         # text. Its print-derived proposals are hash-bound to the compared spans.
-        proposals = options.read_props(options.proposals_file(corpus, book))
+        features = options.read_props(options.proposals_file(corpus, book))
+        proposals = {}
+        for eid in {r["entry"] for r in written}:
+            proposals.update(options.unique_proposals(eid, [r for r in ledger if r["entry"] == eid], features.get(eid, [])))
         options.SENTENCE_AUDIT_SOURCE = source
         texts = {}
         for row in written:
@@ -295,6 +298,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
         if book == "demon-hunters-handbook" and entry.id.startswith("ref/ragepower/"):
             blocks = options.demon_hunter_rage_blocks(blocks)
+        blocks = options.curse_blocks(source, book, entry, blocks)
         sidebar_intro = ""
         if book in options.DISCOVERY_SIDEBARS and entry.id.startswith("ref/discovery/"):
             sidebar_intro, blocks = options.discovery_sidebar(book, entry, source, books_dir)
@@ -389,6 +393,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             intro = options.marked_head_intro(book, entry.id)
             if intro and not text.startswith(intro):
                 text = intro + "\n\n" + text
+        text = options.prepend_intro(text, options.curse_intro(source, book, entry.id))
         texts[(entry.id, row["anchor"])] = (text, print_head)
     return texts, entries, options
 

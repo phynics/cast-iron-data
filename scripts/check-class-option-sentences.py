@@ -6,7 +6,6 @@ import argparse
 import importlib.util
 import re
 import sys
-import tomllib
 from pathlib import Path
 
 
@@ -96,8 +95,18 @@ def main() -> int:
     corpus = Path(args.corpus)
     directory = corpus / "scripts" / "class-options"
     ledger = list(__import__("csv").DictReader((directory / f"540-{args.book}.tsv").open(), delimiter="\t"))
-    proposals = tomllib.loads((directory / f"540-{args.book}.proposals.toml").read_text(encoding="utf-8"))
-    printed = {(r["id"], r["anchor"]): r["print"] for r in proposals.get("entry", [])}
+    proposals = RULES.read_props(RULES.proposals_file(corpus, args.book))
+    by_entry = {}
+    for row in ledger:
+        by_entry.setdefault(row["entry"], []).append(row)
+    printed = {}
+    for eid, rows in by_entry.items():
+        if any(r["status"] == "written" for r in rows):
+            try:
+                printed.update(RULES.unique_proposals(eid, rows, proposals.get(eid, [])))
+            except ValueError as error:
+                print(f"error: {error}")
+                return 1
     paths = {}
     for path in (corpus / "entries").rglob("*.md"):
         head = path.read_text(encoding="utf-8").split("+++", 2)[1]
