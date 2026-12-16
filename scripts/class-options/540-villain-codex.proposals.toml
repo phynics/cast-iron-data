@@ -1,0 +1,64 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/incendiary-charge"
+anchor = "incendiary-charge"
+print = '''
+An incendiary charge is a bomb specifically designed to overcome the effects of any nonmagical object's [hardness](ref/umr/hardness). As a full-round action, the alchemist can place an incendiary charge that burns and eats away at an object, dealing normal bomb damage to it. (The damage is not halved against an object with [hardness](ref/umr/hardness), unlike most energy damage.) Furthermore, the incendiary charge ignores the first 5 points of hardness of the material being damaged.
+
+The alchemist must be at least 4th level before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/penetrating-charge"
+anchor = "penetrating-charge"
+print = "A penetrating charge is a bomb specifically designed to disable locks and similar mechanisms, though not other means of sealing a door, a container, or other sorts of devices. As a full-round action, the alchemist can place a penetrating charge on a lock. Instead of dealing damage, the penetrating charge seeps into the mechanism and eats away at it, granting a +5 circumstance bonus on any subsequent Disable Device checks against the mechanism. A creature can spend 10 minutes and attempt an appropriate Craft check (DC 15) to fix the lock and remove this bonus."
+
+[[entry]]
+id = "ref/oraclecurse/toxic-blood"
+anchor = "toxic-blood"
+print = "Your body is ravaged by a potent, slow-acting poison that resists all treatment. Whenever you must attempt a Fortitude save to resist a poison effect, roll twice and take the lowest result. Additionally, you need one more consecutive successful save to end an ongoing poison. You lose any immunity to poison you have upon receiving this curse, and you become immune to _[delay poison](ref/spell/delay-poison)_ and _[neutralize poison](ref/spell/neutralize-poison)_, as well as other attempts to suppress or remove the poison from which you are suffering. You gain the [poison use](ref/ability/poison-use) ability. At 5th level, you are so envenomed that your touch becomes poisonous. Once per day for every 4 oracle levels you have, you can deliver a unique contact poison as a touch attack or via an unarmed strike or natural weapon. This poison deals 1d2 points of Dexterity damage per round for 5 rounds. Poisoned creatures can attempt a Fortitude save (DC = 10 + 1/2 your oracle level + your Charisma modifier) each round. Success negates the damage and ends the affliction. At 10th level, the poison deals 1d3 points of Dexterity damage per round for 7 rounds. At 15th level, you can expend a use of your poison touch to transfer any poison effect you are currently experiencing from yourself to another creature. The touched creature must immediately attempt a saving throw against the poison (using the poison's initial DC and duration for a single dose, regardless of how many doses are currently affecting you). If the creature fails its save, the poison ceases to act on you, as if you had succeeded at all the necessary saves (this bypasses your immunity to effects that remove poison)."
+
+[[entry]]
+id = "ref/ragepower/atavism-totem"
+anchor = "atavism-totem"
+print = "The barbarian gains [ferocity](ref/umr/ferocity). A barbarian must be at least 6th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/erratic-charge"
+anchor = "erratic-charge"
+print = "As part of the full-round action to perform a [charge](ref/rule/charge) attack against a creature at least 20 feet away, the barbarian can move 5 feet in any direction before making the charge. This movement is not a 5-foot step and provokes attacks of opportunity as normal, and using this option reduces the maximum distance of the charge by 10 feet."
+
+[[entry]]
+id = "ref/ragepower/furious-barrage"
+anchor = "furious-barrage"
+print = "The barbarian is treated as having the [Rapid Shot](ref/feat/rapid-shot) feat, but only for the purpose of attacking with thrown weapons. She need not meet the feat's prerequisites. A barbarian must be at least 4th level and must have the [furious draw](ref/ragepower/furious-draw) rage power before selecting this power."
+
+[[entry]]
+id = "ref/ragepower/furious-draw"
+anchor = "furious-draw"
+print = "The barbarian is treated as having the [Quick Draw](ref/feat/quick-draw) feat."
+
+[[entry]]
+id = "ref/ragepower/greater-atavism-totem"
+anchor = "greater-atavism-totem"
+print = "The barbarian gains [trample](ref/umr/trample). She must be at least 10th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/greater-erratic-charge"
+anchor = "greater-erratic-charge"
+print = "The barbarian can move 10 feet when using [erratic charge](ref/ragepower/erratic-charge). If she does so, the creature she is charging must be at least 20 feet away and the movement reduces the maximum distance of her charge by 20 feet. A barbarian must be at least 8th level and must have the [erratic charge](ref/ragepower/erratic-charge) rage power before selecting this power."
+
+[[entry]]
+id = "ref/ragepower/lesser-atavism-totem"
+anchor = "lesser-atavism-totem"
+print = "The barbarian gains a [bite attack](ref/umr/natural-attacks); if she already has a bite attack, it deals damage as if the barbarian were one size larger."
+
+[[entry]]
+id = "ref/ragepower/savage-hurl"
+anchor = "savage-hurl"
+print = "The barbarian gains a +1 bonus on ranged attack rolls with thrown weapons that add her Dexterity bonus to the attack roll. This bonus increases to +2 at 4th level if the barbarian's Strength modifier is at least +4, to +3 at 8th level if her Strength modifier is at least +6, and to +4 at 12th level if her Strength modifier is at least +8."
+
+[[entry]]
+id = "ref/ragepower/two-fanged-pounce"
+anchor = "two-fanged-pounce"
+print = "If the barbarian is wielding a pair of [daggers](ref/eq-weapon/dagger), [kukris](ref/eq-weapon/kukri), or [punching daggers](ref/eq-weapon/punching-dagger), she can attack once with each of the two weapons when she [charges](ref/rule/charge). If she does, she loses the bonus on attack rolls for charging and takes an additional -2 penalty to her AC, and she applies precision damage or effects that occur on a hit only once, even if she hits with both attacks."

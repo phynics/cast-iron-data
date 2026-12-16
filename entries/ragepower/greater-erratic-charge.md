@@ -13,12 +13,10 @@ page = "176"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Greater Erratic Charge (Ex)**
-
-**Ability:** The barbarian can move 10 feet when using _erratic charge._ If she does so, the
-creature she is charging must be at least 20 feet away and the movement reduces the maximum distance
-of her charge by 20 feet.
-
-**Prereq:** [Erratic charge](ref/ragepower/erratic-charge)
+The barbarian can move 10 feet when using [erratic charge](ref/ragepower/erratic-charge). If she
+does so, the creature she is charging must be at least 20 feet away and the movement reduces the
+maximum distance of her charge by 20 feet. A barbarian must be at least 8th level and must have the
+[erratic charge](ref/ragepower/erratic-charge) rage power before selecting this power.

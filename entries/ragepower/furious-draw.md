@@ -13,8 +13,7 @@ page = "176"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Furious Draw**
-
-**Ability:** The barbarian is treated as having the [Quick Draw](ref/feat/quick-draw) feat.
+The barbarian is treated as having the [Quick Draw](ref/feat/quick-draw) feat.
