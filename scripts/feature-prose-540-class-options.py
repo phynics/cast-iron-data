@@ -1975,9 +1975,20 @@ def rage_power_intro(book, entry_id, blocks):
     return intro
 
 
-def fringe_hunter_intro(book, entry_id, page, blocks, marked):
+SPELLSTRIKE_ARCANA = {"ref/arcana/distant-spellstrike", "ref/arcana/reach-spellstrike"}
+SPELLSTRIKE_CLARIFICATION = (
+    "([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or "
+    "[Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike))"
+)
+
+
+def single_option_intro(book, entry_id, page, blocks, marked):
     family = entry_id.split("/")[1]
     patterns = {
+        ("heroes-of-the-streets", "arcana", 11): r"The following magus arcana can be selected by any magus who meets their prerequisites\.",
+        ("heroes-of-the-streets", "talent", 26): r"The new talents below especially suit the dark lurker, .*?Pathfinder Unchained\)\.",
+        ("heroes-of-the-wild", "hex", 11): r"The following hex is available to all witches\.",
+        ("heroes-of-the-wild", "talent", 21): r"These talents are often selected by rouges who act as scouts, .*?the wilderness\.",
         ("heroes-from-the-fringe", "shamanhex", 8): r"The following hexes are available to shamans\.",
         ("heroes-from-the-fringe", "ninjatrick", 30): r"The following ninja tricks are available to ratfolk, .*?their natural talents\.",
         ("monster-hunters-handbook", "discovery", 17): r"Any alchemist who meets the prerequisites can take the following discoveries\.",
@@ -1993,6 +2004,25 @@ def fringe_hunter_intro(book, entry_id, page, blocks, marked):
     text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
     intro, = re.findall(pattern, text)
     return intro.replace("’", "'").replace("(*)", r"(\*)")
+
+
+# Eligibility appears above each group, including the discoveries spanning pp. 10–11.
+COURT_EVIL_INTROS = {
+    ("agents-of-evil", "arcana"): (25, "The following arcana can be selected by any fetchling magus."),
+    ("agents-of-evil", "discovery"): (25, "The following discovery is available to tiefling alchemists."),
+    ("agents-of-evil", "ragepower"): (25, "The rage powers below are available to half-orc barbarians."),
+    ("agents-of-evil", "talent"): (24, "The following rogue talent is available to drow rogues."),
+    ("heroes-of-the-high-court", "hex"): (9, "These hexes are most often learned by witch-watchers, but any character capable of selecting witch hexes can learn them."),
+    ("heroes-of-the-high-court", "discovery"): (10, "The following new discoveries can be taken by any character who can access discoveries and who meets the prerequisites."),
+}
+
+
+def court_evil_intro(book, entry_id, blocks):
+    page, intro = COURT_EVIL_INTROS[(book, entry_id.split("/")[1])]
+    text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
+    if text.count(intro) != 1:
+        raise ValueError(f"{entry_id}: expected one eligibility sentence on p. {page}")
+    return intro
 
 
 def adventurers_guide_intro(entry_id, page, blocks):
@@ -2315,9 +2345,18 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             if intro_page and intro_page < page:
                 common["page"] = f"{intro_page}-{page}"
         if shape == "single":
+            if (book, e.id.split("/")[1]) in COURT_EVIL_INTROS:
+                printed = prepend_intro(printed, court_evil_intro(book, e.id, blocks))
+                if book == "heroes-of-the-high-court" and e.id.startswith("ref/discovery/"):
+                    common["page"] = "10-11"
             printed, lost = place_links(printed, plinks)
             if book == "people-of-the-river" and e.id == "ref/ragepower/gearbreaker":
                 printed = printed.replace("stacks with hard hitter.", "stacks with [hard hitter](ref/arc-barbarian/numerian-liberator).")
+            if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
+                printed = printed.replace("must have ranged spellstrike", f"must have ranged spellstrike {SPELLSTRIKE_CLARIFICATION}")
+                lost = [label for label, target in plinks if f"({target}#ranged-spellstrike)" not in printed and f"({target})" not in printed]
+            if e.id == "ref/talent/favored-terrain":
+                printed = printed.replace("71_)_", "71)")
             if book == "ultimate-intrigue":
                 printed = link_intrigue_class_prerequisites(printed)
                 printed = repair_intrigue_italic_link_boundary(printed)
@@ -2386,8 +2425,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, intro)
             if intro and not notes:
                 notes.append(f"Includes the shared rage power rules on p. {page}.")
-        if book in {"heroes-from-the-fringe", "monster-hunters-handbook"} and shape == "single":
-            intro = fringe_hunter_intro(book, e.id, page, blocks, r.get("marked"))
+        if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets"} and shape == "single":
+            intro = single_option_intro(book, e.id, page, blocks, r.get("marked"))
+            if book == "heroes-of-the-wild" and e.id.startswith("ref/talent/"):
+                intro = intro.replace("rouges who act", "rogues who act")
             printed = prepend_intro(printed, intro)
             if intro and not notes:
                 notes.append(f"Includes the printed section introduction on p. {page}.")
@@ -2637,7 +2678,10 @@ def run_audit(args) -> int:
                 printed = pathfinder_unchained_links(e.id, clean_pathfinder_unchained_print(printed))
             if book == "blood-of-the-coven" and e.id.startswith("ref/patron/"):
                 printed = coven_patron_eligibility(bk) + " " + printed
-            lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
+            body = e.body
+            if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
+                body = " ".join(body.split()).replace(" " + SPELLSTRIKE_CLARIFICATION, "")
+            lost = print_lost(printed, body, errata_fixes(corpus, e.id))
             if lost:
                 held += 1
                 print(f"{e.id} ({book} p. {e.page}), head {fp.head_text(pf.head)!r}: {len(lost)} printed sentences that the entry lacks")

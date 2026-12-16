@@ -13,15 +13,16 @@ page = "26"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**False Attacker (Ex)**
+The new talents below especially suit the dark lurker, but can also be taken by any rogue that meets
+their prerequisites (including characters using the unchained rogue class from Pathfinder
+Unchained).
 
-**Immediate:** Whenever the rogue strikes a foe from hiding, she can attempt a
-[Bluff](ref/skill/bluff) check (opposed by the target's Sense Motive or Perception check, whichever
-has a higher bonus) before rolling damage to convince the foe that another creature was the
-attacker. This Bluff check applies the normal modifiers for convincing a creature of a falsehood,
-but can be accomplished with just physical trickery (a shared language is not required).
-
-**Special:** If the Bluff is successful, and the rogue maintains concealment or cover, the rogue's
-stealth does not end.
+Whenever the rogue strikes a foe from hiding, she can attempt a [Bluff](ref/skill/bluff) check as an
+immediate action (opposed by the target's Sense Motive or Perception check, whichever has a higher
+bonus) before rolling damage to convince the foe that another creature was the attacker. This Bluff
+check applies the normal modifiers for convincing a creature of a falsehood, but can be accomplished
+with just physical trickery (a shared language is not required). If the Bluff is successful, and the
+rogue maintains concealment or cover, the rogue's stealth does not end.

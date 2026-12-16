@@ -1,0 +1,33 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/aromatic-extract"
+anchor = "aromatic-extract"
+print = '''
+The following new discoveries can be taken by any character who can access discoveries and who meets the prerequisites.
+
+The alchemist creates an inhaled version of an extract that is shared among multiple creatures. He must decide that an extract is an aromatic extract when he makes it. When used, the extract grants its benefit to all creatures within a 10-foot [spread](ref/misc/spread) of the extract. The aromatic extract is treated as having the minimum caster level required for the original extract. An aromatic extract expends one of the alchemist's daily extracts as if it were an extract 2 levels higher. This discovery can be applied only to extracts with a range of touch. An alchemist must be at least 10th level and must have the [infusion](ref/discovery/infusion) discovery before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/nostrum"
+anchor = "nostrum"
+print = '''
+The following new discoveries can be taken by any character who can access discoveries and who meets the prerequisites.
+
+When the alchemist creates an [infusion](ref/discovery/infusion), he can mask a delayed poison within the mixture. A nostrum can contain only an ingested poison, and the save DC of the poison is reduced by 2. The poison takes effect a number of hours after being imbibed equal to the alchemist's Intelligence bonus (minimum 0) decided by the alchemist at the creation of the nostrum. The poison within a nostrum can be detected as normal by spells such as _[detect poison](ref/spell/detect-poison)_ and similar abilities. Until the nostrum is consumed or destroyed, it continues to occupy one of the alchemist's daily extract slots. An alchemist must have the [infusion](ref/discovery/infusion) discovery before selecting this discovery.'''
+
+[[entry]]
+id = "ref/hex/distraction"
+anchor = "distraction"
+print = '''
+These hexes are most often learned by witch-watchers, but any character capable of selecting witch hexes can learn them.
+
+The witch can cause a creature within 30 feet to suffer hallucinatory distractions whenever it tries to cast a spell or use a [spell-like ability](ref/umr/spell-like-abilities) for 1 round. Anytime the creature attempts to do so, it must succeed at a [concentration](ref/rule/concentration) check (DC = 15 + twice the spell level) or lose the spell. A successful Will saving throw negates this hex. At 8th level and 16th level, the duration of this hex is extended by 1 round. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day. Hexes that affect the [misfortune](ref/hex/misfortune) hex, such as [cackle](ref/hex/cackle), also affect distraction.'''
+
+[[entry]]
+id = "ref/hex/protective-luck"
+anchor = "protective-luck"
+print = '''
+These hexes are most often learned by witch-watchers, but any character capable of selecting witch hexes can learn them.
+
+The witch can cause fate to twist so that it benefits a creature within 30 feet for 1 round. Whenever that creature is targeted by an effect that requires an attack roll, including weapon attacks, the attacker must roll twice and take the worse result. At 8th level and 16th level, the duration of this hex is extended by 1 round. A witch cannot use this ability on herself. Hexes that affect the [fortune](ref/hex/fortune) hex, such as [cackle](ref/hex/cackle), also affect protective luck.'''

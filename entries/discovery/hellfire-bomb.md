@@ -15,11 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Hellfire Bomb**
+The following discovery is available to [tiefling](ref/race/tiefling) alchemists.
 
-**Ability:** When the alchemist creates a bomb, he can have it act as an _explosive bomb,_ but deal
-half of its damage as fire damage and half as unholy damage that is not subject to fire resistance
-or immunity.
-
-**Prereq:** [Tiefling](ref/race/tiefling), 9th-level alchemist,
-[explosive bomb](ref/discovery/explosive-bomb)
+When the alchemist creates a bomb, he can have it act as an
+[explosive bomb](ref/discovery/explosive-bomb), but deal half of its damage as fire damage and half
+as unholy damage that is not subject to fire resistance or immunity. An alchemist must be at least
+9th level and have the explosive bomb discovery before selecting this discovery.

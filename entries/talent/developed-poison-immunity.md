@@ -13,12 +13,12 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Developed Poison Immunity (Ex)**
+These talents are often selected by rogues who act as scouts, guiding others through the dangers of
+the wilderness.
 
-**Choice:** When this talent is taken, select a single animal or plant poison that the rogue has
-been poisoned with but survived.
-
-**Passive:** The rogue automatically succeeds at all Fortitude saves against exposure to the
+When this talent is taken, select a single animal or plant poison that the rogue has been poisoned
+with but survived. The rogue automatically succeeds at all Fortitude saves against exposure to the
 selected poison.
