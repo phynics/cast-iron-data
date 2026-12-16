@@ -13,11 +13,9 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Ex"
 +++
 
-**Ki Arcana (Ex)**
-
-**Ability:** The magus may use points from his arcana pool and ki points from a _ki pool_ granted by
-another class interchangeably.
-
-**Prereq:** 6th-level magus, levels in a class that grants him a _ki pool_
+The magus may use points from his arcana pool and ki points from a ki pool granted by another class
+interchangeably. The magus must be at least 6th level and must have levels in a class that grants
+him a ki pool before selecting this arcana.

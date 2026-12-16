@@ -17,7 +17,7 @@ ability_type = "Sp"
 +++
 
 When a conjuration (summoning) spell is cast by an opponent and the magus successfully identifies
-the spell with a [Spellcraft](ref/skill/spellcraft) check, he can spend 1 point form his arcane pool
+the spell with a [Spellcraft](ref/skill/spellcraft) check, he can spend 1 point from his arcane pool
 as an immediate action to cast
 [_protection from chaos_, _evil_, _good_, or _law_](ref/spell/protection-from-chaos-evil-good-law)
 (chosen when using this ability) on himself; this lasts a number of rounds equal to his magus level.
