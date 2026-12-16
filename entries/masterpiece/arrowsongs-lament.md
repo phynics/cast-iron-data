@@ -37,18 +37,21 @@ proclaim, Arrowsong's verse perfectly documents the process of memorizing arcane
 gain this masterpiece, it becomes associated with your bard spells of a specific spell level. If you
 paid the masterpiece's cost by spending a bard spell you know, the masterpiece is associated with
 spells of the spent spell's level. If you paid the masterpiece's cost by spending a feat, you choose
-one bard spell level that you are able to cast with which to associate the masterpiece.\~\~\~ In
-order to perform this masterpiece, you must be holding a spellbook, scroll, or a similar piece of
+one bard spell level that you are able to cast with which to associate the masterpiece.
+
+In order to perform this masterpiece, you must be holding a spellbook, scroll, or a similar piece of
 arcane writing to consult. After completing the masterpiece, choose one arcane spell from your bard
 spell list or from the sorcerer/wizard spell list that is written on the arcane writing that you
 consulted during the masterpiece. If the spell is on your bard spell list, it must be of the same
 level (or lower) as the spell level associated with this masterpiece. If the spell is not on your
 bard spell list, its level must be at least 2 spell levels lower than the spell level associated
 with this masterpiece. Add the chosen spell to the bard spell list and to your list of bard spells
-known until the next time that you rest and regain spells.\~\~\~If you use a spellbook with a
-preparation ritual to perform the masterpiece, you also gain the boon associated with that
-spellbook, as if you had prepared a spell from it. You can add up to one spell per spell level that
-you have selected with this masterpiece to your list of bard spells known each day.
+known until the next time that you rest and regain spells.
+
+If you use a spellbook with a preparation ritual to perform the masterpiece, you also gain the boon
+associated with that spellbook, as if you had prepared a spell from it. You can add up to one spell
+per spell level that you have selected with this masterpiece to your list of bard spells known each
+day.
 
 **Use**
 

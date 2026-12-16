@@ -31,12 +31,12 @@ Your deliberate dancing causes your foes' steps to fall in time to your own.
 **Details:** You enact a series of graceful, measured steps that your enemies cannot help but mimic.
 When you complete the performance, any foe within 60 feet that can see you is slowed (as per the
 [slow](ref/spell/slow) spell) for as long as you continue the performance. A Will saving throw
-negates this effect.\~\~\~Each round you continue the performance, each slowed creature within 60
-feet (whether slowed by this masterpiece or by another effect) must succeed at another Will saving
-throw or its penalty on attack rolls, AC, and Reflex saves increases by 1 as the slow dance
-movements overtake it. This increased penalty lasts as long as you continue the performance. A
-creature that succeeds at this Will saving throw merely avoids increasing the penalty for that
-round; success does not remove the effect that slowed it.
+negates this effect. Each round you continue the performance, each slowed creature within 60 feet
+(whether slowed by this masterpiece or by another effect) must succeed at another Will saving throw
+or its penalty on attack rolls, AC, and Reflex saves increases by 1 as the slow dance movements
+overtake it. This increased penalty lasts as long as you continue the performance. A creature that
+succeeds at this Will saving throw merely avoids increasing the penalty for that round; success does
+not remove the effect that slowed it.
 
 **Use**
 

@@ -34,8 +34,8 @@ elves their immunity to magical sleep.
 they can hear your performance: charm effects, the [dazed](ref/misc/dazed) condition, fear effects,
 magical sleep, [paralysis](ref/rule/paralysis), the [staggered](ref/misc/staggered) condition, or
 the [stunned](ref/misc/stunned) condition. You must choose the condition before activating the
-performance and can't change your choice during the performance.\~\~\~If any affected ally currently
-has the chosen condition, she can attempt a new saving throw against it each round she can hear your
+performance and can't change your choice during the performance. If any affected ally currently has
+the chosen condition, she can attempt a new saving throw against it each round she can hear your
 song. Success on this saving throw has its usual benefit, but failure has no effect at all. This
 performance relies on audible components.
 

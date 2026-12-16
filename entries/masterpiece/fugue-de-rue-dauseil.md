@@ -30,9 +30,10 @@ Your music provides a bastion that hedges out horrors and fiends.
 another that represents the unsettling horror of the places between the stars. When you activate
 this performance, you create a hemispherical field that hedges out outsiders, aberrations, and
 undead. When you begin this performance, roll a Perform (string) check; the radius of the hemisphere
-may be any size, measured in feet, up to the result of your check.\~\~\~This effect can be used only
-defensively. Forcing the hemispherical barrier against creatures that the effect keeps at bay
-immediately collapses the barrier.
+may be any size, measured in feet, up to the result of your check.
+
+This effect can be used only defensively. Forcing the hemispherical barrier against creatures that
+the effect keeps at bay immediately collapses the barrier.
 
 **Use**
 
