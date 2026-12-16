@@ -3397,7 +3397,7 @@ def run_write(args) -> int:
                     or (book == "occult-realms" and intro.startswith(("Mesmerist Tricks: ", "Masterful Tricks: ")))
                 )
                 if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
-                    body = e.body if norm(e.body) == norm(proposal) else proposal
+                    body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
                 elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
                     if book == "ultimate-wilderness" and any("opens with print's sentence about the mark" in r.get("note", "") for r in mine):
