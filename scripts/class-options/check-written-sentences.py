@@ -293,6 +293,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
+        blocks = options.curse_blocks(source, book, entry, blocks)
         if book == "inner-sea-world-guide" and entry.id.startswith("ref/hkdiscipline/"):
             blocks = options.world_guide_discipline_blocks(blocks, entry.title, books_dir, source)
         if book == "inner-sea-combat" and entry.id.startswith("ref/talent/"):
@@ -384,6 +385,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             intro = options.marked_head_intro(book, entry.id)
             if intro and not text.startswith(intro):
                 text = intro + "\n\n" + text
+        text = options.prepend_intro(text, options.curse_intro(source, book, entry.id))
         texts[(entry.id, row["anchor"])] = (text, print_head)
     return texts, entries, options
 
