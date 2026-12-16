@@ -13,11 +13,12 @@ page = "29"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Lesser Sun Totem (Su)**
+A barbarian cannot select from more than one group of totem rage powers.
 
-**Passive:** The sun's fire invigorates the barbarian. She is immune to environmental effects from
+The sun's fire invigorates the barbarian. She is immune to environmental effects from
 [heat and severe heat](ref/rule/heat-dangers), and she gains a +2 bonus on Fortitude saves against
 the effects of extreme heat. In addition, the barbarian gains fire [resistance](ref/umr/resistance)
-5 while _raging._
+5 while raging.

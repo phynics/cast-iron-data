@@ -1,0 +1,11 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/ragepower/ferocious-beast"
+anchor = "ferocious-beast"
+print = "While the barbarian is raging, her animal companion also gains the benefits of rage (including greater rage, mighty rage, and tireless rage), though the barbarian must spend 1 additional round of rage per round if her companion begins or ends its turn adjacent to her, and 2 additional rounds of rage per round if not."
+
+[[entry]]
+id = "ref/ragepower/greater-ferocious-beast"
+anchor = "greater-ferocious-beast"
+print = "While the barbarian is raging, her animal companion shares the benefits of the barbarian's rage powers that are constant in effect. It gains no benefit from rage powers that require actions to activate, even if they are free actions. A barbarian must have the [ferocious beast](ref/ragepower/ferocious-beast) rage power and be at least 8th level to select this rage power."

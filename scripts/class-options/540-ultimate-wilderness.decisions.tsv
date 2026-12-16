@@ -16,7 +16,7 @@ ref/ragepower/dissipating-rage	dissipating-rage	print	Removed the import label; 
 ref/ragepower/eclipsing-rage	eclipsing-rage	print	"Changed the imported “6th-level barbarian” prerequisite row to print’s “must be at least 6th level.”"
 ref/ragepower/greater-eclipsing-rage	greater-eclipsing-rage	print	"Changed the imported 10th-level and Eclipsing Rage prerequisites to print’s sentence requiring at least 10th level and the Eclipsing Rage power."
 ref/ragepower/greater-tyrant-totem	greater-tyrant-totem	print	Dropped the imported prerequisite Tyrant Totem; print requires only 12th level.
-ref/ragepower/hissing-rage	hissing-rage	hold	Usage discrepancy: print says once per 1d2 rounds, while the corpus says once per hour.
+ref/ragepower/hissing-rage	hissing-rage	print	Ultimate Wilderness p. 36. Hourly standard-action spit or swift application on a bite hit. The poison frequency is once per round for six rounds and 1d2 is Strength damage.
 ref/ragepower/lesser-tyrant-totem	lesser-tyrant-totem	print	Expanded the truncated prerequisite item “Animal fury rage power or a na” to print’s prerequisite sentence.
 ref/ragepower/lizard-stride	lizard-stride	print	Removed the import label; wording otherwise follows print.
 ref/ragepower/pack-rage	pack-rage	print	"Changed the imported “6th-level barbarian” prerequisite row to print’s “must be at least 6th level.”"

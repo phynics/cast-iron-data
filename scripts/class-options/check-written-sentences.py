@@ -293,6 +293,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
+        if book == "demon-hunters-handbook" and entry.id.startswith("ref/ragepower/"):
+            blocks = options.demon_hunter_rage_blocks(blocks)
         sidebar_intro = ""
         if book in options.DISCOVERY_SIDEBARS and entry.id.startswith("ref/discovery/"):
             sidebar_intro, blocks = options.discovery_sidebar(book, entry, source, books_dir)
@@ -352,7 +354,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         if (book, entry.id.split("/")[1]) in options.COURT_EVIL_INTROS:
             text = options.prepend_intro(text, options.court_evil_intro(book, entry.id, blocks))
         text = options.prepend_intro(text, options.rage_power_intro(book, entry.id, blocks))
-        if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets"}:
+        if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets", "qadira-jewel-of-the-east"}:
             text = options.prepend_intro(text, options.single_option_intro(book, entry.id, page, blocks, feature.marked))
         if book == "adventurers-guide":
             text = options.prepend_intro(text, options.adventurers_guide_intro(entry.id, page, blocks))
