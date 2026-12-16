@@ -1,0 +1,33 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/air-lung"
+anchor = "air-lung"
+print = '''
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist could learn one or more of the following discoveries.
+
+An alchemist with this discovery has conditioned his body to adapt to life above water. He gains the [amphibious](ref/umr/amphibious) special quality. Only an alchemist with the [aquatic](ref/subtype/aquatic) subtype can select this discovery.'''
+
+[[entry]]
+id = "ref/discovery/gills"
+anchor = "gills"
+print = '''
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist could learn one or more of the following discoveries.
+
+An alchemist with this discovery grows a set of gills that allow him to breathe water in addition to breathing air. When on land, the alchemist risks his gills drying out and must bathe his gills with 1/2 gallon of water every 24 hours he is out of the water or take 1 point of [Constitution damage](ref/rule/ability-damage-drain) every hour thereafter. An alchemist must be at least 4th level before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/webbed-extremities"
+anchor = "webbed-extremities"
+print = '''
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist could learn one or more of the following discoveries.
+
+An alchemist with this discovery grows membranes between his fingers and toes, greatly improving his movement underwater. The alchemist gains a +4 alchemical bonus on Swim checks and can take 10 on a Swim check even if distracted or endangered while swimming.'''
+
+[[entry]]
+id = "ref/discovery/wet-coat"
+anchor = "wet-coat"
+print = '''
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist could learn one or more of the following discoveries.
+
+An alchemist with this discovery has conditioned his body so that it never completely dries out when on land. He effectively becomes immune to any detrimental effects of his [water dependency](ref/umr/water-dependency). Only an alchemist with the [aquatic](ref/subtype/aquatic) subtype and the water dependency special quality can select this discovery. An alchemist must be at least 4th level before selecting this discovery.'''

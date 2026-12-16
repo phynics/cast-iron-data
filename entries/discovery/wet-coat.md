@@ -15,11 +15,11 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Wet Coat**
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist
+could learn one or more of the following discoveries.
 
-**Passive:** An alchemist with this discovery has conditioned his body so that it never completely
-dries out when on land. He effectively becomes immune to any detrimental effects of his water
-dependency.
-
-**Prereq:** 4th-level alchemist, [Aquatic](ref/subtype/aquatic) subtype,
-[water dependency](ref/umr/water-dependency) special quality
+An alchemist with this discovery has conditioned his body so that it never completely dries out when
+on land. He effectively becomes immune to any detrimental effects of his
+[water dependency](ref/umr/water-dependency). Only an alchemist with the
+[aquatic](ref/subtype/aquatic) subtype and the water dependency special quality can select this
+discovery. An alchemist must be at least 4th level before selecting this discovery.

@@ -15,9 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Air Lung**
+Studying the machine and the chemicals involved (see area D2’s Development section), a PC alchemist
+could learn one or more of the following discoveries.
 
-**Ability:** An alchemist with this discovery has conditioned his body to adapt to life above water.
-He gains the [amphibious](ref/umr/amphibious) special quality.
-
-**Prereq:** [Aquatic](ref/subtype/aquatic) subtype
+An alchemist with this discovery has conditioned his body to adapt to life above water. He gains the
+[amphibious](ref/umr/amphibious) special quality. Only an alchemist with the
+[aquatic](ref/subtype/aquatic) subtype can select this discovery.
