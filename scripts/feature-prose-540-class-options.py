@@ -1709,6 +1709,13 @@ def villain_codex_single_blocks(blocks: list, title: str) -> list:
     return blocks[matches[0]:] if len(matches) == 1 else []
 
 
+def people_of_the_wastes_aquatic_action_blocks(blocks: list) -> list:
+    """Aquatic Action appears under both Flood Flourisher and Vigilante Talents on p. 20."""
+    starts = [i for i, block in enumerate(blocks)
+              if block.kind == "title" and fp.squash(block.plain()) == "vigilantetalents"]
+    return blocks[starts[0] + 1:] if len(starts) == 1 else []
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
@@ -1750,6 +1757,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             blocks = core_rulebook_class_tables(blocks)
     if book == "villain-codex" and shape == "single":
         blocks = villain_codex_single_blocks(blocks, e.title)
+    if book == "people-of-the-wastes" and e.id == "ref/vigtalent/aquatic-action":
+        blocks = people_of_the_wastes_aquatic_action_blocks(blocks)
     unanchored = False
     if shape == "multi":
         anchored = anchor_section(blocks, e.title, {fp.squash(fp.ABILITY_TAG.sub("", n_)) for n_, _ in powers}, group_kind(e))
@@ -1833,6 +1842,12 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         problems.append("a trade row (Replaces/Alters): class-option trades are not written yet")
     taken = set(re.findall(r"\{#([^}]+)\}", e0.body))
     plinks = prereq_links(e0.body)
+    if book == "people-of-the-wastes" and e.id == "ref/vigtalent/swamp-concoctions":
+        # Ultimate Intrigue p. 14 prints Environment Weapon. Keep the published target.
+        plinks = [("Environment weapon" if name == "Environmental weapon" else name, target)
+                  for name, target in plinks]
+    if book == "people-of-the-wastes" and e.id == "ref/hex/sink":
+        plinks.append(("cackle", "ref/hex/cackle"))
     if book == "legacy-of-the-first-world" and e.id == "ref/oraclecurse/pranked":
         plinks += [("possessed oracle", "ref/arc-oracle/possessed-oracle"),
                    ("haunted", "ref/oraclecurse/haunted")]
@@ -1971,6 +1986,14 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 printed = repair_intrigue_italic_link_boundary(printed)
             if book == "core-rulebook":
                 printed = core_rulebook_links(e.id, printed)
+            if book == "people-of-the-wastes":
+                if e.id == "ref/vigtalent/swamp-concoctions":
+                    printed = printed.replace("the environment weapon vigilante talent",
+                                              "the [environment weapon](ref/vigtalent/environmental-weapon) vigilante talent", 1)
+                if e.id == "ref/hex/pollute-water":
+                    printed = printed.replace("[blight](ref/spell/blight) hex curse",
+                                              "[blight](ref/hex/blight) hex curse")
+                printed = fp.final_citations(printed, e.id)
             crossed = option_link_kind_mismatches(book, printed)
             if crossed:
                 notes.append("ruling 52: " + "; ".join(
@@ -2182,6 +2205,8 @@ def run_audit(args) -> int:
             blocks = core_rulebook_table_heads(blocks)
         if book == "villain-codex" and not multi:
             blocks = villain_codex_single_blocks(blocks, e.title)
+        if book == "people-of-the-wastes" and e.id == "ref/vigtalent/aquatic-action":
+            blocks = people_of_the_wastes_aquatic_action_blocks(blocks)
         if multi:
             anchored = anchor_section(blocks, e.title, {fp.squash(fp.ABILITY_TAG.sub("", h)) for h in heads}, group_kind(e))
             if anchored is not None:
@@ -3252,6 +3277,12 @@ def self_test() -> int:
        "Villain Codex starts the single-power window at its inverted run-in head")
     eq(villain_codex_single_blocks([totem_head, totem_head], "Lesser Atavism Totem"), [],
        "Villain Codex rejects ambiguous printed heads")
+    aquatic = fp.Para("para", [("Aquatic Action (Ex)", True, False)], 20, 1)
+    vigilante_talents = fp.Para("title", [("VIGILANTE TALENTS", True, False)], 20, 1)
+    eq(people_of_the_wastes_aquatic_action_blocks([aquatic, vigilante_talents, aquatic]), [aquatic],
+       "People of the Wastes uses the talent after the Vigilante Talents heading")
+    eq(people_of_the_wastes_aquatic_action_blocks([aquatic]), [],
+       "People of the Wastes does not fall back to the archetype's Aquatic Action")
     eq(inverted("Greater Beast Totem (Su)"), "Beast Totem, Greater (Su)", "print sets the variant behind the name")
     eq(norm(r"Talents marked with an asterisk (\*)"), "Talents marked with an asterisk (*)",
        "proposal comparison normalizes escaped literal asterisks")

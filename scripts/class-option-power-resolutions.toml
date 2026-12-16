@@ -7316,20 +7316,6 @@ any creature touching its webs.
 '''
 
 [[resolution]]
-id = "ref/vigtalent/gator-wrangle"
-name = "Gator Wrangle (Ex)"
-occurrence = 1
-span_sha256 = "f5fd935da9ec39b2de7728c66bb09f579a211c35a61bd03b9aaf7d9cb2466b80"
-print = "People of the Wastes p. 20"
-replacement = '''
-**Gator Wrangle (Ex)**
-
-**Ability:** The vigilante gains a +8 bonus to his CMD against grapple combat maneuvers when using the [grab](ref/umr/grab) ability, and he halves all damage from [constrict](ref/umr/constrict) attacks.
-
-When attacking a creature that is grappling him, an avenger vigilante deals an additional amount of damage equal to half his vigilante level.
-'''
-
-[[resolution]]
 id = "ref/vigtalent/lethal-grace"
 name = "Lethal Grace (Ex)"
 occurrence = 1
