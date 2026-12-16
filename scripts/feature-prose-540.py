@@ -1205,8 +1205,9 @@ def page_skipped(printed: int | None) -> bool:
     return printed is not None and any(a <= printed <= b for a, b in PAGE_SKIP)
 
 
-def read_blocks(book: Book, first: int, last: int, class_option_names: set[str] | None = None) -> list[Para]:
-    """Paragraphs and titles of the PDF pages `first`..`last`, columns in reading order."""
+def read_blocks(book: Book, first: int, last: int, class_option_names: set[str] | None = None,
+                *, filter_lines=None) -> list[Para]:
+    """Read the pages in column order, optionally removing page regions before joining lines."""
     # Only these Advanced Race Guide windows contain the boxed single options.
     # The order and bloodline sections use ordinary serif paragraphs.
     if SKIP_TABLES["on"] and class_option_names:
@@ -1222,6 +1223,8 @@ def read_blocks(book: Book, first: int, last: int, class_option_names: set[str] 
         if page_skipped(book.printed.get(num)):
             continue
         plines = page_lines(book, num, class_option_names)
+        if filter_lines is not None:
+            plines = filter_lines(book.printed.get(num, num - PAGE_OFFSET[0]), plines)
         if BOX_TITLES["titles"] or BOX_LORE["titles"]:
             plines, box = split_boxes(plines)
             if box and squash("".join(t for t, _, _ in box[0]["runs"])) in BOX_LORE["titles"]:
