@@ -489,7 +489,9 @@ def multi_audit(args) -> int:
         finally:
             fp.configure_book(book)
 
-    written = sorted({r["entry"] for r in rows if r["status"] == "written" and r["shape"] in ("multi", "variant")})
+    written = sorted({r["entry"] for r in rows if r["status"] == "written"
+                      and (r["shape"] in ("multi", "variant")
+                           or book == "ultimate-combat" and r["entry"] in options.ULTIMATE_COMBAT_INQUISITIONS)})
     print_found = print_total = entry_found = entry_total = page_ok = domain_spells = 0
     exceptions = []
     for eid in written:
@@ -499,6 +501,12 @@ def multi_audit(args) -> int:
         if options.ultimate_magic_bounded_option(book, eid):
             try:
                 head, *window = options.ultimate_magic_option_section(load_pub(book), eid)
+            except ValueError as error:
+                exceptions.append(f"{eid}: {error}")
+                continue
+        elif book == "ultimate-combat" and eid in options.ULTIMATE_COMBAT_INQUISITIONS:
+            try:
+                head, *window = options.ultimate_combat_inquisition_section(load_pub(book), eid)
             except ValueError as error:
                 exceptions.append(f"{eid}: {error}")
                 continue

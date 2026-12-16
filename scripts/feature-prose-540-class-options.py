@@ -1065,6 +1065,76 @@ def ultimate_magic_option_section(source, entry_id):
     return result
 
 
+ULTIMATE_COMBAT_INQUISITIONS = {
+    "ref/inquisition/black-powder": "Black Powder Inquisition",
+    "ref/inquisition/spellkiller": "Spellkiller Inquisition",
+}
+
+
+def split_ultimate_combat_inquisitions(blocks):
+    names = [*ULTIMATE_COMBAT_INQUISITIONS.values(), "ICONOCLAST (ARCHETYPE)"]
+    titles = [(i, " ".join(block.plain().split()))
+              for i, block in enumerate(blocks) if block.kind == "title"]
+    boundaries = [i for i, (_, name) in enumerate(titles) if name in names]
+    if (len(boundaries) != len(names)
+            or boundaries != list(range(boundaries[0], boundaries[0] + len(names)))
+            or [titles[i][1] for i in boundaries] != names):
+        raise ValueError("Ultimate Combat p. 52: incomplete or repeated inquisition title sequence")
+    sections = {}
+    for entry_id, first, last in zip(ULTIMATE_COMBAT_INQUISITIONS, boundaries, boundaries[1:]):
+        blocks_for_entry = blocks[titles[first][0]:titles[last][0]]
+        labels = [fp.head_of_para(block) for block in blocks_for_entry[1:]]
+        if [label for label in labels if label] != ["Deities", "Granted Powers"] or labels[:2] != ["Deities", "Granted Powers"]:
+            raise ValueError(f"{entry_id}: expected one Deities block followed by one Granted Powers block")
+        sections[entry_id] = blocks_for_entry
+    return sections
+
+
+def ultimate_combat_inquisition_section(source, entry_id):
+    page = 52 + fp.PAGE_OFFSET[0]
+    return split_ultimate_combat_inquisitions(fp.read_blocks(source, page, page))[entry_id]
+
+
+def compare_ultimate_combat_inquisition(entry, section, vocab, base):
+    opening, powers = fp.split_print(section, ["Deities", "Granted Powers"])
+    if opening or [fp.head_text(power.head) for power in powers] != ["Deities", "Granted Powers"]:
+        raise ValueError(f"{entry.id}: unexpected text or power inside its printed section")
+    imported = re.fullmatch(r"\*\*Associated Deities\*\*\s+\*\*Details:\*\* (.+?)\s+"
+                            r"\*\*Granted Powers\*\*\s+\*\*Ability:\*\* (.+)", entry.body.strip(), re.S)
+    if imported is None:
+        raise ValueError(f"{entry.id}: unexpected import structure")
+
+    def compare_text(text):
+        return norm(text).replace("–", "-").replace("’", "'").rstrip(".")
+
+    rows = []
+    for power, original in zip(powers, imported.groups()):
+        label = fp.head_text(power.head)
+        links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", original)
+        printed, lost, _ = fp.print_md(power, links, vocab, entry.id)
+        if (lost or set(links) != set(re.findall(r"\[([^\]]+)\]\(([^)]+)\)", printed))
+                or compare_text(printed) != compare_text(original)):
+            raise ValueError(f"{entry.id}: {label} differs from its imported text or links")
+        rows.append(dict(base, shape="section", book=entry.book, page="52", feature=label,
+                         anchor=fp.anchor_of(label), verdict="agree", status="print", print=printed,
+                         print_sha256=hashlib.sha256(printed.encode()).hexdigest(), span_sha256="",
+                         note="Matched the original entry within its own printed title boundaries."))
+    return rows
+
+
+def link_anger_rage(rows):
+    printed = next((r for r in rows if r["anchor"] == "divine-anger" and r["status"] in SETTLED), None)
+    imported = next((r for r in rows if r["anchor"] == "rage" and r["status"] == "hold"), None)
+    phrase = "rage like a [barbarian](ref/class/barbarian)"
+    # The reviewed import repeats Core Rulebook Rage, while Divine Anger prints
+    # its own use limit and which rage powers apply.
+    if (printed and imported and not imported["print"] and printed["print"].count(phrase) == 1
+            and imported["span_sha256"] == "0a36887b08855a000dd80b88ba55a12f770ef2fca3a452e1ad85531adb12df4e"):
+        printed["print"] = printed["print"].replace(phrase, "[rage](ref/class/barbarian#rage)" + phrase[4:])
+        printed["print_sha256"] = hashlib.sha256(printed["print"].encode()).hexdigest()
+        imported.update(status="print", note="The import repeats Core Rulebook p. 31. Divine Anger links to Rage and keeps its own printed limits.")
+
+
 ULTIMATE_MAGIC_SPELL_NAMES = {
     "ref/druiddomain/mountain": {"fist of stone": "stone fist", "suffocate": "suffocation"},
     "ref/druiddomain/plains": {"worldwave": "world wave"},
@@ -2545,6 +2615,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
+    if book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS:
+        section = ultimate_combat_inquisition_section(bk, e.id)
+        return compare_ultimate_combat_inquisition(e, section, bk.vocab, base)
     powers = powers_of(e)
     if book == "adventurers-guide":
         deferred = {
@@ -3024,6 +3097,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         rows = add_sections(e0, rows, res, feats, powers, by_name, base, book, problems, anchors_seen, variants,
                             domain_heading=domain_heading, domain_spells=domain_spells)
         rows = apply_multi_decisions(rows, e0.id)
+        if bounded and e0.id == "ref/inquisition/anger" and not problems:
+            link_anger_rage(rows)
     if bounded:
         for row in rows:
             if not row["note"]:
@@ -3316,6 +3391,17 @@ def run_audit(args) -> int:
                     print(f"{e.id}: the written domain spell list differs from its printed levels, names, qualifiers or targets")
                     continue
                 blocks = blocks[:-1]
+        elif book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS:
+            try:
+                head, *blocks = ultimate_combat_inquisition_section(bk, e.id)
+            except ValueError as error:
+                held += 1
+                print(f"{e.id}: {error}")
+                continue
+            if head.page != page:
+                held += 1
+                print(f"{e.id}: cites p. {page}, printed title is on p. {head.page}")
+                continue
         elif multi:
             anchored = anchor_section(blocks, e.title, {fp.squash(fp.ABILITY_TAG.sub("", h)) for h in heads}, group_kind(e))
             if anchored is not None:
@@ -3488,7 +3574,8 @@ def run_compare(args) -> int:
         try:
             compared_rows = compare_one(e, book, bk, other, class_option_names, Path(args.books))
         except ValueError as error:
-            if not ultimate_magic_bounded_option(book, e.id):
+            if not (ultimate_magic_bounded_option(book, e.id)
+                    or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
             print(f"error: {e.id}: {error}")
             return 1
@@ -3523,9 +3610,10 @@ def run_compare(args) -> int:
                 continue
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
-    um_families_only = book == "ultimate-magic" and families and families <= ULTIMATE_MAGIC_OPTION_FAMILIES.keys()
+    bounded_families_only = (book == "ultimate-magic" and families and families <= ULTIMATE_MAGIC_OPTION_FAMILIES.keys()
+                             or book == "ultimate-combat" and families == {"inquisition"})
     props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id,
-                                    refresh_written=not um_families_only))
+                                    refresh_written=not bounded_families_only))
     if book == "inner-sea-world-guide":
         for row in kept + rows:
             if row["entry"].startswith("ref/hkdiscipline/") and not row["note"] and row["status"] in (*SETTLED, LEDGER):
@@ -3558,6 +3646,9 @@ def counts_for_duplicate_check(row: dict) -> bool:
     section and a power that a variant section holds are no claim: two domains print one subdomain, and the deity line of two domains can be equal."""
     if VARIANTS_ON and (row.get("shape") in {"section", "variant"} or (row.get("shape") == "multi" and str(row.get("note", "")).startswith("printed in "))):
         return False
+    if (row.get("book") == "ultimate-combat" and row.get("entry") in ULTIMATE_COMBAT_INQUISITIONS
+            and row.get("shape") == "section" and row.get("anchor") == "deities"):
+        return False  # each p. 52 title prints its own identical Deities line
     ultimate_intrigue_unanchored = (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"}
                                     and row.get("status") == "hold" and "window is not anchored" in row.get("note", ""))
     chronicle_unanchored = (row.get("book") == "chronicle-of-legends" and row.get("shape") == "section"
@@ -4250,7 +4341,7 @@ def run_write(args) -> int:
             texts[r["span_sha256"]] = props.get((e.id, r["anchor"]), "")
             levels[r["span_sha256"]] = int(r["level"]) if r["level"] else None
             anchors[r["span_sha256"]] = r["anchor"]
-        if shape == "multi":
+        if shape == "multi" or (book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
             body, features = convert_multi(e.id, mine, props, heading_keys(e.body), old_heading_levels(e.body), book)
         else:
             body, features = convert_body(e, texts, levels, anchors, shape)
@@ -4506,6 +4597,27 @@ def self_test() -> int:
     with_unexpected_title = domain_blocks[:2] + [um_block("Unrelated section")] + domain_blocks[2:]
     rejects(lambda: split_ultimate_magic_options(with_unexpected_title, "druiddomain"),
             "an unknown intervening title is not appended to the preceding domain")
+
+    black_powder, spellkiller = ULTIMATE_COMBAT_INQUISITIONS
+    shared_deity = um_block("Deities", "Any (with GM approval).", page=52)
+    firearms = um_block("Granted Powers", "You gain Gunsmithing as a bonus feat.", page=52)
+    disrupt = um_block("Granted Powers", "You gain Disruptive as a bonus feat.", page=52)
+    uc_blocks = [um_block(ULTIMATE_COMBAT_INQUISITIONS[black_powder], page=52), shared_deity, firearms,
+                 um_block(ULTIMATE_COMBAT_INQUISITIONS[spellkiller], page=52), shared_deity, disrupt,
+                 um_block("ICONOCLAST (ARCHETYPE)", page=52)]
+    uc_sections = split_ultimate_combat_inquisitions(uc_blocks)
+    original = fp.Entry(Path("black-powder.md"), black_powder, "Black Powder", "class_option", "",
+                        "**Associated Deities**\n\n**Details:** Any (with GM approval)\n\n"
+                        "**Granted Powers**\n\n**Ability:** You gain [Gunsmithing](ref/feat/gunsmithing) as a bonus feat.",
+                        {}, "ultimate-combat", "52", [])
+    eq([r["print"] for r in compare_ultimate_combat_inquisition(original, uc_sections[black_powder], set(), {})],
+       ["Any (with GM approval).", "You gain [Gunsmithing](ref/feat/gunsmithing) as a bonus feat."],
+       "the bounded inquisition retains its own Granted Powers and printed deity line")
+    rejects(lambda: compare_ultimate_combat_inquisition(original, uc_sections[spellkiller], set(), {}),
+            "neighboring Granted Powers text fails comparison with the original entry")
+    rejects(lambda: split_ultimate_combat_inquisitions(uc_blocks[:-1]), "the last inquisition must have a verified end")
+    rejects(lambda: split_ultimate_combat_inquisitions(uc_blocks[:3] + [firearms] + uc_blocks[3:]),
+            "a repeated Granted Powers label cannot claim another section")
 
     def um_line(col, top, text):
         return {"col": col, "top": top, "runs": [(text, False, False)]}
