@@ -2350,6 +2350,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 if book == "heroes-of-the-high-court" and e.id.startswith("ref/discovery/"):
                     common["page"] = "10-11"
             printed, lost = place_links(printed, plinks)
+            if book == "people-of-the-river" and e.id == "ref/ragepower/gearbreaker":
+                printed = printed.replace("stacks with hard hitter.", "stacks with [hard hitter](ref/arc-barbarian/numerian-liberator).")
             if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
                 printed = printed.replace("must have ranged spellstrike", f"must have ranged spellstrike {SPELLSTRIKE_CLARIFICATION}")
                 lost = [label for label, target in plinks if f"({target}#ranged-spellstrike)" not in printed and f"({target})" not in printed]

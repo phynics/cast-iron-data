@@ -13,10 +13,8 @@ page = "140"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Atavism Totem (Su)**
-
-**Ability:** The barbarian gains [ferocity](ref/umr/ferocity).
-
-**Prereq:** [Lesser atavism totem](ref/ragepower/lesser-atavism-totem), 6th-level barbarian
+The barbarian gains [ferocity](ref/umr/ferocity). A barbarian must be at least 6th level to select
+this rage power.
