@@ -1705,6 +1705,14 @@ def chronicle_group_boundary(entry_id: str, text: str) -> str:
     return text.split(boundary, 1)[0].strip() if boundary else text
 
 
+def villain_codex_single_blocks(blocks: list, title: str) -> list:
+    """Start at the unique run-in head, past the preceding stat block."""
+    names = {fp.namekey(title), fp.namekey(inverted(title))}
+    matches = [i for i, block in enumerate(blocks)
+               if (head := fp.head_of_para(block)) and fp.namekey(head) in names]
+    return blocks[matches[0]:] if len(matches) == 1 else []
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
@@ -1744,6 +1752,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         blocks = core_rulebook_table_heads(blocks)
         if shape == "multi" and VARIANTS_ON:
             blocks = core_rulebook_class_tables(blocks)
+    if book == "villain-codex" and shape == "single":
+        blocks = villain_codex_single_blocks(blocks, e.title)
     unanchored = False
     if shape == "multi":
         anchored = anchor_section(blocks, e.title, {fp.squash(fp.ABILITY_TAG.sub("", n_)) for n_, _ in powers}, group_kind(e))
@@ -2174,6 +2184,8 @@ def run_audit(args) -> int:
             blocks = legacy_first_world_curse_blocks(bk, e.id)
         if book == "core-rulebook":
             blocks = core_rulebook_table_heads(blocks)
+        if book == "villain-codex" and not multi:
+            blocks = villain_codex_single_blocks(blocks, e.title)
         if multi:
             anchored = anchor_section(blocks, e.title, {fp.squash(fp.ABILITY_TAG.sub("", h)) for h in heads}, group_kind(e))
             if anchored is not None:
@@ -3241,6 +3253,12 @@ def self_test() -> int:
         else:
             eq(False, True, f"Graceful Athlete extraction fails closed on {label}")
 
+    stat_head = fp.Para("para", [("STATISTICS:", True, False)], 140, 0)
+    totem_head = fp.Para("para", [("Atavism Totem, Lesser (Su)", True, False), (": A bite.", False, False)], 140, 0)
+    eq(villain_codex_single_blocks([stat_head, totem_head], "Lesser Atavism Totem"), [totem_head],
+       "Villain Codex starts the single-power window at its inverted run-in head")
+    eq(villain_codex_single_blocks([totem_head, totem_head], "Lesser Atavism Totem"), [],
+       "Villain Codex rejects ambiguous printed heads")
     eq(inverted("Greater Beast Totem (Su)"), "Beast Totem, Greater (Su)", "print sets the variant behind the name")
     eq(norm(r"Talents marked with an asterisk (\*)"), "Talents marked with an asterisk (*)",
        "proposal comparison normalizes escaped literal asterisks")

@@ -292,6 +292,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
         if book == "legacy-of-the-first-world" and entry.id in options.LEGACY_FIRST_WORLD_CURSES:
             blocks = options.legacy_first_world_curse_blocks(source, entry.id)
+        if book == "villain-codex":
+            blocks = options.villain_codex_single_blocks(blocks, entry.title)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
         _, printed = fp.split_print(section, printed_head_names(book, ledger, entries, entry.id))
         wanted = fp.import_name(entry.id, row["feature"])
