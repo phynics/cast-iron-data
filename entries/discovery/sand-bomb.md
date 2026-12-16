@@ -13,11 +13,12 @@ page = "29"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Su"
 +++
 
-**Sand Bomb**
+Discoveries that modify bombs and that are marked with an asterisk (\*) do not stack.
 
-**Ability:** When the alchemist creates a bomb, he can pack the casing full of sand that explodes in
-an abrasive cloud on impact. A creature that takes a direct hit from a _sand bomb_ is
-[blinded](ref/misc/blinded) for 1 round, as are any creatures in the splash radius that fail a
-Reflex save (DC = 10 + half the alchemist's level + his Intelligence modifier).
+When the alchemist creates a bomb, he can pack the casing full of sand that explodes in an abrasive
+cloud on impact. A creature that takes a direct hit from a sand bomb is [blinded](ref/misc/blinded)
+for 1 round, as are any creatures in the splash radius that fail a Reflex save (DC = 10 + half the
+alchemist's level + his Intelligence modifier).

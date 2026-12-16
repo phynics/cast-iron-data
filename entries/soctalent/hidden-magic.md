@@ -13,15 +13,11 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "social-talent"
+ability_type = "Ex"
 +++
 
-**Hidden Magic (Ex)**
-
-**Passive:** The auras of magic items the vigilante is carrying are hidden (as per
-[magic aura](ref/spell/magic-aura)). The vigilante can suppress or reactivate this effect as a
-**standard action**.
-
-**At 11th level,** the vigilante and any magic items he is carrying appear to be nonmagical (as if
-he had cast [greater magic aura](ref/spell/magic-aura-greater)).
-
-**Prereq:** 5th-level vigilante
+The auras of magic items the vigilante is carrying are hidden (as per
+_[magic aura](ref/spell/magic-aura)_). The vigilante can suppress or reactivate this effect as a
+standard action. At 11th level, the vigilante and any magic items he is carrying appear to be
+nonmagical (as if he had cast _[greater magic aura](ref/spell/magic-aura-greater)_). The vigilante
+must be at least 5th level to select this talent.

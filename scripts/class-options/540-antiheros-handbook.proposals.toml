@@ -1,0 +1,61 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/bone-spike-mutagen"
+anchor = "bone-spike-mutagen"
+print = "When the alchemist imbibes a mutagen, he mutates his skeletal structure, causing the bones on his elbows, knuckles, spine, and shoulder blades to grow massive and pierce his skin, exposing themselves as large spikes. While the mutagen is in effect, the alchemist's natural armor bonus granted by the mutagen increases by 2. The spikes count as masterwork [armor spikes](ref/eq-armorenh/armor-spikes) with which the alchemist is proficient. An alchemist must be at least 6th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/jury-rigged-bomb"
+anchor = "jury-rigged-bomb"
+print = "Discoveries that modify bombs and that are marked with an asterisk (\\*) do not stack.\n\nUnlike normal bombs, jury-rigged bombs can be created from whatever materials the alchemist has on hand; this makes them particularly handy in situations where the alchemist might find himself imprisoned or stripped of his equipment. Jury-rigged bombs can be crafted and thrown as a swift action (this counts against the alchemist's daily use of bombs), and they deal only 1d4 points of damage + additional damage equal to half the alchemist's Intelligence modifier on a direct hit. This damage increases by 1d4 at 3rd level and every 2 levels thereafter. Despite being useful in a pinch, jury-rigged bombs are nonetheless crudely crafted and highly unstable; if the alchemist's attack roll results in a natural 1, the bomb explodes as he is creating it, and he takes damage as if he had taken a direct hit. An alchemist must be at least 4th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/sand-bomb"
+anchor = "sand-bomb"
+print = "Discoveries that modify bombs and that are marked with an asterisk (\\*) do not stack.\n\nWhen the alchemist creates a bomb, he can pack the casing full of sand that explodes in an abrasive cloud on impact. A creature that takes a direct hit from a sand bomb is [blinded](ref/misc/blinded) for 1 round, as are any creatures in the splash radius that fail a Reflex save (DC = 10 + half the alchemist's level + his Intelligence modifier)."
+
+[[entry]]
+id = "ref/soctalent/beginners-luck"
+anchor = "beginner-s-luck"
+print = "The vigilante appears so harmless and innocent that onlookers dismiss his incredible abilities as nothing more than beginner's luck. When the vigilante uses a vigilante talent while in his social identity, he can add the +20 circumstance bonus from seamless guise to his [Disguise](ref/skill/disguise) check to fool onlookers, so long as the number of onlookers witnessing him is no greater than his vigilante level. The vigilante's PC allies do not count as onlookers (and at the GM's discretion, a closely allied NPC might not count as an onlooker, either). He loses this bonus against onlookers who have already witnessed him using a vigilante talent in his social identity within the last week."
+
+[[entry]]
+id = "ref/soctalent/conflicted-identity"
+anchor = "conflicted-identity"
+print = "The vigilante's mind is in a constant state of turmoil, which makes him even more ethically and morally fluid than other vigilantes. When targeted by a harmful spell or effect that would affect the vigilante in his current identity but not his other identity (or when he would suffer a lesser effect in his other identity), he has a 50% chance of being affected as though he were in his other identity. This chance is rolled when the spell or effect is cast or triggered and before any [spell resistance](ref/rule/spell-resistance) roll, if applicable. For example, if a vigilante has a lawful-neutral social identity and a neutral vigilante identity, he has a 50% chance of taking only half damage from a _[chaos hammer](ref/spell/chaos-hammer)_ spell while in his social identity, since he would always take only half damage from a _[chaos hammer](ref/spell/chaos-hammer)_ spell when in his vigilante identity."
+
+[[entry]]
+id = "ref/soctalent/hidden-magic"
+anchor = "hidden-magic"
+print = "The auras of magic items the vigilante is carrying are hidden (as per _[magic aura](ref/spell/magic-aura)_). The vigilante can suppress or reactivate this effect as a standard action. At 11th level, the vigilante and any magic items he is carrying appear to be nonmagical (as if he had cast _[greater magic aura](ref/spell/magic-aura-greater)_). The vigilante must be at least 5th level to select this talent."
+
+[[entry]]
+id = "ref/soctalent/notorious-fool"
+anchor = "notorious-fool"
+print = "While in his social identity, the vigilante can feign absentmindedness, clumsiness, drunkenness, or eccentricity very convincingly. When he fails an opposed [Sleight of Hand](ref/skill/sleight-of-hand) or [Stealth](ref/skill/stealth) check while in his social identity, he can immediately attempt a [Bluff](ref/skill/bluff) check opposed by the onlookers' [Sense Motive](ref/skill/sense-motive) checks to appear as though he had only blundered or stumbled in a spectacular fashion. If he succeeds at this Bluff check, the onlookers do not realize the vigilante was attempting the action that prompted him to attempt a Sleight of Hand or Stealth check, although being in the wrong place or behaving in an inappropriate manner may still have negative consequences. This talent is ineffective against any onlooker who has already witnessed the vigilante faking a blunder within the last 24 hours."
+
+[[entry]]
+id = "ref/vigtalent/combat-expertise"
+anchor = "combat-expertise"
+print = "The vigilante gains [Combat Expertise](ref/feat/combat-expertise) as a bonus feat, even if he doesn't meet the prerequisites. If he already has Combat Expertise, he instead gains another feat he qualified for at the level when he chose Combat Expertise. If the vigilante's Intelligence score is less than 13, it counts as 13 for the purpose of meeting the prerequisites of combat feats."
+
+[[entry]]
+id = "ref/vigtalent/poisoner"
+anchor = "poisoner"
+print = "The vigilante gains the alchemist's [poison use](ref/ability/poison-use) class feature. At 6th level, when he has 5 doses of a single kind of poison, he can synthesize a dose of that poison once per day at no cost. This process takes 1 minute. It doesn't expend the 5 doses of poison, but the doses must be in the vigilante's possession to perform the synthesis. The poison produced requires careful storage and special skill to use. It becomes inert if it leaves the vigilante's possession and can't be sold. The vigilante can maintain only 1 dose of synthesized poison for every 5 doses of that poison in his possession."
+
+[[entry]]
+id = "ref/vigtalent/signature-arrows"
+anchor = "signature-arrows"
+print = "The vigilante must select one type of bow or crossbow (such as [shortbow](ref/eq-weapon/shortbow) or [heavy crossbow](ref/eq-weapon/heavy-crossbow)) when he selects this talent. After the first time the vigilante buys a set of 50 pieces of magic ammunition intended for that type of bow or crossbow, he can pay the construction cost instead of the purchase price for additional ammunition with identical magical effects for the same weapon, even if he could not normally craft magic ammunition. This benefit applies only to the first type of magic ammunition that the vigilante buys 50 pieces of for the designated weapon. The vigilante can take this talent more than once; each time he takes it, he can purchase and gain this benefit with either a specific type of magic ammunition for a different type of bow or crossbow or a different type of magic ammunition for the original weapon. The vigilante must be at least 14th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/sweeping-strike"
+anchor = "sweeping-strike"
+print = "The vigilante gains [Cleave](ref/feat/cleave) as a bonus feat. At 6th level, he gains [Great Cleave](ref/feat/great-cleave) as a bonus feat. He does not need to meet the prerequisites for these feats. At 12th level, while using Great Cleave, he no longer has to hit a target in order to make an additional attack against a foe that is adjacent to that target. Only an avenger vigilante can select this talent."
+
+[[entry]]
+id = "ref/vigtalent/vigilantes-reflexes"
+anchor = "vigilante-s-reflexes"
+print = "The vigilante gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. If he already has the Combat Reflexes feat, he instead gains another feat he qualified for at the level when he chose Combat Reflexes. At 8th and 16th levels, the number of additional attacks of opportunity per round the vigilante can make increases by 1, regardless of the vigilante's Dexterity bonus."
