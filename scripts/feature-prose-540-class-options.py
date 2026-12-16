@@ -1222,7 +1222,61 @@ def curse_region(bk, pdf_page, column, first, last):
     return " ".join(" ".join("".join(t for t, _, _ in fp.runs_of(raw)) for _, _, raw in lines).split())
 
 
+def monster_and_dirty_intro(bk, book, entry_id):
+    if book == "monster-codex":
+        if entry_id in {"ref/discovery/void-bomb", "ref/discovery/blackstar-bomb"}:
+            return ("The following discoveries are available to drow alchemists. "
+                    "These discoveries modify bombs and are marked with a dagger (†) to indicate "
+                    "they do not stack. Only one such discovery can be applied to an individual bomb.")
+        if entry_id == "ref/hex/mud-witch":
+            return curse_region(bk, 106, 0, 295, 295)
+        if entry_id == "ref/oraclecurse/infested":
+            return curse_region(bk, 105, 1, 908, 908)
+    if book == "dirty-tactics-toolbox":
+        if entry_id == "ref/hex/steal-voice":
+            return curse_region(bk, 25, 1, 852, 870).replace("tief ling", "tiefling")
+        if entry_id == "ref/oraclecurse/wrecking-mysticism":
+            return curse_region(bk, 25, 0, 474, 492)
+    return ""
+
+
+def monster_and_dirty_blocks(bk, book, entry, blocks):
+    if book == "dirty-tactics-toolbox" and entry.id == "ref/slayertalent/catfolk-rogue-talent":
+        body = curse_region(bk, 24, 1, 348, 438)
+        return [fp.Para("para", [(entry.title + ": ", True, False), (body, False, False)], 22, 1)]
+    if book != "monster-codex":
+        return blocks
+    if entry.id in {"ref/discovery/blackstar-bomb", "ref/discovery/void-bomb"}:
+        region = (0, 313, 493) if entry.id.endswith("blackstar-bomb") else (1, 115, 349)
+        text = curse_region(bk, 33, *region)
+        head, body = text.split(": ", 1)
+        if head.replace(" t", "").replace("Bombt", "Bomb") != entry.title + " (Su)":
+            raise ValueError(f"Unexpected discovery heading: {head}")
+        for damaged, restored in (("ifhit", "if hit"), ("ofthe", "of the"), ("ofhis", "of his"),
+                                  ("Ifit", "If it"), ("ofits", "of its"), ("id4", "1d4"),
+                                  ("id6", "1d6"), (" ist", " 1st"), (" i round", " 1 round")):
+            body = body.replace(damaged, restored)
+        return [fp.Para("para", [(entry.title + " (Su): ", True, False), (body, False, False)], 32, region[0])]
+    repairs = {
+        "ref/oraclecurse/infested": (("swarmAPGto", "swarm to"), ("ofinsect", "of insect"), ("you-you", "you—you")),
+        "ref/oraclecurse/cold-blooded": (("l/round", "1/round"), ("speed-along", "speed—along"), ("action-even", "action—even")),
+        "ref/hex/mud-witch": (("hexuM", "hex"), ("1 -minute", "1-minute")),
+    }.get(entry.id)
+    if repairs:
+        for block in blocks:
+            runs = []
+            for text, bold, italic in block.runs:
+                for damaged, restored in repairs:
+                    text = text.replace(damaged, restored)
+                runs.append((text, bold, italic))
+            block.runs = runs
+    return blocks
+
+
 def curse_intro(bk, book, entry_id):
+    intro = monster_and_dirty_intro(bk, book, entry_id)
+    if intro:
+        return intro
     if not entry_id.startswith("ref/oraclecurse/"):
         return ""
     if (book, entry_id) == ("blood-of-the-sea", "ref/oraclecurse/song-bound"):
@@ -1251,6 +1305,7 @@ def angel_curse_blocks(bk, title):
 
 
 def curse_blocks(bk, book, entry, blocks):
+    blocks = monster_and_dirty_blocks(bk, book, entry, blocks)
     if book == "blood-of-angels" and entry.id.startswith("ref/oraclecurse/"):
         return angel_curse_blocks(bk, entry.title)
     if (book, entry.id) == ("pathfinder-88-valley-of-the-brain-collectors", "ref/oraclecurse/shattered-psyche"):
@@ -2459,8 +2514,16 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 if book == "heroes-of-the-high-court" and e.id.startswith("ref/discovery/"):
                     common["page"] = "10-11"
             printed = prepend_intro(printed, curse_intro(bk, book, e.id))
+            if e.id == "ref/oraclecurse/infested":
+                common["page"] = "104-105"
             if e.id == "ref/oraclecurse/song-bound":
                 common["page"] = "12-13"
+            if (book, e.id) == ("dirty-tactics-toolbox", "ref/hex/steal-voice"):
+                printed = printed.replace("major hex", "[major hex](ref/class/witch#major-hex)", 1)
+            if (book, e.id) == ("monster-codex", "ref/discovery/void-bomb"):
+                printed = printed.replace("Ifit", "If it")
+            if (book, e.id) == ("monster-codex", "ref/oraclecurse/infested"):
+                printed = printed.replace("ofinsect", "of insect")
             printed, lost = place_links(printed, plinks)
             if book == "people-of-the-river" and e.id == "ref/ragepower/gearbreaker":
                 printed = printed.replace("stacks with hard hitter.", "stacks with [hard hitter](ref/arc-barbarian/numerian-liberator).")

@@ -13,11 +13,10 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Enhance Venom (Ex)**
-
-**Passive:** The barbarian adds her Constitution modifier to the DC of any poison she delivers using
-_viper's kiss_ or _viper's breath._
-
-**Prereq:** [Viper's kiss](ref/ragepower/vipers-kiss), [viper's breath](ref/ragepower/vipers-breath)
+The barbarian adds her Constitution modifier to the DC of any poison she delivers using
+[viper's kiss](ref/ragepower/vipers-kiss) or [viper's breath](ref/ragepower/vipers-breath) (see
+below). A barbarian must have [viper's breath](ref/ragepower/vipers-breath) and
+[viper's kiss](ref/ragepower/vipers-kiss) to select this rage power.
