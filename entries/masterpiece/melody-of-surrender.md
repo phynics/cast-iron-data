@@ -31,8 +31,8 @@ This gentle, relaxing tune makes its listeners calm and receptive.
 **Details:** This lilting tune is soothing and repetitive. When you activate the performance, choose
 one creature per bard level within close range. Any targeted creature must succeed at a Will save or
 take a -2 penalty on saving throws against enchantment effects and on Sense Motive checks. This
-effect lasts for as long as you maintain the performance.\~\~\~Although this performance does have
-words, it is not a language-dependent effect.
+effect lasts for as long as you maintain the performance. Although this performance does have words,
+it is not a language-dependent effect.
 
 **Use**
 

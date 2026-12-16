@@ -32,16 +32,19 @@ creatures.
 **Details:** The complex notes and layered repetitions of this masterpiece bring to mind the
 countless dead of ages past and suffuse those who listen to it with a subtle melancholia and grim
 acceptance of the temporary nature of life. Starting with a trio of notes, repeated frequently and
-with evergreater insistence, it becomes a whirling, head-spinning vortex of sound.\~\~\~Upon
-completing the performance, you and up to one ally per level within listening range become hidden
-from undead, as if under the effects of a [hide from undead](ref/spell/hide-from-undead)
-spell.\~\~\~As with _[hide from undead](ref/spell/hide-from-undead),_ one creature breaking the
-effect ends the benefit of the performance for all recipients. But by spending an additional round
-of bardic performance when you perform or maintain the masterpiece, you can dedicate a refrain to a
-particular ally; even if one ally breaks the _[hide from undead](ref/spell/hide-from-undead)_
-effect, the ally receiving the dedication remains hidden so long as he does not break the effect
-himself. You can dedicate a refrain multiple times in the performance (up to once per round) as long
-as you spend 1 round of bardic performance each time for the ally receiving a dedication.
+with evergreater insistence, it becomes a whirling, head-spinning vortex of sound.
+
+Upon completing the performance, you and up to one ally per level within listening range become
+hidden from undead, as if under the effects of a [hide from undead](ref/spell/hide-from-undead)
+spell.
+
+As with _[hide from undead](ref/spell/hide-from-undead),_ one creature breaking the effect ends the
+benefit of the performance for all recipients. But by spending an additional round of bardic
+performance when you perform or maintain the masterpiece, you can dedicate a refrain to a particular
+ally; even if one ally breaks the _[hide from undead](ref/spell/hide-from-undead)_ effect, the ally
+receiving the dedication remains hidden so long as he does not break the effect himself. You can
+dedicate a refrain multiple times in the performance (up to once per round) as long as you spend 1
+round of bardic performance each time for the ally receiving a dedication.
 
 **Use**
 

@@ -33,12 +33,15 @@ Fafnheir, the Father of All Linnorms.
 heroes of their kind and fills lesser races with a feeling of frustration and rage. Any creature of
 the [dragon](ref/type/dragon) type that hears the entire performance must succeed at a Will save to
 avoid having her [attitude](ref/skill/diplomacy) toward the performer and his allies improved by two
-steps (from Hostile to Indifferent, for example).\~\~\~A creature of any other type (apart from the
-bard and his allies) must succeed at a Will save to avoid having her attitude toward the performer
-and his allies worsened by two steps (from Indifferent to Hostile, for example).\~\~\~These effects
-last for 1 minute per bard level, or until he or his comrades do anything to worsen the mood of the
-dragon, or improve the mood of those affected otherwise. Multiple uses of this masterpiece cannot
-improve or worsen attitudes more than two steps.
+steps (from Hostile to Indifferent, for example).
+
+A creature of any other type (apart from the bard and his allies) must succeed at a Will save to
+avoid having her attitude toward the performer and his allies worsened by two steps (from
+Indifferent to Hostile, for example).
+
+These effects last for 1 minute per bard level, or until he or his comrades do anything to worsen
+the mood of the dragon, or improve the mood of those affected otherwise. Multiple uses of this
+masterpiece cannot improve or worsen attitudes more than two steps.
 
 **Use**
 
