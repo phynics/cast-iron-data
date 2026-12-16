@@ -2316,6 +2316,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 common["page"] = f"{intro_page}-{page}"
         if shape == "single":
             printed, lost = place_links(printed, plinks)
+            if book == "people-of-the-river" and e.id == "ref/ragepower/gearbreaker":
+                printed = printed.replace("stacks with hard hitter.", "stacks with [hard hitter](ref/arc-barbarian/numerian-liberator).")
             if book == "ultimate-intrigue":
                 printed = link_intrigue_class_prerequisites(printed)
                 printed = repair_intrigue_italic_link_boundary(printed)
