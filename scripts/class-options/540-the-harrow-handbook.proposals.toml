@@ -1,0 +1,54 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcana/arcane-dealer"
+anchor = "arcane-dealer"
+print = "The magus gains the [Deadly Dealer](ref/feat/deadly-dealer) feat (see page 15), even if he does not meet the prerequisites. He can use his arcane pool to grant a [deck of cards](ref/eq-misc/cards) an enhancement bonus as though it were a ranged weapon with 54 pieces of ammunition. The magus must use either [Arcane Strike](ref/feat/arcane-strike) or his arcane pool to enhance the cards in order to use them as weapons. The magus must be at least 6th level before selecting this arcana."
+
+[[entry]]
+id = "ref/arcana/rakshasas-fortune"
+anchor = "rakshasa-s-fortune"
+print = "Whenever the magus casts a spell of the polymorph subschool on himself, he can draw a card from a complete [harrow deck](ref/eq-misc/harrow-deck) he owns as a free action. If the card's alignment and the magus's alignment are a true match, the spell's duration is doubled and the magus can select two additional monster abilities granted by the polymorph spell (such as [scent](ref/umr/scent) or [grab](ref/umr/grab) for [beast shape II](ref/spell/beast-shape-2)), even if the form assumed by the magus doesn't normally grant that ability. On a partial match, the magus can select an additional ability granted by the polymorph spell, even if the form assumed by the magus doesn't normally grant that ability. On an opposite match, the duration of the spell is halved and the magus must forgo one of the abilities granted by his form. The magus must be at least 9th level before selecting this arcana."
+
+[[entry]]
+id = "ref/hex/harrowing-curse"
+anchor = "harrowing-curse"
+print = "The witch can curse a target creature by touching it with a card randomly drawn from a [harrow deck](ref/eq-misc/harrow-deck) she owns. The target is affected as if by the spell [bestow curse](ref/spell/bestow-curse) using the witch's caster level, except that the witch can decrease only the ability score that corresponds to the suit of the card drawn. Whether or not the save is successful, a creature cannot be targeted by this hex more than once in 24 hours. At 15th level, this hex acts as a [major curse](ref/spell/curse-major) spell. A witch with the [cartomancer](ref/arc-witch/cartomancer) archetype can combine this hex with her spell deck's deliver touch spell ability."
+
+[[entry]]
+id = "ref/hex/soothsayer"
+anchor = "soothsayer"
+print = '''
+The witch's predictions become self-fulfilling prophecies. When the witch uses the [evil eye](ref/hex/evil-eye) hex, [fortune](ref/hex/fortune) hex, [misfortune](ref/hex/misfortune) hex, or [retribution](ref/hex/retribution) major hex, she can choose to delay the effect. If she does so, the hex takes effect the next time the target makes a roll that could be affected by the hex (such as an ability check, attack roll, saving throw, or skill check) or is affected by an action that could be modified by the hex (such as being attacked when the hex would affect the target's AC), whichever comes first (ignoring actions that are not in combat and actions that have no penalty for failure). The duration of the hex begins on the same round as the action that causes it to take effect. The hex is wasted if it is not triggered within 24 hours.
+
+Hexes that affect the misfortune hex, such as cackle, also affect [distraction](ref/hex/distraction). Hexes that affect the fortune hex, such as cackle, also affect [protective luck](ref/hex/protective-luck).'''
+
+[[entry]]
+id = "ref/talent/card-sharp"
+anchor = "card-sharp"
+print = "The rogue gains [Deadly Dealer](ref/feat/deadly-dealer) (see page 15) as a bonus feat, even if she does not meet the prerequisites. Thrown cards are treated as [darts](ref/eq-weapon/dart), but the rogue cannot imbue cards with additional power unless she has the [Arcane Strike](ref/feat/arcane-strike) feat. This talent otherwise functions as the Deadly Dealer feat."
+
+[[entry]]
+id = "ref/talent/demon-lantern"
+anchor = "demon-lantern"
+print = "Once per day when she casts [dancing lights](ref/spell/dancing-lights), the rogue can conjure a single demon's lantern instead of the usual four lights. A demon lantern acts in all ways as a [hypnotic pattern](ref/spell/hypnotic-pattern) spell cast by a wizard, except it also casts light as a [torch](ref/eq-misc/torch) and it [fascinates](ref/misc/fascinated) only a single target whose Hit Dice do not exceed the rogue's class level. The save DC of this effect is equal to 11 + the rogue's Intelligence modifier. The rogue must have an Intelligence score of at least 11 to select this talent. A rogue must have selected the [minor magic](ref/talent/minor-magic) rogue talent and selected [dancing lights](ref/spell/dancing-lights) as her spell of choice or otherwise be able to cast [dancing lights](ref/spell/dancing-lights) before choosing this talent."
+
+[[entry]]
+id = "ref/talent/grig-jig"
+anchor = "grig-jig"
+print = "Once per day, the rogue can weave a bit of old Varisian magic into her footwork, dancing with an infectious passion that compels another nearby to join in. The rogue can target one humanoid within 30 feet and attempt a [Perform](ref/skill/perform-any) (dance) check as a full-round action that does not provoke an attack of opportunity. Her target must succeed at a Will save (DC equal to the rogue's Perform \\[dance\\] check) or it begins to dance uncontrollably. So long as the rogue continues to spend a full-round action dancing each round, the affected target does so as well. If the target is attacked or otherwise in immediate danger while dancing, the effect ends. Each round on its turn, the target can attempt an [Acrobatics](ref/skill/acrobatics) or Perform (dance) check or a Will save (target's choice) against the rogue's Perform (dance) check to end the effect. A target who resists the jig can not be affected by the same rogue's jig for 24 hours. The grig jig is a mind-affecting effect.\n\nThe rogue must have an Intelligence score of at least 12 to select this talent. A rogue can use this ability once per day, plus one additional time per day for every 5 rogue levels she possesses."
+
+[[entry]]
+id = "ref/talent/harrow-strike"
+anchor = "harrow-strike"
+print = "Once per day while making a sneak attack against a creature, you can draw a random card from a [harrow deck](ref/eq-misc/harrow-deck) you own. If your attack hits, instead of dealing sneak attack damage as normal, you deal a number of points of ability damage equal to your number of sneak attack dice. The ability score damaged is the score affiliated with the suit of the harrow card drawn. You can use this ability an additional time per day at 15th level and 20th level."
+
+[[entry]]
+id = "ref/talent/papercraft-tools"
+anchor = "papercraft-tools"
+print = "Traditional thieves' tools might be suspicious, but no guard looks twice at a common [deck of cards](ref/eq-misc/cards). So long has the rogue has access to a deck of cards, she can destroy one card to attempt a single [Disable Device](ref/skill/disable-device) check as if she had a set of [thieves tools](ref/eq-misc/thieves-tools). If she uses a [harrow card](ref/eq-misc/harrow-deck) for this purpose, she can treat the card as a set of [masterwork thieves' tools](ref/eq-misc/thieves-tools-masterwork) (granting her a +2 circumstance bonus on the Disable Device check), though the card is still destroyed after use."
+
+[[entry]]
+id = "ref/talent/rapid-boost"
+anchor = "rapid-boost"
+print = "Once per day, the rogue can roll two dice while attempting a [Sleight of Hand](ref/skill/sleight-of-hand) check and take the better result. She must choose to use this talent before attempting the Sleight of Hand check. A rogue can use this ability one additional time per day for every 5 rogue levels she has."
