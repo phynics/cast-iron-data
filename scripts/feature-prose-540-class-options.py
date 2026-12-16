@@ -855,11 +855,19 @@ def print_match_title(book: str, entry_id: str, title: str) -> str:
 
 
 def print_match_body(book: str, entry_id: str, body: str) -> str:
-    """Normalize the Unchained Rogue title suffix on imported power labels for print matching."""
+    """Align reviewed import labels with print for matching."""
     if book == "horror-adventures" and entry_id == "ref/ragepower/flight-response":
         return body.replace("**Flight Response**", "**Fight Response**", 1)
     if book == "pathfinder-unchained" and entry_id.startswith("ref/talent/"):
         return body.replace(" (Unchained Rogue)", "")
+    if book == "ultimate-magic" and entry_id == "ref/inquisition/fervor":
+        # The p. 42 reference uses the adjective. Preserve the feat target.
+        return body.replace("[Quicken Spell](ref/feat/quicken-spell)", "[Quickened Spell](ref/feat/quicken-spell)")
+    if book == "ultimate-magic" and entry_id == "ref/inquisition/vengeance":
+        # Link the damage progression to the rounding rule. The same paragraph
+        # also says "Reflex half", which is not the original link's subject.
+        return body.replace("[half](ref/misc/fractions-and-rounding) your inquisitor level",
+                            "[1 point for every two inquisitor levels you possess](ref/misc/fractions-and-rounding)")
     return body
 
 
@@ -2037,6 +2045,8 @@ def apply_fixes(text: str, fixes: list[tuple[str, str]]) -> str:
     text = text.replace("\u2019", "'")
     for old, new in fixes:
         pat = r"\s*".join(re.escape(c) for c in "".join(old.replace("\u2019", "'").split()))       # the layer breaks a word here and there ("Ref lex", "f lames")
+        if old[-1:].isalnum():
+            pat += r"\b"
         text = re.sub(pat, new.replace("\\", "\\\\"), text)
     return text
 
@@ -2929,6 +2939,36 @@ def discipline_bonus_spells(body: str, printed: str) -> str | None:
     return ", ".join(linked) + "."
 
 
+def ultimate_magic_inquisition_deities(entry_id: str, body: str, printed: str) -> str | None:
+    """Link the standalone deity list only when all names match in order."""
+    original = re.search(r"(?ms)^\*\*Associated Deities\*\*\n\n\*\*Details:\*\* (.*?)(?=\n\n|\Z)", body)
+    if not original or not printed.endswith("."):
+        return None
+    source_names = " ".join(original[1].split()).removesuffix(".").split(", ")
+    printed_names = printed.removesuffix(".").split(", ")
+    if len(source_names) != len(printed_names):
+        return None
+    if source_names == printed_names == ["Any deity"]:
+        return printed
+
+    # Order is the only one of these named lists with plain text in the import.
+    order_targets = {"Abadar": "ref/faith/abadar", "Iomedae": "ref/faith/iomedae", "Sarenrae": "ref/faith/sarenrae"}
+    targets, linked = set(), []
+    for previous, name in zip(source_names, printed_names):
+        match = re.fullmatch(r"\[([^\]]+)\]\((ref/faith/[\w-]+)\)", previous)
+        if match:
+            label, target = match.groups()
+        elif entry_id == "ref/inquisition/order" and previous in order_targets:
+            label, target = previous, order_targets[previous]
+        else:
+            return None
+        if label.casefold() != name.casefold() or target in targets:
+            return None
+        targets.add(target)
+        linked.append(f"[{name}]({target})")
+    return ", ".join(linked) + "."
+
+
 def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list, by_name: dict, base: dict, book: str,
                  problems: list[str], anchors_seen: Counter, variants: list | None = None) -> list[dict]:
     """A multi-power entry is its opening, the sections that print sets (Class Skill, Bonus Spells, Bonus Feats, a section label like
@@ -2985,11 +3025,13 @@ def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list
             notes.append(f"decision: {decided[1]}")
         printed_s = tidy_print(r_["print"]) if VARIANTS_ON else r_["print"]
         if book == "ultimate-magic" and e.id.startswith("ref/inquisition/") and label == "Deities":
-            deity_links = set(re.findall(r"\]\((ref/faith/[^)]+)\)", e.body))
-            lost = sorted(target for target in deity_links if f"]({target})" not in printed_s)
-            if lost:
+            linked = ultimate_magic_inquisition_deities(e.id, e.body, printed_s)
+            if linked is None:
                 status = "hold"
-                notes.insert(0, "the printed deity list does not yet carry the entry's deity links")
+                notes.insert(0, "the printed deity list does not match the complete imported list in order")
+            else:
+                printed_s = linked
+                notes.append("The standalone printed deity list matches the imported names in order.")
         if getattr(e, "id", "").startswith("ref/discipline/") and label == "Bonus Spells":
             linked = discipline_bonus_spells(e.body, printed_s)
             if linked is None:
@@ -3314,8 +3356,11 @@ def run_compare(args) -> int:
         for r in compared_rows:
             if r.get("print"):
                 r["print"] = proposal_print(book, r["print"])
+                corrected = class_option_errata(corpus, e.id, r["print"])
+                if corrected != r["print"]:
+                    r["print_sha256"] = hashlib.sha256(corrected.encode()).hexdigest()
                 props.setdefault(e.id, {"id": e.id, "feature": []})["feature"].append(
-                    {"anchor": r["anchor"], "print": class_option_errata(corpus, e.id, r["print"])})
+                    {"anchor": r["anchor"], "print": corrected})
             rows.append(r)
     twice: dict[tuple[str, str, str, str], set[str]] = {}
     ledger_before = read_tsv(tsv_file(corpus, book))
@@ -3455,12 +3500,9 @@ def retained_proposals(corpus, book, kept, proposals, bk, entries_by_id, *, refr
 def apply_errata_text(text: str, fixes: list[tuple[str, str]]) -> str:
     """Apply only exact, reviewed print corrections; leave unmatched near misses unchanged."""
     for printed, corrected in fixes:
-        count = text.count(printed)
-        if count == 1:
-            text = text.replace(printed, corrected, 1)
-        elif count == 0:
-            continue
-        else:
+        pattern = re.escape(printed) + (r"\b" if printed[-1:].isalnum() else "")
+        text, count = re.subn(pattern, lambda _: corrected, text)
+        if count > 1:
             raise ValueError(f"errata text occurs {count} times")
     return text
 
@@ -4311,6 +4353,23 @@ def self_test() -> int:
     rejects(lambda: without_ultimate_magic_deity_table(42, table_page[1:]), "table without caption is rejected")
     rejects(lambda: without_ultimate_magic_deity_table(42, table_page[:-2] + [right_prose]), "partial right-hand table is rejected")
     rejects(lambda: without_ultimate_magic_deity_table(42, table_page[:-1]), "missing resumption of right-hand prose is rejected")
+
+    fate_id = "ref/inquisition/fate"
+    fate_source = "**Associated Deities**\n\n**Details:** [Nethys](ref/faith/nethys),\n[Pharasma](ref/faith/pharasma)\n\n### Granted Powers"
+    eq(ultimate_magic_inquisition_deities(fate_id, fate_source, "Nethys, Pharasma."),
+       "[Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).", "ordered deity names preserve both original targets")
+    eq(ultimate_magic_inquisition_deities(fate_id, fate_source, "Pharasma, Nethys."), None, "reordered deity list stays held")
+    eq(ultimate_magic_inquisition_deities(fate_id, fate_source, "Nethys."), None, "missing deity stays held")
+    eq(ultimate_magic_inquisition_deities(fate_id, fate_source.replace("ref/faith/pharasma", "ref/faith/nethys"),
+                                          "Nethys, Pharasma."), None, "duplicate deity link target stays held")
+    order_source = "**Associated Deities**\n\n**Details:** Abadar, Iomedae, Sarenrae\n\n### Granted Powers"
+    eq(ultimate_magic_inquisition_deities("ref/inquisition/order", order_source, "Abadar, Iomedae, Sarenrae."),
+       "[Abadar](ref/faith/abadar), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae).",
+       "Order's plain names use the verified targets")
+    pronoun_fix = [("to it", "to its")]
+    for apply in (apply_errata_text, apply_fixes):
+        eq(apply("A bonus to it checks.", pronoun_fix), "A bonus to its checks.", "replace the exact printed pronoun")
+        eq(apply("A bonus to its checks.", pronoun_fix), "A bonus to its checks.", "do not amend an already corrected pronoun")
 
     talent_page = fp.Book({}, {29: [
         (906, 108, 1, "Rogues can select these talents.", 300),

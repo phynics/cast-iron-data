@@ -24,7 +24,7 @@ group = "inquisition"
 Holy (or unholy) rage, granted by your patron deity, ensures that when you fight, the battle ends
 with a bloody victory.
 
-**Hateful Resort (Ex)**
+**Hateful Retort (Ex)**
 
 **Immediate:** Once per day, after you have been hit with a melee attack, you can make a melee
 attack against the creature that hit you. This melee attack is at your highest attack bonus, even if

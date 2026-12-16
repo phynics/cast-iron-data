@@ -510,7 +510,7 @@ def multi_audit(args) -> int:
                 continue
             window = anchored[0]
             head = blocks[blocks.index(window[0]) - 1] if window and window[0] in blocks else None
-        printed_text = window_text(window)
+        printed_text = options.apply_fixes(window_text(window), options.errata_fixes(corpus, eid))
         if head is not None and head.kind == "title" and head.page != page:
             exceptions.append(f"PAGE {eid}: the entry cites p. {page}, its title is printed on p. {head.page}")
         else:

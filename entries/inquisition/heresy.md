@@ -13,41 +13,39 @@ page = "42"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "righteous-infiltration" },
+  { anchor = "blessed-infiltration", level = 4 },
+  { anchor = "word-of-anathema", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** [Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus),
+**Deities:** [Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus),
 [Calistria](ref/faith/calistria), [Desna](ref/faith/desna), [Erastil](ref/faith/erastil),
 [Gorum](ref/faith/gorum), [Gozreh](ref/faith/gozreh), [Iomedae](ref/faith/iomedae),
 [Lamashtu](ref/faith/lamashtu), [Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber),
 [Pharasma](ref/faith/pharasma), [Rovagug](ref/faith/rovagug), [Sarenrae](ref/faith/sarenrae),
 [Shelyn](ref/faith/shelyn), [Torag](ref/faith/torag), [Urgathoa](ref/faith/urgathoa),
-[Zon-Kuthon](ref/faith/zon-kuthon)
+[Zon-Kuthon](ref/faith/zon-kuthon).
 
 ### Granted Powers
 
 Often it is hard to tell heretics from the faithful. You use duplicity, stealth, and the heretics'
 own arguments to root them out and bring them to justice.
 
-**Righteous Infiltration (Ex)**
+## Righteous Infiltration (Ex) {#righteous-infiltration}
 
-**Ability:** You use your Wisdom modifier instead of your Charisma modifier when making
-[Bluff](ref/skill/bluff) and [Intimidate](ref/skill/intimidate) checks.
+You use your Wisdom modifier instead of your Charisma modifier when making [Bluff](ref/skill/bluff)
+and [Intimidate](ref/skill/intimidate) checks.
 
-**Blessed Infiltration (Ex)**
+## Blessed Infiltration (Ex) {#blessed-infiltration}
 
-**Gained:** At 4th Level
+At 4th level, when you make a Bluff, [Diplomacy](ref/skill/diplomacy), or
+[Stealth](ref/skill/stealth) check, you may roll twice and take the more favorable result. You can
+use this ability a number of times per day equal to your Wisdom bonus.
 
-**Ability:** When you make a Bluff, [Diplomacy](ref/skill/diplomacy), or
-[Stealth](ref/skill/stealth) check, you may roll twice and take the more favorable result.
+## Word of Anathema (Sp) {#word-of-anathema}
 
-**Usage:** Wisdom modifier times/day
-
-**Word of Anathema (Sp)**
-
-**Gained:** At 8th Level
-
-**Ability:** Once per day, you can speak a _word of anathema_ against a single creature within 60
-feet (Will negates). This acts as [bestow curse](ref/spell/bestow-curse) and lasts for 1 minute,
+At 8th level, once per day, you can speak a word of anathema against a single creature within 60
+feet (Will negates). This acts as _[bestow curse](ref/spell/bestow-curse)_ and lasts for 1 minute,
 giving the target a -4 penalty on attack rolls, saves, ability checks, and skill checks.

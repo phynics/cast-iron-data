@@ -884,7 +884,7 @@ print = "The witch can animate a hut, small house, covered wagon, tent, or simil
 [[entry]]
 id = "ref/inquisition/anger"
 anchor = "deities"
-print = "Gorum, Rovagug."
+print = "[Gorum](ref/faith/gorum), [Rovagug](ref/faith/rovagug)."
 
 [[entry]]
 id = "ref/inquisition/anger"
@@ -924,7 +924,7 @@ print = "At 8th level, once per day you may speak a word of divinely inspired wi
 [[entry]]
 id = "ref/inquisition/fate"
 anchor = "deities"
-print = "Nethys, Norgorber, Pharasma."
+print = "[Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber), [Pharasma](ref/faith/pharasma)."
 
 [[entry]]
 id = "ref/inquisition/fate"
@@ -944,7 +944,7 @@ print = "At 8th level, when you use your _[augury](ref/spell/augury)_ [spell-lik
 [[entry]]
 id = "ref/inquisition/fervor"
 anchor = "deities"
-print = "Calistria, Cayden Cailean, Gozreh, Shelyn."
+print = "[Calistria](ref/faith/calistria), [Cayden Cailean](ref/faith/cayden-cailean), [Gozreh](ref/faith/gozreh), [Shelyn](ref/faith/shelyn)."
 
 [[entry]]
 id = "ref/inquisition/fervor"
@@ -959,12 +959,12 @@ print = "You can unleash a gout of holy or unholy flame that sears one target wi
 [[entry]]
 id = "ref/inquisition/fervor"
 anchor = "fervent-action"
-print = "At 8th level, once per day as a swift action, you can make a single melee attack at your highest attack bonus, move up to your speed, or cast a prepared inquisitor spell (of a spell level up to one lower than the highest level spell you can cast) as per Quickened Spell."
+print = "At 8th level, once per day as a swift action, you can make a single melee attack at your highest attack bonus, move up to your speed, or cast a prepared inquisitor spell (of a spell level up to one lower than the highest level spell you can cast) as per [Quickened Spell](ref/feat/quicken-spell)."
 
 [[entry]]
 id = "ref/inquisition/heresy"
 anchor = "deities"
-print = "Abadar, Asmodeus, Calistria, Desna, Erastil, Gorum, Gozreh, Iomedae, Lamashtu, Nethys, Norgorber, Pharasma, Rovagug, Sarenrae, Shelyn, Torag, Urgathoa, Zon-Kuthon."
+print = "[Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus), [Calistria](ref/faith/calistria), [Desna](ref/faith/desna), [Erastil](ref/faith/erastil), [Gorum](ref/faith/gorum), [Gozreh](ref/faith/gozreh), [Iomedae](ref/faith/iomedae), [Lamashtu](ref/faith/lamashtu), [Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber), [Pharasma](ref/faith/pharasma), [Rovagug](ref/faith/rovagug), [Sarenrae](ref/faith/sarenrae), [Shelyn](ref/faith/shelyn), [Torag](ref/faith/torag), [Urgathoa](ref/faith/urgathoa), [Zon-Kuthon](ref/faith/zon-kuthon)."
 
 [[entry]]
 id = "ref/inquisition/heresy"
@@ -989,7 +989,7 @@ print = "At 8th level, once per day, you can speak a word of anathema against a 
 [[entry]]
 id = "ref/inquisition/illumination"
 anchor = "deities"
-print = "Desna, Erastil, Irori, Sarenrae."
+print = "[Desna](ref/faith/desna), [Erastil](ref/faith/erastil), [Irori](ref/faith/irori), [Sarenrae](ref/faith/sarenrae)."
 
 [[entry]]
 id = "ref/inquisition/illumination"
@@ -1009,7 +1009,7 @@ print = "At 4th level, you can create a 30-foot-radius aura of normal [light](re
 [[entry]]
 id = "ref/inquisition/imprisonment"
 anchor = "deities"
-print = "Abadar, Asmodeus, Torag."
+print = "[Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus), [Torag](ref/faith/torag)."
 
 [[entry]]
 id = "ref/inquisition/imprisonment"
@@ -1029,7 +1029,7 @@ print = "At 8th level, once per day upon making a successful melee attack, you c
 [[entry]]
 id = "ref/inquisition/justice"
 anchor = "deities"
-print = "Iomedae, Pharasma."
+print = "[Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma)."
 
 [[entry]]
 id = "ref/inquisition/justice"
@@ -1049,7 +1049,7 @@ print = "At 6th level, once per day, you can bind an opponent within 60 feet to 
 [[entry]]
 id = "ref/inquisition/oblivion"
 anchor = "deities"
-print = "Desna, Lamashtu, Pharasma, Zon-Kuthon."
+print = "[Desna](ref/faith/desna), [Lamashtu](ref/faith/lamashtu), [Pharasma](ref/faith/pharasma), [Zon-Kuthon](ref/faith/zon-kuthon)."
 
 [[entry]]
 id = "ref/inquisition/oblivion"
@@ -1059,7 +1059,7 @@ print = "Some inquisitors believe that without faith there is only oblivion. But
 [[entry]]
 id = "ref/inquisition/oblivion"
 anchor = "life-anchor"
-print = "You gain a 10-foot-radius aura that helps dying creatures cling to life. Within this aura, a dying creature (including yourself) adds your Wisdom bonus to it [stabilization checks](ref/misc/dying) (in addition to any other modifiers to stabilization checks)."
+print = "You gain a 10-foot-radius aura that helps dying creatures cling to life. Within this aura, a dying creature (including yourself) adds your Wisdom bonus to its [stabilization checks](ref/misc/dying) (in addition to any other modifiers to stabilization checks)."
 
 [[entry]]
 id = "ref/inquisition/oblivion"
@@ -1069,7 +1069,7 @@ print = "At 8th level, you can use _[feeblemind](ref/spell/feeblemind)_ as a [ga
 [[entry]]
 id = "ref/inquisition/order"
 anchor = "deities"
-print = "Abadar, Iomedae, Sarenrae."
+print = "[Abadar](ref/faith/abadar), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae)."
 
 [[entry]]
 id = "ref/inquisition/order"
@@ -1089,12 +1089,12 @@ print = "At 8th level, you can use _[greater command](ref/spell/command-greater)
 [[entry]]
 id = "ref/inquisition/persistence"
 anchor = "deities"
-print = "Asmodeus, Iomedae, Urgathoa."
+print = "[Asmodeus](ref/faith/asmodeus), [Iomedae](ref/faith/iomedae), [Urgathoa](ref/faith/urgathoa)."
 
 [[entry]]
 id = "ref/inquisition/persistence"
 anchor = "granted-powers"
-print = "Your deity chose you for your persistence. You have vowed to pursue the enemies of the faith to the world's end if necessary. You receive Step Up as a bonus feat."
+print = "Your deity chose you for your persistence. You have vowed to pursue the enemies of the faith to the world's end if necessary. You receive [Step Up](ref/feat/step-up) as a bonus feat."
 
 [[entry]]
 id = "ref/inquisition/persistence"
@@ -1109,7 +1109,7 @@ print = "At 6th level, once per day, you may heal yourself as a swift action, he
 [[entry]]
 id = "ref/inquisition/tactics"
 anchor = "deities"
-print = "Gorum, Irori, Torag."
+print = "[Gorum](ref/faith/gorum), [Irori](ref/faith/irori), [Torag](ref/faith/torag)."
 
 [[entry]]
 id = "ref/inquisition/tactics"
@@ -1119,7 +1119,7 @@ print = "It is the cold and tactical mind that often wins the day. A proper, car
 [[entry]]
 id = "ref/inquisition/tactics"
 anchor = "inquisitor-s-direction"
-print = "At the start of your turn, you can choose to enter a tranquil, reflective state and forgo all actions (standard, move, swift, immediate, and free actions, including attacks of opportunity) for that round; one ally of your choice within 30 feet gains the benefit of _[haste](ref/spell/haste)_ for 1 round. You can use this ability a number of times per day equal to your 3 + Wisdom bonus (minimum 1)."
+print = "At the start of your turn, you can choose to enter a tranquil, reflective state and forgo all actions (standard, move, swift, immediate, and free actions, including attacks of opportunity) for that round; one ally of your choice within 30 feet gains the benefit of _[haste](ref/spell/haste)_ for 1 round. You can use this ability a number of times per day equal to 3 + your Wisdom bonus (minimum 1)."
 
 [[entry]]
 id = "ref/inquisition/tactics"
@@ -1129,7 +1129,7 @@ print = "At 8th level, you and all allies within 30 feet may add your Wisdom bon
 [[entry]]
 id = "ref/inquisition/torture"
 anchor = "deities"
-print = "Asmodeus, Calistria, Norgorber, Zon-Kuthon."
+print = "[Asmodeus](ref/faith/asmodeus), [Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber), [Zon-Kuthon](ref/faith/zon-kuthon)."
 
 [[entry]]
 id = "ref/inquisition/torture"
@@ -1154,7 +1154,7 @@ print = "At 8th level, when you roll a critical threat, you may expend one use o
 [[entry]]
 id = "ref/inquisition/truth"
 anchor = "deities"
-print = "Iomedae, Pharasma, Sarenrae."
+print = "[Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)."
 
 [[entry]]
 id = "ref/inquisition/truth"
@@ -1174,7 +1174,7 @@ print = "At 8th level, any creature you are grappling or pinning is affected by 
 [[entry]]
 id = "ref/inquisition/valor"
 anchor = "deities"
-print = "Cayden Cailean, Erastil, Iomedae, Sarenrae."
+print = "[Cayden Cailean](ref/faith/cayden-cailean), [Erastil](ref/faith/erastil), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae)."
 
 [[entry]]
 id = "ref/inquisition/valor"
@@ -1184,7 +1184,7 @@ print = "It takes courage to confront the enemies of your faith."
 [[entry]]
 id = "ref/inquisition/valor"
 anchor = "touch-of-resolve"
-print = "You may use _[remove fear](ref/spell/remove-fear)_ on a single creature a number of times per day equal to your 3 + your Wisdom bonus."
+print = "You may use _[remove fear](ref/spell/remove-fear)_ on a single creature a number of times per day equal to 3 + your Wisdom bonus."
 
 [[entry]]
 id = "ref/inquisition/valor"
@@ -1194,7 +1194,7 @@ print = "At 8th level, you become immune to fear."
 [[entry]]
 id = "ref/inquisition/vengeance"
 anchor = "deities"
-print = "Calistria, Lamashtu, Norgorber, Rovagug, Urgathoa."
+print = "[Calistria](ref/faith/calistria), [Lamashtu](ref/faith/lamashtu), [Norgorber](ref/faith/norgorber), [Rovagug](ref/faith/rovagug), [Urgathoa](ref/faith/urgathoa)."
 
 [[entry]]
 id = "ref/inquisition/vengeance"
@@ -1204,7 +1204,7 @@ print = "Vengeance is justice naked of pretense. On your oath, you will deliver 
 [[entry]]
 id = "ref/inquisition/vengeance"
 anchor = "divine-retribution"
-print = "As a standard action, you can point at one creature within 30 feet to indicate that it is the target of divine wrath. A mishap or an accident appropriate to the environment occurs, such as a branch falling on the creature, rocks falling from the ceiling, or some other nonmagical misfortune; regardless of the cause, the mishap deals 1d6 points of damage + 1 point for every two inquisitor levels you possess (Reflex [half](ref/misc/fractions-and-rounding)). The GM decides whether this damage is bludgeoning, piercing, or slashing damage. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "As a standard action, you can point at one creature within 30 feet to indicate that it is the target of divine wrath. A mishap or an accident appropriate to the environment occurs, such as a branch falling on the creature, rocks falling from the ceiling, or some other nonmagical misfortune; regardless of the cause, the mishap deals 1d6 points of damage + [1 point for every two inquisitor levels you possess](ref/misc/fractions-and-rounding) (Reflex half). The GM decides whether this damage is bludgeoning, piercing, or slashing damage. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/inquisition/vengeance"
@@ -1214,7 +1214,7 @@ print = "At 8th level, once per day, you can make one melee attack against an op
 [[entry]]
 id = "ref/inquisition/zeal"
 anchor = "deities"
-print = "Erastil, Nethys."
+print = "[Erastil](ref/faith/erastil), [Nethys](ref/faith/nethys)."
 
 [[entry]]
 id = "ref/inquisition/zeal"

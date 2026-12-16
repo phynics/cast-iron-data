@@ -8,36 +8,33 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-magic"
-page = "42"
+page = "43"
 
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "caging-strike" },
+  { anchor = "divine-prison", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** [Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus), [Torag](ref/faith/torag)
+**Deities:** [Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus), [Torag](ref/faith/torag).
 
 ### Granted Powers
 
-Sometimes it is better to capture foes than to kill them - whether your intention is to punish them
+Sometimes it is better to capture foes than to kill them—whether your intention is to punish them
 for their crimes or to torture them for information.
 
-**Caging Strike (Su)**
+## Caging Strike (Su) {#caging-strike}
 
-**Flavor:** With a devastating weapon strike, spectral chains wrap around your target for a short
-period of time.
+With a devastating weapon strike, spectral chains wrap around your target for a short period of
+time. Whenever you confirm a critical hit with a melee or ranged weapon attack (including spells
+that require attack rolls), you can choose to also [entangle](ref/rule/entangled) that target for
+1d4 rounds (Fortitude negates). You may use this ability a number of times per day equal to 3 + your
+Wisdom modifier.
 
-**Ability:** Whenever you confirm a critical hit with a melee or ranged weapon attack (including
-spells that require attack rolls), you can choose to also [entangle](ref/rule/entangled) that target
-for 1d4 rounds (Fortitude negates).
+## Divine Prison {#divine-prison}
 
-**Usage:** 3 + Wisdom modifier times/day
-
-**Divine Prison**
-
-**Gained:** At 8th Level
-
-**Ability:** Once per day upon making a successful melee attack, you can affect your target with
-[hold monster](ref/spell/hold-monster) (Will negates).
+At 8th level, once per day upon making a successful melee attack, you can affect your target with
+_[hold monster](ref/spell/hold-monster)_ (Will negates).
