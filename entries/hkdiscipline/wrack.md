@@ -13,12 +13,9 @@ page = "279"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Su"
 +++
 
-**Wrack (Su)**
-
-**Standard:** The Hellknight may make a touch attack to cause a creature to suffer incredible pain.
-The creature touched takes 1d6 points of damage + the Hellknight's Charisma modifier, and must make
-a Will save to avoid being [staggered](ref/misc/staggered) for 1d4 rounds.
-
-**Order:** Any order
+Any order. The Hellknight may make a touch attack as a standard action to cause a creature to suffer
+incredible pain. The creature touched takes 1d6 points of damage + the Hellknight's Charisma
+modifier, and must make a Will save to avoid being [staggered](ref/misc/staggered) for 1d4 rounds.

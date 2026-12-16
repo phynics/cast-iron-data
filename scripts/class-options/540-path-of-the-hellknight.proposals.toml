@@ -1,0 +1,73 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/hkdiscipline/call-armor"
+anchor = "call-armor"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+As a move action, the Hellknight can cause her armor to instantly appear on her body. Alternatively, she can dismiss it as a move action, causing it to vanish. (Doing either of these counts as one use of this discipline.) Where the armor appears from or vanishes to can be anywhere the Hellknight designates, but it must be a place the Hellknight has seen on the same plane of existence where she is, or be in an extradimensional space she controls, such as a _bag of holding._ This armor is a specific suit of [Hellknight plate](ref/eq-armor/hellknight-plate) that the Hellknight designates when she selects this discipline. The Hellknight can attune this ability to a new set of armor, but doing so takes 1 week.'''
+
+[[entry]]
+id = "ref/hkdiscipline/command"
+anchor = "command"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can use _[greater command](ref/spell/command-greater)_ as a [spell-like ability](ref/umr/spell-like-abilities), using her character level as her caster level.'''
+
+[[entry]]
+id = "ref/hkdiscipline/dispel-chaos"
+anchor = "dispel-chaos"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can use _[dispel chaos](ref/spell/dispel-chaos)_ as a [spell-like ability](ref/umr/spell-like-abilities), using her character level as her caster level.'''
+
+[[entry]]
+id = "ref/hkdiscipline/favored-quarry"
+anchor = "favored-quarry"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight chooses a creature type from the ranger [favored enemy](ref/ability/favored-enemy) table (usually humanoid with a specific subtype, but this is not required). The Hellknight gains a +2 bonus on Bluff, Intimidate, Knowledge, Perception, Sense Motive, and Survival checks against creatures of her selected type. She can also attempt Knowledge skill checks untrained to identify those creatures. Each time the Hellknight chooses an additional discipline, this bonus increases by 2 (to a potential maximum of +6 at 9th level).'''
+
+[[entry]]
+id = "ref/hkdiscipline/mental-intrusion"
+anchor = "mental-intrusion"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can use _[telepathy](ref/spell/telepathy)_ as a [spell-like ability](ref/umr/spell-like-abilities), using her character level as her caster level.'''
+
+[[entry]]
+id = "ref/hkdiscipline/shadow-step"
+anchor = "shadow-step"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can use [enlarged](ref/feat/enlarge-spell) _[shadow step](ref/spell/shadow-step)_ as a [spell-like ability](ref/umr/spell-like-abilities), as if the Enlarge Spell metamagic feat were applied to the spell, using her character level as her caster level.'''
+
+[[entry]]
+id = "ref/hkdiscipline/summon-servant-of-law"
+anchor = "summon-servant-of-law"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can summon a creature or creatures to help her, as if using a _[summon monster](ref/spell/summon-monster)_ spell. At 3rd level, she can summon 1d3 [hell hounds](ref/monster/hell-hound). At 6th level, she can summon 1d3 [advanced](ref/template/advanced) hell hounds or one [axiomite](ref/monster/axiomite). And at 9th level, she can summon 1d4+1 hell hounds, 1d3 axiomites, or one [zelekhut inevitable](ref/monster/inevitable-zelekhut).'''
+
+[[entry]]
+id = "ref/hkdiscipline/trace"
+anchor = "trace"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can study a single personal belonging of a creature for 1 minute, after which she knows the general direction of the creature's current location as long as it is within 1 mile and on the same plane. She also learns the direction the creature is currently moving, if any. This effect lasts for 10 minutes per character level. An object can be used as the focus for this ability only once. For the purposes of this ability, a "personal belonging" is any object a creature owned or carried with it for more than a week. If the target is under the effects of _[nondetection](ref/spell/nondetection)_ or a similar spell or effect, or is on a different plane, this ability gives no result.'''
+
+[[entry]]
+id = "ref/hkdiscipline/versatile-intimidation"
+anchor = "versatile-intimidation"
+print = '''
+Members of any Hellknight order can select from the following whenever they gain access to a new discipline.
+
+The Hellknight can use Intimidate to reproduce the effects of another Charisma-based skill. Choose one of the following: Bluff, Diplomacy, Handle Animal, or Perform (oratory). Each time the Hellknight wishes to use that skill, she can attempt an Intimidate check and treat it as if it were a check of the desired type. At 9th level, the Hellknight can choose an additional skill from the list above and use Intimidate to reproduce its effects.'''

@@ -1022,6 +1022,9 @@ def page_lines(book: Book, num: int, class_option_names: set[str] | None = None)
             snapped.append((top, left, font, raw, width))
         parts = snapped
     for top, left, font, raw, width in parts:
+        if (ERRATA_CTX.get("book") == "path-of-the-hellknight" and book.printed.get(num) == 59
+                and left >= 790 and re.sub(r"<[^>]*>", "", raw).strip() in {"PATH OF THE", "HELLKNIGHT"}):
+            continue
         window = SKIP_BANNERS["pages"].get(num)
         if window and window[0] <= top <= window[1] and "SC700" in book.fams.get(str(font), ""):
             continue        # the name banner of a Pathfinder Society master ("Kreighton Shaine", in the title face) that the art puts in the middle of the text: its letters are no title and no text

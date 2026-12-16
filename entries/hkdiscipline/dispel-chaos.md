@@ -13,11 +13,11 @@ page = "59"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Sp"
 +++
 
-**Dispel Chaos (Sp)**
+Members of any Hellknight order can select from the following whenever they gain access to a new
+discipline.
 
-**Ability:** The Hellknight can use [dispel chaos](ref/spell/dispel-chaos) as a
+The Hellknight can use _[dispel chaos](ref/spell/dispel-chaos)_ as a
 [spell-like ability](ref/umr/spell-like-abilities), using her character level as her caster level.
-
-**Order:** Any order
