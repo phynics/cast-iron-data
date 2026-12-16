@@ -8,32 +8,23 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-coven"
-page = "15"
+page = "14-15"
 
 [fields]
 kind = "class_option"
 group = "witch-patron"
 +++
 
-**Fey Gifts**
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme
+at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited
+in the patron themes they can provide; their witches must select from one of the four listed for
+each entry.
 
-**Info:** A powerful fey or other entity from the First World has offered you magic. You serve as an
-anchor and scrying focus in the Material Plane for your patron, but you also provide frequent
-amusement.
-
-**Ability:** You gain the [charm](ref/hex/charm) hex at 1st level.
-
-Your fey patron delights in your failure and injury and frequently jinxes you; once each day, the GM
-can demand you reroll a single ability check, attack roll, saving throw, or skill check and use the
-worse result.
-
-**Spells:** Disguise self (2nd)
-
-**Spells:** Hideous laughter (4th)
-
-**Spells:** Irresistible dance (16th)
-
-**Available patron themes:** [Agility](ref/patron/agility), [Enchantment](ref/patron/enchantment),
-[Trickery](ref/patron/trickery), [Winter](ref/patron/winter)
-
-**Patron Spells:** This unique patron grants these alternate spells at the listed witch levels.
+A powerful fey or other entity from the First World has offered you magic. You serve as an anchor
+and scrying focus in the Material Plane for your patron, but you also provide frequent amusement.
+You gain the [charm](ref/hex/charm) hex at 1st level, but your fey patron delights in your failure
+and injury and frequently jinxes you; once each day, the Game Master can demand you reroll a single
+ability check, attack roll, saving throw, or skill check and use the worse result. _Available Patron
+Themes:_ [Agility](ref/patron/agility), [Enchantment](ref/patron/enchantment),
+[Trickery](ref/patron/trickery), [Winter](ref/patron/winter); 2nd—_disguise self_, 4th—_hideous
+laughter_, 16th—_irresistible dance_.

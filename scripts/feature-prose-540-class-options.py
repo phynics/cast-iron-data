@@ -1175,6 +1175,48 @@ ADVANCED_RACE_GUIDE_DISCOVERY_PAGES = {
 }
 
 
+def coven_patron_eligibility(bk) -> str:
+    pages = sorted(n for n, folio in bk.printed.items() if folio in (14, 15))
+    if len(pages) != 2 or pages[1] != pages[0] + 1:
+        raise ValueError("Blood of the Coven pp. 14–15 missing")
+    text = " ".join(" ".join(block.plain().split()) for block in fp.read_blocks(bk, *pages))
+    candidates = [s for s in re.split(r"(?<=[.!?])\s+", text)
+                  if "limited in the patron themes" in s and "one of the four listed" in s]
+    if len(candidates) != 1 or not candidates[0].endswith("."):
+        raise ValueError("Blood of the Coven pp. 14–15 patron eligibility sentence missing or ambiguous")
+    mechanics = [s for s in re.split(r"(?<=[.!?])\s+", text)
+                 if "swap out the spells" in s and "hex and drawback" in s]
+    if len(mechanics) != 1 or not mechanics[0].endswith("."):
+        raise ValueError("Blood of the Coven p. 14 patron spell replacement sentence missing or ambiguous")
+    return mechanics[0] + " " + candidates[0]
+
+
+def coven_theme_links(printed: str) -> str:
+    # A theme name can occur in the description, e.g. the Plane of Shadow.
+    prefix, marker, tail = printed.partition("_Available Patron Themes:_")
+    themes, sep, spells = tail.partition(";")
+    link = re.compile(r"\[([^\]]+)\]\((ref/patron/[^)]+)\)")
+    targets = link.findall(prefix + themes)
+    if not marker or not sep or len(targets) != 4:
+        raise ValueError("expected four linked patron themes before the spell list")
+    themes, missing = place_links(link.sub(r"\1", themes), targets)
+    if missing:
+        raise ValueError(f"unmatched patron themes: {missing}")
+    return link.sub(r"\1", prefix) + marker + themes + sep + spells
+
+
+def coven_spell_list_ends_at_next_patron(bk, printed: str) -> bool:
+    # The final italic spell has no full stop. Verify the following printed head.
+    tail = re.search(r"(\d+(?:nd|th)—)_([^_]+)_$", printed)
+    if not tail:
+        return False
+    page, = (n for n, folio in bk.printed.items() if folio == 15)
+    blocks = fp.read_blocks(bk, page, page)
+    return any(left.plain().startswith("The Condition of All:") and
+               left.plain().rstrip().endswith("".join(tail.groups())) and right.plain().startswith("Empath:")
+               for left, right in zip(blocks, blocks[1:]))
+
+
 def advanced_race_guide_discovery_intro(bk, page: int) -> tuple[str, int]:
     """Read the shared discovery intro from the top of its printed column."""
     import html
@@ -1986,6 +2028,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 if status == "hold" and r["status"] == "hold" and not hard and not problems:
                     status = "print"
         cut = None if complete_stat_block else incomplete_paragraph(printed)
+        if cut and book == "blood-of-the-coven" and e.id == "ref/patron/the-condition-of-all" and coven_spell_list_ends_at_next_patron(bk, printed):
+            printed += "."  # Supply terminal punctuation after the verified final list item.
+            cut = None
         if cut:
             notes.append(f"print text may be cut at a page or column break: ...{cut}")
             status, hard = "hold", True
@@ -2043,6 +2088,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 status, hard = "hold", True
             common["links_lost"] = "|".join(lost)
             printed = drop_unkeyed_link_marks(e.id, printed)
+        if book == "blood-of-the-coven" and shape == "single" and e.id.startswith("ref/patron/"):
+            printed = coven_patron_eligibility(bk) + "\n\n" + coven_theme_links(printed)
+            common["page"] = "14-15"
         if (book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.get(page, (None, set()))[1]):
             intro, intro_page = advanced_race_guide_discovery_intro(bk, page)
             printed = intro + "\n\n" + printed
@@ -2302,6 +2350,8 @@ def run_audit(args) -> int:
                 printed = clean_core_rulebook_print(e.id, printed)
             if book == "pathfinder-unchained":
                 printed = pathfinder_unchained_links(e.id, clean_pathfinder_unchained_print(printed))
+            if book == "blood-of-the-coven" and e.id.startswith("ref/patron/"):
+                printed = coven_patron_eligibility(bk) + " " + printed
             lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
             if lost:
                 held += 1

@@ -1,0 +1,299 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "opening"
+print = "Hags interbreed with other races frequently, and those children who escape their grasp may pass their heritage on to later generations before it reemerges. The potent humors that accompany hag blood are better suited to a bloodrager's ferocity than to traditional spellcasting."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "bonus-feats"
+print = "[Blind-Fight](ref/feat/blind-fight), [Deceitful](ref/feat/deceitful), [Great Fortitude](ref/feat/great-fortitude), [Improved Natural Attack](ref/feat/improved-natural-attack), [Intimidating Prowess](ref/feat/intimidating-prowess), [Mother's Gift](ref/feat/mothers-gift)."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "bonus-spells"
+print = "_chill touch_ (7th), _blindness/deafness_ (10th), _bestow curse_ (13th), _charm monster_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "bloodline-powers"
+print = "While bloodraging, you manifest the physical power and arcane corruption of your hag ancestor."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "evil-eye"
+print = "At 1st level, you can curse an opponent with a wicked glance. As a standard action, you can afflict one target within 30 feet that you can see, causing it to take a -2 penalty to AC and on attack rolls for 1 round per class level or until the target hits you with an attack. The target can negate this effect with a successful Will saving throw (DC = 10 + half your bloodrager level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "hag-fortitude"
+print = "At 4th level, you become immune to mundane and magical diseases. At 8th level, you also become immune to poison."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "hag-transformation"
+print = "At 12th level, your form grows more twisted and powerful while bloodraging, but clumsy, blind aggression clouds your mind. Your morale bonus to Strength increases by 2, and you gain [low-light vision](ref/rule/low-light-vision) and [darkvision](ref/rule/darkvision) (60 feet), but you take a -2 penalty to both Dexterity and Wisdom for the duration of your bloodrage. At 16th level, you apply your morale bonus on Will saving throws while bloodraging to Fortitude and Reflex saving throws against spells and [spell-like abilities](ref/umr/spell-like-abilities)."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "covenguard"
+print = "At 16th level, you can cast _[bestow curse](ref/spell/bestow-curse)_ three times per day as a [spell-like ability](ref/umr/spell-like-abilities). You count as a hag for the purposes of joining a coven; the coven must contain at least one hag."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "curse-conduit"
+print = "At 20th level, you gain immunity to negative energy damage and all spells with the curse descriptor. Whenever you confirm a critical hit with a melee weapon, you can immediately target your opponent with a _[bestow curse](ref/spell/bestow-curse)_ spell or [spell-like ability](ref/umr/spell-like-abilities) as a free action."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "hexbreaker-magus-archetype"
+print = "Hexbreakers—sometimes called witch-hammers for their proclivity toward warhammers—have borne witness to the damage of unrestrained arcane power and hone their own arcane arts to battle such abuse. They train themselves to shatter the curses and dark transformations that can haunt others for a lifetime."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "repel-curse"
+print = '''
+At 4th level, a hexbreaker has the chance to protect others from being cursed. As an immediate action when a spell with the curse descriptor or a curse-style effect (such as a witch's evil eye or misfortune hex or a sea hag's evil eye) targets a creature within 30 feet of him, a hexbreaker can spend 1 point from his arcane pool to attempt to dispel that effect, as if he had cast _remove curse_. This ability has no effect on ongoing effects, such as a sea hag's horrific appearance or a pugwampi's unluck aura.
+
+The magus adds _remove curse_ to his spell list as a 3rd-level spell and adds _break enchantment_ as a 4th-level spell.
+
+This replaces spell recall.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "counter-curse"
+print = '''
+At 11th level, whenever a hexbreaker successfully dispels a curse effect or spell with the curse descriptor using his repel curse ability, he can immediately spend 2 points from his arcane pool to reflect the spell back on the original caster. This otherwise functions as _spell turning_.
+
+This replaces improved spell recall.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "hexbreaker-arcana"
+print = '''
+A hexbreaker can select from the following arcana in addition to those normally available.
+
+_Improved Remove Curse (Su):_ The hexbreaker can spend additional points from his arcane pool to improve his ability to remove a curse. Each point spent while casting _remove curse_ or _break enchantment_ grants a +2 bonus to his caster level check. He can use this arcana after rolling the caster level check, but only before the results are revealed. This can be used with the hexbreaker's repel curse and counter curse abilities.
+
+_Wracking Dispel (Su):_ Whenever the hexbreaker successfully dispels a spell using _break enchantment_, _dispel magic_, or _remove curse_, he can expend 1 point from his arcane pool to wrack the original caster with pain, dealing 1d4 points of damage per spell level of the effect dispelled. If the target succeeds at a Will save (DC = 15 + the level of the spell dispelled + the hexbreaker's Intelligence modifier) it takes only 1 point of damage per spell level. The hexbreaker cannot target the same caster more than once per round with this ability, regardless of how many effects he dispels.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "magus-arcana"
+print = "The following magus arcana complement the hexbreaker: bane blade, dispelling strike, disruptive, lingering pain, spellbreaker, and reflection."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "malice-binder-investigator-archetype"
+print = "A lock of hair, a bit of blood, even a footprint is enough to grant a wily witch hunter an edge. Malice binders often rise from the ranks of the common folk rather than from wealthy nobles or the church. Their magic is old and crude, but devastatingly effective against those they hunt."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "witch-lore"
+print = '''
+Malice binders hunt and kill those who would plague the world with supernatural power. A malice binder can use inspiration on Knowledge (arcana), Spellcraft, Sleight of Hand, and Survival checks without expending a use of inspiration, provided he is trained in the skill, rather than on any Knowledge and Linguistics checks. He can later spend an investigator talent to gain the ability to use inspiration on any Knowledge and Linguistics checks.
+
+This alters inspiration.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "take-a-bit"
+print = '''
+The malice binder gains Improved Steal as a bonus feat at 1st level. At 3rd level, he can use inspiration to improve a steal combat maneuver check by spending one use of inspiration rather than two.
+
+This replaces trapfinding and trap sense.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "fettering"
+print = '''
+A malice binder forgoes alchemy for the study of sympathetic magic that allows him to hinder foes. Fetters rely on the magical resonance of creatures capable of casting spells (spellcasters and creatures with spell-like abilities) which saturates even their hair and clothing. Fetters cannot target a creature with no magical ability. The malice binder knows one fetter at 1st level and gains another at 4th level and every 2 levels thereafter.
+
+Every fetter requires a token taken from his desired target: a few hairs, a lost tooth, nail clippings, a scrap of clothing, or a small treasured possession with some significance. An investigator can obtain a single token in any of the following ways: a successful Sleight of Hand check against an unsuspecting target, a successful steal combat maneuver, or a successful Perception check (DC = 15 + the creature's CR) to search an area his target occupied for at least 2 hours. Malice binders can search such a location for additional tokens, but each subsequent Perception check increases the DC by 5, regardless of success or failure. Tokens rely on the magic that clings to spellcasters and creatures with spell-like abilities; they must be carefully preserved as soon as they are recovered and before they can be used. Preparing a token requires a move action, and a malice binder can maintain one prepared token per class level. Each token can be used only to power a fetter targeting the creature it came from, and it is consumed in the process. At 7th level, the malice binder can instead prepare a token as a swift action.
+
+The DC to resist a fetter is equal to 10 + half the investigator's class level + the investigator's Charisma bonus. Activating a fetter is a standard action that provokes attacks of opportunity, and unless otherwise stated the target must be within 30 feet, plus 5 feet per 2 levels. Once a creature has been the target of a specific fetter, it is immune to that effect for 24 hours.
+
+This replaces alchemy.
+
+_Divine Dread (Su):_ Binding a token to a holy symbol anathema to the target fills the creature with supernatural dread, imposing the shaken condition for 1 round per class level. At 6th level, the target is frightened instead. At 11th level, the target becomes panicked instead. On a successful Will saving throw, the target is instead shaken for a single round.
+
+_Hexing Shield (Su):_ By placing a token between two shiny copper coins and then putting them in a creature's mouth, the malice binder can ward himself or others. This fetter grants whoever holds it in his mouth a +2 resistance bonus on Will saving throws against the target's spells, supernatural abilities, and spell-like abilities. The fetter lasts 10 minutes per class level, but whoever holds it in his mouth cannot eat, drink, speak, or cast spells with verbal components without ending the effect early. At 4th level and every 3 levels thereafter, the resistance bonus granted improves by 1, to a maximum of +8 at 19th level. The malice binder can have only one hexing shield active at a time.
+
+_Incapacitate (Su):_ By rubbing soot into a token, the malice binder clouds his target's senses or stifles the target's tongue. This fetter deafens or silences the target for 1 round per 2 class levels (minimum 1 round). Silenced creatures cannot speak or cast spells with verbal components, but they are otherwise unrestricted from making sounds. At 6th level, a malice binder can either blind his target or both silence and deafen it. On a successful Will saving throw, the target is instead dazzled for a single round.
+
+_Repulse (Su):_ By binding a token to a bit of rancid meat, the malice binder can impede his target's approach. Once activated, this fetter forces its target to spend twice the normal amount of movement to approach the fetter while within range of its effect; it does not affect the target's ability to move away. At 11th level, the fetter's target cannot physically approach within 10 feet of the fetter, as if affected by a _repulsion_ spell. This fetter remains active for 1 minute per class level and can be handed to another creature or left somewhere to ward against a witch's entry. A target can overcome this effect with a successful Will saving throw when the fetter is first activated.
+
+_Salting Wounds (Su):_ The malice binder can rub salt into a wound—his own or that of an adjacent ally—treating the wound as a token to protect the injured creature from the danger that threatens it. This fetter grants a +2 deflection bonus to AC against attacks from the creature that caused the original wound, which is treated as the fetter's target for the purposes of how often it can be used. At 5th level and every 5 levels thereafter, the deflection bonus to AC increases by 1, to a maximum of +6 at 20th level. This fetter is painful to whom it protects, sickening the protected creature while the fetter remains in effect.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "shackle"
+print = '''
+Binding a token to manacles or a length of rope causes the restraints to fly out and entangle the target. A target can avoid this fetter with a successful Reflex save. An entangled target can attempt to escape as a standard action with either an Escape Artist check or a combat maneuver check using the same DC as the initial saving throw. Using masterwork manacles in this fetter increases the escape DC by 2.
+
+_Temptation (Su):_ Anointing a token with incense or scented oils creates a supernaturally appealing object to attract a target's attention. Once activated, this fetter lasts for 1 minute per class level. If the target approaches within the fetter's area of effect, it is compelled to approach the fetter and pick it up; the compulsion can be negated with a successful Will save. This effect ends immediately if the target picks up the fetter or the fetter moves more than 30 feet plus 5 feet per 2 levels away from the target. At 11th level, the fetter fascinates its target once picked up, affecting it as if by the spell _hypnotism_ for 1 round per class level; this fetter is not limited by the target's Hit Dice.
+
+_Witch Compass (Su):_ Placing a token on top of a compass causes the needle to point toward the malice binder's target for 1 hour per class level, granting a +10 circumstance bonus on Survival checks to track that creature. The target must be within 1 mile per class level, or else the needle spins aimlessly.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "wrack"
+print = "The binder can drive an iron nail through a token to leave his target sickened with pain until the end of the malice binder's next turn. At 6th level, the target is instead staggered until the end of the malice binder's next turn. The target can negate this fetter with a successful Fortitude save. For this fetter, a binder can use a clear footprint as a token; finding an appropriate footprint requires a successful Survival skill check to track the target."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "take-a-bit-more"
+print = '''
+At 8th level, taking a bit of clothing or hair to use as a token becomes second nature for the malice binder. He gains Quick Steal as a bonus feat. When attempting to steal a token, he gains a +2 competence bonus on combat maneuver checks.
+
+This replaces poison resistance.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "witch-trapper"
+print = '''
+Beginning at 11th level, whenever the malice binder would gain a fetter, he can instead select a ranger trap (_Pathfinder RPG Ultimate Magic_ 64), treating his investigator level as his ranger level for the purpose of determining the trap's effect.
+
+This replaces poison immunity.'''
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "opening"
+print = "A hag's call echoes through your mind like a siren's song, enticing you to surrender and become something horrible. Even after you've resisted the call or even killed your hag mother, those echoes remain, shaping your mind into something else and telling you who you were meant to be. While you're almost certainly a changeling, you might be a latent psychic who came into accidental psychic contact with a hag's call through a changeling associate, or your dreams might have long been infested by a night hag's machinations."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "phrenic-pool-ability"
+print = "Charisma"
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "bonus-spells"
+print = "_Ill omen_ (1st), _enthrall_ (4th), _bestow curse_ (6th), _charm monster_ (8th), _threefold aspect_ (10th), _veil_ (12th), _control weather_ (14th), _trap the soul_ (16th), _dominate monster_ (18th)."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "discipline-powers"
+print = "The echoes of the hag's call shapes the psychic potential of your mind, granting you exceptional abilities that might one day exceed the hag's own."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "threefold-casting"
+print = "While you cannot join a true [witch](ref/class/witch)'s coven, you are nonetheless skilled at casting magic in conjunction with others. You gain a +2 insight bonus on skill checks for [ritual magic](ref/rule/occult-rituals) in which you have at least two secondary casters. In addition, whenever you are within 30 feet of another hag, psychic, or witch, you can use the [aid another](ref/rule/aid-another) action to grant a +1 bonus to the other spellcaster's caster level for 1 round."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "mother-s-embrace"
+print = "The hag's call grows stronger as you grow more desperate, promising protection and release if only you would succumb. When you would fail a Will save, you can add 1d4 to your result; whether or not this causes you to succeed at the saving throw, you take 2 points of [Wisdom damage](ref/rule/ability-damage-drain). When you perform an act of cruelty, you regain 1 phrenic pool point. You can use each aspect of this ability a number of times per day equal to your Charisma modifier."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "deceptive-shapes"
+print = "At 5th level, you learn the hag's art of concealing your true face to get what you want. You can change into any Small or Medium humanoid at will as _[alter self](ref/spell/alter-self)_, though you don't gain any special abilities or ability score adjustments. You can't replicate a specific person using this ability."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "curse-mastery"
+print = "At 13th level, you have made the accursed magic of the hags your own. You become immune to spells of the curse subschool and curse effects. Furthermore, the DCs of your spells with the curse descriptor increase by 1, and you can apply the [overpowering mind](ref/phrenicamp/overpowering-mind) and [synaptic shock](ref/phrenicamp/synaptic-shock) phrenic amplifications to spells with the curse descriptor so long as you have learned those amplifications."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "hag-haunted-spiritualist-archetype"
+print = '''
+Hags—those of flesh and blood, at any rate—die like any other mortals, and their souls normally depart to the Outer Planes for judgment. A hag who dies with a curse on her breath is often anchored to the Ethereal Plane by the power of her hatred —similar to vile and angry mortal souls—and some even claw their way back to the living world through the souls of those they despised or ruined... or those unfortunate souls they birthed. Hag-haunted spiritualists are tethered to these spiteful spirits, anchoring them once again in the world of the living. While this partnership imparts powerful magic, they run the constant risk of serving as little more than mounts for their overwhelming phantoms.
+
+Hag-haunted spiritualists are rarely the masters in their relationship with their phantoms, and the only tool at their disposal to control their wicked minion is to dismiss them back to the Ethereal Plane. In the best scenarios, the relationship is one of mutual competition and constant bargaining, but just as often the hag phantom dominates and abuses her spiritualist.'''
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "hag-phantom"
+print = '''
+A hag phantom forms from the soul of a deceased hag. She always has an evil alignment, rather than matching the spiritualist's alignment, and must select one of the following emotional focuses: anger, hatred, jealousy, or zeal. The hag phantom starts with a +2 bonus to Strength and Intelligence and has her own agenda—usually contrary to the spiritualist's—though she recognizes that the spiritualist can unmanifest her, and therefore she typically hides suspicious actions from her spiritualist. When in the spiritualist's consciousness, the hag phantom can grant the hag-haunted Spell Focus (necromancy) and Skill Focus (Bluff), but she often revokes them if the spiritualist banishes her there as a punishment, and she might use them as leverage to get what she wants. When the spiritualist reaches 10th level, the hag can also grant these feats while manifested, and when the spiritualist reaches 12th level, she can also grant Greater Spell Focus (necromancy).
+
+This alters phantom and replaces shared consciousness and fused consciousness.'''
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "hag-spellcasting"
+print = "A hag-haunted spiritualist's spells come from her connection to her hag phantom. Her spells are considered arcane rather than psychic, and they use verbal and somatic components instead of thought and emotion components. She still selects her spells known from the spiritualist class list."
+
+[[entry]]
+id = "ref/discipline/hag-called"
+anchor = "death-curse"
+print = '''
+A hag phantom is partially animated by the power of a hag's dying curse, and at 4th level this grants her a death curse of her own. As an immediate action, whenever the hag phantom is slain and returned to the Ethereal Plane, the phantom can utter a curse on the creature that killed her, targeting it with _bestow curse_. At 6th level, the spiritualist gains _bestow curse_ as an extra 3rd-level spell known. At 16th level, the spiritualist gains _major curse_ as an additional 6th-level spell known.
+
+This replaces spiritual interference and greater spiritual interference.'''
+
+[[entry]]
+id = "ref/patron/celestial-agenda"
+anchor = "celestial-agenda"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+While good deities and empyreal lords have organized faiths to carry out their wills, powerfully ranked [agathions](ref/family/agathion), [angels](ref/family/angel), and [archons](ref/family/archon)—and occasional intersectional councils of good outsiders—sometimes invest white witches with celestial might to defend the weak and heal the sick. You gain the [ward](ref/hex/ward) hex at 1st level, but your patron holds you to a higher standard: you must be of good alignment, and you take a -2 penalty on Bluff, Intimidate, Sleight of Hand, and other skill checks to deceive or threaten others. _Available Patron Themes:_ [Endurance](ref/patron/endurance), [Healing](ref/patron/healing), [Light](ref/patron/light), [Portents](ref/patron/portents); 4th—_castigate_, 10th—_rebuke_, 16th—_greater planar ally_ (good outsiders only).'''
+
+[[entry]]
+id = "ref/patron/empath"
+anchor = "empath"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+Your patron is a manifestation of the collective living experience—mortal desire and purpose given direction by the beliefs of countless minds and hearts. You gain the [tongues](ref/hex/tongues) hex at 1st level, but you cannot help but feel the despair, pain, and other negative emotions in those around you, taking a -5 penalty on saving throws against emotion effects. _Available Patron Themes:_ [Ancestors](ref/patron/ancestors), [Mind](ref/patron/mind), [Spirits](ref/patron/spirits), [Wisdom](ref/patron/wisdom); 2nd—_burst of insight_, 6th—_analyze aura_, 10th—_retrocognition_.'''
+
+[[entry]]
+id = "ref/patron/fey-gifts"
+anchor = "fey-gifts"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+A powerful fey or other entity from the First World has offered you magic. You serve as an anchor and scrying focus in the Material Plane for your patron, but you also provide frequent amusement. You gain the [charm](ref/hex/charm) hex at 1st level, but your fey patron delights in your failure and injury and frequently jinxes you; once each day, the Game Master can demand you reroll a single ability check, attack roll, saving throw, or skill check and use the worse result. _Available Patron Themes:_ [Agility](ref/patron/agility), [Enchantment](ref/patron/enchantment), [Trickery](ref/patron/trickery), [Winter](ref/patron/winter); 2nd—_disguise self_, 4th—_hideous laughter_, 16th—_irresistible dance_.'''
+
+[[entry]]
+id = "ref/patron/green-whispers"
+anchor = "green-whispers"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+Your witch powers are a manifestation of the [Green Faith](ref/faith/green-faith) or bestowed by a representative of natural forces, such as an ancient [treant](ref/monster/treant) or nature spirit, who expects you to wield such gifts on its behalf. You gain the [feral speech](ref/hex/feral-speech) hex at 1st level, but you cannot abide the touch of iron or steel; contact with either metal deals 1d3 points of damage each round, and wearing metal armor prevents you from casting spells until it is removed. _Available Patron Themes:_ [Animals](ref/patron/animals), [Endurance](ref/patron/endurance), [Moon](ref/patron/moon), [Transformation](ref/patron/transformation); 2nd—_entangle_, 6th—_plant growth_, 10th—_tree stride_.'''
+
+[[entry]]
+id = "ref/patron/hags-calling"
+anchor = "hag-s-calling"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+Hags of exceptional power—most often [mute hags](ref/monster/hag-mute-hag) and [dreamthief hags](ref/monster/hag-dreamthief-hag)—sometimes invest mortal agents with the same well of ancient power they have mastered. Hags most often invest their [changeling](ref/race/changeling) daughters with such power, either once they have proven loyal or else to tempt them into wickedness. You gain the [coven](ref/hex/coven) hex at 1st level, but you can neither use the [aid another](ref/rule/aid-another) action nor receive benefits from others' aid another actions. _Available Patron Themes:_ [Moon](ref/patron/moon), [Plague](ref/patron/plague), [Shadow](ref/patron/shadow), [Vengeance](ref/patron/vengeance); 2nd—_disguise self_, 8th—_sending_, 10th—_commune_ (hag/patron rather than deity).'''
+
+[[entry]]
+id = "ref/patron/infernal-contract"
+anchor = "infernal-contract"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+Your power was brokered from a powerful [daemon](ref/family/daemon), [demon](ref/family/demon), or [devil](ref/family/devil) to speed the corruption and moral decay of mortals. When you die, your soul goes to Abaddon, the Abyss, or Hell, and you can't be raised or resurrected except by extraordinary means—though bold service may earn you a favored position in damnation. You gain the [misfortune](ref/hex/misfortune) hex at 1st level, but your magic requires sacrifice; each day when you prepare spells, you must deal 1d6 points of damage to yourself as part of your infernal ritual, feeding the lost blood to your familiar. At 5th level and every 5 levels thereafter, this damage increases by 1d6. _Available Patron Themes:_ [Enchantment](ref/patron/enchantment), [Strength](ref/patron/strength), [Trickery](ref/patron/trickery), [Vengeance](ref/patron/vengeance); 8th—_lesser planar ally_, 12th—_planar ally_, 16th—_greater planar ally_ (your bonus spells can be used to summon only the type of outsider your patron represents).'''
+
+[[entry]]
+id = "ref/patron/shadowbound"
+anchor = "shadowbound"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+Deep exposure to entities from the Plane of Shadow—[kytons](ref/family/kyton), [nightshades](ref/family/nightshade), [owbs](ref/monster/owb), and similar ethereal forces—has infused you with shadow. You gain the [disguise](ref/hex/disguise) hex at 1st level, but you also gain [light blindness](ref/umr/light-blindness). _Available Patron Themes:_ [Death](ref/patron/death), [Deception](ref/patron/deception), [Ethereal](ref/patron/ethereal), [Shadow](ref/patron/shadow); 8th—_shadow conjuration_, 12th—_shadow walk_, 16th—_greater shadow evocation_.'''
+
+[[entry]]
+id = "ref/patron/the-condition-of-all"
+anchor = "the-condition-of-all"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+[Aeons](ref/family/aeon) are often patrons to witches, seeking out mortals who share their vested interest in some agenda that helps them promote the cosmic balance. You gain the [scar](ref/hex/scar) hex at 1st level, but such service requires unwavering commitment to their cause, and you lose your spellcasting and hexes (but not your familiar) if your alignment changes after taking your first witch level; you regain your spellcasting and hexes once you revert to your original alignment. _Available Patron Themes:_ [Elements](ref/patron/elements), [Time](ref/patron/time), [Transformation](ref/patron/transformation), [Wisdom](ref/patron/wisdom); 2nd—_forbid action_, 8th—_dismissal_, 12th—_geas/quest_.'''
+
+[[entry]]
+id = "ref/patron/touched-by-the-outer-gods"
+anchor = "touched-by-the-outer-gods"
+print = '''
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
+
+Your powers hail from an incomprehensible being from beyond the stars, whose motivations and needs erode your psyche. You gain the [unnerve beasts](ref/hex/unnerve-beasts) hex at 1st level, but you take a -2 penalty on saving throws against confusion and emotion effects and are affected by such effects for at least 1 round even on a successful saving throw. _Available Patron Themes:_ [Insanity](ref/patron/insanity), [Occult](ref/patron/occult), [Stars](ref/patron/stars), [Transformation](ref/patron/transformation); 2nd—_lesser confusion_, 8th—_dreadscape_, 10th—_compelling rant_.'''
