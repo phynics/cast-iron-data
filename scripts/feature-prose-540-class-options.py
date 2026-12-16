@@ -958,6 +958,35 @@ def major_amplifications_group_line(text: str) -> bool:
     return normalized.startswith("Major Amplifications: " + MAJOR_AMPLIFICATIONS_LINE)
 INTRO_MARKS_BOOKS = ("ultimate-magic", "advanced-class-guide", "core-rulebook", "pathfinder-unchained")
 FAMILY_WORDS = (("investigator", "invtalent"), ("slayer", "slayertalent"), ("rage power", "ragepower"), ("bloodrage", "ragepower"), ("discover", "discovery"), ("hex", "shamanhex"), ("deed", "swashdeed"), ("arcana", "arcana"), ("evolution", "evolution"))
+def elemental_totem_print(source, entry, links=()):
+    """Follow the p. 10 right column across the page turn to the next section on p. 11."""
+    first_page, = (n for n, printed in source.printed.items() if printed == 10)
+    first = [raw for _, x, _, raw, _ in sorted(source.pages[first_page]) if x >= 460]
+    second = [raw for _, x, _, raw, _ in sorted(source.pages[first_page + 1]) if x < 450]
+    lines = first + second
+    start, = (i for i, line in enumerate(first) if line.strip().startswith("All barbarians seeking"))
+    stop, = (i for i, line in enumerate(lines) if "suli race traits" in line.casefold())
+    groups = {}
+    key = ""
+    groups[key] = []
+    for line in lines[start:stop]:
+        head = re.match(r"<i>([^<]+ \((?:Su|Ex)\))</i>:\s*(.*)", line)
+        if head:
+            key, line = head.groups()
+            if key in groups:
+                raise ValueError(f"duplicate totem heading {key}")
+            groups[key] = []
+        groups[key].append(line.strip())
+    if len(groups) != 10:
+        raise ValueError("incomplete elemental totem section")
+    head, = (name for name in groups if fp.namekey(fp.ABILITY_TAG.sub("", name)) == fp.namekey(inverted(entry.title))
+             or fp.namekey(fp.ABILITY_TAG.sub("", name)) == fp.namekey(entry.title))
+    paras = [fp.runs_of(" ".join(groups[name])) for name in ("", head)]
+    feature = fp.PrintFeature(head, paras, 10)
+    text, _, _ = fp.print_md(feature, links, source.vocab, entry.id)
+    return text, head
+
+
 class IntroMarkMap:
     """Resolve marked-head intro sentences from print, by family or explicit rule."""
 
@@ -1965,6 +1994,17 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                         notes = [note for note in notes if not note.startswith("print text may be cut at a page or column break:")]
                     raw_text[raw_key] = blood_intro + " " + (complete or raw_text.get(raw_key, ""))
                 printed = blood_intro + "\n\n" + printed
+        elemental = book == "blood-of-the-elements" and e.id.startswith("ref/ragepower/")
+        if elemental:
+            links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", e0.body)
+            if e.id.rsplit("/", 1)[1].startswith("greater-"):
+                links = [(name, target) for name, target in links if not target.startswith("ref/ragepower/")]
+            printed, _ = elemental_totem_print(bk, e0, links)
+            for label, target in plinks:
+                if target.startswith("ref/ragepower/") and target not in printed:
+                    phrase = "standard elemental totem of that type"
+                    if phrase in printed:
+                        printed = printed.replace(phrase, f"[{phrase}]({target})", 1)
         if notes_tag:
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
@@ -2001,6 +2041,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 raw_region = raw_region.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             raw_region = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", graceful_athlete_special(bk))
+        if elemental:
+            raw_region, _ = elemental_totem_print(bk, e0)
         lost_s = print_lost(raw_region, printed)
         if lost_s:
             notes.append(f"print sentences that the written text lacks ({len(lost_s)}): " + " | ".join(x[:60] for x in lost_s[:2]))
@@ -2054,6 +2096,11 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = intro + "\n\n" + printed
             if intro_page < page:
                 common["page"] = f"{intro_page}-{page}"
+        if elemental:
+            common["page"] = "10-11"
+            common["links_lost"] = "|".join(label for label, target in plinks if f"({target})" not in printed)
+            if common["links_lost"]:
+                status, hard = "hold", True
         if blood_intro and not hard:
             prerequisite_only = ("number: corpus", "rule 3: the prerequisite row", "link not placed:")
             if notes and all(note.startswith(prerequisite_only) for note in notes):
@@ -2230,6 +2277,14 @@ def run_audit(args) -> int:
     for e in load_class_options(corpus, book):
         page = first_page(e.page)
         if e.id not in written or page is None:
+            continue
+        if book == "blood-of-the-elements" and e.id.startswith("ref/ragepower/"):
+            n += 1
+            printed, _ = elemental_totem_print(bk, e)
+            missing = print_lost(printed, e.body)
+            if missing:
+                held += 1
+                print(f"{e.id}: {len(missing)} missing printed sentences")
             continue
         if book == "blood-of-the-beast" and e.id in GRACEFUL_ATHLETE_CLASS_OPTIONS:
             n += 1
