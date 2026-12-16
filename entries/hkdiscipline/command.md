@@ -13,11 +13,11 @@ page = "59"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Sp"
 +++
 
-**Command (Sp)**
+Members of any Hellknight order can select from the following whenever they gain access to a new
+discipline.
 
-**Ability:** The Hellknight can use [greater command](ref/spell/command-greater) as a
+The Hellknight can use _[greater command](ref/spell/command-greater)_ as a
 [spell-like ability](ref/umr/spell-like-abilities), using her character level as her caster level.
-
-**Order:** Any order

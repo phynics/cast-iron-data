@@ -13,11 +13,9 @@ page = "278"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Sp"
 +++
 
-**Brand (Sp)**
-
-**Ability:** The Hellknight can use [mark of justice](ref/spell/mark-of-justice) as a
+[Order of the Pyre](ref/hkorder/order-of-the-pyre). The Hellknight can use
+_[mark of justice](ref/spell/mark-of-justice)_ as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-**Order:** [Order of the Pyre](ref/hkorder/order-of-the-pyre)

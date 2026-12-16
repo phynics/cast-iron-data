@@ -13,19 +13,12 @@ page = "279"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Sp"
 +++
 
-**Tracker (Sp)**
-
-**Ability:** The Hellknight can summon a creature to aid him, either in battle or to track an enemy,
+Any order. The Hellknight can summon a creature to aid him, either in battle or to track an enemy,
 as if using a [summon monster](ref/spell/summon-monster) spell, save that the summoned creature
-lingers for 1 hour before vanishing.
-
-**At 6th level,** the Hellknight can summon either an [eagle](ref/monster/eagle), a
-[riding dog](ref/monster/dog-riding-dog), a [wolf](ref/monster/wolf), or a
-[leopard](ref/monster/cat-leopard).
-
-**At 9th level,** the Hellknight can instead opt to summon a [dire wolf](ref/monster/wolf-dire-wolf)
-or a [hell hound](ref/monster/hell-hound).
-
-**Order:** Any order
+lingers for 1 hour before vanishing. A 6th-level Hellknight can summon either an
+[eagle](ref/monster/eagle), a [riding dog](ref/monster/dog-riding-dog), a [wolf](ref/monster/wolf),
+or a [leopard](ref/monster/cat-leopard). A 9th-level Hellknight can instead opt to summon a
+[dire wolf](ref/monster/wolf-dire-wolf) or a [hell hound](ref/monster/hell-hound).

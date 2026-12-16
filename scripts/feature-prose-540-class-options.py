@@ -57,6 +57,7 @@ import hashlib
 import importlib.util
 import re
 import sys
+import subprocess
 import tempfile
 import tomllib
 import unicodedata
@@ -1271,6 +1272,64 @@ def cohorts_eligibility(bk, entry_id):
     return " ".join([sentences[0]] + [s for s in sentences[1:] if family == "talent" and title in s])
 
 
+def torrent_discipline_rule(books):
+    pdf = fp.find_pdf(books, "98 Turn of the Torrent Hell’s Rebels")
+    if pdf is None:
+        raise ValueError("missing Turn of the Torrent")
+    page = subprocess.check_output(["pdftotext", "-raw", "-f", "69", "-l", "69", str(pdf), "-"], text=True)
+    if "67" not in page.splitlines():
+        raise ValueError("Turn of the Torrent p. 67 missing")
+    rule, = re.findall(r"At 9th level, when a Order of the Torrent Hellknight gains his third discipline, he cannot choose the summon devil discipline\.", " ".join(page.split()))
+    return rule.replace("when a Order", "when an Order").removesuffix(".") + " (Turn of the Torrent, p. 67)."
+
+
+def world_guide_discipline_blocks(blocks, title, books, bk):
+    # The class feature named Order precedes the list. Including it in the
+    # comparison would turn the import's Order qualifier into a second power.
+    started = False
+    result = []
+    for block in blocks:
+        match = re.match(r"([A-Za-z ]+?)\s*\((Ex|Su|Sp);\s*(any\s+order|Order\s+of\s+the\s+[A-Za-z ]+)\)\s*:\s*", block.plain(), re.I)
+        if block.page not in (278, 279) or not match:
+            if started:
+                result.append(block)
+            continue
+        name, tag, order = (" ".join(value.split()) for value in match.groups())
+        if started:
+            break
+        if name != title:
+            continue
+        started = True
+        order = order[0].upper() + order[1:]
+        if name == "Pentamic Faith":
+            text = " ".join(" ".join(p.plain().split()) for p in blocks if p.page == 278)
+            exception, = re.findall(r"At 9th level[^.]*with the exception of Pentamic Faith\.", text)
+            order += ". " + exception.rstrip(".")
+        if name == "Summon Devil":
+            order += ". " + torrent_discipline_rule(books).rstrip(".")
+        runs = [(f"{name} ({tag}):", True, False), (f" {order}. ", False, False)]
+        skip = match.end()
+        for text, bold, italic in block.runs:
+            if len(text) > skip:
+                runs.append((text[skip:], bold, italic))
+            skip = max(0, skip - len(text))
+        if name == "Censor" and block.plain().rstrip().endswith("A mute"):
+            page, = (n for n, folio in bk.printed.items() if folio == 279)
+            next_page = " ".join(" ".join(p.plain().split()) for p in fp.read_blocks(bk, page, page))
+            continuation, = re.findall(r"creature cannot speak, nor can it cast spells that have verbal components or use language-dependant effects\.", next_page)
+            runs.append((" " + continuation, False, False))
+            return [dataclasses.replace(block, runs=runs)]
+        result.append(dataclasses.replace(block, runs=runs))
+    return result
+
+
+def hellknight_eligibility(bk):
+    page, = (n for n, folio in bk.printed.items() if folio == 59)
+    text = " ".join(" ".join(b.plain().split()) for b in fp.read_blocks(bk, page, page))
+    clause, = re.findall(r"members of any Hellknight order can select from the following whenever they gain access to a new discipline\.", text)
+    return clause[0].upper() + clause[1:]
+
+
 def coven_patron_eligibility(bk) -> str:
     pages = sorted(n for n, folio in bk.printed.items() if folio in (14, 15))
     if len(pages) != 2 or pages[1] != pages[0] + 1:
@@ -1908,7 +1967,7 @@ def adventurers_guide_intro(entry_id, page, blocks):
     return matches[0].replace("’", "'").replace("(*)", r"(\*)")
 
 
-def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
+def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None, books=None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
@@ -1950,6 +2009,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
+        blocks = world_guide_discipline_blocks(blocks, e.title, books, bk)
     if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
         stunt_intro, blocks = inner_sea_stunt(blocks, e.title)
     if book == "cohorts-and-companions" and shape == "single":
@@ -2087,6 +2148,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             notes = [note for note in notes if not note.startswith("print text may be cut at a page or column break:")]
         if page_found:
             common["page"] = str(page)
+        if book == "inner-sea-world-guide" and e.id in {"ref/hkdiscipline/censor", "ref/hkdiscipline/pentamic-faith"}:
+            common["page"] = "278-279"
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
         if book == "cohorts-and-companions" and e.id == "ref/discovery/syringe-stirge":
             # The Bestiary citation identifies the stat block, not the construct.
@@ -2242,6 +2305,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             common["links_lost"] = "|".join(label for label, target in plinks if f"({target})" not in printed)
             if common["links_lost"]:
                 status, hard = "hold", True
+        if book == "path-of-the-hellknight" and e.id.startswith("ref/hkdiscipline/"):
+            printed = hellknight_eligibility(bk) + "\n\n" + printed
         if blood_intro and not hard:
             prerequisite_only = ("number: corpus", "rule 3: the prerequisite row", "link not placed:")
             if notes and all(note.startswith(prerequisite_only) for note in notes):
@@ -2456,6 +2521,8 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
+            blocks = world_guide_discipline_blocks(blocks, e.title, Path(args.books), bk)
         if book == "inner-sea-combat" and e.id.startswith("ref/talent/"):
             _, blocks = inner_sea_stunt(blocks, e.title)
         if book == "cohorts-and-companions":
@@ -2632,7 +2699,7 @@ def run_compare(args) -> int:
     for e in entries:
         if shape_of(e.body)[0] == "none":
             continue
-        for r in compare_one(e, book, bk, other, class_option_names):
+        for r in compare_one(e, book, bk, other, class_option_names, Path(args.books)):
             if r.get("print"):
                 r["print"] = proposal_print(book, r["print"])
                 props.setdefault(e.id, {"id": e.id, "feature": []})["feature"].append(
@@ -2667,6 +2734,10 @@ def run_compare(args) -> int:
                    if r["status"] == LEDGER else original)
         props.setdefault(r["entry"], {"id": r["entry"], "feature": []})["feature"].append(
             {"anchor": r["anchor"], "print": printed})
+    if book == "inner-sea-world-guide":
+        for row in kept + rows:
+            if row["entry"].startswith("ref/hkdiscipline/") and not row["note"] and row["status"] in (*SETTLED, LEDGER):
+                row["note"] = f"The Inner Sea World Guide p. {row['page'].split('-')[0]} gives the order in the discipline heading."
     write_tsv(tsv_file(corpus, book), sorted(kept + rows, key=lambda r: r["entry"]))
     write_props(proposals_file(corpus, book), dict(sorted(props.items())))
     print(report(rows, cen))

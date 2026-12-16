@@ -8,17 +8,15 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-world-guide"
-page = "278"
+page = "278-279"
 
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Su"
 +++
 
-**Censor (Su)**
-
-**Ability:** When the Hellknight uses _smite chaos_ on a creature, he can strike the creature mute
-for 1d4 rounds unless it makes a successful Will save. A mute creature cannot speak, nor can it cast
-spells that have verbal components or use language-dependant effects.
-
-**Order:** [Order of the Rack](ref/hkorder/order-of-the-rack)
+[Order of the Rack](ref/hkorder/order-of-the-rack). When the Hellknight uses smite chaos on a
+creature, he can strike the creature mute for 1d4 rounds unless it makes a successful Will save. A
+mute creature cannot speak, nor can it cast spells that have verbal components or use
+language-dependant effects.
