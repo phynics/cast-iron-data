@@ -1,0 +1,25 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/sandstone-solution"
+anchor = "sandstone-solution"
+print = '''
+The following new alchemist discovery represents the efforts of Thuvia’s numerous alchemical scholars, and can be taken by any alchemist who meets the prerequisites.
+
+As a full-round action, the alchemist can convert any potion or extract into a solution that, when thrown or applied, solidifies sand or dirt to the [hardness](ref/umr/hardness) of stone for 1 hour, affecting an area with a radius of 10 feet × the level of the potion or extract. If this solution is thrown at or applied to stone, it instead causes a 5-foot cube of stone to become crumbly and soft for 1 minute, reducing its hardness by double the level of the potion or extract.'''
+
+[[entry]]
+id = "ref/talent/last-ditch-effort"
+anchor = "last-ditch-effort"
+print = '''
+The following new rogue talents are but some of the tricks Osirion’s bandits employ, and can be selected by any character who can use rogue talents.
+
+Once per day, a rogue with this ability who accidentally activates a trap while attempting to disarm it may immediately attempt another Disable Device check to disarm it, albeit at a -5 penalty. The result of the second check is taken even if the result is lower.'''
+
+[[entry]]
+id = "ref/talent/philologist"
+anchor = "philologist"
+print = '''
+The following new rogue talents are but some of the tricks Osirion’s bandits employ, and can be selected by any character who can use rogue talents.
+
+A rogue with this talent can reroll any [Linguistics](ref/skill/linguistics) skill check made to decipher writing in an unfamiliar language, and never risks drawing a false conclusion from a failed Wisdom check after a failed Linguistics check. A rogue with this talent is allowed only one reroll per inscription, message, or text encountered.'''

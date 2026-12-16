@@ -1,0 +1,19 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcana/intuitive-protection"
+anchor = "intuitive-protection"
+print = "When a conjuration (summoning) spell is cast by an opponent and the magus successfully identifies the spell with a [Spellcraft](ref/skill/spellcraft) check, he can spend 1 point form his arcane pool as an immediate action to cast [_protection from chaos_, _evil_, _good_, or _law_](ref/spell/protection-from-chaos-evil-good-law) (chosen when using this ability) on himself; this lasts a number of rounds equal to his magus level. At 7th level, he can instead cast [_magic circle against chaos_, _evil_, _good_, or _law_](ref/spell/magic-circle-against-chaos-evil-good-law) when using this ability. The magus must be at least 3rd level before selecting this arcana."
+
+[[entry]]
+id = "ref/arcana/planar-hunter"
+anchor = "planar-hunter"
+print = "Whenever the magus enhances his weapon using his arcane pool, he can spend 1 additional point from his arcane pool to add the _[planar](ref/magic-enh/planar)_ special ability to his weapon, or 2 additional points to add the _[phase locking](ref/magic-enh/phase-locking)_ special ability. The magus must be at least 9th level before selecting this arcana."
+
+[[entry]]
+id = "ref/hex/disrupt-connection"
+anchor = "disrupt-connection"
+print = '''
+The following hex can be taken by shamans and witches.
+
+The hexer disrupts the connection between a summoned creature within 30 feet and its master. The summoned creature must succeed at a Will save or be [confused](ref/misc/confused) for 1d4 rounds. While it's confused in this way, during any round in which the percentile die roll to determine the creature's confusion result is 76–100, the affected creature instead acts as if the hexer had summoned it (attacking the hexer's enemies or performing such other tasks that the hexer can communicate to it). At 8th level, this hex causes the summoned creature to act as if the hexer had summoned it on a result of 51–100. At 16th level, this hex causes the summoned creature to act this way on a result of 26–100. The cackle hex extends the duration of this hex by 1 round. Once a creature has been the target of this hex, that creature is immune to this hex for 24 hours.'''

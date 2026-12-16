@@ -6673,23 +6673,6 @@ Bombs are considered weapons and can be selected using feats such as
 '''
 
 [[resolution]]
-id = "ref/talent/expert-cypher"
-name = "Expert Cypher (Ex)"
-occurrence = 1
-span_sha256 = "ae33a6ee34ac248bce3ed16452f04662f35d6b609174cc654b3a4c7d27e5ebe0"
-print = "Divine Anthology p. 7"
-replacement = '''
-**Expert Cypher (Ex)**
-
-**Ability:** A rogue with this ability can attempt a Linguistics check to decipher a single page of
-text as a **full-round action** instead of taking 1 minute as normal.
-
-When the rogue attempts a [Use Magic Device](ref/skill/use-magic-device) check to cast a spell from a scroll, she is treated as though she had the minimum score in the appropriate ability score to cast that spell.
-
-The rogue can choose to add her Intelligence modifier to her Use Magic Device skill checks instead of her Charisma modifier.
-'''
-
-[[resolution]]
 id = "ref/talent/ki-pool"
 name = "Ki Pool (Ex)"
 occurrence = 1

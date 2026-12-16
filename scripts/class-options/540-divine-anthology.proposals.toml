@@ -1,0 +1,14 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/exploit/obfuscated-spellcasting"
+anchor = "obfuscated-spellcasting"
+print = '''
+Information in this chapter of _The Majestic Book of the Prime Ascended_ grants arcanists the ability to learn the following arcanist exploit.
+
+When casting a spell, the arcanist can spend 1 point from her arcane reservoir to make the spell being cast appear to be a different spell. The spell can be disguised as any other spell that the arcanist knows. This exploit raises the DC for a [Spellcraft](ref/skill/spellcraft) check to correctly identify the spell being cast by double the arcanist's caster level. Identification attempts that fail by an amount less than double the arcanist's caster level mistakenly identify the spell being cast as the false spell chosen by the arcanist.'''
+
+[[entry]]
+id = "ref/talent/expert-cypher"
+anchor = "expert-cypher"
+print = "A rogue with this ability can attempt a Linguistics check to decipher a single page of text as a full-round action instead of taking 1 minute as normal. In addition, when the rogue attempts a [Use Magic Device](ref/skill/use-magic-device) check to cast a spell from a scroll, she is treated as though she had the minimum score in the appropriate ability score to cast that spell. Finally, the rogue can choose to add her Intelligence modifier to her Use Magic Device skill checks instead of her Charisma modifier."

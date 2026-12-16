@@ -13,18 +13,14 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Sp"
 +++
 
-**Intuitive Protection (Sp)**
-
-**Ability:** When a conjuration (summoning) spell is cast by an opponent and the magus successfully
-identifies the spell with a [Spellcraft](ref/skill/spellcraft) check, he can spend 1 point form his
-arcane pool as an **immediate action** to cast
-[protection from chaos, evil, good, or law](ref/spell/protection-from-chaos-evil-good-law) (chosen
-when using this ability) on himself; this lasts a number of rounds equal to his magus level.
-
-**At 7th level,** he can instead cast
-[magic circle against chaos, evil, good, or law](ref/spell/magic-circle-against-chaos-evil-good-law)
-when using this ability.
-
-**Prereq:** 3rd-level magus
+When a conjuration (summoning) spell is cast by an opponent and the magus successfully identifies
+the spell with a [Spellcraft](ref/skill/spellcraft) check, he can spend 1 point form his arcane pool
+as an immediate action to cast
+[_protection from chaos_, _evil_, _good_, or _law_](ref/spell/protection-from-chaos-evil-good-law)
+(chosen when using this ability) on himself; this lasts a number of rounds equal to his magus level.
+At 7th level, he can instead cast
+[_magic circle against chaos_, _evil_, _good_, or _law_](ref/spell/magic-circle-against-chaos-evil-good-law)
+when using this ability. The magus must be at least 3rd level before selecting this arcana.
