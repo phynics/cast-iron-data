@@ -279,6 +279,10 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         page_numbers = [int(n) for n in re.findall(r"\d+", row["page"])]
         if entry is None or not page_numbers:
             continue
+        if book == "magical-marketplace":
+            intro, head, body = options.marketplace_power(books_dir, entry)
+            texts[(entry.id, row["anchor"])] = (options.prepend_intro(body, intro), head)
+            continue
         if book == "blood-of-the-beast" and entry.id in options.GRACEFUL_ATHLETE_CLASS_OPTIONS:
             texts[(entry.id, row["anchor"])] = (options.graceful_athlete_special(source), "Graceful Athlete")
             continue

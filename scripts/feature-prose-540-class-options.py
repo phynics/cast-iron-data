@@ -2164,6 +2164,63 @@ def class_option_pdf(books, title):
     return fp.find_pdf(books, title)
 
 
+MARKETPLACE_HEADS = {
+    4: ("Divinatory Strike (Su)", "Ki Arcana (Ex)", "Scroll Mastery (Su)"),
+    18: ("Alchemical Affinity", "Infectious Charms", "Resilient Illusions"),
+    20: ("Directed Bomb", "Elemental Mutagen", "Healing Bomb*"),
+    26: ("Rogue Talent", "Sneaky Maneuver* (Ex)", "Advanced Rogue Talent", "Hamstring Strike* (Ex)"),
+    28: ("Hex", "Discord (Su)", "Major Hex", "Pariah (Su)", "Grand Hex", "Abominate (Sp)"),
+}
+
+
+@lru_cache(maxsize=5)
+def marketplace_column(books, page):
+    pdf = class_option_pdf(books, "Magical Marketplace")
+    folio = str(page + 2)
+    raw = subprocess.check_output(["pdftotext", "-layout", "-f", folio, "-l", folio, "-x", "300",
+                                   "-y", "0", "-W", "303", "-H", "783", str(pdf), "-"], text=True)
+    text = " ".join(raw.split())
+    # Repair this printing's OCR layer, including the image-only line on p. 26.
+    for before, after in (
+        ("K i Arcana", "Ki Arcana"), (" i ", " 1 "), ("by i.", "by 1."), ("an nth-level", "an 11th-level"),
+        ("i5-foot", "15-foot"), ("id8", "1d8"), ("cold,Swim", "cold, Swim"), ("R.ogue Talent", "Rogue Talent"),
+        ("Hamstrin11 Strike''", "Hamstring Strike*"), ("i/2", "1/2"), ("ioth", "10th"), ("i8th", "18th"),
+        ("MaJ3ic", "Magic"), ("dirty trickAPG", "dirty trick"), ("stealAPG", "steal"),
+        ("sneak attack on attempt", "sneak attack on her turn, she may take a -2 penalty on her attack roll and attempt"),
+    ):
+        text = text.replace(before, after)
+    return re.split(r" MAG[1l] ?C [1l] ?TEMS", text)[0]
+
+
+def marketplace_power(books, entry):
+    page = int(entry.page)
+    column = marketplace_column(books, page)
+    heads = MARKETPLACE_HEADS[page]
+    parts = re.split("(" + "|".join(re.escape(h + ":") for h in sorted(heads, key=len, reverse=True)) + ")", column)
+    if tuple(h[:-1] for h in parts[1::2]) != heads:
+        raise ValueError(f"unexpected Magical Marketplace headings on p. {page}")
+    spans = dict(zip(heads, (s.strip() for s in parts[2::2])))
+    head, = (h for h in heads if re.sub(r"\*| \(\w+\)$", "", h) == entry.title)
+    intro = ""
+    if "*" in head:
+        pattern = (r"Discoveries that modify bombs.+?individual bomb\." if page == 20 else
+                   r"Talents marked with an asterisk.+?attack roll is made\.")
+        intro, = re.findall(pattern, parts[0])
+        intro = intro.replace("(*)", r"(\*)")
+    if page in (26, 28):
+        group = heads[heads.index(head) - 1]
+        label = group
+        if group in ("Major Hex", "Grand Hex"):
+            label = "[" + group + "](ref/class/witch#" + group.lower().replace(" ", "-") + ")"
+        intro = prepend_intro(label + ": " + spans[group], intro)
+    return intro, head.replace("*", ""), spans[head]
+
+
+def marketplace_blocks(books, entry):
+    intro, head, body = marketplace_power(books, entry)
+    return intro, [fp.Para("para", [(head + ": ", True, False), (body, False, False)], int(entry.page), 0)]
+
+
 DISCOVERY_SIDEBARS = {
     "dungeoneers-handbook": (27, ("Demolition Charge", "Grease Bomb", "Malignant Poison")),
     "undead-slayers-handbook": (21, ("Boneshard Bomb", "Ectoplasmic Bomb", "Phantom Limb", "Psychokinetic Tincture")),
@@ -2258,6 +2315,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         blocks = demon_hunter_rage_blocks(blocks)
     blocks = curse_blocks(bk, book, e, blocks)
     sidebar_intro = ""
+    if book == "magical-marketplace" and shape == "single":
+        sidebar_intro, blocks = marketplace_blocks(books, e)
     if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
         sidebar_intro, blocks = discovery_sidebar(book, e, bk, books)
     if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
@@ -2628,7 +2687,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
         printed = prepend_intro(printed, sidebar_intro)
         if sidebar_intro and not notes:
-            notes.append(f"Includes the shared discovery rule on p. {page}.")
+            notes.append(f"Includes the shared section rule on p. {page}." if book == "magical-marketplace" else
+                         f"Includes the shared discovery rule on p. {page}.")
+        if book == "magical-marketplace" and e.id == "ref/hex/discord":
+            printed = printed.replace("the cackle hex", "the [cackle](ref/hex/cackle) hex")
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -2828,6 +2890,15 @@ def run_audit(args) -> int:
     for e in load_class_options(corpus, book):
         page = first_page(e.page)
         if e.id not in written or page is None:
+            continue
+        if book == "magical-marketplace":
+            intro, head, body = marketplace_power(Path(args.books), e)
+            n += 1
+            plain_intro = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", intro)
+            missing = print_lost(prepend_intro(body, plain_intro), e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
             continue
         if book == "blood-of-the-elements" and e.id.startswith("ref/ragepower/"):
             n += 1

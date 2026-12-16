@@ -15,10 +15,7 @@ kind = "class_option"
 group = "arcane-discovery"
 +++
 
-**Resilient Illusions**
-
-**Passive:** You are able to conjure illusions so lifelike that they defy disbelief. Anytime a
-creature tries to disbelieve one of your illusion effects, make a caster level check. Treat the
-illusion's save DC as its normal DC or the result of the caster level check, whichever is higher.
-
-**Prereq:** 8th-level wizard
+You are able to conjure illusions so lifelike that they defy disbelief. Anytime a creature tries to
+disbelieve one of your illusion effects, make a caster level check. Treat the illusion's save DC as
+its normal DC or the result of the caster level check, whichever is higher. You must be at least an
+8th-level wizard to select this discovery.
