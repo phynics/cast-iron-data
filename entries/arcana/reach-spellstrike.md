@@ -20,5 +20,5 @@ The following magus arcana can be selected by any magus who meets their prerequi
 
 The magus can deliver spells with a range of touch with ranged spellstrike up to a maximum range of
 close (25 feet + 5 feet per 2 caster levels). The magus must be at least 9th level and must have
-[ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike)
-[spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.
+ranged spellstrike ([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or
+[Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike)) to select this arcana.

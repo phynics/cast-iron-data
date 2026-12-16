@@ -6,7 +6,7 @@ anchor = "distant-spellstrike"
 print = '''
 The following magus arcana can be selected by any magus who meets their prerequisites.
 
-The range of any spell the magus delivers through a ranged weapon attack increases to the maximum range of the weapon if that is greater than the spell's range. The magus must be at least 12th level and must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike) [spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.'''
+The range of any spell the magus delivers through a ranged weapon attack increases to the maximum range of the weapon if that is greater than the spell's range. The magus must be at least 12th level and must have ranged spellstrike ([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or [Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike)) to select this arcana.'''
 
 [[entry]]
 id = "ref/arcana/reach-spellstrike"
@@ -14,7 +14,7 @@ anchor = "reach-spellstrike"
 print = '''
 The following magus arcana can be selected by any magus who meets their prerequisites.
 
-The magus can deliver spells with a range of touch with ranged spellstrike up to a maximum range of close (25 feet + 5 feet per 2 caster levels). The magus must be at least 9th level and must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike) [spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.'''
+The magus can deliver spells with a range of touch with ranged spellstrike up to a maximum range of close (25 feet + 5 feet per 2 caster levels). The magus must be at least 9th level and must have ranged spellstrike ([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or [Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike)) to select this arcana.'''
 
 [[entry]]
 id = "ref/talent/eerie-disappearance"

@@ -16,7 +16,7 @@ group = "rogue-talent"
 ability_type = "Ex"
 +++
 
-These talents are often selected by rouges who act as scouts, guiding others through the dangers of
+These talents are often selected by rogues who act as scouts, guiding others through the dangers of
 the wilderness.
 
 The rogue gains Aklo, Aquan, Auran, Giant, Ignan, Sylvan, or Terran as a bonus language. In

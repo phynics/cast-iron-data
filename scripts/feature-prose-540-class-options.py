@@ -1975,6 +1975,13 @@ def rage_power_intro(book, entry_id, blocks):
     return intro
 
 
+SPELLSTRIKE_ARCANA = {"ref/arcana/distant-spellstrike", "ref/arcana/reach-spellstrike"}
+SPELLSTRIKE_CLARIFICATION = (
+    "([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or "
+    "[Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike))"
+)
+
+
 def single_option_intro(book, entry_id, page, blocks, marked):
     family = entry_id.split("/")[1]
     patterns = {
@@ -2320,8 +2327,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 common["page"] = f"{intro_page}-{page}"
         if shape == "single":
             printed, lost = place_links(printed, plinks)
-            if book == "heroes-of-the-streets" and e.id in {"ref/arcana/distant-spellstrike", "ref/arcana/reach-spellstrike"}:
-                printed = printed.replace("must have ranged spellstrike", "must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike) [spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike)")
+            if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
+                printed = printed.replace("must have ranged spellstrike", f"must have ranged spellstrike {SPELLSTRIKE_CLARIFICATION}")
                 lost = [label for label, target in plinks if f"({target}#ranged-spellstrike)" not in printed and f"({target})" not in printed]
             if e.id == "ref/talent/favored-terrain":
                 printed = printed.replace("71_)_", "71)")
@@ -2395,6 +2402,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes.append(f"Includes the shared rage power rules on p. {page}.")
         if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets"} and shape == "single":
             intro = single_option_intro(book, e.id, page, blocks, r.get("marked"))
+            if book == "heroes-of-the-wild" and e.id.startswith("ref/talent/"):
+                intro = intro.replace("rouges who act", "rogues who act")
             printed = prepend_intro(printed, intro)
             if intro and not notes:
                 notes.append(f"Includes the printed section introduction on p. {page}.")
@@ -2644,7 +2653,10 @@ def run_audit(args) -> int:
                 printed = pathfinder_unchained_links(e.id, clean_pathfinder_unchained_print(printed))
             if book == "blood-of-the-coven" and e.id.startswith("ref/patron/"):
                 printed = coven_patron_eligibility(bk) + " " + printed
-            lost = print_lost(printed, e.body, errata_fixes(corpus, e.id))
+            body = e.body
+            if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
+                body = " ".join(body.split()).replace(" " + SPELLSTRIKE_CLARIFICATION, "")
+            lost = print_lost(printed, body, errata_fixes(corpus, e.id))
             if lost:
                 held += 1
                 print(f"{e.id} ({book} p. {e.page}), head {fp.head_text(pf.head)!r}: {len(lost)} printed sentences that the entry lacks")

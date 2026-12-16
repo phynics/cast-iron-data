@@ -16,7 +16,7 @@ group = "rogue-talent"
 ability_type = "Sp"
 +++
 
-These talents are often selected by rouges who act as scouts, guiding others through the dangers of
+These talents are often selected by rogues who act as scouts, guiding others through the dangers of
 the wilderness.
 
 A rogue with this talent gains the ability to cast a 0-level spell from the druid spell list. This

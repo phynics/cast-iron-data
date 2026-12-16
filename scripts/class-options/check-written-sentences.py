@@ -774,6 +774,20 @@ def main() -> int:
             group = options.group_map(source_book).of(entries_raw[row["entry"]].title, int(page_start.group())) if source_book and page_start else None
             if not group or not starts_with_printed_intro(body, group[0]):
                 exceptions.append(f"GROUP INTRO {row['entry']}: missing printed evolution group sentence")
+        if args.book == "heroes-of-the-streets" and row["entry"] in {
+            "ref/arcana/distant-spellstrike", "ref/arcana/reach-spellstrike"
+        }:
+            # The imported prerequisite names both archetypes. Audit this gloss outside print's sentences.
+            clarification = "([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or [Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike))"
+            raw = " ".join(entries_raw[row["entry"]].body.split())
+            if not raw.endswith("must have ranged spellstrike " + clarification + " to select this arcana.") or raw.count(clarification) != 1:
+                exceptions.append(f"CLARIFICATION {row['entry']}: expected the two linked archetype names")
+            else:
+                body = plain(raw.replace(" " + clarification, ""))
+            for target in ("eldritch-archer", "myrmidarch"):
+                path = args.corpus / "entries/arc-magus" / f"{target}.md"
+                if not path.is_file() or not re.search(r"^## .+ \{#ranged-spellstrike\}$", path.read_text(), re.M):
+                    exceptions.append(f"CLARIFICATION {row['entry']}: missing {target} ranged spellstrike heading")
         source_sentences = sentences(print_text)
         entry_sentences = sentences(body)
         errata = errata_by_entry.get(row["entry"])

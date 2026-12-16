@@ -16,7 +16,7 @@ group = "rogue-talent"
 ability_type = "Ex"
 +++
 
-These talents are often selected by rouges who act as scouts, guiding others through the dangers of
+These talents are often selected by rogues who act as scouts, guiding others through the dangers of
 the wilderness.
 
 When this talent is taken, select a single animal or plant poison that the rogue has been poisoned

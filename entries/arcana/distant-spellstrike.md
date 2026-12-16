@@ -20,5 +20,6 @@ The following magus arcana can be selected by any magus who meets their prerequi
 
 The range of any spell the magus delivers through a ranged weapon attack increases to the maximum
 range of the weapon if that is greater than the spell's range. The magus must be at least 12th level
-and must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike)
-[spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.
+and must have ranged spellstrike
+([Eldritch Archer](ref/arc-magus/eldritch-archer#ranged-spellstrike) or
+[Myrmidarch](ref/arc-magus/myrmidarch#ranged-spellstrike)) to select this arcana.
