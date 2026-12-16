@@ -27,6 +27,10 @@ page = "118"
 [[sources]]
 publication = "aquatic-adventures"
 page = "55"
+[[expanded_in]]
+publication = "divine-anthology"
+page = "29"
+via = "ref/feat/divine-fighting-technique"
 
 [fields]
 kind = "none"
