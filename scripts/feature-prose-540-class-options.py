@@ -2089,6 +2089,8 @@ def adventurers_guide_intro(entry_id, page, blocks):
 
 
 def class_option_pdf(books, title):
+    if title == "Pathfinder #88: Valley of the Brain Collectors":
+        return fp.find_pdf(books, title) or fp.find_pdf(books, "88 - Valley of the Brain Collectors (Iron Gods 4 of 6)")
     if title == "Pathfinder #123: The Flooded Cathedral":
         title = "Pathfinder AP 123 The Flooded Cathedral Ruins of Azlant 3 of 6"
     return fp.find_pdf(books, title)
