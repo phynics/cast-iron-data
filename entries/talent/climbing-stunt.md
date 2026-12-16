@@ -13,11 +13,12 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Climbing Stunt (Ex)**
+The following new rogue talents can be taken by any rogue who meets the prerequisites. A rogue may
+select multiple skill stunts, each keyed to a different Dexterity- or Strength-based skill, but may
+not select the same one twice.
 
-**Ability:** A rogue with this talent can take a -10 penalty on a Climb check to move at full speed
-while climbing.
-
-**Prereq:** Trained in [Climb](ref/skill/climb)
+A rogue with this talent can take a -10 penalty on a [Climb](ref/skill/climb) check to move at full
+speed while climbing. A rogue must be trained in [Climb](ref/skill/climb) to select this talent.
