@@ -1,0 +1,52 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/dread-bomb"
+anchor = "dread-bomb"
+print = "Your anguish bombs are tainted with fear and dread. Creatures who take damage from your anguish bombs become [frightened](ref/misc/frightened) for 1d6 rounds. A target that succeeds at a Will saving throw is instead [shaken](ref/misc/shaken) for a single round. An alchemist must be 6th level and have the [anguish bomb](ref/discovery/anguish-bomb) class feature or the anguish bomb discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/grand-rasugen"
+anchor = "grand-rasugen"
+print = "The alchemist's rasugen now grants a +6 alchemical bonus on all saving throws, 4 [temporary hit points](ref/rule/temporary-hit-points) per alchemist level, and immunity to disease, mind-affecting effects, and poison. The alchemist takes a -6 penalty to Intelligence and a -2 penalty to Charisma and Wisdom as long as the grand rasugen persists. An alchemist must be at least 16th level and have the [greater rasugen](ref/discovery/greater-rasugen) discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/greater-rasugen"
+anchor = "greater-rasugen"
+print = "The alchemist's rasugen now grants a +4 alchemical bonus on all saving throws, 3 [temporary hit points](ref/rule/temporary-hit-points) per alchemist level, and immunity to mind-affecting effects. The alchemist takes a -4 penalty to Intelligence as long as the greater rasugen persists. An alchemist must be at least 12th level and able to [brew a rasugen](ref/arc-alchemist/mnemostiller) before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/melancholy-bomb"
+anchor = "melancholy-bomb"
+print = "Your anguish bombs are filled with memories of sadness and regret. Creatures who take damage from your anguish bombs are also affected as per _[crushing despair](ref/spell/crushing-despair)_ for 1 round per alchemist level, or a single round if the target succeeds at a Will saving throw. An alchemist must be 10th level and have the [anguish bomb](ref/discovery/anguish-bomb) class feature or the anguish bomb discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/substantiating-bomb"
+anchor = "substantiating-bomb"
+print = "Discoveries that modify bombs and are marked with a single asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nYour bombs are infused with ectoplasm and a longing for life, lending ethereal creatures a measure of substance. You can throw a bomb that inflicts no damage but instead creates a 10-foot-radius cloud of fog that functions as _[fog cloud](ref/spell/fog-cloud)_ and lasts for 1 round per alchemist level. Incorporeal creatures that pass through this cloud become partially solid, taking half damage from nonmagic attacks and full damage from magic weapons, spells, and [spell-like abilities](ref/umr/spell-like-abilities). This effect lasts for the duration of the smoke cloud, even if the incorporeal creature moves outside the cloud's area. A creature affected by the cloud can attempt a Will saving throw to negate the substantiating effects of this bomb. An alchemist must be 10th level before selecting this discovery."
+
+[[entry]]
+id = "ref/slayertalent/aligned-sneak-attack"
+anchor = "aligned-sneak-attack"
+print = '''
+The following talents are available to rogues, slayers, and unchained rogues (Pathfinder RPG Pathfinder Unchained 20), allowing them to take advantage of a target's strong alignment.
+
+When making a sneak attack against a creature that has [damage reduction](ref/rule/damage-reduction) that can be overcome by weapons of a particular alignment (such as DR 5/good), the rogue's attack reduces that damage reduction by an amount equal to the number of sneak attack dice rolled until the end of the rogue's turn.'''
+
+[[entry]]
+id = "ref/slayertalent/sever-alignment"
+anchor = "sever-alignment"
+print = "The following talents are available to rogues, slayers, and unchained rogues (Pathfinder RPG Pathfinder Unchained 20), allowing them to take advantage of a target's strong alignment.\n\nA talent marked with an asterisk (\\*) adds effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll.\n\nWhen making a sneak attack against an opponent with an alignment subtype, a rogue with this talent can forgo her sneak attack damage to scramble the creature's metaphysical nature. If the attack succeeds, the rogue deals weapon damage as normal, and the target must succeed at a Fortitude save (DC = 10 + half the rogue's level + the rogue's Intelligence modifier) or lose all [damage reduction](ref/rule/damage-reduction) overcome by aligned weapons (such as DR 10/good), lose all [regeneration](ref/umr/regeneration) overcome by aligned sources (such as regeneration 10 \\[good\\]), and lose the ability to cast spells and use spell-like abilities with alignment descriptors for 1 round for every 2d6 points of sneak attack damage the rogue would have dealt (minimum 1 round). The rogue must have the [aligned sneak attack](ref/slayertalent/aligned-sneak-attack) talent to select this talent."
+
+[[entry]]
+id = "ref/talent/aligned-sneak-attack"
+anchor = "aligned-sneak-attack"
+print = '''
+The following talents are available to rogues, slayers, and unchained rogues (Pathfinder RPG Pathfinder Unchained 20), allowing them to take advantage of a target's strong alignment.
+
+When making a sneak attack against a creature that has [damage reduction](ref/rule/damage-reduction) that can be overcome by weapons of a particular alignment (such as DR 5/good), the rogue's attack reduces that damage reduction by an amount equal to the number of sneak attack dice rolled until the end of the rogue's turn.'''
+
+[[entry]]
+id = "ref/talent/sever-alignment"
+anchor = "sever-alignment"
+print = "The following talents are available to rogues, slayers, and unchained rogues (Pathfinder RPG Pathfinder Unchained 20), allowing them to take advantage of a target's strong alignment.\n\nA talent marked with an asterisk (\\*) adds effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll.\n\nWhen making a sneak attack against an opponent with an alignment subtype, a rogue with this talent can forgo her sneak attack damage to scramble the creature's metaphysical nature. If the attack succeeds, the rogue deals weapon damage as normal, and the target must succeed at a Fortitude save (DC = 10 + half the rogue's level + the rogue's Intelligence modifier) or lose all [damage reduction](ref/rule/damage-reduction) overcome by aligned weapons (such as DR 10/good), lose all [regeneration](ref/umr/regeneration) overcome by aligned sources (such as regeneration 10 \\[good\\]), and lose the ability to cast spells and use spell-like abilities with alignment descriptors for 1 round for every 2d6 points of sneak attack damage the rogue would have dealt (minimum 1 round). The rogue must have the [aligned sneak attack](ref/talent/aligned-sneak-attack) talent to select this talent."

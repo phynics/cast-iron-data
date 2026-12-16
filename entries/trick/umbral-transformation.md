@@ -15,8 +15,8 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Umbral Transformation**
+Masterful Tricks: The following masterful tricks are available to all mesmerists.
 
-**Ability:** The subject of this trick turns into a living shadow for 1 round, as if affected by
-[shadow body](ref/spell/shadow-body). After this trick ends, the subject is
+The subject of this trick turns into a living shadow for 1 round, as if affected by
+_[shadow body](ref/spell/shadow-body)_. After this trick ends, the subject is
 [staggered](ref/misc/staggered) for 1 round.

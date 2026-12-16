@@ -1,0 +1,47 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/invtalent/didactic-strike"
+anchor = "didactic-strike"
+print = "When the investigator activates his studied strike, he can end his studied combat and choose not to deal his studied strike damage. He is instead able to show any allies within 30 feet who can see him a weak spot on the target. Until the beginning of the investigator's next turn, each affected ally's first attack that hits the target deals additional damage equal to one-third the investigator's level. He can end this effect as an immediate action to instead cause an affected ally's first successful attack to deal the investigator's studied strike damage. This additional damage is precision damage and does not affect creatures that are immune to sneak attacks."
+
+[[entry]]
+id = "ref/talent/aspexias-mysticism"
+anchor = "aspexia-s-mysticism"
+print = "The rogue has been trained in a minor occult technique. The rogue gains [Psychic Sensitivity](ref/feat/psychic-sensitivity) as a bonus feat."
+
+[[entry]]
+id = "ref/talent/careful-stab"
+anchor = "careful-stab"
+print = "When a rogue with this talent reduces a creature to fewer than 0 hp with precision damage, she can choose to leave that creature at -1 hp and [stable](ref/misc/stable)."
+
+[[entry]]
+id = "ref/talent/founders-blessing"
+anchor = "founders-blessing"
+print = '''
+These talents can be selected only once an affiliated PC reaches the minimum class level required for her class (10th level for rogues).
+
+The rogue can call upon the mystical legacies of the Council. Once per day, she can choose a skill in which she has no ranks. After she spends 10 minutes communing with these mystical spirits, they grant her a luck bonus equal to her rogue level with that skill, and she can attempt checks with that skill as if she were trained in its use. The effects of founder's blessing last for 8 hours.'''
+
+[[entry]]
+id = "ref/talent/hairpin-trick"
+anchor = "hairpin-trick"
+print = "The rogue is skilled at making do with anything she can find. She takes no penalty on [Disable Device](ref/skill/disable-device) checks for using improvised tools, and can attempt such checks without any tools at a -4 penalty. She treats all non-improvised [thieves' tools](ref/eq-misc/thieves-tools) as masterwork and doubles the bonus she gets from [masterwork thieves' tools](ref/eq-misc/thieves-tools-masterwork) from +2 to +4."
+
+[[entry]]
+id = "ref/talent/knockout-queen"
+anchor = "knockout-queen"
+print = "Sabriune has passed on the secret of swiftly manufacturing [drow poison](ref/eq-poison/drow-poison). Once per day, the rogue can create 1 or more doses of drow poison by spending 25 gp per dose; this process takes 30 minutes of work, regardless of the number of doses she creates. She can create no more than 1 dose for every 3 rogue levels she has (minimum 1 dose). Creating drow poison in this way does not require a skill check, but the created poison spoils if not used within 24 hours. (This spoilage means that selling doses of this poison for a profit to unsuspecting merchants might well result in unwanted repercussions and reprisals!)"
+
+[[entry]]
+id = "ref/talent/shrinewalk"
+anchor = "shrinewalk"
+print = '''
+These talents can be selected only once an affiliated PC reaches the minimum class level required for her class (10th level for rogues).
+
+Council agents can walk the mystic paths between Westcrown's shrines. A rogue with shrinewalk can create her own shrine simply by designating an area in any urban region by placing a unique marking or rune on a wall or the ground. This marking is not magical, and if it is defaced or erased, it can no longer be used by the rogue (the marking can be hidden from view without removing its usability, including painting over the marking in question). Once placed, the rogue can use _[word of recall](ref/spell/word-of-recall)_ once per day to return to the shrine. A rogue can maintain one shrine at a time; if a new marking is created in a new location, the previous shrine becomes inactive.'''
+
+[[entry]]
+id = "ref/talent/silencing-strike"
+anchor = "silencing-strike"
+print = "The talent marked with an asterisk (\\*) adds an effect to a rogue's sneak attack. Only one such talent can be applied to an individual attack, and the decision must be made before the attack roll.\n\nUsing magic stolen from the [Hellknights](ref/rule/aff-lawknights), Council agents can render foes silent. When a creature is damaged by the rogue's sneak attack, the rogue magically renders the creature mute for 1 round unless it succeeds at a Will save (DC = 10 + half the rogue's level + the rogue's Charisma modifier). Silencing strike can be used a number of times per day equal to half the rogue's level."

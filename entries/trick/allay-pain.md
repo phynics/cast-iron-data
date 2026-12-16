@@ -15,8 +15,8 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Allay Pain**
+Masterful Tricks: The following masterful tricks are available to all mesmerists.
 
-**Ability:** The subject of this trick gains DR 15/- against one attack that deals nonlethal damage.
-The mesmerist can trigger this trick whenever the subject is hit with an attack that deals nonlethal
+The subject of this trick gains DR 15/— against one attack that deals nonlethal damage. The
+mesmerist can trigger this trick whenever the subject is hit with an attack that deals nonlethal
 damage.

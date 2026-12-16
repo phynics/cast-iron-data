@@ -15,7 +15,8 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**See in Darkness**
+Mesmerist Tricks: The following mesmerist tricks, though most common in Nidal, are available to all
+mesmerists.
 
-**Ability:** The subject gains [darkvision](ref/rule/darkvision) with a range of 60 feet for 1
-minute. The mesmerist can trigger this trick when the subject moves into an area of darkness.
+The subject gains [darkvision](ref/rule/darkvision) with a range of 60 feet for 1 minute. The
+mesmerist can trigger this trick when the subject moves into an area of darkness.

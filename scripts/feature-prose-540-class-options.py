@@ -499,6 +499,9 @@ def ability_tag_for_option(book: str, imported_head: str, printed_head: str) -> 
 
 
 INTRO_MARK_SPECS = {
+    "distant-realms": {
+        "discovery": ("Discoveries that modify bombs and are marked with a single asterisk", "Only one such discovery"),
+    },
     "antiheros-handbook": {
         "discovery": ("Discoveries that modify bombs and that are marked with an asterisk", "do not stack"),
     },
@@ -822,6 +825,9 @@ def printed_claim_key(row: dict[str, str]) -> tuple[str, str, str, str]:
 
 def ruling69_shared_class_talent(book: str, entry_ids: set[str]) -> bool:
     """Ruling 69: one printed Player Companion talent may be copied verbatim to each class entry."""
+    if book == "distant-realms":
+        return any(entry_ids == {f"ref/talent/{slug}", f"ref/slayertalent/{slug}"}
+                   for slug in ("aligned-sneak-attack", "sever-alignment"))
     if book not in {"spymasters-handbook", "martial-arts-handbook", "magic-tactics-toolbox", "blood-of-the-beast"} or len(entry_ids) < 2:
         return False
     if book == "blood-of-the-beast":
@@ -953,6 +959,10 @@ MAJOR_AMPLIFICATIONS_LINE = (
 )
 
 
+def has_printed_group_line(book: str, entry_id: str) -> bool:
+    return entry_id in GROUP_LINE_ENTRIES or (book == "occult-realms" and entry_id.startswith("ref/trick/"))
+
+
 def major_amplifications_group_line(text: str) -> bool:
     normalized = re.sub(r"\s+", " ", text).strip()
     return normalized.startswith("Major Amplifications: " + MAJOR_AMPLIFICATIONS_LINE)
@@ -1016,6 +1026,19 @@ class IntroMarkMap:
                     break
         if best:
             self.text, self.page = best
+
+def distant_realms_talent_intro(bk, entry_id: str, marked: bool) -> str:
+    """Read the eligibility sentence and, for a starred talent, its attack timing rule."""
+    family, slug = entry_id.split("/")[1:]
+    if family not in {"talent", "slayertalent"} or slug not in {"aligned-sneak-attack", "sever-alignment"}:
+        return ""
+    marker = "The following talents are available to rogues, slayers, and unchained rogues"
+    intro = IntroMarkMap(bk, marker, "made before the attack roll").text
+    eligibility, separator, timing = intro.replace("’", "'").partition(" A talent marked with an asterisk")
+    if not separator or not timing.endswith("made before the attack roll."):
+        raise ValueError("Distant Realms p. 13: incomplete rogue and slayer talent introduction")
+    return eligibility + "\n\n" + (separator.lstrip() + timing).replace("(*)", r"(\*)") if marked else eligibility
+
 
 class GroupMap:
     """Ruling 61, per book: every group heading of the book with its intro sentence ("2-Point Evolutions: The following evolutions cost 2
@@ -1860,11 +1883,34 @@ def people_of_the_wastes_aquatic_action_blocks(blocks: list) -> list:
     return blocks[starts[0] + 1:] if len(starts) == 1 else []
 
 
+def adventurers_guide_intro(entry_id, page, blocks):
+    if entry_id == "ref/talent/silencing-strike":
+        pattern = r"The talent marked with an asterisk .*?before the attack roll\."
+    elif entry_id in {"ref/talent/founders-blessing", "ref/talent/shrinewalk"}:
+        pattern = r"These talents can be selected only once .*?\(10th level for rogues\)\."
+    else:
+        return ""
+    page_text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
+    matches = re.findall(pattern, page_text)
+    if page != 53 or len(matches) != 1:
+        raise ValueError(f"{entry_id}: expected one shared rule on Adventurer's Guide p. 53")
+    return matches[0].replace("’", "'").replace("(*)", r"(\*)")
+
+
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
     powers = powers_of(e)
+    if book == "adventurers-guide":
+        deferred = {
+            "ref/invtalent/chroniclers-insight": "Inline talent with seven skill groups; the printed head extraction lacks a tag.",
+            "ref/spirit/twice-damned-prince": "Master Duelist is nested within the complete spirit.",
+        }
+        if e.id in deferred:
+            return [dict(base, book=book, feature=name, anchor=fp.anchor_of(name), verdict="hold", status="hold",
+                         level_import="", level="", span_sha256=span, note="Deferred to #419: " + deferred[e.id])
+                    for name, span in powers]
     e0 = e                               # the entry as it is: its body is what the writer reads
     title = print_match_title(book, e.id, e.title)
     body = print_match_body(book, e.id, e.body)
@@ -2188,7 +2234,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             if notes and all(note.startswith(prerequisite_only) for note in notes):
                 notes = ["opens with print's section-intro prerequisite (Advanced Class Guide p. 80)"]
                 status = "print"
-        if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or e.id in GROUP_LINE_ENTRIES):
+        if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or has_printed_group_line(book, e.id)):
             gh = (legacy_first_world_unchevolution_group(bk, e.id)
                   if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_UNCHEVOLUTIONS
                   else advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
@@ -2209,6 +2255,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
             if not notes:
                 notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
+        if book == "adventurers-guide":
+            printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -2223,9 +2271,14 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             status = "hold"                                  # held by decision, even after a print-text correction
             notes.append(f"held by decision: {decided[1]}")
         printed = prepend_intro(printed, marked_head_intro(book, e.id) if shape == "single" and (uw_key_mark or r.get("marked") or e.id in MARKED_HEAD_ENTRIES) else "")
+        if book == "distant-realms" and shape == "single":
+            intro = distant_realms_talent_intro(bk, e.id, bool(r.get("marked")))
+            if intro:
+                printed = intro + "\n\n" + printed
+                notes.insert(0, "opens with print's shared talent eligibility")
         rows.append(dict(common, anchor=anchor, verdict=verdict, status=status,
                          level_import=r["level_import"] if r["level_import"] is not None else "",
-                         level=level_of(r["print"]) or "", note="; ".join(notes)[:400], print=printed,
+                         level=level_of(r["print"]) or "", note="; ".join(notes)[:400].rstrip(), print=printed,
                          print_sha256=hashlib.sha256(printed.encode()).hexdigest()))
     if shape == "multi":
         rows = add_sections(e0, rows, res, feats, powers, by_name, base, book, problems, anchors_seen, variants)
@@ -2433,6 +2486,10 @@ def run_audit(args) -> int:
                 printed = chronicle_group_boundary(e.id, printed)
                 if e.id == "ref/ninjatrick/spiritual-companion":
                     printed = printed.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
+            if book == "distant-realms":
+                intro = distant_realms_talent_intro(bk, e.id, pf.marked)
+                if intro:
+                    printed = intro + "\n\n" + printed
             printed = sentence_audit.printed_region_text(book, e.id, printed)
             if book == "core-rulebook":
                 printed = clean_core_rulebook_print(e.id, printed)
@@ -2999,7 +3056,7 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
     if book == "pathfinder-unchained":
         printed = pathfinder_unchained_links(entry_id, clean_pathfinder_unchained_print(printed))
     printed = class_option_errata(corpus, entry_id, printed)
-    if entry_id in GROUP_LINE_ENTRIES and bk is not None and entries_by_id is not None:
+    if has_printed_group_line(book, entry_id) and bk is not None and entries_by_id is not None:
         entry = entries_by_id.get(entry_id)
         page_match = re.match(r"\d+", row["page"])
         group = group_map(bk).of(entry.title, int(page_match.group())) if entry and page_match else None
@@ -3021,6 +3078,10 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
             row["note"] = (row["note"] + "; " if row["note"] else "") + "opens with print's sentence about the mark (the section intro)"
     else:
         printed = drop_marked_intro(printed)
+    if book == "adventurers-guide" and entry_id == "ref/talent/silencing-strike":
+        page = int(row["page"])
+        blocks = fp.read_blocks(bk, page + fp.PAGE_OFFSET[0], page + fp.PAGE_OFFSET[0], set())
+        printed = prepend_intro(printed, adventurers_guide_intro(entry_id, page, blocks))
     row["print_sha256"] = hashlib.sha256(printed.encode()).hexdigest()
     return proposal_print(book, printed)
 
@@ -3218,7 +3279,10 @@ def run_write(args) -> int:
                 has_intro = bool(re.match(r"^(?:Discoveries|Talents|Tricks|Investigator talents).*marked with .*asterisk", intro)) or any(
                     "opens with print's sentence about the mark" in r.get("note", "") for r in mine
                 )
-                has_group_intro = e.id in GROUP_LINE_ENTRIES and major_amplifications_group_line(intro)
+                has_group_intro = has_printed_group_line(book, e.id) and (
+                    major_amplifications_group_line(intro)
+                    or (book == "occult-realms" and intro.startswith(("Mesmerist Tricks: ", "Masterful Tricks: ")))
+                )
                 if has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
                     if book == "ultimate-wilderness" and any("opens with print's sentence about the mark" in r.get("note", "") for r in mine):
@@ -3628,6 +3692,10 @@ def self_test() -> int:
        "ruling 69 does not accept duplicate claims within one class")
     eq(ruling69_shared_class_talent("core-rulebook", {"ref/talent/scry-slip", "ref/invtalent/scry-slip"}), False,
        "ruling 69 is scoped to the three Player Companion books")
+    eq(ruling69_shared_class_talent("distant-realms", {"ref/talent/sever-alignment", "ref/slayertalent/sever-alignment"}), True,
+       "Distant Realms shares Sever Alignment across rogue and slayer entries")
+    eq(ruling69_shared_class_talent("distant-realms", {"ref/talent/sever-alignment", "ref/slayertalent/aligned-sneak-attack"}), False,
+       "Distant Realms rejects shares between different talents")
     eq(INTRO_MARK_SPECS["core-rulebook"]["talent"], ("Talents marked with an asterisk", "sneak attack"),
        "Core Rulebook marked talent intro is registered")
     eq(INTRO_MARK_SPECS["pathfinder-unchained"]["talent"], ("Talents marked with an asterisk", "sneak attack"),

@@ -15,10 +15,10 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Umbral Shield**
+Mesmerist Tricks: The following mesmerist tricks, though most common in Nidal, are available to all
+mesmerists.
 
-**Flavor:** The subject ignores any harmful effects of bright light or sunlight for 1 minute.
-
-**Ability:** The mesmerist can trigger this trick whenever the subject would be exposed to harmful
-bright light (such as sunlight is to a [vampire](ref/template/vampire)). The subject is immune to
-the [dazzled](ref/misc/dazzled) condition while this trick is in effect.
+The subject ignores any harmful effects of bright light or sunlight for 1 minute. The mesmerist can
+trigger this trick whenever the subject would be exposed to harmful bright light (such as sunlight
+is to a [vampire](ref/template/vampire)). The subject is immune to the _[dazzled](ref/misc/dazzled)_
+condition while this trick is in effect.
