@@ -13,13 +13,10 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Combat Expertise (Ex)**
-
-**Ability:** The vigilante gains [Combat Expertise](ref/feat/combat-expertise) as a bonus feat, even
-if he doesn't meet the prerequisites. If he already has Combat Expertise, he instead gains another
-feat he qualified for at the level when he chose Combat Expertise.
-
-If the vigilante's Intelligence score is less than 13, it counts as 13 for the purpose of meeting
-the prerequisites of combat feats.
+The vigilante gains [Combat Expertise](ref/feat/combat-expertise) as a bonus feat, even if he
+doesn't meet the prerequisites. If he already has Combat Expertise, he instead gains another feat he
+qualified for at the level when he chose Combat Expertise. If the vigilante's Intelligence score is
+less than 13, it counts as 13 for the purpose of meeting the prerequisites of combat feats.
