@@ -1,0 +1,42 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/poisoned-explosive"
+anchor = "poisoned-explosive"
+print = "When an alchemist creates a bomb, he can apply a dose of contact or injury poison to it, as if applying poison to a weapon. If the poisoned bomb hits its target, the bomb deals damage as normal, but the target must also succeed at a saving throw against the poison or be affected by that poison. No other creatures are affected by the poison. An alchemist must be at least 4th level and have the [poison use](ref/ability/poison-use) class feature before selecting this discovery. \\* Poisoned explosive doesn't stack with other discoveries that modify bombs."
+
+[[entry]]
+id = "ref/hex/steal-voice"
+anchor = "steal-voice"
+print = '''
+The following new witch [major hex](ref/class/witch#major-hex) is available only to [tiefling](ref/race/tiefling) witches.
+
+The witch can steal the voice of one creature within 30 feet, causing it to lose, for a number of rounds equal to the witch's Intelligence bonus, all abilities that rely on speech, including talking, casting spells with verbal components, and using auditory bardic performances. A successful Will saving throw negates this effect. If this hex is used upon a willing target, the duration lasts for a number of hours equal to the witch's Intelligence bonus. Additionally, the witch can change her voice to match that of any creature whose voice she has stolen with this hex, as per _[vocal alteration](ref/spell/vocal-alteration)_.'''
+
+[[entry]]
+id = "ref/oraclecurse/wrecking-mysticism"
+anchor = "wrecking-mysticism"
+print = '''
+The following new oracle curse is available only to [kitsune](ref/race/kitsune) oracles, who most often take the nature mystery.
+
+A divine entity has blessed you with a source of eldritch power that erodes your fortitude, increasing by 50% the duration of any poison, [sickened](ref/misc/sickened) condition, or [nauseated](ref/misc/nauseated) condition affecting you. Whenever you would gain a mystery spell, you can gain [Magical Tail](ref/feat/magical-tail) as a bonus feat instead. Once this choice has been made, it cannot be changed. You cannot replace a bonus spell granted to you by an oracle archetype with Magical Tail, even if it replaces a mystery spell. At 5th level, add _[minor image](ref/spell/minor-image)_ and _[ventriloquism](ref/spell/ventriloquism)_ to your list of spells known. At 10th level, add _[magic jar](ref/spell/magic-jar)_ to your list of spells known. At 15th level, add _[project image](ref/spell/project-image)_ to your list of spells known.'''
+
+[[entry]]
+id = "ref/ragepower/enhance-venom"
+anchor = "enhance-venom"
+print = "The barbarian adds her Constitution modifier to the DC of any poison she delivers using [viper's kiss](ref/ragepower/vipers-kiss) or [viper's breath](ref/ragepower/vipers-breath) (see below). A barbarian must have [viper's breath](ref/ragepower/vipers-breath) and [viper's kiss](ref/ragepower/vipers-kiss) to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/vipers-breath"
+anchor = "viper-s-breath"
+print = "While holding a dose of poison in her mouth, the barbarian can exhale a 15-foot cone of inhaled poison. Anyone caught in the spray must succeed at a saving throw against the poison with a DC equal to the poison's DC - 4 or suffer the poison's effects with an immediate onset. A barbarian must have [viper's kiss](ref/ragepower/vipers-kiss) (see below) to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/vipers-kiss"
+anchor = "viper-s-kiss"
+print = "The barbarian can drink 1 dose of an ingested poison as a move action (instead of a standard action) as long as she starts the turn with the poison in her hand. She can hold this dose within her mouth for a number of rounds equal to her Constitution modifier (minimum 1 round) without suffering harmful effects. If the barbarian still holds the poison in her mouth after this time, she consumes the poison. While the dose is held within her mouth, the barbarian's next successful bite attack applies the effect of the poison with an immediate onset; this consumes the dose. A barbarian must have a bite attack (at least when raging, such as that granted by [animal fury](ref/ragepower/animal-fury)) to select this rage power."
+
+[[entry]]
+id = "ref/slayertalent/catfolk-rogue-talent"
+anchor = "catfolk-rogue-talent"
+print = "A [catfolk](ref/race/catfolk) slayer can select one of the following [catfolk](ref/race/catfolk) rogue talents (Pathfinder RPG Advanced Race Guide 92) in place of a slayer talent: [deadly scratch](ref/talent/deadly-scratch), [graceful faller](ref/talent/graceful-faller), [nimble climber](ref/talent/nimble-climber), or [vicious claws](ref/talent/vicious-claws). Any talent effects based on rogue level use the slayer's class level. The slayer must fulfill any prerequisites."
