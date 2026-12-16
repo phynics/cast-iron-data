@@ -13,6 +13,10 @@ page = "35"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "foothold" },
+  { anchor = "thin-air", level = 8 },
+]
 +++
 
 ## Mountain Domain
@@ -20,41 +24,35 @@ group = "druid-domain"
 **Granted Powers:** You have mastered the mighty powers of the great mountains that pierce the sky
 and stand aloof above the lowlands.
 
-**Foothold (Su)**
+### Foothold (Su) {#foothold}
 
-**Standard:** You can cause an adjacent stone surface up to 10 feet square to mold itself into
-ridges and creases. A foothold that is created on a horizontal surface is treated as
+As a standard action, you can cause an adjacent stone surface up to 10 feet square to mold itself
+into ridges and creases. A foothold that is created on a horizontal surface is treated as
 [difficult terrain](ref/rule/terrain-and-obstacles), and a Medium or smaller creature standing in
 the area or moving through it takes a -2 penalty on [Acrobatics](ref/skill/acrobatics) checks and to
 CMD due to poor footing. A foothold that is created on a vertical surface grants a +10 bonus on
-[Climb](ref/skill/climb) checks to climb it. The stone remains altered for 1 hour.
+[Climb](ref/skill/climb) checks to climb it. The stone remains altered for 1 hour. You can use this
+ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+### Thin Air (Su) {#thin-air}
 
-**Thin Air (Su)**
+At 8th level, as a free action, you can surround yourself with a 5-foot aura of supernaturally thin
+air that draws the breath from creatures adjacent to you. Creatures beginning their turn in the aura
+are [fatigued](ref/misc/fatigued) (Fortitude negates). A fatigued creature that begins its turn in
+the aura must save or suffer from [altitude sickness](ref/rule/mountain-travel), taking 1 point of
+ability damage to all ability scores (see page 430 of the _Core Rulebook_). At 16th level, the aura
+increases to 10 feet. Creatures that do not breathe are immune to this aura. You can use this
+ability for a number of rounds per day equal to your druid level; the rounds need not be
+consecutive.
 
-**Gained:** At 8th Level
+**Domain Spells:**
 
-**Free:** You can surround yourself with a 5-foot aura of supernaturally thin air that draws the
-breath from creatures adjacent to you. Creatures beginning their turn in the aura are
-[fatigued](ref/misc/fatigued) (Fortitude negates). A fatigued creature that begins its turn in the
-aura must save or suffer from [altitude sickness](ref/rule/mountain-travel), taking 1 point of
-ability damage to all ability scores.
-
-**Usage:** 1 time/day per druid level
-
-**At 16th level,** the aura increases to 10 feet.
-
-**Special:** Creatures that do not breathe are immune to this aura.
-
-**Domain Spells**
-
-1. stone fist
-1. stone call
-1. cloak of winds
-1. stoneskin
-1. geyser
-1. suffocation
-1. flesh to stone
-1. reverse gravity
-1. clashing rocks
+1. [fist of stone](ref/spell/stone-fist)
+1. [stone call](ref/spell/stone-call)
+1. [cloak of winds](ref/spell/cloak-of-winds)
+1. [stoneskin](ref/spell/stoneskin)
+1. [geyser](ref/spell/geyser)
+1. [suffocate](ref/spell/suffocation)
+1. [flesh to stone](ref/spell/flesh-to-stone)
+1. [reverse gravity](ref/spell/reverse-gravity)
+1. [clashing rocks](ref/spell/clashing-rocks)

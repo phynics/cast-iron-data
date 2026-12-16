@@ -360,6 +360,11 @@ print = "The alchemist gains batlike, birdlike, or insectlike functional wings, 
 
 [[entry]]
 id = "ref/druiddomain/aquatic"
+anchor = "opening"
+print = "## Aquatic Domain"
+
+[[entry]]
+id = "ref/druiddomain/aquatic"
 anchor = "granted-powers"
 print = "You master the deeps of the sea, raging rivers, flowing falls, and relentless tides."
 
@@ -376,7 +381,21 @@ print = "At 6th level, as a free action, you may use natural and manufactured we
 [[entry]]
 id = "ref/druiddomain/aquatic"
 anchor = "domain-spells"
-print = "1st—_hydraulic push_, 2nd—_slipstream_, 3rd—_water breathing_, 4th—_freedom of movement_, 5th—_black tentacles_, 6th—_freezing sphere_, 7th—_animal shapes_ (aquatic creatures only), 8th—_seamantle_, 9th—_tsunami_."
+print = '''
+1. [hydraulic push](ref/spell/hydraulic-push)
+1. [slipstream](ref/spell/slipstream)
+1. [water breathing](ref/spell/water-breathing)
+1. [freedom of movement](ref/spell/freedom-of-movement)
+1. [black tentacles](ref/spell/black-tentacles)
+1. [freezing sphere](ref/spell/freezing-sphere)
+1. [animal shapes](ref/spell/animal-shapes) (aquatic creatures only)
+1. [seamantle](ref/spell/seamantle)
+1. [tsunami](ref/spell/tsunami)'''
+
+[[entry]]
+id = "ref/druiddomain/arctic"
+anchor = "opening"
+print = "## Arctic Domain"
 
 [[entry]]
 id = "ref/druiddomain/arctic"
@@ -396,7 +415,21 @@ print = "At 6th level, you may use your call cold ability to damage creatures wi
 [[entry]]
 id = "ref/druiddomain/arctic"
 anchor = "domain-spells"
-print = "1st—_frostbite_, 2nd—_aspect of the bear_, 3rd—_sleet storm_, 4th—_wall of ice_, 5th—_aspect of the wolf_ \\*\\*, 6th—_freezing sphere_, 7th—_wind walk_, 8th—_polar ray_, 9th—_polar midnight_."
+print = '''
+1. [frostbite](ref/spell/frostbite)
+1. [aspect of the bear](ref/spell/aspect-of-the-bear)
+1. [sleet storm](ref/spell/sleet-storm)
+1. [wall of ice](ref/spell/wall-of-ice)
+1. [aspect of the wolf](ref/spell/aspect-of-the-wolf)
+1. [freezing sphere](ref/spell/freezing-sphere)
+1. [wind walk](ref/spell/wind-walk)
+1. [polar ray](ref/spell/polar-ray)
+1. [polar midnight](ref/spell/polar-midnight)'''
+
+[[entry]]
+id = "ref/druiddomain/cave"
+anchor = "opening"
+print = "## Cave Domain"
 
 [[entry]]
 id = "ref/druiddomain/cave"
@@ -416,7 +449,21 @@ print = "At 6th level, you gain [tremorsense](ref/umr/tremorsense) 30 feet. At 1
 [[entry]]
 id = "ref/druiddomain/cave"
 anchor = "domain-spells"
-print = "1st—_detect aberration_, 2nd—_stone call_, 3rd—_deeper darkness_, 4th—_echolocation_, 5th—_wall of stone_, 6th—_conjure black pudding_, 7th—_statue_ (looking like a stalagmite or stalactite), 8th—_earthquake_, 9th—_imprisonment_."
+print = '''
+1. [detect aberration](ref/spell/detect-aberration)
+1. [stone call](ref/spell/stone-call)
+1. [deeper darkness](ref/spell/deeper-darkness)
+1. [echolocation](ref/spell/echolocation)
+1. [wall of stone](ref/spell/wall-of-stone)
+1. [conjure black pudding](ref/spell/conjure-black-pudding)
+1. [statue](ref/spell/statue) (looking like a stalagmite or stalactite)
+1. [earthquake](ref/spell/earthquake)
+1. [imprisonment](ref/spell/imprisonment)'''
+
+[[entry]]
+id = "ref/druiddomain/desert"
+anchor = "opening"
+print = "## Desert Domain"
 
 [[entry]]
 id = "ref/druiddomain/desert"
@@ -436,7 +483,21 @@ print = "At 8th level, once per day, you may call upon the aid of a [janni](ref/
 [[entry]]
 id = "ref/druiddomain/desert"
 anchor = "domain-spells"
-print = "1st—_cloak of shade_, 2nd—_shifting sand_, 3rd—_cup of dust_, 4th—_hallucinatory terrain_, 5th—_transmute rock to mud_ (creates loose sand instead of mud), 6th—_sirocco_, 7th—_sunbeam_, 8th—_sunburst_, 9th—_horrid wilting_."
+print = '''
+1. [cloak of shade](ref/spell/cloak-of-shade)
+1. [shifting sand](ref/spell/shifting-sand)
+1. [cup of dust](ref/spell/cup-of-dust)
+1. [hallucinatory terrain](ref/spell/hallucinatory-terrain)
+1. [transmute rock to mud](ref/spell/transmute-rock-to-mud) (creates loose sand instead of mud)
+1. [sirocco](ref/spell/sirocco)
+1. [sunbeam](ref/spell/sunbeam)
+1. [sunburst](ref/spell/sunburst)
+1. [horrid wilting](ref/spell/horrid-wilting)'''
+
+[[entry]]
+id = "ref/druiddomain/eagle"
+anchor = "opening"
+print = "## Eagle Domain"
 
 [[entry]]
 id = "ref/druiddomain/eagle"
@@ -461,7 +522,21 @@ print = "At 6th level, you gain the [evasion](ref/ability/evasion) ability (as a
 [[entry]]
 id = "ref/druiddomain/eagle"
 anchor = "domain-spells"
-print = "1st—_aspect of the falcon_, 2nd—_eagle's splendor_, 3rd—_fly_, 4th—_river of wind_, 5th—_overland flight_, 6th—_eagle aerie_, 7th—_animal shapes_ (birds only), 8th—_sunburst_, 9th—_winds of vengeance_."
+print = '''
+1. [aspect of the falcon](ref/spell/aspect-of-the-falcon)
+1. [eagle's splendor](ref/spell/eagles-splendor)
+1. [fly](ref/spell/fly)
+1. [river of wind](ref/spell/river-of-wind)
+1. [overland flight](ref/spell/overland-flight)
+1. [eagle aerie](ref/spell/eagle-aerie)
+1. [animal shapes](ref/spell/animal-shapes) (birds only)
+1. [sunburst](ref/spell/sunburst)
+1. [winds of vengeance](ref/spell/winds-of-vengeance)'''
+
+[[entry]]
+id = "ref/druiddomain/frog"
+anchor = "opening"
+print = "## Frog Domain"
 
 [[entry]]
 id = "ref/druiddomain/frog"
@@ -486,7 +561,21 @@ print = "At 6th level, you gain the [amphibious](ref/umr/amphibious) special qua
 [[entry]]
 id = "ref/druiddomain/frog"
 anchor = "domain-spells"
-print = "1st—_jump_, 2nd—_delay poison_, 3rd—_lily pad stride_, 4th—_shout_, 5th—_blessing of the salamander_, 6th—_confusion_, 7th—_animal shapes_ (amphibians only), 8th—_greater shout_, 9th—_summon froghemoth_."
+print = '''
+1. [jump](ref/spell/jump)
+1. [delay poison](ref/spell/delay-poison)
+1. [lily pad stride](ref/spell/lily-pad-stride)
+1. [shout](ref/spell/shout)
+1. [blessing of the salamander](ref/spell/blessing-of-the-salamander)
+1. [confusion](ref/spell/confusion)
+1. [animal shapes](ref/spell/animal-shapes) (amphibians only)
+1. [greater shout](ref/spell/shout-greater)
+1. [summon froghemoth](ref/spell/summon-froghemoth)'''
+
+[[entry]]
+id = "ref/druiddomain/jungle"
+anchor = "opening"
+print = "## Jungle Domain"
 
 [[entry]]
 id = "ref/druiddomain/jungle"
@@ -506,7 +595,21 @@ print = "At 3rd level, you gain the [trap sense](ref/ability/trap-sense) ability
 [[entry]]
 id = "ref/druiddomain/jungle"
 anchor = "domain-spells"
-print = "1st—_glide_, 2nd—_tar ball_, 3rd—_venomous bolt_, 4th—_arboreal hammer_, 5th—_blessing of the salamander_, 6th—_swarm skin_, 7th—_creeping doom_, 8th—_wall of lava_, 9th—_shambler_."
+print = '''
+1. [glide](ref/spell/glide)
+1. [tar ball](ref/spell/tar-ball)
+1. [venomous bolt](ref/spell/venomous-bolt)
+1. [arboreal hammer](ref/spell/arboreal-hammer)
+1. [blessing of the salamander](ref/spell/blessing-of-the-salamander)
+1. [swarm skin](ref/spell/swarm-skin)
+1. [creeping doom](ref/spell/creeping-doom)
+1. [wall of lava](ref/spell/wall-of-lava)
+1. [shambler](ref/spell/shambler)'''
+
+[[entry]]
+id = "ref/druiddomain/monkey"
+anchor = "opening"
+print = "## Monkey Domain"
 
 [[entry]]
 id = "ref/druiddomain/monkey"
@@ -531,7 +634,21 @@ print = "At 6th level, you can use the Disable Device and Sleight of Hand skills
 [[entry]]
 id = "ref/druiddomain/monkey"
 anchor = "domain-spells"
-print = "1st—_beguiling gift_, 2nd—_spider climb_, 3rd—_cacophonous call_, 4th—_freedom of movement_, 5th—_summon nature's ally V_ (dire ape or girallon only), 6th—_confusion_, 7th—_animal shapes_ (apes and monkeys only), 8th—_clenched fist_, 9th—_foresight_."
+print = '''
+1. [beguiling gift](ref/spell/beguiling-gift)
+1. [spider climb](ref/spell/spider-climb)
+1. [cacophonous call](ref/spell/cacophonous-call)
+1. [freedom of movement](ref/spell/freedom-of-movement)
+1. [summon nature's ally V](ref/spell/summon-natures-ally-5) (dire ape or girallon only)
+1. [confusion](ref/spell/confusion)
+1. [animal shapes](ref/spell/animal-shapes) (apes and monkeys only)
+1. [clenched fist](ref/spell/clenched-fist)
+1. [foresight](ref/spell/foresight)'''
+
+[[entry]]
+id = "ref/druiddomain/mountain"
+anchor = "opening"
+print = "## Mountain Domain"
 
 [[entry]]
 id = "ref/druiddomain/mountain"
@@ -551,7 +668,21 @@ print = "At 8th level, as a free action, you can surround yourself with a 5-foot
 [[entry]]
 id = "ref/druiddomain/mountain"
 anchor = "domain-spells"
-print = "1st—_fist of stone_, 2nd—_stone call_, 3rd—_cloak of winds_, 4th—_stoneskin_, 5th—_geyser_, 6th—_suffocate_, 7th—_flesh to stone_, 8th—_reverse gravity_, 9th—_clashing rocks_."
+print = '''
+1. [fist of stone](ref/spell/stone-fist)
+1. [stone call](ref/spell/stone-call)
+1. [cloak of winds](ref/spell/cloak-of-winds)
+1. [stoneskin](ref/spell/stoneskin)
+1. [geyser](ref/spell/geyser)
+1. [suffocate](ref/spell/suffocation)
+1. [flesh to stone](ref/spell/flesh-to-stone)
+1. [reverse gravity](ref/spell/reverse-gravity)
+1. [clashing rocks](ref/spell/clashing-rocks)'''
+
+[[entry]]
+id = "ref/druiddomain/plains"
+anchor = "opening"
+print = "## Plains Domain"
 
 [[entry]]
 id = "ref/druiddomain/plains"
@@ -561,7 +692,7 @@ print = "The wide open spaces of the prairie, savanna, and steppe are yours to m
 [[entry]]
 id = "ref/druiddomain/plains"
 anchor = "migrating-herd"
-print = "When you summon an [aurochs, bison](ref/monster/herd-animal-aurochs), elephant, [horse](ref/monster/horse), mastodon, [pony](ref/monster/horse-pony), or similar quadruped herbivore with a summoning spell, the duration of the spell is increased by 100% (this does not stack with [Extend Spell](ref/feat/extend-spell)). The creature's land speed is increased by 10 feet."
+print = "When you summon an [aurochs](ref/monster/herd-animal-aurochs), [bison](ref/monster/herd-animal-bison), [elephant](ref/monster/elephant), [horse](ref/monster/horse), [mastodon](ref/monster/elephant-mastodon), [pony](ref/monster/horse-pony), or similar quadruped herbivore with a summoning spell, the duration of the spell is increased by 100% (this does not stack with [Extend Spell](ref/feat/extend-spell)). The creature's land speed is increased by 10 feet."
 
 [[entry]]
 id = "ref/druiddomain/plains"
@@ -571,7 +702,21 @@ print = "At 6th level, you may use the [pounce](ref/umr/pounce) special attack (
 [[entry]]
 id = "ref/druiddomain/plains"
 anchor = "domain-spells"
-print = "1st—_mount_, 2nd—_chameleon stride_, 3rd—_haste_, 4th—_aspect of the stag_, 5th—_control winds_, 6th—_find the path_, 7th—_whirlwind_, 8th—_animal shapes_, 9th—_worldwave_."
+print = '''
+1. [mount](ref/spell/mount)
+1. [chameleon stride](ref/spell/chameleon-stride)
+1. [haste](ref/spell/haste)
+1. [aspect of the stag](ref/spell/aspect-of-the-stag)
+1. [control winds](ref/spell/control-winds)
+1. [find the path](ref/spell/find-the-path)
+1. [whirlwind](ref/spell/whirlwind)
+1. [animal shapes](ref/spell/animal-shapes)
+1. [worldwave](ref/spell/world-wave)'''
+
+[[entry]]
+id = "ref/druiddomain/serpent"
+anchor = "opening"
+print = "## Serpent Domain"
 
 [[entry]]
 id = "ref/druiddomain/serpent"
@@ -596,7 +741,21 @@ print = "At 6th level, you gain immunity to poisons from snakes, reptiles, and c
 [[entry]]
 id = "ref/druiddomain/serpent"
 anchor = "domain-spells"
-print = "1st—_charm animal_, 2nd—_animal trance_, 3rd—_poison_, 4th—_strong_ jaw, 5th—_snakestaff_ \\*\\*, 6th—_charm monster_, 7th—_animal shapes_ (reptiles and snakes only), 8th—_scintillating pattern_, 9th—_crushing hand_."
+print = '''
+1. [charm animal](ref/spell/charm-animal)
+1. [animal trance](ref/spell/animal-trance)
+1. [poison](ref/spell/poison)
+1. [strong jaw](ref/spell/strong-jaw)
+1. [snakestaff](ref/spell/snake-staff)
+1. [charm monster](ref/spell/charm-monster)
+1. [animal shapes](ref/spell/animal-shapes) (reptiles and snakes only)
+1. [scintillating pattern](ref/spell/scintillating-pattern)
+1. [crushing hand](ref/spell/crushing-hand)'''
+
+[[entry]]
+id = "ref/druiddomain/swamp"
+anchor = "opening"
+print = "## Swamp Domain"
 
 [[entry]]
 id = "ref/druiddomain/swamp"
@@ -616,7 +775,21 @@ print = "At 6th level, you gain [blindsense](ref/umr/blindsense) 30 feet with re
 [[entry]]
 id = "ref/druiddomain/swamp"
 anchor = "domain-spells"
-print = "1st—_hydraulic push_, 2nd—_burst of nettles_, 3rd—_lily pad stride_, 4th—_cape of wasps_, 5th—_insect plague_, 6th—_mass fester_, 7th—_animate plants_, 8th—_blood mist_, 9th—_shambler_."
+print = '''
+1. [hydraulic push](ref/spell/hydraulic-push)
+1. [burst of nettles](ref/spell/burst-of-nettles)
+1. [lily pad stride](ref/spell/lily-pad-stride)
+1. [cape of wasps](ref/spell/cape-of-wasps)
+1. [insect plague](ref/spell/insect-plague)
+1. [mass fester](ref/spell/fester-mass)
+1. [animate plants](ref/spell/animate-plants)
+1. [blood mist](ref/spell/blood-mist)
+1. [shambler](ref/spell/shambler)'''
+
+[[entry]]
+id = "ref/druiddomain/wolf"
+anchor = "opening"
+print = "## Wolf Domain"
 
 [[entry]]
 id = "ref/druiddomain/wolf"
@@ -636,7 +809,16 @@ print = "At 8th level, as a free action on your turn, you can designate an adjac
 [[entry]]
 id = "ref/druiddomain/wolf"
 anchor = "domain-spells"
-print = "1st—_hunter's howl_, 2nd—_bloodhound_, 3rd—_aspect of the wolf_ \\*\\*, 4th—_strong jaw_, 5th—_tireless pursuers_, 6th—_find the path_, 7th—_animal shapes_ (canines only), 8th—_phantasmal revenge_, 9th—_freedom_."
+print = '''
+1. [hunter's howl](ref/spell/hunters-howl)
+1. [bloodhound](ref/spell/bloodhound)
+1. [aspect of the wolf](ref/spell/aspect-of-the-wolf)
+1. [strong jaw](ref/spell/strong-jaw)
+1. [tireless pursuers](ref/spell/tireless-pursuers)
+1. [find the path](ref/spell/find-the-path)
+1. [animal shapes](ref/spell/animal-shapes) (canines only)
+1. [phantasmal revenge](ref/spell/phantasmal-revenge)
+1. [freedom](ref/spell/freedom)'''
 
 [[entry]]
 id = "ref/evolution/basic-magic"

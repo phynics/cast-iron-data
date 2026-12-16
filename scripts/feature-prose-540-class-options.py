@@ -868,6 +868,12 @@ def print_match_body(book: str, entry_id: str, body: str) -> str:
         # also says "Reflex half", which is not the original link's subject.
         return body.replace("[half](ref/misc/fractions-and-rounding) your inquisitor level",
                             "[1 point for every two inquisitor levels you possess](ref/misc/fractions-and-rounding)")
+    if book == "ultimate-magic" and entry_id == "ref/druiddomain/plains":
+        # Print separates elephant and mastodon. Each creature has its own entry.
+        return (body.replace("[elephant, mastodon](ref/monster/elephant)",
+                             "[elephant](ref/monster/elephant), [mastodon](ref/monster/elephant-mastodon)")
+                .replace("[aurochs, bison](ref/monster/herd-animal-aurochs)",
+                         "[aurochs](ref/monster/herd-animal-aurochs), [bison](ref/monster/herd-animal-bison)"))
     return body
 
 
@@ -1057,6 +1063,107 @@ def ultimate_magic_option_section(source, entry_id):
                 block = dataclasses.replace(block, runs=[(head, True, False), *rest])
         result.append(block)
     return result
+
+
+ULTIMATE_MAGIC_SPELL_NAMES = {
+    "ref/druiddomain/mountain": {"fist of stone": "stone fist", "suffocate": "suffocation"},
+    "ref/druiddomain/plains": {"worldwave": "world wave"},
+    "ref/druiddomain/serpent": {"snakestaff": "snake staff"},
+}
+DOMAIN_SPELL_LEVELS = ("1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th")
+
+
+def domain_spell_key(text: str) -> str:
+    return " ".join(text.replace("’", "'").split()).casefold()
+
+
+@lru_cache(maxsize=4)
+def spell_targets_by_title(corpus: Path) -> dict[str, set[str]]:
+    targets = {}
+    for path in (corpus / "entries" / "spell").glob("*.md"):
+        front, _ = fp.split_entry(path.read_text(encoding="utf-8"))
+        data = tomllib.loads(front)
+        if data["kind"] == "spell":
+            targets.setdefault(domain_spell_key(data["title"]), set()).add(data["id"])
+    return targets
+
+
+def printed_ultimate_magic_domain_spells(text: str) -> list[tuple[str, str]] | None:
+    """Read all nine levels. The marks after names are the book's source references."""
+    text = " ".join(text.replace("’", "'").split())
+    if not text.startswith("Domain Spells: ") or not text.endswith("."):
+        return None
+    parts = re.split(r"(?:^|,\s*)(\d+(?:st|nd|rd|th))—\s*", text[len("Domain Spells: "):-1])
+    if parts[0] or tuple(parts[1::2]) != DOMAIN_SPELL_LEVELS:
+        return None
+    spells = []
+    for item in parts[2::2]:
+        match = re.fullmatch(r"([^*()]+?)(?:\s*\*{1,2})?(?: (\([^()]+\)))?", item.strip())
+        if not match:
+            return None
+        name = match[1].strip()
+        # The italic f in fly is detached in the p. 34 PDF text layer.
+        spells.append(("fly" if name == "f ly" else name, match[2] or ""))
+    return spells
+
+
+def domain_spell_list(body: str) -> tuple[str, list[str]] | None:
+    """Keep a domain's list separate from its named powers."""
+    parts = re.split(r"(?m)^\*\*Domain Spells:?\*\*[ \t]*\n", body)
+    if len(parts) != 2:
+        return None
+    prose, spells = parts
+    rows = [re.fullmatch(r"(\d+)\. (.+)", line) for line in spells.strip().splitlines()]
+    if len(rows) != 9 or any(row is None for row in rows):
+        return None
+    numbers = [int(row[1]) for row in rows]
+    if numbers != [1] * 9 and numbers != list(range(1, 10)):
+        return None
+    return prose, [row[2] for row in rows]
+
+
+def linked_ultimate_magic_domain_spells(entry_id: str, body: str, printed: str,
+                                        targets: dict[str, set[str]]) -> str | None:
+    """Match spells and qualifiers in order, then resolve each name to one corpus spell."""
+    listed = domain_spell_list(body)
+    spells = printed_ultimate_magic_domain_spells(printed)
+    if listed is None or spells is None:
+        return None
+    aliases = ULTIMATE_MAGIC_SPELL_NAMES.get(entry_id, {})
+    result = []
+    for (name, qualifier), existing in zip(spells, listed[1]):
+        match = re.fullmatch(r"(?:\[([^\]]+)\]\((ref/spell/[\w-]+)\)|([^()]+?))(?: (\([^()]+\)))?", existing)
+        if not match:
+            return None
+        existing_name, prior_target, plain_name, prior_qualifier = match.groups()
+        key = domain_spell_key(name)
+        canonical = aliases.get(key, key)
+        prior_name = domain_spell_key(existing_name or plain_name)
+        if (aliases.get(prior_name, prior_name) != canonical
+                or domain_spell_key(prior_qualifier or "") != domain_spell_key(qualifier)):
+            return None
+        choices = targets.get(canonical, set())
+        if len(choices) != 1:
+            return None
+        target, = choices
+        if prior_target and prior_target != target:
+            return None
+        result.append(f"1. [{name}]({target})" + (f" {qualifier}" if qualifier else ""))
+    return "\n".join(result)
+
+
+SERPENT_VENOM_TRADE = {"replaces": "Venom immunity", "feature": "venom-immunity"}
+
+
+def serpent_venom_trade_in_print(entry, blocks) -> bool:
+    """Allow the single stored Serpent trade whose full sentence is in its own power."""
+    if (entry.id != "ref/druiddomain/serpent"
+            or entry.data["fields"].get("trades") != [SERPENT_VENOM_TRADE]
+            or TRADE_LABEL.findall(entry.body) != ["**Replaces:**"]
+            or not re.search(r"(?m)^\*\*Replaces:\*\* Venom immunity$", entry.body)):
+        return False
+    powers = [block for block in blocks if fp.head_of_para(block) == "Venom Immunity (Ex)"]
+    return len(powers) == 1 and powers[0].plain().rstrip().endswith("This replaces venom immunity.")
 
 
 HEADING_FAMILIES = {"evolution", "unchevolution"}  # ruling 61
@@ -2464,11 +2571,20 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if print_name != name and print_name in by_name:
             by_name[name] = by_name[print_name]
     bounded = ultimate_magic_bounded_option(book, e.id)
+    domain_heading = ""
+    domain_spells = None
     if bounded:
         head, *blocks = ultimate_magic_option_section(bk, e.id)
         page = head.page
         page_found = False
         base["page"] = str(page)
+        if e.id.startswith("ref/druiddomain/"):
+            domain_heading = e0.body.lstrip().splitlines()[0]
+            match = re.fullmatch(r"## (.*?)(?: \{#[^}]+\})?", domain_heading)
+            if not match or match[1] != head.plain().strip():
+                raise ValueError("the imported domain heading differs from its printed title")
+            domain_spells = linked_ultimate_magic_domain_spells(
+                e.id, e0.body, blocks[-1].plain(), spell_targets_by_title(CORPUS_ROOT))
     elif not e.page.isdigit():
         # This batch’s missing-page recovery is scoped to the Advanced Class Guide.
         found = printed_page(e, bk) if book == "advanced-class-guide" else None
@@ -2586,7 +2702,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     outside = [label for label in outside if label not in PRINTED_OUTSIDE_ROWS.get((book, e.id), set())]
     if outside:
         problems.append("import rows outside the powers (" + ", ".join(outside[:4]) + ") are not transcribed from print yet")
-    if trade_rows_outside(e0.body, [(v[2][0], v[2][1]) for v in variants]) if VARIANTS_ON else TRADE_LABEL.search(e0.body):
+    trade_outside = (trade_rows_outside(e0.body, [(v[2][0], v[2][1]) for v in variants])
+                     if VARIANTS_ON else TRADE_LABEL.search(e0.body))
+    if trade_outside and not (domain_heading and serpent_venom_trade_in_print(e0, blocks)):
         problems.append("a trade row (Replaces/Alters): class-option trades are not written yet")
     taken = set(re.findall(r"\{#([^}]+)\}", e0.body))
     plinks = prereq_links(e0.body)
@@ -2903,7 +3021,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                          level=level_of(r["print"]) or "", note="; ".join(notes)[:400].rstrip(), print=printed,
                          print_sha256=hashlib.sha256(printed.encode()).hexdigest()))
     if shape == "multi":
-        rows = add_sections(e0, rows, res, feats, powers, by_name, base, book, problems, anchors_seen, variants)
+        rows = add_sections(e0, rows, res, feats, powers, by_name, base, book, problems, anchors_seen, variants,
+                            domain_heading=domain_heading, domain_spells=domain_spells)
         rows = apply_multi_decisions(rows, e0.id)
     if bounded:
         for row in rows:
@@ -2970,7 +3089,8 @@ def ultimate_magic_inquisition_deities(entry_id: str, body: str, printed: str) -
 
 
 def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list, by_name: dict, base: dict, book: str,
-                 problems: list[str], anchors_seen: Counter, variants: list | None = None) -> list[dict]:
+                 problems: list[str], anchors_seen: Counter, variants: list | None = None, *,
+                 domain_heading: str = "", domain_spells: str | None = None) -> list[dict]:
     """A multi-power entry is its opening, the sections that print sets (Class Skill, Bonus Spells, Bonus Feats, a section label like
     "Bloodline Powers") and its powers, in print order: the rows of the print comparison that no power owns are rows of their own
     (`shape` "section", `anchor` "opening" for the opening text), and the converted body is those rows in order."""
@@ -2984,10 +3104,13 @@ def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list
             f_spans[f.span_sha()] = sha
     ordered: list[dict] = []
     opening = "\n\n".join(res.get("opening") or [])
+    if domain_heading:
+        opening = "\n\n".join(part for part in (domain_heading, opening) if part)
     sec = dict(base, shape="section", book=book, by="", ability_tag="", reviewed_537="", links_lost="", level_import="", level="", section="")
     if opening:
         ocut = incomplete_paragraph(opening)
-        ordered.append(dict(sec, feature="(opening)", anchor="opening", verdict="agree", status="hold" if ocut else "print", span_sha256="",
+        opening_title = re.sub(r" \{#[^}]+\}$", "", domain_heading[3:]) if domain_heading else "(opening)"
+        ordered.append(dict(sec, feature=opening_title, anchor="opening", verdict="agree", status="hold" if ocut else "print", span_sha256="",
                             note="the opening text of print" + (f"; print text may be cut at a page or column break: ...{ocut}" if ocut else ""),
                             print=opening, print_sha256=hashlib.sha256(opening.encode()).hexdigest()))
     used = set()
@@ -3024,6 +3147,13 @@ def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list
             status = "print"                      # a reviewed decision settles the reader's number, rule-word and link holds of a section (ruling 3)
             notes.append(f"decision: {decided[1]}")
         printed_s = tidy_print(r_["print"]) if VARIANTS_ON else r_["print"]
+        if domain_heading and label == "Domain Spells":
+            if domain_spells is None:
+                status = "hold"
+                notes.insert(0, "the nine printed spell levels, names, qualifiers and existing targets could not be matched")
+            elif not problems and not hard:
+                printed_s, status = domain_spells, "print"
+                notes = ["Nine printed spell levels and qualifiers match. Links carry the spell identities marked by the source key on p. 33."]
         if book == "ultimate-magic" and e.id.startswith("ref/inquisition/") and label == "Deities":
             linked = ultimate_magic_inquisition_deities(e.id, e.body, printed_s)
             if linked is None:
@@ -3177,6 +3307,15 @@ def run_audit(args) -> int:
                 held += 1
                 print(f"{e.id}: cites p. {page}, printed title is on p. {head.page}")
                 continue
+            if e.id.startswith("ref/druiddomain/"):
+                listed = domain_spell_list(e.body)
+                expected = linked_ultimate_magic_domain_spells(
+                    e.id, e.body, blocks[-1].plain(), spell_targets_by_title(corpus))
+                if listed is None or expected is None or listed[1] != [line[3:] for line in expected.splitlines()]:
+                    held += 1
+                    print(f"{e.id}: the written domain spell list differs from its printed levels, names, qualifiers or targets")
+                    continue
+                blocks = blocks[:-1]
         elif multi:
             anchored = anchor_section(blocks, e.title, {fp.squash(fp.ABILITY_TAG.sub("", h)) for h in heads}, group_kind(e))
             if anchored is not None:
@@ -3940,12 +4079,15 @@ def convert_multi(eid: str, rows: list[dict], props: dict, old_keys: frozenset |
                 head += f" {{#sec-{alias}}}"             # print's label ("Deity") is not the import's heading ("Deities"): the key stays
             if level:
                 parts += ["#" * level + " " + head, text]
+            elif entry_book == "ultimate-magic" and eid.startswith("ref/druiddomain/") and r["anchor"] == "domain-spells":
+                parts += [f"**{head}:**", text]
             else:
                 first, *rest = text.split("\n\n")
                 parts += [f"**{head}:** {first}"] + rest
             continue
         key = "sec-" + r["anchor"] if ("sec-" + r["anchor"]) in old_keys and r["anchor"] not in old_keys else r["anchor"]
-        parts += [f"## {head} {{#{key}}}", text]
+        depth = "###" if entry_book == "ultimate-magic" and eid.startswith("ref/druiddomain/") else "##"
+        parts += [f"{depth} {head} {{#{key}}}", text]
         if r["shape"] == "multi":
             features.append((key, int(r["level"]) if r["level"] else None))
     return "\n" + "\n\n".join(parts).strip("\n") + "\n", features
@@ -4117,6 +4259,13 @@ def run_write(args) -> int:
         lost = keep - new_keys
         assert not lost, f"{e.id}: the keys {sorted(lost)} would move"                  # rule 3 of AGENTS.md: the keys of the headings stay
         front = features_front(e.front, features) if features else e.front
+        if book == "ultimate-magic" and e.id == "ref/druiddomain/serpent":
+            proposal = props.get((e.id, "venom-immunity"), "")
+            assert proposal.rstrip().endswith("This replaces venom immunity.")
+            assert ("venom-immunity", 6) in features
+            trade = '{ replaces = "Venom immunity", feature = "venom-immunity" }'
+            assert e.data["fields"].get("trades") == [SERPENT_VENOM_TRADE] and front.count(trade) == 1
+            front = front.replace(trade, trade[:-2] + ', by = ["venom-immunity"] }')
         if WRITE_ABILITY_TYPE and shape == "single":
             tag = mine[0]["ability_tag"]
             if book != "ultimate-combat":
@@ -4325,6 +4474,28 @@ def self_test() -> int:
     eq([name for name, section in domains.items() if any(fp.head_of_para(block) == "Pack Tactics (Ex)" for block in section)],
        ["wolf"], "only Wolf claims Pack Tactics")
     eq(domains["wolf"][-1].plain(), "Domain Spells: 1st—mount.", "Wolf ends before Vermin Companions")
+    mountain = "ref/druiddomain/mountain"
+    printed_list = ("Domain Spells: 1st—fist of stone**, 2nd—stone call**, 3rd—cloak of winds**, "
+                    "4th—stoneskin, 5th—geyser**, 6th—suffocate**, 7th—flesh to stone, "
+                    "8th—animal shapes (canines only), 9th—clashing rocks**.")
+    spell_names = ("stone fist", "stone call", "cloak of winds", "stoneskin", "geyser",
+                   "suffocation", "flesh to stone", "animal shapes", "clashing rocks")
+    spell_targets = {name: {"ref/spell/" + name.replace(" ", "-")} for name in spell_names}
+    spell_list = "**Domain Spells**\n\n" + "\n".join(f"1. {n}" + (" (canines only)" if i == 7 else "")
+                                                     for i, n in enumerate(spell_names))
+    linked = linked_ultimate_magic_domain_spells(mountain, spell_list, printed_list, spell_targets)
+    eq(linked.splitlines()[0], "1. [fist of stone](ref/spell/stone-fist)", "Mountain preserves the printed name and links Stone Fist")
+    eq(linked.splitlines()[5], "1. [suffocate](ref/spell/suffocation)", "Mountain links Suffocation")
+    eq(linked.splitlines()[7], "1. [animal shapes](ref/spell/animal-shapes) (canines only)", "qualifier sits outside the spell link")
+    eq(linked_ultimate_magic_domain_spells(mountain, spell_list, printed_list.replace("canines", "felines"), spell_targets),
+       None, "changed domain spell restriction holds")
+    eq(linked_ultimate_magic_domain_spells(mountain, spell_list, printed_list.replace("8th—", "9th—"), spell_targets),
+       None, "the domain list must contain levels one through nine in order")
+    eq(linked_ultimate_magic_domain_spells(mountain, spell_list, printed_list,
+                                          {**spell_targets, "stone fist": {"ref/spell/stone-fist", "ref/spell/unrelated"}}),
+       None, "ambiguous spell targets hold")
+    eq(linked_ultimate_magic_domain_spells(mountain, spell_list.replace("1. stone fist", "1. [stone fist](ref/spell/stone-call)"),
+                                          printed_list, spell_targets), None, "an existing spell link cannot change targets silently")
     rejects(lambda: split_ultimate_magic_options(domain_blocks[1:], "druiddomain"), "missing start is rejected")
     rejects(lambda: split_ultimate_magic_options(domain_blocks + domain_blocks[:1], "druiddomain"), "duplicate start is rejected")
     rejects(lambda: split_ultimate_magic_options(domain_blocks[:-2], "druiddomain"), "missing terminal title is rejected")
