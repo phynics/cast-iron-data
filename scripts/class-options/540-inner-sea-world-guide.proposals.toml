@@ -1,0 +1,51 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/hkdiscipline/brand"
+anchor = "brand"
+print = "[Order of the Pyre](ref/hkorder/order-of-the-pyre). The Hellknight can use _[mark of justice](ref/spell/mark-of-justice)_ as a [spell-like ability](ref/umr/spell-like-abilities)."
+
+[[entry]]
+id = "ref/hkdiscipline/censor"
+anchor = "censor"
+print = "[Order of the Rack](ref/hkorder/order-of-the-rack). When the Hellknight uses smite chaos on a creature, he can strike the creature mute for 1d4 rounds unless it makes a successful Will save. A mute creature cannot speak, nor can it cast spells that have verbal components or use language-dependant effects."
+
+[[entry]]
+id = "ref/hkdiscipline/fearsomeness"
+anchor = "fearsomeness"
+print = "Any order. A Hellknight who uses the Intimidate skill to cause a creature within 10 feet to become [shaken](ref/misc/shaken) can instead cause that creature to become [frightened](ref/misc/frightened)."
+
+[[entry]]
+id = "ref/hkdiscipline/onslaught"
+anchor = "onslaught"
+print = "[Order of the Nail](ref/hkorder/order-of-the-nail). Once per day as a free action, a Hellknight increases his base speed by +10 feet and gains a +4 bonus to his Strength for 1 round. If the Hellknight is mounted, these bonuses also apply to his mount."
+
+[[entry]]
+id = "ref/hkdiscipline/pentamic-faith"
+anchor = "pentamic-faith"
+print = "[Order of the Godclaw](ref/hkorder/order-of-the-godclaw) only. At 9th level, the Hellknight gains his third discipline, choosing this one from any of the disciplines listed below, even those not from his own order, with the exception of Pentamic Faith. This ability allows the Hellknight to select one of the following domains: Artifice, Glory, Knowledge, Law, Magic, Nobility, [Protection](ref/domain/protection), Rune, Strength, [Travel](ref/domain/travel), and [War](ref/domain/war). The Hellknight gains all of the granted powers (but not domain spells) of that domain, treating his Hellknight levels as cleric levels to determine what domain abilities he has access to."
+
+[[entry]]
+id = "ref/hkdiscipline/shackle"
+anchor = "shackle"
+print = "[Order of the Chain](ref/hkorder/order-of-the-chain). When the Hellknight uses smite chaos on a creature, he can impede its mobility. The creature can negate this effect with a Will save; otherwise, it is affected as if by a _[slow](ref/spell/slow)_ spell for 1d4 rounds."
+
+[[entry]]
+id = "ref/hkdiscipline/summon-devil"
+anchor = "summon-devil"
+print = "[Order of the Gate](ref/hkorder/order-of-the-gate). At 9th level, when an [Order of the Torrent](ref/hkorder/order-of-the-torrent-minor-order) Hellknight gains his third discipline, he cannot choose the summon devil discipline (Turn of the Torrent, p. 67). The Hellknight may use _[summon monster V](ref/spell/summon-monster-5)_ as a [spell-like ability](ref/umr/spell-like-abilities) to summon 1 [bearded devil](ref/monster/devil-bearded-devil-barbazu). At 6th level, this [spell-like ability](ref/umr/spell-like-abilities) is replaced by _[summon monster VI](ref/spell/summon-monster-6)_, allowing him to summon 1d3 bearded devils, or 1 [erinyes](ref/monster/devil-erinyes). And at 9th level, this [spell-like ability](ref/umr/spell-like-abilities) is replaced by _[summon monster VII](ref/spell/summon-monster-7)_, allowing him to summon 1d4+1 bearded devils, 1d3 erinyes, or 1 [bone devil](ref/monster/devil-bone-devil-osyluth)."
+
+[[entry]]
+id = "ref/hkdiscipline/tracker"
+anchor = "tracker"
+print = "Any order. The Hellknight can summon a creature to aid him, either in battle or to track an enemy, as if using a [summon monster](ref/spell/summon-monster) spell, save that the summoned creature lingers for 1 hour before vanishing. A 6th-level Hellknight can summon either an [eagle](ref/monster/eagle), a [riding dog](ref/monster/dog-riding-dog), a [wolf](ref/monster/wolf), or a [leopard](ref/monster/cat-leopard). A 9th-level Hellknight can instead opt to summon a [dire wolf](ref/monster/wolf-dire-wolf) or a [hell hound](ref/monster/hell-hound)."
+
+[[entry]]
+id = "ref/hkdiscipline/vigilance"
+anchor = "vigilance"
+print = "[Order of the Scourge](ref/hkorder/order-of-the-scourge). The Hellknight gains [low-light vision](ref/rule/low-light-vision) (this effect is constant). In addition, as a full-round action, the Hellknight can see through up to 5 feet of stone, wood, or similar barriers as if they didn't exist. Metal or denser barriers block this effect. Each use of this ability lasts as long as the Hellknight concentrates, up to a number of rounds equal to the Hellknight's level."
+
+[[entry]]
+id = "ref/hkdiscipline/wrack"
+anchor = "wrack"
+print = "Any order. The Hellknight may make a touch attack as a standard action to cause a creature to suffer incredible pain. The creature touched takes 1d6 points of damage + the Hellknight's Charisma modifier, and must make a Will save to avoid being [staggered](ref/misc/staggered) for 1d4 rounds."

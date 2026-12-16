@@ -13,12 +13,9 @@ page = "279"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Ex"
 +++
 
-**Fearsomeness (Ex)**
-
-**Ability:** A Hellknight who uses the Intimidate skill to cause a creature within 10 feet to become
+Any order. A Hellknight who uses the Intimidate skill to cause a creature within 10 feet to become
 [shaken](ref/misc/shaken) can instead cause that creature to become
 [frightened](ref/misc/frightened).
-
-**Order:** Any order

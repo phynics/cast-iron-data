@@ -13,12 +13,9 @@ page = "279"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Su"
 +++
 
-**Shackle (Su)**
-
-**Ability:** When the Hellknight uses _smite chaos_ on a creature, he can impede its mobility. The
-creature can negate this effect with a Will save; otherwise, it is affected as if by a
-[slow](ref/spell/slow) spell for 1d4 rounds.
-
-**Order:** [Order of the Chain](ref/hkorder/order-of-the-chain)
+[Order of the Chain](ref/hkorder/order-of-the-chain). When the Hellknight uses smite chaos on a
+creature, he can impede its mobility. The creature can negate this effect with a Will save;
+otherwise, it is affected as if by a _[slow](ref/spell/slow)_ spell for 1d4 rounds.

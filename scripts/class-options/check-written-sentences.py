@@ -293,6 +293,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         blocks = fp.read_blocks(source, max(1, page + fp.PAGE_OFFSET[0] - 1),
                                 min(last_page + 2 + fp.PAGE_OFFSET[0], max(source.pages)), class_option_names)
+        if book == "inner-sea-world-guide" and entry.id.startswith("ref/hkdiscipline/"):
+            blocks = options.world_guide_discipline_blocks(blocks, entry.title, books_dir, source)
         if book == "cohorts-and-companions":
             blocks = options.cohorts_blocks(source, entry.title, blocks)
         if book == "legacy-of-the-first-world" and entry.id in options.LEGACY_FIRST_WORLD_CURSES:
@@ -316,6 +318,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
         if book == "chronicle-of-legends":
             text = options.chronicle_group_boundary(entry.id, text)
+        if book == "path-of-the-hellknight" and entry.id.startswith("ref/hkdiscipline/"):
+            text = options.hellknight_eligibility(source) + "\n\n" + text
         if book == "the-harrow-handbook" and entry.id == "ref/hex/soothsayer":
             later = "heroes-of-the-high-court"
             pdf = fp.find_pdf(books_dir, fp.publication_title(corpus, later))

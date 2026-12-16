@@ -13,16 +13,14 @@ page = "59"
 [fields]
 kind = "class_option"
 group = "hellknight-discipline"
+ability_type = "Ex"
 +++
 
-**Versatile Intimidation (Ex)**
+Members of any Hellknight order can select from the following whenever they gain access to a new
+discipline.
 
-**Ability:** The Hellknight can use Intimidate to reproduce the effects of another Charisma-based
-skill. Choose one of the following: Bluff, Diplomacy, Handle Animal, or Perform (oratory). Each time
-the Hellknight wishes to use that skill, she can attempt an Intimidate check and treat it as if it
-were a check of the desired type.
-
-**At 9th level,** the Hellknight can choose an additional skill from the list above and use
-Intimidate to reproduce its effects.
-
-**Order:** Any order
+The Hellknight can use Intimidate to reproduce the effects of another Charisma-based skill. Choose
+one of the following: Bluff, Diplomacy, Handle Animal, or Perform (oratory). Each time the
+Hellknight wishes to use that skill, she can attempt an Intimidate check and treat it as if it were
+a check of the desired type. At 9th level, the Hellknight can choose an additional skill from the
+list above and use Intimidate to reproduce its effects.
