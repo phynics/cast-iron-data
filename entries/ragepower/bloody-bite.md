@@ -13,12 +13,11 @@ page = "25"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Bloody Bite (Ex)**
+The rage powers below are available to [half-orc](ref/race/half-orc) barbarians.
 
-**Passive:** The barbarian's bite attack deals 1d6 points of [bleed](ref/rule/bleed) damage in
-addition to its other effects.
-
-**Prereq:** [Half-orc](ref/race/half-orc), either [animal fury](ref/ragepower/animal-fury) or a
-natural bite attack
+The barbarian's bite attack deals 1d6 points of [bleed](ref/rule/bleed) damage in addition to its
+other effects. The barbarian must have the [animal fury](ref/ragepower/animal-fury) rage power or a
+natural bite attack before selecting this power.

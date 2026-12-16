@@ -1995,6 +1995,25 @@ def fringe_hunter_intro(book, entry_id, page, blocks, marked):
     return intro.replace("’", "'").replace("(*)", r"(\*)")
 
 
+# Eligibility appears above each group, including the discoveries spanning pp. 10–11.
+COURT_EVIL_INTROS = {
+    ("agents-of-evil", "arcana"): (25, "The following arcana can be selected by any fetchling magus."),
+    ("agents-of-evil", "discovery"): (25, "The following discovery is available to tiefling alchemists."),
+    ("agents-of-evil", "ragepower"): (25, "The rage powers below are available to half-orc barbarians."),
+    ("agents-of-evil", "talent"): (24, "The following rogue talent is available to drow rogues."),
+    ("heroes-of-the-high-court", "hex"): (9, "These hexes are most often learned by witch-watchers, but any character capable of selecting witch hexes can learn them."),
+    ("heroes-of-the-high-court", "discovery"): (10, "The following new discoveries can be taken by any character who can access discoveries and who meets the prerequisites."),
+}
+
+
+def court_evil_intro(book, entry_id, blocks):
+    page, intro = COURT_EVIL_INTROS[(book, entry_id.split("/")[1])]
+    text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
+    if text.count(intro) != 1:
+        raise ValueError(f"{entry_id}: expected one eligibility sentence on p. {page}")
+    return intro
+
+
 def adventurers_guide_intro(entry_id, page, blocks):
     if entry_id == "ref/talent/silencing-strike":
         pattern = r"The talent marked with an asterisk .*?before the attack roll\."
@@ -2315,6 +2334,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             if intro_page and intro_page < page:
                 common["page"] = f"{intro_page}-{page}"
         if shape == "single":
+            if (book, e.id.split("/")[1]) in COURT_EVIL_INTROS:
+                printed = prepend_intro(printed, court_evil_intro(book, e.id, blocks))
+                if book == "heroes-of-the-high-court" and e.id.startswith("ref/discovery/"):
+                    common["page"] = "10-11"
             printed, lost = place_links(printed, plinks)
             if book == "ultimate-intrigue":
                 printed = link_intrigue_class_prerequisites(printed)
