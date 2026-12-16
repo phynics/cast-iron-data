@@ -13,11 +13,10 @@ page = "29"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Greater Suffocating Grip (Ex)**
-
-**Ability:** When the barbarian is using the _suffocating grip_ rage power, the grappled creature
-cannot hold its breath and immediately begins [suffocating](ref/rule/suffocation).
-
-**Prereq:** 12th-level barbarian, [suffocating grip](ref/ragepower/suffocating-grip)
+When the barbarian is using the [suffocating grip](ref/ragepower/suffocating-grip) rage power, the
+grappled creature cannot hold its breath and immediately begins [suffocating](ref/rule/suffocation).
+A barbarian must be at least 12th level and have the
+[suffocating grip](ref/ragepower/suffocating-grip) rage power to select this rage power.

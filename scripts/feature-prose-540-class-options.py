@@ -78,6 +78,7 @@ def _load(name: str, file: str):
 fp = _load("feature_prose_540", "feature-prose-540.py")
 rw = _load("rewrite_class_option_powers", "rewrite-class-option-powers.py")
 fp.LOOSE_ITEMS["on"] = True      # ruling 60: the loose reading of a prerequisite item (every word, any order, a sentence with "must" or "only available")
+fp.IMPORT_HEAD_FIXES[("ref/hex/mothers-eye", "Mother's Eye (Su)")] = "Mother's Eyes (Su)"  # Legacy of the First World p. 17
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/expose-weaknesses", "Expose Weaknesses (Ex)")] = "Expose Weakness (Ex)"  # print p. 14; the entry title agrees with print
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")] = "Environment Weapon (Ex)"  # print p. 14; the import head has an extra syllable
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
@@ -1053,6 +1054,87 @@ def advanced_race_guide_evolution_group(bk) -> tuple[str, int]:
     return "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions", 111
 
 
+LEGACY_FIRST_WORLD_UNCHEVOLUTIONS = {
+    "ref/unchevolution/shared-evolution": "1-Point Evolution",
+    "ref/unchevolution/extra-feat": "2-Point Evolutions",
+    "ref/unchevolution/shared-slot": "2-Point Evolutions",
+}
+
+
+LEGACY_FIRST_WORLD_CURSES = {
+    "ref/oraclecurse/pranked": (10, "Pranked", "Whimsy (Oracle Mystery)"),
+    "ref/oraclecurse/reclusive": (22, "Reclusive", "Sorrow (Psychic Discipline)"),
+}
+
+
+def legacy_first_world_curse_blocks(bk, entry_id: str) -> list:
+    """Expose a boxed curse as a single feature bounded by its two printed headings."""
+    page, name, end = LEGACY_FIRST_WORLD_CURSES[entry_id]
+    pdf_pages = [number for number, printed in bk.printed.items() if printed == page]
+    if len(pdf_pages) != 1:
+        raise ValueError(f"Legacy of the First World p. {page}: cannot locate printed page")
+    pdf_page = pdf_pages[0]
+    blocks = fp.read_blocks(bk, pdf_page, pdf_page)
+    start_key = fp.squash(f"{name} (Oracle Curse)")
+    end_key = fp.squash(end)
+    starts = [i for i, block in enumerate(blocks)
+              if block.kind == "title" and fp.squash(block.plain()) == start_key]
+    if len(starts) != 1:
+        raise ValueError(f"Legacy of the First World p. {page}: cannot locate {name} heading")
+    start = starts[0]
+    stop = next((i for i in range(start + 1, len(blocks)) if blocks[i].kind == "title"), len(blocks))
+    body = blocks[start + 1:stop]
+    col = blocks[start].col
+    if (stop == len(blocks) or fp.squash(blocks[stop].plain()) != end_key
+            or not body or any(block.col != col for block in body)):
+        raise ValueError(f"Legacy of the First World p. {page}: {name} region boundaries changed")
+    prose = " ".join(block.plain() for block in body)
+    if any(not re.search(rf"\b{level}th\s+level\b", prose, re.I) for level in (5, 10, 15)):
+        raise ValueError(f"Legacy of the First World p. {page}: {name} progression incomplete")
+    return [fp.Para("para", [(name, True, False)], page, col), *body]
+
+
+def legacy_first_world_unchevolution_group(bk, entry_id: str) -> tuple[str, int]:
+    """Extract p. 19's evolution heading and matching cost sentence from the page text."""
+    subgroup = LEGACY_FIRST_WORLD_UNCHEVOLUTIONS.get(entry_id)
+    if subgroup is None:
+        raise ValueError(f"Legacy of the First World p. 19: unsupported Unchained evolution {entry_id!r}")
+    # read_blocks page 21 is printed p. 19 and joins the two-column
+    # paragraph and the split small-cap headings in their actual reading order.
+    blocks = fp.read_blocks(bk, 21, 21)
+    titles = [(i, " ".join(b.plain().split())) for i, b in enumerate(blocks) if b.kind == "title"]
+
+    def unique_title(wanted: str, label: str) -> int:
+        found = [i for i, text in titles if text.casefold() == wanted.casefold()]
+        if len(found) != 1:
+            raise ValueError(f"Legacy of the First World p. 19 expected one {label}, found {len(found)}")
+        return found[0]
+
+    heading_at = unique_title("EVOLUTIONS", "Evolutions heading")
+    group_at = unique_title(subgroup, f"{subgroup!r} heading")
+    heading = next(text for i, text in titles if i == heading_at).title()
+    group_title = next(text for i, text in titles if i == group_at).title()
+    if group_at <= heading_at:
+        raise ValueError(f"Legacy of the First World p. 19 {subgroup!r} is outside Evolutions")
+    first_subgroup = min((i for i, title in titles if i > heading_at and title.casefold() in
+                          {"1-point evolution", "2-point evolutions"}), default=group_at)
+    intro_candidates = [b for b in blocks[heading_at + 1:first_subgroup] if b.kind == "para"]
+    if len(intro_candidates) != 1:
+        raise ValueError(f"Legacy of the First World p. 19 expected one Evolutions intro paragraph, found {len(intro_candidates)}")
+    intro = " ".join(intro_candidates[0].plain().split())
+    intro_words = intro.casefold()
+    if not all(token in intro_words for token in ("any eidolon", "twinned summoner", "prerequisites", "aspect ability", "cannot")):
+        raise ValueError("Legacy of the First World p. 19 Evolutions intro eligibility or aspect restriction changed")
+    next_group = next((i for i, _ in titles if i > group_at), len(blocks))
+    cost_candidates = [" ".join(b.plain().split()) for b in blocks[group_at + 1:next_group] if b.kind == "para"]
+    costs = [candidate for candidate in cost_candidates
+             if re.fullmatch(r"The following evolutions? cost(?:s)? \d+ points? from the eidolon’s evolution pool\.", candidate, re.I)]
+    if len(costs) != 1:
+        raise ValueError(f"Legacy of the First World p. 19 expected one {subgroup} cost sentence, found {len(costs)}")
+    cost = costs[0]
+    return f"## {heading}\n\n{intro}\n\n## {group_title}\n\n{cost}", 19
+
+
 ADVANCED_RACE_GUIDE_DISCOVERY_PAGES = {
     116: ("left", {"ref/discovery/fire-brand", "ref/discovery/rag-doll-mutagen", "ref/discovery/rocket-bomb", "ref/discovery/scrap-bomb"}),
     153: ("right", {"ref/discovery/greater-plague-bomb", "ref/discovery/lingering-plague"}),
@@ -1649,6 +1731,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
+        blocks = legacy_first_world_curse_blocks(bk, e.id)
     if book == "core-rulebook":
         blocks = core_rulebook_table_heads(blocks)
         if shape == "multi" and VARIANTS_ON:
@@ -1736,6 +1820,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         problems.append("a trade row (Replaces/Alters): class-option trades are not written yet")
     taken = set(re.findall(r"\{#([^}]+)\}", e0.body))
     plinks = prereq_links(e0.body)
+    if book == "legacy-of-the-first-world" and e.id == "ref/oraclecurse/pranked":
+        plinks += [("possessed oracle", "ref/arc-oracle/possessed-oracle"),
+                   ("haunted", "ref/oraclecurse/haunted")]
     anchors_seen: Counter = Counter()
     for name, sha in powers:
         seen[name] += 1
@@ -1812,7 +1899,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
         anchor = pr[1] if pr else r["anchor"]
-        if book in {"blood-of-the-beast", "occult-origins"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
+        if book in {"blood-of-the-beast", "occult-origins", "legacy-of-the-first-world"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
             anchor = fp.anchor_of(name)
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
@@ -1889,7 +1976,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes = ["opens with print's section-intro prerequisite (Advanced Class Guide p. 80)"]
                 status = "print"
         if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or e.id in GROUP_LINE_ENTRIES):
-            gh = (advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
+            gh = (legacy_first_world_unchevolution_group(bk, e.id)
+                  if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_UNCHEVOLUTIONS
+                  else advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
                   else group_map(bk).of(e.title, page))
             if gh is None:
                 notes.append("no group heading found above the head")
@@ -1901,6 +1990,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 printed = gh[0] + "\n\n" + printed
                 if gh[1] < page:
                     common["page"] = f"{gh[1]}-{page}"           # the sentence is on the page before: the entry cites both (ruling 61)
+        if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
+            notes.append("bounded by the printed curse heading and the next title")
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -2072,6 +2163,8 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
+            blocks = legacy_first_world_curse_blocks(bk, e.id)
         if book == "core-rulebook":
             blocks = core_rulebook_table_heads(blocks)
         if multi:
@@ -3159,6 +3252,31 @@ def self_test() -> int:
     except ValueError:
         _arg_duplicate = True
     eq(_arg_duplicate, True, "Advanced Race Guide p. 111 rejects duplicate group boundaries")
+    _lfw_intro = "Any eidolon that serves a twinned summoner and meets the prerequisites can take the following new evolutions. These evolutions cannot be selected with the aspect ability."
+    _lfw_blocks = [fp.Para("title", [("EVOLUTIONS", False, False)], 19, 0, 20),
+                   fp.Para("para", [(_lfw_intro, False, False)], 19, 0),
+                   fp.Para("title", [("1-point evolution", False, False)], 19, 0, 20),
+                   fp.Para("para", [("The following evolution costs 1 point from the eidolon’s evolution pool.", False, False)], 19, 0),
+                   fp.Para("title", [("2-point evolutions", False, False)], 19, 0, 20),
+                   fp.Para("para", [("The following evolutions cost 2 points from the eidolon’s evolution pool.", False, False)], 19, 0),
+                   fp.Para("title", [("Next section", False, False)], 19, 0, 20)]
+    _lfw_read_blocks = fp.read_blocks
+    fp.read_blocks = lambda _book, _first, _last: _lfw_blocks
+    _lfw_book = fp.Book({}, {}, {}, set())
+    eq(legacy_first_world_unchevolution_group(_lfw_book, "ref/unchevolution/shared-evolution"),
+       (f"## Evolutions\n\n{_lfw_intro}\n\n## 1-Point Evolution\n\nThe following evolution costs 1 point from the eidolon’s evolution pool.", 19),
+       "Legacy of the First World p. 19 extracts the 1-point group and cost from print")
+    eq(legacy_first_world_unchevolution_group(_lfw_book, "ref/unchevolution/extra-feat"),
+       (f"## Evolutions\n\n{_lfw_intro}\n\n## 2-Point Evolutions\n\nThe following evolutions cost 2 points from the eidolon’s evolution pool.", 19),
+       "Legacy of the First World p. 19 extracts the 2-point group and cost from print")
+    _lfw_blocks.append(fp.Para("title", [("EVOLUTIONS", False, False)], 19, 0, 20))
+    try:
+        legacy_first_world_unchevolution_group(_lfw_book, "ref/unchevolution/shared-slot")
+        _lfw_duplicate = False
+    except ValueError:
+        _lfw_duplicate = True
+    eq(_lfw_duplicate, True, "Legacy of the First World p. 19 rejects ambiguous source headings")
+    fp.read_blocks = _lfw_read_blocks
     _arg_intro_bk = fp.Book({}, {117: [(148, 122, 40, "The following discoveries can be taken by", 300),
                                        (166, 122, 40, "alchemists. Discoveries marked with a single", 300),
                                        (184, 122, 40, "asterisk (*) do not stack.", 300),
