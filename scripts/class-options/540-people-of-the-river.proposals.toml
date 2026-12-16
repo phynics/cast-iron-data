@@ -1,0 +1,36 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcanedisc/ioun-bond"
+anchor = "ioun-bond"
+print = "You can form an arcane bond with an [ioun stone](ref/magic-wondrous/ioun-stone). If you choose this arcane discovery at 1st level, you gain a [dull gray](ref/magic-ioun/dull-gray-stone) ioun stone as a bonded object at no cost. A bonded ioun stone must be orbiting your head to have effect. At 12th level, you can turn a bonded dull gray ioun stone into another kind of ioun stone as if you possessed the [Craft Wondrous Item](ref/feat/craft-wondrous-item) feat; if you die or replace a bonded ioun stone that has been transformed in this way, the stone reverts to a dull gray ioun stone. You must have chosen a bonded object as your arcane bond to select this discovery."
+
+[[entry]]
+id = "ref/arcanedisc/knowledge-is-power"
+anchor = "knowledge-is-power"
+print = "Your understanding of physical forces gives you power over them. You add your Intelligence modifier on combat maneuver checks and to your CMD. You also add your Intelligence modifier on Strength checks to break or lift objects."
+
+[[entry]]
+id = "ref/arcanedisc/time-stutter"
+anchor = "time-stutter"
+print = "You can briefly step out of time, pausing the world around you. This ability acts as the [time stop](ref/spell/time-stop) spell, except that you gain only 1 round of apparent time. You can use this ability once per day plus one additional time for every 5 wizard levels you possess beyond 10th. You must be at least a 10th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/ragepower/breathtaker"
+anchor = "breathtaker"
+print = "The barbarian's blows take the air from her foes' lungs. While raging, whenever the barbarian makes a successful melee attack against an opponent that is [holding its breath](ref/misc/hold-your-breath), in addition to any other effects caused by that attack, the opponent loses a number of rounds of breath equal to the barbarian's Strength modifier."
+
+[[entry]]
+id = "ref/ragepower/gearbreaker"
+anchor = "gearbreaker"
+print = "Once per round while raging, whenever the barbarian makes an attack against a construct, she can ignore an amount of that construct's [hardness](ref/umr/hardness) equal to her barbarian level. This ability must be used before the attack roll is made. A barbarian must have the [smasher](ref/ragepower/smasher) rage power before selecting this rage power. This power stacks with [hard hitter](ref/arc-barbarian/numerian-liberator)."
+
+[[entry]]
+id = "ref/ragepower/raging-grappler"
+anchor = "raging-grappler"
+print = "While raging, the barbarian grapples her foes with the power and viciousness of a river crocodile. As long as she is raging, whenever the barbarian succeeds at a check to start a [grapple](ref/rule/grapple), she can choose to deal damage as if she had also succeeded at a check to maintain the grapple. In addition, while she is raging, whenever the barbarian succeeds at a combat maneuver check to maintain a grapple, she can choose to give herself, the target of her grapple, or both the [prone](ref/rule/prone) condition as a free action while continuing to maintain the grapple."
+
+[[entry]]
+id = "ref/ragepower/water-sense"
+anchor = "water-sense"
+print = "The barbarian's senses are no longer fooled by the rippling surface and confounding reflections seen in water that is being used as [cover](ref/rule/cover) by her foes. While the barbarian is raging and on land, opponents in the water gain only partial cover from her attacks, instead of improved cover. In addition, while on land and targeting an opponent in water, she takes only a -1 penalty on attacks with ranged weapons (including thrown weapons) for every 5 feet of water they pass through (instead of the usual -2 penalty for every 5 feet of water)."

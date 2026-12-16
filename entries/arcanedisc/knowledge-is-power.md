@@ -13,11 +13,9 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "arcane-discovery"
+ability_type = "Ex"
 +++
 
-**Knowledge Is Power (Ex)**
-
-**Flavor:** Your understanding of physical forces gives you power over them.
-
-**Passive:** You add your Intelligence modifier on combat maneuver checks and to your CMD. You also
-add your Intelligence modifier on Strength checks to break or lift objects.
+Your understanding of physical forces gives you power over them. You add your Intelligence modifier
+on combat maneuver checks and to your CMD. You also add your Intelligence modifier on Strength
+checks to break or lift objects.

@@ -13,13 +13,10 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "arcane-discovery"
+ability_type = "Sp"
 +++
 
-**Time Stutter (Sp)**
-
-**Ability:** You can briefly step out of time, pausing the world around you. This ability acts as
-the [time stop](ref/spell/time-stop) spell, except that you gain only 1 round of apparent time.
-
-**Usage:** 1 time/day + 1 per 5 wizard levels beyond 10th
-
-**Prereq:** 10th-level wizard
+You can briefly step out of time, pausing the world around you. This ability acts as the
+[time stop](ref/spell/time-stop) spell, except that you gain only 1 round of apparent time. You can
+use this ability once per day plus one additional time for every 5 wizard levels you possess beyond
+10th. You must be at least a 10th-level wizard to select this discovery.

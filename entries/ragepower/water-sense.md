@@ -13,13 +13,12 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Water Sense (Ex)**
-
-**Ability:** The barbarian's senses are no longer fooled by the rippling surface and confounding
-reflections seen in water that is being used as [cover](ref/rule/cover) by her foes. While the
-barbarian is _raging_ and on land, opponents in the water gain only partial cover from her attacks,
-instead of improved cover. In addition, while on land and targeting an opponent in water, she takes
-only a -1 penalty on attacks with ranged weapons (including thrown weapons) for every 5 feet of
-water they pass through (instead of the usual -2 penalty for every 5 feet of water).
+The barbarian's senses are no longer fooled by the rippling surface and confounding reflections seen
+in water that is being used as [cover](ref/rule/cover) by her foes. While the barbarian is raging
+and on land, opponents in the water gain only partial cover from her attacks, instead of improved
+cover. In addition, while on land and targeting an opponent in water, she takes only a -1 penalty on
+attacks with ranged weapons (including thrown weapons) for every 5 feet of water they pass through
+(instead of the usual -2 penalty for every 5 feet of water).

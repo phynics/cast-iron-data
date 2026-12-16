@@ -13,10 +13,8 @@ page = "140"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Greater Atavism Totem (Su)**
-
-**Ability:** The barbarian gains [trample](ref/umr/trample).
-
-**Prereq:** [Atavism totem](ref/ragepower/atavism-totem), 10th-level barbarian
+The barbarian gains [trample](ref/umr/trample). She must be at least 10th level to select this rage
+power.
