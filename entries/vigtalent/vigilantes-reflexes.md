@@ -13,15 +13,10 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Vigilante's Reflexes (Ex)**
-
-**Ability:** The vigilante gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. If he
-already has the Combat Reflexes feat, he instead gains another feat he qualified for at the level
-when he chose Combat Reflexes.
-
-**At 8th level,** the number of additional attacks of opportunity per round the vigilante can make
-increases by 1, regardless of the vigilante's Dexterity bonus.
-
-**At 16th level,** it increases by 1 again.
+The vigilante gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. If he already has
+the Combat Reflexes feat, he instead gains another feat he qualified for at the level when he chose
+Combat Reflexes. At 8th and 16th levels, the number of additional attacks of opportunity per round
+the vigilante can make increases by 1, regardless of the vigilante's Dexterity bonus.

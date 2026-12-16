@@ -7343,20 +7343,6 @@ any creature touching its webs.
 '''
 
 [[resolution]]
-id = "ref/vigtalent/combat-expertise"
-name = "Combat Expertise (Ex)"
-occurrence = 1
-span_sha256 = "194e8a8bbbf6cef4b07aefa9b28ea96d4bab9190ab078dd32faee8f55cf051f1"
-print = "Antihero's Handbook p. 16"
-replacement = '''
-**Combat Expertise (Ex)**
-
-**Ability:** The vigilante gains [Combat Expertise](ref/feat/combat-expertise) as a bonus feat, even if he doesn't meet the prerequisites. If he already has Combat Expertise, he instead gains another feat he qualified for at the level when he chose Combat Expertise.
-
-If the vigilante's Intelligence score is less than 13, it counts as 13 for the purpose of meeting the prerequisites of combat feats.
-'''
-
-[[resolution]]
 id = "ref/vigtalent/gator-wrangle"
 name = "Gator Wrangle (Ex)"
 occurrence = 1
