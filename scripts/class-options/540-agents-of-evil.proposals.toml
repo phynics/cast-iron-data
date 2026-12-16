@@ -1,0 +1,41 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcana/vision-clouding-strike"
+anchor = "vision-clouding-strike"
+print = '''
+The following arcana can be selected by any fetchling magus.
+
+The magus can expend 1 or more points from his arcane pool as a swift action to empower his weapon with shadowy energy that dissipates within 1 minute. A creature struck with the weapon must succeed at a Will save (DC = 1/2 the magus's level + his Intelligence modifier) or treat the magus as being in an area of [dim light](ref/rule/vision-and-light) for 1d4 rounds, plus 1 additional round for each arcane pool point expended. _[True seeing](ref/spell/true-seeing)_ penetrates this effect, but [darkvision](ref/rule/darkvision) and similar darkness-penetrating effects do not. The magus must be at least 9th level before selecting this arcana.'''
+
+[[entry]]
+id = "ref/discovery/hellfire-bomb"
+anchor = "hellfire-bomb"
+print = '''
+The following discovery is available to [tiefling](ref/race/tiefling) alchemists.
+
+When the alchemist creates a bomb, he can have it act as an [explosive bomb](ref/discovery/explosive-bomb), but deal half of its damage as fire damage and half as unholy damage that is not subject to fire resistance or immunity. An alchemist must be at least 9th level and have the explosive bomb discovery before selecting this discovery.'''
+
+[[entry]]
+id = "ref/ragepower/bloody-bite"
+anchor = "bloody-bite"
+print = '''
+The rage powers below are available to [half-orc](ref/race/half-orc) barbarians.
+
+The barbarian's bite attack deals 1d6 points of [bleed](ref/rule/bleed) damage in addition to its other effects. The barbarian must have the [animal fury](ref/ragepower/animal-fury) rage power or a natural bite attack before selecting this power.'''
+
+[[entry]]
+id = "ref/ragepower/feasting-bite"
+anchor = "feasting-bite"
+print = '''
+The rage powers below are available to [half-orc](ref/race/half-orc) barbarians.
+
+When the barbarian confirms a critical hit with her bite attack, she regains a number of hit points equal to half the damage dealt. The barbarian must have the [bloody bite](ref/ragepower/bloody-bite) rage power and either the [animal fury](ref/ragepower/animal-fury) rage power or a natural bite attack before selecting this power. Activating this ability consumes 1 round of rage.'''
+
+[[entry]]
+id = "ref/talent/grazing-shot"
+anchor = "grazing-shot"
+print = '''
+The following rogue talent is available to [drow](ref/race/drow) rogues.
+
+Particularly deft rogues can strike two foes with one well-placed shot. As a standard action, a rogue with this talent can fire a [hand crossbow](ref/eq-weapon/hand-crossbow) at an enemy who is granted [cover](ref/rule/cover) by another opponent. Make one ranged attack roll and compare the result to each opponent's AC. Each hit deals 1 point of damage. Any special weapon properties or precision damage apply to only a single target, but any poison applied to the bolt affects all targets struck. An unchained rogue can select this talent.'''

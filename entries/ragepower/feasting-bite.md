@@ -13,12 +13,12 @@ page = "25"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Feasting Bite (Ex)**
+The rage powers below are available to [half-orc](ref/race/half-orc) barbarians.
 
-**Passive:** When the barbarian confirms a critical hit with her bite attack, she regains a number
-of hit points equal to half the damage dealt. Activating this ability consumes 1 round of _rage._
-
-**Prereq:** [Half-orc](ref/race/half-orc), [bloody bite](ref/ragepower/bloody-bite), either
-[animal fury](ref/ragepower/animal-fury) or a natural bite attack
+When the barbarian confirms a critical hit with her bite attack, she regains a number of hit points
+equal to half the damage dealt. The barbarian must have the [bloody bite](ref/ragepower/bloody-bite)
+rage power and either the [animal fury](ref/ragepower/animal-fury) rage power or a natural bite
+attack before selecting this power. Activating this ability consumes 1 round of rage.

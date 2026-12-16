@@ -8,23 +8,21 @@ provenance = [
 ]
 [[sources]]
 publication = "heroes-of-the-high-court"
-page = "11"
+page = "10-11"
 
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Nostrum**
+The following new discoveries can be taken by any character who can access discoveries and who meets
+the prerequisites.
 
-**Ability:** When the alchemist creates an infusion, he can mask a delayed poison within the
-mixture. A _nostrum_ can contain only an ingested poison, and the save DC of the poison is reduced
-by 2. The poison takes effect a number of hours after being imbibed equal to the alchemist's
-Intelligence bonus (minimum 0) decided by the alchemist at the creation of the _nostrum._ The poison
-within a _nostrum_ can be detected as normal by spells such as
-[detect poison](ref/spell/detect-poison) and similar abilities.
-
-**Prereq:** [Infusion](ref/discovery/infusion)
-
-**Special:** Until the _nostrum_ is consumed or destroyed, it continues to occupy one of the
-alchemist's daily extract slots.
+When the alchemist creates an [infusion](ref/discovery/infusion), he can mask a delayed poison
+within the mixture. A nostrum can contain only an ingested poison, and the save DC of the poison is
+reduced by 2. The poison takes effect a number of hours after being imbibed equal to the alchemist's
+Intelligence bonus (minimum 0) decided by the alchemist at the creation of the nostrum. The poison
+within a nostrum can be detected as normal by spells such as
+_[detect poison](ref/spell/detect-poison)_ and similar abilities. Until the nostrum is consumed or
+destroyed, it continues to occupy one of the alchemist's daily extract slots. An alchemist must have
+the [infusion](ref/discovery/infusion) discovery before selecting this discovery.
