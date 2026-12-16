@@ -28,10 +28,12 @@ of Andoran in their secession from Cheliax.
 **Effect**
 
 **Details:** When you learn this masterpiece, choose a teamwork feat for which you meet the
-prerequisites. Once the feat is chosen, it can't be changed.\~\~\~ This performance grants the
-chosen feat to all allies within 30 feet who can see and hear you. Your allies don't need to meet
-the prerequisites of this feat. Abilities that extend the duration of a bardic performance, such as
-[Lingering Performance](ref/feat/lingering-performance), affect this masterpiece.
+prerequisites. Once the feat is chosen, it can't be changed.
+
+This performance grants the chosen feat to all allies within 30 feet who can see and hear you. Your
+allies don't need to meet the prerequisites of this feat. Abilities that extend the duration of a
+bardic performance, such as [Lingering Performance](ref/feat/lingering-performance), affect this
+masterpiece.
 
 **Use**
 

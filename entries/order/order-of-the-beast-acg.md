@@ -33,9 +33,10 @@ is threatening the target. This circumstance bonus is equal to 1 + one-fourth of
 **Skills**
 
 **Details:** An order of the beast cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature)
-and [Survival](ref/skill/survival) to his list of class skills.\~\~\~ When the cavalier uses
-Survival to follow tracks, he gains a bonus on the check equal to 1/2 his cavalier level (minimum
-+1).
+and [Survival](ref/skill/survival) to his list of class skills.
+
+When the cavalier uses Survival to follow tracks, he gains a bonus on the check equal to 1/2 his
+cavalier level (minimum +1).
 
 ### Order Abilities
 

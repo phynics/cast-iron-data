@@ -36,10 +36,11 @@ opportunity.
 **Skills**
 
 **Details:** An order of the hammer cavalier adds [Acrobatics](ref/skill/acrobatics) and
-[Knowledge (local)](ref/skill/knowledge-local) to her list of class skills.\~\~\~ In addition,
-whenever the cavalier uses Acrobatics to jump, she can add her Strength bonus to the check in
-addition to her Dexterity modifier, and she receives a bonus on Acrobatics checks to jump equal to
-1/2 her cavalier level (minimum +1).
+[Knowledge (local)](ref/skill/knowledge-local) to her list of class skills.
+
+In addition, whenever the cavalier uses Acrobatics to jump, she can add her Strength bonus to the
+check in addition to her Dexterity modifier, and she receives a bonus on Acrobatics checks to jump
+equal to 1/2 her cavalier level (minimum +1).
 
 ### Order Abilities
 

@@ -35,11 +35,12 @@ mind-affecting effects. These bonuses are equal to 1 + one-fourth of his cavalie
 **Skills**
 
 **Details:** An order of the monument cavalier adds [Knowledge (local)](ref/skill/knowledge-local)
-and [Knowledge (religion)](ref/skill/knowledge-religion) to his list of class skills.\~\~\~ An order
-of the monument cavalier chooses one of the two gained skills. He can attempt skill checks with his
-chosen skill untrained. If he has ranks in the skill, he receives a bonus on the check equal to half
-his cavalier level (minimum +1) as long as the check involves his chosen settlement or a faith with
-a significant presence in his chosen settlement.
+and [Knowledge (religion)](ref/skill/knowledge-religion) to his list of class skills.
+
+An order of the monument cavalier chooses one of the two gained skills. He can attempt skill checks
+with his chosen skill untrained. If he has ranks in the skill, he receives a bonus on the check
+equal to half his cavalier level (minimum +1) as long as the check involves his chosen settlement or
+a faith with a significant presence in his chosen settlement.
 
 ### Order Abilities
 

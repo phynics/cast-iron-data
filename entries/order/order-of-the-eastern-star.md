@@ -37,10 +37,11 @@ light armor and carrying no more than a light load to receive these bonuses.
 
 **Details:** A cavalier belonging to the order of the eastern star adds
 [Knowledge (arcana)](ref/skill/knowledge-arcana) and
-[Knowledge (planes)](ref/skill/knowledge-planes) to his class skills.\~\~\~ He can attempt Knowledge
-(arcana) and Knowledge (planes) checks untrained. If he has ranks in these skills, as long as a
-check involves knowledge of the occult or supernatural, he receives a bonus on the check equal to
-1/2 his cavalier level (minimum +1).
+[Knowledge (planes)](ref/skill/knowledge-planes) to his class skills.
+
+He can attempt Knowledge (arcana) and Knowledge (planes) checks untrained. If he has ranks in these
+skills, as long as a check involves knowledge of the occult or supernatural, he receives a bonus on
+the check equal to 1/2 his cavalier level (minimum +1).
 
 **Feats**
 

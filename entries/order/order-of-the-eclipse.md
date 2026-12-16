@@ -43,9 +43,10 @@ equal to 1 + one-fourth of his samurai level.
 **Skills**
 
 **Details:** An order of the eclipse samurai adds [Perception](ref/skill/perception) and
-[Survival](ref/skill/survival) to his list of class skills.\~\~\~ In addition, whenever he makes a
-Perception check to notice an invisible creature or object, he receives a bonus on the check equal
-to 1/2 his samurai level (minimum +1).
+[Survival](ref/skill/survival) to his list of class skills.
+
+In addition, whenever he makes a Perception check to notice an invisible creature or object, he
+receives a bonus on the check equal to 1/2 his samurai level (minimum +1).
 
 ### Order Abilities
 

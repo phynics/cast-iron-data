@@ -35,9 +35,11 @@ in the previous round. This morale bonus is equal to 1 + one-fourth of his caval
 **Skills**
 
 **Details:** An order of the whip cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.\~\~\~ Whenever an
-order of the whip cavalier uses [Intimidate](ref/skill/intimidate) to force another creature to do
-what he says, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
+[Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.
+
+Whenever an order of the whip cavalier uses [Intimidate](ref/skill/intimidate) to force another
+creature to do what he says, he receives a bonus on the check equal to 1/2 his cavalier level
+(minimum +1).
 
 ### Order Abilities
 

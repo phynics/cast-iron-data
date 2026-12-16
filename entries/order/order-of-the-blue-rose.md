@@ -41,10 +41,11 @@ offer terms). This morale bonus is equal to 1 + one-fourth of his cavalier level
 
 **Details:** An order of the blue rose cavalier adds
 [Knowledge (history)](ref/skill/knowledge-history) and
-[Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.\~\~\~ Whenever an
-order of the blue rose cavalier uses [Diplomacy](ref/skill/diplomacy) to try to mediate a dispute
-between two parties that do not include him, he receives a bonus on the check equal to 1/2 his
-cavalier level (minimum +1).
+[Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.
+
+Whenever an order of the blue rose cavalier uses [Diplomacy](ref/skill/diplomacy) to try to mediate
+a dispute between two parties that do not include him, he receives a bonus on the check equal to 1/2
+his cavalier level (minimum +1).
 
 ### Order Abilities
 

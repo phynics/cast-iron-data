@@ -33,16 +33,19 @@ destroy them.
 **Details:** Whenever an order of the blossom cavalier issues a _challenge,_ the target of the
 _challenge_ takes a penalty on saving throws against spells and
 [spell-like abilities](ref/umr/spell-like-abilities) used by fey or by the cavalier. This penalty is
-equal to 1 + one-fourth of his cavalier level.\~\~\~ An order of the blossom cavalier can't issue a
-_challenge_ against any creature of the fey type unless that creature has the blighted fey template.
+equal to 1 + one-fourth of his cavalier level.
+
+An order of the blossom cavalier can't issue a _challenge_ against any creature of the fey type
+unless that creature has the blighted fey template.
 
 **Skills**
 
 **Details:** An order of the blossom cavalier adds [Disguise](ref/skill/disguise) and
-[Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills.\~\~\~ An order of the
-blossom cavalier can attempt Knowledge (nature) skill checks untrained. Whenever an order of the
-blossom cavalier attempts a [Bluff](ref/skill/bluff) check to feint in combat, he receives a bonus
-on the check equal to half his cavalier level (minimum +1).
+[Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills.
+
+An order of the blossom cavalier can attempt Knowledge (nature) skill checks untrained. Whenever an
+order of the blossom cavalier attempts a [Bluff](ref/skill/bluff) check to feint in combat, he
+receives a bonus on the check equal to half his cavalier level (minimum +1).
 
 ### Order Abilities
 

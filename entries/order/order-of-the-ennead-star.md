@@ -53,8 +53,10 @@ one-fourth of his cavalier level.
 
 **Details:** An order of the Ennead Star cavalier adds
 [Knowledge (local)](ref/skill/knowledge-local) and [Perception](ref/skill/perception) to his list of
-class skills.\~\~\~ Additionally, he gains a circumstance bonus on Perception checks to act in a
-surprise round equal to 1/2 his cavalier level (minimum +1).
+class skills.
+
+Additionally, he gains a circumstance bonus on Perception checks to act in a surprise round equal to
+1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 

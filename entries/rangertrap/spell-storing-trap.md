@@ -22,6 +22,8 @@ group = "ranger-trap"
 **Details:** This trap behaves like a
 [greater glyph of warding](ref/spell/glyph-of-warding-greater), except the maximum level of spell it
 can hold is 1. A ranger may increase the maximum level by 1 for each daily use of his trap ability
-he spends when creating this trap.\~\~\~The spell contained must be supplied by either the ranger or
-another creature within 1 round of the trap being laid. The duration of this trap is dependent on
-the ranger's level, but a target receives only one save, that of the spell contained.
+he spends when creating this trap.
+
+The spell contained must be supplied by either the ranger or another creature within 1 round of the
+trap being laid. The duration of this trap is dependent on the ranger's level, but a target receives
+only one save, that of the spell contained.

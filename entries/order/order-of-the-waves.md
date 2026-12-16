@@ -34,9 +34,11 @@ one-fourth of his cavalier level.
 
 **Details:** A cavalier belonging to the order of the waves adds
 [Knowledge (geography)](ref/skill/knowledge-geography) and [Perception](ref/skill/perception) to his
-class skills.\~\~\~ He can attempt Knowledge (geography) checks untrained, but if he has ranks in
-the skill, he adds half his cavalier level (minimum 1) to all Knowledge (geography) checks that
-involve finding an underwater location.
+class skills.
+
+He can attempt Knowledge (geography) checks untrained, but if he has ranks in the skill, he adds
+half his cavalier level (minimum 1) to all Knowledge (geography) checks that involve finding an
+underwater location.
 
 ### Order Abilities
 

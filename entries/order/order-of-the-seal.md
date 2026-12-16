@@ -36,9 +36,10 @@ does not provoke an attack of opportunity.
 **Skills**
 
 **Details:** An order of the seal cavalier adds [Disable Device](ref/skill/disable-device) and
-[Linguistics](ref/skill/linguistics) to his list of class skills.\~\~\~ Whenever the cavalier uses
-[Bluff](ref/skill/bluff) to conceal information about his sworn charge, he receives a competence
-bonus equal to 1/2 his cavalier level (minimum +1).
+[Linguistics](ref/skill/linguistics) to his list of class skills.
+
+Whenever the cavalier uses [Bluff](ref/skill/bluff) to conceal information about his sworn charge,
+he receives a competence bonus equal to 1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 

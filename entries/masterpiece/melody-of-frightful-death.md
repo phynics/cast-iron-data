@@ -34,9 +34,11 @@ ghastly and terrifying death, such as immolation, freezing to death, or being ea
 insects. When you complete this performance, all creatures within 30 feet who can hear your
 performance must make a successful Will saving throw or take 1d6 points of energy damage. The energy
 type can be either acid, cold, or fire (your choice, chosen when you begin performing the
-masterpiece).\~\~\~Affected creatures that fail their saving throws take damage on the round you
-begin the performance and each round you continue the performance as long as they remain in range.
-Abilities that extend the duration of a bardic performance affect this masterpiece.
+masterpiece).
+
+Affected creatures that fail their saving throws take damage on the round you begin the performance
+and each round you continue the performance as long as they remain in range. Abilities that extend
+the duration of a bardic performance affect this masterpiece.
 
 **Use**
 

@@ -31,8 +31,8 @@ empowers animal companions.
 
 **Details:** You play a soulful melody inspired by the legend in which a boy's prized horse, slain
 by a wicked lord, returns in spirit form and instructs the boy to construct an instrument from its
-body so that neither boy nor horse would be lonely.\~\~\~Upon the completion of this performance,
-you inspire the animal (or similar) companions, familiars, and mounts of allies who can hear the
+body so that neither boy nor horse would be lonely. Upon the completion of this performance, you
+inspire the animal (or similar) companions, familiars, and mounts of allies who can hear the
 performance to avoid a similar fate, granting them the benefits of
 [greater magic fang](ref/spell/magic-fang-greater) with a caster level equal to your bard level.
 

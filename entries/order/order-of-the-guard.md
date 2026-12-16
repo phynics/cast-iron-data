@@ -48,7 +48,9 @@ one-fourth of his cavalier level.
 
 **Details:** An order of the guard cavalier adds
 [Knowledge (geography)](ref/skill/knowledge-geography) and [Perception](ref/skill/perception) to his
-list of class skills.\~\~\~ Additionally, an order of the guard cavalier receives a bonus on
+list of class skills.
+
+Additionally, an order of the guard cavalier receives a bonus on
 [Knowledge (nobility)](ref/skill/knowledge-nobility) checks equal to 1/2 his cavalier level (minimum
 +1).
 

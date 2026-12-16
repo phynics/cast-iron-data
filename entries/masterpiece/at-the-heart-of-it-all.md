@@ -32,9 +32,10 @@ Your song pierces to the heart of a creature's identity, weakening it against yo
 of truth. Upon completing this performance, the target attempts a Will save. Failure means you
 understand the target's primal nature; you gain a +4 bonus on Charisma-based checks to influence the
 target, and the DCs of your abilities and spells that would influence the creature or its actions
-(including charm and compulsion effects) increase by +2. These bonuses last for 1 day.\~\~\~You must
-have an idea of who the creature is when you begin to play the song, either through researching the
-creature or by observing it directly from no farther than 100 feet.
+(including charm and compulsion effects) increase by +2. These bonuses last for 1 day.
+
+You must have an idea of who the creature is when you begin to play the song, either through
+researching the creature or by observing it directly from no farther than 100 feet.
 
 **Use**
 

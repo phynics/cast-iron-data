@@ -30,12 +30,13 @@ Your acting conjures hellfire and salt to destroy plants.
 
 **Details:** This pantomime tells the tale of Gorroc, a foolish farmer who failed to control the
 weeds that grew so quickly upon his land. In desperation, Gorroc bargained with a devil, who blasted
-the earth with salt and withering heat, leaving the fertile land desolate for a century.\~\~\~ When
-you complete the performance, you can create a 30-foot cone or a 60-foot line that is blasted with
-scorching air and hot salt. Plants and oozes in this area take 1d6 points of damage per bard level
-(maximum 10d6); half this damage is fire damage, half is piercing damage. A Reflex save reduces the
-damage by half. Creatures other than plants or oozes take half damage, or no damage on a successful
-save.
+the earth with salt and withering heat, leaving the fertile land desolate for a century.
+
+When you complete the performance, you can create a 30-foot cone or a 60-foot line that is blasted
+with scorching air and hot salt. Plants and oozes in this area take 1d6 points of damage per bard
+level (maximum 10d6); half this damage is fire damage, half is piercing damage. A Reflex save
+reduces the damage by half. Creatures other than plants or oozes take half damage, or no damage on a
+successful save.
 
 **Use**
 

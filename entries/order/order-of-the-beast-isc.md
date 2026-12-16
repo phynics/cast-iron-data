@@ -46,9 +46,11 @@ attacked. This morale bonus is equal to 1 + one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the beast cavalier adds [Disable Device](ref/skill/disable-device) and
-[Stealth](ref/skill/stealth) to his list of class skills.\~\~\~ An order of the beast cavalier can
-make Disable Device checks untrained. If he has ranks in the skill, he receives a bonus on the check
-equal to 1/2 his cavalier level (minimum +1) when using it to sabotage, jam, or destroy a device.
+[Stealth](ref/skill/stealth) to his list of class skills.
+
+An order of the beast cavalier can make Disable Device checks untrained. If he has ranks in the
+skill, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1) when using it
+to sabotage, jam, or destroy a device.
 
 ### Order Abilities
 

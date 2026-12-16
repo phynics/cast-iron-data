@@ -36,9 +36,10 @@ one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the land cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Survival](ref/skill/survival) to his list of class skills.\~\~\~ In addition, whenever an order of
-the land cavalier makes a Survival check to avoid getting lost, he receives a bonus on the check
-equal to 1/2 his cavalier level (minimum +1).
+[Survival](ref/skill/survival) to his list of class skills.
+
+In addition, whenever an order of the land cavalier makes a Survival check to avoid getting lost, he
+receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 
