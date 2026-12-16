@@ -2071,9 +2071,10 @@ def discovery_sidebar(book, entry, bk, books):
     page, titles = DISCOVERY_SIDEBARS[book]
     if page == 27:
         text = dungeon_discovery_text(books)
-        # OCR drops or misreads the star beside two titles. All three are marked in print.
+        # Printed p. 27 marks only Demolition Charge and Grease Bomb.
         for title in titles:
-            text = re.sub(re.escape(title) + r"[®*]?:", title + "*:", text)
+            suffix = "*:" if title in ("Demolition Charge", "Grease Bomb") else ":"
+            text = re.sub(re.escape(title) + r"[®*]?:", title + suffix, text)
     else:
         blocks = fp.read_blocks(bk, page + 2, page + 2)
         text = " ".join(" ".join(block.plain() for block in blocks).split())

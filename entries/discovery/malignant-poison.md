@@ -15,9 +15,6 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-Discoveries marked with an asterisk (\*) do not stack—only one such discovery may be applied to a
-single bomb.
-
 As a full-round action, the alchemist can increase the save DC of any poison by 4 and increase its
 duration by 2 frequency increments (for example,
 [large scorpion venom](ref/eq-poison/large-scorpion-venom) lasts 8 rounds instead of 6 and
