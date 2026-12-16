@@ -316,6 +316,23 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
         if book == "chronicle-of-legends":
             text = options.chronicle_group_boundary(entry.id, text)
+        if book == "the-harrow-handbook" and entry.id == "ref/hex/soothsayer":
+            later = "heroes-of-the-high-court"
+            pdf = fp.find_pdf(books_dir, fp.publication_title(corpus, later))
+            if not pdf:
+                raise SystemExit("missing Heroes of the High Court")
+            fp.configure_book(later)
+            try:
+                later_source = fp.load_book(fp.book_xml(pdf, cache_dir))
+                page_number, = (number for number, folio in later_source.printed.items() if folio == 9)
+                page_text = plain(window_text(fp.read_blocks(later_source, page_number, page_number)))
+                for target in ("distraction", "protective luck"):
+                    inherited = re.findall(r"hexes that affect the [^.]+? also affect " + target + r"\.", page_text)
+                    if len(inherited) != 1:
+                        raise SystemExit(f"Heroes of the High Court p. 9: no unique inheritance sentence for {target}")
+                    text += " " + inherited[0]
+            finally:
+                fp.configure_book(book)
         text = printed_region_text(book, entry.id, text)
         if book == "blood-of-the-coven" and entry.id.startswith("ref/patron/"):
             text = options.coven_patron_eligibility(source) + "\n\n" + text

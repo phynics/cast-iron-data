@@ -13,12 +13,10 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Rapid Boost (Ex)**
-
-**Ability:** The rogue can roll two dice while attempting a
+Once per day, the rogue can roll two dice while attempting a
 [Sleight of Hand](ref/skill/sleight-of-hand) check and take the better result. She must choose to
-use this talent before attempting the Sleight of Hand check.
-
-**Usage:** 1 time/day + 1 per 5 rogue levels
+use this talent before attempting the Sleight of Hand check. A rogue can use this ability one
+additional time per day for every 5 rogue levels she has.

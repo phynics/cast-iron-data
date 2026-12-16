@@ -2037,6 +2037,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = chronicle_group_boundary(e.id, printed)
             if e.id == "ref/ninjatrick/spiritual-companion":
                 printed = printed.replace(" (Pathfinder Player Companion: Legacy of Dragons 26)", "")
+        if book == "the-harrow-handbook" and e.id == "ref/hex/soothsayer":
+            printed += ("\n\nHexes that affect the misfortune hex, such as cackle, also affect [distraction](ref/hex/distraction). "
+                        "Hexes that affect the fortune hex, such as cackle, also affect [protective luck](ref/hex/protective-luck).")
         uw_key_mark = False
         if book == "ultimate-wilderness":
             printed, split_tag = strip_ultimate_wilderness_head_fragment(e.id, printed)
