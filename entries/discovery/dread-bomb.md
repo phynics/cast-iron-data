@@ -15,12 +15,8 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Dread Bomb**
-
-**Flavor:** Your _anguish bombs_ are tainted with fear and dread.
-
-**Ability:** Creatures who take damage from your _anguish bombs_ become
-[frightened](ref/misc/frightened) for 1d6 rounds. A target that succeeds at a Will saving throw is
-instead [shaken](ref/misc/shaken) for a single round.
-
-**Prereq:** 6th-level alchemist, [anguish bomb](ref/discovery/anguish-bomb)
+Your anguish bombs are tainted with fear and dread. Creatures who take damage from your anguish
+bombs become [frightened](ref/misc/frightened) for 1d6 rounds. A target that succeeds at a Will
+saving throw is instead [shaken](ref/misc/shaken) for a single round. An alchemist must be 6th level
+and have the [anguish bomb](ref/discovery/anguish-bomb) class feature or the anguish bomb discovery
+before selecting this discovery.
