@@ -15,17 +15,14 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Flesh-Eating Bomb**
+Any alchemist who meets the prerequisites can take the following discoveries. Discoveries that
+modify bombs are marked with an asterisk (\*) and do not stack. Only one such discovery can be
+applied to an individual bomb.
 
-**Ability:** The alchemist can create bombs that devour living matter. The alchemist's bomb deals
-damage [one die step](ref/misc/damage-die-adjustments) higher than normal (regular bombs deal d8s,
+The alchemist can create bombs that devour living matter. The alchemist's bomb deals damage
+[one die step](ref/misc/damage-die-adjustments) higher than normal (regular bombs deal d8s,
 [concussive bombs](ref/discovery/concussive-bomb) deal 1d6, and so on), but they have no effect on
-inorganic matter.
-
-In addition, a creature with at least a +1 armor bonus to AC is less likely to be harmed; such
-creatures in the bomb's splash radius take no damage on a successful Reflex save, and the target of
-a direct hit can attempt a Reflex save against the bomb's save DC to take only half damage.
-
-;;;aside
-
-;;;
+inorganic matter. In addition, a creature with at least a +1 armor bonus to AC is less likely to be
+harmed; such creatures in the bomb's splash radius take no damage on a successful Reflex save, and
+the target of a direct hit can attempt a Reflex save against the bomb's save DC to take only half
+damage.

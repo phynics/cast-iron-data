@@ -346,6 +346,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         text = printed_region_text(book, entry.id, text)
         if book == "inner-sea-combat" and entry.id.startswith("ref/talent/"):
             text = options.prepend_intro(text, stunt_intro)
+        if book in {"heroes-from-the-fringe", "monster-hunters-handbook"}:
+            text = options.prepend_intro(text, options.fringe_hunter_intro(book, entry.id, page, blocks, feature.marked))
         if book == "adventurers-guide":
             text = options.prepend_intro(text, options.adventurers_guide_intro(entry.id, page, blocks))
         if book == "blood-of-the-coven" and entry.id.startswith("ref/patron/"):

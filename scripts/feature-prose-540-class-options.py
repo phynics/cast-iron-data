@@ -1953,6 +1953,26 @@ def inner_sea_stunt(blocks, title):
     return intro[0], [fp.Para("para", [(title + " (Ex): ", True, False), (body[0], False, False)], 16, 0)]
 
 
+def fringe_hunter_intro(book, entry_id, page, blocks, marked):
+    family = entry_id.split("/")[1]
+    patterns = {
+        ("heroes-from-the-fringe", "shamanhex", 8): r"The following hexes are available to shamans\.",
+        ("heroes-from-the-fringe", "ninjatrick", 30): r"The following ninja tricks are available to ratfolk, .*?their natural talents\.",
+        ("monster-hunters-handbook", "discovery", 17): r"Any alchemist who meets the prerequisites can take the following discoveries\.",
+        ("monster-hunters-handbook", "talent", 9): r"The following talents complement rogues seeking to ambush animals\.",
+    }
+    pattern = patterns.get((book, family, page))
+    if pattern is None:
+        return ""
+    if marked and family == "discovery":
+        pattern += r" Discoveries that modify bombs .*?an individual bomb\."
+    if marked and family == "talent":
+        pattern += r" A talent marked with an asterisk .*?before the attack roll\."
+    text = " ".join(" ".join(block.plain().split()) for block in blocks if block.page == page)
+    intro, = re.findall(pattern, text)
+    return intro.replace("’", "'").replace("(*)", r"(\*)")
+
+
 def adventurers_guide_intro(entry_id, page, blocks):
     if entry_id == "ref/talent/silencing-strike":
         pattern = r"The talent marked with an asterisk .*?before the attack roll\."
@@ -2335,6 +2355,11 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
         if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
             printed = prepend_intro(printed, stunt_intro)
+        if book in {"heroes-from-the-fringe", "monster-hunters-handbook"} and shape == "single":
+            intro = fringe_hunter_intro(book, e.id, page, blocks, r.get("marked"))
+            printed = prepend_intro(printed, intro)
+            if intro and not notes:
+                notes.append(f"Includes the printed section introduction on p. {page}.")
         if book == "adventurers-guide":
             printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
         decided = DECISIONS.get((e.id, anchor))
@@ -3164,7 +3189,7 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
             row["page"] = f"{intro_page}-{head_page}"
         if "opens with print's sentence about the mark" not in row["note"]:
             row["note"] = (row["note"] + "; " if row["note"] else "") + "opens with print's sentence about the mark (the section intro)"
-    else:
+    elif book != "monster-hunters-handbook":
         printed = drop_marked_intro(printed)
     if book == "adventurers-guide" and entry_id == "ref/talent/silencing-strike":
         page = int(row["page"])
@@ -3371,7 +3396,9 @@ def run_write(args) -> int:
                     major_amplifications_group_line(intro)
                     or (book == "occult-realms" and intro.startswith(("Mesmerist Tricks: ", "Masterful Tricks: ")))
                 )
-                if has_intro or has_group_intro:
+                if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
+                    body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
+                elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
                     if book == "ultimate-wilderness" and any("opens with print's sentence about the mark" in r.get("note", "") for r in mine):
                         body = proposal

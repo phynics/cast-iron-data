@@ -13,15 +13,13 @@ page = "30"
 [fields]
 kind = "class_option"
 group = "ninja-trick"
+ability_type = "Ex"
 +++
 
-**Swarming Attack**
+The following ninja tricks are available to ratfolk, as they were developed by the ratfolk of Tian
+Xia to complement their natural talents.
 
-**Flavor:** Ratfolk ninjas use their large numbers to overwhelm their enemies with countless
-attacks.
-
-**Ability:** While using the swarming racial trait to share a space with an ally, a ninja with this
+[Ratfolk](ref/race/ratfolk) ninjas use their large numbers to overwhelm their enemies with countless
+attacks. While using the swarming racial trait to share a space with an ally, a ninja with this
 talent gains a bonus on damage roles equal to the number of sneak attack dice her ally has. For
 example, a ninja would gain +3 damage if her ally has sneak attack 3d6.
-
-**Prereq:** [Ratfolk](ref/race/ratfolk), _swarming_ racial trait

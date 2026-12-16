@@ -13,10 +13,11 @@ page = "9"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Ambuscading Grapple (Ex)**
+The following talents complement rogues seeking to ambush animals.
 
-**Ability:** When a rogue with this talent succeeds at a combat maneuver check to grapple an unaware
-opponent, she can immediately deal her sneak attack damage to the target. This counts as having hit
-with a sneak attack for the purpose of other abilities and talents.
+When a rogue with this talent succeeds at a combat maneuver check to grapple an unaware opponent,
+she can immediately deal her sneak attack damage to the target. This counts as having hit with a
+sneak attack for the purpose of other abilities and talents.

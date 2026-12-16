@@ -15,8 +15,10 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Ooze Blight**
+Any alchemist who meets the prerequisites can take the following discoveries. Discoveries that
+modify bombs are marked with an asterisk (\*) and do not stack. Only one such discovery can be
+applied to an individual bomb.
 
-**Ability:** A target hit by the alchemist's bomb loses the [split](ref/umr/split) special quality
-for 1d4 rounds. In addition, against creatures with the ooze type, this bomb deals untyped damage
-that bypasses all resistances.
+A target hit by the alchemist's bomb loses the [split](ref/umr/split) special quality for 1d4
+rounds. In addition, against creatures with the ooze type, this bomb deals untyped damage that
+bypasses all resistances.
