@@ -1942,6 +1942,17 @@ def people_of_the_wastes_aquatic_action_blocks(blocks: list) -> list:
     return blocks[starts[0] + 1:] if len(starts) == 1 else []
 
 
+def inner_sea_stunt(blocks, title):
+    """Bound a run-in stunt by its Ex head and final training requirement on p. 16."""
+    page = " ".join(" ".join(b.plain().split()) for b in blocks if b.page == 16)
+    page = page.replace("[J", "g").replace("b e trained 1 n", "be trained in").replace("normal -s penalty", "normal -5 penalty")
+    intro = re.findall(r"The following new rogue talents .*?same one twice\.", page)
+    body = re.findall(re.escape(title) + r"\s*\(Ex\)\s*:\s*(.*?to select this talent\.)", page)
+    if len(intro) != 1 or len(body) != 1 or "Stunt (Ex)" in body[0]:
+        raise ValueError(f"{title}: ambiguous stunt or shared eligibility on Inner Sea Combat p. 16")
+    return intro[0], [fp.Para("para", [(title + " (Ex): ", True, False), (body[0], False, False)], 16, 0)]
+
+
 def adventurers_guide_intro(entry_id, page, blocks):
     if entry_id == "ref/talent/silencing-strike":
         pattern = r"The talent marked with an asterisk .*?before the attack roll\."
@@ -2000,6 +2011,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
     if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
         blocks = world_guide_discipline_blocks(blocks, e.title, books, bk)
+    if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
+        stunt_intro, blocks = inner_sea_stunt(blocks, e.title)
     if book == "cohorts-and-companions" and shape == "single":
         blocks = cohorts_blocks(bk, e.title, blocks)
     if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
@@ -2320,6 +2333,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
             if not notes:
                 notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
+        if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
+            printed = prepend_intro(printed, stunt_intro)
         if book == "adventurers-guide":
             printed = prepend_intro(printed, adventurers_guide_intro(e.id, page, blocks))
         decided = DECISIONS.get((e.id, anchor))
@@ -2508,6 +2523,8 @@ def run_audit(args) -> int:
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
         if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
             blocks = world_guide_discipline_blocks(blocks, e.title, Path(args.books), bk)
+        if book == "inner-sea-combat" and e.id.startswith("ref/talent/"):
+            _, blocks = inner_sea_stunt(blocks, e.title)
         if book == "cohorts-and-companions":
             blocks = cohorts_blocks(bk, e.title, blocks)
         if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
