@@ -1,0 +1,51 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/cytillesh-bomb"
+anchor = "cytillesh-bomb"
+print = "When the alchemist creates a bomb, he can infuse it with [cytillesh extract](ref/eq-poison/cytillesh-extract). Cytillesh bombs deal 1d4 points of damage, plus 1d4 points of damage for every odd-numbered level, instead of 1d6. Creatures that take a direct hit from a cytillesh bomb are [sickened](ref/misc/sickened) for 1 round per alchemist level unless they succeed at Fortitude saves. If a creature is rendered unconscious from this bomb or any other attack before it is able to remove the sickened condition, the victim loses all memory from the last hour and cannot form new memories for 8 hours. The lost and prevented memories might return later as dreams, and can be restored with a _[restoration](ref/spell/restoration)_ spell. This discovery doesn't stack with other discoveries that alter an alchemist's bomb."
+
+[[entry]]
+id = "ref/discovery/method-to-the-madness"
+anchor = "method-to-the-madness"
+print = "The alchemist has learned to channel his [madness](ref/monster/derro) into one of his alchemist class abilities. When the alchemist takes this discovery, he chooses one of either bombs or extracts. If he selects bombs, he uses his Charisma bonus in place of his Intelligence bonus when determining the bonus to damage and the saving throw DCs of his bombs. If the alchemist selects extracts, he uses his Charisma bonus in place of his Intelligence bonus to calculate bonus extracts per day. The alchemist must have the [madness](ref/monster/derro) extraordinary ability to take this discovery. This discovery can be taken twice, allowing the alchemist to select both bombs and extracts."
+
+[[entry]]
+id = "ref/discovery/monstrous-graft"
+anchor = "monstrous-graft"
+print = "The alchemist can replace up to four of his own amputated limbs with those of a monstrous beast of the same size category. If the grafted limb is an arm, the alchemist gains either a climb speed of 15 feet or a claw or slam [natural attack](ref/umr/natural-attacks) that deals 1d6 points of damage (1d4 for a Small alchemist). If the grafted limb is a leg, the alchemist gains one of the following benefits: a +5 bonus to land speed, a swim speed of 15 feet, or a +5 bonus on Acrobatics checks when jumping. For each limb the alchemist replaces in this manner, he takes a -2 penalty to Wisdom as he loses his sense of self. [Derros](ref/monster/derro) are immune to this penalty."
+
+[[entry]]
+id = "ref/discovery/precise-poison"
+anchor = "precise-poison"
+print = "The alchemist is adept at delivering poison to the most vulnerable areas of his targets. When the alchemist confirms a critical hit with a poisoned weapon, he increases the save DC of the poison by an amount equal to the weapon's critical multiplier."
+
+[[entry]]
+id = "ref/discovery/sleeper-agent"
+anchor = "sleeper-agent"
+print = "The alchemist learns how to create a sleeper agent, whom he releases back into its original society none the wiser. The alchemist can create a sleeper agent in a ritual that takes 1 minute; the target must be unconscious for the ritual's duration. At any time during the next year, as long as he is within 1 mile of the sleeper agent, the alchemist can activate the agent's programming. When the sleeper agent is activated, treat her as if she were the target of a _[dominate person](ref/spell/dominate-person)_ spell with a caster level equal to the alchemist's level at the time the sleeper agent was created. If the sleeper agent is killed or the _[dominate person](ref/spell/dominate-person)_ effect's duration expires, the sleeper agent is permanently released from the alchemist's control. The alchemist can also release any sleeper agent as a free action. The alchemist can have one active sleeper agent for every 6 alchemist levels he possesses. An alchemist must be at least 12th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/subsumed-spirit"
+anchor = "subsumed-spirit"
+print = "As the alchemist grows in power, his [parasitic twin](ref/discovery/parasitic-twin) laps up a portion of his soul, like a dog feeding on its master's scraps. The alchemist's parasitic twin can now manifest or hide within the alchemist's torso as a move action. As a standard action, the alchemist can cause his manifested twin to babble, driving listeners insane. All creatures without the [insanity](ref/spell/insanity) special ability that are within 60 feet of the alchemist must succeed at a Will save or be affected by _[confusion](ref/spell/confusion)_ for 1 round per alchemist level. The alchemist can urge his parasitic twin to babble a number of times per day equal to 3 + the alchemist's Intelligence modifier. Creatures that successfully save can't be affected by this effect for 24 hours. The alchemist is immune to its sibling's babbling. This is a sonic, mind-affecting compulsion effect. The alchemist must have the [parasitic twin](ref/discovery/parasitic-twin) discovery (_Pathfinder RPG Ultimate Magic_ 16) before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/sunlight-acclimation"
+anchor = "sunlight-acclimation"
+print = "Time spent in the bright light of day has partially inured the alchemist to its effects. When the alchemist would normally take Constitution damage as a result of vulnerability to sunlight, he can attempt a DC 11 Fortitude saving throw to negate the effects. The DC of this saving throw increases by 1 for each hour after the first spent in sunlight within the last 24 hours."
+
+[[entry]]
+id = "ref/oraclecurse/hunger"
+anchor = "hunger"
+print = "Ravenous hunger wracks your body in stressful situations. You gain none of the benefits from spells or magic items that provide nourishment, such as _[goodberry](ref/spell/goodberry)_, _[heroes' feast](ref/spell/heroes-feast)_, or a _[ring of sustenance](ref/magic-ring/ring-of-sustenance)_. You also gain a [bite attack](ref/umr/natural-attacks) that deals an amount of piercing damage appropriate for your size (1d8 for a Large creature, 1d6 for Medium, 1d4 for Small) as a secondary natural attack. You begin each combat with the [sickened](ref/misc/sickened) condition until you deal damage with your bite attack. At 5th level, you gain the [grab](ref/umr/grab) monster special ability on bite attacks against creatures smaller than yourself. At 10th level, your bite attack deals damage as if you were [one size category larger](ref/misc/damage-die-adjustments). At 15th level, you gain the [blood drain](ref/umr/blood-drain) monster special ability with your bite, dealing 1d2 points of [Constitution damage](ref/rule/ability-damage-drain) at the end of a turn if you grapple a foe."
+
+[[entry]]
+id = "ref/oraclecurse/powerless-prophecy"
+anchor = "powerless-prophecy"
+print = "You are forewarned of danger but can't act to prevent it. You gain [uncanny dodge](ref/ability/uncanny-dodge), as the rogue class feature. However, you can't take any actions in a surprise round, including free actions, except for [flash of insight](ref/arc-oracle/cyclopean-seer) (see Revelations below). In the absence of a surprise round, you are [staggered](ref/misc/staggered) for the entire first round of combat. At 5th level, you gain a +4 insight bonus on initiative checks. At 10th level, you gain [improved uncanny dodge](ref/ability/improved-uncanny-dodge) as the rogue ability, using your oracle level as your rogue level. At 15th level, you gain a +4 insight bonus on all your saving throws and to your AC during surprise rounds and when you are otherwise unaware of an attack."
+
+[[entry]]
+id = "ref/oraclecurse/site-bound"
+anchor = "site-bound"
+print = "You bond with a particular 10-foot square, and must remain within 1,500 feet of that site or immediately become [sickened](ref/misc/sickened). You must succeed at a DC 15 Fortitude save each minute you spend outside of the boundary or become [nauseated](ref/misc/nauseated). For every hour spent outside of the boundary, you also take 1d4 points of [Constitution damage](ref/rule/ability-damage-drain) (no save). When within range of your bonded site, you gain a +1 bonus to your caster level when casting oracle spells. At 5th level, the radius increases to 2,250 feet. At 10th level, the radius increases to 3,000 feet and the bonus to your caster level when casting oracle spells within the boundary increases by 1. At 15th level, you can move up to 1 mile from your bonded site."
