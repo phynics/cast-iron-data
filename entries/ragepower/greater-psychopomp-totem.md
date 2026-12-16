@@ -15,10 +15,11 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Greater Psychopomp Totem**
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
+Barbarians who select the psychopomp totem seek to guide souls to their last rest.
 
-**Passive:** While _raging,_ the barbarian can detect and locate undead creatures within 30 feet,
-just as if it had the [blindsight](ref/umr/blindsight) ability, and any weapons she wields are
-treated as if they had the [ghost touch](ref/magic-enh/ghost-touch-weapon) special ability.
-
-**Prereq:** 10th-level barbarian, [psychopomp totem](ref/ragepower/psychopomp-totem)
+While raging, the barbarian can detect and locate undead creatures within 30 feet, just as if it had
+the [blindsight](ref/umr/blindsight) ability, and any weapons she wields are treated as if they had
+the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ special ability. A barbarian must have the
+[psychopomp totem](ref/ragepower/psychopomp-totem) rage power and be at least 10th level to select
+this rage power.

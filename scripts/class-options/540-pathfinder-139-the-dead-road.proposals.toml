@@ -1,0 +1,49 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/ragepower/greater-psychopomp-totem"
+anchor = "greater-psychopomp-totem"
+print = '''
+The following rage powers are available to any barbarian or skald who meets their prerequisites. Barbarians who select the psychopomp totem seek to guide souls to their last rest.
+
+While raging, the barbarian can detect and locate undead creatures within 30 feet, just as if it had the [blindsight](ref/umr/blindsight) ability, and any weapons she wields are treated as if they had the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ special ability. A barbarian must have the [psychopomp totem](ref/ragepower/psychopomp-totem) rage power and be at least 10th level to select this rage power.'''
+
+[[entry]]
+id = "ref/ragepower/inured-to-the-dead"
+anchor = "inured-to-the-dead"
+print = '''
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
+
+Once per rage, when the barbarian fails a saving throw against an effect created by an undead creature, she can reroll the saving throw. She must use the second result, even if it is worse. This does not require spending an action. A barbarian must be at least 4th level to select this rage power.'''
+
+[[entry]]
+id = "ref/ragepower/lesser-psychopomp-totem"
+anchor = "lesser-psychopomp-totem"
+print = '''
+The following rage powers are available to any barbarian or skald who meets their prerequisites. Barbarians who select the psychopomp totem seek to guide souls to their last rest.
+
+While raging, the barbarian gains a +1 deflection bonus to AC against the attacks of undead creatures and a +1 bonus on saving throws against death effects, diseases, and poisons. This bonus increases by 1 for each psychopomp totem rage power she has, excepting this one.'''
+
+[[entry]]
+id = "ref/ragepower/psychopomp-totem"
+anchor = "psychopomp-totem"
+print = '''
+The following rage powers are available to any barbarian or skald who meets their prerequisites. Barbarians who select the psychopomp totem seek to guide souls to their last rest.
+
+The first time each round a creature with [regeneration](ref/umr/regeneration) or [fast healing](ref/umr/fast-healing) is struck by the barbarian while she is raging, the creature must succeed at a Will save (DC = 10 + half the barbarian's level + the barbarian's Strength modifier) or that ability is suppressed for 1 round. A barbarian must have the [lesser psychopomp totem](ref/ragepower/lesser-psychopomp-totem) rage power and be at least 6th level to select this rage power.'''
+
+[[entry]]
+id = "ref/ragepower/spiritual-awareness"
+anchor = "spiritual-awareness"
+print = '''
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
+
+While raging, the barbarian's dodge bonus to AC from [trap sense](ref/ability/trap-sense) applies against attacks made by incorporeal creatures. The barbarian must have [trap sense](ref/ability/trap-sense) to select this ability.'''
+
+[[entry]]
+id = "ref/ragepower/unrestrained-rage"
+anchor = "unrestrained-rage"
+print = '''
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
+
+While raging, the barbarian is immune to paralysis. If the barbarian is targeted by an effect that would cause her to become [paralyzed](ref/rule/paralyzed), she can enter a rage as an immediate action, as long as she still has rounds of rage remaining. A barbarian must be at least 12th level to select this rage power.'''

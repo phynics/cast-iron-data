@@ -13,12 +13,14 @@ page = "46"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Daemon Totem (Su)**
+Any barbarian (or other character that gains rage powers) who meets the prerequisites can take the
+following new rage powers. A character can select from only one group of totem rage powers.
 
-**Ability:** While the barbarian is _raging,_ her melee attacks impose a temporary
+While the barbarian is raging, her melee attacks impose a temporary
 [negative level](ref/rule/energy-drain-and-negative-levels) on her opponent on a successful critical
 hit. After 1 hour, these temporary negative levels disappear automatically (without a saving throw).
-
-**Prereq:** 6th-level barbarian, [lesser daemon totem](ref/ragepower/lesser-daemon-totem)
+A barbarian must be at least 6th level and have the
+[lesser daemon totem](ref/ragepower/lesser-daemon-totem) rage power to select this rage power.

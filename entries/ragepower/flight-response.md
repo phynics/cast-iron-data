@@ -13,15 +13,16 @@ page = "46"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Flight Response**
+Any barbarian (or other character that gains rage powers) who meets the prerequisites can take the
+following new rage powers.
 
-**Immediate:** When a barbarian attempts a saving throw against a fear effect, she can enter a
-_rage_ (as long as she would normally be able to enter _rage_). This consumes 3 rounds of the
-barbarian's daily allotment of _rage_ rounds, but the barbarian can maintain the _rage_ each round
-on her turn normally. Any benefits from the barbarian's _rage_ apply immediately, so she gains her
-bonus on Will saves against the effect that required the initial saving throw.
-
-**Special:** Unlike most rage powers, this rage power's effects are useful only when the barbarian
-is not _raging,_ so a skald can't grant this rage power to allies with raging song.
+When a barbarian with this rage power attempts a saving throw against a fear effect, she can enter a
+rage as an immediate action (as long as she would normally be able to enter rage). This consumes 3
+rounds of the barbarian's daily allotment of rage rounds, but the barbarian can maintain the rage
+each round on her turn normally. Any benefits from the barbarian's rage apply immediately, so she
+gains her bonus on Will saves against the effect that required the initial saving throw. Unlike most
+rage powers, this rage power's effects are useful only when the barbarian is not raging, so a skald
+can't grant this rage power to allies with raging song.

@@ -15,8 +15,9 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Lesser Psychopomp Totem**
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
+Barbarians who select the psychopomp totem seek to guide souls to their last rest.
 
-**Passive:** While _raging,_ the barbarian gains a +1 deflection bonus to AC against the attacks of
-undead creatures and a +1 bonus on saving throws against death effects, diseases, and poisons. This
-bonus increases by 1 for each psychopomp totem rage power she has, excepting this one.
+While raging, the barbarian gains a +1 deflection bonus to AC against the attacks of undead
+creatures and a +1 bonus on saving throws against death effects, diseases, and poisons. This bonus
+increases by 1 for each psychopomp totem rage power she has, excepting this one.
