@@ -1,0 +1,33 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/hex/deathcall"
+anchor = "deathcall"
+print = '''
+Any witch can choose the following cruel hex.
+
+The witch's presence makes death more likely for wounded foes. Creatures within 120 feet of the witch take a -1 penalty on checks to stabilize when [dying](ref/misc/dying). At 8th level, this penalty changes to -2, and at 16th level, it changes to -3.'''
+
+[[entry]]
+id = "ref/ragepower/greater-sun-totem"
+anchor = "greater-sun-totem"
+print = '''
+A barbarian cannot select from more than one group of totem rage powers.
+
+The barbarian takes on aspects of the sun. She gains fire resistance 20 when raging. While raging, she is surrounded by a halo of flame that deals 1d6 points of fire damage to anyone that hits her with a touch attack or unarmed attack or succeeds at a bull rush, drag, or grapple combat maneuver against her. Her unarmed strikes and attacks with natural weapons deal 1d6 additional points of fire damage. A barbarian must have the [sun totem](ref/ragepower/sun-totem) rage power and be at least 10th level to select this rage power.'''
+
+[[entry]]
+id = "ref/ragepower/lesser-sun-totem"
+anchor = "lesser-sun-totem"
+print = '''
+A barbarian cannot select from more than one group of totem rage powers.
+
+The sun's fire invigorates the barbarian. She is immune to environmental effects from [heat and severe heat](ref/rule/heat-dangers), and she gains a +2 bonus on Fortitude saves against the effects of extreme heat. In addition, the barbarian gains fire [resistance](ref/umr/resistance) 5 while raging.'''
+
+[[entry]]
+id = "ref/ragepower/sun-totem"
+anchor = "sun-totem"
+print = '''
+A barbarian cannot select from more than one group of totem rage powers.
+
+The touch of flame fuels and bolsters the barbarian's rage. She gains fire resistance 10 when raging. In addition, for 1d6 rounds after coming in direct contact with open flame, her speed increases by 10 feet. A barbarian must have the [lesser sun totem](ref/ragepower/lesser-sun-totem) rage power and be at least 6th level to select this rage power.'''

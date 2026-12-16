@@ -13,12 +13,12 @@ page = "29"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Sun Totem (Su)**
+A barbarian cannot select from more than one group of totem rage powers.
 
-**Passive:** The touch of flame fuels and bolsters the barbarian's _rage._ She gains fire resistance
-10 when _raging._ In addition, for 1d6 rounds after coming in direct contact with open flame, her
-speed increases by 10 feet.
-
-**Prereq:** 6th-level barbarian, [lesser sun totem](ref/ragepower/lesser-sun-totem)
+The touch of flame fuels and bolsters the barbarian's rage. She gains fire resistance 10 when
+raging. In addition, for 1d6 rounds after coming in direct contact with open flame, her speed
+increases by 10 feet. A barbarian must have the [lesser sun totem](ref/ragepower/lesser-sun-totem)
+rage power and be at least 6th level to select this rage power.

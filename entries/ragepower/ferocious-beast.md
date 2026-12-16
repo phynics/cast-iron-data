@@ -13,11 +13,10 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Ferocious Beast (Ex)**
-
-**Passive:** While the barbarian is _raging,_ her animal companion also gains the benefits of _rage_
-(including _greater rage, mighty rage,_ and _tireless rage_), though the barbarian must spend 1
-additional round of _rage_ per round if her companion begins or ends its turn adjacent to her, and 2
-additional rounds of _rage_ per round if not.
+While the barbarian is raging, her animal companion also gains the benefits of rage (including
+greater rage, mighty rage, and tireless rage), though the barbarian must spend 1 additional round of
+rage per round if her companion begins or ends its turn adjacent to her, and 2 additional rounds of
+rage per round if not.

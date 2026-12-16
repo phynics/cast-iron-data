@@ -13,24 +13,13 @@ page = "36"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Hissing Rage (Su)**
+Once per hour, the barbarian can spit venom at an adjacent enemy as a standard action. She must make
+a touch attack to successfully spit on a foe in this way, but she can also apply this poison as a
+swift action when she hits with a bite attack. The DC of the save against this poison is equal to
+10 + half the barbarian's level + the barbarian's Constitution modifier.
 
-**Standard:** Once per hour, the barbarian can spit venom at an adjacent enemy. She must make a
-touch attack to successfully spit on a foe in this way, but she can also apply this poison as a
-**swift action** when she hits with a bite attack.
-
-**Usage:** Once per hour
-
-**Hissing Rage Poison**
-
-**Type:** Poison (Bite-contact or injury)
-
-**Save:** Fortitude 10 + 1/2 the barbarian's level + her Con modifier
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1d2
-
-**Cure:** 2 consecutive saves
+_Hissing Rage Poison (Su)_ Bite—contact or injury; _save_ Fort; _frequency_ 1/round for 6 rounds;
+_effect_ 1d2 Str damage; _cure_ 2 consecutive saves.

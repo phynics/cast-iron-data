@@ -229,6 +229,7 @@ def graceful_athlete_special(book) -> str:
     return extract_graceful_athlete_special(fp.read_blocks(book, 8, 8))
 
 PRINTED_OUTSIDE_ROWS = {
+    ("ultimate-wilderness", "ref/ragepower/hissing-rage"): {"Type", "Save", "Frequency", "Effect", "Cure"},
     ("martial-arts-handbook", "ref/ninjatrick/ki-venom"): {"Cure", "Effect", "Frequency", "Save", "Type"},
 }
 
@@ -2061,6 +2062,15 @@ def inner_sea_stunt(blocks, title):
     return intro[0], [fp.Para("para", [(title + " (Ex): ", True, False), (body[0], False, False)], 16, 0)]
 
 
+def demon_hunter_rage_blocks(blocks):
+    """The scan joins the next section title to the last power on p. 9."""
+    for block in blocks:
+        if block.plain().startswith(("Feast of Blood (Su)", "Bloody Fist (Ex)")):
+            block.runs = [(text.partition("OEMON-HUNT1NG FEATS")[0].replace("class level+", "class level +"),
+                           bold, italic) for text, bold, italic in block.runs]
+    return blocks
+
+
 def rage_power_intro(book, entry_id, blocks):
     if not entry_id.startswith("ref/ragepower/"):
         return ""
@@ -2068,6 +2078,8 @@ def rage_power_intro(book, entry_id, blocks):
         page, pattern = 46, r"Any barbarian \(or other character that gains rage powers\).*?following new rage powers\."
         if "totem" in entry_id:
             pattern += r" A character can select from only one group of totem rage powers\."
+    elif book == "qadira-jewel-of-the-east" and entry_id.endswith("sun-totem"):
+        page, pattern = 29, r"A barbarian cannot select from more than one group of totem rage powers\."
     elif book == "pathfinder-139-the-dead-road":
         page, pattern = 67, r"The following rage powers are available to any barbarian or skald who meets their prerequisites\."
         if "totem" in entry_id:
@@ -2091,6 +2103,7 @@ def single_option_intro(book, entry_id, page, blocks, marked):
     patterns = {
         ("heroes-of-the-streets", "arcana", 11): r"The following magus arcana can be selected by any magus who meets their prerequisites\.",
         ("heroes-of-the-streets", "talent", 26): r"The new talents below especially suit the dark lurker, .*?Pathfinder Unchained\)\.",
+        ("qadira-jewel-of-the-east", "hex", 15): r"Any witch can choose the following cruel hex\.",
         ("heroes-of-the-wild", "hex", 11): r"The following hex is available to all witches\.",
         ("heroes-of-the-wild", "talent", 21): r"These talents are often selected by rouges who act as scouts, .*?the wilderness\.",
         ("heroes-from-the-fringe", "shamanhex", 8): r"The following hexes are available to shamans\.",
@@ -2241,6 +2254,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
+        blocks = demon_hunter_rage_blocks(blocks)
     blocks = curse_blocks(bk, book, e, blocks)
     sidebar_intro = ""
     if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
@@ -2382,6 +2397,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         complete_stat_block = printed_stat_block_is_complete(book, e.id, override or r.get("print", ""))
         if complete_stat_block:
             notes = [note for note in notes if not note.startswith("print text may be cut at a page or column break:")]
+        if book == "demon-hunters-handbook" and e.id == "ref/ragepower/feast-of-blood":
+            common["page"] = "8-9"
         if page_found:
             common["page"] = str(page)
         if book == "inner-sea-world-guide" and e.id in {"ref/hkdiscipline/censor", "ref/hkdiscipline/pentamic-faith"}:
@@ -2600,7 +2617,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, intro)
             if intro and not notes:
                 notes.append(f"Includes the shared rage power rules on p. {page}.")
-        if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets"} and shape == "single":
+        if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets", "qadira-jewel-of-the-east"} and shape == "single":
             intro = single_option_intro(book, e.id, page, blocks, r.get("marked"))
             if book == "heroes-of-the-wild" and e.id.startswith("ref/talent/"):
                 intro = intro.replace("rouges who act", "rogues who act")
@@ -2836,6 +2853,8 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
+            blocks = demon_hunter_rage_blocks(blocks)
         blocks = curse_blocks(bk, book, e, blocks)
         if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
             _, blocks = discovery_sidebar(book, e, bk, Path(args.books))
@@ -3202,6 +3221,8 @@ def convert_body(e, texts: dict[str, str], levels: dict[str, int | None], anchor
         data = getattr(e, "data", {}) or {}
         dropped_rows = PRINTED_OUTSIDE_ROWS.get(((data.get("sources") or [{}])[0].get("publication", ""), getattr(e, "id", "")), set())
         dropped_name = e.title if dropped_rows else ""
+        if getattr(e, "id", "") == "ref/ragepower/hissing-rage":
+            dropped_name = "Hissing Rage Poison"
         keep_before = [b.text for b in blocks[:c.start] if not (b.text.startswith("|") and b.text in text)
                        and not ((b.kind == "row" and b.label in dropped_rows) or (b.kind == "name" and b.label == dropped_name))
                        and not duplicate_print_block(b.text, printed_key)]
