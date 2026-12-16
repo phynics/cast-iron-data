@@ -1884,39 +1884,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/discipline/enlightenment"
-name = "Empty Mind (Su)"
-occurrence = 1
-span_sha256 = "3886548468793e7ecc032d166d2a837245ad15fe8e69aa56cf77e0aea2965a0a"
-print = "Occult Origins p. 17"
-replacement = '''
-**Empty Mind (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** You can clear your mind by focusing on a sense of emptiness, purging yourself of doubt
-and discomfort.
-
-**Ability:** You can spend 1 point from your phrenic pool on your turn as a **free action** to remove the blinded, confused, dazed, deafened, staggered, or stunned condition from yourself.
-'''
-
-[[resolution]]
-id = "ref/discipline/enlightenment"
-name = "Focused Trance (Ex)"
-occurrence = 1
-span_sha256 = "47e9339352671ec8188f68d9996ce3bbcb9ac2658d56b0158d11b5ef5f7e1fda"
-print = "Occult Origins p. 17"
-replacement = '''
-**Focused Trance (Ex)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can enter a deep meditation, allowing you to concentrate on a single problem, philosophical issue, or memory. This trance lasts 1d6 rounds, during which time you can take only move actions and gain a bonus equal to your psychic level on all saves against sonic effects and [gaze](ref/umr/gaze) attacks. When you come out of your trance, you can attempt a single [Appraise](ref/skill/appraise), Knowledge, or [Spellcraft](ref/skill/spellcraft) check with a +20 circumstance bonus.
-
-**Usage:** Wisdom modifier times/day
-'''
-
-[[resolution]]
 id = "ref/discipline/faith"
 name = "Prayer Aura (Su)"
 occurrence = 1
@@ -2288,41 +2255,6 @@ replacement = '''
 **Ability:** You gain a bonus teamwork feat.
 
 **At 13th level,** you gain another bonus teamwork feat.
-'''
-
-[[resolution]]
-id = "ref/discipline/rebirth"
-name = "Physical Regression (Sp)"
-occurrence = 1
-span_sha256 = "1ea987c448da01264a124a1234ebb715e50630967873ca9af5984172cabdbc25"
-print = "Occult Origins p. 17"
-replacement = '''
-**Physical Regression (Sp)**
-
-**Gained:** At 13th Level
-
-**Ability:** You can spend 2 points from your phrenic pool as a **standard action** once per day to take on the form of one of your previous incarnations. This ability functions as the [polymorph](ref/spell/polymorph) spell, but its range is personal and its duration becomes 10 minutes per caster level.
-'''
-
-[[resolution]]
-id = "ref/discipline/rebirth"
-name = "Resurgence (Su)"
-occurrence = 1
-span_sha256 = "e162080b08f8f1ae1948778a826df3cef993a9b870782c8249064e7a1a6fbc55"
-print = "Occult Origins p. 17"
-replacement = '''
-**Resurgence (Su)**
-
-**Gained:** At 5th Level
-
-**Ability:** When you would be reduced to 0 hit points or fewer by an attack, you can spend 2 points from your phrenic pool as an **immediate action** to regain a number of hit points equal to 1d8 points of damage + your psychic level.
-
-**At 10th level,** this ability's healing increases to 3d8 + your psychic level.
-
-**Special:** If this healing is insufficient to bring you above negative hit points, you are
-automatically [stabilized](ref/misc/stable). If you would still be killed by the amount of damage
-taken, you erupt with positive energy and heal all allies within 30-foot-radius
-[burst](ref/misc/burst) for the amount you healed yourself.
 '''
 
 [[resolution]]
