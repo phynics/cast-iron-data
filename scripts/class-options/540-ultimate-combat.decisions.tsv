@@ -27,7 +27,6 @@ ref/discovery/immolation-bomb	immolation-bomb	print	The printed asterisk is a so
 ref/discovery/poison-conversion	poison-conversion	print	The print text for this entry ends before the separately headed Siege Bomb. Ultimate Combat p. 24.
 ref/discovery/siege-bomb	siege-bomb	print	The printed asterisk is a source mark and does not change the head match. Ultimate Combat p. 24.
 ref/inquisition/black-powder	granted-powers	hold	multi-power: separate reviewed batch
-ref/inquisition/spellkiller	granted-powers	hold	multi-power: separate reviewed batch
 ref/ninjatrick/advanced-talent	advanced-talent	hold	“Advanced Talents” introduces selectable talents rather than one separately named power. Ultimate Combat p. 16.
 ref/ninjatrick/deflect-arrows	deflect-arrows	print	The imported prerequisite adds “whether from ... or not,” which is absent from print; the printed prerequisite/effect is used. Ultimate Combat p. 15.
 ref/ninjatrick/flurry-of-stars	flurry-of-stars	print	The imported “full-attack attack” wording is corrected to the printed “full attack.” Ultimate Combat p. 15.

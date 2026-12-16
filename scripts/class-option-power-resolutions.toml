@@ -3131,34 +3131,6 @@ As a **move action**, you can shatter the feeling of confidence, leaving the tar
 '''
 
 [[resolution]]
-id = "ref/inquisition/anger"
-name = "Rage (Ex)"
-occurrence = 1
-span_sha256 = "25a1987ce6ec5ea3917cb36c02d98c1d72f42e0b89ebc675fac0e3d299208522"
-print = "Core Rulebook p. 31; Ultimate Magic p. 41"
-replacement = '''
-**Rage (Ex)**
-
-**Free:** You can enter (or end) a _rage._ You gain a +4 morale bonus to your Strength and
-Constitution, as well as a +2 morale bonus on Will saves. The increase to Constitution grants you 2
-hit points per Hit Dice, but these disappear when the _rage_ ends and are not lost first like
-[temporary hit points](ref/rule/temporary-hit-points).
-
-**Passive:** While in _rage,_ you take a -2 penalty to Armor Class, and you cannot use any
-Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride)
-or any ability that requires patience or concentration. You are [fatigued](ref/misc/fatigued) after
-_rage_ for a number of rounds equal to 2 times the number of rounds spent in the _rage._ You cannot
-enter a new _rage_ while fatigued or [exhausted](ref/misc/exhausted) but can otherwise enter _rage_
-multiple times during a single encounter or combat. If you fall unconscious, your _rage_ immediately
-ends, placing you in peril of death.
-
-**Special:** Temporary increases to Constitution, such as those gained from _rage_ and spells like
-[bear's endurance](ref/spell/bears-endurance), do not increase the total number of rounds that a
-barbarian can _rage_ per day. The total number of rounds of _rage_ per day is renewed after resting
-for 8 hours, although these hours do not need to be consecutive.
-'''
-
-[[resolution]]
 id = "ref/inquisition/chivalry"
 name = "Faithful Steed (Su)"
 occurrence = 1
