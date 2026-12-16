@@ -13,33 +13,30 @@ page = "44"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "justice-s-true-path" },
+  { anchor = "grasp-of-honesty", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** [Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma),
-[Sarenrae](ref/faith/sarenrae)
+**Deities:** [Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma),
+[Sarenrae](ref/faith/sarenrae).
 
 ### Granted Powers
 
-To find truth, one has to wring honesty from others - whether in a friendly or hostile manner.
+To find truth, one has to wring honesty from others—whether in a friendly or hostile manner.
 
-**Justice's True Path (Sp)**
+## Justice's True Path (Sp) {#justice-s-true-path}
 
-**Standard:** You can touch a creature, granting an insight bonus on one attack roll, skill check,
-ability check, or saving throw before your next turn; this bonus is equal to half your inquisitor
-level (minimum 1) and lasts for 1 round.
+As a standard action, you can touch a creature, granting an insight bonus on one attack roll, skill
+check, ability check, or saving throw before your next turn; this bonus is equal to half your
+inquisitor level (minimum 1) and lasts for 1 round. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Grasp of Honesty (Su) {#grasp-of-honesty}
 
-**Grasp of Honesty (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** Any creature you are grappling or pinning is affected by
-[zone of truth](ref/spell/zone-of-truth) (Will negates). Outside of combat, you may use this ability
-by touching a target with both hands.
-
-**Usage:** 1 time/day per inquisitor level
-
-**Special:** The effect ends if you stop grappling, pinning, or touching the target.
+At 8th level, any creature you are grappling or pinning is affected by
+_[zone of truth](ref/spell/zone-of-truth)_ (Will negates). Outside of combat, you may use this
+ability by touching a target with both hands. You can use this ability a number of rounds per day
+equal to your inquisitor level. These rounds do not need to be consecutive. The effect ends if you
+stop grappling, pinning, or touching the target.
