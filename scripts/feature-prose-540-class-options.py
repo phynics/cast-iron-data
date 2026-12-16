@@ -1990,6 +1990,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 if e.id == "ref/vigtalent/swamp-concoctions":
                     printed = printed.replace("the environment weapon vigilante talent",
                                               "the [environment weapon](ref/vigtalent/environmental-weapon) vigilante talent", 1)
+                if e.id == "ref/hex/pollute-water":
+                    printed = printed.replace("[blight](ref/spell/blight) hex curse",
+                                              "[blight](ref/hex/blight) hex curse")
                 printed = fp.final_citations(printed, e.id)
             crossed = option_link_kind_mismatches(book, printed)
             if crossed:
