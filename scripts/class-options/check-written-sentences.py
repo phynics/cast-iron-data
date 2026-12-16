@@ -294,6 +294,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             blocks = options.legacy_first_world_curse_blocks(source, entry.id)
         if book == "villain-codex":
             blocks = options.villain_codex_single_blocks(blocks, entry.title)
+        if book == "people-of-the-wastes" and entry.id == "ref/vigtalent/aquatic-action":
+            blocks = options.people_of_the_wastes_aquatic_action_blocks(blocks)
         section = [fp.Para("title", [(entry.title, True, False)], page, 0, 20)] + blocks
         _, printed = fp.split_print(section, printed_head_names(book, ledger, entries, entry.id))
         wanted = fp.import_name(entry.id, row["feature"])
