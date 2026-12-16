@@ -13,10 +13,12 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Swift Tracker (Ex)**
+These talents are often selected by rogues who act as scouts, guiding others through the dangers of
+the wilderness.
 
-**Ability:** While following tracks, the rogue can move at her normal speed without penalty while
-using the [Survival](ref/skill/survival) skill. In addition, the penalty for moving at up to twice
-her normal speed while following tracks is reduced to -10.
+While following tracks, the rogue can move at her normal speed without penalty while using the
+[Survival](ref/skill/survival) skill. In addition, the penalty for moving at up to twice her normal
+speed while following tracks is reduced to -10.

@@ -13,11 +13,13 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Green Tongue (Ex)**
+These talents are often selected by rogues who act as scouts, guiding others through the dangers of
+the wilderness.
 
-**Ability:** The rogue gains Aklo, Aquan, Auran, Giant, Ignan, Sylvan, or Terran as a bonus
-language. In addition, the rogue can attempt a DC 15 [Linguistics](ref/skill/linguistics) check to
-communicate basic concepts with magical beasts and monstrous humanoids with which she does not share
-a common language.
+The rogue gains Aklo, Aquan, Auran, Giant, Ignan, Sylvan, or Terran as a bonus language. In
+addition, the rogue can attempt a DC 15 [Linguistics](ref/skill/linguistics) check to communicate
+basic concepts with magical beasts and monstrous humanoids with which she does not share a common
+language.
