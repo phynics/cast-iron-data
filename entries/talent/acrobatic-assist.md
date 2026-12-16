@@ -13,14 +13,16 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Acrobatic Assist (Ex)**
+Rogues can take any of the following rogue talents to increase their ability to aid and work with
+allies. Investigators can select the acrobatic assist, demand attention, and got your back rogue
+talents using their rogue talent option.
 
-**Ability:** You can expend an attack of opportunity to perform an
-[aid another](ref/rule/aid-another) action to assist an adjacent ally's Acrobatics check, so long as
-he makes the check as part of movement that passes through your space or an adjacent space.
-
-Additionally, whenever you use the aid another action to assist an ally in making an Acrobatics
-check and you succeed, your ally gains a +1 dodge bonus to AC against attacks of opportunity caused
-when he moves out of or within a threatened area, until the end of his turn.
+You can expend an attack of opportunity to perform an [aid another](ref/rule/aid-another) action to
+assist an adjacent ally's Acrobatics check, so long as he makes the check as part of movement that
+passes through your space or an adjacent space. Additionally, whenever you use the aid another
+action to assist an ally in making an Acrobatics check and you succeed, your ally gains a +1 dodge
+bonus to AC against attacks of opportunity caused when he moves out of or within a threatened area,
+until the end of his turn.
