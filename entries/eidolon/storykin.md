@@ -33,9 +33,9 @@ Deck.
 card, typically one that features a creature, such as the Paladin, the Rabbit Prince, or the Tyrant.
 This choice determines the eidolon's base form, alignment, and overall appearance, as the eidolon
 resembles the creature from the chosen card. Harrow cards without an obvious creature instead
-manifest as a generic humanoid creature made of colorful patchwork cloth.\~\~\~The suit of the
-chosen harrow card determines the abilities of the storykin eidolon as it evolves. When the summoner
-gains a level, he can choose a different harrow card and thus a different base form, alignment, and
+manifest as a generic humanoid creature made of colorful patchwork cloth. The suit of the chosen
+harrow card determines the abilities of the storykin eidolon as it evolves. When the summoner gains
+a level, he can choose a different harrow card and thus a different base form, alignment, and
 appearance.
 
 **Alignment**

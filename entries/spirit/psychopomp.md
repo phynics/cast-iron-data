@@ -24,20 +24,25 @@ mortal souls to the afterlife.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Viduus](ref/monster/psychopomp-viduus)\~\~\~- **Lspirit
-Champion**: [Memitim](ref/monster/psychopomp-memitim)\~\~\~- **Lspirit Guardian**:
-[Vanth](ref/monster/psychopomp-vanth)\~\~\~- **Lspirit Hierophant**:
-[Ahmuuth](ref/monster/psychopomp-ahmuuth)\~\~\~- **Lspirit Marshal**:
-[Catrina](ref/monster/psychopomp-catrina)\~\~\~- **Lspirit Trickster**:
-[Morrigna](ref/monster/psychopomp-morrigna)\~\~\~
+**Details:**
+
+- **Archmage**: [Viduus](ref/monster/psychopomp-viduus)
+- **Champion**: [Memitim](ref/monster/psychopomp-memitim)
+- **Guardian**: [Vanth](ref/monster/psychopomp-vanth)
+- **Hierophant**: [Ahmuuth](ref/monster/psychopomp-ahmuuth)
+- **Marshal**: [Catrina](ref/monster/psychopomp-catrina)
+- **Trickster**: [Morrigna](ref/monster/psychopomp-morrigna)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must destroy all haunts and undead
-creatures whose paths you cross and oppose the creation of such creatures.\~\~\~- You must destroy
-all creatures that would seek to imprison or destroy mortal souls, and set trapped souls free at
-every opportunity.\~\~\~- You must wear a mask that covers the entirety of your face, and never
-allow it to be removed for as long as you channel the psychopomp.
+**Details:** Choose one of the following:
+
+- You must destroy all haunts and undead creatures whose paths you cross and oppose the creation of
+  such creatures.
+- You must destroy all creatures that would seek to imprison or destroy mortal souls, and set
+  trapped souls free at every opportunity.
+- You must wear a mask that covers the entirety of your face, and never allow it to be removed for
+  as long as you channel the psychopomp.
 
 ### Intermediate Spirit Power
 

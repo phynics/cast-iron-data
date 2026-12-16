@@ -24,21 +24,25 @@ cooperation among celestial beings.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Empyrean](ref/monster/angel-empyrean)\~\~\~- **Lspirit
-Champion**: [Movanic deva](ref/monster/angel-movanic-deva)\~\~\~- **Lspirit Guardian**:
-[Solar](ref/monster/angel-solar)\~\~\~- **Lspirit Hierophant**:
-[Balisse](ref/monster/angel-balisse)\~\~\~- **Lspirit Marshal**:
-[Planetar](ref/monster/angel-planetar)\~\~\~- **Lspirit Trickster**:
-[Astral deva](ref/monster/angel-astral-deva)\~\~\~
+**Details:**
+
+- **Archmage**: [Empyrean](ref/monster/angel-empyrean)
+- **Champion**: [Movanic deva](ref/monster/angel-movanic-deva)
+- **Guardian**: [Solar](ref/monster/angel-solar)
+- **Hierophant**: [Balisse](ref/monster/angel-balisse)
+- **Marshal**: [Planetar](ref/monster/angel-planetar)
+- **Trickster**: [Astral deva](ref/monster/angel-astral-deva)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must not ignore an opportunity to destroy
-or hinder an evil creature or organization unless doing so would put innocents in harm's way.\~\~\~-
-You must always offer your foes a chance to peacefully surrender to you, and you must accept and
-honor any such terms that your foes agree to.\~\~\~- You must offer whatever support and assistance
-you can spare to any creature that asks such service from you, provided your actions do not further
-the cause of evil.
+**Details:** Choose one of the following:
+
+- You must not ignore an opportunity to destroy or hinder an evil creature or organization unless
+  doing so would put innocents in harm's way.
+- You must always offer your foes a chance to peacefully surrender to you, and you must accept and
+  honor any such terms that your foes agree to.
+- You must offer whatever support and assistance you can spare to any creature that asks such
+  service from you, provided your actions do not further the cause of evil.
 
 ### Intermediate Spirit Power
 

@@ -24,21 +24,26 @@ and goodness.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Raelis](ref/monster/azata-raelis)\~\~\~- **Lspirit Champion**:
-[Bralani](ref/monster/azata-bralani)\~\~\~- **Lspirit Guardian**:
-[Uinuja](ref/monster/azata-uinuja)\~\~\~- **Lspirit Hierophant**:
-[Ghaele](ref/monster/azata-ghaele)\~\~\~- **Lspirit Marshal**:
-[Lillend](ref/monster/azata-lillend)\~\~\~- **Lspirit Trickster**:
-[Yamah](ref/monster/azata-yamah)\~\~\~
+**Details:**
+
+- **Archmage**: [Raelis](ref/monster/azata-raelis)
+- **Champion**: [Bralani](ref/monster/azata-bralani)
+- **Guardian**: [Uinuja](ref/monster/azata-uinuja)
+- **Hierophant**: [Ghaele](ref/monster/azata-ghaele)
+- **Marshal**: [Lillend](ref/monster/azata-lillend)
+- **Trickster**: [Yamah](ref/monster/azata-yamah)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- Whenever you encounter fine art, food, or
-performances, you must take no actions for 1d4+1 rounds other than to indulge in your find or until
-you see a potential or obvious threat (as per the fascinated condition).\~\~\~- You must attempt any
-challenge or obstacle that blocks your path unless doing so would be obviously harmful to you or
-those under your care.\~\~\~- You must always offer support and protection to any nonevil creature
-that is unable to protect itself.
+**Details:** Choose one of the following:
+
+- Whenever you encounter fine art, food, or performances, you must take no actions for 1d4+1 rounds
+  other than to indulge in your find or until you see a potential or obvious threat (as per the
+  fascinated condition).
+- You must attempt any challenge or obstacle that blocks your path unless doing so would be
+  obviously harmful to you or those under your care.
+- You must always offer support and protection to any nonevil creature that is unable to protect
+  itself.
 
 ### Intermediate Spirit Power
 
