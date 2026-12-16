@@ -1,0 +1,49 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/hex/congeal"
+anchor = "congeal"
+print = "The witch can make the water in a 10-foot radius around her sludgy and viscous for 1 minute, causing it to function as [difficult terrain](ref/rule/terrain-and-obstacles) for all swimming creatures except herself. This also provides partial [cover](ref/rule/cover) against physical effects that pass through the affected area."
+
+[[entry]]
+id = "ref/hex/murksight"
+anchor = "murksight"
+print = "The witch can see through natural fog, mist, and rain without penalty, ignoring any [concealment](ref/rule/concealment) bonuses gained from such effects. If the effect is created by magic, the witch can see up to 15 feet without penalty, with normal penalties and effects applying beyond that distance. This ability functions underwater as well, allowing the witch to see in murky water as though it were clear. This does not allow the witch to see anything she could not see otherwise, such as an invisible creature."
+
+[[entry]]
+id = "ref/hex/pollute-water"
+anchor = "pollute-water"
+print = "The witch can corrupt bodies of water with foul energies. This functions as the [blight](ref/hex/blight) hex, except it affects only either an area of standing water or a creature with the aquatic or water subtype. A creature of any type that drinks water from a polluted area must succeed at a Fortitude saving throw or become [nauseated](ref/misc/nauseated) for 1d3 rounds and afflicted as if blighted with the [blight](ref/spell/blight) hex curse. A creature that succeeds at this saving throw is immune to the effects of polluted water from this area for 24 hours. Polluted water does not quench thirst."
+
+[[entry]]
+id = "ref/hex/polluting-glance"
+anchor = "polluting-glance"
+print = '''
+The witch can corrupt nonmagical liquid items (such as alchemical remedies) with a look. The witch can choose one liquid item she can see within 30 feet and change its contents into polluted water as per her [pollute water](ref/hex/pollute-water) hex (see above). The number of polluting glance hexes the witch can have active at one time is equal to her Intelligence bonus (minimum 1).
+
+The witch must have the [pollute water](ref/hex/pollute-water) hex to select this hex.'''
+
+[[entry]]
+id = "ref/hex/sink"
+anchor = "sink"
+print = "The witch can cause a creature in water to struggle, imposing a -4 penalty on its Swim checks and reducing its swim speed (if any) by 10 feet for 1 minute unless it succeeds at a Fortitude saving throw; on a successful save, the effect's duration is reduced to 1 round. The duration of this hex can be extended with the [cackle](ref/hex/cackle) hex. This hex does not stack with itself."
+
+[[entry]]
+id = "ref/vigtalent/aquatic-action"
+anchor = "aquatic-action"
+print = "The vigilante uses weapons, natural weapons, and unarmed strikes in aquatic environments as though under the effect of _[freedom of movement](ref/spell/freedom-of-movement)_, including when making melee attacks against targets in the water while the vigilante is on land. The vigilante ignores limitations and penalties on ranged attacks, including thrown weapons, imposed by being underwater for the first 15 feet. (See [Underwater Combat](ref/rule/underwater-combat) on page 432 of the _Pathfinder RPG Core Rulebook_ for more information.) A vigilante must be at least 8th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/gator-wrangle"
+anchor = "gator-wrangle"
+print = "The vigilante gains a +8 bonus to his CMD against grapple combat maneuvers when using the [grab](ref/umr/grab) ability, and he halves all damage from [constrict](ref/umr/constrict) attacks. When attacking a creature that is grappling him, an avenger vigilante deals an additional amount of damage equal to half his vigilante level."
+
+[[entry]]
+id = "ref/vigtalent/swamp-concoctions"
+anchor = "swamp-concoctions"
+print = "Twice per day as a full-round action, the vigilante can use the [environment weapon](ref/vigtalent/environmental-weapon) vigilante talent to improvise an alchemical weapon worth no more than 15 gp per vigilante level. This improvised weapon cannot be sold and must be used within 3 rounds before it becomes inert. The vigilante gains the benefits of the [Throw Anything](ref/feat/throw-anything) feat for the purpose of these improvised weapons. This ability cannot create improvised weapons that incorporate special materials unless those materials are also present. To select this talent, the vigilante must have the [environment weapon](ref/vigtalent/environmental-weapon) vigilante feat, and he must have selected jungle, swamp, or water for that talent."
+
+[[entry]]
+id = "ref/vigtalent/vortex-splash"
+anchor = "vortex-splash"
+print = "When in rain or waist deep in water, the vigilante can make a whirling splash as a full-round action, allowing him to attempt a single [dirty trick](ref/rule/dirty-trick) combat maneuver or [feint](ref/rule/feint) against each adjacent foe. The vigilante can make a separate choice for each target."
