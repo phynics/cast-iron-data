@@ -15,9 +15,8 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Spiritual Awareness**
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
 
-**Passive:** While _raging,_ the barbarian's dodge bonus to AC from _trap sense_ applies against
-attacks made by incorporeal creatures.
-
-**Prereq:** [Trap sense](ref/ability/trap-sense)
+While raging, the barbarian's dodge bonus to AC from [trap sense](ref/ability/trap-sense) applies
+against attacks made by incorporeal creatures. The barbarian must have
+[trap sense](ref/ability/trap-sense) to select this ability.

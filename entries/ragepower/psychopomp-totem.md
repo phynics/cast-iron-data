@@ -15,11 +15,12 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Psychopomp Totem**
+The following rage powers are available to any barbarian or skald who meets their prerequisites.
+Barbarians who select the psychopomp totem seek to guide souls to their last rest.
 
-**Ability:** The first time each round a creature with [regeneration](ref/umr/regeneration) or
-[fast healing](ref/umr/fast-healing) is struck by the barbarian while she is _raging,_ the creature
+The first time each round a creature with [regeneration](ref/umr/regeneration) or
+[fast healing](ref/umr/fast-healing) is struck by the barbarian while she is raging, the creature
 must succeed at a Will save (DC = 10 + half the barbarian's level + the barbarian's Strength
-modifier) or that ability is suppressed for 1 round.
-
-**Prereq:** 6th-level barbarian, [lesser psychopomp totem](ref/ragepower/lesser-psychopomp-totem)
+modifier) or that ability is suppressed for 1 round. A barbarian must have the
+[lesser psychopomp totem](ref/ragepower/lesser-psychopomp-totem) rage power and be at least 6th
+level to select this rage power.

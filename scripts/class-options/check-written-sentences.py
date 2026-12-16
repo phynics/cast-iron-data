@@ -346,6 +346,7 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         text = printed_region_text(book, entry.id, text)
         if book == "inner-sea-combat" and entry.id.startswith("ref/talent/"):
             text = options.prepend_intro(text, stunt_intro)
+        text = options.prepend_intro(text, options.rage_power_intro(book, entry.id, blocks))
         if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets"}:
             text = options.prepend_intro(text, options.single_option_intro(book, entry.id, page, blocks, feature.marked))
         if book == "adventurers-guide":
