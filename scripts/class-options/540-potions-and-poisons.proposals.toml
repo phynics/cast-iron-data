@@ -76,7 +76,7 @@ print = "Whether your ancestors served a scorpion goddess or simply worked close
 [[entry]]
 id = "ref/sorcbloodline/scorpion"
 anchor = "class-skill"
-print = "Climb."
+print = "[Climb](ref/skill/climb)."
 
 [[entry]]
 id = "ref/sorcbloodline/scorpion"
