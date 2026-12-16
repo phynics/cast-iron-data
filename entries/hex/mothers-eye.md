@@ -13,12 +13,9 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Su"
 +++
 
-**Mother's Eye (Su)**
-
-**Ability:** The witch can see through plant matter, as the [greensight](ref/umr/greensight)
-universal monster ability.
-
-**Usage:** 1 minute/day per witch level; these minutes need not be consecutive, but must be spent in
-1-minute increments
+The witch can see through plant matter, as the [greensight](ref/umr/greensight) universal monster
+ability, for a number of minutes per day equal to her witch level. These minutes do not need to be
+consecutive, but must be spent in 1-minute increments.

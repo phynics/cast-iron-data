@@ -536,6 +536,11 @@ anchor = "spontaneous-change"
 print = "At 4th level, when entering a bloodrage, you can cast a transmutation spell that affects only you as a swift action, provided that the spell's normal casting time is 1 round or shorter. The spell lasts for as long as you continue bloodraging, regardless of the spell's normal duration. You can use this ability only to cast bloodrager spells you know."
 
 [[entry]]
+id = "ref/hex/mothers-eye"
+anchor = "mother-s-eye"
+print = "The witch can see through plant matter, as the [greensight](ref/umr/greensight) universal monster ability, for a number of minutes per day equal to her witch level. These minutes do not need to be consecutive, but must be spent in 1-minute increments."
+
+[[entry]]
 id = "ref/hex/seduction"
 anchor = "seduction"
 print = "The witch uses enthralling movements to [fascinate](ref/misc/fascinated) a single creature within 60 feet that can see the witch. A Will save negates this effect. If the target is (or could be) sexually attracted to the witch, the save DC is increased by 2. The effect lasts for 1 round, but the witch can extend this effect for 1 additional round (up to a total number of rounds equal to her class level) by taking a standard action to continue her enthralling movements. Whether or not the target succeeds at its save, it cannot be the target of this ability again for 1 day. At 8th level, the fascination effect lasts for 2 additional rounds after the witch ceases taking a standard action to maintain it. This is a mind-affecting charm effect."
@@ -662,6 +667,26 @@ print = '''
 At 2nd level, a First World minstrel gains the resist nature's lure druid class feature.
 
 This ability replaces well-versed.'''
+
+[[entry]]
+id = "ref/oraclecurse/pranked"
+anchor = "pranked"
+print = '''
+Capricious fey constantly bedevil you, playing pranks on you such as tying your shoelaces together, hiding your gear, making inappropriate noises or smells at formal events, and mimicking your voice to tell embarrassing lies. In addition to any social consequences of such mischief, you take a -4 penalty on initiative checks. Furthermore, whenever you attempt to retrieve a stored item from your gear, there's a 25% chance that you fail to find it with that action. Add _[faerie fire](ref/spell/faerie-fire)_ and _[ghost sound](ref/spell/ghost-sound)_ to your list of spells known.
+
+At 5th level, add _[glitterdust](ref/spell/glitterdust)_ and _[minor image](ref/spell/minor-image)_ to your list of spells known. At 10th level, add _[confusion](ref/spell/confusion)_ to your list of spells known as a 5th-level spell. At 15th level, add _[project image](ref/spell/project-image)_ to your list of spells known. A [possessed oracle](ref/arc-oracle/possessed-oracle) can select this curse in place of the [haunted](ref/oraclecurse/haunted) curse.'''
+
+[[entry]]
+id = "ref/oraclecurse/reclusive"
+anchor = "reclusive"
+print = '''
+You are reclusive and paranoid to the point that your allies cannot easily help you in times of stress or unease. Whenever you are in combat, your allies must succeed at a melee touch attack to affect you with touch spells, and you must attempt saving throws to resist all spells cast by anyone other than yourself, even those cast by allies. Instantaneous spells you cast only on yourself affect you as though your caster level were 1 higher.
+
+At 5th level, any spells you cast only on yourself affect you as if they were modified by the [Extend Spell](ref/feat/extend-spell) feat. This does not increase their level or casting time.
+
+At 10th level, you are immune to charm spells and [spell-like abilities](ref/umr/spell-like-abilities).
+
+At 15th level, you gain [spell resistance](ref/rule/spell-resistance) equal to 10 + your oracle level.'''
 
 [[entry]]
 id = "ref/order/order-of-the-blossom"

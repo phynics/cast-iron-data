@@ -78,6 +78,7 @@ def _load(name: str, file: str):
 fp = _load("feature_prose_540", "feature-prose-540.py")
 rw = _load("rewrite_class_option_powers", "rewrite-class-option-powers.py")
 fp.LOOSE_ITEMS["on"] = True      # ruling 60: the loose reading of a prerequisite item (every word, any order, a sentence with "must" or "only available")
+fp.IMPORT_HEAD_FIXES[("ref/hex/mothers-eye", "Mother's Eye (Su)")] = "Mother's Eyes (Su)"  # Legacy of the First World p. 17
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/expose-weaknesses", "Expose Weaknesses (Ex)")] = "Expose Weakness (Ex)"  # print p. 14; the entry title agrees with print
 fp.IMPORT_HEAD_FIXES[("ref/vigtalent/environmental-weapon", "Environmental Weapon (Ex)")] = "Environment Weapon (Ex)"  # print p. 14; the import head has an extra syllable
 fp.IMPORT_HEAD_FIXES[("ref/phrenicamp/complex-countermeasures", "Complex Countermeasures (Ex)")] = "Complex Countermeasure (Ex)"  # Occult Adventures p. 60; the import head has a plural s absent from print
@@ -1060,6 +1061,39 @@ LEGACY_FIRST_WORLD_UNCHEVOLUTIONS = {
 }
 
 
+LEGACY_FIRST_WORLD_CURSES = {
+    "ref/oraclecurse/pranked": (10, "Pranked", "Whimsy (Oracle Mystery)"),
+    "ref/oraclecurse/reclusive": (22, "Reclusive", "Sorrow (Psychic Discipline)"),
+}
+
+
+def legacy_first_world_curse_blocks(bk, entry_id: str) -> list:
+    """Expose a boxed curse as a single feature bounded by its two printed headings."""
+    page, name, end = LEGACY_FIRST_WORLD_CURSES[entry_id]
+    pdf_pages = [number for number, printed in bk.printed.items() if printed == page]
+    if len(pdf_pages) != 1:
+        raise ValueError(f"Legacy of the First World p. {page}: cannot locate printed page")
+    pdf_page = pdf_pages[0]
+    blocks = fp.read_blocks(bk, pdf_page, pdf_page)
+    start_key = fp.squash(f"{name} (Oracle Curse)")
+    end_key = fp.squash(end)
+    starts = [i for i, block in enumerate(blocks)
+              if block.kind == "title" and fp.squash(block.plain()) == start_key]
+    if len(starts) != 1:
+        raise ValueError(f"Legacy of the First World p. {page}: cannot locate {name} heading")
+    start = starts[0]
+    stop = next((i for i in range(start + 1, len(blocks)) if blocks[i].kind == "title"), len(blocks))
+    body = blocks[start + 1:stop]
+    col = blocks[start].col
+    if (stop == len(blocks) or fp.squash(blocks[stop].plain()) != end_key
+            or not body or any(block.col != col for block in body)):
+        raise ValueError(f"Legacy of the First World p. {page}: {name} region boundaries changed")
+    prose = " ".join(block.plain() for block in body)
+    if any(not re.search(rf"\b{level}th\s+level\b", prose, re.I) for level in (5, 10, 15)):
+        raise ValueError(f"Legacy of the First World p. {page}: {name} progression incomplete")
+    return [fp.Para("para", [(name, True, False)], page, col), *body]
+
+
 def legacy_first_world_unchevolution_group(bk, entry_id: str) -> tuple[str, int]:
     """Extract p. 19's evolution heading and matching cost sentence from the page text."""
     subgroup = LEGACY_FIRST_WORLD_UNCHEVOLUTIONS.get(entry_id)
@@ -1697,6 +1731,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
+        blocks = legacy_first_world_curse_blocks(bk, e.id)
     if book == "core-rulebook":
         blocks = core_rulebook_table_heads(blocks)
         if shape == "multi" and VARIANTS_ON:
@@ -1784,6 +1820,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         problems.append("a trade row (Replaces/Alters): class-option trades are not written yet")
     taken = set(re.findall(r"\{#([^}]+)\}", e0.body))
     plinks = prereq_links(e0.body)
+    if book == "legacy-of-the-first-world" and e.id == "ref/oraclecurse/pranked":
+        plinks += [("possessed oracle", "ref/arc-oracle/possessed-oracle"),
+                   ("haunted", "ref/oraclecurse/haunted")]
     anchors_seen: Counter = Counter()
     for name, sha in powers:
         seen[name] += 1
@@ -1860,7 +1899,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             status = "hold"
         # A corrected print head must not rename a historical class-option anchor.
         anchor = pr[1] if pr else r["anchor"]
-        if book in {"blood-of-the-beast", "occult-origins"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
+        if book in {"blood-of-the-beast", "occult-origins", "legacy-of-the-first-world"} and (e.id, name) in fp.IMPORT_HEAD_FIXES:
             anchor = fp.anchor_of(name)
         anchors_seen[anchor] += 1
         hard = False                                    # an explicit print decision may settle a tag difference under ruling 63
@@ -1951,6 +1990,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 printed = gh[0] + "\n\n" + printed
                 if gh[1] < page:
                     common["page"] = f"{gh[1]}-{page}"           # the sentence is on the page before: the entry cites both (ruling 61)
+        if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
+            notes.append("bounded by the printed curse heading and the next title")
         decided = DECISIONS.get((e.id, anchor))
         if print_decision_resolves(decided, status, r["status"], problems, hard):
             status = "print"
@@ -2122,6 +2163,8 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
+            blocks = legacy_first_world_curse_blocks(bk, e.id)
         if book == "core-rulebook":
             blocks = core_rulebook_table_heads(blocks)
         if multi:
