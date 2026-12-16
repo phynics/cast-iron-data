@@ -39,9 +39,11 @@ target equal to 2 + one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the reins cavalier adds [Appraise](ref/skill/appraise) and
-[Perception](ref/skill/perception) to his list of class skills.\~\~\~ Any animal that the cavalier
-is riding can use the cavalier's [Handle Animal](ref/skill/handle-animal) modifier in place of its
-own Acrobatics and [Swim](ref/skill/swim) skill modifiers as long as the cavalier is mounted on it.
+[Perception](ref/skill/perception) to his list of class skills.
+
+Any animal that the cavalier is riding can use the cavalier's
+[Handle Animal](ref/skill/handle-animal) modifier in place of its own Acrobatics and
+[Swim](ref/skill/swim) skill modifiers as long as the cavalier is mounted on it.
 
 ### Order Abilities
 

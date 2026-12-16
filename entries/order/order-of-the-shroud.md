@@ -33,10 +33,11 @@ morale bonus is equal to 1 + one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the shroud cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Knowledge (religion)](ref/skill/knowledge-religion) to his list of class skills.\~\~\~ An order of
-the shroud cavalier can attempt Knowledge (religion) checks untrained. If he has ranks in that
-skill, as long as a Knowledge (religion) check involves undead or haunts, he receives a bonus on the
-check equal to 1/2 his cavalier level (minimum +1).
+[Knowledge (religion)](ref/skill/knowledge-religion) to his list of class skills.
+
+An order of the shroud cavalier can attempt Knowledge (religion) checks untrained. If he has ranks
+in that skill, as long as a Knowledge (religion) check involves undead or haunts, he receives a
+bonus on the check equal to 1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 

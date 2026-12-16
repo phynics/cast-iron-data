@@ -39,10 +39,11 @@ cavalier level.
 **Skills**
 
 **Details:** An order of the eel cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Perception](ref/skill/perception) to his list of class skills.\~\~\~ An order of the eel cavalier
-can attempt Knowledge (local) skill checks untrained. In addition, whenever an order of the eel
-cavalier uses [Diplomacy](ref/skill/diplomacy) to negotiate the terms of an agreement, he receives a
-bonus on the check equal to half his cavalier level (minimum +1).
+[Perception](ref/skill/perception) to his list of class skills.
+
+An order of the eel cavalier can attempt Knowledge (local) skill checks untrained. In addition,
+whenever an order of the eel cavalier uses [Diplomacy](ref/skill/diplomacy) to negotiate the terms
+of an agreement, he receives a bonus on the check equal to half his cavalier level (minimum +1).
 
 ### Order Abilities
 

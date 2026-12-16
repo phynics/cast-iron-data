@@ -35,10 +35,11 @@ samurai level.
 **Skills**
 
 **Details:** An order of the warrior samurai adds [Knowledge (history)](ref/skill/knowledge-history)
-and [Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.\~\~\~ An order
-of the warrior samurai can make Knowledge (nobility) checks untrained. If he has ranks in the skill,
-he receives a bonus on the check equal to 1/2 his samurai level (minimum +1) as long as the check
-involves the nobles or politics of his land.
+and [Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.
+
+An order of the warrior samurai can make Knowledge (nobility) checks untrained. If he has ranks in
+the skill, he receives a bonus on the check equal to 1/2 his samurai level (minimum +1) as long as
+the check involves the nobles or politics of his land.
 
 ### Order Abilities
 

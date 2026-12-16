@@ -22,6 +22,7 @@ group = "ranger-trap"
 **Details:** This trap strikes the target with a small shard of
 [blightburn](ref/eq-material/blightburn), dealing 2d6 points of fire damage, 1d3 points of
 [Constitution damage](ref/rule/ability-damage-drain), and 1d3 points of Charisma damage. A
-successful Fortitude save negates the ability damage and halves the fire damage.\~\~\~The ranger
-must supply a sliver of blightburn, a dangerous task in itself, though storing the blightburn in a
-lead vial makes the task less risky.
+successful Fortitude save negates the ability damage and halves the fire damage.
+
+The ranger must supply a sliver of blightburn, a dangerous task in itself, though storing the
+blightburn in a lead vial makes the task less risky.

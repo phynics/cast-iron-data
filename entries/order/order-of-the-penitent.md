@@ -35,9 +35,10 @@ threatening the target. This morale bonus is equal to 1 + one-fourth of his cava
 **Skills**
 
 **Details:** An order of the penitent cavalier adds [Escape Artist](ref/skill/escape-artist) and
-[Sense Motive](ref/skill/sense-motive) to his list of class skills.\~\~\~ Whenever he makes an
-Escape Artist check, the cavalier may add his Strength bonus to the check in addition to his
-Dexterity modifier.
+[Sense Motive](ref/skill/sense-motive) to his list of class skills.
+
+Whenever he makes an Escape Artist check, the cavalier may add his Strength bonus to the check in
+addition to his Dexterity modifier.
 
 ### Order Abilities
 

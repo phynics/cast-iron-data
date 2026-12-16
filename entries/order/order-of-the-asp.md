@@ -36,10 +36,11 @@ AC. This morale bonus is equal to 1 + one-fourth of her cavalier level.
 **Skills**
 
 **Details:** An order of the asp cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Sleight of Hand](ref/skill/sleight-of-hand) to her list of class skills.\~\~\~ The cavalier gains a
-bonus on Knowledge (local) checks equal to half her cavalier level (minimum +1) as long as the check
-involves her patrons or organization. She also reduces her armor check penalty when using Sleight of
-Hand by an amount equal to half her cavalier level (to a minimum of 0).
+[Sleight of Hand](ref/skill/sleight-of-hand) to her list of class skills.
+
+The cavalier gains a bonus on Knowledge (local) checks equal to half her cavalier level (minimum +1)
+as long as the check involves her patrons or organization. She also reduces her armor check penalty
+when using Sleight of Hand by an amount equal to half her cavalier level (to a minimum of 0).
 
 ### Order Abilities
 

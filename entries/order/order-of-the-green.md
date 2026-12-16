@@ -35,15 +35,19 @@ if it is the most effective way to enforce such protection.
 **Details:** An order of the Green cavalier can't issue a _challenge_ against any creature of the
 animal or plant type. Whenever he issues a _challenge,_ he receives a morale bonus on attack rolls
 against the target of his _challenge._ This morale bonus is equal to 1 + one-fourth of his cavalier
-level.\~\~\~ If the target of his _challenge_ is of the aberration or undead type, each round he can
-roll his first attack roll against the target creature twice and take the higher result.
+level.
+
+If the target of his _challenge_ is of the aberration or undead type, each round he can roll his
+first attack roll against the target creature twice and take the higher result.
 
 **Skills**
 
 **Details:** An order of the Green cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature)
-and [Survival](ref/skill/survival) as class skills.\~\~\~ In addition, whenever an order of the
-Green cavalier attempts a Survival check to track foes of the aberration or undead type, he receives
-a bonus on the check equal to half his cavalier level (minimum +1).
+and [Survival](ref/skill/survival) as class skills.
+
+In addition, whenever an order of the Green cavalier attempts a Survival check to track foes of the
+aberration or undead type, he receives a bonus on the check equal to half his cavalier level
+(minimum +1).
 
 ### Order Abilities
 

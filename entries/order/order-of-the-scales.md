@@ -39,8 +39,9 @@ This morale bonus is equal to 1 + one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the scales cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Linguistics](ref/skill/linguistics) to his list of class skills.\~\~\~ He gains a bonus equal to
-[half](ref/misc/fractions-and-rounding) his level (minimum +1) on
+[Linguistics](ref/skill/linguistics) to his list of class skills.
+
+He gains a bonus equal to [half](ref/misc/fractions-and-rounding) his level (minimum +1) on
 [Sense Motive](ref/skill/sense-motive) checks to determine whether someone is bluffing and to
 determine whether a creature's behavior is being influenced by an enchantment.
 
