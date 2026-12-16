@@ -20,8 +20,9 @@ group = "ranger-trap"
 **Modification:**
 
 **Details:** The ranger adds a race, type, alignment, or minimum weight restriction to the trap's
-trigger.\~\~\~If this is an extraordinary trap, the ranger can choose only the minimum weight
-restriction.
+trigger.
+
+If this is an extraordinary trap, the ranger can choose only the minimum weight restriction.
 
 **Magical Component:**
 

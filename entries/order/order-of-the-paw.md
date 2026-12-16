@@ -40,10 +40,11 @@ riding the mount. This dodge bonus is equal to 1 + one-fourth of his cavalier le
 **Skills**
 
 **Details:** An order of the paw cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature) and
-[Survival](ref/skill/survival) to his list of class skills.\~\~\~ He can make Knowledge (nature)
-checks untrained. Also, an order of the paw cavalier is adept at following tracks while mounted,
-using his mount's speed rather than his own to determine the penalty for tracking while moving,
-whether he is mounted or not.
+[Survival](ref/skill/survival) to his list of class skills.
+
+He can make Knowledge (nature) checks untrained. Also, an order of the paw cavalier is adept at
+following tracks while mounted, using his mount's speed rather than his own to determine the penalty
+for tracking while moving, whether he is mounted or not.
 
 ### Order Abilities
 

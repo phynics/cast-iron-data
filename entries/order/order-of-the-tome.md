@@ -39,8 +39,10 @@ subject of his _challenge_ and a +2 bonus on all [Bluff](ref/skill/bluff) and
 
 **Details:** An order of the tome cavalier adds [Knowledge (arcana)](ref/skill/knowledge-arcana),
 [Knowledge (religion)](ref/skill/knowledge-religion), and [Linguistics](ref/skill/linguistics) to
-his list of class skills.\~\~\~ Furthermore, he can use Linguistics untrained. If he has ranks in
-Linguistics, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
+his list of class skills.
+
+Furthermore, he can use Linguistics untrained. If he has ranks in Linguistics, he receives a bonus
+on the check equal to 1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 

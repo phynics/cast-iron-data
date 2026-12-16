@@ -35,10 +35,11 @@ up to 1 hour.
 **Skills**
 
 **Details:** An order of the First Law cavalier adds [Heal](ref/skill/heal) and
-[Knowledge (religion)](ref/skill/knowledge-religion) to his list of class skills.\~\~\~ An order of
-the First Law cavalier can attempt Knowledge (religion) skill checks untrained. If he has ranks in
-the skill, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1) when making
-checks to identify members of religious faiths or religious paraphernalia.
+[Knowledge (religion)](ref/skill/knowledge-religion) to his list of class skills.
+
+An order of the First Law cavalier can attempt Knowledge (religion) skill checks untrained. If he
+has ranks in the skill, he receives a bonus on the check equal to 1/2 his cavalier level (minimum
++1) when making checks to identify members of religious faiths or religious paraphernalia.
 
 ### Order Abilities
 

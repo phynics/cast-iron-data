@@ -40,8 +40,10 @@ and carrying no more than a light load to gain this benefit.
 
 **Details:** An order of the songbird samurai adds
 [Knowledge (religion)](ref/skill/knowledge-religion) and [Perform](ref/skill/perform-any) to her
-list of class skills.\~\~\~ The samurai adds half her level to [Craft](ref/skill/craft-any) checks
-and [Profession](ref/skill/profession-any) (gardener) checks.
+list of class skills.
+
+The samurai adds half her level to [Craft](ref/skill/craft-any) checks and
+[Profession](ref/skill/profession-any) (gardener) checks.
 
 ### Order Abilities
 

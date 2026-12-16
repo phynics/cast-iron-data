@@ -20,9 +20,10 @@ group = "ranger-trap"
 **Effect:**
 
 **Details:** The target is splattered with acid, taking a number of points of acid damage equal to
-1d6 + 1/2 the ranger's level to the triggering creature (Reflex negates).\~\~\~If it is an
-extraordinary trap, the ranger must supply a dose of [acid](ref/eq-weapon/acid) when setting the
-trap.
+1d6 + 1/2 the ranger's level to the triggering creature (Reflex negates).
+
+If it is an extraordinary trap, the ranger must supply a dose of [acid](ref/eq-weapon/acid) when
+setting the trap.
 
 **Magical Component:**
 

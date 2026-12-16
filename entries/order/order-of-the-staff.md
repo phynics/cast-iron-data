@@ -35,9 +35,10 @@ of his cavalier level.
 **Skills**
 
 **Details:** An order of the staff cavalier adds [Knowledge (arcana)](ref/skill/knowledge-arcana)
-and [Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills.\~\~\~ He may use
-Knowledge (arcana) to identify spells being cast by arcane spellcasters as if he were using
-[Spellcraft](ref/skill/spellcraft), and may do the same with Knowledge (nature) for divine
+and [Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills.
+
+He may use Knowledge (arcana) to identify spells being cast by arcane spellcasters as if he were
+using [Spellcraft](ref/skill/spellcraft), and may do the same with Knowledge (nature) for divine
 spellcasters. If the cavalier readies an action to strike a creature when it casts a spell, and
 identifies the spell to be cast with the appropriate Knowledge check, he gains a +1 bonus on the
 attack roll.

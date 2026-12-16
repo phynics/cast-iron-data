@@ -35,17 +35,16 @@ under its care.
 
 **Details:** Whenever an order of the saddle cavalier issues a _challenge_ and is astride her mount,
 she can [charge](ref/rule/charge) the target of her _challenge_ - moving and attacking as if with a
-standard charge - and then move again as if using
-[Ride-By Attack](ref/feat/ride-by-attack).\~\~\~Her total movement for the round can't exceed her
-mounted speed. This maneuver provokes attacks of opportunity, but the cavalier gains a dodge bonus
-to AC against attacks of opportunity while charging the target of her _challenge._ This dodge bonus
-is equal to 1 + one-fourth of her cavalier level. If the cavalier already has the Ride-By Attack
-feat, this dodge bonus increases by 2.
+standard charge - and then move again as if using [Ride-By Attack](ref/feat/ride-by-attack). Her
+total movement for the round can't exceed her mounted speed. This maneuver provokes attacks of
+opportunity, but the cavalier gains a dodge bonus to AC against attacks of opportunity while
+charging the target of her _challenge._ This dodge bonus is equal to 1 + one-fourth of her cavalier
+level. If the cavalier already has the Ride-By Attack feat, this dodge bonus increases by 2.
 
 **Skills**
 
 **Details:** An order of the saddle cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature)
-and [Perception](ref/skill/perception) to her list of class skills.\~\~\~ When she uses
+and [Perception](ref/skill/perception) to her list of class skills. When she uses
 [Survival](ref/skill/survival) to track a creature or find food and water for herself and her mount,
 she receives a bonus on the check equal to 1/2 her cavalier level (minimum +1).
 

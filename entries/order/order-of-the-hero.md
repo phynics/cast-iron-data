@@ -36,9 +36,10 @@ larger than he is. This morale bonus is equal to 1 + one-fourth of his cavalier 
 **Skills**
 
 **Details:** An order of the hero cavalier adds [Knowledge (arcana)](ref/skill/knowledge-arcana) and
-[Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills.\~\~\~ In addition,
-whenever an order of the hero cavalier uses a Knowledge check to identify a monster, he gains a
-bonus on this check equal to half his cavalier level (minimum +1).
+[Knowledge (nature)](ref/skill/knowledge-nature) to his list of class skills.
+
+In addition, whenever an order of the hero cavalier uses a Knowledge check to identify a monster, he
+gains a bonus on this check equal to half his cavalier level (minimum +1).
 
 ### Order Abilities
 

@@ -36,9 +36,10 @@ to 1 + one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the shield cavalier adds [Heal](ref/skill/heal) and
-[Knowledge (local)](ref/skill/knowledge-local) to his list of class skills.\~\~\~ Whenever an order
-of the shield cavalier uses the Heal skill on a creature other than himself, he receives a bonus on
-the check equal to 1/2 his cavalier level (minimum +1).
+[Knowledge (local)](ref/skill/knowledge-local) to his list of class skills.
+
+Whenever an order of the shield cavalier uses the Heal skill on a creature other than himself, he
+receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 

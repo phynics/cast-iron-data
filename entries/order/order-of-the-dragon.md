@@ -33,9 +33,11 @@ threatening the target. This circumstance bonus is equal to 1 + one-fourth of hi
 **Skills**
 
 **Details:** An order of the dragon cavalier adds [Perception](ref/skill/perception) and
-[Survival](ref/skill/survival) to his list of class skills.\~\~\~ In addition, whenever an order of
-the dragon cavalier uses Survival to provide food and water for his allies or to protect his allies
-from harsh weather, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
+[Survival](ref/skill/survival) to his list of class skills.
+
+In addition, whenever an order of the dragon cavalier uses Survival to provide food and water for
+his allies or to protect his allies from harsh weather, he receives a bonus on the check equal to
+1/2 his cavalier level (minimum +1).
 
 ### Order Abilities
 

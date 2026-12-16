@@ -35,9 +35,10 @@ her cavalier level.
 
 **Details:** A cavalier of the order of vengeance adds
 [Knowledge (local)](ref/skill/knowledge-local) and
-[Knowledge (nobility)](ref/skill/knowledge-nobility) to her list of class skills.\~\~\~ Whenever the
-cavalier uses [Diplomacy](ref/skill/diplomacy) to gather information, she receives a bonus on the
-check equal to 1/2 her cavalier level (minimum +1).
+[Knowledge (nobility)](ref/skill/knowledge-nobility) to her list of class skills.
+
+Whenever the cavalier uses [Diplomacy](ref/skill/diplomacy) to gather information, she receives a
+bonus on the check equal to 1/2 her cavalier level (minimum +1).
 
 ### Order Abilities
 

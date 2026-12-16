@@ -34,10 +34,11 @@ one-fourth of his cavalier level.
 **Skills**
 
 **Details:** An order of the lion cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and
-[Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.\~\~\~ An order of
-the lion cavalier can make Knowledge (nobility) skill checks untrained. If he has ranks in the
-skill, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1) as long as the
-check involves his sovereign.
+[Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills.
+
+An order of the lion cavalier can make Knowledge (nobility) skill checks untrained. If he has ranks
+in the skill, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1) as long
+as the check involves his sovereign.
 
 ### Order Abilities
 

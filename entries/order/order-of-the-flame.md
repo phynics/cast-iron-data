@@ -28,30 +28,29 @@ ever-increasing host of rivals to further cement his illustrious reputation.
 **Challenge**
 
 **Details:** A cavalier of the order of the flame becomes ever more emboldened with each glorious
-victory.\~\~\~ As an **immediate action** after reducing the target of his _challenge_ to 0 hit
-points or fewer, the cavalier can elect to issue a _glorious challenge_ to an opponent within 15
-feet. A _glorious challenge_ does not count against the cavalier's number of _challenges_ per day,
-but otherwise acts like a cavalier's _challenge_ class feature.\~\~\~When he issues a _glorious
-challenge,_ the cavalier takes a -2 penalty to AC for the duration of the _glorious challenge_ (this
-penalty stacks with the usual -2 AC penalty against opponents other than the target of the
-cavalier's _challenge_). The cavalier gains a morale bonus on melee damage rolls against the target
-of his _glorious challenge_ equal to 2 × the number of consecutive _glorious challenges_ he has
-issued thus far.\~\~\~As long as he continues to defeat targets of his _glorious challenges_ and
-there are more opponents in range, the cavalier can continue to issue _glorious challenges_
-indefinitely, with the penalty to AC and the bonus on damage rolls increasing with each subsequent
-foe. For example, a 5th-level cavalier that has just issued his third _glorious challenge_ after
-defeating the original target of his _challenge_ takes a -6 penalty to AC (-8 against creatures
-other than the target of his _glorious challenge_) and gains a +11 bonus on melee damage rolls (a +5
-bonus from his base _challenge_ ability plus a +6 morale bonus for three consecutive _glorious
-challenges_).
+victory. As an **immediate action** after reducing the target of his _challenge_ to 0 hit points or
+fewer, the cavalier can elect to issue a _glorious challenge_ to an opponent within 15 feet. A
+_glorious challenge_ does not count against the cavalier's number of _challenges_ per day, but
+otherwise acts like a cavalier's _challenge_ class feature. When he issues a _glorious challenge,_
+the cavalier takes a -2 penalty to AC for the duration of the _glorious challenge_ (this penalty
+stacks with the usual -2 AC penalty against opponents other than the target of the cavalier's
+_challenge_). The cavalier gains a morale bonus on melee damage rolls against the target of his
+_glorious challenge_ equal to 2 × the number of consecutive _glorious challenges_ he has issued thus
+far. As long as he continues to defeat targets of his _glorious challenges_ and there are more
+opponents in range, the cavalier can continue to issue _glorious challenges_ indefinitely, with the
+penalty to AC and the bonus on damage rolls increasing with each subsequent foe. For example, a
+5th-level cavalier that has just issued his third _glorious challenge_ after defeating the original
+target of his _challenge_ takes a -6 penalty to AC (-8 against creatures other than the target of
+his _glorious challenge_) and gains a +11 bonus on melee damage rolls (a +5 bonus from his base
+_challenge_ ability plus a +6 morale bonus for three consecutive _glorious challenges_).
 
 **Skills**
 
 **Details:** A cavalier of the order of the flame adds
 [Knowledge (local)](ref/skill/knowledge-local) and [Survival](ref/skill/survival) to his class
-skills.\~\~\~ Whenever the cavalier's current hit point total matches or exceeds his maximum hit
-point total, he gains a bonus on [Intimidate](ref/skill/intimidate) checks equal to 1/2 his cavalier
-level (minimum +1).
+skills. Whenever the cavalier's current hit point total matches or exceeds his maximum hit point
+total, he gains a bonus on [Intimidate](ref/skill/intimidate) checks equal to 1/2 his cavalier level
+(minimum +1).
 
 ### Order Abilities
 
