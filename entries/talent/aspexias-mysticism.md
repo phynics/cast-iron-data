@@ -13,9 +13,8 @@ page = "53"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Aspexia's Mysticism (Ex)**
-
-**Ability:** The rogue has been trained in a minor occult technique. The rogue gains
+The rogue has been trained in a minor occult technique. The rogue gains
 [Psychic Sensitivity](ref/feat/psychic-sensitivity) as a bonus feat.

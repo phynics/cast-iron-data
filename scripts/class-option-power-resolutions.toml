@@ -6862,23 +6862,6 @@ The rogue may also use _[knock](ref/spell/knock)_ as a supernatural ability once
 '''
 
 [[resolution]]
-id = "ref/talent/shrinewalk"
-name = "Shrinewalk (Sp)"
-occurrence = 1
-span_sha256 = "80f9a7133dc52747522c53cd20115f9b058bec6b88663d5350484cc9d960052e"
-print = "Adventurer's Guide p. 53"
-replacement = '''
-**Shrinewalk (Sp)**
-
-**Ability:** Council agents can walk the mystic paths between Westcrown's shrines. A rogue with _shrinewalk_ can create her own shrine simply by designating an area in any urban region by placing a unique marking or rune on a wall or the ground. This marking is not magical, and if it is defaced or erased, it can no longer be used by the rogue (the marking can be hidden from view without removing its usability, including painting over the marking in question).
-
-Once placed, the rogue can use [word of recall](ref/spell/word-of-recall) once per day to return to the shrine.
-
-**Special:** A rogue can maintain one shrine at a time; if a new marking is created in a new
-location, the previous shrine becomes inactive.
-'''
-
-[[resolution]]
 id = "ref/talent/underhanded"
 name = "Underhanded (Ex)"
 occurrence = 1
