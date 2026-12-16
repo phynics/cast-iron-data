@@ -1,0 +1,80 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcana/divinatory-strike"
+anchor = "divinatory-strike"
+print = "Whenever the magus scores a critical hit against an opponent with a melee attack, he can gain preternatural insight into his foe's strengths and weaknesses as though he had rolled a natural 20 on a [Knowledge](ref/skill/knowledge-all) check to identify the creature struck. Any bonuses or penalties the magus normally applies to such a Knowledge check are applied to this ability, including his Intelligence modifier, ranks in the requisite Knowledge skill, and other applicable modifiers. Depending on the final calculated outcome of this ability and the CR of the creature struck, the magus may still be unable to glean information about his enemy. This ability works even if the magus has already attempted a Knowledge check to identify the creature."
+
+[[entry]]
+id = "ref/arcana/ki-arcana"
+anchor = "ki-arcana"
+print = "The magus may use points from his arcana pool and ki points from a ki pool granted by another class interchangeably. The magus must be at least 6th level and must have levels in a class that grants him a ki pool before selecting this arcana."
+
+[[entry]]
+id = "ref/arcana/scroll-mastery"
+anchor = "scroll-mastery"
+print = "Whenever the magus uses a scroll, he may expend 1 point from his arcane pool to allow him to calculate the DC for any spell contained on the scroll using his Intelligence modifier, instead of the minimum modifier needed to cast a spell of that level. The magus must be at least 6th level before selecting this arcana."
+
+[[entry]]
+id = "ref/arcanedisc/alchemical-affinity"
+anchor = "alchemical-affinity"
+print = "Having studied alongside [alchemists](ref/class/alchemist), you've learned to use their methodologies to enhance your spellcraft. Whenever you cast a spell that appears on both the wizard and alchemist spell lists, you treat your caster level as 1 higher than normal and the save DC of such spells increases by 1. Additionally, you may copy spells from an alchemist's formula book into your spellbook just as you could with another wizard's spellbook. You must be at least a 5th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/arcanedisc/infectious-charms"
+anchor = "infectious-charms"
+print = "Your charms are so smooth that they're contagious. Anytime you target and successfully affect a single creature with a charm or compulsion spell and that creature is within 30 feet of another opponent, your spell has a chance of affecting the second creature as well. As a swift action immediately after affecting a creature with a charm or compulsion spell, you can cause the spell to carry over to the nearest creature within 30 feet. The spell behaves in all ways as though its new target were the original target of the spell. You must be at least an 11th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/arcanedisc/resilient-illusions"
+anchor = "resilient-illusions"
+print = "You are able to conjure illusions so lifelike that they defy disbelief. Anytime a creature tries to disbelieve one of your illusion effects, make a caster level check. Treat the illusion's save DC as its normal DC or the result of the caster level check, whichever is higher. You must be at least an 8th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/discovery/directed-bomb"
+anchor = "directed-bomb"
+print = "The alchemist can cause his bombs to splash in a 15-foot cone instead of a 5-foot-radius burst. The alchemist chooses the direction of the cone. If the attack misses, roll an additional 1d8 to determine the direction of the blast from where the bomb lands. This discovery can't be combined with the [explosive bomb](ref/discovery/explosive-bomb) discovery."
+
+[[entry]]
+id = "ref/discovery/elemental-mutagen"
+anchor = "elemental-mutagen"
+print = "The alchemist chooses an element (air, earth, fire, or water). Whenever the alchemist imbibes a mutagen, he gains [resistance](ref/umr/resistance) 5 to the associated energy type and a +2 competence bonus on an associated skill check. This resistance increases by 5 and the competence bonus by 2 for each of the following discoveries the alchemist possesses: [grand mutagen](ref/discovery/grand-mutagen), [greater mutagen](ref/discovery/greater-mutagen), and [true mutagen](ref/discovery/true-mutagen). The elements and their associated energies and skills are air (electricity, Fly), earth (acid, Climb), fire (fire, Acrobatics), and water (cold, Swim). An alchemist can select this discovery up to four times, but must choose a different element each time. An alchemist can gain the benefits of only one elemental mutagen at a time, selected when he imbibes the mutagen."
+
+[[entry]]
+id = "ref/discovery/healing-bomb"
+anchor = "healing-bomb"
+print = "Discoveries that modify bombs marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it heal damage instead of dealing it. Creating a healing bomb requires the alchemist to expend an infused extract (Advanced Player's Guide 31) or potion containing a cure spell. A creature that takes a direct hit from a healing bomb is healed as if she had imbibed the infusion or potion used to create the bomb. Creatures in the splash radius are healed for the minimum amount of damage the cure spell is capable of healing. A healing bomb damages undead instead of healing them."
+
+[[entry]]
+id = "ref/hex/abominate"
+anchor = "abominate"
+print = '''
+[Grand Hex](ref/class/witch#grand-hex): Starting at 18th level, a witch can select the following grand hex whenever she could select a new hex.
+
+The witch transforms a creature within 30 feet into an [aberration](ref/type/aberration). This hex acts as [baleful polymorph](ref/spell/baleful-polymorph), except the target is transmuted into a Small, Medium, or Large aberration. The target's abilities are modified as [monstrous physique IV](ref/spell/monstrous-physique-4) (see Pathfinder RPG Ultimate Magic). Whether or not its save is successful, a creature cannot be the target of this hex again for 1 day.'''
+
+[[entry]]
+id = "ref/hex/discord"
+anchor = "discord"
+print = '''
+Hex: The following hex is available to all witches and uses the standard rules for hexes.
+
+The witch can make an animal or humanoid within 30 feet distrust another creature within line of sight. The target's [attitude](ref/skill/diplomacy) toward the other creature decreases by one step. A successful Will save negates this effect. The effect lasts for a number of rounds equal to the witch's Intelligence modifier. The duration can be extended with the [cackle](ref/hex/cackle) hex. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day. At 8th level, this effect decreases the attitude of the target creature by two steps. This is a mind-affecting charm effect.'''
+
+[[entry]]
+id = "ref/hex/pariah"
+anchor = "pariah"
+print = '''
+[Major Hex](ref/class/witch#major-hex): Starting at 10th level, a witch can select the following major hex whenever she could select a new hex.
+
+The witch can cause a creature within 60 feet to be shunned by its allies for a number of rounds equal to the witch's Intelligence modifier. Any other creature attempting to directly assist the target with a harmless spell or [aid another](ref/rule/aid-another-2) action must attempt a Will save. If the save succeeds, the aiding creature is unaffected by this hex. If the save fails, the aiding creature can't follow through, the action is lost, and the aiding creature can't directly aid the target for the duration of this hex. This hex does not prevent the target from benefiting from area of effect spells.'''
+
+[[entry]]
+id = "ref/talent/hamstring-strike"
+anchor = "hamstring-strike"
+print = "Talents marked with an asterisk (\\*) add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nAdvanced Rogue Talent: The following new advanced rogue talent can be selected by any rogue of 10th level or higher who meets the prerequisites.\n\nAnytime a rogue with this talent successfully hits an opponent with a sneak attack, she may forgo her sneak attack damage to try to hamstring her opponent. If the attack succeeds, the rogue deals weapon damage as normal, but instead of the rogue dealing sneak attack damage, the target is knocked [prone](ref/rule/prone) and is unable to take move actions during its next turn. A successful Fortitude save (DC = 10 + 1/2 the rogue's level + the rogue's Dexterity modifier) negates this effect."
+
+[[entry]]
+id = "ref/talent/sneaky-maneuver"
+anchor = "sneaky-maneuver"
+print = "Talents marked with an asterisk (\\*) add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nRogue Talent: The following new rogue talent can be taken by any rogue who meets the prerequisites.\n\nAnytime a rogue with this talent could hit an opponent with a melee sneak attack on her turn, she may take a -2 penalty on her attack roll and attempt a [dirty trick](ref/rule/dirty-trick), [disarm](ref/rule/disarm), [steal](ref/rule/steal), [sunder](ref/rule/sunder), or [trip](ref/rule/trip) combat maneuver instead of dealing sneak attack damage. If the attack succeeds, the rogue deals weapon damage as normal and then attempts a combat maneuver check as a swift action (the -2 penalty only applies to the initial attack roll, not the combat maneuver check). This combat maneuver still provokes attacks of opportunity unless the rogue has a feat or ability that allows her to perform it without provoking attacks of opportunity."

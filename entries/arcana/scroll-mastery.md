@@ -13,12 +13,10 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Su"
 +++
 
-**Scroll Mastery (Su)**
-
-**Ability:** Whenever the magus uses a scroll, he may expend 1 point from his arcane pool to allow
-him to calculate the DC for any spell contained on the scroll using his Intelligence modifier,
-instead of the minimum modifier needed cast a spell of that level.
-
-**Prereq:** 6th-level magus
+Whenever the magus uses a scroll, he may expend 1 point from his arcane pool to allow him to
+calculate the DC for any spell contained on the scroll using his Intelligence modifier, instead of
+the minimum modifier needed to cast a spell of that level. The magus must be at least 6th level
+before selecting this arcana.
