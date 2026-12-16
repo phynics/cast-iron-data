@@ -1,0 +1,41 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcana/distant-spellstrike"
+anchor = "distant-spellstrike"
+print = '''
+The following magus arcana can be selected by any magus who meets their prerequisites.
+
+The range of any spell the magus delivers through a ranged weapon attack increases to the maximum range of the weapon if that is greater than the spell's range. The magus must be at least 12th level and must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike) [spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.'''
+
+[[entry]]
+id = "ref/arcana/reach-spellstrike"
+anchor = "reach-spellstrike"
+print = '''
+The following magus arcana can be selected by any magus who meets their prerequisites.
+
+The magus can deliver spells with a range of touch with ranged spellstrike up to a maximum range of close (25 feet + 5 feet per 2 caster levels). The magus must be at least 9th level and must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike) [spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.'''
+
+[[entry]]
+id = "ref/talent/eerie-disappearance"
+anchor = "eerie-disappearance"
+print = '''
+The new talents below especially suit the dark lurker, but can also be taken by any rogue that meets their prerequisites (including characters using the unchained rogue class from Pathfinder Unchained).
+
+As a full-round action, the rogue can move up to her speed. If she successfully reaches a location that offers her [cover](ref/rule/cover) or [concealment](ref/rule/concealment), any creature observing her must attempt a Perception check opposed by the rogue's Stealth check. On a failed check, the observer loses track of the rogue and fails to note where she moved to. The rogue does not take a penalty on this Stealth check for moving up to her speed. At the end of her movement, the rogue can attempt an Intimidate check to demoralize all foes within 60 feet who were aware of her at any point during her movement and are unaware of her current location. She rolls the Intimidate check only once and compares her result to the DC for each opponent. The rogue must be at least 6th level to select this talent.'''
+
+[[entry]]
+id = "ref/talent/false-attacker"
+anchor = "false-attacker"
+print = '''
+The new talents below especially suit the dark lurker, but can also be taken by any rogue that meets their prerequisites (including characters using the unchained rogue class from Pathfinder Unchained).
+
+Whenever the rogue strikes a foe from hiding, she can attempt a [Bluff](ref/skill/bluff) check as an immediate action (opposed by the target's Sense Motive or Perception check, whichever has a higher bonus) before rolling damage to convince the foe that another creature was the attacker. This Bluff check applies the normal modifiers for convincing a creature of a falsehood, but can be accomplished with just physical trickery (a shared language is not required). If the Bluff is successful, and the rogue maintains concealment or cover, the rogue's stealth does not end.'''
+
+[[entry]]
+id = "ref/talent/pierce-the-darkness"
+anchor = "pierce-the-darkness"
+print = '''
+The new talents below especially suit the dark lurker, but can also be taken by any rogue that meets their prerequisites (including characters using the unchained rogue class from Pathfinder Unchained).
+
+The rogue can extend her senses of hearing and smell in darkness or when blinded. She gains [blindsense](ref/umr/blindsense) out to a range of 5 feet, but only against creatures concealed by darkness or her own blindness. She still suffers the normal miss chance for attacking creatures with [concealment](ref/rule/concealment).'''

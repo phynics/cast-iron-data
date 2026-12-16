@@ -13,12 +13,12 @@ page = "11"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Su"
 +++
 
-**Reach Spellstrike (Su)**
+The following magus arcana can be selected by any magus who meets their prerequisites.
 
-**Ability:** The magus can deliver spells with a range of touch with _ranged spellstrike_ up to a
-maximum range of close (25 feet + 5 feet per 2 caster levels).
-
-**Prereq:** 9th-level magus, _ranged spellstrike_ ([Eldritch Archer](ref/arc-magus/eldritch-archer)
-or [Myrmidarch](ref/arc-magus/myrmidarch))
+The magus can deliver spells with a range of touch with ranged spellstrike up to a maximum range of
+close (25 feet + 5 feet per 2 caster levels). The magus must be at least 9th level and must have
+[ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike)
+[spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike) to select this arcana.

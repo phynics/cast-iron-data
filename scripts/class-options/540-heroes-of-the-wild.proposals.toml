@@ -1,0 +1,49 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/hex/witchs-bottle"
+anchor = "witch-s-bottle"
+print = '''
+The following hex is available to all witches.
+
+Once per day, the witch can perform a 10-minute ritual to create a potion imbued with the power of one of her hexes. Any creature that consumes this potion is affected by the hex as if cast by its creator. The witch can't use that hex until the potion is consumed or rendered inert. Only hexes that can target a creature other than the witch can be distilled in this way. The potion remains potent until consumed or rendered inert by the witch as a free action. A witch must have the [cauldron](ref/hex/cauldron) hex to select this hex.'''
+
+[[entry]]
+id = "ref/talent/developed-poison-immunity"
+anchor = "developed-poison-immunity"
+print = '''
+These talents are often selected by rouges who act as scouts, guiding others through the dangers of the wilderness.
+
+When this talent is taken, select a single animal or plant poison that the rogue has been poisoned with but survived. The rogue automatically succeeds at all Fortitude saves against exposure to the selected poison.'''
+
+[[entry]]
+id = "ref/talent/favored-terrain"
+anchor = "favored-terrain"
+print = '''
+These talents are often selected by rouges who act as scouts, guiding others through the dangers of the wilderness.
+
+The rogue selects one terrain from the ranger's [favored terrain](ref/ability/favored-terrain) list; she gains this as a favored terrain, as the ranger class feature. If the rogue also has or later takes the [hide in plain sight](ref/talent/hide-in-plain-sight) advanced talent (_Pathfinder RPG Ultimate Combat_ 71), her favored terrain must match a terrain she has selected for that advanced talent. If the rogue has ranger levels, her effective ranger level is equal to her ranger level + 5 for purposes of improving the bonuses from this favored terrain and gaining new favored terrains. A rogue must be at least 5th level to select this talent.'''
+
+[[entry]]
+id = "ref/talent/green-tongue"
+anchor = "green-tongue"
+print = '''
+These talents are often selected by rouges who act as scouts, guiding others through the dangers of the wilderness.
+
+The rogue gains Aklo, Aquan, Auran, Giant, Ignan, Sylvan, or Terran as a bonus language. In addition, the rogue can attempt a DC 15 [Linguistics](ref/skill/linguistics) check to communicate basic concepts with magical beasts and monstrous humanoids with which she does not share a common language.'''
+
+[[entry]]
+id = "ref/talent/swift-tracker"
+anchor = "swift-tracker"
+print = '''
+These talents are often selected by rouges who act as scouts, guiding others through the dangers of the wilderness.
+
+While following tracks, the rogue can move at her normal speed without penalty while using the [Survival](ref/skill/survival) skill. In addition, the penalty for moving at up to twice her normal speed while following tracks is reduced to -10.'''
+
+[[entry]]
+id = "ref/talent/wild-magic"
+anchor = "wild-magic"
+print = '''
+These talents are often selected by rouges who act as scouts, guiding others through the dangers of the wilderness.
+
+A rogue with this talent gains the ability to cast a 0-level spell from the druid spell list. This spell can be cast three times per day as a [spell-like ability](ref/umr/spell-like-abilities). The caster level for this ability is equal to the rogue's level. The save DC for this spell is 10 + the rogue's Wisdom modifier. The rogue must have a Wisdom score of at least 10 to select this talent.'''

@@ -1953,9 +1953,13 @@ def inner_sea_stunt(blocks, title):
     return intro[0], [fp.Para("para", [(title + " (Ex): ", True, False), (body[0], False, False)], 16, 0)]
 
 
-def fringe_hunter_intro(book, entry_id, page, blocks, marked):
+def single_option_intro(book, entry_id, page, blocks, marked):
     family = entry_id.split("/")[1]
     patterns = {
+        ("heroes-of-the-streets", "arcana", 11): r"The following magus arcana can be selected by any magus who meets their prerequisites\.",
+        ("heroes-of-the-streets", "talent", 26): r"The new talents below especially suit the dark lurker, .*?Pathfinder Unchained\)\.",
+        ("heroes-of-the-wild", "hex", 11): r"The following hex is available to all witches\.",
+        ("heroes-of-the-wild", "talent", 21): r"These talents are often selected by rouges who act as scouts, .*?the wilderness\.",
         ("heroes-from-the-fringe", "shamanhex", 8): r"The following hexes are available to shamans\.",
         ("heroes-from-the-fringe", "ninjatrick", 30): r"The following ninja tricks are available to ratfolk, .*?their natural talents\.",
         ("monster-hunters-handbook", "discovery", 17): r"Any alchemist who meets the prerequisites can take the following discoveries\.",
@@ -2292,6 +2296,11 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 common["page"] = f"{intro_page}-{page}"
         if shape == "single":
             printed, lost = place_links(printed, plinks)
+            if book == "heroes-of-the-streets" and e.id in {"ref/arcana/distant-spellstrike", "ref/arcana/reach-spellstrike"}:
+                printed = printed.replace("must have ranged spellstrike", "must have [ranged](ref/arc-magus/eldritch-archer#ranged-spellstrike) [spellstrike](ref/arc-magus/myrmidarch#ranged-spellstrike)")
+                lost = [label for label, target in plinks if f"({target}#ranged-spellstrike)" not in printed and f"({target})" not in printed]
+            if e.id == "ref/talent/favored-terrain":
+                printed = printed.replace("71_)_", "71)")
             if book == "ultimate-intrigue":
                 printed = link_intrigue_class_prerequisites(printed)
                 printed = repair_intrigue_italic_link_boundary(printed)
@@ -2355,8 +2364,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes.append(f"Includes the shared eligibility from Cohorts and Companions p. {page}.")
         if book == "inner-sea-combat" and shape == "single" and e.id.startswith("ref/talent/"):
             printed = prepend_intro(printed, stunt_intro)
-        if book in {"heroes-from-the-fringe", "monster-hunters-handbook"} and shape == "single":
-            intro = fringe_hunter_intro(book, e.id, page, blocks, r.get("marked"))
+        if book in {"heroes-from-the-fringe", "monster-hunters-handbook", "heroes-of-the-wild", "heroes-of-the-streets"} and shape == "single":
+            intro = single_option_intro(book, e.id, page, blocks, r.get("marked"))
             printed = prepend_intro(printed, intro)
             if intro and not notes:
                 notes.append(f"Includes the printed section introduction on p. {page}.")
