@@ -1,0 +1,83 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/discovery/material-mastery"
+anchor = "material-mastery"
+print = '''
+Any alchemist who meets the prerequisites can select the following discoveries.
+
+Your superior knowledge of the nature of matter enables you to ignore spell requirements more easily when crafting magic items. By expending an extract of the same school and level as a spell prerequisite when crafting a magic item, you take only a -2 penalty for ignoring that requirement, instead of -5.'''
+
+[[entry]]
+id = "ref/discovery/spell-knowledge"
+anchor = "spell-knowledge"
+print = '''
+Any alchemist who meets the prerequisites can select the following discoveries.
+
+Your studies into how all things are interconnected have taught you to cast a very limited number of spells. Select a single spell from the sorcerer/wizard spell list that is at least 2 levels lower than your highest-level extract known. You can prepare and cast this spell as an arcane spell. Preparing the spell uses up an extract slot 1 level higher than the spell's level. Your caster level is equal to your alchemist level, and your save DCs and [concentration](ref/rule/concentration) checks are Intelligence-based. You're considered to have this spell on your spell list for purposes of prerequisites, [spell completion](ref/misc/spell-completion) items, and [spell trigger](ref/misc/spell-trigger) items. You may select this discovery more than once. Each time, it grants you access to another spell from the sorcerer/wizard spell list.'''
+
+[[entry]]
+id = "ref/discovery/syringe-stirge"
+anchor = "syringe-stirge"
+print = '''
+Any alchemist who meets the prerequisites can select the following discoveries.
+
+As a full-round action, you can expend two daily uses of bombs to create a syringe stirge, a tiny construct primed with a bomb (if you have multiple types of bombs, you must select which type the syringe stirge carries when created). Undirected, they take no actions except to flock around you in your square and follow you as best they can. They can be attacked normally, but gain [cover](ref/rule/cover) while occupying your square. As a swift action, you can order one of your syringe stirges to attack an enemy it can see. Once ordered to attack that enemy, the syringe stirge will continue to attack every round, attempting to attach and deliver its payload A syringe stirge has all of the statistics of a [stirge](ref/monster/stirge) but lacks the blood drain ability. If it ends its turn attached to an opponent, it injects your bomb into the opponent's bloodstream, dealing damage as a direct hit plus the alchemist's Intelligence modifier (as the [Throw Anything](ref/feat/throw-anything) feat—this injection is a direct attack and doesn't deal splash damage. A syringe stirge dies immediately after injecting its bomb. A syringe stirge lasts for 1 minute per alchemist level or until destroyed; if it has not attached to an enemy before the end of its life span it and its bomb payload fall inert. An alchemist must be at least 6th level before selecting this discovery.'''
+
+[[entry]]
+id = "ref/evolution/rider-bond"
+anchor = "rider-bond"
+print = '''
+The following evolutions and base forms are available for eidolons that mimic the shapes and abilities of magical beasts.
+
+2-Point Evolution: The following evolution costs 2 point from the eidolon's evolution pool.
+
+You and your eidolon share an empathic connection while you ride it. You gain a bonus on Ride checks equal to one-[half](ref/misc/fractions-and-rounding) your summoner level and you also gain [Mounted Combat](ref/feat/mounted-combat) as a bonus feat when mounted on your eidolon. The eidolon must possess the [mount](ref/evolution/mount) evolution to take this evolution.'''
+
+[[entry]]
+id = "ref/talent/acrobatic-assist"
+anchor = "acrobatic-assist"
+print = '''
+Rogues can take any of the following rogue talents to increase their ability to aid and work with allies. Investigators can select the acrobatic assist, demand attention, and got your back rogue talents using their rogue talent option.
+
+You can expend an attack of opportunity to perform an [aid another](ref/rule/aid-another) action to assist an adjacent ally's Acrobatics check, so long as he makes the check as part of movement that passes through your space or an adjacent space. Additionally, whenever you use the aid another action to assist an ally in making an Acrobatics check and you succeed, your ally gains a +1 dodge bonus to AC against attacks of opportunity caused when he moves out of or within a threatened area, until the end of his turn.'''
+
+[[entry]]
+id = "ref/talent/demand-attention"
+anchor = "demand-attention"
+print = '''
+Rogues can take any of the following rogue talents to increase their ability to aid and work with allies. Investigators can select the acrobatic assist, demand attention, and got your back rogue talents using their rogue talent option. Slayers can take the demand attention rogue talent using the rogue talent option for slayer talents.
+
+The first time each round that you deal sneak attack damage to an opponent, you can forgo sneak attack damage to distract the creature. The target must succeed at a Will save (DC = 10 + the number of sneak attack dice sacrificed + your Charisma modifier) or become distracted until the start of your next turn. Distracted opponents are entirely focused on you, and pay little attention to their surroundings; they are not considered to be observing other characters within 30 feet, allowing them to attempt Stealth checks to hide. A distracted opponent automatically fails Perception checks against creatures more than 30 feet away.'''
+
+[[entry]]
+id = "ref/talent/got-your-back"
+anchor = "got-your-back"
+print = '''
+Rogues can take any of the following rogue talents to increase their ability to aid and work with allies. Investigators can select the acrobatic assist, demand attention, and got your back rogue talents using their rogue talent option.
+
+Once per round as an immediate action, you may expend an attack of opportunity to attempt an [aid another](ref/rule/aid-another-2) check to improve an ally's attack. You and your ally must both be [flanking](ref/rule/flanking) the same opponent. This counts as an attack of opportunity.'''
+
+[[entry]]
+id = "ref/talent/heads-up"
+anchor = "heads-up"
+print = '''
+Rogues can take any of the following rogue talents to increase their ability to aid and work with allies.
+
+When you make a [Perception](ref/skill/perception) check, as an immediate or swift action you can allow one adjacent ally to act as if they had also made a Perception check with the same result.'''
+
+[[entry]]
+id = "ref/talent/set-up"
+anchor = "set-up"
+print = '''
+Rogues can take any of the following rogue talents to increase their ability to aid and work with allies.
+
+When you successfully hit a target with a sneak attack in melee, you can choose to forgo your additional sneak attack damage to make the target more vulnerable to one of your allies adjacent to it. The first melee attack that ally makes against the target before the beginning of your next turn treats the target as [flanked](ref/rule/flanking), even if your ally is not flanking the target. This has no effect on creatures you could not flank with that ally, even if the ally was properly positioned.'''
+
+[[entry]]
+id = "ref/talent/shove-aside"
+anchor = "shove-aside"
+print = '''
+Rogues can take any of the following rogue talents to increase their ability to aid and work with allies.
+
+When you and an adjacent ally are both in the area of an attack that requires a saving throw, you can take a -4 penalty on your saving throw to grant your ally a +4 bonus on his saving throw. You lose the [evasion](ref/ability/evasion) ability against this attack. If you have [improved evasion](ref/talent/improved-evasion), it is reduced to evasion for this attack instead. A rogue must have evasion to select this rogue talent.'''

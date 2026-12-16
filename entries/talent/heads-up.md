@@ -13,10 +13,11 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Heads Up (Ex)**
+Rogues can take any of the following rogue talents to increase their ability to aid and work with
+allies.
 
-**Ability:** When you make a [Perception](ref/skill/perception) check, as an **immediate** or
-**swift action** you can allow one adjacent ally to act as if they had also made a Perception check
-with the same result.
+When you make a [Perception](ref/skill/perception) check, as an immediate or swift action you can
+allow one adjacent ally to act as if they had also made a Perception check with the same result.
