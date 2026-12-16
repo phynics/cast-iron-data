@@ -8,30 +8,21 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-coven"
-page = "15"
+page = "14-15"
 
 [fields]
 kind = "class_option"
 group = "witch-patron"
 +++
 
-**Empath**
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme
+at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited
+in the patron themes they can provide; their witches must select from one of the four listed for
+each entry.
 
-**Info:** Your patron is a manifestation of the collective living experience - mortal desire and
-purpose given direction by the beliefs of countless minds and hearts.
-
-**Ability:** You gain the [tongues](ref/hex/tongues) hex at 1st level
-
-You cannot help but feel the despair, pain, and other negative emotions in those around you, taking
-a -5 penalty on saving throws against emotion effects.
-
-**Spells:** Burst of insight (2nd)
-
-**Spells:** Analyze aura (6th)
-
-**Spells:** Retrocognition (10th)
-
-**Available patron themes:** [Ancestors](ref/patron/ancestors), [Mind](ref/patron/mind),
-[Spirits](ref/patron/spirits), [Wisdom](ref/patron/wisdom)
-
-**Patron Spells:** This unique patron grants these alternate spells at the listed witch levels.
+Your patron is a manifestation of the collective living experience—mortal desire and purpose given
+direction by the beliefs of countless minds and hearts. You gain the [tongues](ref/hex/tongues) hex
+at 1st level, but you cannot help but feel the despair, pain, and other negative emotions in those
+around you, taking a -5 penalty on saving throws against emotion effects. _Available Patron Themes:_
+[Ancestors](ref/patron/ancestors), [Mind](ref/patron/mind), [Spirits](ref/patron/spirits),
+[Wisdom](ref/patron/wisdom); 2nd—_burst of insight_, 6th—_analyze aura_, 10th—_retrocognition_.

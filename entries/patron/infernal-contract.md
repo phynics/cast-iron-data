@@ -8,42 +8,26 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-coven"
-page = "15"
+page = "14-15"
 
 [fields]
 kind = "class_option"
 group = "witch-patron"
 +++
 
-**Infernal Contract**
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme
+at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited
+in the patron themes they can provide; their witches must select from one of the four listed for
+each entry.
 
-**Info:** Your power was brokered from a powerful [daemon](ref/family/daemon),
-[demon](ref/family/demon), or [devil](ref/family/devil) to speed the corruption and moral decay of
-mortals. When you die, your soul goes to Abaddon, the Abyss, or Hell, and you can't be raised or
-resurrected except by extraordinary means - though bold service may earn you a favored position in
-damnation.
-
-**Ability:** You gain the [misfortune](ref/hex/misfortune) hex at 1st level.
-
-Your magic requires sacrifice; each day when you prepare spells, you must deal 1d6 points of damage
-to yourself as part of your infernal ritual, feeding the lost blood to your familiar.
-
-**At 5th level,** you must deal 2d6 damage to yourself to get your spells.
-
-**At 10th level,** you must deal 3d6 damage to yourself to get your spells.
-
-**At 15th level,** you must deal 4d6 damage to yourself to get your spells.
-
-**At 20th level,** you must deal 5d6 damage to yourself to get your spells.
-
-**Spells:** Lesser planar ally (8th)
-
-**Spells:** Planar ally (12th)
-
-**Spells:** Greater planar ally (your bonus spells can be used to summon only the type of outsider
-your patron represents) (16th)
-
-**Available patron themes:** [Enchantment](ref/patron/enchantment), [Strength](ref/patron/strength),
-[Trickery](ref/patron/trickery), [Vengeance](ref/patron/vengeance)
-
-**Patron Spells:** This unique patron grants these alternate spells at the listed witch levels.
+Your power was brokered from a powerful [daemon](ref/family/daemon), [demon](ref/family/demon), or
+[devil](ref/family/devil) to speed the corruption and moral decay of mortals. When you die, your
+soul goes to Abaddon, the Abyss, or Hell, and you can't be raised or resurrected except by
+extraordinary means—though bold service may earn you a favored position in damnation. You gain the
+[misfortune](ref/hex/misfortune) hex at 1st level, but your magic requires sacrifice; each day when
+you prepare spells, you must deal 1d6 points of damage to yourself as part of your infernal ritual,
+feeding the lost blood to your familiar. At 5th level and every 5 levels thereafter, this damage
+increases by 1d6. _Available Patron Themes:_ [Enchantment](ref/patron/enchantment),
+[Strength](ref/patron/strength), [Trickery](ref/patron/trickery), [Vengeance](ref/patron/vengeance);
+8th—_lesser planar ally_, 12th—_planar ally_, 16th—_greater planar ally_ (your bonus spells can be
+used to summon only the type of outsider your patron represents).

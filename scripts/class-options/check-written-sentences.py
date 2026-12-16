@@ -310,6 +310,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         if book == "chronicle-of-legends":
             text = options.chronicle_group_boundary(entry.id, text)
         text = printed_region_text(book, entry.id, text)
+        if book == "blood-of-the-coven" and entry.id.startswith("ref/patron/"):
+            text = options.coven_patron_eligibility(source) + "\n\n" + text
         if book == "advanced-race-guide":
             for intro_page, (_column, discovery_entries) in options.ADVANCED_RACE_GUIDE_DISCOVERY_PAGES.items():
                 if entry.id in discovery_entries and page == intro_page:

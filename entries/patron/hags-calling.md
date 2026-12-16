@@ -8,33 +8,24 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-coven"
-page = "15"
+page = "14-15"
 
 [fields]
 kind = "class_option"
 group = "witch-patron"
 +++
 
-**Hag's Calling**
+Special patron categories listed on page 15 swap out the spells normally provided by a patron theme
+at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited
+in the patron themes they can provide; their witches must select from one of the four listed for
+each entry.
 
-**Info:** Hags of exceptional power - most often [mute hags](ref/monster/hag-mute-hag) and
-[dreamthief hags](ref/monster/hag-dreamthief-hag) - sometimes invest mortal agents with the same
-well of ancient power they have mastered. Hags most often invest their
-[changeling](ref/race/changeling) daughters with such power, either once they have proven loyal or
-else to tempt them into wickedness.
-
-**Ability:** You gain the [coven](ref/hex/coven) hex at 1st level.
-
-You can neither use the [aid another](ref/rule/aid-another) action nor receive benefits from others'
-aid another actions.
-
-**Spells:** Disguise self (2nd)
-
-**Spells:** Sending (8th)
-
-**Spells:** Commune (hag/patron rather than deity) (10th)
-
-**Available patron themes:** [Moon](ref/patron/moon), [Plague](ref/patron/plague),
-[Shadow](ref/patron/shadow), [Vengeance](ref/patron/vengeance)
-
-**Patron Spells:** This unique patron grants these alternate spells at the listed witch levels.
+Hags of exceptional power—most often [mute hags](ref/monster/hag-mute-hag) and
+[dreamthief hags](ref/monster/hag-dreamthief-hag)—sometimes invest mortal agents with the same well
+of ancient power they have mastered. Hags most often invest their [changeling](ref/race/changeling)
+daughters with such power, either once they have proven loyal or else to tempt them into wickedness.
+You gain the [coven](ref/hex/coven) hex at 1st level, but you can neither use the
+[aid another](ref/rule/aid-another) action nor receive benefits from others' aid another actions.
+_Available Patron Themes:_ [Moon](ref/patron/moon), [Plague](ref/patron/plague),
+[Shadow](ref/patron/shadow), [Vengeance](ref/patron/vengeance); 2nd—_disguise self_, 8th—_sending_,
+10th—_commune_ (hag/patron rather than deity).
