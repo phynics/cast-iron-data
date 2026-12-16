@@ -15,9 +15,10 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Fleet in Shadows**
+Mesmerist Tricks: The following mesmerist tricks, though most common in Nidal, are available to all
+mesmerists.
 
-**Ability:** The mesmerist can trigger this trick whenever the target enters an area with
+The mesmerist can trigger this trick whenever the target enters an area with
 [dim or darker light](ref/rule/vision-and-light). The subject can move double its normal speed (up
 to an additional 30 feet) for 1 round, but only while moving through areas of dim or darker light.
 Additionally, the subject can move at its normal speed and use the bonus speed from this trick in

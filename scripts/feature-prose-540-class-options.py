@@ -953,6 +953,10 @@ MAJOR_AMPLIFICATIONS_LINE = (
 )
 
 
+def has_printed_group_line(book: str, entry_id: str) -> bool:
+    return entry_id in GROUP_LINE_ENTRIES or (book == "occult-realms" and entry_id.startswith("ref/trick/"))
+
+
 def major_amplifications_group_line(text: str) -> bool:
     normalized = re.sub(r"\s+", " ", text).strip()
     return normalized.startswith("Major Amplifications: " + MAJOR_AMPLIFICATIONS_LINE)
@@ -1978,7 +1982,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             if notes and all(note.startswith(prerequisite_only) for note in notes):
                 notes = ["opens with print's section-intro prerequisite (Advanced Class Guide p. 80)"]
                 status = "print"
-        if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or e.id in GROUP_LINE_ENTRIES):
+        if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or has_printed_group_line(book, e.id)):
             gh = (legacy_first_world_unchevolution_group(bk, e.id)
                   if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_UNCHEVOLUTIONS
                   else advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
@@ -2769,7 +2773,7 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
     if book == "pathfinder-unchained":
         printed = pathfinder_unchained_links(entry_id, clean_pathfinder_unchained_print(printed))
     printed = class_option_errata(corpus, entry_id, printed)
-    if entry_id in GROUP_LINE_ENTRIES and bk is not None and entries_by_id is not None:
+    if has_printed_group_line(book, entry_id) and bk is not None and entries_by_id is not None:
         entry = entries_by_id.get(entry_id)
         page_match = re.match(r"\d+", row["page"])
         group = group_map(bk).of(entry.title, int(page_match.group())) if entry and page_match else None
@@ -2988,7 +2992,10 @@ def run_write(args) -> int:
                 has_intro = bool(re.match(r"^(?:Discoveries|Talents|Tricks|Investigator talents).*marked with .*asterisk", intro)) or any(
                     "opens with print's sentence about the mark" in r.get("note", "") for r in mine
                 )
-                has_group_intro = e.id in GROUP_LINE_ENTRIES and major_amplifications_group_line(intro)
+                has_group_intro = has_printed_group_line(book, e.id) and (
+                    major_amplifications_group_line(intro)
+                    or (book == "occult-realms" and intro.startswith(("Mesmerist Tricks: ", "Masterful Tricks: ")))
+                )
                 if has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
                     if book == "ultimate-wilderness" and any("opens with print's sentence about the mark" in r.get("note", "") for r in mine):
