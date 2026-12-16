@@ -13,7 +13,7 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/enlightenment"
 anchor = "bonus-spells"
-print = "_Acute senses_ (1st), _identify_ (4th), _clairaudience/clairvoyance_ (6th), _thoughtsense_ (8th), _atonement_ (10th), _greater arcane sight_ (12th), _circle of clarity_ (14th), _protection from spells_ (16th), _overwhelming presence_ (18th)."
+print = "_[Acute senses](ref/spell/acute-senses)_ (1st), _[identify](ref/spell/identify)_ (4th), _[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_ (6th), _[thoughtsense](ref/spell/thoughtsense)_ (8th), _[atonement](ref/spell/atonement)_ (10th), _[greater arcane sight](ref/spell/arcane-sight-greater)_ (12th), _[circle of clarity](ref/spell/circle-of-clarity)_ (14th), _[protection from spells](ref/spell/protection-from-spells)_ (16th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/enlightenment"
@@ -53,7 +53,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/rebirth"
 anchor = "bonus-spells"
-print = "_Burst of insight_ (1st), _false life_ (4th), _contact other plane_ (6th), _ancestral memory_ (8th), _reincarnate_ (10th), _transformation_ (12th), _ethereal jaunt_ (14th), _bilocation_ (16th), _akashic form_ (18th)."
+print = "_[Burst of insight](ref/spell/burst-of-insight)_ (1st), _[false life](ref/spell/false-life)_ (4th), _[contact other plane](ref/spell/contact-other-plane)_ (6th), _[ancestral memory](ref/spell/ancestral-memory)_ (8th), _[reincarnate](ref/spell/reincarnate)_ (10th), _[transformation](ref/spell/transformation)_ (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[bilocation](ref/spell/bilocation)_ (16th), _[akashic form](ref/spell/akashic-form)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/rebirth"

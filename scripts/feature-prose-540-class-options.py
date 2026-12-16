@@ -2466,6 +2466,28 @@ PRINT_ONLY_OK = {"classskill", "classskills", "bonusspells", "bonusfeats", "deit
 PRINT_ONLY_OK_DOMAIN = PRINT_ONLY_OK | {"deity", "grantedpower", "grantedpowers", "domainspells"}      # and for a cleric domain of the Core Rulebook (--variants)
 
 
+def discipline_bonus_spells(body: str, printed: str) -> str | None:
+    """Link the printed list only when every imported level and spell agrees in order."""
+    sections = re.split(r"(?m)^### Bonus Spells\s*$", body)
+    if len(sections) != 2:
+        return None
+    source = re.split(r"(?m)^(?:\*\*Discipline Powers\*\*|#{2,6} )", sections[1], maxsplit=1)[0].strip()
+    pairs = re.split(r"\n\s*\n", source)
+    items = printed.removesuffix(".").split(", ")
+    if len(pairs) != 18 or len(items) != 9 or not printed.endswith("."):
+        return None
+    linked = []
+    for index, level in enumerate(("1st", "4th", "6th", "8th", "10th", "12th", "14th", "16th", "18th")):
+        if pairs[2 * index] != f"**{level} Level**":
+            return None
+        original = re.fullmatch(r"\*\*Details:\*\* \[([^\]]+)\]\((ref/spell/[\w-]+)\)(.*)", pairs[2 * index + 1])
+        spell = re.fullmatch(r"_([^_]+)_(.*?) \(" + level + r"\)", items[index])
+        if not original or not spell or original[1].casefold() != spell[1].casefold() or original[3] != spell[2]:
+            return None
+        linked.append(f"_[{spell[1]}]({original[2]})_{spell[2]} ({level})")
+    return ", ".join(linked) + "."
+
+
 def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list, by_name: dict, base: dict, book: str,
                  problems: list[str], anchors_seen: Counter, variants: list | None = None) -> list[dict]:
     """A multi-power entry is its opening, the sections that print sets (Class Skill, Bonus Spells, Bonus Feats, a section label like
@@ -2521,6 +2543,16 @@ def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list
             status = "print"                      # a reviewed decision settles the reader's number, rule-word and link holds of a section (ruling 3)
             notes.append(f"decision: {decided[1]}")
         printed_s = tidy_print(r_["print"]) if VARIANTS_ON else r_["print"]
+        if getattr(e, "id", "").startswith("ref/discipline/") and label == "Bonus Spells":
+            linked = discipline_bonus_spells(e.body, printed_s)
+            if linked is None:
+                status = "hold"
+                notes.append("the imported bonus spell list differs from print")
+            elif not problems and not hard and all(n.startswith("number: corpus - / print ") for n in r_["notes"]):
+                printed_s, status = linked, "print"
+                notes = ["All nine imported spell names and levels match print in order."]
+            else:
+                status = "hold"
         ordered.append(dict(sec, feature=r_["head"], anchor=r_["anchor"], verdict={"draft": "agree", "print": "differ", "hold": "hold"}[r_["status"]],
                             status=status, span_sha256=r_["span"], note="; ".join(notes)[:400], print=printed_s,
                             print_sha256=hashlib.sha256(printed_s.encode()).hexdigest()))
@@ -4133,6 +4165,15 @@ def self_test() -> int:
                                     sect("Bonus Spells", "- a\n- b", []),
                                     sect("Edicts", "Protect.", [])]}
     got = {r["feature"]: r["status"] for r in add_sections(EE, [], fake, [], [], {}, {"entry": "x", "shape": "multi", "page": "1", "note": ""}, "b", [], Counter(), [])}
+    levels = ("1st", "4th", "6th", "8th", "10th", "12th", "14th", "16th", "18th")
+    names = ["clairaudience/clairvoyance", "greater arcane sight"] + [f"spell {i}" for i in range(7)]
+    targets = ["clairaudience-clairvoyance", "arcane-sight-greater"] + [f"spell-{i}" for i in range(7)]
+    source = "### Bonus Spells\n\n" + "\n\n".join(f"**{lv} Level**\n\n**Details:** [{n}](ref/spell/{t})" for lv, n, t in zip(levels, names, targets))
+    printed = ", ".join(f"_{n}_ ({lv})" for lv, n in zip(levels, names)) + "."
+    expected = ", ".join(f"_[{n}](ref/spell/{t})_ ({lv})" for lv, n, t in zip(levels, names, targets)) + "."
+    eq(discipline_bonus_spells(source, printed), expected, "discipline spells preserve slash names and inverted targets")
+    eq(discipline_bonus_spells(source, printed.replace("(4th)", "(6th)")), None, "wrong discipline spell level holds")
+    eq(discipline_bonus_spells(source, printed.replace("_ (4th)", "_ (self only) (4th)")), None, "wrong spell qualifier holds")
     eq(got, {"Class Skill": "print", "Will": "hold", "FoCused arCane sChools": "hold", "Bonus Spells": "hold", "Edicts": "print"},
        "a print-only section settles only when its label is on the short list; an OCR-cased label and a list-first section hold")
     eq(sorted(r["status"] for r in add_sections(type("E4", (), {"body": "\n### Revelations\n\nText.\n"}), [], {"opening": [], "rows": [sect("Edicts", "Protect.", [])]}, [], [], {},
