@@ -2973,8 +2973,9 @@ def run_compare(args) -> int:
     # Preserve pending reviews only for families outside this comparison.
     kept = [r for r in ledger_before if r["entry"] not in compared and
             (r["status"] == LEDGER or (families and r["entry"] in entries_by_id and r["entry"] not in selected))]
+    kept_keys = {(eid, f["anchor"]) for eid, features in ledger_props.items() for f in features if f["print"]}
     for r in kept:
-        if counts_for_duplicate_check(r) and ledger_props.get((r["entry"], r["anchor"])):
+        if counts_for_duplicate_check(r) and (r["entry"], r["anchor"]) in kept_keys:
             twice.setdefault(printed_claim_key(r), set()).add(r["entry"])
     for r in rows:                                  # one printed paragraph claimed by two entries holds both: an owner decides whose it is
         if r.get("print") and counts_for_duplicate_check(r):
@@ -2985,14 +2986,7 @@ def run_compare(args) -> int:
                 continue
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
-    for r in kept:
-        original = ledger_props.get((r["entry"], r["anchor"]))
-        if original is None:
-            continue
-        printed = (refresh_written_proposal(corpus, book, r, original, bk, entries_by_id)
-                   if r["status"] == LEDGER else original)
-        props.setdefault(r["entry"], {"id": r["entry"], "feature": []})["feature"].append(
-            {"anchor": r["anchor"], "print": printed})
+    props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id))
     if book == "inner-sea-world-guide":
         for row in kept + rows:
             if row["entry"].startswith("ref/hkdiscipline/") and not row["note"] and row["status"] in (*SETTLED, LEDGER):
@@ -3066,10 +3060,41 @@ def write_props(path: Path, props: dict) -> None:
     write_atomic(path, "\n".join(out))
 
 
-def read_props(path: Path) -> dict[tuple[str, str], str]:
-    if not path.exists():
-        return {}
-    return {(x["id"], x["anchor"]): x["print"] for x in tomllib.loads(path.read_text(encoding="utf-8")).get("entry", [])}
+def read_props(path: Path) -> dict[str, list[dict]]:
+    by_entry = {}
+    if path.exists():
+        for row in tomllib.loads(path.read_text(encoding="utf-8")).get("entry", []):
+            by_entry.setdefault(row["id"], []).append({"anchor": row["anchor"], "print": row["print"]})
+    return by_entry
+
+
+def unique_proposals(eid, rows, features):
+    for source, records in (("ledger", rows), ("proposal", features)):
+        for anchor, count in Counter(r["anchor"] for r in records).items():
+            if count > 1:
+                raise ValueError(f"{eid}: duplicate {source} anchor {anchor}")
+    return {(eid, f["anchor"]): f["print"] for f in features}
+
+
+def retained_proposals(corpus, book, kept, proposals, bk, entries_by_id):
+    by_entry = {}
+    for row in kept:
+        by_entry.setdefault(row["entry"], []).append(row)
+    retained = {}
+    for eid, rows in by_entry.items():
+        features = proposals.get(eid, [])
+        written = {r["anchor"]: r for r in rows if r["status"] == LEDGER}
+        if written:
+            unique_proposals(eid, rows, features)
+            kept_anchors = {r["anchor"] for r in rows}
+            features = [
+                {"anchor": f["anchor"], "print": refresh_written_proposal(
+                    corpus, book, written[f["anchor"]], f["print"], bk, entries_by_id)}
+                if f["anchor"] in written else f for f in features if f["anchor"] in kept_anchors
+            ]
+        if features:
+            retained[eid] = {"id": eid, "feature": features}
+    return retained
 
 
 def apply_errata_text(text: str, fixes: list[tuple[str, str]]) -> str:
@@ -3597,12 +3622,22 @@ def run_write(args) -> int:
     book = args.book
     families = set(args.families.split(",")) if args.families else None
     rows = read_tsv(tsv_file(corpus, book))
-    props = read_props(proposals_file(corpus, book))
+    proposals = read_props(proposals_file(corpus, book))
     by_entry: dict[str, list[dict]] = {}
     for r in rows:
         by_entry.setdefault(r["entry"], []).append(r)
+    entries = load_class_options(corpus, book, families)
+    props = {}
+    for e in entries:
+        mine = by_entry.get(e.id, [])
+        if mine and (all(r["status"] == LEDGER for r in mine) or all(r["status"] in SETTLED for r in mine)):
+            try:
+                props.update(unique_proposals(e.id, mine, proposals.get(e.id, [])))
+            except ValueError as error:
+                print(f"error: {error}")
+                return 1
     converted = 0
-    for e in load_class_options(corpus, book, families):
+    for e in entries:
         mine = by_entry.get(e.id)
         shape = shape_of(e.body)[0]
         if shape == "none" and mine and all(r["status"] == LEDGER for r in mine):
@@ -3762,7 +3797,7 @@ def run_check(args) -> int:
     errors: list[str] = []
     for book in books:
         rows = read_tsv(tsv_file(corpus, book))
-        props = read_props(proposals_file(corpus, book))
+        proposals = read_props(proposals_file(corpus, book))
         entries = {e.id: e for e in load_class_options(corpus, book)}
         by_entry: dict[str, list[dict]] = {}
         for r in rows:
@@ -3774,6 +3809,11 @@ def run_check(args) -> int:
             shape, _ = shape_of(e.body)
             mine = by_entry.get(eid)
             if eid in written:
+                try:
+                    props = unique_proposals(eid, mine, proposals.get(eid, []))
+                except ValueError as error:
+                    errors.append(str(error))
+                    continue
                 # a section is a run-in paragraph with its printed label (ruling 64), a variant section holds run-in paragraphs of print's own:
                 # those labels are print's; any other bold label is an import row
                 allowed = {r["feature"] for r in mine if r["shape"] == "section"}
@@ -4847,6 +4887,50 @@ def self_test() -> int:
             encoding="utf-8",
         )
         eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 1, "run_check --book fails when plain text differs from proposal")
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        args = argparse.Namespace(corpus=td, book="fixture", families=None, checker=None)
+        eid, neighbour = "ref/domain/aquatic", "ref/talent/neighbour"
+        anchor = "granted-powers"
+        first, last = "The first power grants sight.", "The second power grants flight."
+        ledger = tsv_file(root, args.book)
+        proposals = proposals_file(root, args.book)
+        (root / "entries").mkdir()
+        for entry in (eid, neighbour):
+            path = root / "entries" / (entry.split("/")[-1] + ".md")
+            path.write_text(f'+++\nid = "{entry}"\ntitle = "Example"\nsource_ids = ["fixture"]\n'
+                            f'[fields]\nkind = "class_option"\n+++\n{last}\n')
+        rows = [dict(entry=entry, anchor=anchor, shape="section", status="hold",
+                     print_sha256=hashlib.sha256(text.encode()).hexdigest())
+                for entry, text in ((eid, first), (eid, last), (neighbour, last))]
+        features = [{"anchor": anchor, "print": text} for text in (first, last)]
+        original = {eid: {"id": eid, "feature": features}, neighbour: {"id": neighbour, "feature": features[1:]}}
+        write_props(proposals, original)
+        kept = retained_proposals(root, args.book, rows, read_props(proposals), None, {})
+        eq(kept, original, "retaining other families preserves held occurrences in order across shared anchors")
+        write_tsv(ledger, rows)
+        aquatic_path = root / "entries" / "aquatic.md"
+        written_entry = aquatic_path.read_text()
+        aquatic_path.write_text(written_entry.replace(last, "**First Power**\n\n**Ability:** " + first))
+        eq(shape_of(fp.split_entry(aquatic_path.read_text())[1])[0], "single", "held fixture has an import row")
+        before = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
+        eq(run_write(args), 0, "write skips held entries with duplicate anchors")
+        eq({p: p.read_bytes() for p in before}, before, "held evidence and entries survive write byte for byte")
+        for status in ("print", "written"):
+            if status == "written":
+                aquatic_path.write_text(written_entry)
+            for row in rows:
+                row["status"] = status
+            for duplicates, evidence, source in ((rows, features[1:], "ledger"), (rows[1:], features, "proposal")):
+                write_tsv(ledger, duplicates)
+                write_props(proposals, {**original, eid: {"id": eid, "feature": evidence}})
+                snapshot = {p: p.read_bytes() for p in before}
+                eq(run_write(args) if status == "print" else run_check(args), 1,
+                   f"{status} rejects duplicate {source} anchors even when the last text matches")
+                eq({p: p.read_bytes() for p in before}, snapshot, "ambiguity detected before mutation")
+        write_tsv(ledger, rows[1:])
+        write_props(proposals, {**original, eid: {"id": eid, "feature": features[1:]}})
+        eq(run_check(args), 0, "written entries can share an anchor across entry ids")
     _unanch_bk = fp.Book({"30": 13}, {
         1: [(100, 120, 30, "<b>Eagle Domain</b>", 300),
             (120, 120, 30, "<b>Familiar</b>: You gain a hawk familiar.", 300),

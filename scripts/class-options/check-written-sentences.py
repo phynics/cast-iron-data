@@ -243,7 +243,10 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
     if book == "pathfinder-unchained":
         # The shared splitter cannot isolate this book's run-in heads in raw page
         # text. Its print-derived proposals are hash-bound to the compared spans.
-        proposals = options.read_props(options.proposals_file(corpus, book))
+        features = options.read_props(options.proposals_file(corpus, book))
+        proposals = {}
+        for eid in {r["entry"] for r in written}:
+            proposals.update(options.unique_proposals(eid, [r for r in ledger if r["entry"] == eid], features.get(eid, [])))
         options.SENTENCE_AUDIT_SOURCE = source
         texts = {}
         for row in written:
