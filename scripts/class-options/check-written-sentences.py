@@ -749,7 +749,7 @@ def main() -> int:
     if errata_path.exists():
         with errata_path.open(encoding="utf-8", newline="") as f:
             for erratum in csv.DictReader(f, delimiter="\t"):
-                if erratum["book"] == args.book and erratum["decision"] == "misprint-fix":
+                if erratum["book"] == args.book and erratum["decision"] in {"misprint-fix", "keep"}:
                     errata_by_entry[erratum["entry"]] = (erratum["printed_value"], erratum["kept_value"])
     written = [row for row in rows if row["status"] == "written" and row["shape"] == "single"]
     print_found = print_total = entry_found = entry_total = 0
@@ -820,7 +820,7 @@ def main() -> int:
             if covered:
                 print_found += 1
                 if corrected:
-                    corrections.append(f"ERRATA {row['entry']}: printed wording corrected under ruling 43")
+                    corrections.append(f"ERRATA {row['entry']}: printed wording corrected by the errata ledger")
             else:
                 exceptions.append(f"PRINT -> ENTRY {row['entry']}#{row['anchor']}: not found: {sentence}")
         for sentence in entry_sentences:
@@ -829,7 +829,7 @@ def main() -> int:
             if covered:
                 entry_found += 1
                 if corrected:
-                    corrections.append(f"ERRATA {row['entry']}: corrected wording maps to print under ruling 43")
+                    corrections.append(f"ERRATA {row['entry']}: corrected wording maps to print through the errata ledger")
             else:
                 exceptions.append(f"ENTRY -> PRINT {row['entry']}#{row['anchor']}: extra: {sentence}")
     print(f"Print -> entry: {print_found} of {print_total} sentences found in {len(written)} written entries")

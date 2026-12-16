@@ -13,9 +13,7 @@ page = "33"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Quick Study (Ex)**
-
-**Ability:** An investigator can use his _studied combat_ ability as **swift action** instead of a
-move action.
+An investigator can use his studied combat ability as swift action instead of a move action.

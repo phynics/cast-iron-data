@@ -8,16 +8,18 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-unchained"
-page = "22"
+page = "20-22"
 
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Powerful Sneak (Unchained Rogue) (Ex)**
+Talents marked with an asterisk add effects to a rogue's sneak attack. Only one of these talents can
+be applied to an individual attack, and the decision must be made before the attack roll is made.
 
-**Ability:** Whenever a rogue with this talent takes a full attack action, she can elect to take a
--2 penalty on all attack rolls until the start of her next turn. If an attack during this time is a
-sneak attack, she treats all 1s on the sneak attack damage dice as 2s. She can reroll multiple dice,
-but she can't reroll any individual die more than once per attack.
+Whenever a rogue with this talent takes a full-attack action, she can take a –2 penalty on all
+attack rolls until the start of her next turn. If she does, she can reroll any sneak attack damage
+dice that result in 1s. She can reroll multiple dice, but she can't reroll any individual die more
+than once per attack.
