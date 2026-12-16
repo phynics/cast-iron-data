@@ -1214,6 +1214,54 @@ COHORTS_REGIONS = {
 }
 
 
+def curse_region(bk, pdf_page, column, first, last):
+    lines = sorted((top, left, raw) for top, left, _, raw, _ in bk.pages[pdf_page]
+                   if first <= top <= last and (left >= 450) == column)
+    if not lines or (lines[0][0], lines[-1][0]) != (first, last):
+        raise ValueError(f"Incomplete oracle curse region on PDF page {pdf_page}")
+    return " ".join(" ".join("".join(t for t, _, _ in fp.runs_of(raw)) for _, _, raw in lines).split())
+
+
+def curse_intro(bk, book, entry_id):
+    if not entry_id.startswith("ref/oraclecurse/"):
+        return ""
+    if (book, entry_id) == ("blood-of-the-sea", "ref/oraclecurse/song-bound"):
+        page, = (n for n, folio in bk.printed.items() if folio == 12)
+        return curse_region(bk, page, 1, 870, 870)
+    if book == "blood-of-angels":
+        return curse_region(bk, 28, 0, 603, 765)
+    if book == "blood-of-fiends":
+        page, = (n for n, folio in bk.printed.items() if folio == 26)
+        return curse_region(bk, page, 0, 492, 600)
+    return ""
+
+
+def angel_curse_blocks(bk, title):
+    regions = {"Blackened": (0, 783, 1053), "Wolfscarred Face": (1, 297, 693)}
+    text = curse_region(bk, 28, *regions[title])
+    for damaged, restored in (("sth level", "5th level"), ("1oth level", "10th level"),
+                              ("burnin.9 hands", "burning hands"), ("scorchiniJ ray", "scorching ray"),
+                              ("jlaminiJ sphere", "flaming sphere"), (".fire", "fire"),
+                              (".ereater maiJic fan.e", "greater magic fang"), ("ma.eic fan.e", "magic fang")):
+        text = text.replace(damaged, restored)
+    head, body = text.split(": ", 1)
+    if head != title:
+        raise ValueError(f"Expected {title}, found {head}")
+    return [fp.Para("para", [(head + ": ", True, False), (body, False, False)], 26, 0)]
+
+
+def curse_blocks(bk, book, entry, blocks):
+    if book == "blood-of-angels" and entry.id.startswith("ref/oraclecurse/"):
+        return angel_curse_blocks(bk, entry.title)
+    if (book, entry.id) == ("pathfinder-88-valley-of-the-brain-collectors", "ref/oraclecurse/shattered-psyche"):
+        text = curse_region(bk, 59, 1, 223, 349).replace("- ", "-").replace(" :", ":")
+        head, body = text.split(": ", 1)
+        if head != entry.title:
+            raise ValueError(f"Expected {entry.title}, found {head}")
+        return [fp.Para("para", [(head + ": ", True, False), (body, False, False)], 57, 1)]
+    return blocks
+
+
 def cohorts_runs(bk, page, regions):
     number, = (n for n, folio in bk.printed.items() if folio == page)
     runs = []
@@ -2041,6 +2089,8 @@ def adventurers_guide_intro(entry_id, page, blocks):
 
 
 def class_option_pdf(books, title):
+    if title == "Pathfinder #88: Valley of the Brain Collectors":
+        return fp.find_pdf(books, title) or fp.find_pdf(books, "88 - Valley of the Brain Collectors (Iron Gods 4 of 6)")
     if title == "Pathfinder #123: The Flooded Cathedral":
         title = "Pathfinder AP 123 The Flooded Cathedral Ruins of Azlant 3 of 6"
     return fp.find_pdf(books, title)
@@ -2136,6 +2186,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         page_found = False
     last = page + (3 if shape == "multi" else 2)         # a power at the end of a page or column goes on over the next page
     blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    blocks = curse_blocks(bk, book, e, blocks)
     sidebar_intro = ""
     if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
         sidebar_intro, blocks = discovery_sidebar(book, e, bk, books)
@@ -2407,6 +2458,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 printed = prepend_intro(printed, court_evil_intro(book, e.id, blocks))
                 if book == "heroes-of-the-high-court" and e.id.startswith("ref/discovery/"):
                     common["page"] = "10-11"
+            printed = prepend_intro(printed, curse_intro(bk, book, e.id))
+            if e.id == "ref/oraclecurse/song-bound":
+                common["page"] = "12-13"
             printed, lost = place_links(printed, plinks)
             if book == "people-of-the-river" and e.id == "ref/ragepower/gearbreaker":
                 printed = printed.replace("stacks with hard hitter.", "stacks with [hard hitter](ref/arc-barbarian/numerian-liberator).")
@@ -2508,6 +2562,14 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         elif decided and decided[0] == "hold":
             status = "hold"                                  # held by decision, even after a print-text correction
             notes.append(f"held by decision: {decided[1]}")
+        if e.id.startswith("ref/oraclecurse/") and book in {"blood-of-angels", "blood-of-fiends"}:
+            notes.append("Includes the shared first-level choice and restrictions on p. 26.")
+        if e.id == "ref/oraclecurse/shattered-psyche":
+            notes.append("Bounded by the curse sidebar on p. 57.")
+        if e.id == "ref/oraclecurse/covetous":
+            notes.append("Restores the multiplication sign and links the steal combat maneuver on p. 8.")
+            printed = printed.replace("25 gp �", "25 gp ×").replace("[steal](ref/rule/steal) from", "steal from")
+            printed = printed.replace("against steal combat", "against [steal](ref/rule/steal) combat")
         printed = prepend_intro(printed, marked_head_intro(book, e.id) if shape == "single" and (uw_key_mark or r.get("marked") or e.id in MARKED_HEAD_ENTRIES) else "")
         if book == "distant-realms" and shape == "single":
             intro = distant_realms_talent_intro(bk, e.id, bool(r.get("marked")))
@@ -2711,6 +2773,7 @@ def run_audit(args) -> int:
         multi = len(re.findall(r"^#{2,6}\s+", e.body, re.M)) > 1
         last = head_page + (3 if multi else 2)
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+        blocks = curse_blocks(bk, book, e, blocks)
         if book in DISCOVERY_SIDEBARS and e.id.startswith("ref/discovery/"):
             _, blocks = discovery_sidebar(book, e, bk, Path(args.books))
         if book == "inner-sea-world-guide" and e.id.startswith("ref/hkdiscipline/"):
@@ -2773,6 +2836,7 @@ def run_audit(args) -> int:
                 printed = pathfinder_unchained_links(e.id, clean_pathfinder_unchained_print(printed))
             if book == "blood-of-the-coven" and e.id.startswith("ref/patron/"):
                 printed = coven_patron_eligibility(bk) + " " + printed
+            printed = prepend_intro(printed, curse_intro(bk, book, e.id))
             body = e.body
             if book == "heroes-of-the-streets" and e.id in SPELLSTRIKE_ARCANA:
                 body = " ".join(body.split()).replace(" " + SPELLSTRIKE_CLARIFICATION, "")
