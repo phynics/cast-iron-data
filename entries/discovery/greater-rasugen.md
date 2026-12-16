@@ -15,11 +15,8 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Greater Rasugen**
-
-**Passive:** The alchemist's rasugen now grants a +4 alchemical bonus on all saving throws, 3
+The alchemist's rasugen now grants a +4 alchemical bonus on all saving throws, 3
 [temporary hit points](ref/rule/temporary-hit-points) per alchemist level, and immunity to
-mind-affecting effects. The alchemist takes a -4 penalty to Intelligence as long as the _greater
-rasugen_ persists.
-
-**Prereq:** 12th-level alchemist, must be able to [brew a rasugen](ref/arc-alchemist/mnemostiller)
+mind-affecting effects. The alchemist takes a -4 penalty to Intelligence as long as the greater
+rasugen persists. An alchemist must be at least 12th level and able to
+[brew a rasugen](ref/arc-alchemist/mnemostiller) before selecting this discovery.

@@ -13,11 +13,13 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Su"
 +++
 
-**Aligned Sneak Attack (Su)**
+The following talents are available to rogues, slayers, and unchained rogues (Pathfinder RPG
+Pathfinder Unchained 20), allowing them to take advantage of a target's strong alignment.
 
-**Ability:** When making a sneak attack against a creature that has
-[damage reduction](ref/rule/damage-reduction) that can be overcome by weapons of a particular
-alignment (such as DR 5/good), the slayer's attack reduces that damage reduction by an amount equal
-to the number of sneak attack dice rolled until the end of the slayer's turn.
+When making a sneak attack against a creature that has [damage reduction](ref/rule/damage-reduction)
+that can be overcome by weapons of a particular alignment (such as DR 5/good), the rogue's attack
+reduces that damage reduction by an amount equal to the number of sneak attack dice rolled until the
+end of the rogue's turn.

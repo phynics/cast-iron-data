@@ -316,6 +316,10 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
         if book == "chronicle-of-legends":
             text = options.chronicle_group_boundary(entry.id, text)
+        if book == "distant-realms":
+            intro = options.distant_realms_talent_intro(source, entry.id, feature.marked)
+            if intro:
+                text = intro + "\n\n" + text
         text = printed_region_text(book, entry.id, text)
         if book == "adventurers-guide":
             text = options.prepend_intro(text, options.adventurers_guide_intro(entry.id, page, blocks))

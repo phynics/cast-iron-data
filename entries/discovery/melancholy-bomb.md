@@ -15,12 +15,8 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Melancholy Bomb**
-
-**Flavor:** Your _anguish bombs_ are filled with memories of sadness and regret.
-
-**Ability:** Creatures who take damage from your _anguish bombs_ are also affected as per
-[crushing despair](ref/spell/crushing-despair) for 1 round per alchemist level, or a single round if
-the target succeeds at a Will saving throw.
-
-**Prereq:** 10th-level alchemist, [anguish bomb](ref/discovery/anguish-bomb)
+Your anguish bombs are filled with memories of sadness and regret. Creatures who take damage from
+your anguish bombs are also affected as per _[crushing despair](ref/spell/crushing-despair)_ for 1
+round per alchemist level, or a single round if the target succeeds at a Will saving throw. An
+alchemist must be 10th level and have the [anguish bomb](ref/discovery/anguish-bomb) class feature
+or the anguish bomb discovery before selecting this discovery.
