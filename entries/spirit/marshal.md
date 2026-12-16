@@ -42,12 +42,15 @@ lose the marshal's _spirit bonus_ and _seance boon._
 
 **Taboos**
 
-**Details:** Choose one:\~\~\~\~\~\~- You may not allow yourself or your allies to prevent a fleeing
-enemy from escaping, since an at-large villain makes a better tale (this applies only to enemies
-seeking to escape, not to those retreating to alert others or fight again from a better
-position).\~\~\~- You may never leave an ally behind or allow yourself or your allies to sacrifice
-another ally, even a summoned creature.\~\~\~- You must embrace any opportunity to spread the legend
-of yourself and your allies, even when a low profile would be helpful.
+**Details:** Choose one:
+
+- You may not allow yourself or your allies to prevent a fleeing enemy from escaping, since an
+  at-large villain makes a better tale (this applies only to enemies seeking to escape, not to those
+  retreating to alert others or fight again from a better position).
+- You may never leave an ally behind or allow yourself or your allies to sacrifice another ally,
+  even a summoned creature.
+- You must embrace any opportunity to spread the legend of yourself and your allies, even when a low
+  profile would be helpful.
 
 ### Lesser Spirit Power
 

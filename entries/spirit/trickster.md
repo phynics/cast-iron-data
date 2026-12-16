@@ -43,9 +43,12 @@ too busy making sure they aren't secretly tricking or sabotaging you.
 
 **Taboos**
 
-**Details:** Choose one:\~\~\~\~\~\~- You can't abide revealing your true identity, and you break
-this _taboo_ when anyone pierces your disguise, even your own allies.\~\~\~- You can never tell the
-truth.\~\~\~- You can never pass up a more lucrative offer, even if it causes you to switch sides.
+**Details:** Choose one:
+
+- You can't abide revealing your true identity, and you break this _taboo_ when anyone pierces your
+  disguise, even your own allies.
+- You can never tell the truth.
+- You can never pass up a more lucrative offer, even if it causes you to switch sides.
 
 ### Lesser Spirit Power
 

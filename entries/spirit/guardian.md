@@ -40,12 +40,15 @@ defense, you take a penalty on damage rolls equal to your _spirit bonus._
 
 **Taboos**
 
-**Details:** Choose one:\~\~\~\~\~\~- You must always protect others from danger when you can
-(including defeated enemies, but not enemies that are an active threat to you and others).\~\~\~-
-You must keep your body in fit physical condition, and you break this _taboo_ every time you drop
-below half your maximum hit points.\~\~\~- You must speak no words and use no abilities with the
-sonic descriptor, and you break this _taboo_ if you become [enraged](ref/spell/rage),
-[frightened](ref/misc/frightened), or [panicked](ref/misc/panicked).
+**Details:** Choose one:
+
+- You must always protect others from danger when you can (including defeated enemies, but not
+  enemies that are an active threat to you and others).
+- You must keep your body in fit physical condition, and you break this _taboo_ every time you drop
+  below half your maximum hit points.
+- You must speak no words and use no abilities with the sonic descriptor, and you break this _taboo_
+  if you become [enraged](ref/spell/rage), [frightened](ref/misc/frightened), or
+  [panicked](ref/misc/panicked).
 
 ### Lesser Spirit Power
 

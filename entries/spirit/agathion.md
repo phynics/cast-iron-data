@@ -24,20 +24,24 @@ and a champion of good.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Reptial](ref/monster/agathion-reptial)\~\~\~- **Lspirit
-Champion**: [Leonal](ref/monster/agathion-leonal)\~\~\~- **Lspirit Guardian**:
-[Avoral](ref/monster/agathion-avoral)\~\~\~- **Lspirit Hierophant**:
-[Bishop agathion](ref/monster/agathion-bishop-agathion)\~\~\~- **Lspirit Marshal**:
-[Cervinal](ref/monster/agathion-cervinal)\~\~\~- **Lspirit Trickster**:
-[Vulpinal](ref/monster/agathion-vulpinal)\~\~\~
+**Details:**
+
+- **Archmage**: [Reptial](ref/monster/agathion-reptial)
+- **Champion**: [Leonal](ref/monster/agathion-leonal)
+- **Guardian**: [Avoral](ref/monster/agathion-avoral)
+- **Hierophant**: [Bishop agathion](ref/monster/agathion-bishop-agathion)
+- **Marshal**: [Cervinal](ref/monster/agathion-cervinal)
+- **Trickster**: [Vulpinal](ref/monster/agathion-vulpinal)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must act aggressively to best (though not
-necessarily slay) evil foes.\~\~\~- You must provide whatever service you can to promote good in the
-world and help the innocent, as long as such actions do not impair or prevent you from doing good in
-the future.\~\~\~- You must offer your full protection and support to nonevil innocents who are in
-need of your service.
+**Details:** Choose one of the following:
+
+- You must act aggressively to best (though not necessarily slay) evil foes.
+- You must provide whatever service you can to promote good in the world and help the innocent, as
+  long as such actions do not impair or prevent you from doing good in the future.
+- You must offer your full protection and support to nonevil innocents who are in need of your
+  service.
 
 ### Intermediate Spirit Power
 

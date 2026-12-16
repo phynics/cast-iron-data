@@ -43,11 +43,13 @@ spirit's faith.
 
 **Taboos**
 
-**Details:** Choose one:\~\~\~\~\~\~- You must strongly revere nature and may not wear metal armor
-or shields.\~\~\~- You must follow a paladin or antipaladin code as appropriate for the spirit's
-deity.\~\~\~- You may not deliberately speak any lies, including bluffing, exaggerating, stating
-half-truths with intent to deceive, lies by omission, and so on, and if you know the answer to a
-question that someone asks you, you must give the answer.
+**Details:** Choose one:
+
+- You must strongly revere nature and may not wear metal armor or shields.
+- You must follow a paladin or antipaladin code as appropriate for the spirit's deity.
+- You may not deliberately speak any lies, including bluffing, exaggerating, stating half-truths
+  with intent to deceive, lies by omission, and so on, and if you know the answer to a question that
+  someone asks you, you must give the answer.
 
 ### Lesser Spirit Power
 

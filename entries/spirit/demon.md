@@ -24,21 +24,25 @@ flesh.
 
 **Spirits**
 
-**Details:** - **Lspirit Archmage**: [Glabrezu](ref/monster/demon-glabrezu)\~\~\~- **Lspirit
-Champion**: [Vrock](ref/monster/demon-vrock)\~\~\~- **Lspirit Guardian**:
-[Incubus](ref/monster/demon-incubus)\~\~\~- **Lspirit Hierophant**:
-[Vilsteth](ref/monster/demon-vilsteth)\~\~\~- **Lspirit Marshal**:
-[Marilith](ref/monster/demon-marilith)\~\~\~- **Lspirit Trickster**:
-[Succubus](ref/monster/demon-succubus)\~\~\~
+**Details:**
+
+- **Archmage**: [Glabrezu](ref/monster/demon-glabrezu)
+- **Champion**: [Vrock](ref/monster/demon-vrock)
+- **Guardian**: [Incubus](ref/monster/demon-incubus)
+- **Hierophant**: [Vilsteth](ref/monster/demon-vilsteth)
+- **Marshal**: [Marilith](ref/monster/demon-marilith)
+- **Trickster**: [Succubus](ref/monster/demon-succubus)
 
 **Taboos**
 
-**Details:** Choose one of the following:\~\~\~\~\~\~- You must not ignore an opportunity to destroy
-something (or someone) precious to those who actively oppose your plans or goals.\~\~\~- You must
-take every opportunity to tempt or coerce others into embracing their most sinful desires, and you
-must partake in such delights at every opportunity.\~\~\~- You must take every opportunity to
-inflict physical or emotional pain upon others, provided such indulgences do not detract from your
-personal goals or safety.
+**Details:** Choose one of the following:
+
+- You must not ignore an opportunity to destroy something (or someone) precious to those who
+  actively oppose your plans or goals.
+- You must take every opportunity to tempt or coerce others into embracing their most sinful
+  desires, and you must partake in such delights at every opportunity.
+- You must take every opportunity to inflict physical or emotional pain upon others, provided such
+  indulgences do not detract from your personal goals or safety.
 
 ### Intermediate Spirit Power
 
