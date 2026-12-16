@@ -13,17 +13,17 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Sleight of Hand Stunt (Ex)**
+The following new rogue talents can be taken by any rogue who meets the prerequisites. A rogue may
+select multiple skill stunts, each keyed to a different Dexterity- or Strength-based skill, but may
+not select the same one twice.
 
-**Ability:** In place of an attack of opportunity, a rogue with this talent can attempt a
+In place of an attack of opportunity, a rogue with this talent can attempt a
 [Sleight of Hand](ref/skill/sleight-of-hand) check against the CMD of an opponent that provokes an
 attack of opportunity by firing a projectile weapon while threatened. If successful, the rogue
-plucks the ammunition from the provoking weapon, negating the attack.
-
-**Prereq:** Trained in [Sleight of Hand](ref/skill/sleight-of-hand)
-
-**Special:** The rogue may use this ability as many times in a round as she could make attacks of
-opportunity. At the GM's discretion, certain projectile weapons may not be susceptible to this
-ability, such as siege engines or firearms.
+plucks the ammunition from the provoking weapon, negating the attack. The rogue may use this ability
+as many times in a round as she could make attacks of opportunity. At the GM's discretion, certain
+projectile weapons may not be susceptible to this ability, such as siege engines or firearms. A
+rogue must be trained in [Sleight of Hand](ref/skill/sleight-of-hand) to select this talent.
