@@ -327,6 +327,13 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
         vocab = source.vocab | {w.lower() for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", entry.body)}
         text, _, _ = fp.print_md(feature, links, vocab, entry.id)
+        if (book, entry.id) == ("dirty-tactics-toolbox", "ref/slayertalent/catfolk-rogue-talent"):
+            # The region includes the parenthetical source citation after “catfolk rogue talents”.
+            text = options.curse_region(source, 24, 1, 348, 438)
+        if (book, entry.id) == ("monster-codex", "ref/discovery/void-bomb"):
+            text = text.replace("Ifit", "If it")
+        if (book, entry.id) == ("monster-codex", "ref/oraclecurse/infested"):
+            text = text.replace("ofinsect", "of insect")
         if book == "chronicle-of-legends":
             text = options.chronicle_group_boundary(entry.id, text)
         if book == "path-of-the-hellknight" and entry.id.startswith("ref/hkdiscipline/"):
