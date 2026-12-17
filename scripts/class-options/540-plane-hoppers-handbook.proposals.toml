@@ -1,0 +1,41 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/exploit/focused-summoning"
+anchor = "focused-summoning"
+print = '''
+The following exploits are available to arcanists who have studied the planes extensively and discovered the loopholes written within the planar fabric.
+
+When an arcanist is on a plane other than the Material Plane, she can expend 1 point from her arcane reservoir as part of casting a spell that summons a single outsider native to that plane. If she does so, the outsider's attacks bypass all types of DR that it has. For example, a [nabasu](ref/monster/demon-nabasu) demon, which has DR/cold iron or DR/good, would bypass both DR/cold iron and DR/good.'''
+
+[[entry]]
+id = "ref/exploit/hellfire-ray"
+anchor = "hellfire-ray"
+print = '''
+The following [greater exploits](ref/class/arcanist#greater-exploits) allow arcanists to forge a deeper connection with planar essence.
+
+When an arcanist uses the [flame arc](ref/exploit/flame-arc) exploit, she can spend 1 additional point from her arcane reservoir to draw the flames from Hell. If she does so, half of the damage she deals is fire, and the other half results directly from unholy power that is not subject to fire resistance. Good creatures that take damage from a hellfire ray must succeed at a Will saving throw or be [sickened](ref/misc/sickened) for 1d4 rounds.'''
+
+[[entry]]
+id = "ref/exploit/holy-water-jet"
+anchor = "holy-water-jet"
+print = '''
+The following exploits are available to arcanists who have studied the planes extensively and discovered the loopholes written within the planar fabric.
+
+The arcanist can unleash a jet of [holy water](ref/eq-weapon/holy-water) by expending 1 point from her arcane reservoir. This creates a 30-foot line of water that deals damage equal to 1d8 points of damage plus the arcanist's Charisma modifier, plus an additional 1d8 points of damage for every 2 levels beyond 1st (to a maximum of 10d8 at 19th level) to each target in the line that would normally take damage from holy water. Creatures in the area of effect can attempt a Reflex saving throw to halve the damage.'''
+
+[[entry]]
+id = "ref/exploit/maelstrom-jump"
+anchor = "maelstrom-jump"
+print = '''
+The following [greater exploits](ref/class/arcanist#greater-exploits) allow arcanists to forge a deeper connection with planar essence.
+
+The arcanist can call upon the randomness of the Maelstrom to move in unpredictable ways. She can expend 1 point from her arcane reservoir as a swift action to gain the benefits of _[entropic shield](ref/spell/entropic-shield)_ for 1 minute and move 10 feet in a random direction. For the next minute, she moves 10 feet in a random direction at the end of each of her turns. This movement does not provoke attacks of opportunity or count against her movement for the round. If the movement would end her movement in an occupied space, she instead travels to the nearest unoccupied space.'''
+
+[[entry]]
+id = "ref/exploit/orderly-casting"
+anchor = "orderly-casting"
+print = '''
+The following exploits are available to arcanists who have studied the planes extensively and discovered the loopholes written within the planar fabric.
+
+The arcanist can tie her spells to the rigid order of Axis, giving them predictable results. As a swift action, she can spend 1 point from her arcane reservoir. For the next minute, her spells deal damage as if she had rolled exactly average on all of the dice, rounded down. To find the average, treat the arcanist as if she had rolled 2-1/2 on all d4s, 3-1/2 on all d6s, 4-1/2 on all d8s, 5-1/2 on all d10s, and 6-1/2 on all d12s. For example, if a 3rd-level arcanist used this exploit and cast _[burning hands](ref/spell/burning-hands)_, the spell would deal a total of 7 points of damage.'''
