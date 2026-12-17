@@ -7,28 +7,33 @@ provenance = [
   { dataset = "pathfinder-data-1-e", record = "alchemist_discovery", path = "json/class_ability_investigator_talents.json" },
 ]
 [[sources]]
+publication = "advanced-class-guide"
+page = "32"
+[[sources]]
 publication = "arcane-anthology"
 page = "23"
 
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
+features = [
+  { anchor = "alchemist-discovery" },
+]
 +++
 
-**Alchemist Discovery (Ex)**
+## Alchemist Discovery (Ex) {#alchemist-discovery}
 
-**Ability:** The investigator can select one of the following alchemist discoveries as an
-investigator talent: [combine extracts](ref/discovery/combine-extracts),
+The investigator can select one of the following alchemist discoveries as an investigator talent:
+[combine extracts](ref/discovery/combine-extracts),
 [concentrate poison](ref/discovery/concentrate-poison), [dilution](ref/discovery/dilution),
 [elixir of life](ref/discovery/elixir-of-life), [enhance potion](ref/discovery/enhance-potion),
 [eternal potion](ref/discovery/eternal-potion), [extend potion](ref/discovery/extend-potion),
 [infusion](ref/discovery/infusion), [mutagen](ref/discovery/mutagen), and
-[poison conversion](ref/discovery/poison-conversion).
-
-When selecting an alchemist discovery, he must be high enough level to qualify for that discovery,
-using his investigator level as his alchemist level to determine if he qualifies.
-
-**Special:** This talent can be selected multiple times; each time grants a new alchemist discovery.
+[poison conversion](ref/discovery/poison-conversion). When selecting an alchemist discovery, he must
+be high enough level to qualify for that discovery, using his investigator level as his alchemist
+level to determine if he qualifies. This talent can be selected multiple times; each time grants a
+new alchemist discovery.
 
 ### Anointings
 

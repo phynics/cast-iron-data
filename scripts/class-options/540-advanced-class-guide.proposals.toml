@@ -17987,6 +17987,16 @@ anchor = "swift-consume"
 print = "The arcanist can use the consume spells class feature or the [consume magic items](ref/exploit/consume-magic-items) exploit as swift actions instead of as move actions."
 
 [[entry]]
+id = "ref/invtalent/alchemist-discovery"
+anchor = "alchemist-discovery"
+print = "The investigator can select one of the following alchemist discoveries as an investigator talent: [combine extracts](ref/discovery/combine-extracts), [concentrate poison](ref/discovery/concentrate-poison), [dilution](ref/discovery/dilution), [elixir of life](ref/discovery/elixir-of-life), [enhance potion](ref/discovery/enhance-potion), [eternal potion](ref/discovery/eternal-potion), [extend potion](ref/discovery/extend-potion), [infusion](ref/discovery/infusion), [mutagen](ref/discovery/mutagen), and [poison conversion](ref/discovery/poison-conversion). When selecting an alchemist discovery, he must be high enough level to qualify for that discovery, using his investigator level as his alchemist level to determine if he qualifies. This talent can be selected multiple times; each time grants a new alchemist discovery."
+
+[[entry]]
+id = "ref/invtalent/alchemist-discovery"
+anchor = "anointings"
+print = "Investigators can choose any of these discoveries with the alchemist discovery investigator talent. In each of these cases, the character treats levels in the class used to select the [anointing](ref/ability/annointings) as his alchemist level for all relevant anointing calculations."
+
+[[entry]]
 id = "ref/invtalent/amazing-inspiration"
 anchor = "amazing-inspiration"
 print = "When using inspiration, the investigator rolls a d8 instead of a d6. At 20th level, the investigator rolls 2d8 and adds both dice to the result. An investigator must be at least 7th level to select this talent."
