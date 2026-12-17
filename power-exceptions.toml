@@ -4,14 +4,6 @@
 # a reason and the book title and page. Never edit an id; remove a row when its power is resolved.
 
 [[exception]]
-id = "ref/arcanedisc/bonded-mask"
-name = "Bonded Mask"
-occurrence = 1
-span_sha256 = "0a369cc21f293ab28ffc4b89eb720847837b7530cc109297f9f98ac60b6843e9"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has two passive rows (`Ability`, `Passive`); print decides their order and whether they are one paragraph."
-print = "Pathfinder #80: Empty Graves (page not recorded in the corpus)"
-
-[[exception]]
 id = "ref/druiddomain/plane-of-air"
 name = "Wind Savant (Su)"
 occurrence = 1
@@ -42,14 +34,6 @@ occurrence = 1
 span_sha256 = "7e491d7d5372d8b878d7b1adadc4acd7bdb7edcc53031a25f58a7dc3417bcea3"
 reason = "The book is not among the reviewed PDFs, so print cannot settle it. The corpus has no effect text for the power: only `Choice: You can choose between one of two options.` and its `Gained` row. Print would have to supply the two options."
 print = "Planes of Power p. 7"
-
-[[exception]]
-id = "ref/hkdiscipline/invoke-glyph"
-name = "Invoke Glyph (Sp and Ex)"
-occurrence = 1
-span_sha256 = "75f16a56d9d86cc1526cb8d47a48b6e379b6c0a221e84708252c8d903a31433b"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has two passive rows (`Ability`, `Passive`); print decides their order and whether they are one paragraph."
-print = "Pathfinder #107: Scourge of the Godclaw (page not recorded in the corpus)"
 
 [[exception]]
 id = "ref/hkorder/order-of-the-chain"

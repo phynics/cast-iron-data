@@ -296,6 +296,11 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
+        if options.has_single_option_region(book, entry.id):
+            # Render links from the entry so the same linked book references are omitted as on write.
+            links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
+            texts[(entry.id, row["anchor"])] = options.single_option_region_print(source, entry.id, page, links)
+            continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
             texts[(entry.id, row["anchor"])] = options.plane_hopper_printed_single(source, entry.id, last_page)
             continue

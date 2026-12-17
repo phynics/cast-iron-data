@@ -1,0 +1,17 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/talent/bardic-pretender"
+anchor = "bardic-pretender"
+print = '''
+The following rogue talents are designed specifically for prospective members of the Lion Blades to reflect the flexibility and ingenuity that the Lion Blades value in new recruits.
+
+The rogue knows enough about music and performance to survive in a bardic college and can fake what she doesn't know. The rogue qualifies as having the [inspire competence](ref/performance/inspire-competence) bardic performance class feature for the purpose of meeting prestige class requirements, although this talent doesn't grant her the bardic performance ability.'''
+
+[[entry]]
+id = "ref/talent/sneak-training"
+anchor = "sneak-training"
+print = '''
+The following rogue talents are designed specifically for prospective members of the Lion Blades to reflect the flexibility and ingenuity that the Lion Blades value in new recruits.
+
+The rogue counts as having the sneak attack class feature of a rogue of her level for the purpose of meeting prestige class requirements, although this talent doesn't improve the rogue's existing sneak attack ability or grant her the sneak attack class feature if she doesn't already have it. This talent is most useful for rogues that lack the sneak attack class feature, such as those with the [phantom thief](ref/arc-rogue/phantom-thief) archetype.'''

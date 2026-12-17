@@ -1197,6 +1197,140 @@ PLANE_HOPPER_EXPLOITS = {
 }
 
 
+@dataclass(frozen=True)
+class SingleOptionRegion:
+    book: str
+    page: int
+    head: str
+    printed_label: str
+    regions: tuple[tuple[int, int, int, int], ...]
+    end: str
+    intro: tuple[int, int, int, int] | None = None
+    intro_start: str = ""
+
+
+# PDF text rectangles (first/last x and y), verified against the printed folios.
+# Seek the Taken's two rectangles continue the same paragraph across columns.
+LION_TALENT_INTRO = (176, 446, 184, 238)
+ANTHOLOGY_EXPLOIT_INTRO = (468, 800, 186, 240)
+SINGLE_OPTION_REGIONS = {
+    "ref/arcanedisc/bonded-mask": SingleOptionRegion(
+        "pathfinder-80-empty-graves", 26, "Bonded Mask", "Bonded Mask:",
+        ((122, 445, 277, 421),), "allow saving throws.",
+        (122, 445, 169, 259), "Wizards of the Cult of the Forgotten Pharaoh"),
+    "ref/hkdiscipline/invoke-glyph": SingleOptionRegion(
+        "pathfinder-107-scourge-of-the-godclaw", 47, "Invoke Glyph (Sp and Ex)", "Invoke Glyph (Sp and Ex):",
+        ((459, 746, 410, 536),), "or symbol spells.",
+        (459, 746, 356, 392), "An Order of the Glyph Hellknight"),
+    "ref/hkdiscipline/seek-the-taken": SingleOptionRegion(
+        "pathfinder-98-turn-of-the-torrent", 67, "Seek the Taken", "Discipline When a member of the Order of the Torrent",
+        ((108, 445, 1033, 1087), (459, 793, 115, 151)), "he cannot choose the summon devil discipline."),
+    "ref/talent/bardic-pretender": SingleOptionRegion(
+        "pathfinder-130-city-in-the-lions-eye", 76, "Bardic Pretender (Ex)", "Bardic Pretender (Ex):",
+        ((176, 446, 256, 364),), "the bardic performance ability.",
+        LION_TALENT_INTRO, "The following rogue talents are designed specifically"),
+    "ref/talent/sneak-training": SingleOptionRegion(
+        "pathfinder-130-city-in-the-lions-eye", 76, "Sneak Training (Ex)", "Sneak Training (Ex):",
+        ((176, 446, 382, 508),), "such as those with the phantom thief archetype.",
+        LION_TALENT_INTRO, "The following rogue talents are designed specifically"),
+    "ref/exploit/arcane-discovery": SingleOptionRegion(
+        "arcane-anthology", 17, "Arcane Discovery", "Arcane Discovery:",
+        ((468, 800, 258, 438),), "the discovery applies only to her wizard spells).",
+        ANTHOLOGY_EXPLOIT_INTRO, "In the centuries since Old-Mage Jatembe's disappearance"),
+    "ref/exploit/philanthropic-magic": SingleOptionRegion(
+        "arcane-anthology", 17, "Philanthropic Magic (Su)", "Philanthropic Magic (Su):",
+        ((468, 800, 456, 600),), "or until expended.",
+        ANTHOLOGY_EXPLOIT_INTRO, "In the centuries since Old-Mage Jatembe's disappearance"),
+    "ref/exploit/primal-magic": SingleOptionRegion(
+        "arcane-anthology", 17, "Primal Magic (Sp)", "Primal Magic (Sp):",
+        ((468, 800, 618, 780), (468, 800, 798, 924), (468, 800, 942, 1086)),
+        "spell level equal to the spell slot expended.",
+        ANTHOLOGY_EXPLOIT_INTRO, "In the centuries since Old-Mage Jatembe's disappearance"),
+}
+
+
+def has_single_option_region(book, entry_id):
+    region = SINGLE_OPTION_REGIONS.get(entry_id)
+    return region is not None and region.book == book
+
+
+def region_runs(source, physical, bounds):
+    """Read a rectangle before the page reader discards sidebar or margin text."""
+    left_min, left_max, top_min, top_max = bounds
+    lines = []
+    for top, left, _, raw, _ in sorted(source.pages[physical], key=lambda part: (part[0], part[1])):
+        if not (top_min <= top <= top_max and left_min <= left <= left_max) or raw.startswith(fp.SUPERSCRIPT):
+            continue
+        runs = [(text.replace("\x04", " "), bold, italic) for text, bold, italic in fp.runs_of(raw)]
+        if lines and top - lines[-1][0] <= 4:
+            lines[-1][1].append((left, runs))
+        else:
+            lines.append((top, [(left, runs)]))
+    out = []
+    for _, parts in lines:
+        if out:
+            out.append((" ", False, False))
+        for _, runs in sorted(parts, key=lambda part: part[0]):
+            out.extend(runs)
+    return fp.merge_runs(out)
+
+
+def single_option_region_print(source, entry_id, page, links=()):
+    spec = SINGLE_OPTION_REGIONS[entry_id]
+    physical = spec.page + 2
+    if page not in (None, spec.page) or source.printed.get(physical) != spec.page:
+        raise ValueError(f"{entry_id}: expected printed folio {spec.page} at PDF page {physical}")
+    paras = [region_runs(source, physical, box) for box in spec.regions]
+    raw = "".join(text for text, _, _ in paras[0])
+    match = re.match(r"\s*" + r"\s+".join(re.escape(word) for word in spec.printed_label.split()), raw)
+    end = clean_full_printed_head("".join(text for text, _, _ in paras[-1]))
+    if not match or not end.endswith(spec.end):
+        raise ValueError(f"{entry_id}: its printed start or end on p. {spec.page} changed")
+    if entry_id == "ref/hkdiscipline/seek-the-taken":
+        continuation = [(text.replace("when a Order", "when an Order"), bold, italic)
+                        for text, bold, italic in paras[1]]
+        paras = [cut_runs(paras[0], raw.index("When")) + [(" ", False, False)] + continuation]
+    else:
+        paras[0] = cut_runs(paras[0], match.end())
+    if spec.intro:
+        intro = region_runs(source, physical, spec.intro)
+        intro_text = clean_full_printed_head("".join(text for text, _, _ in intro))
+        if not intro_text.startswith(spec.intro_start) or not intro_text.endswith("."):
+            raise ValueError(f"{entry_id}: its printed introduction on p. {spec.page} changed")
+        intro_links = [(label, target) for label, target in links if label in intro_text
+                       and not any(label in "".join(text for text, _, _ in para) for para in paras)]
+        links = [link for link in links if link not in intro_links]
+        intro_printed, intro_lost, _ = fp.print_md(fp.PrintFeature(spec.head, [intro], spec.page), intro_links, source.vocab, entry_id)
+    else:
+        intro_printed, intro_lost = "", []
+    printed, body_lost, _ = fp.print_md(fp.PrintFeature(spec.head, paras, spec.page), list(links), source.vocab, entry_id)
+    lost = intro_lost + body_lost
+    if lost:
+        raise ValueError(f"{entry_id}: could not place original links: {', '.join(lost)}")
+    return prepend_intro(printed, intro_printed), spec.head
+
+
+def compare_single_option_region(entry, source):
+    spec = SINGLE_OPTION_REGIONS[entry.id]
+    (imported, span), = powers_of(entry)
+    if imported != spec.head:
+        raise ValueError(f"{entry.id}: the imported name differs from the verified head {spec.head!r}")
+    links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
+    printed, head = single_option_region_print(source, entry.id, first_page(entry.page), links)
+    reviewed = REVIEWED.get((entry.id, span), "")
+    note = f"Verified printed folio {spec.page} and bounded option text"
+    if spec.intro:
+        note += ", including the applicable introduction"
+    if entry.id == "ref/hkdiscipline/seek-the-taken":
+        note += ". Corrects the printed article in 'when a Order' to 'when an Order'"
+    if reviewed:
+        note += f". Retires the resolution of #537 ({reviewed})"
+    return [dict(entry=entry.id, feature=head, anchor=fp.anchor_of(imported), shape="single", section="",
+                 book=spec.book, page=str(spec.page), by="", level_import="", level="", ability_tag=ability_tag_of(head),
+                 verdict="differ", reviewed_537="yes" if reviewed else "", status="print", links_lost="", print=printed,
+                 span_sha256=span, print_sha256=hashlib.sha256(printed.encode()).hexdigest(), note=note + ".")]
+
+
 def scanned_option_window(source, entry_id, options):
     folio, head, first, last = options[entry_id]
     continues = entry_id == "ref/discovery/greater-change-alignment"
@@ -3018,6 +3152,13 @@ def adventurers_guide_intro(entry_id, page, blocks):
 
 
 def class_option_pdf(books, title):
+    adventure_paths = {
+        "Pathfinder #80: Empty Graves": "80 - Empty Graves (Mummy's Mask 2 of 6)",
+        "Pathfinder #98: Turn of the Torrent": "98 - Turn of the Torrent (Hell's Rebels 2 of 6)",
+        "Pathfinder #107: Scourge of the Godclaw": "107 - Scourge of the Godclaw (Hell's Vengeance 5 of 6)",
+    }
+    if title in adventure_paths:
+        return fp.find_pdf(books, title) or fp.find_pdf(books, adventure_paths[title])
     if title == "Pathfinder #88: Valley of the Brain Collectors":
         return fp.find_pdf(books, title) or fp.find_pdf(books, "88 - Valley of the Brain Collectors (Iron Gods 4 of 6)")
     if title == "Pathfinder #123: The Flooded Cathedral":
@@ -3165,6 +3306,8 @@ def discovery_sidebar(book, entry, bk, books):
 
 def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = None, books=None) -> list[dict]:
     """The rows of one entry: one per power, from the shared print comparison of the archetype pass."""
+    if has_single_option_region(book, e.id):
+        return compare_single_option_region(e, bk)
     shape, n = shape_of(e.body)
     base = {"entry": e.id, "shape": shape, "page": e.page, "span": "", "note": ""}
     if book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS:
@@ -3966,8 +4109,12 @@ def run_audit(args) -> int:
         page = first_page(e.page)
         if e.id not in written or page is None:
             continue
-        if book == "plane-hoppers-handbook" and e.id in PLANE_HOPPER_EXPLOITS:
-            printed, head = plane_hopper_printed_single(bk, e.id, last_page(e.page))
+        if has_single_option_region(book, e.id) or book == "plane-hoppers-handbook" and e.id in PLANE_HOPPER_EXPLOITS:
+            if has_single_option_region(book, e.id):
+                links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", e.body)
+                printed, head = single_option_region_print(bk, e.id, page, links)
+            else:
+                printed, head = plane_hopper_printed_single(bk, e.id, last_page(e.page))
             n += 1
             plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", printed)
             missing = print_lost(plain, e.body)
@@ -5273,6 +5420,21 @@ def self_test() -> int:
             eq(True, True, what)
         else:
             eq(False, True, what)
+
+    invoke = "ref/hkdiscipline/invoke-glyph"
+    invoke_page = [(356, 473, 1, "An Order of the Glyph Hellknight gains the discipline.", 200),
+                   (410, 473, 1, "Invoke Glyph (Sp and Ex): The Hellknight creates a glyph.", 200),
+                   (416, 108, 1, "A neighboring stat block occupies the same lines.", 200),
+                   (427, 788, 1, "A margin caption.", 80),
+                   (536, 459, 1, "He resists glyphs or symbol spells.", 200)]
+    invoke_book = fp.Book({"1": 12}, {49: invoke_page}, {49: 47}, set())
+    eq(single_option_region_print(invoke_book, invoke, 47),
+       ("An Order of the Glyph Hellknight gains the discipline.\n\n"
+        "The Hellknight creates a glyph. He resists glyphs or symbol spells.", "Invoke Glyph (Sp and Ex)"),
+       "a bounded sidebar keeps its introduction and excludes neighbors and captions")
+    rejects(lambda: single_option_region_print(invoke_book, invoke, 46), "a different cited folio cannot bind the sidebar")
+    truncated_book = dataclasses.replace(invoke_book, pages={49: invoke_page[:-1]})
+    rejects(lambda: single_option_region_print(truncated_book, invoke, 47), "a truncated sidebar cannot settle")
 
     def um_block(label, prose="", page=34):
         runs = [(label, True, False)]
