@@ -1,17 +1,14 @@
 +++
 id = "ref/druiddomain/vermin"
 kind = "class_option"
-title = "Vermin"
-source_ids = ["ultimate-wilderness", "inner-sea-monster-codex"]
+title = "Vermin (UW)"
+source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vermin", path = "json/class_ability_druid_domains.json" },
 ]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "46"
-[[sources]]
-publication = "inner-sea-monster-codex"
-page = "35"
 
 [fields]
 kind = "class_option"
