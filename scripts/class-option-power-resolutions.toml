@@ -1385,37 +1385,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blessing/shadow"
-name = "Flicker of Shadows (minor)"
-occurrence = 1
-span_sha256 = "1763f6f566308a433f190726218970364d39b049834ea69bbef2f8b17a97ba66"
-print = "Blood of Shadows p. 17"
-replacement = '''
-**Flicker of Shadows (minor)**
-
-**Gained:** At 1st Level
-
-**Ability:** You can cause a weapon you touch to warp and become insubstantial for a split second before an attack. The first attack made with this weapon each round ignores any shield bonus to Armor Class, as well as bonuses from [cover](ref/rule/cover). Total cover still provides a creature its full benefit. This effect lasts for 1 minute.
-'''
-
-[[resolution]]
-id = "ref/blessing/shadow"
-name = "Swift as Shadow (major)"
-occurrence = 1
-span_sha256 = "a8e3e26a22579bdc171a6341e20490bd2f74b5824432838a2da55ff18a7e09c6"
-print = "Blood of Shadows p. 17"
-replacement = '''
-**Swift as Shadow (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can spend a **swift action** to empower yourself or an ally within 30 feet to move over the ground as easily as its shadow. The subject's land speed increases by 10 feet and it takes no movement penalties for darkness, difficult terrain, or slickness. The creature can safely move over areas of ice and even those affected by a [grease](ref/spell/grease) spell.
-
-When a creature affected by this ability hits with a [charge](ref/rule/charge) attack, that attack
-deals an amount of additional cold damage equal to your level.
-'''
-
-[[resolution]]
 id = "ref/blessing/strength"
 name = "Strength Surge (minor)"
 occurrence = 1

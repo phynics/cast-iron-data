@@ -519,6 +519,12 @@ def multi_audit(args) -> int:
             window = anchored[0]
             head = blocks[blocks.index(window[0]) - 1] if window and window[0] in blocks else None
         body_text = entry_text(entry.body)
+        if book == "blood-of-shadows" and eid == "ref/blrgbloodline/shadow":
+            opening, _, remainder = entry.body.lstrip().partition("\n\n")
+            if opening != "## Shadow Bloodline":
+                exceptions.append(f"{eid}: the original Shadow Bloodline heading changed")
+                continue
+            body_text = entry_text(remainder)
         if book == "ultimate-magic" and eid.startswith("ref/druiddomain/"):
             listed = options.domain_spell_list(entry.body)
             expected = options.linked_ultimate_magic_domain_spells(

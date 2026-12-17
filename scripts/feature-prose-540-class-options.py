@@ -984,11 +984,18 @@ INTRIGUE_INQUISITIONS = {
     "ultimate-intrigue": (28, 28, "Inquisition", "Cloaked Wolf (Archetype)", ["Crime", "Secrets"]),
 }
 
+SHADOW_OPTION_TITLES = {
+    "ref/blrgbloodline/shadow": "Shadow (Bloodrager Bloodline)",
+    "ref/discipline/shadow": "Shadow (Psychic Discipline)",
+    "ref/blessing/shadow": "Shadow Blessing (Warpriest Blessing)",
+}
+
 
 def bounded_named_option(book, entry_id):
     family = entry_id.split("/")[1]
     return (book == "ultimate-magic" and family in ULTIMATE_MAGIC_OPTION_FAMILIES
-            or book in INTRIGUE_INQUISITIONS and family == "inquisition")
+            or book in INTRIGUE_INQUISITIONS and family == "inquisition"
+            or book == "blood-of-shadows" and entry_id in SHADOW_OPTION_TITLES)
 
 
 def without_ultimate_magic_deity_table(page, lines):
@@ -1019,25 +1026,31 @@ def without_ultimate_magic_deity_table(page, lines):
     return left[22:] + right[20:]
 
 
-def split_named_options(blocks, family, book="ultimate-magic"):
-    """Return the disjoint printed blocks (including each title), indexed by name."""
-    layout = ULTIMATE_MAGIC_OPTION_FAMILIES[family] if book == "ultimate-magic" else INTRIGUE_INQUISITIONS[book]
-    first, last, suffix, following, names = layout
-    expected = [f"{name} {suffix}".casefold() for name in names] + [following.casefold()]
+def verified_title_windows(blocks, expected, source):
+    """Require each title and the terminal boundary once, in an uninterrupted sequence."""
     titles = [(i, " ".join(block.plain().split()).casefold())
               for i, block in enumerate(blocks) if block.kind == "title"]
+    expected = [title.casefold() for title in expected]
     starts = [n for n, (_, label) in enumerate(titles) if label == expected[0]]
     if len(starts) != 1:
-        raise ValueError(f"{book} pp. {first}–{last}: expected one {names[0]} {suffix} title")
+        raise ValueError(f"{source}: expected one {expected[0]} title")
     sequence = titles[starts[0]:starts[0] + len(expected)]
     # Include every intervening title in the match, including unknown ones.
     if ([label for _, label in sequence] != expected
             or [label for _, label in titles if label in expected] != expected):
-        raise ValueError(f"{book} pp. {first}–{last}: incomplete or repeated {suffix.lower()} title sequence")
+        raise ValueError(f"{source}: incomplete or repeated title sequence")
+    return [blocks[start:end] for (start, _), (end, _) in zip(sequence, sequence[1:])]
+
+
+def split_named_options(blocks, family, book="ultimate-magic"):
+    """Return the disjoint printed blocks (including each title), indexed by name."""
+    layout = ULTIMATE_MAGIC_OPTION_FAMILIES[family] if book == "ultimate-magic" else INTRIGUE_INQUISITIONS[book]
+    first, last, suffix, following, names = layout
+    titles = [f"{name} {suffix}" for name in names] + [following]
+    windows = verified_title_windows(blocks, titles, f"{book} pp. {first}–{last}")
 
     sections = {}
-    for name, (start, _), (end, _) in zip(names, sequence, sequence[1:]):
-        section = blocks[start:end]
+    for name, section in zip(names, windows):
         labels = [fp.head_of_para(block) for block in section[1:]]
         if labels.count("Granted Powers") != 1:
             raise ValueError(f"{book} {name} {suffix}: expected one Granted Powers block")
@@ -1052,6 +1065,9 @@ def split_named_options(blocks, family, book="ultimate-magic"):
 
 def bounded_option_section(source, entry_id, book):
     family, name = entry_id.split("/")[1:]
+    if book == "blood-of-shadows":
+        section = shadow_option_section(source, entry_id)
+        return mark_italic_power_heads(section)
     layout = ULTIMATE_MAGIC_OPTION_FAMILIES[family] if book == "ultimate-magic" else INTRIGUE_INQUISITIONS[book]
     first, last, _, _, _ = layout
     if book == "ultimate-magic":
@@ -1067,9 +1083,11 @@ def bounded_option_section(source, entry_id, book):
     section = split_named_options(blocks, family, book).get(name)
     if section is None:
         raise ValueError(f"{entry_id}: {book} lacks a verified section with this title")
-    if family == "druiddomain":
-        return section
-    # The inquisition powers are italic run-in heads. Recognize those heads
+    return section if family == "druiddomain" else mark_italic_power_heads(section)
+
+
+def mark_italic_power_heads(section):
+    # Named powers can be italic run-in heads. Recognize those heads
     # inside their own section even when a corrupt or missing import name hid them.
     result = [section[0]]
     for block in section[1:]:
@@ -1081,6 +1099,23 @@ def bounded_option_section(source, entry_id, book):
                 block = dataclasses.replace(block, runs=[(head, True, False), *rest])
         result.append(block)
     return result
+
+
+def shadow_option_section(source, entry_id):
+    pages = sorted((page, folio) for page, folio in source.printed.items() if 16 <= folio <= 18)
+    if [folio for _, folio in pages] != [16, 17, 18] or pages[-1][0] != pages[0][0] + 2:
+        raise ValueError("Blood of Shadows: printed pp. 16–18 could not be located in order")
+    # Page 18 opens with chapter prose before its first archetype. Read it
+    # separately so that prose cannot become part of the blessing on p. 17.
+    blocks = fp.read_blocks(source, pages[0][0], pages[1][0])
+    next_title = next((b for b in fp.read_blocks(source, pages[2][0], pages[2][0]) if b.kind == "title"), None)
+    if next_title is None:
+        raise ValueError("Blood of Shadows p. 18: missing first archetype title")
+    titles = ["Shadow (Bloodrager Bloodline)", "Shadow Subdomain (Cleric Subdomain)",
+              "Shadow (Psychic Discipline)", "Shadow Blessing (Warpriest Blessing)",
+              "Dusk Knight (Paladin Archetype)"]
+    windows = verified_title_windows([*blocks, next_title], titles, "Blood of Shadows pp. 16–18")
+    return windows[titles.index(SHADOW_OPTION_TITLES[entry_id])]
 
 
 ULTIMATE_COMBAT_INQUISITIONS = {
@@ -2676,6 +2711,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 raise ValueError("the imported domain heading differs from its printed title")
             domain_spells = linked_ultimate_magic_domain_spells(
                 e.id, e0.body, blocks[-1].plain(), spell_targets_by_title(CORPUS_ROOT))
+        elif book == "blood-of-shadows" and e.id == "ref/blrgbloodline/shadow":
+            domain_heading = e0.body.lstrip().splitlines()[0]
+            if domain_heading != "## Shadow Bloodline":
+                raise ValueError("the imported Shadow Bloodline heading changed")
     elif not e.page.isdigit():
         # This batch’s missing-page recovery is scoped to the Advanced Class Guide.
         found = printed_page(e, bk) if book == "advanced-class-guide" else None
@@ -3121,6 +3160,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         for row in rows:
             if not row["note"]:
                 row["note"] = f"Matched within {head.plain().strip()} ({book}, p. {page})."
+            if (e0.id == "ref/blrgbloodline/shadow" and row["anchor"] == "shadow-vision"
+                    and row["status"] in SETTLED and not row["level"] and str(row["level_import"]) == "1"):
+                row["level"] = 1
+                row["note"] += " The bloodrager's class rule gives the first bloodline power at 1st level."
     return fence(rows, shape)
 
 
@@ -3151,7 +3194,7 @@ def discipline_bonus_spells(body: str, printed: str) -> str | None:
     return ", ".join(linked) + "."
 
 
-def linked_inquisition_deities(entry_id: str, body: str, printed: str) -> str | None:
+def linked_deity_list(entry_id: str, body: str, printed: str) -> str | None:
     """Link the standalone deity list only when all names match in order."""
     original = re.search(r"(?ms)^(?:\*\*Associated Deities\*\*\n\n\*\*Details:\*\*|\*\*Deities:\*\*) (.*?)(?=\n\n|\Z)", body)
     if not original or not printed.endswith("."):
@@ -3179,6 +3222,25 @@ def linked_inquisition_deities(entry_id: str, body: str, printed: str) -> str | 
         targets.add(target)
         linked.append(f"[{name}]({target})")
     return ", ".join(linked) + "."
+
+
+def shadow_bloodline_spells(body, printed, spell_targets):
+    imported = re.findall(r"(?m)^\*\*Spells:\*\* (.*)$", body)
+    spells = printed.removesuffix(".").split(", ")
+    result = []
+    if not printed.endswith(".") or len(spells) != 4 or len(imported) != 4:
+        return None
+    for level, before, after in zip(("7th", "10th", "13th", "16th"), imported, spells):
+        match = re.fullmatch(r"_([^_]+)_ \(" + level + r"\)", after)
+        if not match or norm(before).casefold() != after.replace("_", "").casefold():
+            return None
+        name = match[1]
+        candidates = spell_targets.get(domain_spell_key(name), set())
+        if len(candidates) != 1:
+            return None
+        target, = candidates
+        result.append(f"_[{name}]({target})_ ({level})")
+    return ", ".join(result) + "."
 
 
 def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list, by_name: dict, base: dict, book: str,
@@ -3247,14 +3309,22 @@ def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list
             elif not problems and not hard:
                 printed_s, status = domain_spells, "print"
                 notes = ["Nine printed spell levels and qualifiers match. Links carry the spell identities marked by the source key on p. 33."]
-        if label == "Deities" and getattr(e, "id", "").startswith("ref/inquisition/") and bounded_named_option(book, e.id):
-            linked = linked_inquisition_deities(e.id, e.body, printed_s)
+        if label == "Deities" and (getattr(e, "id", "").startswith("ref/inquisition/") or getattr(e, "id", "") == "ref/blessing/shadow") and bounded_named_option(book, e.id):
+            linked = linked_deity_list(e.id, e.body, printed_s)
             if linked is None:
                 status = "hold"
                 notes.insert(0, "the printed deity list does not match the complete imported list in order")
             else:
                 printed_s = linked
                 notes.append("The standalone printed deity list matches the imported names in order.")
+        if book == "blood-of-shadows" and getattr(e, "id", "") == "ref/blrgbloodline/shadow" and label == "Bonus Spells":
+            linked = shadow_bloodline_spells(e.body, printed_s, spell_targets_by_title(CORPUS_ROOT))
+            if linked is None:
+                status = "hold"
+                notes.insert(0, "the four printed spells, levels or canonical targets differ from the import")
+            else:
+                printed_s = linked
+                notes.append("All four levels match the import. Bonus Spells links darkvision to the spell.")
         if getattr(e, "id", "").startswith("ref/discipline/") and label == "Bonus Spells":
             linked = discipline_bonus_spells(e.body, printed_s)
             if linked is None:
@@ -3629,7 +3699,8 @@ def run_compare(args) -> int:
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
     bounded_families_only = (book == "ultimate-magic" and families and families <= ULTIMATE_MAGIC_OPTION_FAMILIES.keys()
-                             or (book == "ultimate-combat" or book in INTRIGUE_INQUISITIONS) and families == {"inquisition"})
+                             or (book == "ultimate-combat" or book in INTRIGUE_INQUISITIONS) and families == {"inquisition"}
+                             or book == "blood-of-shadows" and families and families <= {"blessing", "blrgbloodline", "discipline"})
     props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id,
                                     refresh_written=not bounded_families_only))
     if book == "inner-sea-world-guide":
@@ -3667,7 +3738,7 @@ def counts_for_duplicate_check(row: dict) -> bool:
     if row.get("shape") == "section" and row.get("anchor") == "deities":
         if (row.get("book") == "ultimate-combat" and row.get("entry") in ULTIMATE_COMBAT_INQUISITIONS
                 or row.get("book") in INTRIGUE_INQUISITIONS and row.get("entry", "").startswith("ref/inquisition/")):
-            return False  # these separately bounded sections can print identical deity lists
+            return False  # these deity lists have been checked within their own printed title boundaries
     ultimate_intrigue_unanchored = (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"}
                                     and row.get("status") == "hold" and "window is not anchored" in row.get("note", ""))
     chronicle_unanchored = (row.get("book") == "chronicle-of-legends" and row.get("shape") == "section"
@@ -4617,6 +4688,27 @@ def self_test() -> int:
     rejects(lambda: split_named_options(with_unexpected_title, "druiddomain"),
             "an unknown intervening title is not appended to the preceding domain")
 
+    shadow_titles = ["Shadow (Bloodrager Bloodline)", "Shadow Subdomain (Cleric Subdomain)",
+                     "Shadow (Psychic Discipline)", "Shadow Blessing (Warpriest Blessing)",
+                     "Dusk Knight (Paladin Archetype)"]
+    shadow_blocks = []
+    for title in shadow_titles:
+        shadow_blocks += [um_block(title), um_block("Deities", f"{title} example.")]
+    eq([section[0].plain() for section in verified_title_windows(shadow_blocks, shadow_titles, "fixture")],
+       shadow_titles[:-1], "each Shadow option is bounded by its full title")
+    rejects(lambda: verified_title_windows(shadow_blocks[:2] + shadow_blocks[4:], shadow_titles, "fixture"),
+            "a missing Shadow subdomain boundary cannot merge it into the bloodline")
+    shadow_spell_import = "\n".join("**Spells:** " + text for text in (
+        "Ray of enfeeblement (7th)", "[Darkvision](ref/rule/darkvision) (10th)",
+        "Deeper darkness (13th)", "Shadow conjuration (16th)"))
+    shadow_spell_print = "_Ray of enfeeblement_ (7th), _darkvision_ (10th), _deeper darkness_ (13th), _shadow conjuration_ (16th)."
+    shadow_spell_targets = {name: {"ref/spell/" + name.replace(" ", "-")} for name in (
+        "ray of enfeeblement", "darkvision", "deeper darkness", "shadow conjuration")}
+    eq("_[darkvision](ref/spell/darkvision)_ (10th)" in shadow_bloodline_spells(
+        shadow_spell_import, shadow_spell_print, shadow_spell_targets), True, "the bonus spell links to darkvision's spell")
+    eq(shadow_bloodline_spells(shadow_spell_import, shadow_spell_print.replace("10th", "9th"), shadow_spell_targets),
+       None, "an unexpected Shadow bloodline bonus spell level is held")
+
     for publication, (first, last, _, terminal, names) in INTRIGUE_INQUISITIONS.items():
         intrigue_blocks = []
         for name in names:
@@ -4672,18 +4764,18 @@ def self_test() -> int:
 
     fate_id = "ref/inquisition/fate"
     fate_source = "**Associated Deities**\n\n**Details:** [Nethys](ref/faith/nethys),\n[Pharasma](ref/faith/pharasma)\n\n### Granted Powers"
-    eq(linked_inquisition_deities(fate_id, fate_source, "Nethys, Pharasma."),
+    eq(linked_deity_list(fate_id, fate_source, "Nethys, Pharasma."),
        "[Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).", "ordered deity names preserve both original targets")
-    eq(linked_inquisition_deities(fate_id,
+    eq(linked_deity_list(fate_id,
                                   "**Deities:** [Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).",
                                   "Nethys, Pharasma."),
        "[Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).", "the written deity line can be matched again")
-    eq(linked_inquisition_deities(fate_id, fate_source, "Pharasma, Nethys."), None, "reordered deity list stays held")
-    eq(linked_inquisition_deities(fate_id, fate_source, "Nethys."), None, "missing deity stays held")
-    eq(linked_inquisition_deities(fate_id, fate_source.replace("ref/faith/pharasma", "ref/faith/nethys"),
+    eq(linked_deity_list(fate_id, fate_source, "Pharasma, Nethys."), None, "reordered deity list stays held")
+    eq(linked_deity_list(fate_id, fate_source, "Nethys."), None, "missing deity stays held")
+    eq(linked_deity_list(fate_id, fate_source.replace("ref/faith/pharasma", "ref/faith/nethys"),
                                           "Nethys, Pharasma."), None, "duplicate deity link target stays held")
     order_source = "**Associated Deities**\n\n**Details:** Abadar, Iomedae, Sarenrae\n\n### Granted Powers"
-    eq(linked_inquisition_deities("ref/inquisition/order", order_source, "Abadar, Iomedae, Sarenrae."),
+    eq(linked_deity_list("ref/inquisition/order", order_source, "Abadar, Iomedae, Sarenrae."),
        "[Abadar](ref/faith/abadar), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae).",
        "Order's plain names use the verified targets")
     pronoun_fix = [("to it", "to its")]
