@@ -1,15 +1,4 @@
 entry	anchor	decision	note
-ref/inquisition/clandestine	disappear	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/clandestine	blessed-secrecy	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/clandestine	delayed-spells	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/execution	chosen-victim	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/execution	executioner-s-strike	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/politics	labyrinthine-words	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/politics	heart-s-desire	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/sedition	undermine-authority	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/sedition	rebel-leader	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/seduction	disarming-flirtation	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
-ref/inquisition/seduction	inspire-devotion	hold	deferred by #418: multi-power entry; five entries are outside this single-power batch.
 ref/invtalent/atheist-inspiration	atheist-inspiration	print	page 31 includes the Divine Defiance citation to Faiths & Philosophies 7; retain its printed title and page.
 ref/invtalent/false-spellcaster	false-spellcaster	print	hand review against Inner Sea Intrigue p. 31: complete heading, prose, links, and any stated level checked.
 ref/invtalent/favored-beat	favored-beat	print	page 31 includes Ultimate Intrigue 12 and pages 10–13; numeric-token difference is source-citation parsing.
@@ -30,3 +19,4 @@ ref/vigtalent/instant-plan	instant-plan	print	hand review against Inner Sea Intr
 ref/vigtalent/shackle-smash	shackle-smash	print	hand review against Inner Sea Intrigue p. 33: complete heading, prose, links, and any stated level checked.
 ref/vigtalent/turnabout	turnabout	print	hand review against Inner Sea Intrigue p. 33: complete heading, prose, links, and any stated level checked.
 ref/vigtalent/whip-of-vengeance	whip-of-vengeance	print	page 33 explicitly says “if he is at least 6th level”; the printed conditional is retained.
+ref/inquisition/clandestine	granted-powers	print	p. 30 gives Sleight of Hand as a class skill in Granted Powers. The imported skill link is kept in the sentence.

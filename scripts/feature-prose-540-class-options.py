@@ -978,8 +978,17 @@ ULTIMATE_MAGIC_OPTION_FAMILIES = {
 }
 
 
-def ultimate_magic_bounded_option(book, entry_id):
-    return book == "ultimate-magic" and entry_id.split("/")[1] in ULTIMATE_MAGIC_OPTION_FAMILIES
+INTRIGUE_INQUISITIONS = {
+    "inner-sea-intrigue": (30, 31, "Inquisition", "Investigator Talents",
+                          "Clandestine Execution Politics Sedition Seduction".split()),
+    "ultimate-intrigue": (28, 28, "Inquisition", "Cloaked Wolf (Archetype)", ["Crime", "Secrets"]),
+}
+
+
+def bounded_named_option(book, entry_id):
+    family = entry_id.split("/")[1]
+    return (book == "ultimate-magic" and family in ULTIMATE_MAGIC_OPTION_FAMILIES
+            or book in INTRIGUE_INQUISITIONS and family == "inquisition")
 
 
 def without_ultimate_magic_deity_table(page, lines):
@@ -1010,45 +1019,54 @@ def without_ultimate_magic_deity_table(page, lines):
     return left[22:] + right[20:]
 
 
-def split_ultimate_magic_options(blocks, family):
+def split_named_options(blocks, family, book="ultimate-magic"):
     """Return the disjoint printed blocks (including each title), indexed by name."""
-    first, last, suffix, following, names = ULTIMATE_MAGIC_OPTION_FAMILIES[family]
+    layout = ULTIMATE_MAGIC_OPTION_FAMILIES[family] if book == "ultimate-magic" else INTRIGUE_INQUISITIONS[book]
+    first, last, suffix, following, names = layout
     expected = [f"{name} {suffix}".casefold() for name in names] + [following.casefold()]
     titles = [(i, " ".join(block.plain().split()).casefold())
               for i, block in enumerate(blocks) if block.kind == "title"]
     starts = [n for n, (_, label) in enumerate(titles) if label == expected[0]]
     if len(starts) != 1:
-        raise ValueError(f"Ultimate Magic pp. {first}–{last}: expected one {names[0]} {suffix} title")
+        raise ValueError(f"{book} pp. {first}–{last}: expected one {names[0]} {suffix} title")
     sequence = titles[starts[0]:starts[0] + len(expected)]
     # Include every intervening title in the match, including unknown ones.
     if ([label for _, label in sequence] != expected
             or [label for _, label in titles if label in expected] != expected):
-        raise ValueError(f"Ultimate Magic pp. {first}–{last}: incomplete or repeated {suffix.lower()} title sequence")
+        raise ValueError(f"{book} pp. {first}–{last}: incomplete or repeated {suffix.lower()} title sequence")
 
     sections = {}
     for name, (start, _), (end, _) in zip(names, sequence, sequence[1:]):
         section = blocks[start:end]
         labels = [fp.head_of_para(block) for block in section[1:]]
         if labels.count("Granted Powers") != 1:
-            raise ValueError(f"Ultimate Magic {name} {suffix}: expected one Granted Powers block")
+            raise ValueError(f"{book} {name} {suffix}: expected one Granted Powers block")
         if family == "druiddomain" and (labels[0] != "Granted Powers" or labels[-1] != "Domain Spells"
                                          or labels.count("Domain Spells") != 1):
-            raise ValueError(f"Ultimate Magic {name} Domain: missing introduction or final spell list")
+            raise ValueError(f"{book} {name} Domain: missing introduction or final spell list")
         if family == "inquisition" and (labels[:2] != ["Deities", "Granted Powers"] or labels.count("Deities") != 1):
-            raise ValueError(f"Ultimate Magic {name} Inquisition: missing Deities or Granted Powers introduction")
+            raise ValueError(f"{book} {name} Inquisition: missing Deities or Granted Powers introduction")
         sections[name.casefold()] = section
     return sections
 
 
-def ultimate_magic_option_section(source, entry_id):
+def bounded_option_section(source, entry_id, book):
     family, name = entry_id.split("/")[1:]
-    first, last, _, _, _ = ULTIMATE_MAGIC_OPTION_FAMILIES[family]
-    offset = fp.PAGE_OFFSET[0]
-    blocks = fp.read_blocks(source, first + offset, last + offset,
-                            filter_lines=without_ultimate_magic_deity_table if family == "inquisition" else None)
-    section = split_ultimate_magic_options(blocks, family).get(name)
+    layout = ULTIMATE_MAGIC_OPTION_FAMILIES[family] if book == "ultimate-magic" else INTRIGUE_INQUISITIONS[book]
+    first, last, _, _, _ = layout
+    if book == "ultimate-magic":
+        offset = fp.PAGE_OFFSET[0]
+        blocks = fp.read_blocks(source, first + offset, last + offset,
+                                filter_lines=without_ultimate_magic_deity_table if family == "inquisition" else None)
+    else:
+        pages = sorted((page, folio) for page, folio in source.printed.items() if first <= folio <= last)
+        if ([folio for _, folio in pages] != list(range(first, last + 1))
+                or [page for page, _ in pages] != list(range(pages[0][0], pages[-1][0] + 1))):
+            raise ValueError(f"{book}: could not locate each printed folio {first}–{last} once in order")
+        blocks = fp.read_blocks(source, pages[0][0], pages[-1][0])
+    section = split_named_options(blocks, family, book).get(name)
     if section is None:
-        raise ValueError(f"{entry_id}: Ultimate Magic lacks a verified section with this title")
+        raise ValueError(f"{entry_id}: {book} lacks a verified section with this title")
     if family == "druiddomain":
         return section
     # The inquisition powers are italic run-in heads. Recognize those heads
@@ -2643,11 +2661,11 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         print_name = print_match_title(book, e.id, name)
         if print_name != name and print_name in by_name:
             by_name[name] = by_name[print_name]
-    bounded = ultimate_magic_bounded_option(book, e.id)
+    bounded = bounded_named_option(book, e.id)
     domain_heading = ""
     domain_spells = None
     if bounded:
-        head, *blocks = ultimate_magic_option_section(bk, e.id)
+        head, *blocks = bounded_option_section(bk, e.id, book)
         page = head.page
         page_found = False
         base["page"] = str(page)
@@ -3102,7 +3120,7 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     if bounded:
         for row in rows:
             if not row["note"]:
-                row["note"] = f"Matched within {head.plain()} (Ultimate Magic p. {page})."
+                row["note"] = f"Matched within {head.plain().strip()} ({book}, p. {page})."
     return fence(rows, shape)
 
 
@@ -3133,9 +3151,9 @@ def discipline_bonus_spells(body: str, printed: str) -> str | None:
     return ", ".join(linked) + "."
 
 
-def ultimate_magic_inquisition_deities(entry_id: str, body: str, printed: str) -> str | None:
+def linked_inquisition_deities(entry_id: str, body: str, printed: str) -> str | None:
     """Link the standalone deity list only when all names match in order."""
-    original = re.search(r"(?ms)^\*\*Associated Deities\*\*\n\n\*\*Details:\*\* (.*?)(?=\n\n|\Z)", body)
+    original = re.search(r"(?ms)^(?:\*\*Associated Deities\*\*\n\n\*\*Details:\*\*|\*\*Deities:\*\*) (.*?)(?=\n\n|\Z)", body)
     if not original or not printed.endswith("."):
         return None
     source_names = " ".join(original[1].split()).removesuffix(".").split(", ")
@@ -3229,8 +3247,8 @@ def add_sections(e, power_rows: list[dict], res: dict, feats: list, powers: list
             elif not problems and not hard:
                 printed_s, status = domain_spells, "print"
                 notes = ["Nine printed spell levels and qualifiers match. Links carry the spell identities marked by the source key on p. 33."]
-        if book == "ultimate-magic" and e.id.startswith("ref/inquisition/") and label == "Deities":
-            linked = ultimate_magic_inquisition_deities(e.id, e.body, printed_s)
+        if label == "Deities" and getattr(e, "id", "").startswith("ref/inquisition/") and bounded_named_option(book, e.id):
+            linked = linked_inquisition_deities(e.id, e.body, printed_s)
             if linked is None:
                 status = "hold"
                 notes.insert(0, "the printed deity list does not match the complete imported list in order")
@@ -3371,9 +3389,9 @@ def run_audit(args) -> int:
             blocks = villain_codex_single_blocks(blocks, e.title)
         if book == "people-of-the-wastes" and e.id == "ref/vigtalent/aquatic-action":
             blocks = people_of_the_wastes_aquatic_action_blocks(blocks)
-        if ultimate_magic_bounded_option(book, e.id):
+        if bounded_named_option(book, e.id):
             try:
-                head, *blocks = ultimate_magic_option_section(bk, e.id)
+                head, *blocks = bounded_option_section(bk, e.id, book)
             except ValueError as error:
                 held += 1
                 print(f"{e.id}: {error}")
@@ -3574,7 +3592,7 @@ def run_compare(args) -> int:
         try:
             compared_rows = compare_one(e, book, bk, other, class_option_names, Path(args.books))
         except ValueError as error:
-            if not (ultimate_magic_bounded_option(book, e.id)
+            if not (bounded_named_option(book, e.id)
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
             print(f"error: {e.id}: {error}")
@@ -3611,7 +3629,7 @@ def run_compare(args) -> int:
             r["note"] = (r["note"] + "; " if r["note"] else "") + "the print head matches more than one entry: " + ", ".join(sorted(twice[printed_claim_key(r)]))[:120]
             r["status"] = "hold" if r["status"] in SETTLED else r["status"]
     bounded_families_only = (book == "ultimate-magic" and families and families <= ULTIMATE_MAGIC_OPTION_FAMILIES.keys()
-                             or book == "ultimate-combat" and families == {"inquisition"})
+                             or (book == "ultimate-combat" or book in INTRIGUE_INQUISITIONS) and families == {"inquisition"})
     props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id,
                                     refresh_written=not bounded_families_only))
     if book == "inner-sea-world-guide":
@@ -3646,9 +3664,10 @@ def counts_for_duplicate_check(row: dict) -> bool:
     section and a power that a variant section holds are no claim: two domains print one subdomain, and the deity line of two domains can be equal."""
     if VARIANTS_ON and (row.get("shape") in {"section", "variant"} or (row.get("shape") == "multi" and str(row.get("note", "")).startswith("printed in "))):
         return False
-    if (row.get("book") == "ultimate-combat" and row.get("entry") in ULTIMATE_COMBAT_INQUISITIONS
-            and row.get("shape") == "section" and row.get("anchor") == "deities"):
-        return False  # each p. 52 title prints its own identical Deities line
+    if row.get("shape") == "section" and row.get("anchor") == "deities":
+        if (row.get("book") == "ultimate-combat" and row.get("entry") in ULTIMATE_COMBAT_INQUISITIONS
+                or row.get("book") in INTRIGUE_INQUISITIONS and row.get("entry", "").startswith("ref/inquisition/")):
+            return False  # these separately bounded sections can print identical deity lists
     ultimate_intrigue_unanchored = (row.get("book") == "ultimate-intrigue" and row.get("shape") in {"multi", "section", "variant"}
                                     and row.get("status") == "hold" and "window is not anchored" in row.get("note", ""))
     chronicle_unanchored = (row.get("book") == "chronicle-of-legends" and row.get("shape") == "section"
@@ -4219,9 +4238,9 @@ def run_neighbours(args) -> int:
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(page + 3 + fp.PAGE_OFFSET[0], max(bk.pages)))
         _, feats = fp.parse_import(headings_as_names(e.body), set())
         own = {fp.squash(fp.ABILITY_TAG.sub("", f.name)) for f in feats} | PRINT_ONLY_OK
-        if ultimate_magic_bounded_option(book, e.id):
+        if bounded_named_option(book, e.id):
             try:
-                head, *window = ultimate_magic_option_section(bk, e.id)
+                head, *window = bounded_option_section(bk, e.id, book)
             except ValueError as error:
                 print(f"{e.id}: {error}")
                 return 1
@@ -4558,7 +4577,7 @@ def self_test() -> int:
         domain_blocks.append(um_block("Domain Spells", "1st—mount."))
     ending = um_block("Vermin Companions", page=36)
     domain_blocks.extend((ending, um_block("Trip", "Vermin rules.", page=36)))
-    domains = split_ultimate_magic_options(domain_blocks, "druiddomain")
+    domains = split_named_options(domain_blocks, "druiddomain")
     eq([domains[name][2].plain() for name in ("eagle", "serpent")],
        ["Familiar: You gain a hawk familiar.", "Familiar: You gain a viper familiar."],
        "identical Familiar headings retain the bodies from their own domains")
@@ -4587,16 +4606,30 @@ def self_test() -> int:
        None, "ambiguous spell targets hold")
     eq(linked_ultimate_magic_domain_spells(mountain, spell_list.replace("1. stone fist", "1. [stone fist](ref/spell/stone-call)"),
                                           printed_list, spell_targets), None, "an existing spell link cannot change targets silently")
-    rejects(lambda: split_ultimate_magic_options(domain_blocks[1:], "druiddomain"), "missing start is rejected")
-    rejects(lambda: split_ultimate_magic_options(domain_blocks + domain_blocks[:1], "druiddomain"), "duplicate start is rejected")
-    rejects(lambda: split_ultimate_magic_options(domain_blocks[:-2], "druiddomain"), "missing terminal title is rejected")
-    rejects(lambda: split_ultimate_magic_options([um_block("Aquatic Domain", "A mention in prose."), *domain_blocks[1:]], "druiddomain"),
+    rejects(lambda: split_named_options(domain_blocks[1:], "druiddomain"), "missing start is rejected")
+    rejects(lambda: split_named_options(domain_blocks + domain_blocks[:1], "druiddomain"), "duplicate start is rejected")
+    rejects(lambda: split_named_options(domain_blocks[:-2], "druiddomain"), "missing terminal title is rejected")
+    rejects(lambda: split_named_options([um_block("Aquatic Domain", "A mention in prose."), *domain_blocks[1:]], "druiddomain"),
             "a run-in name is not an entry title")
-    rejects(lambda: split_ultimate_magic_options([block for block in domain_blocks if block.plain() != "Cave Domain"], "druiddomain"),
+    rejects(lambda: split_named_options([block for block in domain_blocks if block.plain() != "Cave Domain"], "druiddomain"),
             "a missing sibling is not merged into the preceding domain")
     with_unexpected_title = domain_blocks[:2] + [um_block("Unrelated section")] + domain_blocks[2:]
-    rejects(lambda: split_ultimate_magic_options(with_unexpected_title, "druiddomain"),
+    rejects(lambda: split_named_options(with_unexpected_title, "druiddomain"),
             "an unknown intervening title is not appended to the preceding domain")
+
+    for publication, (first, last, _, terminal, names) in INTRIGUE_INQUISITIONS.items():
+        intrigue_blocks = []
+        for name in names:
+            intrigue_blocks += [um_block(f"{name} Inquisition", page=first),
+                                um_block("Deities", "A deity.", page=first),
+                                um_block("Granted Powers", f"{name} introduction.", page=first)]
+        intrigue_blocks.append(um_block(terminal, page=last))
+        matched = split_named_options(intrigue_blocks, "inquisition", publication)
+        eq([section[-1].plain() for section in matched.values()],
+           [f"Granted Powers: {name} introduction." for name in names],
+           "each Intrigue inquisition owns its own introduction")
+        rejects(lambda: split_named_options(intrigue_blocks[:-1], "inquisition", publication),
+                "a missing terminal heading holds the Intrigue comparison")
 
     black_powder, spellkiller = ULTIMATE_COMBAT_INQUISITIONS
     shared_deity = um_block("Deities", "Any (with GM approval).", page=52)
@@ -4639,14 +4672,18 @@ def self_test() -> int:
 
     fate_id = "ref/inquisition/fate"
     fate_source = "**Associated Deities**\n\n**Details:** [Nethys](ref/faith/nethys),\n[Pharasma](ref/faith/pharasma)\n\n### Granted Powers"
-    eq(ultimate_magic_inquisition_deities(fate_id, fate_source, "Nethys, Pharasma."),
+    eq(linked_inquisition_deities(fate_id, fate_source, "Nethys, Pharasma."),
        "[Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).", "ordered deity names preserve both original targets")
-    eq(ultimate_magic_inquisition_deities(fate_id, fate_source, "Pharasma, Nethys."), None, "reordered deity list stays held")
-    eq(ultimate_magic_inquisition_deities(fate_id, fate_source, "Nethys."), None, "missing deity stays held")
-    eq(ultimate_magic_inquisition_deities(fate_id, fate_source.replace("ref/faith/pharasma", "ref/faith/nethys"),
+    eq(linked_inquisition_deities(fate_id,
+                                  "**Deities:** [Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).",
+                                  "Nethys, Pharasma."),
+       "[Nethys](ref/faith/nethys), [Pharasma](ref/faith/pharasma).", "the written deity line can be matched again")
+    eq(linked_inquisition_deities(fate_id, fate_source, "Pharasma, Nethys."), None, "reordered deity list stays held")
+    eq(linked_inquisition_deities(fate_id, fate_source, "Nethys."), None, "missing deity stays held")
+    eq(linked_inquisition_deities(fate_id, fate_source.replace("ref/faith/pharasma", "ref/faith/nethys"),
                                           "Nethys, Pharasma."), None, "duplicate deity link target stays held")
     order_source = "**Associated Deities**\n\n**Details:** Abadar, Iomedae, Sarenrae\n\n### Granted Powers"
-    eq(ultimate_magic_inquisition_deities("ref/inquisition/order", order_source, "Abadar, Iomedae, Sarenrae."),
+    eq(linked_inquisition_deities("ref/inquisition/order", order_source, "Abadar, Iomedae, Sarenrae."),
        "[Abadar](ref/faith/abadar), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae).",
        "Order's plain names use the verified targets")
     pronoun_fix = [("to it", "to its")]
