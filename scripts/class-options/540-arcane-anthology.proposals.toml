@@ -1,0 +1,29 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/exploit/arcane-discovery"
+anchor = "arcane-discovery"
+print = '''
+In the centuries since Old-Mage Jatembe's disappearance, arcanists of the Magaambya have turned his teachings into the following arcanist exploits, which are available to all arcanists.
+
+An arcanist who selects this arcanist exploit learns an arcane discovery (_Pathfinder RPG Ultimate Magic_ 86). When she learns an arcane discovery, her level must be high enough for her to qualify for that discovery, using half her arcanist level as her wizard level to determine whether she qualifies. The effects of any arcane discovery that she selects with this exploit apply only to arcanist spells that she casts, not to wizard spells, and she cannot select an arcane discovery in place of a feat (unless she also has wizard levels, in which case the discovery applies only to her wizard spells).'''
+
+[[entry]]
+id = "ref/exploit/philanthropic-magic"
+anchor = "philanthropic-magic"
+print = '''
+In the centuries since Old-Mage Jatembe's disappearance, arcanists of the Magaambya have turned his teachings into the following arcanist exploits, which are available to all arcanists.
+
+Whenever the arcanist targets one or more allies (excluding herself) with a spell, she can expend 1 arcane point from her arcane reservoir in order to grant those allies a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the spell's level. These temporary hit points stack with temporary hit points from other sources, but temporary hit points from multiple uses of this exploit don't stack with each other. The temporary hit points last 1 minute per caster level or until expended.'''
+
+[[entry]]
+id = "ref/exploit/primal-magic"
+anchor = "primal-magic"
+print = '''
+In the centuries since Old-Mage Jatembe's disappearance, arcanists of the Magaambya have turned his teachings into the following arcanist exploits, which are available to all arcanists.
+
+In seeking to restore formal training in magic to the world, Old-Mage Jatembe also discovered a few methods of creating magic effects that did not follow consistent or logical rules. While his only known remaining notes on these more chaotic forms of magic are closely guarded within the [Magaambya](ref/rule/aff-i-school), some arcanists have either recreated his theories from vague comments on other topics or independently rediscovered the methods Jatembe first detailed. This "primal magic" can be accessed one of two ways.
+
+The arcanist can expend 1 or more points from her arcane reservoir to create an uncontrolled primal effect. This creates an effect from the [Sample Primal Magic Events](ref/rule/primal-magic) table. The CR of this effect is equal to the arcanist's caster level, to a maximum caster level of 5 per point spent from her arcane reserve. In this case, the effect is treated as a spell with a spell level equal to half its CR (maximum spell level 9).
+
+Alternatively, the arcanist can expend 1 point from her arcane reservoir and expend a spell slot of at least 3rd level to create an effect as if she has used a _[rod of wonder](ref/magic-rod/rod-of-wonder)_. Any spell created by the _rod of wonder_ effect uses the arcanist's spell level, rather than the spell level set by the _rod of wonder_ table (for example a _[fireball](ref/spell/fireball)_ created by an 8th level arcanist rolling on the _rod of wonder_ table would deal 8d6, rather than the listed 6d6). In this case, the effect is treated as a spell with a spell level equal to the spell slot expended.'''

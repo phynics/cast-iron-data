@@ -1,0 +1,9 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/hkdiscipline/invoke-glyph"
+anchor = "invoke-glyph"
+print = '''
+An [Order of the Glyph](ref/hkorder/order-of-the-glyph-minor-order) Hellknight gains access to the following discipline upon achieving 3rd level in the Hellknight prestige class.
+
+The Hellknight can use _[glyph of warding](ref/spell/glyph-of-warding)_ as a [spell-like ability](ref/umr/spell-like-abilities). While this ability does not require an expensive material component, a single Hellknight can maintain only one _[glyph of warding](ref/spell/glyph-of-warding)_ at a time; if he uses this spell-like ability a second time, the previously created _[glyph of warding](ref/spell/glyph-of-warding)_ vanishes. In addition, the Hellknight gains a +4 bonus on saving throws against _[glyph of warding](ref/spell/glyph-of-warding)_ or symbol spells.'''
