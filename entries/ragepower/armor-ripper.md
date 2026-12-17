@@ -15,9 +15,8 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Armor Ripper**
+The following barbarian rage powers are available to [wereboar-kin](ref/race/skinwalker) and those
+who associate with them.
 
-**Passive:** While _raging,_ you gain a +2 bonus on combat maneuver checks made to
-[sunder](ref/rule/sunder) with any of your natural attacks.
-
-**Prereq:** [Wereboar-kin](ref/race/skinwalker) or associated with wereboar-kin
+While raging, you gain a +2 bonus on combat maneuver checks made to [sunder](ref/rule/sunder) with
+any of your natural attacks.

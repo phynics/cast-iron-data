@@ -274,6 +274,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         options.INTRO_MARK_TEXT[(book, family)] = (intro.text, intro.page)
     if book == "champions-of-purity":
         options.read_purity_bomb_mark(source)
+    if book == "blood-of-the-moon":
+        options.read_blood_moon_bomb_mark(source)
 
     texts: dict[tuple[str, str], tuple[str, str]] = {}
     for row in written:
@@ -299,6 +301,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             continue
         if book == "ranged-tactics-toolbox" and entry.id in options.RANGED_SINGLE_OPTIONS:
             texts[(entry.id, row["anchor"])] = options.ranged_printed_single(source, entry.id, page)
+            continue
+        if book == "blood-of-the-moon" and entry.id in options.BLOOD_MOON_OPTIONS:
+            texts[(entry.id, row["anchor"])] = options.blood_moon_printed_single(source, entry.id, page)
             continue
         if book == "blood-of-the-elements" and entry.id.startswith("ref/ragepower/"):
             texts[(entry.id, row["anchor"])] = options.elemental_totem_print(source, entry)

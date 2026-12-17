@@ -13,13 +13,13 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Su"
 +++
 
-**Aquatic Agility (Su)**
+The following magus arcana are available to weresharks, wereshark-kin, and those who associate with
+these races.
 
-**Immediate:** The magus can spend 1 point from his arcane pool to gain the benefits of
+As an immediate action, the magus can spend 1 point from his arcane pool to gain the benefits of
 [water breathing](ref/spell/water-breathing) for 1 round per level. During this time, he can ignore
 the effects of [rough water](ref/skill/swim) and [underwater combat](ref/rule/underwater-combat) on
-his attacks and movement.
-
-**Prereq:** 6th-level magus
+his attacks and movement. The magus must be at least 6th level before selecting this magus arcana.

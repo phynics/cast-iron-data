@@ -15,11 +15,12 @@ kind = "class_option"
 group = "witch-hex"
 +++
 
-**Swamp's Grasp**
+The following witch hexes are available to skinwalkers, and are most commonly used by
+werecrocodile-kin.
 
-**Ability:** The witch can cause an area to become an entangling quagmire. One 10-foot square per
-witch level within 90 feet becomes [difficult terrain](ref/rule/terrain-and-obstacles) for a number
-of rounds equal to 3 + the witch's Intelligence modifier.
+The following hexes can be selected by any character capable of using hexes.
 
-**Special:** If the witch uses this hex again before the duration of the previous use has expired,
-the effects of the previous use of this hex end immediately.
+The witch can cause an area to become an entangling quagmire. One 10-foot square per witch level
+within 90 feet becomes [difficult terrain](ref/rule/terrain-and-obstacles) for a number of rounds
+equal to 3 + the witch's Intelligence modifier. If the witch uses this hex again before the duration
+of the previous use has expired, the effects of the previous use of this hex end immediately.
