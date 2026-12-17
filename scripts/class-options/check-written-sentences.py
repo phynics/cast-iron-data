@@ -299,6 +299,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
             texts[(entry.id, row["anchor"])] = options.plane_hopper_printed_single(source, entry.id, last_page)
             continue
+        if book == "ultimate-combat" and entry.id == options.BLACK_MARKET_CONNECTIONS:
+            texts[(entry.id, row["anchor"])] = options.black_market_print(source, entry.body, page)
+            continue
         if book == "champions-of-purity" and entry.id in options.PURITY_OPTIONS:
             texts[(entry.id, row["anchor"])] = options.purity_printed_single(source, entry.id, page)
             continue
