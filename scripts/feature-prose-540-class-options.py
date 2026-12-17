@@ -1177,8 +1177,19 @@ PURITY_OPTIONS = {
 }
 
 
-def purity_option_window(source, entry_id):
-    folio, head, first, last = PURITY_OPTIONS[entry_id]
+RANGED_SINGLE_OPTIONS = {
+    "ref/talent/bombers-discovery": (7, "Bomber's Discovery (Su)", (1, 512), (1, 566)),
+    "ref/talent/without-a-trace": (7, "Without a Trace (Ex)", (1, 566), None),
+    "ref/arcana/dark-shifter": (13, "Dark Shifter (Su)", (0, 512), (0, 746)),
+    "ref/arcana/pool-ray": (13, "Pool Ray", (0, 746), (1, 134)),
+    "ref/arcana/ranger-trap": (13, "Ranger Trap", (1, 134), (1, 206)),
+    "ref/arcana/reach-magic": (13, "Reach Magic", (1, 206), (1, 260)),
+    "ref/arcana/throwing-magus": (13, "Throwing Magus", (1, 260), None),
+}
+
+
+def scanned_option_window(source, entry_id, options):
+    folio, head, first, last = options[entry_id]
     continues = entry_id == "ref/discovery/greater-change-alignment"
 
     def filter_option(page, lines):
@@ -1206,6 +1217,28 @@ def purity_option_window(source, entry_id):
 
     page = folio + 2
     return fp.read_blocks(source, page, page + continues, filter_lines=filter_option)
+
+
+def purity_option_window(source, entry_id):
+    return scanned_option_window(source, entry_id, PURITY_OPTIONS)
+
+
+def ranged_printed_single(source, entry_id, page):
+    folio, head, _, _ = RANGED_SINGLE_OPTIONS[entry_id]
+    if page != folio:
+        raise ValueError(f"{entry_id}: cites p. {page}, printed option is on p. {folio}")
+    blocks = scanned_option_window(source, entry_id, RANGED_SINGLE_OPTIONS)
+    blocks.insert(0, fp.Para("title", [(head, True, False)], folio, 0))
+    _, features = fp.split_print(blocks, [head])
+    if len(features) != 1 or fp.namekey(fp.head_text(features[0].head)) != fp.namekey(head):
+        raise ValueError(f"{entry_id}: expected one printed head on p. {folio}")
+    return ranged_printed_text(entry_id, fp.print_md(features[0], [], set())[0]), head
+
+
+def ranged_printed_text(entry_id, text):
+    if entry_id == "ref/arcana/reach-magic":
+        return re.sub(r"\bifit\b", "if it", text)
+    return text
 
 
 def purity_printed_context(source, entry_id):
@@ -2848,6 +2881,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
     if book == "champions-of-purity" and e.id in PURITY_OPTIONS:
         blocks = purity_option_window(bk, e.id)
+    if book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS:
+        blocks = scanned_option_window(bk, e.id, RANGED_SINGLE_OPTIONS)
     if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
         blocks = demon_hunter_rage_blocks(blocks)
     blocks = curse_blocks(bk, book, e, blocks)
@@ -3002,6 +3037,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         if book == "inner-sea-world-guide" and e.id in {"ref/hkdiscipline/censor", "ref/hkdiscipline/pentamic-faith"}:
             common["page"] = "278-279"
         status, printed = r["status"], clean_acg_print(e.id, r["print"])
+        if book == "ranged-tactics-toolbox":
+            printed = ranged_printed_text(e.id, printed)
         if e.id == "ref/arcana/intuitive-protection":
             for spell, target in (("protection from chaos", "protection-from-chaos-evil-good-law"),
                                   ("magic circle against chaos", "magic-circle-against-chaos-evil-good-law")):
@@ -3262,6 +3299,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             notes.append(f"Bounded to the printed run-in head on p. {page}.")
             if e.id == "ref/ragepower/celestial-totem":
                 notes.append("The printed prerequisite is 8th level, with no Lesser Celestial Totem link.")
+        if book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS:
+            notes.append(f"Bounded to the printed run-in head on p. {page}.")
         if e.id.startswith("ref/oraclecurse/") and book in {"blood-of-angels", "blood-of-fiends"}:
             notes.append("Includes the shared first-level choice and restrictions on p. 26.")
         if e.id == "ref/oraclecurse/shattered-psyche":
@@ -3545,6 +3584,14 @@ def run_audit(args) -> int:
                 held += 1
                 print(f"{head}: missing {missing}")
             continue
+        if book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS:
+            printed, head = ranged_printed_single(bk, e.id, page)
+            n += 1
+            missing = print_lost(printed, e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
+            continue
         if book == "magical-marketplace":
             intro, head, body = marketplace_power(Path(args.books), e)
             n += 1
@@ -3795,6 +3842,8 @@ def run_compare(args) -> int:
         finally:
             fp.configure_book(book)
     entries = [x for x in everything if not families or x.id.split("/")[1] in families]
+    if book == "ranged-tactics-toolbox":
+        entries = [x for x in entries if x.id in RANGED_SINGLE_OPTIONS]
     cen = census(entries)
     rows, props = [], {}
     for e in entries:
@@ -3805,6 +3854,7 @@ def run_compare(args) -> int:
         except ValueError as error:
             if not (bounded_named_option(book, e.id)
                     or book == "champions-of-purity" and e.id in PURITY_OPTIONS
+                    or book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
             print(f"error: {e.id}: {error}")

@@ -1,0 +1,36 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcana/dark-shifter"
+anchor = "dark-shifter"
+print = "The magus can expend 1 point from his arcane pool as a move action to change the target of an ongoing spell effect with the darkness descriptor. The new target must be within the spell's original range, and uses the magus's level as the effective caster level for the purpose of determining the maximum distance the effect can be moved from the magus. If the spell effect the magus is moving originated from another creature, the magus must succeed at a caster level check to reposition the effect (DC = 11 + the effect's caster level). Failure wastes the magus's move action, but doesn't expend the point from his arcane pool. The magus must be at least 6th level before selecting this arcana."
+
+[[entry]]
+id = "ref/arcana/pool-ray"
+anchor = "pool-ray"
+print = "The magus can expend 1 point from his arcane pool as a standard action to infuse a ranged weapon with elemental power. As a free action while making an attack roll with the infused ranged weapon, after the attack roll has been made but before the results are revealed by the GM, the magus can release the charge and cause his attack to deal 1d6 points of energy damage (acid, cold, electricity, or fire, chosen when he spends the arcane pool point to activate this ability). If he misses with this attack, the charge is lost and the effect is wasted. If the magus has the ranged spellstrike class feature (such as through the [myrmidarch](ref/arc-magus/myrmidarch) archetype), he can use this ability with ranged spellstrike to treat it as its own ranged touch attack. At 6th level and every 3 levels thereafter, the amount of damage dealt by this attack increases by 1d6."
+
+[[entry]]
+id = "ref/arcana/ranger-trap"
+anchor = "ranger-trap"
+print = "The magus learns a ranger trap (Pathfinder RPG Ultimate Magic 64). Additional ranger traps can be found on page 15. The magus must be at least 10th level before selecting this arcana."
+
+[[entry]]
+id = "ref/arcana/reach-magic"
+anchor = "reach-magic"
+print = "The magus can cast one spell per day as if it were modified by the [Reach Spell](ref/feat/reach-spell) feat. This doesn't increase the spell's casting time or level."
+
+[[entry]]
+id = "ref/arcana/throwing-magus"
+anchor = "throwing-magus"
+print = "Whenever the magus enhances his weapon using his arcane pool, he can spend 1 additional point from his arcane pool to add the [returning](ref/magic-enh/returning) and [throwing](ref/magic-enh/throwing) abilities to the list of available weapon special abilities. When the magus throws a weapon enhanced by his arcane pool and hits a foe, he regains 1 arcane pool point. The magus can regain a number of arcane pool points per day equal to his Intelligence modifier in this way. If he throws his held weapon and draws another in the same round, he can enhance the newly drawn weapon with his arcane pool as a free action instead of a swift action."
+
+[[entry]]
+id = "ref/talent/bombers-discovery"
+anchor = "bomber-s-discovery"
+print = "A rogue with this talent gains an alchemist's discovery that modifies a bomb. A rogue must have the [bomber](ref/talent/bomber) rogue talent to select this talent."
+
+[[entry]]
+id = "ref/talent/without-a-trace"
+anchor = "without-a-trace"
+print = "When the rogue successfully uses [evasion](ref/ability/evasion) or [improved evasion](ref/talent/improved-evasion) to avoid taking damage, she can attempt to hide as an immediate action. The rogue attempts a Stealth check with a -20 penalty, but gains a +1 bonus on her check for every die of damage the avoided attack would have dealt. The rogue can attempt this check even while being observed, as long as she has [cover](ref/rule/cover) or [concealment](ref/rule/concealment) or an ability that allows her to use the Stealth skill while being observed without cover or concealment."

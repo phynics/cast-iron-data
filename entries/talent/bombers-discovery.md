@@ -13,10 +13,8 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Bomber's Discovery (Su)**
-
-**Ability:** A rogue with this talent gains an alchemist's discovery that modifies a bomb.
-
-**Prereq:** [Bomber](ref/talent/bomber)
+A rogue with this talent gains an alchemist's discovery that modifies a bomb. A rogue must have the
+[bomber](ref/talent/bomber) rogue talent to select this talent.
