@@ -13,14 +13,11 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "vigilante-talent"
+ability_type = "Ex"
 +++
 
-**Rogue Talent (Ex)**
-
-**Ability:** The vigilante gains a single rogue talent (not an advanced talent) of his choice. If he
-selects a rogue talent that modifies sneak attack, that talent applies to his _hidden strikes_
-instead of to sneak attacks, and if it has the limitation of only-one-talent-per-attack (a Primary
-Sneak Attack Talent), it is treated the same as a Hidden Strike Talent (A stalker vigilante can
-apply only one Hidden Strike Talent to a given _hidden strike,_ and only when that _hidden strike_
-is dealt against a foe that is unaware of the stalker vigilante's presence \[or who considers him an
-ally\], unless otherwise noted).
+The vigilante gains a single rogue talent (not an advanced talent) of his choice. If he selects a
+rogue talent marked with an asterisk (\*), that talent applies to his hidden strikes instead of to
+sneak attacks, and the talent counts as a stalker vigilante talent with an asterisk (\*) for the
+limitation of only one applying to a given hidden strike. Only a
+[stalker vigilante](ref/class/vigilante#stalker) can select this talent.

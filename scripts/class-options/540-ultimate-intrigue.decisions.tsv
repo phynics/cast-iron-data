@@ -15,7 +15,7 @@ ref/mystery/intrigue	whispered-glimpses	hold	multi-power: separate reviewed batc
 ref/soctalent/everyman	everyman	print	Ultimate Intrigue p. 11 prints Everyman (Su); ruling 63 takes print's tag
 ref/soctalent/renown	renown	print	Ultimate Intrigue p. 12: the page citation is print’s reference to settlement population ranges; no rule number changes, per ruling 26.
 ref/soctalent/social-grace	social-grace	print	Ultimate Intrigue p. 12: the 5th-level and every-4-level progression equals the corpus levels; print wording follows ruling 8.
-ref/talent/stalker-talent	stalker-talent	hold	Ultimate Intrigue p. 44: print restricts the talent to asterisk-marked options; the corpus says hidden-strike talents generally, a rule-word difference.
+ref/talent/stalker-talent	stalker-talent	print	Ultimate Intrigue p. 44: limits the sneak-attack exclusion to vigilante talents marked with an asterisk and uses reduced hidden-strike damage.
 ref/vigtalent/blind-spot	blind-spot	print	Ultimate Intrigue p. 13: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/combat-skill	combat-skill	print	Ultimate Intrigue p. 14: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/environmental-weapon	environment-weapon	print	Ultimate Intrigue p. 14: the printed 5th-, 10th-, 15th-, and 20th-level progression equals the corpus Repeat row; print wording follows ruling 8.
@@ -32,7 +32,7 @@ ref/vigtalent/mad-rush	mad-rush	print	Ultimate Intrigue p. 15: the printed prere
 ref/vigtalent/mighty-ambush	mighty-ambush	print	Ultimate Intrigue p. 13-15: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/nothing-can-stop-me	nothing-can-stop-me	print	Ultimate Intrigue p. 15: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/returning-weapon	returning-weapon	print	Ultimate Intrigue p. 15: “chosen” and “choose” describe the same weapon choice; wording only.
-ref/vigtalent/rogue-talent	rogue-talent	hold	Ultimate Intrigue p. 15: print limits the effect to asterisk-marked talents; the corpus wording differs in scope, a rule-word difference.
+ref/vigtalent/rogue-talent	rogue-talent	print	Ultimate Intrigue p. 15: the asterisk transfers the rogue talent to hidden strikes and the one-per-strike limit; only a stalker vigilante can select it.
 ref/vigtalent/shield-of-fury	shield-of-fury	print	Ultimate Intrigue p. 16: “at least 6th level” states the same threshold as the corpus; print wording follows ruling 8.
 ref/vigtalent/signature-weapon	signature-weapon	print	Ultimate Intrigue p. 16: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/sniper	sniper	print	Ultimate Intrigue p. 16: the printed prerequisite is retained under ruling 60.
