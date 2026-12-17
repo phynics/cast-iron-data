@@ -2322,6 +2322,40 @@ def corpus_tables(body: str) -> list[list[str]]:
     return out + ([cur] if cur else [])
 
 
+BLACK_MARKET_CONNECTIONS = "ref/talent/black-market-connections"
+
+
+def black_market_print(source, body, page):
+    head = "Black Market Connections (Ex)"
+    physical = [number for number, printed in source.printed.items() if printed == 69]
+    if page != 69 or len(physical) != 1:
+        raise ValueError("Black Market Connections: expected printed p. 69")
+    blocks = fp.read_blocks(source, physical[0], physical[0])
+    matches = [i for i, block in enumerate(blocks)
+               if block.col == 0 and block.plain().strip().startswith(head + ":")]
+    if (len(matches) != 1 or matches[0] + 1 == len(blocks)
+            or not blocks[matches[0] + 1].plain().strip().startswith("Convincing Lie (Ex):")):
+        raise ValueError("Black Market Connections: could not verify both printed boundaries")
+    text = clean_full_printed_head(blocks[matches[0]].plain()).partition(": ")[2]
+    tables = corpus_tables(body)
+    if len(tables) != 1:
+        raise ValueError("Black Market Connections: expected one settlement table")
+    table = tables[0]
+    cells = [cell.strip() for line in table if not re.match(r"^\|\s*:?-{3,}", line)
+             for cell in line.strip().strip("|").split("|")]
+    expected = " ".join(cells)
+    if len(cells) != 18 or not text.endswith(expected):
+        raise ValueError("Black Market Connections: the printed table differs from the ordered corpus cells")
+    prose = text.removesuffix(expected).rstrip()
+    if not prose.endswith("the table below."):
+        raise ValueError("Black Market Connections: the table does not follow the final sentence")
+    links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", body)
+    prose, missing = fp.apply_links(prose, links)
+    if missing:
+        raise ValueError(f"Black Market Connections: links missing from print: {missing}")
+    return prose + "\n\n" + "\n".join(table), head
+
+
 def adopt_tables(printed: str, body: str) -> tuple[str, int]:
     """Ruling 62: a table inside a class option's own text stays a Markdown table. Print sets its rows as paragraphs ("Disguise Time",
     "Minor details only 1 full-round action"); where those paragraphs are, cell by cell, the rows of a table of the corpus, they are replaced by
@@ -2932,6 +2966,16 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         section = ultimate_combat_inquisition_section(bk, e.id)
         return compare_ultimate_combat_inquisition(e, section, bk.vocab, base)
     powers = powers_of(e)
+    if book == "ultimate-combat" and e.id == BLACK_MARKET_CONNECTIONS:
+        (name, span), = powers
+        printed, head = black_market_print(bk, e.body, first_page(e.page))
+        if name != head:
+            raise ValueError("Black Market Connections: the imported title or ability tag changed")
+        return [dict(base, feature=head, anchor=fp.anchor_of(head), book=book, section="", by="",
+                     level_import="", level="", ability_tag="Ex", verdict="agree", reviewed_537="",
+                     status="print", links_lost="", print=printed, span_sha256=span,
+                     print_sha256=hashlib.sha256(printed.encode()).hexdigest(),
+                     note="Printed p. 69 preserves the full settlement rule and all eight ordered DC rows.")]
     if book == "adventurers-guide":
         deferred = {
             "ref/invtalent/chroniclers-insight": "Inline talent with seven skill groups; the printed head extraction lacks a tag.",
@@ -3693,6 +3737,16 @@ def run_audit(args) -> int:
         page = first_page(e.page)
         if e.id not in written or page is None:
             continue
+        if book == "ultimate-combat" and e.id == BLACK_MARKET_CONNECTIONS:
+            printed, head = black_market_print(bk, e.body, page)
+            n += 1
+            prose, _, _ = printed.partition("\n\n")
+            prose = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", prose)
+            missing = print_lost(prose, e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
+            continue
         if book == "champions-of-purity" and e.id in PURITY_OPTIONS:
             printed, head = purity_printed_single(bk, e.id, page)
             n += 1
@@ -3973,6 +4027,7 @@ def run_compare(args) -> int:
         except ValueError as error:
             if not (bounded_named_option(book, e.id)
                     or book == "champions-of-purity" and e.id in PURITY_OPTIONS
+                    or book == "ultimate-combat" and e.id == BLACK_MARKET_CONNECTIONS
                     or book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
