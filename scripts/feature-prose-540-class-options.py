@@ -2421,6 +2421,77 @@ def corpus_tables(body: str) -> list[list[str]]:
     return out + ([cur] if cur else [])
 
 
+PRINTED_CLASS_OPTION_TABLES = {
+    "ref/oraclecurse/god-meddled": ("heroes-of-golarion", 14, 16, "God-Meddled"),
+    "ref/ragepower/savage-dirty-trick": ("champions-of-balance", 23, 25, "Savage Dirty Trick (Ex)"),
+}
+
+
+def printed_class_option_table(source, entry_id, body, page):
+    _, folio, physical, head = PRINTED_CLASS_OPTION_TABLES[entry_id]
+    if page != folio or physical not in source.pages:
+        raise ValueError(f"{entry_id}: expected printed folio {folio}")
+    lines = fp.page_lines(source, physical)
+    god_meddled = entry_id == "ref/oraclecurse/god-meddled"
+
+    def prose(col, first, last):
+        selected = [line for line in lines if line["col"] == col and first <= line["top"] <= last]
+        if not selected or (selected[0]["top"], selected[-1]["top"]) != (first, last):
+            raise ValueError(f"{entry_id}: could not verify the prose boundaries")
+        return clean_full_printed_head(" ".join("".join(text for text, _, _ in line["runs"]) for line in selected))
+
+    rows = []
+    if god_meddled:
+        if prose(0, 760, 760) != "GOD-MEDDLED EFFECTS" or prose(1, 201, 201) != "MEDIUM LEGENDARY SPIRITS":
+            raise ValueError(f"{entry_id}: could not verify the table title or the next section")
+        intro = prose(0, 402, 438)
+        opening = prose(0, 456, 726)
+        for y, x, _, raw, _ in sorted(source.pages[physical], key=lambda line: (line[1] >= 450, *line[:2])):
+            if not (x in {108, 162} and 781 <= y <= 1087 or x in {468, 522} and 151 <= y <= 169):
+                continue
+            clean = clean_full_printed_head(re.sub(r"<[^>]+>", "", raw))
+            if x in {108, 468}:
+                rows.append([clean, ""])
+            elif rows:
+                rows[-1][1] = (rows[-1][1] + " " + clean).strip()
+        title = "### God-Meddled Effects"
+        closing = ""
+    else:
+        intro = ""
+        opening = prose(0, 530, 693).replace("Sava9e Dirty Trick", "Savage Dirty Trick")
+        closing = (prose(0, 872, 1089) + " " + prose(1, 890, 1088)).replace("blindness/ deafness", "blindness/deafness")
+        starts = (729, 746, 765, 783, 801, 837)
+        ends = (*starts[1:], 838)
+        for start, end in zip(starts, ends):
+            cells = [" ".join(re.sub(r"<[^>]+>", "", raw).strip()
+                              for y, x, _, raw, _ in sorted(source.pages[physical])
+                              if start <= y < end and lo <= x < hi)
+                     for lo, hi in ((108, 110), (203, 204))]
+            rows.append(cells)
+        title = ""
+    printed_head, colon, opening = opening.partition(": ")
+    if not colon or printed_head != head:
+        raise ValueError(f"{entry_id}: expected {head!r} at the printed start")
+    tables = corpus_tables(body)
+    if len(tables) != 1:
+        raise ValueError(f"{entry_id}: expected one rules table")
+    table = tables[0]
+    cells = [[re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cell).strip() for cell in line.strip("|").split("|")]
+             for line in table if not re.match(r"^\|\s*:?-{3,}", line)]
+    def row_key(row):
+        columns = row if god_meddled else [cell.replace("0", "o").replace("1", "i") for cell in row]
+        return [fp.squash(cell) for cell in columns]
+    if [row_key(row) for row in rows] != [row_key(row) for row in cells]:
+        raise ValueError(f"{entry_id}: printed table cells or row order differ")
+    parts = [intro, opening, title, "\n".join(table), closing]
+    prose_links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)",
+                             "\n".join(line for line in body.splitlines() if not line.startswith("|")))
+    for i in (1, 4):
+        parts[i], missing = fp.apply_links(parts[i], prose_links)
+        prose_links = [(label, target) for label, target in prose_links if label in missing]
+    if prose_links:
+        raise ValueError(f"{entry_id}: printed prose is missing links: {prose_links}")
+    return "\n\n".join(part for part in parts if part), head
 BLACK_MARKET_CONNECTIONS = "ref/talent/black-market-connections"
 
 
@@ -3065,6 +3136,16 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         section = ultimate_combat_inquisition_section(bk, e.id)
         return compare_ultimate_combat_inquisition(e, section, bk.vocab, base)
     powers = powers_of(e)
+    if e.id in PRINTED_CLASS_OPTION_TABLES and book == PRINTED_CLASS_OPTION_TABLES[e.id][0]:
+        (name, span), = powers
+        printed, head = printed_class_option_table(bk, e.id, e.body, first_page(e.page))
+        if name != head:
+            raise ValueError(f"{e.id}: imported heading differs from the printed head")
+        return [dict(base, feature=head, anchor=fp.anchor_of(head), book=book, section="", by="",
+                     level_import="", level="", ability_tag=ability_tag_of(head), verdict="agree",
+                     reviewed_537="", status="print", links_lost="", print=printed, span_sha256=span,
+                     print_sha256=hashlib.sha256(printed.encode()).hexdigest(),
+                     note=f"Verified the surrounding prose and all ordered table cells on p. {e.page}.")]
     if book == "ultimate-combat" and e.id == BLACK_MARKET_CONNECTIONS:
         (name, span), = powers
         printed, head = black_market_print(bk, e.body, first_page(e.page))
@@ -3842,6 +3923,16 @@ def run_audit(args) -> int:
         page = first_page(e.page)
         if e.id not in written or page is None:
             continue
+        if e.id in PRINTED_CLASS_OPTION_TABLES and book == PRINTED_CLASS_OPTION_TABLES[e.id][0]:
+            printed, head = printed_class_option_table(bk, e.id, e.body, page)
+            n += 1
+            prose = "\n".join(line for line in printed.splitlines() if not line.startswith(("|", "#")))
+            plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", prose)
+            missing = print_lost(plain, e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
+            continue
         if book == "ultimate-combat" and e.id == BLACK_MARKET_CONNECTIONS:
             printed, head = black_market_print(bk, e.body, page)
             n += 1
@@ -4152,6 +4243,7 @@ def run_compare(args) -> int:
                 compared_rows = compare_one(e, book, bk, other, class_option_names, Path(args.books))
         except ValueError as error:
             if not (bounded_named_option(book, e.id)
+                    or e.id in PRINTED_CLASS_OPTION_TABLES and book == PRINTED_CLASS_OPTION_TABLES[e.id][0]
                     or book == "champions-of-purity" and e.id in PURITY_OPTIONS
                     or book == "ultimate-combat" and e.id == BLACK_MARKET_CONNECTIONS
                     or book == "advanced-class-guide" and e.id == ALCHEMIST_DISCOVERY
@@ -4929,6 +5021,8 @@ def run_write(args) -> int:
             anchors[r["span_sha256"]] = r["anchor"]
         if shape == "multi" or e.id == ALCHEMIST_DISCOVERY or (book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
             body, features = convert_multi(e.id, mine, props, heading_keys(e.body), old_heading_levels(e.body), book)
+        elif e.id in PRINTED_CLASS_OPTION_TABLES and book == PRINTED_CLASS_OPTION_TABLES[e.id][0]:
+            body, features = "\n" + texts[mine[0]["span_sha256"]] + "\n", []
         else:
             body, features = convert_body(e, texts, levels, anchors, shape)
         keep = heading_keys(e.body)

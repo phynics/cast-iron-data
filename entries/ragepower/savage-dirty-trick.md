@@ -13,22 +13,15 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Savage Dirty Trick (Ex)**
-
-**Ability:** Once per round while _raging,_ the barbarian can attempt a
-[dirty trick](ref/rule/dirty-trick) combat maneuver in place of a melee attack. If successful, the
-target takes an amount of damage equal to the barbarian's Strength modifier and must succeed at a
-Fortitude save (DC 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or take an
-additional penalty from the dirty trick based on the type of dirty trick performed and the following
-table.
-
-**Usage:** Once per opponent per _rage_
-
-**Prereq:** 6th-level barbarian
-
-**Provokes attack of opportunity:** No
+Once per round while raging, the barbarian can attempt a [dirty trick](ref/rule/dirty-trick) combat
+maneuver (Pathfinder RPG Advanced Player's Guide 320) in place of a melee attack. This attempt does
+not provoke attacks of opportunity. If successful, the target takes an amount of damage equal to the
+barbarian's Strength modifier and must succeed at a Fortitude save (DC 10 + 1/2 the barbarian's
+level + the barbarian's Strength modifier) or take an additional penalty from the dirty trick based
+on the type of dirty trick performed and the following table.
 
 |Initial Penalty|Additional Penalty|
 | --- | --- |
@@ -44,13 +37,12 @@ as normal), and can be removed with a move action. The initial effect cannot be 
 means until the additional penalty is removed (though magical effects like
 [remove blindness/deafness](ref/spell/remove-blindness-deafness) work). Removing the initial effect
 also removes the additional penalty. If the target is immune to the initial penalty, then it is
-unaffected by the additional penalty.
-
-For example, a barbarian using this rage power attempts a dirty trick combat maneuver against her
-opponent to blind him. She succeeds and her opponent fails his Fortitude save, so he becomes
-staggered as well as blinded. Regardless of whether he had succeeded at his saving throw, the
-opponent still takes an amount of damage from the barbarian's combat maneuver equal to the
-barbarian's Strength modifier (unless he has [damage reduction](ref/rule/damage-reduction) or would
-otherwise be able to prevent this damage). Likewise, if her opponent were immune to blinding
-effects, he would not suffer from the blindness or the staggering effect, regardless of his saving
-throw.
+unaffected by the additional penalty. For example, a barbarian using this rage power attempts a
+dirty trick combat maneuver against her opponent to blind him. She succeeds and her opponent fails
+his Fortitude save, so he becomes staggered as well as blinded. Regardless of whether he had
+succeeded at his saving throw, the opponent still takes an amount of damage from the barbarian's
+combat maneuver equal to the barbarian's Strength modifier (unless he has
+[damage reduction](ref/rule/damage-reduction) or would otherwise be able to prevent this damage).
+Likewise, if her opponent were immune to blinding effects, he would not suffer from the blindness or
+the staggering effect, regardless of his saving throw. This power can only be used once per opponent
+per rage. A barbarian must be at least 6th level to select this rage power.
