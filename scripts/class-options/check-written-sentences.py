@@ -511,7 +511,26 @@ def multi_audit(args) -> int:
         entry = entries.get(eid)
         mine = [r for r in rows if r["entry"] == eid]
         page = int(re.match(r"\d+", entry.page).group())
-        if options.bounded_named_option(book, eid):
+        body_for_audit = entry.body
+        if book == "advanced-class-guide" and eid == options.ALCHEMIST_DISCOVERY:
+            sources = [(s["publication"], s["page"]) for s in entry.data["sources"]]
+            if sources != [("advanced-class-guide", "32"), ("arcane-anthology", "23")]:
+                exceptions.append(f"{eid}: expected both verified printed source folios in order")
+                continue
+            try:
+                _, primary, secondary = options.alchemist_discovery_sections(load_pub(book), load_pub("arcane-anthology"))
+            except ValueError as error:
+                exceptions.append(f"{eid}: {error}")
+                continue
+            heading = "## Alchemist Discovery (Ex) {#alchemist-discovery}"
+            section = "### Anointings"
+            if not entry.body.lstrip().startswith(heading + "\n\n") or entry.body.count("\n" + section + "\n") != 1:
+                exceptions.append(f"{eid}: the primary ability and Anointings must keep their heading keys")
+                continue
+            body_for_audit = entry.body.lstrip().removeprefix(heading + "\n\n").replace("\n" + section + "\n", "\n")
+            head, window = None, [fp.Para("para", [(text, False, False)], folio, 0)
+                                  for text, folio in ((primary, 32), (secondary, 23))]
+        elif options.bounded_named_option(book, eid):
             try:
                 head, *window = options.bounded_option_section(load_pub(book), eid, book)
             except ValueError as error:
@@ -531,7 +550,7 @@ def multi_audit(args) -> int:
                 continue
             window = anchored[0]
             head = blocks[blocks.index(window[0]) - 1] if window and window[0] in blocks else None
-        body_text = entry_text(entry.body)
+        body_text = entry_text(body_for_audit)
         if book == "blood-of-shadows" and eid == "ref/blrgbloodline/shadow":
             opening, _, remainder = entry.body.lstrip().partition("\n\n")
             if opening != "## Shadow Bloodline":

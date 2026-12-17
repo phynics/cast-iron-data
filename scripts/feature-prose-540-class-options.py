@@ -1295,6 +1295,72 @@ def read_purity_bomb_mark(source):
     MARKED_HEAD_ENTRIES.add(entry_id)
 
 
+ALCHEMIST_DISCOVERY = "ref/invtalent/alchemist-discovery"
+
+
+def alchemist_discovery_sections(guide, anthology):
+    def folio(source, page):
+        if source is None:
+            raise ValueError("both print sources are required for Alchemist Discovery")
+        physical = [number for number, printed in source.printed.items() if printed == page]
+        if len(physical) != 1:
+            raise ValueError(f"expected one printed folio {page} for Alchemist Discovery")
+        return fp.read_blocks(source, physical[0], physical[0])
+
+    main_head = "Alchemist Discovery (Ex)"
+    guide_blocks = folio(guide, 32)
+    starts = [i for i, block in enumerate(guide_blocks)
+              if block.plain().strip().startswith(main_head + ":")]
+    if (len(starts) != 1 or starts[0] + 1 == len(guide_blocks)
+            or not guide_blocks[starts[0] + 1].plain().strip().startswith("Amazing Inspiration (Ex):")):
+        raise ValueError("Advanced Class Guide p. 32: could not bound Alchemist Discovery")
+    main = " ".join(guide_blocks[starts[0]].plain().split()).partition(": ")[2]
+
+    fp.configure_book("arcane-anthology")
+    try:
+        anthology_blocks = folio(anthology, 23)
+    finally:
+        fp.configure_book("advanced-class-guide")
+    starts = [i for i, block in enumerate(anthology_blocks)
+              if block.plain().strip().startswith("Investigators can choose any of these discoveries")]
+    if (len(starts) != 1 or starts[0] + 1 == len(anthology_blocks)
+            or not anthology_blocks[starts[0] + 1].plain().strip().startswith("Eldritch Enhancement (Su):")):
+        raise ValueError("Arcane Anthology p. 23: could not bound Anointings eligibility")
+    paragraph = " ".join(anthology_blocks[starts[0]].plain().split())
+    parts = re.split(r"(?<=\.) ", paragraph)
+    if (len(parts) != 5 or not parts[1].startswith("Clerics with ") or not parts[2].startswith("Transmuter wizards ")
+            or not parts[3].startswith("Witches with ") or not parts[4].startswith("In each of these cases, ")
+            or not parts[4].endswith("for all relevant anointing calculations.")):
+        raise ValueError("Arcane Anthology p. 23: unexpected selecting-class paragraph")
+    secondary = parts[0] + " " + parts[4]
+    return main_head, main, secondary
+
+
+def compare_alchemist_discovery(entry, guide, anthology):
+    title, main, anointings = alchemist_discovery_sections(guide, anthology)
+    main_links, secondary_links = (re.findall(r"\[([^\]]+)\]\(([^)]+)\)", text)
+                                   for text in entry.body.split("### Anointings", 1))
+    if len(main_links) != 10 or secondary_links != [("anointing", "ref/ability/annointings")]:
+        raise ValueError("Alchemist Discovery: unexpected discovery or Anointings links")
+    main, missing_main = fp.apply_links(main, main_links)
+    anointings, missing_anointing = fp.apply_links(anointings, secondary_links)
+    if missing_main or missing_anointing:
+        raise ValueError("Alchemist Discovery: a printed choice or anointing link is missing")
+    (imported, span), = powers_of(entry)
+    if imported != title:
+        raise ValueError("Alchemist Discovery: unexpected imported power name")
+    base = dict(entry=entry.id, section="", level_import="", level="", by="", verdict="agree",
+                reviewed_537="", status="print", links_lost="")
+    return [
+        dict(base, feature=title, anchor="alchemist-discovery", shape="multi", book="advanced-class-guide",
+             page="32", ability_tag="Ex", span_sha256=span, print=main,
+             print_sha256=hashlib.sha256(main.encode()).hexdigest(),
+             note="Bounded by Alchemist Discovery and Amazing Inspiration on printed p. 32."),
+        dict(base, feature="Anointings", anchor="anointings", shape="section", book="arcane-anthology",
+             page="23", ability_tag="", span_sha256="", print=anointings,
+             print_sha256=hashlib.sha256(anointings.encode()).hexdigest(),
+             note="The investigator access and class-level rule come from the selecting-class paragraph on p. 23."),
+    ]
 # Scan coordinates in column order. A missing stop means the verified end
 # of the column, including entries that start below a separate sidebar.
 BLOOD_MOON_OPTIONS = {
@@ -4018,10 +4084,22 @@ def run_compare(args) -> int:
         if shape_of(e.body)[0] == "none":
             continue
         try:
-            compared_rows = compare_one(e, book, bk, other, class_option_names, Path(args.books))
+            if book == "advanced-class-guide" and e.id == ALCHEMIST_DISCOVERY:
+                anthology_pdf = class_option_pdf(Path(args.books), fp.publication_title(corpus, "arcane-anthology"))
+                if not anthology_pdf:
+                    raise ValueError("Arcane Anthology is required to verify supplemental Anointings access")
+                fp.configure_book("arcane-anthology")
+                try:
+                    anthology = fp.load_book(fp.book_xml(anthology_pdf, Path(args.cache)))
+                finally:
+                    fp.configure_book(book)
+                compared_rows = compare_alchemist_discovery(e, bk, anthology)
+            else:
+                compared_rows = compare_one(e, book, bk, other, class_option_names, Path(args.books))
         except ValueError as error:
             if not (bounded_named_option(book, e.id)
                     or book == "champions-of-purity" and e.id in PURITY_OPTIONS
+                    or book == "advanced-class-guide" and e.id == ALCHEMIST_DISCOVERY
                     or book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS
                     or book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
@@ -4794,7 +4872,7 @@ def run_write(args) -> int:
             texts[r["span_sha256"]] = props.get((e.id, r["anchor"]), "")
             levels[r["span_sha256"]] = int(r["level"]) if r["level"] else None
             anchors[r["span_sha256"]] = r["anchor"]
-        if shape == "multi" or (book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
+        if shape == "multi" or e.id == ALCHEMIST_DISCOVERY or (book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
             body, features = convert_multi(e.id, mine, props, heading_keys(e.body), old_heading_levels(e.body), book)
         else:
             body, features = convert_body(e, texts, levels, anchors, shape)
