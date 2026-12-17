@@ -13,11 +13,10 @@ page = "25"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Su"
 +++
 
-**Stem the Flow (Su)**
-
-**Ability:** When making a successful sneak attack against a creature with the ability to
+When making a successful sneak attack against a creature with the ability to
 [channel energy](ref/ability/channel-energy), the rogue may forgo 3d6 points of sneak attack damage
 to instead prevent the target from channeling energy for a number of rounds equal to half her rogue
 level.

@@ -1148,6 +1148,120 @@ def ultimate_combat_inquisition_section(source, entry_id):
     return split_ultimate_combat_inquisitions(fp.read_blocks(source, page, page))[entry_id]
 
 
+# Champions of Purity's scan merges the end of an option with the next
+# section. The start is verified against its full printed run-in title and
+# the end is the first line of the next option or section in column order.
+PURITY_OPTIONS = {
+    "ref/ragepower/celestial-totem": (22, "Celestial Totem (Su)", (0, 278), (0, 405)),
+    "ref/ragepower/greater-celestial-totem": (22, "Celestial Totem, Greater (Su)", (0, 405), (1, 296)),
+    "ref/ragepower/lesser-celestial-totem": (22, "Celestial Totem, Lesser (Su)", (1, 296), (1, 453)),
+    "ref/discovery/celestial-poisons": (24, "Celestial Poisons (Su)", (0, 351), (1, 315)),
+    "ref/discovery/change-alignment": (24, "Change Alignment (Su)", (1, 315), (1, 531)),
+    "ref/discovery/holy-bombs": (24, "Holy Bombs*", (1, 531), (1, 693)),
+    "ref/discovery/ranged-baptism": (24, "Ranged Baptism (Su)", (1, 693), (1, 868)),
+    "ref/discovery/greater-change-alignment": (24, "Change Alignment, Greater (Su)", (1, 927), None),
+    "ref/talent/sacred-sneak-attack": (25, "Sacred Sneak Attack (Su)", (1, 729), (1, 837)),
+    "ref/talent/sacrifice-self": (25, "Sacrifice Self (Ex)", (1, 837), (1, 1017)),
+    "ref/talent/stem-the-flow": (25, "Stem the Flow (Su)", (1, 1017), None),
+    "ref/evolution/alignment-smite": (26, "Alignment Smite (Su)", (0, 333), (1, 435)),
+    "ref/evolution/sacrifice": (26, "Sacrifice (Su)", (1, 495), (1, 603)),
+    "ref/evolution/celestial-appearance": (26, "Celestial Appearance (Ex)", (1, 603), (1, 976)),
+    "ref/hex/aura-of-purity": (27, "Aura of Purity (Su)", (0, 459), (0, 603)),
+    "ref/hex/peacebond": (27, "Peacebond (Su)", (0, 603), (0, 783)),
+    "ref/hex/witchs-bounty": (27, "Witch's Bounty (Su)", (0, 837), (0, 999)),
+    "ref/hex/witchs-charge": (27, "Witch's Charge (Su)", (0, 999), (1, 94)),
+    "ref/hex/curse-of-nonviolence": (27, "Curse of Nonviolence (Su)", (1, 405), (1, 603)),
+    "ref/hex/lay-to-rest": (27, "Lay to Rest (Sp)", (1, 603), (1, 706)),
+    "ref/arcanedisc/steward-of-the-great-beyond": (27, "Steward of the Great Beyond", (1, 837), (1, 999)),
+    "ref/arcanedisc/yuelrals-blessing": (27, "Yuelral's Blessing", (1, 999), None),
+}
+
+
+def purity_option_window(source, entry_id):
+    folio, head, first, last = PURITY_OPTIONS[entry_id]
+    continues = entry_id == "ref/discovery/greater-change-alignment"
+
+    def filter_option(page, lines):
+        if continues and page == folio + 1:
+            continuation = [line for line in lines if line["col"] == 0 and line["top"] in (405, 423)]
+            plain = " ".join("".join(text for text, _, _ in line["runs"]) for line in continuation)
+            expected = "alignment discovery and the infusion discovery before selecting this discovery."
+            if len(continuation) != 2 or fp.squash(plain) != fp.squash(expected):
+                raise ValueError(f"{entry_id}: could not verify the two continuation lines on p. {page}")
+            return continuation
+        positions = [(line["col"], line["top"]) for line in lines]
+        if page != folio or positions.count(first) != 1 or (last and positions.count(last) != 1):
+            raise ValueError(f"{entry_id}: could not locate its printed boundaries on p. {folio}")
+        start = positions.index(first)
+        stop = positions.index(last) if last else len(lines)
+        if stop <= start:
+            raise ValueError(f"{entry_id}: printed boundaries are out of order")
+        first_line = lines[start]
+        raw = "".join(text for text, _, _ in fp.ocr_paragraph(first_line["runs"]))
+        title, colon, rest = raw.partition(":")
+        if not colon or fp.squash(title) != fp.squash(head) or ("*" in title) != ("*" in head):
+            raise ValueError(f"{entry_id}: expected {head!r} at its printed start, found {title!r}")
+        return [dict(first_line, runs=[(head, True, False), (colon + rest, False, False)]),
+                *lines[start + 1:stop]]
+
+    page = folio + 2
+    return fp.read_blocks(source, page, page + continues, filter_lines=filter_option)
+
+
+def purity_printed_context(source, entry_id):
+    regions = {
+        "holy-bombs": (0, 260, 278, "Discoveries marked"),
+        "greater-change-alignment": (1, 891, 909, "The following discovery is available"),
+        "alignment-smite": (0, 297, 315, "The following evolution costs 2 points"),
+        "sacrifice": (1, 458, 477, "The following evolutions cost 3 points"),
+        "celestial-appearance": (1, 458, 477, "The following evolutions cost 3 points"),
+        "witchs-bounty": (0, 783, 819, "Starting at 10th level"),
+        "witchs-charge": (0, 783, 819, "Starting at 10th level"),
+        "curse-of-nonviolence": (1, 369, 387, "Starting at 18th level"),
+        "lay-to-rest": (1, 369, 387, "Starting at 18th level"),
+    }
+    slug = entry_id.rsplit("/", 1)[1]
+    if slug not in regions:
+        return ""
+    folio = PURITY_OPTIONS[entry_id][0]
+    col, start, stop, opening = regions[slug]
+    lines = [line for line in fp.page_lines(source, folio + 2)
+             if line["col"] == col and start <= line["top"] <= stop]
+    paragraph = " ".join("".join(part for part, _, _ in fp.ocr_paragraph(line["runs"])).strip()
+                         for line in lines)
+    if (not lines or lines[0]["top"] != start or lines[-1]["top"] != stop
+            or not paragraph.startswith(opening) or not paragraph.endswith(".")):
+        raise ValueError(f"{entry_id}: could not verify its shared rule on p. {folio}: {paragraph!r}")
+    if entry_id.startswith("ref/evolution/"):
+        heading = "2-Point Evolution" if slug == "alignment-smite" else "3-Point Evolutions"
+        return f"{heading}: {paragraph}"
+    if " major hexes " in paragraph:
+        return paragraph.replace("major hexes", "[major hexes](ref/class/witch#major-hex)")
+    if " grand hexes " in paragraph:
+        return paragraph.replace("grand hexes", "[grand hexes](ref/class/witch#grand-hex)")
+    return paragraph.replace("(*)", r"(\*)")
+
+
+def purity_printed_single(source, entry_id, page):
+    folio, head, _, _ = PURITY_OPTIONS[entry_id]
+    if page != folio:
+        raise ValueError(f"{entry_id}: cites p. {page}, printed option is on p. {folio}")
+    blocks = purity_option_window(source, entry_id)
+    blocks.insert(0, fp.Para("title", [(head, True, False)], folio, 0))
+    _, features = fp.split_print(blocks, [head])
+    if len(features) != 1 or fp.namekey(inverted(fp.head_text(features[0].head))) != fp.namekey(head):
+        raise ValueError(f"{entry_id}: expected one printed head on p. {folio}")
+    printed = fp.print_md(features[0], [], set())[0]
+    return prepend_intro(printed, purity_printed_context(source, entry_id)), head
+
+
+def read_purity_bomb_mark(source):
+    entry_id = "ref/discovery/holy-bombs"
+    purity_option_window(source, entry_id)  # Require the star on the printed head.
+    INTRO_MARK_TEXT[("champions-of-purity", "discovery")] = (purity_printed_context(source, entry_id), 24)
+    MARKED_HEAD_ENTRIES.add(entry_id)
+
+
 def compare_ultimate_combat_inquisition(entry, section, vocab, base):
     opening, powers = fp.split_print(section, ["Deities", "Granted Powers"])
     if opening or [fp.head_text(power.head) for power in powers] != ["Deities", "Granted Powers"]:
@@ -2684,6 +2798,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     e0 = e                               # the entry as it is: its body is what the writer reads
     title = print_match_title(book, e.id, e.title)
     body = print_match_body(book, e.id, e.body)
+    if book == "champions-of-purity" and e.id == "ref/ragepower/celestial-totem":
+        # The printed 8th-level prerequisite has no lesser-tier requirement.
+        body = body.replace(", [lesser celestial totem](ref/ragepower/lesser-celestial-totem)", "")
     if title != e.title or body != e.body:
         e = dataclasses.replace(e, title=title, body=body)
     if shape == "multi":                 # a heading of the import is a head that print sets ("Order Abilities"): its paragraph is its own, not the one above's
@@ -2729,6 +2846,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
     if not bounded:
         last = page + (3 if shape == "multi" else 2)     # a power may continue on the next page
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
+    if book == "champions-of-purity" and e.id in PURITY_OPTIONS:
+        blocks = purity_option_window(bk, e.id)
     if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
         blocks = demon_hunter_rage_blocks(blocks)
     blocks = curse_blocks(bk, book, e, blocks)
@@ -3077,7 +3196,9 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                 notes = ["opens with print's section-intro prerequisite (Advanced Class Guide p. 80)"]
                 status = "print"
         if shape == "single" and (e.id.split("/")[1] in HEADING_FAMILIES or has_printed_group_line(book, e.id)):
-            gh = (legacy_first_world_unchevolution_group(bk, e.id)
+            gh = ((purity_printed_context(bk, e.id), page)
+                  if book == "champions-of-purity" and e.id.startswith("ref/evolution/")
+                  else legacy_first_world_unchevolution_group(bk, e.id)
                   if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_UNCHEVOLUTIONS
                   else advanced_race_guide_evolution_group(bk) if book == "advanced-race-guide" and e.id in ADVANCED_RACE_GUIDE_EVOLUTIONS
                   else group_map(bk).of(e.title, page))
@@ -3093,6 +3214,11 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
                     common["page"] = f"{gh[1]}-{page}"           # the sentence is on the page before: the entry cites both (ruling 61)
         if book == "legacy-of-the-first-world" and e.id in LEGACY_FIRST_WORLD_CURSES:
             notes.append("bounded by the printed curse heading and the next title")
+        if (book == "champions-of-purity" and not e.id.startswith("ref/evolution/")
+                and e.id != "ref/discovery/holy-bombs"):
+            printed = prepend_intro(printed, purity_printed_context(bk, e.id))
+            if e.id == "ref/discovery/greater-change-alignment":
+                common["page"] = "24-25"
         if book == "cohorts-and-companions" and shape == "single":
             printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
             if not notes:
@@ -3132,6 +3258,10 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         elif decided and decided[0] == "hold":
             status = "hold"                                  # held by decision, even after a print-text correction
             notes.append(f"held by decision: {decided[1]}")
+        if book == "champions-of-purity":
+            notes.append(f"Bounded to the printed run-in head on p. {page}.")
+            if e.id == "ref/ragepower/celestial-totem":
+                notes.append("The printed prerequisite is 8th level, with no Lesser Celestial Totem link.")
         if e.id.startswith("ref/oraclecurse/") and book in {"blood-of-angels", "blood-of-fiends"}:
             notes.append("Includes the shared first-level choice and restrictions on p. 26.")
         if e.id == "ref/oraclecurse/shattered-psyche":
@@ -3406,6 +3536,15 @@ def run_audit(args) -> int:
         page = first_page(e.page)
         if e.id not in written or page is None:
             continue
+        if book == "champions-of-purity" and e.id in PURITY_OPTIONS:
+            printed, head = purity_printed_single(bk, e.id, page)
+            n += 1
+            plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", printed)
+            missing = print_lost(plain, e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
+            continue
         if book == "magical-marketplace":
             intro, head, body = marketplace_power(Path(args.books), e)
             n += 1
@@ -3578,6 +3717,8 @@ def run_compare(args) -> int:
     everything = load_class_options(corpus, book)
     class_option_names = reader_names_for_book(corpus, book)
     MARKED_HEAD_ENTRIES.clear()
+    if book == "champions-of-purity":
+        read_purity_bomb_mark(bk)
     for entry in everything:
         family = entry.id.split("/")[1]
         if family not in INTRO_MARK_SPECS.get(book, {}):
@@ -3663,6 +3804,7 @@ def run_compare(args) -> int:
             compared_rows = compare_one(e, book, bk, other, class_option_names, Path(args.books))
         except ValueError as error:
             if not (bounded_named_option(book, e.id)
+                    or book == "champions-of-purity" and e.id in PURITY_OPTIONS
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
             print(f"error: {e.id}: {error}")
@@ -4398,6 +4540,8 @@ def run_write(args) -> int:
                 )
                 if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
                     body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
+                elif book == "champions-of-purity" and has_intro and keyed_intro_present(e.body, intro):
+                    body = e.body
                 elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
                     if book == "ultimate-wilderness" and any("opens with print's sentence about the mark" in r.get("note", "") for r in mine):

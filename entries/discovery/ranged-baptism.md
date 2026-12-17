@@ -13,15 +13,12 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Su"
 +++
 
-**Ranged Baptism**
-
-**Ability:** When the alchemist uses [holy water](ref/eq-weapon/holy-water) as a splash weapon, any
-squares subject to its effects (including creatures affected by splash damage) or that contain
-creatures subject to its effects are also affected as if by [consecrate](ref/spell/consecrate), for
-a number of rounds equal to the alchemist's Intelligence modifier. Undead struck by holy water
-remain affected by the _[consecrate](ref/spell/consecrate)_ effect even if they leave the affected
-area.
-
-**Prereq:** 4th-level alchemist
+When the alchemist uses [holy water](ref/eq-weapon/holy-water) as a splash weapon, any squares
+subject to its effects (including creatures affected by splash damage) or that contain creatures
+subject to its effects are also affected as if by [consecrate](ref/spell/consecrate), for a number
+of rounds equal to the alchemist's Intelligence modifier. Undead struck by holy water remain
+affected by the [consecrate](ref/spell/consecrate) effect even if they leave the affected area. An
+alchemist must be at least 4th level before selecting this discovery.

@@ -1605,6 +1605,22 @@ DH_OCR: tuple = ([
 ])         # Dungeoneer's Handbook
 OCR_SETS: dict = {"monster-codex": (MC_OCR_PHRASES, MC_OCR_JOINED, MC_OCR_ITALICS), "dungeoneers-handbook": DH_OCR, "the-harrow-handbook": HH_OCR, "technology-guide": TG_OCR, "animal-archive": AA_OCR, "giant-hunters-handbook": GH_OCR, "kobolds-of-golarion": KG_OCR, "people-of-the-stars": PS_OCR, "champions-of-balance": CB_OCR, "bastards-of-golarion": BG_OCR, "knights-of-the-inner-sea": KI_OCR, "people-of-the-river": PR_OCR, "undead-slayers-handbook": US_OCR, "dragonslayers-handbook": DS_OCR, "ranged-tactics-toolbox": RT_OCR, "demon-hunters-handbook": DH2_OCR, "people-of-the-north": PN_OCR, "faiths-and-philosophies": FP_OCR, "alchemy-manual": AM_OCR}
 OCR_TITLES = {"on": False}      # the title of an archetype may be followed by a mangled class and "Archetype" (Dungeoneer's Handbook)
+OCR_SETS["champions-of-purity"] = ([
+    (re.compile(r"\bChan9e\b"), "Change"),
+    (re.compile(r"\b(?:Ali9nment|Al\(gnment)\b"), "Alignment"),
+    (re.compile(r"\bRan9ed\b"), "Ranged"),
+    (re.compile(r"\bChar\.tJe\b"), "Charge"),
+    (re.compile(r"\bofNonviolence\b"), "of Nonviolence"),
+    (re.compile(r"\b(\d+)\s+th\b"), r"\1th"),
+    (re.compile(r"\b1\s+[0o](?=-foot| minutes)"), "10"),
+    (re.compile(r"\bI-minute\b"), "1-minute"),
+    (re.compile(r"\b3 d6\b"), "3d6"),
+    (re.compile(r"\bmu st\b"), "must"),
+    (re.compile(r"\bdayl\(ght\b"), "daylight"),
+    (re.compile(r"\binvisibility purne\b"), "invisibility purge"),
+    (re.compile(r"\bstinkin9 cloud\b"), "stinking cloud"),
+    (re.compile(r"\.fJOodberries", re.I), "goodberries"),
+], [], [])
 TITLE_CONTAINS = {"on": False}  # Heroes of Golarion: the decorative chapter title and the title of the archetype stand on one line ("ofTHeorld SPEAKER OF THE PALATINE EYE (BARD ARCHETYPE)")
 OCR_GLUE = {"on": False}        # a word that the layer glued to "of" or "if" ("ofher", "ifthe") is split
 
@@ -5631,7 +5647,7 @@ MISPRINTS.append(
 def configure_book(book: str) -> None:
     """The layout switches of a book (the leaf tool `feature-prose-540-leaves.py` sets the same ones)."""
     ERRATA_CTX["book"] = book
-    PAGE_OFFSET[0] = 2 if book == "inner-sea-combat" else 1
+    PAGE_OFFSET[0] = 2 if book in {"inner-sea-combat", "champions-of-purity"} else 1
     CHAPTER_END[0] = 47 if book == "inner-sea-combat" else 0
     PAGE_SKIP[:] = [(16, 23), (26, 999)] if book == "legacy-of-dragons" else []
     LOWERCASE_CONTINUES["on"] = BULLETS["on"] = ITALIC_FIRST["on"] = CITE_EXT["on"] = LEAD_EXT["on"] = book in ("inner-sea-magic", "inner-sea-intrigue", "inner-sea-combat")
@@ -5685,7 +5701,7 @@ def configure_book(book: str) -> None:
     CHAPTER_TITLES["on"] = (book in PLAYER_COMPANIONS and book != "blood-of-the-ancients") or book in CHAPTER_TITLE_BOOKS
     # a title in small capitals and a chapter title can stand higher than the body of the other books (Heroes of the High Court p. 29: capital at 86; Martial Arts Handbook p. 18: chapter title at 70; the running heads stand at 13-29)
     global BODY_TOP
-    BODY_BOTTOM_FORCE[0] = BODY_BOTTOM_BOOKS.get(book, 0)
+    BODY_BOTTOM_FORCE[0] = 1110 if book == "champions-of-purity" else BODY_BOTTOM_BOOKS.get(book, 0)
     BODY_TOP = (BODY_CAP_TOP if book in HIGH_TITLE_BOOKS else 88,)       # the bottom of a loaded book is `Book.body_bottom`
 
 

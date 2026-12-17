@@ -13,12 +13,12 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Sp"
 +++
 
-**Lay to Rest (Sp)**
+Starting at 18th level, a witch can choose one of the following
+[grand hexes](ref/class/witch#grand-hex) whenever she could select a new hex.
 
-**Ability:** The witch may target a single undead creature with this hex as if with an
-[undeath to death](ref/spell/undeath-to-death) spell. A Will save negates this effect.
-
-**Special:** Whether or not the save is successful, a creature cannot be the target of this hex
-again for 1 day.
+The witch may target a single undead creature with this hex as if with an
+[undeath to death](ref/spell/undeath-to-death) spell. A Will save negates this effect. Whether or
+not the save is successful, a creature cannot be the target of this hex again for 1 day.
