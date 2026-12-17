@@ -15,12 +15,10 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Fueled by Vengeance**
+The following barbarian rage powers are available to [wereboar-kin](ref/race/skinwalker) and those
+who associate with them.
 
-**Ability:** While _raging,_ whenever you deal weapon damage to a creature that dealt damage to you
-since the end of your last turn, add 1 round to your remaining number of rounds of _rage_ for the
-current day.
-
-**Prereq:** 6th-level barbarian, [wereboar-kin](ref/race/skinwalker) or associated with wereboar-kin
-
-**Special:** You can gain no more than 1 extra round of _rage_ each round.
+While raging, whenever you deal weapon damage to a creature that dealt damage to you since the end
+of your last turn, add 1 round to your remaining number of rounds of rage for the current day. You
+can gain no more than 1 extra round of rage each round. You must be at least 6th level to select
+this rage power.

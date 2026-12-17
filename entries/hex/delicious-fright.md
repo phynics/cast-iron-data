@@ -15,14 +15,11 @@ kind = "class_option"
 group = "witch-hex"
 +++
 
-**Delicious Fright**
+The following major hexes can be selected by any character capable of using
+[major hexes](ref/class/witch#major-hex).
 
-**Flavor:** The witch can feed on the fear of her victim.
-
-**Ability:** The target of this hex becomes [shaken](ref/misc/shaken) for a number of rounds equal
-to 3 + the witch's Intelligence modifier. As long as the witch remains within 30 feet of her target,
-she gains a +1 morale bonus on attack rolls and a +1 morale bonus on saving throws as long as this
-effect persists.
-
-**Special:** A successful Will save reduces the duration of this hex to 1 round. This is a
-mind-affecting fear effect.
+The witch can feed on the fear of her victim. The target of this hex becomes
+[shaken](ref/misc/shaken) for a number of rounds equal to 3 + the witch's Intelligence modifier. As
+long as the witch remains within 30 feet of her target, she gains a +1 morale bonus on attack rolls
+and a +1 morale bonus on saving throws as long as this effect persists. A successful Will save
+reduces the duration of this hex to 1 round. This is a mind-affecting fear effect.

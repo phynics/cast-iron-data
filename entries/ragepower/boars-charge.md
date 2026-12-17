@@ -15,10 +15,9 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Boar's Charge**
+The following barbarian rage powers are available to [wereboar-kin](ref/race/skinwalker) and those
+who associate with them.
 
-**Ability:** While _raging,_ when you hit with a gore attack as part of a [charge](ref/rule/charge),
-you automatically score a critical threat. You must still confirm the critical hit as normal.
-
-**Prereq:** 12th-level barbarian, [wereboar-kin](ref/race/skinwalker) or associated with
-wereboar-kin
+While raging, when you hit with a gore attack as part of a [charge](ref/rule/charge), you
+automatically score a critical threat. You must still confirm the critical hit as normal. You must
+be at least 12th level to select this rage power.
