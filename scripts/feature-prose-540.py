@@ -1548,6 +1548,11 @@ RT_OCR: tuple = ([
     (re.compile(r"\bofblows\b"), "of blows"), (re.compile(r"\bofbody\b"), "of body"), (re.compile(r"\bofbonus\b"), "of bonus"), (re.compile(r"\boflegend\b"), "of legend"),
     (re.compile(r"\bobj ects\b"), "objects"), (re.compile(r"\bAdventuringjugglers\b"), "Adventuring jugglers"), (re.compile(r"archetype :"), "archetype:"),
     (re.compile(r"crossbow_"), "crossbow."), (re.compile(r"\b(Parting Shot) APG\b"), r"\1"),
+    (re.compile(r"\bsuccess fully\b"), "successfully"),
+    (re.compile(r"\bifit\b"), "if it"), (re.compile(r"\bIfhe\b"), "If he"),
+    (re.compile(r"\b(returnin|throwin)9\b"), r"\1g"),
+    (re.compile(r"\bPathf inder\b"), "Pathfinder"), (re.compile(r"\bMa9ic\b"), "Magic"),
+    (re.compile(r"\b(Reach Spell) APG\b"), r"\1"),
 ], [], [
     re.compile(r"treated as (?P<i>ki focus) weapons"),
 ])           # Ranged Tactics Toolbox
@@ -1620,6 +1625,17 @@ OCR_SETS["champions-of-purity"] = ([
     (re.compile(r"\binvisibility purne\b"), "invisibility purge"),
     (re.compile(r"\bstinkin9 cloud\b"), "stinking cloud"),
     (re.compile(r"\.fJOodberries", re.I), "goodberries"),
+], [], [])
+OCR_SETS["blood-of-the-moon"] = ([
+    (re.compile(r"\bR\.ipper\b"), "Ripper"),
+    (re.compile(r"\bFri,ght\b"), "Fright"),
+    (re.compile(r"\b(\d+)\s+th\b"), r"\1th"),
+    (re.compile(r"\b[Ii](?= (?:point|round|minute|hour|day)\b)"), "1"),
+    (re.compile(r"\bSpellcrafi\b"), "Spellcraft"),
+    (re.compile(r"\bbreathin\.g\b"), "breathing"),
+    (re.compile(r"\bio(?=-foot\b)"), "10"),
+    (re.compile(r"\buth level to select this rage power"), "12th level to select this rage power"),
+    (re.compile(r"(?<!\w)\+\s+(?=1 morale bonus)"), "+"),
 ], [], [])
 TITLE_CONTAINS = {"on": False}  # Heroes of Golarion: the decorative chapter title and the title of the archetype stand on one line ("ofTHeorld SPEAKER OF THE PALATINE EYE (BARD ARCHETYPE)")
 OCR_GLUE = {"on": False}        # a word that the layer glued to "of" or "if" ("ofher", "ifthe") is split
@@ -5647,7 +5663,7 @@ MISPRINTS.append(
 def configure_book(book: str) -> None:
     """The layout switches of a book (the leaf tool `feature-prose-540-leaves.py` sets the same ones)."""
     ERRATA_CTX["book"] = book
-    PAGE_OFFSET[0] = 2 if book in {"inner-sea-combat", "champions-of-purity"} else 1
+    PAGE_OFFSET[0] = 2 if book in {"inner-sea-combat", "champions-of-purity", "ranged-tactics-toolbox", "blood-of-the-moon"} else 1
     CHAPTER_END[0] = 47 if book == "inner-sea-combat" else 0
     PAGE_SKIP[:] = [(16, 23), (26, 999)] if book == "legacy-of-dragons" else []
     LOWERCASE_CONTINUES["on"] = BULLETS["on"] = ITALIC_FIRST["on"] = CITE_EXT["on"] = LEAD_EXT["on"] = book in ("inner-sea-magic", "inner-sea-intrigue", "inner-sea-combat")
@@ -5657,7 +5673,7 @@ def configure_book(book: str) -> None:
     MC_TITLES["on"] = book == "monster-codex"
     SKIP_FAMILY["fam"] = "Dax" if book == "heroes-of-golarion" else ""
     SKIP_BANNERS["pages"] = PFSFG_BANNERS if book == "pathfinder-society-field-guide" else {}
-    PAREN_SNAP["on"] = book in ("dungeoneers-handbook", "animal-archive", "giant-hunters-handbook", "kobolds-of-golarion", "people-of-the-stars", "champions-of-balance", "bastards-of-golarion", "knights-of-the-inner-sea", "people-of-the-river", "undead-slayers-handbook", "dragonslayers-handbook", "ranged-tactics-toolbox", "demon-hunters-handbook", "people-of-the-north", "faiths-and-philosophies", "alchemy-manual")
+    PAREN_SNAP["on"] = book in ("blood-of-the-moon", "dungeoneers-handbook", "animal-archive", "giant-hunters-handbook", "kobolds-of-golarion", "people-of-the-stars", "champions-of-balance", "bastards-of-golarion", "knights-of-the-inner-sea", "people-of-the-river", "undead-slayers-handbook", "dragonslayers-handbook", "ranged-tactics-toolbox", "demon-hunters-handbook", "people-of-the-north", "faiths-and-philosophies", "alchemy-manual")
     ITALIC_JOIN["on"] = book in ("aquatic-adventures", "heroes-of-the-streets", "antiheros-handbook", "blood-of-the-sea")
     global OCR_PHRASES, OCR_JOINED, OCR_ITALICS
     OCR_BOOK["name"] = book
@@ -5701,7 +5717,7 @@ def configure_book(book: str) -> None:
     CHAPTER_TITLES["on"] = (book in PLAYER_COMPANIONS and book != "blood-of-the-ancients") or book in CHAPTER_TITLE_BOOKS
     # a title in small capitals and a chapter title can stand higher than the body of the other books (Heroes of the High Court p. 29: capital at 86; Martial Arts Handbook p. 18: chapter title at 70; the running heads stand at 13-29)
     global BODY_TOP
-    BODY_BOTTOM_FORCE[0] = 1110 if book == "champions-of-purity" else BODY_BOTTOM_BOOKS.get(book, 0)
+    BODY_BOTTOM_FORCE[0] = 1110 if book in {"champions-of-purity", "blood-of-the-moon"} else BODY_BOTTOM_BOOKS.get(book, 0)
     BODY_TOP = (BODY_CAP_TOP if book in HIGH_TITLE_BOOKS else 88,)       # the bottom of a loaded book is `Book.body_bottom`
 
 

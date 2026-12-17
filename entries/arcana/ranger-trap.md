@@ -15,8 +15,5 @@ kind = "class_option"
 group = "magus-arcana"
 +++
 
-**Ranger Trap**
-
-**Ability:** The magus learns a ranger trap.
-
-**Prereq:** 10th-level magus
+The magus learns a ranger trap (Pathfinder RPG Ultimate Magic 64). Additional ranger traps can be
+found on page 15. The magus must be at least 10th level before selecting this arcana.

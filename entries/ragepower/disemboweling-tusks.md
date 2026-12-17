@@ -15,11 +15,9 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Disemboweling Tusks**
+The following barbarian rage powers are available to [wereboar-kin](ref/race/skinwalker) and those
+who associate with them.
 
-**Ability:** While _raging,_ when you confirm a critical hit with your gore attack, you deal 1d4
-points of [Constitution damage](ref/rule/ability-damage-drain) in addition to the normal damage for
-the gore attack.
-
-**Prereq:** 10th-level barbarian, [wereboar-kin](ref/race/skinwalker) or associated with
-wereboar-kin
+While raging, when you confirm a critical hit with your gore attack, you deal 1d4 points of
+[Constitution damage](ref/rule/ability-damage-drain) in addition to the normal damage for the gore
+attack. You must be at least 10th level to select this rage power.

@@ -13,14 +13,13 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "magus-arcana"
+ability_type = "Ex"
 +++
 
-**Spell Trickery (Ex)**
+The following magus arcana are available to weresharks, wereshark-kin, and those who associate with
+these races.
 
-**Ability:** When the magus successfully performs a [dirty trick](ref/rule/dirty-trick) combat
-maneuver, he can cast an illusion or enchantment spell he has prepared with a casting time of 1
-standard action or less as a **swift action**.
-
-**Usage:** Once per day
-
-**Prereq:** 12th-level magus
+When the magus successfully performs a [dirty trick](ref/rule/dirty-trick) combat maneuver, he can
+cast an illusion or enchantment spell he has prepared with a casting time of 1 standard action or
+less as a swift action. The magus can use this ability once per day. The magus must be at least 12th
+level before selecting this magus arcana.
