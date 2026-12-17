@@ -3980,6 +3980,11 @@ ref/rangertrap/decoy-trap	ranged-tactics-toolbox	15	print-offset		offset +2: the
 ref/rangertrap/dirty-trick-trap	ranged-tactics-toolbox	15	print-offset		offset +2: the title is on PDF page printed+2 and on no other page; anchor: PDF p. 9 = printed p. 7 (Bomber)
 ref/rangertrap/summoned-ally-trap	ranged-tactics-toolbox	15	print-offset		offset +2: the title is on PDF page printed+2 and on no other page; anchor: PDF p. 9 = printed p. 7 (Bomber)
 ref/talent/bomber	ranged-tactics-toolbox	7	print-offset		offset +2: the title is on PDF page printed+2 and on no other page; anchor: PDF p. 9 = printed p. 7 (Bomber)
+ref/arcana/dark-shifter	ranged-tactics-toolbox	13	print-offset		PDF p. 15 has printed footer 13; the head and all rules are in the left column.
+ref/arcana/pool-ray	ranged-tactics-toolbox	13	print-offset		PDF p. 15 has printed footer 13; the entry starts in the left column and continues at the top of the right.
+ref/arcana/ranger-trap	ranged-tactics-toolbox	13	print-offset		PDF p. 15 has printed footer 13; the entry follows Pool Ray in the right column.
+ref/arcana/reach-magic	ranged-tactics-toolbox	13	print-offset		PDF p. 15 has printed footer 13; the entry follows Ranger Trap in the right column.
+ref/arcana/throwing-magus	ranged-tactics-toolbox	13	print-offset		PDF p. 15 has printed footer 13; the entry follows Reach Magic in the right column.
 ref/talent/bombers-discovery	ranged-tactics-toolbox	7	print-offset		offset +2: the title is on PDF page printed+2 and on no other page; anchor: PDF p. 9 = printed p. 7 (Bomber)
 ref/talent/without-a-trace	ranged-tactics-toolbox	7	print-offset		offset +2: the title is on PDF page printed+2 and on no other page; anchor: PDF p. 9 = printed p. 7 (Bomber)
 ref/arcanedisc/arcane-builder	ultimate-magic	86	print		

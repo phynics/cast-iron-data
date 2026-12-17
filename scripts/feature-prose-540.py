@@ -1548,6 +1548,11 @@ RT_OCR: tuple = ([
     (re.compile(r"\bofblows\b"), "of blows"), (re.compile(r"\bofbody\b"), "of body"), (re.compile(r"\bofbonus\b"), "of bonus"), (re.compile(r"\boflegend\b"), "of legend"),
     (re.compile(r"\bobj ects\b"), "objects"), (re.compile(r"\bAdventuringjugglers\b"), "Adventuring jugglers"), (re.compile(r"archetype :"), "archetype:"),
     (re.compile(r"crossbow_"), "crossbow."), (re.compile(r"\b(Parting Shot) APG\b"), r"\1"),
+    (re.compile(r"\bsuccess fully\b"), "successfully"),
+    (re.compile(r"\bifit\b"), "if it"), (re.compile(r"\bIfhe\b"), "If he"),
+    (re.compile(r"\b(returnin|throwin)9\b"), r"\1g"),
+    (re.compile(r"\bPathf inder\b"), "Pathfinder"), (re.compile(r"\bMa9ic\b"), "Magic"),
+    (re.compile(r"\b(Reach Spell) APG\b"), r"\1"),
 ], [], [
     re.compile(r"treated as (?P<i>ki focus) weapons"),
 ])           # Ranged Tactics Toolbox
@@ -5658,7 +5663,7 @@ MISPRINTS.append(
 def configure_book(book: str) -> None:
     """The layout switches of a book (the leaf tool `feature-prose-540-leaves.py` sets the same ones)."""
     ERRATA_CTX["book"] = book
-    PAGE_OFFSET[0] = 2 if book in {"inner-sea-combat", "champions-of-purity", "blood-of-the-moon"} else 1
+    PAGE_OFFSET[0] = 2 if book in {"inner-sea-combat", "champions-of-purity", "ranged-tactics-toolbox", "blood-of-the-moon"} else 1
     CHAPTER_END[0] = 47 if book == "inner-sea-combat" else 0
     PAGE_SKIP[:] = [(16, 23), (26, 999)] if book == "legacy-of-dragons" else []
     LOWERCASE_CONTINUES["on"] = BULLETS["on"] = ITALIC_FIRST["on"] = CITE_EXT["on"] = LEAD_EXT["on"] = book in ("inner-sea-magic", "inner-sea-intrigue", "inner-sea-combat")
