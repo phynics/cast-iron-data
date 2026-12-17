@@ -296,6 +296,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
+        if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
+            texts[(entry.id, row["anchor"])] = options.plane_hopper_printed_single(source, entry.id, last_page)
+            continue
         if book == "champions-of-purity" and entry.id in options.PURITY_OPTIONS:
             texts[(entry.id, row["anchor"])] = options.purity_printed_single(source, entry.id, page)
             continue

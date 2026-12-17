@@ -1188,6 +1188,15 @@ RANGED_SINGLE_OPTIONS = {
 }
 
 
+PLANE_HOPPER_EXPLOITS = {
+    "ref/exploit/focused-summoning": (7, "Focused Summoning (Su)", (1, 978), None),
+    "ref/exploit/holy-water-jet": (8, "Holy Water Jet (Su)", (0, 96), (0, 258)),
+    "ref/exploit/orderly-casting": (8, "Orderly Casting (Su)", (0, 258), (0, 434)),
+    "ref/exploit/hellfire-ray": (8, "Hellfire Ray (Su)", (0, 492), (0, 618)),
+    "ref/exploit/maelstrom-jump": (8, "Maelstrom Jump (Su)", (0, 618), (0, 812)),
+}
+
+
 def scanned_option_window(source, entry_id, options):
     folio, head, first, last = options[entry_id]
     continues = entry_id == "ref/discovery/greater-change-alignment"
@@ -1239,6 +1248,32 @@ def ranged_printed_text(entry_id, text):
     if entry_id == "ref/arcana/reach-magic":
         return re.sub(r"\bifit\b", "if it", text)
     return text
+
+
+def plane_hopper_context(source, entry_id):
+    greater = entry_id in {"ref/exploit/hellfire-ray", "ref/exploit/maelstrom-jump"}
+    physical, col, tops, opening = ((10, 0, (456, 474), "The following greater exploits allow") if greater
+                                    else (9, 1, (924, 942, 960), "The following exploits are available"))
+    lines = [line for line in fp.page_lines(source, physical) if line["col"] == col and line["top"] in tops]
+    text = clean_full_printed_head(" ".join("".join(part for part, _, _ in line["runs"]) for line in lines))
+    if tuple(line["top"] for line in lines) != tops or not text.startswith(opening) or not text.endswith("."):
+        raise ValueError(f"{entry_id}: could not verify the printed exploits introduction")
+    if greater:
+        text = text.replace("greater exploits", "[greater exploits](ref/class/arcanist#greater-exploits)")
+    return text, physical - 2
+
+
+def plane_hopper_printed_single(source, entry_id, last_page):
+    folio, head, _, _ = PLANE_HOPPER_EXPLOITS[entry_id]
+    if last_page != folio:
+        raise ValueError(f"{entry_id}: cites p. {last_page}, printed exploit is on p. {folio}")
+    blocks = scanned_option_window(source, entry_id, PLANE_HOPPER_EXPLOITS)
+    blocks.insert(0, fp.Para("title", [(head, True, False)], folio, 0))
+    _, features = fp.split_print(blocks, [head])
+    if len(features) != 1 or fp.namekey(fp.head_text(features[0].head)) != fp.namekey(head):
+        raise ValueError(f"{entry_id}: expected one printed exploit on p. {folio}")
+    printed = fp.print_md(features[0], [], set())[0]
+    return prepend_intro(printed, plane_hopper_context(source, entry_id)[0]), head
 
 
 def purity_printed_context(source, entry_id):
@@ -3095,6 +3130,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         blocks = purity_option_window(bk, e.id)
     if book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS:
         blocks = scanned_option_window(bk, e.id, RANGED_SINGLE_OPTIONS)
+    if book == "plane-hoppers-handbook" and e.id in PLANE_HOPPER_EXPLOITS:
+        blocks = scanned_option_window(bk, e.id, PLANE_HOPPER_EXPLOITS)
     if book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS:
         blocks = blood_moon_option_window(bk, e.id)
     if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
@@ -3477,6 +3514,12 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             if e.id == "ref/arcanedisc/werewolf-shape":
                 printed = printed.replace("the werewolf template", "the [werewolf](ref/template/lycanthrope) template")
                 printed = printed.replace("natural [lycanthrope](ref/template/lycanthrope)", "natural lycanthrope")
+        if book == "plane-hoppers-handbook" and e.id in PLANE_HOPPER_EXPLOITS:
+            intro, intro_page = plane_hopper_context(bk, e.id)
+            printed = prepend_intro(printed, intro)
+            if intro_page < page:
+                common["page"] = f"{intro_page}-{page}"
+            notes.append(f"Includes the shared exploit introduction on p. {intro_page}.")
         if book == "cohorts-and-companions" and shape == "single":
             printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
             if not notes:
@@ -3798,6 +3841,15 @@ def run_audit(args) -> int:
         page = first_page(e.page)
         if e.id not in written or page is None:
             continue
+        if book == "plane-hoppers-handbook" and e.id in PLANE_HOPPER_EXPLOITS:
+            printed, head = plane_hopper_printed_single(bk, e.id, last_page(e.page))
+            n += 1
+            plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", printed)
+            missing = print_lost(plain, e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
+            continue
         if book == "champions-of-purity" and e.id in PURITY_OPTIONS:
             printed, head = purity_printed_single(bk, e.id, page)
             n += 1
@@ -4101,6 +4153,7 @@ def run_compare(args) -> int:
                     or book == "champions-of-purity" and e.id in PURITY_OPTIONS
                     or book == "advanced-class-guide" and e.id == ALCHEMIST_DISCOVERY
                     or book == "ranged-tactics-toolbox" and e.id in RANGED_SINGLE_OPTIONS
+                    or book == "plane-hoppers-handbook" and e.id in PLANE_HOPPER_EXPLOITS
                     or book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
