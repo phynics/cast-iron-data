@@ -1,0 +1,139 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/arcanedisc/steward-of-the-great-beyond"
+anchor = "steward-of-the-great-beyond"
+print = "Whenever a creature attempts to use a teleportation effect or summon a creature within 30 feet of you, you may attempt to block the effect. Make an opposed caster level check (1d20 + caster level) as an immediate action. If the check succeeds, the spell or effect fails and is wasted; otherwise, it is unaffected. You can use this ability once per day plus one additional time for every 5 wizard levels you possess beyond 10th. You must be at least a 9th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/arcanedisc/yuelrals-blessing"
+anchor = "yuelral-s-blessing"
+print = "You cast any spells that appear on both the wizard and druid spell lists at +1 caster level and with +1 to the save DC. In addition, you may replace the material component of any arcane spell with gems of the same value. You must be at least a 5th-level wizard to select this discovery."
+
+[[entry]]
+id = "ref/discovery/celestial-poisons"
+anchor = "celestial-poisons"
+print = "The alchemist is able to infuse poisons with celestial power so they can affect evil creatures that are normally immune to poison. Any poison the alchemist administers to a weapon can affect undead and evil outsiders, bypassing their inherent immunities. Magical effects that negate poisons still apply. If a creature fails its save, the poison acts as normal, but may have no effect on the creature, depending on the effect of the poison (such as dealing [Constitution damage](ref/rule/ability-damage-drain) to undead). An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/change-alignment"
+anchor = "change-alignment"
+print = "Once per day as part of his preparation of infusions, the alchemist can brew an [infusion](ref/discovery/infusion) that shifts the imbiber's alignment to good. This change in alignment lasts for 10 minutes per alchemist level. An unwilling creature receives a Will save to resist this change. The alchemist may have only one such infusion at any one time. The effects of this infusion may have serious repercussions for a creature suddenly struggling with a new outlook. Many see it as little more than forced insanity, and some good faiths outlaw its use. An alchemist must be at least 12th level and have the [infusion](ref/discovery/infusion) discovery before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/greater-change-alignment"
+anchor = "greater-change-alignment"
+print = '''
+The following discovery is available to alchemists who reach 20th level.
+
+The effects of the alchemist's [change alignment](ref/discovery/change-alignment) [infusion](ref/discovery/infusion) become permanent and can only be reversed by a [wish](ref/spell/wish) or [miracle](ref/spell/miracle). A permanent, forced change of alignment may be devastating, and some believe it is little better than zealous slavery or mind control. Others consider a good alignment brought about by any means but purity of heart an affront to freedom. This discovery remains controversial at best. An alchemist must take the [change alignment](ref/discovery/change-alignment) discovery and the [infusion](ref/discovery/infusion) discovery before selecting this discovery.'''
+
+[[entry]]
+id = "ref/discovery/holy-bombs"
+anchor = "holy-bombs"
+print = "Discoveries marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it deal good divine damage. Evil creatures that take a direct hit from a holy bomb must succeed at a Fortitude save or be [staggered](ref/misc/staggered) on their next turn. Against neutral creatures, holy bombs deal half damage, and such targets are not affected by their staggering effect. Holy bombs have no effect on good-aligned creatures. An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/ranged-baptism"
+anchor = "ranged-baptism"
+print = "When the alchemist uses [holy water](ref/eq-weapon/holy-water) as a splash weapon, any squares subject to its effects (including creatures affected by splash damage) or that contain creatures subject to its effects are also affected as if by [consecrate](ref/spell/consecrate), for a number of rounds equal to the alchemist's Intelligence modifier. Undead struck by holy water remain affected by the [consecrate](ref/spell/consecrate) effect even if they leave the affected area. An alchemist must be at least 4th level before selecting this discovery."
+
+[[entry]]
+id = "ref/evolution/alignment-smite"
+anchor = "alignment-smite"
+print = '''
+2-Point Evolution: The following evolution costs 2 points from the eidolon's evolution pool.
+
+Choose a single alignment component that opposes one of the summoner's own. Once per day as a swift action, the eidolon chooses one target within sight. If this target's alignment matches that chosen for this ability, the eidolon deals an additional +1d6 points of damage with one of its natural weapons. This attack is treated as good-aligned for the purposes of overcoming [damage reduction](ref/rule/damage-reduction). The alignment smite persists until the target is dead or the eidolon is dismissed. At 10th level, the summoner may spend 1 additional evolution point to allow the eidolon a second daily use of this ability. The summoner must be at least 5th level before selecting this evolution. Evil or true neutral summoners cannot select this evolution.'''
+
+[[entry]]
+id = "ref/evolution/celestial-appearance"
+anchor = "celestial-appearance"
+print = '''
+3-Point Evolutions: The following evolutions cost 3 points from the eidolon's evolution pool.
+
+The eidolon appears as a celestial creature and manifests some of the abilities of a celestial. Spells and effects that target creatures with the good subtype or have specific effects against such creatures affect the eidolon as if it were a celestial. The eidolon gains a +2 bonus on saves against disease, petrification, poison, and electricity spells and effects. It also gains [spell resistance](ref/rule/spell-resistance) equal to 5 + its HD against spells with the evil descriptor.
+
+At 7th level, by spending 2 additional evolution points, this bonus on saves is increased to +4 and the [spell resistance](ref/rule/spell-resistance) is extended to affect any spells and effects from evil creatures.
+
+At 12th level, by spending 2 additional evolution points, this protection is increased to immunity against these attacks and the [spell resistance](ref/rule/spell-resistance) is increased to 11 + its HD (the summoner must pay for the 7th-level upgrade before paying for this 12th-level upgrade). The summoner must be good-aligned to select this evolution.'''
+
+[[entry]]
+id = "ref/evolution/sacrifice"
+anchor = "sacrifice"
+print = '''
+3-Point Evolutions: The following evolutions cost 3 points from the eidolon's evolution pool.
+
+An eidolon can sacrifice its own hit points to heal another creature. As a standard action, the eidolon can sacrifice up to 2 hit points per Hit Die and then touch the target creature, thereby healing the creature for half the amount sacrificed.'''
+
+[[entry]]
+id = "ref/hex/aura-of-purity"
+anchor = "aura-of-purity"
+print = "The witch's aura purifies the air around her. Diseases, inhaled poisons, and noxious gaseous effects (such as [stinking cloud](ref/spell/stinking-cloud)) are negated in a 10-foot aura around the witch for a number of minutes equal to her level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. Effects caused by spells whose level is more than half the witch's class level are unaffected."
+
+[[entry]]
+id = "ref/hex/curse-of-nonviolence"
+anchor = "curse-of-nonviolence"
+print = '''
+Starting at 18th level, a witch can choose one of the following [grand hexes](ref/class/witch#grand-hex) whenever she could select a new hex.
+
+The witch can curse a creature to prevent it from attacking innocents. If the target fails its Will save, it cannot take violent actions or do anything destructive against any creature with fewer Hit Dice than itself. If another creature takes hostile action against the cursed creature, the cursed creature can act normally in regard to that creature only. This is an abjuration effect. The curse is permanent but can be removed with a [break enchantment](ref/spell/break-enchantment), [miracle](ref/spell/miracle), or [wish](ref/spell/wish) spell. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day.'''
+
+[[entry]]
+id = "ref/hex/lay-to-rest"
+anchor = "lay-to-rest"
+print = '''
+Starting at 18th level, a witch can choose one of the following [grand hexes](ref/class/witch#grand-hex) whenever she could select a new hex.
+
+The witch may target a single undead creature with this hex as if with an [undeath to death](ref/spell/undeath-to-death) spell. A Will save negates this effect. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day.'''
+
+[[entry]]
+id = "ref/hex/peacebond"
+anchor = "peacebond"
+print = "A witch can use this hex on a creature to prevent it from drawing a weapon for a number of rounds equal to the witch's level. This hex has no effect on natural weapons or weapons already in a creature's hands, but does prevent an archer from drawing arrows. A Will save negates this effect, and whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
+
+[[entry]]
+id = "ref/hex/witchs-bounty"
+anchor = "witch-s-bounty"
+print = '''
+Starting at 10th level, and every 2 levels thereafter, a witch can choose one of the following [major hexes](ref/class/witch#major-hex) whenever she could select a new hex.
+
+The witch may bless a bush, plant, or tree that is planted in the ground, so that it creates a plentiful harvest. Each day at dawn, this blessed bush grows a number of [goodberries](ref/spell/goodberry) equal to twice her witch level. Berries on the tree remain until they are picked, but the tree can never manifest a number of berries greater than twice her level at one time. The witch may only have one witch's bounty active at a time, but can shift her blessing to a new plant with a ritual requiring 1 hour.'''
+
+[[entry]]
+id = "ref/hex/witchs-charge"
+anchor = "witch-s-charge"
+print = '''
+Starting at 10th level, and every 2 levels thereafter, a witch can choose one of the following [major hexes](ref/class/witch#major-hex) whenever she could select a new hex.
+
+Once per day when preparing spells, a witch can designate a willing creature as her charge. She gains a constant [status](ref/spell/status) effect on this creature and can target it with beneficial touch spells from a range of 30 feet. The creature remains her charge until she designates a new one.'''
+
+[[entry]]
+id = "ref/ragepower/celestial-totem"
+anchor = "celestial-totem"
+print = "While raging, the barbarian shines with a righteous light. This effect bestows upon the barbarian a halo of gleaming light that shines as if it were [daylight](ref/spell/daylight) and triggers an [invisibility purge](ref/spell/invisibility-purge) effect in the barbarian's square and each adjacent square. The [invisibility purge](ref/spell/invisibility-purge) only affects nongood creatures. A barbarian must be at least 8th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/greater-celestial-totem"
+anchor = "greater-celestial-totem"
+print = "While raging, the barbarian gains [spell resistance](ref/rule/spell-resistance) equal to 11 + the barbarian's class level against spells with the evil descriptor. She also gains a +2 bonus on all saving throws against spells and effects from evil creatures. A barbarian must have the [celestial totem](ref/ragepower/celestial-totem) rage power and be at least 12th level to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/lesser-celestial-totem"
+anchor = "lesser-celestial-totem"
+print = "While raging, the barbarian benefits from increased magical healing. Whenever she is subject to a spell that cures hit point damage, she heals 1 additional point of damage per caster level. In the case of non-spell healing effects (such as [channeled energy](ref/ability/channel-energy) or [lay on hands](ref/ability/lay-on-hands)), she heals a number of additional points equal to the class level of the character performing the magical healing. This does not affect [fast healing](ref/umr/fast-healing) or regeneration."
+
+[[entry]]
+id = "ref/talent/sacred-sneak-attack"
+anchor = "sacred-sneak-attack"
+print = "When making a sneak attack against an undead creature or evil outsider, the rogue's sneak attack damage is considered good-aligned for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). Normal weapon damage is unaffected for this attack. A rogue must have a good alignment to select this rogue talent."
+
+[[entry]]
+id = "ref/talent/sacrifice-self"
+anchor = "sacrifice-self"
+print = "A rogue who makes a successful Reflex save against an area effect can ignore the benefits of her [evasion](ref/ability/evasion) ability to shield an adjacent ally against the effect, essentially halving the damage that ally would normally take. A rogue with [improved evasion](ref/talent/improved-evasion) can attempt a secondary save against her ally's damage. If the save is successful, neither she nor her ally takes any damage. A rogue must have evasion in order to select this talent, and she must have improved evasion to benefit from the secondary effect."
+
+[[entry]]
+id = "ref/talent/stem-the-flow"
+anchor = "stem-the-flow"
+print = "When making a successful sneak attack against a creature with the ability to [channel energy](ref/ability/channel-energy), the rogue may forgo 3d6 points of sneak attack damage to instead prevent the target from channeling energy for a number of rounds equal to half her rogue level."

@@ -15,12 +15,11 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Holy Bombs**
+Discoveries marked with an asterisk (\*) do not stack. Only one such discovery can be applied to an
+individual bomb.
 
-**Ability:** When the alchemist creates a bomb, he can choose to have it deal good divine damage.
-Evil creatures that take a direct hit from a _holy bomb_ must succeed at a Fortitude save or be
-[staggered](ref/misc/staggered) on their next turn. Against neutral creatures, _holy bombs_ deal
-half damage, and such targets are not affected by their staggering effect. _Holy bombs_ have no
-effect on good-aligned creatures.
-
-**Prereq:** 8th-level alchemist
+When the alchemist creates a bomb, he can choose to have it deal good divine damage. Evil creatures
+that take a direct hit from a holy bomb must succeed at a Fortitude save or be
+[staggered](ref/misc/staggered) on their next turn. Against neutral creatures, holy bombs deal half
+damage, and such targets are not affected by their staggering effect. Holy bombs have no effect on
+good-aligned creatures. An alchemist must be at least 8th level before selecting this discovery.

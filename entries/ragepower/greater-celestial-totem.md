@@ -13,12 +13,11 @@ page = "22"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Greater Celestial Totem (Su)**
-
-**Passive:** While _raging,_ the barbarian gains [spell resistance](ref/rule/spell-resistance) equal
-to 11 + the barbarian's class level against spells with the evil descriptor. She also gains a +2
-bonus on all saving throws against spells and effects from evil creatures.
-
-**Prereq:** 12th-level barbarian, [celestial totem](ref/ragepower/celestial-totem)
+While raging, the barbarian gains [spell resistance](ref/rule/spell-resistance) equal to 11 + the
+barbarian's class level against spells with the evil descriptor. She also gains a +2 bonus on all
+saving throws against spells and effects from evil creatures. A barbarian must have the
+[celestial totem](ref/ragepower/celestial-totem) rage power and be at least 12th level to select
+this rage power.

@@ -13,11 +13,13 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Su"
 +++
 
-**Witch's Charge (Su)**
+Starting at 10th level, and every 2 levels thereafter, a witch can choose one of the following
+[major hexes](ref/class/witch#major-hex) whenever she could select a new hex.
 
-**Ability:** Once per day when preparing spells, a witch can designate a willing creature as her
-_charge._ She gains a constant [status](ref/spell/status) effect on this creature and can target it
-with beneficial touch spells from a range of 30 feet. The creature remains her _charge_ until she
+Once per day when preparing spells, a witch can designate a willing creature as her charge. She
+gains a constant [status](ref/spell/status) effect on this creature and can target it with
+beneficial touch spells from a range of 30 feet. The creature remains her charge until she
 designates a new one.

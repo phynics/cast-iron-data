@@ -272,6 +272,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
     for family, (marker, prefer) in intro_specs.items():
         intro = options.IntroMarkMap(source, marker, prefer)
         options.INTRO_MARK_TEXT[(book, family)] = (intro.text, intro.page)
+    if book == "champions-of-purity":
+        options.read_purity_bomb_mark(source)
 
     texts: dict[tuple[str, str], tuple[str, str]] = {}
     for row in written:
@@ -292,6 +294,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
+        if book == "champions-of-purity" and entry.id in options.PURITY_OPTIONS:
+            texts[(entry.id, row["anchor"])] = options.purity_printed_single(source, entry.id, page)
+            continue
         if book == "blood-of-the-elements" and entry.id.startswith("ref/ragepower/"):
             texts[(entry.id, row["anchor"])] = options.elemental_totem_print(source, entry)
             continue

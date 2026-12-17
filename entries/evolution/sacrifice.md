@@ -13,11 +13,11 @@ page = "26"
 [fields]
 kind = "class_option"
 group = "summoner-evolution"
+ability_type = "Su"
 +++
 
-**Sacrifice (Su)**
+3-Point Evolutions: The following evolutions cost 3 points from the eidolon's evolution pool.
 
-**Flavor:** An eidolon can sacrifice its own hit points to heal another creature.
-
-**Standard:** The eidolon can sacrifice up to 2 hit points per Hit Die and then touch a target
-creature, thereby healing the creature for half the amount sacrificed.
+An eidolon can sacrifice its own hit points to heal another creature. As a standard action, the
+eidolon can sacrifice up to 2 hit points per Hit Die and then touch the target creature, thereby
+healing the creature for half the amount sacrificed.
