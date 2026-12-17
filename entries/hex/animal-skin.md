@@ -15,8 +15,9 @@ kind = "class_option"
 group = "witch-hex"
 +++
 
-**Animal Skin**
+The following major hexes can be selected by any character capable of using
+[major hexes](ref/class/witch#major-hex).
 
-**Ability:** The witch can become any animal of a size from Tiny to Large whose skin she wears. This
-ability is similar to [beast shape II](ref/spell/beast-shape-2), except she takes on the appearance
-of the specific individual from which the skin came.
+The witch can become any animal of a size from Tiny to Large whose skin she wears. This ability is
+similar to [beast shape II](ref/spell/beast-shape-2), except she takes on the appearance of the
+specific individual from which the skin came.

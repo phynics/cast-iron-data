@@ -15,13 +15,13 @@ kind = "class_option"
 group = "arcane-discovery"
 +++
 
-**Werewolf Shape**
+The following arcane discovery is common among werewolves, witchwolves, and those who associate with
+them.
 
-**Ability:** When you cast [beast shape IV](ref/spell/beast-shape-4) or
-[shapechange](ref/spell/shapechange), you can choose to take the shape of a werewolf in addition to
-the other shapes available. While in _werewolf shape,_ you gain all the effects of the
-[lycanthrope](ref/template/lycanthrope) template instead of the spell's normal benefits. You act in
-all respects as a natural lycanthrope for the duration of the spell, including the ability to
-inflict the [curse of lycanthropy](ref/umr/curse-of-lycanthropy) using the spell's save DC.
-
-**Prereq:** 15th-level wizard
+When you cast _[beast shape IV](ref/spell/beast-shape-4)_ or _[shapechange](ref/spell/shapechange)_,
+you can choose to take the shape of a werewolf in addition to the other shapes available. While in
+werewolf shape, you gain all the effects of the [werewolf](ref/template/lycanthrope) template
+instead of the spell's normal benefits. You act in all respects as a natural lycanthrope for the
+duration of the spell, including the ability to inflict the
+[curse of lycanthropy](ref/umr/curse-of-lycanthropy) using the spell's save DC. You must be at least
+a 15th-level wizard to select this arcane discovery.

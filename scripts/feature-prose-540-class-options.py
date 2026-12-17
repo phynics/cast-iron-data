@@ -1262,6 +1262,152 @@ def read_purity_bomb_mark(source):
     MARKED_HEAD_ENTRIES.add(entry_id)
 
 
+# Scan coordinates in column order. A missing stop means the verified end
+# of the column, including entries that start below a separate sidebar.
+BLOOD_MOON_OPTIONS = {
+    "ref/ragepower/armor-ripper": (13, "Armor Ripper", 0, 765, 819),
+    "ref/ragepower/boars-charge": (13, "Boar's Charge", 0, 819, 891),
+    "ref/ragepower/deathless-frenzy": (13, "Deathless Frenzy", 0, 891, 1017),
+    "ref/ragepower/disemboweling-tusks": (13, "Disemboweling Tusks", 0, 1017, None),
+    "ref/ragepower/fueled-by-vengeance": (13, "Fueled by Vengeance", 1, 855, 963),
+    "ref/ragepower/savage-intuition": (13, "Savage Intuition", 1, 963, None),
+    "ref/hex/cursed-wound": (15, "Cursed Wound", 0, 675, 981),
+    "ref/hex/swamps-grasp": (15, "Swamp's Grasp", 0, 981, None),
+    "ref/discovery/psychoactive-bomb": (15, "Psychoactive Bomb*", 1, 603, 830),
+    "ref/hex/animal-skin": (15, "Animal Skin", 1, 891, 963),
+    "ref/hex/delicious-fright": (15, "Delicious Fright", 1, 963, None),
+    "ref/talent/disease-use": (19, "Disease Use", 0, 819, 963),
+    "ref/talent/face-in-the-crowd": (19, "Face in the Crowd", 0, 963, None),
+    "ref/talent/quick-scrounge": (19, "Quick Scrounge", 1, 855, 1017),
+    "ref/talent/scavenger": (19, "Scavenger", 1, 1017, None),
+    "ref/arcana/aquatic-agility": (21, "Aquatic Agility (Su)", 0, 369, 477),
+    "ref/arcana/arcane-scent": (21, "Arcane Scent (Ex)", 0, 477, 657),
+    "ref/arcana/natural-spell-combat": (21, "Natural Spell Combat (Ex)", 0, 657, 999),
+    "ref/arcana/spell-trickery": (21, "Spell Trickery (Ex)", 0, 999, None),
+    "ref/arcana/spell-scars": (21, "Spell-Scars (Ex)", 1, 891, None),
+    "ref/arcanedisc/werewolf-shape": (25, "Werewolf Shape", 1, 476, 670),
+}
+
+# The letter spacing in these shaded boxes makes word-level OCR repairs
+# ambiguous. These transcriptions are tied to their exact bounded text layers.
+BLOOD_MOON_BOXES = {
+    "ref/discovery/psychoactive-bomb": (
+        "857e25bc3670fdf592ac1b69cb107e7e506cc5e9e51238d2202aafca6eaf8bf7",
+        "Psychoactive bombs are mixed with neurotoxic extracts that heighten certain sensations. "
+        "A creature struck by a psychoactive bomb takes a −1 penalty on saving throws against charm, emotion, "
+        "fear, and pain effects, and the DC for Intimidate checks against the victim decreases by 2. "
+        "This effect lasts for 1 hour per alchemist level. These penalties do not stack, and a creature "
+        "can only be affected by a single psychoactive bomb at a time. A psychoactive bomb deals "
+        "1d6 fewer hit points of damage than normal. An alchemist must be at least 6th level before selecting this discovery.",
+    ),
+    "ref/arcanedisc/werewolf-shape": (
+        "a3f100404fc016b9810f4038c32482117366c5edc3f65aebb0c5906d50d0c05f",
+        "When you cast beast shape IV or shapechange, you can choose to take the shape of a werewolf in addition "
+        "to the other shapes available. While in werewolf shape, you gain all the effects of the werewolf template "
+        "instead of the spell's normal benefits. You act in all respects as a natural lycanthrope for the duration "
+        "of the spell, including the ability to inflict the curse of lycanthropy using the spell's save DC. "
+        "You must be at least a 15th-level wizard to select this arcane discovery.",
+    ),
+}
+
+
+def blood_moon_option_window(source, entry_id):
+    folio, heading, col, start, stop = BLOOD_MOON_OPTIONS[entry_id]
+
+    def filter_option(page, lines):
+        column = [line for line in lines if line["col"] == col]
+        tops = [line["top"] for line in column]
+        if page != folio or tops.count(start) != 1 or (stop is not None and tops.count(stop) != 1):
+            raise ValueError(f"{entry_id}: could not locate its printed boundaries on p. {folio}")
+        index = tops.index(start)
+        end = tops.index(stop) if stop is not None else len(column)
+        first = column[index]
+        raw = "".join(text for text, _, _ in fp.ocr_paragraph(first["runs"]))
+        title, colon, body = raw.partition(":")
+        title = title.rstrip().replace("'''", "*") if entry_id == "ref/discovery/psychoactive-bomb" else title
+        if not colon or fp.squash(title) != fp.squash(heading) or ("*" in title) != ("*" in heading):
+            raise ValueError(f"{entry_id}: expected {heading!r} on p. {folio}, found {title!r}")
+        return [dict(first, runs=[(heading, True, False), (colon + body, False, False)]), *column[index + 1:end]]
+
+    page = folio + fp.PAGE_OFFSET[0]
+    blocks = fp.read_blocks(source, page, page, filter_lines=filter_option)
+    if entry_id in BLOOD_MOON_BOXES:
+        expected, transcription = BLOOD_MOON_BOXES[entry_id]
+        text = " ".join(" ".join(block.plain().split()) for block in blocks)
+        if hashlib.sha256(text.encode()).hexdigest() != expected:
+            raise ValueError(f"{entry_id}: letter-spaced box changed on p. {folio}")
+        runs = [(part, False, i % 2 == 1) for i, part in enumerate(
+            re.split(r"\b(beast shape IV|shapechange)\b", ": " + transcription))]
+        return [fp.Para("para", [(heading, True, False), *runs], folio, col)]
+    return blocks
+
+
+def blood_moon_printed_context(source, entry_id):
+    region = {
+        "ragepower": (0, (729, 747), "The following barbarian rage powers"),
+        "talent": (0, (783, 801), "Wererat-kin and wererats have access"),
+        "arcana": (0, (333, 351), "The following magus arcana"),
+        "arcanedisc": (1, (423, 441, 459), "The following arcane discovery"),
+        "discovery": (1, (531, 549, 567, 585), "The following alchemist discovery"),
+        "hex": (0, (567, 585, 639, 657), "The following witch hexes"),
+    }
+    family = entry_id.split("/")[1]
+    folio = BLOOD_MOON_OPTIONS[entry_id][0]
+    col, rows, opening = region[family]
+    major = entry_id in {"ref/hex/animal-skin", "ref/hex/delicious-fright"}
+    if major:
+        col, rows, opening = 1, (855, 873), "The following major hexes"
+    lines = [line for line in fp.page_lines(source, folio + fp.PAGE_OFFSET[0])
+             if line["col"] == col and line["top"] in rows]
+    paragraph = " ".join(" ".join("".join(text for text, _, _ in line["runs"]).split()) for line in lines)
+    if family in {"arcanedisc", "discovery"}:
+        # The sidebar face breaks words apart in the text layer.
+        if family == "arcanedisc":
+            paragraph = paragraph.replace("0", "o")
+        repairs = {
+            "T h e fo l l owi n g a rca n e d iscovery is co m m o n a m o n g":
+                "The following arcane discovery is common among",
+            "a n d t h o s e w h o": "and those who", "with t h e m .": "with them.",
+            "a lchemist d iscovery": "alchemist discovery", "sca lehea rts": "scalehearts",
+            'ma rked with a n asterisk ("\')': r"marked with an asterisk (\*)",
+        }
+        for bad, good in repairs.items():
+            paragraph = paragraph.replace(bad, good)
+    if tuple(line["top"] for line in lines) != rows or not paragraph.startswith(opening) or not paragraph.endswith("."):
+        raise ValueError(f"{entry_id}: could not verify its shared rules on p. {folio}: {paragraph!r}")
+    if major:
+        paragraph = paragraph.replace("using major hexes", "using [major hexes](ref/class/witch#major-hex)")
+    elif family == "hex":
+        # The introductory description precedes the separate Hexes selection rule.
+        paragraph = paragraph.replace("kin. The following hexes", "kin.\n\nThe following hexes")
+    if family == "ragepower":
+        paragraph = paragraph.replace("wereboar-kin", "[wereboar-kin](ref/race/skinwalker)")
+    return paragraph
+
+
+def read_blood_moon_bomb_mark(source):
+    entry_id = "ref/discovery/psychoactive-bomb"
+    blood_moon_option_window(source, entry_id)
+    INTRO_MARK_TEXT[("blood-of-the-moon", "discovery")] = (blood_moon_printed_context(source, entry_id), 15)
+    MARKED_HEAD_ENTRIES.add(entry_id)
+
+
+def blood_moon_printed_single(source, entry_id, page):
+    folio, head, *_ = BLOOD_MOON_OPTIONS[entry_id]
+    if page != folio:
+        raise ValueError(f"{entry_id}: cites p. {page}, printed option is on p. {folio}")
+    blocks = blood_moon_option_window(source, entry_id)
+    blocks.insert(0, fp.Para("title", [(head, True, False)], folio, 0))
+    _, features = fp.split_print(blocks, [head])
+    if len(features) != 1 or fp.namekey(fp.head_text(features[0].head)) != fp.namekey(head):
+        raise ValueError(f"{entry_id}: expected one printed head on p. {folio}")
+    printed = fp.print_md(features[0], [], set())[0]
+    if entry_id == "ref/talent/disease-use":
+        # The entry links the disease to its rules, in place of this page reference.
+        printed = printed.replace(" (Pathfinder RPG Core Rulebook 557)", "")
+    return prepend_intro(printed, blood_moon_printed_context(source, entry_id)), head
+
+
 def compare_ultimate_combat_inquisition(entry, section, vocab, base):
     opening, powers = fp.split_print(section, ["Deities", "Granted Powers"])
     if opening or [fp.head_text(power.head) for power in powers] != ["Deities", "Granted Powers"]:
@@ -2848,6 +2994,8 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         blocks = fp.read_blocks(bk, max(1, page + fp.PAGE_OFFSET[0] - 1), min(last + fp.PAGE_OFFSET[0], max(bk.pages)), class_option_names)
     if book == "champions-of-purity" and e.id in PURITY_OPTIONS:
         blocks = purity_option_window(bk, e.id)
+    if book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS:
+        blocks = blood_moon_option_window(bk, e.id)
     if book == "demon-hunters-handbook" and e.id.startswith("ref/ragepower/"):
         blocks = demon_hunter_rage_blocks(blocks)
     blocks = curse_blocks(bk, book, e, blocks)
@@ -3219,6 +3367,13 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
             printed = prepend_intro(printed, purity_printed_context(bk, e.id))
             if e.id == "ref/discovery/greater-change-alignment":
                 common["page"] = "24-25"
+        if book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS and e.id != "ref/discovery/psychoactive-bomb":
+            printed = prepend_intro(printed, blood_moon_printed_context(bk, e.id))
+            if e.id.startswith("ref/ragepower/"):
+                notes = [note for note in notes if note.casefold() != "link not placed: wereboar-kin"]
+            if e.id == "ref/arcanedisc/werewolf-shape":
+                printed = printed.replace("the werewolf template", "the [werewolf](ref/template/lycanthrope) template")
+                printed = printed.replace("natural [lycanthrope](ref/template/lycanthrope)", "natural lycanthrope")
         if book == "cohorts-and-companions" and shape == "single":
             printed = prepend_intro(printed, cohorts_eligibility(bk, e.id))
             if not notes:
@@ -3258,10 +3413,12 @@ def compare_one(e, book, bk, other=None, class_option_names: set[str] | None = N
         elif decided and decided[0] == "hold":
             status = "hold"                                  # held by decision, even after a print-text correction
             notes.append(f"held by decision: {decided[1]}")
-        if book == "champions-of-purity":
+        if book in {"champions-of-purity", "blood-of-the-moon"}:
             notes.append(f"Bounded to the printed run-in head on p. {page}.")
             if e.id == "ref/ragepower/celestial-totem":
                 notes.append("The printed prerequisite is 8th level, with no Lesser Celestial Totem link.")
+            if e.id in {"ref/hex/cursed-wound", "ref/hex/swamps-grasp"}:
+                notes.append("The Hexes section permits any character capable of using hexes to select these options.")
         if e.id.startswith("ref/oraclecurse/") and book in {"blood-of-angels", "blood-of-fiends"}:
             notes.append("Includes the shared first-level choice and restrictions on p. 26.")
         if e.id == "ref/oraclecurse/shattered-psyche":
@@ -3545,6 +3702,15 @@ def run_audit(args) -> int:
                 held += 1
                 print(f"{head}: missing {missing}")
             continue
+        if book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS:
+            printed, head = blood_moon_printed_single(bk, e.id, page)
+            n += 1
+            plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", printed)
+            missing = print_lost(plain, e.body)
+            if missing:
+                held += 1
+                print(f"{head}: missing {missing}")
+            continue
         if book == "magical-marketplace":
             intro, head, body = marketplace_power(Path(args.books), e)
             n += 1
@@ -3719,6 +3885,8 @@ def run_compare(args) -> int:
     MARKED_HEAD_ENTRIES.clear()
     if book == "champions-of-purity":
         read_purity_bomb_mark(bk)
+    if book == "blood-of-the-moon":
+        read_blood_moon_bomb_mark(bk)
     for entry in everything:
         family = entry.id.split("/")[1]
         if family not in INTRO_MARK_SPECS.get(book, {}):
@@ -3805,6 +3973,7 @@ def run_compare(args) -> int:
         except ValueError as error:
             if not (bounded_named_option(book, e.id)
                     or book == "champions-of-purity" and e.id in PURITY_OPTIONS
+                    or book == "blood-of-the-moon" and e.id in BLOOD_MOON_OPTIONS
                     or book == "ultimate-combat" and e.id in ULTIMATE_COMBAT_INQUISITIONS):
                 raise
             print(f"error: {e.id}: {error}")
@@ -4540,7 +4709,7 @@ def run_write(args) -> int:
                 )
                 if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
                     body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
-                elif book == "champions-of-purity" and has_intro and keyed_intro_present(e.body, intro):
+                elif book in {"champions-of-purity", "blood-of-the-moon"} and has_intro and keyed_intro_present(e.body, intro):
                     body = e.body
                 elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"

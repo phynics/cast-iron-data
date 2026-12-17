@@ -15,9 +15,8 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Scavenger**
+Wererat-kin and wererats have access to the following rogue talents.
 
-**Ability:** A rogue with this talent can pick up and stow an object as a **swift action** instead
-of two separate move actions. She gains a +2 bonus on [Sleight of Hand](ref/skill/sleight-of-hand)
-checks to pick the pockets of creatures that are [stunned](ref/misc/stunned) or
-[disabled](ref/misc/disabled).
+A rogue with this talent can pick up and stow an object as a swift action instead of two separate
+move actions. She gains a +2 bonus on [Sleight of Hand](ref/skill/sleight-of-hand) checks to pick
+the pockets of creatures that are [stunned](ref/misc/stunned) or [disabled](ref/misc/disabled).
