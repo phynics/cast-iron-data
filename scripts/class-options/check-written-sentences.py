@@ -299,6 +299,9 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
         if book == "champions-of-purity" and entry.id in options.PURITY_OPTIONS:
             texts[(entry.id, row["anchor"])] = options.purity_printed_single(source, entry.id, page)
             continue
+        if book == "ranged-tactics-toolbox" and entry.id in options.RANGED_SINGLE_OPTIONS:
+            texts[(entry.id, row["anchor"])] = options.ranged_printed_single(source, entry.id, page)
+            continue
         if book == "blood-of-the-moon" and entry.id in options.BLOOD_MOON_OPTIONS:
             texts[(entry.id, row["anchor"])] = options.blood_moon_printed_single(source, entry.id, page)
             continue
