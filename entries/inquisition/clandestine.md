@@ -13,43 +13,38 @@ page = "30"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "disappear" },
+  { anchor = "blessed-secrecy", level = 4 },
+  { anchor = "delayed-spells", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** [Achaekek](ref/faith/achaekek), [Desna](ref/faith/desna), [Iomedae](ref/faith/iomedae),
+**Deities:** [Achaekek](ref/faith/achaekek), [Desna](ref/faith/desna), [Iomedae](ref/faith/iomedae),
 [Milani](ref/faith/milani), [Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber),
-[Sarenrae](ref/faith/sarenrae), [Shelyn](ref/faith/shelyn), [Sivanah](ref/faith/sivanah)
+[Sarenrae](ref/faith/sarenrae), [Shelyn](ref/faith/shelyn), [Sivanah](ref/faith/sivanah).
 
 ### Granted Powers
 
 Secrecy is required of the faithful in lands where your deity's worshipers are hunted.
+[Sleight of Hand](ref/skill/sleight-of-hand) is a class skill for you.
 
-**Gained class skills:** [Sleight of Hand](ref/skill/sleight-of-hand)
+## Disappear (Sp) {#disappear}
 
-**Disappear (Sp)**
+You can become _invisible_ as per [the spell](ref/spell/invisibility) as a standard action. The
+invisibility lasts for 1 round per inquisitor level or until you attack. You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
 
-**Standard:** You can become invisible as per [the spell](ref/spell/invisibility). The invisibility
-lasts for 1 round per inquisitor level or until you attack.
+## Blessed Secrecy (Su) {#blessed-secrecy}
 
-**Usage:** 3 + Wisdom modifier times/day
+At 4th level, when you attempt a [Bluff](ref/skill/bluff), [Disguise](ref/skill/disguise), Sleight
+of Hand, or [Stealth](ref/skill/stealth) skill check, you can roll twice and take the more favorable
+result. You can use this ability a number of times per day equal to your Wisdom bonus.
 
-**Blessed Secrecy (Su)**
+## Delayed Spells (Su) {#delayed-spells}
 
-**Gained:** At 4th Level
-
-**Passive:** When you attempt a [Bluff](ref/skill/bluff), [Disguise](ref/skill/disguise), Sleight of
-Hand, or [Stealth](ref/skill/stealth) skill check, you can roll twice and take the more favorable
-result.
-
-**Usage:** Wisdom modifier times/day
-
-**Delayed Spells (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** You can delay the effects of a spell you cast by up to 1 round per inquisitor level.
+At 8th level, you can delay the effects of a spell you cast by up to 1 round per inquisitor level.
 You choose the duration of the delay when you cast the spell and can cause the spell to take effect
-immediately during the period of delay by concentrating as a **standard action**.
-
-**Usage:** 1 time/day + 1 per 4 inquisitor levels beyond 8th
+immediately during the period of delay by concentrating as a standard action. You can use this
+ability once per day plus an additional time per day for every 4 inquisitor levels you have beyond
+8th.

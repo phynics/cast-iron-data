@@ -13,30 +13,29 @@ page = "28"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "criminal-minds" },
+  { anchor = "thief-s-soul", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** [Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber)
+**Deities:** [Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber).
 
 ### Granted Powers
 
 Your connections to the criminal underworld run deeper than the physical, and your spiritual
 criminality grants you underhanded powers.
 
-**Criminal Minds (Sp)**
+## Criminal Minds (Sp) {#criminal-minds}
 
-**Ability:** You can touch a creature and fill its mind with criminal impulses. This otherwise
-functions as per [crime of opportunity](ref/spell/crime-of-opportunity), though a target that fails
+You can touch a creature and fill its mind with criminal impulses. This otherwise functions as per
+_[crime of opportunity](ref/spell/crime-of-opportunity)_ (see page 208), though a target that fails
 its saving throw and acts on an impulse gets those desires out of its system and becomes immune to
-the effects of your _criminal minds_ ability for 24 hours.
+the effects of your criminal minds ability for 24 hours. You can use this ability a number of times
+per day equal to 3 + your Wisdom modifier (minimum 1).
 
-**Usage:** 3 + Wisdom modifier times/day
+## Thief's Soul (Ex) {#thief-s-soul}
 
-**Thief's Soul (Ex)**
-
-**Gained:** At 8th Level
-
-**Ability:** You gain [Improved Steal](ref/feat/improved-steal),
+At 8th level, you gain [Improved Steal](ref/feat/improved-steal),
 [Greater Steal](ref/feat/greater-steal), and [Quick Steal](ref/feat/quick-steal) as bonus feats,
 even if you don't meet the prerequisites.

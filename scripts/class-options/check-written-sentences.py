@@ -498,9 +498,9 @@ def multi_audit(args) -> int:
         entry = entries.get(eid)
         mine = [r for r in rows if r["entry"] == eid]
         page = int(re.match(r"\d+", entry.page).group())
-        if options.ultimate_magic_bounded_option(book, eid):
+        if options.bounded_named_option(book, eid):
             try:
-                head, *window = options.ultimate_magic_option_section(load_pub(book), eid)
+                head, *window = options.bounded_option_section(load_pub(book), eid, book)
             except ValueError as error:
                 exceptions.append(f"{eid}: {error}")
                 continue
