@@ -4079,26 +4079,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/oraclecurse/god-meddled"
-name = "God-Meddled"
-occurrence = 1
-span_sha256 = "f244d089dcf9e4ee41be8ec47e0b4566cc1616d1321b29c795ad6865bfab679d"
-print = "Heroes of Golarion p. 14"
-replacement = '''
-**God-Meddled**
-
-**Flavor:** The isle of Iblydos is populated and watched over by hero-gods, some of whom are known for entangling mortals in their own affairs. The gods' interference in your life has left you with strange, unpredictable powers dependent on divine whim. Bizarre side effects occur whenever you are affected by a spell from a divine caster - for better or for worse.
-
-**Ability:** Once per round, when a creature casts a divine spell including you as a target, roll 1d20 and consult the God-Meddled Effects table below. The effect resulting from this roll begins at the end of that enemy's turn. This effect targets only you, even if other creatures were included as targets of the triggering spell.
-
-**At 5th level,** you gain a +2 competence bonus on saving throws to resist divine spells.
-
-**At 10th level,** you become immune to the [confused](ref/misc/confused) condition.
-
-**At 15th level,** you gain a +4 competence bonus on saving throws to resist mind-affecting effects.
-'''
-
-[[resolution]]
 id = "ref/oraclecurse/tongues"
 name = "Tongues"
 occurrence = 1
@@ -4886,24 +4866,6 @@ replacement = '''
 Once per day, when a barbarian with ability penalties or damage ends her _rage,_ she can reroll a saving throw, if any, against an effect that imposed an ability penalty or dealt her ability damage. If successful, she removes an amount of ability penalty or damage equal to the amount she can ignore while _raging._
 
 **Prereq:** 4th-level barbarian, [renewed vigor](ref/ragepower/renewed-vigor)
-'''
-
-[[resolution]]
-id = "ref/ragepower/savage-dirty-trick"
-name = "Savage Dirty Trick (Ex)"
-occurrence = 1
-span_sha256 = "d68f1c131dca7b58519f520c693834977f351e6c4950cf3a9fc71a1e2906a5c9"
-print = "Champions of Balance p. 23"
-replacement = '''
-**Savage Dirty Trick (Ex)**
-
-**Ability:** Once per round while _raging,_ the barbarian can attempt a [dirty trick](ref/rule/dirty-trick) combat maneuver in place of a melee attack. If successful, the target takes an amount of damage equal to the barbarian's Strength modifier and must succeed at a Fortitude save (DC 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or take an additional penalty from the dirty trick based on the type of dirty trick performed and the following table.
-
-**Usage:** Once per opponent per _rage_
-
-**Prereq:** 6th-level barbarian
-
-**Provokes attack of opportunity:** No
 '''
 
 [[resolution]]
