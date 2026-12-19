@@ -53,6 +53,7 @@ of a regular domain.
 - [Serpent](ref/druiddomain/serpent)
 - [Swamp](ref/druiddomain/swamp)
 - [The Uskbond](ref/druiddomain/the-uskbond)
-- [Vermin](ref/druiddomain/vermin)
+- [Vermin (ISMC)](ref/druiddomain/vermin-ismc)
+- [Vermin (UW)](ref/druiddomain/vermin)
 - [Vulture](ref/druiddomain/vulture)
 - [Wolf](ref/druiddomain/wolf)
