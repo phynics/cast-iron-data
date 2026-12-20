@@ -2497,29 +2497,6 @@ Each morning, when she prepares her spells, the arcanist can expend 1 point from
 '''
 
 [[resolution]]
-id = "ref/hex/blight"
-name = "Blight (Su)"
-occurrence = 1
-span_sha256 = "4962f45b3165914fd8f5613866d9e0bef0fbfda6a62ac0e675ad97246798a001"
-print = "Advanced Player's Guide p. 66"
-replacement = '''
-**Blight (Su)**
-
-**Ability:** The witch can curse an animal, plant creature, or plot of land, causing it to wither and die. Blighting an area takes 1 round, during which time the witch and her familiar must be in contact with the target.
-
-If it's used on a plot of land, the land begins to wither the following day, and over the next week
-all plants in the area die. Nothing will grow in that area so long as the curse persists. A witch
-can affect an area with a radius equal to her class level × 10 feet.
-
-Blighting a creature is a **standard action** that requires a melee touch attack. If used on a
-creature of the animal or plant type, the creature gains the following [curse](ref/rule/curses):
-
-**Special:** Both types of curse can be removed with a [remove curse](ref/spell/remove-curse) or
-similar magic, using the save DC as the DC to remove the curse. A witch can only have one _blight_
-in effect at a time. If another _blight_ hex is made, the first immediately ends.
-'''
-
-[[resolution]]
 id = "ref/hex/coven"
 name = "Coven (Ex)"
 occurrence = 1
@@ -2592,29 +2569,6 @@ The witch can user her hexes on the scarred target at a range of up to 1 mile, a
 number of supernatural _scars_ the witch can maintain at once is equal to her Intelligence bonus;
 once she reaches this limit, she must remove the _scar_ from a current victim in order to mark
 another. Effects that remove curses can remove the _scar._
-'''
-
-[[resolution]]
-id = "ref/hex/waxen-image"
-name = "Waxen Image (Su)"
-occurrence = 1
-span_sha256 = "1cb8cc9765e6d9faf2ccedc191a7560a0a19d0d51add9e03f0bf62499641045c"
-print = "Advanced Player's Guide p. 68"
-replacement = '''
-**Waxen Image (Su)**
-
-**Full-round:** The witch can create a crude and unnerving wax duplicate of a creature she can see within 30 feet. Once the image is complete, the subject must make a Will save. If the subject fails, the witch gains a small measure of control over the creature. Whenever she exercises this control, the creature receives a new Will save to end the effect. This effect occurs on the witch's turn and does not impede the creature's actions on its turn.
-
-The witch can use the _waxen image_ a number of times equal to her Intelligence modifier before it
-melts.
-
-As a **standard action**, the witch can cause the subject to do any one of the following things: move up to the creature's speed in any direction, attack itself once with any weapon in hand (this attack automatically hits), lay down on the ground, or drop anything held.
-
-Alternatively, she can spend one of her uses to simply torture the _image,_ causing the creature to
-be both [sickened](ref/misc/sickened) and [staggered](ref/misc/staggered) on its turn.
-
-**Special:** As soon as the creature has succeeded on a saving throw against this effect, it is
-immune to it for 24 hours. The is an enchantment (compulsion) effect.
 '''
 
 [[resolution]]
