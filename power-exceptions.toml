@@ -66,19 +66,3 @@ occurrence = 1
 span_sha256 = "e469cdc329253b771fd488dc02283802d99074a192a69b7f7e1febd3c98ca8f8"
 reason = "The book is not among the reviewed PDFs, so print cannot settle it. Three paragraphs follow the upgrade lines; print decides whether they continue the effect."
 print = "Pathfinder #29: Mother of Flies p. 29"
-
-[[exception]]
-id = "ref/spirit/beldam-i"
-name = "Princely Humor (Su)"
-occurrence = 1
-span_sha256 = "b86334838c5144c235a55a2945ea08d89d5b5ea6f9fad89bb33f20db857274b9"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has a numbered row (`Ability2`) beside `Ability`; print decides whether it is a second paragraph or part of the first."
-print = "Pathfinder #132: The Six-Legend Soul p. 70"
-
-[[exception]]
-id = "ref/spirit/taldaris"
-name = "First Emperor's Order (Su)"
-occurrence = 1
-span_sha256 = "91cda435ead14c349756dbca40569717ffad60aeebaad6afe80e7f6cf3274887"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has an `Ability` row and a `Passive` row; print decides their order and whether they are one paragraph."
-print = "Pathfinder #132: The Six-Legend Soul p. 71"

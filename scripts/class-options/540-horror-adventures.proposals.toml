@@ -55,3 +55,188 @@ print = '''
 Any barbarian (or other character that gains rage powers) who meets the prerequisites can take the following new rage powers. A character can select from only one group of totem rage powers.
 
 While raging, the barbarian gains a +2 bonus on saving throws against acid damage, death effects, disease, and poison. This bonus increases by 1 for each daemon totem rage power the barbarian has, excluding this one.'''
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "opening"
+print = "The Butcher is a spirit of blood, violence, murder, and pain."
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "base-legend"
+print = "[Champion](ref/spirit/champion)."
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "gaining-favor"
+print = "To gain the Butcher's favor, you must deal a total number of hit points of [bleed](ref/rule/bleed) damage equal to twice your medium level to two dozen non-mindless living creatures, inflicting as much pain and suffering as possible. You must next vow to never use the Heal skill or magical healing to heal or treat another creature, then succeed at a Strength check."
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "favored-locations"
+print = "Abattoirs, battlefields, execution sites."
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "taboos"
+print = "If you accept a taboo while channeling the Butcher, you must not attack with bludgeoning weapons in combat and must never deal nonlethal damage. You must also kill all your defeated foes in combat, although you can accept surrender or take prisoners for the purpose of torturing and then killing those prisoners later (but before the Butcher departs)."
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "bladesharp"
+print = "You gain proficiency in all slashing martial weapons and the [spiked chain](ref/eq-weapon/spiked-chain). Any slashing weapon or spiked chain you wield gains the [deadly](ref/magic-enh/deadly) weapon special quality (Pathfinder RPG Ultimate Equipment 22) and on a critical hit deals an amount of bleed damage equal to the weapon's critical multiplier - 1."
+
+[[entry]]
+id = "ref/spirit/butcher"
+anchor = "bloodletter"
+print = "The Butcher enhances a single slashing weapon or spiked chain, allowing you to add the [keen](ref/magic-enh/keen), [mighty cleaving](ref/magic-enh/mighty-cleaving), or [wounding](ref/magic-enh/wounding) special abilities to the weapon when you wield it. As a swift action, you can allow the Butcher to gain 1 point of influence over you to make that weapon [vorpal](ref/magic-enh/vorpal) until the end of your turn, though the vorpal special ability doesn't work with abilities that let you choose the result of your d20 roll. Each time you kill a creature whose CR is greater than your medium level with this vorpal special ability, the butcher gains an additional point of influence over you."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "opening"
+print = "The Deceiver is the prince of prevarication."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "base-legend"
+print = "[Trickster](ref/spirit/trickster)."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "gaining-favor"
+print = "To gain the Deceiver's favor, you must successfully lie to 100 different sentient creatures, convincing each one of a different lie that somehow leads to its death or other great misfortune. You must then vow to never make a truthful statement, except to answer a question whose answer is clearly already known to the asker (such as the color of the sky), and succeed at a Charisma check."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "spirit-bonus"
+print = "When you channel the Deceiver, your spirit bonus applies to Charisma checks, Charisma-based skill checks, and Will saves against compulsions and divinations."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "favored-locations"
+print = "Bordellos, courtrooms, gambling dens, taverns."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "skilled-deceiver"
+print = "You add [1/2](ref/misc/fractions-and-rounding) your medium level (minimum 1) as a bonus on all [Bluff](ref/skill/bluff) checks."
+
+[[entry]]
+id = "ref/spirit/deceiver"
+anchor = "shift-blame"
+print = "When you provoke an attack of opportunity from a given enemy, you can divert that attack of opportunity to another target of your choice within the attacker's reach. Afterward, the foe whose attack you diverted becomes immune to this ability for 24 hours. When you target a creature with a spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability, or when you fail a Bluff, Diplomacy, or Intimidate check, you can allow the Deceiver to gain 1 point of influence over you to make the target believe another creature adjacent to you created the effect or attempted to lie to, convince, or bully the target."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "opening"
+print = "The Heretic warps the faith of a good deity."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "base-legend"
+print = "[Hierophant](ref/spirit/hierophant)."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "gaining-favor"
+print = "To gain the Heretic's favor, you must first pervert the worship of a congregation of worshipers of a good deity to evil. You must then vow to corrupt, debase, and violate the worship of that deity and never perform a truly altruistic act, and finally succeed at a Charisma check."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "spirit-bonus"
+print = "When you channel the Heretic, your spirit bonus applies to Charisma checks, Charisma-based skill checks, and Will saves."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "seance-boon"
+print = "For the purpose of spells and effects that have an effect based on which deity you worship, you count as worshiping the deity chosen in your vow. For the purpose of divinations, your alignment is the same as the deity's, and you have an aura corresponding to that deity's alignment as if you were a [cleric](ref/class/cleric) of that deity. This doesn't alter other effects based on alignment, like smite evil."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "favored-locations"
+print = "Hidden shrines, repositories of dark knowledge, sacrificial altars, temples."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "heresy"
+print = "This functions as the divine surge lesser spirit power but you gain the following [inquisitor](ref/class/inquisitor) spells at the indicated spell levels, instead of selecting a set of cleric spells each day: 0—guidance; 1st—divine favor; 2nd—castigate (APG); 3rd—terrible remorse (UM); 4th—reprobation (UM); 5th—mass castigate (APG); 6th—overwhelming presence (UM). Whenever you use your spirit surge on a skill check or ability check to convince or trick someone into perverting his faith in the good deity you chose with your vow, the Heretic is pleased and does not gain the usual point of influence over you."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "false-font"
+print = "You gain the effects of the energy font intermediate spirit power, but you must match the faith you chose to pervert, meaning that you always [channel positive energy](ref/ability/channel-energy) and add cure spells."
+
+[[entry]]
+id = "ref/spirit/heretic"
+anchor = "stolen-grace"
+print = "When a member of your chosen faith who believes that you are a member of that faith's clergy requests you to cast a cleric spell of a spell level you can cast, you can allow the Heretic to gain 1 point of influence over you and expend a spell slot of the appropriate level to cast the spell."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "opening"
+print = "The Lich is a spirit of power over death and the undead."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "base-legend"
+print = "[Archmage](ref/spirit/archmage)."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "gaining-favor"
+print = "To gain the Lich's favor, you must research fragments of how to create a personal phylactery and then outline a plan for lichdom. This requires spending 2 months visiting libraries and sites of necromantic power, followed by a successful Intelligence check. You must then vow to never destroy an intelligent undead creature, even if it attacks you first (though it is perfectly acceptable to control it with magic)."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "seance-boon"
+print = "You gain a +4 bonus on damage rolls with your necromancy spells."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "favored-locations"
+print = "Battlefields, graveyards, tombs."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "taboos"
+print = "If you accept a taboo while channeling the Lich, you must not use beneficial spells on living creatures (except yourself if you are a living creature)."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "necromantic-arcana"
+print = "This functions as the archmage arcana lesser spirit power, except you gain the following spells at the indicated spell levels (even if they are not the usual spell levels for the sorcerer/wizard spell list), instead of selecting them each day: 0—bleed; 1st—chill touch; 2nd—command undead; 3rd—animate dead; 4th—enervation; 5th—magic jar; 6th—create greater undead."
+
+[[entry]]
+id = "ref/spirit/lich"
+anchor = "lesser-lichdom"
+print = "In order to benefit from this power, you must have a proto-phylactery that costs you 10,000 gp to create (if you continue with the process of lichdom, you can upgrade this to a true phylactery by paying the difference in cost). If you die while channeling the Lich, you return from the dead in 1d10 days, reforming around the proto-phylactery and gaining 1 permanent [negative level](ref/rule/energy-drain-and-negative-levels) (as if subject to the _[resurrection](ref/spell/resurrection)_ spell). This process consumes the proto-phylactery. If you are already a lich, you can instead create a backup phylactery for 10,000 gp, at which you reform if your normal phylactery is destroyed. This consumes the backup phylactery."
+
+[[entry]]
+id = "ref/spirit/terminator"
+anchor = "opening"
+print = "The Terminator is a stoic spirit of relentless death."
+
+[[entry]]
+id = "ref/spirit/terminator"
+anchor = "base-legend"
+print = "[Guardian](ref/spirit/guardian)."
+
+[[entry]]
+id = "ref/spirit/terminator"
+anchor = "gaining-favor"
+print = "To gain the Terminator's favor, you must engage in over 1 hour (600 combat rounds) of actual life-or-death battle in the same day, refusing to cease because of either fatigue or mercy. In addition to the battles themselves, this requires a Constitution check. If you succeed, you must swear an oath to never retreat from combat and to eschew all mercy, always killing unconscious, captured, or surrendered foes, regardless of extenuating circumstances."
+
+[[entry]]
+id = "ref/spirit/terminator"
+anchor = "favored-locations"
+print = "Arenas, fortifications under siege, places of violence."
+
+[[entry]]
+id = "ref/spirit/terminator"
+anchor = "bloodless"
+print = "You automatically [stabilize](ref/misc/stable) when at negative hit points, and you are killed only if your negative hit point total exceeds double your Constitution score. In addition, you can allow the Terminator to gain 1 point of influence over you to automatically end any [bleed](ref/umr/bleed) or [blood drain](ref/umr/blood-drain) effect or effect with the pain (UM) descriptor. Doing so is not an action, so you can do this even if you are unconscious."
+
+[[entry]]
+id = "ref/spirit/terminator"
+anchor = "emotionless-killer"
+print = "You are immune to emotion (UM) effects, including fear, but you can't benefit from morale bonuses or bardic performances."
