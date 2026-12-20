@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-unchained"
+page = "29, 34-35"
 
 [fields]
 kind = "none"
@@ -21,6 +22,24 @@ The first time a summoner calls his eidolon, he must decide on its subtype. The 
 determines a number of its base statistics and abilities, as well as its overall look and theme. The
 subtype also determines what sort of evolutions the summoner can select for his eidolon using the
 evolution pool. Once the choice of subtype is made, it cannot be changed.
+
+**Name:** This is the name of the eidolon's subtype. The eidolon gains this as a subtype, but unless
+otherwise noted, it does not gain any of the features, abilities, or weaknesses of that subtype.
+
+**Alignment:** The eidolon is a creature of this alignment. If its alignment is chaotic, evil,
+lawful, or good, it gains that subtype.
+
+**Base Form:** Eidolons of some subtypes are restricted in their choice of base form. Restrictions
+are spelled out here. The evolutions listed here are gained automatically, and do not cost points
+from the eidolon's evolution pool. (See page 34.)
+
+**Base Evolutions:** This describes the base evolutions possessed by all eidolons of this subtype.
+Following the entry is a list of evolutions gained as the summoner gains levels; these evolutions
+are gained automatically, and do not cost points from the eidolon's evolution pool. In some cases,
+eidolons of certain subtypes will gain abilities that are not evolutions. Unless otherwise noted,
+such abilities function as described in the
+[Universal Monster Rules](ref/carried/bestiary/rules/universal-monster-rules) section beginning on
+page 297 of the _Pathfinder RPG Bestiary_. (See page 34.)
 
 ### Base Forms
 
@@ -180,3 +199,32 @@ The following skills are class skills for eidolons: Bluff (Cha), Craft (Int), Kn
 summoner can choose four additional skills to be class skills for his eidolon. Note that eidolons
 with a fly speed receive Fly (Dex) as a free class skill, even if they do not gain a fly speed until
 a later level.
+
+### Evolutions
+
+Each eidolon gains a number of evolution points that can be spent to give the eidolon new abilities,
+powers, and other upgrades. These abilities, called evolutions, can be changed whenever the summoner
+gains a new level, but they are otherwise set. Some evolutions require that the eidolon have a
+specific base form or the summoner be of a specific level before they can be chosen. A number of
+evolutions grant the eidolon additional natural attacks. Natural attacks listed as primary are made
+using the eidolon's full base attack bonus and add the eidolon's Strength modifier on damage rolls.
+Natural attacks listed as secondary are made using the eidolon's base attack bonus - 5 and add 1/2
+the eidolon's Strength modifier on damage rolls (if positive). If the eidolon has only a single
+natural attack, the attack is made using its full base attack bonus, and it adds 1-1/2 times its
+Strength modifier on damage rolls made with that attack, regardless of the attack's type.
+
+Evolutions are grouped by their cost in evolution points. Evolution points cannot be saved. All of
+the points must be spent whenever the summoner gains a level. Unless otherwise noted, each evolution
+can be selected only once.
+
+### Eidolons and Alignment
+
+Generally, the summoner controls the actions of his eidolon, even during combat, either through
+verbal commands or through the link ability, but this does not mean that the eidolon is a puppet
+that follows every command without question. Eidolons have been known to refuse actions that are
+against their ethoses or alignments (subject to the GM's discretion) and are quick to chide the
+summoner about such requests. In addition, should the action of the summoner cause a shift in
+alignment such that the summoner's alignment is more than one step away from the eidolon's, the
+eidolon refuses the call of the summoner (although the summoner can still use his summon monster
+class feature). If the summoner manages to restore his alignment, the eidolon returns to his
+service.

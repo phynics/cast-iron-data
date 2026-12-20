@@ -120,3 +120,51 @@ ref/unchevolution/trip	trip	print	ruling 3: The subtype and bite-evolution prere
 ref/unchevolution/weapon-training	weapon-training	print	ruling 3: The printed wording and all numeric and rule values were checked against the cited entry; no wording or level change needs a separate note.; use the Pathfinder Unchained wording (p. 37).
 ref/unchevolution/web	web	print	ruling 3: The corpus prerequisite uses “unchained summoner” at the same level that print states as “summoner”; the Pathfinder Unchained chapter supplies the class context. Any listed evolution or subtype requirement also matches. Use the printed wording (Pathfinder Unchained p. 38).
 ref/unchevolution/wing-buffet	wing-buffet	print	"ruling 3: rule word: corpus - / print ['evolution', 'flight', 'requirement']; rule 3: the prerequisite row ""Flight (wings) evolution"" only restates words that print has (the import wrote a row for them): dropped; use print wording (Pathfinder Unchained p. 36)."
+ref/eidolon/daemon	opening	print	Bounded Pathfinder Unchained p. 31.
+ref/eidolon/daemon	alignment	print	Bounded Pathfinder Unchained p. 31.
+ref/eidolon/daemon	base-form	print	Bounded Pathfinder Unchained p. 31. Horror Realms p. 18 supplies Aberrant eligibility.
+ref/eidolon/daemon	base-evolutions	print	Bounded Pathfinder Unchained p. 31.
+ref/eidolon/demon	opening	print	Bounded Pathfinder Unchained p. 31-32.
+ref/eidolon/demon	alignment	print	Bounded Pathfinder Unchained p. 31-32.
+ref/eidolon/demon	base-form	print	Bounded Pathfinder Unchained p. 31-32. Horror Realms p. 18 supplies Aberrant eligibility.
+ref/eidolon/demon	base-evolutions	print	Bounded Pathfinder Unchained p. 31-32.
+ref/eidolon/agathion	opening	print	Bounded Pathfinder Unchained p. 29-30.
+ref/eidolon/agathion	alignment	print	Bounded Pathfinder Unchained p. 29-30.
+ref/eidolon/agathion	base-form	print	Bounded Pathfinder Unchained p. 29-30.
+ref/eidolon/agathion	base-evolutions	print	Bounded Pathfinder Unchained p. 29-30.
+ref/eidolon/angel	opening	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/angel	alignment	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/angel	base-form	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/angel	base-evolutions	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/archon	opening	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/archon	alignment	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/archon	base-form	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/archon	base-evolutions	print	Bounded Pathfinder Unchained p. 30.
+ref/eidolon/azata	opening	print	Bounded Pathfinder Unchained p. 30-31.
+ref/eidolon/azata	alignment	print	Bounded Pathfinder Unchained p. 30-31.
+ref/eidolon/azata	base-form	print	Bounded Pathfinder Unchained p. 30-31.
+ref/eidolon/azata	base-evolutions	print	Bounded Pathfinder Unchained p. 30-31.
+ref/eidolon/devil	opening	print	Bounded Pathfinder Unchained p. 32.
+ref/eidolon/devil	alignment	print	Bounded Pathfinder Unchained p. 32.
+ref/eidolon/devil	base-form	print	Bounded Pathfinder Unchained p. 32.
+ref/eidolon/devil	base-evolutions	print	Bounded Pathfinder Unchained p. 32.
+ref/eidolon/div	opening	print	Bounded Pathfinder Unchained p. 32-33.
+ref/eidolon/div	alignment	print	Bounded Pathfinder Unchained p. 32-33.
+ref/eidolon/div	base-form	print	Bounded Pathfinder Unchained p. 32-33.
+ref/eidolon/div	base-evolutions	print	Bounded Pathfinder Unchained p. 32-33.
+ref/eidolon/elemental	opening	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/elemental	alignment	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/elemental	base-form	print	Bounded Pathfinder Unchained p. 33. Horror Realms p. 18 supplies Aberrant eligibility.
+ref/eidolon/elemental	base-evolutions	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/inevitable	opening	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/inevitable	alignment	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/inevitable	base-form	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/inevitable	base-evolutions	print	Bounded Pathfinder Unchained p. 33.
+ref/eidolon/protean	opening	print	Bounded Pathfinder Unchained p. 33-34.
+ref/eidolon/protean	alignment	print	Bounded Pathfinder Unchained p. 33-34.
+ref/eidolon/protean	base-form	print	Bounded Pathfinder Unchained p. 33-34.
+ref/eidolon/protean	base-evolutions	print	Bounded Pathfinder Unchained p. 33-34.
+ref/eidolon/psychopomp	opening	print	Bounded Pathfinder Unchained p. 34.
+ref/eidolon/psychopomp	alignment	print	Bounded Pathfinder Unchained p. 34.
+ref/eidolon/psychopomp	base-form	print	Bounded Pathfinder Unchained p. 34.
+ref/eidolon/psychopomp	base-evolutions	print	Bounded Pathfinder Unchained p. 34.
