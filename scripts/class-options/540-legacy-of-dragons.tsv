@@ -1,2 +1,18 @@
 entry	feature	anchor	shape	section	book	page	level_import	level	by	ability_tag	verdict	reviewed_537	status	links_lost	print_sha256	span_sha256	note
 ref/oraclecurse/covetous	Covetous	covetous	single		legacy-of-dragons	8					differ		written		59fe2882a652cf8a35a7372dd3c0c3d1cbabe6734f0a3e0d5b47204a5e1f67a1	adb99c4c792ab9dce99b07a51956247155628e024a99e5cbbf706d91ca3591cb	Restores the multiplication sign and links the steal combat maneuver on p. 8.
+ref/mystery/dragon	(opening)	opening	section		legacy-of-dragons	8							written		09e805b716b1b2008c0c290cb4dd8de4a3bf23d555ef398acd9cd0c369e7b340		Original printed source, folio 8.
+ref/mystery/dragon	Deities	deities	section		legacy-of-dragons	8							written		a4f3993d46ca6623991680578df77ffc84f8af3682f3af4d6e7b79c93e1ce2ba		Original printed source, folio 8.
+ref/mystery/dragon	Class Skills	class-skills	section		legacy-of-dragons	8							written		f73a8e76aba3f0c721a223f4290454e1169cea0942f1e6744f7f30ae57fa7fff		Original printed source, folio 8.
+ref/mystery/dragon	Bonus Spells	bonus-spells	section		legacy-of-dragons	8							written		3c5edc2ad8c1af842a18dec8224892bb0255ed5eecdd4c841e3cc15dc50ae139		Original printed source, folio 8.
+ref/mystery/dragon	Revelations	revelations	section		legacy-of-dragons	8–9							written		086cb206f57f0e7f981191893b1fd7db96c54bfaa0357dc4ee025e5923739abd		Original printed source, folio 8–9.
+ref/mystery/dragon	Breath Weapon (Su)	breath-weapon	multi	Revelations	legacy-of-dragons	9				Su			written		57fd727833b4b2c2fcae7fdfaac1f829fa79cc9c5adbc67816e4dcc16cc6e3ef		Original printed source, folio 9.
+ref/mystery/dragon	Draconic Resistances (Ex)	draconic-resistance	multi	Revelations	legacy-of-dragons	9				Ex			written		0c11e25b07e2aff689a7044e188b4ac88b4f2b1cd67b407fa71d856812cfbf13		Original printed source, folio 9.
+ref/mystery/dragon	Dragon Magic (Sp)	dragon-magic	multi	Revelations	legacy-of-dragons	9				Sp			written		6d940293f6b35bf99d4fcfe9157f7356d147eb06780df98b1d87fb51c67f40f1		Original printed source, folio 9.
+ref/mystery/dragon	Dragon Senses (Ex)	dragon-senses	multi	Revelations	legacy-of-dragons	9				Ex			written		bf574632a33ba223f03e9eef01885fdb6adb5a979b10a8cd16d34141fc39fb4d		Original printed source, folio 9.
+ref/mystery/dragon	Form of the Dragon (Su)	form-of-the-dragon	multi	Revelations	legacy-of-dragons	9				Su			written		03922090223023f6df6976a43e283282156cc947a417afa2d914008d6061bd4b		Original printed source, folio 9.
+ref/mystery/dragon	Presence of Dragons (Su)	presence-of-dragons	multi	Revelations	legacy-of-dragons	9				Su			written		ee7b07e73dd2a65c193efcb0a5c5c593c782428877c861f72555152331741d10		Original printed source, folio 9.
+ref/mystery/dragon	Scaled Toughness (Su)	scaled-toughness	multi	Revelations	legacy-of-dragons	9				Su			written		77cccd88af021957054ec4231c0efa7f53580e515681d945ad3bee9186540308		Original printed source, folio 9.
+ref/mystery/dragon	Tail Swipe (Ex)	tail-swipe	multi	Revelations	legacy-of-dragons	9				Ex			written		f7a418ddc8b57afbd212a86a4c446dbb280163325a5aaaae153c3cc18f98116c		Original printed source, folio 9.
+ref/mystery/dragon	Talons of the Dragon (Su)	talons-of-the-dragon	multi	Revelations	legacy-of-dragons	9				Su			written		1ffb1c3310ea05a26a795c9c534123e06305ffda2669400de653c2a0af9f2496		Original printed source, folio 9.
+ref/mystery/dragon	Wings of the Dragon (Su)	wings-of-the-dragon	multi	Revelations	legacy-of-dragons	9				Su			written		6da2baf43259fb6d0befe4b7590c3f8c7b3f940162d6bf5d43cb89124c00bb22		Original printed source, folio 9.
+ref/mystery/dragon	Final Revelation	sec-final-revelation	multi	Final Revelation	legacy-of-dragons	9		20					written		5188d5882e20a8159f93540b4260e161ac4d1dee1a52d6db09cc5139188f3239		Original printed source, folio 9.

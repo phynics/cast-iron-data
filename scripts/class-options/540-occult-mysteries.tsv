@@ -1,0 +1,17 @@
+entry	feature	anchor	shape	section	book	page	level_import	level	by	ability_tag	verdict	reviewed_537	status	links_lost	print_sha256	span_sha256	note
+ref/mystery/occult	(opening)	opening	section		occult-mysteries	53							written		97a637d1085be158e2610edefbbeed163162cc7f1b31ba03f753625aafecbb04		Original printed source, folio 53.
+ref/mystery/occult	Deities	deities	section		occult-mysteries	53							written		d63e6612a341f671a385cd2abc25dbd7f42751c967a56ea49d50b00b479cb798		Original printed source, folio 53.
+ref/mystery/occult	Class Skills	class-skills	section		occult-mysteries	53							written		0e0d378fafbd713bec85dd5d6886588111c1419eeffdee197e747ad85c9dedb7		Original printed source, folio 53.
+ref/mystery/occult	Bonus Spells	bonus-spells	section		occult-mysteries	53							written		9351c0d8b04165e55da0b770f3449cc180ab71887d5a3d95b6e1d6fb2bf3fe8e		Original printed source, folio 53.
+ref/mystery/occult	Revelations	revelations	section		occult-mysteries	53							written		4df7071da57b387a792e77b765c4d25eb563b49c4c0eb4a0e0bc6a76b10b3ac2		Original printed source, folio 53.
+ref/mystery/occult	Automatic Writing (Su)	automatic-writing	multi	Revelations	occult-mysteries	53				Su			written		bea74fd1e50bd7666eb307f74d040b4114e9087538d7c938966109e73a18a66c		Original printed source, folio 53.
+ref/mystery/occult	Brain Drain (Su)	brain-drain	multi	Revelations	occult-mysteries	53				Su			written		68791a0d3d504e673d7be1b2af647ed0f7cd4191c67fa37bebe4481410061a01		Original printed source, folio 53.
+ref/mystery/occult	Ectoplasmic Armor (Su)	ectoplasmic-armor	multi	Revelations	occult-mysteries	53				Su			written		8686cdf17c1ba3f09c51c3fa19a206b241c2877439d668f4247e952b05d6463a		Original printed source, folio 53.
+ref/mystery/occult	Phantom Touch (Su)	phantom-touch	multi	Revelations	occult-mysteries	53				Su			written		d482b6fd1bf7652b9bfe9145734b1565b6e97c14289ca8554d051481a6b74932		Original printed source, folio 53.
+ref/mystery/occult	Project Psyche (Su)	project-psyche	multi	Revelations	occult-mysteries	53				Su			written		c0f48053f59985a89bb3a78d0aa734daa0dac92e9c92a2101c2f4bf2931d0c30		Original printed source, folio 53.
+ref/mystery/occult	Shroud of Retribution (Su)	shroud-of-retribution	multi	Revelations	occult-mysteries	53				Su			written		dbdd10b16a6eb9bf5f8e46741b035292116a5cf48753e29e2d5aadb8f9361523		Original printed source, folio 53.
+ref/mystery/occult	Spectral Spells (Su)	spectral-spells	multi	Revelations	occult-mysteries	53				Su			written		b293aef99bbe6ef4a28a44f9d9555dc3c07ef9521c5664a5e1d3d1e4ed469f0a		Original printed source, folio 53.
+ref/mystery/occult	Spirit Walk (Su)	spirit-walk	multi	Revelations	occult-mysteries	53				Su			written		c2ab7f60b484b17e03e23b15b6aba3508041e70fdf07a4801f7ba424d973a8ae		Original printed source, folio 53.
+ref/mystery/occult	Sure Soul (Su)	sure-soul	multi	Revelations	occult-mysteries	53–54				Su			written		49f515c6183d67de42ba2ff51a781058a0b66aaa507662e7996671b8fadff4be		Original printed source, folio 53–54.
+ref/mystery/occult	Voice of the Grave (Su)	voice-of-the-grave	multi	Revelations	occult-mysteries	54				Su			written		e9ebebd10ace0576fce328c6ba3ccf0b69bfdd3d18d594551bde074d18359679		Original printed source, folio 54.
+ref/mystery/occult	Final Revelation	sec-final-revelation	multi	Final Revelation	occult-mysteries	54		20					written		8a20e9b578ea948df9df66cccd08529ecb788dffab6fcc9edb920fd1280b1635		Original printed source, folio 54.
