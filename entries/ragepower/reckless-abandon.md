@@ -13,10 +13,9 @@ page = "76"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Reckless Abandon (Ex)**
-
-**Ability:** While _raging,_ the barbarian can take a penalty to AC to gain a bonus on attack rolls.
-The penalty and bonus are both equal to 1 + [one-fourth](ref/misc/fractions-and-rounding) of her
-barbarian level.
+While raging, the barbarian can take a -1 penalty to AC to gain a +1 bonus on attack rolls. The AC
+penalty increases by -1 and the attack roll bonus increases by +1 at 4th level and
+[every four levels](ref/misc/fractions-and-rounding) thereafter.

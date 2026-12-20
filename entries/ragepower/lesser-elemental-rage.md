@@ -13,13 +13,9 @@ page = "75"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Lesser Elemental Rage (Su)**
-
-**Swift:** The barbarian can cause her melee attacks to deal an additional 1d6 points of energy
-damage (acid, cold, electricity, or fire) for 1 round.
-
-**Usage:** Once per _rage_
-
-**Prereq:** 4th-level barbarian
+As a swift action, the barbarian can cause her melee attacks to deal an additional 1d6 points of
+energy damage (acid, cold, electricity, or fire) for 1 round. A barbarian must be at least 4th level
+to select this rage power. This power can only be used once per rage.
