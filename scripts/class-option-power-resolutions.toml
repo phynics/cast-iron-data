@@ -3457,23 +3457,6 @@ Your understanding of the fundamental underpinnings of reality has also become s
 '''
 
 [[resolution]]
-id = "ref/mystery/lunar"
-name = "Mantle of Moonlight (Su)"
-occurrence = 1
-span_sha256 = "794d2424b74dc2203964a46f7a2c8c7d1c8bff98039137c10fdd5c78fb3db25c"
-print = "Blood of the Moon p. 29"
-replacement = '''
-**Mantle of Moonlight (Su)**
-
-**Passive:** Your innate understanding of the moon renders you immune to
-[lycanthropy](ref/rule/lycanthropy).
-
-As a melee touch attack, you may disrupt a [lycanthrope's](ref/template/lycanthrope) connection to the moon. This action automatically forces the lycanthrope into its humanoid form, which it must remain in for a number of rounds equal to your oracle level.
-
-**At 5th level,** you can use this ability to force others into a [rage](ref/spell/rage), as per the spell, but only a number of times per day equal to [one-fifth](ref/misc/fractions-and-rounding) of your oracle level. It's still a melee touch attack.
-'''
-
-[[resolution]]
 id = "ref/mystery/metal"
 name = "Dance of the Blades (Ex)"
 occurrence = 1
