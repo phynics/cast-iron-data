@@ -8,11 +8,17 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-the-beast"
-page = "24"
+page = "23"
 
 [fields]
 kind = "class_option"
 group = "psychic-discipline"
+features = [
+  { anchor = "planar-scent" },
+  { anchor = "rift-reach" },
+  { anchor = "sidestep", level = 13 },
+  { anchor = "turn-aside", level = 5 },
+]
 +++
 
 Ratfolk mythology claims they were appointed by the gods to sniff out the ragged edges of creation.
@@ -21,97 +27,53 @@ this psychic tradition among the ratfolk of Vudra and eastern Casmaron unlocks t
 in trainees, teaching them to sniff out folds and tears in reality. Ancient practitioners of
 ranatagi even claimed that the art once allowed ratfolk to guide great caravans to the stars.
 
-**Phrenic Pool Ability**
-
-**Details:** Charisma
+**Phrenic Pool Ability:** Charisma.
 
 ### Bonus Spells
 
-**1st Level**
+_[Entropic shield](ref/spell/entropic-shield)_ (1st), _[apport object](ref/spell/apport-object)_
+(OA) (4th), _[displacement](ref/spell/displacement)_ (6th),
+_[dimension door](ref/spell/dimension-door)_ (8th), _[dismissal](ref/spell/dismissal)_ (10th),
+_[ethereal jaunt](ref/spell/ethereal-jaunt)_ (12th),
+_[greater teleport](ref/spell/teleport-greater)_ (14th),
+_[dimensional lock](ref/spell/dimensional-lock)_ (16th),
+_[interplanetary teleport](ref/spell/interplanetary-teleport)_ (UM) (18th).
 
-**Details:** [Entropic shield](ref/spell/entropic-shield)
+**Discipline Powers:** Your powers allow you to sidestep obstacles, defend yourself, and assault
+others by tearing holes in reality.
 
-**4th Level**
+## Planar Scent (Su) {#planar-scent}
 
-**Details:** [Apport object](ref/spell/apport-object)
-
-**6th Level**
-
-**Details:** [Displacement](ref/spell/displacement)
-
-**8th Level**
-
-**Details:** [Dimension door](ref/spell/dimension-door)
-
-**10th Level**
-
-**Details:** [Dismissal](ref/spell/dismissal)
-
-**12th Level**
-
-**Details:** [Ethereal jaunt](ref/spell/ethereal-jaunt)
-
-**14th Level**
-
-**Details:** [Greater teleport](ref/spell/teleport-greater)
-
-**16th Level**
-
-**Details:** [Dimensional lock](ref/spell/dimensional-lock)
-
-**18th Level**
-
-**Details:** [Interplanetary teleport](ref/spell/interplanetary-teleport)
-
-**Discipline Powers**
-
-**Description:** Your powers allow you to sidestep obstacles, defend yourself, and assault others by
-tearing holes in reality.
-
-**Planar Scent (Su)**
-
-**Passive:** You can intuitively sense disruptions in the cosmos. This ability functions as a
-constant [detect magic](ref/spell/detect-magic), but only for effects of the conjuration (calling),
+You can intuitively sense disruptions in the cosmos. This ability functions as a constant
+_[detect magic](ref/spell/detect-magic)_, but only for effects of the conjuration (calling),
 conjuration (summoning), conjuration (teleport), and illusion (shadow) subschools. You gain a +2
 insight bonus on [Spellcraft](ref/skill/spellcraft) checks to identify such effects.
 
-**Rift Reach (Su)**
+## Rift Reach (Su) {#rift-reach}
 
-**Move:** You can tear open a small rent in reality just large enough to reach an arm through. The
-far end of this portal must be within 10 feet of you, but otherwise allows you to manipulate
-objects, perform melee attacks requiring a single hand, or even cast spells. If you cannot see your
-target, standard [concealment](ref/rule/concealment) penalties apply. You cannot move either end of
-the portal once it's created, and the opening collapses immediately when you leave your current
-space or withdraw your arm, but it otherwise lasts for 1 round per psychic level.
-
+As a move action, you can tear open a small rent in reality just large enough to reach an arm
+through. The far end of this portal must be within 10 feet of you, but otherwise allows you to
+manipulate objects, perform melee attacks requiring a single hand, or even cast spells. If you
+cannot see your target, standard [concealment](ref/rule/concealment) penalties apply. You cannot
+move either end of the portal once it's created, and the opening collapses immediately when you
+leave your current space or withdraw your arm, but it otherwise lasts for 1 round per psychic level.
 Your disembodied hand uses your AC with a +4 size bonus, should opponents target it. This size bonus
 does not apply to [disarm](ref/rule/disarm) combat maneuver checks.
 
-**Usage:** 3 + Charisma modifier times/day
+You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th
+level, the range of your rift reach increases to 20 feet. At 15th level, your range increases to 30
+feet.
 
-**At 11th level,** the range of your _rift reach_ increases to 20 feet.
+## Sidestep (Su) {#sidestep}
 
-**At 15th level,** your range increases to 30 feet.
+You can push your way through holes in reality, crossing vast distances in a single stride. At 13th
+level, you can teleport up to 10 feet per psychic level per day as a move action. This teleportation
+must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You
+must have line of sight to your destination to use this ability. You can bring other willing
+creatures with you, but you must expend an equal amount of distance for each creature transported.
 
-**Turn Aside (Su)**
+## Turn Aside (Su) {#turn-aside}
 
-**Gained:** At 5th Level
-
-**Flavor:** You can compress or inflate enough space around you to turn aside ranged attacks.
-
-**Ability:** You gain [Deflect Arrows](ref/feat/deflect-arrows) as a bonus feat. You can expend 1
-point from your phrenic pool as an **immediate action** to gain a +4 deflection bonus against a
-single ranged attack.
-
-**Sidestep (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** You can push your way through holes in reality, crossing vast distances in a single
-stride.
-
-**Ability:** You can teleport up to 10 feet per psychic level per day as a **move action**. This
-teleportation must be used in 5-foot increments and such movement does not provoke attacks of
-opportunity. You must have line of sight to your destination to use this ability. You can bring
-other willing creatures with you, but you must expend an equal amount of distance for each creature
-transported.
+You can compress or inflate enough space around you to turn aside ranged attacks. At 5th level, you
+gain [Deflect Arrows](ref/feat/deflect-arrows) as a bonus feat. You can expend 1 point from your
+phrenic pool as an immediate action to gain a +4 deflection bonus against a single ranged attack.

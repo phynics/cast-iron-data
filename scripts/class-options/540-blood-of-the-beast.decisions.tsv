@@ -8,3 +8,11 @@ ref/stylestrike/dirty-strikes	dirty-strikes	print	Blood of the Beast p. 31 print
 ref/talent/graceful-athlete	graceful-athlete	print	Blood of the Beast p. 6 prints this selection sentence in the Graceful Athlete feat Special paragraph. The same printed sentence applies to each existing class-option record; preserve each id, path, and anchor, and keep the complete feat as a separate feat entry.
 ref/trick/life-revier	life-revier	print	Blood of the Beast p. 19 prints Life Review. Preserve the public id, path, and historical anchor while using the printed title and text.
 ref/vigtalent/racial-paragon	racial-paragon	print	Blood of the Beast p. 15 prints the complete racial-feat selection, replacement, and repeat-selection rules; use the printed paragraphs verbatim and retain the existing identifiers, path, anchor, and links.
+ref/discipline/warp	opening	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	phrenic-pool-ability	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	bonus-spells	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	discipline-powers	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	planar-scent	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	rift-reach	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	sidestep	print	Verified against the bounded warp print scope, p. 23.
+ref/discipline/warp	turn-aside	print	Verified against the bounded warp print scope, p. 23.
