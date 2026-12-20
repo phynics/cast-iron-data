@@ -5,3 +5,17 @@ ref/ragepower/boars-charge	boar-s-charge	print	Printed p. 13 gives shared werebo
 ref/ragepower/deathless-frenzy	deathless-frenzy	print	Printed p. 13 gives shared wereboar-kin eligibility and a 12th-level gate for this power.
 ref/ragepower/disemboweling-tusks	disemboweling-tusks	print	Printed p. 13 gives shared wereboar-kin eligibility and a 10th-level gate for this power.
 ref/ragepower/fueled-by-vengeance	fueled-by-vengeance	print	Printed p. 13 gives shared wereboar-kin eligibility and a 6th-level gate for this power.
+ref/mystery/lunar	deities	print	Blood of the Moon p. 28: Deity list in printed order. Retain existing deity links.
+ref/mystery/lunar	class-skills	print	Blood of the Moon p. 28: Use the complete printed class-skills sentence and preserve all four links.
+ref/mystery/lunar	bonus-spells	print	Blood of the Moon p. 28: Use all nine visibly confirmed spells and their levels in print order. Canonical spell links carry the source identifications printed as superscripts.
+ref/mystery/lunar	form-of-the-beast	print	Blood of the Moon p. 28: Retain the standard action, form progression, one use per day, hour-per-level duration and 7th-level gate.
+ref/mystery/lunar	eye-of-the-moon	print	Blood of the Moon p. 28: Retain the 11th-level gate and the moonlight requirement.
+ref/mystery/lunar	gift-of-claw-and-horn	print	Blood of the Moon p. 28: Use the printed +1 enhancement increase at 5th, 10th, 15th and 20th levels and place daily uses after the 11th-level upgrade.
+ref/mystery/lunar	mantle-of-moonlight	print	Blood of the Moon p. 29: Use the printed successful touch attack, separate melee-touch wording and rage progression from 5th level.
+ref/mystery/lunar	moonbeam	print	Blood of the Moon p. 29: Restore the minimum of one daily use and the printed damage formula.
+ref/mystery/lunar	moonlight-bridge	print	Blood of the Moon p. 29: Use the printed Charisma bonus wording for number of daily uses.
+ref/mystery/lunar	moonlit-script	print	Blood of the Moon p. 29: Keep all three effects, their level thresholds, and the material component exemption.
+ref/mystery/lunar	primal-companion	print	Blood of the Moon p. 29: Preserve all six choices and the effective druid level.
+ref/mystery/lunar	prophetic-armor	print	Blood of the Moon p. 29: Use the printed prose and preserve the armor's maximum Dexterity bonus rule.
+ref/mystery/lunar	touch-of-the-moon	print	Blood of the Moon p. 29: Keep the printed inflict and cure clauses together as one revelation with the 7th-level selection gate.
+ref/mystery/lunar	sec-final-revelation	print	Blood of the Moon p. 29: Preserve the existing heading key and use the printed 20th-level lead and full immunity sentence.
