@@ -11,3 +11,24 @@ feature = "lycanthrope-aspect"
 sentence = "as detailed in each relevant class feature"
 reason = "The sentence \"This alters her other class features, as detailed in each relevant class feature\" is a cross-reference to the later features, which print their own trade sentences; it names no feature of its own (like ruling 40's \"as indicated below\")."
 issue = "phynics/cast-iron#540"
+
+[[exception]]
+entry = "ref/sorcbloodline/djinni"
+feature = "bloodline-arcana"
+sentence = "the spell's descriptors to match this energy type"
+reason = "The arcana changes the damage type and descriptors of a spell. This does not replace a class feature."
+issue = "phynics/cast-iron-data#419"
+
+[[exception]]
+entry = "ref/sorcbloodline/efreeti"
+feature = "bloodline-arcana"
+sentence = "the spell's descriptors to match this energy type"
+reason = "The arcana changes the damage type and descriptors of a spell. This does not replace a class feature."
+issue = "phynics/cast-iron-data#419"
+
+[[exception]]
+entry = "ref/sorcbloodline/marid"
+feature = "bloodline-arcana"
+sentence = "the spell's descriptors to match this energy type"
+reason = "The arcana changes the damage type and descriptors of a spell. This does not replace a class feature."
+issue = "phynics/cast-iron-data#419"
