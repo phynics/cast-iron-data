@@ -23,52 +23,37 @@ The ruthless monarch who single-handedly changed the course of Cheliax's history
 struck a bargain with Hell to enable her to seize the nation's throne for her family, ending a
 bloody civil war.
 
-**Base Legend**
+### Base Legend
 
-**Details:** [Hierophant](ref/spirit/hierophant)
+- [Hierophant](ref/spirit/hierophant)
 
-**Gaining Favor**
-
-**Details:** To gain Abrogail Thrune's favor, you must travel to the giant bronze statue of her in
-the Triumph district in Egorian, or to any place where a lawful outsider with at least 20 Hit Dice
-has visited or been called. Once there, you must vow to never break a binding contract, and must
-make a case for why you should be entrusted with power over others. Doing so requires a Wisdom
+**Gaining Favor**: To gain Abrogail Thrune's favor, you must travel to the giant bronze statue of
+her in the Triumph district in Egorian, or to any place where a lawful outsider with at least 20 Hit
+Dice has visited or been called. Once there, you must vow to never break a binding contract, and
+must make a case for why you should be entrusted with power over others. Doing so requires a Wisdom
 check; if you succeed, Thrune answers your call.
 
-**Taboos**
-
-**Details:** If you accept a _taboo_ while channeling Thrune, you must vow to fight against chaos
+**Taboo**: If you accept a taboo while channeling Thrune, you must vow to fight against chaos
 wherever you see it.
 
 ### Lesser Spirit Power
 
-**Dynamic Decree (Su)**
+#### Dynamic Decree (Lesser, Su) {#dynamic-decree}
 
-**Alters:** Divine surge
-
-**Info:** Thrune always grants the following spells of each spell level.
-
-**Cantrips:** Bleed
-
-**Spells:** Bane (1st)
-
-**Spells:** Enthrall (2nd)
-
-**Spells:** Agonize (3rd)
-
-**Spells:** Greater infernal healing (4th)
-
-**Spells:** True seeing (5th)
-
-**Spells:** Banishment (6th)
+Thrune always grants the following spells of each level: 0—_[bleed](ref/spell/bleed)_,
+1st—_[bane](ref/spell/bane)_, 2nd—_[enthrall](ref/spell/enthrall)_,
+3rd—_[agonize](ref/spell/agonize)_ (Ultimate Magic 205),
+4th—_[greater infernal healing](ref/spell/infernal-healing-greater)_ (Pathfinder Campaign Setting:
+The Inner Sea World Guide 295), 5th—_[true seeing](ref/spell/true-seeing)_,
+6th—_[banishment](ref/spell/banishment)_. This ability alters divine surge.
 
 ### Greater Spirit Power
 
-**Supernatural Aid (Su)**
+#### Supernatural Aid (Greater, Su) {#supernatural-aid}
 
-**Ability:** Once per day, you can call an outsider with a number of Hit Dice equal to or less than
-yours (maximum 18 HD) as if casting the appropriate [planar ally](ref/spell/planar-ally) spell. You
-do not need to pay the material component required to cast the spell, but you still must bargain
-with and pay the outsider for its services.
+Once per day, you can call an outsider with a number of Hit Dice equal to or less than yours
+(maximum 18 HD) as if casting the appropriate _[planar ally](ref/spell/planar-ally)_ spell. You do
+not need to pay the material component required to cast the spell, but you still must bargain with
+and pay the outsider for its services.
 
-**Replaces:** Overflowing grace
+This ability replaces overflowing grace.

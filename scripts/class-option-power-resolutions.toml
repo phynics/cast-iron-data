@@ -2426,20 +2426,6 @@ creature for a number of rounds equal to 1/2 his investigator level.
 '''
 
 [[resolution]]
-id = "ref/kinetic/venom-speaker"
-name = "Poison Lore (Ex)"
-occurrence = 1
-span_sha256 = "a326c2f8f4a56a63c22445b7369e4397166c8e0b81b9e28a4d0e857a8a55e95a"
-print = "Advanced Class Guide p. 31; Heroes of Golarion p. 27"
-replacement = '''
-**Poison Lore (Ex)**
-
-**Passive:** You cannot accidentally poison yourself when applying poison to a weapon.
-
-If you spend 1 minute physically examining the poison, you can attempt a [Knowledge (nature)](ref/skill/knowledge-nature) check to identify any natural poison or [Knowledge (arcana)](ref/skill/knowledge-arcana) check to identify any magical poison (DC = the poison's saving throw DC). Lastly, once a poison is identified, you can spend 1 minute and attempt a [Craft](ref/skill/craft-any) (alchemy) check (DC = the poison's saving throw DC) to neutralize 1 dose of the poison. Success renders the dose harmless. You have no chance of accidentally poisoning yourself when examining or attempting to neutralize a poison.
-'''
-
-[[resolution]]
 id = "ref/kipower/ki-metabolism"
 name = "Ki Metabolism (Su)"
 occurrence = 1
@@ -4613,24 +4599,6 @@ affect artifacts.
 '''
 
 [[resolution]]
-id = "ref/spirit/ambras-imre"
-name = "Apprentice Poisoner (Su)"
-occurrence = 1
-span_sha256 = "7f17becab619e9fea526e602ad2896e28158f135c3cb2ba856b9ff642e233afd"
-print = "Occult Realms p. 10"
-replacement = '''
-**Apprentice Poisoner (Su)**
-
-**Ability:** You gain [poison use](ref/ability/poison-use), as per the alchemist class feature.
-
-When using [Craft](ref/skill/craft-any) (alchemy) to create poisons, you receive a bonus equal to 1/2 your medium level (minimum 1).
-
-**At 4th level,** you gain a +2 bonus on all saving throws against poison.
-
-**Replaces:** Trickster's edge
-'''
-
-[[resolution]]
 id = "ref/spirit/archon"
 name = "Teleportation (Su)"
 occurrence = 1
@@ -4644,26 +4612,6 @@ replacement = '''
 You can cast _[dimension door](ref/spell/dimension-door)_ as a [spell-like ability](ref/umr/spell-like-abilities), using your medium level as the spell's caster level.
 
 **Usage:** Charisma modifier times/day
-'''
-
-[[resolution]]
-id = "ref/spirit/arnisant"
-name = "Arnisant's Shield (Su)"
-occurrence = 1
-span_sha256 = "9e0ad1cb670e0213f65f17745d3af70b617bc59d368b077a321a075594a93f56"
-print = "Occult Realms p. 10"
-replacement = '''
-**Arnisant's Shield (Su)**
-
-**Ability:** Arnisant grants his power to a single shield you wear, allowing you to increase its enhancement bonus by 1 (or add a shield special ability) with a +1 bonus base price modifier if the shield's enhancement bonus is already +5).
-
-When you would be slain, turned to stone, or otherwise incapacitated, you can allow Arnisant's spirit to sacrifice himself to protect you from the effect. This negates any single non-damaging effect, and for a damaging effect, it leaves you with 0 hit points or your hit point total just before the deathblow, whichever is lower.
-
-In exchange, you lose contact with Arnisant and have no spirit abilities until your next day's
-_seance._ Furthermore, you can't contact Arnisant for 24 hours, and when you next contact Arnisant,
-he starts with 1 more point of influence over you than normal.
-
-**Replaces:** Absorb blow
 '''
 
 [[resolution]]
