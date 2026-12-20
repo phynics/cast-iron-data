@@ -13,181 +13,127 @@ page = "66"
 [fields]
 kind = "class_option"
 group = "oracle-mystery"
+features = [
+  { anchor = "death-s-embrace" },
+  { anchor = "haunt-channeler" },
+  { anchor = "moral-crisis" },
+  { anchor = "obliterate-memory" },
+  { anchor = "pale-horse" },
+  { anchor = "return-to-dust" },
+  { anchor = "spectral-spells" },
+  { anchor = "spirit-touch" },
+  { anchor = "terminal-aura" },
+  { anchor = "true-death" },
+  { anchor = "sec-final-revelation", level = 20 },
+]
 +++
 
 Oracles with the reaper mystery strive to quiet restless souls, end lives, and send souls to their
 final reward.
 
-**Deities**
+**Deities:** [Achaekek](ref/faith/achaekek), [Groetus](ref/faith/groetus),
+[Pharasma](ref/faith/pharasma).
 
-**Details:** [Achaekek](ref/faith/achaekek), [Groetus](ref/faith/groetus),
-[Pharasma](ref/faith/pharasma)
+**Class Skills:** An oracle with this mystery adds [Intimidate](ref/skill/intimidate),
+[Perception](ref/skill/perception), [Stealth](ref/skill/stealth), and [Survival](ref/skill/survival)
+to her list of class skills.
 
-**Gained class skills:** [Intimidate](ref/skill/intimidate), [Perception](ref/skill/perception),
-[Stealth](ref/skill/stealth), [Survival](ref/skill/survival)
-
-**Bonus Spells**
-
-**Spells:** Chill touch (2nd)
-
-**Spells:** Calm spirit (4th)
-
-**Spells:** Sands of time (6th)
-
-**Spells:** Purge spirit (8th)
-
-**Spells:** Slay living (10th)
-
-**Spells:** Undeath to death (12th)
-
-**Spells:** Destruction (14th)
-
-**Spells:** Horrid wilting (16th)
-
-**Spells:** Wail of the banshee (18th)
+**Bonus Spells:** _[Chill touch](ref/spell/chill-touch)_ (2nd),
+_[calm spirit](ref/spell/calm-spirit)_ (OA) (4th), _[sands of time](ref/spell/sands-of-time)_ (UM)
+(6th), _[purge spirit](ref/spell/purge-spirit)_ (OA) (8th), _[slay living](ref/spell/slay-living)_
+(10th), _[undeath to death](ref/spell/undeath-to-death)_ (12th),
+_[destruction](ref/spell/destruction)_ (14th), _[horrid withering](ref/spell/horrid-wilting)_
+(16th), _[wail of the banshee](ref/spell/wail-of-the-banshee)_ (18th).
 
 ### Revelations
 
-An oracle with the Reaper mystery can choose from any of the following revelations.
+An oracle with the reaper mystery can choose from any of the following revelations.
 
-**Death's Embrace (Su)**
+## Death's Embrace (Su) {#death-s-embrace}
 
-**Ability:** You gain [Improved Grapple](ref/feat/improved-grapple) as a bonus feat, even if you do
-not meet its prerequisites.
+You gain [Improved Grapple](ref/feat/improved-grapple) as a bonus feat, even if you do not meet its
+prerequisites. Once per round when you succeed at a [grapple](ref/rule/grapple) combat maneuver
+check, you can deal 1d6 points of negative energy damage to the target of your
+[grapple](ref/rule/grapple). This damage increases by 1d6 at 5th level and every 5 levels
+thereafter, to a maximum of 5d6 at 20th level.
 
-**Ability2:** Once per round when you succeed at a [grapple](ref/rule/grapple) combat maneuver
-check, you can deal 1d6 points of negative energy damage to the target of your grapple.
+## Haunt Channeler (Su) {#haunt-channeler}
 
-At 5th level: This damage increases to 2d6.
+You gain the [medium's](ref/class/medium) [haunt channeler](ref/class/medium#haunt-channeler) class
+feature (Pathfinder RPG Occult Adventures 31) with an effective medium level equal to your oracle
+level –2. You must be at least 5th level to select this revelation.
 
-At 10th level: This damage increases to 3d6.
+## Moral Crisis (Su) {#moral-crisis}
 
-At 15th level: This damage increases to 4d6.
+As a standard action, you can target a living creature within 30 feet of you, reminding it of its
+moral failings. The target must succeed at a Will save or be [staggered](ref/misc/staggered) for a
+number of rounds equal to your oracle level. The target can attempt a new saving throw at the end of
+each of its turns to end this effect. This is a mind-affecting emotion effect.
 
-At 20th level: This damage increases to 5d6.
+## Obliterate Memory (Sp) {#obliterate-memory}
 
-**Haunt Channeler (Su)**
+As a standard action, you can target a creature within 30 feet and eliminate all memory of an event
+the target experienced, as _[modify memory](ref/spell/modify-memory)_. A target can attempt a Will
+save to negate this effect. In addition, you can cause an account of the memory erased by this
+ability to appear on a blank page of any book you are carrying. You can use this ability once per
+day, plus one additional time per day at 15th level. You must be at least 11th level to select this
+revelation.
 
-**Ability:** You gain the [medium's](ref/class/medium) _haunt channeler_ class feature with an
-effective medium level equal to your oracle level - 2.
+## Pale Horse (Sp) {#pale-horse}
 
-**Prereq:** 5th-level oracle
+You can summon a _[phantom steed](ref/spell/phantom-steed)_, as the spell, to serve you for a number
+of hours per day equal to your oracle level. This duration does not need to be consecutive, but it
+must be spent in 1-hour increments. You must be at least 5th level to select this revelation.
 
-**Haunt Channeler (Su)**
+## Return to Dust (Su) {#return-to-dust}
 
-**Ability:** Your touch funnels a portion of the haunt into yourself, dealing 1d6 points of damage
-to the haunt per 2 medium levels you possess as if via positive energy and allowing you to ask the
-haunt a single question. The haunt can answer the question however it chooses.
+You call upon the inexorable ravages of time and entropy to damage an object or undead creature
+within 30 feet, dealing 1d6 points of damage per 2 oracle levels you have, ignoring
+[hardness](ref/umr/hardness) and [damage reduction](ref/rule/damage-reduction). If used against an
+undead creature or an object in another creature's possession, the undead creature or the creature
+possessing the object can attempt a Reflex saving throw to halve the damage. You can use this
+ability a number of times per day equal to 3 + your Charisma modifier.
 
-**Ability2:** Additionally, you can forgo your saving throw against a haunt's effects to funnel the
-haunt entirely into yourself. If you do so, you suffer the haunt's full effect, but the haunt
-doesn't affect anyone else (even if it normally would). The haunt then gains control of your body
-for 24 hours. Once per minute, you can attempt to end this possession early by succeeding at a Will
-save (DC = 20 + 1/2 your medium level).
+## Spectral Spells (Su) {#spectral-spells}
 
-**Passive:** You can always act on the surprise round against a haunt.
+You gain [Ectoplasmic Spell](ref/feat/ectoplasmic-spell) (APG) as a bonus feat. In addition, once
+per day, you can cast a spell with the [Ectoplasmic Spell](ref/feat/ectoplasmic-spell) metamagic
+feat as a standard action that does not increase the level of the spell. You can use this ability
+one additional time per day at 7th level and every 4 levels thereafter.
 
-**Moral Crisis (Su)**
+## Spirit Touch (Su) {#spirit-touch}
 
-**Standard:** You can target a living creature within 30 feet of you, reminding it of its moral
-failings. The target must succeed at a Will save or be [staggered](ref/misc/staggered) for a number
-of rounds equal to your oracle level.
-
-**Special:** The target can attempt a new saving throw at the end of each of its turns to end this
-effect. This is a mind-affecting emotion effect.
-
-**Obliterate Memory (Sp)**
-
-**Standard:** Once per day, you can target a creature within 30 feet and eliminate all memory of an
-event the target experienced, as [modify memory](ref/spell/modify-memory). A target can attempt a
-Will save to negate this effect.
-
-In addition, you can cause an account of the memory erased by this ability to appear on a blank page
-of any book you are carrying.
-
-**At 15th level,** you may use this ability twice per day.
-
-**Prereq:** 11th-level oracle
-
-**Pale Horse (Sp)**
-
-**Ability:** You can summon a [phantom steed](ref/spell/phantom-steed), as the spell.
-
-**Usage:** 1 hour/day per oracle level; these hours need not be consecutive, but must be spent in
-1-hour increments
-
-**Prereq:** 5th-level oracle
-
-**Return to Dust (Su)**
-
-**Ability:** You call upon the inexorable ravages of time and entropy to damage an object or undead
-creature within 30 feet, dealing 1d6 points of damage per 2 oracle levels you have, ignoring
-[hardness](ref/umr/hardness) and [damage reduction](ref/rule/damage-reduction).
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Special:** If used against an undead creature or an object in another creature's possession, the
-undead creature or the creature possessing the object can attempt a Reflex saving throw to halve the
-damage
-
-**Spectral Spells (Su)**
-
-**Ability:** You gain [Ectoplasmic Spell](ref/feat/ectoplasmic-spell) as a bonus feat.
-
-**Standard:** You can cast a spell with the Ectoplasmic Spell metamagic feat without increasing the
-level of the spell.
-
-**Usage:** 1 time/day + 1 per 3 oracle levels beyond 4th
-
-**Spirit Touch (Su)**
-
-**Standard:** You can touch one weapon to grant it the
+As a standard action, you can touch one weapon to grant it the
 [ghost touch](ref/magic-enh/ghost-touch-weapon) special ability for a number of rounds equal to your
-Charisma modifier.
+Charisma modifier. At 11th level, you can spend two uses of this ability to grant it the
+[ghost touch](ref/magic-enh/ghost-touch-weapon) and [undead bane](ref/magic-enh/bane) special
+abilities. You can use this ability a number of times per day equal to 3 + your Charisma modifier.
 
-**Usage:** 3 + Charisma modifier times/day
+## Terminal Aura (Su) {#terminal-aura}
 
-**At 11th level,** you can spend two uses of this ability to grant it the ghost touch and
-[undead bane](ref/magic-enh/bane) special abilities.
+You gain an aura with a 10-foot radius; any creature within that has fewer than 0 hit points but is
+stable must succeed at a Will save or be affected by the spell _[bleed](ref/spell/bleed)_. A dying
+creature within range of this aura does not receive a Constitution check to stabilize unless it
+succeeds at a Will save, but it can still be healed as normal. A creature with
+[fast healing](ref/umr/fast-healing) or [regeneration](ref/umr/regeneration) must also succeed at a
+Will save every round or that ability does not function for 1 round. You can suppress and resume
+this aura as a free action. You must be at least 11th level to select this revelation.
 
-**Terminal Aura (Su)**
+## True Death (Su) {#true-death}
 
-**Passive:** You gain an aura with a 10-foot radius; any creature within that has fewer than 0 hit
-points but is stable must succeed at a Will save or be affected by the spell
-[bleed](ref/spell/bleed). A dying creature within range of this aura does not receive a Constitution
-check to stabilize unless it succeeds at a Will save, but it can still be healed as normal.
-
-A creature with [fast healing](ref/umr/fast-healing) or [regeneration](ref/umr/regeneration) must
-also succeed at a Will save every round or that ability does not function for 1 round.
-
-**Prereq:** 11th-level oracle
-
-**Special:** You can suppress and resume this aura as a **free action**.
-
-**True Death (Su)**
-
-**Ability:** Those slain by your spells or by one of your attacks that deals negative energy becomes
-more difficult to bring back from the dead. Spellcasters attempting to bring such a creature back
-from the dead using [raise dead](ref/spell/raise-dead) or similar magic must succeed at a caster
-level check with a DC equal to 15 + your oracle level or the spell fails and the material component
-is wasted.
-
-**Special:** A successful casting of [remove curse](ref/spell/remove-curse) (DC = 10 + your oracle
+Those slain by your spells or by one of your attacks that deals negative energy becomes more
+difficult to bring back from the dead. Spellcasters attempting to bring such a creature back from
+the dead using _[raise dead](ref/spell/raise-dead)_ or similar magic must succeed at a caster level
+check with a DC equal to 15 + your oracle level or the spell fails and the material component is
+wasted. A successful casting of _[remove curse](ref/spell/remove-curse)_ (DC = 10 + your oracle
 level) before attempting to bring the creature back from the dead suppresses this effect for 1
 minute.
 
-### Final Revelation
+## Final Revelation {#sec-final-revelation}
 
-**Final Revelation**
-
-**Ability:** In addition, you can notice, locate, and distinguish between living and undead
-creatures within 60 feet, just as if you had the [blindsense](ref/umr/blindsense) ability. This
-sense does not allow you to detect objects, but it does allow you to notice living things that are
-not creatures.
-
-**Flavor:** You are a true reaper of death and no soul can escape your sight.
-
-**Gained:** At 20th Level
-
-**Passive:** You automatically confirm critical hits and creatures automatically fail Fortitude
-saves against your [coup de grace](ref/misc/helpless) attempts.
+Upon 20th level, you are a true reaper of death and no soul can escape your sight. You automatically
+confirm critical hits and creatures automatically fail Fortitude saves against your
+[coup de grace](ref/misc/helpless) attempts. In addition, you can notice, locate, and distinguish
+between living and undead creatures within 60 feet, just as if you had the
+[blindsense](ref/umr/blindsense) ability. This sense does not allow you to detect objects, but it
+does allow you to notice living things that are not creatures.

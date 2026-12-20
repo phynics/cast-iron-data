@@ -2496,26 +2496,6 @@ As a melee touch attack, you may disrupt a [lycanthrope's](ref/template/lycanthr
 '''
 
 [[resolution]]
-id = "ref/mystery/juju"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "9c101fa1da4ab0888cc838ae1dbc0d54d42fadc3774e52b097c6050d75492c0b"
-print = "Faiths and Philosophies p. 15"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a master of the connections between the mortal world and the spirit world.
-Your knowledge enables you to gain incredible insight and control over others by manipulating
-spiritual energy.
-
-**Ability:** You gain an insight bonus equal to your Charisma modifier to your AC and on all saving throws and [Knowledge](ref/skill/knowledge-all) checks.
-
-Once per day, you may cast [extended](ref/feat/extend-spell) [dominate monster](ref/spell/dominate-monster) as a [spell-like ability](ref/umr/spell-like-abilities). With this ability, you may dominate a number of creatures equal to double your Charisma modifier.
-'''
-
-[[resolution]]
 id = "ref/mystery/shadow"
 name = "Final Revelation"
 occurrence = 1
@@ -2531,65 +2511,6 @@ replacement = '''
 **Passive:** You gain [regeneration](ref/umr/regeneration) 5 while in dim light or darkness and immunity to cold, critical hits, and sneak attacks. Your regeneration is suppressed while in any level of illumination brighter than dim light.
 
 Any spells you cast of the shadow subschool or with the darkness descriptor are automatically [enlarged](ref/feat/enlarge-spell) without affecting their spell level.
-'''
-
-[[resolution]]
-id = "ref/mystery/solar"
-name = "Luminous Form (Su)"
-occurrence = 1
-span_sha256 = "81d3c9f72afeeeffa6b4947ed2cc41eaa3ec675c79b5c3e62c1451112a5b8c9b"
-print = "The Harrow Handbook p. 26"
-replacement = '''
-**Luminous Form (Su)**
-
-**Ability:** You can transform your body into churning light, granting you the effects of
-[blur](ref/spell/blur) and causing your body to shed light as a [sunrod](ref/eq-misc/sunrod).
-
-**Usage:** 1 minute/day per oracle level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**At 7th level,** creatures that end their turn adjacent to your _luminous form_ become [blinded](ref/misc/blinded) for 1 round (Fortitude negates).
-
-**At 13th level,** creatures that end their turn adjacent to your _luminous form_ are blinded for 1d4 rounds (Fortitude reduces to 1 round).
-
-**At 18th level,** your luminescence is as bright as natural sunlight, and creatures affected by natural sunlight are so affected if they end their turn adjacent to your _luminous form._
-
-**Special:** You can forgo the _[blur](ref/spell/blur)_ and blinding aspects of this ability to
-instead simply shed light as a [torch](ref/eq-misc/torch), though this still counts against the
-ability's duration for the day.
-'''
-
-[[resolution]]
-id = "ref/mystery/solar"
-name = "Many Roads (Su)"
-occurrence = 1
-span_sha256 = "5f8b325675ac00126dc65dd66f831eb3e8ed479f068bb2656ee24be55d670ccc"
-print = "The Harrow Handbook p. 27"
-replacement = '''
-**Many Roads (Su)**
-
-**Passive:** You gain an insight bonus on [Fly](ref/skill/fly) and [Survival](ref/skill/survival)
-checks equal to 1/2 your oracle level.
-
-Further, you learn to speak and read three languages in addition to those you already know.
-'''
-
-[[resolution]]
-id = "ref/mystery/streets"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "7aa7b924054de8e7d954089993ee5671cbfbdbb8c22cd78bb9d4aec0f2c98d4c"
-print = "Heroes of the Streets p. 21"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become an avatar of the city.
-
-**Ability:** When you speak the name of a creature and a city out loud, you know whether that creature is in that city.
-
-You can also learn about any settlement you are in at will; this functions as [commune with nature](ref/spell/commune-with-nature), operating only in towns and settlements rather than natural terrain.
 '''
 
 [[resolution]]
