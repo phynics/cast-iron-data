@@ -19010,7 +19010,7 @@ print = "A shaman who selects the nature spirit takes on an appearance that refl
 [[entry]]
 id = "ref/shamanspirit/nature"
 anchor = "spirit-magic-spells"
-print = "_Charm animal_ (1st), _barkskin_ (2nd), _speak with plants_ (3rd), _grove of respite_ (4th), _awaken_ (5th), _stone tell_ (6th), _creeping doom_ (7th), _animal shapes_ (8th), _world wave_ (9th)."
+print = "_[Charm animal](ref/spell/charm-animal)_ (1st), _[barkskin](ref/spell/barkskin)_ (2nd), _[speak with plants](ref/spell/speak-with-plants)_ (3rd), _[grove of respite](ref/spell/grove-of-respite)_ (APG) (4th), _[awaken](ref/spell/awaken)_ (5th), _[stone tell](ref/spell/stone-tell)_ (6th), _[creeping doom](ref/spell/creeping-doom)_ (7th), _[animal shapes](ref/spell/animal-shapes)_ (8th), _[world wave](ref/spell/world-wave)_ (APG) (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/nature"
@@ -19035,17 +19035,17 @@ print = "The shaman can spontaneously cast _[summon nature's ally](ref/spell/sum
 [[entry]]
 id = "ref/shamanspirit/nature"
 anchor = "speak-with-animals"
-print = "Choose a specific kind of animal: eagle, fox, dog, and so on. The shaman gains the ability to converse with that type of animal as if she were under the effects of _speak with animal_. The shaman gains the ability to communicate with an additional kind of animal for every 3 shaman levels she possesses (two animals at 3rd level, three at 6th, up to a maximum of seven at 18th level)."
+print = "Choose a specific kind of animal: eagle, fox, dog, and so on. The shaman gains the ability to converse with that type of animal as if she were under the effects of _[speak with animal](ref/spell/speak-with-animals)_. The shaman gains the ability to communicate with an additional kind of animal for [every 3 shaman levels](ref/misc/fractions-and-rounding) she possesses (two animals at 3rd level, three at 6th, up to a maximum of seven at 18th level)."
 
 [[entry]]
 id = "ref/shamanspirit/nature"
 anchor = "stormwalker"
-print = "The shaman can move through nonmagical fog, rain, mist, snow, and other [environmental effects](ref/rule/weather) without penalty (see Weather). She is never slowed by such effects, and she doesn't need to attempt Acrobatics skill checks to move across such surfaces. She can also move through magical environmental effects that she created. At 10th level, the shaman can see twice as far as normal through environmental effects, whether or not they are magical in nature."
+print = "The shaman can move through nonmagical fog, rain, mist, snow, and other [environmental effects](ref/rule/weather) without penalty (see Weather, _Core Rulebook_ 437). She is never slowed by such effects, and she doesn't need to attempt Acrobatics skill checks to move across such surfaces. She can also move through magical environmental effects that she created. At 10th level, the shaman can see twice as far as normal through environmental effects, whether or not they are magical in nature."
 
 [[entry]]
 id = "ref/shamanspirit/nature"
 anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal looks feral, and appears to be in peak physical form. The animal can move through any sort of undergrowth or natural difficult terrain at its normal speed without taking damage or suffering any other impairment. If the animal has a fly speed, it can ignore the penalty on Fly skill checks for winds up to windstorm strength (see page 439 of the _Core Rulebook_)."
+print = "The shaman's spirit animal looks feral, and appears to be in peak physical form. The animal can move through any sort of undergrowth or natural [difficult terrain](ref/rule/terrain-and-obstacles) at its normal speed without taking damage or suffering any other impairment. If the animal has a fly speed, it can ignore the penalty on [Fly](ref/skill/fly) skill checks for winds up to windstorm strength (see page 439 of the _Core Rulebook_)."
 
 [[entry]]
 id = "ref/shamanspirit/nature"
@@ -19075,177 +19075,42 @@ print = "A shaman who chooses the nature spirit as her spirit or wandering spiri
 [[entry]]
 id = "ref/shamanspirit/nature"
 anchor = "companion-animal"
-print = "The shaman's spirit animal takes the form of an [animal companion](ref/sidekick/animal-companion) of her choice, using her shaman level as her effective druid level. The animal retains all the special abilities and the Intelligence score of the spirit animal, but also has the statistics and abilities of an animal companion. If the animal is dismissed, is lost, or dies, it can be replaced in the same way as a normal spirit animal."
+print = "The shaman's spirit animal takes the form of an [animal companion](ref/sidekick/animal-companion) (_Core Rulebook_ 51) of her choice, using her shaman level as her effective druid level. The animal retains all the special abilities and the Intelligence score of the spirit animal, but also has the statistics and abilities of an animal companion. If the animal is dismissed, is lost, or dies, it can be replaced in the same way as a normal spirit animal."
 
 [[entry]]
 id = "ref/shamanspirit/nature"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a spirit of nature. Once per day, she can surround herself with an organic cocoon of silk as a full-round action. While enclosed in the cocoon, she's considered helpless. Eight hours later, she emerges, having changed her type to plant, animal, or humanoid, and having gained superficial physical characteristics of the chosen type as appropriate (see _Pathfinder RPG Bestiary_). She must choose a type that is different from her current type. This effect change doesn't alter her Hit Dice, hit points, saving throws, skill ranks, class skills, or proficiencies. The effect is permanent, until the shaman chooses to transform again. Each time the transformation is made, the shaman is cleansed of all poisons or diseases, restored to full hit points, and healed of all ability damage."
+print = "Upon reaching 20th level, the shaman becomes a spirit of nature. Once per day, she can surround herself with an organic cocoon of silk as a full-round action. While enclosed in the cocoon, she's considered [helpless](ref/misc/helpless). Eight hours later, she emerges, having changed her type to plant, animal, or humanoid, and having gained superficial physical characteristics of the chosen type as appropriate (see _Pathfinder RPG Bestiary_). She must choose a type that is different from her current type. This effect change doesn't alter her Hit Dice, hit points, saving throws, skill ranks, class skills, or proficiencies. The effect is permanent, until the shaman chooses to transform again. Each time the transformation is made, the shaman is cleansed of all poisons or diseases, restored to full hit points, and healed of all ability damage."
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "restoration-life"
+print = ""
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "associated-spirit"
+print = "[Life](ref/shamanspirit/life)."
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
 anchor = "opening"
-print = "penalty on saving throws against spells or effects that deal fire damage. The fire nimbus lasts for a number of rounds equal to the shaman's level. A successful Will saving throw negates this effect. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "flame-curse"
-print = "The shaman causes a creature within 30 feet to become vulnerable to fire until the end of the shaman's next turn (_Pathfinder RPG Bestiary_ 305). If the creature is already vulnerable to fire, this hex has no effect. Fire immunity and resistances apply as normal, and any saving throw allowed by the effect that caused the damage reduces it as normal. At 8th and 16th levels, the duration of this hex is extended by 1 round. After the vulnerability ends, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "gaze-of-flames"
-print = "The shaman sees through fire, fog, and smoke without penalty as long as there is enough light to otherwise allow her to see normally. At 7th level, the shaman can gaze through any source of flame within 10 feet per shaman level, as _clairvoyance_. The shaman can use this ability a number of rounds per day equal to her shaman level, but these rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "ward-of-flames"
-print = "The shaman touches a willing creature (including herself) and grants a ward of flames. The next time the warded creature is struck with a melee attack, the creature making the attack takes 1d6 points of fire damage + 1 point of fire damage for every 2 shaman levels she possesses. This ward lasts for 1 minute, after which it fades away if not already expended. At 8th and 16th levels, the ward lasts for one additional attack. Once this ward ends, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal is surrounded by a nimbus of flame that gives off light like a candle. This nimbus is warm to the touch, but doesn't cause any damage. The animal is immune to fire damage, but is vulnerable to cold damage (_Bestiary_ 305)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-ability"
-print = "A shaman who chooses the flame spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "touch-of-flame"
-print = "As a standard action, the shaman can make a melee touch attack that deals 1d6 points of fire damage + 1 point for every 2 shaman levels she possesses. A shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _flaming_ weapon."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the flame spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "fiery-soul"
-print = "The shaman gains fire resistance 10. In addition, as a standard action she can unleash a 15-foot cone of flame from her mouth, dealing 1d4 points of fire damage per shaman level she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the flame spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "elemental-form"
-print = "As a standard action, the shaman assumes the form of a Huge (or smaller) fire elemental, as if using _elemental body IV_ with a duration of 1 hour per level. The shaman can use this ability once per day."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a spirit of flame. The shaman gains fire resistance 30. She can also apply any one of the following feats to any fire spell she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to possess these feats to use this ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "heavens"
-print = "A shaman who selects the heavens spirit has eyes that sparkle like starlight, exuding an aura of otherworldliness to those she is around. When she calls upon one of this spirit's abilities, her eyes turn pitch black and the colors around her drain for a brief moment."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-magic-spells"
-print = "_Color spray_ (1st), _hypnotic pattern_ (2nd), _daylight_ (3rd), _rainbow pattern_ (4th), _overland flight_ (5th), _chain lightning_ (6th), _prismatic spray_ (7th), _sunburst_ (8th), _meteor swarm_ (9th)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "hexes"
-print = "A shaman who chooses the heavens spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "enveloping-void"
-print = "The shaman curses one creature with the dark void. As a standard action, the shaman can cause one enemy within 30 feet to treat the light level as two steps lower: bright light becomes dim light, normal light becomes darkness, and areas of dim light and darkness become supernaturally dark (like darkness, but even creatures with darkvision cannot see). This effect lasts for a number of rounds equal to the shaman's level. A successful Will saving throw negates this effect. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "guiding-star"
-print = "Whenever the shaman can see the open sky at night, she can determine her precise location and can add her Wisdom modifier to her Charisma modifier on all Charisma-based skill checks. In addition, once per night while outdoors, she can cast one spell as if it were modified by the Empower Spell, Extend Spell, Silent Spell, or Still Spell feat without increasing the spell's casting time or level. The shaman doesn't need to possess the feat to use this ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "heaven-s-leap"
-print = "The shaman is adept at creating tiny tears in the fabric of space, and temporarily stitching them together to reach other locations through a limited, one-way wormhole. As a standard action, the shaman can designate herself or a single ally that she can see who is within 30 feet of her. She can move that creature as if it were subject to _jester's jaunt_. Once targeted by this hex, the ally cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "lure-of-the-heavens"
-print = "The shaman's connection to the skies above is so strong that her feet barely touch the ground. At 1st level, she no longer leaves tracks. At 5th level, she can hover up to 6 inches above the ground or liquid surfaces. At 10th level, the shaman gains the ability to _fly_ (as the spell) for a number of minutes per day equal to her shaman level—the duration does not need to be consecutive, but it must be used in 1-minute increments."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "starburn"
-print = "As a standard action, the shaman causes one creature within 30 feet to burn like a star. The creature takes 1d6 points of fire damage for every 2 levels the shaman possesses and emits bright light for 1 round. A successful Fortitude saving throw halves the damage and negates the emission of bright light. The shaman can use this hex a number of times per day equal to her Charisma modifier (minimum 1), but must wait 1d4 rounds between uses."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-animal"
-print = "The flesh of the shaman's spirit animal accurately reflects the stars that would be visible in the night sky, no matter where the animal is or the time of day. Due to this, it can be used as a star map. In addition, it gains a fly speed of 5 feet; if the animal already has a fly speed, instead its fly speed increases by 10 feet. While the animal is flying, a small nimbus of light surrounds it."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-ability"
-print = "A shaman who chooses the heavens spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "stardust"
-print = "As a standard action, the shaman causes stardust to materialize around one creature within 30 feet. This stardust causes the target to shed light as a candle, and it cannot benefit from concealment or any invisibility effects. The creature takes a -1 penalty on attack rolls and sight-based Perception checks. This penalty to attack rolls and Perception checks increases by 1 at 4th level and every 4 levels thereafter, to a maximum of -6 at 20th level. This effect lasts for a number of rounds equal to half the shaman's level (minimum 1). Sightless creatures cannot be affected by this ability. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the heavens spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "void-adaptation"
-print = "The shaman gains darkvision 60 feet. If she already possesses darkvision, the range instead increases by 30 feet. In addition, the shaman can see in supernatural darkness, is constantly under the effects of _endure elements_, and doesn't need to breathe."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the heavens spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "phantasmagoric-display"
-print = "The shaman can cast _prismatic wall_ and _prismatic spray,_ each once per day with a caster level equal to her shaman level."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "manifestation"
-print = "Upon reaching 20th level, the shaman becomes the spirit of heaven. She receives a bonus on all saving throws equal to her Wisdom modifier. She automatically stabilizes if she is reduced to below 0 hit points. She's immune to fear effects, and she automatically confirms all critical hits she threatens. If she dies, she's reborn 3 days later in the form of a star child, maturing over the course of 7 days (as _reincarnate_)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "life"
 print = "A shaman who selects the life spirit appears more vibrant than most mortals. Her skin seems to glow, and her teeth are a pearly white. When she calls upon one of this spirit's abilities, her eyes and hair shimmer in the light."
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
 anchor = "spirit-magic-spells"
-print = "_Detect undead_ (1st), _lesser restoration_ (2nd), _naturalize poison_ (3rd), _restoration_ (4th), _breath of life_ (5th), _heal_ (6th), _greater restoration_ (7th), _mass heal_ (8th), _true resurrection_ (9th)."
+print = "_[Remove sickness](ref/spell/remove-sickness)_ (UM) (1st), _[lesser restoration](ref/spell/restoration-lesser)_ (2nd), _[naturalize poison](ref/spell/neutralize-poison)_ (3rd), _[restoration](ref/spell/restoration)_ (4th), _[breath of life](ref/spell/breath-of-life)_ (5th), _[heal](ref/spell/heal)_ (6th), _[greater restoration](ref/spell/restoration-greater)_ (7th), _[mass heal](ref/spell/heal-mass)_ (8th), _[true resurrection](ref/spell/true-resurrection)_ (9th)."
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "spirit-magic-spell"
+print = "_[Remove sickness](ref/spell/remove-sickness)_ (UM) replaces the life spirit's 1st-level spirit magic spell."
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
 anchor = "hexes"
-print = "A shaman who chooses the life spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "curse-of-suffering"
-print = "The shaman causes a creature within 30 feet to take more damage from bleed effects and causes its wounds to heal at a slower rate. When the cursed creature takes bleed damage, it takes 1 additional point of bleed damage (even if the bleed is ability damage). Furthermore, when the target is subject to an effect that would restore its hit points, that effect restores only half the normal amount of hit points. This curse lasts for a number of rounds equal to the shaman's level. After the duration ends, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "deny-succor"
-print = "The shaman can place this hex on a single creature within 30 feet. The target does not heal damage from cure spells and does not benefit from any spells or effects that remove conditions. This effect lasts for a number of rounds equal to 1/2 the shaman's level. A successful Will saving throw negates this effect. Whether or not the saving throw is successful, the creature cannot be the target of this hex again for 24 hours."
+print = ""
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
@@ -19255,7 +19120,7 @@ print = "When the shaman casts a cure spell, the maximum number of hit points he
 [[entry]]
 id = "ref/shamanspirit/restoration"
 anchor = "life-link"
-print = "The shaman creates a bond between herself and another creature within 30 feet. Each round at the start of the shaman's turn, if the bonded creature's hit points are reduced to -5 or fewer, it heals 5 hit points and the shaman takes 5 points of damage. The shaman can have one bond active per shaman level. The bond continues until the bonded creature dies, the shaman dies, the distance between her and the bonded creature exceeds 100 feet, or the shaman ends it as an immediate action. If the shaman has multiple bonds active, she can end as many as she wants with the same immediate action."
+print = "The shaman creates a bond between herself and another creature within 30 feet. Each round at the start of the shaman's turn, if the bonded creature is wounded for 5 or more hit points below its maximum hit points, it heals 5 hit points and the shaman takes 5 points of damage. The shaman can have one bond active per shaman level. The bond continues until the bonded creature dies, the shaman dies, the distance between her and the bonded creature exceeds 100 feet, or the shaman ends it as an immediate action. If the shaman has multiple bonds active, she can end as many as she wants with the same immediate action."
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
@@ -19264,203 +19129,8 @@ print = "The shaman can see the states of life, death, and general health of tho
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
-anchor = "spirit-animal"
-print = "The shaman's spirit animal appears to be a beautiful and very healthy version of its species, and seems especially vibrant and full of life. Her animal companion gains fast healing 1 (_Bestiary_ 300); if the spirit animal already has fast healing, instead its fast healing increases by 1."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-ability"
-print = "A shaman who chooses the life spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "channel"
-print = "The shaman can [channel positive energy](ref/ability/channel-energy) like a cleric, using her shaman level as her effective cleric level when determining the amount of damage healed (or dealt to undead) and the DC. The shaman can use this ability a number of times per day equal to 1 + her Charisma modifier."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the life spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "healer-s-touch"
-print = "The shaman gains a +4 bonus on Heal checks. As a standard action, the shaman can move up to half her speed and touch up to six dying creatures. Each creature is automatically [stabilized](ref/misc/stable) without the need of a Heal check."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the life spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "quick-healing"
-print = "The shaman calls upon her spirit to enhance the speed of her healing abilities. This ability allows her to channel positive energy or cast a cure spell as a swift action. The shaman can use this ability a number of times per day equal to her Charisma modifier."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "manifestation"
-print = "Upon reaching 20th level, the shaman becomes a perfect channel for life energy. She gains immunity to bleed, death attacks, and negative energy, as well as to the exhausted, fatigued, nauseated, and sickened conditions. Ability damage and drain cannot reduce her to below 1 in any ability score. She automatically succeeds at saving throws against massive damage. When she is reduced to below 0 hit points, she doesn't die until her negative hit point total exceeds double her Constitution score."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "lore"
-print = "A shaman who selects the lore spirit appears far wiser and knowing that her age would suggest. Though she can seem unassuming, her eyes give the impression she is peering deep into all she looks at, seeing the secrets of the essential merely by concentrating."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-magic-spells"
-print = "_Identify_ (1st), _tongues_ (2nd), _locate object_ (3rd), _legend lore_ (4th), _contact other plane_ (5th), _mass owl's wisdom_ (6th), _vision_ (7th), _moment of prescience_ (8th), _time stop_ (9th)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "hexes"
-print = "A shaman who chooses the lore spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "arcane-enlightenment"
-print = "The shaman's native intelligence grants her the ability to tap into arcane lore. The shaman can add a number of spells from the sorcerer/wizard spell list equal to her Charisma modifier (minimum 1) to the list of shaman spells she can prepare. To cast these spells she must have an Intelligence score equal to at least 10 + the spell's level, but the saving throw DCs of these spells are based on her Wisdom rather than Intelligence. When she casts these spells, they are treated as divine rather than arcane. Each time the shaman gains a level after taking this hex, she can choose to replace one of these spells for a new spell on the wizard/sorcerer spell list."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "benefit-of-wisdom"
-print = "The shaman relies on wisdom rather than intellect to gain and retain knowledge. She can use her Wisdom modifier instead of her Intelligence modifier on all Intelligence-based skill checks."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "brain-drain"
-print = "As a standard action, the shaman violently probes the mind of a single intelligent enemy within 30 feet. The target can attempt a Will saving throw to negate the effect. If it succeeds, it immediately knows the source of the mental prying; otherwise, it's wracked with pain and takes 1d4 points of damage for every 2 levels the shaman possesses. On the round following her successful use of this ability, the shaman can take a full-round action to sort through the jumble of stolen thoughts and memories to attempt a single Knowledge check using the victim's bonus with that skill. The random stolen thoughts remain in the shaman's mind for a number of rounds equal to her Charisma modifier (minimum 1), and she can treat the knowledge gained as if she used _detect thoughts_. This is a mind-affecting effect. Once she successfully affects a creature, she cannot use this hex on that creature again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "confusion-curse"
-print = "The shaman's command of lore can cause weaker minds to become mired in confusion. The shaman chooses a single intelligent target within 30 feet. That creature must succeed at a Will saving throw or become confused for a number of rounds equal to the shaman's Charisma modifier (minimum 1). Once affected by this hex, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "share-knowledge"
-print = "The shaman targets a single willing ally within 30 feet and shares her knowledge and experience with that target for a number of minutes equal to her Charisma modifier. During that time, the subject knows the languages that the shaman does and uses the shaman's skill modifier on all Knowledge checks instead of its own. Once this duration ends, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-animal"
-print = "The shaman's spirit animal appears to be quiet and unassuming. It gains a +2 bonus on Initiative checks and a +4 bonus on Stealth checks."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-ability"
-print = "A shaman who chooses the lore spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "monstrous-insight"
-print = "The shaman can identify creatures and gain insight into their strengths and weaknesses. As a standard action, the shaman can attempt a Knowledge skill check to identify a creature and its abilities (using the appropriate skill for the monster's type) with an insight bonus equal to her shaman level. Whether or not the check is successful, she also gains a +2 insight bonus for 1 minute on attack rolls made against that creature and a +2 insight bonus to her AC against attacks made by that creature. These bonuses last for 1 minute. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the lore spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "automatic-writing"
-print = "Once per day, the shaman can spend 10 minutes in uninterrupted meditation to tap into greater understanding. During this period, her hands produce mysterious writings pertaining to the future. This writing takes the form of _divination_ with 90% effectiveness. The shaman can use this ability an additional time per day at 12th, 16th, and 20th levels."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the lore spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "perfect-knowledge"
-print = "The shaman gains the benefit of the _tongues_ spell permanently. She also gains a +10 competence bonus on all Knowledge, Linguistics, and Spellcraft checks."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "manifestation"
-print = "Upon reaching 20th level, the shaman becomes an unending font of knowledge and lore. She can take 20 on all Knowledge skill checks, including those she isn't trained in. Her understanding of the fundamental underpinnings of reality has also become so advanced that she can cast _wish_ once per day. This doesn't require a material component, but the _wish_ cannot be used to grant ability score bonuses or replicate spells with expensive material components."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "nature"
-print = "A shaman who selects the nature spirit takes on an appearance that reflects the aspect of the natural world she has the closest connection to. A nature shaman from the forest has a green tinge to her skin and hair, with eyes of sparkling emerald and the scent of green leaves and flowers about her. A nature shaman from the tundra is typically alabaster pale, with platinum hair and crystal blue eyes, and her skin always seems strangely cold."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-magic-spells"
-print = "_Charm animal_ (1st), _barkskin_ (2nd), _speak with plants_ (3rd), _grove of respite_ (4th), _awaken_ (5th), _stone tell_ (6th), _creeping doom_ (7th), _animal shapes_ (8th), _world wave_ (9th)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "hexes"
-print = "A shaman who chooses the nature spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "entangling-curse"
-print = "The shaman entangles a creature within 30 feet for a number of rounds equal to the shaman's Charisma modifier (minimum 1). A successful Reflex saving throw negates this effect. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "erosion-curse"
-print = "The shaman summons the powers of nature to erode a construct or object within 30 feet. This erosion deals 1d6 points of damage per 2 shaman levels, ignoring hardness and damage reduction. If used against a construct or an object in another creature's possession, the construct or the creature possessing the object can attempt a Reflex saving throw to halve the damage. Once an object or a construct is damaged by this erosion, it cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "friend-to-animals"
-print = "The shaman can spontaneously cast _summon nature's ally_ spells as a druid. In addition, all animals within 30 feet of the shaman receive a sacred bonus on all saving throws equal to the shaman's Charisma modifier."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "speak-with-animals"
-print = "Choose a specific kind of animal: eagle, fox, dog, and so on. The shaman gains the ability to converse with that type of animal as if she were under the effects of _speak with animal_. The shaman gains the ability to communicate with an additional kind of animal for every 3 shaman levels she possesses (two animals at 3rd level, three at 6th, up to a maximum of seven at 18th level)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "stormwalker"
-print = "The shaman can move through nonmagical fog, rain, mist, snow, and other environmental effects without penalty (see Weather). She is never slowed by such effects, and she doesn't need to attempt Acrobatics skill checks to move across such surfaces. She can also move through magical environmental effects that she created. At 10th level, the shaman can see twice as far as normal through environmental effects, whether or not they are magical in nature."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-animal"
-print = "The shaman's spirit animal looks feral, and appears to be in peak physical form. The animal can move through any sort of undergrowth or natural difficult terrain at its normal speed without taking damage or suffering any other impairment. If the animal has a fly speed, it can ignore the penalty on Fly skill checks for winds up to windstorm strength (see page 439 of the _Core Rulebook_)."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-ability"
-print = "A shaman who chooses the nature spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "storm-burst"
-print = "As a standard action, the shaman causes a small storm of swirling wind and rain to form around one creature within 30 feet. This storm causes the target to treat all foes as if they had concealment, suffering a 20% miss chance for 1 round plus 1 round for every 4 shaman levels she possesses. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _thundering_ weapon."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the nature spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "spirit-of-nature"
-print = "Whenever the shaman is reduced to below 0 hit points, she automatically stabilizes and gains fast healing 1 for 1d4 rounds. At 15th level, this increases to fast healing 3."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the nature spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "companion-animal"
-print = "The shaman's spirit animal takes the form of an animal companion (_Core Rulebook_ 51) of her choice, using her shaman level as her effective druid level. The animal retains all the special abilities and the Intelligence score of the spirit animal, but also has the statistics and abilities of an animal companion. If the animal is dismissed, is lost, or dies, it can be replaced in the same way as a normal spirit animal."
-
-[[entry]]
-id = "ref/shamanspirit/restoration"
-anchor = "manifestation"
-print = "Upon reaching 20th level, the shaman becomes a spirit of nature. Once per day, she can surround herself with an organic cocoon of silk as a full-round action. While enclosed in the cocoon, she's considered helpless. Eight hours later, she emerges, having changed her type to plant, animal, or humanoid, and having gained superficial physical characteristics of the chosen type as appropriate (see _Pathfinder RPG Bestiary_). She must choose a type that is different from her current type. This effect change doesn't alter her Hit Dice, hit points, saving throws, skill ranks, class skills, or proficiencies. The effect is permanent, until the shaman chooses to transform again. Each time the transformation is made, the shaman is cleansed of all poisons or diseases, restored to full hit points, and healed of all ability damage."
+anchor = "replacement-hexes"
+print = "The following life spirit hexes replace the curse of suffering and deny succor hexes that a shaman can select from the life spirit."
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
@@ -19477,6 +19147,36 @@ print = "Whenever the shaman casts a healing spell that heals a target up to its
 
 [[entry]]
 id = "ref/shamanspirit/restoration"
+anchor = "sec-spirit-animal"
+print = "The shaman's spirit animal appears to be a beautiful and very healthy version of its species, and seems especially vibrant and full of life. Her animal companion gains [fast healing](ref/umr/fast-healing) 1 (_Bestiary_ 300); if the spirit animal already has fast healing, instead its fast healing increases by 1."
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "spirit-ability"
+print = ""
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "channel"
+print = "The shaman can [channel positive energy](ref/ability/channel-energy) like a cleric, using her shaman level as her effective cleric level when determining the amount of damage healed (or dealt to undead) and the DC. The shaman can use this ability a number of times per day equal to 1 + her Charisma modifier."
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "greater-spirit-ability"
+print = ""
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "healer-s-touch"
+print = "The shaman gains a +4 bonus on Heal checks. As a standard action, the shaman can move up to half her speed and touch up to six dying creatures. Each creature is automatically [stabilized](ref/misc/stable) without the need of a Heal check."
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "true-spirit-ability"
+print = "The following true spirit ability replaces the quick healing ability of the life spirit."
+
+[[entry]]
+id = "ref/shamanspirit/restoration"
 anchor = "spirit-of-life"
 print = '''
 The shaman's spirit animal transforms into a conduit of life energy able to store succoring magic that can keep the shaman's allies safe. This allows the spirit animal to cast _[stabilize](ref/spell/stabilize)_ as a [spell-like ability](ref/umr/spell-like-abilities) at will using the shaman's level as the spell's caster level. In addition, the shaman can transfer any cure spell (a spell with "cure" in its name) she casts to her spirit animal as a swift action, provided that the spirit animal is within 30 feet of her. This functions like _[imbue with spell ability](ref/spell/imbue-with-spell-ability)_, except a spirit animal can be imbued with a cure spell of any spell level that its master can cast regardless of the spirit animal's Intelligence or Wisdom score. The spirit animal can hold the spell indefinitely, but the shaman cannot prepare a new spell in the imbued spell's spell slot until her spirit animal uses the spell or it is slain, or until she dismisses the _[imbue with spell ability](ref/spell/imbue-with-spell-ability)_ effect (a free action).
@@ -19486,6 +19186,11 @@ A spirit animal can be imbued with only one spell at a time in this manner.
 If the spirit animal is slain while it is imbued with a cure spell, that spell is lost.'''
 
 [[entry]]
+id = "ref/shamanspirit/restoration"
+anchor = "sec-manifestation"
+print = "Upon reaching 20th level, the shaman becomes a perfect channel for life energy. She gains immunity to bleed, death attacks, and negative energy, as well as to the exhausted, fatigued, nauseated, and sickened conditions. Ability damage and drain cannot reduce her to below 1 in any ability score. She automatically succeeds at saving throws against massive damage. When she is reduced to below 0 hit points, she doesn't die until her negative hit point total exceeds double her Constitution score."
+
+[[entry]]
 id = "ref/shamanspirit/stone"
 anchor = "opening"
 print = "The skin of a shaman who selects the stone spirit takes on a rough, stony appearance. When the shaman calls upon one of this spirit's abilities, tiny gemstones underneath her flesh pulse with a bright glow, like phosphorescent geodes glittering in a dark cave."
@@ -19493,7 +19198,7 @@ print = "The skin of a shaman who selects the stone spirit takes on a rough, sto
 [[entry]]
 id = "ref/shamanspirit/stone"
 anchor = "spirit-magic-spells"
-print = "_Magic stone_ (1st), _stone call_ (2nd), _meld into stone_ (3rd), _wall of stone_ (4th), _stoneskin_ (5th), _stone tell_ (6th), _statue_ (7th), _repel metal and stone_ (8th), _clashing rocks_ (9th)."
+print = "_[Magic stone](ref/spell/magic-stone)_ (1st), _[stone call](ref/spell/stone-call)_ (APG) (2nd), _[meld into stone](ref/spell/meld-into-stone)_ (3rd), _[wall of stone](ref/spell/wall-of-stone)_ (4th), _[stoneskin](ref/spell/stoneskin)_ (5th), _[stone tell](ref/spell/stone-tell)_ (6th), _[statue](ref/spell/statue)_ (7th), _[repel metal and stone](ref/spell/repel-metal-or-stone)_ (8th), _[clashing rocks](ref/spell/clashing-rocks)_ (APG) (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/stone"
@@ -19523,7 +19228,7 @@ print = "The shaman receives a +4 bonus to her CMD when resisting bull rush or t
 [[entry]]
 id = "ref/shamanspirit/stone"
 anchor = "ward-of-stone"
-print = "The shaman touches a willing creature (including herself) and grants a ward of stone. The next time the warded creature is struck with a melee attack, it is treated as if it has DR 5/adamantine. This ward lasts for 1 minute, after which it fades away if not already expended. At 8th and 16th levels, the ward lasts for one additional attack. Once this ward ends, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman touches a willing creature (including herself) and grants a ward of stone. The next time the warded creature is struck with a melee attack, it is treated as if it has DR 5/adamantine. This ward lasts for 1 minute, after which it fades away if not already expended. At 8th and 16th levels, the ward lasts for one additional attack. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/stone"
@@ -19548,7 +19253,7 @@ print = "A shaman who chooses the stone spirit as her spirit or wandering spirit
 [[entry]]
 id = "ref/shamanspirit/stone"
 anchor = "body-of-earth"
-print = "The shaman gains DR 2/adamantine. This DR increases by 1 for every 4 levels beyond 8th the shaman possesses. In addition, as a standard action, she can cause jagged pieces of stone to explode from her body in a 10-foot-radius [burst](ref/misc/burst). This deals 1d6 points of piercing damage per 2 shaman levels she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
+print = "The shaman gains DR 2/adamantine. This DR increases by 1 [for every 4 levels](ref/misc/fractions-and-rounding) beyond 8th the shaman possesses. In addition, as a standard action, she can cause jagged pieces of stone to explode from her body in a 10-foot-radius [burst](ref/misc/burst). This deals 1d6 points of piercing damage per 2 shaman levels she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
 
 [[entry]]
 id = "ref/shamanspirit/stone"
@@ -19563,7 +19268,7 @@ print = "As a standard action, the shaman assumes the form of a Huge (or smaller
 [[entry]]
 id = "ref/shamanspirit/stone"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a being of acid and earth. The shaman gains acid resistance 30. She can also apply any one of the following feats to any acid or earth spell she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to possess these feats to use this ability."
+print = "Upon reaching 20th level, the shaman becomes a being of acid and earth. The shaman gains acid resistance 30. She can also apply any one of the following feats to any acid or earth spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability."
 
 [[entry]]
 id = "ref/shamanspirit/waves"
@@ -19573,7 +19278,7 @@ print = "A shaman who selects the waves spirit has a fluid grace that exhibits i
 [[entry]]
 id = "ref/shamanspirit/waves"
 anchor = "spirit-magic-spells"
-print = "_Hydraulic push_(1st), _slipstream_ (2nd), _water breathing_ (3rd), _wall of ice_ (4th), _geyser_ (5th), _fluid form_ (6th), _vortex_ (7th), _seamantle_ (8th), _tsunami_(9th)."
+print = "_[Hydraulic push](ref/spell/hydraulic-push)_ (APG) (1st), _[slipstream](ref/spell/slipstream)_ (APG) (2nd), _[water breathing](ref/spell/water-breathing)_ (3rd), _[wall of ice](ref/spell/wall-of-ice)_ (4th), _[geyser](ref/spell/geyser)_ (APG) (5th), _[fluid form](ref/spell/fluid-form)_ (APG) (6th), _[vortex](ref/spell/vortex)_ (APG) (7th), _[seamantle](ref/spell/seamantle)_ (APG) (8th), _[tsunami](ref/spell/tsunami)_ (APG) (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/waves"
@@ -19598,7 +19303,7 @@ print = "The shaman's magic is not constrained by the reservoirs of magic that h
 [[entry]]
 id = "ref/shamanspirit/waves"
 anchor = "mist-s-shroud"
-print = "The shaman touches a willing creature (including herself) and enshrouds that creature in mist. This grants the creature [concealment](ref/rule/concealment) as the _[blur](ref/spell/blur)_ spell. The mist dissipates after it causes an attack to miss because of concealment or after 1 minute, whichever comes first. At 8th and 16th levels, the mist lasts for one additional attack. Once this mist around it dissipates, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman touches a willing creature (including herself) and enshrouds that creature in mist. This grants the creature [concealment](ref/rule/concealment) as the _[blur](ref/spell/blur)_ spell. The mist dissipates after it causes an attack to miss because of concealment or after 1 minute, whichever comes first. At 8th and 16th levels, the mist lasts for one additional attack. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/waves"
@@ -19608,7 +19313,7 @@ print = "The shaman sees through fog and mist without penalty as long as there i
 [[entry]]
 id = "ref/shamanspirit/waves"
 anchor = "sec-spirit-animal"
-print = "The skin of the shaman's spirit animal constantly distorts, much as a pond's surface ripples when drops of water fall gently into it. The animal gains Mobility as a bonus feat. The animal doesn't need to meet the prerequisites for this feat. In addition, the animal can breathe underwater."
+print = "The skin of the shaman's spirit animal constantly distorts, much as a pond's surface ripples when drops of water fall gently into it. The animal gains [Mobility](ref/feat/mobility) as a bonus feat. The animal doesn't need to meet the prerequisites for this feat. In addition, the animal can breathe underwater."
 
 [[entry]]
 id = "ref/shamanspirit/waves"
@@ -19628,7 +19333,7 @@ print = "A shaman who chooses the waves spirit as her spirit or wandering spirit
 [[entry]]
 id = "ref/shamanspirit/waves"
 anchor = "fluid-mastery"
-print = "The shaman gains a swim speed equal to her base land speed, as well as the ability to breathe underwater. In addition, she can unleash a torrent of ice and water from her hands in a 15-foot cone as a standard action. This torrent deals 1d4 points of cold damage per 2 shaman level she possesses, and pushes affected creatures back 5 feet directly away from the shaman. A successful Reflex saving throw halves the damage and negates the push. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
+print = "The shaman gains a swim speed equal to her base land speed, as well as the ability to breathe underwater. In addition, she can unleash a torrent of ice and water from her hands in a 15-foot cone as a standard action. This torrent deals 1d4 points of cold damage per 2 shaman level she possesses, and pushes affected creatures back 5 feet directly away from the shaman. A successful Reflex saving throw [halves](ref/misc/fractions-and-rounding) the damage and negates the push. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
 
 [[entry]]
 id = "ref/shamanspirit/waves"
@@ -19643,7 +19348,7 @@ print = "As a standard action, the shaman assumes the form of a Huge (or smaller
 [[entry]]
 id = "ref/shamanspirit/waves"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a master of cold and water. The shaman gains cold resistance 30. She can also apply any one of the following feats to any cold or water spell she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to possess these feats to use this ability."
+print = "Upon reaching 20th level, the shaman becomes a master of cold and water. The shaman gains cold resistance 30. She can also apply any one of the following feats to any cold or water spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability."
 
 [[entry]]
 id = "ref/shamanspirit/wind"
