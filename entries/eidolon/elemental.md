@@ -22,6 +22,10 @@ are decidedly moderate in their views and actions. They tend to avoid the confli
 they can and seek to maintain balance. The only exception is when facing off against emissaries of
 their opposing elements, which they hate utterly.
 
+The base evolutions of an elemental eidolon depend entirely on its chosen element. When first
+summoning an elemental eidolon, the summoner must select air, earth, fire, or water. Once made, this
+choice cannot be changed.
+
 **Alignment**
 
 **Details:** Neutral.
