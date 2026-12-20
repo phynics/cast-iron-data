@@ -13,88 +13,54 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "psychic-discipline"
+features = [
+  { anchor = "ritual-unity" },
+  { anchor = "power-from-pageantry" },
+  { anchor = "force-of-habit", level = 5 },
+  { anchor = "unrivaled-focus", level = 13 },
+]
 +++
 
 The act of ritual, no matter how ostentatious, can be a route to mental strength. By engaging in
 esoteric and intricate routines, you have unlocked potent psychic power.
 
-**Phrenic Pool Ability**
-
-**Details:** Charisma
+**Phrenic Pool Ability:** Charisma.
 
 ### Bonus Spells
 
-**1st Level**
+_[Bless](ref/spell/bless)_ (1st), _[calm emotions](ref/spell/calm-emotions)_ (4th),
+_[slow](ref/spell/slow)_ (6th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (UM)
+(8th), _[seeming](ref/spell/seeming)_ (10th), _[heroes' feast](ref/spell/heroes-feast)_ (12th),
+_[mage's magnificent mansion](ref/spell/mages-magnificent-mansion)_ (14th),
+_[divine vessel](ref/spell/divine-vessel)_ (APG) (16th),
+_[heroic invocation](ref/spell/heroic-invocation)_ (UC) (18th).
 
-**Details:** [Bless](ref/spell/bless)
+**Discipline Powers:** Your mastery of intricate rituals allows you to wield great power, given
+time.
 
-**4th Level**
+## Ritual Unity (Su) {#ritual-unity}
 
-**Details:** [Calm emotions](ref/spell/calm-emotions)
+You receive a +2 bonus on all skill checks attempted as part of an
+[occult ritual](ref/rule/occult-rituals) (_Pathfinder RPG Occult Adventures_ 208). When you take the
+[aid another](ref/rule/aid-another) action to assist an ally with a skill check and succeed at a DC
+20 check, you impart a +4 bonus to your ally instead. When you successfully aid an ally in this way,
+you regain 1 point in your phrenic pool.
 
-**6th Level**
+## Power from Pageantry (Su) {#power-from-pageantry}
 
-**Details:** [Slow](ref/spell/slow)
+When casting a spell with a casting time of 1 standard action or less, you can spend 1 point from
+your phrenic pool to extend the casting time to 1 full round. If you do, the caster level and saving
+throw DC increase by 2.
 
-**8th Level**
+## Force of Habit (Su) {#force-of-habit}
 
-**Details:** [Overwhelming presence](ref/spell/overwhelming-presence)
+At 5th level, you are so accustomed to complex tasks that you can maintain focus on multiple mental
+foci simultaneously. If you spend 1 point from your phrenic pool as you cast a psychic spell that
+requires [concentration](ref/rule/concentration), you can maintain concentration on that spell as a
+swift action. In addition, you can cast other psychic spells while concentrating on that spell.
 
-**10th Level**
+## Unrivaled Focus (Su) {#unrivaled-focus}
 
-**Details:** [Seeming](ref/spell/seeming)
-
-**12th Level**
-
-**Details:** [Heroes' feast](ref/spell/heroes-feast)
-
-**14th Level**
-
-**Details:** [Mage's magnificent mansion](ref/spell/mages-magnificent-mansion)
-
-**16th Level**
-
-**Details:** [Divine vessel](ref/spell/divine-vessel)
-
-**18th Level**
-
-**Details:** [Heroic invocation](ref/spell/heroic-invocation)
-
-**Discipline Powers**
-
-**Description:** Your mastery of intricate rituals allows you to wield great power, given time.
-
-**Ritual Unity (Su)**
-
-**Ability:** You receive a +2 bonus on all skill checks attempted as part of an
-[occult ritual](ref/rule/occult-rituals). When you take the [aid another](ref/rule/aid-another)
-action to assist an ally with a skill check and succeed at a DC 20 check, you impart a +4 bonus to
-your ally instead. When you successfully aid an ally in this way, you regain 1 point in your phrenic
-pool.
-
-**Power from Pageantry (Su)**
-
-**Ability:** When casting a spell with a casting time of 1 standard action or less, you can spend 1
-point from your phrenic pool to extend the casting time to 1 full round. If you do, the caster level
-and saving throw DC increase by 2.
-
-**Force of Habit (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** You are so accustomed to complex tasks that you can maintain focus on multiple mental
-foci simultaneously.
-
-**Ability:** If you spend 1 point from your phrenic pool as you cast a psychic spell that requires
-[concentration](ref/rule/concentration), you can maintain concentration on that spell as a **swift
-action**. In addition, you can cast other psychic spells while concentrating on that spell.
-
-**Unrivaled Focus (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** Your powers of concentration become unmatched.
-
-**Ability:** Whenever you attempt a concentration check, you can spend 1 point from your phrenic
-pool to treat the result of your die roll as a 20. You must choose to use this ability before
-rolling the check.
+At 13th level, your powers of concentration become unmatched. Whenever you attempt a concentration
+check, you can spend 1 point from your phrenic pool to treat the result of your die roll as a 20.
+You must choose to use this ability before rolling the check.

@@ -13,86 +13,54 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "psychic-discipline"
+features = [
+  { anchor = "synergized-energy" },
+  { anchor = "attune-implants", level = 5 },
+  { anchor = "dominate-technology", level = 13 },
+]
 +++
 
 You are innately tied to and can communicate with electronic machinery and similar technological
 objects, through which you can funnel your psychic power like flowing water. You can amplify and
-focus your psychic energies using the technology that surrounds you: even certain kinds of
-technology that might not be obvious to others.
+focus your psychic energies using the technology that surrounds you—even certain kinds of technology
+that might not be obvious to others.
 
-**Phrenic Pool Ability**
-
-**Details:** Wisdom
+**Phrenic Pool Ability:** Wisdom.
 
 ### Bonus Spells
 
-**1st Level**
+_[Technomancy](ref/spell/technomancy)_ (Technology Guide 11; 1st),
+_[protection from technology](ref/spell/protection-from-technology)_ (Technology Guide 10; 4th),
+_[irradiate](ref/spell/irradiate)_ (Technology Guide 9; 6th), _[malfunction](ref/spell/malfunction)_
+(UM) (8th), _[lightning arc](ref/spell/lightning-arc)_ (UM) (10th),
+_[destroy robot](ref/spell/destroy-robot)_ (Technology Guide 8; 12th),
+_[memory of function](ref/spell/memory-of-function)_ (Technology Guide 10; 14th),
+_[prismatic wall](ref/spell/prismatic-wall)_ (16th), _[time stop](ref/spell/time-stop)_ (18th).
 
-**Details:** [Technomancy](ref/spell/technomancy)
+**Discipline Powers:** Your powers relate to uniting technology with psychic energy.
 
-**4th Level**
+## Synergized Energy (Su) {#synergized-energy}
 
-**Details:** [Protection from technology](ref/spell/protection-from-technology)
+Whenever you use a [battery](ref/tech-misc/battery) (Technology Guide 39), a generator (Technology
+Guide 62), or the ability described in the _psychic battery_
+[psi-tech discovery](ref/ability/psi-tech) (see above) to restore charges to any piece of
+technological equipment, you regain 1 point in your phrenic pool. The maximum number of points you
+can regain in your phrenic pool in this way per day is equal to your Wisdom modifier.
 
-**6th Level**
+## Attune Implants (Su) {#attune-implants}
 
-**Details:** [Irradiate](ref/spell/irradiate)
+Starting at 5th level, you can spend a full-round action once per day to harness and channel the
+power of your cybernetic implants into your psychic spellcasting. This increases the saving throw
+DCs of your psychic spells by 1, and the increase lasts a number of minutes equal to your psychic
+level. You must have at least one piece of cybertech (Technology Guide 35) implanted in you to use
+this ability. Additional implants do not increase the duration or the number of uses of this
+discipline ability.
 
-**8th Level**
+## Dominate Technology (Sp) {#dominate-technology}
 
-**Details:** [Malfunction](ref/spell/malfunction)
-
-**10th Level**
-
-**Details:** [Lightning arc](ref/spell/lightning-arc)
-
-**12th Level**
-
-**Details:** [Destroy robot](ref/spell/destroy-robot)
-
-**14th Level**
-
-**Details:** [Memory of function](ref/spell/memory-of-function)
-
-**16th Level**
-
-**Details:** [Prismatic wall](ref/spell/prismatic-wall)
-
-**18th Level**
-
-**Details:** [Time stop](ref/spell/time-stop)
-
-**Discipline Powers**
-
-**Description:** Your powers relate to uniting technology with psychic energy.
-
-**Synergized Energy (Su)**
-
-**Ability:** Whenever you use a [battery](ref/tech-misc/battery), a generator, or the ability
-described in the _psychic battery_ [psi-tech discovery](ref/ability/psi-tech) to restore charges to
-any piece of technological equipment, you regain 1 point in your phrenic pool. The maximum number of
-points you can regain in your phrenic pool in this way per day is equal to your Wisdom modifier.
-
-**Attune Implants (Su)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can spend a **full-round action** once per day to harness and channel the power of
-your cybernetic implants into your psychic spellcasting. This increases the saving throw DCs of your
-psychic spells by 1, and the increase lasts a number of minutes equal to your psychic level.
-
-**Special:** You must have at least one piece of cybertech implanted in you to use this ability.
-Additional implants do not increase the duration or the number of uses of this discipline ability.
-
-**Dominate Technology (Sp)**
-
-**Gained:** At 13th Level
-
-**Flavor:** You can meld your mind with a piece of technology and temporarily control it, even if
-you had no hand in creating it or anything like it.
-
-**Ability:** Once per day, you can target one construct with
-[control construct](ref/spell/control-construct) (as per the spell), except the DC of the
+At 13th level, you can meld your mind with a piece of technology and temporarily control it, even if
+you had no hand in creating it or anything like it. Once per day, you can target one construct with
+_[control construct](ref/spell/control-construct)_ (UM) (as per the spell), except the DC of the
 [Spellcraft](ref/skill/spellcraft) check each round to maintain control of the construct is equal to
 15 + the construct's HD. If you must attempt opposed Spellcraft checks against the construct's
 creator, you take a -5 penalty on your Spellcraft checks while you concentrate on this ability.
