@@ -258,6 +258,56 @@ APG_WRITTEN_OPTION_REGIONS = {
 }
 
 
+BALANCE_WRITTEN_OPTION_REGIONS = {
+    "ref/arcanedisc/beyond-morality": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 21, "Beyond Morality (Su)", "Beyond Morality (Su):",
+        ((107, 445, 80, 314),), "select this discovery.", physical_page=23),
+    "ref/arcanedisc/defensive-feedback": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 21, "Defensive Feedback (Su)", "Defensive Feedback (Su):",
+        ((107, 445, 458, 566),), "10 points of damage prevented.", physical_page=23),
+    "ref/arcanedisc/idealize": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 21, "Idealize (Su)", "Idealize (Su):",
+        ((107, 445, 584, 675),), "select this discovery.", physical_page=23),
+    "ref/discovery/collective-memory": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Collective Memory (Su)", "Collective Memory (Su):",
+        ((468, 800, 170, 296),), "discovery before selecting this discovery.", physical_page=22),
+    "ref/discovery/intuitive-understanding": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Intuitive Understanding (Sp)", "Intuitive Understanding (Sp):",
+        ((468, 800, 314, 458),), "cognatogen discovery before selecting this discovery.", physical_page=22),
+    "ref/ragepower/impelling-disarm": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 23, "Impelling Disarm (Ex)", "Impellin9 Disarm (Ex):",
+        ((108, 445, 170, 512),), "4th level to select this rage power.", physical_page=25),
+    "ref/discovery/anarchic-bombs": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Anarchic Bombs*", "Anarchic Bombs*:",
+        ((108, 445, 386, 530),), "least 8th level before selecting this discovery.", physical_page=22),
+    "ref/discovery/axiomatic-bombs": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Axiomatic Bombs*", "Axiomatic Bombs*:",
+        ((108, 445, 548, 783),), "this discovery.", physical_page=22),
+}
+
+
+# Local scan corrections and exact book citations represented by canonical links.
+BALANCE_OPTION_TEXT_FIXES = {
+    "ref/arcanedisc/beyond-morality": (("ma9ic circle a9ainst evil", "magic circle against evil"),
+                                      ("unholy bli9ht", "unholy blight")),
+    "ref/arcanedisc/defensive-feedback": (("some ofit", "some of it"),),
+    "ref/discovery/collective-memory": ((" (Pathfinder RPG Ultimate Ma,gic is)", ""), ("halfhis", "half his")),
+    "ref/discovery/intuitive-understanding": ((" (Ultimate Ma,gic is)", ""), ("au,gury", "augury")),
+    "ref/ragepower/impelling-disarm": ((" (Pathfinder RPG Core Rulebook 141)", ""),),
+}
+
+
+def balance_bomb_rule(source):
+    runs = CLASS_OPTIONS.region_runs(source, 22, (108, 445, 296, 332))
+    text = CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+    pattern = (r"Discoveries marked with an asterisk \(\*\) do not stack\. "
+               r"Only one such discovery can be applied to an individual bomb\.")
+    matches = re.findall(pattern, text)
+    if len(matches) != 1:
+        raise ValueError("Champions of Balance p. 20: could not verify the marked-bomb rule")
+    return matches[0].replace("(*)", r"(\*)")
+
+
 def apg_totem_restriction(source):
     page = CLASS_OPTIONS.unique_pdf_folio(source, 74, APG_GREATER_SPIRIT_TOTEM)
     runs = CLASS_OPTIONS.region_runs(source, page, (108, 445, 456, 546))
@@ -362,9 +412,13 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
         audit_region = APG_WRITTEN_OPTION_REGIONS.get(entry.id) if book == "advanced-players-guide" else None
+        if book == "champions-of-balance":
+            audit_region = BALANCE_WRITTEN_OPTION_REGIONS.get(entry.id)
         if audit_region or options.has_single_option_region(book, entry.id):
             # Render links from the entry so the same linked book references are omitted as on write.
             links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
+            if book == "champions-of-balance" and audit_region:
+                links = []  # The audit compares labels after the scoped OCR and citation fixes.
             printed, head = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
             if audit_region and entry.id == APG_GREATER_SPIRIT_TOTEM:
                 printed = options.prepend_intro(printed, apg_totem_restriction(source))
@@ -372,6 +426,11 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
                 # The PDF text layer splits this printed ligature.
                 printed = printed.replace("subtle f lourishes", "subtle flourishes")
                 printed = options.prepend_intro(printed, apg_double_asterisk_rogue_rule(source))
+            elif audit_region and book == "champions-of-balance":
+                for old, new in BALANCE_OPTION_TEXT_FIXES.get(entry.id, ()):
+                    printed = printed.replace(old, new)
+                if entry.id in options.BALANCE_MARKED_BOMBS:
+                    printed = options.prepend_intro(printed, balance_bomb_rule(source))
             texts[(entry.id, row["anchor"])] = printed, head
             continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
@@ -1115,8 +1174,10 @@ def main() -> int:
             exceptions.append(f"TAG {row['entry']}: print {printed_tag!r}, ledger {row['ability_tag']!r}, entry {entry_tag!r}")
 
         apg_distracting = args.book == "advanced-players-guide" and row["entry"] == APG_DISTRACTING_ATTACK
-        intro = print_text.partition("\n\n")[0] if apg_distracting else options.marked_head_intro(args.book, row["entry"])
-        if apg_distracting or "opens with print's sentence about the mark" in row["note"]:
+        balance_bomb = args.book == "champions-of-balance" and row["entry"] in options.BALANCE_MARKED_BOMBS
+        requires_intro = apg_distracting or balance_bomb
+        intro = print_text.partition("\n\n")[0] if requires_intro else options.marked_head_intro(args.book, row["entry"])
+        if requires_intro or "opens with print's sentence about the mark" in row["note"]:
             if not intro or not starts_with_printed_intro(body, intro):
                 exceptions.append(f"INTRO {row['entry']}: entry lacks its printed keyed introduction")
         if options.leaked_head_fragment(body, intro):
