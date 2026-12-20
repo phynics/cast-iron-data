@@ -16,6 +16,14 @@ page = "71"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "serpent-s-fang", level = 1 },
+  { anchor = "serpentfriend", level = 3 },
+  { anchor = "snakeskin", level = 9 },
+  { anchor = "den-of-vipers", level = 15 },
+  { anchor = "scaled-soul", level = 20 },
+]
 +++
 
 Your bloodline carries the lingering stain of ancient serpent races that ruled when the world was
@@ -23,138 +31,83 @@ young; your forebears were likely favored slaves anointed by their reptilian mas
 their cold cunning and subtle manipulation. While deception and a mesmeric charm are your
 birthright, you may struggle for truth in spite of your heritage.
 
-**Gained class skills:** [Diplomacy](ref/skill/diplomacy)
+**Class Skill:** [Diplomacy](ref/skill/diplomacy).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Hypnotism (3rd)
-
-**Spells:** Delay poison (5th)
-
-**Spells:** Summon monster III (reptiles only) (7th)
-
-**Spells:** Poison (9th)
-
-**Spells:** Hold monster (11th)
-
-**Spells:** Mass suggestion (13th)
-
-**Spells:** Summon monster VII (reptiles only) (15th)
-
-**Spells:** Irresistible dance (17th)
-
-**Spells:** Dominate monster (19th)
+**Bonus Spells:** _hypnotism_ (3rd), _delay poison_ (5th), _summon monster III_ (reptiles only)
+(7th), _poison_ (9th), _hold monster_ (11th), _mass suggestion_ (13th), _summon monster VII_
+(reptiles only) (15th), _irresistible dance_ (17th), _dominate monster_ (19th).
 
 **Bonus Feats:** [Combat Casting](ref/feat/combat-casting),
 [Combat Reflexes](ref/feat/combat-reflexes), [Deceitful](ref/feat/deceitful),
 [Deft Hands](ref/feat/deft-hands), [Persuasive](ref/feat/persuasive),
 [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) (Bluff),
-[Stealthy](ref/feat/stealthy)
+[Stealthy](ref/feat/stealthy).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Flavor:** Your powers of compulsion can affect even bestial creatures.
-
-**Ability:** Whenever you cast a mind-affecting or language-dependent spell, it affects animals,
-magical beasts, and monstrous humanoids as if they were humanoids who understood your language.
+Your powers of compulsion can affect even bestial creatures. Whenever you cast a mind-affecting or
+language-dependent spell, it affects animals, magical beasts, and monstrous humanoids as if they
+were humanoids who understood your language.
 
 ### Bloodline Powers
 
 The treacherous and yet hypnotic serpent's blood that flows through you taints your magic with a
 sinuous and seductive grace.
 
-**Serpent's Fang (Ex)**
+## Serpent's Fang (Ex) {#serpent-s-fang}
 
-**Gained:** At 1st Level
+At 1st level, you can grow fangs as a free action. These fangs are treated as a
+[natural weapon](ref/umr/natural-attacks) inflicting 1d4 points of damage plus your Strength
+modifier (1d3 if you are Small) plus poison (Bite—injury; _save_ Fort DC 10 + 1/2 your sorcerer
+level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1 Con damage; _cure_
+1 save). At 5th level, these fangs are considered magical for the purpose of overcoming DR and the
+poison damage increases to 1d2 Con. At 7th level, your poison requires 2 successful saves to cure.
+At 11th level, your poison damage increases to 1d4 Con. You can use your fangs for a number of
+rounds per day equal to 3 + your Charisma modifier.
 
-**Free:** You can grow fangs. These fangs are treated as a [natural weapon](ref/umr/natural-attacks)
-inflicting 1d4 points of damage plus your Strength modifier (1d3 if you are Small) plus poison.
+## Serpentfriend (Ex) {#serpentfriend}
 
-**Usage:** 3 + Charisma modifier rounds/day
+At 3rd level, you can use _[speak with animals](ref/spell/speak-with-animals)_ at will with
+reptilian animals (including various forms of dinosaurs, lizards, and other cold-blooded creatures),
+and you gain a [viper](ref/monster/familiar-viper) [familiar](ref/ability/familiars) using your
+sorcerer level -2 as your effective wizard level.
 
-**At 5th level,** these fangs are considered magical for the purpose of overcoming DR and the poison
-damage increases to 1d2 Con.
+## Snakeskin (Ex) {#snakeskin}
 
-**At 7th level,** your poison requires 2 successful saves to cure.
-
-**At 11th level,** your poison damage increases to 1d4 Con.
-
-**Serpent's Fang Poison**
-
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude 10 + 1/2 your sorcerer level + your Con modifier
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1
-
-**Cure:** 1 save
-
-**Serpentfriend (Ex)**
-
-**Gained:** At 3rd Level
-
-**Ability:** You can use [speak with animals](ref/spell/speak-with-animals) at will with reptilian
-animals (including various forms of dinosaurs, lizards, and other cold-blooded creatures).
-
-You gain a [viper](ref/monster/familiar-viper) [familiar](ref/ability/familiars) using your sorcerer
-level - 2 as your effective wizard level.
-
-**Snakeskin (Ex)**
-
-**Gained:** At 9th Level
-
-**Passive:** You gain a +1 bonus to natural armor, a +2 racial bonus on saves against poison, and a
+At 9th level, you gain a +1 bonus to natural armor, a +2 racial bonus on saves against poison, and a
 +2 bonus on Escape Artist checks. At 13th level and 17th level, these bonuses increase by +1.
 
-**Den of Vipers (Sp)**
+## Den of Vipers (Sp) {#den-of-vipers}
 
-**Gained:** At 15th Level
+At 15th level, you may summon a host of writhing serpents. This power acts as
+_[creeping doom](ref/spell/creeping-doom),_ but the swarms' poison inflicts Con damage and any
+creature other than you sharing a space with a swarm is [entangled](ref/rule/entangled). You may use
+this ability once per day.
 
-**Ability:** You may summon a host of writhing serpents. This power acts as
-[creeping doom](ref/spell/creeping-doom), but the swarms' poison inflicts Constitution damage and
-any creature other than you sharing a space with a swarm is [entangled](ref/rule/entangled).
+## Scaled Soul (Su) {#scaled-soul}
 
-**Scaled Soul (Su)**
+At 20th level, you gain the [shapechanger](ref/subtype/shapechanger) subtype, and you can assume the
+form of a reptilian humanoid (as _[alter self](ref/spell/alter-self)_) or snake of Diminutive to
+Huge size (as _[beast shape III](ref/spell/beast-shape-3)_) at will. You retain the power of speech
+and the ability to use somatic spell components when transformed. You also become immune to poison
+and paralysis. You may use serpent's fang as often as desired, and you may choose to inflict damage
+to any ability score.
 
-**Gained:** At 20th Level
+## Envenomed {#sec-envenomed-wildblooded-mutation}
 
-**Ability:** You gain the [shapechanger](ref/subtype/shapechanger) subtype, and you can assume the
-form of a reptilian humanoid (as [alter self](ref/spell/alter-self)) or snake of Diminutive to Huge
-size (as [beast shape III](ref/spell/beast-shape-3)) at will. You retain the power of speech and the
-ability to use somatic spell components when transformed.
-
-You also become immune to poison and paralysis.
-
-You may use _serpent's fang_ as often as desired, and you may choose to inflict damage to any
-ability score.
-
-### Envenomed (Wildblooded Mutation)
-
-**Sources:** Ultimate Magic pg 71\
 The ophidian source of your bloodline has more to do with stealth and assassination than it does
 with leadership and alliances.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Serpentine\*\*.
 
-**Passive:** You gain a +2 bonus on Acrobatics, Climb, and Stealth checks.
+**Bloodline Arcana:** You gain a +2 bonus on Acrobatics, Climb, and Stealth checks.
 
-### Bloodline Powers
+**Bloodline Powers:** The stink of poison taints your magic.
 
-The stink of poison taints your magic.
-
-**Envenom (Su)**
-
-**Gained:** At 3rd Level
-
-**Swift:** You can lick or bite a melee weapon to imbue it with 1 dose of
-[black adder venom](ref/eq-poison/black-adder-venom). The poison's DC is equal to 10 + half your
-sorcerer level + your Charisma modifier.
-
-**Usage:** 1 time/day per 3 sorcerer levels
-
-**Replaces:** Serpentfriend
-
-**Special:** The poison cannot be removed or stored, and the weapon loses the benefit of the poison
-after the first successful attack or 1 hour has passed.
+**Envenom (Su):** At 3rd level, as a swift action, you can lick or bite a melee weapon to imbue it
+with 1 dose of [black adder venom](ref/eq-poison/black-adder-venom) (see page 558 of the Core
+Rulebook). The poison's DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. You
+may use this ability once per day at 3rd level, and one additional time per day for every three
+additional levels. The poison cannot be removed or stored, and the weapon loses the benefit of the
+poison after the first successful attack or 1 hour has passed. The bloodline power replaces
+serpentfriend.
