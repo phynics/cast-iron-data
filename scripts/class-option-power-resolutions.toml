@@ -4298,38 +4298,6 @@ She can also apply any one of the following feats to any spell with the cold des
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/nature"
-name = "Friend to Animals (Su)"
-occurrence = 1
-span_sha256 = "2d6d8dfbb2632408c75d914cf7fec0397cde7face20852878eb191ecb40868ca"
-print = "Advanced Class Guide p. 44"
-replacement = '''
-**Friend to Animals (Su)**
-
-**Ability:** The shaman can spontaneously cast [summon nature's ally](ref/spell/summon-natures-ally) spells as a [druid](ref/class/druid), "losing" a prepared spell in order to cast any _[summon nature's ally](ref/spell/summon-natures-ally)_ spell of the same level or lower.
-
-In addition, all animals within 30 feet of the shaman receive a sacred bonus on all saving throws equal to the shaman's Charisma modifier.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/stone"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "f0a3ead447afd8a6cbaff740c032891ba51d43b6cf418015ee26c1f4de0bfad5"
-print = "Advanced Class Guide p. 44"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a being of acid and earth.
-
-**Passive:** The shaman gains acid resistance 30.
-
-She can also apply any one of the following feats to any acid or earth spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/tribe"
 name = "Guardian of the Tribe (Su)"
 occurrence = 1
@@ -4343,24 +4311,6 @@ replacement = '''
 In addition, she is constantly aware of the condition of all members of her _tribal bond_ ability, as [status](ref/spell/status).
 
 **Usage:** Charisma modifier times/day
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/waves"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "48b58aad23aad5323966026a1233a748e47add29a6e6b567510a015c7e50ba25"
-print = "Advanced Class Guide p. 45"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a master of cold and water.
-
-**Ability:** The shaman gains cold resistance 30.
-
-She can also apply any one of the following feats to any cold or water spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
 '''
 
 [[resolution]]
