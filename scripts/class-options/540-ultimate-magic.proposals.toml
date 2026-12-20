@@ -165,7 +165,30 @@ print = "Metal represents firmness, rigidity, persistence, strength, determinati
 [[entry]]
 id = "ref/arcaneschool/metal"
 anchor = "metal-magic"
-print = "At 1st level, add the following spells to your wizard spell list at the listed spell level: 3rd—_chill metal_, _heat metal_, 5th—_rusting grasp_, 9th—_repel metal or stone_."
+print = "At 1st level, add the following spells to your wizard spell list at the listed spell level: 3rd—_[chill metal](ref/spell/chill-metal)_, _[heat metal](ref/spell/heat-metal)_, 5th—_[rusting grasp](ref/spell/rusting-grasp)_, 9th—_[repel metal or stone](ref/spell/repel-metal-or-stone)_."
+
+[[entry]]
+id = "ref/arcaneschool/metal"
+anchor = "metal-rending"
+print = '''
+Whenever you cast a spell that deals hit point damage, you deal extra damage to creatures made of metal or wearing medium or heavy metal armor. Affected creatures take additional damage equal to 1/2 your wizard level. This bonus damage is not increased by [Empower Spell](ref/feat/empower-spell) or similar effects. This bonus only applies once to a spell, not once per missile or ray, and cannot be split between multiple missiles or rays. The damage is of the same type as the spell.
+
+At 20th level, whenever you cast a spell on a creature made of metal or wearing medium or heavy armor, you can roll twice to penetrate the creature's [spell resistance](ref/rule/spell-resistance) and take the better result.'''
+
+[[entry]]
+id = "ref/arcaneschool/metal"
+anchor = "iron-skin"
+print = "You gain a +2 armor bonus to your Armor Class for 10 minutes; this bonus increases by +1 for every 5 caster levels (maximum +6 at 20th level). You can use this ability a number of times per day equal to 3 + your Intelligence bonus."
+
+[[entry]]
+id = "ref/arcaneschool/metal"
+anchor = "shrapnel-burst"
+print = "At 8th level, as a swift action, you can cause jagged pieces of metal to explode outward from your body. These shards deal 1d6 points of piercing damage per two wizard levels (minimum 1d6) to all creatures within a 10-foot-radius [burst](ref/misc/burst). A Reflex save halves this damage. In addition, the twisted scraps of metal make the area [difficult terrain](ref/rule/terrain-and-obstacles) until your next turn (at which time they disappear). You can use this ability once per day, plus one additional time per day at 13th level and 18th level. At 10th level, the shrapnel bypasses [damage reduction](ref/rule/damage-reduction) as if it were a magic weapon."
+
+[[entry]]
+id = "ref/arcaneschool/metal"
+anchor = "metal-elementalist-wizard-spells"
+print = "- 0—_[mending](ref/spell/mending)_\n- 1st—_[gravity bow](ref/spell/gravity-bow)_\\*\\*, _[magic weapon](ref/spell/magic-weapon)_, _[shocking grasp](ref/spell/shocking-grasp)_\n- 2nd—_[defensive shock](ref/spell/defensive-shock)_\\*, _[glitterdust](ref/spell/glitterdust)_, _[make whole](ref/spell/make-whole)_, _[shatter](ref/spell/shatter)_, _[silk to steel](ref/spell/silk-to-steel)_\\*\n- 3rd—_[chill metal](ref/spell/chill-metal)_, _[heat metal](ref/spell/heat-metal)_, _[lightning bolt](ref/spell/lightning-bolt)_, _[keen edge](ref/spell/keen-edge)_, _[magic weapon (greater)](ref/spell/magic-weapon-greater)_, _[versatile weapon](ref/spell/versatile-weapon)_\\*\\*\n- 4th—_[malfunction](ref/spell/malfunction)_\\*, _[shout](ref/spell/shout)_, _[stoneskin](ref/spell/stoneskin)_\n- 5th—_[lightning arc](ref/spell/lightning-arc)_\\*, _[major creation](ref/spell/major-creation)_, _[rapid repair](ref/spell/rapid-repair)_\\*, _[rusting grasp](ref/spell/rusting-grasp)_, _[soothe construct](ref/spell/soothe-construct)_\\*, _[unbreakable construct](ref/spell/unbreakable-construct)_\\*\n- 6th—_[chain lightning](ref/spell/chain-lightning)_, _[disintegrate](ref/spell/disintegrate)_, _[wall of iron](ref/spell/wall-of-iron)_\n- 7th—_[control construct](ref/spell/control-construct)_\\*, _lightning rod_\\*, _[statue](ref/spell/statue)_\n- 8th—_[call construct](ref/spell/call-construct)_\\*, _[iron body](ref/spell/iron-body)_, _[shout (greater)](ref/spell/shout-greater)_, _[stormbolts](ref/spell/stormbolts)_\\*\\*\n- 9th—_[meteor swarm](ref/spell/meteor-swarm)_, _[repel metal or stone](ref/spell/repel-metal-or-stone)_, _[ride the lightning](ref/spell/ride-the-lightning)_\\*"
 
 [[entry]]
 id = "ref/arcaneschool/wood"
@@ -175,7 +198,7 @@ print = "Wood represents flexibility, warmth, wind, generosity, cooperation, and
 [[entry]]
 id = "ref/arcaneschool/wood"
 anchor = "wood-magic"
-print = "At 1st level, add the following spells to your wizard spell list at the listed spell level: 2nd—_entangle_, 3rd—_tree shape_, 4th—_plant growth_, 5th—_command plants_, 6th—_tree stride_, 7th—_liveoak_, 8th—_transmute metal to wood_, 9th—_control plants_."
+print = "At 1st level, add the following spells to your wizard spell list at the listed spell level: 2nd—_[entangle](ref/spell/entangle)_, 3rd—_[tree shape](ref/spell/tree-shape)_, 4th—_[plant growth](ref/spell/plant-growth)_, 5th—_[command plants](ref/spell/command-plants)_, 6th—_[tree stride](ref/spell/tree-stride)_, 7th—_[liveoak](ref/spell/liveoak)_, 8th—_[transmute metal to wood](ref/spell/transmute-metal-to-wood)_, 9th—_[control plants](ref/spell/control-plants)_."
 
 [[entry]]
 id = "ref/arcaneschool/wood"
@@ -195,43 +218,7 @@ print = "At 8th level, whenever a spell or effect targets you and one or more al
 [[entry]]
 id = "ref/arcaneschool/wood"
 anchor = "wood-elementalist-wizard-spells"
-print = "0—_light_; 1st—_alter winds_, _animate rope_, _charm person_; 2nd—_cat's grace_, _entangle_, _protection from arrows_, _web_, _whispering wind_; 3rd—_cloak of winds_, _tongues_, _tree shape_, _wind wall_; 4th—_charm monster_, _hallucinatory terrain_, _minor creation_, _plant growth_, _river of wind_, _secure shelter, sirocco_; 5th—_command plants_, _fabricate_, _fickle winds_, _mirage arcana_, _sending_, _telepathic bond_; 6th—_battemind link_, _cat's grace (mass)_, _tree stride_; 7th—_control weather_, _liveoak_, _scouring winds_; 8th—_charm monster (mass)_, _euphoric tranquility_, _transmute metal to wood_; 9th—_control plants_, _refuge_, _winds of vengeance_."
-
-[[entry]]
-id = "ref/arcaneschool/wood"
-anchor = "scrollmaster-archetype"
-print = "To some wizards, a scroll is not just a written form of a spell, it is a physical weapon meant to be used in combat like a sword or a shield. These strange wizards enter battle armed with scrolls, often one in each in each hand, practicing combat techniques resembling some monk martial arts."
-
-[[entry]]
-id = "ref/arcaneschool/wood"
-anchor = "scroll-blade"
-print = '''
-A scrollmaster can wield any paper, parchment, or cloth scroll as if it were a melee weapon. In the hands of the wizard, the scroll acts as a short sword with an enhancement bonus equal to 1/2 the level of the highest-level wizard spell on the scroll; a scroll with only a cantrip or 1st-level spell on it counts as a masterwork short sword. The scrollmaster is proficient in this weapon, and feats and abilities that affect short swords (such as Weapon Focus) apply to this weapon. A scrollmaster cannot wield two scrollblades at the same time.
-
-Activating this ability is a free action. A scroll blade only retains its abilities in the hands of the scrollmaster. The scroll blade has hardness 0 and hit points equal to the highest-level wizard spell on the scroll. Each successful hit by the scroll blade reduces its hit points by 1; this damage cannot be repaired, but does not affect casting from the scroll. When its hit points reach 0, the scroll is destroyed.
-
-If a scroll contains a spell with a metamagic feat, this ability uses the original spell level of the spell (a _scroll of empowered fireball_ counts as a 3rd-level spell).
-
-At 3rd level, when using a 4th-level or higher wizard scroll as a scroll blade, the scrollmaster can choose to reduce its enhancement bonus by 1 (minimum +1 enhancement bonus) to treat it as a reach weapon. For example, he could use a _scroll of charm monster_ (a 4th-level wizard spell) as either a _+2 short sword_ or a _+1 short sword_ with reach.
-
-At 5th level, when using a 4th-level or higher wizard scroll as a scroll blade, the scrollmaster can choose to reduce its enhancement bonus (to a minimum of a +1 enhancement bonus) to give any of the following weapon properties: _defending_, _frost_, _icy burst_, _keen_, _ki focus_, _shock_, _shocking burst_, _speed_. Adding any of these properties consumes an amount of enhancement bonus equal to the property's cost (see Table 15–9: Melee Weapon Special Abilities in the _Core Rulebook_). The scrollmaster must know the prerequisite spell or spells to craft the weapon property in question (for example, he must know _haste_ to be able to give his scroll blade the _speed_ property). This ability replaces the wizard's arcane bond.'''
-
-[[entry]]
-id = "ref/arcaneschool/wood"
-anchor = "scroll-shield"
-print = '''
-A scrollmaster can wield any paper, parchment, or cloth scroll as if it were a light wooden shield. In the hands of the wizard, the scroll grants a +1 shield bonus with an enhancement bonus equal to 1/2 the level of the highest-level wizard spell on the scroll; a scroll with only a cantrip or 1st-level spell counts as a masterwork light shield sword. The scroll shield has no armor check penalty, arcane spell failure chance, or maximum Dexterity bonus. The scrollmaster is considered proficient in this shield. A scrollmaster can use a scrollblade in one hand and a scroll shield in the other hand.
-
-Activating this ability is a free action. A scroll shield only retains its abilities in the hands of the scrollmaster. The scroll shield has hardness 0 and hit points equal to the highest-level wizard spell on the scroll. Each successful attack roll against the wizard reduces the scroll shield's hit points by 1; this damage cannot be repaired, but does not affect casting from the scroll. When its hit points reach 0, the scroll is destroyed.
-
-At 5th level, when using a 3rd-level or higher wizard scroll as a scroll shield, the scrollmaster can choose to reduce its enhancement bonus (to a minimum of a +1 enhancement bonus) to give it any of the following shield properties: _ghost touch_, _light fortification_, _moderate fortification_. Adding any of these properties consumes an amount of bonus equal to the property's cost (see Table 15–5: Shield Special Abilities in the _Core Rulebook_). The scrollmaster must know the prerequisite spell or spells to craft the shield property in question (for example, he must know _limited wish_ to be able to give his scroll shield the _fortification_ property).
-
-If a scroll contains a spell with a metamagic feat, this ability uses the original spell level of the spell (a _scroll of empowered fireball_ counts as a 3rd-level spell).'''
-
-[[entry]]
-id = "ref/arcaneschool/wood"
-anchor = "improved-scroll-casting"
-print = "At 10th level, the scrollmaster can cast a wizard spell from a scroll and use his own Intelligence score and relevant feats to set the DC for the spell, and can use his own caster level if it is higher than that of the scroll (similar to a caster using a staff). The scrollmaster must have already deciphered the writing on the scroll to use this ability. This ability replaces the 10th-level wizard bonus feat."
+print = "- 0—_[light](ref/spell/light)_\n- 1st—_[alter winds](ref/spell/alter-winds)_\\*\\*, _[animate rope](ref/spell/animate-rope)_, _[charm person](ref/spell/charm-person)_\n- 2nd—_[cat's grace](ref/spell/cats-grace)_, _[entangle](ref/spell/entangle)_, _[protection from arrows](ref/spell/protection-from-arrows)_, _[web](ref/spell/web)_, _[whispering wind](ref/spell/whispering-wind)_\n- 3rd—_[cloak of winds](ref/spell/cloak-of-winds)_\\*\\*, _[tongues](ref/spell/tongues)_, _[tree shape](ref/spell/tree-shape)_, _[wind wall](ref/spell/wind-wall)_\n- 4th—_[charm monster](ref/spell/charm-monster)_, _[hallucinatory terrain](ref/spell/hallucinatory-terrain)_, _[minor creation](ref/spell/minor-creation)_, _[plant growth](ref/spell/plant-growth)_, _[river of wind](ref/spell/river-of-wind)_\\*\\*, _[secure shelter](ref/spell/secure-shelter)_, _[sirocco](ref/spell/sirocco)_\\*\\*\n- 5th—_[command plants](ref/spell/command-plants)_, _[fabricate](ref/spell/fabricate)_, _[fickle winds](ref/spell/fickle-winds)_\\*, _[mirage arcana](ref/spell/mirage-arcana)_, _[sending](ref/spell/sending)_, _[telepathic bond](ref/spell/telepathic-bond)_\n- 6th—_[battemind link](ref/spell/battlemind-link)_\\*, _[cat's grace (mass)](ref/spell/cats-grace-mass)_, _[tree stride](ref/spell/tree-stride)_\n- 7th—_[control weather](ref/spell/control-weather)_, _[liveoak](ref/spell/liveoak)_, _[scouring winds](ref/spell/scouring-winds)_\\*\n- 8th—_[charm monster (mass)](ref/spell/charm-monster-mass)_, _[euphoric tranquility](ref/spell/euphoric-tranquility)_\\*\\*, _[transmute metal to wood](ref/spell/transmute-metal-to-wood)_\n- 9th—_[control plants](ref/spell/control-plants)_, _[refuge](ref/spell/refuge)_, _[winds of vengeance](ref/spell/winds-of-vengeance)_\\*\\*"
 
 [[entry]]
 id = "ref/discovery/alchemical-simulacrum"
@@ -1816,7 +1803,7 @@ print = "Always offer help to good creatures who need it. Always offer help to t
 [[entry]]
 id = "ref/oath/charity"
 anchor = "oath-spells"
-print = "1st—_magic stone_; 2nd—_make whole_; 3rd—_magic vestment_; 4th—_imbue with spell ability_."
+print = "1st—_[magic stone](ref/spell/magic-stone)_; 2nd—_[make whole](ref/spell/make-whole)_; 3rd—_[magic vestment](ref/spell/magic-vestment)_; 4th—_[imbue with spell ability](ref/spell/imbue-with-spell-ability)_."
 
 [[entry]]
 id = "ref/oath/chastity"
@@ -1846,7 +1833,7 @@ print = "Never engage in a romantic relationship or a sexual act."
 [[entry]]
 id = "ref/oath/chastity"
 anchor = "oath-spells"
-print = "1st—_remove fear_; 2nd—_confess_; 3rd—_heroism_; 4th—_freedom of movement_."
+print = "1st—_[remove fear](ref/spell/remove-fear)_; 2nd—_[confess](ref/spell/confess)_\\*\\*; 3rd—_[heroism](ref/spell/heroism)_; 4th—_[freedom of movement](ref/spell/freedom-of-movement)_."
 
 [[entry]]
 id = "ref/oath/corruption"
@@ -1884,7 +1871,7 @@ print = "Hunt aberrations and do not allow them to roam freely or harm others. D
 [[entry]]
 id = "ref/oath/corruption"
 anchor = "oath-spells"
-print = "1st—_true strike_; 2nd—_acute senses_; 3rd—_touch of idiocy_; 4th—_spell immunity_."
+print = "1st—_[true strike](ref/spell/true-strike)_; 2nd—_[acute senses](ref/spell/acute-senses)_\\*; 3rd—_[touch of idiocy](ref/spell/touch-of-idiocy)_; 4th—_[spell immunity](ref/spell/spell-immunity)_."
 
 [[entry]]
 id = "ref/oath/fiends"

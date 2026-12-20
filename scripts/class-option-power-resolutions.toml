@@ -3113,44 +3113,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/oath/chastity"
-name = "Pure of Body (Su)"
-occurrence = 1
-span_sha256 = "24b824e1e2dc3f7619a09a748358d8fdd2bc758f2529b9852d46549b71c32bc8"
-print = "Ultimate Magic p. 63"
-replacement = '''
-**Pure of Body (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** The paladin has a 50% chance to turn any critical hit or sneak attack against her into a normal hit, as if she were wearing [fortification](ref/magic-enh/fortification) armor.
-
-**Replaces:** Aura of resolve
-'''
-
-[[resolution]]
-id = "ref/oath/corruption"
-name = "Cast into the Void (Su)"
-occurrence = 1
-span_sha256 = "6d72ec0bb3198a51311d8a5cb91a5279676cff75bc709881799df1f709784039"
-print = "Ultimate Magic p. 61"
-replacement = '''
-**Cast into the Void (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** A paladin becomes a conduit for the power of her god.
-
-**Passive:** Her DR increases to 10/evil.
-
-Whenever she uses _smite evil_ and successfully strikes an aberration, the creature must make a Will save (DC 10 + 1/2 the paladin's level + the paladin's Charisma modifier) or be banished to oblivion. This ability does not kill the creature, but it is sent to a remote place, such as deep underground or far into space (if it is a creature native to space), and cannot return under its own power for at least 100 years.
-
-Whenever the paladin [channels positive energy](ref/ability/channel-energy) or uses _lay on hands_ to heal a creature, she heals the maximum possible amount.
-
-**Replaces:** Holy champion
-'''
-
-[[resolution]]
 id = "ref/oath/grotesquery"
 name = "Restore True Beauty (Su)"
 occurrence = 1

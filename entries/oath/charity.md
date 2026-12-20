@@ -13,50 +13,42 @@ page = "62"
 [fields]
 kind = "class_option"
 group = "paladin-oath"
+features = [
+  { anchor = "charitable-hands", level = 2 },
+  { anchor = "charitable-mercy", level = 5 },
+]
 trades = [
-  { replaces = "Divine bond", feature = "divine-bond" },
+  { replaces = "Lay on hands", feature = "lay-on-hands", by = ["charitable-hands"] },
+  { replaces = "Divine bond", feature = "divine-bond", by = ["charitable-mercy"] },
 ]
 +++
 
-Charity is more than just giving money to a temple or a cause - it is about the necessity of
-sacrifice to help others. Those who take this oath dedicate their lives to protecting those who
-can't protect themselves and giving to those who are in need. They are generous to a fault, the most
-steadfast of friends, and give without anyone needing to ask. Paladins who take the oath of charity
-often turn over a fifth or more of their acquired wealth gained through adventuring to their temples
-or community.
+Charity is more than just giving money to a temple or a cause—it is about the necessity of sacrifice
+to help others. Those who take this oath dedicate their lives to protecting those who can't protect
+themselves and giving to those who are in need. They are generous to a fault, the most steadfast of
+friends, and give without anyone needing to ask. Paladins who take the oath of charity often turn
+over a fifth or more of their acquired wealth gained through adventuring to their temples or
+community.
 
-**Charitable Hands (Su)**
+**Deities:** Erastil, Iomedae, Sarenrae, Torag.
 
-**Gained:** At 2nd Level
+## Charitable Hands (Su) {#charitable-hands}
 
-**Ability:** A paladin with this oath heals 50% less when she uses _lay on hands_ on herself, but
-50% more than the normal amount when she uses it to heal others. Using _lay on hands_ to harm undead
-deals the normal amount of damage. This ability otherwise works like and replaces _lay on hands._
+At 2nd level, a paladin with this oath heals 50% less when she uses lay on hands on herself, but 50%
+more than the normal amount when she uses it to heal others. Using lay on hands to harm undead deals
+the normal amount of damage. This ability otherwise works like and replaces lay on hands.
 
-**Charitable Mercy (Su)**
+## Charitable Mercy (Su) {#charitable-mercy}
 
-**Gained:** At 5th Level
+At 5th level, a paladin with this oath is more flexible with her mercies than other paladins. At the
+start of each day, a paladin with this oath can select her mercies anew from the list of available
+mercies. This ability replaces divine bond.
 
-**Flavor:** A paladin with this oath is more flexible with her mercies than other paladins.
-
-**Ability:** At the start of each day, a paladin with this oath can select her mercies anew from the
-list of available mercies.
-
-**Replaces:** Divine bond
-
-**Code of Conduct**
-
-**Details:** Always offer help to good creatures who need it. Always offer help to the poor and
-destitute. (In settlements, this help is often handled by donating to charitable religious
+**Code of Conduct:** Always offer help to good creatures who need it. Always offer help to the poor
+and destitute. (In settlements, this help is often handled by donating to charitable religious
 organizations, rather than the paladin being required to dole out coppers to every beggar in the
 street.)
 
-**Oath Spells**
-
-**Spells:** Magic stone (1st)
-
-**Spells:** Make whole (2nd)
-
-**Spells:** Magic vestment (3rd)
-
-**Spells:** Imbue with spell ability (4th)
+**Oath Spells:** 1st—_[magic stone](ref/spell/magic-stone)_;
+2nd—_[make whole](ref/spell/make-whole)_; 3rd—_[magic vestment](ref/spell/magic-vestment)_;
+4th—_[imbue with spell ability](ref/spell/imbue-with-spell-ability)_.
