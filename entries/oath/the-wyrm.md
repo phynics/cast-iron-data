@@ -13,73 +13,55 @@ page = "62"
 [fields]
 kind = "class_option"
 group = "paladin-oath"
+features = [
+  { anchor = "breath-evasion", level = 4 },
+  { anchor = "divine-bond" },
+  { anchor = "dragon-slaying-strike", level = 20 },
+]
 trades = [
-  { replaces = "Channel positive energy", feature = "channel-positive-energy" },
-  { replaces = "Divine bond", feature = "divine-bond" },
-  { replaces = "Holy champion", feature = "holy-champion" },
+  { replaces = "Channel positive energy", feature = "channel-positive-energy", by = ["breath-evasion"] },
+  { replaces = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },
+  { replaces = "Holy champion", feature = "holy-champion", by = ["dragon-slaying-strike"] },
 ]
 +++
 
-Few dragons see the smaller races of the world as their equals - to most, humanoids are either food
-or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some
+Few dragons see the smaller races of the world as their equals—to most, humanoids are either food or
+an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some
 include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic
 bloodline) in their oath and team up with [inquisitors](ref/class/inquisitor) to root out those
 whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers
 for the cause of good, channeling their divine power in ways that allow them to take on their
 powerful foes head on.
 
-**Breath Evasion (Su)**
+**Deities:** Abadar, Iomedae, Torag.
 
-**Gained:** At 4th Level
+## Breath Evasion (Su) {#breath-evasion}
 
-**Ability:** A paladin with this oath gains [evasion](ref/ability/evasion), but only against the
-breath weapons of creatures with the dragon type.
+At 4th level, a paladin with this oath gains [evasion](ref/ability/evasion), but only against the
+breath weapons of creatures with the dragon type. This ability replaces channel positive energy.
 
-**Replaces:** Channel positive energy
+## Divine Bond (Sp) {#divine-bond}
 
-**Divine Bond (Sp)**
+This works like the paladin's normal divine bond ability, except as follows. If the paladin's bond
+is with a weapon, she cannot use that ability to add the _brilliant energy_, _disruption_, or
+_merciful weapon_ properties, but she can add the _[bane](ref/magic-enh/bane)_ weapon property (but
+only against dragons). If the paladin's bond is with her steed, the steed gains the paladin's
+aura-based immunities and her aura does not affect allies. This replaces the standard divine bond
+ability.
 
-**Ability:** This works like the paladin's normal _divine bond_ ability, except as follows.
+## Dragon-Slaying Strike (Su) {#dragon-slaying-strike}
 
-If the paladin's bond is with a weapon, she cannot use that ability to add the _brilliant energy,
-disruption,_ or _merciful_ weapon properties, but she can add the [bane](ref/magic-enh/bane) weapon
-property (but only against dragons).
+At 20th level, an oathbound paladin becomes a conduit of holy power. Her DR increases to 10/evil.
+Whenever she uses smite evil and successfully strikes a dragon, the dragon is also subject to a
+single-target _[holy word](ref/spell/holy-word)_, using her paladin level + 10 as the caster level.
+After the banishment effect and the damage from the attack are resolved, the smite immediately ends.
+In addition, whenever she uses lay on hands to heal a creature, she heals the maximum possible
+amount. This ability replaces holy champion.
 
-If the paladin's bond is with her steed, the steed gains the paladin's _aura_-based immunities and
-her _aura_ does not affect allies.
+**Code of Conduct:** Slay evil dragons, as well as other dangerous dragons whether or not they are
+evil. Prevent the bloodlines of other creatures from being corrupted with draconic power. Protect
+the innocent against the predation of dragons.
 
-**Replaces:** Divine bond
-
-**Dragon-Slaying Strike (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** An oathbound paladin becomes a conduit of holy power.
-
-**Passive:** Her DR increases to 10/evil.
-
-Whenever she uses _smite evil_ and successfully strikes a dragon, the dragon is also subject to a
-single-target [holy word](ref/spell/holy-word), using her paladin level +10 as the caster level.
-After the banishment effect and the damage from the attack are resolved, the _smite_ immediately
-ends.
-
-In addition, whenever she channels positive energy or uses _lay on hands_ to heal a creature, she
-heals the maximum possible amount.
-
-**Replaces:** Holy champion
-
-**Code of Conduct**
-
-**Details:** Slay evil dragons, as well as other dangerous dragons whether or not they are evil.
-Prevent the bloodlines of other creatures from being corrupted with draconic power. Protect the
-innocent against the predation of dragons.
-
-**Oath Spells**
-
-**Spells:** Enlarge person (1st)
-
-**Spells:** Bear's endurance (2nd)
-
-**Spells:** Fly (3rd)
-
-**Spells:** Stoneskin (4th)
+**Oath Spells:** 1st—_[enlarge person](ref/spell/enlarge-person)_;
+2nd—_[bear's endurance](ref/spell/bears-endurance)_; 3rd—_[fly](ref/spell/fly)_;
+4th—_[stoneskin](ref/spell/stoneskin)_.

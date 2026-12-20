@@ -3113,30 +3113,6 @@ Additionally, the paladin can expend two uses of her _lay on hands_ ability to r
 '''
 
 [[resolution]]
-id = "ref/oath/loyalty"
-name = "Loyal Oath (Su)"
-occurrence = 1
-span_sha256 = "52ce55b06fd2928806933254b4a648f113c6b2c26f8da67111ad40c4af9db90f"
-print = "Ultimate Magic p. 63"
-replacement = '''
-**Loyal Oath (Su)**
-
-**Gained:** At 1st Level
-
-**Swift:** An oathbound paladin can choose a willing creature within line of sight as the target of
-her _loyal oath._ When the paladin is adjacent to the target of her _loyal oath,_ she grants the
-target a sacred bonus on saving throws and to Armor Class equal to the paladin's Charisma bonus. The
-_loyal oath_ lasts 1 minute, or until the paladin dismisses it (a **free action**) or discharges it
-(see below), whichever comes first.
-
-While a _loyal oath_ is active and the target is struck by an enemy and the paladin is adjacent to that enemy, she may make a single melee attack against that enemy; making this attack ends the _loyal oath._
-
-**Usage:** 1 time/day + 1 per 3 paladin levels beyond 1st
-
-**Replaces:** Smite evil
-'''
-
-[[resolution]]
 id = "ref/oath/the-peoples-council"
 name = "Champion of Andoran (Su)"
 occurrence = 1
@@ -3209,64 +3185,6 @@ replacement = '''
 **At 9th level,** this ability also applies to the paladin's shield.
 
 **Replaces:** 3rd-level and 9th-level mercies
-'''
-
-[[resolution]]
-id = "ref/oath/the-wyrm"
-name = "Dragon-Slaying Strike (Su)"
-occurrence = 1
-span_sha256 = "ffbf915e208d770bcfbf6fae4e2ff4d10733415457b42a61e39cccb8e0e1b50a"
-print = "Ultimate Magic p. 62"
-replacement = '''
-**Dragon-Slaying Strike (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** An oathbound paladin becomes a conduit of holy power.
-
-**Passive:** Her DR increases to 10/evil.
-
-Whenever she uses _smite evil_ and successfully strikes a dragon, the dragon is also subject to a single-target [holy word](ref/spell/holy-word), using her paladin level +10 as the caster level. After the banishment effect and the damage from the attack are resolved, the _smite_ immediately ends.
-
-In addition, whenever she channels positive energy or uses _lay on hands_ to heal a creature, she heals the maximum possible amount.
-
-**Replaces:** Holy champion
-'''
-
-[[resolution]]
-id = "ref/oath/undeath"
-name = "Ghost Touch Aura (Su)"
-occurrence = 1
-span_sha256 = "4232d25993a3c3081affa2c83fbd3472a9877a2311e3134f00bce3270468aa98"
-print = "Ultimate Magic p. 61"
-replacement = '''
-**Ghost Touch Aura (Su)**
-
-**Gained:** At 3rd Level
-
-**Ability:** The paladin's armor is treated as if it had the [ghost touch](ref/magic-enh/ghost-touch-armor) armor property. This does not affect the cost or effect of any other abilities of the armor.
-
-**At 9th level,** this ability also applies to the paladin's shield.
-
-**Replaces:** 3rd-level and 9th-level mercies
-'''
-
-[[resolution]]
-id = "ref/oath/vengeance"
-name = "Channel Wrath (Su)"
-occurrence = 1
-span_sha256 = "adf200dc55788cb2ba1c1cba523ac06d30cbafc7b91ccb894b85ae0034263f90"
-print = "Ultimate Magic p. 63"
-replacement = '''
-**Channel Wrath (Su)**
-
-**Gained:** At 4th Level
-
-**Ability:** She can spend two uses of her _lay on hands_ ability to gain an extra use of _smite evil_ that day.
-
-**Replaces:** Channel positive energy
-
-**Special:** This ability has no effect for a paladin who does not have the _smite evil_ ability.
 '''
 
 [[resolution]]
