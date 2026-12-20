@@ -13,164 +13,121 @@ page = "47"
 [fields]
 kind = "class_option"
 group = "oracle-mystery"
+features = [
+  { anchor = "burning-magic" },
+  { anchor = "cinder-dance" },
+  { anchor = "fire-breath" },
+  { anchor = "firestorm" },
+  { anchor = "form-of-flame" },
+  { anchor = "gaze-of-flames" },
+  { anchor = "heat-aura" },
+  { anchor = "molten-skin" },
+  { anchor = "touch-of-flame" },
+  { anchor = "wings-of-fire" },
+  { anchor = "sec-final-revelation", level = 20 },
+]
 +++
 
-**Deities**
+**Deities:** [Asmodeus](ref/faith/asmodeus), [Sarenrae](ref/faith/sarenrae).
 
-**Details:** [Asmodeus](ref/faith/asmodeus), [Sarenrae](ref/faith/sarenrae).
+**Class Skills:** An oracle with the flame mystery adds [Acrobatics](ref/skill/acrobatics),
+[Climb](ref/skill/climb), [Intimidate](ref/skill/intimidate), and [Perform](ref/skill/perform-any)
+to her list of class skills.
 
-**Gained class skills:** [Acrobatics](ref/skill/acrobatics), [Climb](ref/skill/climb),
-[Intimidate](ref/skill/intimidate), [Perform](ref/skill/perform-any)
-
-**Bonus Spells**
-
-**Spells:** Burning hands (2nd)
-
-**Spells:** Resist energy (4th)
-
-**Spells:** Fireball (6th)
-
-**Spells:** Wall of fire (8th)
-
-**Spells:** Summon monster V (fire elementals only) (10th)
-
-**Spells:** Fire seeds (12th)
-
-**Spells:** Fire storm (14th)
-
-**Spells:** Incendiary cloud (16th)
-
-**Spells:** Fiery body (18th)
+**Bonus Spells:** _[burning hands](ref/spell/burning-hands)_ (2nd),
+_[resist energy](ref/spell/resist-energy)_ (4th), _[fireball](ref/spell/fireball)_ (6th),
+_[wall of fire](ref/spell/wall-of-fire)_ (8th), _[summon monster V](ref/spell/summon-monster-5)_
+(fire elementals only, 10th), _[fire seeds](ref/spell/fire-seeds)_ (12th),
+_[fire storm](ref/spell/fire-storm)_ (14th), _[incendiary cloud](ref/spell/incendiary-cloud)_
+(16th), _[fiery body](ref/spell/fiery-body)_\* (18th).
 
 ### Revelations
 
-An oracle with the Flame mystery can choose from any of the following revelations.
+An oracle with a flame mystery can choose from any of the following revelations.
 
-**Burning Magic (Su)**
+## Burning Magic (Su) {#burning-magic}
 
-**Ability:** Whenever a creature fails a saving throw and takes fire damage from one of your spells,
-it [catches on fire](ref/rule/catching-on-fire). This fire deals 1 point of fire damage per spell
-level at the beginning of the burning creature's turn.
+Whenever a creature fails a saving throw and takes fire damage from one of your spells, it
+[catches on fire](ref/rule/catching-on-fire). This fire deals 1 point of fire damage per spell level
+at the beginning of the burning creature's turn. The fire lasts for 1d4 rounds, but it can be
+extinguished as a move action if the creature succeeds at a Reflex save (using the spell's DC).
+Dousing the creature with water as a standard action grants a +2 bonus on this save, while immersing
+the creature in water automatically extinguishes the fire. Spells that do not grant a save do not
+cause a creature to catch on fire.
 
-The fire lasts for 1d4 rounds, but it can be extinguished as a **move action** if the creature
-succeeds at a Reflex save (using the spell's DC). Dousing the creature with water as a **standard
-action** grants a +2 bonus on this save, while immersing the creature in water automatically
-extinguishes the fire.
+## Cinder Dance (Ex) {#cinder-dance}
 
-**Special:** Spells that do not grant a save do not cause a creature to catch on fire.
+Your base speed increases by 10 feet. At 5th level, you receive
+[Nimble Moves](ref/feat/nimble-moves) as a bonus feat. At 10th level, you receive
+[Acrobatic Steps](ref/feat/acrobatic-steps) as a bonus feat. You do not need to meet the
+prerequisites to receive these feats. Oracles with the [lame](ref/oraclecurse/lame) oracle curse
+cannot select this revelation.
 
-**Cinder Dance (Ex)**
+## Fire Breath (Su) {#fire-breath}
 
-**Passive:** Your base speed increases by 10 feet.
+As a standard action, you can unleash a 15-foot cone of flame from your mouth. This flame deals 1d4
+points of fire damage per level. A Reflex save halves this damage. You can use this ability once per
+day, plus one additional time per day at 5th level and every five levels thereafter. The save DC is
+Charisma-based.
 
-**At 5th level,** you receive [Nimble Moves](ref/feat/nimble-moves) as a bonus feat.
+## Firestorm (Su) {#firestorm}
 
-**At 10th level,** you receive [Acrobatic Steps](ref/feat/acrobatic-steps) as a bonus feat.
+As a standard action, you can cause fire to erupt around you. You can create one 10-foot cube of
+fire per oracle level. These cubes can be arranged in any pattern you desire, but each cube must be
+adjacent to another and one must be adjacent to you. Any creature caught in these flames takes 1d6
+points of fire damage per oracle level, with a Reflex save resulting in half damage. This fire lasts
+for a number of rounds equal to your Charisma modifier. You can use this ability once per day. You
+must be at least 11th level to select this revelation.
 
-**Prereq:** Cannot have the [lame](ref/oraclecurse/lame) oracle curse.
+## Form of Flame (Su) {#form-of-flame}
 
-**Special:** You do not need to meet the prerequisites to receive these feats.
+As a standard action, you can assume the form of a Small fire elemental, as
+_[elemental body I](ref/spell/elemental-body-1)_. At 9th level, you can assume the form of a Medium
+fire elemental, as _[elemental body II](ref/spell/elemental-body-2)_. At 11th level, you can assume
+the form of a Large fire elemental, as _[elemental body III](ref/spell/elemental-body-3)_. At 13th
+level, you can assume the form of a Huge fire elemental, as
+_[elemental body IV](ref/spell/elemental-body-4)_. You can use this ability once per day, but the
+duration is 1 hour/level. You must be at least 7th level to select this revelation.
 
-**Fire Breath (Su)**
+## Gaze of Flames (Su) {#gaze-of-flames}
 
-**Standard:** You can unleash a 15-foot cone of flame from your mouth. This flame deals 1d4 points
-of fire damage per level. A Reflex save halves this damage.
+You can see through fire, fog, and smoke without penalty as long as the light is sufficient to allow
+you to see normally. At 7th level, you can gaze through any source of flame within 10 feet per
+oracle level, as if using _[clairvoyance](ref/spell/clairaudience-clairvoyance)_. You can use this
+ability for a number of rounds per day equal to your oracle level, but these rounds do not need to
+be consecutive.
 
-**Usage:** 1 time/day + 1 per 5 oracle levels
+## Heat Aura (Su) {#heat-aura}
 
-**Special:** The save DC is Charisma-based.
+As a swift action, you can cause waves of heat to radiate from your body. This heat deals 1d4 points
+of fire damage per two oracle levels (minimum 1d4) to all creatures within 10 feet. A Reflex save
+halves the damage. In addition, your form wavers and blurs, granting you 20%
+[concealment](ref/rule/concealment) until your next turn. You can use this ability once per day,
+plus one additional time per day at 5th level and every five levels thereafter.
 
-**Firestorm (Su)**
+## Molten Skin (Ex) {#molten-skin}
 
-**Flavor:** You can cause fire to erupt around you.
+You gain [resist](ref/umr/resistance) fire 5. This resistance increases to 10 at 5th level and 20 at
+11th level. At 17th level, you gain immunity to fire.
 
-**Standard:** You can create one 10-foot cube of fire per oracle level. These cubes can be arranged
-in any pattern you desire, but each cube must be adjacent to another and one must be adjacent to
-you. Any creature caught in these flames takes 1d6 points of fire damage per oracle level, with a
-Reflex save resulting in half damage. This fire lasts for a number of rounds equal to your Charisma
-modifier.
+## Touch of Flame (Su) {#touch-of-flame}
 
-**Usage:** Once per day.
+As a standard action, you can perform a melee touch attack that deals 1d6 points of fire damage +1
+point for [every two](ref/misc/fractions-and-rounding) oracle levels you possess. You can use this
+ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon
+that you wield is treated as a _[flaming](ref/magic-enh/flaming)_ weapon.
 
-**Prereq:** 11th-level oracle
+## Wings of Fire (Su) {#wings-of-fire}
 
-**Form of Flame (Su)**
+As a swift action, you can manifest a pair of fiery wings that grant you a fly speed of 60 feet with
+average maneuverability. You can use these wings for 1 minute per day per oracle level. This
+duration does not need to be consecutive, but it must be spent in 1 minute increments. You must be
+at least 7th level before selecting this revelation.
 
-**Standard:** You can assume the form of a Small fire elemental, as
-[elemental body I](ref/spell/elemental-body-1).
+## Final Revelation {#sec-final-revelation}
 
-**Usage:** Once per day.
-
-**At 9th level,** you can assume the form of a Medium fire elemental, as
-[elemental body II](ref/spell/elemental-body-2).
-
-**At 11th level,** you can assume the form of a Large fire elemental, as
-[elemental body III](ref/spell/elemental-body-3).
-
-**At 13th level,** you can assume the form of a Huge fire elemental, as
-[elemental body IV](ref/spell/elemental-body-4).
-
-**Prereq:** 7th-level oracle
-
-**Special:** This lasts an hour per oracle level.
-
-**Gaze of Flames (Su)**
-
-**Ability:** You can see through fire, fog, and smoke without penalty as long as the light is
-sufficient to allow you to see normally.
-
-**At 7th level,** you can gaze through any source of flame within 10 feet per oracle level, as if
-using [clairvoyance](ref/spell/clairaudience-clairvoyance). You can use this ability for a number of
-rounds per day equal to your oracle level, but these rounds do not need to be consecutive.
-
-**Heat Aura (Su)**
-
-**Swift:** You can cause waves of heat to radiate from your body. This heat deals 1d4 points of fire
-damage per two oracle levels (minimum 1d4) to all creatures within 10 feet. A Reflex save halves the
-damage. In addition, your form wavers and blurs, granting you 20%
-[concealment](ref/rule/concealment) until your next turn.
-
-**Usage:** 1 time/day + 1 per 5 oracle levels
-
-**Molten Skin (Ex)**
-
-**Passive:** You gain [resist](ref/umr/resistance) fire 5.
-
-**At 5th level,** this resistance increases to 10.
-
-**At 11th level,** the resistance becomes 20.
-
-**At 17th level,** you gain immunity to fire.
-
-**Touch of Flame (Su)**
-
-**Standard:** You can perform a melee touch attack that deals 1d6 points of fire damage plus an
-additional amount of points equal to [half](ref/misc/fractions-and-rounding) of your oracle level.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**At 11th level,** any weapon that you wield is treated as a [flaming](ref/magic-enh/flaming)
-weapon.
-
-**Wings of Fire (Su)**
-
-**Swift:** You can manifest a pair of fiery wings that grant you a fly speed of 60 feet with average
-maneuverability.
-
-**Usage:** 1 minute/day per oracle level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**Prereq:** 7th-level oracle
-
-### Final Revelation
-
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a master of fire.
-
-**Ability:** You can apply any one of the following feats to any fire spell you cast without
-increasing the level or casting time: [Enlarge Spell](ref/feat/enlarge-spell),
-[Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or
-[Still Spell](ref/feat/still-spell). You do not need to possess these feats to use this ability.
+Upon reaching 20th level, you become a master of fire. You can apply any one of the following feats
+to any fire spell you cast without increasing the level or casting time:
+[Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell),
+[Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). You do not need to
+possess these feats to use this ability.
