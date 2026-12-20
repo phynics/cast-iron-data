@@ -45,7 +45,10 @@ society.
 
 ### Tenets
 
-Order of the Scourge Hellknights work to uphold the following tenets.
+Order of the Chain Hellknights work to uphold the following tenets.
+
+_Editorial note. The tenets panel on page 15 is headed “Tenets of the Chain.” The printed
+introduction names the Order of the Scourge._
 
 - I will remove those who create barriers to the people's future greatness.
 - My desires are secondary to the good of my order, my nation, and my people. They will not distract
