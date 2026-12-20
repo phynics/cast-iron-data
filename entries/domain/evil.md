@@ -32,361 +32,228 @@ page = "61"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "touch-of-evil" },
+  { anchor = "scythe-of-evil", level = 8 },
+]
 +++
-
-**Granted Powers:** You are sinister and cruel, and have wholly pledged your soul to the cause of
-evil.
-
-**Touch of Evil (Sp)**
-
-**Ability:** You can cause a creature to become [sickened](ref/misc/sickened) as a melee touch
-attack. Creatures sickened by your touch count as good for the purposes of spells with the evil
-descriptor. This ability lasts for a number of rounds equal to 1/2 your cleric level (minimum 1).
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Scythe of Evil (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can give a weapon touched the [unholy](ref/magic-enh/unholy) special weapon
-quality for a number of rounds equal to 1/2 your cleric level.
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Domain Spells**
-
-1. protection from good
-1. align weapon (evil only)
-1. magic circle against good
-1. unholy blight
-1. dispel good
-1. create undead
-1. blasphemy
-1. unholy aura
-1. summon monster IX (evil spell only)
-
-### Cannibalism Subdomain
-
-**Sources:** Champions of Corruption pg 18
-
-**Associated Deities:** Lamashtu, Rovagug, Urgathoa
-
-**Consume the Enemy (Su)**
-
-**Full-round:** As an [evil](ref/spelldef/evil) act, you can bite a helpless living or freshly
-killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a profane
-bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use
-against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized
-creature. The profane bonus is equal to 1 + [one-fifth](ref/misc/fractions-and-rounding) of your
-cleric level. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you
-use this ability against a different creature.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of evil ability of the Evil domain
-
-**Provokes attack of opportunity:** Yes
-
-**Replacement Domain Spells**
-
-**1st:** magic fang
-
-**2nd:** enemy's heart
-
-**3rd:** greater magic fang
-
-### Corruption Subdomain
-
-**Associated Deities:** Asmodeus, Dahak, General Susumu, Gyronna, Lamashtu, Rovagug, Urgathoa,
-Velgaas, Zipacna
-
-**Spark Malfeasance (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** You can awaken the sinful desires of a target within 30 feet with a ranged touch
-attack. The target suffers extreme guilt and is [sickened](ref/misc/sickened) for a number of rounds
-equal to 1/2 your cleric level. To end the effect earlier, the target can willingly commit an evil
-act (if it is of good alignment) or attempt a Will save (DC = 10 + 1/2 your cleric level + your
-Wisdom modifier) at the beginning of its turn each round. Creatures that succeed at their saving
-throws are immune to this ability for 24 hours.
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Replaces:** The scythe of evil ability of the Evil domain
-
-**Replacement Domain Spells**
-
-**2nd:** suggestion
-
-**6th:** greater bestow curse
-
-### Daemon Subdomain
-
-**Associated Deities:** Aesdurath, Ajids, Alazhra, Anogetz, Apollyon, Arlachramas, Braismois,
-Charon, Cixyron, Corosbel, Diceid, Droskar, Ealdeez, Folca, Fumeiyoshi, Geon, Hastrikhal, Jacarkas,
-Laivatiniel, Lao Shu Po, Llamolaek, Mneoc, Nalmungder, Norgorber, Osolmyr, Pavnuri, Roqorolos,
-Ruapceras, Scal, Set, Slandrais, Stygidvod, Szuriel, Tamede, Trelmarixian, Tresmalvos, Uaransaph,
-Ulon, Urgathoa, Venkelvore, Vorasha, Xsistaid, Zaigasnar, Zarongel, Zelishkar, Zyphus
-
-[Daemons](ref/family/daemon) are a race of neutral evil outsiders.
-
-**Whispering Evil (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot
-[emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become
-[fascinated](ref/misc/fascinated) for as long as you continue the litany.
-
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
-
-**Replaces:** The scythe of evil power of the Evil domain
-
-**Replacement Domain Spells**
-
-**1st:** cause fear
-
-**3rd:** vampiric touch
-
-**6th:** planar binding (daemons only)
-
-### Demodand Subdomain
-
-**Sources:** Champions of Corruption pg 19
-
-**Associated Domains:** Chaos, Evil
-
-**Associated Deities:** Rovagug, Yaezhing
-
-**Faith-Stealing Strike (Su)**
-
-**Ability:** You can make a single melee attack using your highest base attack bonus against a
-creature capable of casting divine spells. If you damage the creature, it must succeed at a Will
-save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells
-for 1 round. If you do not damage your target with the attack, this ability is expended with no
-effect.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of evil ability of the Evil domain
-
-**Replacement Domain Spells**
-
-**2nd:** align weapon (chaos or evil only)
-
-**6th:** corrosive consumption
-
-### Demon Subdomain
-
-**Associated Domains:** Chaos, Evil
-
-**Associated Deities:** Abraxas, Aldinach, Andirifkhu, Angazhan, Apep, Areshkagal, Baphomet,
-Camazotz, Cyth-V'sug, Daclau-Sar, Dagon, Dahak, Deskari, Dretha, Flauros, Ghlaunder, Gogunta,
-Gyronna, Haagenti, Haggakal, Izyagna, Jezelda, Jubilex, Kabriri, Kitumu, Kostchtchie, Kro'akoth,
-Lady Nanbyo, Lamashtu, Lanishra, Mazmezz, Menxyr, Mestama, Murnath, Nightripper, Nocticula,
-Nulgreth, Nurgal, Orcus, Ovonovo, Pazuzu, Rovagug, Rull, Sezelrian, Shamira, Shax, Shivaska,
-Sifkesh, Sithhud, Socothbenoth, Thamir Gixx, Thremyr, Treerazer, Urazra, Urxehl, Varg, Xoveron,
-Ydersius, Yhidothrus, Zagresh, Zevgavizeb, Zogmugot, Zura
-
-[Demons](ref/family/demon) are a race of chaotic evil outsiders.
-
-**Fury of the Abyss (Su)**
-
-**Swift:** You can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on
-melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During
-this round, you take a -2 penalty to AC.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of evil power of the Evil domain
-
-**Replacement Domain Spells**
-
-**1st:** doom
-
-**3rd:** rage
-
-**6th:** planar binding (demons only)
-
-### Devil Subdomain
-
-**Associated Domains:** Evil, Law
-
-**Associated Deities:** Achaekek, Alichino, Alocer, Ardad Lili, Asmodeus, Baalzebul, Barbariccia,
-Barbatos, Belial, Bifrons, Cagnazzo, Calcabrina, Circiatto, Crocell, Deumus, Dispater, Doloras,
-Draghignazzo, Eaqueo, Eiseth, Eligos, Farfarello, Furcas, Gaap, General Susumu, Geryon, Graffiacane,
-Haborym, Hadregash, Iaozrael, Jiraviddain, Kalma, Libicocco, Lissala, Lorcan, Lorthact, Losarkur,
-Mahathallah, Malacoda, Malthus, Mammon, Mephistopheles, Minderhal, Moloch, Nergal, Ose, Pirias,
-Quindiovatos, Rasvocel, Rubicante, Ruzel, Sabnach, Scarmiglione, Sicva, Titivilus, Uruskreil,
-Vapula, Vois, Wylgart, Xhasnaphar, Yaezhing, Yan-gant-y-tan, Zaebos, Zepar, Zon-Kuthon
-
-[Devils](ref/family/devil) are a race of lawful evil outsiders.
-
-**Hell's Corruption (Su)**
-
-**Ability:** You can cause a creature to become more susceptible to corruption as a melee touch
-attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill
-checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your
-cleric level (minimum 1).
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of evil power of the Evil domain
-
-**Replacement Domain Spells**
-
-**1st:** command
-
-**3rd:** suggestion
-
-**6th:** planar binding (devils only)
-
-### Fear Subdomain
-
-**Associated Deities:** Ah Pook, Ahriman, Aksha, Akuma, Ananshea, Andak, Apep, Aroggus, Ayrzul,
-Barbariccia, Bundha, Caera, Camazotz, Chamiaholom, Charg, Chugarra, Chupurvagasti, Circiatto,
-Dachzerul, Dradjit, Fharaas, Geon, Graffiacane, Guyuku, Hataam, Hshurha, Hudima, Iggeret, Inkariax,
-Ioramvol, Isph-Aun-Vuln, Jacarkas, Jyotah, Kaikyton, Kelizandri, Kitumu, Kunkarna, Mneoc, Morrobahn,
-Mursha, Nameless, Nhimbaloth, Oaur-Ooung, Onamahli, Orgesh, Otikaya, Ozranvial, Prihasta,
-Raetorgash, Rahu, Ravana, Rytara, Shawnari, Shiggarreb, Sugroz, Surpa, Uzumae, Varg, Velgaas,
-Vermilion Mother, Vibhishah, Vorasha, Xhasnaphar, Xiquiripat, Ymeri, Zabha, Zepar, Zipacna
-
-**Feed on Fear (Su)**
-
-**Gained:** At 8th Level
-
-**Immediate:** Upon successfully landing a melee attack on a creature that is already suffering from
-a fear effect, you can deal 2d6 extra points of damage and gain an equal amount of
-[temporary hit points](ref/rule/temporary-hit-points). These temporary hit points last for 24 hours
-or until lost.
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Replaces:** The scythe of evil power of the Evil domain
-
-**Replacement Domain Spells**
-
-**1st:** cause fear
-
-**3rd:** scare
-
-**4th:** fear
-
-### Kyton Subdomain
-
-**Sources:** Champions of Corruption pg 19
-
-**Associated Domains:** Evil, Law
-
-**Associated Deities:** Zon-Kuthon
-
-**Pain Is Power (Su)**
-
-**Gained:** At 8th Level
-
-**Immediate:** After taking damage from any source, you may attempt a DC 25
-[concentration](ref/rule/concentration) check. If you succeed, you gain the benefits of a
-[blessing of fervor](ref/spell/blessing-of-fervor) spell for a number of rounds equal to 1/2 your
-cleric level. If you fail, this ability is expended with no effect.
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Replaces:** The scythe of evil ability of the Evil domain
-
-**Replacement Domain Spells**
-
-**1st:** delay pain
-
-**2nd:** instrument of agony
-
-**3rd:** agonize
-
-**5th:** symbol of pain
-
-### Plague Subdomain
-
-**Associated Domains:** Death, Evil
-
-**Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa
-
-**Touch of Virulence (Su)**
-
-**Standard:** You can touch a diseased creature and exacerbate its condition. If it fails a
-Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage
-as though it had failed its Fortitude save against the disease and any remaining onset time for the
-disease ends.
-
-**Usage:** 1 time/day + 1 per 6 cleric levels beyond 8th
-
-**Replaces:** The touch of evil power of the Evil domain
-
-**Replacement Domain Spells**
-
-**1st:** ray of sickening
-
-**3rd:** contagion
-
-**6th:** plague storm
-
-**8th:** horrid wilting
-
-### Sahkil Subdomain
-
-**Associated Deities:** Ah Pook, Ananshea, Chamiaholom, Charg, Dachzerul, Hataam, Iggeret, Nameless,
-Ozranvial, Shawnari, Velgaas, Vermilion Mother, Xiquiripat, Zipacna
-
-**Touch of Paranoia (Su)**
-
-**Ability:** You can imbue a target with great suspicion and doubt as a melee touch attack. A
-creature affected by your touch does not have allies and is not considered to be an ally to any
-other creature, including other creatures affected by this effect. The affected creature cannot move
-freely through its allies' spaces, [flank](ref/rule/flanking) creatures with them, cooperate with
-them using teamwork feats, or give or receive benefits from the [aid another](ref/rule/aid-another)
-action or any spells or effect that affects only allies. This ability lasts for a number of rounds
-equal to 1/2 your cleric level (minimum 1).
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of evil power of the Evil domain
-
-**Replacement Domain Spells**
-
-**2nd:** haunting mists
-
-**4th:** they know
-
-**6th:** phobia
 
 ### Deities
 
-**These Deities Grant This Domain:** Abraxas, Achaekek, Aesdurath, Ah Pook, Ahriman, Ajids, Aksha,
-Akuma, Alazhra, Aldinach, Alichino, Alocer, Ananshea, Andak, Andirifkhu, Angazhan, Anogetz, Apep,
-Apollyon, Arazni, Ardad Lili, Areshkagal, Arlachramas, Aroggus, Asmodeus, Atlach-Nacha, Ayrzul,
-Baalzebul, Baphomet, Barbariccia, Barbatos, Barravoclair, Belial, Bifrons, Bohga, Braismois, Bundha,
-Caera, Cagnazzo, Calcabrina, Camazotz, Chamiaholom, Charg, Charon, Chaugnar Faugn, Chavazvug,
-Chimon, Chinostes (Evil Aspect), Chugarra, Chupurvagasti, Circiatto, Cixyron, Corosbel, Crocell,
-Cthulhu, Cyth-V'sug, Dachzerul, Daclau-Sar, Dagon, Dahak, Deskari, Deumus, Dhalavei, Diceid,
-Dispater, Doloras, Dradjit, Draghignazzo, Dretha, Droskar, Ealdeez, Eaqueo, Eiseth, Eligos,
-Farfarello, Fharaas, Flauros, Folca, Fumeiyoshi, Furcas, Gaap, Gavidya, General Susumu, Geon,
-Geryon, Ghatanothoa, Ghlaunder, Gogunta, Graffiacane, Guyuku, Gyronna, Haagenti, Haborym, Hadregash,
-Haggakal, Hastrikhal, Hastur, Hataam, Hshurha, Hudima, Hydim, Iaozrael, Iggeret, Inkariax, Inma,
-Ioramvol, Isph-Aun-Vuln, Ithaqua, Izyagna, Jacarkas, Jezelda, Jiraviddain, Jubilex, Jyotah, Kabriri,
-Kaikyton, Kalma, Kelizandri, Kitumu, Kostchtchie, Kro'akoth, Kunkarna, Lady Nanbyo, Laivatiniel,
-Lamashtu, Lanishra, Lao Shu Po, Libicocco, Lissala, Llamolaek, Lorcan, Lorthact, Losarkur, Maeha,
-Mahathallah, Malacoda, Malthus, Mammon, Mazmezz, Menxyr, Mephistopheles, Mestama, Minderhal, Mneoc,
-Moloch, Mordiggian, Morrobahn, Murnath, Muronna, Mursha, Nalmungder, Nameless, Nataka, Nergal,
-Nhimbaloth, Nightripper, Nocticula, Norgorber, Nulgreth, Nurgal, Nyarlathotep (Black Pharaoh),
-Nyarlathotep (Faceless Sphinx), Nyarlathotep (Haunter of the Dark), Oaur-Ooung, Onamahli, Ongalte,
-Onmyuza, Orcus, Orgesh, Ose, Osolmyr, Otikaya, Ovonovo, Ozranvial, Pavnuri, Pazuzu, Pirias,
-Prihasta, Quindiovatos, Raetorgash, Ragadahn, Rahu, Rasvocel, Ravana, Rhan-Tegoth, Roqorolos,
-Rovagug, Ruapceras, Rubicante, Rull, Ruzel, Rytara, Sabnach, Scal, Scarmiglione, Set, Sezelrian,
-Shamira, Shawnari, Shax, Shiggarreb, Shivaska, Shub-Niggurath, Sicva, Sifkesh, Sithhud, Slandrais,
-Socothbenoth, Stygidvod, Sugroz, Surpa, Szuriel, Tamede, Taraksun, Thamir Gixx, The Green Mother,
-Thremyr, Thuskchoon, Titivilus, Treerazer, Trelmarixian, Tresmalvos, Tsathoggua, Uaransaph, Ulon,
-Urazra, Urgathoa, Uruskreil, Urxehl, Ushitora, Uzumae, Vapula, Varg, Velgaas, Venkelvore, Verex,
-Vermilion Mother, Vevelor, Vibhishah, Vois, Vorasha, Wylgart, Xhamen-Dor, Xhasnaphar, Xiquiripat,
-Xoveron, Xsistaid, Yabu, Yaezhing, Yamasoth, Yan-gant-y-tan, Ydersius, Yhidothrus, Ymeri, Zabha,
-Zaebos, Zagresh, Zaigasnar, Zarongel, Zelishkar, Zepar, Zevgavizeb, Zipacna, Zogmugot, Zon-Kuthon,
-Zura, Zurapadyn, Zursvaater, Zyphus
+Asmodeus, Lamashtu, Norgorber, Rovagug, Urgathoa, Zon-Kuthon.
+
+**Granted Powers:** You are sinister and cruel, and have wholly pledged your soul to the cause of
+[evil](ref/spelldef/evil).
+
+## Touch of Evil (Sp) {#touch-of-evil}
+
+You can cause a creature to become [sickened](ref/misc/sickened) as a melee touch attack. Creatures
+sickened by your touch count as good for the purposes of spells with the [evil](ref/spelldef/evil)
+descriptor. This ability lasts for a number of rounds equal to
+[1/2](ref/misc/fractions-and-rounding) your cleric level (minimum 1). You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
+
+## Scythe of Evil (Su) {#scythe-of-evil}
+
+At 8th level, you can give a weapon touched the [unholy](ref/magic-enh/unholy) special weapon
+quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day
+at 8th level, and an additional time per day for every four levels beyond 8th.
+
+**Domain Spells:** 1st—_[protection from good](ref/spell/protection-from-good)_,
+2nd—_[align weapon](ref/spell/align-weapon)_ (evil only),
+3rd—_[magic circle against good](ref/spell/magic-circle-against-good)_,
+4th—_[unholy blight](ref/spell/unholy-blight)_, 5th—_[dispel good](ref/spell/dispel-good)_,
+6th—_[create undead](ref/spell/create-undead)_, 7th—_[blasphemy](ref/spell/blasphemy)_,
+8th—_[unholy aura](ref/spell/unholy-aura)_, 9th—_[summon monster IX](ref/spell/summon-monster-9)_
+(evil spell only).
+
+## Cannibalism Subdomain {#sec-cannibalism-subdomain}
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Lamashtu, Rovagug, Urgathoa.
+
+**Replacement Power:** The following granted power replaces the touch of evil ability of the Evil
+domain.
+
+**Consume the Enemy (Su):** As a full-round action that is considered an evil act and provokes
+attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3
+points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs
+for all spells, spell-like abilities, and supernatural abilities you use against creatures of the
+same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for
+a number of minutes equal to 1/2 your cleric level or until you use this ability against a different
+creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use
+this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[magic fang](ref/spell/magic-fang)_,
+2nd—_[enemy's heart](ref/spell/enemys-heart)_ ARG,
+3rd—_[greater magic fang](ref/spell/magic-fang-greater)_.
+
+## Corruption Subdomain {#sec-corruption-subdomain}
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Asmodeus, Dahak, General Susumu, Gyronna, Lamashtu, Rovagug, Urgathoa.
+
+**Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil
+domain.
+
+**Spark Malfeasance (Su):** At 8th level, you can awaken the sinful desires of a target within 30
+feet with a ranged touch attack. The target suffers extreme guilt and is
+[sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your cleric level. To end the
+effect earlier, the target can willingly commit an evil act (if it is of good alignment) or attempt
+a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) at the beginning of its turn
+each round. Creatures that succeed at their saving throws are immune to this ability for 24 hours.
+You can use this ability once per day at 8th level, and an additional time per day for every 4
+levels beyond 8th.
+
+**Replacement Domain Spells:** 2nd—_[suggestion](ref/spell/suggestion)_,
+6th—_[greater bestow curse](ref/spell/bestow-curse-greater)_.
+
+## Daemon Subdomain {#sec-daemon-subdomain}
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil
+domain. [Daemons](ref/family/daemon) are a race of neutral evil outsiders (see Pathfinder RPG
+Bestiary 2).
+
+**Whispering Evil (Su):** At 8th level, as a standard action, you can whisper a hypnotizing litany
+of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you
+must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you
+continue the litany. You can use this power a number of rounds per day equal to your cleric level,
+but these rounds do not need to be consecutive. This is a mind-affecting effect.
+
+**Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_,
+3rd—_[vampiric touch](ref/spell/vampiric-touch)_, 6th—_[planar binding](ref/spell/planar-binding)_
+(daemons only).
+
+## Demodand Subdomain {#sec-demodand-subdomain}
+
+**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Rovagug, Yaezhing.
+
+**Replacement Power:** The following granted power replaces the touch of evil ability of the Evil
+domain or the touch of chaos ability of the Chaos domain.
+
+**Faith-Stealing Strike (Su):** You can make a single melee attack using your highest base attack
+bonus against a creature capable of casting divine spells. If you damage the creature, it must
+succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast
+any divine spells for 1 round. If you do not damage your target with the attack, this ability is
+expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom
+modifier.
+
+**Replacement Domain Spells:** 2nd—_[align weapon](ref/spell/align-weapon)_ (chaos or evil only),
+6th—_[corrosive consumption](ref/spell/corrosive-consumption)_ UM.
+
+## Demon Subdomain {#sec-demon-subdomain}
+
+**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos
+domain or the touch of evil power of the Evil domain. [Demons](ref/family/demon) are a race of
+chaotic evil outsiders (see Pathfinder RPG Bestiary, page 56).
+
+**Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to
+1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks.
+This bonus lasts for 1 round. During this round, you take a –2 penalty to AC. You can use this
+ability for a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[doom](ref/spell/doom)_, 3rd—_[rage](ref/spell/rage)_,
+6th—_[planar binding](ref/spell/planar-binding)_ (demons only).
+
+## Devil Subdomain {#sec-devil-subdomain}
+
+**Associated Domains:** [Evil](ref/spelldef/evil), Law.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil
+domain or the touch of law power of the Law domain. [Devils](ref/family/devil) are a race of lawful
+evil outsiders (see Pathfinder RPG Bestiary, page 71).
+
+**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a
+melee touch attack. Creatures touched take a –2 penalty on all saving throws and must roll all
+opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal
+to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal
+to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[command](ref/spell/command)_,
+3rd—_[suggestion](ref/spell/suggestion)_, 6th—_[planar binding](ref/spell/planar-binding)_ (devils
+only).
+
+## Fear Subdomain {#sec-fear-subdomain}
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil
+domain.
+
+**Feed on Fear (Su):** At 8th level, as an immediate action upon successfully striking a creature
+with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6
+extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points)
+equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an
+additional time per day for every four levels beyond 8th.
+
+**Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_,
+3rd—_[scare](ref/spell/scare)_\*, 4th—_[fear](ref/spell/fear)_.
+
+## Kyton Subdomain {#sec-kyton-subdomain}
+
+**Associated Domains:** [Evil](ref/spelldef/evil), Law.
+
+**Associated Deities:** Zon-Kuthon.
+
+**Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil
+domain or the staff of order ability of the Law domain.
+
+**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25
+[concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the
+benefits of a [blessing of fervor](ref/spell/blessing-of-fervor) APG spell for a number of rounds
+equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use
+this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
+
+**Replacement Domain Spells:** 1st—_[delay pain](ref/spell/delay-pain)_ UM,
+2nd—_[instrument of agony](ref/spell/instrument-of-agony)_ UC, 3rd—_[agonize](ref/spell/agonize)_
+UM, 5th—_[symbol of pain](ref/spell/symbol-of-pain)_.
+
+## Plague Subdomain {#sec-plague-subdomain}
+
+**Associated Domains:** Death, [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa.
+
+**Replacement Power:** The following granted power replaces the death's embrace power of the Death
+domain or the touch of evil power of the Evil domain.
+
+**Touch of Virulence (Su):** As a standard action, you can touch a diseased creature and exacerbate
+its condition. If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom
+modifier), the creature takes damage as though it had failed its Fortitude save against the disease
+and any remaining onset time for the disease ends. You can use this ability once per day at 8th
+level, plus one additional time per day at 14th level and 20th level.
+
+**Replacement Domain Spells:** 1st—_[ray of sickening](ref/spell/ray-of-sickening)_ (UM),
+3rd—_[contagion](ref/spell/contagion)_, 6th—_[plague storm](ref/spell/plague-storm)_ (UM),
+8th—_[horrid wilting](ref/spell/horrid-wilting)_.
+
+## Sahkil Subdomain {#sec-sahkil-subdomain}
+
+You tap into the fear inherent to the soul of every mortal to further your will.
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Ah Pook, sahkil tormentors.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil
+domain.
+
+**Touch of Paranoia (Su):** You can imbue a target with great suspicion and doubt as a melee touch
+attack. A creature affected by your touch does not have allies and is not considered to be an ally
+to any other creature, including other creatures affected by this effect. The affected creature
+cannot move freely through its allies' spaces, [flank](ref/rule/flanking) creatures with them,
+cooperate with them using teamwork feats, or give or receive benefits from the
+[aid another](ref/rule/aid-another) action or any spells or effect that affects only allies. This
+ability lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this
+ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_[haunting mists](ref/spell/haunting-mists)_ UM,
+4th—_[they know](ref/spell/they-know)_ UI, 6th—_[phobia](ref/spell/phobia)_ HA.

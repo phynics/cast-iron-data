@@ -1629,150 +1629,42 @@ print = "Asmodeus, Lamashtu, Norgorber, Rovagug, Urgathoa, Zon-Kuthon."
 [[entry]]
 id = "ref/domain/evil"
 anchor = "granted-powers"
-print = "You are sinister and cruel, and have wholly pledged your soul to the cause of evil."
+print = "You are sinister and cruel, and have wholly pledged your soul to the cause of [evil](ref/spelldef/evil)."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "touch-of-evil"
-print = "You can cause a creature to become [sickened](ref/misc/sickened) as a melee touch attack. Creatures sickened by your touch count as good for the purposes of spells with the evil descriptor. This ability lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "You can cause a creature to become [sickened](ref/misc/sickened) as a melee touch attack. Creatures sickened by your touch count as good for the purposes of spells with the [evil](ref/spelldef/evil) descriptor. This ability lasts for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your cleric level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "scythe-of-evil"
-print = "At 8th level, you can give a weapon touched the _[unholy](ref/magic-enh/unholy)_ special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
+print = "At 8th level, you can give a weapon touched the [unholy](ref/magic-enh/unholy) special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "domain-spells"
-print = "1st—_protection from good_, 2nd—_align weapon_ (evil only), 3rd—_magic circle against good_, 4th—_unholy blight_, 5th—_dispel good_, 6th—_create undead_, 7th—_blasphemy_, 8th—_unholy aura_, 9th—_summon monster IX_ (evil spell only)."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "consume-the-enemy"
-print = "As a full-round action that is considered an [evil](ref/spelldef/evil) act and provokes attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you use this ability against a different creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "spark-malfeasance"
-print = "At 8th level, you can awaken the sinful desires of a target within 30 feet with a ranged touch attack. The target suffers extreme guilt and is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your cleric level. To end the effect earlier, the target can willingly commit an evil act (if it is of good alignment) or attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) at the beginning of its turn each round. Creatures that succeed at their saving throws are immune to this ability for 24 hours. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "whispering-evil"
-print = "At 8th level, as a standard action, you can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you continue the litany. You can use this power a number of rounds per day equal to your cleric level, but these rounds do not need to be consecutive. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "faith-stealing-strike"
-print = "You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "fury-of-the-abyss"
-print = "As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "hell-s-corruption"
-print = "You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "feed-on-fear"
-print = "At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "pain-is-power"
-print = "At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "touch-of-virulence"
-print = '''
-As a standard action, you can touch a diseased creature and exacerbate its condition.
-
-If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "daemon-subdomain"
-print = '''
-**Associated Domain:** Evil.
-
-**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain. Daemons are a race of neutral evil outsiders (see _Pathfinder RPG Bestiary 2_).
-
-**Whispering Evil (Su):** At 8th level, as a standard action, you can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you continue the litany. You can use this power a number of rounds per day equal to your cleric level, but these rounds do not need to be consecutive. This is a mind-affecting effect.
-
-**Replacement Domain Spells:** 1st—_cause fear_, 3rd—_vampiric touch_, 6th—_planar binding_ (daemons only).'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "demon-subdomain"
-print = '''
-**Associated Domains:** Chaos, Evil.
-
-**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of evil power of the Evil domain. Demons are a race of chaotic evil outsiders (see _Pathfinder RPG Bestiary_, page 56).
-
-**Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_doom_, 3rd—_rage_, 6th—_planar binding_ (demons only).'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "devil-subdomain"
-print = '''
-**Associated Domains:** Evil, Law.
-
-**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain or the touch of law power of the Law domain. Devils are a race of lawful evil outsiders (see _Pathfinder RPG Bestiary_, page 71).
-
-**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_suggestion_, 6th—_planar binding_ (devils only).'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "n-s"
-print = '''
-ewubdomaiNs The following subdomains grant powers to those divine spellcasters whose power comes from patrons of Abaddon, the Abyss, or Hell. Entropy Subdomain Associated Domain: Chaos.
-
-**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos domain.
-
-**Hasten the End (Su):** At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to reduce the remaining duration of all beneficial magical effects currently affecting the target by 1 round, minute, hour, or day—whichever measurement is used to determine the duration of each particular magical effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_entropic shield_, 3rd—_dispel magic_, 5th—_confusion_, 7th—_destruction_. Fear Subdomain Associated Domain: Evil.
-
-**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain.
-
-**Feed on Fear (Su):** At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_cause fear_, 3rd—_scare_, 4th—_fear_. Tyranny Subdomain Associated Domain: Law.
-
-**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
-
-_Delayed Lash (Su)_: At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to hold the damage (but not any other effects of the attack) for up to 24 hours. At any time during those 24 hours you can, as standard action, give instructions to the target as long as it can hear you. If the target refuses to carry them out, or tries to subvert them in any other way, it immediately takes damage equal to twice what you held in abeyance. This is a language-dependent effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_bestow curse_, 7th—_symbol of persuasion_.'''
+print = "1st—_[protection from good](ref/spell/protection-from-good)_, 2nd—_[align weapon](ref/spell/align-weapon)_ (evil only), 3rd—_[magic circle against good](ref/spell/magic-circle-against-good)_, 4th—_[unholy blight](ref/spell/unholy-blight)_, 5th—_[dispel good](ref/spell/dispel-good)_, 6th—_[create undead](ref/spell/create-undead)_, 7th—_[blasphemy](ref/spell/blasphemy)_, 8th—_[unholy aura](ref/spell/unholy-aura)_, 9th—_[summon monster IX](ref/spell/summon-monster-9)_ (evil spell only)."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "cannibalism-subdomain"
 print = '''
-**Associated Domain:** Evil.
+**Associated Domain:** [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Lamashtu, Rovagug, Urgathoa.
 
 **Replacement Power:** The following granted power replaces the touch of evil ability of the Evil domain.
 
-**Consume the Enemy (Su):** As a full-round action that is considered an [evil](ref/spelldef/evil) act and provokes attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you use this ability against a different creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+**Consume the Enemy (Su):** As a full-round action that is considered an evil act and provokes attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you use this ability against a different creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_magic fang_, 2nd—_enemy's heart_, 3rd—_greater magic fang_.'''
+**Replacement Domain Spells:** 1st—_[magic fang](ref/spell/magic-fang)_, 2nd—_[enemy's heart](ref/spell/enemys-heart)_ ARG, 3rd—_[greater magic fang](ref/spell/magic-fang-greater)_.'''
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "corruption-subdomain"
 print = '''
-**Associated Domain:** Evil.
+**Associated Domain:** [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Asmodeus, Dahak, General Susumu, Gyronna, Lamashtu, Rovagug, Urgathoa.
 
@@ -1780,13 +1672,25 @@ print = '''
 
 **Spark Malfeasance (Su):** At 8th level, you can awaken the sinful desires of a target within 30 feet with a ranged touch attack. The target suffers extreme guilt and is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your cleric level. To end the effect earlier, the target can willingly commit an evil act (if it is of good alignment) or attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) at the beginning of its turn each round. Creatures that succeed at their saving throws are immune to this ability for 24 hours. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th.
 
-**Replacement Domain Spells:** 2nd—_suggestion_, 6th—_greater bestow curse_.'''
+**Replacement Domain Spells:** 2nd—_[suggestion](ref/spell/suggestion)_, 6th—_[greater bestow curse](ref/spell/bestow-curse-greater)_.'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "daemon-subdomain"
+print = '''
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain. [Daemons](ref/family/daemon) are a race of neutral evil outsiders (see Pathfinder RPG Bestiary 2).
+
+**Whispering Evil (Su):** At 8th level, as a standard action, you can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you continue the litany. You can use this power a number of rounds per day equal to your cleric level, but these rounds do not need to be consecutive. This is a mind-affecting effect.
+
+**Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_, 3rd—_[vampiric touch](ref/spell/vampiric-touch)_, 6th—_[planar binding](ref/spell/planar-binding)_ (daemons only).'''
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "demodand-subdomain"
 print = '''
-**Associated Domains:** Chaos, Evil.
+**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Rovagug, Yaezhing.
 
@@ -1794,37 +1698,80 @@ print = '''
 
 **Faith-Stealing Strike (Su):** You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_align weapon_ (chaos or evil only), 6th—_corrosive consumption_.'''
+**Replacement Domain Spells:** 2nd—_[align weapon](ref/spell/align-weapon)_ (chaos or evil only), 6th—_[corrosive consumption](ref/spell/corrosive-consumption)_ UM.'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "demon-subdomain"
+print = '''
+**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of evil power of the Evil domain. [Demons](ref/family/demon) are a race of chaotic evil outsiders (see Pathfinder RPG Bestiary, page 56).
+
+**Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a –2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[doom](ref/spell/doom)_, 3rd—_[rage](ref/spell/rage)_, 6th—_[planar binding](ref/spell/planar-binding)_ (demons only).'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "devil-subdomain"
+print = '''
+**Associated Domains:** [Evil](ref/spelldef/evil), Law.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain or the touch of law power of the Law domain. [Devils](ref/family/devil) are a race of lawful evil outsiders (see Pathfinder RPG Bestiary, page 71).
+
+**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a –2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[command](ref/spell/command)_, 3rd—_[suggestion](ref/spell/suggestion)_, 6th—_[planar binding](ref/spell/planar-binding)_ (devils only).'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "fear-subdomain"
+print = "**Associated Domain:** [Evil](ref/spelldef/evil).\n\n**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain.\n\n**Feed on Fear (Su):** At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.\n\n**Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_, 3rd—_[scare](ref/spell/scare)_\\*, 4th—_[fear](ref/spell/fear)_."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "kyton-subdomain"
 print = '''
-**Associated Domains:** Evil, Law.
+**Associated Domains:** [Evil](ref/spelldef/evil), Law.
 
 **Associated Deities:** Zon-Kuthon.
 
 **Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil domain or the staff of order ability of the Law domain.
 
-**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
+**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a [blessing of fervor](ref/spell/blessing-of-fervor) APG spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
 
-**Replacement Domain Spells:** 1st—_delay pain_, 2nd—_instrument of agony_, 3rd—_agonize_, 5th—_symbol of pain_.'''
+**Replacement Domain Spells:** 1st—_[delay pain](ref/spell/delay-pain)_ UM, 2nd—_[instrument of agony](ref/spell/instrument-of-agony)_ UC, 3rd—_[agonize](ref/spell/agonize)_ UM, 5th—_[symbol of pain](ref/spell/symbol-of-pain)_.'''
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "plague-subdomain"
 print = '''
-**Associated Domains:** Death, Evil.
+**Associated Domains:** Death, [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa.
 
 **Replacement Power:** The following granted power replaces the death's embrace power of the Death domain or the touch of evil power of the Evil domain.
 
-**Touch of Virulence (Su):** As a standard action, you can touch a diseased creature and exacerbate its condition.
+**Touch of Virulence (Su):** As a standard action, you can touch a diseased creature and exacerbate its condition. If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.
 
-If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.
+**Replacement Domain Spells:** 1st—_[ray of sickening](ref/spell/ray-of-sickening)_ (UM), 3rd—_[contagion](ref/spell/contagion)_, 6th—_[plague storm](ref/spell/plague-storm)_ (UM), 8th—_[horrid wilting](ref/spell/horrid-wilting)_.'''
 
-**Replacement Domain Spells:** 1st—_ray of sickening_, 3rd—_contagion_, 6th—_plague storm_, 8th—_horrid wilting_.'''
+[[entry]]
+id = "ref/domain/evil"
+anchor = "sahkil-subdomain"
+print = '''
+You tap into the fear inherent to the soul of every mortal to further your will.
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Ah Pook, sahkil tormentors.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain.
+
+**Touch of Paranoia (Su):** You can imbue a target with great suspicion and doubt as a melee touch attack. A creature affected by your touch does not have allies and is not considered to be an ally to any other creature, including other creatures affected by this effect. The affected creature cannot move freely through its allies' spaces, [flank](ref/rule/flanking) creatures with them, cooperate with them using teamwork feats, or give or receive benefits from the [aid another](ref/rule/aid-another) action or any spells or effect that affects only allies. This ability lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_[haunting mists](ref/spell/haunting-mists)_ UM, 4th—_[they know](ref/spell/they-know)_ UI, 6th—_[phobia](ref/spell/phobia)_ HA.'''
 
 [[entry]]
 id = "ref/domain/fire"
@@ -2042,32 +1989,12 @@ print = "You can touch a creature as a standard action, granting a sacred bonus 
 [[entry]]
 id = "ref/domain/good"
 anchor = "holy-lance"
-print = "At 8th level, you can give a weapon you touch the _[holy](ref/magic-enh/holy)_ special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
+print = "At 8th level, you can give a weapon you touch the [holy](ref/magic-enh/holy) special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
 
 [[entry]]
 id = "ref/domain/good"
 anchor = "domain-spells"
-print = "1st—_protection from evil_, 2nd—_align weapon_ (good only), 3rd—_magic circle against evil_, 4th—_holy smite_, 5th—_dispel evil_, 6th—_blade barrier_, 7th—_holy word_, 8th—_holy aura_, 9th—_summon monster IX_ (good spell only)."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "protective-aura"
-print = "At 8th level, you can emit a 30-foot protective aura as a standard action. Allies in this aura receive a +2 deflection bonus to AC and a +2 resistance bonus on all saving throws. In addition, allies in the area gain the benefits of _[protection from evil](ref/spell/protection-from-evil)_ (although the AC bonus and saving throw bonus do not stack with those granted by this effect). You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not have to be consecutive."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "aura-of-menace"
-print = "At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a -2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "elysium-s-call"
-print = "With a touch, you can imbue creatures with the spirit of Elysium, lifting their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving throw reroll only applies when the creature is touched. You can use this ability for a number of rounds per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "powerful-bond"
-print = "As a free action, you can open a link to communicate telepathically with a single ally within 60 feet. The telepathic link is two-way and lasts for 1 minute. Unlike normal telepathy, this ability requires a shared language. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "1st—_[protection from evil](ref/spell/protection-from-evil)_, 2nd—_[align weapon](ref/spell/align-weapon)_ (good only), 3rd—_[magic circle against evil](ref/spell/magic-circle-against-evil)_, 4th—_[holy smite](ref/spell/holy-smite)_, 5th—_[dispel evil](ref/spell/dispel-evil)_, 6th—_[blade barrier](ref/spell/blade-barrier)_, 7th—_[holy word](ref/spell/holy-word)_, 8th—_[holy aura](ref/spell/holy-aura)_, 9th—_[summon monster IX](ref/spell/summon-monster-9)_ (good spell only)."
 
 [[entry]]
 id = "ref/domain/good"
@@ -2075,11 +2002,11 @@ anchor = "agathion-subdomain"
 print = '''
 **Associated Domain:** Good.
 
-**Replacement Power:** The following granted power replaces the holy lance power of the Good domain. Agathions are a race of neutral good outsiders (see _Pathfinder_ RPG _Bestiary 2_).
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance power of the Good domain. [Agathions](ref/family/agathion) are a race of neutral good outsiders (see _Pathfinder RPG Bestiary 2_).
 
 **Protective Aura (Su):** At 8th level, you can emit a 30-foot protective aura as a standard action. Allies in this aura receive a +2 deflection bonus to AC and a +2 resistance bonus on all saving throws. In addition, allies in the area gain the benefits of _[protection from evil](ref/spell/protection-from-evil)_ (although the AC bonus and saving throw bonus do not stack with those granted by this effect). You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not have to be consecutive.
 
-**Replacement Domain Spells:** 1st—_shield of faith_, 3rd—_tongues_, 6th—_planar ally_ (agathions only).'''
+**Replacement Domain Spells:** 1st—_[shield of faith](ref/spell/shield-of-faith)_, 3rd—_[tongues](ref/spell/tongues)_, 6th—_[planar ally](ref/spell/planar-ally)_ (agathions only).'''
 
 [[entry]]
 id = "ref/domain/good"
@@ -2087,11 +2014,11 @@ anchor = "archon-subdomain"
 print = '''
 **Associated Domains:** Good, Law.
 
-**Replacement Power:** The following granted power replaces the holy lance power of the Good domain or the staff of order power of the Law domain. Archons are a race of lawful good outsiders (_Bestiary_, 18).
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance power of the Good domain or the staff of order power of the Law domain. [Archons](ref/family/archon) are a race of lawful good outsiders (_Bestiary_, 18).
 
-**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a -2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
+**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a –2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
 
-**Replacement Domain Spells:** 1st—_divine favor_, 3rd—_prayer_, 6th—_planar ally_ (archon only).'''
+**Replacement Domain Spells:** 1st—_[divine favor](ref/spell/divine-favor)_, 3rd—_[prayer](ref/spell/prayer)_, 6th—_[planar ally](ref/spell/planar-ally)_ (archon only).'''
 
 [[entry]]
 id = "ref/domain/good"
@@ -2099,11 +2026,11 @@ anchor = "azata-subdomain"
 print = '''
 **Associated Domains:** Chaos, Good.
 
-**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of good power of the Good domain. Azatas are a race of chaotic good outsiders (_Pathfinder RPG Bestiary_ 23).
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of good power of the Good domain. [Azatas](ref/family/azata) are a race of chaotic good outsiders (Pathfinder RPG Bestiary 23).
 
 **Elysium's Call (Su):** With a touch, you can imbue creatures with the spirit of Elysium, lifting their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving throw reroll only applies when the creature is touched. You can use this ability for a number of rounds per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_expeditious retreat_, 3rd—_fly_, 6th—_planar ally_ (azata only).'''
+**Replacement Domain Spells:** 1st—_[expeditious retreat](ref/spell/expeditious-retreat)_, 3rd—_[fly](ref/spell/fly)_, 6th—_[planar ally](ref/spell/planar-ally)_ (azata only).'''
 
 [[entry]]
 id = "ref/domain/good"
@@ -2117,7 +2044,21 @@ Your faith in your friends bolsters the strength of your faith in your god.
 
 **Powerful Bond (Su):** As a free action, you can open a link to communicate telepathically with a single ally within 60 feet. The telepathic link is two-way and lasts for 1 minute. Unlike normal telepathy, this ability requires a shared language. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_shield other_, 5th—_telepathic bond_.'''
+**Replacement Domain Spells:** 2nd—_[shield other](ref/spell/shield-other)_, 5th—_[telepathic bond](ref/spell/telepathic-bond)_.'''
+
+[[entry]]
+id = "ref/domain/good"
+anchor = "redemption-subdomain"
+print = '''
+**Associated Domain:** Good.
+
+**Associated Deities:** Iomedae, Sarenrae.
+
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance ability of the Good domain.
+
+**Aura of Sanctification (Su):** At 8th level, as an immediate action, you can emit a 30-foot-radius aura of sanctification for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive. Within this aura, effects that are specifically harmful to good-aligned creatures are inverted so that they no longer harm good creatures and instead harm evil creatures. Similarly, effects that are specifically beneficial to evil creatures instead become beneficial only to good creatures.
+
+**Replacement Domain Spells:** 2nd—_[qualm](ref/spell/qualm)_ UC, 4th—_[forced repentance](ref/spell/forced-repentance)_ APG, 5th—_[atonement](ref/spell/atonement)_.'''
 
 [[entry]]
 id = "ref/domain/healing"
