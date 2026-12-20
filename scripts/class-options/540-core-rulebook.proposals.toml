@@ -1560,7 +1560,7 @@ print = "You have mastery over earth, metal, and stone, can fire darts of acid, 
 [[entry]]
 id = "ref/domain/earth"
 anchor = "acid-dart"
-print = "As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged touch attack. This acid dart deals 1d6 points of acid damage + 1 point for every two cleric levels you possess. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged touch attack. This acid dart deals 1d6 points of acid damage + 1 point [for every two](ref/misc/fractions-and-rounding) cleric levels you possess. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/earth"
@@ -1570,34 +1570,12 @@ print = "At 6th level, you gain [resist](ref/umr/resistance) acid 10. This resis
 [[entry]]
 id = "ref/domain/earth"
 anchor = "domain-spells"
-print = "1st—_magic stone_, 2nd—_soften earth and stone_, 3rd—_stone shape_, 4th—_spike stones_, 5th—_wall of stone_, 6th—_stoneskin_, 7th—_elemental body IV_ (earth only), 8th—_earthquake_, 9th—_elemental swarm_ (earth spell only)."
-
-[[entry]]
-id = "ref/domain/earth"
-anchor = "tunnel-runner"
-print = "At 8th level, you can move through tunnels and caves with ease. Activating this ability is a standard action. You can move across any stone surface as if under the effects of _[spider climb](ref/spell/spider-climb)_. You can also see very well in darkness, gaining [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision, extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do not need to be consecutive, but they must be spent in 1-minute increments."
-
-[[entry]]
-id = "ref/domain/earth"
-anchor = "metal-fist"
-print = "As a swift action, you can turn your fists into metal for 1 round, allowing you to make unarmed strikes that deal 1d6 points of bludgeoning damage plus your Strength modifier. These unarmed strikes do not provoke attacks of opportunity, but attacking with both uses the two-weapon fighting rules as normal. In addition, these unarmed strikes ignore the [hardness](ref/umr/hardness) of items with a hardness of 10 or less. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/earth"
-anchor = "fossil-form"
-print = "At the beginning of your turn as a swift action, you can infuse your flesh with minerals, granting you cumbersome security. Until the beginning of your next turn, you are [staggered](ref/misc/staggered), gain [hardness](ref/umr/hardness) 2, and gain a +2 bonus on saving throws against petrification. This hardness increases by 2 and your saving throw bonus increases by 1 for every 4 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "1st—_[magic stone](ref/spell/magic-stone)_, 2nd—_[soften earth and stone](ref/spell/soften-earth-and-stone)_, 3rd—_[stone shape](ref/spell/stone-shape)_, 4th—_[spike stones](ref/spell/spike-stones)_, 5th—_[wall of stone](ref/spell/wall-of-stone)_, 6th—_[stoneskin](ref/spell/stoneskin)_, 7th—_[elemental body IV](ref/spell/elemental-body-4)_ (earth only), 8th—_[earthquake](ref/spell/earthquake)_, 9th—_[elemental swarm](ref/spell/elemental-swarm)_ (earth spell only)."
 
 [[entry]]
 id = "ref/domain/earth"
 anchor = "caves-subdomain"
-print = '''
-**Associated Domain:** Earth.
-
-**Replacement Power:** The following granted power replaces the acid resistance power of the Earth domain.
-
-**Tunnel Runner (Su):** At 8th level, you can move through tunnels and caves with ease. Activating this ability is a standard action. You can move across any stone surface as if under the effects of _[spider climb](ref/spell/spider-climb)_. You can also see very well in darkness, gaining [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision, extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do not need to be consecutive, but they must be spent in 1-minute increments.
-
-**Replacement Domain Spells:** 2nd—_create pit_, 3rd—_spiked pit_, 6th—_hungry pit_.'''
+print = "**Associated Domain:** Earth.\n\n**Replacement Power:** The following granted power replaces the acid resistance power of the Earth domain.\n\n**Tunnel Runner (Su):** At 8th level, you can move through tunnels and caves with ease. Activating this ability is a standard action. You can move across any stone surface as if under the effects of [spider climb](ref/spell/spider-climb). You can also see very well in darkness, gaining [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision, extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do not need to be consecutive, but they must be spent in 1-minute increments.\n\n**Replacement Domain Spells:** 2nd—_[create pit](ref/spell/create-pit)_\\*, 3rd—_[spiked pit](ref/spell/spiked-pit)_\\*, 6th—_[hungry pit](ref/spell/hungry-pit)_\\*."
 
 [[entry]]
 id = "ref/domain/earth"
@@ -1609,12 +1587,14 @@ print = '''
 
 **Metal Fist (Su):** As a swift action, you can turn your fists into metal for 1 round, allowing you to make unarmed strikes that deal 1d6 points of bludgeoning damage plus your Strength modifier. These unarmed strikes do not provoke attacks of opportunity, but attacking with both uses the two-weapon fighting rules as normal. In addition, these unarmed strikes ignore the [hardness](ref/umr/hardness) of items with a hardness of 10 or less. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_heat metal_, 6th—_wall of iron_, 8th—_iron body_.'''
+**Replacement Domain Spells:** 2nd—_[heat metal](ref/spell/heat-metal)_, 6th—_[wall of iron](ref/spell/wall-of-iron)_, 8th—_[iron body](ref/spell/iron-body)_.'''
 
 [[entry]]
 id = "ref/domain/earth"
 anchor = "petrification-subdomain"
 print = '''
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
+
 **Example Apocrypha (Soralyon):** Magnimar is famous for its monuments, many of which impart blessings upon the city's citizens. A faction of Soralyon's worshipers engage in (or have already undergone esoteric rituals to transform themselves and any who request the honor into new monuments. Several copies of their recently recorded philosophies entitled _We Stand Unblinking_ have begun circulating the city. The modest folio suggests that some catastrophe in the distant future will threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone to protect Golarion with their lives.
 
 **Associated Domain:** Earth.
@@ -1625,7 +1605,21 @@ print = '''
 
 **Fossil Form (Su):** At the beginning of your turn as a swift action, you can infuse your flesh with minerals, granting you cumbersome security. Until the beginning of your next turn, you are [staggered](ref/misc/staggered), gain [hardness](ref/umr/hardness) 2, and gain a +2 bonus on saving throws against petrification. This hardness increases by 2 and your saving throw bonus increases by 1 for every 4 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 4th—_calcific touch_, 5th—_stoneskin_, 6th—_flesh to stone_, 8th—_statue_.'''
+**Replacement Domain Spells:** 4th—_[calcific touch](ref/spell/calcific-touch)_ APG, 5th—_[stoneskin](ref/spell/stoneskin)_, 6th—_[flesh to stone](ref/spell/flesh-to-stone)_, 8th—_[statue](ref/spell/statue)_.'''
+
+[[entry]]
+id = "ref/domain/earth"
+anchor = "radiation-subdomain"
+print = '''
+**Associated Domain:** Earth.
+
+**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
+
+**Radiating Touch (Su):** As a standard action that provokes attacks of opportunity, you can irradiate any unattended object for a number of rounds equal to your cleric level. While an object is irradiated, it emits a faint aura of transmutation. Any creature that passes within 5 feet of the aura must succeed at a Will save (DC equal to 10 + 1/2 your cleric level + your Wisdom modifier) or become [sickened](ref/misc/sickened). You're immune to this object's effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_[defoliate](ref/spell/defoliate)_, 4th—_[blight](ref/spell/blight)_, 8th—_[horrid wilting](ref/spell/horrid-wilting)_.
+
+Access is granted by the [Kobold Faith](ref/trait/kobold-faith) trait when the worshiped deity grants the Earth domain.'''
 
 [[entry]]
 id = "ref/domain/evil"
@@ -2138,7 +2132,7 @@ print = "Your touch staves off pain and death, and your healing magic is particu
 [[entry]]
 id = "ref/domain/healing"
 anchor = "rebuke-death"
-print = "You can touch a living creature as a standard action, healing it for 1d4 points of damage plus 1 for every two cleric levels you possess. You can only use this ability on a creature that is below 0 hit points. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "You can touch a living creature as a standard action, healing it for 1d4 points of damage plus 1 [for every two](ref/misc/fractions-and-rounding) cleric levels you possess. You can only use this ability on a creature that is below 0 hit points. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2148,38 +2142,15 @@ print = "At 6th level, all of your cure spells are treated as if they were empow
 [[entry]]
 id = "ref/domain/healing"
 anchor = "domain-spells"
-print = "1st—_cure light wounds_, 2nd—_cure moderate wounds_, 3rd—_cure serious wounds_, 4th—_cure critical wounds_, 5th—_breath of life_, 6th—_heal_, 7th—_regenerate_, 8th—_mass cure critical wounds_, 9th—_mass heal_."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "blessed-surgery"
-print = "Your divine patron guides your healing hands, allowing you to perform minor miracles with mundane cures. You can use this ability as a free action when using the Heal skill in order to roll the check twice and take the higher result. When you're using this ability, any use of the Heal skill requiring 1 hour instead takes at most 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "restorative-touch"
-print = "You can touch a creature, letting the healing power of your deity flow through you to relieve the creature of a minor condition. Your touch can remove the [dazed](ref/misc/dazed), [fatigued](ref/misc/fatigued), [shaken](ref/misc/shaken), [sickened](ref/misc/sickened), or [staggered](ref/misc/staggered) condition. You choose which condition is removed. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "gift-of-life"
-print = "At 8th level, you can touch a creature that has died within the past minute to grant it a few moments of life. The dead creature returns to life for a number of rounds equal to your cleric level. Creatures returned to life in this way have a number of hit points equal to half your cleric level, and continue to be affected by any still-active spells, conditions, or afflictions present at the time of their death. At the end of this time, the creature dies again. The creature is free to act as it sees fit during this time. You are granted no control over it. You can use this power once per day at 8th level, plus one additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "exorcise-haunt"
-print = '''
-You can emit a [burst](ref/misc/burst) of positive energy as a standard action. Any haunt within 15 feet of you takes 1d8 points of damage plus 1 for every 2 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the rebuke death domain power of the Healing domain.'''
+print = "1st—_[cure light wounds](ref/spell/cure-light-wounds)_, 2nd—_[cure moderate wounds](ref/spell/cure-moderate-wounds)_, 3rd—_[cure serious wounds](ref/spell/cure-serious-wounds)_, 4th—_[cure critical wounds](ref/spell/cure-critical-wounds)_, 5th—_[breath of life](ref/spell/breath-of-life)_, 6th—_[heal](ref/spell/heal)_, 7th—_[regenerate](ref/spell/regenerate)_, 8th—_[mass cure critical wounds](ref/spell/cure-critical-wounds-mass)_, 9th—_[mass heal](ref/spell/heal-mass)_."
 
 [[entry]]
 id = "ref/domain/healing"
 anchor = "medicine-subdomain"
 print = '''
-**Example Apocrypha:** 
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
 
-**(Immonhiel):** Following an internecine bout of sectarian violence thousands of years ago, Rahadoum banned all religious expression in its borders, including divine spellcasting. Most who defy this law do so in secret, including a small cult of Immonhiel's priests who recently infiltrated Azir's poorest districts. Referring to themselves as the Silent Surgeons, these faithful willingly eschew holy symbols, spellcasting, and proselytization, yet dedicate themselves to nonmagically healing any who ask. These disciples believe that through selfless dedication to others and personal hardship they can heal Rahadoum's emotional scars and convince the country to acknowledge the gods once more.
+**Example Apocrypha (Immonhiel):** Following an internecine bout of sectarian violence thousands of years ago, Rahadoum banned all religious expression in its borders, including divine spellcasting. Most who defy this law do so in secret, including a small cult of Immonhiel's priests who recently infiltrated Azir's poorest districts. Referring to themselves as the Silent Surgeons, these faithful willingly eschew holy symbols, spellcasting, and proselytization, yet dedicate themselves to nonmagically healing any who ask. These disciples believe that through selfless dedication to others and personal hardship they can heal Rahadoum's emotional scars and convince the country to acknowledge the gods once more.
 
 **Associated Domain:** Healing.
 
@@ -2189,7 +2160,7 @@ print = '''
 
 **Blessed Surgery (Su):** Your divine patron guides your healing hands, allowing you to perform minor miracles with mundane cures. You can use this ability as a free action when using the Heal skill in order to roll the check twice and take the higher result. When you're using this ability, any use of the Heal skill requiring 1 hour instead takes at most 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_diagnose disease_, 2nd—_placebo effect_.'''
+**Replacement Domain Spells:** 1st—_[diagnose disease](ref/spell/diagnose-disease)_ UM, 2nd—_[placebo effect](ref/spell/placebo-effect)_ OA.'''
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2201,7 +2172,7 @@ print = '''
 
 **Restorative Touch (Su):** You can touch a creature, letting the healing power of your deity flow through you to relieve the creature of a minor condition. Your touch can remove the [dazed](ref/misc/dazed), [fatigued](ref/misc/fatigued), [shaken](ref/misc/shaken), [sickened](ref/misc/sickened), or [staggered](ref/misc/staggered) condition. You choose which condition is removed. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_remove disease_, 4th—_neutralize poison_, 5th—_break enchantment_.'''
+**Replacement Domain Spells:** 2nd—_[remove disease](ref/spell/remove-disease)_, 4th—_[neutralize poison](ref/spell/neutralize-poison)_, 5th—_[break enchantment](ref/spell/break-enchantment)_.'''
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2213,13 +2184,17 @@ print = '''
 
 **Gift of Life (Su):** At 8th level, you can touch a creature that has died within the past minute to grant it a few moments of life. The dead creature returns to life for a number of rounds equal to your cleric level. Creatures returned to life in this way have a number of hit points equal to half your cleric level, and continue to be affected by any still-active spells, conditions, or afflictions present at the time of their death. At the end of this time, the creature dies again. The creature is free to act as it sees fit during this time. You are granted no control over it. You can use this power once per day at 8th level, plus one additional time per day for every four levels beyond 8th.
 
-**Replacement Domain Spells:** 5th—_raise dead_, 7th—_resurrection_, 9th—_true resurrection_.'''
+**Replacement Domain Spells:** 5th—_[raise dead](ref/spell/raise-dead)_, 7th—_[resurrection](ref/spell/resurrection)_, 9th—_[true resurrection](ref/spell/true-resurrection)_.'''
 
 [[entry]]
 id = "ref/domain/healing"
-anchor = "irori"
+anchor = "variant-domain-powers"
 print = '''
-Through Irori's teachings, impurities in oneself and in the world are overcome. Irori's followers are some of the most self-disciplined of Golarion's faithful, believing that knowledge is the best weapon one can wield against the shackles of possession. They rarely directly involve themselves in battling those intruding forces, instead hoping the afflicted can overcome their situations through their own force of will. Haunts are the one exception to this mantra of nonintervention. As spirits beyond the mortal cycle, haunts are often targeted by the servants of Irori as being stains on the delicate fabric of the world.
+Presented below are brief notes on six faiths of the Inner Sea region well known for their specific stances for or against spiritual possession and supernatural hauntings. In addition, each featured faith is given a variant domain power for one domain granted by the deity. A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter.
+
+#### Irori
+
+Through [Irori's](ref/faith/irori) teachings, impurities in oneself and in the world are overcome. Irori's followers are some of the most self-disciplined of Golarion's faithful, believing that knowledge is the best weapon one can wield against the shackles of possession. They rarely directly involve themselves in battling those intruding forces, instead hoping the afflicted can overcome their situations through their own force of will. Haunts are the one exception to this mantra of nonintervention. As spirits beyond the mortal cycle, haunts are often targeted by the servants of Irori as being stains on the delicate fabric of the world.
 
 **Exorcise Haunt (Sp):** You can emit a [burst](ref/misc/burst) of positive energy as a standard action. Any haunt within 15 feet of you takes 1d8 points of damage plus 1 for every 2 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
@@ -2243,76 +2218,26 @@ print = "You can touch a creature to learn about its abilities and weaknesses. W
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "remote-viewing"
-print = "Starting at 6th level, you can use _[clairvoyance/clairaudience](ref/spell/clairaudience-clairvoyance)_ as a spell-like ability using your cleric level as the caster level. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
+print = "Starting at 6th level, you can use [clairvoyance/clairaudience](ref/spell/clairaudience-clairvoyance) as a spell-like ability using your cleric level as the caster level. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
 
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "domain-spells"
-print = "1st—_comprehend languages_, 2nd—_detect thoughts_, 3rd—_speak with dead_, 4th—_divination_, 5th—_true seeing_, 6th—_find the path_, 7th—_legend lore_, 8th—_discern location_, 9th—_foresight_."
+print = "1st—_[comprehend languages](ref/spell/comprehend-languages)_, 2nd—_[detect thoughts](ref/spell/detect-thoughts)_, 3rd—_[speak with dead](ref/spell/speak-with-dead)_, 4th—_[divination](ref/spell/divination)_, 5th—_[true seeing](ref/spell/true-seeing)_, 6th—_[find the path](ref/spell/find-the-path)_, 7th—_[legend lore](ref/spell/legend-lore)_, 8th—_[discern location](ref/spell/discern-location)_, 9th—_[foresight](ref/spell/foresight)_."
 
 [[entry]]
 id = "ref/domain/knowledge"
-anchor = "class-skills"
-print = "Perception is a class skill for constables. This alters the cavalier's class skills."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "void-form"
-print = "At 6th level, you can become semi-tangible as a standard action. While in this form, you are immune to critical hits and gain a +1 deflection bonus to AC. This bonus increases by 1 at 8th level and every 4 levels thereafter. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "teaching-moment"
-print = "At 8th level, when you or an ally within 30 feet rolls a natural 1 or a natural 20 on an attack roll, an ability check, a skill check, or a saving throw, as an immediate action you can grant all allies within 30 feet special insights that help them overcome similar challenges. Once during the next minute, each affected creature can choose to roll twice and take the better result before attempting an attack roll, ability check, skill check, or saving throw. You can use this ability once per day at 8th level, and one additional time per day for every 4 cleric levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "deep-cover"
-print = "When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "recall"
-print = "With a touch, you can cause a creature to recall some bit of forgotten lore or information. The creature can retry any Knowledge skill check it has made within the past minute, gaining a insight bonus on the check equal to your Wisdom modifier. You can use this ability a number times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "read-minds"
-print = "At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "aeon-susoomaln"
+anchor = "aeon-subdomain"
 print = '''
 **Associated Domain:** Knowledge.
 
 **Associated Deities:** Nethys, Sivanah.
 
-**Replacement Power:** The following granted power replaces the remote viewing ability of the Knowledge domain. Aeons are a race of neutral outsiders (Pathfinder RPG Bestiary z 8).
+**Replacement Power:** The following granted power replaces the remote viewing ability of the Knowledge domain. [Aeons](ref/family/aeon) are a race of neutral outsiders (Pathfinder RPG Bestiary 2).
 
 **Void Form (Su):** At 6th level, you can become semi-tangible as a standard action. While in this form, you are immune to critical hits and gain a +1 deflection bonus to AC. This bonus increases by 1 at 8th level and every 4 levels thereafter. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive.
 
-**Replacement Domain Spells:** 1st-sanctuary, 5th-telepathic bond, 6th-planar bindin9 (aeons only).'''
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "constable-cavalier-archetype"
-print = '''
-Constables keep order in the narrow streets and dark alleys of settlements.
-
-**Class Skills:** Perception is a class skill for constables. This alters the cavalier's class skills.
-
-**Apprehend (Ex):** A constable gains Improved Unarmed Strike as a bonus feat and can attempt a grapple combat maneuver check in place of the attack at the end of a charge. At 2nd level, the constable receives a +1 bonus on Perception checks and combat maneuver checks to disarm, grapple, or trip opponents. At 7th level and every 5 levels thereafter, this bonus improves by 1. At 4th level, the constable does not treat crowds as difficult terrain. This ability replaces mount.
-
-**Squad Commander (Ex):** At 3rd level, a constable can spend 1 minute laying out a plan to activate the tactician ability without having it count against his number of uses per day. The ability must be triggered within 1 hour of the plan being made, and the benefits last for 1 minute per cavalier level he has. The constable can have only one plan at a time, and if a new plan is made, any old plan is lost. This ability replaces cavalier's charge.
-
-**Quick Interrogator (Ex):** At 4th level, a constable can attempt a Diplomacy check to gather information in 1d6 × 5 minutes and attempt a Diplomacy or Intimidate check to change someone's attitude in 5 rounds. This ability replaces expert trainer.
-
-**Badge (Ex):** At 5th level, a constable's badge becomes a powerful symbol of rules and authority. As long as he wears his badge, allies within 30 feet who can see him gain a +2 morale bonus on saving throws against charm, compulsion, and fear effects and a +1 morale bonus on attack rolls against targets the constable has challenged. At 10th level and every 5 levels thereafter, the bonuses increase by 1. This ability replaces banner.
-
-**Instant Order (Ex):** At 11th level, a constable can bark an order to an ally within 30 feet as a standard action. That ally can instantly take a single move or standard action to comply with the order. Taking the action dazes the ally for 1 round afterward. At 20th level, the constable can use this ability as a move action, but no more than once per round. This ability replaces mighty charge and supreme charge.
-
-**Greater Badge (Ex):** At 14th level, a constable can hold his badge aloft as a standard action to inspire his allies to be steadfast. All allies within 30 feet gain a number of temporary hit points equal to twice the constable's cavalier level for 10 minutes. A given ally can benefit from this ability only once per day. This ability replaces greater banner.'''
+**Replacement Domain Spells:** 1st—_[sanctuary](ref/spell/sanctuary)_, 5th—_[telepathic bond](ref/spell/telepathic-bond)_, 6th—_[planar binding](ref/spell/planar-binding)_ (aeons only).'''
 
 [[entry]]
 id = "ref/domain/knowledge"
@@ -2326,7 +2251,7 @@ print = '''
 
 **Teaching Moment (Su):** At 8th level, when you or an ally within 30 feet rolls a natural 1 or a natural 20 on an attack roll, an ability check, a skill check, or a saving throw, as an immediate action you can grant all allies within 30 feet special insights that help them overcome similar challenges. Once during the next minute, each affected creature can choose to roll twice and take the better result before attempting an attack roll, ability check, skill check, or saving throw. You can use this ability once per day at 8th level, and one additional time per day for every 4 cleric levels beyond 8th.
 
-**Replacement Domain Spells:** 1st—_know the enemy_, 2nd—_fox's cunning_, 6th—_battlemind link_, 8th—_circle of clarity_.'''
+**Replacement Domain Spells:** 1st—_[know the enemy](ref/spell/know-the-enemy)_, 2nd—_[fox's cunning](ref/spell/foxs-cunning)_, 6th—_[battlemind link](ref/spell/battlemind-link)_, 8th—_[circle of clarity](ref/spell/circle-of-clarity)_.'''
 
 [[entry]]
 id = "ref/domain/knowledge"
@@ -2338,57 +2263,19 @@ print = '''
 
 **Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain or the copycat power of the Trickery domain.
 
-**Deep Cover (Su):** When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier.
+**Deep Cover (Su):** When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as [detect evil](ref/spell/detect-evil), [detect thoughts](ref/spell/detect-thoughts), or [zone of truth](ref/spell/zone-of-truth)), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + [1/2](ref/misc/fractions-and-rounding) your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_anonymous interaction_, 4th—_zone of silence_, 8th—_mind blank_.'''
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "streets-oracle-mystery"
-print = '''
-**Deities:** Cayden Cailean, Milani, Norgorber.
-
-**Class Skills:** An oracle with the streets mystery adds Bluff, Knowledge (local), Perception, and Stealth to her list of class skills.
-
-**Bonus Spells:** _Disguise self_ (2nd), _detect thoughts_ (4th), _glyph of warding_ (6th), _illusory wall_ (8th), _false vision_ (10th), _getaway_ (12th), _screen_ (14th), _mage's magnificent mansion_ (16th), _clone_ (18th).
-
-**Revelations:** An oracle with the streets mystery can choose from any of the following revelations.
-
-**The City Provides (Ex):** Once per day as a full-round action when in an urban environment, you can scrounge up any nonmagical item of your choosing with a value of up to 10 gp per oracle level. You cannot obtain coins or trade goods, and the item is too tattered to resell (though fully functional). If you scrounge a new item, any item previously obtained in this way becomes useless.
-
-**Eyes of the Streets (Su):** Once per day as a full-round action, you can summon a spirit rat, pigeon, or similar tiny creature to serve as your eyes on, above, and beneath the streets—this spirit serves as an _arcane eye_. At 10th level, you can summon multiple such spirits; this ability functions as _prying eyes_. At 15th level, this ability functions as _greater prying eyes_.
-
-**Face in the Crowd (Ex):** You gain a +4 bonus on Stealth checks, and can attempt a Stealth check in a crowd even while being observed.
-
-**Keep to the Corners (Su):** Once per day when you fail a Reflex saving throw, you can reroll the saving throw with a +4 insight bonus. You must take the second result, even if it is worse. At 7th level and 15th level, you can use this ability one additional time per day.
-
-**Knife in the Dark (Ex):** As a standard action, you can make a sneak attack as if you were a rogue of your oracle level. You can use this ability once per day, plus one additional time per day at 5th level and for every 5 levels thereafter.
-
-**Nooks and Crannies (Ex):** You can move through any sort of obstacle or difficult terrain in an urban'''
+**Replacement Domain Spells:** 2nd—_[anonymous interaction](ref/spell/anonymous-interaction)_, 4th—_[zone of silence](ref/spell/zone-of-silence)_, 8th—_[mind blank](ref/spell/mind-blank)_.'''
 
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "memory-subdomain"
-print = '''
-**Associated Domain:** Knowledge.
-
-**Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain.
-
-**Recall (Su):** With a touch, you can cause a creature to recall some bit of forgotten lore or information. The creature can retry any Knowledge skill check it has made within the past minute, gaining a insight bonus on the check equal to your Wisdom modifier. You can use this ability a number times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_memory lapse_, 6th—_modify memory_, 8th—_moment of prescience_.'''
+print = "**Associated Domain:** Knowledge.\n\n**Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain.\n\n**Recall (Su):** With a touch, you can cause a creature to recall some bit of forgotten lore or information. The creature can retry any Knowledge skill check it has made within the past minute, gaining an insight bonus on the check equal to your Wisdom modifier. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.\n\n**Replacement Domain Spells:** 2nd—_[memory lapse](ref/spell/memory-lapse)_\\*, 6th—_[modify memory](ref/spell/modify-memory)_, 8th—_[moment of prescience](ref/spell/moment-of-prescience)_."
 
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "thought-subdomain"
-print = '''
-**Associated Domain:** Knowledge.
-
-**Replacement Power:** The following granted power replaces the remote viewing power of the Knowledge domain.
-
-**Read Minds (Su):** At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
-
-**Replacement Domain Spells:** 3rd—_seek thoughts_, 5th—_telepathic bond_, 8th—_mind blank_.'''
+print = "**Associated Domain:** Knowledge.\n\n**Replacement Power:** The following granted power replaces the remote viewing power of the Knowledge domain.\n\n**Read Minds (Su):** At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.\n\n**Replacement Domain Spells:** 3rd—_[seek thoughts](ref/spell/seek-thoughts)_\\*, 5th—_[telepathic bond](ref/spell/telepathic-bond)_, 8th—_[mind blank](ref/spell/mind-blank)_."
 
 [[entry]]
 id = "ref/domain/law"
