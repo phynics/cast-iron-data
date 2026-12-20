@@ -3457,47 +3457,6 @@ Your understanding of the fundamental underpinnings of reality has also become s
 '''
 
 [[resolution]]
-id = "ref/mystery/metal"
-name = "Dance of the Blades (Ex)"
-occurrence = 1
-span_sha256 = "5c1a99a1d31c0e9f100643396d34e0eb92c5acf0417e75ac76862f8d40a28486"
-print = "Ultimate Magic p. 55"
-replacement = '''
-**Dance of the Blades (Ex)**
-
-**Passive:** Your base speed increases by 10 feet.
-
-**At 7th level,** you gain a +1 bonus on attack rolls with a metal weapon in any round in which you move at least 10 feet.
-
-**At 11th level,** the bonus on attack rolls increases to +2. As a **move action**, you can maneuver your weapon to create a shield of whirling steel around yourself until the start of your next turn; non-incorporeal melee and ranged attacks against you have a 20% miss chance while the shield is active. You must be wielding a metal weapon to use this ability.
-
-**At 15th level,** the bonus on attack rolls increases to +3.
-
-**At 19th level,** the bonus on attack rolls increases to +4.
-'''
-
-[[resolution]]
-id = "ref/mystery/metal"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "d5e62f9d0a60d4f5e3dc79136c4343204f55bd00e0db9e3e54780e9081c84258"
-print = "Ultimate Magic p. 55"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a master of iron and steel.
-
-**Ability:** You gain the benefits of [Weapon Focus](ref/feat/weapon-focus), [Greater Weapon Focus](ref/feat/greater-weapon-focus), and [Improved Critical](ref/feat/improved-critical) with any one metal weapon that you are proficient with.
-
-Your armor is like a second skin to you - while wearing metal armor you are proficient with, the armor's maximum Dexterity bonus increases by +5 and you take no armor check penalty.
-
-**Special:** In addition, any metal you create with your magic (such as
-_[wall of iron](ref/spell/wall-of-iron)_) has its [hardness](ref/umr/hardness) increased by +10.
-'''
-
-[[resolution]]
 id = "ref/mystery/nature"
 name = "Friend to the Animals (Ex)"
 occurrence = 1
@@ -3711,24 +3670,6 @@ replacement = '''
 first 100 feet of distance.
 
 **At 7th level,** as a **standard action**, you can see and hear into any area (as if using [clairaudience and clairvoyance](ref/spell/clairaudience-clairvoyance)) within range as long as there is an unobstructed path for air to travel between you and the target area (this does not require line of effect, meaning the path can turn corners and go through spaces no smaller than 1 inch in diameter). You can use this ability a number of rounds per day equal to your oracle level, but these rounds do not need to be consecutive.
-'''
-
-[[resolution]]
-id = "ref/mystery/wood"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "ee5c04cbced2857131633688acc0ee67534b4de0dbdedac04cc61c01d55c24b0"
-print = "Ultimate Magic p. 57"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a living creature of wood.
-
-**Passive:** You are forevermore treated as the [plant](ref/type/plant) type rather than your original type for the purpose of spells and magical effects. Your skin takes on the appearance of polished wood grain, and you gain a +4 natural armor bonus to your Armor Class and [damage reduction](ref/rule/damage-reduction) 10/- against wooden weapons or any natural attacks made by a wooden or wood-like creature.
-
-You gain immunity to paralysis, poison, polymorph, sleep, and stunning. At will, you can meld with any tree or single block of wood (as [meld into stone](ref/spell/meld-into-stone), except wood only, and with no limit to how long you can remain in the wood).
 '''
 
 [[resolution]]
