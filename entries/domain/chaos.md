@@ -9,7 +9,7 @@ publication = "core-rulebook"
 page = "42"
 [[sources]]
 publication = "advanced-players-guide"
-page = "87, 89, 94"
+page = "87, 89-90, 94"
 [[sources]]
 publication = "blood-of-angels"
 page = "27"
@@ -38,268 +38,181 @@ page = "224"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "touch-of-chaos" },
+  { anchor = "chaos-blade", level = 8 },
+]
 +++
+
+### Deities
+
+Calistria, Cayden Cailean, Desna, Gorum, Lamashtu, Rovagug.
 
 **Granted Powers:** Your touch infuses life and weapons with chaos, and you revel in all things
 anarchic.
 
-**Touch of Chaos (Sp)**
+## Touch of Chaos (Sp) {#touch-of-chaos}
 
-**Standard:** You can imbue a target with chaos as a melee touch attack. For the next round, anytime
-the target rolls a d20, he must roll twice and take the less favorable result.
+You can imbue a target with chaos as a melee touch attack. For the next round, anytime the target
+rolls a d20, he must roll twice and take the less favorable result. You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Chaos Blade (Su) {#chaos-blade}
 
-**Chaos Blade (Su)**
+At 8th level, you can give a weapon touched the _[anarchic](ref/magic-enh/anarchic)_ special weapon
+quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day
+at 8th level, and an additional time per day for every four levels beyond 8th.
 
-**Gained:** At 8th Level
+**Domain Spells:** 1st—_protection from law_, 2nd—_align weapon_ (chaos only), 3rd—_magic circle
+against law_, 4th—_chaos hammer_, 5th—_dispel law_, 6th—_animate objects_, 7th—_word of chaos_,
+8th—_cloak of chaos_, 9th—_summon monster IX_ (chaos spell only).
 
-**Standard:** You can give a weapon touched the [anarchic](ref/magic-enh/anarchic) special weapon
-quality for a number of rounds equal to 1/2 your cleric level.
+## Azata Subdomain {#sec-azata-subdomain}
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+**Associated Domains:** Chaos, Good.
 
-**Domain Spells**
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos
+domain or the touch of good power of the Good domain. [Azatas](ref/family/azata) are a race of
+chaotic good outsiders (_Pathfinder RPG Bestiary_ 23).
 
-1. protection from law
-1. align weapon (chaos only)
-1. magic circle against law
-1. chaos hammer
-1. dispel law
-1. animate objects
-1. word of chaos
-1. cloak of chaos
-1. summon monster IX (chaos spell only)
-
-### Azata Subdomain
-
-**Sources:** Advanced Player's Guide pg 87
-
-**Associated Domains:** Chaos, Good
-
-**Associated Deities:** Ashava, Black Butterfly, Calistria, Cayden Cailean, Cernunnos, Chadali,
-Chucaro, Desna, Elion, Findeladlara, Hathor, Hembad, Immonhiel, Jalaijatali, Keltheald, Ketephys,
-Kofusachi, Lalaci, Marishi, Mazludeh, Milani, Picoperi, Pulura, Reymenda, Selket, Sinashakti, Skode,
-Skrymir, Thisamet, Tolc, Valani, Yuelral
-
-[Azatas](ref/family/azata) are a race of chaotic good outsiders.
-
-**Elysium's Call (Su)**
-
-**Standard:** With a touch, you can imbue creatures with the spirit of Elysium, lifting their
-spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving
-throws against spells and spell-like abilities of the enchantment (charm) and enchantment
+**Elysium's Call (Su):** With a touch, you can imbue creatures with the spirit of Elysium, lifting
+their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed
+saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment
 (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a
 +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of
 difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These
 bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving
-throw reroll only applies when the creature is touched.
+throw reroll only applies when the creature is touched. You can use this ability for a number of
+rounds per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier rounds/day
+**Replacement Domain Spells:** 1st—_expeditious retreat_, 3rd—_fly_, 6th—_planar ally_ (azata only).
 
-**Replaces:** The touch of chaos power of the Chaos domain
+## Demodand Subdomain {#sec-demodand-subdomain}
 
-**Replacement Domain Spells**
+**Associated Domains:** Chaos, Evil.
 
-**1st:** expeditious retreat
+**Associated Deities:** Rovagug, Yaezhing.
 
-**3rd:** fly
+**Replacement Power:** The following granted power replaces the touch of evil ability of the Evil
+domain or the touch of chaos ability of the Chaos domain.
 
-**6th:** planar ally (azata only)
+**Faith-Stealing Strike (Su):** You can make a single melee attack using your highest base attack
+bonus against a creature capable of casting divine spells. If you damage the creature, it must
+succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast
+any divine spells for 1 round. If you do not damage your target with the attack, this ability is
+expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom
+modifier.
 
-### Demodand Subdomain
+**Replacement Domain Spells:** 2nd—_align weapon_ (chaos or evil only),
+6th—_[corrosive consumption](ref/spell/corrosive-consumption)_.
 
-**Associated Domains:** Chaos, Evil
+## Demon Subdomain {#sec-demon-subdomain}
 
-**Associated Deities:** Rovagug, Yaezhing
+**Associated Domains:** Chaos, Evil.
 
-**Faith-Stealing Strike (Su)**
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos
+domain or the touch of evil power of the Evil domain. [Demons](ref/family/demon) are a race of
+chaotic evil outsiders (see _Pathfinder RPG Bestiary_, page 56).
 
-**Standard:** You can make a single melee attack using your highest base attack bonus against a
-creature capable of casting divine spells. If you damage the creature, it must succeed at a Will
-save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells
-for 1 round. If you do not damage your target with the attack, this ability is expended with no
-effect.
+**Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to
+1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks.
+This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this
+ability for a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Replacement Domain Spells:** 1st—_doom_, 3rd—_rage_, 6th—_planar binding_ (demons only).
 
-**Replaces:** The touch of chaos ability of the Chaos domain
+## Entropy Subdomain {#sec-entropy-subdomain}
 
-**Replacement Domain Spells**
+**Associated Domain:** Chaos.
 
-**2nd:** align weapon (chaos or evil only)
+**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos
+domain.
 
-**6th:** corrosive consumption
+**Hasten the End (Su):** At 8th level, as an immediate action upon successfully striking an opponent
+with a melee attack, you can choose to reduce the remaining duration of all beneficial magical
+effects currently affecting the target by 1 round, minute, hour, or day—whichever measurement is
+used to determine the duration of each particular magical effect. You can use this ability once per
+day at 8th level, and an additional time per day for every four levels beyond 8th.
 
-### Demon Subdomain
+**Replacement Domain Spells:** 1st—_entropic shield_, 3rd—_dispel magic_, 5th—_confusion_,
+7th—_destruction_.
 
-**Associated Domains:** Chaos, Evil
+## Protean Subdomain {#sec-protean-subdomain}
 
-**Associated Deities:** Abraxas, Aldinach, Andirifkhu, Angazhan, Apep, Areshkagal, Baphomet,
-Camazotz, Cyth-V'sug, Daclau-Sar, Dagon, Dahak, Deskari, Dretha, Flauros, Ghlaunder, Gogunta,
-Gyronna, Haagenti, Haggakal, Izyagna, Jezelda, Jubilex, Kabriri, Kitumu, Kostchtchie, Kro'akoth,
-Lady Nanbyo, Lamashtu, Lanishra, Mazmezz, Menxyr, Mestama, Murnath, Nightripper, Nocticula,
-Nulgreth, Nurgal, Orcus, Ovonovo, Pazuzu, Rovagug, Rull, Sezelrian, Shamira, Shax, Shivaska,
-Sifkesh, Sithhud, Socothbenoth, Thamir Gixx, Thremyr, Treerazer, Urazra, Urxehl, Varg, Xoveron,
-Ydersius, Yhidothrus, Zagresh, Zevgavizeb, Zogmugot, Zura
+**Associated Domain:** Chaos.
 
-[Demons](ref/family/demon) are a race of chaotic evil outsiders.
+**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos
+domain. [Proteans](ref/family/protean) are a race of chaotic neutral outsiders (see _Pathfinder RPG
+Bestiary 2_).
 
-**Fury of the Abyss (Su)**
+**Aura of Chaos (Su):** At 8th level, you can surround yourself with a field wild energies. Thee
+energies manifest as a 30-foot aura of chaos for a number of rounds per day equal to your cleric
+level. All enemies within this aura must declare one type of action at the start of their turn
+(attack, cast a spell, move, use an item, or activate a special ability) and make a Will save.
+Creatures that fail the Will save must take an action other than their declared action. If they
+succeed, they must take the declared action. Creatures cannot select actions that they cannot
+perform.
 
-**Swift:** As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric
-level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus
-lasts for 1 round. During this round, you take a -2 penalty to AC.
+**Replacement Domain Spells:** 1st—_confusion (lesser)_, 3rd—_displacement_, 6th—_planar binding_
+(proteans only).
 
-**Usage:** 3 + Wisdom modifier times/day
+## Revelry Subdomain {#sec-revelry-subdomain}
 
-**Replaces:** The touch of chaos power of the Chaos domain
+You know how to best celebrate the good times in life and find inspiration and power in the act of
+celebration, be it the rambunctious energy of a frenzied festival or the passionate fury of a
+sacrifice.
 
-**Replacement Domain Spells**
+**Associated Domain:** Chaos.
 
-**1st:** doom
+**Replacement Power:** The following granted power replaces the chaos blade ability of the Chaos
+domain.
 
-**3rd:** rage
+**Intense Celebration (Su):** At 8th level, spells you cast that confer a morale effect upon you or
+your allies are automatically affected as if by the [Extend Spell](ref/feat/extend-spell) metamagic
+feat, but with no increase in spell level.
 
-**6th:** planar binding (demons only)
+**Replacement Domain Spells:** 2nd—_hideous laughter_, 3rd—_good hope_, 6th—_heroes' feast_,
+8th—_irresistible dance_.
 
-### Entropy Subdomain
+## Riot Subdomain {#sec-riot-subdomain}
 
-**Associated Deities:** Apep, Ashukharma, Azathoth, Chaugnar Faugn, Chavazvug, Groetus, Guyuku,
-Mordiggian, Nhimbaloth, Ongalte, Orgesh, Rhan-Tegoth, Scal, Thuskchoon, Ushitora, Xoveron,
-Yhidothrus
+**Associated Domain:** Chaos.
 
-**Hasten the End (Su)**
+**Associated Deities:** Lamashtu, Milani.
 
-**Gained:** At 8th Level
+**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos
+domain.
 
-**Immediate:** Upon successfully hitting an opponent with a melee attack, you may reduce the
-remaining duration of all beneficial magical effects currently affecting the target by 1 round,
-minute, hour, or day - whichever measurement is used to determine the duration of each particular
-magical effect.
+**Aura of Bedlam (Su):** At 8th level, you can emit a 30-foot-radius aura of chaos and strife for 1
+round per cleric level. Enemies in the aura take a -4 penalty on
+[concentration](ref/rule/concentration) checks and are treated as experiencing vigorous motion
+(concentration DC = 10 + spell level) when attempting to cast spells. This penalty increases by 1
+for every 2 cleric levels you have beyond 8th.
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+This is a mind-affecting effect. These rounds need not be consecutive.
 
-**Replaces:** The chaos blade power of the Chaos domain
+**Replacement Domain Spells:** 4th—_confusion_, 7th—_song of discord_,
+9th—_[symbol of strife](ref/spell/symbol-of-strife)_.
 
-**Replacement Domain Spells**
+## Whimsy Subdomain {#sec-whimsy-subdomain}
 
-**1st:** entropic shield
+You find the humor in all things, and enjoy spreading laughter through pranks and trickery, even in
+the direst of situations.
 
-**3rd:** dispel magic
+**Associated Domain:** Chaos.
 
-**5th:** confusion
+**Replacement Power:** The following granted power replaces the chaos blade of the Chaos domain.
 
-**7th:** destruction
+**Unexpected Whimsy (Su):** As a standard action, you dance, act like a buffoon, or commit some
+other act of whimsy. When you do, enemies within 30 feet of you that can see and hear you must
+succeed a Will saving throw (DC = 10 + 1/2 your cleric level +
+[half](ref/misc/fractions-and-rounding) your Wisdom modifier) or they collapse into gales of manic
+laughter, falling prone. Those who fail their saving throws can take no actions other than laughing
+for 1 round, but are not considered [helpless](ref/misc/helpless). You can use this ability once per
+day at 8th level and one additional time for every 4 levels you possess beyond 8th.
 
-### Protean Subdomain
-
-**Associated Deities:** Bastet, Besmara, Gorum, Hei Feng, Nephthys, Rovagug, Sekhmet, Sivanah,
-Sobek, Speakers of the Depths, Sun Wukong
-
-[Proteans](ref/family/protean) are a race of chaotic neutral outsiders.
-
-**Aura of Chaos (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can surround yourself with a field of wild energies. These energies manifest as a
-30-foot aura of chaos for a number of rounds per day equal to your cleric level. All enemies within
-this aura must declare one type of action at the start of their turn (attack, cast a spell, move,
-use an item, or activate a special ability) and make a Will save. Creatures that fail the Will save
-must take an action other than their declared action. If they succeed, they must take the declared
-action. Creatures cannot select actions that they cannot perform.
-
-**Replaces:** The chaos blade power of the Chaos domain
-
-**Replacement Domain Spells**
-
-**1st:** lesser confusion
-
-**3rd:** displacement
-
-**6th:** planar binding (proteans only)
-
-### Revelry Subdomain
-
-**Sources:** Book of the Damned pg 181, Champions of Purity pg 21, Inner Sea Gods pg 226
-
-**Associated Deities:** Ashava, Chucaro, Halcamora, Hathor, Jalaijatali, Marishi, Nocticula
-(Redeemed), Onmyuza, Picoperi, Sekhmet, Thisamet, Yig
-
-**Intense Celebration (Su)**
-
-**Gained:** At 8th Level
-
-**Passive:** Spells you cast that confer a morale effect upon you or your allies are automatically
-affected as if by the [Extend Spell](ref/feat/extend-spell) metamagic feat, but with no increase in
-spell level.
-
-**Replaces:** The chaos blade ability of the Chaos domain
-
-**Replacement Domain Spells**
-
-**2nd:** hideous laughter
-
-**3rd:** good hope
-
-**6th:** heroes' feast
-
-**8th:** irresistible dance
-
-### Riot Subdomain
-
-**Associated Deities:** Lamashtu, Milani
-
-**Aura of Bedlam (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can emit a 30-foot-radius aura of chaos and strife. Enemies in the aura take a
-penalty on [concentration](ref/rule/concentration) checks and are treated as experiencing vigorous
-motion (concentration DC = 10 + spell level) when attempting to cast spells. The penalty is equal to
-[one-half](ref/misc/fractions-and-rounding) of your cleric level. This is a mind-affecting effect.
-
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
-
-**Replaces:** The chaos blade power of the Chaos domain
-
-**Replacement Domain Spells**
-
-**4th:** confusion
-
-**7th:** song of discord
-
-**9th:** symbol of strife
-
-### Whimsy Subdomain
-
-**Sources:** Inner Sea Gods pg 227, Blood of Angels pg 27
-
-**Associated Deities:** Chucaro, Findeladlara, Lalaci, Picoperi, Skrymir, Thamir Gixx, Thisamet,
-Tsathoggua
-
-**Unexpected Whimsy (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You dance, act like a buffoon, or commit some other act of whimsy. When you do,
-enemies within 30 feet of you that can see and hear you must succeed a Will saving throw (DC = 10 +
-1/2 your cleric level + half your Wisdom modifier) or they collapse into gales of manic laughter,
-falling prone. Those who fail their saving throws can take no actions other than laughing for 1
-round, but are not considered [helpless](ref/misc/helpless).
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Replaces:** The chaos blade of the Chaos domain
-
-**Replacement Domain Spells**
-
-**1st:** hideous laughter
-
-**4th:** confusion
-
-**6th:** cloak of dreams
+**Replacement Domain Spells:** 1st—_hideous laughter_, 4th—_confusion_,
+6th—_[cloak of dreams](ref/spell/cloak-of-dreams)_.
 
 ### Variant Domain Powers
 
@@ -308,7 +221,7 @@ can choose to gain the variant domain power upon first gaining the domain in que
 choice to replace the domain power must be made immediately upon gaining access to that domain and
 cannot be changed thereafter.
 
-#### Cayden Cailean
+#### Cayden Cailean {#sec-cayden-cailean}
 
 Cayden Cailean stands opposed to any force that denies free will. Servants of Cayden make unique
 exorcists, as their methods radically differ from those of other churches, despite often using
@@ -318,34 +231,11 @@ elicit truthful statements about the possessed from those with whom they drink. 
 servants of Cayden ensure they have all the proper information before moving against a supernatural
 threat, which they undoubtedly do with a (mostly) sober head.
 
-**Drunken Autonomy (Su)**
+**Drunken Autonomy (Su):** As a swift action, whenever under the effects of mind-affecting magic,
+possession, or similar external control, you can channel the unrestricted nature of your god.
+Instead of acting under the compulsion, you instead act as though you had the
+[confused](ref/misc/confused) condition for 1 round. Producing the "act normally" result allows you
+to act free of mental compulsion for that round. You can use this ability a number of times per day
+equal to 3 + your Wisdom modifier.
 
-**Swift:** Whenever under the effects of mind-affecting magic, possession, or similar external
-control, you can channel the unrestricted nature of your god. Instead of acting under the
-compulsion, you instead act as though you had the [confused](ref/misc/confused) condition for 1
-round. Producing the "act normally" result allows you to act free of mental compulsion for that
-round.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of chaos domain power of the Chaos domain
-
-### Deities
-
-**These Deities Grant This Domain:** Abhoth, Abraxas, Acavna, Aldinach, Andirifkhu, Angazhan, Apep,
-Areshkagal, Ashava, Ashukharma, Azathoth, Baphomet, Bastet, Bergelmir, Besmara, Black Butterfly,
-Bokrug, Calistria, Camazotz, Cayden Cailean, Cernunnos, Chadali, Chaugnar Faugn, Chavazvug, Chucaro,
-Count Ranalc, Cthulhu, Cyth-V'sug, Daclau-Sar, Dagon, Dahak, Deskari, Desna, Dretha, Elion,
-Findeladlara, Flauros, Ghlaunder, Gogunta, Gorum, Groetus, Guyuku, Gyronna, Haagenti, Haggakal,
-Hanspur, Hastur, Hathor, Hei Feng, Hembad, Il'surrish, Immonhiel, Isph-Aun-Vuln, Ithaqua, Izyagna,
-Jalaijatali, Jezelda, Jubilex, Kabriri, Keltheald, Ketephys, Kitumu, Kofusachi, Kostchtchie,
-Kro'akoth, Lady Nanbyo, Lalaci, Lamashtu, Lanishra, Marishi, Mazmezz, Menxyr, Mestama, Mhar, Milani,
-Mordiggian, Murnath, Narriseminek, Nephthys, Nhimbaloth, Nightripper, Nocticula, Nocticula
-(Redeemed), Nulgreth, Nurgal, Nyarlathotep (Black Pharaoh), Nyarlathotep (Faceless Sphinx),
-Nyarlathotep (Haunter of the Dark), Oaur-Ooung, Ongalte, Onmyuza, Orcus, Orgesh, Ovonovo, Pazuzu,
-Picoperi, Pulura, Ragadahn, Reymenda, Rhan-Tegoth, Rovagug, Rull, Sekhmet, Selket, Sezelrian,
-Shamira, Shax, Shiggarreb, Shivaska, Shub-Niggurath, Sifkesh, Sinashakti, Sithhud, Skode, Skrymir,
-Sobek, Socothbenoth, Speakers of the Depths, Ssila'meshnik, Sun Wukong, Thamir Gixx, The Lantern
-King, Thisamet, Thremyr, Thuskchoon, Tjasse, Tolc, Treerazer, Tsathoggua, Urazra, Urxehl, Ushitora,
-Valani, Varg, Verex, Xoveron, Yamasoth, Ydajisk, Ydersius, Yhidothrus, Yig, Yog-Sothoth, Zagresh,
-Zevgavizeb, Zogmugot, Zura
+This replaces the touch of chaos domain power of the Chaos domain.

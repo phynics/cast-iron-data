@@ -6,7 +6,7 @@ aon = "DomainDisplay.aspx?ItemName=Death"
 source_ids = ["core-rulebook", "paizo-blog-golarion-day-subdomains", "advanced-players-guide", "heroes-of-the-streets", "champions-of-balance", "blood-of-shadows", "haunted-heroes-handbook"]
 [[sources]]
 publication = "core-rulebook"
-page = "42"
+page = "42-43"
 [[sources]]
 publication = "paizo-blog-golarion-day-subdomains"
 page = "1"
@@ -21,7 +21,7 @@ publication = "champions-of-balance"
 page = "17"
 [[sources]]
 publication = "haunted-heroes-handbook"
-page = "9"
+page = "8-9"
 [[sources]]
 publication = "heroes-of-the-streets"
 page = "19"
@@ -29,187 +29,132 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "bleeding-touch" },
+  { anchor = "death-s-embrace", level = 8 },
+]
 +++
+
+### Deities
+
+Norgorber, Pharasma, Urgathoa, Zon-Kuthon.
 
 **Granted Powers:** You can cause the living to bleed at a touch, and find comfort in the presence
 of the dead.
 
-**Bleeding Touch (Sp)**
+## Bleeding Touch (Sp) {#bleeding-touch}
 
-**Ability:** As a melee touch attack, you can cause a living creature to take 1d6 points of damage
-per round. This effect persists for a number of rounds equal to 1/2 your cleric level (minimum 1) or
-until stopped with a DC 15 Heal check or any spell or effect that heals damage.
+As a melee touch attack, you can cause a living creature to take 1d6 points of damage per round.
+This effect persists for a number of rounds equal to 1/2 your cleric level (minimum 1) or until
+stopped with a DC 15 Heal check or any spell or effect that heals damage. You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Death's Embrace (Ex) {#death-s-embrace}
 
-**Death's Embrace (Ex)**
-
-**Gained:** At 8th Level
-
-**Passive:** You heal damage instead of taking damage from channeled negative energy. If the
+At 8th level, you heal damage instead of taking damage from channeled negative energy. If the
 channeled negative energy targets undead, you heal hit points just like undead in the area.
 
-**Domain Spells**
+**Domain Spells:** 1st—_cause fear_, 2nd—_death knell_, 3rd—_animate dead_, 4th—_death ward_,
+5th—_slay living_, 6th—_create undead_, 7th—_destruction_, 8th—_create greater undead_, 9th—_wail of
+the banshee_.
 
-1. cause fear
-1. death knell
-1. animate dead
-1. death ward
-1. slay living
-1. create undead
-1. destruction
-1. create greater undead
-1. wail of the banshee
+## Pharasma-Friendly Death Domain {#sec-pharasma-friendly-death-domain}
 
-### Pharasma-Friendly Death Domain
+For a version of the Death domain more in line with Pharasma's tenets, use the following spells in
+place of the standard domain spells at these levels.
 
-**Sources:** Paizo Blog - Golarion Day Subdomains
+**Replacement Domain Spells:** 3rd—_[speak with dead](ref/spell/speak-with-dead)_,
+6th—_[antilife shell](ref/spell/antilife-shell)_,
+8th—_[symbol of death](ref/spell/symbol-of-death)_.
 
-These adjustments make the Death domain more in line with Pharasma's tenets.
+## Murder Subdomain {#sec-murder-subdomain}
 
-**Adjusted Domain Spells**
+**Associated Domain:** Death.
 
-**3rd:** speak with dead
+**Replacement Power:** The following granted power replaces the death's embrace power of the Death
+domain.
 
-**6th:** antilife shell
+**Killing Blow (Su):** At 8th level, weapons you use become infused with the power of death.
+Whenever you confirm a critical hit with a melee or ranged weapon, your attack deals an additional
+amount of [bleed](ref/rule/bleed) damage equal to half your cleric level. You can use this ability
+once per day at 8th level, plus one additional time per day for every four levels beyond 8th.
 
-**8th:** symbol of death
+**Replacement Domain Spells:** 3rd—_keen edge_, 5th—_suffocation_\*, 9th—_suffocation (mass)_\*.
 
-### Murder Subdomain
+\* These spells are detailed in Chapter 5 of the Advanced Player's Guide.
 
-**Associated Deities:** Achaekek, Ajids, Andak, Arlachramas, Baalzebul, Barravoclair, Cagnazzo,
-Chamiaholom, Chaugnar Faugn, Chugarra, Corosbel, Deumus, Farfarello, Gogunta, Hanspur, Ioramvol,
-Kabriri, Kalma, Menxyr, Nergal, Nightripper, Norgorber, Ongalte, Orcus, Pavnuri, Rahu, Ruzel, Set,
-Urgathoa, Uzumae, Xhamen-Dor, Yaezhing, Yhidothrus, Zagresh, Zon-Kuthon, Zura, Zyphus
+## Plague Subdomain {#sec-plague-subdomain}
 
-**Killing Blow (Su)**
+**Associated Domains:** Death, Evil.
 
-**Gained:** At 8th Level
+**Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa.
 
-**Passive:** Weapons you use become infused with the power of death. Whenever you confirm a critical
-hit with a melee or ranged weapon, your attack deals an additional amount of [bleed](ref/rule/bleed)
-damage equal to half your cleric level.
+**Replacement Power:** The following granted power replaces the death's embrace power of the Death
+domain or the touch of evil power of the Evil domain.
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+**Touch of Virulence (Su):** As a standard action, you can touch a diseased creature and exacerbate
+its condition.
 
-**Replaces:** The death's embrace power of the Death domain
+If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature
+takes damage as though it had failed its Fortitude save against the disease and any remaining onset
+time for the disease ends. You can use this ability once per day at 8th level, plus one additional
+time per day at 14th level and 20th level.
 
-**Replacement Domain Spells**
+**Replacement Domain Spells:** 1st—_ray of sickening_, 3rd—_contagion_, 6th—_plague storm_,
+8th—_horrid wilting_.
 
-**3rd:** keen edge
+## Psychopomp Subdomain {#sec-psychopomp-subdomain}
 
-**5th:** suffocation
+**Associated Domains:** Death, Repose.
 
-**9th:** mass suffocation
+**Associated Deity:** Pharasma.
 
-### Plague Subdomain
+**Replacement Power:** The following granted power replaces the death's embrace ability of the Death
+domain or the ward against death ability of the Repose domain. [Psychopomps](ref/family/psychopomp)
+are a race of neutral outsiders (Pathfinder RPG Bestiary 4 217).
 
-**Associated Domains:** Death, Evil
+**Spirit Touch (Su):** At 6th level, as a swift action, you can give your natural weapons or any
+weapons you wield the [ghost touch](ref/magic-enh/ghost-touch-weapon) weapon special ability. You
+can use this power a number of rounds per day equal to your cleric level. These rounds need not be
+consecutive.
 
-**Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa
+**Replacement Domain Spells:** 3rd—_chains of perdition_, 6th—_planar ally_ (psychopomps only),
+8th—_trap the soul_.
 
-**Touch of Virulence (Su)**
+## Shadow Subdomain {#sec-shadow-subdomain}
 
-**Gained:** At 8th Level
+**Associated Domains:** Darkness, Death.
 
-**Standard:** You can touch a diseased creature and exacerbate its condition. If it fails a
-Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage
-as though it had failed its Fortitude save against the disease and any remaining onset time for the
-disease ends.
+**Deities:** Nocticula, Norgorber, Urgathoa, Zon-Kuthon.
 
-**Usage:** 1 time/day + 1 per 6 cleric levels beyond 8th
+**Granted Powers:** The following granted power replaces the touch of darkness ability of the
+Darkness domain or the bleeding touch ability of the Death domain.
 
-**Replaces:** The death's embrace power of the Death domain
+**Whispering Shadows (Su):** You can darken the shadows around you and cause them to hiss,
+confounding and distracting your enemies. As an immediate action, you can force a target within 30
+feet to reroll a miss chance due to [concealment](ref/rule/concealment) or a saving throw against an
+illusion or necromancy spell. The target of this ability must keep the result of the second roll,
+even if it is worse than the original roll. You can use this ability a number of times per day equal
+to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells**
+**Replacement Domain Spells:** 1st—_ray of enfeeblement_, 4th—_phantasmal killer_, 8th—_orb of the
+void_.
 
-**1st:** ray of sickening
+## Undead Subdomain {#sec-undead-subdomain}
 
-**3rd:** contagion
+**Associated Domain:** Death.
 
-**6th:** plague storm
+**Replacement Power:** The following granted power replaces the bleeding touch power of the Death
+domain.
 
-**8th:** horrid wilting
+**Death's Kiss (Su):** You can cause a creature to take on some of the traits of the undead with a
+melee touch attack. Touched creatures are treated as undead for the purposes of effects that heal or
+cause damage based on positive and negative energy. This effect lasts for a number of rounds equal
+to 1/2 your cleric level (minimum 1). It does not apply to the [Turn Undead](ref/feat/turn-undead)
+or [Command Undead](ref/feat/command-undead) feats. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-### Psychopomp Subdomain
-
-**Associated Domains:** Death, Repose
-
-**Associated Deities:** Pharasma
-
-[Psychopomps](ref/family/psychopomp) are a race of neutral outsiders.
-
-**Spirit Touch (Su)**
-
-**Gained:** At 6th Level
-
-**Swift:** You can give your natural weapons or any weapons you wield the
-[ghost touch](ref/magic-enh/ghost-touch-weapon) weapon special ability.
-
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
-
-**Replaces:** The death's embrace ability of the Death domain
-
-**Replacement Domain Spells**
-
-**3rd:** chain of perdition
-
-**6th:** planar ally (psychopomps only)
-
-**8th:** trap the soul
-
-### Shadow Subdomain
-
-**Associated Domains:** Darkness, Death
-
-**Associated Deities:** Nocticula, Norgorber, Urgathoa, Zon-Kuthon
-
-**Whispering Shadows (Su)**
-
-**Immediate:** You can darken the shadows around you and cause them to hiss, confounding and
-distracting your enemies. You force a target within 30 feet to reroll a miss chance due to
-[concealment](ref/rule/concealment) or a saving throw against an illusion or necromancy spell. The
-target of this ability must keep the result of the second roll, even if it is worse than the
-original roll.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The bleeding touch ability of the Death domain
-
-**Replacement Domain Spells**
-
-**1st:** ray of enfeeblement
-
-**4th:** phantasmal killer
-
-**8th:** orb of the void
-
-### Undead Subdomain
-
-**Associated Deities:** Aesdurath, Arlachramas, Baalzebul, Barravoclair, Chamiaholom, Charon,
-Chugarra, Circiatto, Deumus, Fumeiyoshi, Gogunta, Ioramvol, Kabriri, Kalma, Lorcan, Mahathallah,
-Menxyr, Mneoc, Mordiggian, Nhimbaloth, Orcus, Ruzel, Set, Sithhud, Urgathoa, Uzumae, Venkelvore,
-Xhamen-Dor, Xsistaid, Yaezhing, Zagresh, Zon-Kuthon, Zura, Zyphus
-
-**Death's Kiss (Su)**
-
-**Ability:** You can cause a creature to take on some of the traits of the undead with a melee touch
-attack. Touched creatures are treated as undead for the purposes of effects that heal or cause
-damage based on positive and negative energy. This effect lasts for a number of rounds equal to 1/2
-your cleric level (minimum 1). It does not apply to the [Turn Undead](ref/feat/turn-undead) or
-[Command Undead](ref/feat/command-undead) feats.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The bleeding touch power of the Death domain
-
-**Replacement Domain Spells**
-
-**2nd:** ghoul touch
-
-**4th:** enervation
-
-**9th:** energy drain
+**Replacement Domain Spells:** 2nd—_ghoul touch_, 4th—_enervation_, 9th—_energy drain_.
 
 ### Variant Domain Powers
 
@@ -218,7 +163,7 @@ can choose to gain the variant domain power upon first gaining the domain in que
 choice to replace the domain power must be made immediately upon gaining access to that domain and
 cannot be changed thereafter.
 
-#### Urgathoa
+#### Urgathoa {#sec-urgathoa}
 
 A risen spirit is akin to a plant that must be tended. Such are the teachings of Urgathoa, the
 goddess who is believed to be the first undead creature. Unlike many of her deific counterparts,
@@ -228,22 +173,10 @@ prolonging the torment and tortured existence of a spirit, they create something
 piece of artwork. In a similar manner, servants of Urgathoa view the possession of a mortal body by
 a deceased spirit as a blessing.
 
-**Necrotic Tending (Sp)**
+**Necrotic Tending (Sp):** You can touch an undead creature or area affected by a haunt as a
+standard action, restoring 1d8 hit points +
+[1 for every 2 cleric levels](ref/misc/fractions-and-rounding) you have. This ability has no effect
+on other creatures. You can use this ability a number of times per day equal to 3 + your Wisdom
+modifier.
 
-**Standard:** You can touch an undead creature or area affected by a haunt, restoring an amount of
-hit points equal to 1d8 + [half](ref/misc/fractions-and-rounding) of your cleric level. This ability
-has no effect on other creatures.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The bleeding touch domain power of the Death domain
-
-### Deities
-
-**These Deities Grant This Domain:** Achaekek, Aesdurath, Ah Pook, Ahriman, Ajids, Andak, Anubis,
-Arlachramas, Atropos, Baalzebul, Barravoclair, Cagnazzo, Chamiaholom, Charon, Chaugnar Faugn,
-Chugarra, Circiatto, Corosbel, Damerrich, Deumus, Fandarra, Farfarello, Fumeiyoshi, Gogunta,
-Hanspur, Ioramvol, Jacarkas, Kabriri, Kalma, Lythertida, Mahathallah, Menxyr, Mneoc, Mordiggian,
-Mrtyu, Narakaas, Nergal, Nhimbaloth, Norgorber, Ongalte, Orcus, Pavnuri, Pharasma, Rahu, Ruzel, Set,
-Shyka, Sithhud, The Pale Horse, Urgathoa, Uzumae, Venkelvore, Xhamen-Dor, Yaezhing, Yhidothrus,
-Zagresh, Zon-Kuthon, Zura, Zyphus
+This replaces the bleeding touch domain power of the Death domain.
