@@ -75,13 +75,13 @@ print = "You perceive the space between light and darkness, and draw power from 
 
 [[entry]]
 id = "ref/discipline/shadow"
-anchor = "phrenic-pool-ability"
-print = "Wisdom."
+anchor = "bonus-spells"
+print = "_[blurred movement](ref/spell/blurred-movement)_ (ACG) (2nd), _[fear the sun](ref/spell/fear-the-sun)_ (4th), _[deeper darkness](ref/spell/deeper-darkness)_ (6th), _[shadow step](ref/spell/shadow-step)_ (UM) (8th), _[shadow evocation](ref/spell/shadow-evocation)_ (10th), _[shadow walk](ref/spell/shadow-walk)_ (12th), _[lunar veil](ref/spell/lunar-veil)_ (UM) (14th), _[umbral strike](ref/spell/umbral-strike)_ (16th), _[polar midnight](ref/spell/polar-midnight)_ (UM) (18th)."
 
 [[entry]]
 id = "ref/discipline/shadow"
-anchor = "bonus-spells"
-print = "_blurred movement_ (2nd), _fear the sun_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _shadow evocation_ (10th), _shadow walk_ (12th), _lunar veil_ (14th), _umbral strike_ (16th), _polar midnight_ (18th)."
+anchor = "phrenic-pool-ability"
+print = "Wisdom."
 
 [[entry]]
 id = "ref/discipline/shadow"
