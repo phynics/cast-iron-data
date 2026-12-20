@@ -171,9 +171,10 @@ the following abilities.
 > minute.
 
 **Incorporeal:** When the spiritualist chooses to manifest the phantom in incorporeal form, the
-phantom appears within 30 feet of the spiritualist as a ghostly apparition. It gains the incorporeal
-subtype, including a deflection bonus to AC equal to its Charisma modifier. Since it isn't an undead
-creature, it takes no damage from holy water or positive energy. Unlike other incorporeal creatures,
-an incorporeal phantom can't attack corporeal creatures, except to deliver touch-attack spells using
-the _deliver touch spell_ ability. An incorporeal manifested phantom can make slam attacks against
-other incorporeal creatures as if it were in ectoplasmic form.
+phantom appears within 30 feet of the spiritualist as a ghostly apparition. It gains the
+[incorporeal subtype](ref/subtype/incorporeal) (_Pathfinder RPG Bestiary_ 301), including a
+deflection bonus to AC equal to its Charisma modifier. Since it isn't an undead creature, it takes
+no damage from holy water or positive energy. Unlike other incorporeal creatures, an incorporeal
+phantom can't attack corporeal creatures, except to deliver touch-attack spells using the _deliver
+touch spell_ ability. An incorporeal manifested phantom can make slam attacks against other
+incorporeal creatures as if it were in ectoplasmic form.
