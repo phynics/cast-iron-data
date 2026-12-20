@@ -13,12 +13,12 @@ page = "35"
 [fields]
 kind = "class_option"
 group = "unchained-summoner-evolution"
+ability_type = "Su"
 +++
 
-**Magic Attacks (Su)**
+1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
 
-**Passive:** The eidolon is infused with magic, allowing it to treat all of its natural attacks as
-if they were magic for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
-
-**At 10th level,** all of the eidolon's natural attacks are treated as the alignment of the eidolon
-for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
+The eidolon is infused with magic, allowing it to treat all of its natural attacks as if they were
+magic for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). If the summoner
+is 10th level or higher, all of the eidolon's natural attacks are treated as the alignment of the
+eidolon for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
