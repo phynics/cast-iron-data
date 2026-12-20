@@ -41,3 +41,24 @@ ref/blessing/wildfire	leaping-flames-minor	print	The printed minor designation u
 ref/druiddomain/erosion	opening	print	Preserve the Erosion Domain heading key and the shared suitable-archetype or divine-patron condition. The separate Rot Warden Nature Bond p. 49 remains in its archetype entry.
 ref/druiddomain/erosion	erosion-aura	print	The printed text omits aura range and duration. Preserve its stated 8th-level gate, saves, one-round construct effect and daily uses.
 ref/druiddomain/erosion	domain-spells	print	Retain all nine printed level assignments in order. APG and ACG source markers are represented by canonical spell links.
+ref/aspect/bat	major-form	print	Bite 1d8 and general 30-foot land speed. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/bat	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/bat	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S), wing (B).
+ref/aspect/bear	major-form	print	40-foot base speed, bite 1d8, two 1d6 claws with grab; retain printed scent (30 feet). First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/bear	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/bear	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S).
+ref/aspect/bull	major-form	print	40-foot base speed. Retain scent without adding a specific range. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/bull	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/bull	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Gore (P), hoof (B), slam (B).
+ref/aspect/falcon	major-form	print	No Falcon-specific FAQ change; 30-foot land speed follows the FAQ fallback. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/falcon	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/falcon	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S), talon (S).
+ref/aspect/frog	major-form	print	Bite 1d6 and general 30-foot land speed. Keep Tongue (Ex) and its distinct 8th- and 15th-level rules. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/frog	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/frog	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S).
+ref/aspect/lizard	major-form	print	First-print values apply, including 40-foot starting speed and 30-foot climb speed gained at 8th. No Lizard-specific FAQ correction. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/lizard	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/lizard	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S), tail slap (B).
+ref/aspect/monkey	major-form	print	Bite 1d6, two claws 1d6 and general 30-foot land speed. Preserve the tail restriction and rend. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/monkey	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
+ref/aspect/monkey	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S).
