@@ -13,174 +13,139 @@ page = "72"
 [fields]
 kind = "class_option"
 group = "oracle-mystery"
+features = [
+  { anchor = "ash-cloud" },
+  { anchor = "breath-of-creation" },
+  { anchor = "burning-magic" },
+  { anchor = "cleansing-flames" },
+  { anchor = "erupt" },
+  { anchor = "fiery-conduit" },
+  { anchor = "lava-walk" },
+  { anchor = "magma-form" },
+  { anchor = "pyroclastic-shove" },
+  { anchor = "touch-of-flame" },
+  { anchor = "sec-final-revelation", level = 20 },
+]
 +++
 
-**Deities**
+**Deities:** [Flauros](ref/faith/flauros), [Mhar](ref/faith/mhar), [Rovagug](ref/faith/rovagug),
+[Valani](ref/faith/valani), [Yamatsumi](ref/faith/yamatsumi) (Pathfinder Campaign Setting: Dragon
+Empires Gazetteer 63), [Ymeri](ref/faith/ymeri). For more information on these deities, see
+Pathfinder Campaign Setting: Inner Sea Gods.
 
-**Details:** [Flauros](ref/faith/flauros), [Mhar](ref/faith/mhar), [Rovagug](ref/faith/rovagug),
-[Valani](ref/faith/valani), [Yamatsumi](ref/faith/yamatsumi), [Ymeri](ref/faith/ymeri).
+**Class Skills:** An oracle with the volcano mystery adds [Climb](ref/skill/climb),
+[Intimidate](ref/skill/intimidate), [Knowledge (geography)](ref/skill/knowledge-geography), and
+[Survival](ref/skill/survival) to her list of class skills.
 
-**Gained class skills:** [Climb](ref/skill/climb), [Intimidate](ref/skill/intimidate),
-[Knowledge (geography)](ref/skill/knowledge-geography), [Survival](ref/skill/survival)
-
-**Bonus Spells**
-
-**Spells:** Burning hands (2nd)
-
-**Spells:** Heat metal (4th)
-
-**Spells:** Protection from energy (6th)
-
-**Spells:** Volcanic storm (8th)
-
-**Spells:** Geyser (10th)
-
-**Spells:** Contagious flame (12th)
-
-**Spells:** Fire storm (14th)
-
-**Spells:** Wall of lava (16th)
-
-**Spells:** Meteor swarm (18th)
+**Bonus Spells:** _[Burning hands](ref/spell/burning-hands)_ (2nd),
+_[heat metal](ref/spell/heat-metal)_ (4th),
+_[protection from energy](ref/spell/protection-from-energy)_ (6th),
+_[volcanic storm](ref/spell/volcanic-storm)_ (UM) (8th), _[geyser](ref/spell/geyser)_ (APG) (10th),
+_[contagious flame](ref/spell/contagious-flame)_ (APG) (12th), _[fire storm](ref/spell/fire-storm)_
+(14th), _[wall of lava](ref/spell/wall-of-lava)_ (APG) (16th),
+_[meteor swarm](ref/spell/meteor-swarm)_ (18th).
 
 ### Revelations
 
-An oracle with the Volcano mystery can choose from any of the following revelations.
+An oracle with the volcano mystery can choose from any of the following revelations.
 
-**Ash Cloud (Su)**
+## Ash Cloud (Su) {#ash-cloud}
 
-**Standard:** You can surround yourself with a 10-foot-radius cloud of ash, which functions as an
-[obscuring mist](ref/spell/obscuring-mist) spell, except you can see through it clearly. The cloud
-is stationary, and remains for 1 round per oracle level. Using this ability again causes your
-previous cloud to fall to the ground.
+As a standard action, you can surround yourself with a 10-foot-radius cloud of ash, which functions
+as an _[obscuring mist](ref/spell/obscuring-mist)_ spell, except you can see through it clearly. The
+cloud is stationary, and remains for 1 round per oracle level. Using this ability again causes your
+previous cloud to fall to the ground. At 7th level, your ash cloud fills with embers. All creatures
+in the cloud except you take 1d6 points of fire damage per round and must succeed at Fortitude saves
+to avoid choking, as though they were breathing in [heavy smoke](ref/rule/smoke-effects) (Core
+Rulebook 444).
 
-**At 7th level,** your _ash cloud_ fills with embers. All creatures in the cloud except you take 1d6
-points of fire damage per round and must succeed at Fortitude saves to avoid choking, as though they
-were breathing in [heavy smoke](ref/rule/smoke-effects).
+## Breath of Creation (Ex) {#breath-of-creation}
 
-**Breath of Creation (Ex)**
+Volcanic vapors elevate your mind even as they ravage your body. When you take
+[Constitution damage](ref/rule/ability-damage-drain) from [volcanic gases](ref/rule/volcanoes), you
+gain a bonus to your Charisma equal to the damage taken. This bonus lasts for 1 hour or until the
+ability damage is healed. The maximum bonus to your Charisma is +2, increasing to +4 at 10th level,
+and to +6 at 15th level.
 
-**Flavor:** Volcanic vapors elevate your mind even as they ravage your body.
+## Burning Magic (Su) {#burning-magic}
 
-**Ability:** When you take [Constitution damage](ref/rule/ability-damage-drain) from
-[volcanic gases](ref/rule/volcanoes), you gain a bonus to your Charisma equal to the damage taken.
-This bonus lasts for 1 hour or until the ability damage is healed. The maximum bonus to your
-Charisma is +2.
+Whenever a creature fails a saving throw against one of your spells that deals fire damage, that
+creature catches on fire, taking 1 point of fire damage per spell level at the beginning of its
+turn. The fire lasts for 1d4 rounds, but it can be extinguished as a move action if the creature
+succeeds at a Reflex save (using the original spell's DC). Dousing the creature with water as a
+standard action grants a +2 bonus on this save, while immersing the creature in water extinguishes
+the fire. Spells that don't grant a saving throw don't cause a creature to catch on fire.
 
-**At 10th level,** the max bonus increases to +4.
+## Cleansing Flames (Su) {#cleansing-flames}
 
-**At 15th level,** the max bonus increases to +6.
+As a swift action, you can take 1d4 points of damage per oracle level to gain a new saving throw
+against a single ongoing effect. The effect must be one for which you already failed a saving throw.
+If you succeed, the effect is removed. At 7th and 15th levels, you can use this ability one
+additional time per day.
 
-**Burning Magic (Su)**
+## Erupt (Su) {#erupt}
 
-**Ability:** Whenever a creature fails a saving throw against one of your spells that deals fire
-damage, that creature catches on fire, taking 1 point of fire damage per spell level at the
-beginning of its turn. The fire lasts for 1d4 rounds, but it can be extinguished as a **move
-action** if the creature succeeds at a Reflex save (using the original spell's DC). Dousing the
-creature with water as a **standard action** grants a +2 bonus on this save, while immersing the
-creature in water extinguishes the fire.
+As a swift action, you cause [flaming](ref/magic-enh/flaming) shards of rock to erupt from your
+body. These shards deal 1d6 points of damage per 2 oracle levels (minimum 1d6) to all creatures in a
+10-foot-radius [burst](ref/misc/burst) (Reflex [half](ref/misc/fractions-and-rounding)).
+[Half](ref/misc/fractions-and-rounding) of this damage is fire damage and the other
+[half](ref/misc/fractions-and-rounding) is piercing damage. The shards create
+[difficult terrain](ref/rule/terrain-and-obstacles) for 1 round. You can use this ability once per
+day, plus one additional time per day at 5th level and every 5 levels thereafter.
 
-**Special:** Spells that don't grant a saving throw don't cause a creature to catch on fire.
+## Fiery Conduit (Su) {#fiery-conduit}
 
-**Cleansing Flames (Su)**
+You can deliver touch spells to burning creatures within 30 feet without actually touching them. For
+the purposes of this ability, burning creatures include creatures that have caught on fire,
+creatures taking ongoing fire damage, and creatures with the fire subtype or that are polymorphed
+into such creatures. You must succeed at a ranged touch attack to affect an unwilling target.
 
-**Swift:** Once per day, you can take 1d4 points of damage per oracle level to gain a new saving
-throw against a single ongoing effect. The effect must be one for which you already failed a saving
-throw. If you succeed, the effect is removed.
+## Lava Walk (Su) {#lava-walk}
 
-**At 7th level,** you can use this ability twice per day.
+You can walk across lava, magma, and similarly heated stone at your normal movement speed. You are
+immune to any fire damage caused by the surface while you walk above it, even if it radiates damage
+at a distance. While using lava walk, you never slip or fall from poor or slippery footing. You can
+use lava walk for 1 minute per day per oracle level. This duration doesn't need to be consecutive,
+but it must be spent in 1-minute increments. You must be at least 3rd level to select this
+revelation.
 
-**At 15th level,** you can do this three times per day.
+## Magma Form (Su) {#magma-form}
 
-**Erupt (Su)**
-
-**Swift:** You cause flaming shards of rock to erupt from your body. These shards deal 1d6 points of
-damage per 2 oracle levels (minimum 1d6) to all creatures in a 10-foot-radius
-[burst](ref/misc/burst) (Reflex half). Half of this damage is fire damage and the other half is
-piercing damage. The shards create [difficult terrain](ref/rule/terrain-and-obstacles) for 1 round.
-
-**Usage:** 1 time/day + 1 per 5 oracle levels
-
-**Fiery Conduit (Su)**
-
-**Ability:** You can deliver touch spells to burning creatures within 30 feet without actually
-touching them. For the purposes of this ability, burning creatures include creatures that have
-caught on fire, creatures taking ongoing fire damage, and creatures with the fire subtype or that
-are polymorphed into such creatures. You must succeed at a ranged touch attack to affect an
-unwilling target.
-
-**Lava Walk (Su)**
-
-**Ability:** You can walk across lava, magma, and similarly heated stone at your normal movement
-speed. You are immune to any fire damage caused by the surface while you walk above it, even if it
-radiates damage at a distance.
-
-While using _lava walk,_ you never slip or fall from poor or slippery footing.
-
-**Usage:** 1 minute/day per oracle level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**Prereq:** 3rd-level oracle
-
-**Magma Form (Su)**
-
-**Standard:** Once per day, you can assume the form of a
+As a standard action, you can assume the form of a
 [Small magma elemental](ref/monster/magma-elemental), as
-[elemental body I](ref/spell/elemental-body-1). You gain the same abilities as if you had chosen an
-earth elemental's form, except your _[earth glide](ref/spell/earth-glide)_ functions as the
-_[earth glide](ref/spell/earth-glide)_ ability of a magma elemental.
+_[elemental body I](ref/spell/elemental-body-1)_. You gain the same abilities as if you had chosen
+an earth elemental's form, except your _[earth glide](ref/spell/earth-glide)_ functions as the
+_[earth glide](ref/spell/earth-glide)_ ability of a magma elemental. At 9th level, you can assume
+the form of a Medium magma elemental, as _[elemental body II](ref/spell/elemental-body-2)_. At 11th
+level, you can assume the form a Large magma elemental, as
+_[elemental body III](ref/spell/elemental-body-3)_. At 13th level, you can assume the form of a Huge
+magma elemental, as _[elemental body IV](ref/spell/elemental-body-4)_. You can use this ability once
+per day, but the duration is 1 hour per oracle level. You must be at least 7th level to choose this
+revelation.
 
-**At 9th level,** you can assume the form of a Medium magma elemental, as
-[elemental body II](ref/spell/elemental-body-2).
+## Pyroclastic Shove (Su) {#pyroclastic-shove}
 
-**At 11th level,** you can assume the form a Large magma elemental, as
-[elemental body III](ref/spell/elemental-body-3).
+As a standard action, you conjure a cascade of volcanic ash to [bull rush](ref/rule/bull-rush) a
+creature within 30 feet of you. The CMB of this cascade is equal to your base attack bonus + your
+Charisma modifier + 4 from the cascade's Gargantuan size. If the [bull rush](ref/rule/bull-rush)
+succeeds, the creature takes 1d6 points of fire damage per oracle level. At 12th and at 17th level,
+you can use this ability one additional time per day. You must be 7th level to select this
+revelation.
 
-**At 13th level,** you can assume the form of a Huge magma elemental, as
-[elemental body IV](ref/spell/elemental-body-4).
+## Touch of Flame (Su) {#touch-of-flame}
 
-**Prereq:** 7th-level oracle
+As a standard action, you can perform a melee touch attack that deals 1d6 points of fire damage + 1
+point for every 2 oracle levels you possess. You can use this ability a number of times per day
+equal to 3 + your Charisma modifier. At 11th level, when you wield a weapon, it is treated as a
+[flaming](ref/magic-enh/flaming) weapon.
 
-**Special:** The duration of this form is one hour per oracle level.
+## Final Revelation {#sec-final-revelation}
 
-**Pyroclastic Shove (Su)**
-
-**Standard:** You conjure a cascade of volcanic ash to [bull rush](ref/rule/bull-rush) a creature
-within 30 feet of you. The CMB of this cascade is equal to your base attack bonus + your Charisma
-modifier + 4 from the cascade's Gargantuan size. If the bull rush succeeds, the creature takes 1d6
-points of fire damage per oracle level.
-
-**Usage:** 1 time/day + 1 per 5 oracle levels beyond 7th
-
-**Prereq:** 7th-level oracle
-
-**Touch of Flame (Su)**
-
-**Standard:** You can perform a melee touch attack that deals 1d6 points of fire damage plus an
-additional amount of points equal to [half](ref/misc/fractions-and-rounding) of your oracle level.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**At 11th level,** any weapon that you wield is treated as a [flaming](ref/magic-enh/flaming)
-weapon.
-
-### Final Revelation
-
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Passive:** The oracle's body takes on the consistency of rock, and her touch carries the heat of a
-volcano. She gains the fire and earth subtypes and becomes [vulnerable](ref/umr/vulnerabilities) to
-cold.
-
-Any fire damage she deals ignores the first 10 points of fire resistance, but not fire immunity.
-
-The oracle gains a +4 bonus to natural armor. Any creature that strikes the oracle with a natural
-weapon or unarmed strike, or that succeeds at a grapple combat maneuver check against her, takes 1d6
-points of fire damage. This damage stacks with other sources of fire damage.
-
-Her attacks with natural weapons, unarmed strikes, and metal-hafted weapons deal an additional 1d6
-points of fire damage.
-
-**Special:** You can suppress or reestablish this heat as a **standard action**.
+At 20th level, the oracle's body takes on the consistency of rock, and her touch carries the heat of
+a volcano. She gains the fire and earth subtypes and becomes [vulnerable](ref/umr/vulnerabilities)
+to cold. Any fire damage she deals ignores the first 10 points of fire resistance, but not fire
+immunity. The oracle gains a +4 bonus to natural armor. Her attacks with natural weapons, unarmed
+strikes, and metal-hafted weapons deal an additional 1d6 points of fire damage. Any creature that
+strikes the oracle with a natural weapon or unarmed strike, or that succeeds at a grapple combat
+maneuver check against her, takes 1d6 points of fire damage. This damage stacks with other sources
+of fire damage. You can suppress or reestablish this heat as a standard action.
