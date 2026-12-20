@@ -13,22 +13,15 @@ page = "114"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Cairn Linnorm Death Curse (Su)**
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
 
-**Ability:** The character channels the power of a
-[cairn linnorm](ref/monster/linnorm-cairn-linnorm). The character's melee attacks deal an additional
-1 point of negative energy damage. If the character is knocked unconscious or killed by an attack or
-spell, the attacker suffers the _curse of decay_ (Will negates).
-
-**Prereq:** 8th-level barbarian
-
-**Curse of Decay**
-
-**Type:** Curse
-
-**Save:** Will 10 + 1/2 the character's level + their Charisma modifier
-
-**Effect:** Target takes 1 point of Con damage per day and ages at a rate of 1 year per day
-(eventually incurring all of the penalties of old age but none of the bonuses)
+The character channels the power of a [cairn linnorm](ref/monster/linnorm-cairn-linnorm). The
+character's melee attacks deal an additional 1 point of negative energy damage. If the character is
+knocked unconscious or killed by an attack or spell, the attacker suffers the curse of decay (Will
+negates). A character must be at least 8th level to select this rage power. _Curse of Decay_: _save_
+Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target takes 1 point of
+Con damage per day and ages at a rate of 1 year per day (eventually incurring all of the penalties
+of old age but none of the bonuses).
