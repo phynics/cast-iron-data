@@ -661,36 +661,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blessing/earthquake"
-name = "Earth Hammer (major)"
-occurrence = 1
-span_sha256 = "2bfb2dae1cb4869dd16fd42720fc00a5095201cdf6b312216955675cfba5f42c"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Earth Hammer (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can touch a weapon to bless it with the force of a mighty earthquake for 1 minute. When the weapon hits a creature, the target must succeed at a Reflex save or fall [prone](ref/rule/prone); either way, the creature is immune to this ability for 24 hours.
-'''
-
-[[resolution]]
-id = "ref/blessing/earthquake"
-name = "Stone's Base (minor)"
-occurrence = 1
-span_sha256 = "fcaf786a84f133c18367d80074c4a56111d1002bd20b58178148f5ea23ef2035"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Stone's Base (minor)**
-
-**Gained:** At 1st Level
-
-**Flavor:** You can touch an ally to bless it with the stalwart resilience of stone.
-
-**Ability:** For 1 minute, the creature gains a +4 bonus to its CMD against maneuvers that would move the ally or knock it prone.
-'''
-
-[[resolution]]
 id = "ref/blessing/evil"
 name = "Battle Companion (major)"
 occurrence = 1
@@ -758,36 +728,6 @@ replacement = '''
 **Flavor:** You can touch one weapon and enhance it with the grandeur of fire.
 
 **Ability:** For 1 minute, this weapon glows red-hot and deals an additional 1d4 points of fire damage with each hit. This additional damage doesn't stack with the additional damage from the [flaming](ref/magic-enh/flaming) or [flaming burst](ref/magic-enh/flaming-burst) weapon special abilities.
-'''
-
-[[resolution]]
-id = "ref/blessing/flood"
-name = "Lasting Breath (minor)"
-occurrence = 1
-span_sha256 = "d154e6d6030a8b964ef5c8a012a88cfe173a60ebefbabe61a9ff57a68ba625d2"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Lasting Breath (minor)**
-
-**Gained:** At 1st Level
-
-**Flavor:** You can touch an ally to bless it with an extra reserve of breath.
-
-**Ability:** For 1 minute, while the ally [holds its breath](ref/misc/hold-your-breath), standard and full-round actions don't decrease the number of rounds the ally can hold its breath.
-'''
-
-[[resolution]]
-id = "ref/blessing/flood"
-name = "Tsunami Burst (major)"
-occurrence = 1
-span_sha256 = "239043cb0886b8f836de199373f9bb81e26d33ab717a013bad4f8be76746f3a5"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Tsunami Burst (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you are hit by a melee attack, you can invoke this blessing as an **immediate action**. A wave of water blasts out from you at your attacker, attempting a [bull rush](ref/rule/bull-rush) combat maneuver check using your CMB but adding your Wisdom modifier instead of your Strength modifier.
 '''
 
 [[resolution]]
@@ -1418,34 +1358,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blessing/tornado"
-name = "Dust Devil (minor)"
-occurrence = 1
-span_sha256 = "6767374b2f6b476c0a49e2753753f6b4655ebbd0f16943fea26efdf4b48ebec0"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Dust Devil (minor)**
-
-**Gained:** At 1st Level
-
-**Ability:** When you hit with a weapon attack, you can use a **swift action** to cause a sudden burst of wind and debris to swirl around your target. The target is [dazzled](ref/misc/dazzled) for 1 minute.
-'''
-
-[[resolution]]
-id = "ref/blessing/tornado"
-name = "Howling Gale (major)"
-occurrence = 1
-span_sha256 = "0abf5b26694d13a8791d5cdfcd195d8a2a70784f9c3235e076ef0b4eee26130d"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Howling Gale (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can invoke a howling windstorm around yourself as a **standard action**. For 1 minute, any Large or smaller creature takes twice as much movement to enter a space adjacent to you due to the winds, and thus can't [take a 5-foot step](ref/rule/take-5-foot-step) to move adjacent to you.
-'''
-
-[[resolution]]
 id = "ref/blessing/travel"
 name = "Agile Feet (minor)"
 occurrence = 1
@@ -1628,34 +1540,6 @@ replacement = '''
 **Gained:** At 10th Level
 
 **Ability:** You can create a barrier of fast winds around yourself for 1 minute. This acts as a [wind wall](ref/spell/wind-wall) on all sides of your square, protects you with [feather fall](ref/spell/feather-fall), and doesn't interfere with your ranged attacks.
-'''
-
-[[resolution]]
-id = "ref/blessing/wildfire"
-name = "Fiery Wake (major)"
-occurrence = 1
-span_sha256 = "f463f0eac4fb6e5ea482ae1f68f2f258af6abf41ecca911404b1d58ca6c06cfd"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Fiery Wake (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you move, you can use a **swift action** to invoke a blazing blessing on yourself. For the rest of your turn, your movement leaves behind a 10-foot-tall wall of opaque fire in your path. The wall burns for 1 minute. A creature that touches the wall takes 2d6 points of fire damage.
-'''
-
-[[resolution]]
-id = "ref/blessing/wildfire"
-name = "Leaping Flames (minor)"
-occurrence = 1
-span_sha256 = "73003ba342e10d165e84867005f519f5a8ed9731206f501f038ef50227303b0f"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Leaping Flames (minor)**
-
-**Gained:** At 1st Level
-
-**Ability:** You touch an ally to bless it with the speed of a wildfire for 1 minute. The ally gains a +10-foot enhancement bonus to its base speed, and the ally gains a +1 dodge bonus to its AC against attacks of opportunity.
 '''
 
 [[resolution]]
@@ -4351,85 +4235,6 @@ She can cast [astral projection](ref/spell/astral-projection) as a [spell-like a
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/battle"
-name = "Battle Spirit (Su)"
-occurrence = 1
-span_sha256 = "b22f7e7c1d1be59350e82368716504a7322c6b98e79599bcb10bf13c78c6b114"
-print = "Advanced Class Guide p. 38"
-replacement = '''
-**Battle Spirit (Su)**
-
-**Ability:** A shaman surrounds herself with the spirit of battle. Allies within 30 feet of the shaman (including the shaman) receive a +1 morale bonus on attack rolls and weapon damage rolls.
-
-**Usage:** 3 + Charisma modifier rounds/day; these rounds need not be consecutive
-
-**At 8th level,** this bonus increases to +2.
-
-**At 16th level,** this bonus increases to +3.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/battle"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "bea8987222d5f588a34a4e9de6251428fe29f7718fb4676c261850e5b49cbe3c"
-print = "Advanced Class Guide p. 37"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of battle.
-
-**Full-round:** She can make a full attack and move up to her speed (either before or after the attacks).
-
-**Ability:** Whenever she scores a critical hit, the attack ignores [damage reduction](ref/rule/damage-reduction).
-
-She gains a +4 insight bonus to AC for the purposes of confirming critical hits against her. If she is reduced to below 0 hit points, she does not die until her negative hit point total exceeds double her Constitution score.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/bones"
-name = "Deathly Being (Su)"
-occurrence = 1
-span_sha256 = "0a67cc3ff5b219e3c63134c2ff31c2901959f3090402decd0f05f67675cbee2e"
-print = "Advanced Class Guide p. 39"
-replacement = '''
-**Deathly Being (Su)**
-
-**Passive:** If the shaman is a living creature, she reacts to positive and negative energy as if
-she were undead - positive energy harms her, while negative energy heals her. If she's an undead
-creature or a creature with the [negative energy affinity](ref/umr/negative-energy-affinity)
-ability, she gains a +1 bonus to her [channel resistance](ref/umr/channel-resistance).
-
-**At 8th level,** if she's a living creature she gains a +4 bonus on saves against death effects and effects that [drain energy](ref/rule/energy-drain-and-negative-levels), or if she's an undead creature her bonus to [channel resistance](ref/rule/channel-resistance) increases to +2.
-
-**At 16th level,** if the shaman is a living creature, she takes no penalties from energy drain effects, though she can still be killed if she accrues more negative levels than she has Hit Dice. Furthermore, after 24 hours any negative levels the shaman has are removed without requiring her to succeed at an additional saving throw. If the shaman is an undead creature, her bonus to [channel resistance](ref/rule/channel-resistance) increases to +4.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/bones"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "01ec3ce00864c5af4673ad6a8d491e8f034cb6382113be3d37f7caf7af97b36e"
-print = "Advanced Class Guide p. 38"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of death.
-
-**Free:** Once per round, she can cast [bleed](ref/spell/bleed) or [stabilize](ref/spell/stabilize).
-
-**Passive:** If she is reduced to below 0 hit points, she automatically stabilizes.
-
-She can cast [animate dead](ref/spell/animate-dead) at will without paying a material component cost, although she is still subject to the usual Hit Dice control limit.
-
-Once per day, she can cast [power word kill](ref/spell/power-word-kill), but the spell can target a creature with 150 hit points or fewer.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/dark-tapestry"
 name = "Horrific Glimpse (Sp)"
 occurrence = 1
@@ -4475,24 +4280,6 @@ Once per day, the shaman can cast [shapechange](ref/spell/shapechange) as a [spe
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/flame"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "c8c3fd0bfd21421f89cf173369c16e0796540845813418febadf45a878e72965"
-print = "Advanced Class Guide p. 39"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of flame.
-
-**Passive:** The shaman gains fire resistance 30.
-
-She can apply any one of the following feats to any fire spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/frost"
 name = "Manifestation"
 occurrence = 1
@@ -4508,73 +4295,6 @@ replacement = '''
 **Passive:** The shaman gains immunity to cold.
 
 She can also apply any one of the following feats to any spell with the cold descriptor that she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to have these feats to use this ability.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Guiding Star (Su)"
-occurrence = 1
-span_sha256 = "8abdcbeb4808a355cd9363d99bbe4ac2d325b9978c99218b9b80038b1ac5d2d1"
-print = "Advanced Class Guide p. 40"
-replacement = '''
-**Guiding Star (Su)**
-
-**Ability:** Whenever the shaman can see the open sky at night, she can determine her precise location and can add her Wisdom modifier to her Charisma modifier on all Charisma-based skill checks.
-
-In addition, once per night while outdoors, she can cast one spell as if it were modified by the [Empower Spell](ref/feat/empower-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell) feat without increasing the spell's casting time or level. The shaman doesn't need to possess the feat to use this ability.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Lure of the Heavens (Su)"
-occurrence = 1
-span_sha256 = "ece155d59731272bf4a69069931b26fff2a681523179e4a24bf55686b758bc51"
-print = "Advanced Class Guide p. 41"
-replacement = '''
-**Lure of the Heavens (Su)**
-
-**Gained:** At 1st Level
-
-**Flavor:** The shaman's connection to the skies above is so strong that her feet barely touch the
-ground.
-
-**Ability:** She no longer leaves tracks.
-
-**At 5th level,** she can hover up to 6 inches above the ground or liquid surfaces.
-
-**At 10th level,** the shaman gains the ability to [fly](ref/spell/fly) (as the spell) for a number of minutes per day equal to her shaman level - the duration does not need to be consecutive, but it must be used in 1-minute increments.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Spirit Animal"
-occurrence = 1
-span_sha256 = "44c48533d2959aff3b68fe9fd3f135ee29613331d9b2263137dd1e61a36718fe"
-print = "Advanced Class Guide p. 41"
-replacement = '''
-**Spirit Animal**
-
-**Passive:** The flesh of the shaman's spirit animal accurately reflects the stars that would be visible in the night sky, no matter where the animal is or the time of day. Due to this, it can be used as a star map.
-
-In addition, it gains a fly speed of 5 feet; if the animal already has a fly speed, instead its fly speed increases by 10 feet. While the animal is flying, a small nimbus of light surrounds it.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/lore"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "fff88d637c8ba285289762b49e441baf4a15cae1265c8cc0f52eb3121fa9327f"
-print = "Advanced Class Guide p. 43"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes an unending font of knowledge and lore.
-
-**Ability:** She can take 20 on all Knowledge skill checks, including those she isn't trained in.
-
-Her understanding of the fundamental underpinnings of reality has also become so advanced that she can cast [wish](ref/spell/wish) once per day. This doesn't require a material component, but the wish cannot be used to grant ability score bonuses or replicate spells with expensive material components.
 '''
 
 [[resolution]]
