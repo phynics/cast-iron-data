@@ -1217,7 +1217,29 @@ class SingleOptionRegion:
 LION_TALENT_INTRO = (176, 446, 184, 238)
 ANTHOLOGY_EXPLOIT_INTRO = (468, 800, 186, 240)
 APG_ACID_BOMB = "ref/discovery/acid-bomb"
+# The Skald rage powers use inverted print titles. Ice crosses columns,
+# and Tor's curse save and effect follow its eligibility sentence.
+ACG_LINNORM_BOUNDS = {
+    "Cairn": ("Curse of Decay", ((108, 445, 492, 672),), "none of the bonuses).", ()),
+    "Crag": ("Curse of Fire", ((108, 445, 690, 816),), "gains vulnerability to fire.", ()),
+    "Fjord": ("Curse of Drowning", ((108, 445, 834, 1014),), "holds its breath.", ()),
+    "Ice": ("Curse of Frost", ((108, 445, 1032, 1050), (468, 800, 114, 204)), "gains vulnerability to cold.", (1,)),
+    "Taiga": ("Curse of Electricity", ((468, 800, 222, 366),), "gains vulnerability to electricity.", ()),
+    "Tarn": ("Curse of Death", ((468, 800, 384, 546),), "by resting.", ()),
+    "Tor": ("Curse of Boiling Blood", ((468, 800, 564, 654), (468, 800, 672, 726)), "boiling blood (this is a pain effect).", (1,)),
+}
+ACG_LINNORM_CURSE_NAMES = {f"ref/ragepower/{kind.lower()}-linnorm-death-curse": curse
+                          for kind, (curse, _, _, _) in ACG_LINNORM_BOUNDS.items()}
 SINGLE_OPTION_REGIONS = {
+    **{
+        f"ref/ragepower/{kind.lower()}-linnorm-death-curse": SingleOptionRegion(
+            "advanced-class-guide", 114, f"{kind} Linnorm Death Curse (Su)",
+            f"Linnorm Death Curse, {kind} (Su):", bounds, end,
+            (108, 445, 312, 330), "The following new rage powers",
+            region_folios=(114,) * len(bounds), continuations=continuations,
+        )
+        for kind, (_, bounds, end, continuations) in ACG_LINNORM_BOUNDS.items()
+    },
     APG_ACID_BOMB: SingleOptionRegion(
         "advanced-players-guide", 29, "Acid Bomb", "Acid bomb*:",
         ((108, 445, 618, 672),), "round later.", region_folios=(29,)),
@@ -1396,7 +1418,8 @@ def single_option_region_print(source, entry_id, page, links=()):
         raise ValueError(f"{entry_id}: could not place original links: {', '.join(lost)}")
     if entry_id == APG_ACID_BOMB:
         intro_printed = read_apg_bomb_mark(source)
-    return prepend_intro(printed, intro_printed), spec.head
+    head = spec.printed_label.removesuffix(":") if entry_id in ACG_LINNORM_CURSE_NAMES else spec.head
+    return prepend_intro(printed, intro_printed), head
 
 
 def compare_single_option_region(entry, source):
@@ -4751,7 +4774,14 @@ def convert_body(e, texts: dict[str, str], levels: dict[str, int | None], anchor
         keep_before = [b.text for b in blocks[:c.start] if not (b.text.startswith("|") and b.text in text)
                        and not ((b.kind == "row" and b.label in dropped_rows) or (b.kind == "name" and b.label == dropped_name))
                        and not duplicate_print_block(b.text, printed_key)]
-        keep_after = [b.text for b in blocks[c.end:] if not (b.text.startswith("|") and b.text in text)
+        after = blocks[c.end:]
+        # The bounded Linnorm proposals already include the printed curse save and effect.
+        curse_name = ACG_LINNORM_CURSE_NAMES.get(getattr(e, "id", ""))
+        if curse_name and prose_key(curse_name) in printed_key:
+            duplicate = [("name", curse_name), ("row", "Type"), ("row", "Save"), ("row", "Effect")]
+            if [(block.kind, block.label) for block in after[:len(duplicate)]] == duplicate:
+                after = after[len(duplicate):]
+        keep_after = [b.text for b in after if not (b.text.startswith("|") and b.text in text)
                       and not ((b.kind == "row" and b.label in dropped_rows) or (b.kind == "name" and b.label == dropped_name))
                       and not duplicate_print_block(b.text, printed_key)]
         return "\n" + "\n\n".join(keep_before + [text] + keep_after).strip("\n") + "\n", []
@@ -5566,6 +5596,30 @@ def self_test() -> int:
     eq(marked_head_intro("advanced-players-guide", "ref/discovery/precise-bombs"), "",
        "the APG Acid bomb rule does not attach to an unrelated option")
     INTRO_MARK_TEXT.pop(("advanced-players-guide", APG_ACID_BOMB))
+
+    linnorm = fp.Book({"1": 12}, {115: [
+        (312, 108, 1, "The following new rage powers can be taken by any", 332),
+        (330, 108, 1, "barbarian or skald who meets the prerequisites.", 332),
+        (1032, 121, 1, "<i>Linnorm Death Curse, Ice (Su)</i>: The power", 318),
+        (114, 468, 1, "continues in the other column.", 332),
+        (204, 468, 1, "The target gains vulnerability to cold.", 332),
+        (222, 481, 1, "Taiga starts here.", 319),
+        (564, 481, 1, "<i>Linnorm Death Curse, Tor (Su)</i>: The power begins here.", 319),
+        (654, 468, 1, "A character must be at least 8th level to select this rage power.", 332),
+        (672, 468, 1, "Curse of Boiling Blood: save Will; effect deals pain from its", 332),
+        (726, 468, 1, "boiling blood (this is a pain effect).", 332),
+        (744, 481, 1, "Raging Flier starts here.", 319),
+    ]}, {115: 114}, set())
+    linnorm_intro = "The following new rage powers can be taken by any barbarian or skald who meets the prerequisites."
+    eq(single_option_region_print(linnorm, "ref/ragepower/ice-linnorm-death-curse", 114),
+       (linnorm_intro + "\n\nThe power continues in the other column. The target gains vulnerability to cold.",
+        "Linnorm Death Curse, Ice (Su)"),
+       "Ice Linnorm retains the verified cross-column continuation")
+    eq(single_option_region_print(linnorm, "ref/ragepower/tor-linnorm-death-curse", 114),
+       (linnorm_intro + "\n\nThe power begins here. A character must be at least 8th level to select this rage power. "
+        "Curse of Boiling Blood: save Will; effect deals pain from its boiling blood (this is a pain effect).",
+        "Linnorm Death Curse, Tor (Su)"),
+       "Tor Linnorm includes its save and effect and stops before Raging Flier")
 
     def um_block(label, prose="", page=34):
         runs = [(label, True, False)]
