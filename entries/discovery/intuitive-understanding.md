@@ -13,15 +13,13 @@ page = "20"
 [fields]
 kind = "class_option"
 group = "alchemist-discovery"
+ability_type = "Sp"
 +++
 
-**Intuitive Understanding**
-
-**Passive:** If the alchemist drinks an extract of the divination school while under the effects of
-a _cognatogen,_ his effective caster level temporarily increases by 2. In addition, while under the
-effects of a _cognatogen,_ the alchemist may use [augury](ref/spell/augury) once as a
-[spell-like ability](ref/umr/spell-like-abilities) (caster level equal to his alchemist level).
-
-**At 10th level,** he can use [divination](ref/spell/divination) instead.
-
-**Prereq:** 4th-level alchemist, [cognatogen](ref/discovery/cognatogen)
+If the alchemist drinks an extract of the divination school while under the effects of a
+[cognatogen](ref/discovery/cognatogen), his effective caster level temporarily increases by 2. In
+addition, while under the effects of a cognatogen, the alchemist may use
+_[augury](ref/spell/augury)_ once as a [spell-like ability](ref/umr/spell-like-abilities) (caster
+level equal to his alchemist level). At 10th level, he can use _[divination](ref/spell/divination)_
+instead. An alchemist must be at least 4th level and must have the
+[cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery.

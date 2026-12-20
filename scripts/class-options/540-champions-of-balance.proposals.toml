@@ -8,7 +8,7 @@ print = "You maintain balance by calling on opposing forces when summoning. When
 [[entry]]
 id = "ref/arcanedisc/beyond-morality"
 anchor = "beyond-morality"
-print = "As long as you are neutral, you may choose to be treated as the most favorable alignment when affected by spells whose effects vary based on alignment (such as [holy word](ref/spell/holy-word)). If you are neutral in relation to evil and good, you may choose to be treated as good or evil. If you are neutral in relation to chaos and law, you may choose to be treated as lawful or chaotic. You may only choose to be treated as one alignment type along a single axis at a time (for instance, if you were within the area of both a ma9ic circle a9ainst evil spell and an unholy bli9ht spell, you would have to choose to be either evil, good, or neutral for the purpose of determining the spells' effects). You must be at least an 9th-level wizard to select this discovery."
+print = "As long as you are neutral, you may choose to be treated as the most favorable alignment when affected by spells whose effects vary based on alignment (such as [holy word](ref/spell/holy-word)). If you are neutral in relation to evil and good, you may choose to be treated as good or evil. If you are neutral in relation to chaos and law, you may choose to be treated as lawful or chaotic. You may only choose to be treated as one alignment type along a single axis at a time (for instance, if you were within the area of both a [magic circle against evil](ref/spell/magic-circle-against-evil) spell and an [unholy blight](ref/spell/unholy-blight) spell, you would have to choose to be either evil, good, or neutral for the purpose of determining the spells' effects). You must be at least an 9th-level wizard to select this discovery."
 
 [[entry]]
 id = "ref/arcanedisc/creative-destruction"
@@ -18,7 +18,7 @@ print = "You have learned how to use destructive energy to empower yourself. Whe
 [[entry]]
 id = "ref/arcanedisc/defensive-feedback"
 anchor = "defensive-feedback"
-print = "Rather than dissipate damaging energy, you can redirect some ofit back to its source. When an abjuration spell you cast prevents damage (with [damage reduction](ref/rule/damage-reduction) or energy resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage for every 10 points of damage prevented."
+print = "Rather than dissipate damaging energy, you can redirect some of it back to its source. When an abjuration spell you cast prevents damage (with [damage reduction](ref/rule/damage-reduction) or energy resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage for every 10 points of damage prevented."
 
 [[entry]]
 id = "ref/arcanedisc/idealize"
@@ -26,14 +26,24 @@ anchor = "idealize"
 print = "In your quest for self-perfection, you have discovered a way to further enhance yourself and others. When a transmutation spell you cast grants an enhancement bonus to an ability score, that bonus increases by 2. At 20th level, the bonus increases by 4. You must be at least a 10th-level wizard to select this discovery."
 
 [[entry]]
+id = "ref/discovery/anarchic-bombs"
+anchor = "anarchic-bombs"
+print = "Discoveries marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it deal chaotic divine damage. Lawful creatures that take a direct hit from an anarchic bomb must succeed at a Fortitude save or be [staggered](ref/misc/staggered) on their next turn. Against neutral creatures, anarchic bombs deal half damage, and such targets are not affected by their staggering effect. Anarchic bombs have no effect on chaotic-aligned creatures. An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
+id = "ref/discovery/axiomatic-bombs"
+anchor = "axiomatic-bombs"
+print = "Discoveries marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it deal lawful divine damage. Chaotic creatures that take a direct hit from an axiomatic bomb must succeed at a Fortitude save or be [staggered](ref/misc/staggered) on their next turn. Against neutral creatures, axiomatic bombs deal half damage, and such targets are not affected by their staggering effect. Axiomatic bombs have no effect on lawful creatures. An alchemist must be at least 8th level before selecting this discovery."
+
+[[entry]]
 id = "ref/discovery/collective-memory"
 anchor = "collective-memory"
-print = "While under the effects of a [cognatogen](ref/discovery/cognatogen) (Pathfinder RPG Ultimate Ma,gic is), the alchemist adds halfhis class level on all Knowledge skill checks and may attempt all Knowledge skill checks untrained. This bonus does not stack with the second Intelligence bonus granted by the [mindchemist](ref/arc-alchemist/mindchemist) archetype's perfect recall class feature. An alchemist must have the [cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery."
+print = "While under the effects of a [cognatogen](ref/discovery/cognatogen), the alchemist adds half his class level on all Knowledge skill checks and may attempt all Knowledge skill checks untrained. This bonus does not stack with the second Intelligence bonus granted by the [mindchemist](ref/arc-alchemist/mindchemist) archetype's perfect recall class feature. An alchemist must have the [cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery."
 
 [[entry]]
 id = "ref/discovery/intuitive-understanding"
 anchor = "intuitive-understanding"
-print = "If the alchemist drinks an extract of the [divination](ref/spell/divination) school while under the effects of a [cognatogen](ref/discovery/cognatogen) (Ultimate Ma,gic is), his effective caster level temporarily increases by 2. In addition, while under the effects of a cognatogen, the alchemist may use au,gury once as a [spell-like ability](ref/umr/spell-like-abilities) (caster level equal to his alchemist level). At 10th level, he can use divination instead. An alchemist must be at least 4th level and must have the [cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery."
+print = "If the alchemist drinks an extract of the divination school while under the effects of a [cognatogen](ref/discovery/cognatogen), his effective caster level temporarily increases by 2. In addition, while under the effects of a cognatogen, the alchemist may use _[augury](ref/spell/augury)_ once as a [spell-like ability](ref/umr/spell-like-abilities) (caster level equal to his alchemist level). At 10th level, he can use _[divination](ref/spell/divination)_ instead. An alchemist must be at least 4th level and must have the [cognatogen](ref/discovery/cognatogen) discovery before selecting this discovery."
 
 [[entry]]
 id = "ref/ninjatrick/blood-debt"
@@ -171,6 +181,11 @@ print = "At 4th level, a survivor learns how to create a snare trap (Pathfinder 
 id = "ref/order/order-of-the-scales"
 anchor = "launch-trap"
 print = "At 9th level, a survivor can affix a magical ranger trap to an arrow or thrown weapon, allowing her to set the trap remotely or use it as a direct attack. Attaching the trap to the projectile is part of the full-round action of creating a new trap. The trapped projectile is fired or thrown in the normal manner. If the projectile is fired at a square, the trap is treated as if the survivor had set the trap in that square, except the DC is 5 lower than normal. If the projectile is fired at a creature, the target takes damage from the ranged weapon and is treated as if it had triggered the trap (saving throw applies, if any). The attack has a"
+
+[[entry]]
+id = "ref/ragepower/impelling-disarm"
+anchor = "impelling-disarm"
+print = "Once per rage, the barbarian can make a [disarm](ref/rule/disarm) attempt against a target in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the barbarian sends the target's weapon flying—either straight at the target, or spinning away to strike another foe up to 20 feet away. This ranged attack counts as [throwing a weapon that isn't designed to be thrown](ref/rule/weapons), even if the weapon disarmed is a thrown weapon. The barbarian makes a ranged attack, which doesn't provoke attacks of opportunity, at either the target of his disarm maneuver or another creature within 20 feet. If the barbarian is aiming for the disarmed creature, the foe doesn't count as being in melee for determining any penalty on the ranged attack from throwing a ranged weapon into melee. If the ranged attack hits, the disarmed weapon deals damage as if the barbarian had thrown it. The barbarian can choose to aim the disarmed weapon at a square rather than at a foe. A barbarian must be at least 4th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/savage-dirty-trick"

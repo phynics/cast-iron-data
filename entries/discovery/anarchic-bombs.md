@@ -15,12 +15,12 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Anarchic Bombs**
+Discoveries marked with an asterisk (\*) do not stack. Only one such discovery can be applied to an
+individual bomb.
 
-**Ability:** When the alchemist creates a bomb, he can choose to have it deal chaotic divine damage.
-Lawful creatures that take a direct hit from an _anarchic bomb_ must succeed at a Fortitude save or
-be [staggered](ref/misc/staggered) on their next turn. Against neutral creatures, _anarchic bombs_
-deal half damage, and such targets are not affected by their staggering effect. _Anarchic bombs_
-have no effect on chaotic-aligned creatures.
-
-**Prereq:** 8th-level alchemist
+When the alchemist creates a bomb, he can choose to have it deal chaotic divine damage. Lawful
+creatures that take a direct hit from an anarchic bomb must succeed at a Fortitude save or be
+[staggered](ref/misc/staggered) on their next turn. Against neutral creatures, anarchic bombs deal
+half damage, and such targets are not affected by their staggering effect. Anarchic bombs have no
+effect on chaotic-aligned creatures. An alchemist must be at least 8th level before selecting this
+discovery.
