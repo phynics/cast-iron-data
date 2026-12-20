@@ -13,34 +13,30 @@ page = "29"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 The aspect of the bear invokes a juggernaut of tireless endurance and furious power. Those who take
 this aspect are known for surviving severe wounds and delivering punishing blows in return.
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Passive:** You gain a +2 enhancement bonus to your Constitution score.
+You gain a +2 enhancement bonus to your Constitution score. At 8th level, the bonus increases to +4,
+and at 15th level it increases to +6.
 
-**At 8th level,** the bonus increases to +4.
+## Major Form {#major-form}
 
-**At 15th level,** the bonus increases to +6.
-
-**Major Form**
-
-**Ability:** Your shape changes to that of a [dire bear](ref/monster/bear-dire-bear-cave-bear).
-While in this form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision),
+Your shape changes to that of a [dire bear](ref/monster/bear-dire-bear-cave-bear). While in this
+form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision)
 [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d8 damage), and two
-claw attacks (1d6 damage) with the [grab](ref/umr/grab) ability.
+claw attacks (1d6 damage) with the [grab](ref/umr/grab) ability. At 8th level, you gain
+[Improved Natural Attack](ref/feat/improved-natural-attack) with your claws. At 15th level, the
+critical multiplier of your claw attack increases by 1 (×2 becomes ×3) to a maximum of ×4, and you
+gain the [Awesome Blow](ref/feat/awesome-blow) feat.
 
-**At 8th level,** you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your
-claws.
+**Functions As:** _[Beast Shape II](ref/spell/beast-shape-2)_.
 
-**At 15th level,** the critical multiplier of your claw attack increases by 1 (×2 becomes ×3) to a
-maximum of ×4, and you gain the [Awesome Blow](ref/feat/awesome-blow) feat.
-
-**Functions As:** [Beast Shape II](ref/spell/beast-shape-2)
-
-**Alternate Natural Attacks**
-
-**Details:** Bite (B, P, S)
+**Alternate Natural Attacks:** Bite (B, P, S).
