@@ -1052,69 +1052,6 @@ at which time the hut stops where it is and reverts to its nonmagical state.
 '''
 
 [[resolution]]
-id = "ref/hkorder/order-of-the-chain"
-name = "1: Taken Alive (Ex)"
-occurrence = 1
-span_sha256 = "4991c505c9e14a939ddfc54a0531bdd02190e547457d1723f439c15013d54915"
-print = "Path of the Hellknight p. 10"
-replacement = '''
-**1: Taken Alive (Ex)**
-
-**Flavor:** You are an expert in hunting your quarry and capturing it alive.
-
-**Passive:** You take no penalty on attack rolls for using a flail to deal nonlethal damage.
-
-Additionally, while performing your reckoning, you can focus on understanding one specific individual. For the next 24 hours, you gain a +4 bonus on [Perception](ref/skill/perception), [Sense Motive](ref/skill/sense-motive), and [Survival](ref/skill/survival) checks that relate to noticing, seeing through the disguises of, interrogating others about the location of, or tracking that individual, or any activity directly related to doing so.
-'''
-
-[[resolution]]
-id = "ref/hkorder/order-of-the-chain"
-name = "3: True Identities (Su)"
-occurrence = 1
-span_sha256 = "0329bb42fa6efe2db8231c86361c787fceefb1526523423518aaffe39f43722f"
-print = "Path of the Hellknight p. 10"
-replacement = '''
-**3: True Identities (Su)**
-
-**Flavor:** You are not easily fooled by those who would hide their true natures.
-
-**Passive:** You gain a +4 bonus on Will saving throws to disbelieve illusions.
-
-**Free:** Three times per day, when you successfully disbelieve an illusion that has a duration of
-longer than instantaneous (normally or using _[true seeing](ref/spell/true-seeing)_), you can
-attempt to dispel the illusion. Treat this as a targeted dispel, as per the spell
-[dispel magic](ref/spell/dispel-magic), but targeting only illusions and with your caster level
-equal to your character level.
-'''
-
-[[resolution]]
-id = "ref/hkorder/order-of-the-scourge"
-name = "3: Reason to Fear (Su)"
-occurrence = 1
-span_sha256 = "fdb07a2a48e67d861c00e5b2c9f3d166548fa7b4f4c80d97e366814e592c86ce"
-print = "Path of the Hellknight p. 46"
-replacement = '''
-**3: Reason to Fear (Su)**
-
-**Flavor:** You fear nothing, as you know you are a source of nightmares.
-
-**Passive:** You are immune to fear (magical or otherwise).
-
-**Free:** Three times per day, when you are the target of a fear effect or within a fear effect's
-area, you can target the creature from which the fear effect originated with a
-[phantasmal killer](ref/spell/phantasmal-killer) spell effect (DC = 14 + your Charisma modifier)
-when you strike it with a weapon. You must deal at least 1 point of damage to use this ability.
-
-This functions in all other ways as if your weapon were a
-[spell storing](ref/magic-enh/spell-storing) weapon with a
-_[phantasmal killer](ref/spell/phantasmal-killer)_ spell stored within.
-
-^There are no official stats for a scourge, but the \[Duergar Slaver^(npc/duergar\_slaver) describes
-a scourge as "a [cat-o'-nine-tails](ref/eq-weapon/cat-o-nine-tails) that deals lethal damage." —
-_Inner Sea NPC Codex pg. 20_\]\{from=1\}
-'''
-
-[[resolution]]
 id = "ref/implement/conjuration"
 name = "Psychic Fog (Sp)"
 occurrence = 1

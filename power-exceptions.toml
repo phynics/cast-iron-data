@@ -4,62 +4,6 @@
 # a reason and the book title and page. Never edit an id; remove a row when its power is resolved.
 
 [[exception]]
-id = "ref/hkorder/order-of-the-chain"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "34af779f6035f39758ab00b08faaf9326489b52ec839037716c97afd142f5d9a"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 10"
-
-[[exception]]
-id = "ref/hkorder/order-of-the-gate"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "88e8d913eccdd1a328d1fad0e09b57e7745648eb7aa501b03423f119b1830b58"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 16"
-
-[[exception]]
-id = "ref/hkorder/order-of-the-godclaw"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "f03f8f1fa7a948b8a24eb93ab867027deec25a523db3ed3afc60a5faf9b54752"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 22"
-
-[[exception]]
-id = "ref/hkorder/order-of-the-nail"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "bde04e05a48629cb6857077aead272753f0924e80433dc19e8d775aa8c73432e"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 28"
-
-[[exception]]
-id = "ref/hkorder/order-of-the-pyre"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "dc9d3782a10a35991e797afdd0939ec7b4b5659f6e17818861141a213e916c9e"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 34"
-
-[[exception]]
-id = "ref/hkorder/order-of-the-rack"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "7193ef7b4df64a1da4e8ebd2ed89c2687b130ac1966bb34627987d8fe65e7d05"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 40"
-
-[[exception]]
-id = "ref/hkorder/order-of-the-scourge"
-name = "Reckoning"
-occurrence = 1
-span_sha256 = "cc1c8b8d4500f6303272b50f318b374eb71e8fc2bf03eb05b4dab12cb8fba0d4"
-reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` with its description and its benefit), not a power, and the paragraph after it describes the order. The owner decides whether `Reckoning` joins the section labels that are no powers (decision 2026-11-21-class-option-power-owner-cases, case 5)."
-print = "Path of the Hellknight p. 46"
-
-[[exception]]
 id = "ref/sorcbloodline/pestilence"
 name = "Pestilential Breath (Su)"
 occurrence = 1
