@@ -13,84 +13,71 @@ page = "22"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "frightful-charger", level = 1 },
+  { anchor = "ghost-strike", level = 4 },
+  { anchor = "death-s-gift", level = 8 },
+  { anchor = "frightful-strikes", level = 12 },
+  { anchor = "incorporeal-bloodrager", level = 16 },
+  { anchor = "one-foot-in-the-grave", level = 20 },
+]
 +++
 
 ## Undead Bloodline
 
 The foul corruption of undeath is a part of you. Somewhere in the past, death became infused with
 your lineage. Your connection to the attributes of the undead bestows frightening power when your
-_bloodrage._
+bloodrage.
 
 **Bonus Feats:** [Diehard](ref/feat/diehard), [Dodge](ref/feat/dodge),
 [Endurance](ref/feat/endurance), [Intimidating Prowess](ref/feat/intimidating-prowess),
-[Iron Will](ref/feat/iron-will), [Mobility](ref/feat/mobility), [Toughness](ref/feat/toughness)
+[Iron Will](ref/feat/iron-will), [Mobility](ref/feat/mobility), [Toughness](ref/feat/toughness).
 
-**Bonus Spells by Bloodrager Level**
-
-**Spells:** Chill touch (7th)
-
-**Spells:** False life (10th)
-
-**Spells:** Vampiric touch (13th)
-
-**Spells:** Enervation (16th)
+**Bonus Spells:** _[Chill touch](ref/spell/chill-touch)_ (7th), _[false life](ref/spell/false-life)_
+(10th), _[vampiric touch](ref/spell/vampiric-touch)_ (13th), _[enervation](ref/spell/enervation)_
+(16th).
 
 ### Bloodline Powers
 
-When you enter a _bloodrage,_ the powers of undeath manifest, empowering your attacks with fear and
+When you enter a bloodrage, the powers of undeath manifest, empowering your attacks with fear and
 your body with foul resistances.
 
-**Frightful Charger (Su)**
+## Frightful Charger (Su) {#frightful-charger}
 
-**Gained:** At 1st Level
-
-**Ability:** When you hit a creature with a [charge](ref/rule/charge) attack, that creature becomes
+At 1st level, when you hit a creature with a [charge](ref/rule/charge) attack, that creature becomes
 [shaken](ref/misc/shaken) for a number of rounds equal to 1/2 your bloodrager level (minimum 1).
-This effect does not cause an existing shaken or frightened condition (from this ability or another
-source) to turn into frightened or panicked. This is a mind-affecting fear effect.
+This effect does not cause an existing shaken or [frightened](ref/misc/frightened) condition (from
+this ability or another source) to turn into [frightened](ref/misc/frightened) or
+[panicked](ref/misc/panicked). This is a mind-affecting fear effect.
 
-**Ghost Strike (Su)**
+## Ghost Strike (Su) {#ghost-strike}
 
-**Gained:** At 4th Level
+At 4th level, your melee attacks are treated as if they have the
+_[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability.
 
-**Passive:** Your melee attacks are treated as if they have the
-[ghost touch](ref/magic-enh/ghost-touch-weapon) weapon special ability.
+## Death's Gift (Su) {#death-s-gift}
 
-**Death's Gift (Su)**
+At 8th level, you gain cold [resistance](ref/umr/resistance) 10, as well as DR 10/— against
+nonlethal damage.
 
-**Gained:** At 8th Level
+## Frightful Strikes (Su) {#frightful-strikes}
 
-**Passive:** You gain cold [resistance](ref/umr/resistance) 10, as well as DR 10/- against nonlethal
-damage.
+At 12th level, as a swift action once per bloodrage you can empower your melee attacks with fear.
+For 1 round, creatures you hit with your melee attacks become [shaken](ref/misc/shaken). Creatures
+who are already [shaken](ref/misc/shaken) become [frightened](ref/misc/frightened). At 16th level,
+those who are already frightened become [panicked](ref/misc/panicked). This is a mind-affecting fear
+effect.
 
-**Frightful Strikes (Su)**
+## Incorporeal Bloodrager (Su) {#incorporeal-bloodrager}
 
-**Gained:** At 12th Level
+At 16th level, once per day you can choose to become [incorporeal](ref/umr/incorporeal). You take
+only half damage from magic corporeal sources, and you take no damage from non-magic weapons and
+objects. Your attacks deal damage as normal due to your ghost strike bloodrage power.
 
-**Swift:** You can empower your melee attacks with fear. For 1 round, creatures you hit with your
-melee attacks become shaken. Creatures who are already shaken become
-[frightened](ref/misc/frightened). This is a mind-affecting fear effect.
+## One Foot in the Grave (Ex) {#one-foot-in-the-grave}
 
-**Usage:** Once per _bloodrage._
-
-**At 16th level,** those who are already frightened become [panicked](ref/misc/panicked).
-
-**Incorporeal Bloodrager (Su)**
-
-**Gained:** At 16th Level
-
-**Ability:** You can choose to become [incorporeal](ref/umr/incorporeal). You take only half damage
-from magic corporeal sources, and you take no damage from non-magic weapons and objects. Your
-attacks deal damage as normal due to your _ghost strike_ bloodrage power.
-
-**Usage:** Once a day.
-
-**One Foot in the Grave (Ex)**
-
-**Gained:** At 20th Level
-
-**Passive:** You gain [immunity](ref/umr/immunity) to cold, nonlethal damage, paralysis, and sleep.
-The DR from your [damage reduction](ref/rule/damage-reduction) ability increases to 8. Unintelligent
-undead don't notice you unless you attack them. You gain a +4 morale bonus on saving throws made
-against spells and [spell-like abilities](ref/umr/spell-like-abilities) cast by undead. You have
-these benefits constantly, even while not _bloodraging._
+At 20th level, you gain [immunity](ref/umr/immunity) to cold, nonlethal damage, paralysis, and
+sleep. The DR from your [damage reduction](ref/rule/damage-reduction) ability increases to 8.
+Unintelligent undead don't notice you unless you attack them. You gain a +4 morale bonus on saving
+throws made against spells and [spell-like abilities](ref/umr/spell-like-abilities) cast by undead.
+You have these benefits constantly, even while not bloodraging.
