@@ -1605,70 +1605,6 @@ gunslinger must declare the utility shot she is using before firing the shot.
 '''
 
 [[resolution]]
-id = "ref/discipline/rivethun"
-name = "Greater Spirit Channeling (Su)"
-occurrence = 1
-span_sha256 = "d74598eb8587d4b7f93b94abcee578214a364f5315f0762885f05131b8c02527"
-print = "Adventurer's Guide p. 168"
-replacement = '''
-**Greater Spirit Channeling (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** When you open your body to a wandering spirit, you also gain that wandering spirit's _greater spirit ability_ as long as you are in a metamorphosed form.
-'''
-
-[[resolution]]
-id = "ref/discipline/rivethun"
-name = "Spirit Channeling (Su)"
-occurrence = 1
-span_sha256 = "6913527d50085a1b0d9664b82877931a335e713ae359afd41d5aca6dfdaac64a"
-print = "Adventurer's Guide p. 168"
-replacement = '''
-**Spirit Channeling (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** As your self-awareness expands, you become increasingly attuned to the spirit world
-around you.
-
-**Ability:** As part of your meditation to initiate _metamorphosis,_ you can invite a [wandering spirit](ref/ability/shaman-spirits) to share your body as if you were a [shaman](ref/class/shaman). You gain the associated 1st-level _spirit ability_ as long as you maintain your altered form, but your _metamorphosis_ form also exhibits some aspect of the spirit you host, such as vivid red hair for a [flame](ref/shamanspirit/flame) spirit or gauntness for a [bones](ref/shamanspirit/bones) spirit.
-'''
-
-[[resolution]]
-id = "ref/discipline/shadow"
-name = "Adumbration (Su)"
-occurrence = 1
-span_sha256 = "90138d14ecf44071a63d543dd6481c75f4f1bc50a58cefd900a585784d28b5d8"
-print = "Blood of Shadows p. 17"
-replacement = '''
-**Adumbration (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** Shadows move to conceal you.
-
-**Ability:** You gain a bonus on [Stealth](ref/skill/stealth) checks equal to half your level. In addition, you can use the Stealth skill even while being observed and without [cover](ref/rule/cover) or concealment, as long as you are within 10 feet of a shadow other than your own. You gain no benefit from adumbration in areas of [bright light](ref/rule/vision-and-light).
-'''
-
-[[resolution]]
-id = "ref/discipline/shadow"
-name = "Dark Defense (Su)"
-occurrence = 1
-span_sha256 = "b53dabc4ccf52c39b7b69fdea54c6a93da3151e6f0168ea567c57eee8978c241"
-print = "Blood of Shadows p. 17"
-replacement = '''
-**Dark Defense (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** Light and darkness become your allies, moving around you to protect you from your
-enemies.
-
-**Ability:** You gain a +2 deflection bonus to Armor Class against any attack while you benefit from [concealment](ref/rule/concealment) against that attack. If you have full concealment from that attack, this deflection bonus increases to +4.
-'''
-
-[[resolution]]
 id = "ref/discipline/sorrow"
 name = "Fortress of Sorrow (Sp)"
 occurrence = 1
@@ -1773,39 +1709,6 @@ telepathic contact with you. For 1 round per psychic level you possess, you supp
 or confused, cowering, frightened, panicked, or shaken condition affecting that creature. You can
 suppress only one effect at a time with this ability, and choosing a new target ends the suppression
 for the character you previously chose.
-'''
-
-[[resolution]]
-id = "ref/discipline/warp"
-name = "Sidestep (Su)"
-occurrence = 1
-span_sha256 = "84c3ae3ab81302d8957cf2d946b18f1e85f2346863042ec0b9fb04f7584ef164"
-print = "Blood of the Beast p. 23"
-replacement = '''
-**Sidestep (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** You can push your way through holes in reality, crossing vast distances in a single
-stride.
-
-**Ability:** You can teleport up to 10 feet per psychic level per day as a **move action**. This teleportation must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You must have line of sight to your destination to use this ability. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature transported.
-'''
-
-[[resolution]]
-id = "ref/discipline/warp"
-name = "Turn Aside (Su)"
-occurrence = 1
-span_sha256 = "f6e3b2774d17aa656260f988e22eded735378cab74b73894d8d93914b33a554a"
-print = "Blood of the Beast p. 23"
-replacement = '''
-**Turn Aside (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** You can compress or inflate enough space around you to turn aside ranged attacks.
-
-**Ability:** You gain [Deflect Arrows](ref/feat/deflect-arrows) as a bonus feat. You can expend 1 point from your phrenic pool as an **immediate action** to gain a +4 deflection bonus against a single ranged attack.
 '''
 
 [[resolution]]

@@ -112,13 +112,13 @@ print = "Ratfolk mythology claims they were appointed by the gods to sniff out t
 
 [[entry]]
 id = "ref/discipline/warp"
-anchor = "phrenic-pool-ability"
-print = "Charisma."
+anchor = "bonus-spells"
+print = "_[Entropic shield](ref/spell/entropic-shield)_ (1st), _[apport object](ref/spell/apport-object)_ (OA) (4th), _[displacement](ref/spell/displacement)_ (6th), _[dimension door](ref/spell/dimension-door)_ (8th), _[dismissal](ref/spell/dismissal)_ (10th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (12th), _[greater teleport](ref/spell/teleport-greater)_ (14th), _[dimensional lock](ref/spell/dimensional-lock)_ (16th), _[interplanetary teleport](ref/spell/interplanetary-teleport)_ (UM) (18th)."
 
 [[entry]]
 id = "ref/discipline/warp"
-anchor = "bonus-spells"
-print = "_Entropic shield_ (1st), _apport object_ (4th), _displacement_ (6th), _dimension door_ (8th), _dismissal_ (10th), _ethereal jaunt_ (12th), _greater teleport_ (14th), _dimensional lock_ (16th), _interplanetary teleport_ (18th)."
+anchor = "phrenic-pool-ability"
+print = "Charisma."
 
 [[entry]]
 id = "ref/discipline/warp"
