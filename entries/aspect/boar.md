@@ -13,31 +13,29 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 Those with the aspect of the boar are famously stubborn.
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Ability:** You gain [Diehard](ref/feat/diehard) as a bonus feat.
+You gain [Diehard](ref/feat/diehard) as a bonus feat. At 8th level, you add your Hit Dice to your
+Constitution when determining the negative number of hit points at which you die.
 
-**At 8th level,** you add your Hit Dice to your Constitution when determining the negative number of
-hit points at which you die.
+## Major Form {#major-form}
 
-**Major Form**
+Your shape changes to that of a [dire boar](ref/monster/boar-dire-boar-daeodon) (_Pathfinder RPG
+Bestiary_ 36). While in this form, you gain [low-light vision](ref/rule/low-light-vision), the
+[scent](ref/umr/scent) ability, a [gore attack](ref/umr/natural-attacks) (1d8), and a base speed of
+40 feet. At 8th level you gain [Improved Natural Attack](ref/feat/improved-natural-attack)
+(_Bestiary_ 315) with your gore attack, and you gain [powerful charge](ref/umr/powerful-charge)
+(+1d8 on your gore attack). At 15th level, you gain 1 additional hit point per Hit Die you have, and
+you gain [Awesome Blow](ref/feat/awesome-blow) (_Bestiary_ 314) as a bonus feat.
 
-**Ability:** Your shape changes to that of a [dire boar](ref/monster/boar-dire-boar-daeodon). While
-in this form, you gain [low-light vision](ref/rule/low-light-vision), the [scent](ref/umr/scent)
-ability, a [gore attack](ref/umr/natural-attacks) (1d8), and a base speed of 40 feet.
+**Functions As:** _[Beast Shape II](ref/spell/beast-shape-2)_.
 
-**At 8th level,** you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your
-gore attack, and you gain [powerful charge](ref/umr/powerful-charge) (+1d8 on your gore attack).
-
-**At 15th level,** you gain 1 additional hit point per Hit Die you have, and you gain
-[Awesome Blow](ref/feat/awesome-blow) as a bonus feat.
-
-**Functions As:** [Beast Shape II](ref/spell/beast-shape-2)
-
-**Alternate Natural Attacks**
-
-**Details:** Gore (P), hoof (B)
+**Alternate Natural Attacks:** Gore (P), hoof (B).
