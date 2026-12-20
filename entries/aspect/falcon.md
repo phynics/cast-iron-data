@@ -13,36 +13,32 @@ page = "29"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 The falcon senses all and has the speed to hunt down even the most elusive prey. Those who take this
-aspect gain enhanced abilities to perceive and reconnoiter the wilderness - little escapes this
+aspect gain enhanced abilities to perceive and reconnoiter the wilderness—little escapes this
 shifter's attention.
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Passive:** You gain a +4 competence bonus on Perception checks.
+You gain a +4 competence bonus on Perception checks. This bonus increases to +6 at 8th level and +8
+at 15th level.
 
-**At 8th level,** the bonus increases to +6.
+## Major Form {#major-form}
 
-**At 15th level,** the bonus increases to +8.
-
-**Major Form**
-
-**Ability:** Your shape changes to that of a Small [falcon](ref/monster/familiar-hawk). While in
+Your shape changes to that of a Small [falcon](ref/monster/familiar-hawk) (see page 179). While in
 this form, you gain a base speed of 30 feet, a [bite attack](ref/umr/natural-attacks) (1d4 damage),
 two claw attacks (1d3 damage), a fly speed of 60 feet (good),
 [low-light vision](ref/rule/low-light-vision), and a +4 racial bonus on vision-based Perception
-checks.
+checks. At 8th level, you gain [darkvision](ref/rule/darkvision) with a range of 120 feet, and your
+racial bonus on Perception checks increases to +6. At 15th level, you gain
+[blindsense](ref/umr/blindsense) with a range of 60 feet and your fly speed increases to 90 feet
+(perfect).
 
-**At 8th level,** you gain [darkvision](ref/rule/darkvision) with a range of 120 feet, and your
-racial bonus on Perception checks increases to +6.
+**Functions As:** _[Beast Shape II](ref/spell/beast-shape-2)_.
 
-**At 15th level,** you gain [blindsense](ref/umr/blindsense) with a range of 60 feet and your fly
-speed increases to 90 feet (perfect).
-
-**Functions As:** [Beast Shape II](ref/spell/beast-shape-2)
-
-**Alternate Natural Attacks**
-
-**Details:** Bite (B, P, S), talon (S)
+**Alternate Natural Attacks:** Bite (B, P, S), talon (S).

@@ -13,7 +13,17 @@ print = "You gain [darkvision](ref/rule/darkvision) with a range of 60 feet. If 
 [[entry]]
 id = "ref/aspect/bat"
 anchor = "major-form"
-print = "Your shape changes to that of a [dire bat](ref/monster/bat-dire-bat). While in this form, you gain a fly speed of 40 feet (clumsy) and [blindsense](ref/rule/blindsight-and-blindsense) with a range of 10 feet. At 8th level, the fly speed increases to 60 feet (good), the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 20 feet, and you gain the [Flyby Attack](ref/feat/flyby-attack) feat. At 15th level, your fly speed increases to 80 feet (good) and you gain the [Hover](ref/feat/hover) feat."
+print = "Your shape changes to that of a [dire bat](ref/monster/bat-dire-bat). While in this form, you gain a base speed of 30 feet, a fly speed of 40 feet (clumsy), [blindsense](ref/rule/blindsight-and-blindsense) with a range of 10 feet, and a [bite attack](ref/umr/natural-attacks) (1d8 damage). At 8th level, the fly speed increases to 60 feet (good), the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 20 feet, and you gain the [Flyby Attack](ref/feat/flyby-attack) feat. At 15th level, your fly speed increases to 80 feet (good) and you gain the [Hover](ref/feat/hover) feat."
+
+[[entry]]
+id = "ref/aspect/bat"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/bat"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), wing (B)."
 
 [[entry]]
 id = "ref/aspect/bear"
@@ -28,7 +38,17 @@ print = "You gain a +2 enhancement bonus to your Constitution score. At 8th leve
 [[entry]]
 id = "ref/aspect/bear"
 anchor = "major-form"
-print = "Your shape changes to that of a [dire bear](ref/monster/bear-dire-bear-cave-bear). While in this form, you gain [low-light vision](ref/rule/low-light-vision) and [scent](ref/umr/scent) (30 feet). At 8th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your claws. At 15th level, the critical multiplier of your claw attack increases by 1 (×2 becomes ×3) to a maximum of ×4, and you gain the [Awesome Blow](ref/feat/awesome-blow) feat."
+print = "Your shape changes to that of a [dire bear](ref/monster/bear-dire-bear-cave-bear). While in this form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision) and [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d8 damage), and two claw attacks (1d6 damage) with the [grab](ref/umr/grab) ability. At 8th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your claws. At 15th level, the critical multiplier of your claw attack increases by 1 (×2 becomes ×3) to a maximum of ×4, and you gain the [Awesome Blow](ref/feat/awesome-blow) feat."
+
+[[entry]]
+id = "ref/aspect/bear"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/bear"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/bull"
@@ -43,7 +63,17 @@ print = "You gain a +2 enhancement bonus to your Strength score. At 8th level, t
 [[entry]]
 id = "ref/aspect/bull"
 anchor = "major-form"
-print = "Your shape changes to that of a Large bull (see Cattle on page 179). While in this form, you gain [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), and a [gore attack](ref/umr/natural-attacks) (1d8 damage) with [powerful charge](ref/umr/powerful-charge) (+1d8 on your gore attack). At 8th level, you gain the [trample](ref/umr/trample) as per the universal monster rule (dealing gore damage plus 1-1/2 times your Strength modifier). At 15th level, your gore damage increases to 2d8 and you gain the [Awesome Blow](ref/feat/awesome-blow) feat."
+print = "Your shape changes to that of a Large bull (use the [aurochs](ref/monster/herd-animal-aurochs) statistics under Cattle on page 179). While in this form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), and a [gore attack](ref/umr/natural-attacks) (1d8 damage) with [powerful charge](ref/umr/powerful-charge) (+1d8 on your gore attack). At 8th level, you gain the [trample](ref/umr/trample) as per the universal monster rule (dealing gore damage plus 1-1/2 times your Strength modifier). At 15th level, your gore damage increases to 2d8 and you gain the [Awesome Blow](ref/feat/awesome-blow) feat."
+
+[[entry]]
+id = "ref/aspect/bull"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/bull"
+anchor = "alternate-natural-attacks"
+print = "Gore (P), hoof (B), slam (B)."
 
 [[entry]]
 id = "ref/aspect/deinonychus"
@@ -73,7 +103,17 @@ print = "You gain a +4 competence bonus on Perception checks. This bonus increas
 [[entry]]
 id = "ref/aspect/falcon"
 anchor = "major-form"
-print = "Your shape changes to that of a Small [falcon](ref/monster/familiar-hawk) (see page 179). While in this form, you gain a [bite attack](ref/umr/natural-attacks) (1d4 damage), two claw attacks (1d3 damage), a fly speed of 60 feet (good), [low-light vision](ref/rule/low-light-vision), and a +4 racial bonus on vision-based Perception checks. At 8th level, you gain [darkvision](ref/rule/darkvision) with a range of 120 feet, and your racial bonus on Perception checks increases to +6. At 15th level, you gain [blindsense](ref/umr/blindsense) with a range of 60 feet and your fly speed increases to 90 feet (perfect)."
+print = "Your shape changes to that of a Small [falcon](ref/monster/familiar-hawk) (see page 179). While in this form, you gain a base speed of 30 feet, a [bite attack](ref/umr/natural-attacks) (1d4 damage), two claw attacks (1d3 damage), a fly speed of 60 feet (good), [low-light vision](ref/rule/low-light-vision), and a +4 racial bonus on vision-based Perception checks. At 8th level, you gain [darkvision](ref/rule/darkvision) with a range of 120 feet, and your racial bonus on Perception checks increases to +6. At 15th level, you gain [blindsense](ref/umr/blindsense) with a range of 60 feet and your fly speed increases to 90 feet (perfect)."
+
+[[entry]]
+id = "ref/aspect/falcon"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/falcon"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), talon (S)."
 
 [[entry]]
 id = "ref/aspect/frog"
@@ -89,9 +129,19 @@ print = "You gain a +4 competence bonus on Acrobatics checks when jumping and on
 id = "ref/aspect/frog"
 anchor = "major-form"
 print = '''
-Your shape changes to that of a Large frog (as per the [giant frog](ref/monster/frog-giant-frog) but with a space of 10 feet). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) with the [grab](ref/umr/grab) ability, and the ability to treat all [jumps](ref/skill/acrobatics) as if you had a running start. At 8th level, you gain a tongue attack (see below). At 15th level, your swim speed increases to 60 feet. In addition, the reach of your tongue attack increases to 30 feet, and your tongue attack deals bludgeoning damage equal to the damage dealt by your shifter claws.
+Your shape changes to that of a Large frog (as per the [giant frog](ref/monster/frog-giant-frog) but with a space of 10 feet). While in this form, you gain a base speed of 30 feet, a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d6 damage) with the [grab](ref/umr/grab) ability, and the ability to treat all [jumps](ref/skill/acrobatics) as if you had a running start. At 8th level, you gain a tongue attack (see below). At 15th level, your swim speed increases to 60 feet. In addition, the reach of your tongue attack increases to 30 feet, and your tongue attack deals bludgeoning damage equal to the damage dealt by your shifter claws.
 
 _Tongue (Ex):_ Your tongue is a primary natural attack with a reach of 15 feet. Your tongue deals no damage on a hit, but can be used to grab. You do not gain the [grappled](ref/rule/grapple-conditions) condition while using your tongue in this manner.'''
+
+[[entry]]
+id = "ref/aspect/frog"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/frog"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/lizard"
@@ -109,6 +159,16 @@ anchor = "major-form"
 print = "Your shape changes to that of an agile and brightly colored giant lizard (as per the [giant frilled lizard](ref/monster/lizard-giant-frilled-lizard) from _Bestiary_ 194, but with the following changes). While in this form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a primary [bite attack](ref/umr/natural-attacks) (1d8 damage) with the [grab](ref/umr/grab) ability and a secondary tail attack (1d6 damage) with the [trip](ref/umr/trip) ability. At 8th level, your base speed increases to 60 feet and you gain a climb speed of 30 feet. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your bite and your tail attacks, and the reach of your tail attack becomes 10 feet."
 
 [[entry]]
+id = "ref/aspect/lizard"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/lizard"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), tail slap (B)."
+
+[[entry]]
 id = "ref/aspect/monkey"
 anchor = "opening"
 print = "The monkey is a climbing trickster who specializes in mobility and manual agility."
@@ -121,7 +181,17 @@ print = "You gain a +4 competence bonus on Climb checks. This bonus increases to
 [[entry]]
 id = "ref/aspect/monkey"
 anchor = "major-form"
-print = "Your shape changes to that of a Large monkey (as per the [dire ape](ref/monster/ape-dire-ape-gigantopithecus)). While in this form, you gain a climb speed of 30 feet, [low-light vision](ref/rule/low-light-vision), and [scent](ref/umr/scent) (30 feet), and you can still use your hands to wield weapons, hold objects, and manipulate objects normally. At 8th level, your climb speed increases to 50 feet, and you can use your tail to hold and manipulate objects as if you had a third hand, but you cannot use it to wield weapons or shields. At 15th level, you gain a [rend](ref/umr/rend) attack that deals extra damage equal to that of your shifter claws attack plus 1-1/2 times your Strength bonus when you hit with two of your normal shifter claws attacks."
+print = "Your shape changes to that of a Large monkey (as per the [dire ape](ref/monster/ape-dire-ape-gigantopithecus)). While in this form, you gain a base speed of 30 feet, a climb speed of 30 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d6 damage), and two claw attacks (1d6 damage), and you can still use your hands to wield weapons, hold objects, and manipulate objects normally. At 8th level, your climb speed increases to 50 feet, and you can use your tail to hold and manipulate objects as if you had a third hand, but you cannot use it to wield weapons or shields. At 15th level, you gain a [rend](ref/umr/rend) attack that deals extra damage equal to that of your shifter claws attack plus 1-1/2 times your Strength bonus when you hit with two of your normal shifter claws attacks."
+
+[[entry]]
+id = "ref/aspect/monkey"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/monkey"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/mouse"
@@ -136,7 +206,17 @@ print = "You gain [evasion](ref/ability/evasion), as per the rogue class feature
 [[entry]]
 id = "ref/aspect/mouse"
 anchor = "major-form"
-print = "Your shape changes to that of a Tiny mouse (as per the [dire rat](ref/monster/rat-dire-rat), but with a space of 2-1/2 feet and a reach of 0 feet). While in this form, you gain a climb speed of 20 feet, a swim speed of 20 feet, [low-light vision](ref/rule/low-light-vision), and [scent](ref/umr/scent) (30 feet), and you use your Dexterity modifier instead of your Strength modifier on Climb and Swim checks. At 8th level, your climb and swim speeds both increase to 40 feet. At 15th level, you do not provoke attacks of opportunity while moving through or out of a creature's threatened area or moving into its space, but you do when you leave its space."
+print = "Your shape changes to that of a Tiny mouse (as per the [dire rat](ref/monster/rat-dire-rat), but with a space of 2-1/2 feet and a reach of 0 feet). While in this form, you gain a base speed of 30 feet, a climb speed of 20 feet, a swim speed of 20 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), and a [bite attack](ref/umr/natural-attacks) (1d4 damage), and you use your Dexterity modifier instead of your Strength modifier on Climb and Swim checks. At 8th level, your climb and swim speeds both increase to 40 feet. At 15th level, you do not provoke attacks of opportunity while moving through or out of a creature's threatened area or moving into its space, but you do when you leave its space."
+
+[[entry]]
+id = "ref/aspect/mouse"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/mouse"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/owl"
@@ -151,7 +231,17 @@ print = "You gain a +4 competence bonus on Stealth checks. This bonus increases 
 [[entry]]
 id = "ref/aspect/owl"
 anchor = "major-form"
-print = "Your shape changes to that of a Medium [owl](ref/monster/familiar-owl) (see page 181). While in this form, you gain two claw attacks (1d6 damage), [darkvision](ref/rule/darkvision) with a range of 60 feet, and a +2 racial bonus on Stealth checks. At 8th level, you gain [Flyby Attack](ref/feat/flyby-attack) as a bonus feat, and the range of your [darkvision](ref/rule/darkvision) increases to 120 feet. At 15th level, you can take the form of a Large owl and gain the benefits of the [Snatch](ref/feat/snatch) feat, but you can use it only to grab a creature at least one size category smaller than yourself, and you can squeeze a creature grappled with this ability no matter what size it is."
+print = "Your shape changes to that of a Medium [owl](ref/monster/familiar-owl) (see page 181). While in this form, you gain a base speed of 30 feet, a fly speed of 60 feet (average), two talon attacks (1d6 damage), [darkvision](ref/rule/darkvision) with a range of 60 feet, and a +2 racial bonus on Stealth checks. At 8th level, you gain [Flyby Attack](ref/feat/flyby-attack) as a bonus feat, and the range of your [darkvision](ref/rule/darkvision) increases to 120 feet. At 15th level, you can take the form of a Large owl and gain the benefits of the [Snatch](ref/feat/snatch) feat, but you can use it only to grab a creature at least one size category smaller than yourself, and you can squeeze a creature grappled with this ability no matter what size it is."
+
+[[entry]]
+id = "ref/aspect/owl"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/owl"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), talons (S)."
 
 [[entry]]
 id = "ref/aspect/snake"
@@ -166,12 +256,22 @@ print = "You gain a +2 bonus on attack rolls when making attacks of opportunity 
 [[entry]]
 id = "ref/aspect/snake"
 anchor = "major-form"
-print = "Your shape changes to that of an [emperor cobra](ref/monster/snake-emperor-cobra). While in this form, you gain a climb speed of 30 feet, a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), and the [Combat Reflexes](ref/feat/combat-reflexes) feat. If you already have Combat Reflexes or your Dexterity score is not high enough to gain more attacks of opportunity from Combat Reflexes, you can instead make one additional attack of opportunity each round. At 8th level, you gain a +4 racial bonus on Acrobatics and Stealth checks. At 15th level, when you make an attack of opportunity with your [bite attack](ref/umr/natural-attacks), that attack also applies the following poison."
+print = "Your shape changes to that of an [emperor cobra](ref/monster/snake-emperor-cobra). While in this form, you gain a base speed of 30 feet, a climb speed of 30 feet, a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (2d6 damage), and the [Combat Reflexes](ref/feat/combat-reflexes) feat. If you already have Combat Reflexes or your Dexterity score is not high enough to gain more attacks of opportunity from Combat Reflexes, you can instead make one additional attack of opportunity each round. At 8th level, you gain a +4 racial bonus on Acrobatics and Stealth checks. At 15th level, when you make an attack of opportunity with your [bite attack](ref/umr/natural-attacks), that attack also applies the following poison."
 
 [[entry]]
 id = "ref/aspect/snake"
 anchor = "poison"
 print = "Bite—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Con damage; _cure_ 2 consecutive saves."
+
+[[entry]]
+id = "ref/aspect/snake"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/snake"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), tail slap (B)."
 
 [[entry]]
 id = "ref/aspect/stag"
@@ -186,7 +286,17 @@ print = "You gain an enhancement bonus of +5 feet to your base speed. This bonus
 [[entry]]
 id = "ref/aspect/stag"
 anchor = "major-form"
-print = "Your shape changes to that of a Large [stag](ref/monster/herd-animal-stag), but its space changes to 10 feet. While in this form, you gain a base speed of 50 feet, [low-light vision](ref/rule/low-light-vision), and [scent](ref/umr/scent) (30 feet). At 8th level, you gain a +4 racial bonus on Acrobatic checks when jumping. At 15th level, you gain the [Awesome Blow](ref/feat/awesome-blow) and [Improved Natural Attack](ref/feat/improved-natural-attack) feats (_Bestiary_ 314, 315) for gore attacks, and you can use Awesome Blow against a creature of your size or smaller."
+print = "Your shape changes to that of a Large [stag](ref/monster/herd-animal-stag), but its space changes to 10 feet. While in this form, you gain a base speed of 50 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [gore attack](ref/umr/natural-attacks) (1d6 damage), and two hoof attacks (1d4 damage). At 8th level, you gain a +4 racial bonus on Acrobatic checks when jumping. At 15th level, you gain the [Awesome Blow](ref/feat/awesome-blow) and [Improved Natural Attack](ref/feat/improved-natural-attack) feats (_Bestiary_ 314, 315) for gore attacks, and you can use Awesome Blow against a creature of your size or smaller."
+
+[[entry]]
+id = "ref/aspect/stag"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/stag"
+anchor = "alternate-natural-attacks"
+print = "Gore (P), hoof (B)."
 
 [[entry]]
 id = "ref/aspect/tiger"
@@ -201,7 +311,17 @@ print = "You gain a +2 enhancement bonus to your Dexterity score. This bonus inc
 [[entry]]
 id = "ref/aspect/tiger"
 anchor = "major-form"
-print = "Your shape changes to that of a [dire tiger](ref/monster/tiger-dire-tiger-smilodon). While in this form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), the [grab](ref/umr/grab) ability with both your bite and claw attacks, and [pounce](ref/umr/pounce). At 8th level, you gain a +4 racial bonus on Stealth checks. At 15th level, you gain the [rake](ref/umr/rake) attack with your back claw attacks (dealing additional damage equal to that of your claw attack)."
+print = "Your shape changes to that of a [dire tiger](ref/monster/tiger-dire-tiger-smilodon). While in this form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (2d6 damage), two claw attacks (2d4 damage), the [grab](ref/umr/grab) ability with both your bite and claw attacks, and [pounce](ref/umr/pounce). At 8th level, you gain a +4 racial bonus on Stealth checks. At 15th level, you gain the [rake](ref/umr/rake) attack with your back claw attacks (dealing additional damage equal to that of your claw attack)."
+
+[[entry]]
+id = "ref/aspect/tiger"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/tiger"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/wolf"
@@ -216,7 +336,17 @@ print = "You gain the [scent](ref/umr/scent) ability with a range of 10 feet, or
 [[entry]]
 id = "ref/aspect/wolf"
 anchor = "major-form"
-print = "Your shape changes to that of a [dire wolf](ref/monster/wolf-dire-wolf). While in this form, you gain a base speed of 50 feet, [low-light vision](ref/rule/low-light-vision), and scent (30 feet), and you can make a [trip](ref/rule/trip) attempt with your [bite attack](ref/umr/natural-attacks). At 8th level, the range of your scent ability increases to 40 feet and you gain a +4 racial bonus on Survival checks when tracking with scent. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (bite) (_Bestiary_ 315)."
+print = "Your shape changes to that of a [dire wolf](ref/monster/wolf-dire-wolf). While in this form, you gain a base speed of 50 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d8 damage), and you can make a [trip](ref/rule/trip) attempt with your [bite attack](ref/umr/natural-attacks). At 8th level, the range of your scent ability increases to 40 feet and you gain a +4 racial bonus on Survival checks when tracking with scent. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (bite) (_Bestiary_ 315)."
+
+[[entry]]
+id = "ref/aspect/wolf"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/wolf"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/wolverine"
@@ -231,7 +361,17 @@ print = "You gain 1 additional hit point per Hit Die you have, and treat your Co
 [[entry]]
 id = "ref/aspect/wolverine"
 anchor = "major-form"
-print = "Your shape changes to that of a [dire wolverine](ref/monster/wolverine-dire-wolverine). While in this form, you gain a climb speed of 10 feet, [low-light vision](ref/rule/low-light-vision), and [scent](ref/umr/scent) (30 feet). While in dire wolverine form, you gain the [barbarian's](ref/class/barbarian) rage power, but can activate this rage only in a round after you've taken damage. You can rage for a number of rounds each day equal to your shifter level. This ability otherwise functions the same as the barbarian rage ability (unlike a dire wolverine, you can choose to end this rage voluntarily). At 8th level, you can choose two barbarian rage powers, treating your shifter level"
+print = "Your shape changes to that of a [dire wolverine](ref/monster/wolverine-dire-wolverine). While in this form, you gain a base speed of 30 feet, a climb speed of 10 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d6 damage), and two claw attacks (1d8 damage). While in dire wolverine form, you gain the [barbarian's](ref/class/barbarian) rage power, but can activate this rage only in a round after you've taken damage. You can rage for a number of rounds each day equal to your shifter level. This ability otherwise functions the same as the barbarian rage ability (unlike a dire wolverine, you can choose to end this rage voluntarily). At 8th level, you can choose two barbarian rage powers, treating your shifter level as your effective barbarian level for the purposes of meeting prerequisites. At 15th level, you are no longer [fatigued](ref/misc/fatigued) at the end of your rage."
+
+[[entry]]
+id = "ref/aspect/wolverine"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/wolverine"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/blessing/earthquake"

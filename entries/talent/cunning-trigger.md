@@ -13,8 +13,8 @@ page = "130"
 [fields]
 kind = "class_option"
 group = "rogue-talent"
+ability_type = "Ex"
 +++
 
-**Cunning Trigger (Ex)**
-
-**Swift:** A rogue with this talent can set off any trap within 30 feet that she constructed.
+A rogue with this talent can use a swift action to set off any trap within 30 feet that she
+constructed.

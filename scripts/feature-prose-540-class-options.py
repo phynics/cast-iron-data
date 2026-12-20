@@ -1211,6 +1211,7 @@ class SingleOptionRegion:
     intro_start: str = ""
     region_folios: tuple[int, ...] = ()
     continuations: tuple[int, ...] = ()
+    physical_page: int | None = None  # Verified PDF page when the scanned folio is absent from its text layer.
 
 
 # PDF text rectangles (first/last x and y), verified against the printed folios.
@@ -1218,6 +1219,8 @@ class SingleOptionRegion:
 LION_TALENT_INTRO = (176, 446, 184, 238)
 ANTHOLOGY_EXPLOIT_INTRO = (468, 800, 186, 240)
 APG_ACID_BOMB = "ref/discovery/acid-bomb"
+APG_DISTRACTING_ATTACK = "ref/talent/distracting-attack"
+BALANCE_MARKED_BOMBS = {"ref/discovery/anarchic-bombs", "ref/discovery/axiomatic-bombs"}
 # The Skald rage powers use inverted print titles. Ice crosses columns,
 # and Tor's curse save and effect follow its eligibility sentence.
 ACG_LINNORM_BOUNDS = {
@@ -1377,7 +1380,10 @@ def single_option_region_print(source, entry_id, page, links=(), *, region=None)
     if page not in (None, spec.page):
         raise ValueError(f"{entry_id}: expected printed folio {spec.page}")
     physical = spec.page + 2
-    if spec.region_folios:
+    if spec.physical_page is not None:
+        physical = spec.physical_page
+        pages = [physical] * len(spec.regions)
+    elif spec.region_folios:
         physical = unique_pdf_folio(source, spec.page, entry_id)
         pages = [unique_pdf_folio(source, folio, entry_id) for folio in spec.region_folios]
     else:
@@ -5078,6 +5084,9 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
     if book == "pathfinder-unchained":
         printed = pathfinder_unchained_links(entry_id, clean_pathfinder_unchained_print(printed))
     printed = class_option_errata(corpus, entry_id, printed)
+    if (book == "advanced-players-guide" and entry_id == APG_DISTRACTING_ATTACK
+            or book == "champions-of-balance" and entry_id in BALANCE_MARKED_BOMBS):
+        return printed  # Retain the reviewed keyed paragraph.
     if book == "advanced-players-guide" and entry_id == APG_ACID_BOMB and bk is not None:
         # Keep p. 29 as the option folio while refreshing the keyed rule from p. 28.
         return prepend_intro(printed, read_apg_bomb_mark(bk))
@@ -5326,6 +5335,9 @@ def run_write(args) -> int:
                 has_intro = bool(re.match(r"^(?:Discoveries|Talents|Tricks|Investigator talents).*marked with .*asterisk", intro)) or any(
                     "opens with print's sentence about the mark" in r.get("note", "") for r in mine
                 )
+                apg_distracting_intro = (book == "advanced-players-guide" and e.id == APG_DISTRACTING_ATTACK
+                                        and intro.startswith("Note that rogue talents marked with a double asterisk"))
+                has_intro = has_intro or apg_distracting_intro
                 has_group_intro = has_printed_group_line(book, e.id) and (
                     major_amplifications_group_line(intro)
                     or (book == "occult-realms" and intro.startswith(("Mesmerist Tricks: ", "Masterful Tricks: ")))
@@ -5333,7 +5345,10 @@ def run_write(args) -> int:
                 if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
                     body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
                 elif (book in {"champions-of-purity", "blood-of-the-moon"}
-                      or (book == "advanced-players-guide" and e.id == APG_ACID_BOMB)) and has_intro and keyed_intro_present(e.body, intro):
+                      or (book == "advanced-players-guide" and e.id == APG_ACID_BOMB)
+                      or apg_distracting_intro
+                      or (book == "champions-of-balance" and e.id in BALANCE_MARKED_BOMBS)
+                      ) and has_intro and keyed_intro_present(e.body, intro):
                     body = e.body
                 elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
