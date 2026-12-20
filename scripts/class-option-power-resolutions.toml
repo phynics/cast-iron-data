@@ -4298,38 +4298,6 @@ She can also apply any one of the following feats to any spell with the cold des
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/nature"
-name = "Friend to Animals (Su)"
-occurrence = 1
-span_sha256 = "2d6d8dfbb2632408c75d914cf7fec0397cde7face20852878eb191ecb40868ca"
-print = "Advanced Class Guide p. 44"
-replacement = '''
-**Friend to Animals (Su)**
-
-**Ability:** The shaman can spontaneously cast [summon nature's ally](ref/spell/summon-natures-ally) spells as a [druid](ref/class/druid), "losing" a prepared spell in order to cast any _[summon nature's ally](ref/spell/summon-natures-ally)_ spell of the same level or lower.
-
-In addition, all animals within 30 feet of the shaman receive a sacred bonus on all saving throws equal to the shaman's Charisma modifier.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/stone"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "f0a3ead447afd8a6cbaff740c032891ba51d43b6cf418015ee26c1f4de0bfad5"
-print = "Advanced Class Guide p. 44"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a being of acid and earth.
-
-**Passive:** The shaman gains acid resistance 30.
-
-She can also apply any one of the following feats to any acid or earth spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/tribe"
 name = "Guardian of the Tribe (Su)"
 occurrence = 1
@@ -4343,24 +4311,6 @@ replacement = '''
 In addition, she is constantly aware of the condition of all members of her _tribal bond_ ability, as [status](ref/spell/status).
 
 **Usage:** Charisma modifier times/day
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/waves"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "48b58aad23aad5323966026a1233a748e47add29a6e6b567510a015c7e50ba25"
-print = "Advanced Class Guide p. 45"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a master of cold and water.
-
-**Ability:** The shaman gains cold resistance 30.
-
-She can also apply any one of the following feats to any cold or water spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
 '''
 
 [[resolution]]
@@ -4511,20 +4461,6 @@ replacement = '''
 **Passive:** You gain immunity to electricity and poison and resistance to acid 10, cold 10, and fire 10.
 
 You also gain [telepathy](ref/umr/telepathy) with a range of 60 feet (allowing you to communicate with any creature that can speak a language).
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/accursed"
-name = "Bloodline Arcana"
-occurrence = 1
-span_sha256 = "9654c5dcfada8c5a5550cd19a41ba2988bc5315b62d7f40102c56aad49b72712"
-print = "Ultimate Magic p. 66"
-replacement = '''
-**Bloodline Arcana**
-
-**Passive:** You count as a hag for the purpose of joining a hag's coven. The coven must contain at least one hag.
-
-In addition, whenever you are within 30 feet of another sorcerer with this bloodline or a [witch](ref/class/witch) with the [coven](ref/hex/coven) hex, you can use the [aid another](ref/rule/aid-another-2) action to grant a +1 bonus to the other spellcaster's caster level for 1 round.
 '''
 
 [[resolution]]
@@ -4821,40 +4757,6 @@ You also gain the ability to breathe while passing through earth using your _[ea
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/maestro"
-name = "Grand Maestro (Su)"
-occurrence = 1
-span_sha256 = "48cf56c19edcc4d9f058f87a00856e8b9139bb760b46ff58f2daff50f3f6edee"
-print = "Ultimate Magic p. 68"
-replacement = '''
-**Grand Maestro (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** The power of pure magic music flows through you.
-
-**Ability:** You cast any spell with a verbal component as if it had the [Still Spell](ref/feat/still-spell) metamagic feat applied to it, with no increase to the casting time or spell slot required to cast it.
-
-You gain immunity to sonic damage and language-dependent spells.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/maestro"
-name = "Perfect Voice (Su)"
-occurrence = 1
-span_sha256 = "3b8afc5c60602031a7db66662f50712286c3f7f1b6cd7aba4a15229e6572c6a5"
-print = "Ultimate Magic p. 67"
-replacement = '''
-**Perfect Voice (Su)**
-
-**Gained:** At 9th Level
-
-**Ability:** You understand all efforts to communicate through sound, and can make yourself understood to any creature able to understand language. You can speak to, and understand the speech of, any creature that understands at least one spoken language.
-
-The save DCs of language-dependent spells you cast increase by +1.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/martyred"
 name = "Sacrificial Exchange (Su)"
 occurrence = 1
@@ -5003,26 +4905,6 @@ replacement = '''
 **Ability:** You gain [detect magic](ref/spell/detect-magic) and [read magic](ref/spell/read-magic) as spells known.
 
 **At 5th level,** as a **swift action**, you can automatically identify the properties of a non-cursed magic item you hold; you must still identify a cursed item as normal to correctly identify it as cursed. You can use this ability a number of times equal to your Charisma modifier per day.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/rakshasa"
-name = "Outsider (Su)"
-occurrence = 1
-span_sha256 = "2255dee9f32e2f40278a6c53f0b97c874e279533d55d22bcd6d7712e79425d69"
-print = "Ultimate Magic p. 68"
-replacement = '''
-**Outsider (Su)**
-
-**Gained:** At 20th Level
-
-**Ability:** Your natural form becomes an animal-headed humanoid, like a true rakshasa. This does not affect your ability to speak or cast spells. You can use your _[alter self](ref/spell/alter-self)_ or other disguise and polymorph abilities to assume your original form or other forms when it suits you.
-
-**Special:** You are forevermore treated as a native outsider rather than as a humanoid (or whatever
-your original type was) for the purpose of spells and other magical effects. Unlike other outsiders,
-you can still be brought back from the dead as if you were a member of your previous creature type.
-
-You gain DR 10/piercing.
 '''
 
 [[resolution]]
