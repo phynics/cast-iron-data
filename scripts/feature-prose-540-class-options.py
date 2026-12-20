@@ -14,8 +14,9 @@ Shapes (owner rulings of 2026-11-24 on the data plan)
   with a `level` only when print gives it (the archetype rule, Q4). The blocks that are no power (Deities, Bonus Spells, ...) stay.
 - **none** (705 entries): no import row. They are out of the rewrite; `--compare` and `--check` only report them (ruling Q2).
 
-An entry converts all or nothing, and a converted entry has no import row left, which is also what takes it out of the scope of
-`rewrite-class-option-powers.py --check` (its resolutions and exceptions are then `retired`).
+The automatic writer converts whole entries. Explicitly supported second-source variants may be recorded
+as reviewed sections within a held parent and checked without rewriting the rest of the entry.
+A fully converted entry has no import rows, which retires it from the power rewrite checks.
 
 Files (per book, in `scripts/class-options/`, which the archetype scripts' `scripts/feature-prose-540-*` glob does not reach)
 -------------------------------------------------------------------------------------------------------------------------
@@ -4549,6 +4550,15 @@ def run_compare(args) -> int:
     if book == "ranged-tactics-toolbox":
         entries = [x for x in entries if x.id in RANGED_SINGLE_OPTIONS]
     entries = select_entries(entries, args.entries)
+    ledger_before = read_tsv(tsv_file(corpus, book))
+    pending_ids = {r["entry"] for r in ledger_before if r["status"] != LEDGER}
+    preserved = {r["entry"] for r in ledger_before
+                 if r["entry"] in pending_ids and r["status"] == LEDGER
+                 and (book, r["entry"], r["anchor"]) in PARTIAL_VARIANTS}
+    for entry in entries:
+        if entry.id in preserved:
+            print(f"held: {entry.id}: preserving the reviewed partial variant ledger")
+    entries = [entry for entry in entries if entry.id not in preserved]
     cen = census(entries)
     rows, props = [], {}
     for e in entries:
@@ -4590,14 +4600,13 @@ def run_compare(args) -> int:
                     {"anchor": r["anchor"], "print": corrected})
             rows.append(r)
     twice: dict[tuple[str, str, str, str], set[str]] = {}
-    ledger_before = read_tsv(tsv_file(corpus, book))
     ledger_props = read_props(proposals_file(corpus, book))
     entries_by_id = {entry.id: entry for entry in everything}
     compared = {r["entry"] for r in rows}
     selected = {e.id for e in entries}
     # Preserve pending reviews outside a scoped comparison.
     kept = [r for r in ledger_before if r["entry"] not in compared and
-            (r["status"] == LEDGER or ((args.entries or (families and r["entry"] in entries_by_id)) and r["entry"] not in selected))]
+            (r["entry"] in preserved or r["status"] == LEDGER or ((args.entries or (families and r["entry"] in entries_by_id)) and r["entry"] not in selected))]
     kept_keys = {(eid, f["anchor"]) for eid, features in ledger_props.items() for f in features if f["print"]}
     for r in kept:
         if counts_for_duplicate_check(r) and (r["entry"], r["anchor"]) in kept_keys:
@@ -4614,8 +4623,10 @@ def run_compare(args) -> int:
     bounded_families_only = (book == "ultimate-magic" and families and families <= ULTIMATE_MAGIC_OPTION_FAMILIES.keys()
                              or (book == "ultimate-combat" or book in INTRIGUE_INQUISITIONS) and families == {"inquisition"}
                              or book == "blood-of-shadows" and families and families <= {"blessing", "blrgbloodline", "discipline"})
-    props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id,
+    props.update(retained_proposals(corpus, book, [row for row in kept if row["entry"] not in preserved],
+                                    ledger_props, bk, entries_by_id,
                                     refresh_written=not (args.entries or bounded_families_only)))
+    props.update({eid: {"id": eid, "feature": ledger_props[eid]} for eid in preserved if eid in ledger_props})
     if book == "inner-sea-world-guide":
         for row in (rows if args.entries else kept + rows):
             if row["entry"].startswith("ref/hkdiscipline/") and not row["note"] and row["status"] in (*SETTLED, LEDGER):
@@ -5456,6 +5467,56 @@ def single_body_matches_proposal(entry_id: str, proposal: str, body: str) -> boo
         body_text = RULING61_LINE_RE.sub("", body_text, count=1)
     return norm(proposal) == norm(body_text)
 
+# These reviewed second-source variants may be audited while their parent stays held.
+PARTIAL_VARIANTS = {
+    ("core-rulebook", "ref/sorcbloodline/draconic", "sec-linnorm-wildblooded-mutation"): ("ultimate-magic", "71"),
+    ("core-rulebook", "ref/sorcbloodline/fey", "sec-sylvan-wildblooded-mutation"): ("ultimate-magic", "73"),
+}
+LEGACY_PARTIAL_VARIANT = ("core-rulebook", "ref/domain/law", "loyalty-subdomain")
+VARIANT_HEADING = re.compile(r"^(#{1,6})[ \t]+([^\n]+)$", re.M)
+
+
+def partial_variant_body(entry, book, rows, proposals, anchor):
+    """Validate one explicitly supported written variant in a still-held parent."""
+    source = PARTIAL_VARIANTS.get((book, entry.id, anchor))
+    if source is None:
+        raise ValueError(f"{entry.id}#{anchor}: no approved partial variant")
+    selected = [row for row in rows if row["anchor"] in {anchor, anchor.removeprefix("sec-")}]
+    if len(selected) != 1:
+        raise ValueError(f"{entry.id}#{anchor}: expected one variant ledger row")
+    row, = selected
+    others = [item for item in rows if item is not row]
+    if (row["anchor"] != anchor or row["shape"] != "variant" or row["status"] != LEDGER or row["span_sha256"]
+            or (row["book"], row["page"]) != source or not others
+            or any(item["status"] != "hold" for item in others)):
+        raise ValueError(f"{entry.id}#{anchor}: expected a written second-source variant and a held parent")
+    matching = [proposal["print"] for proposal in proposals if proposal["anchor"] == anchor]
+    if any(proposal["anchor"] == anchor.removeprefix("sec-") for proposal in proposals):
+        raise ValueError(f"{entry.id}#{anchor}: old variant proposal remains")
+    if (len(matching) != 1 or not matching[0].strip()
+            or hashlib.sha256(matching[0].encode()).hexdigest() != row["print_sha256"]):
+        raise ValueError(f"{entry.id}#{anchor}: expected one proposal matching the ledger hash")
+    headings = list(VARIANT_HEADING.finditer(entry.body))
+    found = [heading for heading in headings if heading_keys(heading[0]) == {anchor}]
+    if len(found) != 1:
+        raise ValueError(f"{entry.id}#{anchor}: expected one heading with key {anchor}")
+    heading, = found
+    if len(heading[1]) != 3:
+        raise ValueError(f"{entry.id}#{anchor}: expected the existing level-3 variant heading")
+    end = next((other.start() for other in headings
+                if other.start() > heading.start() and len(other[1]) <= len(heading[1])), len(entry.body))
+    body = entry.body[heading.end():end].strip()
+    labels = LABEL_ROW.findall(body)
+    printed_labels = {"Associated Bloodline", "Bloodline Arcana", "Bloodline Powers"}
+    if not body or shape_of(body)[0] != "none" or any(label not in printed_labels and not ability_tag_of(label) for label in labels):
+        raise ValueError(f"{entry.id}#{anchor}: expected a nonempty variant without import rows")
+    # The existing candidate hashes must still cover all import spans of the parent.
+    live = Counter(item["span_sha256"] for item in others if item["shape"] not in ("section", "variant"))
+    if live != Counter(sha for _, sha in powers_of(entry)):
+        raise ValueError(f"{entry.id}#{anchor}: remaining ledger spans differ from the parent's imports")
+    return matching[0], body
+
+
 def run_check(args) -> int:
     corpus = Path(args.corpus).resolve()
     books = [args.book] if args.book else sorted(p.name[len("540-"):-len(".tsv")] for p in (corpus / "scripts" / DIR).glob("540-*.tsv")
@@ -5526,6 +5587,19 @@ def run_check(args) -> int:
             if not mine:
                 pending += 1                  # a part of the book that no batch has compared yet: reported, not an error
                 continue
+            partial = [r for r in mine if r["status"] == LEDGER]
+            if partial:
+                row = partial[0]
+                variant = (book, eid, row["anchor"])
+                if len(partial) != 1 or row["shape"] != "variant" or any(r is not row and r["status"] != "hold" for r in mine):
+                    errors.append(f"{eid}: mixed written statuses outside a single variant")
+                elif variant != LEGACY_PARTIAL_VARIANT:
+                    try:
+                        reviewed, actual = partial_variant_body(e, book, mine, proposals.get(eid, []), row["anchor"])
+                        if norm(reviewed) != norm(actual):
+                            errors.append(f"{eid}#{row['anchor']}: written variant differs from its complete proposal")
+                    except ValueError as error:
+                        errors.append(str(error))
             have = {r["span_sha256"] for r in mine if r["shape"] not in ("section", "variant")}
             if have != {sha for _, sha in powers_of(e)}:
                 errors.append(f"{eid}: the table is stale (the spans of the import rows changed)")
