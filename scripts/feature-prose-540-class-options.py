@@ -1207,6 +1207,8 @@ class SingleOptionRegion:
     end: str
     intro: tuple[int, int, int, int] | None = None
     intro_start: str = ""
+    region_folios: tuple[int, ...] = ()
+    continuations: tuple[int, ...] = ()
 
 
 # PDF text rectangles (first/last x and y), verified against the printed folios.
@@ -1214,6 +1216,14 @@ class SingleOptionRegion:
 LION_TALENT_INTRO = (176, 446, 184, 238)
 ANTHOLOGY_EXPLOIT_INTRO = (468, 800, 186, 240)
 SINGLE_OPTION_REGIONS = {
+    "ref/exploit/bloodline-development": SingleOptionRegion(
+        "advanced-class-guide", 10, "Bloodline Development", "Bloodline Development:",
+        ((108, 445, 834, 996), (108, 445, 1014, 1050), (468, 800, 582, 654), (468, 800, 672, 744)),
+        "of her bloodline.", region_folios=(10, 10, 10, 10), continuations=(2,)),
+    "ref/exploit/lingering-acid": SingleOptionRegion(
+        "advanced-class-guide", 13, "Lingering Acid (Su)", "Lingering Acid (Su):",
+        ((468, 800, 978, 1050), (108, 445, 546, 726)), "jet exploit to select this exploit.",
+        region_folios=(13, 14), continuations=(1,)),
     "ref/arcanedisc/bonded-mask": SingleOptionRegion(
         "pathfinder-80-empty-graves", 26, "Bonded Mask", "Bonded Mask:",
         ((122, 445, 277, 421),), "allow saving throws.",
@@ -1275,12 +1285,70 @@ def region_runs(source, physical, bounds):
     return fp.merge_runs(out)
 
 
+def unique_pdf_folio(source, folio, entry_id):
+    pages = [page for page, printed in source.printed.items() if printed == folio]
+    if len(pages) != 1:
+        raise ValueError(f"{entry_id}: could not locate printed folio {folio} exactly once")
+    return pages[0]
+
+
+PURITY_INQUISITIONS = {
+    "ref/inquisition/final-rest": (
+        "Final Rest", (22,), ((477, 801, 621, 621), (468, 801, 639, 675),
+                             (468, 801, 693, 747), (468, 801, 765, 855)),
+        ("Deities", "Granted Powers", "Disrupt Animation (Sp)", "Unravel Animation (Su)"),
+        "your Wisdom modifier."),
+    "ref/inquisition/recovery": (
+        "Recovery", (22, 23), ((468, 801, 909, 909), (468, 801, 927, 945),
+                               (468, 801, 963, 1089), (107, 444, 423, 459), (107, 444, 477, 531)),
+        ("Deities", "Granted Powers", "Focused Search (Ex)", "Locate Focus (Sp)"),
+        "1 mile per level."),
+}
+
+
+def purity_inquisition_section(source, entry_id):
+    """Use the visually verified right column of p. 22 and Recovery's continuation on p. 23."""
+    title, folios, boxes, heads, end = PURITY_INQUISITIONS[entry_id]
+    first = folios[0] + 2
+    last = folios[-1] + 2
+    paras = [region_runs(source, first if i < 3 else last, box) for i, box in enumerate(boxes)]
+    if first != last:
+        paras[2].extend([(" ", False, False), *paras.pop(3)])
+    blocks = [fp.Para("title", [(title, True, False)], folios[0], 0)]
+    for i, (runs, head) in enumerate(zip(paras, heads, strict=True)):
+        raw = " ".join("".join(text for text, _, _ in runs).split())
+        raw = re.sub(r"\bi(?=\s*(?:/2|minute|mile)\b)", "1", raw)
+        if not raw.startswith(head + ":"):
+            raise ValueError(f"{entry_id}: missing verified printed head {head!r}")
+        text = raw[len(head) + 1:].strip()
+        if i == 0 and not text.endswith("."):
+            text += "."  # The run-in deity list omits a terminal stop.
+        blocks.append(fp.Para("para", [(head, True, False), (": " + text, False, False)],
+                              folios[-1] if i == 3 else folios[0], 0))
+    if not blocks[-1].plain().endswith(end):
+        raise ValueError(f"{entry_id}: the printed end boundary changed")
+    return blocks
+
+
 def single_option_region_print(source, entry_id, page, links=()):
     spec = SINGLE_OPTION_REGIONS[entry_id]
+    if page not in (None, spec.page):
+        raise ValueError(f"{entry_id}: expected printed folio {spec.page}")
     physical = spec.page + 2
-    if page not in (None, spec.page) or source.printed.get(physical) != spec.page:
-        raise ValueError(f"{entry_id}: expected printed folio {spec.page} at PDF page {physical}")
-    paras = [region_runs(source, physical, box) for box in spec.regions]
+    if spec.region_folios:
+        physical = unique_pdf_folio(source, spec.page, entry_id)
+        pages = [unique_pdf_folio(source, folio, entry_id) for folio in spec.region_folios]
+    else:
+        if source.printed.get(physical) != spec.page:
+            raise ValueError(f"{entry_id}: expected printed folio {spec.page} at PDF page {physical}")
+        pages = [physical] * len(spec.regions)
+    paras = []
+    for i, (pdf_page, box) in enumerate(zip(pages, spec.regions, strict=True)):
+        runs = region_runs(source, pdf_page, box)
+        if i in spec.continuations:
+            paras[-1].extend([(" ", False, False), *runs])
+        else:
+            paras.append(runs)
     raw = "".join(text for text, _, _ in paras[0])
     match = re.match(r"\s*" + r"\s+".join(re.escape(word) for word in spec.printed_label.split()), raw)
     end = clean_full_printed_head("".join(text for text, _, _ in paras[-1]))
@@ -1325,8 +1393,11 @@ def compare_single_option_region(entry, source):
         note += ". Corrects the printed article in 'when a Order' to 'when an Order'"
     if reviewed:
         note += f". Retires the resolution of #537 ({reviewed})"
+    last = spec.region_folios[-1] if spec.region_folios else spec.page
+    citation = str(spec.page) if last == spec.page else f"{spec.page}-{last}"
     return [dict(entry=entry.id, feature=head, anchor=fp.anchor_of(imported), shape="single", section="",
-                 book=spec.book, page=str(spec.page), by="", level_import="", level="", ability_tag=ability_tag_of(head),
+                 book=spec.book, page=citation,
+                 by="", level_import="", level="", ability_tag=ability_tag_of(head),
                  verdict="differ", reviewed_537="yes" if reviewed else "", status="print", links_lost="", print=printed,
                  span_sha256=span, print_sha256=hashlib.sha256(printed.encode()).hexdigest(), note=note + ".")]
 
@@ -4313,6 +4384,15 @@ def run_audit(args) -> int:
     return 0
 
 
+def select_entries(entries, ids):
+    if not ids:
+        return entries
+    missing = set(ids) - {entry.id for entry in entries}
+    if missing:
+        raise SystemExit("class options outside the selected book or families: " + ", ".join(sorted(missing)))
+    return [entry for entry in entries if entry.id in ids]
+
+
 def run_compare(args) -> int:
     global CORPUS_ROOT
     corpus = Path(args.corpus).resolve()
@@ -4422,6 +4502,7 @@ def run_compare(args) -> int:
     entries = [x for x in everything if not families or x.id.split("/")[1] in families]
     if book == "ranged-tactics-toolbox":
         entries = [x for x in entries if x.id in RANGED_SINGLE_OPTIONS]
+    entries = select_entries(entries, args.entries)
     cen = census(entries)
     rows, props = [], {}
     for e in entries:
@@ -4468,9 +4549,9 @@ def run_compare(args) -> int:
     entries_by_id = {entry.id: entry for entry in everything}
     compared = {r["entry"] for r in rows}
     selected = {e.id for e in entries}
-    # Preserve pending reviews only for families outside this comparison.
+    # Preserve pending reviews outside a scoped comparison.
     kept = [r for r in ledger_before if r["entry"] not in compared and
-            (r["status"] == LEDGER or (families and r["entry"] in entries_by_id and r["entry"] not in selected))]
+            (r["status"] == LEDGER or ((args.entries or (families and r["entry"] in entries_by_id)) and r["entry"] not in selected))]
     kept_keys = {(eid, f["anchor"]) for eid, features in ledger_props.items() for f in features if f["print"]}
     for r in kept:
         if counts_for_duplicate_check(r) and (r["entry"], r["anchor"]) in kept_keys:
@@ -4488,9 +4569,9 @@ def run_compare(args) -> int:
                              or (book == "ultimate-combat" or book in INTRIGUE_INQUISITIONS) and families == {"inquisition"}
                              or book == "blood-of-shadows" and families and families <= {"blessing", "blrgbloodline", "discipline"})
     props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id,
-                                    refresh_written=not bounded_families_only))
+                                    refresh_written=not (args.entries or bounded_families_only)))
     if book == "inner-sea-world-guide":
-        for row in kept + rows:
+        for row in (rows if args.entries else kept + rows):
             if row["entry"].startswith("ref/hkdiscipline/") and not row["note"] and row["status"] in (*SETTLED, LEDGER):
                 row["note"] = f"The Inner Sea World Guide p. {row['page'].split('-')[0]} gives the order in the discipline heading."
     write_tsv(tsv_file(corpus, book), sorted(kept + rows, key=lambda r: r["entry"]))
@@ -5143,7 +5224,7 @@ def run_write(args) -> int:
     by_entry: dict[str, list[dict]] = {}
     for r in rows:
         by_entry.setdefault(r["entry"], []).append(r)
-    entries = load_class_options(corpus, book, families)
+    entries = select_entries(load_class_options(corpus, book, families), args.entries)
     props = {}
     for e in entries:
         mine = by_entry.get(e.id, [])
@@ -6596,7 +6677,7 @@ def self_test() -> int:
         eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 1, "run_check --book fails when plain text differs from proposal")
     with tempfile.TemporaryDirectory() as td:
         root = Path(td)
-        args = argparse.Namespace(corpus=td, book="fixture", families=None, checker=None)
+        args = argparse.Namespace(corpus=td, book="fixture", families=None, checker=None, entries=None)
         eid, neighbour = "ref/domain/aquatic", "ref/talent/neighbour"
         anchor = "granted-powers"
         first, last = "The first power grants sight.", "The second power grants flight."
@@ -6673,9 +6754,13 @@ def main() -> int:
     ap.add_argument("--checker", help="the cast-iron-corpus binary: `--write` runs its `fmt` afterwards")
     ap.add_argument("--book")
     ap.add_argument("--families")
+    ap.add_argument("--entry", dest="entries", action="append", help="limit compare or write to this exact entry ID (repeatable)")
     ap.add_argument("--books")
     ap.add_argument("--cache")
     args = ap.parse_args()
+    if args.entries and (not args.book or not (args.compare or args.write)
+                         or args.audit or args.neighbours or args.ability_type or args.headings or args.check):
+        ap.error("--entry requires --book and --compare or --write")
     if args.self_test:
         return self_test()
     if args.audit:

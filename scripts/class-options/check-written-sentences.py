@@ -224,7 +224,7 @@ def source_page(front: str, book: str) -> str:
     return match.group(1) if match else ""
 
 
-def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
+def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, requested: list[str] | None = None) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
     """Return (entry, anchor) -> print text and head using the book's matching extraction path."""
     options = CLASS_OPTIONS
     fp = options.fp
@@ -234,10 +234,10 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path) -> 
     if not pdf:
         raise SystemExit(f"no copy of {title!r} under {books_dir}")
     source = fp.load_book(fp.book_xml(pdf, cache_dir))
-    ledger_path = HERE / f"540-{book}.tsv"
+    ledger_path = options.tsv_file(corpus, book)
     with ledger_path.open(encoding="utf-8", newline="") as f:
         ledger = list(csv.DictReader(f, delimiter="\t"))
-    written = [row for row in ledger if row["status"] == "written" and row["shape"] == "single"]
+    written = select_written([row for row in ledger if row["status"] == "written" and row["shape"] == "single"], requested)
     entries = {entry.id: entry for entry in options.load_class_options(corpus, book)}
     class_option_names = options.reader_names_for_book(corpus, book)
     if book == "pathfinder-unchained":
@@ -477,6 +477,15 @@ def multi_match(left: str, right: str) -> bool:
     return sentences_match(left, right) or squashed(left) == squashed(right)
 
 
+def select_written(rows: list[dict], requested: list[str] | None) -> list[dict]:
+    if not requested:
+        return rows
+    missing = set(requested) - {row["entry"] for row in rows}
+    if missing:
+        raise SystemExit("entries outside this book's written audit scope: " + ", ".join(sorted(missing)))
+    return [row for row in rows if row["entry"] in requested]
+
+
 def multi_audit(args) -> int:
     """The two-way sentence audit of the written multi-power entries (ruling 66): the sentences of the printed window of the entry (the title of the
     entry to the next title) and of each variant section that another book prints, read from the pages again, against the sentences of the entry."""
@@ -516,9 +525,10 @@ def multi_audit(args) -> int:
         finally:
             fp.configure_book(book)
 
-    written = sorted({r["entry"] for r in rows if r["status"] == "written"
-                      and (r["shape"] in ("multi", "variant")
-                           or book == "ultimate-combat" and r["entry"] in options.ULTIMATE_COMBAT_INQUISITIONS)})
+    candidates = [r for r in rows if r["status"] == "written"
+                  and (r["shape"] in ("multi", "variant")
+                       or book == "ultimate-combat" and r["entry"] in options.ULTIMATE_COMBAT_INQUISITIONS)]
+    written = sorted({r["entry"] for r in select_written(candidates, args.entry)})
     print_found = print_total = entry_found = entry_total = page_ok = domain_spells = 0
     exceptions = []
     for eid in written:
@@ -544,6 +554,12 @@ def multi_audit(args) -> int:
             body_for_audit = entry.body.lstrip().removeprefix(heading + "\n\n").replace("\n" + section + "\n", "\n")
             head, window = None, [fp.Para("para", [(text, False, False)], folio, 0)
                                   for text, folio in ((primary, 32), (secondary, 23))]
+        elif book == "champions-of-purity" and eid in options.PURITY_INQUISITIONS:
+            try:
+                head, *window = options.purity_inquisition_section(load_pub(book), eid)
+            except ValueError as error:
+                exceptions.append(f"{eid}: {error}")
+                continue
         elif options.bounded_named_option(book, eid):
             try:
                 head, *window = options.bounded_option_section(load_pub(book), eid, book)
@@ -798,6 +814,7 @@ def main() -> int:
     ap.add_argument("--books", type=Path, help="directory containing the source PDFs")
     ap.add_argument("--cache", type=Path, help="PDF text cache directory")
     ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--entry", action="append", help="audit this exact written entry ID (repeatable)")
     ap.add_argument("--multi", action="store_true", help="audit the written multi-power entries (their own window and the variant sections of other books)")
     args = ap.parse_args()
     if args.self_test:
@@ -823,7 +840,8 @@ def main() -> int:
             pages[match.group(1)] = source_page(parts[1], args.book)
             fronts[match.group(1)] = parts[1]
 
-    printed, entries_raw, options = extract_print(args.corpus, args.book, args.books, args.cache)
+    written = select_written([row for row in rows if row["status"] == "written" and row["shape"] == "single"], args.entry)
+    printed, entries_raw, options = extract_print(args.corpus, args.book, args.books, args.cache, args.entry)
     errata_by_entry = {}
     errata_path = args.corpus / "scripts/errata.tsv"
     if errata_path.exists():
@@ -831,7 +849,6 @@ def main() -> int:
             for erratum in csv.DictReader(f, delimiter="\t"):
                 if erratum["book"] == args.book and erratum["decision"] in {"misprint-fix", "keep"}:
                     errata_by_entry[erratum["entry"]] = (erratum["printed_value"], erratum["kept_value"])
-    written = [row for row in rows if row["status"] == "written" and row["shape"] == "single"]
     print_found = print_total = entry_found = entry_total = 0
     page_matches = tag_matches = 0
     exceptions = []
