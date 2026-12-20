@@ -19,6 +19,7 @@ RULES_SPEC.loader.exec_module(RULES)
 
 DIGITS = re.compile(r"\d+")
 WORDS = re.compile(r"[a-z]+(?:['’][a-z]+)?|\d+", re.I)
+HEADING = re.compile(r"^#{1,6}\s+(.*?)(?:\s*\{#([^}]+)\})?\s*$")
 SENTENCES = re.compile(r"(?<=[.!?])[\"’”)]*\s+|\n+\s*\n+")
 
 
@@ -31,7 +32,9 @@ def plain(text: str) -> str:
 
 
 def sentences(text: str) -> list[str]:
-    return [x.strip() for x in SENTENCES.split(plain(text)) if len(re.findall(r"[A-Za-z]", x)) >= 8]
+    text = re.sub(r"^[ \t]*#{1,6}[ \t]+[^\n]*$", "", text, flags=re.M)
+    return [normalized for part in SENTENCES.split(text)
+            if len(re.findall(r"[A-Za-z]", normalized := plain(part))) >= 8]
 
 
 def near_match(a: str, b: str) -> bool:
@@ -59,7 +62,32 @@ def match_count(source: list[str], target: list[str]) -> int:
 
 
 def self_test() -> int:
+    fixture = argparse.Namespace(id="ref/mystery/example", body="### Revelations\n\nThe example speaks.")
+    rows = [
+        dict(anchor="deities", feature="Deities", shape="section"),
+        dict(anchor="revelations", feature="Revelations", shape="section"),
+    ]
+    proposals = [
+        dict(anchor="deities", print="Deities: Milani and Pharasma."),
+        dict(anchor="revelations", print="The example speaks."),
+    ]
+    alpha = "The first printed power grants bright sight."
+    beta = "The second printed power grants swift flight."
+    intro = "The opening describes the option."
+    run_in = "**Deities:** The gods grant their favor."
+    template = f"{intro}\n\n{run_in}\n\n## Alpha {{#alpha}}\n\n%s\n\n## Beta {{#beta}}\n\n%s"
+    expected = template % (alpha, beta)
+    swapped = template % (beta, alpha)
+    misplaced = expected.replace(intro, "The gods grant their favor.").replace(run_in, f"**Deities:** {intro}")
     checks = [
+        (compare_spans(expected, expected, {"Deities"})[0], (4, 4, 4, 4)),
+        (compare_spans(expected, expected.replace("**Deities:**", "Deities:"), {"Deities"})[0], (4, 4, 4, 4)),
+        (compare_spans(expected, swapped, {"Deities"}), ((2, 4, 2, 4), ["alpha", "beta"])),
+        (compare_spans(expected, misplaced, {"Deities"}), ((2, 4, 2, 4), ["preamble", "Deities"])),
+        (compare_spans(expected, expected + "\n\n" + beta, {"Deities"}),
+         ((4, 4, 4, 5), ["beta"])),
+        (reviewed_body(fixture, rows, proposals, "fixture"),
+         "\n**Deities:** Milani and Pharasma.\n\n### Revelations\n\nThe example speaks.\n"),
         (near_match("The target is affected.", "The target is affectd."), True),
         (near_match("The target is affected.", "The target is aff ected."), False),
         (near_match("The effect may work.", "The effect can work."), False),
@@ -76,6 +104,10 @@ def self_test() -> int:
         (near_match("The target is neither visible nor audible.", "The target is visible nor audible."), False),
         (near_match("The target is visible nor audible.", "The target is visible audible."), False),
         (match_count(["A sentence.", "A sentence."], ["A sentence."]), 1),
+        (sentences("A wrapped phrase\ncontinues here\n\n**Next label:** A separate paragraph."),
+         ["A wrapped phrase continues here", "Next label: A separate paragraph."]),
+        (sentences("### Revelations\n\nThe first option.\n\n#### Final Revelation {#sec-final-revelation}\n\nThe last option."),
+         ["The first option.", "The last option."]),
     ]
     for actual, expected in checks:
         if actual != expected:
@@ -84,57 +116,121 @@ def self_test() -> int:
     return 0
 
 
+def reviewed_body(entry, rows, proposals, book: str) -> str:
+    printed = RULES.unique_proposals(entry.id, rows, proposals)
+    if len(rows) == 1 and rows[0]["shape"] == "single":
+        return printed[(entry.id, rows[0]["anchor"])]
+    levels = RULES.old_heading_levels(entry.body)
+    for row in rows:
+        key = (entry.id, row["anchor"])
+        if row["shape"] != "section" or key not in printed:
+            continue
+        slug = RULES.fp.slugify(RULES.fp.ABILITY_TAG.sub("", row["feature"]))
+        label = re.escape(row["feature"])
+        heading = re.search(rf"^(#{{1,6}}) .+ \{{#sec-{re.escape(row['anchor'])}\}}$", entry.body, re.M)
+        if heading:
+            levels[slug] = len(heading[1])
+        printed[key] = re.sub(rf"^\*{{0,2}}{label}:\*{{0,2}}\s*", "", printed[key], flags=re.I)
+    body, _ = RULES.convert_multi(entry.id, rows, printed, RULES.heading_keys(entry.body), levels, book)
+    return body
+
+
+def sentence_spans(body: str, run_ins: set[str]) -> dict[tuple[str, str], list[str]]:
+    """Assign every prose line once to the preamble, a heading key or a reviewed run-in."""
+    key = ("preamble", "")
+    spans: dict[tuple[str, str], list[str]] = {key: []}
+    for line in body.splitlines():
+        heading = HEADING.fullmatch(line)
+        prefix, colon, _ = line.partition(":")
+        label = plain(prefix) if colon else ""
+        if heading:
+            key = ("heading", heading[2] or "sec-" + RULES.fp.slugify(heading[1]))
+        elif label in run_ins:
+            key = ("run-in", label)
+        else:
+            spans[key].append(line)
+            continue
+        if key in spans:
+            raise ValueError(f"duplicate {key[0]} {key[1]!r}")
+        spans[key] = [] if heading else [line]
+    return {key: sentences("\n".join(lines)) for key, lines in spans.items()}
+
+
+def compare_spans(expected: str, body: str, run_ins: set[str] | None) -> tuple[tuple[int, int, int, int], list[str]]:
+    if run_ins is None:
+        # A single-power ledger row owns the entire entry body.
+        printed = {("single", ""): sentences(expected)}
+        actual = {("single", ""): sentences(body)}
+    else:
+        printed = sentence_spans(expected, run_ins)
+        actual = sentence_spans(body, run_ins)
+    print_found = print_total = entry_found = entry_total = 0
+    mismatched = []
+    for key in dict.fromkeys((*printed, *actual)):
+        source, target = printed.get(key, []), actual.get(key, [])
+        p_to_e, e_to_p = match_count(source, target), match_count(target, source)
+        print_found += p_to_e
+        print_total += len(source)
+        entry_found += e_to_p
+        entry_total += len(target)
+        if key not in printed or key not in actual or p_to_e != len(source) or e_to_p != len(target):
+            mismatched.append(key[1] or key[0])
+    return (print_found, print_total, entry_found, entry_total), mismatched
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corpus", nargs="?", default=str(Path(__file__).resolve().parent.parent))
     parser.add_argument("--book", default="advanced-class-guide")
+    parser.add_argument("--entry", action="append", help="check this exact written entry ID (repeatable)")
     parser.add_argument("--self-test", action="store_true")
     args = parser.parse_args()
     if args.self_test:
         return self_test()
     corpus = Path(args.corpus)
-    directory = corpus / "scripts" / "class-options"
-    ledger = list(__import__("csv").DictReader((directory / f"540-{args.book}.tsv").open(), delimiter="\t"))
+    ledger = RULES.read_tsv(RULES.tsv_file(corpus, args.book))
     proposals = RULES.read_props(RULES.proposals_file(corpus, args.book))
     by_entry = {}
     for row in ledger:
         by_entry.setdefault(row["entry"], []).append(row)
-    printed = {}
-    for eid, rows in by_entry.items():
-        if any(r["status"] == "written" for r in rows):
-            try:
-                printed.update(RULES.unique_proposals(eid, rows, proposals.get(eid, [])))
-            except ValueError as error:
-                print(f"error: {error}")
-                return 1
-    paths = {}
-    for path in (corpus / "entries").rglob("*.md"):
-        head = path.read_text(encoding="utf-8").split("+++", 2)[1]
-        found = re.search(r'^id = "([^"]+)"', head, re.M)
-        if found:
-            paths[found.group(1)] = path
-    p_sentences: list[str] = []
-    e_sentences: list[str] = []
-    missing = []
-    for row in ledger:
-        if row["status"] != "written":
+    written = {eid: rows for eid, rows in by_entry.items() if any(r["status"] == "written" for r in rows)}
+    entries = {e.id: e for e in RULES.load_class_options(corpus, args.book)}
+    if args.entry:
+        missing = set(args.entry) - written.keys()
+        if missing:
+            parser.error("entries outside this book's written ledger: " + ", ".join(sorted(missing)))
+        written = {eid: rows for eid, rows in written.items() if eid in args.entry}
+
+    print_found = print_total = entry_found = entry_total = 0
+    failed = False
+    for eid, rows in written.items():
+        if eid not in entries or any(row["status"] != "written" for row in rows):
+            print(f"error: {eid}: entry missing or ledger only partially written")
+            failed = True
             continue
-        key = (row["entry"], row["anchor"])
-        entry_path = paths.get(row["entry"])
-        if not entry_path or key not in printed:
-            missing.append(row["entry"])
+        entry = entries[eid]
+        try:
+            rendered = reviewed_body(entry, rows, proposals.get(eid, []), args.book)
+            run_ins = None
+            if len(rows) != 1 or rows[0]["shape"] != "single":
+                section_labels = {plain(row["feature"]) for row in rows if row["shape"] == "section"}
+                run_ins = section_labels & {plain(label) for label in RULES.LABEL_ROW.findall(rendered)}
+            (p_to_e, n_printed, e_to_p, n_actual), mismatched = compare_spans(rendered, entry.body, run_ins)
+        except (KeyError, ValueError) as error:
+            print(f"error: {eid}: {error}")
+            failed = True
             continue
-        body = entry_path.read_text(encoding="utf-8").split("+++", 2)[2]
-        p_sentences.extend(sentences(printed[key]))
-        e_sentences.extend(sentences(body))
-    p_to_e = match_count(p_sentences, e_sentences)
-    e_to_p = match_count(e_sentences, p_sentences)
-    print(f"print → entry: {p_to_e} of {len(p_sentences)} sentences")
-    print(f"entry → print: {e_to_p} of {len(e_sentences)} sentences")
-    if missing:
-        print("missing proposal or entry: " + ", ".join(sorted(set(missing))))
-        return 1
-    return 0 if p_to_e == len(p_sentences) and e_to_p == len(e_sentences) else 1
+        print_found += p_to_e
+        print_total += n_printed
+        entry_found += e_to_p
+        entry_total += n_actual
+        if not n_printed or mismatched:
+            failed = True
+            spans = ", ".join(mismatched) or "no printed prose"
+            print(f"error: {eid}: proposal → entry {p_to_e}/{n_printed}, entry → proposal {e_to_p}/{n_actual} ({spans})")
+    print(f"proposal → entry: {print_found} of {print_total} sentences across {len(written)} written entries")
+    print(f"entry → proposal: {entry_found} of {entry_total} sentences")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
