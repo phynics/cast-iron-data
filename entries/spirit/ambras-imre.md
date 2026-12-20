@@ -21,33 +21,29 @@ trades = [
 Seeking a place to practice his illegal art, Chelish poisoner Count Ambras Imre settled in
 Daggermark and eventually established the notorious Daggermark Poisoner's Guild.
 
-**Base Legend**
+### Base Legend
 
-**Details:** [Trickster](ref/spirit/trickster)
+- [Trickster](ref/spirit/trickster)
 
-**Gaining Favor**
+**Gaining Favor**: Ambras Imre answers only mediums who show ingenuity and proficiency in making
+poisons. To gain his favor, you must travel to the Daggermark Poisoners' Guild, or to the
+headquarters of any poisoners' guild, herbalists' guild, or similar organization. Once there, you
+must vow to use poison to eliminate foes significantly stronger than yourself, and stealthily place
+a poison you created on a guild member's person (without harming that person) or among the person's
+belongings, which requires a Dexterity check. If you succeed, Imre answers your call.
 
-**Details:** Ambras Imre answers only mediums who show ingenuity and proficiency in making poisons.
-To gain his favor, you must travel to the Daggermark Poisoners' Guild, or to the headquarters of any
-poisoners' guild, herbalists' guild, or similar organization. Once there, you must vow to use poison
-to eliminate foes significantly stronger than yourself, and stealthily place a poison you created on
-a guild member's person (without harming that person) or among the person's belongings, which
-requires a Dexterity check. If you succeed, Imre answers your call.
-
-**Taboos**
-
-**Details:** If you accept a _taboo_ while channeling Imre, you must never work for or ally with a
+**Taboo**: If you accept a taboo while channeling Imre, you must never work for or ally with a
 monarch or totalitarian.
 
 ### Lesser Spirit Power
 
-**Apprentice Poisoner (Su)**
+#### Apprentice Poisoner (Lesser, Su) {#apprentice-poisoner}
 
-**Ability:** You gain [poison use](ref/ability/poison-use), as per the alchemist class feature.
+You gain [poison use](ref/ability/poison-use), as per the alchemist class feature.
 
 When using [Craft](ref/skill/craft-any) (alchemy) to create poisons, you receive a bonus equal to
 1/2 your medium level (minimum 1).
 
-**At 4th level,** you gain a +2 bonus on all saving throws against poison.
+At 4th level, you gain a +2 bonus on all saving throws against poison.
 
-**Replaces:** Trickster's edge
+This ability replaces trickster's edge.
