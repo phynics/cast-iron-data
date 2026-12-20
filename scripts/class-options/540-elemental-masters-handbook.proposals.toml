@@ -3,110 +3,15 @@
 [[entry]]
 id = "ref/arcaneschool/aether"
 anchor = "opening"
-print = "speeds is +20 feet (if applicable, your temporary fly speed is 20 feet with average maneuverability). If your caster level is 15th or higher, the enhancement bonus to these speeds is +30 feet (if applicable, your temporary fly speed is 30 feet with average maneuverability). LIGHTNING CONDUCTOR School transmutation \\[air\\]; Level bloodrager 2, druid 3, magus 3, sorcerer/wizard 3 Casting Time 1 standard action Components V, S, M/DF (a miniature metal rod) Range personal Target you Duration 1 minute/level (D) You become capable of absorbing electricity with your body. For the duration, you absorb all electricity damage dealt to you until you have stored a total of 18 points of damage. Any excess damage affects you as normally. The energy remains stored until it is expended or the spell expires.\n\nIf you have at least 6 points of damage stored, you can expend all the energy stored in you as a swift action, charging your hand or a metal weapon in your hand. As a standard action while your hand is charged, you can make a melee touch attack that doesn't provoke attacks of opportunity, or you can shoot the energy as a ray with a range of 30 feet. If the attack hits, you deal 1d6 points of electricity damage for every 6 points stored and the energy is expended (any remaining points are wasted). A weapon charged with this energy deals the damage as extra damage the first time you score a hit with the weapon. If your hand or weapon is still charged at the end of your turn, or if the charged weapon leaves your hand before the end of the turn, the energy dissipates harmlessly.\n\nOnce you have spent the absorbed energy, or if the absorbed energy dissipates, you can absorb more electricity damage. The maximum amount of damage you can store in your body at a time increases by 6 points for every 2 levels beyond 5th (to a maximum of 60 points of damage at 19th level).\n\nIf you are immune to electricity or have any amount of electricity resistance, you cannot absorb or expend energy with this spell. SECOND WIND School conjuration (healing) \\[air\\]; Level antipaladin 3, cleric 3, inquisitor 3, paladin 3, ranger 3 Casting Time 1 swift action or immediate action; see text Components V Range personal Target you Duration instantaneous You can cast this spell only when you have fewer than one-quarter of your total hit points. With a gasping utterance, you summon invigorating air to fill your lungs. You heal 2d8 points of damage + 1 point per caster level (maximum +10). You can cast this spell either as a swift action on your turn or as an immediate action when you are brought to below 0 hit points. If you do not breathe, you can't benefit from this spell. WALL OF MIST School conjuration (creation) \\[air\\]; Level magus 3, shaman 3, sorcerer/wizard 3 Casting Time 1 standard action Components V, S Range medium (100 ft. + 10 ft./level) Effect wall of thin fog 10 ft. long/level or dense fog 5 ft. long/level; either form 20 ft. high Duration 1 minute/level Saving Throw none; Spell Resistance no With a whispered incantation, you conjure a stationary vertical wall of misty vapor. The wall is straight, is 1 foot thick, and has a length up to 10 feet per caster level. The wall obscures vision, granting concealment (20% miss chance) against creatures on the other side of the wall. A creature that shares a square with the wall counts as being on neither side of the wall and neither benefits nor suffers from the concealment.\n\nAlternatively, you can create a wall with increased density, but doing so reduces the maximum length of the wall to 5 feet per caster level.\n\nIn addition to granting concealment, this denser wall also hinders movement. Any creature moving into or attempting to pass through the wall must succeed at a DC 15 Strength check or be entangled (and unable to move) until the start of its next turn. A creature that starts its turn in the wall can freely move within it or move out of the wall in either direction.\n\nOnly a severe or stronger wind (31+ mph) disperses the wall, and it does so in 1 round."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "lands-of-air"
-print = "The element of air is present nearly everywhere on Golarion, from windswept deserts to mist-shrouded mountaintops. The following are examples of regions closely connected to the element of air, and each section contains a new feat intended for characters traveling to or originating from that region."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "crown-of-the-world"
-print = "Blizzards and storms are common in the Crown of the World, Golarion's frozen northern continent. Much of the continent, particularly the region surrounding Golarion's north pole, is frozen tundra or covered in glacial ice, and there is little to shelter travelers against the cold, biting wind. Nonetheless, many cultures thrive on the cold continent, such as the snowcaster elves and the Erutaki humans. Many merchants and explorers also weather the arctic storms in order to travel from Tian Xia to Avistan and vice versa."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "tundra-stride"
-print = "Whether as predator or prey, you have learned to move like the arctic wind when survival is at stake."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "prerequisite"
-print = "Acrobatics 5 ranks."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "benefit"
-print = "While charging, running, or withdrawing, you gain a +10-foot enhancement bonus to your base speed. This bonus also applies to your speed when calculating overland movement in any plains terrain. You lose the benefits of this feat while you are wearing heavy armor or carrying a heavy load."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "katapesh"
-print = "The canyons, deserts, and mountains of Katapesh are home to many strange wind-related phenomena. Near the border with Nex, a vast sandstorm rages throughout the year, sometimes reaching intensities capable of peeling skin from those unprotected from the flying sand. Within the Barrier Wall mountains in western Katapesh, a great canyon called the Painted Flutes contains wind-carved pillars that create hauntingly beautiful piping music when the wind blows around them. This unique feature attracts air elementals, bards, and jann."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "wind-song"
-print = "You have learned to play haunting, captivating melodies similar to those of the eerie Painted Flutes canyon. Like an echo, the wind carries the sound and magic of your music much farther than it would normally reach."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "prerequisites"
-print = "Perform (wind instruments) 5 ranks; bardic performance or raging song class feature."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "benefit"
-print = "Three times per day while you are using a wind instrument to play a bardic performance or raging song, you can spend an extra round of performance at the start of your performance and choose a square within 120 feet. Strange echoes carry your music, and for the purpose of determining which creatures are affected by your performance, your performance counts as originating from that square rather than from your location. You cannot change the square from which the music originates until you end your performance. If you move beyond 120 feet from the chosen square, the performance immediately ends."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "mindspin-mountains"
-print = "The windswept Mindspin Mountains in western Avistan stretch more than 600 miles south from the Storval Plateau in eastern Varisia, nearly reaching the Menador Mountains, and as such, they form a natural barrier between many nations. A group of seers devoted to Gozreh known as the Windwatchers study wind patterns in the mountains, believing their observations can be used to divine the future. Because of this sacred significance, the Windwatchers intervene whenever travelers in the mountains use magic to manipulate weather."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "mountain-eyes"
-print = "Your gaze cuts through vapors with ease."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "prerequisites"
-print = "Blind-Fight, Perception 5 ranks."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "benefit"
-print = "You ignore concealment (but not total concealment) caused by fog, rain, smoke, wind, and other gases or weather effects (including magical effects like _obscuring mist_), and you ignore up to -4 in penalties on Perception checks from such effects. You treat total concealment resulting from any such gas or weather effects within 10 feet of you as concealment (20% miss chance)."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "niswan"
-print = "Ocean winds sweep over the bustling port city of Niswan, the capital of the Impossible Kingdom of Jalmeray. The many-tiered metropolis is known for its pagodas, silk banners, and numerous shrines, statues, and temples dedicated to the hundreds of Vudrani deities. One of Niswan's three prestigious Houses of Perfection, the Monastery of Unfolding Wind, is famous for training its monks in secret techniques that allow them to move like the wind and to fight like djinn."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "hurricane-punch-combat"
-print = "Your fast strikes hit with the force of a hurricane, pushing your foes away."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "prerequisites"
-print = "Str 13, Improved Bull Rush, Improved Unarmed Strike, Power Attack."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "benefit"
-print = "When you hit the same creature with unarmed strikes at least twice in the same round, you can attempt a bull rush combat maneuver against that creature as a swift action. You can also move with the target even if you have no movement remaining, but the distance you move can't exceed half your speed."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "scholars-of-esoteric-elements"
-print = "Some wizards who study the elements delve into obscure lore to tease out powerful secrets of the multiverse."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "aether-elemental-school"
 print = '''
-Aether is a strange and complex substance that occurs where the Elemental Planes touch the Ethereal Plane. Wizards who study aether use it to manipulate objects on the Material Plane. The aether elemental school is an elemental arcane school a wizard can specialize in instead of one of the standard schools of magic.
+Aether is a strange and complex substance that occurs where the Elemental Planes touch the [Ethereal Plane](ref/rule/ethereal-plane). Wizards who study aether use it to manipulate objects on the Material Plane. The aether elemental school is an elemental arcane school a wizard can specialize in instead of one of the standard schools of magic.
 
 Like a normal arcane school, the aether elemental school grants a number of school powers, as well as one bonus spell slot of each level the wizard can cast, from 1st on up. This bonus spell slot must be used to prepare a spell from the aether elemental school's spell list (see below). Unlike a normal arcane school, the aether elemental school requires the wizard to select a single element as his opposition school (air, earth, fire, or water, from pages 142–143 of the _Pathfinder RPG Advanced Player's Guide_, for example). The wizard does not need to select a second opposition school. He must expend two spell slots to prepare a spell from his opposed elemental school as normal.'''
 
 [[entry]]
 id = "ref/arcaneschool/aether"
 anchor = "aether-magic"
-print = "Add the following spells to your wizard spell list at the listed spell level: 0—_telekinetic projectile_, 2nd—_spiritual weapon_, 4th—_spiritual ally_, 5th—_ethereal envelope_, 6th—_animate objects_, 7th—_ectoplasmic eruption_, 9th—_telekinetic storm_."
+print = "Add the following spells to your wizard spell list at the listed spell level: 0—_[telekinetic projectile](ref/spell/telekinetic-projectile)_, 2nd—_[spiritual weapon](ref/spell/spiritual-weapon)_, 4th—_[spiritual ally](ref/spell/spiritual-ally)_, 5th—_[ethereal envelope](ref/spell/ethereal-envelope)_, 6th—_[animate objects](ref/spell/animate-objects)_, 7th—_[ectoplasmic eruption](ref/spell/ectoplasmic-eruption)_, 9th—_[telekinetic storm](ref/spell/telekinetic-storm)_."
 
 [[entry]]
 id = "ref/arcaneschool/aether"
@@ -125,108 +30,18 @@ print = "At 8th level, you are constantly surrounded by ephemeral and invisible 
 
 [[entry]]
 id = "ref/arcaneschool/aether"
-anchor = "aether-elementalist-wizard-spells"
-print = "0—_telekinetic projectile_; 1st—_floating disk_, _magic missile_, _unseen servant_; 2nd—_blur_, _pilfering hand_, _spiritual weapon_; 3rd—_ablative barrier_, _blink_, _ectoplasmic snare_, _force punch_, _tiny hut_; 4th—_resilient sphere_, _spiritual ally_, _telekinetic charge_, _telekinetic maneuver_; 5th—_condensed ether_, _ethereal envelope_, _interposing hand_, _mage's faithful hound_, _secret chest_, _telekinesis_, _wall of ectoplasm_; 6th—_animate objects_, _enemy hammer_, _forceful hand_, _leashed shackles_; 7th—_ectoplasmic eruption_, _ethereal jaunt_, _grasping hand_, _phase door_; 8th—_clenched fist_, _telekinetic sphere_; 9th—_etherealness_, _telekinetic storm_."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "focused-arcane-schools"
-print = "Wizards who specialize in an elemental arcane school can further refine their studies by choosing a focused school. Wizards who choose a focused school keep the bonus spells from their elemental school and must select an opposition elemental school as normal, but a focused school replaces some of the powers granted by their elemental school. Once a focused school is chosen, it can't be changed."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "associated-schools"
-print = "Air, water."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "replacement-powers"
-print = "The following school powers replace the lightning flash and cyclone powers of the air school and the cold blast and wave powers of the water school."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "freezing-shards"
-print = "As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for every 2 wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is difficult terrain. You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "icy-shackles"
-print = "At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, hardness 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "associated-schools"
-print = "Earth, fire."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "replacement-powers"
-print = "The following school powers replace the acid cloud and earth glide powers of the earth school and the fire jet and dancing flame powers of the fire school."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "magma-furrow"
-print = "As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for every 2 wizard levels you have. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "lava-shield"
-print = "At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total cover from attacks that pass through this edge, and you gain the benefits of _fire shield_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to half your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "associated-schools"
-print = "Earth, water."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "replacement-powers"
-print = "The following school powers replace the acid cloud and earth glide powers of the earth school and the cold blast and wave powers of the water school."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "hindering-muck"
-print = "As a standard action, you can create a 15-foot cone of sticky mud. Any creature in the cone must succeed at a Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) or become entangled for 1 round for every wizard level you have. An affected creature can take a standard action that provokes attacks of opportunity to wipe off enough of the mud to remove the entangled condition. Jumping into a large body of water or being subject to an effect that creates a substantial amount of water (such as a casting of _create water_) removes all the mud on a creature. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "mud-missile"
-print = "At 8th level, you can fling a ball of hardened mud at a foe within 30 feet as a standard action. If you succeed at a ranged touch attack, the mud slams into the target's face, dealing 1d6 points of bludgeoning damage for every 2 wizard levels you have and blinding the target for 1d4 rounds. A creature can remove the blinding mud from itself or another creature with a successful Strength check (DC = 10 + half your wizard level) as a standard action. You can use this ability a number of times per day equal to half your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "associated-schools"
-print = "Air, fire."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "replacement-powers"
-print = "The following school powers replace the lightning flash and cyclone powers of the air school and the fire jet and dancing flame powers of the fire school."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "smokesight"
-print = "You can see normally through natural fog and smoke, as well as any fog and smoke that you (but not others) magically create. A number of times per day equal to 3 + your Intelligence bonus, you can touch another creature as a standard action to grant it this vision for 1 hour."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "body-of-smoke"
-print = "At 8th level, you can assume a gaseous form (as per the spell of that name) as a swift action for a number of minutes per day equal to your wizard level. This duration does not need to be consecutive, but it must be used in 1-minute increments."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "wielders-of-elemental-power"
-print = "This section presents new options to expand a kineticist's elemental mastery. Several refer to the void and wood elements presented in _Pathfinder Player Companion: Occult Origins_ and _Pathfinder RPG Ultimate Wilderness_."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "infusions"
-print = "The following add new tricks to a kineticist's repertoire. DAMPENING INFUSION Element void; Type substance infusion; Level 1; Burn 1 Associated Blasts negative, void Saving Throw Will negates Your kinetic blast swirls with darkness, making it harder for your foes to see. This otherwise functions as dazzling infusion. DAZZLING INFUSION Element fire or wood; Type substance infusion; Level 1; Burn 1 Associated Blasts blue flame, fire, plasma, positive, verdant Saving Throw Will negates Your kinetic blast shines brightly, making it harder for your foes to see. If your blast hits a foe (and penetrates SR if applicable), that foe must succeed at a Will save or be dazzled for 1 minute, whether or not it takes damage from the blast. You can reduce the blast's damage by half to increase the DC of this save by 2. ENERGIZE WEAPON Element air, fire, void, or water; Type form infusion; Level 1; Burn 1 Associated Blasts blue flame, cold, electric, fire, negative Saving Throw none Choose a manufactured weapon in your hand (not an unarmed strike or natural attack); if the weapon is a double weapon, you must choose one of its ends to receive this benefit. You imbue the chosen weapon with your elemental energy as part of an attack action, charge action, or full-attack action to add extra damage to each of your attacks with that weapon until the beginning of your next turn. Your attacks with the chosen weapon during that action deal 1d6 additional points of damage. At 7th level and every 6 levels thereafter, this bonus damage increases by 1d6 points. Blue flame blasts deal double this additional damage. The additional damage is of the same type as the infused blast's damage. This additional damage ignores spell resistance and doesn't apply any modifiers to your kinetic blast's damage (such as your Constitution modifier). PENETRATING INFUSION Element air, fire, or water; Type substance infusion; Level 2; Burn 2 Associated Blasts blue flame, cold, electric, fire Saving Throw none The intensity of your blasts allows you to break through your foes' resistances. Treat your foe's cold, electricity, or fire resistance as if it were 5 lower for the purpose of determining the infused blast's damage; this doesn't stack with the reduction from searing flame. You can increase the burn cost of this infusion to further reduce the foe's resistance against the infused blast by 5 per additional point of burn accepted. This has no effect on creatures with immunity. SPINDLE Element universal; Type form infusion; Level 2; Burn 2 Associated Blasts any Saving Throw Reflex negates (see text) You throw a long, roughly 5-foot-by-10-foot spindle of elemental matter or energy (or nearby unattended objects in the case of telekineticists) up to 30 feet away, damaging all creatures and objects within any two adjacent 5-foot squares unless they succeed at a Reflex save. An energy blast infused with spindle deals its normal damage to each target, while a physical blast infused with spindle deals half its normal damage to each target. The saving throw DC is Dexterity-based. UNNERVING INFUSION Element void; Type substance infusion; Level 3; Burn 2 Associated Blasts negative, void Saving Throw Will negates Your kinetic blast sends the fear of oblivion into your foes. Whenever an infused blast deals negative energy damage to a living foe, it is shaken for 1 round. This shaken condition doesn't stack with itself. VAMPIRIC INFUSION Element void; Type substance infusion; Level 5; Burn 3 Prerequisite void healer Associated Blasts negative, void Saving Throw none Your kinetic blast can drain your foes' vitality to replenish your own. If your blast hits (or the enemy fails its saving throw against a blast without an attack roll), you can activate the void healer utility wild talent on yourself by accepting its burn cost; you don't need to take an action to do so. The void healer utility wild talent heals you when used in this way even if you are a living creature."
-
-[[entry]]
-id = "ref/arcaneschool/aether"
-anchor = "utility-wild-talents"
-print = "The following new utility wild talents allow a kineticist to use magnetism advantageously or raise a pillar of elemental matter. MAGNETISM Element air or earth; Type utility (Sp); Level 3; Burn 0 Prerequisite magnetic infusion Saving Throw none; Spell Resistance yes You can push and pull metal objects using magnetism. This functions as _telekinetic maneuvers_ but you can make only bull rush and drag combat maneuvers, and can do so only against metal objects or creatures. If you use this ability on an attended metal object, you must exceed the creature's CMD as normal, and if it's holding the object, it must drop it or this ability pushes or pulls the creature. MAGNETISM, GREATER Element air or earth; Type utility (Sp); Level 9; Burn 0"
+anchor = "aether-spell-list"
+print = '''
+- 0—_[telekinetic projectile](ref/spell/telekinetic-projectile)_
+- 1st—_[floating disk](ref/spell/floating-disk)_, _[magic missile](ref/spell/magic-missile)_, _[unseen servant](ref/spell/unseen-servant)_
+- 2nd—_[blur](ref/spell/blur)_, _[pilfering hand](ref/spell/pilfering-hand)_, _[spiritual weapon](ref/spell/spiritual-weapon)_
+- 3rd—_[ablative barrier](ref/spell/ablative-barrier)_, _[blink](ref/spell/blink)_, _[ectoplasmic snare](ref/spell/ectoplasmic-snare)_, _[force punch](ref/spell/force-punch)_, _[tiny hut](ref/spell/tiny-hut)_
+- 4th—_[resilient sphere](ref/spell/resilient-sphere)_, _[spiritual ally](ref/spell/spiritual-ally)_, _[telekinetic charge](ref/spell/telekinetic-charge)_, _[telekinetic maneuver](ref/spell/telekinetic-maneuver)_
+- 5th—_[condensed ether](ref/spell/condensed-ether)_, _[ethereal envelope](ref/spell/ethereal-envelope)_, _[interposing hand](ref/spell/interposing-hand)_, _[mage's faithful hound](ref/spell/mages-faithful-hound)_, _[secret chest](ref/spell/secret-chest)_, _[telekinesis](ref/spell/telekinesis)_, _[wall of ectoplasm](ref/spell/wall-of-ectoplasm)_
+- 6th—_[animate objects](ref/spell/animate-objects)_, _[enemy hammer](ref/spell/enemy-hammer)_, _[forceful hand](ref/spell/forceful-hand)_, _[leashed shackles](ref/spell/leashed-shackles)_
+- 7th—_[ectoplasmic eruption](ref/spell/ectoplasmic-eruption)_, _[ethereal jaunt](ref/spell/ethereal-jaunt)_, _[grasping hand](ref/spell/grasping-hand)_, _[phase door](ref/spell/phase-door)_
+- 8th—_[clenched fist](ref/spell/clenched-fist)_, _[telekinetic sphere](ref/spell/telekinetic-sphere)_
+- 9th—_[etherealness](ref/spell/etherealness)_, _[telekinetic storm](ref/spell/telekinetic-storm)_'''
 
 [[entry]]
 id = "ref/blrgbloodline/salamander"
