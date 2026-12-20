@@ -110,3 +110,88 @@ Oracles with the juju mystery have the following abilities and options.
 **Undead Servitude (Su):** You gain [Command Undead](ref/feat/command-undead) as a bonus feat. You can channel negative energy a number of times per day equal to 3 + your Charisma modifier, but only to use [Command Undead](ref/feat/command-undead). You can take other feats to add to this ability, such as [Improved Channeling](ref/feat/improved-channel), but not feats that alter this ability, such as [Alignment Channel](ref/feat/alignment-channel).
 
 **Final Revelation:** You gain mastery over spirits and the fundamentals of life. When you cast trap the soul, you can choose to imprison just the target's soul in the gem as per the spell magic jar, leaving its body soulless and, by all appearances, dead. Once the gem is occupied by a soul, you may, as a standard action, swap your essence with that in the gem, giving the trapped soul control over your body while harboring your own spirit within the gem. While within the gem, you have no control over your body or the soul occupying it, but may attempt to possess other creatures—including your now possessed body—as per the spell magic jar. Alternatively, you may swap souls between other creatures. By trapping a soul within a gem you can then use that gem to make a single touch attack against another creature. If you succeed, the target must succeed at a Will save or have its soul trapped within the gem, while the soul in the gem transfers into the target's body. The soul within the gem does not gain the power to possess other creatures (as per magic jar) and the gem cannot be used to transfer souls again unless a second trap the soul spell is cast upon it.'''
+
+[[entry]]
+id = "ref/inquisition/excommunication"
+anchor = "deities"
+print = "Any."
+
+[[entry]]
+id = "ref/inquisition/excommunication"
+anchor = "opening"
+print = "Marked by your deity for your impressive will, you are among the few with the wherewithal to carry out the necessary work of removing dangerous influences from your church."
+
+[[entry]]
+id = "ref/inquisition/excommunication"
+anchor = "granted-powers"
+print = "You can repulse the influence of confused divine servants."
+
+[[entry]]
+id = "ref/inquisition/excommunication"
+anchor = "touch-of-silence"
+print = "With a melee touch attack, you render a target silent (as the spell _[silence](ref/spell/silence)_, but only affecting the target) for 1 round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/excommunication"
+anchor = "excommunicate"
+print = "At 8th level, once per day, you can silence a creature within 30 feet as a standard action. A Will save against DC = 10 + 1/2 your inquisitor level + your Wisdom modifier negates the effect. A creature that fails its save gets a second save 1 round later. If it fails the second save, the target cannot speak, provide verbal components for spells, make use of language-dependent effects, write, pantomime, or take any other action meant to communicate anything more complex than a simple affirmative or negative for 1 day."
+
+[[entry]]
+id = "ref/inquisition/redemption"
+anchor = "deities"
+print = "Any."
+
+[[entry]]
+id = "ref/inquisition/redemption"
+anchor = "opening"
+print = "Your deity inspires you with hope that wayward members of your faith can be brought back into the fold."
+
+[[entry]]
+id = "ref/inquisition/redemption"
+anchor = "granted-powers"
+print = "You reach out to your misguided fellows and give them every chance to turn back from conflict with the true faith, even if your differences come to violence."
+
+[[entry]]
+id = "ref/inquisition/redemption"
+anchor = "patient-sensibility"
+print = "You gain a +2 bonus on [Diplomacy](ref/skill/diplomacy), [Perception](ref/skill/perception), and [Sense Motive](ref/skill/sense-motive) checks."
+
+[[entry]]
+id = "ref/inquisition/redemption"
+anchor = "redeemer-s-mercy"
+print = "At 4th level, any weapon you wield gains the [merciful](ref/magic-enh/merciful) magic weapon special ability. The weapon immediately reverts to its original abilities when you cease to wield it."
+
+[[entry]]
+id = "ref/inquisition/redemption"
+anchor = "second-chance"
+print = "At 8th level, you can give an enemy a second chance to correct the error of its ways. Once per day as a standard action, you can cast _[atonement](ref/spell/atonement)_ as a [spell-like ability](ref/umr/spell-like-abilities), targeting a creature that has violated the tenets of a religion you both share or that freely desires to convert to your alignment. If costly material components are required for the _[atonement](ref/spell/atonement)_, you may choose to accept a permanent [negative level](ref/rule/energy-drain-and-negative-levels) as a sacrifice in place of those components. The target of this effect also receives the benefits of a _[cure serious wounds](ref/spell/cure-serious-wounds)_ spell as part of the effects of the _[atonement](ref/spell/atonement)_."
+
+[[entry]]
+id = "ref/inquisition/reformation"
+anchor = "deities"
+print = "Any."
+
+[[entry]]
+id = "ref/inquisition/reformation"
+anchor = "opening"
+print = "Moved by divine disapproval of your church's mistakes, you seek to correct them however you can."
+
+[[entry]]
+id = "ref/inquisition/reformation"
+anchor = "granted-powers"
+print = "You can speak with divine persuasiveness."
+
+[[entry]]
+id = "ref/inquisition/reformation"
+anchor = "inspired-rhetoric"
+print = "You use your Wisdom modifier in place of your Charisma modifier when making [Diplomacy](ref/skill/diplomacy), [Intimidate](ref/skill/intimidate), and [Perform](ref/skill/perform-any) (oratory) checks. Perform (oratory) is an inquisitor class skill for you."
+
+[[entry]]
+id = "ref/inquisition/reformation"
+anchor = "blessed-correction"
+print = "At 4th level, when you make a Diplomacy, Intimidate, or Perform (oratory) check, you may roll twice and take the more favorable result. You can use this ability a number of times per day equal to your Wisdom bonus."
+
+[[entry]]
+id = "ref/inquisition/reformation"
+anchor = "awaken-discontent"
+print = "At 8th level, you can deliver a stirring speech condemning the mistakes of those in power and calling for reform, causing the target of your rhetoric to be affected by _[charm person](ref/spell/charm-person)_ with a caster level equal to your inquisitor level and a save DC of 10 + 1/2 your inquisitor level + your Wisdom modifier. You may use this ability a number of times per day equal to your Wisdom modifier."
