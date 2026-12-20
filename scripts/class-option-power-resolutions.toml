@@ -4935,26 +4935,6 @@ Once per day, you can automatically succeed at one caster level check made to ov
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/djinni"
-name = "Power of the Djinn (Su)"
-occurrence = 1
-span_sha256 = "0bf813866460620e93a20a0fba5e9f52f1315057e445c902cfa0a97880e9c9fa"
-print = "Ultimate Magic p. 67"
-replacement = '''
-**Power of the Djinn (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You gain the power of genies to grant wishes.
-
-**Ability:** Once per day, you can cast [limited wish](ref/spell/limited-wish) as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You also become immune to electricity damage.
-
-You can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Air.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/draconic"
 name = "Power of Wyrms (Su)"
 occurrence = 1
@@ -4970,26 +4950,6 @@ replacement = '''
 **Passive:** You gain immunity to paralysis, sleep, and damage of your energy type.
 
 You also gain [blindsense](ref/rule/blindsight-and-blindsense) 60 feet.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/efreeti"
-name = "Power of the Efreet (Su)"
-occurrence = 1
-span_sha256 = "9ceb2280135823fbf17d6bac202306e5d123c41443f17c037a169f2307b82565"
-print = "Ultimate Magic p. 67"
-replacement = '''
-**Power of the Efreet (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You gain the power of genies to grant wishes.
-
-**Ability:** Once per day, you can cast [limited wish](ref/spell/limited-wish) as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You also become immune to fire damage.
-
-You can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Fire.
 '''
 
 [[resolution]]
@@ -5172,26 +5132,6 @@ replacement = '''
 **Ability:** You understand all efforts to communicate through sound, and can make yourself understood to any creature able to understand language. You can speak to, and understand the speech of, any creature that understands at least one spoken language.
 
 The save DCs of language-dependent spells you cast increase by +1.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/marid"
-name = "Power of the Marid (Su)"
-occurrence = 1
-span_sha256 = "11d01c841e0ceed27bdbb91bde8327815274e9be049e422b71ae7689216a2348"
-print = "Ultimate Magic p. 68"
-replacement = '''
-**Power of the Marid (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You gain the power of genies to grant wishes.
-
-**Ability:** Once per day, you can cast [limited wish](ref/spell/limited-wish) as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You also become immune to cold damage.
-
-You can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Water.
 '''
 
 [[resolution]]
@@ -5435,26 +5375,6 @@ replacement = '''
 **Ability:** You can see perfectly in natural or magical darkness.
 
 When you use _[shadow conjuration](ref/spell/shadow-conjuration)_ or _[shadow evocation](ref/spell/shadow-evocation)_ spells, your creations are 20% more real, and any creatures you create gain the benefits of the [Augment Summoning](ref/feat/augment-summoning) feat.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/shaitan"
-name = "Power of the Shaitan (Su)"
-occurrence = 1
-span_sha256 = "fe29ee7c453e780d863de7b24bd46e98ca5508f891efaeec77b7c050647d6d37"
-print = "Ultimate Magic p. 69"
-replacement = '''
-**Power of the Shaitan (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You gain the power of genies to grant wishes.
-
-**Ability:** Once per day, you can cast [limited wish](ref/spell/limited-wish) as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You also become immune to acid damage.
-
-You can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Earth.
 '''
 
 [[resolution]]
@@ -6197,19 +6117,6 @@ If the attack made by the enemy was a critical hit, the cavalier may treat the e
 of his _challenge_ for the attack of opportunity.
 
 The cavalier can use this ability once per round.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/efreeti"
-name = "Heat"
-occurrence = 1
-span_sha256 = "07069534440b4e8070fb5042d8c94ad4e2a48b1c4d622e475a3e89a36d31796f"
-print = "Ultimate Magic p. 67; Bestiary p. 140"
-replacement = '''
-**Heat**
-
-**Passive:** An efreeti's body deals 1d6 points of fire damage whenever it hits in melee, or in each
-round it [grapples](ref/rule/grapple).
 '''
 
 [[resolution]]
