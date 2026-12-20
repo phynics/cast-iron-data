@@ -11,7 +11,7 @@ publication = "core-rulebook"
 page = "48"
 [[sources]]
 publication = "book-of-the-damned"
-page = "180"
+page = "180-181"
 [[sources]]
 publication = "champions-of-balance"
 page = "17"
@@ -20,10 +20,10 @@ publication = "goblins-of-golarion"
 page = "27"
 [[sources]]
 publication = "inner-sea-gods"
-page = "225"
+page = "225-226"
 [[sources]]
 publication = "advanced-players-guide"
-page = "92, 94"
+page = "92-94"
 [[sources]]
 publication = "pathfinder-80-empty-graves"
 page = "65"
@@ -31,176 +31,122 @@ page = "65"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "icicle" },
+  { anchor = "cold-resistance", level = 6 },
+]
 +++
+
+### Deities
+
+Gozreh, Pharasma.
 
 **Granted Powers:** You can manipulate water and mist and ice, conjure creatures of water, and
 resist cold.
 
-**Icicle (Sp)**
+## Icicle (Sp) {#icicle}
 
-**Standard:** You can fire an icicle from your finger, targeting any foe within 30 feet as a ranged
-touch attack. The icicle deals an amount of cold damage equal to 1d6 +
-[half](ref/misc/fractions-and-rounding) of your cleric level.
+As a standard action, you can fire an icicle from your finger, targeting any foe within 30 feet as a
+ranged touch attack. The icicle deals 1d6 points of cold damage + 1 point
+[for every two](ref/misc/fractions-and-rounding) cleric levels you possess. You can use this ability
+a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Cold Resistance (Ex) {#cold-resistance}
 
-**Cold Resistance (Ex)**
+At 6th level, you gain [resist](ref/umr/resistance) cold 10. This resistance increases to 20 at 12th
+level. At 20th level, you gain [immunity](ref/umr/immunity) to cold.
 
-**Gained:** At 6th Level
+**Domain Spells:** 1st—_[obscuring mist](ref/spell/obscuring-mist)_,
+2nd—_[fog cloud](ref/spell/fog-cloud)_, 3rd—_[water breathing](ref/spell/water-breathing)_,
+4th—_[control water](ref/spell/control-water)_, 5th—_[ice storm](ref/spell/ice-storm)_,
+6th—_[cone of cold](ref/spell/cone-of-cold)_, 7th—_[elemental body IV](ref/spell/elemental-body-4)_
+(water only), 8th—_[horrid wilting](ref/spell/horrid-wilting)_,
+9th—_[elemental swarm](ref/spell/elemental-swarm)_ (water spell only).
 
-**Ability:** Gain [resist](ref/umr/resistance) cold 10.
+## Ice Subdomain {#sec-ice-subdomain}
 
-**At 12th level,** the resistance increases to 20.
+**Associated Domain:** Water.
 
-**At 20th level,** you gain [immunity](ref/umr/immunity) to cold.
+**Replacement Power:** The following granted power replaces the cold resistance power of the Water
+domain.
 
-**Domain Spells**
+**Body of Ice (Su):** At 8th level, you can transmute your body and equipment to ice for a period of
+time. It takes a standard action to take on the form of ice, and you can end the transmutation with
+a free action on your turn. When you take on the form of ice, you are [immune](ref/umr/immunity) to
+cold and have DR 5/—, but you take twice the normal amount of damage from fire. You can take on the
+form of ice for a number of rounds per day equal to your cleric level. The rounds need not be
+consecutive.
 
-1. obscuring mist
-1. fog cloud
-1. water breathing
-1. control water
-1. ice storm
-1. cone of cold
-1. elemental body IV (water only)
-1. horrid wilting
-1. elemental swarm (water spell only)
+**Replacement Domain Spells:** 7th—_[freezing sphere](ref/spell/freezing-sphere)_,
+9th—_[polar ray](ref/spell/polar-ray)_.
 
-### Flotsam Subdomain
+## Oceans Subdomain {#sec-oceans-subdomain}
 
-**Sources:** Book of the Damned pg 180, Goblins of Golarion pg 27, Inner Sea Gods pg 225
+**Associated Domain:** Water.
 
-**Associated Deities:** Jalaijatali, Jubilex, Tresmalvos, Zogmugot
+**Replacement Power:** The following granted power replaces the icicle power of the Water domain.
 
-**Sift (Su)**
+**Surge (Su):** As a standard action, you can cause a mighty wave to appear that pushes or pulls a
+single creature. Make a combat maneuver check against the target, using your cleric level + your
+Wisdom modifier as your CMB. If successful, you may pull or push the creature as if using the
+[bull rush](ref/rule/bull-rush) or [drag](ref/rule/drag) combat maneuver. You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
 
-**Gained:** At 6th Level
+**Replacement Domain Spells:** 2nd—_[slipstream](ref/spell/slipstream)_\*,
+3rd—_[water walk](ref/spell/water-walk)_, 9th—_[tsunami](ref/spell/tsunami)_\*.
 
-**Standard:** Once per day you can reach into water and pull out an object with a maximum gp value
-of up to 50 gp × your class level. This object always has the [broken](ref/misc/broken) condition
-upon being withdrawn from the water. The water you reach into must be at least deep enough to fully
-immerse yourself in. If you're retrieving an object that would not normally float, assume it rests
-on top of or is entwined with debris that does float. Objects retrieved in this manner disappear
-after 24 hours if they're not already used up or otherwise destroyed before then.
+## Flotsam Subdomain {#sec-flotsam-subdomain}
 
-**At 12th level,** the objects that you retrieve are not broken.
+You know that the sea's bounty takes many forms, including hidden treasures among refuse.
 
-**At 20th level,** you can retrieve objects worth up to 5,000 gp.
+**Associated Domain:** Water.
 
-**Replaces:** The cold resistance power of the Water domain
+**Replacement Power:** The following granted power replaces the cold resistance power of the Water
+domain.
 
-**Replacement Domain Spells**
+**Sift (Su):** At 6th level, once per day you can reach into water as a standard action and pull out
+an object with a maximum gp value of up to 50 gp × your class level. This object always has the
+[broken](ref/misc/broken) condition upon being withdrawn from the water. The water you reach into
+must be at least deep enough to fully immerse yourself in. At 12th level, the objects that you
+retrieve are not broken. At 20th level, you can retrieve objects worth up to 5,000 gp. If you're
+retrieving an object that would not normally float, assume it rests on top of or is entwined with
+debris that does float. Objects retrieved in this manner disappear after 24 hours if they're not
+already used up or otherwise destroyed before then.
 
-**2nd:** make whole
+**Replacement Domain Spells:** 2nd—_[make whole](ref/spell/make-whole)_,
+5th—_[major creation](ref/spell/major-creation)_, 6th—_[animate object](ref/spell/animate-objects)_.
 
-**5th:** major creation
+## Flowing Subdomain {#sec-flowing-subdomain}
 
-**6th:** animate objects
+**Associated Domain:** Water.
 
-### Flowing Subdomain
+**Associated Deities:** Gozreh, Pharasma, Yamatsumi.
 
-**Associated Deities:** Gozreh, Pharasma, Yamatsumi
+**Replacement Power:** The following granted power replaces the icicle ability of the Water domain.
 
-**Go with the Flow (Su)**
+**Go with the Flow (Su):** You can touch a creature as a standard action to suppress its strong
+emotions. The target is affected as the _[calm emotions](ref/spell/calm-emotions)_ spell, except it
+can still take violent actions and violent actions against the target do not end the effect. This
+effect lasts a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability
+a number times per day equal to 3 + your Wisdom modifier.
 
-**Standard:** You can touch a creature to suppress its strong emotions. The target is affected as
-the [calm emotions](ref/spell/calm-emotions) spell, except it can still take violent actions and
-violent actions against the target do not end the effect. This effect lasts a number of rounds equal
-to 1/2 your cleric level (minimum 1).
+**Replacement Domain Spells:** 2nd—_[cat's grace](ref/spell/cats-grace)_,
+4th—_[freedom of movement](ref/spell/freedom-of-movement)_, 6th—_[fluid form](ref/spell/fluid-form)_
+APG, 8th—_[mind blank](ref/spell/mind-blank)_.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Rivers Subdomain {#sec-rivers-subdomain}
 
-**Replaces:** The \# ability of the Water domain
+Freshwater rivers and streams are the lifeblood of both you and the land.
 
-**Replacement Domain Spells**
+**Associated Domain:** Water.
 
-**2nd:** cat's grace
+**Replacement Power:** The following granted power replaces the icicle power of the Water domain.
 
-**4th:** freedom of movement
-
-**6th:** fluid form
-
-**8th:** mind blank
-
-### Ice Subdomain
-
-**Associated Deities:** Charon, Inkariax, Ithaqua, Kostchtchie, Orgesh, Pharasma, Sithhud, Thremyr,
-Tolc, Uzumae, Yamatsumi
-
-**Body of Ice (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can transmute your body and equipment to ice for a period of time. You can end the
-transmutation with a **free action** on your turn. When you take on the form of ice, you are
-[immune](ref/umr/immunity) to cold and have DR 5/-, but you take twice the normal amount of damage
-from fire.
-
-**Usage:** 1 time/day per cleric level
-
-**Replaces:** The cold resistance power of the Water domain
-
-**Replacement Domain Spells**
-
-**7th:** freezing sphere
-
-**9th:** polar ray
-
-### Oceans Subdomain
-
-**Associated Deities:** Aegirran, Besmara, Bokrug, Crocell, Dagon, Gaap, Geryon, Ghatanothoa,
-Gozreh, Guyuku, Hei Feng, Kelizandri, Neith, Oaur-Ooung, Onos, Orgesh, Ovonovo, Pharimia, Ragadahn,
-Roqorolos, Speakers of the Depths, Ylimancha, Zogmugot
-
-**Surge (Su)**
-
-**Standard:** You can cause a mighty wave to appear that pushes or pulls a single creature. Make a
-combat maneuver check against the target, using your cleric level + your Wisdom modifier as your
-CMB. If successful, you may pull or push the creature as if using the
-[bull rush](ref/rule/bull-rush) or [drag](ref/rule/drag) combat maneuver.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The \# power of the Water domain
-
-**Replacement Domain Spells**
-
-**2nd:** slipstream
-
-**3rd:** water walk
-
-**9th:** tsunami
-
-### Rivers Subdomain
-
-**Sources:** Book of the Damned pg 181, Inner Sea Gods pg 226, Pathfinder \#80: Empty Graves pg 65
-
-**Associated Deities:** Crocell, Gaap, Gogunta, Hanspur, Hataam, Jalaijatali, Sobek, Wadjet
-
-**Current Flow (Su)**
-
-**Free:** You can increase either your base speed or your swim speed by 10 feet. While swimming, you
-gain a bonus on Swim checks equal to half your class level (minimum 1). These effects last for a
-number of rounds equal to your Wisdom modifier (minimum 1).
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The \# power of the Water domain
-
-**Replacement Domain Spells**
-
-**1st:** hydraulic push
-
-**2nd:** slipstream
-
-**5th:** elemental body II
-
-**6th:** fluid form
-
-### Deities
-
-**These Deities Grant This Domain:** Aegirran, Besmara, Bokrug, Charon, Crocell, Dagon, Gaap,
-Geryon, Ghatanothoa, Gogunta, Gozreh, Guyuku, Hanspur, Hataam, Hei Feng, Inkariax, Jalaijatali,
-Jubilex, Kelizandri, Matravash, Naderi, Neith, Oaur-Ooung, Onos, Orgesh, Ovonovo, Pharasma,
-Pharimia, Ragadahn, Roqorolos, Scarmiglione, Sobek, Speakers of the Depths, The Pale Horse, Thremyr,
-Tolc, Tresmalvos, Uzumae, Valmallos, Vorasha, Wadjet, Yamatsumi, Ylimancha, Zogmugot
+**Current Flow (Su):** As a free action, you can increase either your base speed or your swim speed
+by 10 feet. While swimming, you gain a bonus on Swim checks equal to half your class level (minimum
+1). These effects last for a number of rounds equal to your Wisdom modifier (minimum 1). You can use
+this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[hydraulic push](ref/spell/hydraulic-push)_ APG,
+2nd—_[slipstream](ref/spell/slipstream)_ APG, 5th—_[elemental body II](ref/spell/elemental-body-2)_,
+6th—_[fluid form](ref/spell/fluid-form)_ APG.
