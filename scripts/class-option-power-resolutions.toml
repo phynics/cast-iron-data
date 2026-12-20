@@ -2444,83 +2444,6 @@ or a triggering condition, after which he awakens.
 '''
 
 [[resolution]]
-id = "ref/mystery/apocalypse"
-name = "Doomsayer (Su)"
-occurrence = 1
-span_sha256 = "9292bc755b13e58ad83387a05e8ebfe75809c60f93b196fecb8b2124b81e71b0"
-print = "Monster Codex p. 56"
-replacement = '''
-**Doomsayer (Su)**
-
-**Standard:** You can utter a dire prophecy that strikes fear in your enemies and causes them to
-become [shaken](ref/misc/shaken). To be affected, an enemy must be within 30 feet and able to hear
-you. This effect persists as long as the enemy is within 30 feet and you use a **move action** each
-round to continue your _doomsaying._
-
-**At 15th level,** continuing your _doomsaying_ each round is a **swift action** instead.
-
-**Prereq:** 7th-level oracle
-
-**Special:** This ability cannot cause a creature to become frightened or panicked, even if the
-target was already shaken from another effect. This is a mind-affecting fear effect that relies on
-audible components.
-'''
-
-[[resolution]]
-id = "ref/mystery/godclaw"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "db0eb4c38985227953784dc4138e3ad8463cc4fee0984bde4d8c407b3afee0de"
-print = "Path of the Hellknight p. 27"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Ability:** You can cast [detect chaos](ref/spell/detect-chaos),
-[detect law](ref/spell/detect-law), and [discern lies](ref/spell/discern-lies) at will as
-[spell-like abilities](ref/umr/spell-like-abilities), using your oracle level as your caster level.
-
-You no longer take armor check penalties for wearing armor, and your armor's maximum Dexterity bonus increases by 5.
-
-Once per day, you can cast [crushing hand](ref/spell/crushing-hand) as a [spell-like ability](ref/umr/spell-like-abilities) without requiring a focus component, treating your oracle level as your caster level. This hand manifests as a massive, spiked gauntlet.
-'''
-
-[[resolution]]
-id = "ref/mystery/godclaw"
-name = "Instant Armor (Su)"
-occurrence = 1
-span_sha256 = "3788a9614494dbb846f5ef3562a8e70c4bac6420c0b493b0fe4365d0952da7d4"
-print = "Path of the Hellknight p. 27"
-replacement = '''
-**Instant Armor (Su)**
-
-**Ability:** Choose one type of heavy armor. You gain proficiency in that armor.
-
-**At 3rd level,** twice per day as an **immediate action**, you can instantly don or remove a suit of your chosen armor that you touch, causing it to teleport onto or off of your body.
-
-**At 11th level,** you can spend 1 minute placing a suit of your chosen armor into an extradimensional space. You can use this ability to immediately don or remove that armor, calling it from or removing it to that extradimensional space. While in the extradimensional space, the armor regains 1 hit point per hour when damaged.
-'''
-
-[[resolution]]
-id = "ref/mystery/godclaw"
-name = "Resiliency (Ex)"
-occurrence = 1
-span_sha256 = "22e4549905f49743961094d9a0d7eeecbb4a03f5132914602d0143cba1d93cff"
-print = "Path of the Hellknight p. 27"
-replacement = '''
-**Resiliency (Ex)**
-
-**Ability:** Once per day, when you are brought below 0 hit points but not killed, you can act as if
-you are [disabled](ref/misc/disabled) for 1 round. At the end of your next turn, unless you are
-brought to above 0 hit points, you immediately fall unconscious and begin [dying](ref/misc/dying).
-
-**At 7th level,** you gain [Diehard](ref/feat/diehard) as a bonus feat, even if you do not meet the prerequisites.
-
-**At 15th level,** three times per day, if you are disabled and take a standard action (or any otherwise strenuous action), you avoid taking 1 point of damage if you succeed at a DC 15 Fortitude saving throw.
-'''
-
-[[resolution]]
 id = "ref/mystery/heavens"
 name = "Guiding Star (Su)"
 occurrence = 1
@@ -2590,24 +2513,6 @@ spiritual energy.
 **Ability:** You gain an insight bonus equal to your Charisma modifier to your AC and on all saving throws and [Knowledge](ref/skill/knowledge-all) checks.
 
 Once per day, you may cast [extended](ref/feat/extend-spell) [dominate monster](ref/spell/dominate-monster) as a [spell-like ability](ref/umr/spell-like-abilities). With this ability, you may dominate a number of creatures equal to double your Charisma modifier.
-'''
-
-[[resolution]]
-id = "ref/mystery/occult"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "0c72ef813dac8b95aa25514ba2c257fbf4c968b67462a67f6397f2db9183a2ef"
-print = "Occult Mysteries p. 54"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become one with the spirits.
-
-**Passive:** You become immune to death effects, exhaustion, fatigue, nausea, negative levels, and the sickened condition. Should you die, you rise again 2d4 days later as a [ghost](ref/template/ghost).
-
-You can cast _[astral projection](ref/spell/astral-projection)_ and [true seeing](ref/spell/true-seeing) once per day as [spell-like abilities](ref/umr/spell-like-abilities) without requiring material components.
 '''
 
 [[resolution]]
