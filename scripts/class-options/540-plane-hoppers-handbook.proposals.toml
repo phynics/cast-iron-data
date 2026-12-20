@@ -39,3 +39,129 @@ print = '''
 The following exploits are available to arcanists who have studied the planes extensively and discovered the loopholes written within the planar fabric.
 
 The arcanist can tie her spells to the rigid order of Axis, giving them predictable results. As a swift action, she can spend 1 point from her arcane reservoir. For the next minute, her spells deal damage as if she had rolled exactly average on all of the dice, rounded down. To find the average, treat the arcanist as if she had rolled 2-1/2 on all d4s, 3-1/2 on all d6s, 4-1/2 on all d8s, 5-1/2 on all d10s, and 6-1/2 on all d12s. For example, if a 3rd-level arcanist used this exploit and cast _[burning hands](ref/spell/burning-hands)_, the spell would deal a total of 7 points of damage.'''
+
+[[entry]]
+id = "ref/eidolon/aeon"
+anchor = "opening"
+print = "Created to monitor a specific duality, an aeon eidolon often proves frustratingly headstrong in enforcing its own interpretation of balance."
+
+[[entry]]
+id = "ref/eidolon/aeon"
+anchor = "alignment"
+print = "Neutral."
+
+[[entry]]
+id = "ref/eidolon/aeon"
+anchor = "base-form"
+print = "Biped ([claws](ref/unchevolution/claws), [limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\]) or serpentine (limbs \\[arms\\], [tail](ref/unchevolution/tail), [slam](ref/unchevolution/slam))."
+
+[[entry]]
+id = "ref/eidolon/aeon"
+anchor = "base-evolutions"
+print = '''
+At 1st level, aeon eidolons gain the _[envisaging](ref/family/aeon)_ ability (_Pathfinder RPG Bestiary 2_ 305). Aeon eidolons halve the armor and natural armor bonuses they gain per level, but gain an equal deflection bonus to their AC. They also gain a +4 bonus on saving throws against poison.
+
+At 4th level, aeon eidolons gain the benefits of the [moderate fortification](ref/magic-enh/fortification-moderate) armor special ability and cannot be tripped.
+
+At 8th level, aeon eidolons gain the [flight](ref/unchevolution/flight) evolution (using magic) with a speed equal to their base speed.
+
+At 12th level, aeon eidolons gain the ability to influence either emotions or time as a **standard action**, as chosen by the summoner. Whenever the summoner gains a level, he can change which ability the eidolon influences. When affecting emotions, an aeon eidolon affects up to five targets within 30 feet as [crushing despair](ref/spell/crushing-despair). A target can negate this effect with a successful Will save (DC = 14 + the eidolon's Charisma modifier). For each target that fails its save, the eidolon can affect one other creature within 30 feet as [good hope](ref/spell/good-hope). The caster level equals the eidolon's Hit Dice, and the save DC is equal to 10 + half the eidolon's Hit Dice + the eidolon's Charisma modifier. When affecting time, the ability functions in the same way, but the eidolon affects primary targets as [slow](ref/spell/slow) and secondary targets as [haste](ref/spell/haste). The eidolon can use this ability once per day for every 5 Hit Dice it has.
+
+At 16th level, aeon eidolons become immune to critical hits, poison, and sneak attacks.
+
+At 20th level, aeon eidolons gain the ability to cast [moment of prescience](ref/spell/moment-of-prescience) (CL 20th) as a [spell-like ability](ref/umr/spell-like-abilities) three times per day.'''
+
+[[entry]]
+id = "ref/eidolon/astral"
+anchor = "opening"
+print = "While some resemble ouroboroses, most astral eidolons are spun from raw thought or the husks of Astral travelers whose silver cords broke."
+
+[[entry]]
+id = "ref/eidolon/astral"
+anchor = "alignment"
+print = "Neutral."
+
+[[entry]]
+id = "ref/eidolon/astral"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam)) or serpentine ([bite](ref/unchevolution/bite), [magic attacks](ref/unchevolution/magic-attacks), [reach](ref/unchevolution/reach) \\[bite\\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap))."
+
+[[entry]]
+id = "ref/eidolon/astral"
+anchor = "base-evolutions"
+print = '''
+At 1st level, astral eidolons gain immunity to aging as well as a +4 bonus on saving throws against curses, diseases, and poisons. A summoner's class level is halved for the purpose of determining the rate at which his astral eidolon's Strength and Dexterity increase.
+
+At 4th level, astral eidolons gain the ability to augment their masters' summoning abilities three times per day. To do so, the astral eidolon must [ready an action](ref/rule/ready) to meld with a summoned creature. The summoner can use his _[summon monster](ref/spell/summon-monster)_ [spell-like ability](ref/umr/spell-like-abilities) or cast a [summon monster](ref/spell/summon-monster) spell while the astral eidolon is summoned and readied to activate this ability. The eidolon physically melds with one summoned creature as it appears, during which time the eidolon cannot be harmed or take actions of its own except to end the effect as a **standard action**. The eidolon must be adjacent to or share the space where the summoned creature will appear. The effect ends either when the spell ends, when the summoned creature is slain or dismissed, or when either the summoner or eidolon ends the effect as a **standard action**, after which the summoned creature disappears and the eidolon appears in the creature's space and is [staggered](ref/misc/staggered) until the beginning of the summoner's next turn.
+
+When melded with a summoned creature, the eidolon grants the summoned creature one or more evolutions the eidolon has (maximum 1 point worth of evolutions for every 3 Hit Dice the eidolon has) and a number of [temporary hit points](ref/rule/temporary-hit-points) equal to 1d8 plus the eidolon's number of Hit Dice. The summoned creature must conform to any limitations of the evolution (for example, it must have wings in order to gain the [wing buffet](ref/unchevolution/wing-buffet) evolution). Furthermore, the summoned creature cannot gain more than one natural attack in this way, though it can replace the damage of its natural weapons with that dealt by the evolution, provided the natural weapons are similar. For effects dependent on Hit Dice, use the eidolon's Hit Dice.
+
+At 8th level, astral eidolons gain the [flight](ref/unchevolution/flight) evolution (using magic) with a speed equal to their base speed.
+
+At 12th level, astral eidolons gain the ability to augment their master's summoning two additional times per day. When the eidolon melds with a summoned creature, that creature also gains the eidolon's evasion and devotion abilities.
+
+At 16th level, astral eidolons gain immunity to curses, diseases, and poisons. They also increase by 50% the number of evolution points their summoners can divert using the _aspect_ and _greater aspect_ abilities. If the summoner lacks the _aspect_ ability, he gains this ability but can divert only 1 evolution point. The summoner no longer takes penalties to his ability scores for [aging](ref/rule/age), cannot be magically aged, and does not age retroactively when leaving a plane with the [timeless planar trait](ref/rule/time-traits). Ability score bonuses from age still accrue, and the summoner still dies of old age when his time is up.
+
+At 20th level, astral eidolons can simultaneously meld with each creature summoned by the summoner's _[summon monster](ref/spell/summon-monster)_ [spell-like ability](ref/umr/spell-like-abilities) or _[summon monster](ref/spell/summon-monster)_ spells, and the eidolon does not reappear automatically until each of the creatures is slain. Alternatively, the eidolon can meld with one summoned creature without disappearing, though the eidolon is staggered until the effect ends.'''
+
+[[entry]]
+id = "ref/eidolon/radiant"
+anchor = "opening"
+print = "Practically glowing with the Positive Energy Plane's potential, radiant eidolons make for passionate, if judgmental, companions that often have avian features."
+
+[[entry]]
+id = "ref/eidolon/radiant"
+anchor = "alignment"
+print = "Neutral."
+
+[[entry]]
+id = "ref/eidolon/radiant"
+anchor = "base-form"
+print = "Biped ([bite](ref/unchevolution/bite), [limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\]) or quadruped ([claws](ref/unchevolution/claws), limbs \\[legs, 2\\])."
+
+[[entry]]
+id = "ref/eidolon/radiant"
+anchor = "base-evolutions"
+print = '''
+Radiant eidolons are immune to death effects and energy drain. They can exist comfortably on the Positive Energy Plane and do not benefit or suffer from the [positive-dominant planar trait](ref/rule/elemental-and-energy-traits). Whenever radiant eidolons are subjected to a magical healing effect, they regain 1 additional hit point per die rolled.
+
+At 4th level, radiant eidolons' natural attacks can strike incorporeal targets as though they were [ghost touch](ref/magic-enh/ghost-touch-weapon) weapons. Radiant eidolons glow as [light](ref/spell/light) with an effective spell level equal to half their Hit Dice (round down); they can suppress or resume this effect as a **standard action**.
+
+At 8th level, radiant eidolons grow feathery wings, gaining the [flight](ref/unchevolution/flight) evolution.
+
+At 12th level, radiant eidolons gain the [fast healing](ref/unchevolution/fast-healing) evolution.
+
+At 16th level, radiant eidolons gain the ability to cast [cure serious wounds](ref/spell/cure-serious-wounds) three times per day. When a radiant eidolon's summoner dies or falls unconscious within 60 feet as a result of hit point loss, the eidolon can die as an **immediate action** to grant the summoner the benefits of [breath of life](ref/spell/breath-of-life). The caster level for both abilities equals the eidolon's Hit Dice.
+
+At 20th level, radiant eidolons deal an additional 2 points of damage per die rolled against undead creatures when attacking with the [energy attacks](ref/unchevolution/energy-attacks) or [breath weapon](ref/unchevolution/breath-weapon) evolutions. Whenever radiant eidolons are subjected to a magical healing effect, the effect functions at its full potential, as if enhanced by [Maximize Spell](ref/feat/maximize-spell).'''
+
+[[entry]]
+id = "ref/eidolon/void"
+anchor = "opening"
+print = "Like the sharp-angled [sceaduinars](ref/monster/sceaduinar) they resemble, void eidolons exult in entropy and resent anything bearing even a hint of life—including their summoners."
+
+[[entry]]
+id = "ref/eidolon/void"
+anchor = "alignment"
+print = "Neutral or neutral evil."
+
+[[entry]]
+id = "ref/eidolon/void"
+anchor = "base-form"
+print = "Biped ([bite](ref/unchevolution/bite), [limbs](ref/unchevolution/limbs) \\[legs\\], [skilled](ref/unchevolution/skilled) \\[Stealth\\], [wing buffet](ref/unchevolution/wing-buffet))."
+
+[[entry]]
+id = "ref/eidolon/void"
+anchor = "base-evolutions"
+print = '''
+Void eidolons have [negative energy affinity](ref/umr/negative-energy-affinity) (_Pathfinder RPG Bestiary 2_ 299) and are immune to death effects, disease, energy drain, and poison.
+
+At 4th level, void eidolons gain the [resistance](ref/unchevolution/resistance) (cold) evolution. Their natural attacks can strike incorporeal targets as though they were [ghost touch](ref/magic-enh/ghost-touch-weapon) weapons.
+
+At 8th level, void eidolons can use their wings to fly, gaining the [flight](ref/unchevolution/flight) evolution. When selecting the [energy attacks](ref/unchevolution/energy-attacks) evolution, void eidolons can instead choose to deal 1d6 points of negative energy damage on a successful hit; this damage does not heal creatures.
+
+At 12th level, void eidolons gain the [lifesense](ref/umr/lifesense) ability (_Bestiary 2_ 298). They also gain the [energy drain](ref/umr/energy-drain) ability (1 negative level) with their bite attacks, though they can drain only a total number of levels per day equal to half their Hit Dice (rounded down).
+
+At 16th level, void eidolons lose the _resistance_ (cold) evolution and instead gain the [immunity](ref/unchevolution/immunity) (cold) evolution. They also gain DR 5/adamantine.
+
+At 20th level, void eidolons can bestow up to 2 negative levels with a successful bite attack, and the number of negative levels they can bestow per day increases by their Constitution modifier. Their [damage reduction](ref/rule/damage-reduction) increases to DR 10/adamantine.'''
