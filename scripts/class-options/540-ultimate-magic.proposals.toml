@@ -1421,12 +1421,12 @@ print = "[Erastil](ref/faith/erastil), [Irori](ref/faith/irori), [Pharasma](ref/
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "class-skills"
-print = "An oracle with the ancestor mystery adds Linguistics, and all Knowledge skills to her list of class skills."
+print = "An oracle with the ancestor mystery adds [Linguistics](ref/skill/linguistics), and all [Knowledge](ref/skill/knowledge-all) skills to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "bonus-spells"
-print = "_unseen servant_ (2nd), _spiritual weapon_ (4th), _heroism_ (6th), _spiritual ally_ (8th), _telekinesis_ (10th), _greater heroism_ (12th), _ethereal jaunt_ (14th), _vision_ (16th), _astral projection_ (18th)."
+print = "_[unseen servant](ref/spell/unseen-servant)_ (2nd), _[spiritual weapon](ref/spell/spiritual-weapon)_ (4th), _[heroism](ref/spell/heroism)_ (6th), _[spiritual ally](ref/spell/spiritual-ally)_ (8th), _[telekinesis](ref/spell/telekinesis)_ (10th), _[greater heroism](ref/spell/heroism-greater)_ (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[vision](ref/spell/vision)_ (16th), _[astral projection](ref/spell/astral-projection)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/ancestor"
@@ -1446,7 +1446,7 @@ print = "As a move action, you can call upon your ancestors to grant you extra b
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "phantom-touch"
-print = "As a standard action, you can perform a melee touch attack that causes a living creature to become [shaken](ref/misc/shaken). This ability lasts for a number of rounds equal to 1/2 your oracle level (minimum 1 round). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "As a standard action, you can perform a melee touch attack that causes a living creature to become [shaken](ref/misc/shaken). This ability lasts for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your oracle level (minimum 1 round). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/mystery/ancestor"
@@ -1471,22 +1471,22 @@ print = "You can become incorporeal and invisible. While in this form, you can m
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "storm-of-souls"
-print = "You can summon the spirits of your ancestors to attack in a ghostly barrage—their fury creates physical wounds on creatures in the area. The storm has a range of 100 feet and is a 20-foot-radius [burst](ref/misc/burst). Objects and creatures in the area take 1d8 hit points of damage for every two oracle levels you possess. Undead creatures in the area take 1d8 points of damage for every oracle level you possess. A successful Fortitude save reduces the damage to half. You must be at least 7th level to select this revelation. You can use this ability once per day, plus one additional time per day at 11th level and every four levels thereafter."
+print = "You can summon the spirits of your ancestors to attack in a ghostly barrage—their fury creates physical wounds on creatures in the area. The storm has a range of 100 feet and is a 20-foot-radius [burst](ref/misc/burst). Objects and creatures in the area take 1d8 hit points of damage for every two oracle levels you possess. Undead creatures in the area take 1d8 points of damage for every oracle level you possess. A successful Fortitude save reduces the damage to [half](ref/misc/fractions-and-rounding). You must be at least 7th level to select this revelation. You can use this ability once per day, plus one additional time per day at 11th level and every four levels thereafter."
 
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "voice-of-the-grave"
-print = "You can speak with the dead, as per the spell, for a number of rounds per day equal to your oracle level. These rounds do not need to be consecutive. At 5th level, and every five levels thereafter, the dead creature you question takes a cumulative -2 penalty on its Will save to resist this effect."
+print = "You can [speak with the dead](ref/spell/speak-with-dead), as per the spell, for a number of rounds per day equal to your oracle level. These rounds do not need to be consecutive. At 5th level, and every five levels thereafter, the dead creature you question takes a cumulative –2 penalty on its Will save to resist this effect."
 
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "wisdom-of-the-ancestors"
-print = "Once per day, you can enter a trance in which you [commune](ref/spell/commune) with the spirits of your ancestors. This trance lasts for 10 minutes, which must be uninterrupted and during which you can take no other actions. When you come out of this trance, you have gained mystical insight into the future. At 1st level, this insight acts as an _[augury](ref/spell/augury)_ spell with 80% effectiveness. At 5th level, the insight takes the form of a _[divination](ref/spell/divination)_ with 90% effectiveness. At 8th level, the knowledge you gain is equivalent to a _commune_ spell. None of these spell effects require material components."
+print = "Once per day, you can enter a trance in which you commune with the spirits of your ancestors. This trance lasts for 10 minutes, which must be uninterrupted and during which you can take no other actions. When you come out of this trance, you have gained mystical insight into the future. At 1st level, this insight acts as an _[augury](ref/spell/augury)_ spell with 80% effectiveness. At 5th level, the insight takes the form of a _[divination](ref/spell/divination)_ with 90% effectiveness. At 8th level, the [knowledge](ref/skill/knowledge-all) you gain is equivalent to a _[commune](ref/spell/commune)_ spell. None of these spell effects require material components."
 
 [[entry]]
 id = "ref/mystery/ancestor"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become one with the spirits of your ancestors. You gain a bonus on Will saving throws equal to your Charisma modifier, blindsense out to a range of 60 feet, and a +4 bonus on your caster level for all divination spells. You can cast _astral projection_ as a spell-like ability once per day without requiring material components."
+print = "Upon reaching 20th level, you become one with the spirits of your ancestors. You gain a bonus on Will saving throws equal to your Charisma modifier, [blindsense](ref/umr/blindsense) out to a range of 60 feet, and a +4 bonus on your caster level for all divination spells. You can cast _[astral projection](ref/spell/astral-projection)_ as a [spell-like ability](ref/umr/spell-like-abilities) once per day without requiring material components."
 
 [[entry]]
 id = "ref/mystery/dark-tapestry"
@@ -1496,12 +1496,12 @@ print = "[Lamashtu](ref/faith/lamashtu), [Norgorber](ref/faith/norgorber), [Zon-
 [[entry]]
 id = "ref/mystery/dark-tapestry"
 anchor = "class-skills"
-print = "An oracle with the dark tapestry mystery adds Disguise, Intimidate, Knowledge (arcana), and Stealth to her list of class skills."
+print = "An oracle with the dark tapestry mystery adds [Disguise](ref/skill/disguise), [Intimidate](ref/skill/intimidate), [Knowledge (arcana)](ref/skill/knowledge-arcana), and [Stealth](ref/skill/stealth) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/dark-tapestry"
 anchor = "bonus-spells"
-print = "_entropic shield_ (2nd), _dust of twilight_ (4th), _tongues_ (6th), _black tentacles_ (8th), _feeblemind_ (10th), _planar binding_ (12th), _insanity_ (14th), _reverse gravity_ (16th), _interplanetary teleport_ (18th)."
+print = "_[entropic shield](ref/spell/entropic-shield)_ (2nd), _[dust of twilight](ref/spell/dust-of-twilight)_ (4th), _[tongues](ref/spell/tongues)_ (6th), _[black tentacles](ref/spell/black-tentacles)_ (8th), _[feeblemind](ref/spell/feeblemind)_ (10th), _[planar binding](ref/spell/planar-binding)_ (12th), _[insanity](ref/spell/insanity)_ (14th), _[reverse gravity](ref/spell/reverse-gravity)_ (16th), _[interplanetary teleport](ref/spell/interplanetary-teleport)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/dark-tapestry"
@@ -1531,7 +1531,7 @@ print = "You tap into the unthinkable void between the stars and cause a single 
 [[entry]]
 id = "ref/mystery/dark-tapestry"
 anchor = "interstellar-void"
-print = "You call upon the frigid depths of outer space to bring a terrible chill to your enemies. As a standard action, one target within 30 feet is cloaked in the void and takes 1d6 points of cold damage for every oracle level you possess. A successful Fortitude save halves this damage. At 10th level, the interstellar void is so extreme that a creature that fails its save is fatigued. At 15th level, a creature that fail its save is [exhausted](ref/misc/exhausted) and [stunned](ref/misc/stunned) for 1 round. You can use this ability once per day plus one additional time per day at 10th level."
+print = "You call upon the frigid depths of outer space to bring a terrible chill to your enemies. As a standard action, one target within 30 feet is cloaked in the void and takes 1d6 points of cold damage for every oracle level you possess. A successful Fortitude save halves this damage. At 10th level, the interstellar void is so extreme that a creature that fails its save is [fatigued](ref/misc/fatigued). At 15th level, a creature that fail its save is [exhausted](ref/misc/exhausted) and [stunned](ref/misc/stunned) for 1 round. You can use this ability once per day plus one additional time per day at 10th level."
 
 [[entry]]
 id = "ref/mystery/dark-tapestry"
@@ -1551,7 +1551,7 @@ print = "Once per day, you can spend 10 minutes meditating on the mysteries of t
 [[entry]]
 id = "ref/mystery/dark-tapestry"
 anchor = "touch-of-the-void"
-print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of cold damage + 1 point for every two oracle levels you possess. At 7th level, the touched creature must also make a Fortitude saving throw or be [fatigued](ref/misc/fatigued) for a number of rounds equal to 1/2 your oracle level. This has no effect on a creature that is already fatigued. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of cold damage + 1 point for every two oracle levels you possess. At 7th level, the touched creature must also make a Fortitude saving throw or be [fatigued](ref/misc/fatigued) for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your oracle level. This has no effect on a creature that is already fatigued. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/mystery/dark-tapestry"
@@ -1561,7 +1561,7 @@ print = "As a swift action, you can manifest a set of translucent, inky wings th
 [[entry]]
 id = "ref/mystery/dark-tapestry"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a truly alien and unnatural creature. You gain damage reduction 5/— and immunity to acid, critical hits, and sneak attacks. Once per day, you can cast _shapechange_ as a spell-like ability without requiring a material component."
+print = "Upon reaching 20th level, you become a truly alien and unnatural creature. You gain [damage reduction](ref/rule/damage-reduction) 5/— and immunity to acid, critical hits, and sneak attacks. Once per day, you can cast _[shapechange](ref/spell/shapechange)_ as a [spell-like ability](ref/umr/spell-like-abilities) without requiring a material component."
 
 [[entry]]
 id = "ref/mystery/metal"
@@ -1646,12 +1646,12 @@ print = "[Gozreh](ref/faith/gozreh), [Nethys](ref/faith/nethys), [Pharasma](ref/
 [[entry]]
 id = "ref/mystery/time"
 anchor = "class-skills"
-print = "An oracle with the time mystery adds Fly, Knowledge (arcana), Perception, and Use Magic Device to her list of class skills."
+print = "An oracle with the time mystery adds [Fly](ref/skill/fly), [Knowledge (arcana)](ref/skill/knowledge-arcana), [Perception](ref/skill/perception), and [Use Magic Device](ref/skill/use-magic-device) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/time"
 anchor = "bonus-spells"
-print = "_memory lapse_ (2nd), _gentle repose_ (4th), _sands of time_ (6th), _threefold aspect_ (8th), _permanency_ (10th), _contingency_ (12th), _disintegrate_ (14th), _temporal stasis_ (16th), _time stop_ (18th)."
+print = "_[memory lapse](ref/spell/memory-lapse)_ (2nd), _[gentle repose](ref/spell/gentle-repose)_ (4th), _[sands of time](ref/spell/sands-of-time)_ (6th), _[threefold aspect](ref/spell/threefold-aspect)_ (8th), _[permanency](ref/spell/permanency)_ (10th), _[contingency](ref/spell/contingency)_ (12th), _[disintegrate](ref/spell/disintegrate)_ (14th), _[temporal stasis](ref/spell/temporal-stasis)_ (16th), _[time stop](ref/spell/time-stop)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/time"
@@ -1666,7 +1666,7 @@ print = "Your touch ages living creatures and objects. As a melee touch attack, 
 [[entry]]
 id = "ref/mystery/time"
 anchor = "erase-from-time"
-print = "As a melee touch attack, you can temporarily remove a creature from time altogether. The target creature must make a Fortitude save or vanish completely for a number of rounds equal to 1/2 your oracle level (minimum 1 round). No magic or divinations can detect the creature during this time, as it exists outside of time and space—in effect, the creature ceases to exist for the duration of this ability. At the end of the duration, the creature reappears unharmed in the space it last occupied (or the nearest possible space, if the original space is now occupied). You can use this ability once per day, plus one additional time per day at 11th level."
+print = "As a melee touch attack, you can temporarily remove a creature from time altogether. The target creature must make a Fortitude save or vanish completely for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your oracle level (minimum 1 round). No magic or divinations can detect the creature during this time, as it exists outside of time and space—in effect, the creature ceases to exist for the duration of this ability. At the end of the duration, the creature reappears unharmed in the space it last occupied (or the nearest possible space, if the original space is now occupied). You can use this ability once per day, plus one additional time per day at 11th level."
 
 [[entry]]
 id = "ref/mystery/time"
@@ -1686,7 +1686,7 @@ print = "Once per day as an immediate action, you can reroll any one d20 roll th
 [[entry]]
 id = "ref/mystery/time"
 anchor = "speed-or-slow-time"
-print = "As a standard action, you can speed up or [slow](ref/spell/slow) down time, as either the _[haste](ref/spell/haste)_ or _slow_ spell. You can use this ability once per day, plus one additional time per day at 12th level and 17th level. You must be at least 7th level before selecting this revelation."
+print = "As a standard action, you can speed up or slow down time, as either the _[haste](ref/spell/haste)_ or _[slow](ref/spell/slow)_ spell. You can use this ability once per day, plus one additional time per day at 12th level and 17th level. You must be at least 7th level before selecting this revelation."
 
 [[entry]]
 id = "ref/mystery/time"
@@ -1711,7 +1711,7 @@ print = "You can peer through the mists of time to see things as they truly are,
 [[entry]]
 id = "ref/mystery/time"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a true master of time and stop aging. You cannot be magically aged and no longer take penalties to your ability scores for aging. Age bonuses still accrue, and any aging penalties that you have already accrued remain in place. You cannot die of old age, but you can be killed or die through accident, disease, poison, or other external effects. In addition, you can cast _time stop_ once per day as a spell-like ability."
+print = "Upon reaching 20th level, you become a true master of time and stop aging. You cannot be magically aged and no longer take penalties to your ability scores for aging. [Age bonuses](ref/rule/age) still accrue, and any aging penalties that you have already accrued remain in place. You cannot die of old age, but you can be killed or die through accident, disease, poison, or other external effects. In addition, you can cast _[time stop](ref/spell/time-stop)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities)."
 
 [[entry]]
 id = "ref/mystery/wood"
