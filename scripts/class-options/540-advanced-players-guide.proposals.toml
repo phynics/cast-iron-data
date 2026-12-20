@@ -1581,12 +1581,12 @@ print = "[Abadar](ref/faith/abadar), [Irori](ref/faith/irori), [Nethys](ref/fait
 [[entry]]
 id = "ref/mystery/lore"
 anchor = "class-skills"
-print = "An oracle with the lore mystery adds Appraise and all Knowledge skills to her list of class skills."
+print = "An oracle with the lore mystery adds [Appraise](ref/skill/appraise) and all [Knowledge](ref/skill/knowledge-all) skills to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/lore"
 anchor = "bonus-spells"
-print = "_identify_ (2nd), _tongues_ (4th), _locate object_ (6th), _legend lore_ (8th), _contact other plane_ (10th), _mass owl's wisdom_ (12th), _vision_ (14th), _moment of prescience_ (16th), _time stop_ (18th)."
+print = "_[identify](ref/spell/identify)_ (2nd), _[tongues](ref/spell/tongues)_ (4th), _[locate object](ref/spell/locate-object)_ (6th), _[legend lore](ref/spell/legend-lore)_ (8th), _[contact other plane](ref/spell/contact-other-plane)_ (10th), _[mass owl's wisdom](ref/spell/owls-wisdom-mass)_ (12th), _[vision](ref/spell/vision)_ (14th), _[moment of prescience](ref/spell/moment-of-prescience)_ (16th), _[time stop](ref/spell/time-stop)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/lore"
@@ -1636,7 +1636,7 @@ print = "Your knowledge of the secret history of the world has unveiled the myst
 [[entry]]
 id = "ref/mystery/lore"
 anchor = "think-on-it"
-print = "Once per day, the oracle of lore can re-attempt any previously failed Knowledge check. On this attempt, add a +10 competence bonus on the check."
+print = "Once per day, the oracle of lore can re-attempt any previously failed [Knowledge](ref/skill/knowledge-all) check. On this attempt, add a +10 competence bonus on the check."
 
 [[entry]]
 id = "ref/mystery/lore"
@@ -1646,7 +1646,7 @@ print = "You can quickly browse through a magical tome or manual, gaining its be
 [[entry]]
 id = "ref/mystery/lore"
 anchor = "sec-final-revelation"
-print = "You gain the ability to take 20 on all Knowledge skill checks. Your understanding of the fundamental underpinnings of reality has also become so advanced that once per day, you can cast _wish_. This ability does not require a material component, but the _wish_ cannot be used to grant ability score bonuses, nor can it be used to replicate spells with expensive material components."
+print = "You gain the ability to take 20 on all [Knowledge](ref/skill/knowledge-all) skill checks. Your understanding of the fundamental underpinnings of reality has also become so advanced that once per day, you can cast _[wish](ref/spell/wish)_. This ability does not require a material component, but the wish cannot be used to grant ability score bonuses, nor can it be used to replicate spells with expensive material components."
 
 [[entry]]
 id = "ref/mystery/nature"
@@ -1656,12 +1656,12 @@ print = "[Erastil](ref/faith/erastil), [Gozreh](ref/faith/gozreh)."
 [[entry]]
 id = "ref/mystery/nature"
 anchor = "class-skills"
-print = "An oracle with the nature mystery adds Climb, Fly, Knowledge (nature), Ride, Survival, and Swim to her list of class skills."
+print = "An oracle with the nature mystery adds [Climb](ref/skill/climb), [Fly](ref/skill/fly), [Knowledge (nature)](ref/skill/knowledge-nature), [Ride](ref/skill/ride), [Survival](ref/skill/survival), and [Swim](ref/skill/swim) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/nature"
 anchor = "bonus-spells"
-print = "_charm animal_ (2nd), _barkskin_ (4th), _speak with plants_ (6th), _grove of respite_ (8th), _awaken_ (10th), _stone tell_ (12th), _creeping doom_ (14th), _animal shapes_ (16th), _world wave_ (18th)."
+print = "_[charm animal](ref/spell/charm-animal)_ (2nd), _[barkskin](ref/spell/barkskin)_ (4th), _[speak with plants](ref/spell/speak-with-plants)_ (6th), _[grove of respite](ref/spell/grove-of-respite)_\\* (8th), _[awaken](ref/spell/awaken)_ (10th), _[stone tell](ref/spell/stone-tell)_ (12th), _[creeping doom](ref/spell/creeping-doom)_ (14th), _[animal shapes](ref/spell/animal-shapes)_ (16th), _[world wave](ref/spell/world-wave)_\\* (18th)."
 
 [[entry]]
 id = "ref/mystery/nature"
@@ -1686,12 +1686,12 @@ print = "Add all _[summon nature's ally](ref/spell/summon-natures-ally)_ spells 
 [[entry]]
 id = "ref/mystery/nature"
 anchor = "life-leach"
-print = "You can draw life force from the bodies of enemies and channel it into yourself. As a standard action, you can drain the life essence from one living target within 30 feet. The target takes 1d6 points of damage per two levels you possess (maximum 10d6). You gain [temporary hit points](ref/rule/temporary-hit-points) equal to the damage you deal. You can't gain more than the target's current hit points + the target's Constitution score (which is enough to kill the subject). The temporary hit points last a number of hours equal to your Charisma modifier. The target receives a Fortitude save to halve the damage (and the temporary hit points you gain). You may use this ability once per day at 7th level, plus one additional time per day for every 4 levels you possess beyond 7th. You must be at least 7th level before selecting this revelation."
+print = "You can draw life force from the bodies of enemies and channel it into yourself. As a standard action, you can drain the life essence from one living target within 30 feet. The target takes 1d6 points of damage per two levels you possess (maximum 10d6). You gain [temporary hit points](ref/rule/temporary-hit-points) equal to the damage you deal. You can't gain more than the target's current hit points + the target's Constitution score (which is enough to kill the subject). The [temporary hit points](ref/rule/temporary-hit-points) last a number of hours equal to your Charisma modifier. The target receives a Fortitude save to halve the damage (and the [temporary hit points](ref/rule/temporary-hit-points) you gain). You may use this ability once per day at 7th level, plus one additional time per day for every 4 levels you possess beyond 7th. You must be at least 7th level before selecting this revelation."
 
 [[entry]]
 id = "ref/mystery/nature"
 anchor = "natural-divination"
-print = "You can read the entrails of a freshly killed animal or humanoid to gain an insight bonus equal to your Charisma modifier on one saving throw. Alternatively, by observing and interpreting the flights of birds, you may apply a +10 competence bonus on any one skill check. Finally, by charting marks in dirt or stone, or observing the behavior of sand when thrown into the wind, you gain a +4 insight bonus on one initiative check. These bonuses must be used during the next 24 hours and you must declare you are using the bonus before the check or save is made. Making a natural divination takes 10 minutes. You may use natural divination (in any combination) once per day plus one additional time per day for every four oracle levels you have attained."
+print = "You can read the entrails of a freshly killed animal or humanoid to gain an insight bonus equal to your Charisma modifier on one saving throw. Alternatively, by observing and interpreting the flights of birds, you may apply a +10 competence bonus on any one skill check. Finally, by charting marks in dirt or stone, or observing the behavior of sand when thrown into the wind, you gain a +4 insight bonus on one initiative check. These bonuses must be used during the next 24 hours and you must declare you are using the bonus before the check or save is made. Making a natural divination takes 10 minutes. You may use natural divination (in any combination) once per day plus one additional time per day for [every four](ref/misc/fractions-and-rounding) oracle levels you have attained."
 
 [[entry]]
 id = "ref/mystery/nature"
@@ -1701,7 +1701,7 @@ print = "You have become so attuned to the whispers of the natural world, from t
 [[entry]]
 id = "ref/mystery/nature"
 anchor = "speak-with-animals"
-print = "Choose a specific kind of animal (eagle, fox, dog, and so on). You gain the ability to converse with that type of animal as if you were under the effects of _speak with animal_. You gain the ability to communicate with an additional kind of animal for every 3 oracle levels you have attained."
+print = "Choose a specific kind of animal (eagle, fox, dog, and so on). You gain the ability to converse with that type of animal as if you were under the effects of _[speak with animal](ref/spell/speak-with-animals)_. You gain the ability to communicate with an additional kind of animal for [every 3](ref/misc/fractions-and-rounding) oracle levels you have attained."
 
 [[entry]]
 id = "ref/mystery/nature"
@@ -1721,7 +1721,7 @@ print = "At 11th-level, you gain the ability to reduce a nonliving item to its c
 [[entry]]
 id = "ref/mystery/nature"
 anchor = "sec-final-revelation"
-print = "At 20th level, you have discovered the intrinsic secrets of life itself, granting you incredible control over your own body. Once per day, you can surround yourself with an organic cocoon as a full-round action. While enclosed in the cocoon, you are considered helpless. Eight hours later, you emerge having changed your type to plant, animal, or humanoid, gaining superficial physical characteristics as appropriate (see the _Pathfinder RPG Bestiary_). This change does not alter your Hit Dice, hit points, saving throws, skill points, class skills, or proficiencies. Each time the transformation is made, you are cleansed of all poisons or diseases, are restored to full hit points, and heal all ability damage. You must select a new type every time the transformation is made."
+print = "At 20th level, you have discovered the intrinsic secrets of life itself, granting you incredible control over your own body. Once per day, you can surround yourself with an organic cocoon as a full-round action. While enclosed in the cocoon, you are considered [helpless](ref/misc/helpless). Eight hours later, you emerge having changed your type to plant, animal, or humanoid, gaining superficial physical characteristics as appropriate (see the Pathfinder RPG Bestiary). This change does not alter your Hit Dice, hit points, saving throws, skill points, class skills, or proficiencies. Each time the transformation is made, you are cleansed of all poisons or diseases, are restored to full hit points, and heal all ability damage. You must select a new type every time the transformation is made."
 
 [[entry]]
 id = "ref/mystery/stone"
@@ -1731,12 +1731,12 @@ print = "[Abadar](ref/faith/abadar), [Gorum](ref/faith/gorum), [Torag](ref/faith
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "class-skills"
-print = "An oracle with the stone mystery adds Appraise, Climb, Intimidate, and Survival to her list of class skills."
+print = "An oracle with the stone mystery adds [Appraise](ref/skill/appraise), [Climb](ref/skill/climb), [Intimidate](ref/skill/intimidate), and [Survival](ref/skill/survival) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "bonus-spells"
-print = "_magic stone_ (2nd), _stone call_ (4th), _meld into stone_ (6th), _wall of stone_ (8th), _stoneskin_ (10th), _stone tell_ (12th), _statue_ (14th), _repel metal or stone_ (16th), _clashing rocks_ (18th)."
+print = "_[magic stone](ref/spell/magic-stone)_ (2nd), _[stone call](ref/spell/stone-call)_\\* (4th), _[meld into stone](ref/spell/meld-into-stone)_ (6th), _[wall of stone](ref/spell/wall-of-stone)_ (8th), _[stoneskin](ref/spell/stoneskin)_ (10th), _[stone tell](ref/spell/stone-tell)_ (12th), _[statue](ref/spell/statue)_ (14th), _[repel metal or stone](ref/spell/repel-metal-or-stone)_ (16th), _[clashing rocks](ref/spell/clashing-rocks)_\\* (18th)."
 
 [[entry]]
 id = "ref/mystery/stone"
@@ -1751,7 +1751,7 @@ print = "You gain [resist](ref/umr/resistance) acid 5. This resistance increases
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "clobbering-strike"
-print = "Whenever you score a critical hit against an opponent with a spell that requires an attack roll, you may immediately attempt to [trip](ref/rule/trip) your opponent as a swift action. You do not provoke an attack of opportunity as normal for this trip attempt. You cannot be tripped in return when using this ability."
+print = "Whenever you score a critical hit against an opponent with a spell that requires an attack roll, you may immediately attempt to [trip](ref/rule/trip) your opponent as a swift action. You do not provoke an attack of opportunity as normal for this [trip](ref/rule/trip) attempt. You cannot be tripped in return when using this ability."
 
 [[entry]]
 id = "ref/mystery/stone"
@@ -1761,7 +1761,7 @@ print = "You can see through stone, earth, or sand as easily as if it were trans
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "earth-glide"
-print = "You can pass through stone, dirt, or almost any other sort of earth except worked stone and metal as easily as a fish swims through water. If protected against fire damage, you can even [glide](ref/spell/glide) through lava. You [glide](ref/spell/glide) at your base land speed. While gliding, you breathe stone as if it were air (you do not need to hold your breath). Your burrowing leaves behind no tunnel or hole, nor does it create any ripple or sign of your presence. A _[move earth](ref/spell/move-earth)_ spell cast on an area where you are flings you back 30 feet, [stunning](ref/misc/stunned) you for 1 round unless you succeed on a DC 15 Fortitude save. Activating this ability is a free action. You can glide for 1 minute per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to select this revelation. You can bring other creatures with you when you glide, but each passenger costs an additional minute per minute of travel."
+print = "You can pass through stone, dirt, or almost any other sort of earth except worked stone and metal as easily as a fish swims through water. If protected against fire damage, you can even glide through lava. You _[glide](ref/spell/glide)_ at your base land speed. While gliding, you breathe stone as if it were air (you do not need to hold your breath). Your burrowing leaves behind no tunnel or hole, nor does it create any ripple or sign of your presence. A _[move earth](ref/spell/move-earth)_ spell cast on an area where you are flings you back 30 feet, [stunning](ref/misc/stunned) you for 1 round unless you succeed on a DC 15 Fortitude save. Activating this ability is a free action. You can glide for 1 minute per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to select this revelation. You can bring other creatures with you when you _[glide](ref/spell/glide)_, but each passenger costs an additional minute per minute of travel."
 
 [[entry]]
 id = "ref/mystery/stone"
@@ -1786,17 +1786,17 @@ print = "As a standard action, you can harden your flesh so that weapons that st
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "stone-stability"
-print = "You receive a +4 bonus to your Combat Maneuver Defense when resisting a [bull rush](ref/rule/bull-rush) or trip attempt while standing on the ground. At 5th level, you gain [Improved Trip](ref/feat/improved-trip) as a bonus feat. At 10th level, you gain [Greater Trip](ref/feat/greater-trip) as a bonus feat. You do not need to meet the prerequisites to gain these feats."
+print = "You receive a +4 bonus to your Combat Maneuver Defense when resisting a [bull rush](ref/rule/bull-rush) or [trip](ref/rule/trip) attempt while standing on the ground. At 5th level, you gain [Improved Trip](ref/feat/improved-trip) as a bonus feat. At 10th level, you gain [Greater Trip](ref/feat/greater-trip) as a bonus feat. You do not need to meet the prerequisites to gain these feats."
 
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "touch-of-acid"
-print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of acid damage +1 point for every two oracle levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield deals +1d6 points of acid damage, similar to how a _[flaming](ref/magic-enh/flaming)_ weapon operates."
+print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of acid damage +1 point for [every two](ref/misc/fractions-and-rounding) oracle levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield deals +1d6 points of acid damage, similar to how a _[flaming](ref/magic-enh/flaming)_ weapon operates."
 
 [[entry]]
 id = "ref/mystery/stone"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of acid and earth. You can apply any one of the following feats to any acid or earth spell without increasing the level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell."
+print = "Upon reaching 20th level, you become a master of acid and earth. You can apply any one of the following feats to any acid or earth spell without increasing the level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell)."
 
 [[entry]]
 id = "ref/mystery/waves"
@@ -1806,12 +1806,12 @@ print = "[Gozreh](ref/faith/gozreh), [Pharasma](ref/faith/pharasma)."
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "class-skills"
-print = "An oracle with the waves mystery adds Acrobatics, Escape Artist, Knowledge (nature), and Swim to her list of class skills."
+print = "An oracle with the waves mystery adds [Acrobatics](ref/skill/acrobatics), [Escape Artist](ref/skill/escape-artist), [Knowledge (nature)](ref/skill/knowledge-nature), and [Swim](ref/skill/swim) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "bonus-spells"
-print = "_touch of the sea_ (2nd), _slipstream_ (4th), _water breathing_ (6th), _wall of ice_ (8th), _geyser_ (10th), _fluid form_ (12th), _vortex_ (14th), _seamantle_ (16th), _tsunami_ (18th)."
+print = "_[touch of the sea](ref/spell/touch-of-the-sea)_\\* (2nd), _[slipstream](ref/spell/slipstream)_\\* (4th), _[water breathing](ref/spell/water-breathing)_ (6th), _[wall of ice](ref/spell/wall-of-ice)_ (8th), _[geyser](ref/spell/geyser)_\\* (10th), _[fluid form](ref/spell/fluid-form)_\\* (12th), _[vortex](ref/spell/vortex)_\\* (14th), _[seamantle](ref/spell/seamantle)_\\* (16th), _[tsunami](ref/spell/tsunami)_\\* (18th)."
 
 [[entry]]
 id = "ref/mystery/waves"
@@ -1821,12 +1821,12 @@ print = "An oracle with the waves mystery can choose from any of the following r
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "blizzard"
-print = "As a standard action, you can create a blizzard of snow and ice. You can create one 10-foot-cube of storm per oracle level. These cubes can be arranged in any pattern you desire, but each cube must be adjacent to another and one must be adjacent to you. Any creature caught in the blizzard takes 1d4 points of cold damage per oracle level, with a Reflex save resulting in half damage. The storm lasts for a number of rounds equal to your Charisma modifier; the ground remains icy (+5 to [Acrobatics](ref/skill/acrobatics) DCs) as long as local conditions permit. The blizzard obscures sight beyond 5 feet, providing total [concealment](ref/rule/concealment). A creature within 5 feet has concealment. You can use this ability once per day. You must be 11th level to select this revelation."
+print = "As a standard action, you can create a blizzard of snow and ice. You can create one 10-foot-cube of storm per oracle level. These cubes can be arranged in any pattern you desire, but each cube must be adjacent to another and one must be adjacent to you. Any creature caught in the blizzard takes 1d4 points of cold damage per oracle level, with a Reflex save resulting in half damage. The storm lasts for a number of rounds equal to your Charisma modifier; the ground remains icy (+5 to [Acrobatics](ref/skill/acrobatics) DCs) as long as local conditions permit. The blizzard obscures sight beyond 5 feet, providing total [concealment](ref/rule/concealment). A creature within 5 feet has [concealment](ref/rule/concealment). You can use this ability once per day. You must be 11th level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "fluid-nature"
-print = "You receive a +4 bonus to your Combat Maneuver Defense against [bull rush](ref/rule/bull-rush), [drag](ref/rule/drag), [grapple](ref/rule/grapple), [reposition](ref/rule/reposition), and [trip](ref/rule/trip) attempts. A creature trying to confirm a critical hit against you has a -4 penalty on its confirmation roll. At 5th level, you gain [Dodge](ref/feat/dodge) as a bonus feat. You do not need to meet the prerequisite to gain this feat."
+print = "You receive a +4 bonus to your Combat Maneuver Defense against [bull rush](ref/rule/bull-rush), [drag](ref/rule/drag), [grapple](ref/rule/grapple), [reposition](ref/rule/reposition), and [trip](ref/rule/trip) attempts. A creature trying to confirm a critical hit against you has a –4 penalty on its confirmation roll. At 5th level, you gain [Dodge](ref/feat/dodge) as a bonus feat. You do not need to meet the prerequisite to gain this feat."
 
 [[entry]]
 id = "ref/mystery/waves"
@@ -1861,17 +1861,17 @@ print = "As a standard action, you can assume the form of a [Small water element
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "water-sight"
-print = "You can see through fog and mist without penalty as long as there is enough light to allow you to see normal. At 7th level, you can use any calm pool of water at least 1 foot in diameter as a [scrying](ref/spell/scrying) device, as if using the _scry_ spell. At 15th level, this functions like _[greater scrying](ref/spell/scrying-greater)_. You can use the scrying abilities for a number of rounds per day equal to your oracle level, but these rounds do not need to be consecutive."
+print = "You can see through fog and mist without penalty as long as there is enough light to allow you to see normal. At 7th level, you can use any calm pool of water at least 1 foot in diameter as a scrying device, as if using the _[scry](ref/spell/scrying)_ spell. At 15th level, this functions like _[greater scrying](ref/spell/scrying-greater)_. You can use the scrying abilities for a number of rounds per day equal to your oracle level, but these rounds do not need to be consecutive."
 
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "wintry-touch"
-print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of cold damage + 1 point for every two oracle levels you possess. You can use the wintry touch ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield is treated as a _[frost](ref/magic-enh/frost)_ weapon."
+print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of cold damage + 1 point for [every two](ref/misc/fractions-and-rounding) oracle levels you possess. You can use the wintry touch ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield is treated as a _[frost](ref/magic-enh/frost)_ weapon."
 
 [[entry]]
 id = "ref/mystery/waves"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of cold and water. You can apply any one of the following feats to any cold or water spell without increasing the level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell."
+print = "Upon reaching 20th level, you become a master of cold and water. You can apply any one of the following feats to any cold or water spell without increasing the level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell)."
 
 [[entry]]
 id = "ref/mystery/wind"
@@ -1881,12 +1881,12 @@ print = "[Gozreh](ref/faith/gozreh), [Shelyn](ref/faith/shelyn)."
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "class-skills"
-print = "An oracle with the wind mystery adds Acrobatics, Escape Artist, Fly, and Stealth to her list of class skills."
+print = "An oracle with the wind mystery adds [Acrobatics](ref/skill/acrobatics), [Escape Artist](ref/skill/escape-artist), [Fly](ref/skill/fly), and [Stealth](ref/skill/stealth) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "bonus-spells"
-print = "_alter winds_ (2nd), _gust of wind_ (4th), _cloak of winds_ (6th), _river of wind_ (8th), _control winds_ (10th), _sirocco_ (12th), _control weather_ (14th), _whirlwind_ (16th), _winds of vengeance_ (18th)."
+print = "_[alter winds](ref/spell/alter-winds)_\\* (2nd), _[gust of wind](ref/spell/gust-of-wind)_ (4th), _[cloak of winds](ref/spell/cloak-of-winds)_\\* (6th), _[river of wind](ref/spell/river-of-wind)_\\* (8th), _[control winds](ref/spell/control-winds)_ (10th), _[sirocco](ref/spell/sirocco)_\\* (12th), _[control weather](ref/spell/control-weather)_ (14th), _[whirlwind](ref/spell/whirlwind)_ (16th), _[winds of vengeance](ref/spell/winds-of-vengeance)_\\* (18th)."
 
 [[entry]]
 id = "ref/mystery/wind"
@@ -1901,12 +1901,12 @@ print = "You can create an invisible shell of air that grants you a +4 armor bon
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "gaseous-form"
-print = "As a standard action, you can assume _[gaseous form](ref/spell/gaseous-form)_ (as the spell). You can remain gaseous for 1 minute per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to select this revelation. You can bring other creatures with you in gaseous form, but each passenger costs an additional minute per minute of travel."
+print = "As a standard action, you can assume _[gaseous form](ref/spell/gaseous-form)_ (as the spell). You can remain gaseous for 1 minute per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to select this revelation. You can bring other creatures with you in _[gaseous form](ref/spell/gaseous-form)_, but each passenger costs an additional minute per minute of travel."
 
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "invisibility"
-print = "As a standard action, you can become invisible (as per the _[invisibility](ref/spell/invisibility)_ spell). You can remain invisible for 1 minute per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. Starting at 9th level, each time you activate this ability you can treat it as _[greater invisibility](ref/spell/invisibility-greater)_, though each round spent this way counts as 1 minute of your normal _invisibility_ duration. You must be at least 3rd level to select this revelation."
+print = "As a standard action, you can become invisible (as per the _[invisibility](ref/spell/invisibility)_ spell). You can remain invisible for 1 minute per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. Starting at 9th level, each time you activate this ability you can treat it as _[greater invisibility](ref/spell/invisibility-greater)_, though each round spent this way counts as 1 minute of your normal invisibility duration. You must be at least 3rd level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/wind"
@@ -1926,7 +1926,7 @@ print = "As a standard action, you can create a blast of air accompanied by a lo
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "touch-of-electricity"
-print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of electricity damage +1 point for every two oracle levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield is treated as a _[shock](ref/magic-enh/shock)_ weapon."
+print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of electricity damage +1 point for [every two](ref/misc/fractions-and-rounding) oracle levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield is treated as a _[shock](ref/magic-enh/shock)_ weapon."
 
 [[entry]]
 id = "ref/mystery/wind"
@@ -1936,7 +1936,7 @@ print = "Whenever you score a critical hit against an opponent with an attack sp
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "wind-sight"
-print = "You ignore penalties on [Perception](ref/skill/perception) checks based on wind and the first 100 feet of distance. At 7th level, as a standard action, you can see and hear into any area (as if using _clairaudience_ and _clairvoyance_) within range as long as there is an unobstructed path for air to travel between you and the target area (this does not require line of effect, meaning the path can turn corners and go through spaces no smaller than 1 inch in diameter). You can use this ability a number of rounds per day equal to your oracle level, but these rounds do not need to be consecutive."
+print = "You ignore penalties on [Perception](ref/skill/perception) checks based on wind and the first 100 feet of distance. At 7th level, as a standard action, you can see and hear into any area (as if using _[clairaudience and clairvoyance](ref/spell/clairaudience-clairvoyance)_) within range as long as there is an unobstructed path for air to travel between you and the target area (this does not require line of effect, meaning the path can turn corners and go through spaces no smaller than 1 inch in diameter). You can use this ability a number of rounds per day equal to your oracle level, but these rounds do not need to be consecutive."
 
 [[entry]]
 id = "ref/mystery/wind"
@@ -1946,7 +1946,7 @@ print = "As a swift action, you can manifest a pair of translucent, cloud-like w
 [[entry]]
 id = "ref/mystery/wind"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of air and electricity. You can apply any one of the following feats to any air or electricity spell without increasing the level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell."
+print = "Upon reaching 20th level, you become a master of air and electricity. You can apply any one of the following feats to any air or electricity spell without increasing the level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell)."
 
 [[entry]]
 id = "ref/oraclecurse/clouded-vision"
