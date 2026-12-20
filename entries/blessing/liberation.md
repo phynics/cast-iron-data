@@ -16,34 +16,32 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "liberation-minor", level = 1 },
+  { anchor = "freedom-s-shout-major", level = 10 },
+]
 +++
 
-**Deities:** [Desna](ref/faith/desna)
+**Deities:** [Desna](ref/faith/desna).
 
-**Liberation (minor)**
+## Liberation (minor) {#liberation-minor}
 
-**Gained:** At 1st Level
+At 1st level, for 1 round as a swift action, you can ignore impediments to your mobility and effects
+that cause [paralysis](ref/rule/paralysis) (as
+_[freedom of movement](ref/spell/freedom-of-movement)_). You can activate this blessing even if
+you're otherwise unable to take actions, but not if you're unconscious.
 
-**Ability:** For 1 round as a **swift action**, you can ignore impediments to your mobility and
-effects that cause [paralysis](ref/rule/paralysis) (as
-[freedom of movement](ref/spell/freedom-of-movement)). You can activate this blessing even if you're
-otherwise unable to take actions, but not if you're unconscious.
+## Freedom's Shout (major) {#freedom-s-shout-major}
 
-**Freedom's Shout (major)**
+At 10th level, as a swift action you can emit a 30-foot aura that affects all allies with the
+liberation blessing described above. This effect lasts for 1 round.
 
-**Gained:** At 10th Level
+## Freedom {#sec-freedom}
 
-**Ability:** As a **swift action** you can emit a 30-foot aura that affects all allies with the
-_liberation_ blessing described above. This effect lasts for 1 round.
+**Associated Blessing:** Liberation.
 
-### Freedom
-
-**Replacement Blessing:** The following major blessing replaces the _freedom's shout_ ability of the
+**Replacement Blessing:** The following major blessing replaces the freedom's shout ability of the
 Liberation blessing.
 
-**Greater Liberation (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you use the _liberation_ ability of the Liberation blessing, its effects last for
-1 minute.
+**Greater Liberation (Major):** At 10th level, when you use the liberation ability of the Liberation
+blessing, its effects last for 1 minute.

@@ -13,25 +13,24 @@ page = "66"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "lore-keeper-minor", level = 1 },
+  { anchor = "monster-lore-major", level = 10 },
+]
 +++
 
 **Deities:** [Calistria](ref/faith/calistria), [Irori](ref/faith/irori), [Nethys](ref/faith/nethys),
-[Norgorber](ref/faith/norgorber), [Pharasma](ref/faith/pharasma)
+[Norgorber](ref/faith/norgorber), [Pharasma](ref/faith/pharasma).
 
-**Lore Keeper (minor)**
+## Lore Keeper (minor) {#lore-keeper-minor}
 
-**Gained:** At 1st Level
+At 1st level, you can touch a creature to learn about its abilities and weaknesses. With a
+successful touch attack, you gain information as if your result on the appropriate Knowledge skill
+check were equal to 15 + your warpriest level + your Wisdom modifier.
 
-**Flavor:** You can touch a creature to learn about its abilities and weaknesses.
+## Monster Lore (major) {#monster-lore-major}
 
-**Ability:** With a successful touch attack, you gain information as if your result on the
-appropriate Knowledge skill check were equal to 15 + your warpriest level + your Wisdom modifier.
-
-**Monster Lore (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you succeed at a Knowledge check against an opponent to learn about its abilities
-or weaknesses (or succeed at a touch attack using the _lore keeper_ blessing, above), you can as a
-**swift action** gain a +2 insight bonus on attacks, saving throws, and ability and skill checks, as
-well as to your AC against that creature. This effect lasts for 1 minute.
+At 10th level, when you succeed at a Knowledge check against an opponent to learn about its
+abilities or weaknesses (or succeed at a touch attack using the lore keeper blessing, above), you
+can as a swift action gain a +2 insight bonus on attacks, saving throws, and ability and skill
+checks, as well as to your AC against that creature. This effect lasts for 1 minute.
