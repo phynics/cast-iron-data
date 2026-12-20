@@ -610,22 +610,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blrgbloodline/aquatic"
-name = "Watersense (Ex)"
-occurrence = 1
-span_sha256 = "740ccd68690d00f923659bd1f88f99e896b300265da5dceb5225084bd2e4e354"
-print = "Aquatic Adventures p. 50"
-replacement = '''
-**Watersense (Ex)**
-
-**Gained:** At 8th Level
-
-**Ability:** You gain [tremorsense](ref/umr/tremorsense) with a range of 30 feet in water.
-
-**At 12th level,** you instead gain [tremorsense](ref/umr/tremorsense) with a range of 60 feet when in water.
-'''
-
-[[resolution]]
 id = "ref/blrgbloodline/sphinx"
 name = "Desert Fortitude (Su)"
 occurrence = 1

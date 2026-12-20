@@ -1,0 +1,51 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "aquatic-bloodline"
+print = "The anger in your blood rises from the ocean depths, seeded by descent from undersea empires, creeping ichthyic infiltrators into remote seaside villages, or something deeper still."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "bonus-feats"
+print = "[Aquadynamic Focus](ref/feat/aquadynamic-focus), [Dodge](ref/feat/dodge), [Lightning Reflexes](ref/feat/lightning-reflexes), [Mobility](ref/feat/mobility), [Skill Focus](ref/feat/skill-focus) (Fly), [Steam Spell](ref/feat/steam-spell), and [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "bonus-spells"
+print = "_[Hydraulic push](ref/spell/hydraulic-push)_ (APG) (7th), _[slipstream](ref/spell/slipstream)_ (APG) (10th), _[hydraulic torrent](ref/spell/hydraulic-torrent)_ (APG) (13th), _[control water](ref/spell/control-water)_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "bloodline-powers"
+print = ""
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "underwater-attacks"
+print = "At 1st level, your bludgeoning and slashing melee attacks underwater ignore the usual underwater penalties (see page 44)."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "aquatic-adaptation"
+print = "At 4th level, you gain a swim speed of 30 feet and the ability to breathe both underwater and in air. At 8th level, you gain cold [resistance](ref/umr/resistance) 5. At 12th level, your swim speed increases to 60 feet, and you have the 4th-level benefits of aquatic adaptation constantly, even when not in bloodrage (but not the 8th- and 12th-level benefits)."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "watersense"
+print = "At 8th level, you gain [tremorsense](ref/umr/tremorsense) with a range of 30 feet in water. At 12th level, you instead gain tremorsense with a range of 60 feet when in water."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "wavedarter"
+print = "At 12th level, your bloodrage directs the flow of water to assist you in battle. While underwater, your reach increases by 5 feet and you gain the effects of _[haste](ref/spell/haste)_."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "currentcaller"
+print = "At 16th level, as a swift action up to three times per day when underwater, at the start of your turn you can call up a [current](ref/rule/currents-and-running-water) with a speed up to 20 feet in the direction of your choice in your space (moving with you) that lasts until the end of your turn."
+
+[[entry]]
+id = "ref/blrgbloodline/aquatic"
+anchor = "deep-fury"
+print = "At 20th level, you gain [tremorsense](ref/umr/tremorsense) 120 feet in water, as well as [evasion](ref/ability/evasion) and [immunity](ref/umr/immunity) to cold and [pressure damage](ref/rule/water-dangers). You have these benefits constantly, even when not in bloodrage."
