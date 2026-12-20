@@ -13,31 +13,28 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 The aspect of the mantis imparts uncanny patience and unsettling speed.
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Ability:** You gain [Lunge](ref/feat/lunge) as a bonus feat.
+You gain [Lunge](ref/feat/lunge) as a bonus feat. At 12th level, your reach increases by 5 feet.
 
-**At 12th level,** your reach increases by 5 feet.
+## Major Form {#major-form}
 
-**Major Form**
+Your shape changes to that of a [giant mantis](ref/monster/mantis-giant-mantis) (_Bestiary_ 200).
+While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, a +2 racial
+bonus on initiative checks, and two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the
+[grab](ref/umr/grab) ability. At 8th level, you can always act in the surprise round, but if you
+fail to notice your foes, you act last, regardless of your initiative result (you act in the normal
+order in subsequent rounds). At 15th level, whenever you roll for initiative, you can roll three
+times and use any one of the results.
 
-**Ability:** Your shape changes to that of a [giant mantis](ref/monster/mantis-giant-mantis). While
-in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, a +2 racial bonus
-on initiative checks, and two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the
-[grab](ref/umr/grab) ability.
+**Functions As:** _[Vermin Shape II](ref/spell/vermin-shape-2)_.
 
-**At 8th level,** you can always act in the surprise round, but if you fail to notice your foes, you
-act last, regardless of your initiative result (you act in the normal order in subsequent rounds).
-
-**At 15th level,** whenever you roll for initiative, you can roll three times and use any one of the
-results.
-
-**Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
-
-**Alternate Natural Attacks**
-
-**Details:** Bite (B, P, S)
+**Alternate Natural Attacks:** Bite (B, P, S).

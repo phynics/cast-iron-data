@@ -141,27 +141,6 @@ or [elemental body I](ref/spell/elemental-body-1).
 '''
 
 [[resolution]]
-id = "ref/aspect/electric-eel"
-name = "Major Form"
-occurrence = 1
-span_sha256 = "4a0e4730ccc15b6e257345cb14b406bfb94abb81e82683382f43f12b8d39eaab"
-print = "Wilderness Origins p. 4"
-replacement = '''
-**Major Form**
-
-**Ability:** Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel). While in
-this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision),
-electricity [resistance](ref/umr/resistance) 5, a [bite attack](ref/umr/natural-attacks) (1d6), and
-a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage).
-
-**At 8th level,** your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist checks.
-
-**At 15th level,** on a critical hit with your tail attack, the creature struck must succeed at a Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be [stunned](ref/misc/stunned) for 1d4 rounds.
-
-**Functions As:** [Beast Shape II](ref/spell/beast-shape-2)
-'''
-
-[[resolution]]
 id = "ref/aspect/giant-wasp"
 name = "Major Form"
 occurrence = 1
@@ -179,28 +158,6 @@ to do so.
 **At 8th level,** this fly speed increases to 60 feet (average), and you gain a sting attack usable a number of times per day equal to 3 + your Wisdom modifier, which applies the following poison.
 
 **At 15th level,** your fly speed increases to 80 feet (good), and you can attempt to gain control of a mindless swarm as a **full-round action**. To gain control of the swarm, you must succeed at a Charisma check against a DC of 10 + the swarm's CR. You can direct the swarm to disperse, remain in a designated location, or attack an opponent. This control lasts for a number of rounds equal to [half](ref/misc/fractions-and-rounding) your shifter level.
-
-**Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
-'''
-
-[[resolution]]
-id = "ref/aspect/scorpion"
-name = "Major Form"
-occurrence = 1
-span_sha256 = "9cb61773052b2fe688b6793894e8144f78fe6a0a191b3d9593f2435325d5b263"
-print = "Wilderness Origins p. 5"
-replacement = '''
-**Major Form**
-
-**Ability:** Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion).
-While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet,
-[tremorsense](ref/umr/tremorsense) with a range of 10 feet, two primary
-[claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability, and a secondary
-sting attack (1d6).
-
-**At 8th level,** the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet, and you gain a +4 racial bonus on Climb and Perception checks.
-
-**At 15th level,** when you make an attack of opportunity with your sting attack or maintain a grapple and deal damage with your sting attack, that attack also applies the following poison.
 
 **Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
 '''

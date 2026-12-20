@@ -13,7 +13,17 @@ print = "You gain [Diehard](ref/feat/diehard) as a bonus feat. At 8th level, you
 [[entry]]
 id = "ref/aspect/boar"
 anchor = "major-form"
-print = "Your shape changes to that of a [dire boar](ref/monster/boar-dire-boar-daeodon). While in this form, you gain [low-light vision](ref/rule/low-light-vision), the [scent](ref/umr/scent) ability, a [gore attack](ref/umr/natural-attacks) (1d8), and a base speed of 40 feet. At 8th level you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your gore attack, and you gain [powerful charge](ref/umr/powerful-charge) (+1d8 on your gore attack). At 15th level, you gain 1 additional hit point per Hit Die you have, and you gain [Awesome Blow](ref/feat/awesome-blow) as a bonus feat."
+print = "Your shape changes to that of a [dire boar](ref/monster/boar-dire-boar-daeodon) (_Pathfinder RPG Bestiary_ 36). While in this form, you gain [low-light vision](ref/rule/low-light-vision), the [scent](ref/umr/scent) ability, a [gore attack](ref/umr/natural-attacks) (1d8), and a base speed of 40 feet. At 8th level you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (_Bestiary_ 315) with your gore attack, and you gain [powerful charge](ref/umr/powerful-charge) (+1d8 on your gore attack). At 15th level, you gain 1 additional hit point per Hit Die you have, and you gain [Awesome Blow](ref/feat/awesome-blow) (_Bestiary_ 314) as a bonus feat."
+
+[[entry]]
+id = "ref/aspect/boar"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/boar"
+anchor = "alternate-natural-attacks"
+print = "Gore (P), hoof (B)."
 
 [[entry]]
 id = "ref/aspect/crocodile"
@@ -28,7 +38,17 @@ print = "You gain a +2 competence bonus on Swim checks and [grapple](ref/rule/gr
 [[entry]]
 id = "ref/aspect/crocodile"
 anchor = "major-form"
-print = "Your shape changes to that of a [crocodile](ref/monster/crocodile). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d8) with the [grab](ref/umr/grab) ability, and a tail slap attack (a secondary natural attack that deals 1d12 points of damage). At 8th level, once per minute as a free action, you can increase your land speed by 20 feet for 1 round. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) with your bite attack, and when you successfully grapple a foe, you can knock your grappled foe [prone](ref/rule/prone)."
+print = "Your shape changes to that of a [crocodile](ref/monster/crocodile) (_Bestiary_ 51). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d8) with the [grab](ref/umr/grab) ability, and a tail slap attack (a secondary natural attack that deals 1d12 points of damage). At 8th level, once per minute as a free action, you can increase your land speed by 20 feet for 1 round. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (_Bestiary_ 315) with your bite attack, and when you successfully grapple a foe, you can knock your grappled foe [prone](ref/rule/prone)."
+
+[[entry]]
+id = "ref/aspect/crocodile"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/crocodile"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), tail slap (B)."
 
 [[entry]]
 id = "ref/aspect/dolphin"
@@ -43,7 +63,17 @@ print = "You gain a +4 competence bonus on Knowledge checks to identify creature
 [[entry]]
 id = "ref/aspect/dolphin"
 anchor = "major-form"
-print = "Your shape changes to that of a Large [dolphin](ref/monster/dolphin), but your space is 10 feet instead of 5 feet. While in this form, you gain a swim speed of 60 feet, [blindsense](ref/umr/blindsense) with a range of 10 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d8), and the ability to [hold your breath](ref/misc/hold-your-breath) for a number of minutes equal to 6 times your Constitution score before you risk drowning. At 8th level, the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 20 feet. At 15th level, the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 60 feet and your swim speed increases to 80 feet."
+print = "Your shape changes to that of a Large [dolphin](ref/monster/dolphin) (_Bestiary_ 88), but your space is 10 feet instead of 5 feet. While in this form, you gain a swim speed of 60 feet, [blindsense](ref/umr/blindsense) with a range of 10 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d8), and the ability to [hold your breath](ref/misc/hold-your-breath) for a number of minutes equal to 6 times your Constitution score before you risk drowning. At 8th level, the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 20 feet. At 15th level, the range of your [blindsense](ref/rule/blindsight-and-blindsense) increases to 60 feet and your swim speed increases to 80 feet."
+
+[[entry]]
+id = "ref/aspect/dolphin"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/dolphin"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), slam (B)."
 
 [[entry]]
 id = "ref/aspect/dragonfly"
@@ -58,7 +88,17 @@ print = "You gain an enhancement bonus of +10 feet to your base speed when [char
 [[entry]]
 id = "ref/aspect/dragonfly"
 anchor = "major-form"
-print = "Your shape changes to that of a [giant dragonfly](ref/monster/giant-dragonfly). While in this form, you gain a fly speed of 60 feet (average), [darkvision](ref/rule/darkvision) with a range of 60 feet, and a [bite attack](ref/umr/natural-attacks) (2d6) with the [grab](ref/umr/grab) ability. At 8th level, you gain [Flyby Attack](ref/feat/flyby-attack) as a bonus feat, and your fly speed improves to 60 feet (good). At 15th level, your fly speed increases to 80 feet (perfect), and if you [charge](ref/rule/charge) while flying, you gain a +4 bonus on [grapple](ref/rule/grapple) combat maneuver checks for 1 round."
+print = "Your shape changes to that of a [giant dragonfly](ref/monster/giant-dragonfly) (_Pathfinder RPG Bestiary 2_ 105). While in this form, you gain a fly speed of 60 feet (average), [darkvision](ref/rule/darkvision) with a range of 60 feet, and a [bite attack](ref/umr/natural-attacks) (2d6) with the [grab](ref/umr/grab) ability. At 8th level, you gain [Flyby Attack](ref/feat/flyby-attack) as a bonus feat, and your fly speed improves to 60 feet (good). At 15th level, your fly speed increases to 80 feet (perfect), and if you [charge](ref/rule/charge) while flying, you gain a +4 bonus on [grapple](ref/rule/grapple) combat maneuver checks for 1 round."
+
+[[entry]]
+id = "ref/aspect/dragonfly"
+anchor = "functions-as"
+print = "_[Vermin Shape II](ref/spell/vermin-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/dragonfly"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), wing (B)."
 
 [[entry]]
 id = "ref/aspect/electric-eel"
@@ -73,7 +113,17 @@ print = "Your attacks deal 1 point of electricity damage in addition to their no
 [[entry]]
 id = "ref/aspect/electric-eel"
 anchor = "major-form"
-print = "Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), electricity [resistance](ref/umr/resistance) 5, a [bite attack](ref/umr/natural-attacks) (1d6), and a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage). At 8th level, your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist checks. At 15th level, on a critical hit with your tail attack, the creature struck must succeed at a Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be [stunned](ref/misc/stunned) for 1d4 rounds."
+print = "Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel) (_Bestiary_ 119). While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), electricity [resistance](ref/umr/resistance) 5, a [bite attack](ref/umr/natural-attacks) (1d6), and a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage). At 8th level, your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist checks. At 15th level, on a critical hit with your tail attack, the creature struck must succeed at a Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be [stunned](ref/misc/stunned) for 1d4 rounds."
+
+[[entry]]
+id = "ref/aspect/electric-eel"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/electric-eel"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), tail slap (B)."
 
 [[entry]]
 id = "ref/aspect/mantis"
@@ -88,7 +138,17 @@ print = "You gain [Lunge](ref/feat/lunge) as a bonus feat. At 12th level, your r
 [[entry]]
 id = "ref/aspect/mantis"
 anchor = "major-form"
-print = "Your shape changes to that of a [giant mantis](ref/monster/mantis-giant-mantis). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, a +2 racial bonus on initiative checks, and two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability. At 8th level, you can always act in the surprise round, but if you fail to notice your foes, you act last, regardless of your initiative result (you act in the normal order in subsequent rounds). At 15th level, whenever you roll for initiative, you can roll three times and use any one of the results."
+print = "Your shape changes to that of a [giant mantis](ref/monster/mantis-giant-mantis) (_Bestiary_ 200). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, a +2 racial bonus on initiative checks, and two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability. At 8th level, you can always act in the surprise round, but if you fail to notice your foes, you act last, regardless of your initiative result (you act in the normal order in subsequent rounds). At 15th level, whenever you roll for initiative, you can roll three times and use any one of the results."
+
+[[entry]]
+id = "ref/aspect/mantis"
+anchor = "functions-as"
+print = "_[Vermin Shape II](ref/spell/vermin-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/mantis"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/aspect/octopus"
@@ -121,12 +181,22 @@ print = "You gain a +2 competence bonus on Stealth checks and [grapple](ref/rule
 [[entry]]
 id = "ref/aspect/scorpion"
 anchor = "major-form"
-print = "Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, [tremorsense](ref/umr/tremorsense) with a range of 10 feet, two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability, and a secondary sting attack (1d6). At 8th level, the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet, and you gain a +4 racial bonus on Climb and Perception checks. At 15th level, when you make an attack of opportunity with your sting attack or maintain a grapple and deal damage with your sting attack, that attack also applies the following poison."
+print = "Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion) (_Bestiary_ 242). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, [tremorsense](ref/umr/tremorsense) with a range of 10 feet, two primary [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability, and a secondary sting attack (1d6). At 8th level, the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet, and you gain a +4 racial bonus on Climb and Perception checks. At 15th level, when you make an attack of opportunity with your sting attack or maintain a grapple and deal damage with your sting attack, that attack also applies the following poison."
 
 [[entry]]
 id = "ref/aspect/scorpion"
 anchor = "poison"
 print = "Sting—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Strength damage; _cure_ 2 consecutive saves."
+
+[[entry]]
+id = "ref/aspect/scorpion"
+anchor = "functions-as"
+print = "_[Vermin Shape II](ref/spell/vermin-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/scorpion"
+anchor = "alternate-natural-attacks"
+print = "Pincers (B), sting (P)."
 
 [[entry]]
 id = "ref/aspect/spider"
@@ -141,7 +211,17 @@ print = "You gain a +2 competence bonus on Climb checks, Stealth checks, saving 
 [[entry]]
 id = "ref/aspect/spider"
 anchor = "major-form"
-print = "Your shape changes to that of a [giant spider](ref/monster/spider-giant-spider). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, [tremorsense](ref/umr/tremorsense) with a range of 10 feet, a climb speed of 30 feet, the [web](ref/umr/web) special attack, and a [bite attack](ref/umr/natural-attacks) (1d6). At 8th level, you gain a +4 racial bonus on Perception checks, and the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), and the range of your [tremorsense](ref/umr/tremorsense) increases to 30 feet."
+print = "Your shape changes to that of a [giant spider](ref/monster/spider-giant-spider) (_Bestiary_ 258). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet, [tremorsense](ref/umr/tremorsense) with a range of 10 feet, a climb speed of 30 feet, the [web](ref/umr/web) special attack, and a [bite attack](ref/umr/natural-attacks) (1d6). At 8th level, you gain a +4 racial bonus on Perception checks, and the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet. At 15th level, you gain [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), and the range of your [tremorsense](ref/umr/tremorsense) increases to 30 feet."
+
+[[entry]]
+id = "ref/aspect/spider"
+anchor = "functions-as"
+print = "_[Vermin Shape II](ref/spell/vermin-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/spider"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S)."
 
 [[entry]]
 id = "ref/eidolon/kami"

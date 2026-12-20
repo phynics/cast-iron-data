@@ -26,3 +26,30 @@ ref/shamanspirit/tribe	tribal-bond	print	Verified bounded print in wilderness-or
 ref/shamanspirit/tribe	true-spirit-ability	print	Verified bounded print in wilderness-origins pp. 24-25.
 ref/shamanspirit/tribe	guardian-of-the-tribe	print	Verified bounded print in wilderness-origins pp. 24-25.
 ref/shamanspirit/tribe	sec-manifestation	print	Verified bounded print in wilderness-origins pp. 24-25.
+ref/aspect/boar	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/boar	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/boar	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/crocodile	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/crocodile	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/crocodile	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/dolphin	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/dolphin	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/dolphin	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/dragonfly	minor-form	print	Printed minor form, with level progression compared to the import.
+ref/aspect/dragonfly	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/dragonfly	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/dragonfly	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/electric-eel	minor-form	print	Printed minor form, with level progression compared to the import.
+ref/aspect/electric-eel	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/electric-eel	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/electric-eel	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/mantis	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/mantis	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/mantis	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/scorpion	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/scorpion	poison	print	Sting poison statistics belong to the preceding major form.
+ref/aspect/scorpion	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/scorpion	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/spider	major-form	print	Printed major form with original book references and linked targets.
+ref/aspect/spider	functions-as	print	Shared shifter form rule retained separately from the individual powers.
+ref/aspect/spider	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
