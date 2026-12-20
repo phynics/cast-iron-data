@@ -691,26 +691,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blrgbloodline/fey"
-name = "One with Nature (Su)"
-occurrence = 1
-span_sha256 = "c2974da769f009c8f21794e348a15ff08d3a92d71fe3c21cabe28f4cbb09afb5"
-print = "Advanced Class Guide p. 21"
-replacement = '''
-**One with Nature (Su)**
-
-**Gained:** At 16th Level
-
-**Passive:** Creatures of the animal or plant types don't attack you unless compelled to do so by magic or you attack them first.
-
-**Move:** You can transport yourself from one tree to another tree, as [tree stride](ref/spell/tree-stride) with half the transport range.
-
-You gain these abilities even while not _bloodraging._
-
-**Usage:** Three times a day.
-'''
-
-[[resolution]]
 id = "ref/blrgbloodline/sphinx"
 name = "Desert Fortitude (Su)"
 occurrence = 1
