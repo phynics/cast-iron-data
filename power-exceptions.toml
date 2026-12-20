@@ -4,38 +4,6 @@
 # a reason and the book title and page. Never edit an id; remove a row when its power is resolved.
 
 [[exception]]
-id = "ref/druiddomain/plane-of-air"
-name = "Wind Savant (Su)"
-occurrence = 1
-span_sha256 = "be3ace303e0b065beb1d51c9d6aa03c2b344064e6ae32fbea16cca87af55886a"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The corpus has no effect text for the power: only `Choice: You can choose between one of two options.` and its `Gained` row. Print would have to supply the two options."
-print = "Planes of Power p. 6"
-
-[[exception]]
-id = "ref/druiddomain/plane-of-earth"
-name = "One with the Stone (Su)"
-occurrence = 1
-span_sha256 = "13a958db389c2ca407bd24bcdd6e3c154ff9fe7d37afcb64f74ffcb01953f690"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The corpus has no effect text for the power: only `Choice: You can choose between one of two options.` and its `Gained` row. Print would have to supply the two options."
-print = "Planes of Power p. 6"
-
-[[exception]]
-id = "ref/druiddomain/plane-of-fire"
-name = "All-Consuming Flames (Su)"
-occurrence = 1
-span_sha256 = "227e8d03ede6dc92dbc76f5fdbeee9ea4668e6757b96266f4468587e34e42c5b"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The corpus has no effect text for the power: only `Choice: You can choose between one of two options.` and its `Gained` row. Print would have to supply the two options."
-print = "Planes of Power p. 7"
-
-[[exception]]
-id = "ref/druiddomain/plane-of-water"
-name = "Hydraulic Crush (Su)"
-occurrence = 1
-span_sha256 = "7e491d7d5372d8b878d7b1adadc4acd7bdb7edcc53031a25f58a7dc3417bcea3"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The corpus has no effect text for the power: only `Choice: You can choose between one of two options.` and its `Gained` row. Print would have to supply the two options."
-print = "Planes of Power p. 7"
-
-[[exception]]
 id = "ref/hkorder/order-of-the-chain"
 name = "Reckoning"
 occurrence = 1
