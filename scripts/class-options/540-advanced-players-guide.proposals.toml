@@ -13,32 +13,12 @@ print = "You gain a +2 enhancement bonus on Fly skill checks. This bonus increas
 [[entry]]
 id = "ref/arcaneschool/air"
 anchor = "lightning-flash"
-print = "As a standard action, you can unleash a flash of electricity. This flash deals 1d6 points of electricity damage + 1 point for every two wizard levels you possess to all creatures within 5 feet of you and [dazzles](ref/misc/dazzled) them for 1d4 rounds. A successful Reflex save negates the dazzled effect and halves the damage. The DC of this save is equal to 10 + 1/2 your wizard level + your Intelligence modifier. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+print = "As a standard action, you can unleash a flash of electricity. This flash deals 1d6 points of electricity damage + 1 point for [every two](ref/misc/fractions-and-rounding) wizard levels you possess to all creatures within 5 feet of you and [dazzles](ref/misc/dazzled) them for 1d4 rounds. A successful Reflex save negates the dazzled effect and halves the damage. The DC of this save is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
 
 [[entry]]
 id = "ref/arcaneschool/air"
 anchor = "cyclone"
 print = "At 8th level, you can create a vortex of turbulent wind around yourself as a standard action. This vortex has a radius of up to 10 feet and a maximum height of 10 feet per wizard level you possess. Any ranged attack passing through this vortex automatically misses. Any flying creature moving through the vortex must make a Fly skill check or immediately fall from the sky, taking falling damage (the creature cannot make a Fly check to reduce or negate this damage). Creatures on the ground cannot pass through the vortex without first making a Strength check. The DC of this check is equal to 10 + your caster level. The vortex is faintly visible and can be spotted with a DC 15 Perception skill check. You can use this ability for a number of rounds per day equal to your wizard level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/arcaneschool/air"
-anchor = "freezing-shards"
-print = "As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for every 2 wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is [difficult terrain](ref/rule/terrain-and-obstacles). You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/air"
-anchor = "icy-shackles"
-print = "At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, [hardness](ref/umr/hardness) 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/air"
-anchor = "smokesight"
-print = "You can see normally through natural fog and smoke, as well as any fog and smoke that you (but not others) magically create. A number of times per day equal to 3 + your Intelligence bonus, you can touch another creature as a standard action to grant it this vision for 1 hour."
-
-[[entry]]
-id = "ref/arcaneschool/air"
-anchor = "body-of-smoke"
-print = "At 8th level, you can assume a [gaseous form](ref/spell/gaseous-form) (as per the spell of that name) as a swift action for a number of minutes per day equal to your wizard level. This duration does not need to be consecutive, but it must be used in 1-minute increments."
 
 [[entry]]
 id = "ref/arcaneschool/air"
@@ -48,9 +28,36 @@ print = '''
 
 **Replacement Powers:** The following school powers replace the lightning flash and cyclone powers of the air school and the cold blast and wave powers of the water school.
 
-**Freezing Shards (Su):** As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for every 2 wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is difficult terrain. You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+**Freezing Shards (Su):** As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for [every 2](ref/misc/fractions-and-rounding) wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is [difficult terrain](ref/rule/terrain-and-obstacles). You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
 
-**Icy Shackles (Su):** At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, hardness 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier.'''
+**Icy Shackles (Su):** At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, [hardness](ref/umr/hardness) 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier.'''
+
+[[entry]]
+id = "ref/arcaneschool/air"
+anchor = "smoke-school"
+print = '''
+**Associated Schools:** Air, fire.
+
+**Replacement Powers:** The following school powers replace the lightning flash and cyclone powers of the air school and the fire jet and dancing flame powers of the fire school.
+
+**Smokesight (Su):** You can see normally through natural fog and smoke, as well as any fog and smoke that you (but not others) magically create. A number of times per day equal to 3 + your Intelligence bonus, you can touch another creature as a standard action to grant it this vision for 1 hour.
+
+**Body of Smoke (Sp):** At 8th level, you can assume a _[gaseous form](ref/spell/gaseous-form)_ (as per the spell of that name) as a swift action for a number of minutes per day equal to your wizard level. This duration does not need to be consecutive, but it must be used in 1-minute increments.'''
+
+[[entry]]
+id = "ref/arcaneschool/air"
+anchor = "air-spells"
+print = '''
+- 0—_[message](ref/spell/message)_
+- 1st—_[alter winds](ref/spell/alter-winds)_, _[feather fall](ref/spell/feather-fall)_, _[shocking grasp](ref/spell/shocking-grasp)_
+- 2nd—_[elemental speech](ref/spell/elemental-speech)_, _[elemental touch](ref/spell/elemental-touch)_, _[resist energy](ref/spell/resist-energy)_, _[summon monster ii](ref/spell/summon-monster-2)_, _[glide](ref/spell/glide)_, _[gust of wind](ref/spell/gust-of-wind)_, _[levitate](ref/spell/levitate)_, _[whispering wind](ref/spell/whispering-wind)_
+- 3rd—_[draconic reservoir](ref/spell/draconic-reservoir)_, _[elemental aura](ref/spell/elemental-aura)_, _[protection from energy](ref/spell/protection-from-energy)_, _[cloak of winds](ref/spell/cloak-of-winds)_, _[fly](ref/spell/fly)_, _[gaseous form](ref/spell/gaseous-form)_, _[lightning bolt](ref/spell/lightning-bolt)_, _[wind wall](ref/spell/wind-wall)_
+- 4th—_[detonate](ref/spell/detonate)_, _[dragon's breath](ref/spell/dragons-breath)_, _[elemental body i](ref/spell/elemental-body-1)_, _[summon monster iv](ref/spell/summon-monster-4)_, _[ball lightning](ref/spell/ball-lightning)_, _[river of wind](ref/spell/river-of-wind)_, _[shout](ref/spell/shout)_
+- 5th—_[elemental body ii](ref/spell/elemental-body-2)_, _[planar adaptation](ref/spell/planar-adaptation)_, _[planar binding, lesser](ref/spell/planar-binding-lesser)_, _[summon monster v](ref/spell/summon-monster-5)_, _[overland flight](ref/spell/overland-flight)_, _[suffocation](ref/spell/suffocation)_
+- 6th—_[elemental body iii](ref/spell/elemental-body-3)_, _[planar binding](ref/spell/planar-binding)_, _[summon monster vi](ref/spell/summon-monster-6)_, _[chain lightning](ref/spell/chain-lightning)_, _[sirocco](ref/spell/sirocco)_
+- 7th—_[elemental body iv](ref/spell/elemental-body-4)_, _[planar adaptation, mass](ref/spell/planar-adaptation-mass)_, _[summon monster vii](ref/spell/summon-monster-7)_, _[control weather](ref/spell/control-weather)_, _[fly, mass](ref/spell/fly-mass)_
+- 8th—_[planar binding, greater](ref/spell/planar-binding-greater)_, _[summon monster viii](ref/spell/summon-monster-8)_, _[shout, greater](ref/spell/shout-greater)_, _[stormbolts](ref/spell/stormbolts)_
+- 9th—_[gate](ref/spell/gate)_ **M**, _[suffocation, mass](ref/spell/suffocation-mass)_, _[winds of vengeance](ref/spell/winds-of-vengeance)_'''
 
 [[entry]]
 id = "ref/arcaneschool/earth"
@@ -60,12 +67,12 @@ print = "The earth elementalist draws power from the stone around him, shaping i
 [[entry]]
 id = "ref/arcaneschool/earth"
 anchor = "earth-supremacy"
-print = "You gain a +2 enhancement bonus to your CMD to resist [bull rush](ref/rule/bull-rush), drag, [reposition](ref/rule/reposition), [trip](ref/rule/trip), and [overrun](ref/rule/overrun) attempts as long as you are touching the ground. This bonus increases by +1 for every five wizard levels you possess. In addition, you gain a +1 insight bonus on melee attack and damage rolls whenever both you and your foe are touching the ground. At 20th level, earth and stone do not block the line of effect of your spells, although they do still block your line of sight."
+print = "You gain a +2 enhancement bonus to your CMD to resist [bull rush](ref/rule/bull-rush), [drag](ref/rule/drag), [reposition](ref/rule/reposition), [trip](ref/rule/trip), and [overrun](ref/rule/overrun) attempts as long as you are touching the ground. This bonus increases by +1 for every five wizard levels you possess. In addition, you gain a +1 insight bonus on melee attack and damage rolls whenever both you and your foe are touching the ground. At 20th level, earth and stone do not block the line of effect of your spells, although they do still block your line of sight."
 
 [[entry]]
 id = "ref/arcaneschool/earth"
 anchor = "acid-cloud"
-print = "As a standard action, you can create a 5-foot-radius cloud of acid vapor within 30 feet that lasts for 1 round. This cloud deals 1d6 points of acid damage + 1 point for every two wizard levels you possess to all creatures in the cloud and [sickens](ref/misc/sickened) them for 1 round. A successful Fortitude save negates the sickened effect and halves the damage. The DC of this save is equal to 10 + 1/2 your wizard level + your Intelligence modifier. Creatures that begin their turn inside the cloud can move out that turn without penalty, but those that enter the cloud are affected. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+print = "As a standard action, you can create a 5-foot-radius cloud of acid vapor within 30 feet that lasts for 1 round. This cloud deals 1d6 points of acid damage + 1 point for [every two](ref/misc/fractions-and-rounding) wizard levels you possess to all creatures in the cloud and [sickens](ref/misc/sickened) them for 1 round. A successful Fortitude save negates the [sickened](ref/misc/sickened) effect and halves the damage. The DC of this save is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier. Creatures that begin their turn inside the cloud can move out that turn without penalty, but those that enter the cloud are affected. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
 
 [[entry]]
 id = "ref/arcaneschool/earth"
@@ -74,35 +81,42 @@ print = "At 8th level, you gain the ability to move through earth, dirt, and sto
 
 [[entry]]
 id = "ref/arcaneschool/earth"
-anchor = "magma-furrow"
-print = "As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for every 2 wizard levels you have. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/earth"
-anchor = "lava-shield"
-print = "At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total [cover](ref/rule/cover) from attacks that pass through this edge, and you gain the benefits of _[fire shield](ref/spell/fire-shield)_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to half your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/earth"
-anchor = "hindering-muck"
-print = "As a standard action, you can create a 15-foot cone of sticky mud. Any creature in the cone must succeed at a Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) or become [entangled](ref/rule/entangled) for 1 round for every wizard level you have. An affected creature can take a standard action that provokes attacks of opportunity to wipe off enough of the mud to remove the entangled condition. Jumping into a large body of water or being subject to an effect that creates a substantial amount of water (such as a casting of _[create water](ref/spell/create-water)_) removes all the mud on a creature. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/earth"
-anchor = "mud-missile"
-print = "At 8th level, you can fling a ball of hardened mud at a foe within 30 feet as a standard action. If you succeed at a ranged touch attack, the mud slams into the target's face, dealing 1d6 points of bludgeoning damage for every 2 wizard levels you have and [blinding](ref/misc/blinded) the target for 1d4 rounds. A creature can remove the blinding mud from itself or another creature with a successful Strength check (DC = 10 + half your wizard level) as a standard action. You can use this ability a number of times per day equal to half your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/earth"
 anchor = "magma-school"
 print = '''
 **Associated Schools:** Earth, fire.
 
-**Replacement Powers:** The following school powers replace the acid cloud and earth glide powers of the earth school and the fire jet and dancing flame powers of the fire school.
+**Replacement Powers:** The following school powers replace the acid cloud and _[earth glide](ref/spell/earth-glide)_ powers of the earth school and the fire jet and dancing flame powers of the fire school.
 
-**Magma Furrow (Su):** As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for every 2 wizard levels you have. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+**Magma Furrow (Su):** As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for [every 2](ref/misc/fractions-and-rounding) wizard levels you have. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
 
-**Lava Shield (Su):** At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total cover from attacks that pass through this edge, and you gain the benefits of _fire shield_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to half your wizard level.'''
+**Lava Shield (Su):** At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total [cover](ref/rule/cover) from attacks that pass through this edge, and you gain the benefits of _[fire shield](ref/spell/fire-shield)_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to [half](ref/misc/fractions-and-rounding) your wizard level.'''
+
+[[entry]]
+id = "ref/arcaneschool/earth"
+anchor = "mud-school"
+print = '''
+**Associated Schools:** Earth, water.
+
+**Replacement Powers:** The following school powers replace the acid cloud and _[earth glide](ref/spell/earth-glide)_ powers of the earth school and the cold blast and wave powers of the water school.
+
+**Hindering Muck (Su):** As a standard action, you can create a 15-foot cone of sticky mud. Any creature in the cone must succeed at a Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) or become [entangled](ref/rule/entangled) for 1 round for every wizard level you have. An affected creature can take a standard action that provokes attacks of opportunity to wipe off enough of the mud to remove the entangled condition. Jumping into a large body of water or being subject to an effect that creates a substantial amount of water (such as a casting of _[create water](ref/spell/create-water)_) removes all the mud on a creature. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+
+**Mud Missile (Su):** At 8th level, you can fling a ball of hardened mud at a foe within 30 feet as a standard action. If you succeed at a ranged touch attack, the mud slams into the target's face, dealing 1d6 points of bludgeoning damage for [every 2](ref/misc/fractions-and-rounding) wizard levels you have and [blinding](ref/misc/blinded) the target for 1d4 rounds. A creature can remove the blinding mud from itself or another creature with a successful Strength check (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level) as a standard action. You can use this ability a number of times per day equal to half your wizard level.'''
+
+[[entry]]
+id = "ref/arcaneschool/earth"
+anchor = "earth-spells"
+print = '''
+- 0—_[acid splash](ref/spell/acid-splash)_
+- 1st—_[expeditious excavation](ref/spell/expeditious-excavation)_, _[grease](ref/spell/grease)_, _[stone fist](ref/spell/stone-fist)_
+- 2nd—_[elemental speech](ref/spell/elemental-speech)_, _[elemental touch](ref/spell/elemental-touch)_, _[resist energy](ref/spell/resist-energy)_, _[summon monster ii](ref/spell/summon-monster-2)_, _[acid arrow](ref/spell/acid-arrow)_, _[create pit](ref/spell/create-pit)_ **F**, _[glitterdust](ref/spell/glitterdust)_, _[shatter](ref/spell/shatter)_, _[stone call](ref/spell/stone-call)_
+- 3rd—_[draconic reservoir](ref/spell/draconic-reservoir)_, _[elemental aura](ref/spell/elemental-aura)_, _[protection from energy](ref/spell/protection-from-energy)_, _[shifting sand](ref/spell/shifting-sand)_, _[spiked pit](ref/spell/spiked-pit)_, _[stinking cloud](ref/spell/stinking-cloud)_
+- 4th—_[detonate](ref/spell/detonate)_, _[dragon's breath](ref/spell/dragons-breath)_, _[elemental body i](ref/spell/elemental-body-1)_, _[summon monster iv](ref/spell/summon-monster-4)_, _[acid pit](ref/spell/acid-pit)_ **M**, _[calcific touch](ref/spell/calcific-touch)_, _[stone shape](ref/spell/stone-shape)_, _[stoneskin](ref/spell/stoneskin)_ **M**
+- 5th—_[elemental body ii](ref/spell/elemental-body-2)_, _[planar adaptation](ref/spell/planar-adaptation)_, _[planar binding, lesser](ref/spell/planar-binding-lesser)_, _[summon monster v](ref/spell/summon-monster-5)_, _[hungry pit](ref/spell/hungry-pit)_, _[passwall](ref/spell/passwall)_, _[transmute mud to rock](ref/spell/transmute-mud-to-rock)_, _[transmute rock to mud](ref/spell/transmute-rock-to-mud)_, _[wall of stone](ref/spell/wall-of-stone)_
+- 6th—_[elemental body iii](ref/spell/elemental-body-3)_, _[planar binding](ref/spell/planar-binding)_, _[summon monster vi](ref/spell/summon-monster-6)_, _[acid fog](ref/spell/acid-fog)_, _[flesh to stone](ref/spell/flesh-to-stone)_, _[move earth](ref/spell/move-earth)_, _[stone to flesh](ref/spell/stone-to-flesh)_, _[wall of iron](ref/spell/wall-of-iron)_ **M**
+- 7th—_[elemental body iv](ref/spell/elemental-body-4)_, _[planar adaptation, mass](ref/spell/planar-adaptation-mass)_, _[summon monster vii](ref/spell/summon-monster-7)_, _[rampart](ref/spell/rampart)_, _[reverse gravity](ref/spell/reverse-gravity)_, _[statue](ref/spell/statue)_
+- 8th—_[planar binding, greater](ref/spell/planar-binding-greater)_, _[summon monster viii](ref/spell/summon-monster-8)_, _[iron body](ref/spell/iron-body)_, _[wall of lava](ref/spell/wall-of-lava)_
+- 9th—_[gate](ref/spell/gate)_ **M**, _[clashing rocks](ref/spell/clashing-rocks)_, _[world wave](ref/spell/world-wave)_'''
 
 [[entry]]
 id = "ref/arcaneschool/fire"
@@ -112,37 +126,17 @@ print = "The fire elementalist sees a world around him that is made to burn, and
 [[entry]]
 id = "ref/arcaneschool/fire"
 anchor = "fire-supremacy"
-print = "You gain [resistance](ref/umr/resistance) 5 to fire. At 10th level, this resistance increases to 10. At 20th level, you gain [immunity](ref/umr/immunity) to fire damage. In addition, whenever you are within 5 feet of a source of flame at least as large as a campfire, you can draw the fire around you for 1 round as a swift action. Anyone striking you with a melee weapon or unarmed strike takes an amount of fire damage equal to 1/2 your wizard level (minimum 1). Weapons with reach avoid this damage."
+print = "You gain [resistance](ref/umr/resistance) 5 to fire. At 10th level, this resistance increases to 10. At 20th level, you gain [immunity](ref/umr/immunity) to fire damage. In addition, whenever you are within 5 feet of a source of flame at least as large as a campfire, you can draw the fire around you for 1 round as a swift action. Anyone striking you with a melee weapon or unarmed strike takes an amount of fire damage equal to [1/2](ref/misc/fractions-and-rounding) your wizard level (minimum 1). Weapons with reach avoid this damage."
 
 [[entry]]
 id = "ref/arcaneschool/fire"
 anchor = "fire-jet"
-print = "As a standard action, you can send forth a 20-foot line of fire. Anyone in this line takes 1d6 points of fire damage + 1 point for every two wizard levels you possess. A successful Reflex save halves this damage. The DC of this save is equal to 10 + 1/2 your wizard level + your Intelligence modifier. Creatures that fail their saving throw [catch fire](ref/rule/catching-on-fire) and take 1d6 points of fire damage on the following round. Creatures that catch fire can avoid this damage by taking a full-round action to extinguish the flames by making a DC 15 Reflex save. Rolling on the ground gives a +2 circumstance bonus on the save. Dousing the creature with water automatically extinguishes the flame. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+print = "As a standard action, you can send forth a 20-foot line of fire. Anyone in this line takes 1d6 points of fire damage + 1 point for [every two](ref/misc/fractions-and-rounding) wizard levels you possess. A successful Reflex save halves this damage. The DC of this save is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier. Creatures that fail their saving throw [catch fire](ref/rule/catching-on-fire) and take 1d6 points of fire damage on the following round. Creatures that catch fire can avoid this damage by taking a full-round action to extinguish the flames by making a DC 15 Reflex save. Rolling on the ground gives a +2 circumstance bonus on the save. Dousing the creature with water automatically extinguishes the flame. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
 
 [[entry]]
 id = "ref/arcaneschool/fire"
 anchor = "dancing-flame"
-print = "At 8th level, as a standard action, you can sculpt fire to suit your desires. With one use of this ability you can move any nonmagical fire up to 30 feet. Alternatively you can use this ability to alter any fire spell that you cast with a duration of instantaneous by removing any number of squares from its area of affect. If the fire spell has a duration, you can use this ability to reposition the spell, within its original range (treat this as if you had just cast the spell, even though the duration is unchanged). You cannot use this ability on a fire spell that you did not cast. If you move a nonmagical flame, it must have a new source of fuel. If it does not, it is extinguished in one round. You can use this ability a number of times per day equal to 1/2 your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/fire"
-anchor = "magma-furrow"
-print = "As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for every 2 wizard levels you have. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/fire"
-anchor = "lava-shield"
-print = "At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total [cover](ref/rule/cover) from attacks that pass through this edge, and you gain the benefits of _[fire shield](ref/spell/fire-shield)_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to half your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/fire"
-anchor = "smokesight"
-print = "You can see normally through natural fog and smoke, as well as any fog and smoke that you (but not others) magically create. A number of times per day equal to 3 + your Intelligence bonus, you can touch another creature as a standard action to grant it this vision for 1 hour."
-
-[[entry]]
-id = "ref/arcaneschool/fire"
-anchor = "body-of-smoke"
-print = "At 8th level, you can assume a [gaseous form](ref/spell/gaseous-form) (as per the spell of that name) as a swift action for a number of minutes per day equal to your wizard level. This duration does not need to be consecutive, but it must be used in 1-minute increments."
+print = "At 8th level, as a standard action, you can sculpt fire to suit your desires. With one use of this ability you can move any nonmagical fire up to 30 feet. Alternatively you can use this ability to alter any fire spell that you cast with a duration of instantaneous by removing any number of squares from its area of affect. If the fire spell has a duration, you can use this ability to reposition the spell, within its original range (treat this as if you had just cast the spell, even though the duration is unchanged). You cannot use this ability on a fire spell that you did not cast. If you move a nonmagical flame, it must have a new source of fuel. If it does not, it is extinguished in one round. You can use this ability a number of times per day equal to [1/2](ref/misc/fractions-and-rounding) your wizard level."
 
 [[entry]]
 id = "ref/arcaneschool/fire"
@@ -152,9 +146,36 @@ print = '''
 
 **Replacement Powers:** The following school powers replace the acid cloud and earth glide powers of the earth school and the fire jet and dancing flame powers of the fire school.
 
-**Magma Furrow (Su):** As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for every 2 wizard levels you have. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+**Magma Furrow (Su):** As a standard action, you can send forth a 20-foot line of magma. Any creature in this line takes 1d6 points of fire damage + 1 point for [every 2](ref/misc/fractions-and-rounding) wizard levels you have. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) halves this damage. In addition, the ground in this area remains molten for another 1d4 rounds. Creatures that begin their turns in the area can move out that turn without penalty, but those that enter the area each take 1d6 points of fire damage. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
 
-**Lava Shield (Su):** At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total cover from attacks that pass through this edge, and you gain the benefits of _fire shield_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to half your wizard level.'''
+**Lava Shield (Su):** At 8th level, you can create a barrier of lava to protect you for 1 round as a standard action. Choose one edge of your space. That edge is treated as a solid wall for attacks targeting you only. You gain total [cover](ref/rule/cover) from attacks that pass through this edge, and you gain the benefits of _[fire shield](ref/spell/fire-shield)_ (warm shield) while adjacent to the lava shield. You can dismiss the lava shield as a free action, and it disappears immediately if you leave your space. You can use this ability a number of rounds per day equal to [half](ref/misc/fractions-and-rounding) your wizard level.'''
+
+[[entry]]
+id = "ref/arcaneschool/fire"
+anchor = "smoke-school"
+print = '''
+**Associated Schools:** Air, fire.
+
+**Replacement Powers:** The following school powers replace the lightning flash and cyclone powers of the air school and the fire jet and dancing flame powers of the fire school.
+
+**Smokesight (Su):** You can see normally through natural fog and smoke, as well as any fog and smoke that you (but not others) magically create. A number of times per day equal to 3 + your Intelligence bonus, you can touch another creature as a standard action to grant it this vision for 1 hour.
+
+**Body of Smoke (Sp):** At 8th level, you can assume a _[gaseous form](ref/spell/gaseous-form)_ (as per the spell of that name) as a swift action for a number of minutes per day equal to your wizard level. This duration does not need to be consecutive, but it must be used in 1-minute increments.'''
+
+[[entry]]
+id = "ref/arcaneschool/fire"
+anchor = "fire-spells"
+print = '''
+- 0—_[spark](ref/spell/spark)_
+- 1st—_[burning hands](ref/spell/burning-hands)_, _[dancing lantern](ref/spell/dancing-lantern)_
+- 2nd—_[elemental speech](ref/spell/elemental-speech)_, _[elemental touch](ref/spell/elemental-touch)_, _[resist energy](ref/spell/resist-energy)_, _[summon monster ii](ref/spell/summon-monster-2)_, _[burning gaze](ref/spell/burning-gaze)_, _[fire breath](ref/spell/fire-breath)_, _[flaming sphere](ref/spell/flaming-sphere)_, _[pyrotechnics](ref/spell/pyrotechnics)_, _[scorching ray](ref/spell/scorching-ray)_
+- 3rd—_[draconic reservoir](ref/spell/draconic-reservoir)_, _[elemental aura](ref/spell/elemental-aura)_, _[protection from energy](ref/spell/protection-from-energy)_, _[campfire wall](ref/spell/campfire-wall)_, _[fireball](ref/spell/fireball)_, _[flame arrow](ref/spell/flame-arrow)_
+- 4th—_[detonate](ref/spell/detonate)_, _[dragon's breath](ref/spell/dragons-breath)_, _[elemental body i](ref/spell/elemental-body-1)_, _[summon monster iv](ref/spell/summon-monster-4)_, _[fire shield](ref/spell/fire-shield)_, _[fire trap](ref/spell/fire-trap)_ **M**, _[firefall](ref/spell/firefall)_, _[wall of fire](ref/spell/wall-of-fire)_
+- 5th—_[elemental body ii](ref/spell/elemental-body-2)_, _[planar adaptation](ref/spell/planar-adaptation)_, _[planar binding, lesser](ref/spell/planar-binding-lesser)_, _[summon monster v](ref/spell/summon-monster-5)_, _[fire snake](ref/spell/fire-snake)_, _[geyser](ref/spell/geyser)_
+- 6th—_[elemental body iii](ref/spell/elemental-body-3)_, _[planar binding](ref/spell/planar-binding)_, _[summon monster vi](ref/spell/summon-monster-6)_, _[contagious flame](ref/spell/contagious-flame)_, _[sirocco](ref/spell/sirocco)_
+- 7th—_[elemental body iv](ref/spell/elemental-body-4)_, _[planar adaptation, mass](ref/spell/planar-adaptation-mass)_, _[summon monster vii](ref/spell/summon-monster-7)_, _[delayed blast fireball](ref/spell/delayed-blast-fireball)_, _[firebrand](ref/spell/firebrand)_
+- 8th—_[planar binding, greater](ref/spell/planar-binding-greater)_, _[summon monster viii](ref/spell/summon-monster-8)_, _[incendiary cloud](ref/spell/incendiary-cloud)_, _[wall of lava](ref/spell/wall-of-lava)_
+- 9th—_[gate](ref/spell/gate)_ **M**, _[fiery body](ref/spell/fiery-body)_, _[meteor swarm](ref/spell/meteor-swarm)_'''
 
 [[entry]]
 id = "ref/arcaneschool/water"
@@ -169,57 +190,12 @@ print = "You gain a +2 enhancement bonus on Swim skill checks. This bonus increa
 [[entry]]
 id = "ref/arcaneschool/water"
 anchor = "cold-blast"
-print = "As a standard action, you can unleash a blast of freezing cold. This blast deals 1d6 points of cold damage + 1 point for every two wizard levels you possess to all creatures within 5 feet of you and [staggers](ref/misc/staggered) them for 1 round. A successful Reflex save negates the staggered effect and halves the damage. The DC of this save is equal to 10 + 1/2 your wizard level + your Intelligence modifier. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+print = "As a standard action, you can unleash a blast of freezing cold. This blast deals 1d6 points of cold damage + 1 point for [every two](ref/misc/fractions-and-rounding) wizard levels you possess to all creatures within 5 feet of you and [staggers](ref/misc/staggered) them for 1 round. A successful Reflex save negates the staggered effect and halves the damage. The DC of this save is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
 
 [[entry]]
 id = "ref/arcaneschool/water"
 anchor = "wave"
-print = "At 8th level, you can create a wave of water that starts at your location and moves 30 feet per round away from you in a direction of your choosing. Creatures struck by the wave might be knocked down and pushed away. Make a caster level check against the CMD of each creature struck. If you succeed, the creature is knocked [prone](ref/rule/prone). If your check exceeds the CMD of the creature by 5 or more, it is carried with the wave during the wave's movement this round. You receive a +5 bonus on this check if the creature shares its space with the wave at the start of your turn (when the wave moves). Creatures carried in this way can move out of the wave on their turn if they succeed on a Strength check (DC = 10 + 1/2 your caster level + your Intelligence modifier), but they cannot breathe while sharing space with the wave. The wave is up to 20 feet high and up to 5 feet long for each wizard level you possess. Nonmagical fires hit by the wave are automatically extinguished. Magical fire effects are unaffected. You can use this ability for a number of rounds per day equal to 1/2 your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "focused-arcane-schools"
-print = "Wizards that specialize in one of the schools of magic can instead chose to focus their studies still further. Wizards who choose a focused arcane school retain the bonus spells from their school and must select two prohibited schools as normal, but the focused school changes one or more of the powers granted by their arcane school. A wizard must take all of the replacement powers associated with his focused arcane school. Once a focused arcane school is chosen, it cannot be changed."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "associated-school"
-print = "Evocation."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "replacement-powers"
-print = "The following school powers replace the force missile and elemental wall powers of the evocation school."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "versatile-evocation"
-print = "When you cast an evocation spell that does acid, cold, electricity, or fire damage, you may change the damage dealt to one of the other four energy types. This changes the descriptor of the spell to match the new energy type. Any non-damaging effects remain unchanged unless the new energy type invalidates them (an _ice storm_ that deals fire damage might still provide a penalty on Perception checks due to smoke, but it would not create difficult terrain). Such effects are subject to GM discretion. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "elemental-manipulation"
-print = "At 8th level, you can emit a 30-foot aura that transforms magical energy. Choose an energy type from acid, cold, electricity, and fire, and a second type to transform it into. Any magical source of energy of this type with a caster level equal to or less than your wizard level is altered to the chosen energy type. This includes supernatural effects from creatures with Hit Dice no greater than your caster level. For example, you could transform a white dragon's frigid breath weapon (a supernatural ability), but not a fire elemental's fiery touch (an extraordinary ability). If an effect lies only partially within your aura, only the portions within the aura are transformed. You can use this ability for a number of rounds per day equal to your wizard level. The rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "freezing-shards"
-print = "As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for every 2 wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is [difficult terrain](ref/rule/terrain-and-obstacles). You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "icy-shackles"
-print = "At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, [hardness](ref/umr/hardness) 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "hindering-muck"
-print = "As a standard action, you can create a 15-foot cone of sticky mud. Any creature in the cone must succeed at a Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) or become [entangled](ref/rule/entangled) for 1 round for every wizard level you have. An affected creature can take a standard action that provokes attacks of opportunity to wipe off enough of the mud to remove the entangled condition. Jumping into a large body of water or being subject to an effect that creates a substantial amount of water (such as a casting of _[create water](ref/spell/create-water)_) removes all the mud on a creature. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/water"
-anchor = "mud-missile"
-print = "At 8th level, you can fling a ball of hardened mud at a foe within 30 feet as a standard action. If you succeed at a ranged touch attack, the mud slams into the target's face, dealing 1d6 points of bludgeoning damage for every 2 wizard levels you have and [blinding](ref/misc/blinded) the target for 1d4 rounds. A creature can remove the blinding mud from itself or another creature with a successful Strength check (DC = 10 + half your wizard level) as a standard action. You can use this ability a number of times per day equal to half your wizard level."
+print = "At 8th level, you can create a wave of water that starts at your location and moves 30 feet per round away from you in a direction of your choosing. Creatures struck by the wave might be knocked down and pushed away. Make a caster level check against the CMD of each creature struck. If you succeed, the creature is knocked [prone](ref/rule/prone). If your check exceeds the CMD of the creature by 5 or more, it is carried with the wave during the wave's movement this round. You receive a +5 bonus on this check if the creature shares its space with the wave at the start of your turn (when the wave moves). Creatures carried in this way can move out of the wave on their turn if they succeed on a Strength check (DC = 10 + [1/2](ref/misc/fractions-and-rounding) your caster level + your Intelligence modifier), but they cannot breathe while sharing space with the wave. The wave is up to 20 feet high and up to 5 feet long for each wizard level you possess. Nonmagical fires hit by the wave are automatically extinguished. Magical fire effects are unaffected. You can use this ability for a number of rounds per day equal to 1/2 your wizard level."
 
 [[entry]]
 id = "ref/arcaneschool/water"
@@ -229,9 +205,36 @@ print = '''
 
 **Replacement Powers:** The following school powers replace the lightning flash and cyclone powers of the air school and the cold blast and wave powers of the water school.
 
-**Freezing Shards (Su):** As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for every 2 wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + half your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is difficult terrain. You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+**Freezing Shards (Su):** As a standard action, you can cause shards of ice to burst forth from the ground around you. The shards deal 1d4 points of piercing damage and 1d6 points of cold damage + 1 point for [every 2](ref/misc/fractions-and-rounding) wizard levels you have to all creatures within 5 feet of you. A successful Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) negates the piercing damage and halves the cold damage. The shards remain until the beginning of your next turn; during this time, the area is [difficult terrain](ref/rule/terrain-and-obstacles). You are not affected by your own freezing shards and can move through the area normally. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
 
-**Icy Shackles (Su):** At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, hardness 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier.'''
+**Icy Shackles (Su):** At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, [hardness](ref/umr/hardness) 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier.'''
+
+[[entry]]
+id = "ref/arcaneschool/water"
+anchor = "mud-school"
+print = '''
+**Associated Schools:** Earth, water.
+
+**Replacement Powers:** The following school powers replace the acid cloud and earth glide powers of the earth school and the cold blast and wave powers of the water school.
+
+**Hindering Muck (Su):** As a standard action, you can create a 15-foot cone of sticky mud. Any creature in the cone must succeed at a Reflex save (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) or become [entangled](ref/rule/entangled) for 1 round for every wizard level you have. An affected creature can take a standard action that provokes attacks of opportunity to wipe off enough of the mud to remove the entangled condition. Jumping into a large body of water or being subject to an effect that creates a substantial amount of water (such as a casting of _[create water](ref/spell/create-water)_) removes all the mud on a creature. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+
+**Mud Missile (Su):** At 8th level, you can fling a ball of hardened mud at a foe within 30 feet as a standard action. If you succeed at a ranged touch attack, the mud slams into the target's face, dealing 1d6 points of bludgeoning damage for [every 2](ref/misc/fractions-and-rounding) wizard levels you have and [blinding](ref/misc/blinded) the target for 1d4 rounds. A creature can remove the blinding mud from itself or another creature with a successful Strength check (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard level) as a standard action. You can use this ability a number of times per day equal to half your wizard level.'''
+
+[[entry]]
+id = "ref/arcaneschool/water"
+anchor = "water-spells"
+print = '''
+- 0—_[ray of frost](ref/spell/ray-of-frost)_
+- 1st—_[hydraulic push](ref/spell/hydraulic-push)_, _[obscuring mist](ref/spell/obscuring-mist)_, _[touch of the sea](ref/spell/touch-of-the-sea)_
+- 2nd—_[elemental speech](ref/spell/elemental-speech)_, _[elemental touch](ref/spell/elemental-touch)_, _[resist energy](ref/spell/resist-energy)_, _[summon monster ii](ref/spell/summon-monster-2)_, _[accelerate poison](ref/spell/accelerate-poison)_, _[fog cloud](ref/spell/fog-cloud)_, _[slipstream](ref/spell/slipstream)_
+- 3rd—_[draconic reservoir](ref/spell/draconic-reservoir)_, _[elemental aura](ref/spell/elemental-aura)_, _[protection from energy](ref/spell/protection-from-energy)_, _[aqueous orb](ref/spell/aqueous-orb)_, _[hydraulic torrent](ref/spell/hydraulic-torrent)_, _[sleet storm](ref/spell/sleet-storm)_, _[water breathing](ref/spell/water-breathing)_
+- 4th—_[detonate](ref/spell/detonate)_, _[dragon's breath](ref/spell/dragons-breath)_, _[elemental body i](ref/spell/elemental-body-1)_, _[summon monster iv](ref/spell/summon-monster-4)_, _[ice storm](ref/spell/ice-storm)_, _[solid fog](ref/spell/solid-fog)_, _[wall of ice](ref/spell/wall-of-ice)_
+- 5th—_[elemental body ii](ref/spell/elemental-body-2)_, _[planar adaptation](ref/spell/planar-adaptation)_, _[planar binding, lesser](ref/spell/planar-binding-lesser)_, _[summon monster v](ref/spell/summon-monster-5)_, _[cloudkill](ref/spell/cloudkill)_, _[cone of cold](ref/spell/cone-of-cold)_, _[geyser](ref/spell/geyser)_
+- 6th—_[elemental body iii](ref/spell/elemental-body-3)_, _[planar binding](ref/spell/planar-binding)_, _[summon monster vi](ref/spell/summon-monster-6)_, _[fluid form](ref/spell/fluid-form)_, _[freezing sphere](ref/spell/freezing-sphere)_
+- 7th—_[elemental body iv](ref/spell/elemental-body-4)_, _[planar adaptation, mass](ref/spell/planar-adaptation-mass)_, _[summon monster vii](ref/spell/summon-monster-7)_, _[control weather](ref/spell/control-weather)_, _[vortex](ref/spell/vortex)_
+- 8th—_[planar binding, greater](ref/spell/planar-binding-greater)_, _[summon monster viii](ref/spell/summon-monster-8)_, _[horrid wilting](ref/spell/horrid-wilting)_, _[polar ray](ref/spell/polar-ray)_, _[seamantle](ref/spell/seamantle)_
+- 9th—_[gate](ref/spell/gate)_ **M**, _[tsunami](ref/spell/tsunami)_, _[world wave](ref/spell/world-wave)_'''
 
 [[entry]]
 id = "ref/discovery/acid-bomb"
