@@ -13,22 +13,15 @@ page = "114"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Tor Linnorm Death Curse (Su)**
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
 
-**Ability:** The character channels the power of a [tor linnorm](ref/monster/linnorm-tor-linnorm).
-The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked
-unconscious or killed by an attack or spell, the attacker suffers the _curse of boiling blood_ (Will
-negates).
-
-**Prereq:** 8th-level barbarian
-
-**Curse of Boiling Blood**
-
-**Type:** Curse
-
-**Save:** Will 10 + 1/2 the character's level + their Charisma modifier
-
-**Effect:** Target gains vulnerability to fire and is permanently staggered from the pain of its
-boiling blood (this is a pain effect)
+The character channels the power of a [tor linnorm](ref/monster/linnorm-tor-linnorm). The
+character's melee attacks deal an additional 1 point of fire damage. If the character is knocked
+unconscious or killed by an attack or spell, the attacker suffers the curse of boiling blood (Will
+negates). A character must be at least 8th level to select this rage power. _Curse of Boiling
+Blood_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target
+gains vulnerability to fire and is permanently staggered from the pain of its boiling blood (this is
+a pain effect).
