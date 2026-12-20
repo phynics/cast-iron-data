@@ -250,37 +250,33 @@ bloodline's energy type, you can reroll a number of damage dice equal to half th
 |[Magma](ref/family/dragon-primal-magma)|Fire|30-foot cone|
 |[Umbral](ref/family/dragon-primal-umbral)|Cold|30-foot cone|
 
-### Linnorm (Wildblooded Mutation)
+### Linnorm (Wildblooded Mutation) {#sec-linnorm-wildblooded-mutation}
 
-**Sources:** Ultimate Magic pg 71\
 Your draconic heritage stems from a mighty, primordial linnorm rather than from the more common,
 somewhat civilized dragons.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Draconic.
 
-**Passive:** Whenever you cast a spell with an energy descriptor that matches your linnorm
+**Bloodline Arcana:** Whenever you cast a spell with an energy descriptor that matches your linnorm
 bloodline's energy type, you gain a natural armor bonus equal to the spell's level for 1d4 rounds.
 
-### Bloodline Powers
+#### Bloodline Powers
 
 True dragons blast their foes with rays of energy.
 
-**Elemental Spit (Su)**
+**Elemental Spit (Su):** Starting at 1st level, you can fire an elemental ray that matches your
+linnorm bloodline's energy type as a standard action, targeting any foe within 30 feet as a ranged
+touch attack. The ray deals 1d6 points of damage + 1
+[for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this
+ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces
+claws.
 
-**Gained:** At 1st Level
+### Compiled Linnorm table
 
-**Standard:** You can fire an elemental ray that matches your linnorm bloodline's energy type,
-targeting any foe within 30 feet as a ranged touch attack. The ray deals an amount of damage equal
-to 1d6 + [half](ref/misc/fractions-and-rounding) of your sorcerer level.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Replaces:** Claws
-
-**Compiled table:** _Ultimate Magic_ pg 71 only says that the ray matches the linnorm bloodline's
-energy type. It prints no table. The table below is a reference compiled from the breath weapons of
-the linnorm monster entries, and the last column says where each linnorm is printed. The Gare and
-Sea rows could not be checked against print.
+_Ultimate Magic_ pg 71 only says that the ray matches the linnorm bloodline's energy type. It prints
+no table. The table below is a reference compiled from the breath weapons of the linnorm monster
+entries, and the last column says where each linnorm is printed. The Gare and Sea rows could not be
+checked against print.
 
 |Linnorm|Energy Type|Shape|Printed in|
 | --- | --- | --- | --- |
