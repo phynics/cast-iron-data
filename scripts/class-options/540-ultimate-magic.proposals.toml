@@ -1571,12 +1571,12 @@ print = "[Abadar](ref/faith/abadar), [Gorum](ref/faith/gorum), [Torag](ref/faith
 [[entry]]
 id = "ref/mystery/metal"
 anchor = "class-skills"
-print = "An oracle with the metal mystery adds Appraise, Bluff, Disable Device, and Intimidate to her list of class skills."
+print = "An oracle with the metal mystery adds [Appraise](ref/skill/appraise), [Bluff](ref/skill/bluff), [Disable Device](ref/skill/disable-device), and [Intimidate](ref/skill/intimidate) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/metal"
 anchor = "bonus-spells"
-print = "_lead blades_ (2nd), _heat metal_ (4th), _keen edge_ (6th), _versatile weapon_ (8th), _major creation_ (metal items only) (10th), _wall of iron_ (12th), _statue_ (metal statue instead of stone) (14th), _repel metal or stone_ (16th), _iron body_ (18th)."
+print = "_[lead blades](ref/spell/lead-blades)_ (2nd), _[heat metal](ref/spell/heat-metal)_ (4th), _[keen edge](ref/spell/keen-edge)_ (6th), _[versatile weapon](ref/spell/versatile-weapon)_ (8th), _[major creation](ref/spell/major-creation)_ (metal items only) (10th), _[wall of iron](ref/spell/wall-of-iron)_ (12th), _[statue](ref/spell/statue)_ (metal statue instead of stone) (14th), _[repel metal or stone](ref/spell/repel-metal-or-stone)_ (16th), _[iron body](ref/spell/iron-body)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/metal"
@@ -1626,17 +1626,17 @@ print = "You gain proficiency in all martial weapons and heavy armor."
 [[entry]]
 id = "ref/mystery/metal"
 anchor = "steel-scarf"
-print = "As a swift action, you can harden a scarf, sleeve, cloak, or other piece of your clothing into something as hard as steel that stretches out to be up to 30 feet long. You can then strike outward with it as if it were a weapon making a melee attack. For the purpose of this ability, you are proficient with this weapon. You can use the weapon to perform combat maneuvers. Make a melee attack roll against a creature within 30 feet; you may use [Weapon Finesse](ref/feat/weapon-finesse) with this attack. If you hit, the weapon deals 1d8 points of slashing damage + 1 point for every two oracle levels you possess. After this attack, the clothing returns to its normal length and [hardness](ref/umr/hardness). You do not threaten an area with this weapon and cannot use it to make attacks of opportunity. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "As a swift action, you can harden a scarf, sleeve, cloak, or other piece of your clothing into something as hard as steel that stretches out to be up to 30 feet long. You can then strike outward with it as if it were a weapon making a melee attack. For the purpose of this ability, you are proficient with this weapon. You can use the weapon to perform combat maneuvers. Make a melee attack roll against a creature within 30 feet; you may use [Weapon Finesse](ref/feat/weapon-finesse) with this attack. If you hit, the weapon deals 1d8 points of slashing damage + 1 point [for every two](ref/misc/fractions-and-rounding) oracle levels you possess. After this attack, the clothing returns to its normal length and [hardness](ref/umr/hardness). You do not threaten an area with this weapon and cannot use it to make attacks of opportunity. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/mystery/metal"
 anchor = "vision-in-iron"
-print = "You can use any piece of polished metal at least the size of a dagger as a [scrying](ref/spell/scrying) device, as if using the spell _scrying_. At 15th level, this functions like _[greater scrying](ref/spell/scrying-greater)_. You can scry for a number of rounds per day equal to your oracle level; these rounds do not need to be consecutive. You must be at least 7th level to select this revelation."
+print = "You can use any piece of polished metal at least the size of a dagger as a scrying device, as if using the spell _[scrying](ref/spell/scrying)_. At 15th level, this functions like _[greater scrying](ref/spell/scrying-greater)_. You can scry for a number of rounds per day equal to your oracle level; these rounds do not need to be consecutive. You must be at least 7th level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/metal"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of iron and steel. You gain the benefits of Weapon Focus, Greater Weapon Focus, and Improved Critical with any one metal weapon that you are proficient with. Your armor is like a second skin to you—while wearing metal armor you are proficient with, the armor's maximum Dexterity bonus increases by +5 and you take no armor check penalty. In addition, any metal you create with your magic (such as _wall of iron_) has its hardness increased by +10."
+print = "Upon reaching 20th level, you become a master of iron and steel. You gain the benefits of [Weapon Focus](ref/feat/weapon-focus), [Greater Weapon Focus](ref/feat/greater-weapon-focus), and [Improved Critical](ref/feat/improved-critical) with any one metal weapon that you are proficient with. Your armor is like a second skin to you—while wearing metal armor you are proficient with, the armor's maximum Dexterity bonus increases by +5 and you take no armor check penalty. In addition, any metal you create with your magic (such as _[wall of iron](ref/spell/wall-of-iron)_) has its [hardness](ref/umr/hardness) increased by +10."
 
 [[entry]]
 id = "ref/mystery/time"
@@ -1721,22 +1721,27 @@ print = "[Erastil](ref/faith/erastil), [Gozreh](ref/faith/gozreh)."
 [[entry]]
 id = "ref/mystery/wood"
 anchor = "class-skills"
-print = "An oracle with the wood mystery adds Climb, Knowledge (nature), Stealth, and Survival to her list of class skills."
+print = "An oracle with the wood mystery adds [Climb](ref/skill/climb), [Knowledge (nature)](ref/skill/knowledge-nature), [Stealth](ref/skill/stealth), and [Survival](ref/skill/survival) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/wood"
 anchor = "bonus-spells"
-print = "_shillelagh_ (2nd), _barkskin_ (4th), _minor creation_ (wood items only) (6th), _thorn body_ (8th), _tree stride_ (10th), _ironwood_ (12th), _transmute metal to wood_ (14th), _changestaff_ (16th), _wooden phalanx_ (18th)."
+print = "_[shillelagh](ref/spell/shillelagh)_ (2nd), _[barkskin](ref/spell/barkskin)_ (4th), _[minor creation](ref/spell/minor-creation)_ (wood items only) (6th), _[thorn body](ref/spell/thorn-body)_ (8th), _[tree stride](ref/spell/tree-stride)_ (10th), _[ironwood](ref/spell/ironwood)_ (12th), _[transmute metal to wood](ref/spell/transmute-metal-to-wood)_ (14th), _[changestaff](ref/spell/changestaff)_ (16th), _[wooden phalanx](ref/spell/wooden-phalanx)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/wood"
 anchor = "revelations"
-print = "An oracle with the wood mystery can choose from any of the following revelations. _Bend the Grain (Sp)_: Once per day as a standard action, you can shape or warp wooden objects. This functions as either _wood shape_ or _warp wood_. At 11th level, you can use this ability to push wood away from you, as _repel wood_. At 7th level, and again at 14th level, you can use this ability an additional time per day."
+print = "An oracle with the wood mystery can choose from any of the following revelations."
+
+[[entry]]
+id = "ref/mystery/wood"
+anchor = "bend-the-grain"
+print = "Once per day as a standard action, you can shape or warp wooden objects. This functions as either _[wood shape](ref/spell/wood-shape)_ or _[warp wood](ref/spell/warp-wood)_. At 11th level, you can use this ability to push wood away from you, as _[repel wood](ref/spell/repel-wood)_. At 7th level, and again at 14th level, you can use this ability an additional time per day."
 
 [[entry]]
 id = "ref/mystery/wood"
 anchor = "lignification"
-print = "Once per day, you can turn a creature into wood. As a standard action, you may direct your gaze against a single creature within 30 feet. The targeted creature (along with all its carried gear) must make a Fortitude save or turn into a mindless, inert statue made out of wood for a number of rounds equal to 1/2 your oracle level. This ability otherwise functions as a _[flesh to stone](ref/spell/flesh-to-stone)_ spell, except the target turns to wood instead of stone. This can be reverse by any effect that can reverse _[flesh to stone](ref/spell/flesh-to-stone)_. At 15th level, you can use this ability twice per day. You must be at least 11th level to select this revelation."
+print = "Once per day, you can turn a creature into wood. As a standard action, you may direct your gaze against a single creature within 30 feet. The targeted creature (along with all its carried gear) must make a Fortitude save or turn into a mindless, inert statue made out of wood for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your oracle level. This ability otherwise functions as a _[flesh to stone](ref/spell/flesh-to-stone)_ spell, except the target turns to wood instead of stone. This can be reverse by any effect that can reverse _[flesh to stone](ref/spell/flesh-to-stone)_. At 15th level, you can use this ability twice per day. You must be at least 11th level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/wood"
@@ -1746,7 +1751,7 @@ print = "You can talk to wood and learn what it knows. You must spend 1 minute m
 [[entry]]
 id = "ref/mystery/wood"
 anchor = "thorn-burst"
-print = "As a swift action, you can cause sharp splinters of wood to explode outward from your body. These splinters deal 1d6 points of piercing damage per two oracle levels (minimum 1d6) to all creatures within a 10- foot [burst](ref/misc/burst). A Reflex save halves this damage. In addition, the sharp splinters count as [caltrops](ref/eq-misc/caltrops) (see page 155 of the _Core Rulebook_) in the area until your next turn. You can use this ability once per day, plus one additional time per day at 5th level and every five levels thereafter."
+print = "As a swift action, you can cause sharp splinters of wood to explode outward from your body. These splinters deal 1d6 points of piercing damage per two oracle levels (minimum 1d6) to all creatures within a 10-foot [burst](ref/misc/burst). A Reflex save halves this damage. In addition, the sharp splinters count as [caltrops](ref/eq-misc/caltrops) (see page 155 of the _Core Rulebook_) in the area until your next turn. You can use this ability once per day, plus one additional time per day at 5th level and every five levels thereafter."
 
 [[entry]]
 id = "ref/mystery/wood"
@@ -1781,206 +1786,7 @@ print = "You can move through any sort of undergrowth (such as natural thorns, b
 [[entry]]
 id = "ref/mystery/wood"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a living creature of wood. You are forevermore treated as the plant type rather than your original type for the purpose of spells and magical effects. Your skin takes on the appearance of polished wood grain, and you gain a +4 natural armor bonus to your Armor Class and damage reduction 10/— against wooden weapons or any natural attacks made by a wooden or woodlike creature. You gain immunity to paralysis, poison, polymorph, sleep, and stunning. At will, you can meld with any tree or single block of wood (as _meld into stone_, except wood only, and with no limit to how long you can remain in the wood)."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "dual-cursed-oracle-archetype"
-print = "All oracles are cursed to some degree, but some oracles bear an even heavier burden. Though doubly afflicted with supernatural or physical hindrances, a dual-cursed oracle can manipulate fortune and gains greater insights into her mystery."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "recommended-mysteries"
-print = "Any."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "oracle-s-curse"
-print = "A dual-cursed oracle must choose two curses at 1st level. One of these curses (oracle's choice) never changes its abilities as the oracle gains levels; for example, an oracle with clouded vision never gains darkvision 60 feet, blindsense, or blindsight. The other curse comes with its normal benefits."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "class-skills"
-print = "A dual-cursed oracle gains no additional class skills from her mystery."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "bonus-spells"
-print = "_ill omen_ (2nd), _oracle's burden_ (4th), _bestow curse_ (6th). These bonus spells replace the oracle's mystery bonus spells at these levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "revelations"
-print = "A dual-cursed oracle gains a new revelation at 5th level and 13th level. These are in addition to the normal revelations she receives at 3rd level, 7th level, and so on. In addition, the cursed oracle may select the following revelations in place of a mystery revelation."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "misfortune"
-print = "At 1st level, as an immediate action, you can force a creature within 30 feet to reroll any one d20 roll that it has just made before the results of the roll are revealed. The creature must take the result of the reroll, even if it's worse than the original roll. Once a creature has suffered from your misfortune, it cannot be the target of this revelation again for 1 day."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "fortune"
-print = "At 5th level, as an immediate action, you can reroll any one d20 roll that you have just made before the results of the roll are revealed. You must take the result of the reroll, even if it's worse than the original roll. You can use this ability once per day at 5th level, and one additional time per day for every six oracle level beyond 5th."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "enlightened-philosopher-archetype"
-print = "The enlightened philosopher seeks enlightenment through compassion, moderation, and humility. By following her philosophy's teachings, the enlightened philosopher seeks to reach enlightenment and become one with the universe."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "alignment"
-print = "Any lawful."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "recommended-mysteries"
-print = "ancestor, fire, heavens, lore, metal, nature, stone, time, waves, wood."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "class-skills"
-print = "An enlightened philosopher adds Linguistics and all Knowledge skills to her list of class skills. These replace the additional class skills from her mystery."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "bonus-spells"
-print = "_owl's wisdom_ (4th), _water walk_ (6th), _discern lies_ (8th), _true seeing_ (10th), _wind walk_ (12th), _ethereal jaunt_ (14th), _moment of prescience_ (16th), _astral projection_ (18th). These bonus spells replace the oracle's mystery bonus spells at these levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "revelations"
-print = "An enlightened philosopher must take the following revelation at 7th level."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "mental-acuity"
-print = "As the lore mystery revelation (see page 50 of the _Advanced Player's Guide_)."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "final-revelation"
-print = "Upon achieving 20th level, you achieve true enlightenment and become one with the universe. You receive a bonus on all saving throws equal to your Charisma modifier. You become immune to confusion, exhaustion, fatigue, nausea, and sickened effects. You can take 20 on all Knowledge skill checks. Should you die, you are reborn 3 days later as a living example of the summoning of your chosen philosophy (treat as the _reincarnate_ spell). This replaces the final revelation of the oracle's mystery."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "planar-oracle-archetype"
-print = "A planar oracle has an affinity with one of the Outer Planes. She is at home on the multiple planes of the Great Beyond, and can eventually become an outsider herself."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "recommended-mysteries"
-print = "dark tapestry, flame, heavens, stone, waves, wind."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "bonus-spells"
-print = "_endure elements_ (2nd), _elemental speech_ (4th), _tongues_ (6th), _planar adaptation_ (8th), _plane shift_ (10th), _mass planar adaptation_ (12th), _shadow walk_ (14th), _etherealness_ (16th), _gate_ (18th). These bonus spells replace the oracle's mystery bonus spells at these levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "revelations"
-print = '''
-At 1st level, you must choose one Outer Plane with which you have an affinity. This choice cannot be changed. A planar oracle must take the following revelation at 3rd level.
-
-_Planar Resistance (Su)_: At 3rd level, you gain energy resistance 10 against one energy type associated with your chosen plane. At 11th level, your energy resistance increases to 20.'''
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "final-revelation"
-print = "At 20th level, you become an extraplanar creature. Choose one outer plane, such as Heaven or the Abyss. You gain superficial physical characteristics as appropriate to natives of your chosen outer plane (see the _Pathfinder RPG Bestiary_). For example, if your chosen plane is Heaven, you gain angelic features such as a halo and metallic skin. This change does not alter your Hit Dice, hit points, saving throws, skill points, class skills, or proficiencies. Your type changes to \"outsider (extraplanar),\" except on your associated plane, where your type is \"outsider (native).\" In addition, you gain immunity to your associated energy type and gain damage reduction 10/magic. Unlike other outsiders, you can still be brought back from the dead as if you were a member of your previous creature type. This replaces the final revelation of the oracle's mystery."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "possessed-oracle-archetype"
-print = "Some oracles are possessed by spirits, demons, or similar beings. Instead of the possessed oracle drawing her powers from deities, these otherworldly forces work their magic through her."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "recommended-mysteries"
-print = "Any."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "oracle-s-curse"
-print = "A possessed oracle must choose the haunted or tongues curse at 1st level."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "bonus-spells"
-print = "_ventriloquism_ (1st), _spider climb_ (4th), _screech_ (6th), _sleepwalk_ (8th), _telekinesis_ (10th), _animate objects_ (12th), _divine vessel_ (16th). These bonus spells replace the oracle's normal mystery bonus spells at these levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "revelations"
-print = '''
-A possessed oracle must take the following revelation at 1st level.
-
-_Two Minds (Su)_: You gain a +2 bonus on Will saves against enchantment spells or effects. At 7th level, you may reroll a failed Will save once per day as an immediate action. You must take the second result, even if it is worse.'''
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "seer-archetype"
-print = "While all oracles possess some ability at divination, the seer is a true prophet, able to see things as they really are, or will be."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "recommended-mysteries"
-print = "lore, nature, time."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "bonus-spells"
-print = "_detect thoughts_ (4th), _clairaudience/clairvoyance_ (6th), _scrying_ (8th), _true seeing_ (10th), _legend lore_ (12th), _greater scrying_ (14th), _vision_ (16th), _foresight_ (18th). These bonus spells replace the oracle's mystery bonus spells at these levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "revelations"
-print = "A seer must take the following revelations at the listed levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "natural-divination"
-print = '''
-As the nature mystery revelation (see page 51 of the _Advanced Player's Guide_). You must take this revelation at 1st level.
-
-_Gift of Prophecy (Su)_: Once per day, you can enter a trance to gain a glimpse of the future. This trance lasts for 1 minute, which must be uninterrupted and during which you can take no other actions. At 3rd level, you gain the benefits of an _augury_ spell with 90% effectiveness. At 5th level, you gain the benefits of a _divination_ spell with 90% effectiveness. At 9th level, the knowledge you gain is equivalent to a _commune_ spell. None of these spell effects require material components. You must take this revelation at 3rd level.'''
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "stargazer-archetype"
-print = "Some oracles seek meaning in the pattern of the stars across the night sky, the trails of comets, and the eternal orbits of the planets."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "recommended-mysteries"
-print = "dark tapestry, heavens, lore, nature, time."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "class-skills"
-print = "A stargazer adds Knowledge (nature), Perception, and Survival to her list of class skills. These replace the additional class skills from her mystery."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "bonus-spells"
-print = "_faerie fire_ (2nd), _glitterdust_ (4th), _guiding star_ (6th), _wandering star motes_ (8th), _meteor swarm_ (18th). These bonus spells replace the oracle's mystery bonus spells at these levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "revelations"
-print = "A stargazer must take the following revelations at the listed levels."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "guiding-star"
-print = "As the heavens mystery revelation (see page 48 of the _Advanced Player's Guide_). You must take this revelation at 1st level."
-
-[[entry]]
-id = "ref/mystery/wood"
-anchor = "star-chart"
-print = "As the heavens mystery revelation (see page 48 of the _Advanced Player's Guide_). You must take this revelation at 7th level."
+print = "Upon reaching 20th level, you become a living creature of wood. You are forevermore treated as the [plant](ref/type/plant) type rather than your original type for the purpose of spells and magical effects. Your skin takes on the appearance of polished wood grain, and you gain a +4 natural armor bonus to your Armor Class and [damage reduction](ref/rule/damage-reduction) 10/— against wooden weapons or any natural attacks made by a wooden or woodlike creature. You gain immunity to paralysis, poison, polymorph, sleep, and stunning. At will, you can meld with any tree or single block of wood (as _[meld into stone](ref/spell/meld-into-stone)_, except wood only, and with no limit to how long you can remain in the wood)."
 
 [[entry]]
 id = "ref/oath/charity"
@@ -2950,31 +2756,6 @@ print = "Your blood responds angrily when you are attacked."
 id = "ref/sorcbloodline/shaitan"
 anchor = "fate-s-retribution"
 print = "Starting at 1st level, when you are hit by a melee attack, as an immediate action, you can curse the creature that struck you. The target takes a -2 penalty on all attack and damage rolls for 1d4 rounds. A Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) negates this effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces touch of destiny."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "linnorm"
-print = "Your draconic heritage stems from a mighty, primordial linnorm rather than from the more common, somewhat civilized dragons."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Draconic."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your linnorm bloodline's energy type, you gain a natural armor bonus equal to the spell's level for 1d4 rounds."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "True dragons blast their foes with rays of energy."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "elemental-spit"
-print = "Starting at 1st level, you can fire an elemental ray that matches your linnorm bloodline's energy type as a standard action, targeting any foe within 30 feet as a ranged touch attack. The ray deals 1d6 points of damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces claws."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
