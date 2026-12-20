@@ -948,22 +948,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/druiddomain/plane-of-fire"
-name = "Fire Hardened (Ex)"
-occurrence = 1
-span_sha256 = "a79b49481ba6f40632bbb8cfca5dbe72ce16a493cc19d00fc8d3a80099eeb281"
-print = "Planes of Power p. 7"
-replacement = '''
-**Fire Hardened (Ex)**
-
-**Passive:** You ignore fire damage from the fire-dominant planar trait, and you gain fire resistance 5. If you have natural fire resistance, it increases by 5 instead, and if you are naturally immune to fire, you heal hit points and [ability damage](ref/rule/ability-damage-drain) at twice the normal rate when resting on a fire-dominant plane.
-
-You can touch a willing creature to grant these benefits for 1 hour.
-
-**Usage:** 3 + Wisdom modifier times/day
-'''
-
-[[resolution]]
 id = "ref/emotionalfocus/hatred"
 name = "Sneak Attack (Su)"
 occurrence = 1
