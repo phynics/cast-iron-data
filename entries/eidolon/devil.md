@@ -21,35 +21,27 @@ depths of Hell. While some types of devils have truly unusual forms, devil eidol
 the more traditional bipedal form allows them to build up a strong rapport with their summoners -
 and consequently to corrupt them - more easily than if they possessed a more monstrous appearance.
 
-**Alignment**
+**Alignment:** Lawful evil.
 
-**Details:** Lawful evil.
-
-**Base Form**
-
-**Details:** Biped ([claws](ref/unchevolution/claws), [limbs](ref/unchevolution/limbs) \[arms\],
+**Base Form:** Biped ([claws](ref/unchevolution/claws), [limbs](ref/unchevolution/limbs) \[arms\],
 limbs \[legs\]).
 
-**Base Evolutions**
+**Base Evolutions:** Starting at 1st level, devil eidolons gain the
+[resistance](ref/unchevolution/resistance) (fire) evolution and the
+[skilled](ref/unchevolution/skilled) (Bluff) evolution. They also gain a +4 bonus on saving throws
+against poison.
 
-**Gained:** At 1st Level
+At 4th level, devil eidolons gain acid _resistance_ 10 and cold _resistance_ 10.
 
-**Ability:** Devil eidolons gain the [resistance](ref/unchevolution/resistance) (fire) evolution and
-the [skilled](ref/unchevolution/skilled) (Bluff) evolution. They also gain a +4 bonus on saving
-throws against poison.
+At 8th level, devil eidolons gain the _skilled_ (Diplomacy) evolution and gain immunity to poison.
 
-**At 4th level,** devil eidolons gain acid _resistance_ 10 and cold _resistance_ 10.
-
-**At 8th level,** devil eidolons gain the _skilled_ (Diplomacy) evolution and gain immunity to
-poison.
-
-**At 12th level,** devil eidolons gain DR 5/good. They also gain
+At 12th level, devil eidolons gain DR 5/good. They also gain
 _[see in darkness](ref/carried/bestiary/rules/universal-monster-rules/see-in-darkness)_ (see the
-[devil creature subtype](ref/subtype/devil)).
+[devil subtype](ref/subtype/devil) on page 311 of the _Bestiary_).
 
-**At 16th level,** devil eidolons lose the _resistance_ (fire) evolution, and instead gain the
+At 16th level, devil eidolons lose the _resistance_ (fire) evolution, and instead gain the
 [immunity](ref/unchevolution/immunity) (fire) evolution. They also gain
-[telepathy](ref/umr/telepathy).
+[telepathy](ref/umr/telepathy) (_Bestiary_ 305).
 
-**At 20th level,** devil eidolons gain regeneration 5 (good weapons, good spells). They are still
+At 20th level, devil eidolons gain regeneration 5 (good weapons, good spells). They are still
 banished to Hell as normal for eidolons if they take enough damage.
