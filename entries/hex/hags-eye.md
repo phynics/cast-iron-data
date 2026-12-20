@@ -13,14 +13,12 @@ page = "67"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Su"
 +++
 
-**Hag's Eye (Su)**
-
-**Ability:** A witch with this hex can create a magic sensor that she can see through. This
-functions as per the spell [arcane eye](ref/spell/arcane-eye). If the witch has the
-[coven](ref/hex/coven) hex, all other witches within 10 feet who also have the _coven_ hex can see
-through this sensor as well, although the witch that created it still controls it.
-
-**Usage:** 1 minute/day per witch level; these minutes need not be consecutive, but must be spent in
-1-minute increments
+A witch with this hex can create a magic sensor that she can see through. This functions as per the
+spell _[arcane eye](ref/spell/arcane-eye)_. If the witch has the [coven](ref/hex/coven) hex, all
+other witches within 10 feet who also have the coven hex can see through this sensor as well,
+although the witch that created it still controls it. The witch can use this eye for a number of
+minutes per day equal to her level. These minutes do not need to be consecutive, but they must be
+spent in 1-minute increments.
