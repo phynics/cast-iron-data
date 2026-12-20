@@ -16,45 +16,37 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "communal-aid-minor", level = 1 },
+  { anchor = "fight-as-one-major", level = 10 },
+]
 +++
 
-**Deities:** [Erastil](ref/faith/erastil)
+**Deities:** [Erastil](ref/faith/erastil).
 
-**Communal Aid (minor)**
+## Communal Aid (minor) {#communal-aid-minor}
 
-**Gained:** At 1st Level
+At 1st level, you can touch an ally and grant it the blessing of community. For the next minute,
+whenever that ally uses the [aid another](ref/rule/aid-another-2) action, the bonus granted
+increases to +4. You can instead use this ability on yourself as a swift action.
 
-**Flavor:** You can touch an ally and grant it the blessing of community.
+## Fight as One (major) {#fight-as-one-major}
 
-**Ability:** For the next minute, whenever that ally uses the [aid another](ref/rule/aid-another-2)
-action, the bonus granted increases to +4. You can instead use this ability on yourself as a swift
-action.
+At 10th level, you can rally your allies to fight together. For 1 minute, whenever you make a
+successful melee or ranged attack against a foe, allies within 10 feet of you gain a +2 insight
+bonus on attacks of the same type you made against that foe—melee attacks if you made a melee
+attack, or ranged attacks if you made a ranged attack. If you score a critical hit, this bonus
+increases to +4 until the start of your next turn.
 
-**Fight as One (major)**
+### Cooperation {#sec-cooperation}
 
-**Gained:** At 10th Level
+**Associated Blessing:** Community.
 
-**Flavor:** You can rally your allies to fight together.
-
-**Ability:** For 1 minute, whenever you make a successful melee or ranged attack against a foe,
-allies within 10 feet of you gain a +2 insight bonus on attacks of the same type you made against
-that foe - melee attacks if you made a melee attack, or ranged attacks if you made a ranged attack.
-
-**Special:** If you score a critical hit, this bonus increases to +4 until the start of your next
-turn.
-
-### Cooperation
-
-**Replacement Blessing:** The following minor blessing replaces the _communal aid_ ability of the
+**Replacement Blessing:** The following minor blessing replaces the communal aid ability of the
 Community blessing.
 
-**Team Effort (minor)**
-
-**Gained:** At 1st Level
-
-**Flavor:** You can touch an ally and grant it the blessing of cooperation.
-
-**Ability:** Choose one teamwork feat that you have. The touched ally gains the benefit of the
+**Team Effort (Minor):** At 1st level, you can touch an ally and grant it the blessing of
+cooperation. Choose one teamwork feat that you have. The touched ally gains the benefit of the
 chosen teamwork feat for a number of rounds equal to 1/2 your warpriest level (minimum 1).
 Alternatively, you can choose one teamwork feat that a touched ally has and gain the benefit of the
 chosen feat for a number of rounds equal to 1/2 your warpriest level (minimum 1).
