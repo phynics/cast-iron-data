@@ -2467,35 +2467,6 @@ audible components.
 '''
 
 [[resolution]]
-id = "ref/mystery/elemental"
-name = "Elemental Aegis (Su)"
-occurrence = 1
-span_sha256 = "6518d9080b532c623996f53701d99b2bcd4db9217479f5e50c6a9cbf3fe9a560"
-print = "Elemental Master's Handbook p. 28"
-replacement = '''
-**Elemental Aegis (Su)**
-
-**Choice:** When you take this revelation, choose one element: air, earth, fire, or water.
-
-**Ability:** You can conjure an enveloping, protective force made of this element that grants you a
-+4 armor bonus to AC (this manifests as a solid rush of air over your body, rocky plates covering
-your skin, and the like).
-
-**Usage:** 1 hour/day per oracle level; these hours need not be consecutive, but must be spent in
-1-hour increments
-
-**At 7th level,** the AC bonus increases to +6.
-
-**At 11th level,** the AC bonus increases to +8.
-
-**At 13th level,** you receive an additional boon depending on the element you chose. If you chose air, you gain a +2 bonus on Reflex saving throws. If you chose earth, you gain a +2 bonus to CMD. If you chose fire, you gain fire [resistance](ref/umr/resistance) 2 (this stacks with any other fire resistance you have). If you chose water, you gain a +4 bonus on [Swim](ref/skill/swim) checks.
-
-**At 15th level,** the AC bonus increases to +10.
-
-**At 19th level,** the AC bonus increases to +12.
-'''
-
-[[resolution]]
 id = "ref/mystery/godclaw"
 name = "Final Revelation"
 occurrence = 1
@@ -2640,27 +2611,6 @@ You can cast _[astral projection](ref/spell/astral-projection)_ and [true seeing
 '''
 
 [[resolution]]
-id = "ref/mystery/outer-rifts"
-name = "Balefire (Su)"
-occurrence = 1
-span_sha256 = "ef2eee0af7258575df8291a75799a96824c7f6ef65a00be9f49ee0efee5a4f3b"
-print = "Inner Sea Magic p. 31"
-replacement = '''
-**Balefire (Su)**
-
-**Flavor:** You call upon the cleansing or searing fires of the Outer Rifts to burn your foes.
-
-**Standard:** One target within 30 feet is wreathed in screaming flames and takes 1d6 points of fire
-damage per level. A successful Reflex save halves this damage.
-
-**At 1st level,** you can use this ability once per day.
-
-**At 10th level,** the fire's howls cause any creatures damaged by it to be [staggered](ref/misc/staggered) for 1 round. In addition, you can use this ability twice a day.
-
-**At 15th level,** creatures who fail their saves against the _balefire_ are staggered for 1d4 rounds and [stunned](ref/misc/stunned) for 1 round.
-'''
-
-[[resolution]]
 id = "ref/mystery/shadow"
 name = "Final Revelation"
 occurrence = 1
@@ -2717,38 +2667,6 @@ replacement = '''
 checks equal to 1/2 your oracle level.
 
 Further, you learn to speak and read three languages in addition to those you already know.
-'''
-
-[[resolution]]
-id = "ref/mystery/spellscar"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "b9ac236f28995ffeb3a79a95683a22e47514b33c1c05e0fa839add7e519495ea"
-print = "Inner Sea Magic p. 30"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a master of primal magic.
-
-**Ability:** Whenever you cast a spell, you can choose to trigger a primal magic event in addition to casting the spell itself - you can use this ability once per minute.
-
-If your spellcasting causes a primal magic event to occur, your spell effect is not replaced by the primal magic event - it takes place normally, along with the event itself.
-'''
-
-[[resolution]]
-id = "ref/mystery/spellscar"
-name = "Primal Mastery (Su)"
-occurrence = 1
-span_sha256 = "7a7474c6fb25d2140a024f6748b29ad555798d8c55852706fba3c706c609209c"
-print = "Inner Sea Magic p. 30"
-replacement = '''
-**Primal Mastery (Su)**
-
-**Passive:** Whenever a spell you cast triggers a primal magic event, or whenever you use a [rod of wonder](ref/magic-rod/rod-of-wonder), roll d% twice when generating the result. You may pick which of the two results actually occurs.
-
-You gain a +2 bonus on all saving throws made to resist primal magic events or magical effects caused by a rod of wonder.
 '''
 
 [[resolution]]

@@ -548,22 +548,22 @@ print = "The witch uses enthralling movements to [fascinate](ref/misc/fascinated
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "opening"
-print = "Whimsy oracles gain powers from capricious fey tricksters."
+print = "Whimsy oracles gain powers from capricious [fey](ref/type/fey) tricksters."
 
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "deities"
-print = "Green Mother, Lantern King, [Ng](ref/faith/ng), [Shyka](ref/faith/shyka)."
+print = "[Green Mother](ref/faith/the-green-mother), [Lantern King](ref/faith/the-lantern-king), [Ng](ref/faith/ng), [Shyka](ref/faith/shyka)."
 
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "class-skills"
-print = "An oracle with the whimsy mystery adds Bluff, Disguise, Perform, Sleight of Hand, and Stealth to her list of class skills."
+print = "An oracle with the whimsy mystery adds [Bluff](ref/skill/bluff), [Disguise](ref/skill/disguise), [Perform](ref/skill/perform-any), [Sleight of Hand](ref/skill/sleight-of-hand), and [Stealth](ref/skill/stealth) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "bonus-spells"
-print = "_faerie fire_ (2nd), _hideous laughter_ (4th), _shamefully overdressed_ (6th), _major image_ (8th), _lesser entice fey_ (10th), _mislead_ (12th), _entice fey_ (14th), _irresistible dance_ (16th), _greater entice fey_ (18th)."
+print = "_[faerie fire](ref/spell/faerie-fire)_ (2nd), _[hideous laughter](ref/spell/hideous-laughter)_ (4th), _[shamefully overdressed](ref/spell/shamefully-overdressed)_ (UI) (6th), _[major image](ref/spell/major-image)_ (8th), _[lesser entice fey](ref/spell/entice-fey-lesser)_ (UI) (10th), _[mislead](ref/spell/mislead)_ (12th), _[entice fey](ref/spell/entice-fey)_ (UI) (14th), _[irresistible dance](ref/spell/irresistible-dance)_ (16th), _[greater entice fey](ref/spell/entice-fey-greater)_ (UI) (18th)."
 
 [[entry]]
 id = "ref/mystery/whimsy"
@@ -583,7 +583,7 @@ print = "Your ever-changing nature allows you to misdirect aura-reading divinati
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "feywise"
-print = "Your whimsy grants you protection from fey mischief. You gain the [resist nature's lure](ref/ability/resist-natures-lure) druid class feature. In addition, you gain a +2 bonus on [Perception](ref/skill/perception), [Sense Motive](ref/skill/sense-motive), and [Survival](ref/skill/survival) checks against fey. You must be at least 3rd level to select this revelation."
+print = "Your whimsy grants you protection from [fey](ref/type/fey) mischief. You gain the [resist nature's lure](ref/ability/resist-natures-lure) druid class feature. In addition, you gain a +2 bonus on [Perception](ref/skill/perception), [Sense Motive](ref/skill/sense-motive), and [Survival](ref/skill/survival) checks against [fey](ref/type/fey). You must be at least 3rd level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/whimsy"
@@ -593,7 +593,7 @@ print = "You can flicker from sight for a short time, allowing you to escape or 
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "misdirection-mastery"
-print = "You gleefully evade attacks and confound foes with your capricious misdirection. You receive [Misdirection Tactics](ref/feat/misdirection-tactics) as a bonus feat. At 10th level, you receive [Misdirection Redirection](ref/feat/misdirection-redirection) as a bonus feat, and at 15th level you receive [Misdirection Attack](ref/feat/misdirection-attack) as a bonus feat. You do not need to meet the prerequisites to receive these feats. You must be at least 3rd level to select this revelation."
+print = "You gleefully evade attacks and confound foes with your capricious _[misdirection](ref/spell/misdirection)_. You receive [Misdirection Tactics](ref/feat/misdirection-tactics) (UI) as a bonus feat. At 10th level, you receive [Misdirection Redirection](ref/feat/misdirection-redirection) (UI) as a bonus feat, and at 15th level you receive [Misdirection Attack](ref/feat/misdirection-attack) (UI) as a bonus feat. You do not need to meet the prerequisites to receive these feats. You must be at least 3rd level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/whimsy"
@@ -608,7 +608,7 @@ print = "The powers of whimsy infuse your comedy with the ability to awe and bef
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "whimsical-prank"
-print = "As a standard action, you can call upon fey to play a prank on a creature within 30 feet as a [dirty trick](ref/rule/dirty-trick) combat maneuver. Resolve this attempt as normal, except that it doesn't provoke attacks of opportunity, you use your oracle level in place of your Combat Maneuver Bonus, and you add your Charisma modifier in place of your Strength or Dexterity modifier. No save is allowed against this attempt, but a creature affected by this revelation cannot be the target of this revelation again for 1 day."
+print = "As a standard action, you can call upon [fey](ref/type/fey) to play a prank on a creature within 30 feet as a [dirty trick](ref/rule/dirty-trick) (APG) combat maneuver. Resolve this attempt as normal, except that it doesn't provoke attacks of opportunity, you use your oracle level in place of your Combat Maneuver Bonus, and you add your Charisma modifier in place of your Strength or Dexterity modifier. No save is allowed against this attempt, but a creature affected by this revelation cannot be the target of this revelation again for 1 day."
 
 [[entry]]
 id = "ref/mystery/whimsy"
@@ -618,55 +618,12 @@ print = "Once per day as a move action, you can teleport up to 10 feet per oracl
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "woodland-caprice"
-print = "Your fey powers allow you to move easily through woodland environments. You gain [woodland stride](ref/ability/woodland-stride), as per the druid ability. At 7th level, you also gain the [trackless step](ref/ability/trackless-step) druid class feature and can similarly conceal the tracks of any allies within 30 feet that you choose."
+print = "Your [fey](ref/type/fey) powers allow you to move easily through woodland environments. You gain [woodland stride](ref/ability/woodland-stride), as per the druid ability. At 7th level, you also gain the [trackless step](ref/ability/trackless-step) druid class feature and can similarly conceal the tracks of any allies within 30 feet that you choose."
 
 [[entry]]
 id = "ref/mystery/whimsy"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a fey trickster in the flesh. Your type changes to fey and you gain low-light vision, immunity to poison, and DR 10/cold iron."
-
-[[entry]]
-id = "ref/mystery/whimsy"
-anchor = "first-world-minstrel-bard-archetype"
-print = "Most cultures tell stories of people stolen away by the fey, only to return years later, forever changed. The First World minstrel was changed in such a way by the fey, and his performances channel the mysterious powers of the First World."
-
-[[entry]]
-id = "ref/mystery/whimsy"
-anchor = "fey-magic"
-print = '''
-A First World minstrel adds _summon nature's ally_ spells to his spell list instead of the equivalent _summon monster_ spells.
-
-This ability alters the First World minstrel's spell list.'''
-
-[[entry]]
-id = "ref/mystery/whimsy"
-anchor = "wild-empathy"
-print = '''
-A First World minstrel gains the wild empathy druid class feature, using his bard level as his druid level for this ability.
-
-This ability replaces bardic knowledge.'''
-
-[[entry]]
-id = "ref/mystery/whimsy"
-anchor = "bardic-performance"
-print = '''
-A First World minstrel gains the following types of bardic performance.
-
-_Echoes of the First World (Su)_: A First World minstrel infuses himself or a single willing ally within 30 feet with the strange magic of the First World, granting the target one of the special abilities from the fey creature template (see _Pathfinder RPG Bestiary 3_ 116) other than change shape for 1 round. For every 3 levels beyond 1st the First World minstrel has, he can target one additional ally or add an additional special ability to one of his targets. This is a polymorph effect that relies on audible components.
-
-This ability replaces inspire courage.
-
-_Gremlin's Luck (Su)_: A First World minstrel of 8th level or higher can use his performance to inflict bad luck on a target within 30 feet for 1 round. Whenever the target rolls an ability check, attack roll, saving throw, or skill check, it must roll twice and take the worse result. A target that succeeds at a Will save (DC 10 + half the First World minstrel's level + his Charisma modifier) negates the effect and is immune to this ability for 24 hours. This is a mind-affecting effect that relies on audible components.
-
-This ability replaces dirge of doom.'''
-
-[[entry]]
-id = "ref/mystery/whimsy"
-anchor = "resist-nature-s-lure"
-print = '''
-At 2nd level, a First World minstrel gains the resist nature's lure druid class feature.
-
-This ability replaces well-versed.'''
+print = "Upon reaching 20th level, you become a [fey](ref/type/fey) trickster in the flesh. Your type changes to [fey](ref/type/fey) and you gain [low-light vision](ref/rule/low-light-vision), immunity to poison, and DR 10/cold iron."
 
 [[entry]]
 id = "ref/oraclecurse/pranked"
