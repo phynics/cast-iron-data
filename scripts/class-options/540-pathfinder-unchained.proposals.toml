@@ -4160,10 +4160,7 @@ print = "The barbarian can focus her strikes. She gains a +1 competence bonus on
 [[entry]]
 id = "ref/ragepower/calm-stance"
 anchor = "calm-stance"
-print = '''
-The barbarian can enter a state of calm. While in this stance, the barbarian doesn't gain any benefits from rage other than the temporary hit points, but she doesn't take any of the penalties from rage (including the penalty to AC and the restriction on actions she can take).
-
-Table 1–1: Barbarian Base Attack Fort Ref Will Level Bonus Save Save Save 1st +1 +2 +0 +0 2nd +2 +3 +0 +0 3rd +3 +3 +1 +1 4th +4 +4 +1 +1 5th +5 +4 +1 +1 6th +6/+1 +5 +2 +2 7th +7/+2 +5 +2 +2 8th +8/+3 +6 +2 +2 9th +9/+4 +6 +3 +3 10th +10/+5 +7 +3 +3 11th +11/+6/+1 +7 +3 +3 12th +12/+7/+2 +8 +4 +4 13th +13/+8/+3 +8 +4 +4 14th +14/+9/+4 +9 +4 +4 15th +15/+10/+5 +9 +5 +5 16th +16/+11/+6/+1 +10 +5 +5 17th +17/+12/+7/+2 +10 +5 +5 18th +18/+13/+8/+3 +11 +6 +6 19th +19/+14/+9/+4 +11 +6 +6 20th +20/+15/+10/+5 +12 +6 +6 Rounds spent in a calm stance still count against her total number of rounds of rage per day. This is a stance rage power.'''
+print = "The barbarian can enter a state of calm. While in this stance, the barbarian doesn't gain any benefits from rage other than the temporary hit points, but she doesn't take any of the penalties from rage (including the penalty to AC and the restriction on actions she can take). Rounds spent in a calm stance still count against her total number of rounds of rage per day. This is a stance rage power."
 
 [[entry]]
 id = "ref/ragepower/elemental-stance"
@@ -4183,10 +4180,7 @@ print = "The barbarian can focus on toppling her foes. Once per round, she can m
 [[entry]]
 id = "ref/ragepower/powerful-stance"
 anchor = "powerful-stance"
-print = '''
-The barbarian can focus her ferocity. She gains a +1 bonus on melee damage rolls and thrown weapon damage rolls. This bonus increases by 1 for every 4 levels the barbarian has. This is a stance rage power.
-
-_Protect Vitals (Ex)_: While in the guarded stance, the barbarian gains an additional +4 dodge bonus to AC against attack rolls made to confirm critical hits. A barbarian must have the guarded stance rage power and be at least 8th level to select this rage power.'''
+print = "The barbarian can focus her ferocity. She gains a +1 bonus on melee damage rolls and thrown weapon damage rolls. This bonus increases by 1 for every 4 levels the barbarian has. This is a stance rage power."
 
 [[entry]]
 id = "ref/ragepower/reckless-stance"
@@ -4266,7 +4260,7 @@ print = "The rogue chooses one of the skills she selected with rogue's edge (see
 [[entry]]
 id = "ref/talent/coax-information-unchained-rogue"
 anchor = "coax-information"
-print = "A rogue with this talent can use [Bluff](ref/skill/bluff) or [Diplomacy](ref/skill/diplomacy) in place of [Intimidate](ref/skill/intimidate) to force an opponent to act friendly toward her. When the duration"
+print = "A rogue with this talent can use [Bluff](ref/skill/bluff) or [Diplomacy](ref/skill/diplomacy) in place of [Intimidate](ref/skill/intimidate) to force an opponent to act friendly toward her. When the duration of the attitude shift ends, that opponents' attitude toward the rogue returns to its previous level, rather than dropping one level."
 
 [[entry]]
 id = "ref/talent/combat-swipe-unchained-rogue"
@@ -4493,10 +4487,7 @@ print = "The eidolon grows an additional pair of limbs. These limbs can take one
 [[entry]]
 id = "ref/unchevolution/magic-attacks"
 anchor = "magic-attacks"
-print = '''
-1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
-
-The eidolon is infused with magic, allowing it to treat all of its natural attacks as if they were magic for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).'''
+print = "The eidolon is infused with magic, allowing it to treat all of its natural attacks as if they were magic for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). If the summoner is 10th level or higher, all of the eidolon's natural attacks are treated as the alignment of the eidolon for the purpose of overcoming [damage reduction](ref/rule/damage-reduction)."
 
 [[entry]]
 id = "ref/unchevolution/mount"
@@ -4512,9 +4503,13 @@ print = "An eidolon grows large pincers at the ends of one pair of its [limbs](r
 id = "ref/unchevolution/poison"
 anchor = "poison"
 print = '''
-2-Point Evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
+The eidolon secretes toxic venom, gaining a poison attack. Select one [bite](ref/unchevolution/bite) or [sting](ref/unchevolution/sting) attack. Whenever the selected attack hits, the target is poisoned.
 
-The eidolon secretes toxic venom, gaining a poison attack. Select one [bite](ref/unchevolution/bite) or [sting](ref/unchevolution/sting) attack. Whenever the selected attack hits, the target is poisoned.'''
+Eidolon Poison: Injury; _save_ Fort negates; _frequency_ 1/round for 4 rounds; _effect_ 1d4 Str damage; _cure_ 1 save.
+
+The save DC is equal to 10 + 1/2 the eidolon's Hit Dice + the eidolon's Constitution modifier. For 2 additional evolution points, this poison deals Constitution damage instead. This poison can be used no more than once per round.
+
+Requirements: Summoner level 7th; [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon), [devil](ref/eidolon/devil), [elemental](ref/eidolon/elemental), or [protean](ref/eidolon/protean) subtype; [bite](ref/unchevolution/bite) or [sting](ref/unchevolution/sting) evolution.'''
 
 [[entry]]
 id = "ref/unchevolution/pounce"
