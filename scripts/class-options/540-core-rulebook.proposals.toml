@@ -2528,17 +2528,7 @@ print = "At 6th level, as an immediate action, you can reroll any one d20 roll y
 [[entry]]
 id = "ref/domain/luck"
 anchor = "domain-spells"
-print = "1st—_true strike_, 2nd—_aid_, 3rd—_protection from energy_, 4th—_freedom of movement_, 5th—_break enchantment_, 6th—_mislead_, 7th—_spell turning_, 8th—_moment of prescience_, 9th—_miracle_."
-
-[[entry]]
-id = "ref/domain/luck"
-anchor = "malign-eye"
-print = "As a standard action, you can afflict one target within 30 feet with your malign eye, causing it to take a -2 penalty on all saving throws against your spells. The effect lasts for 1 minute or until the target hits you with an attack. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/luck"
-anchor = "tugging-strands"
-print = "At 8th level, you can force a creature within line of sight to reroll any one roll that it has just made before the result of the roll is revealed. The result of the reroll must be taken, even if it is worse than the original roll. You can use this ability once per day at 8th level, and one additional time per day for every 6 levels beyond 8th."
+print = "1st—_[true strike](ref/spell/true-strike)_, 2nd—_[aid](ref/spell/aid)_, 3rd—_[protection from energy](ref/spell/protection-from-energy)_, 4th—_[freedom of movement](ref/spell/freedom-of-movement)_, 5th—_[break enchantment](ref/spell/break-enchantment)_, 6th—_[mislead](ref/spell/mislead)_, 7th—_[spell turning](ref/spell/spell-turning)_, 8th—_[moment of prescience](ref/spell/moment-of-prescience)_, 9th—_[miracle](ref/spell/miracle)_."
 
 [[entry]]
 id = "ref/domain/luck"
@@ -2548,21 +2538,29 @@ print = '''
 
 **Replacement Power:** The following granted power replaces the bit of luck power of the Luck domain.
 
-**Malign Eye (Su):** As a standard action, you can afflict one target within 30 feet with your malign eye, causing it to take a -2 penalty on all saving throws against your spells. The effect lasts for 1 minute or until the target hits you with an attack. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
+**Malign Eye (Su):** As a standard action, you can afflict one target within 30 feet with your malign eye, causing it to take a –2 penalty on all saving throws against your spells. The effect lasts for 1 minute or until the target hits you with an attack. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st level—_bane_, 3rd—_bestow curse_, 6th—_eyebite_.'''
+**Replacement Domain Spells:** 1st—_[bane](ref/spell/bane)_, 3rd—_[bestow curse](ref/spell/bestow-curse)_, 6th—_[eyebite](ref/spell/eyebite)_.'''
 
 [[entry]]
 id = "ref/domain/luck"
 anchor = "fate-subdomain"
+print = "**Associated Domain:** Luck.\n\n**Replacement Power:** The following granted power replaces the good fortune power of the Luck domain.\n\n**Tugging Strands (Su):** At 8th level, you can force a creature within line of sight to reroll any one roll that it has just made before the result of the roll is revealed. The result of the reroll must be taken, even if it is worse than the original roll. You can use this ability once per day at 8th level, and one additional time per day for every 6 levels beyond 8th.\n\n**Replacement Domain Spells:** 2nd—_[augury](ref/spell/augury)_, 3rd—_[borrow fortune](ref/spell/borrow-fortune)_\\*."
+
+[[entry]]
+id = "ref/domain/luck"
+anchor = "imagination-subdomain"
 print = '''
-**Associated Domain:** Luck.
+**Associated Domain:** Luck
+**Associated Deities:** Desna, Kofusachi, Shelyn
 
-**Replacement Power:** The following granted power replaces the good fortune power of the Luck domain.
+[Bes](ref/faith/bes) also grants the Imagination subdomain (Pathfinder #80, p. 66).
 
-**Tugging Strands (Su):** At 8th level, you can force a creature within line of sight to reroll any one roll that it has just made before the result of the roll is revealed. The result of the reroll must be taken, even if it is worse than the original roll. You can use this ability once per day at 8th level, and one additional time per day for every 6 levels beyond 8th.
+**Replacement Power:** The following granted power replaces the good fortune ability of the Luck domain.
 
-**Replacement Domain Spells:** 2nd—_augury_, 3rd—_borrow fortune_.'''
+**Haze of Daydreams (Su):** At 6th level, you can emit a 15-foot-radius haze of daydreams for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive. Creatures within the haze gain the [fascinated](ref/misc/fascinated) condition unless they succeed at a Will save (DC equal to 10 + 1/2 your cleric level + your Wisdom modifier). You may designate a number of creatures equal to your cleric level that are not affected by the haze. The fascinated condition ends immediately when the creatures leave the area or the aura expires.
+
+**Replacement Domain Spells:** 1st—_[silent image](ref/spell/silent-image)_, 2nd—_[minor image](ref/spell/minor-image)_, 3rd—_[major image](ref/spell/major-image)_, 5th—_[dream](ref/spell/dream)_.'''
 
 [[entry]]
 id = "ref/domain/madness"
@@ -2667,38 +2665,12 @@ print = "At 8th level, you can use a targeted _[dispel magic](ref/spell/dispel-m
 [[entry]]
 id = "ref/domain/magic"
 anchor = "domain-spells"
-print = "1st—_identify_, 2nd—_magic mouth_, 3rd—_dispel magic_, 4th—_imbue with spell ability_, 5th—_spell resistance_, 6th—_antimagic field_, 7th—_spell turning_, 8th—_protection from spells_, 9th—_mage's disjunction_."
-
-[[entry]]
-id = "ref/domain/magic"
-anchor = "divine-alchemy"
-print = "You can perform a 1-minute ritual that infuses a flask of water with one of your prepared spells, creating an improvised potion that lasts until consumed or the next time you prepare spells. You can use this ability only with spells that target one or more creatures, and the maximum spell level you can infuse in this way is equal to 1 + 1 for every 4 cleric levels you have. These potions are treated as [alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/magic"
-anchor = "arcane-beacon"
-print = "As a standard action you can become a beacon of arcane energy until the end of your next turn. The aura emanates 15 feet from you. All arcane spells cast within the aura either gain a +1 bonus to their caster level or increase their saving throw DC by +1. The caster chooses the benefit when she casts the spell. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/magic"
-anchor = "divine-vessel"
-print = "Whenever you are the target of a divine spell, you can, as a swift action, grant each ally within 15 feet of you a divine boon. This boon grants a +2 bonus on the next attack roll, skill check, or ability check made before the end of their next turn. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "1st—_[identify](ref/spell/identify)_, 2nd—_[magic mouth](ref/spell/magic-mouth)_, 3rd—_[dispel magic](ref/spell/dispel-magic)_, 4th—_[imbue with spell ability](ref/spell/imbue-with-spell-ability)_, 5th—_[spell resistance](ref/spell/spell-resistance)_, 6th—_[antimagic field](ref/spell/antimagic-field)_, 7th—_[spell turning](ref/spell/spell-turning)_, 8th—_[protection from spells](ref/spell/protection-from-spells)_, 9th—_[mage's disjunction](ref/spell/mages-disjunction)_."
 
 [[entry]]
 id = "ref/domain/magic"
 anchor = "alchemy-subdomain"
-print = '''
-**Example Apocrypha (Qi Zhong):** Just as the samsarans of Zi Ha know that they will be reborn to perform more good deeds, so too can their alchemists store divine power through the transmutation and rebirth of mundane elements in simple tonics. More than a millennium ago, a sect of Qi Zhong's faithful began combining their god's healing magic with the enduring science of alchemy. In the intervening years, they have codified their composite art in the five scrolls known as The Five-Spoked Cycle, now in its 22nd official revision.
-
-**Associated Domains:** Artifice, Magic.
-
-**Associated Deities:** Brigh, Haagenti, Norgorber (Artifice only), Orgesh (Magic only), Qi Zhong.
-
-**Replacement Power:** The following granted power replaces the artificer's touch power of the Artifice domain or the hand of the acolyte power of the Magic domain.
-
-**Divine Alchemy (Su):** You can perform a 1-minute ritual that infuses a flask of water with one of your prepared spells, creating an improvised potion that lasts until consumed or the next time you prepare spells. You can use this ability only with spells that target one or more creatures, and the maximum spell level you can infuse in this way is equal to 1 + 1 for every 4 cleric levels you have. These potions are treated as [alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_touch injection_, 4th—_amplify elixir_, 6th—_delayed consumption_.'''
+print = "The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.\n\n**Example Apocrypha (Qi Zhong):** Just as the samsarans of Zi Ha know that they will be reborn to perform more good deeds, so too can their alchemists store divine power through the transmutation and rebirth of mundane elements in simple tonics. More than a millennium ago, a sect of Qi Zhong's faithful began combining their god's healing magic with the enduring science of alchemy. In the intervening years, they have codified their composite art in the five scrolls known as The Five-Spoked Cycle, now in its 22nd official revision.\n\n**Associated Domains:** Artifice, Magic.\n\n**Associated Deities:** Brigh, Haagenti, Norgorber\\* (Artifice only), Orgesh\\* (Magic only), Qi Zhong.\n\n**Replacement Power:** The following granted power replaces the artificer's touch power of the Artifice domain or the hand of the acolyte power of the Magic domain.\n\n**Divine Alchemy (Su):** You can perform a 1-minute ritual that infuses a flask of water with one of your prepared spells, creating an improvised potion that lasts until consumed or the next time you prepare spells. You can use this ability only with spells that target one or more creatures, and the maximum spell level you can infuse in this way is equal to 1 + 1 [for every 4](ref/misc/fractions-and-rounding) cleric levels you have. These potions are treated as [alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.\n\n**Replacement Domain Spells:** 2nd—_[touch injection](ref/spell/touch-injection)_ UC, 4th—_[amplify elixir](ref/spell/amplify-elixir)_ APG, 6th—_[delayed consumption](ref/spell/delayed-consumption)_ APG."
 
 [[entry]]
 id = "ref/domain/magic"
@@ -2710,19 +2682,30 @@ print = '''
 
 **Arcane Beacon (Su):** As a standard action you can become a beacon of arcane energy until the end of your next turn. The aura emanates 15 feet from you. All arcane spells cast within the aura either gain a +1 bonus to their caster level or increase their saving throw DC by +1. The caster chooses the benefit when she casts the spell. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st level—_magic aura_, 4th—_arcane eye_, 6th—_analyze dweomer_.'''
+**Replacement Domain Spells:** 1st level—_[magic aura](ref/spell/magic-aura)_, 4th—_[arcane eye](ref/spell/arcane-eye)_, 6th—_[analyze dweomer](ref/spell/analyze-dweomer)_.'''
 
 [[entry]]
 id = "ref/domain/magic"
 anchor = "divine-subdomain"
+print = "**Associated Domain:** Magic.\n\n**Replacement Power:** The following granted power replaces the hand of the acolyte power of the Magic domain.\n\n**Divine Vessel (Su):** Whenever you are the target of a divine spell, you can, as a swift action, grant each ally within 15 feet of you a divine boon. This boon grants a +2 bonus on the next attack roll, skill check, or ability check made before the end of their next turn. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.\n\n**Replacement Domain Spells:** 2nd level—_[bless water](ref/spell/bless-water)_, 5th—_[cleanse](ref/spell/cleanse)_\\*, 7th—_[resurrection](ref/spell/resurrection)_, 9th—_[miracle](ref/spell/miracle)_."
+
+[[entry]]
+id = "ref/domain/magic"
+anchor = "rites-subdomain"
 print = '''
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
+
+**Example Apocrypha (Nethys):** Magic is sacred to all Nethysians, yet to the Gebbite arcane philosopher Oushal, magic's greatest quality—arguably its only redeeming quality—was its capacity to outlast all else; she believed that which was ephemeral was meaningless, whereas that which was everlasting would grant its creator glory. During the Age of Destiny, she squandered her family's fortune creating 10 everlasting enchantments of impossible intricacy. Fearing jealous rivals would steal her secrets, she embraced lichdom centuries before Geb and Nex ever fought. When her homeland began to revere undeath millennia later, scholars unearthed Oushal's maddeningly baroque treatise, the _Libram of Ten Eternities_, and acknowledged it as an innovative endorsement of eternal unlife. The demilich Oushal now resides in Mechitar, accepts donations to maintain her eternal spells, and occasionally shares her wisdom with pilgrims.
+
 **Associated Domain:** Magic.
 
-**Replacement Power:** The following granted power replaces the hand of the acolyte power of the Magic domain.
+**Associated Deities:** Abraxas, Asmodeus, Nalinivati, Nethys, Nyarlathotep, Sivanah.
 
-**Divine Vessel (Su):** Whenever you are the target of a divine spell, you can, as a swift action, grant each ally within 15 feet of you a divine boon. This boon grants a +2 bonus on the next attack roll, skill check, or ability check made before the end of their next turn. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+**Replacement Power:** When casting a Rites domain spell with a costly material component—or casting _permanency_ on any domain spell—reduce the cost of the necessary components by 20%. The following granted power replaces the hand of the acolyte power of the Magic domain.
 
-**Replacement Domain Spells:** 2nd level—_bless water_, 5th—_cleanse_, 7th—_resurrection_, 9th_—miracle_.'''
+**Enduring Ritual (Su):** As a swift action when you cast a spell with a duration of at least 1 minute per caster level, you can increase the spell's effective caster level by 1 for the purpose of determining its duration and preventing attempts to dispel it. The effective caster level increases by an additional 1 for every 10 cleric levels you have (maximum +3). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[sanctify corpse](ref/spell/sanctify-corpse)_ UM, 5th—_[permanency](ref/spell/permanency)_, 8th—_[binding](ref/spell/binding)_.'''
 
 [[entry]]
 id = "ref/domain/nobility"
@@ -2737,7 +2720,7 @@ print = "You are a great leader, an inspiration to all who follow the teachings 
 [[entry]]
 id = "ref/domain/nobility"
 anchor = "inspiring-word"
-print = "As a standard action, you can speak an inspiring word to a creature within 30 feet. That creature receives a +2 morale bonus on attack rolls, skill checks, ability checks, and saving throws for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this power a number of times per day equal to 3 + your Wisdom modifier."
+print = "As a standard action, you can speak an inspiring word to a creature within 30 feet. That creature receives a +2 morale bonus on attack rolls, skill checks, ability checks, and saving throws for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your cleric level (minimum 1). You can use this power a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/nobility"
@@ -2747,80 +2730,65 @@ print = "At 8th level, you receive [Leadership](ref/feat/leadership) as a bonus 
 [[entry]]
 id = "ref/domain/nobility"
 anchor = "domain-spells"
-print = "1st—_divine favor_, 2nd—_enthrall_, 3rd—_magic vestment_, 4th—_discern lies_, 5th—_greater command_, 6th—_geas/quest_, 7th—_repulsion_, 8th—_demand_, 9th—_storm of vengeance_."
+print = "1st—_[divine favor](ref/spell/divine-favor)_, 2nd—_[enthrall](ref/spell/enthrall)_, 3rd—_[magic vestment](ref/spell/magic-vestment)_, 4th—_[discern lies](ref/spell/discern-lies)_, 5th—_[greater command](ref/spell/command-greater)_, 6th—_[geas/quest](ref/spell/geas-quest)_, 7th—_[repulsion](ref/spell/repulsion)_, 8th—_[demand](ref/spell/demand)_, 9th—_[storm of vengeance](ref/spell/storm-of-vengeance)_."
 
 [[entry]]
 id = "ref/domain/nobility"
-anchor = "divine-demand"
-print = "At 6th level, you can petition your divine patron for far greater power than you deserve. Activating this ability is a swift action that you must use as you cast a spell that has a reduced (but not negated) effect on a successful save. The saving throw DC of the spell increases by 2, and you gain a +2 bonus on caster level checks to overcome spell resistance with the spell. Any creature that succeeds at the saving throw instead avoids the effect entirely. If half or more of the targets are unaffected, you become [shaken](ref/misc/shaken) for a number of rounds equal to the spell's level. If all of the targets are unaffected, you instead lose the ability to cast divine spells, channel energy, and use domain powers for 1d4+1 rounds; you can end this loss as a full-round action by loudly apologizing to your patron deity as a full-round action that provokes attacks of opportunity. You can use this ability once per day at 6th level, and one additional time per day for every 4 levels beyond 6th."
-
-[[entry]]
-id = "ref/domain/nobility"
-anchor = "inspiring-command"
-print = "As a standard action, you can issue an inspiring command to your allies. The inspiring command affects one ally plus one additional ally for every three cleric levels you possess, who must all be within 30 feet of you. Affected allies gain a +2 insight bonus on attack rolls, AC, combat maneuver defense, and skill checks for 1 round. This is a language-dependant mind-affecting effect."
-
-[[entry]]
-id = "ref/domain/nobility"
-anchor = "sacrificial-bond"
-print = "At 8th level, when an ally within 30 feet takes damage from an attack, you can, as an immediate action, transfer this damage to yourself. This power also transfers any effects that accompany the damage. The damage done to you cannot be reduced in any way. You can use this ability once per day at 8th level, plus on additional time per day at 14th level and 20th level."
-
-[[entry]]
-id = "ref/domain/nobility"
-anchor = "romance-beyond-death"
+anchor = "aristocracy-subdomain"
 print = '''
-You receive [Command Undead](ref/feat/command-undead) or [Turn Undead](ref/feat/turn-undead) as a bonus feat, depending on the type of energy you channel. Increase the DC of the saving throw against these feats' effects by 2 as long as the spirits involved were slain by drowning or killed themselves. If the circumstances of the affected undead's creation was linked to romance, increase the save DC by 4 instead.
+**Associated Domain:** Nobility.
 
-This replaces the leadership domain power of the Nobility domain.'''
+**Associated Deities:** Abadar, Nalinivati.
+
+**Replacement Power:** The following granted power replaces the inspiring word ability of the Nobility domain.
+
+**Noble Visage (Su):** You gain a +1 bonus on Charisma checks and Charisma-based skill checks against creatures that share your creature type (and subtype, if you are a humanoid). This bonus increases by 1 for every 5 levels you possess. As a standard action, you can touch an ally to grant her your noble visage bonus against creatures that share her creature type (or subtype) for 1 minute. When you use this ability, you lose your noble visage bonus for 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 3rd—_[enter image](ref/spell/enter-image)_ APG, 9th—_[overwhelming presence](ref/spell/overwhelming-presence)_ UM.'''
 
 [[entry]]
 id = "ref/domain/nobility"
 anchor = "hubris-subdomain"
 print = '''
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
+
 **Example Apocrypha (Iomedae):** As the Second Mendevian Crusade drew to a close, the crusaders found they had exhausted many of their strongest warriors, forcing them to recruit mercenaries of less noble intentions. At the same time, demons began infiltrating Mendev's ranks, spreading lies, and seeding betrayal. The Third Crusade collapsed nearly as soon as it began, crippled by witch-hunts and bloodthirsty inquisitions. The Church of Iomedae has since reprimanded the overzealous interrogators who led those pogroms, yet a small cult of apostates refuses to accept forgiveness for the faith's lapse. Calling themselves the Children of the Third Crusade, these curious acolytes self-flagellate to seek humility, yet they then lord their righteousness over their peers in shows of disquieting vanity. The crusaders suffer these fanatics' presence, acknowledging them as a living lesson of the crusade's past failures.
 
 **Associated Domains:** Glory, Nobility.
 
 **Associated Deities:** Dispater, General Susumu, Iomedae, Jaidz, Lissala, Olheon, Ydersius.
 
-**Replacement Power:** You gain Intimidate as a class skill; this replaces the Glory domain's increased save DC to resist channel positive energy. The following granted power replaces the divine presence power of the Glory domain or the leadership power of the Nobility domain.
+**Replacement Power:** You gain Intimidate as a class skill; this replaces the Glory domain's increased save DC to resist channel positive energy. The following granted power replaces the divine presence power of the Glory domain or the [leadership](ref/feat/leadership) power of the Nobility domain.
 
 **Divine Demand (Su):** At 6th level, you can petition your divine patron for far greater power than you deserve. Activating this ability is a swift action that you must use as you cast a spell that has a reduced (but not negated) effect on a successful save. The saving throw DC of the spell increases by 2, and you gain a +2 bonus on caster level checks to overcome spell resistance with the spell. Any creature that succeeds at the saving throw instead avoids the effect entirely. If half or more of the targets are unaffected, you become [shaken](ref/misc/shaken) for a number of rounds equal to the spell's level. If all of the targets are unaffected, you instead lose the ability to cast divine spells, channel energy, and use domain powers for 1d4+1 rounds; you can end this loss as a full-round action by loudly apologizing to your patron deity as a full-round action that provokes attacks of opportunity. You can use this ability once per day at 6th level, and one additional time per day for every 4 levels beyond 6th.
 
-**Replacement Domain Spells:** 4th—_hollow heroism_, 7th—_greater hollow heroism_, 9th—_overwhelming presence_. If you are evil, replace the domain spells _bless weapon_ and _holy aura_ with _aid_ and _unholy aura_ respectively.'''
+**Replacement Domain Spells:** 4th—_[hollow heroism](ref/spell/hollow-heroism)_ UI, 7th—_[greater hollow heroism](ref/spell/hollow-heroism-greater)_ UI, 9th—_[overwhelming presence](ref/spell/overwhelming-presence)_ UM.
+
+If you are evil, replace the domain spells _[bless weapon](ref/spell/bless-weapon)_ and _[holy aura](ref/spell/holy-aura)_ with _[aid](ref/spell/aid)_ and _[unholy aura](ref/spell/unholy-aura)_ respectively.'''
 
 [[entry]]
 id = "ref/domain/nobility"
 anchor = "leadership-subdomain"
-print = '''
-**Associated Domain:** Nobility.
-
-**Replacement Power:** The following granted power replaces the inspiring word power of the Nobility domain.
-
-**Inspiring Command (Su):** As a standard action, you can issue an inspiring command to your allies. The inspiring command affects one ally plus one additional ally for every three cleric levels you possess, who must all be within 30 feet of you. Affected allies gain a +2 insight bonus on attack rolls, AC, combat maneuver defense, and skill checks for 1 round. This is a language-dependant mind-affecting effect.
-
-**Replacement Domain Spells:** 1st level—_bless_, 3rd—_prayer_, 6th—_brilliant inspiration_.'''
+print = "**Associated Domain:** Nobility.\n\n**Replacement Power:** The following granted power replaces the inspiring word power of the Nobility domain.\n\n**Inspiring Command (Su):** As a standard action, you can issue an inspiring command to your allies. The inspiring command affects one ally plus one additional ally [for every three](ref/misc/fractions-and-rounding) cleric levels you possess, who must all be within 30 feet of you. Affected allies gain a +2 insight bonus on attack rolls, AC, combat maneuver defense, and skill checks for 1 round. This is a language-dependant mind-affecting effect.\n\n**Replacement Domain Spells:** 1st level—_[bless](ref/spell/bless)_, 3rd—_[prayer](ref/spell/prayer)_, 6th—_[brilliant inspiration](ref/spell/brilliant-inspiration)_\\*."
 
 [[entry]]
 id = "ref/domain/nobility"
 anchor = "martyr-subdomain"
-print = '''
-**Associated Domain:** Nobility.
-
-**Replacement Power:** The following granted power replaces the leadership power of the Nobility domain.
-
-**Sacrificial Bond (Su):** At 8th level, when an ally within 30 feet takes damage from an attack, you can, as an immediate action, transfer this damage to yourself. This power also transfers any effects that accompany the damage. The damage done to you cannot be reduced in any way. You can use this ability once per day at 8th level, plus on additional time per day at 14th level and 20th level.
-
-**Replacement Domain Spells:** 2nd—_shield other_, 6th—_sacrificial oath_.'''
+print = "**Associated Domain:** Nobility.\n\n**Replacement Power:** The following granted power replaces the [leadership](ref/feat/leadership) power of the Nobility domain.\n\n**Sacrificial Bond (Su):** At 8th level, when an ally within 30 feet takes damage from an attack, you can, as an immediate action, transfer this damage to yourself. This power also transfers any effects that accompany the damage. The damage done to you cannot be reduced in any way. You can use this ability once per day at 8th level, plus on additional time per day at 14th level and 20th level.\n\n**Replacement Domain Spells:** 2nd—_[shield other](ref/spell/shield-other)_, 6th—_[sacrificial oath](ref/spell/sacrificial-oath)_\\*."
 
 [[entry]]
 id = "ref/domain/nobility"
-anchor = "naderi"
+anchor = "variant-domain-powers"
 print = '''
+Presented below are brief notes on six faiths of the Inner Sea region well known for their specific stances for or against spiritual possession and supernatural hauntings. In addition, each featured faith is given a variant domain power for one domain granted by the deity. A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter.
+
+#### Naderi
+
 As worshipers of the goddess of drowning, romantic tragedy, and suicide, Naderi's faithful are often fraught with encounters of the supernatural variety. Her followers contend more with undead than they do outsiders or magical possession, more as a matter of her portfolio than because of any actual training against such forces. Her divine worshipers use conventional means of defeating haunts or possessing spirits, but have additional power over those tied to means of death in Naderi's portfolio.
 
 **Romance Beyond Death (Su):** You receive [Command Undead](ref/feat/command-undead) or [Turn Undead](ref/feat/turn-undead) as a bonus feat, depending on the type of energy you channel. Increase the DC of the saving throw against these feats' effects by 2 as long as the spirits involved were slain by drowning or killed themselves. If the circumstances of the affected undead's creation was linked to romance, increase the save DC by 4 instead.
 
-This replaces the leadership domain power of the Nobility domain.'''
+This replaces the [leadership](ref/feat/leadership) domain power of the Nobility domain.'''
 
 [[entry]]
 id = "ref/domain/plant"
@@ -3048,42 +3016,26 @@ print = "At 8th level, you can emit a 30-foot aura that wards against death for 
 [[entry]]
 id = "ref/domain/repose"
 anchor = "domain-spells"
-print = "1st—_deathwatch_, 2nd—_gentle repose_, 3rd—_speak with dead_, 4th—_death ward_, 5th—_slay living_, 6th—_undeath to death_, 7th—_destruction_, 8th—_waves of exhaustion_, 9th—_wail of the banshee_."
-
-[[entry]]
-id = "ref/domain/repose"
-anchor = "speak-with-dead"
-print = "At 8th level, as a standard action, you can ask one question of a dead creature as if using _[speak with dead](ref/spell/speak-with-dead)_. The dead creature you are questioning does not gain a Will saving throw if your alignments are different. You can use this ability a number of times per day equal to your cleric level."
-
-[[entry]]
-id = "ref/domain/repose"
-anchor = "spirit-touch"
-print = "At 6th level, as a swift action, you can give your natural weapons or any weapons you wield the 9host touch weapon special ability. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive."
-
-[[entry]]
-id = "ref/domain/repose"
-anchor = "touch-the-spirit-world"
-print = "With a touch, you can empower a weapon to affect incorporeal creatures. The weapon touched deals half damage to incorporeal creatures, or full damage if it is a magic weapon. This benefit lasts for a number of rounds equal to your cleric level. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/repose"
-anchor = "exorcism-of-undeath"
-print = '''
-Once per day as a full-round action, you can try to end any possession spells or effects, or effects that directly exercise mental control over a creature, as long as the effect was caused by an undead creature. You must touch the affected creature (this requires a melee touch attack if the target is neither willing nor helpless) and use a vial of [holy water](ref/eq-weapon/holy-water) as a material component that is consumed as part of using this ability. The target must immediately attempt a new Will save against the original save DC of the controlling effect. If the save is successful, the possession effect immediately ends, as if the target had succeeded at its original saving throw. If the possessing force is a [ghost](ref/template/ghost) or similar undead, it manifests adjacent to the target and is [staggered](ref/misc/staggered) for 1 round.
-
-This replaces the ward against death domain power of the Repose domain.'''
+print = "1st—_[deathwatch](ref/spell/deathwatch)_, 2nd—_[gentle repose](ref/spell/gentle-repose)_, 3rd—_[speak with dead](ref/spell/speak-with-dead)_, 4th—_[death ward](ref/spell/death-ward)_, 5th—_[slay living](ref/spell/slay-living)_, 6th—_[undeath to death](ref/spell/undeath-to-death)_, 7th—_[destruction](ref/spell/destruction)_, 8th—_[waves of exhaustion](ref/spell/waves-of-exhaustion)_, 9th—_[wail of the banshee](ref/spell/wail-of-the-banshee)_."
 
 [[entry]]
 id = "ref/domain/repose"
 anchor = "ancestors-subdomain"
+print = "**Associated Domain:** Repose.\n\n**Replacement Power:** The following granted power replaces the ward against death power of the Repose domain.\n\n**[Speak With Dead](ref/spell/speak-with-dead) (Su):** At 8th level, as a standard action, you can ask one question of a dead creature as if using _speak with dead_. The dead creature you are questioning does not gain a Will saving throw if your alignments are different. You can use this ability a number of times per day equal to your cleric level.\n\n**Replacement Domain Spells:** 4th—_[rest eternal](ref/spell/rest-eternal)_\\*, 6th—_[geas/quest](ref/spell/geas-quest)_."
+
+[[entry]]
+id = "ref/domain/repose"
+anchor = "psychopomp-subdomain"
 print = '''
-**Associated Domain:** Repose.
+**Associated Domains:** Death, Repose.
 
-**Replacement Power:** The following granted power replaces the ward against death power of the Repose domain.
+**Associated Deity:** Pharasma.
 
-**Speak With Dead (Su):** At 8th level, as a standard action, you can ask one question of a dead creature as if using _[speak with dead](ref/spell/speak-with-dead)_. The dead creature you are questioning does not gain a Will saving throw if your alignments are different. You can use this ability a number of times per day equal to your cleric level.
+**Replacement Power:** The following granted power replaces the death's embrace ability of the Death domain or the ward against death ability of the Repose domain. [Psychopomps](ref/family/psychopomp) are a race of neutral outsiders (_Pathfinder RPG Bestiary 4_ 217).
 
-**Replacement Domain Spells:** 4th—_rest eternal_, 6th—_geas/quest_.'''
+**Spirit Touch (Su):** At 6th level, as a swift action, you can give your natural weapons or any weapons you wield the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive.
+
+**Replacement Domain Spells:** 3rd—_[chains of perdition](ref/spell/chain-of-perdition)_ UC, 6th—_[planar ally](ref/spell/planar-ally)_ (psychopomps only), 8th—_[trap the soul](ref/spell/trap-the-soul)_.'''
 
 [[entry]]
 id = "ref/domain/repose"
@@ -3095,26 +3047,21 @@ print = '''
 
 **Touch the Spirit World (Su):** With a touch, you can empower a weapon to affect incorporeal creatures. The weapon touched deals half damage to incorporeal creatures, or full damage if it is a magic weapon. This benefit lasts for a number of rounds equal to your cleric level. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 3rd—_animate dead_, 6th—_antilife shield_, 9th—_trap the soul_.'''
-
-[[entry]]
-id = "ref/domain/repose"
-anchor = "psychopomp-susoomaln"
-print = '''
-**Associated Domains:** Death, Repose.
-
-**Associated Deity:** Pharasma.
-
-**Replacement Power:** The following granted power replaces the death's embrace ability of the Death domain or the ward against death ability of the Repose domain. Psychopomps are a race of neutral outsiders (Pathfinder RPG Bestiary 4 217).
-
-**Spirit Touch (Su):** At 6th level, as a swift action, you can give your natural weapons or any weapons you wield the 9host touch weapon special ability. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive.
-
-**Replacement Domain Spells:** 3rd-chains of perdition, 6th-planar ally (psychopomps only), 8th-trap the soul.'''
+**Replacement Domain Spells:** 3rd—_[animate dead](ref/spell/animate-dead)_, 6th—_[antilife shield](ref/spell/antilife-shell)_, 9th—_[trap the soul](ref/spell/trap-the-soul)_.'''
 
 [[entry]]
 id = "ref/domain/repose"
 anchor = "pharasma-friendly-souls-subdomain"
+print = "**3rd-level domain spell:** Replace _[animate dead](ref/spell/animate-dead)_ with _[speak with dead](ref/spell/speak-with-dead)_."
+
+[[entry]]
+id = "ref/domain/repose"
+anchor = "variant-domain-powers"
 print = '''
+Presented below are brief notes on six faiths of the Inner Sea region well known for their specific stances for or against spiritual possession and supernatural hauntings. In addition, each featured faith is given a variant domain power for one domain granted by the deity. A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter.
+
+#### Pharasma
+
 The Lady of Graves seeks the destruction of undead, be they corporeal or manifested spirits. Inquisitors of Pharasma scour the world for signs of the undead, destroying such abominations on sight by means both traditional and esoteric in nature. As a result, most people come first to the church of Pharasma when seeking assistance against foul spirits. One unusual facet of Pharasma's faithful is their reluctance to excise non-undead spirits, such as demons or devils. Only the most altruistic of Pharasmin priests offer their services against possessing outsiders, as most faithful see battling such foes as being beyond their true calling.
 
 **Exorcism of Undeath (Sp):** Once per day as a full-round action, you can try to end any possession spells or effects, or effects that directly exercise mental control over a creature, as long as the effect was caused by an undead creature. You must touch the affected creature (this requires a melee touch attack if the target is neither willing nor helpless) and use a vial of [holy water](ref/eq-weapon/holy-water) as a material component that is consumed as part of using this ability. The target must immediately attempt a new Will save against the original save DC of the controlling effect. If the save is successful, the possession effect immediately ends, as if the target had succeeded at its original saving throw. If the possessing force is a [ghost](ref/template/ghost) or similar undead, it manifests adjacent to the target and is [staggered](ref/misc/staggered) for 1 round.
