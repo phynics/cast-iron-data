@@ -2481,49 +2481,6 @@ audible components.
 '''
 
 [[resolution]]
-id = "ref/mystery/battle"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "9aff6469023427add0e2aa95906894b0c7696ae8ea4fac6756b7e23a6f6163c8"
-print = "Advanced Player's Guide p. 45"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become an avatar of battle.
-
-**Full-round:** You can take a full-attack action and move up to your speed (you can move before or after the attacks).
-
-**Passive:** Whenever you score a critical hit, you can ignore any DR the target might possess. You gain a +4 insight bonus to your AC for the purpose of confirming critical hits against you.
-
-When you are below 0 hit points, you do not die until your negative total is in excess of twice your
-Constitution score.
-'''
-
-[[resolution]]
-id = "ref/mystery/bones"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "51f1fd99c9f9375537650b487cadd177ad089e3ed51a030f0baeb57c7d909c5d"
-print = "Advanced Player's Guide p. 46"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a master of death.
-
-**Free:** Once per round, you can cast [bleed](ref/spell/bleed) or [stabilize](ref/spell/stabilize).
-
-**Ability:** If you are brought to below 0 hit points, you automatically stabilize.
-
-You can cast _[animate dead](ref/spell/animate-dead)_ at will without paying a material component cost (although you are still subject to the usual Hit Die control limit).
-
-Once per day, you can cast [power word kill](ref/spell/power-word-kill), but the spell can target a creature with 150 hit points or less.
-'''
-
-[[resolution]]
 id = "ref/mystery/elemental"
 name = "Elemental Aegis (Su)"
 occurrence = 1
@@ -2676,20 +2633,6 @@ spiritual energy.
 **Ability:** You gain an insight bonus equal to your Charisma modifier to your AC and on all saving throws and [Knowledge](ref/skill/knowledge-all) checks.
 
 Once per day, you may cast [extended](ref/feat/extend-spell) [dominate monster](ref/spell/dominate-monster) as a [spell-like ability](ref/umr/spell-like-abilities). With this ability, you may dominate a number of creatures equal to double your Charisma modifier.
-'''
-
-[[resolution]]
-id = "ref/mystery/life"
-name = "Healing Hands (Ex)"
-occurrence = 1
-span_sha256 = "da25f334357720d8391afd206141114286d2b4e205e5be5f217d61e826157cd2"
-print = "Advanced Player's Guide p. 49"
-replacement = '''
-**Healing Hands (Ex)**
-
-**Passive:** You gain a +4 bonus on [Heal](ref/skill/heal) checks.
-
-You may provide first aid to two people or treat two people for poison as a **standard action** (make a separate Heal check for each creature). When using the Heal skill to treat wounds from [caltrops](ref/eq-misc/caltrops) (and so on), treat deadly wounds, treat poison, treat disease, or treat long-term care, you may treat double the normal number of people you may treat at the same time. You may provide long-term care for yourself.
 '''
 
 [[resolution]]
@@ -5211,26 +5154,6 @@ attacks.
 **Special:** This attack uses the weapon's critical range (20, 19-20, or 18-20 and modified by the
 _keen_ weapon property or similar effects), but the spell effect only deals ×2 damage on a
 successful critical hit, while the weapon damage uses its own critical modifier.
-'''
-
-[[resolution]]
-id = "ref/mystery/life"
-name = "Combat Healer (Su)"
-occurrence = 1
-span_sha256 = "fc3de7eb728685ab734c2c0c152251a385673b77ead30861f206f9663f2c1133"
-print = "Advanced Player's Guide p. 49"
-replacement = '''
-**Combat Healer (Su)**
-
-**Flavor:** As the [battle](ref/mystery/battle) mystery revelation.
-
-**Ability:** Whenever you cast a cure spell (a spell with "cure" in its name), you can cast it as a
-**swift action**, as if using the [Quicken Spell](ref/feat/quicken-spell) feat, by expending two
-spell slots. This does not increase the level of the spell.
-
-**Usage:** 1 time/day + 1 per 4 oracle levels beyond 7th
-
-**Prereq:** 7th-level oracle
 '''
 
 [[resolution]]
