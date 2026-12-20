@@ -13,38 +13,27 @@ page = "40"
 [fields]
 kind = "class_option"
 group = "hellknight-order"
+features = [
+  { anchor = "mute" },
+  { anchor = "dismantle" },
+  { anchor = "ruin" },
+]
 +++
 
-**Symbol**
+**Symbol:** a spiked wheel.
 
-**Details:** A spiked wheel
+**Headquarters:** Citadel Rivad, near Westcrown.
 
-**Headquarters**
+**Leader:** Lictor Darcyne Wrens (LN female human sorcerer 10/Hellknight (ISWG) 1).
 
-**Details:** Citadel Rivad, near Westcrown
+**Members:** denigrators of art and poetry, patriots, technology-haters, traditionalists.
 
-**Leader**
+**Armor Features:** muscular design, sleek helm, flayed cloak.
 
-**Details:** Lictor Darcyne Wrens (LN female human sorcerer 10/Hellknight 1)
+**Favored Weapon:** [longsword](ref/eq-weapon/longsword) or [whip](ref/eq-weapon/whip).
 
-**Members**
-
-**Details:** Denigrators of art and poetry, patriots, technology-haters, traditionalists
-
-**Armor Features**
-
-**Details:** Muscular design, sleek helm, flayed cloak
-
-**Favored Weapon**
-
-**Details:** [Longsword](ref/eq-weapon/longsword) or [whip](ref/eq-weapon/whip)
-
-**Reckoning**
-
-**Benefit:** Gain a +4 bonus on Fortitude saving throws to resist poison. This increases to +6
-against ingested poisons.
-
-**Reckoning:** Endure internal burns.
+**Reckoning:** Endure internal burns. Gain a +4 bonus on Fortitude saving throws to resist poison.
+This increases to +6 against ingested poisons.
 
 Order of the Rack Hellknights hate wastefulness of both thought and deed. They crush pointless
 dreams, end rebellions, and trample frivolous or dangerous inventions. They also closely observe
@@ -53,8 +42,10 @@ destroying seditious writing and strange inventions.
 
 ### Tenets
 
+Order of the Rack Hellknights work to uphold the following tenets.
+
 - I will seek the chaos that manifests in common words and thoughts.
-- Those who lack direction will find guidance by my hand - whether the palm or the fist.
+- Those who lack direction will find guidance by my hand—whether the palm or the fist.
 - I will take the tools from the grasp of those who would craft their own dooms, whether they would
   do so intentionally or unintentionally.
 - Though the flag of no nation has my alliance, every rebel is my foe.
@@ -66,35 +57,29 @@ destroying seditious writing and strange inventions.
 
 ### [Hellknight Obedience](ref/feat/hellknight-obedience) Boons
 
-**1: Mute (Su)**
+## 1: Mute (Su) {#mute}
 
-**Standard:** Three times per day, you can target a single creature within 100 feet. If the creature
-fails a Will saving throw (DC = 10 + 1/2 your Hit Dice + your Charisma modifier), the creature
-cannot make any sounds for a number of rounds equal to your character level. This prevents the
-target from speaking, otherwise making noise, casting spells with verbal components, and using
-similar abilities with auditory effects.
+Three times per day as a standard action, you can target a single creature within 100 feet. If the
+creature fails a Will saving throw (DC = 10 + 1/2 your Hit Dice + your Charisma modifier), the
+creature cannot make any sounds for a number of rounds equal to your character level. This prevents
+the target from speaking, otherwise making noise, casting spells with verbal components, and using
+similar abilities with auditory effects. Each round on its turn, the target can attempt a new saving
+throw to end the effect. This effect is [dismissable](ref/misc/dismissible). It does not make the
+target immune to sonic or language-based attacks, spells, or effects.
 
-**Special:** Each round on its turn, the target can attempt a new saving throw to end the effect.
-This effect is [dismissible](ref/misc/dismissible). It does not make the target immune to sonic or
-language-based attacks, spells, or effects.
+## 2: Dismantle (Su) {#dismantle}
 
-**2: Dismantle (Su)**
+Once per day as a standard action, you can cause a cloud of thick, brown fog to arise from a chosen
+point within 200 feet. This cloud functions as per _[fog cloud](ref/spell/fog-cloud)_, using your
+character level as your caster level, except the fog [spreads](ref/misc/spread) in a 10-foot radius,
+and every creature or object within is affected as per _[rusting grasp](ref/spell/rusting-grasp)_,
+without any touch attacks required. Attended metal objects, including weapons and armor, receive a
+Fortitude saving throw to negate this effect using their wielder's Fortitude saving throw bonus (DC
+= 10 + 1/2 your Hit Dice + your Charisma modifier). Creatures within the cloud are affected by the
+rusting effect only once, not every round, but creatures that move back into the area are exposed
+again. You and your possessions can enter the cloud and not be affected. This effect is dismissable.
 
-**Standard:** Once per day, you can cause a cloud of thick, brown fog to arise from a chosen point
-within 200 feet. This cloud functions as per [fog cloud](ref/spell/fog-cloud), using your character
-level as your caster level, except the fog [spreads](ref/misc/spread) in a 10-foot radius, and every
-creature or object within is affected as per [rusting grasp](ref/spell/rusting-grasp), without any
-touch attacks required.
+## 3: Ruin (Sp) {#ruin}
 
-Attended metal objects, including weapons and armor, receive a Fortitude saving throw to negate this
-effect using their wielder's Fortitude saving throw bonus (DC = 10 + 1/2 your Hit Dice + your
-Charisma modifier). Creatures within the cloud are affected by the rusting effect only once, not
-every round, but creatures that move back into the area are exposed again.
-
-**Special:** You and your possessions can enter the cloud and not be affected. This effect is
-dismissible.
-
-**3: Ruin (Sp)**
-
-**Standard:** Once per day, you can use [greater shout](ref/spell/shout-greater) as a
+Once per day as a standard action, you can use _[greater shout](ref/spell/shout-greater)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) (DC = 18 + your Charisma modifier).
