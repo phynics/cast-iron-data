@@ -224,6 +224,18 @@ def source_page(front: str, book: str) -> str:
     return match.group(1) if match else ""
 
 
+APG_WRITTEN_HEX_REGIONS = {
+    "ref/hex/hags-eye": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 67, "Hag’s Eye (Su)", "Hag’s Eye (Su):",
+        ((468, 800, 1014, 1050), (108, 445, 780, 870)), "spent in 1-minute increments.",
+        region_folios=(67, 68), continuations=(1,)),
+    "ref/hex/slumber": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 66, "Slumber (Su)", "Slumber (Su):",
+        ((468, 800, 942, 1050), (108, 445, 600, 636)), "be the target of this hex again for 1 day.",
+        region_folios=(66, 67), continuations=(1,)),
+}
+
+
 def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, requested: list[str] | None = None) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
     """Return (entry, anchor) -> print text and head using the book's matching extraction path."""
     options = CLASS_OPTIONS
@@ -296,10 +308,11 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
-        if options.has_single_option_region(book, entry.id):
+        audit_region = APG_WRITTEN_HEX_REGIONS.get(entry.id) if book == "advanced-players-guide" else None
+        if audit_region or options.has_single_option_region(book, entry.id):
             # Render links from the entry so the same linked book references are omitted as on write.
             links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
-            texts[(entry.id, row["anchor"])] = options.single_option_region_print(source, entry.id, page, links)
+            texts[(entry.id, row["anchor"])] = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
             continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
             texts[(entry.id, row["anchor"])] = options.plane_hopper_printed_single(source, entry.id, last_page)
@@ -537,6 +550,54 @@ def elemental_school_window(source, book, entry):
     return head, [CLASS_OPTIONS.fp.Para("para", [(printed + spells, False, False)], page, 0)], written
 
 
+WILDERNESS_BLESSING_WINDOWS = {
+    "ref/blessing/earthquake": ("Earthquake", (108, 445, 614, 614),
+                               ((108, 445, 636, 816),), "immune to this ability for 24 hours."),
+    "ref/blessing/flood": ("Flood", (108, 445, 848, 848),
+                          ((108, 445, 870, 1086), (466, 800, 96, 114)), "instead of your Strength modifier."),
+    "ref/blessing/tornado": ("Tornado", (466, 800, 146, 146),
+                            ((466, 800, 168, 330),), "to move adjacent to you."),
+    "ref/blessing/wildfire": ("Wildfire", (466, 800, 362, 362),
+                             ((466, 800, 384, 564),), "2d6 points of fire damage."),
+}
+
+
+def wilderness_option_window(source, entry_id):
+    if source is None:
+        raise ValueError(f"{entry_id}: missing Ultimate Wilderness PDF")
+    erosion = entry_id == "ref/druiddomain/erosion"
+    folio = 46 if erosion else 97
+    physical = CLASS_OPTIONS.unique_pdf_folio(source, folio, entry_id)
+
+    def text(bounds):
+        runs = CLASS_OPTIONS.region_runs(source, physical, bounds)
+        return CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+
+    if erosion:
+        title = "Erosion Domain"
+        heading = (466, 800, 164, 164)
+        intro = text((466, 800, 114, 132))
+        tail = text((466, 800, 186, 690))
+        if (intro != "The following domains are available to druids with suitable archetypes or divine patrons."
+                or not tail.endswith("9th—implosion.") or text((466, 800, 722, 722)) != "Vermin Domain"):
+            raise ValueError(f"{entry_id}: its verified eligibility or spell-list boundary changed")
+        passages = [intro, title, tail]
+    else:
+        name, heading, regions, end = WILDERNESS_BLESSING_WINDOWS[entry_id]
+        title = f"{name} Blessing"
+        intro = text((108, 445, 546, 582))
+        tail = " ".join(text(box) for box in regions)
+        if (text((108, 445, 506, 524)) != "DISASTER BLESSINGS (WARPRIEST BLESSINGS)"
+                or not intro.endswith("offer these disaster blessings as options for their warpriests.")
+                or not tail.endswith(end)):
+            raise ValueError(f"{entry_id}: its shared introduction or power boundary changed")
+        passages = [intro, tail]
+    if text(heading) != title:
+        raise ValueError(f"{entry_id}: its printed title boundary changed")
+    head = CLASS_OPTIONS.fp.Para("title", [(title, True, False)], folio, 0)
+    return head, [CLASS_OPTIONS.fp.Para("para", [(passage, False, False)], folio, 0) for passage in passages]
+
+
 def multi_audit(args) -> int:
     """The two-way sentence audit of the written multi-power entries (ruling 66): the sentences of the printed window of the entry (the title of the
     entry to the next title) and of each variant section that another book prints, read from the pages again, against the sentences of the entry."""
@@ -608,6 +669,12 @@ def multi_audit(args) -> int:
         elif book == "champions-of-purity" and eid in options.PURITY_INQUISITIONS:
             try:
                 head, *window = options.purity_inquisition_section(load_pub(book), eid)
+            except ValueError as error:
+                exceptions.append(f"{eid}: {error}")
+                continue
+        elif book == "ultimate-wilderness" and (eid in WILDERNESS_BLESSING_WINDOWS or eid == "ref/druiddomain/erosion"):
+            try:
+                head, window = wilderness_option_window(load_pub(book), eid)
             except ValueError as error:
                 exceptions.append(f"{eid}: {error}")
                 continue
@@ -725,6 +792,22 @@ def self_test() -> int:
     if not eq(squashed(window_text(school_window)),
               squashed("The wizard gains a power. 9th—etherealness, telekinetic storm."),
               "elemental school includes the last spell row and stops before the next section"):
+        return 1
+
+    flood_source = CLASS_OPTIONS.fp.Book({"1": 12}, {98: [
+        (506, 108, 1, "DISASTER BLESSINGS", 200),
+        (524, 108, 1, "(WARPRIEST BLESSINGS)", 200),
+        (546, 108, 1, "Deities may offer these disaster blessings as options for their warpriests.", 200),
+        (848, 108, 1, "Flood Blessing", 200),
+        (1086, 108, 1, "Use your Wisdom modifier", 200),
+        (114, 466, 1, "instead of your Strength modifier.", 200),
+        (146, 466, 1, "Tornado Blessing", 200),
+    ]}, {98: 97}, set())
+    _, flood_window = wilderness_option_window(flood_source, "ref/blessing/flood")
+    if not eq(window_text(flood_window).strip(),
+              "Deities may offer these disaster blessings as options for their warpriests. "
+              "Use your Wisdom modifier instead of your Strength modifier.",
+              "Flood includes the shared intro and right-column continuation before Tornado"):
         return 1
 
     good = [

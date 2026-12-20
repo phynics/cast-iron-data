@@ -13,157 +13,123 @@ page = "43"
 [fields]
 kind = "class_option"
 group = "shaman-spirit"
+features = [
+  { anchor = "arcane-enlightenment" },
+  { anchor = "benefit-of-wisdom" },
+  { anchor = "brain-drain" },
+  { anchor = "confusion-curse" },
+  { anchor = "share-knowledge" },
+  { anchor = "monstrous-insight" },
+  { anchor = "automatic-writing" },
+  { anchor = "perfect-knowledge" },
+]
 +++
 
 A shaman who selects the lore spirit appears far wiser and knowing that her age would suggest.
 Though she can seem unassuming, her eyes give the impression she is peering deep into all she looks
 at, seeing the secrets of the essential merely by concentrating.
 
-**Spirit Magic Spells**
-
-**Info:** The shaman gains these spells at the listed spell levels.
-
-**Spells:** Identify (1st)
-
-**Spells:** Tongues (2nd)
-
-**Spells:** Locate object (3rd)
-
-**Spells:** Legend lore (4th)
-
-**Spells:** Contact other plane (5th)
-
-**Spells:** Mass owl's wisdom (6th)
-
-**Spells:** Vision (7th)
-
-**Spells:** Moment of prescience (8th)
-
-**Spells:** Time stop (9th)
+**Spirit Magic Spells:** _[Identify](ref/spell/identify)_ (1st), _[tongues](ref/spell/tongues)_
+(2nd), _[locate object](ref/spell/locate-object)_ (3rd), _[legend lore](ref/spell/legend-lore)_
+(4th), _[contact other plane](ref/spell/contact-other-plane)_ (5th),
+_[mass owl's wisdom](ref/spell/owls-wisdom-mass)_ (6th), _[vision](ref/spell/vision)_ (7th),
+_[moment of prescience](ref/spell/moment-of-prescience)_ (8th), _[time stop](ref/spell/time-stop)_
+(9th).
 
 ### Hexes
 
-A shaman who chooses the Lore spirit can select from the following hexes.
+A shaman who chooses the lore spirit can select from the following hexes.
 
-**Arcane Enlightenment (Su)**
+#### Arcane Enlightenment (Su) {#arcane-enlightenment}
 
-**Flavor:** The shaman's native intelligence grants her the ability to tap into arcane lore.
+The shaman's native intelligence grants her the ability to tap into arcane lore. The shaman can add
+a number of spells from the sorcerer/wizard spell list equal to her Charisma modifier (minimum 1) to
+the list of shaman spells she can prepare. To cast these spells she must have an Intelligence score
+equal to at least 10 + the spell's level, but the saving throw DCs of these spells are based on her
+Wisdom rather than Intelligence. When she casts these spells, they are treated as divine rather than
+arcane. Each time the shaman gains a level after taking this hex, she can choose to replace one of
+these spells for a new spell on the wizard/sorcerer spell list.
 
-**Ability:** The shaman can add a number of spells from the sorcerer/wizard spell list equal to her
-Charisma modifier (minimum 1) to the list of shaman spells she can prepare. To cast these spells she
-must have an Intelligence score equal to at least 10 + the spell's level, but the saving throw DCs
-of these spells are based on her Wisdom rather than Intelligence. When she casts these spells, they
-are treated as divine rather than arcane.
+#### Benefit of Wisdom (Ex) {#benefit-of-wisdom}
 
-**Special:** Each time the shaman gains a level after taking this hex, she can choose to replace one
-of these spells for a new spell on the wizard/sorcerer spell list.
+The shaman relies on wisdom rather than intellect to gain and retain knowledge. She can use her
+Wisdom modifier instead of her Intelligence modifier on all Intelligence-based skill checks.
 
-**Benefit of Wisdom (Ex)**
+#### Brain Drain (Su) {#brain-drain}
 
-**Flavor:** The shaman relies on wisdom rather than intellect to gain and retain knowledge.
-
-**Ability:** She can use her Wisdom modifier instead of her Intelligence modifier on all
-Intelligence-based skill checks.
-
-**Brain Drain (Su)**
-
-**Standard:** The shaman violently probes the mind of a single intelligent enemy within 30 feet. The
-target can attempt a Will saving throw to negate the effect. If it succeeds, it immediately knows
-the source of the mental prying; otherwise, it's wracked with pain and takes 1d4 points of damage
-for every 2 levels the shaman possesses.
-
-On the round following her successful use of this ability, the shaman can take a **full-round
-action** to sort through the jumble of stolen thoughts and memories to attempt a single Knowledge
-check using the victim's bonus with that skill.
-
+As a standard action, the shaman violently probes the mind of a single intelligent enemy within 30
+feet. The target can attempt a Will saving throw to negate the effect. If it succeeds, it
+immediately knows the source of the mental prying; otherwise, it's wracked with pain and takes 1d4
+points of damage for every 2 levels the shaman possesses. On the round following her successful use
+of this ability, the shaman can take a full-round action to sort through the jumble of stolen
+thoughts and memories to attempt a single Knowledge check using the victim's bonus with that skill.
 The random stolen thoughts remain in the shaman's mind for a number of rounds equal to her Charisma
 modifier (minimum 1), and she can treat the knowledge gained as if she used
-[detect thoughts](ref/spell/detect-thoughts).
+_[detect thoughts](ref/spell/detect-thoughts)_. This is a mind-affecting effect. Once she
+successfully affects a creature, she cannot use this hex on that creature again for 24 hours.
 
-**Special:** This is a mind-affecting effect. Once she successfully affects a creature, she cannot
-use this hex on that creature again for 24 hours.
+#### Confusion Curse (Ex) {#confusion-curse}
 
-**Confusion Curse (Ex)**
-
-**Flavor:** The shaman's command of lore can cause weaker minds to become mired in confusion.
-
-**Ability:** The shaman chooses a single intelligent target within 30 feet. That creature must
-succeed at a Will saving throw or become [confused](ref/misc/confused) for a number of rounds equal
-to the shaman's Charisma modifier (minimum 1).
-
-**Special:** Once affected by this hex, the creature cannot be the target of this hex again for 24
+The shaman's command of lore can cause weaker minds to become mired in confusion. The shaman chooses
+a single intelligent target within 30 feet. That creature must succeed at a Will saving throw or
+become [confused](ref/misc/confused) for a number of rounds equal to the shaman's Charisma modifier
+(minimum 1). Once affected by this hex, the creature cannot be the target of this hex again for 24
 hours.
 
-**Share Knowledge (Su)**
+#### Share Knowledge (Su) {#share-knowledge}
 
-**Ability:** The shaman targets a single willing ally within 30 feet and shares her knowledge and
-experience with that target for a number of minutes equal to her Charisma modifier. During that
-time, the subject knows the languages that the shaman does and uses the shaman's skill modifier on
-all Knowledge checks instead of its own.
-
-**Special:** A creature affected by this hex cannot be affected by it again for 24 hours.
+The shaman targets a single willing ally within 30 feet and shares her knowledge and experience with
+that target for a number of minutes equal to her Charisma modifier. During that time, the subject
+knows the languages that the shaman does and uses the shaman's skill modifier on all Knowledge
+checks instead of its own. A creature affected by this hex cannot be affected by it again for 24
+hours.
 
 ### Spirit Animal
 
-**Spirit Animal**
-
-**Flavor:** The shaman's spirit animal appears to be quiet and unassuming.
-
-**Passive:** It gains a +2 bonus on Initiative checks and a +4 bonus on Stealth checks.
+The shaman's spirit animal appears to be quiet and unassuming. It gains a +2 bonus on Initiative
+checks and a +4 bonus on Stealth checks.
 
 ### Spirit Ability
 
-A shaman who chooses the Lore spirit as her _spirit_ or _wandering spirit_ gains the following
-ability.
+A shaman who chooses the lore spirit as her spirit or wandering spirit gains the following ability.
 
-**Monstrous Insight (Su)**
+#### Monstrous Insight (Su) {#monstrous-insight}
 
-**Flavor:** The shaman can identify creatures and gain insight into their strengths and weaknesses.
-
-**Standard:** The shaman can attempt a [Knowledge](ref/skill/knowledge-all) skill check to identify
-a creature and its abilities (using the appropriate skill for the monster's type) with an insight
-bonus equal to her shaman level.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Special:** Whether or not the check is successful, she also gains a +2 insight bonus for 1 minute
-on attack rolls made against that creature and a +2 insight bonus to her AC against attacks made by
-that creature. These bonuses last for 1 minute.
+The shaman can identify creatures and gain insight into their strengths and weaknesses. As a
+standard action, the shaman can attempt a [Knowledge](ref/skill/knowledge-all) skill check to
+identify a creature and its abilities (using the appropriate skill for the monster's type) with an
+insight bonus equal to her shaman level. Whether or not the check is successful, she also gains a +2
+insight bonus for 1 minute on attack rolls made against that creature and a +2 insight bonus to her
+AC against attacks made by that creature. These bonuses last for 1 minute. The shaman can use this
+ability a number of times per day equal to 3 + her Charisma modifier.
 
 ### Greater Spirit Ability
 
-A shaman who chooses the Lore spirit as her _spirit_ or _wandering spirit_ gains the following
-ability upon having access to the greater version of that spirit.
+A shaman who chooses the lore spirit as her spirit or wandering spirit gains the following ability
+upon having access to the greater version of that spirit.
 
-**Automatic Writing (Su)**
+#### Automatic Writing (Su) {#automatic-writing}
 
-**Ability:** Once per day, the shaman can spend 10 minutes in uninterrupted meditation to tap into
-greater understanding. During this period, her hands produce mysterious writings pertaining to the
-future. This writing takes the form of [divination](ref/spell/divination) with 90% effectiveness.
-
-**Usage:** 1 time/day + 1 per 4 shaman levels beyond 8th
+Once per day, the shaman can spend 10 minutes in uninterrupted meditation to tap into greater
+understanding. During this period, her hands produce mysterious writings pertaining to the future.
+This writing takes the form of _[divination](ref/spell/divination)_ with 90% effectiveness. The
+shaman can use this ability an additional time per day at 12th, 16th, and 20th levels.
 
 ### True Spirit Ability
 
-A shaman who chooses the Lore spirit as her _spirit_ or _wandering spirit_ gains the following
-ability upon having access to the true version of that spirit.
+A shaman who chooses the lore spirit as her spirit or wandering spirit gains the following ability
+upon having access to the true version of that spirit.
 
-**Perfect Knowledge (Ex)**
+#### Perfect Knowledge (Ex) {#perfect-knowledge}
 
-**Ability:** The shaman gains the benefit of the [tongues](ref/spell/tongues) spell permanently. She
-also gains a +10 competence bonus on all Knowledge, Linguistics, and Spellcraft checks.
+The shaman gains the benefit of the _[tongues](ref/spell/tongues)_ spell permanently. She also gains
+a +10 competence bonus on all Knowledge, Linguistics, and Spellcraft checks.
 
 ### Manifestation
 
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes an unending font of knowledge and lore.
-
-**Ability:** She can take 20 on all Knowledge skill checks, including those she isn't trained in.
-
-Her understanding of the fundamental underpinnings of reality has also become so advanced that she
-can cast [wish](ref/spell/wish) once per day. This doesn't require a material component, but the
-wish cannot be used to grant ability score bonuses or replicate spells with expensive material
-components.
+Upon reaching 20th level, the shaman becomes an unending font of knowledge and lore. She can take 20
+on all Knowledge skill checks, including those she isn't trained in. Her understanding of the
+fundamental underpinnings of reality has also become so advanced that she can cast
+_[wish](ref/spell/wish)_ once per day. This doesn't require a material component, but the
+_[wish](ref/spell/wish)_ cannot be used to grant ability score bonuses or replicate spells with
+expensive material components.

@@ -30,3 +30,14 @@ ref/slayertalent/sticks-and-stones	sticks-and-stones	print	Removed the import la
 ref/slayertalent/sunlight-strike	sunlight-strike	print	Changed “Swift:” to print’s “as a swift action”; removed the import label.
 ref/slayertalent/sure-footing	sure-footing	print	Removed the import label; wording otherwise follows print.
 ref/slayertalent/toxin-training	toxin-training	print	"Changed the imported 4th-level and Poison Use prerequisites to print’s sentence requiring at least 4th level and Poison Use."
+ref/blessing/earthquake	opening	print	Keep the shared Disaster Blessings warpriest and deity eligibility plus this blessing's own introductory sentence. Other blessings and archetypes are separate source regions.
+ref/blessing/earthquake	stone-s-base-minor	print	The printed minor designation uses the original 1st-level blessing gate. The printed major power specifies the 10th-level gate.
+ref/blessing/flood	opening	print	Keep the shared Disaster Blessings warpriest and deity eligibility plus this blessing's own introductory sentence. Other blessings and archetypes are separate source regions.
+ref/blessing/flood	lasting-breath-minor	print	The printed minor designation uses the original 1st-level blessing gate. The printed major power specifies the 10th-level gate.
+ref/blessing/tornado	opening	print	Keep the shared Disaster Blessings warpriest and deity eligibility plus this blessing's own introductory sentence. Other blessings and archetypes are separate source regions.
+ref/blessing/tornado	dust-devil-minor	print	The printed minor designation uses the original 1st-level blessing gate. The printed major power specifies the 10th-level gate.
+ref/blessing/wildfire	opening	print	Keep the shared Disaster Blessings warpriest and deity eligibility plus this blessing's own introductory sentence. Other blessings and archetypes are separate source regions.
+ref/blessing/wildfire	leaping-flames-minor	print	The printed minor designation uses the original 1st-level blessing gate. The printed major power specifies the 10th-level gate.
+ref/druiddomain/erosion	opening	print	Preserve the Erosion Domain heading key and the shared suitable-archetype or divine-patron condition. The separate Rot Warden Nature Bond p. 49 remains in its archetype entry.
+ref/druiddomain/erosion	erosion-aura	print	The printed text omits aura range and duration. Preserve its stated 8th-level gate, saves, one-round construct effect and daily uses.
+ref/druiddomain/erosion	domain-spells	print	Retain all nine printed level assignments in order. APG and ACG source markers are represented by canonical spell links.

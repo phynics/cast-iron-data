@@ -13,24 +13,25 @@ page = "97"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "stone-s-base-minor", level = 1 },
+  { anchor = "earth-hammer-major", level = 10 },
+]
 +++
 
-**Deities:** Evil deities that offer the [Earth](ref/blessing/earth) blessing or nonevil deities
-with disasters in their portfolios
+Evil deities that offer the Air, [Earth](ref/blessing/earth), Fire, and Water blessings or nonevil
+deities with disasters in their portfolios might also offer these disaster blessings as options for
+their warpriests.
 
-**Stone's Base (minor)**
+The fury of the quaking earth infuses your faith.
 
-**Gained:** At 1st Level
+## Stone's Base (minor) {#stone-s-base-minor}
 
-**Flavor:** You can touch an ally to bless it with the stalwart resilience of stone.
+You can touch an ally to bless it with the stalwart resilience of stone. For 1 minute, the creature
+gains a +4 bonus to its CMD against maneuvers that would move the ally or knock it prone.
 
-**Ability:** For 1 minute, the creature gains a +4 bonus to its CMD against maneuvers that would
-move the ally or knock it prone.
+## Earth Hammer (major) {#earth-hammer-major}
 
-**Earth Hammer (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can touch a weapon to bless it with the force of a mighty earthquake for 1 minute.
-When the weapon hits a creature, the target must succeed at a Reflex save or fall
+At 10th level, you can touch a weapon to bless it with the force of a mighty earthquake for 1
+minute. When the weapon hits a creature, the target must succeed at a Reflex save or fall
 [prone](ref/rule/prone); either way, the creature is immune to this ability for 24 hours.
