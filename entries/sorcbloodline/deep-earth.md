@@ -16,125 +16,88 @@ page = "70"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "tremor", level = 1 },
+  { anchor = "rockseer", level = 3 },
+  { anchor = "crystal-shard", level = 9 },
+  { anchor = "earth-glide", level = 15 },
+  { anchor = "strength-of-stone", level = 20 },
+]
 +++
 
 The echoing cave-songs and the rumble and creak of primal spirits deep below the ground thrum in
 your soul and in all your family line. You are likely slow, steady, and stable in your thinking,
 little prone to wandering and preferring to instead find depth in contemplation.
 
-**Gained class skills:** [Knowledge (dungeoneering)](ref/skill/knowledge-dungeoneering)
+**Class Skill:** [Knowledge (dungeoneering)](ref/skill/knowledge-dungeoneering).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Expeditious excavation (3rd)
-
-**Spells:** [Darkvision](ref/rule/darkvision) (5th)
-
-**Spells:** Shifting sand (7th)
-
-**Spells:** Stoneskin (9th)
-
-**Spells:** Spike stones (11th)
-
-**Spells:** Stone tell (13th)
-
-**Spells:** Repel metal or stone (15th)
-
-**Spells:** Earthquake (17th)
-
-**Spells:** Clashing rocks (19th)
+**Bonus Spells:** _expeditious excavation_\* (3rd), _[darkvision](ref/spell/darkvision)_ (5th),
+_shifting sand_\* (7th), _stoneskin_ (9th), _spike stones_ (11th), _stone tell_ (13th), _repel metal
+or stone_ (15th), _earthquake_ (17th), _clashing rocks_\* (19th).
 
 **Bonus Feats:** [Acrobatic Steps](ref/feat/acrobatic-steps), [Alertness](ref/feat/alertness),
 [Blind-Fight](ref/feat/blind-fight), [Forge Ring](ref/feat/forge-ring),
 [Nimble Moves](ref/feat/nimble-moves), [Skill Focus](ref/feat/skill-focus) (Perception),
-[Stealthy](ref/feat/stealthy), [Still Spell](ref/feat/still-spell)
+[Stealthy](ref/feat/stealthy), [Still Spell](ref/feat/still-spell).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Passive:** Whenever you and the target of your spell are both underground, increase the spell's
-save DC by +1.
+Whenever you and the target of your spell are both underground, increase the spell's save DC by +1.
 
 ### Bloodline Powers
 
 The powers of the living rock are within you, and your communion with the strength of stone is
 refined and enhanced as your power grows.
 
-**Tremor (Sp)**
+## Tremor (Sp) {#tremor}
 
-**Gained:** At 1st Level
+At 1st level, as a standard action, you can cause the ground to shake beneath a single creature
+within 30 feet, functioning as a [trip](ref/rule/trip) maneuver using your sorcerer level plus your
+Charisma modifier in place of your CMB. You can use this ability a number of times per day equal to
+3 + your Charisma modifier.
 
-**Standard:** You can cause the ground to shake beneath a single creature within 30 feet,
-functioning as a [trip](ref/rule/trip) maneuver using your sorcerer level plus your Charisma
-modifier in place of your CMB.
+## Rockseer (Su) {#rockseer}
 
-**Usage:** 3 + Charisma modifier times/day
+At 3rd level, you gain the stonecunning trait as a [dwarf](ref/race/dwarf); if already a dwarf, your
+bonus improves to +4. At 9th level, you gain [tremorsense](ref/umr/tremorsense) 30 feet. At 15th
+level, you can see through solid objects as if using a
+_[ring of x-ray vision](ref/magic-ring/ring-of-x-ray-vision)_ for a number of rounds per day equal
+to your sorcerer level. These rounds do not need to be consecutive.
 
-**Rockseer (Su)**
+## Crystal Shard (Sp) {#crystal-shard}
 
-**Gained:** At 3rd Level
+At 9th level, you can touch a metal or stone weapon (or up to 50 pieces of ammunition) as a standard
+action, giving it the _[bane](ref/magic-enh/bane)_ property against any creature with the earth
+subtype, oozes, or constructs made of stone or metal, for 1 minute. You can use this ability once
+per day at 9th level, twice per day at 17th, and three times per day at 20th.
 
-**Ability:** You gain the stonecunning trait as a [dwarf](ref/race/dwarf); if already a dwarf, your
-bonus improves to +4.
+## Earth Glide (Ex) {#earth-glide}
 
-**At 9th level,** you gain [tremorsense](ref/umr/tremorsense) 30 feet.
-
-**At 15th level,** you can see through solid objects as if using a
-[ring of x-ray vision](ref/magic-ring/ring-of-x-ray-vision) for a number of rounds per day equal to
-your sorcerer level. These rounds do not need to be consecutive.
-
-**Crystal Shard (Sp)**
-
-**Gained:** At 9th Level
-
-**Standard:** Once per day, you can touch a metal or stone weapon (or up to 50 pieces of
-ammunition), giving it the [bane](ref/magic-enh/bane) property against any creature with the earth
-subtype, oozes, or constructs made of stone or metal, for 1 minute.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times a day.
-
-**Earth Glide (Ex)**
-
-**Gained:** At 15th Level
-
-**Ability:** You can glide through any sort of natural earth or stone as easily as a fish swims
+At 15th level, you can glide through any sort of natural earth or stone as easily as a fish swims
 through water, with a burrow speed equal to half your normal speed. You do not leave a tunnel or
-trace of your passage.
+trace of your passage. You can use this ability for 1 minute per sorcerer level each day. The
+duration need not be continuous, but it must be used in 1-minute increments.
 
-**Usage:** 1 minute/day per sorcerer level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
+## Strength of Stone (Su) {#strength-of-stone}
 
-**Strength of Stone (Su)**
+At 20th level, your flesh becomes as hard as stone, giving you DR 10/adamantine, and you become
+immune to petrification. You suffer no penalties while squeezing through tight spaces and are immune
+to bull rush, drag, grapple, reposition, and [trip](ref/rule/trip) maneuvers, and to
+[push](ref/umr/push) and [pull](ref/umr/pull) effects as long as you are standing on the ground.
 
-**Gained:** At 20th Level
+## Bedrock {#sec-bedrock-wildblooded-mutation}
 
-**Passive:** Your flesh becomes as hard as stone, giving you DR 10/adamantine, and you become immune
-to petrification. You suffer no penalties while squeezing through tight spaces and are immune to
-bull rush, drag, grapple, reposition, and trip maneuvers, and to [push](ref/umr/push) and
-[pull](ref/umr/pull) effects as long as you are standing on the ground.
-
-### Bedrock (Wildblooded Mutation)
-
-**Sources:** Ultimate Magic pg 70\
 Your earth magic is more defensive than offensive.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Deep Earth\*\*.
 
-**Passive:** Whenever you cast a spell of the summoning subschool, the creatures summoned gain
-DR/adamantine equal to half your sorcerer level (minimum 1). This does not stack with any DR the
+**Bloodline Arcana:** Whenever you cast a spell of the summoning subschool, the creatures summoned
+gain DR/adamantine equal to 1/2 your sorcerer level (minimum 1). This does not stack with any DR the
 creature might have.
 
-### Bloodline Powers
+**Bloodline Powers:** Rock is timeless; it endures.
 
-Rock is timeless; it endures.
-
-**Iron Hide (Sp)**
-
-**Gained:** At 9th Level
-
-**Swift:** You can grant yourself DR 10/adamantine.
-
-**Usage:** 1 round/day per sorcerer level
-
-**Replaces:** Crystal shard
+**Iron Hide (Sp):** At 9th level, as a swift action, you can grant yourself DR 10/adamantine for a
+number of rounds per day equal to your sorcerer level. The rounds do not need to be used
+consecutively. This bloodline power replaces crystal shard.

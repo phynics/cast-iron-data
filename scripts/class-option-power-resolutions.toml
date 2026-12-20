@@ -2674,26 +2674,6 @@ In addition, when applying the [Quicken Spell](ref/feat/quicken-spell) metamagic
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/boreal"
-name = "Snow Shroud (Su)"
-occurrence = 1
-span_sha256 = "bc1da6db223bb2f7a37f415372561fc1e43a648465e2a2e03599eb160ed18a10"
-print = "Advanced Player's Guide p. 137"
-replacement = '''
-**Snow Shroud (Su)**
-
-**Gained:** At 9th Level
-
-**Passive:** You ignore [concealment](ref/rule/concealment) and [Perception](ref/skill/perception) penalties in natural or magical snow, ice, fog, and similar weather conditions.
-
-Once per day, you can surround yourself with a cloak of swirling snow for a number of rounds per day equal to your sorcerer level. This power acts and deals damage as a [fire shield](ref/spell/fire-shield) (chill shield) that sheds no light. It provides a 20% miss chance on attacks made against you and grants a bonus on [Stealth](ref/skill/stealth) checks equal to half your sorcerer level in snowy or icy areas.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times per day.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/celestial"
 name = "Ascension (Su)"
 occurrence = 1
@@ -3011,78 +2991,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/serpentine"
-name = "Scaled Soul (Su)"
-occurrence = 1
-span_sha256 = "a86810f7edd0d9f66701e7429485e32432a0b559e20859d31cd01feaa9126e56"
-print = "Advanced Player's Guide p. 139"
-replacement = '''
-**Scaled Soul (Su)**
-
-**Gained:** At 20th Level
-
-**Ability:** You gain the [shapechanger](ref/subtype/shapechanger) subtype, and you can assume the form of a reptilian humanoid (as [alter self](ref/spell/alter-self)) or snake of Diminutive to Huge size (as [beast shape III](ref/spell/beast-shape-3)) at will. You retain the power of speech and the ability to use somatic spell components when transformed.
-
-You also become immune to poison and paralysis.
-
-You may use _serpent's fang_ as often as desired, and you may choose to inflict damage to any ability score.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/serpentine"
-name = "Serpent's Fang (Ex)"
-occurrence = 1
-span_sha256 = "56b6293f365702a12e3104ef5909eb5017a3cdd474d8d8a7a0d2127307c71dd0"
-print = "Advanced Player's Guide p. 139"
-replacement = '''
-**Serpent's Fang (Ex)**
-
-**Gained:** At 1st Level
-
-**Free:** You can grow fangs. These fangs are treated as a [natural weapon](ref/umr/natural-attacks) inflicting 1d4 points of damage plus your Strength modifier (1d3 if you are Small) plus poison.
-
-**Usage:** 3 + Charisma modifier rounds/day
-
-**At 5th level,** these fangs are considered magical for the purpose of overcoming DR and the poison damage increases to 1d2 Con.
-
-**At 7th level,** your poison requires 2 successful saves to cure.
-
-**At 11th level,** your poison damage increases to 1d4 Con.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/serpentine"
-name = "Serpentfriend (Ex)"
-occurrence = 1
-span_sha256 = "eb8b60362c621ab9e1e1d467c5f831130972b654b7cff0763dda5c3178eb82f4"
-print = "Advanced Player's Guide p. 139"
-replacement = '''
-**Serpentfriend (Ex)**
-
-**Gained:** At 3rd Level
-
-**Ability:** You can use [speak with animals](ref/spell/speak-with-animals) at will with reptilian animals (including various forms of dinosaurs, lizards, and other cold-blooded creatures).
-
-You gain a [viper](ref/monster/familiar-viper) [familiar](ref/ability/familiars) using your sorcerer level - 2 as your effective wizard level.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/shadow"
-name = "Shadow Master (Su)"
-occurrence = 1
-span_sha256 = "a058052f328afd3e8f05a8239a5e82e70658d481fb265ec92f05d4f566a14e45"
-print = "Advanced Player's Guide p. 140"
-replacement = '''
-**Shadow Master (Su)**
-
-**Gained:** At 20th Level
-
-**Ability:** You can see perfectly in natural or magical darkness.
-
-When you use _[shadow conjuration](ref/spell/shadow-conjuration)_ or _[shadow evocation](ref/spell/shadow-evocation)_ spells, your creations are 20% more real, and any creatures you create gain the benefits of the [Augment Summoning](ref/feat/augment-summoning) feat.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/shapechanger"
 name = "Amorphous Anatomy (Su)"
 occurrence = 1
@@ -3166,24 +3074,6 @@ Once per day you can teleport a single creature within 30 feet into the void of 
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/stormborn"
-name = "Storm Lord (Ex)"
-occurrence = 1
-span_sha256 = "5a0584f198813dd1b3e4e5cc58a634b7c93779b80c8d2607ce53129cb3a94b9d"
-print = "Advanced Player's Guide p. 141"
-replacement = '''
-**Storm Lord (Ex)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You are one with the storm.
-
-**Passive:** You gain immunity to deafness, stunning, and wind effects and gain [blindsight](ref/umr/blindsight) 120 feet against concealment from natural or magical fog, mist, or weather.
-
-Once per day, when attacked with an electricity or sonic effect, you may forgo your saving throw and absorb the energies of the attack, healing 1 point of damage for every 3 points of damage the attack would otherwise have dealt.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/unicorn"
 name = "Blessing (Su)"
 occurrence = 1
@@ -3197,24 +3087,6 @@ replacement = '''
 **Passive:** You gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor.
 
 You can cast [magic circle against evil](ref/spell/magic-circle-against-evil) at will with a caster level equal to your sorcerer level.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/verdant"
-name = "Shepherd of the Trees (Su)"
-occurrence = 1
-span_sha256 = "7a353147386080d5283bb326fbe12b0ba32111a4f1d51ddef36906e1758d15a3"
-print = "Advanced Player's Guide p. 141"
-replacement = '''
-**Shepherd of the Trees (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** Your verdant heritage fully manifests.
-
-**Passive:** You gain a +4 natural armor bonus. You gain immunity to paralysis, poison, polymorph, sleep, and stunning.
-
-You gain [tremorsense](ref/umr/tremorsense) 30 feet even when not rooted.
 '''
 
 [[resolution]]
