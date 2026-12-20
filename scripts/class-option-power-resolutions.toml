@@ -2104,42 +2104,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/domain/strength"
-name = "Perfected Form (Su)"
-occurrence = 1
-span_sha256 = "76fe865cf79999374a2e6b21c01f5259ec5a8cb50ecb0a98807697148eeba743"
-print = "Divine Anthology p. 26"
-replacement = '''
-**Perfected Form (Su)**
-
-**Flavor:** You maintain an unshakable sense of who you are, and no force can compel you to be anything else.
-
-**Passive:** You gain a +1 sacred (if your patron is good or neutral) or profane (if your patron is evil) bonus on saving throws against polymorph, petrification, and transmutation effects. This bonus increases by 1 for every 5 cleric levels you have (maximum +5).
-
-**Immediate:** Once per day when you succeed at a saving throw against such an effect, you can gain a surge of self-confidence that grants you a number of [temporary hit points](ref/rule/temporary-hit-points) equal to your cleric level and a +2 morale bonus on attack rolls, skill checks, and saving throws; both effects last for 1 minute.
-
-**Replaces:** The strength surge ability of the Strength domain
-'''
-
-[[resolution]]
-id = "ref/domain/water"
-name = "Cold Resistance (Ex)"
-occurrence = 1
-span_sha256 = "9a9a88c7e673c70686eb75308b8f7ee28b045a8ea952e2cc00c06c68d9b90f41"
-print = "Core Rulebook p. 48"
-replacement = '''
-**Cold Resistance (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** Gain [resist](ref/umr/resistance) cold 10.
-
-**At 12th level,** the resistance increases to 20.
-
-**At 20th level,** you gain [immunity](ref/umr/immunity) to cold.
-'''
-
-[[resolution]]
 id = "ref/druiddomain/plane-of-fire"
 name = "Fire Hardened (Ex)"
 occurrence = 1
