@@ -9,7 +9,7 @@ publication = "core-rulebook"
 page = "46"
 [[sources]]
 publication = "divine-anthology"
-page = "22"
+page = "22, 26"
 [[sources]]
 publication = "advanced-players-guide"
 page = "86, 90"
@@ -17,165 +17,135 @@ page = "86, 90"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "hand-of-the-acolyte" },
+  { anchor = "dispelling-touch", level = 8 },
+]
 +++
+
+### Deities
+
+Asmodeus, Nethys, Urgathoa.
 
 **Granted Powers:** You are a true student of all things mystical, and see divinity in the purity of
 magic.
 
-**Hand of the Acolyte (Su)**
+## Hand of the Acolyte (Su) {#hand-of-the-acolyte}
 
-**Standard:** You can cause your melee weapon to fly from your grasp and strike a foe before
-instantly returning. You can make a single attack using a melee weapon at a range of 30 feet. This
+You can cause your melee weapon to fly from your grasp and strike a foe before instantly returning.
+As a standard action, you can make a single attack using a melee weapon at a range of 30 feet. This
 attack is treated as a ranged attack with a thrown weapon, except that you add your Wisdom modifier
 to the attack roll instead of your Dexterity modifier (damage still relies on Strength). This
-ability cannot be used to perform a combat maneuver.
+ability cannot be used to perform a combat maneuver. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Dispelling Touch (Sp) {#dispelling-touch}
 
-**Dispelling Touch (Sp)**
+At 8th level, you can use a targeted _[dispel magic](ref/spell/dispel-magic)_ effect as a melee
+touch attack. You can use this ability once per day at 8th level and one additional time per day for
+every four cleric levels beyond 8th.
 
-**Gained:** At 8th Level
+**Domain Spells:** 1st—_[identify](ref/spell/identify)_, 2nd—_[magic mouth](ref/spell/magic-mouth)_,
+3rd—_[dispel magic](ref/spell/dispel-magic)_,
+4th—_[imbue with spell ability](ref/spell/imbue-with-spell-ability)_,
+5th—_[spell resistance](ref/spell/spell-resistance)_,
+6th—_[antimagic field](ref/spell/antimagic-field)_, 7th—_[spell turning](ref/spell/spell-turning)_,
+8th—_[protection from spells](ref/spell/protection-from-spells)_,
+9th—_[mage's disjunction](ref/spell/mages-disjunction)_.
 
-**Standard:** You can use a targeted [dispel magic](ref/spell/dispel-magic) effect as a melee touch
-attack.
+## Alchemy Subdomain {#sec-alchemy-subdomain}
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine
+Anthology p. 22.
 
-**Domain Spells**
+**Example Apocrypha (Qi Zhong):** Just as the samsarans of Zi Ha know that they will be reborn to
+perform more good deeds, so too can their alchemists store divine power through the transmutation
+and rebirth of mundane elements in simple tonics. More than a millennium ago, a sect of Qi Zhong's
+faithful began combining their god's healing magic with the enduring science of alchemy. In the
+intervening years, they have codified their composite art in the five scrolls known as The
+Five-Spoked Cycle, now in its 22nd official revision.
 
-1. identify
-1. magic mouth
-1. dispel magic
-1. imbue with spell ability
-1. spell resistance
-1. antimagic field
-1. spell turning
-1. protection from spells
-1. mage's disjunction
+**Associated Domains:** Artifice, Magic.
 
-### Alchemy Subdomain
+**Associated Deities:** Brigh, Haagenti, Norgorber\* (Artifice only), Orgesh\* (Magic only), Qi
+Zhong.
 
-**Sources:** Divine Anthology pg 22
+**Replacement Power:** The following granted power replaces the artificer's touch power of the
+Artifice domain or the hand of the acolyte power of the Magic domain.
 
-**Prerequisites:** This subdomain requires the
-[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait to access.
-
-**Associated Domains:** Artifice, Magic
-
-**Associated Deities:** Brigh, Haagenti, Norgorber, Orgesh, Qi Zhong
-
-**Divine Alchemy (Su)**
-
-**Ability:** You can perform a 1-minute ritual that infuses a flask of water with one of your
-prepared spells, creating an improvised potion that lasts until consumed or the next time you
+**Divine Alchemy (Su):** You can perform a 1-minute ritual that infuses a flask of water with one of
+your prepared spells, creating an improvised potion that lasts until consumed or the next time you
 prepare spells. You can use this ability only with spells that target one or more creatures, and the
-maximum spell level you can infuse in this way is equal to 1 +
-[one-fourth](ref/misc/fractions-and-rounding) of your cleric level. These potions are treated as
-[alchemist](ref/class/alchemist) extracts for the purpose of your domain spells.
+maximum spell level you can infuse in this way is equal to 1 + 1
+[for every 4](ref/misc/fractions-and-rounding) cleric levels you have. These potions are treated as
+[alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this
+ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Replacement Domain Spells:** 2nd—_[touch injection](ref/spell/touch-injection)_ UC,
+4th—_[amplify elixir](ref/spell/amplify-elixir)_ APG,
+6th—_[delayed consumption](ref/spell/delayed-consumption)_ APG.
 
-**Replaces:** The hand of the acolyte power of the Magic domain
+## Arcane Subdomain {#sec-arcane-subdomain}
 
-**Replacement Domain Spells**
+**Associated Domain:** Magic.
 
-**2nd:** touch injection
+**Replacement Power:** The following granted power replaces the hand of the acolyte power of the
+Magic domain.
 
-**4th:** amplify elixir
+**Arcane Beacon (Su):** As a standard action you can become a beacon of arcane energy until the end
+of your next turn. The aura emanates 15 feet from you. All arcane spells cast within the aura either
+gain a +1 bonus to their caster level or increase their saving throw DC by +1. The caster chooses
+the benefit when she casts the spell. You can use this ability a number of times per day equal to
+3 + your Wisdom modifier.
 
-**6th:** delayed consumption
+**Replacement Domain Spells:** 1st level—_[magic aura](ref/spell/magic-aura)_,
+4th—_[arcane eye](ref/spell/arcane-eye)_, 6th—_[analyze dweomer](ref/spell/analyze-dweomer)_.
 
-### Arcane Subdomain
+## Divine Subdomain {#sec-divine-subdomain}
 
-**Associated Deities:** Abraxas, Aerekostes, Aesdurath, Alseta, Amaznen, Asmodeus, Barbatos, Isis,
-Lorthact, Nalinivati, Nethys, Nyarlathotep (Black Pharaoh), Nyarlathotep (Faceless Sphinx),
-Nyarlathotep (Haunter of the Dark), Shiggarreb, Shyka, Thoth, Tsathoggua, Yuelral
+**Associated Domain:** Magic.
 
-**Arcane Beacon (Su)**
+**Replacement Power:** The following granted power replaces the hand of the acolyte power of the
+Magic domain.
 
-**Standard:** You can become a beacon of arcane energy until the end of your next turn. The aura
-emanates 15 feet from you. All arcane spells cast within the aura either gain a +1 bonus to their
-caster level or increase their saving throw DC by +1. The caster chooses the benefit when she casts
-the spell.
+**Divine Vessel (Su):** Whenever you are the target of a divine spell, you can, as a swift action,
+grant each ally within 15 feet of you a divine boon. This boon grants a +2 bonus on the next attack
+roll, skill check, or ability check made before the end of their next turn. You can use this ability
+a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Replacement Domain Spells:** 2nd level—_[bless water](ref/spell/bless-water)_,
+5th—_[cleanse](ref/spell/cleanse)_\*, 7th—_[resurrection](ref/spell/resurrection)_,
+9th—_[miracle](ref/spell/miracle)_.
 
-**Replaces:** The hand of the acolyte power of the Magic domain
+## Rites Subdomain {#sec-rites-subdomain}
 
-**Replacement Domain Spells**
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine
+Anthology p. 22.
 
-**1st:** magic aura
+**Example Apocrypha (Nethys):** Magic is sacred to all Nethysians, yet to the Gebbite arcane
+philosopher Oushal, magic's greatest quality—arguably its only redeeming quality—was its capacity to
+outlast all else; she believed that which was ephemeral was meaningless, whereas that which was
+everlasting would grant its creator glory. During the Age of Destiny, she squandered her family's
+fortune creating 10 everlasting enchantments of impossible intricacy. Fearing jealous rivals would
+steal her secrets, she embraced lichdom centuries before Geb and Nex ever fought. When her homeland
+began to revere undeath millennia later, scholars unearthed Oushal's maddeningly baroque treatise,
+the _Libram of Ten Eternities_, and acknowledged it as an innovative endorsement of eternal unlife.
+The demilich Oushal now resides in Mechitar, accepts donations to maintain her eternal spells, and
+occasionally shares her wisdom with pilgrims.
 
-**4th:** arcane eye
+**Associated Domain:** Magic.
 
-**6th:** analyze dweomer
+**Associated Deities:** Abraxas, Asmodeus, Nalinivati, Nethys, Nyarlathotep, Sivanah.
 
-### Divine Subdomain
+**Replacement Power:** When casting a Rites domain spell with a costly material component—or casting
+_permanency_ on any domain spell—reduce the cost of the necessary components by 20%. The following
+granted power replaces the hand of the acolyte power of the Magic domain.
 
-**Associated Deities:** Aesdurath, Amaznen, Asmodeus, Barbatos, Isis, Korada, Kroina, Nalinivati,
-Nethys, Nyarlathotep (Black Pharaoh), Nyarlathotep (Faceless Sphinx), Nyarlathotep (Haunter of the
-Dark), Orcus, Qi Zhong, Sezelrian, Shyka, Skrymir, Tsathoggua, Urgathoa, Yuelral
+**Enduring Ritual (Su):** As a swift action when you cast a spell with a duration of at least 1
+minute per caster level, you can increase the spell's effective caster level by 1 for the purpose of
+determining its duration and preventing attempts to dispel it. The effective caster level increases
+by an additional 1 for every 10 cleric levels you have (maximum +3). You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
 
-**Divine Vessel (Su)**
-
-**Swift:** Whenever you are the target of a divine spell, you can grant each ally within 15 feet of
-you a divine boon. This boon grants a +2 bonus on the next attack roll, skill check, or ability
-check made before the end of their next turn.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The hand of the acolyte power of the Magic domain
-
-**Replacement Domain Spells**
-
-**2nd:** bless water
-
-**5th:** cleanse
-
-**7th:** resurrection
-
-**9th:** miracle
-
-### Rites Subdomain
-
-**Sources:** Divine Anthology pg 26
-
-**Prerequisites:** This subdomain requires the
-[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait to access.
-
-**Associated Deities:** Abraxas, Asmodeus, Nalinivati, Nethys, Nyarlathotep (Black Pharaoh),
-Nyarlathotep (Faceless Sphinx), Nyarlathotep (Haunter of the Dark), Sivanah
-
-**Replacement Power:** When casting a Rites domain spell with a costly material component - or
-casting _[permanency](ref/spell/permanency)_ on any domain spell - reduce the cost of the necessary
-components by 20%.
-
-**Enduring Ritual (Su)**
-
-**Swift:** When you cast a spell with a duration of at least 1 minute per caster level, you can
-increase the spell's effective caster level by 1 for the purpose of determining its duration and
-preventing attempts to dispel it.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**At 10th level,** the effective caster level increases by 2.
-
-**At 20th level,** the effective caster level increases by 3.
-
-**Replaces:** The hand of the acolyte power of the Magic domain
-
-**Replacement Domain Spells**
-
-**1st:** sanctify corpse
-
-**5th:** permanency
-
-**8th:** binding
-
-### Deities
-
-**These Deities Grant This Domain:** Abraxas, Aerekostes, Aesdurath, Alseta, Amaznen, Asmodeus,
-Barbatos, Chamiaholom, Chucaro, Circiatto, Irez, Isis, Korada, Kroina, Lorthact, Nalinivati,
-Narakaas, Nethys, Ng, Nyarlathotep (Black Pharaoh), Nyarlathotep (Faceless Sphinx), Nyarlathotep
-(Haunter of the Dark), Orcus, Qi Zhong, Sezelrian, Shiggarreb, Shyka, Sivanah, Skrymir, Slandrais,
-Teshallas, Thoth, Tsathoggua, Urgathoa, Valmallos, Vorasha, Yuelral
+**Replacement Domain Spells:** 1st—_[sanctify corpse](ref/spell/sanctify-corpse)_ UM,
+5th—_[permanency](ref/spell/permanency)_, 8th—_[binding](ref/spell/binding)_.

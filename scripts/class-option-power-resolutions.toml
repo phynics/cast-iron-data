@@ -2104,40 +2104,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/domain/nobility"
-name = "Noble Visage (Su)"
-occurrence = 1
-span_sha256 = "423d40e073abb7b7c71be43b2a9afcfaf89df2a499c3f1b4a5393d7e76cc27f0"
-print = "Champions of Balance p. 16"
-replacement = '''
-**Noble Visage (Su)**
-
-**Passive:** You gain a +1 bonus on Charisma checks and Charisma-based skill checks against creatures that share your creature type (and subtype, if you are a humanoid). This bonus increases by 1 for every 5 levels you possess.
-
-**Standard:** You can touch an ally to grant her your noble visage bonus against creatures that share her creature type (or subtype) for 1 minute. When you use this ability, you lose your noble visage bonus for 1 minute.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The inspiring word ability of the Nobility domain
-'''
-
-[[resolution]]
-id = "ref/domain/repose"
-name = "Exorcism of Undeath (Sp)"
-occurrence = 1
-span_sha256 = "02d0495f4c5c1e6f9e7594456081228acf6c2ee96961738eb5d6772167754975"
-print = "Haunted Heroes Handbook p. 9"
-replacement = '''
-**Exorcism of Undeath (Sp)**
-
-**Full-round:** You can try to end any possession spells or effects, or effects that directly exercise mental control over a creature, as long as the effect was caused by an undead creature. You must touch the affected creature (this requires a melee touch attack if the target is neither willing nor helpless) and use a vial of [holy water](ref/eq-weapon/holy-water) as a material component that is consumed as part of using this ability. The target must immediately attempt a new Will save against the original save DC of the controlling effect. If the save is successful, the possession effect immediately ends, as if the target had succeeded at its original saving throw. If the possessing force is a [ghost](ref/template/ghost) or similar undead, it manifests adjacent to the target and is [staggered](ref/misc/staggered) for 1 round.
-
-**Usage:** Once per day
-
-**Replaces:** The ward against death domain power of the Repose domain
-'''
-
-[[resolution]]
 id = "ref/domain/strength"
 name = "Perfected Form (Su)"
 occurrence = 1

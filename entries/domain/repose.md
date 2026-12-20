@@ -6,7 +6,7 @@ aon = "DomainDisplay.aspx?ItemName=Repose"
 source_ids = ["core-rulebook", "advanced-players-guide", "champions-of-balance", "paizo-blog-golarion-day-subdomains", "haunted-heroes-handbook"]
 [[sources]]
 publication = "core-rulebook"
-page = "46"
+page = "46-47"
 [[sources]]
 publication = "advanced-players-guide"
 page = "86, 96"
@@ -18,140 +18,110 @@ publication = "paizo-blog-golarion-day-subdomains"
 page = "1"
 [[sources]]
 publication = "haunted-heroes-handbook"
-page = "9"
+page = "8-9"
 
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "gentle-rest" },
+  { anchor = "ward-against-death", level = 8 },
+]
 +++
+
+### Deity {#sec-deities}
+
+Pharasma.
 
 **Granted Powers:** You see death not as something to be feared, but as a final rest and reward for
 a life well spent. The taint of undeath is a mockery of what you hold dear.
 
-**Gentle Rest (Sp)**
+## Gentle Rest (Sp) {#gentle-rest}
 
-**Standard:** Your touch can fill a creature with lethargy, causing a living creature to become
+Your touch can fill a creature with lethargy, causing a living creature to become
 [staggered](ref/misc/staggered) for 1 round as a melee touch attack. If you touch a staggered living
 creature, that creature falls asleep for 1 round instead. Undead creatures touched are staggered for
-a number of rounds equal to your Wisdom modifier.
+a number of rounds equal to your Wisdom modifier. You can use this ability a number of times per day
+equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Ward Against Death (Su) {#ward-against-death}
 
-**Ward Against Death (Su)**
+At 8th level, you can emit a 30-foot aura that wards against death for a number of rounds per day
+equal to your cleric level. Living creatures in this area are immune to all death effects, energy
+drain, and effects that cause [negative levels](ref/rule/energy-drain-and-negative-levels). This
+ward does not remove negative levels that a creature has already gained, but the negative levels
+have no effect while the creature is inside the warded area. These rounds do not need to be
+consecutive.
 
-**Gained:** At 8th Level
+**Domain Spells:** 1st—_[deathwatch](ref/spell/deathwatch)_,
+2nd—_[gentle repose](ref/spell/gentle-repose)_, 3rd—_[speak with dead](ref/spell/speak-with-dead)_,
+4th—_[death ward](ref/spell/death-ward)_, 5th—_[slay living](ref/spell/slay-living)_,
+6th—_[undeath to death](ref/spell/undeath-to-death)_, 7th—_[destruction](ref/spell/destruction)_,
+8th—_[waves of exhaustion](ref/spell/waves-of-exhaustion)_,
+9th—_[wail of the banshee](ref/spell/wail-of-the-banshee)_.
 
-**Standard:** You can emit a 30-foot aura that wards against death. Living creatures in this area
-are immune to all death effects, energy drain, and effects that cause
-[negative levels](ref/rule/energy-drain-and-negative-levels). This ward does not remove negative
-levels that a creature has already gained, but the negative levels have no effect while the creature
-is inside the warded area.
+## Ancestors Subdomain {#sec-ancestors-subdomain}
 
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
+**Associated Domain:** Repose.
 
-**Domain Spells**
+**Replacement Power:** The following granted power replaces the ward against death power of the
+Repose domain.
 
-1. deathwatch
-1. gentle repose
-1. speak with dead
-1. death ward
-1. slay living
-1. undeath to death
-1. destruction
-1. waves of exhaustion
-1. wail of the banshee
+**[Speak With Dead](ref/spell/speak-with-dead) (Su):** At 8th level, as a standard action, you can
+ask one question of a dead creature as if using _speak with dead_. The dead creature you are
+questioning does not gain a Will saving throw if your alignments are different. You can use this
+ability a number of times per day equal to your cleric level.
 
-### Ancestors Subdomain
+**Replacement Domain Spells:** 4th—_[rest eternal](ref/spell/rest-eternal)_\*,
+6th—_[geas/quest](ref/spell/geas-quest)_.
 
-**Sources:** Advanced Player's Guide pg 86
+## Psychopomp Subdomain {#sec-psychopomp-subdomain}
 
-**Associated Deities:** Acavna, Anubis, Ashava, Bergelmir, Fharaas, Ghenshau, Magrim, Myr, Osiris,
-Pharasma, Ragadahn, Rhan-Tegoth, Selket, Shizuru, The Lost Prince, Tsukiyo, Yhidothrus
+**Associated Domains:** Death, Repose.
 
-**Speak With Dead (Su)**
+**Associated Deity:** Pharasma.
 
-**Gained:** At 8th Level
+**Replacement Power:** The following granted power replaces the death's embrace ability of the Death
+domain or the ward against death ability of the Repose domain. [Psychopomps](ref/family/psychopomp)
+are a race of neutral outsiders (_Pathfinder RPG Bestiary 4_ 217).
 
-**Standard:** You can ask one question of a dead creature as if using
-[speak with dead](ref/spell/speak-with-dead). The dead creature you are questioning does not gain a
-Will saving throw if your alignments are different.
+**Spirit Touch (Su):** At 6th level, as a swift action, you can give your natural weapons or any
+weapons you wield the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability. You
+can use this power a number of rounds per day equal to your cleric level. These rounds need not be
+consecutive.
 
-**Usage:** 1 time/day per cleric level
+**Replacement Domain Spells:** 3rd—_[chains of perdition](ref/spell/chain-of-perdition)_ UC,
+6th—_[planar ally](ref/spell/planar-ally)_ (psychopomps only),
+8th—_[trap the soul](ref/spell/trap-the-soul)_.
 
-**Replaces:** The ward against death power of the Repose domain
+## Souls Subdomain {#sec-souls-subdomain}
 
-**Replacement Domain Spells**
+**Associated Domain:** Repose.
 
-**4th:** rest eternal
+**Replacement Power:** The following granted power replaces the gentle rest power of the Repose
+domain.
 
-**6th:** geas/quest
+**Touch the Spirit World (Su):** With a touch, you can empower a weapon to affect incorporeal
+creatures. The weapon touched deals half damage to incorporeal creatures, or full damage if it is a
+magic weapon. This benefit lasts for a number of rounds equal to your cleric level. You can use this
+ability a number of times per day equal to 3 + your Wisdom modifier.
 
-### Psychopomp Subdomain
+**Replacement Domain Spells:** 3rd—_[animate dead](ref/spell/animate-dead)_,
+6th—_[antilife shield](ref/spell/antilife-shell)_, 9th—_[trap the soul](ref/spell/trap-the-soul)_.
 
-**Associated Domains:** Death, Repose
+#### Pharasma-Friendly Souls Subdomain {#sec-pharasma-friendly-souls-subdomain}
 
-**Associated Deities:** Pharasma
+**3rd-level domain spell:** Replace _[animate dead](ref/spell/animate-dead)_ with
+_[speak with dead](ref/spell/speak-with-dead)_.
 
-[Psychopomps](ref/family/psychopomp) are a race of neutral outsiders.
+## Variant Domain Powers {#sec-variant-domain-powers}
 
-**Spirit Touch (Su)**
-
-**Gained:** At 6th Level
-
-**Swift:** You can give your natural weapons or any weapons you wield the
-[ghost touch](ref/magic-enh/ghost-touch-weapon) weapon special ability.
-
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
-
-**Replaces:** The ward against death ability of the Repose domain
-
-**Replacement Domain Spells**
-
-**3rd:** chain of perdition
-
-**6th:** planar ally (psychopomps only)
-
-**8th:** trap the soul
-
-### Souls Subdomain
-
-**Associated Deities:** Alazhra, Anubis, Cagnazzo, Chamiaholom, Chavazvug, Corosbel, Doloras,
-Fharaas, Fumeiyoshi, Lorcan, Magrim, Naderi, Osiris, Ozranvial, Pharasma, Selket, Tsukiyo
-
-**Touch the Spirit World (Su)**
-
-**Standard:** With a touch, you can empower a weapon to affect incorporeal creatures. The weapon
-touched deals half damage to incorporeal creatures, or full damage if it is a magic weapon. This
-benefit lasts for a number of rounds equal to your cleric level.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The gentle rest power of the Repose domain
-
-**Replacement Domain Spells**
-
-**3rd:** animate dead
-
-**6th:** antilife shell
-
-**9th:** trap the soul
-
-#### Pharasma-Friendly Souls Subdomain
-
-**Sources:** Paizo Blog - Golarion Day Subdomains
-
-This adjustment makes the Souls subdomain more in line with Pharasma's tenets.
-
-**Replacement Domain Spells**
-
-**3rd:** speak with dead
-
-### Variant Domain Powers
-
-A cleric (or any other character capable of selecting a domain) who worships the deity in question
-can choose to gain the variant domain power upon first gaining the domain in question, but the
-choice to replace the domain power must be made immediately upon gaining access to that domain and
-cannot be changed thereafter.
+Presented below are brief notes on six faiths of the Inner Sea region well known for their specific
+stances for or against spiritual possession and supernatural hauntings. In addition, each featured
+faith is given a variant domain power for one domain granted by the deity. A cleric (or any other
+character capable of selecting a domain) who worships the deity in question can choose to gain the
+variant domain power upon first gaining the domain in question, but the choice to replace the domain
+power must be made immediately upon gaining access to that domain and cannot be changed thereafter.
 
 #### Pharasma
 
@@ -163,26 +133,15 @@ faithful is their reluctance to excise non-undead spirits, such as demons or dev
 altruistic of Pharasmin priests offer their services against possessing outsiders, as most faithful
 see battling such foes as being beyond their true calling.
 
-**Exorcism of Undeath (Sp)**
+**Exorcism of Undeath (Sp):** Once per day as a full-round action, you can try to end any possession
+spells or effects, or effects that directly exercise mental control over a creature, as long as the
+effect was caused by an undead creature. You must touch the affected creature (this requires a melee
+touch attack if the target is neither willing nor helpless) and use a vial of
+[holy water](ref/eq-weapon/holy-water) as a material component that is consumed as part of using
+this ability. The target must immediately attempt a new Will save against the original save DC of
+the controlling effect. If the save is successful, the possession effect immediately ends, as if the
+target had succeeded at its original saving throw. If the possessing force is a
+[ghost](ref/template/ghost) or similar undead, it manifests adjacent to the target and is
+[staggered](ref/misc/staggered) for 1 round.
 
-**Full-round:** You can try to end any possession spells or effects, or effects that directly
-exercise mental control over a creature, as long as the effect was caused by an undead creature. You
-must touch the affected creature (this requires a melee touch attack if the target is neither
-willing nor helpless) and use a vial of [holy water](ref/eq-weapon/holy-water) as a material
-component that is consumed as part of using this ability. The target must immediately attempt a new
-Will save against the original save DC of the controlling effect. If the save is successful, the
-possession effect immediately ends, as if the target had succeeded at its original saving throw. If
-the possessing force is a [ghost](ref/template/ghost) or similar undead, it manifests adjacent to
-the target and is [staggered](ref/misc/staggered) for 1 round.
-
-**Usage:** Once per day
-
-**Replaces:** The ward against death domain power of the Repose domain
-
-### Deities
-
-**These Deities Grant This Domain:** Acavna, Alazhra, Anubis, Ashava, Atropos, Barzahk, Ceyannan,
-Chamiaholom, Chavazvug, Corosbel, Dalenydra, Dammar, Doloras, Fharaas, Fumeiyoshi, Ghenshau, Imot,
-Lorcan, Magrim, Mother Vulture, Mrtyu, Naderi, Narakaas, Osiris, Ozranvial, Pharasma, Phlegyas,
-Rhan-Tegoth, Saloc, Selket, Shizuru, Teshallas, The Lost Prince, The Pale Horse, Tsukiyo, Uskyeria,
-Vale, Vavaalrav, Vonymos, Yhidothrus
+This replaces the ward against death domain power of the Repose domain.
