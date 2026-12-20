@@ -43,17 +43,17 @@ print = "At 8th level, it becomes difficult for your foes to unveil your secrets
 [[entry]]
 id = "ref/mystery/intrigue"
 anchor = "deities"
-print = "[Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber)"
+print = "[Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber)."
 
 [[entry]]
 id = "ref/mystery/intrigue"
 anchor = "class-skills"
-print = "An oracle with the intrigue mystery adds Bluff, Disguise, Sleight of Hand, and Stealth to her list of class skills."
+print = "An oracle with the intrigue mystery adds [Bluff](ref/skill/bluff), [Disguise](ref/skill/disguise), [Sleight of Hand](ref/skill/sleight-of-hand), and [Stealth](ref/skill/stealth) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/intrigue"
 anchor = "bonus-spells"
-print = "_Charm person_ (2nd), _false belief_ (4th; see page 214), _suggestion_ (6th), _sending_ (8th), _true seeing_ (10th), _symbol of persuasion_ (12th), _greater scrying_ (14th), _mind blank_ (16th), _overwhelming presence_ (18th)."
+print = "_[Charm person](ref/spell/charm-person)_ (2nd), _[false belief](ref/spell/false-belief)_ (4th; see page 214), _[suggestion](ref/spell/suggestion)_ (6th), _[sending](ref/spell/sending)_ (8th), _[true seeing](ref/spell/true-seeing)_ (10th), _[symbol of persuasion](ref/spell/symbol-of-persuasion)_ (12th), _[greater scrying](ref/spell/scrying-greater)_ (14th), _[mind blank](ref/spell/mind-blank)_ (16th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/intrigue"
@@ -78,12 +78,12 @@ print = "Once per day as an immediate action, you can cause a creature to forget
 [[entry]]
 id = "ref/mystery/intrigue"
 anchor = "gossip-guru"
-print = "You sit in a web of intrigue like a spider, subtly tracing the course of rumors and gossip in order to understand the ties that bind those around you. You can use the _[rumormonger](ref/spell/rumormonger)_ spell once per day as a [spell-like ability](ref/umr/spell-like-abilities), using your oracle level as your caster level. Each time you do so, it ends the duration of any previous activation. At 11th level, you can use this ability three times per day, and at 15th level, you can use it at will, but regardless, each use still ends the duration of any previous activation. You must be at least 7th level to select this revelation."
+print = "You sit in a web of intrigue like a spider, subtly tracing the course of rumors and gossip in order to understand the ties that bind those around you. You can use the _[rumormonger](ref/spell/rumormonger)_ spell (page 224) once per day as a [spell-like ability](ref/umr/spell-like-abilities), using your oracle level as your caster level. Each time you do so, it ends the duration of any previous activation. At 11th level, you can use this ability three times per day, and at 15th level, you can use it at will, but regardless, each use still ends the duration of any previous activation. You must be at least 7th level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/intrigue"
 anchor = "hidden-magic"
-print = "You gain the [Conceal Spell](ref/feat/conceal-spell) feat as a bonus feat without needing to meet the prerequisites. At 7th level, you can also hide your use of [spell trigger](ref/misc/spell-trigger) items using the Conceal Spell feat, though onlookers receive a +2 bonus on their skill checks to pierce your subterfuge. At 11th level, you can even hide the use of [spell completion](ref/misc/spell-completion) items using the Conceal Spell feat, though in this case, onlookers receive a +5 bonus on their skill checks to pierce your subterfuge."
+print = "You gain the [Conceal Spell](ref/feat/conceal-spell) feat as a bonus feat without needing to meet the prerequisites. At 7th level, you can also hide your use of [spell trigger](ref/misc/spell-trigger) items using the [Conceal Spell](ref/feat/conceal-spell) feat, though onlookers receive a +2 bonus on their skill checks to pierce your subterfuge. At 11th level, you can even hide the use of [spell completion](ref/misc/spell-completion) items using the [Conceal Spell](ref/feat/conceal-spell) feat, though in this case, onlookers receive a +5 bonus on their skill checks to pierce your subterfuge."
 
 [[entry]]
 id = "ref/mystery/intrigue"
@@ -113,180 +113,7 @@ print = "The whispers of intrigue sing to you with glimpses of insight into othe
 [[entry]]
 id = "ref/mystery/intrigue"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of intrigue. You can apply Silent Spell or Still Spell to any spell you cast without increasing the level or casting time. You do not need to possess these feats to use this ability."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "gray-paladin-paladin-archetype"
-print = "Gray paladins have discovered that in a world of intrigue, a strict code of honor hinders their options. Their divergence from the paladin's normal code still drains them, but somehow, they have found a way to avoid losing all of their powers."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "alignment"
-print = '''
-A gray paladin can be lawful good, lawful neutral, or neutral good, though she must still follow a lawful good, neutral good, or lawful neutral deity.
-
-This alters the paladin's alignment restrictions.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "class-skills"
-print = '''
-A gray paladin adds Bluff, Disguise, and Intimidate to her list of class skills.
-
-This alters the paladin's class skills.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "weakened-grace"
-print = '''
-A gray paladin's loosened code weakens her connection to the power that grants her paladin abilities. She gains her first use of smite evil at 2nd level, instead of 1st, though she still gains further uses of smite evil at the rate listed on Table 3–11 of the _Core Rulebook_. She never gains the aura of good or divine grace class features. Her aura of courage does not make her immune to fear, her aura of resolve does not make her immune to charms, and her aura of righteousness does not make her immune to compulsions.
-
-This ability alters smite evil, aura of courage, aura of resolve, and aura of righteousness, and it replaces aura of good and divine grace.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "code-of-conduct"
-print = '''
-A gray paladin must be of lawful good, lawful neutral, or neutral good alignment and loses all class features except proficiencies if she ever willingly commits an evil act (for example, casting a spell with the evil descriptor). She should strive to act with honor and uphold the tenets of her faith, but failing to do so is not a violation of her code, and other than evil actions, she can do whatever else she feels is necessary to uphold the causes of law and good.
-
-This ability replaces the paladin's code of conduct and associated abilities and alters the section on ex-paladins.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "enhanced-health"
-print = '''
-At 3rd level, a gray paladin is far less a stranger to poisons than a normal paladin. She gains a +4 sacred bonus on all saving throws against poisons and diseases.
-
-This ability replaces divine health.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "smite-foe"
-print = '''
-At 4th level, a gray paladin can spend two uses of smite evil in order to smite a nongood creature that is not evil and gain her full benefits. The gray paladin must truly believe that the creature she smites is an opponent to the cause of good. Even if this nonevil foe is an outsider, undead, or dragon, she doesn't add increased damage to her first attack.
-
-This ability replaces channel positive energy and alters smite evil.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "aura-of-subtlety"
-print = '''
-At 11th level, a gray paladin learns how to protect herself from detection. She and her allies within 10 feet gain a +4 morale bonus on saving throws against divination effects. Furthermore, casters of divinations that target the gray paladin or her nearby allies must succeed at a caster level check as though the gray paladin and her nearby allies were under the effect of a _nondetection_ spell cast by the gray paladin, with a caster level equal to the gray paladin's paladin level.
-
-This ability functions while the gray paladin is conscious and while she is sleeping, but not if she is unconscious for any other reason, or dead.
-
-This ability replaces aura of justice.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "velvet-blade-slayer-archetype"
-print = "Velvet blades specialize in infiltrating the upper echelons of society, mingling with nobles and courtiers, and killing them. Velvet blades are often born into the aristocracy, with an intricate understanding of the inner workings of upper-class society. Though a few velvet blades are unhinged maniacs who enjoy preying on their peers, most of these well-heeled slayers assume a professional demeanor and hire themselves out to other nobles or well-connected criminal organizations."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "class-skills"
-print = '''
-A velvet blade adds Diplomacy and Knowledge (nobility) to her list of class skills, instead of Knowledge (dungeoneering).
-
-This alters the slayer's class skills.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "armor-proficiency"
-print = '''
-A velvet blade is not proficient with medium armor or shields.
-
-This alters the slayer's armor proficiency.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "studied-socialite"
-print = '''
-A velvet blade focuses her studies on social infiltration rather than brute force, believing it is easier to kill an opponent quietly and unprepared than in a loud battle. She adds her studied target bonus on Bluff, Diplomacy, Disguise, Intimidate, Knowledge, Perception, Sense Motive, Stealth, and Survival checks against studied opponents, as well as to the DCs of slayer class abilities she uses against such opponents. She never gains a bonus on weapon attack and damage rolls from her studied target ability.
-
-This ability alters studied target.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "courtly-graces"
-print = '''
-A velvet blade spends long hours memorizing etiquette and family lineages of royalty and other prominent families. She gains a bonus on Knowledge (nobility checks) equal to half her slayer level (minimum +1).
-
-This ability replaces track.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "treacherous-blade"
-print = "At 7th level, a velvet blade can capitalize on how others underestimate her and allow her close to them, assuming she is harmless. She gains the Betrayer feat as a bonus feat, whether or not she meets the prerequisites. Additionally, when making her first attack against a studied target that believes her to be harmless or to be an ally, the attack counts as a sneak attack, even if the target isn't flanked or denied its Dexterity bonus to AC, and the velvet blade gains +2d6 sneak attack damage, increasing by 1d6 at 10th level and every 5 levels thereafter. Even if she immediately attacks the target again (such as by continuing a full attack), only the first attack gains these benefits, since the target immediately realizes the velvet blade is something more than she seemed."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "silent-dispatch"
-print = '''
-At 11th level, a velvet blade becomes adept at taking out her targets quietly. She gains the silent dispatch vigilante talent without meeting the talent's prerequisites.
-
-This ability replaces swift tracker.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "fey-caller-unchained-summoner-archetype"
-print = "The strange creatures known as fey hail from a variety of places, including the natural world and their own domains on other planes. Fey callers are summoners whose voices reach out into those strange faerie realms and call forth the fey who dwell there. The touch of the fey makes the fey caller different from those summoners who call other outsiders to their sides as eidolons."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "class-skills"
-print = '''
-A fey caller adds Bluff, Diplomacy, Disguise, Knowledge (nature), Knowledge (planes), and Survival to his list of class skills, instead of all Knowledge skills.
-
-This alters the unchained summoner's class skills.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "nature-s-call"
-print = '''
-Instead of summoning creatures from the _summon monster_ list, the fey caller's summoning spell-like ability summons creatures from the list for the _summon nature's ally spell_ of the same level. It still follows the other rules and restrictions for the summoner's _summon monster_ spell-like ability.
-
-This ability alters the summoner's _summon monster_ spell-like ability.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "fey-eidolon"
-print = "A fey caller's eidolon is still an outsider, and its base statistics don't change, but it also counts as a fey. It has the following outsider type, instead of one of the types listed in _Pathfinder RPG Pathfinder Unchained_."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "fey-eidolons"
-print = '''
-Fey eidolons are whimsical and mysterious creatures, prone to f lights of fancy, odd compulsions, and alien humor. While some creatures from the faerie realms have truly unusual shapes, the ones close enough to the human mind to serve as eidolons tend to look like idealized humanoids with unusual features that set them apart, such as pointed ears or gossamer wings.
-
-Fey eidolons usually choose to bond with mortals for their own mysterious reasons that vary as much as their disparate temperaments; occasionally, their need may be immediate, such as when a dryad whose tree is dying decides to bond with a summoner instead and become something new. On the other hand, a redcap just looking for bloodshed might connect with an equally sadistic summoner. Whatever their reasons, they tend to have strong bonds of loyalty to their summoners entangled with equally strong emotional attachments, even evil fey eidolons.'''
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "alignment"
-print = "Any. Fey eidolons don't have alignment subtypes."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "base-form"
-print = "Biped (limbs \\[arms\\], limbs \\[legs\\])."
-
-[[entry]]
-id = "ref/mystery/intrigue"
-anchor = "base-evolutions"
-print = '''
-Starting at 1st level, fey eidolons gain Acrobatics, Diplomacy, Disguise, Escape Artist, Knowledge (nature), Perform, Sleight of Hand, and Use Magic Device as class skills instead of those gained by most eidolons. They also gain the low-light vision evolution, the skilled evolution (selecting one class skill), and the ability to use either _dancing lights_, _detect magic_, _ghost sound_, or _prestidigitation_ at will as a spell-like ability. Once the summoner selects this and any other spell-like abilities for his fey eidolon, the selection cannot be changed.
-
-At 4th level, fey eidolons gain woodland stride (as the druid ability).
-
-At 8th level, fey eidolons gain the ability to use either _charm person_, _entangle_, _grease_, _silent image_, _obscuring mist_, or _vanish_ as a spell-like ability three times per day, and they can select an additional spell-like ability from the 1st-level list.
-
-At 12th level, fey eidolons gain DR 5/cold iron. They also grow gossamer wings, gaining the f light evolution.
-
-At 16th level, fey eidolons gain the ability to use either _blindness/deafness_, _detect thoughts_, _glitterdust_, _hideous laughter_, _invisibility_ (self only), _minor image_, _mirror image_, or _tongues_ as a spell-like ability three times per day. They also can select an additional spell-like ability from the 1st-level list or the 8th-level list.
-
-At 20th level, fey eidolons increase their DR to DR 10/cold iron. They gain the ability to use either _mass suggestion_, _mislead_, _programmed image_, or _veil_ as a spell-like ability once per day. They also can select an additional spell-like ability from the 1st-level list, the 8th-level list, or the 16th-level list.'''
+print = "Upon reaching 20th level, you become a master of intrigue. You can apply [Silent Spell](ref/feat/silent-spell) or [Still Spell](ref/feat/still-spell) to any spell you cast without increasing the level or casting time. You do not need to possess these feats to use this ability."
 
 [[entry]]
 id = "ref/soctalent/any-guise"

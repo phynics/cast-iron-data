@@ -92,30 +92,6 @@ reason = "`Reckoning` is a line of the order's stat block in print (`Reckoning` 
 print = "Path of the Hellknight p. 46"
 
 [[exception]]
-id = "ref/mystery/reaper"
-name = "Death's Embrace (Su)"
-occurrence = 1
-span_sha256 = "77c77914c4795ad8b6f03db81757cc23de2c083ae032e3f7da9a6a68981f16b1"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has a numbered row (`Ability2`) beside `Ability`; print decides whether it is a second paragraph or part of the first."
-print = "Pathfinder #139: The Dead Road p. 66"
-
-[[exception]]
-id = "ref/mystery/reaper"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "f91588049d0dacea58f9c19383c7921f2a2a65af4c82b6be90f6a6c029781c82"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has an `Ability` row and a `Passive` row; print decides their order and whether they are one paragraph."
-print = "Pathfinder #139: The Dead Road p. 66"
-
-[[exception]]
-id = "ref/mystery/reaper"
-name = "Haunt Channeler (Su)"
-occurrence = 2
-span_sha256 = "1840258c222993c4bbecec31e37114a5f883edccb727f89ceb02ce439840bce7"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. The power has a numbered row (`Ability2`) and a `Passive` row; print decides their order and paragraphs."
-print = "Pathfinder #139: The Dead Road p. 66"
-
-[[exception]]
 id = "ref/sorcbloodline/pestilence"
 name = "Pestilential Breath (Su)"
 occurrence = 1

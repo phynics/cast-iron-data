@@ -1,0 +1,17 @@
+entry	feature	anchor	shape	section	book	page	level_import	level	by	ability_tag	verdict	reviewed_537	status	links_lost	print_sha256	span_sha256	note
+ref/mystery/winter	(opening)	opening	section		people-of-the-north	26							written		9faa4f09a3bf5feb1e05b5de33d5148ea718187f8c5da7fe1b9ae855b9bceba7		Original printed source, folio 26.
+ref/mystery/winter	Deities	deities	section		people-of-the-north	26							written		f41996b852a19efd3ed48bf4a3402b4d1c184607e181fd1d1cac33e872652c81		Original printed source, folio 26.
+ref/mystery/winter	Class Skills	class-skills	section		people-of-the-north	26							written		805ff2c945e79ab825e4a8a6296ae82a4511309a9b37b1775967853ef27325ab		Original printed source, folio 26.
+ref/mystery/winter	Bonus Spells	bonus-spells	section		people-of-the-north	26							written		c922320d3cc03b11d7ce534813909a63fd817eb24633ec52bfdcd0007c4c0f18		Original printed source, folio 26.
+ref/mystery/winter	Revelations	revelations	section		people-of-the-north	26							written		a9dc5aa4cfa54afe77dc3d9124882042f6fb2c6fd9622071044bd34c2e8c2db9		Original printed source, folio 26.
+ref/mystery/winter	Blizzard (Su)	blizzard	multi	Revelations	people-of-the-north	26				Su			written		3cc832a20fb79a006b19991d257b140c485d19a35e1e6d03a70d6415a80e20ff		Original printed source, folio 26.
+ref/mystery/winter	Child of Winter (Ex)	child-of-winter	multi	Revelations	people-of-the-north	27				Ex			written		8ea9ff9af1a8d57d12ee1e8128c916f3a8174a493530cf9a474c63c32cdd3b39		Original printed source, folio 27.
+ref/mystery/winter	Cold Aura (Su)	cold-aura	multi	Revelations	people-of-the-north	27				Su			written		a7b353d96f44dbf397542d1c601df7dcc3d5e7a09bebaf2381494767ae188ff7		Original printed source, folio 27.
+ref/mystery/winter	Freezing Spells (Su)	freezing-spells	multi	Revelations	people-of-the-north	27				Su			written		65a669a5215f5932444f11db4a6ccb0a714a650cb0a4677855b4575a957881fc		Original printed source, folio 27.
+ref/mystery/winter	Ice Armor (Su)	ice-armor	multi	Revelations	people-of-the-north	27				Su			written		593113ed71fbf3f3b473593864e28272d05c7149f1e31b241151233da34efae9		Original printed source, folio 27.
+ref/mystery/winter	Ice Shape (Su)	ice-shape	multi	Revelations	people-of-the-north	27				Su			written		03fd12f099e5f4b993ca0a1b9ee6a866d8cceddf390bcb4de022250d0cb6f96a		Original printed source, folio 27.
+ref/mystery/winter	Icy Skin (Ex)	icy-skin	multi	Revelations	people-of-the-north	27				Ex			written		6ef8ac827753ae20cc79f88e2c1f007d4c2b117df3e3779c1961f2d1e5a322df		Original printed source, folio 27.
+ref/mystery/winter	Servant of Winter (Sp)	servant-of-winter	multi	Revelations	people-of-the-north	27				Sp			written		5c53ca6c1b45ae4679d2a6c6c5af042c2c3f6ff40d1eeb9df911dc8ba1c41df4		Original printed source, folio 27.
+ref/mystery/winter	Snow Sight (Su)	snow-sight	multi	Revelations	people-of-the-north	27				Su			written		84952425a9f78bd0fd4902389f5dcd681d8dda8253388338786eb5131c24479f		Original printed source, folio 27.
+ref/mystery/winter	Wintry Touch (Su)	wintry-touch	multi	Revelations	people-of-the-north	27				Su			written		fdd4d6991b7e07d7c2c5ad1b3fdb78c680256480d9bcde7b9bf6260086f04aac		Original printed source, folio 27.
+ref/mystery/winter	Final Revelation	sec-final-revelation	multi	Final Revelation	people-of-the-north	27		20					written		3df1446b3cd2ceaa8573d21ccf8c9a8eda22744276b5c3320bc58094e4a8e463		Original printed source, folio 27.
