@@ -581,7 +581,8 @@ BLOOD_PREREQUISITE_INTROS = {
 
 def marked_head_intro(book: str, entry_id: str) -> str:
     """The printed intro sentence for a marked head, read from its book during --compare."""
-    text, _ = INTRO_MARK_TEXT.get((book, entry_id.split("/")[1]), INTRO_MARK.get("by", {}).get(entry_id.split("/")[1], ("", 0)))
+    family = entry_id.split("/")[1]
+    text, _ = INTRO_MARK_TEXT.get((book, entry_id), INTRO_MARK_TEXT.get((book, family), INTRO_MARK.get("by", {}).get(family, ("", 0))))
     if book == "ultimate-wilderness" and entry_id.split("/")[1] == "discovery" and not text:
         text = "Discoveries marked with a dagger (†) modify bombs and do not stack."
     text = text.replace("(*)", r"(\*)")
@@ -1215,7 +1216,11 @@ class SingleOptionRegion:
 # Seek the Taken's two rectangles continue the same paragraph across columns.
 LION_TALENT_INTRO = (176, 446, 184, 238)
 ANTHOLOGY_EXPLOIT_INTRO = (468, 800, 186, 240)
+APG_ACID_BOMB = "ref/discovery/acid-bomb"
 SINGLE_OPTION_REGIONS = {
+    APG_ACID_BOMB: SingleOptionRegion(
+        "advanced-players-guide", 29, "Acid Bomb", "Acid bomb*:",
+        ((108, 445, 618, 672),), "round later.", region_folios=(29,)),
     "ref/exploit/bloodline-development": SingleOptionRegion(
         "advanced-class-guide", 10, "Bloodline Development", "Bloodline Development:",
         ((108, 445, 834, 996), (108, 445, 1014, 1050), (468, 800, 582, 654), (468, 800, 672, 744)),
@@ -1330,6 +1335,20 @@ def purity_inquisition_section(source, entry_id):
     return blocks
 
 
+def read_apg_bomb_mark(source):
+    # The two keyed sentences share lines with the surrounding Discovery rules.
+    physical = unique_pdf_folio(source, 28, APG_ACID_BOMB)
+    runs = region_runs(source, physical, (468, 800, 960, 1014))
+    text = clean_full_printed_head("".join(part for part, _, _ in runs))
+    matches = re.findall(
+        r"Discoveries that modify bombs that are marked with an asterisk \(\*\) do not stack\. "
+        r"Only one such discovery can be applied to an individual bomb\.", text)
+    if len(matches) != 1:
+        raise ValueError("Advanced Player's Guide p. 28: could not verify the bomb asterisk rule")
+    INTRO_MARK_TEXT[("advanced-players-guide", APG_ACID_BOMB)] = (matches[0], 28)
+    return marked_head_intro("advanced-players-guide", APG_ACID_BOMB)
+
+
 def single_option_region_print(source, entry_id, page, links=()):
     spec = SINGLE_OPTION_REGIONS[entry_id]
     if page not in (None, spec.page):
@@ -1375,6 +1394,8 @@ def single_option_region_print(source, entry_id, page, links=()):
     lost = intro_lost + body_lost
     if lost:
         raise ValueError(f"{entry_id}: could not place original links: {', '.join(lost)}")
+    if entry_id == APG_ACID_BOMB:
+        intro_printed = read_apg_bomb_mark(source)
     return prepend_intro(printed, intro_printed), spec.head
 
 
@@ -1389,6 +1410,8 @@ def compare_single_option_region(entry, source):
     note = f"Verified printed folio {spec.page} and bounded option text"
     if spec.intro:
         note += ", including the applicable introduction"
+    if entry.id == APG_ACID_BOMB:
+        note += "; opens with print's sentence about the mark (the section intro)"
     if entry.id == "ref/hkdiscipline/seek-the-taken":
         note += ". Corrects the printed article in 'when a Order' to 'when an Order'"
     if reviewed:
@@ -5014,6 +5037,9 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
     if book == "pathfinder-unchained":
         printed = pathfinder_unchained_links(entry_id, clean_pathfinder_unchained_print(printed))
     printed = class_option_errata(corpus, entry_id, printed)
+    if book == "advanced-players-guide" and entry_id == APG_ACID_BOMB and bk is not None:
+        # Keep p. 29 as the option folio while refreshing the keyed rule from p. 28.
+        return prepend_intro(printed, read_apg_bomb_mark(bk))
     if has_printed_group_line(book, entry_id) and bk is not None and entries_by_id is not None:
         entry = entries_by_id.get(entry_id)
         page_match = re.match(r"\d+", row["page"])
@@ -5265,7 +5291,8 @@ def run_write(args) -> int:
                 )
                 if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
                     body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
-                elif book in {"champions-of-purity", "blood-of-the-moon"} and has_intro and keyed_intro_present(e.body, intro):
+                elif (book in {"champions-of-purity", "blood-of-the-moon"}
+                      or (book == "advanced-players-guide" and e.id == APG_ACID_BOMB)) and has_intro and keyed_intro_present(e.body, intro):
                     body = e.body
                 elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
@@ -5516,6 +5543,29 @@ def self_test() -> int:
     rejects(lambda: single_option_region_print(invoke_book, invoke, 46), "a different cited folio cannot bind the sidebar")
     truncated_book = dataclasses.replace(invoke_book, pages={49: invoke_page[:-1]})
     rejects(lambda: single_option_region_print(truncated_book, invoke, 47), "a truncated sidebar cannot settle")
+
+    apg_intro = [(960, 468, 1, "as uncovering other discoveries. Discoveries that modify", 332),
+                 (978, 468, 1, "bombs that are marked with an asterisk (*) do not stack.", 332),
+                 (996, 468, 1, "Only one such discovery can be applied to an individual", 332),
+                 (1014, 468, 1, "bomb. The DC of any saving throw called for by a discovery", 332)]
+    apg_option = [(618, 122, 1, "<i>Acid bomb*</i>: The alchemist creates a bomb.", 318),
+                   (636, 468, 1, "Delayed bomb belongs to the other column.", 332),
+                   (672, 108, 1, "It deals more damage 1 round later.", 332),
+                   (690, 122, 1, "Combine extracts begins here.", 318)]
+    apg = fp.Book({"1": 12}, {29: apg_intro, 30: apg_option}, {29: 28, 30: 29}, set())
+    eq(single_option_region_print(apg, APG_ACID_BOMB, 29),
+       ("Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. "
+        "Only one such discovery can be applied to an individual bomb.\n\n"
+        "The alchemist creates a bomb. It deals more damage 1 round later.", "Acid Bomb"),
+       "APG Acid bomb preserves the exact two keyed sentences and excludes both neighboring spans")
+    unmarked = [(top, left, font, raw.replace("bomb*", "bomb"), width)
+                for top, left, font, raw, width in apg_option]
+    rejects(lambda: single_option_region_print(dataclasses.replace(apg, pages={29: apg_intro, 30: unmarked}),
+                                                APG_ACID_BOMB, 29),
+            "APG Acid bomb requires the printed star before applying the keyed rule")
+    eq(marked_head_intro("advanced-players-guide", "ref/discovery/precise-bombs"), "",
+       "the APG Acid bomb rule does not attach to an unrelated option")
+    INTRO_MARK_TEXT.pop(("advanced-players-guide", APG_ACID_BOMB))
 
     def um_block(label, prose="", page=34):
         runs = [(label, True, False)]

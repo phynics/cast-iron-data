@@ -234,6 +234,11 @@ print = '''
 **Icy Shackles (Su):** At 8th level, as a standard action, you can make a melee touch attack against a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The manacles have AC 10, hardness 0, and 30 hit points, and a creature can destroy them with a successful Strength check (DC = 10 + half your wizard level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute. You can use this ability a number of times per day equal to your Intelligence modifier.'''
 
 [[entry]]
+id = "ref/discovery/acid-bomb"
+anchor = "acid-bomb"
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it inflict acid damage. Creatures that take a direct hit from an acid bomb take an additional 1d6 points of acid damage 1 round later."
+
+[[entry]]
 id = "ref/discovery/awakened-intellect"
 anchor = "awakened-intellect"
 print = "The alchemist's constant exposure to strange chemicals has expanded his mind. His Intelligence score permanently increases by 2 points."
