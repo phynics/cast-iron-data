@@ -1372,8 +1372,8 @@ def read_apg_bomb_mark(source):
     return marked_head_intro("advanced-players-guide", APG_ACID_BOMB)
 
 
-def single_option_region_print(source, entry_id, page, links=()):
-    spec = SINGLE_OPTION_REGIONS[entry_id]
+def single_option_region_print(source, entry_id, page, links=(), *, region=None):
+    spec = region if region is not None else SINGLE_OPTION_REGIONS[entry_id]
     if page not in (None, spec.page):
         raise ValueError(f"{entry_id}: expected printed folio {spec.page}")
     physical = spec.page + 2

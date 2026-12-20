@@ -224,6 +224,18 @@ def source_page(front: str, book: str) -> str:
     return match.group(1) if match else ""
 
 
+APG_WRITTEN_HEX_REGIONS = {
+    "ref/hex/hags-eye": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 67, "Hag’s Eye (Su)", "Hag’s Eye (Su):",
+        ((468, 800, 1014, 1050), (108, 445, 780, 870)), "spent in 1-minute increments.",
+        region_folios=(67, 68), continuations=(1,)),
+    "ref/hex/slumber": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 66, "Slumber (Su)", "Slumber (Su):",
+        ((468, 800, 942, 1050), (108, 445, 600, 636)), "be the target of this hex again for 1 day.",
+        region_folios=(66, 67), continuations=(1,)),
+}
+
+
 def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, requested: list[str] | None = None) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
     """Return (entry, anchor) -> print text and head using the book's matching extraction path."""
     options = CLASS_OPTIONS
@@ -296,10 +308,11 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
-        if options.has_single_option_region(book, entry.id):
+        audit_region = APG_WRITTEN_HEX_REGIONS.get(entry.id) if book == "advanced-players-guide" else None
+        if audit_region or options.has_single_option_region(book, entry.id):
             # Render links from the entry so the same linked book references are omitted as on write.
             links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
-            texts[(entry.id, row["anchor"])] = options.single_option_region_print(source, entry.id, page, links)
+            texts[(entry.id, row["anchor"])] = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
             continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
             texts[(entry.id, row["anchor"])] = options.plane_hopper_printed_single(source, entry.id, last_page)
