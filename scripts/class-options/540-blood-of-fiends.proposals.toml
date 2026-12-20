@@ -23,3 +23,68 @@ print = '''
 The following new oracle’s curses are common among those oracles afflicted with the taint of daemons, demons, or devils, and can be taken in place of any oracle’s curse at 1st level. Once made, this choice cannot be changed, and each new curse is subject to the same rules and restrictions as the oracle’s curses presented in the Advanced Player’s Guide.
 
 The destructive power of [the Abyss](ref/rule/the-abyss) and its teeming hordes of [demons](ref/family/demon) seeps from your very pores and into your belongings and surroundings. Held objects gain the [broken](ref/misc/broken) condition when you use or equip them but regain their actual condition if employed by anyone else. If a held item is restored to unbroken condition, it becomes broken again the following round. [Disable Device](ref/skill/disable-device) becomes a class skill for you and you can make Disable Device checks to destroy nonmagical traps as a move action without the need to use tools or take any action beyond simply touching it. At 5th level, whenever you attempt to damage an object with a melee attack, reduce its [hardness](ref/umr/hardness) by an amount equal to your oracle level before determining the damage you deal with that attack. At 10th level, any attacks you make against objects and constructs automatically bypass any [damage reduction](ref/rule/damage-reduction) they may possess except epic. At 15th level, whenever you are dealt damage by an attack with a manufactured weapon, you can require the weapon's wielder to make a Reflex save (DC 10 + 1/2 your oracle level + your Charisma modifier) to avoid having the weapon collapse into dust immediately after striking you (magical weapons receive an additional saving throw against this effect).'''
+
+[[entry]]
+id = "ref/inquisition/damnation"
+anchor = "deities"
+print = "[Asmodeus](ref/faith/asmodeus), [Pharasma](ref/faith/pharasma), [Zon-Kuthon](ref/faith/zon-kuthon)."
+
+[[entry]]
+id = "ref/inquisition/damnation"
+anchor = "granted-powers"
+print = "The prospect of an afterlife filled with torment can cause even the most stalwart to blanch—at least for a moment."
+
+[[entry]]
+id = "ref/inquisition/damnation"
+anchor = "fear-the-flames"
+print = "You can give a creature you can see within 60 feet one chance to avoid an eternity of suffering by ordering it to carry out any one simple action that would take no more than 1 round to complete. Good and neutral creatures that refuse become [shaken](ref/misc/shaken) for 1 round (Will negates), while evil creatures that obey gain a +2 morale bonus on all rolls and checks made for 1 round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier. This is a language-dependent, mind-affecting effect."
+
+[[entry]]
+id = "ref/inquisition/damnation"
+anchor = "collector-of-souls"
+print = "At 8th level, once per day as a standard action, you call forth an illusory fiend and order it to temporarily drag a living and sentient creature into an afterlife of pain and misery. This otherwise acts identically to _[phantasmal killer](ref/spell/phantasmal-killer)_, except targets that fail their Fortitude saving throws become [paralyzed](ref/rule/paralyzed) for a number of rounds equal to 1d4 + your inquisitor level instead of dying."
+
+[[entry]]
+id = "ref/inquisition/possession"
+anchor = "deities"
+print = "[Calistria](ref/faith/calistria), [Lamashtu](ref/faith/lamashtu), [Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber), [Urgathoa](ref/faith/urgathoa)."
+
+[[entry]]
+id = "ref/inquisition/possession"
+anchor = "granted-powers"
+print = "You can invade the bodies of lesser beings and command them to bend to your will."
+
+[[entry]]
+id = "ref/inquisition/possession"
+anchor = "self-control"
+print = "You possess remarkable control over your own body, and gain a +2 competence bonus on saving throws made against enchantment spells of the charm or compulsion subschool."
+
+[[entry]]
+id = "ref/inquisition/possession"
+anchor = "beast-ride"
+print = "At 4th level, once per day as a standard action, you can vacate your body and inhabit that of any creature belonging to the animal type within 30 feet for a number of rounds up to your inquisitor level. While you are possessing an animal in this way, your own body becomes helpless and unaware. You can travel any distance from your body so long as you remain on the same plane, and can return to your own body as a free action at any time. If the animal or your body takes damage, or you attempt to make the animal attack or do anything out of character, the effect immediately ends and you return to your own body."
+
+[[entry]]
+id = "ref/inquisition/possession"
+anchor = "body-snatch"
+print = "At 10th level, once per day as an immediate action upon falling unconscious because of dropping below 0 hit points, you can cast your soul from your body and attempt to occupy the body of another creature within 30 feet. This ability otherwise functions identically to _[magic jar](ref/spell/magic-jar)_ except that your actual body serves as the receptacle and you suppress the consciousness of your target rather than casting it out. Your body continues to [bleed as normal](ref/misc/dying) unless it is somehow stabilized, and if its hit points drop to a negative number equal to your Constitution score, the _[magic jar](ref/spell/magic-jar)_ effect prematurely ends and you die as normal."
+
+[[entry]]
+id = "ref/inquisition/sin"
+anchor = "deities"
+print = "[Asmodeus](ref/faith/asmodeus), [Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber), [Rovagug](ref/faith/rovagug), [Urgathoa](ref/faith/urgathoa), [Zon-Kuthon](ref/faith/zon-kuthon)."
+
+[[entry]]
+id = "ref/inquisition/sin"
+anchor = "granted-powers"
+print = "You know how to stoke the seven sins in others (envy, gluttony, greed, lust, pride, sloth, and wrath), and twist their dark desires to suit your own purposes."
+
+[[entry]]
+id = "ref/inquisition/sin"
+anchor = "sin-sense"
+print = "As a full-round action, you can determine which sin most strongly influences a target by quickly reading its mind. Once you learn this fact, you gain a +4 bonus on your next Charisma-based skill check made against the target as long as it somehow incorporates a temptation that relates to that sin. You can use this ability a number of times per day equal to 3 + your Wisdom modifier. This is a mind-affecting effect."
+
+[[entry]]
+id = "ref/inquisition/sin"
+anchor = "indulge"
+print = "At 8th level, once per day as a standard action, you can awaken a creature's vice and overwhelm its senses with urgency. You must decide to use this ability before using your sin sense ability on a creature, and the target receives a Will save to negate the effect. If the creature fails its saving throw, for the next 24 hours, whenever the affected creature is given an opportunity to indulge in its favored sin, that creature must yield to the impulse or make a second Will saving throw to avoid becoming [sickened](ref/misc/sickened) for 1 minute. This is a mind-affecting effect."

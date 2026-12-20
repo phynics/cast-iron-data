@@ -13,3 +13,7 @@ ref/hex/discord	discord	print	Use the printed Discord text and applicable sectio
 ref/hex/pariah	pariah	print	Use the printed Pariah text and applicable section rules on p. 28.
 ref/talent/hamstring-strike	hamstring-strike	print	Use the printed Hamstring Strike text and applicable section rules on p. 26.
 ref/talent/sneaky-maneuver	sneaky-maneuver	print	Use the printed Sneaky Maneuver text and applicable section rules on p. 26.
+ref/inquisition/restoration	deities	print	Deity assignments matched to the inquisition index.
+ref/inquisition/restoration	granted-powers	print	Bounded by the printed Restoration Inquisition and its own powers.
+ref/inquisition/restoration	mend-the-broken	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/restoration	cleanse-impurity	print	Use the printed heading Cleanse Impurity (Su) in place of Cleanse Impunity (Su).

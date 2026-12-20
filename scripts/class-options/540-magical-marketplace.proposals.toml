@@ -78,3 +78,23 @@ print = "Talents marked with an asterisk (\\*) add effects to a rogue's sneak at
 id = "ref/talent/sneaky-maneuver"
 anchor = "sneaky-maneuver"
 print = "Talents marked with an asterisk (\\*) add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nRogue Talent: The following new rogue talent can be taken by any rogue who meets the prerequisites.\n\nAnytime a rogue with this talent could hit an opponent with a melee sneak attack on her turn, she may take a -2 penalty on her attack roll and attempt a [dirty trick](ref/rule/dirty-trick), [disarm](ref/rule/disarm), [steal](ref/rule/steal), [sunder](ref/rule/sunder), or [trip](ref/rule/trip) combat maneuver instead of dealing sneak attack damage. If the attack succeeds, the rogue deals weapon damage as normal and then attempts a combat maneuver check as a swift action (the -2 penalty only applies to the initial attack roll, not the combat maneuver check). This combat maneuver still provokes attacks of opportunity unless the rogue has a feat or ability that allows her to perform it without provoking attacks of opportunity."
+
+[[entry]]
+id = "ref/inquisition/restoration"
+anchor = "deities"
+print = "[Desna](ref/faith/desna), [Irori](ref/faith/irori), [Sarenrae](ref/faith/sarenrae), [Shelyn](ref/faith/shelyn)."
+
+[[entry]]
+id = "ref/inquisition/restoration"
+anchor = "granted-powers"
+print = "You are a healer, not just of people but also of sacred sites tainted by enemies of your faith."
+
+[[entry]]
+id = "ref/inquisition/restoration"
+anchor = "mend-the-broken"
+print = "You can touch an object or creature as a standard action, healing it of 1d4 points of damage + [1 for every 2 inquisitor levels](ref/misc/fractions-and-rounding) you possess. You can use this ability only on a broken object or a creature with fewer than half its maximum hit points. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/restoration"
+anchor = "cleanse-impurity"
+print = "At 8th level, choose an alignment (chaotic, evil, good, or lawful) that is opposite to one axis of your own. Once chosen, this cannot be changed. Add your Wisdom bonus on caster level checks to overcome the [spell resistance](ref/rule/spell-resistance) of creatures with the chosen alignment subtype; dispel effects with the chosen alignment descriptor; and remove curses, diseases, and poisons. A neutral inquisitor gains only the bonus on caster level checks to remove curses, diseases, and poisons."

@@ -13,11 +13,14 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "patient-sensibility" },
+  { anchor = "redeemer-s-mercy", level = 4 },
+  { anchor = "second-chance", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** Any
+**Deities:** Any.
 
 Your deity inspires you with hope that wayward members of your faith can be brought back into the
 fold.
@@ -27,31 +30,24 @@ fold.
 You reach out to your misguided fellows and give them every chance to turn back from conflict with
 the true faith, even if your differences come to violence.
 
-**Patient Sensibility (Su)**
+## Patient Sensibility (Su) {#patient-sensibility}
 
-**Passive:** You gain a +2 bonus on [Diplomacy](ref/skill/diplomacy),
-[Perception](ref/skill/perception), and [Sense Motive](ref/skill/sense-motive) checks.
+You gain a +2 bonus on [Diplomacy](ref/skill/diplomacy), [Perception](ref/skill/perception), and
+[Sense Motive](ref/skill/sense-motive) checks.
 
-**Redeemer's Mercy (Su)**
+## Redeemer's Mercy (Su) {#redeemer-s-mercy}
 
-**Gained:** At 4th Level
-
-**Passive:** Any weapon you wield gains the [merciful](ref/magic-enh/merciful) magic weapon special
+At 4th level, any weapon you wield gains the [merciful](ref/magic-enh/merciful) magic weapon special
 ability. The weapon immediately reverts to its original abilities when you cease to wield it.
 
-**Second Chance (Sp)**
+## Second Chance (Sp) {#second-chance}
 
-**Gained:** At 8th Level
-
-**Flavor:** You can give an enemy a second chance to correct the error of its ways.
-
-**Standard:** Once per day, you can cast [atonement](ref/spell/atonement) as a
+At 8th level, you can give an enemy a second chance to correct the error of its ways. Once per day
+as a standard action, you can cast _[atonement](ref/spell/atonement)_ as a
 [spell-like ability](ref/umr/spell-like-abilities), targeting a creature that has violated the
 tenets of a religion you both share or that freely desires to convert to your alignment. If costly
-material components are required for the _[atonement](ref/spell/atonement),_ you may choose to
+material components are required for the _[atonement](ref/spell/atonement)_, you may choose to
 accept a permanent [negative level](ref/rule/energy-drain-and-negative-levels) as a sacrifice in
-place of those components.
-
-The target of this effect also receives the benefits of a
-[cure serious wounds](ref/spell/cure-serious-wounds) spell as part of the effects of the
-_[atonement](ref/spell/atonement)._
+place of those components. The target of this effect also receives the benefits of a
+_[cure serious wounds](ref/spell/cure-serious-wounds)_ spell as part of the effects of the
+_[atonement](ref/spell/atonement)_.
