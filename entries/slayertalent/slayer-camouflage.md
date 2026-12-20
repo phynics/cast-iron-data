@@ -13,12 +13,10 @@ page = "55"
 [fields]
 kind = "class_option"
 group = "slayer-talent"
+ability_type = "Ex"
 +++
 
-**Slayer Camouflage (Ex)**
-
-**Ability:** A slayer can use the Stealth skill to hide in any of his
+A slayer can use the Stealth skill to hide in any of his
 [favored terrains](ref/ability/favored-terrain), even if the terrain doesn't grant cover or
-concealment.
-
-**Prereq:** [Terrain mastery](ref/talent/terrain-mastery) (rogue talent)
+concealment. A slayer must have the [terrain mastery](ref/talent/terrain-mastery) talent to select
+this talent.
