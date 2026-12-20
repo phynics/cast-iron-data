@@ -2095,17 +2095,17 @@ print = "1st—_wrath_; 2nd—_confess_; 3rd—_blessing of fervor_; 4th—_orde
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "opening"
-print = "Misfortune, pestilence, and nightmares follow your family like vermin drawn to carrion. Somewhere in your family history, a hag's foul influence entered your bloodline. You may actually be related to the hag, or you may still be suffering the effects of a curse that a hag laid upon your kin in generations past. Now the hag's powers are part of your heritage."
+print = "Misfortune, pestilence, and nightmares follow your family like vermin drawn to carrion. Somewhere in your family history, a [hag's](ref/family/hag) foul influence entered your bloodline. You may actually be related to the hag, or you may still be suffering the effects of a curse that a hag laid upon your kin in generations past. Now the hag's powers are part of your heritage."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "class-skill"
-print = "Perception."
+print = "[Perception](ref/skill/perception)."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "bonus-spells"
-print = "_ray of enfeeblement_ (3rd), _touch of idiocy_ (5th), _ray of exhaustion_ (7th), _bestow curse_ (9th), _feeblemind_ (11th), _eyebite_ (13th), _insanity_ (15th), _dimensional lock_ (17th), _energy drain_ (19th)."
+print = "_[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (3rd), _[touch of idiocy](ref/spell/touch-of-idiocy)_ (5th), _[ray of exhaustion](ref/spell/ray-of-exhaustion)_ (7th), _[bestow curse](ref/spell/bestow-curse)_ (9th), _[feeblemind](ref/spell/feeblemind)_ (11th), _[eyebite](ref/spell/eyebite)_ (13th), _[insanity](ref/spell/insanity)_ (15th), _[dimensional lock](ref/spell/dimensional-lock)_ (17th), _[energy drain](ref/spell/energy-drain)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2115,7 +2115,7 @@ print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "bloodline-arcana"
-print = "You count as a hag for the purpose of joining a hag's [coven](ref/hex/coven). The coven must contain at least one hag. In addition, whenever you are within 30 feet of another sorcerer with this bloodline or a [witch](ref/class/witch) with the coven hex, you can use the [aid another](ref/rule/aid-another-2) action to grant a +1 bonus to the other spellcaster's caster level for 1 round."
+print = "You count as a hag for the purpose of joining a [hag's](ref/family/hag) [coven](ref/hex/coven). The coven must contain at least one hag. In addition, whenever you are within 30 feet of another sorcerer with this bloodline or a [witch](ref/class/witch) with the coven hex, you can use the [aid another](ref/rule/aid-another-2) action to grant a +1 bonus to the other spellcaster's caster level for 1 round."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2125,7 +2125,7 @@ print = "The source of your power isn't pretty, but it does allow you to emulate
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "horrific-visage"
-print = "At 1st level, you can draw upon your hag ancestor to cause one target to perceive you as having a horrifying appearance. As a standard action, you can force one target within 30 feet to make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [shaken](ref/misc/shaken) for 1 round for every 2 sorcerer levels you possess (minimum 1 round). This is a mind-affecting, fear-based ability. This fear does not stack with other fear effects. You may use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "At 1st level, you can draw upon your hag ancestor to cause one target to perceive you as having a horrifying appearance. As a standard action, you can force one target within 30 feet to make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [shaken](ref/misc/shaken) for 1 round [for every 2](ref/misc/fractions-and-rounding) sorcerer levels you possess (minimum 1 round). This is a mind-affecting, fear-based ability. This fear does not stack with other fear effects. You may use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2135,12 +2135,12 @@ print = "At 3rd level, you gain a +2 bonus on all saving throws against charm, c
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "dread-gaze"
-print = "At 9th level, you gain a form of the [green hag's](ref/monster/hag-green-hag) evil eye power. As a standard action, you may fix your gaze on any one creature within 60 feet. The target must make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [staggered](ref/misc/staggered) for 1 round for every 2 sorcerer levels you possess. You may use this ability once per day at 9th level. At 17th level, you can use this ability twice per day. At 20th level, you may use this ability three times per day."
+print = "At 9th level, you gain a form of the [green hag's](ref/monster/hag-green-hag) evil eye power. As a standard action, you may fix your gaze on any one creature within 60 feet. The target must make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [staggered](ref/misc/staggered) for 1 round [for every 2](ref/misc/fractions-and-rounding) sorcerer levels you possess. You may use this ability once per day at 9th level. At 17th level, you can use this ability twice per day. At 20th level, you may use this ability three times per day."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "dream-walking"
-print = "At 15th level, you can enter the ethereal plane. This functions like _[ethereal jaunt](ref/spell/ethereal-jaunt)_, but with a duration of 1 minute for every 2 sorcerer levels you possess. Once during this trip, you may cast _[nightmare](ref/spell/nightmare)_ as a [spell-like ability](ref/umr/spell-like-abilities) on a creature you see on the Material Plane. (This is an exception to the normal rule that ethereal creatures cannot affect targets on the Material Plane)."
+print = "At 15th level, you can enter the ethereal plane. This functions like _[ethereal jaunt](ref/spell/ethereal-jaunt)_, but with a duration of 1 minute [for every 2](ref/misc/fractions-and-rounding) sorcerer levels you possess. Once during this trip, you may cast _[nightmare](ref/spell/nightmare)_ as a [spell-like ability](ref/umr/spell-like-abilities) on a creature you see on the Material Plane. (This is an exception to the normal rule that ethereal creatures cannot affect targets on the Material Plane)."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2260,22 +2260,22 @@ print = "At 20th level, you gain the power of genies to grant wishes. Once per d
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "opening"
-print = "The spiritual power of art and song runs strongly through your family line. This may be the result of ancient pacts made with azata patrons, or even an inheritance from a lillend or trumpet archon ancestor. It could also be the lingering taint of a less savory heritage, such as from a harpy or a forefather driven to madness by the disquieting gibbering of a shoggoth. However it came to be, your family's artistic bent shows itself strongly in your magic."
+print = "The spiritual power of art and song runs strongly through your family line. This may be the result of ancient pacts made with [azata](ref/family/azata) patrons, or even an inheritance from a lillend or trumpet [archon](ref/family/archon) ancestor. It could also be the lingering taint of a less savory heritage, such as from a [harpy](ref/monster/harpy) or a forefather driven to madness by the disquieting gibbering of a [shoggoth](ref/monster/shoggoth). However it came to be, your family's artistic bent shows itself strongly in your magic."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "class-skill"
-print = "Perform."
+print = "[Perform](ref/skill/perform-any)."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "bonus-spells"
-print = "_ventriloquism_ (3rd), _hideous laughter_ (5th), _suggestion_ (7th), _shout_ (9th), _dominate person_ (11th), _mass suggestion_ (13th), _power word blind_ (15th), _greater shout_ (17th), _wail of the banshee_ (19th)."
+print = "_[ventriloquism](ref/spell/ventriloquism)_ (3rd), _[hideous laughter](ref/spell/hideous-laughter)_ (5th), _[suggestion](ref/spell/suggestion)_ (7th), _[shout](ref/spell/shout)_ (9th), _[dominate person](ref/spell/dominate-person)_ (11th), _[mass suggestion](ref/spell/suggestion-mass)_ (13th), _[power word blind](ref/spell/power-word-blind)_ (15th), _[greater shout](ref/spell/shout-greater)_ (17th), _[wail of the banshee](ref/spell/wail-of-the-banshee)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "bonus-feats"
-print = "[Deceitful](ref/feat/deceitful), [Greater Spell Focus](ref/feat/greater-spell-focus) (enchantment), [Lingering Performance](ref/feat/lingering-performance), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) (Perform), [Spell Focus](ref/feat/spell-focus) (enchantment), [Spellsong](ref/feat/spellsong), [Still Spell](ref/feat/still-spell)."
+print = "[Deceitful](ref/feat/deceitful), [Greater Spell Focus](ref/feat/greater-spell-focus) (enchantment), [Lingering Performance](ref/feat/lingering-performance), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) ([Perform](ref/skill/perform-any)), [Spell Focus](ref/feat/spell-focus) (enchantment), [Spellsong](ref/feat/spellsong), [Still Spell](ref/feat/still-spell)."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
@@ -2295,7 +2295,7 @@ print = "At 1st level, you can use the sound of your voice to lull a target crea
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "fascinate"
-print = "At 3rd level, you gain the ability to use a Perform skill to cause one or more creatures to become fascinated with you. This acts as the [fascinate](ref/performance/fascinate) bardic perform ability, except the save DC is 10 + 1/2 your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day at 3rd level, twice per day at 8th level, three times per day at 13th level, and four times per day at 18th level."
+print = "At 3rd level, you gain the ability to use a [Perform](ref/skill/perform-any) skill to cause one or more creatures to become fascinated with you. This acts as the [fascinate](ref/performance/fascinate) bardic perform ability, except the save DC is 10 + 1/2 your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day at 3rd level, twice per day at 8th level, three times per day at 13th level, and four times per day at 18th level."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
@@ -2386,17 +2386,17 @@ Your mastery over water is coupled with the power to alter it.
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "opening"
-print = "At some point in your family's history, one of your ancestors was tainted by the influence of a rakshasa. Though most of your family seem entirely normal, you have always felt your own skin is a prison from which magic allows you to escape. Your birthright is a secret you may be forced to keep from societies that would never deal with you if your heritage were known."
+print = "At some point in your family's history, one of your ancestors was tainted by the influence of [a rakshasa](ref/family/rakshasa). Though most of your family seem entirely normal, you have always felt your own skin is a prison from which magic allows you to escape. Your birthright is a secret you may be forced to keep from societies that would never deal with you if your heritage were known."
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "class-skill"
-print = "Disguise."
+print = "[Disguise](ref/skill/disguise)."
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "bonus-spells"
-print = "_charm person_ (3rd), _invisibility_ (5th), _suggestion_ (7th), _detect scrying_ (9th), _prying eyes_ (11th), _mass suggestion_ (13th), _greater polymorph_ (15th), _mind blank_ (17th), _dominate monster_ (19th)."
+print = "_[charm person](ref/spell/charm-person)_ (3rd), _[invisibility](ref/spell/invisibility)_ (5th), _[suggestion](ref/spell/suggestion)_ (7th), _[detect scrying](ref/spell/detect-scrying)_ (9th), _[prying eyes](ref/spell/prying-eyes)_ (11th), _[mass suggestion](ref/spell/suggestion-mass)_ (13th), _[greater polymorph](ref/spell/polymorph-greater)_ (15th), _[mind blank](ref/spell/mind-blank)_ (17th), _[dominate monster](ref/spell/dominate-monster)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
@@ -2431,7 +2431,12 @@ print = "At 9th level, you can conceal yourself from prying magic. This ability 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "alter-self"
-print = "At 15th level, you can change your shape into that of any humanoid at will. This ability acts like _[alter self](ref/spell/alter-self)_, except you may remain in a chosen form as long as you want. _Outsider (Su)_: At 20th level, your natural form becomes that of an animal-headed humanoid, like a true rakshasa. This does not affect your ability to speak or cast spells. You can use your _alter self_ or other disguise and polymorph abilities to assume your original form or other forms when it suits you. You are forevermore treated as a native outsider rather than as a humanoid (or whatever your original type was) for the purpose of spells and other magical effects. Unlike other outsiders, you can still be brought back from the dead as if you were a member of your previous creature type. You gain DR 10/piercing."
+print = "At 15th level, you can change your shape into that of any humanoid at will. This ability acts like _[alter self](ref/spell/alter-self)_, except you may remain in a chosen form as long as you want."
+
+[[entry]]
+id = "ref/sorcbloodline/rakshasa"
+anchor = "outsider"
+print = "At 20th level, your natural form becomes that of an animal-headed humanoid, like a true rakshasa. This does not affect your ability to speak or cast spells. You can use your _[alter self](ref/spell/alter-self)_ or other [disguise](ref/skill/disguise) and polymorph abilities to assume your original form or other forms when it suits you. You are forevermore treated as a native outsider rather than as a humanoid (or whatever your original type was) for the purpose of spells and other magical effects. Unlike other outsiders, you can still be brought back from the dead as if you were a member of your previous creature type. You gain DR 10/piercing."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
