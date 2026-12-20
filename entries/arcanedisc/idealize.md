@@ -13,16 +13,10 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "arcane-discovery"
+ability_type = "Su"
 +++
 
-**Idealize (Su)**
-
-**Flavor:** In your quest for self-perfection, you have discovered a way to further enhance yourself
-and others.
-
-**Passive:** When a transmutation spell you cast grants an enhancement bonus to an ability score,
-that bonus increases by 2.
-
-**At 20th level,** the bonus increases by 4.
-
-**Prereq:** 10th-level wizard
+In your quest for self-perfection, you have discovered a way to further enhance yourself and others.
+When a transmutation spell you cast grants an enhancement bonus to an ability score, that bonus
+increases by 2. At 20th level, the bonus increases by 4. You must be at least a 10th-level wizard to
+select this discovery.

@@ -225,7 +225,24 @@ def source_page(front: str, book: str) -> str:
 
 
 APG_GREATER_SPIRIT_TOTEM = "ref/ragepower/greater-spirit-totem"
+APG_DISTRACTING_ATTACK = CLASS_OPTIONS.APG_DISTRACTING_ATTACK
 APG_WRITTEN_OPTION_REGIONS = {
+    APG_DISTRACTING_ATTACK: CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 130, "Distracting Attack** (Ex)", "Distracting Attack** (Ex):",
+        ((468, 800, 294, 456),), "to distracting attack.",
+        region_folios=(130,)),
+    "ref/oraclecurse/clouded-vision": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 43, "Clouded Vision", "Clouded Vision:",
+        ((468, 800, 186, 276),), "blindsight out to a range of 15 feet.",
+        region_folios=(43,)),
+    "ref/oraclecurse/deaf": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 44, "Deaf", "Deaf:",
+        ((108, 445, 618, 780),), "range of 30 feet.",
+        region_folios=(44,)),
+    "ref/oraclecurse/lame": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 44, "Lame", "Lame:",
+        ((108, 445, 996, 1050), (468, 800, 618, 672)), "immune to the exhausted condition.",
+        region_folios=(44, 44), continuations=(1,)),
     APG_GREATER_SPIRIT_TOTEM: CLASS_OPTIONS.SingleOptionRegion(
         "advanced-players-guide", 77, "Spirit Totem, Greater (Su)", "Spirit Totem, Greater (Su):",
         ((108, 445, 978, 1050), (468, 800, 708, 762)), "least 10th level to select this rage power.",
@@ -239,6 +256,56 @@ APG_WRITTEN_OPTION_REGIONS = {
         ((468, 800, 942, 1050), (108, 445, 600, 636)), "be the target of this hex again for 1 day.",
         region_folios=(66, 67), continuations=(1,)),
 }
+
+
+BALANCE_WRITTEN_OPTION_REGIONS = {
+    "ref/arcanedisc/beyond-morality": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 21, "Beyond Morality (Su)", "Beyond Morality (Su):",
+        ((107, 445, 80, 314),), "select this discovery.", physical_page=23),
+    "ref/arcanedisc/defensive-feedback": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 21, "Defensive Feedback (Su)", "Defensive Feedback (Su):",
+        ((107, 445, 458, 566),), "10 points of damage prevented.", physical_page=23),
+    "ref/arcanedisc/idealize": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 21, "Idealize (Su)", "Idealize (Su):",
+        ((107, 445, 584, 675),), "select this discovery.", physical_page=23),
+    "ref/discovery/collective-memory": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Collective Memory (Su)", "Collective Memory (Su):",
+        ((468, 800, 170, 296),), "discovery before selecting this discovery.", physical_page=22),
+    "ref/discovery/intuitive-understanding": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Intuitive Understanding (Sp)", "Intuitive Understanding (Sp):",
+        ((468, 800, 314, 458),), "cognatogen discovery before selecting this discovery.", physical_page=22),
+    "ref/ragepower/impelling-disarm": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 23, "Impelling Disarm (Ex)", "Impellin9 Disarm (Ex):",
+        ((108, 445, 170, 512),), "4th level to select this rage power.", physical_page=25),
+    "ref/discovery/anarchic-bombs": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Anarchic Bombs*", "Anarchic Bombs*:",
+        ((108, 445, 386, 530),), "least 8th level before selecting this discovery.", physical_page=22),
+    "ref/discovery/axiomatic-bombs": CLASS_OPTIONS.SingleOptionRegion(
+        "champions-of-balance", 20, "Axiomatic Bombs*", "Axiomatic Bombs*:",
+        ((108, 445, 548, 783),), "this discovery.", physical_page=22),
+}
+
+
+# Local scan corrections and exact book citations represented by canonical links.
+BALANCE_OPTION_TEXT_FIXES = {
+    "ref/arcanedisc/beyond-morality": (("ma9ic circle a9ainst evil", "magic circle against evil"),
+                                      ("unholy bli9ht", "unholy blight")),
+    "ref/arcanedisc/defensive-feedback": (("some ofit", "some of it"),),
+    "ref/discovery/collective-memory": ((" (Pathfinder RPG Ultimate Ma,gic is)", ""), ("halfhis", "half his")),
+    "ref/discovery/intuitive-understanding": ((" (Ultimate Ma,gic is)", ""), ("au,gury", "augury")),
+    "ref/ragepower/impelling-disarm": ((" (Pathfinder RPG Core Rulebook 141)", ""),),
+}
+
+
+def balance_bomb_rule(source):
+    runs = CLASS_OPTIONS.region_runs(source, 22, (108, 445, 296, 332))
+    text = CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+    pattern = (r"Discoveries marked with an asterisk \(\*\) do not stack\. "
+               r"Only one such discovery can be applied to an individual bomb\.")
+    matches = re.findall(pattern, text)
+    if len(matches) != 1:
+        raise ValueError("Champions of Balance p. 20: could not verify the marked-bomb rule")
+    return matches[0].replace("(*)", r"(\*)")
 
 
 def apg_totem_restriction(source):
@@ -256,6 +323,20 @@ def apg_totem_restriction(source):
         raise ValueError("Advanced Player's Guide p. 74: the printed totem introduction changed")
     return marker + tail
 
+
+
+def apg_double_asterisk_rogue_rule(source):
+    page = CLASS_OPTIONS.unique_pdf_folio(source, 130, APG_DISTRACTING_ATTACK)
+    runs = CLASS_OPTIONS.region_runs(source, page, (108, 445, 528, 600))
+    text = CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+    _, start, tail = text.partition("Note that rogue talents marked with a double asterisk (**) ")
+    expected_tail = (
+        "in this list add effects to a rogue's sneak attack. Only one of these talents can be applied "
+        "to an individual attack, and the decision must be made before the attack roll is made."
+    )
+    if not start or tail != expected_tail:
+        raise ValueError("Advanced Player's Guide p. 130: the printed double-asterisk rule changed")
+    return (start + tail).replace("(**)", r"(\*\*)")
 
 
 def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, requested: list[str] | None = None) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
@@ -331,12 +412,25 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
         audit_region = APG_WRITTEN_OPTION_REGIONS.get(entry.id) if book == "advanced-players-guide" else None
+        if book == "champions-of-balance":
+            audit_region = BALANCE_WRITTEN_OPTION_REGIONS.get(entry.id)
         if audit_region or options.has_single_option_region(book, entry.id):
             # Render links from the entry so the same linked book references are omitted as on write.
             links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
+            if book == "champions-of-balance" and audit_region:
+                links = []  # The audit compares labels after the scoped OCR and citation fixes.
             printed, head = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
             if audit_region and entry.id == APG_GREATER_SPIRIT_TOTEM:
                 printed = options.prepend_intro(printed, apg_totem_restriction(source))
+            elif audit_region and entry.id == APG_DISTRACTING_ATTACK:
+                # The PDF text layer splits this printed ligature.
+                printed = printed.replace("subtle f lourishes", "subtle flourishes")
+                printed = options.prepend_intro(printed, apg_double_asterisk_rogue_rule(source))
+            elif audit_region and book == "champions-of-balance":
+                for old, new in BALANCE_OPTION_TEXT_FIXES.get(entry.id, ()):
+                    printed = printed.replace(old, new)
+                if entry.id in options.BALANCE_MARKED_BOMBS:
+                    printed = options.prepend_intro(printed, balance_bomb_rule(source))
             texts[(entry.id, row["anchor"])] = printed, head
             continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
@@ -1079,11 +1173,14 @@ def main() -> int:
         else:
             exceptions.append(f"TAG {row['entry']}: print {printed_tag!r}, ledger {row['ability_tag']!r}, entry {entry_tag!r}")
 
-        if "opens with print's sentence about the mark" in row["note"]:
-            intro = options.marked_head_intro(args.book, row["entry"])
+        apg_distracting = args.book == "advanced-players-guide" and row["entry"] == APG_DISTRACTING_ATTACK
+        balance_bomb = args.book == "champions-of-balance" and row["entry"] in options.BALANCE_MARKED_BOMBS
+        requires_intro = apg_distracting or balance_bomb
+        intro = print_text.partition("\n\n")[0] if requires_intro else options.marked_head_intro(args.book, row["entry"])
+        if requires_intro or "opens with print's sentence about the mark" in row["note"]:
             if not intro or not starts_with_printed_intro(body, intro):
-                exceptions.append(f"INTRO {row['entry']}: ledger claims a key-marked head but the entry lacks its printed intro")
-        if options.leaked_head_fragment(body, options.marked_head_intro(args.book, row["entry"])):
+                exceptions.append(f"INTRO {row['entry']}: entry lacks its printed keyed introduction")
+        if options.leaked_head_fragment(body, intro):
             exceptions.append(f"HEAD FRAGMENT {row['entry']}: body starts with a leaked key mark or ability-tag fragment")
         if args.book == "pathfinder-unchained" and row["entry"].split("/")[1] == "unchevolution":
             source_book = getattr(options, "SENTENCE_AUDIT_SOURCE", None)
