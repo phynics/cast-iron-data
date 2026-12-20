@@ -13,10 +13,8 @@ page = "18"
 [fields]
 kind = "class_option"
 group = "ki-power"
+ability_type = "Su"
 +++
 
-**Wholeness of Body (Su)**
-
-**Flavor:** A monk with this ki power can heal his own wounds.
-
-**Ability:** By spending 2 ki points, he can heal an amount of damage equal to 1d8 + his monk level.
+A monk with this ki power can heal his own wounds as a standard action. By spending 2 points from
+his ki pool, he can heal an amount of damage equal to 1d8 + his monk level.
