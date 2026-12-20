@@ -32,3 +32,10 @@ feature = "bloodline-arcana"
 sentence = "the spell's descriptors to match this energy type"
 reason = "The arcana changes the damage type and descriptors of a spell. This does not replace a class feature."
 issue = "phynics/cast-iron-data#419"
+
+[[exception]]
+entry = "ref/sorcbloodline/elemental"
+feature = "bloodline-arcana"
+sentence = "the spell's type to match the type of your bloodline"
+reason = "The arcana changes the energy damage type of a spell when it is cast. It alters no class feature."
+issue = "phynics/cast-iron-data#419"

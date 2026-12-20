@@ -100,7 +100,42 @@ ref/domain/strength	fist-subdomain	hold	the Fist Subdomain is printed in Champio
 ref/domain/sun	revelation-subdomain	hold	the Revelation Subdomain (power Guided Eyes) is printed in Champions of Purity, whose layout the variant finder does not read as a title; the section has no row and the import's heading `revelation-subdomain` would lose its key
 ref/domain/trickery	ambush-subdomain	hold	the Ambush Subdomain (power Chameleon Aspect) is printed in Kobolds of Golarion p. 14, a scan with an OCR text layer whose New Subdomains box holds its subdomains as bold heads, not titles; needs the image-by-image read of the layout pass
 ref/domain/water	flowing-subdomain	hold	the Flowing Subdomain (power Go with the Flow) is printed in Champions of Balance p. 18, a scan with an OCR text layer (the title reads "Ftow1Ng Susoomaln"); needs the image-by-image read of the layout pass
-ref/sorcbloodline/draconic	expanded-bloodlines	hold	the import's heading `expanded-bloodlines` stands for Legacy of Dragons p. 4 (Esoteric, Imperial, Outer, Primal Dragons), whose variants the reader finds only as titles of a layout it does not read yet; its key would move
-ref/sorcbloodline/elemental	lifewater-wildblooded-mutation	hold	the Lifewater mutation is printed in Blood of the Elements p. 15, which the variant finder does not match to the import's heading; the section has no row and its key would move
-ref/sorcbloodline/fey	dark-fey-wildblooded-mutation	hold	the Dark Fey mutation is printed in People of the River p. 12, a scan with an OCR text layer (the title reads "Dark Fe Y"); needs the image-by-image read of the layout pass
-ref/sorcbloodline/aberrant	warp-touch	hold	Warped (Ultimate Magic p. 73) prints Warp Touch with a d12 table; the section holds the table as running text in the text layer, and ruling 62 needs the table as Markdown with its printed bold title line, which the variant reader does not build yet
+ref/sorcbloodline/draconic	expanded-bloodlines	print	Legacy of Dragons pp. 4–5 verified through Primal; the Expanded Bloodlines heading key and the four group heading keys remain.
+ref/sorcbloodline/elemental	lifewater-wildblooded-mutation	print	Blood of the Elements p. 15 verified; p. 14 Mutated Bloodlines introduction belongs to the shared parent article. The variant keeps its existing key.
+ref/sorcbloodline/fey	dark-fey-wildblooded-mutation	print	People of the River p. 11 verified against the rendered owner page; the scan's split title and incorrect ledger folio were corrected.
+ref/sorcbloodline/aberrant	warp-touch	print	Ultimate Magic p. 73 verified; Warped includes its printed caption and complete ordered d12 table in Markdown.
+ref/sorcbloodline/aberrant	acidic-ray	print	Visually verified core-rulebook, printed p. 72.
+ref/sorcbloodline/aberrant	unusual-anatomy	print	Visually verified core-rulebook, printed p. 72.
+ref/sorcbloodline/elemental	opening	print	Visually verified core-rulebook, printed p. 75.
+ref/sorcbloodline/elemental	class-skill	print	Visually verified core-rulebook, printed p. 75.
+ref/sorcbloodline/elemental	bonus-spells	print	Visually verified core-rulebook, printed p. 75.
+ref/sorcbloodline/elemental	bonus-feats	print	Visually verified core-rulebook, printed p. 75.
+ref/sorcbloodline/elemental	bloodline-arcana	print	Visually verified core-rulebook, printed p. 75.
+ref/sorcbloodline/elemental	bloodline-powers	print	Visually verified Core Rulebook (sixth printing), printed p. 76.
+ref/sorcbloodline/elemental	elemental-ray	print	Visually verified Core Rulebook (sixth printing), printed p. 76.
+ref/sorcbloodline/elemental	elemental-resistance	print	Visually verified Core Rulebook (sixth printing), printed p. 76.
+ref/sorcbloodline/elemental	elemental-blast	print	Visually verified Core Rulebook (sixth printing), printed p. 76.
+ref/sorcbloodline/elemental	elemental-movement	print	Visually verified Core Rulebook (sixth printing), printed p. 76.
+ref/sorcbloodline/elemental	elemental-body	print	Visually verified Core Rulebook (sixth printing), printed p. 76.
+ref/sorcbloodline/fey	opening	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	class-skill	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	bonus-spells	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	bonus-feats	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	bloodline-arcana	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	bloodline-powers	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	laughing-touch	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	woodland-stride	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	fleeting-glance	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	fey-magic	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/fey	soul-of-the-fey	print	Visually verified core-rulebook, printed p. 76.
+ref/sorcbloodline/draconic	opening	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	class-skill	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	bonus-spells	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	bonus-feats	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	bloodline-arcana	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	bloodline-powers	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	claws	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	dragon-resistances	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	breath-weapon	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	wings	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/sorcbloodline/draconic	power-of-wyrms	print	Visually verified Core Rulebook (sixth printing), printed p. 75.

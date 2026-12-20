@@ -19,123 +19,94 @@ page = "73"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "laughing-touch", level = 1 },
+  { anchor = "woodland-stride", level = 3 },
+  { anchor = "fleeting-glance", level = 9 },
+  { anchor = "fey-magic", level = 15 },
+  { anchor = "soul-of-the-fey", level = 20 },
+]
 +++
 
 The capricious nature of the fey runs in your family due to some intermingling of fey blood or
 magic. You are more emotional than most, prone to bouts of joy and rage.
 
-**Gained class skills:** [Knowledge (nature)](ref/skill/knowledge-nature)
+**Class Skill:** [Knowledge (nature)](ref/skill/knowledge-nature).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Entangle (3rd)
-
-**Spells:** Hideous laughter (5th)
-
-**Spells:** Deep slumber (7th)
-
-**Spells:** Poison (9th)
-
-**Spells:** Tree stride (11th)
-
-**Spells:** Mislead (13th)
-
-**Spells:** Phase door (15th)
-
-**Spells:** Irresistible dance (17th)
-
-**Spells:** Shapechange (19th)
+**Bonus Spells:** _[entangle](ref/spell/entangle)_ (3rd),
+_[hideous laughter](ref/spell/hideous-laughter)_ (5th), _[deep slumber](ref/spell/deep-slumber)_
+(7th), _[poison](ref/spell/poison)_ (9th), _[tree stride](ref/spell/tree-stride)_ (11th),
+_[mislead](ref/spell/mislead)_ (13th), _[phase door](ref/spell/phase-door)_ (15th),
+_[irresistible dance](ref/spell/irresistible-dance)_ (17th), _[shapechange](ref/spell/shapechange)_
+(19th).
 
 **Bonus Feats:** [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative),
 [Lightning Reflexes](ref/feat/lightning-reflexes), [Mobility](ref/feat/mobility),
-[Point-Blank Shot](ref/feat/point-blank-shot), [Precise Shot](ref/feat/precise-shot),
-[Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Knowledge \[nature\])
+[Point Blank Shot](ref/feat/point-blank-shot), [Precise Shot](ref/feat/precise-shot),
+[Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Knowledge \[nature\]).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Passive:** Whenever you cast a spell of the [compulsion](ref/spelldef/compulsion) subschool,
-increase the spell's DC by +2.
+Whenever you cast a spell of the [compulsion](ref/spelldef/compulsion) subschool, increase the
+spell's DC by +2.
 
 ### Bloodline Powers
 
 You have always had a tie to the natural world, and as your power increases, so does the influence
 of the fey over your magic.
 
-**Laughing Touch (Sp)**
+## Laughing Touch (Sp) {#laughing-touch}
 
-**Gained:** At 1st Level
+At 1st level, you can cause a creature to burst out laughing for 1 round as a melee touch attack. A
+laughing creature can only take a move action but can defend itself normally. Once a creature has
+been affected by laughing touch, it is immune to its effects for 24 hours. You can use this ability
+a number of times per day equal to 3 + your Charisma modifier. This is a mind-affecting effect.
 
-**Ability:** You can cause a creature to burst out laughing for 1 round as a melee touch attack. A
-laughing creature can only take a **move action** but can defend itself normally. Once a creature
-has been affected by _laughing touch,_ it is immune to its effects for 24 hours. This is a
-mind-affecting effect.
+## Woodland Stride (Ex) {#woodland-stride}
 
-**Usage:** 3 + Charisma modifier times/day
+At 3rd level, you can move through any sort of undergrowth (such as natural thorns, briars,
+overgrown areas, and similar terrain) at your normal speed and without taking damage or suffering
+any other impairment. Thorns, briars, and overgrown areas that have been magically manipulated to
+impede motion, however, still affect you.
 
-**Woodland Stride (Ex)**
+## Fleeting Glance (Sp) {#fleeting-glance}
 
-**Gained:** At 3rd Level
+At 9th level, you can turn invisible for a number of rounds per day equal to your sorcerer level.
+This ability functions as _[greater invisibility](ref/spell/invisibility-greater)_. These rounds
+need not be consecutive.
 
-**Ability:** You can move through any sort of undergrowth (such as natural thorns, briars, overgrown
-areas, and similar terrain) at your normal speed and without taking damage or suffering any other
-impairment. Thorns, briars, and overgrown areas that have been magically manipulated to impede
-motion, however, still affect you.
+## Fey Magic (Su) {#fey-magic}
 
-**Fleeting Glance (Sp)**
-
-**Gained:** At 9th Level
-
-**Ability:** You can turn invisible. This ability functions as
-[greater invisibility](ref/spell/invisibility-greater).
-
-**Usage:** 1 time/day per sorcerer level
-
-**Fey Magic (Su)**
-
-**Gained:** At 15th Level
-
-**Ability:** You may reroll any caster level check made to overcome
+At 15th level, you may reroll any caster level check made to overcome
 [spell resistance](ref/rule/spell-resistance). You must decide to use this ability before the
 results are revealed by the GM. You must take the second result, even if it is worse. You can use
 this ability at will.
 
-**Soul of the Fey (Su)**
+## Soul of the Fey (Su) {#soul-of-the-fey}
 
-**Gained:** At 20th Level
-
-**Flavor:** Your soul becomes one with the world of the fey.
-
-**Passive:** You gain immunity to poison and DR 10/cold iron. Creatures of the animal type do not
-attack you unless compelled to do so through magic.
-
-Once per day, you can cast [shadow walk](ref/spell/shadow-walk) as a
+At 20th level, your soul becomes one with the world of the fey. You gain immunity to poison and DR
+10/cold iron. Creatures of the animal type do not attack you unless compelled to do so through
+magic. Once per day, you can cast _[shadow walk](ref/spell/shadow-walk)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) using your sorcerer level as your caster level.
 
-### Dark Fey (Wildblooded Mutation)
+## Dark Fey (Wildblooded Mutation) {#sec-dark-fey-wildblooded-mutation}
 
-**Sources:** People of the River pg 11\
 Your powers were born of malevolent trickery and shadowy First World magic.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Fey.
 
-**Passive:** Whenever you cast a spell with the curse subtype, increase the spell's DC by 2.
+**Bloodline Arcana:** Whenever you cast a spell with the curse subtype, increase the spell's DC
+by 2.
 
-### Bloodline Powers
+**Bloodline Powers:** In your presence, senses are deceived.
 
-In your presence, senses are deceived.
-
-**Fey Fascination (Su)**
-
-**Gained:** At 1st Level
-
-**Standard:** You can force one target within 30 feet to make a Will save (DC = 10 + half your
-sorcerer level + your Charisma modifier) or be [fascinated](ref/misc/fascinated) for a number of
-rounds equal to [half](ref/misc/fractions-and-rounding) of your sorcerer level (minimum 1). This is
-a mind-affecting, illusion (pattern) effect.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Replaces:** Laughing touch
+**Fey Fascination (Su):** At 1st level, as a standard action, you can force one target within 30
+feet to make a Will save (DC = 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level +
+your Charisma modifier) or be [fascinated](ref/misc/fascinated) for 1 round for every 2 sorcerer
+levels you possess (minimum 1). This is a mind-affecting, illusion (pattern) effect. You can use
+this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power
+replaces laughing touch.
 
 ### Sylvan (Wildblooded Mutation) {#sec-sylvan-wildblooded-mutation}
 
