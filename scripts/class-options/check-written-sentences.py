@@ -225,7 +225,24 @@ def source_page(front: str, book: str) -> str:
 
 
 APG_GREATER_SPIRIT_TOTEM = "ref/ragepower/greater-spirit-totem"
+APG_DISTRACTING_ATTACK = CLASS_OPTIONS.APG_DISTRACTING_ATTACK
 APG_WRITTEN_OPTION_REGIONS = {
+    APG_DISTRACTING_ATTACK: CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 130, "Distracting Attack** (Ex)", "Distracting Attack** (Ex):",
+        ((468, 800, 294, 456),), "to distracting attack.",
+        region_folios=(130,)),
+    "ref/oraclecurse/clouded-vision": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 43, "Clouded Vision", "Clouded Vision:",
+        ((468, 800, 186, 276),), "blindsight out to a range of 15 feet.",
+        region_folios=(43,)),
+    "ref/oraclecurse/deaf": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 44, "Deaf", "Deaf:",
+        ((108, 445, 618, 780),), "range of 30 feet.",
+        region_folios=(44,)),
+    "ref/oraclecurse/lame": CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 44, "Lame", "Lame:",
+        ((108, 445, 996, 1050), (468, 800, 618, 672)), "immune to the exhausted condition.",
+        region_folios=(44, 44), continuations=(1,)),
     APG_GREATER_SPIRIT_TOTEM: CLASS_OPTIONS.SingleOptionRegion(
         "advanced-players-guide", 77, "Spirit Totem, Greater (Su)", "Spirit Totem, Greater (Su):",
         ((108, 445, 978, 1050), (468, 800, 708, 762)), "least 10th level to select this rage power.",
@@ -256,6 +273,20 @@ def apg_totem_restriction(source):
         raise ValueError("Advanced Player's Guide p. 74: the printed totem introduction changed")
     return marker + tail
 
+
+
+def apg_double_asterisk_rogue_rule(source):
+    page = CLASS_OPTIONS.unique_pdf_folio(source, 130, APG_DISTRACTING_ATTACK)
+    runs = CLASS_OPTIONS.region_runs(source, page, (108, 445, 528, 600))
+    text = CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+    _, start, tail = text.partition("Note that rogue talents marked with a double asterisk (**) ")
+    expected_tail = (
+        "in this list add effects to a rogue's sneak attack. Only one of these talents can be applied "
+        "to an individual attack, and the decision must be made before the attack roll is made."
+    )
+    if not start or tail != expected_tail:
+        raise ValueError("Advanced Player's Guide p. 130: the printed double-asterisk rule changed")
+    return (start + tail).replace("(**)", r"(\*\*)")
 
 
 def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, requested: list[str] | None = None) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
@@ -337,6 +368,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             printed, head = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
             if audit_region and entry.id == APG_GREATER_SPIRIT_TOTEM:
                 printed = options.prepend_intro(printed, apg_totem_restriction(source))
+            elif audit_region and entry.id == APG_DISTRACTING_ATTACK:
+                printed = options.prepend_intro(printed, apg_double_asterisk_rogue_rule(source))
             texts[(entry.id, row["anchor"])] = printed, head
             continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
@@ -1079,11 +1112,12 @@ def main() -> int:
         else:
             exceptions.append(f"TAG {row['entry']}: print {printed_tag!r}, ledger {row['ability_tag']!r}, entry {entry_tag!r}")
 
-        if "opens with print's sentence about the mark" in row["note"]:
-            intro = options.marked_head_intro(args.book, row["entry"])
+        apg_distracting = args.book == "advanced-players-guide" and row["entry"] == APG_DISTRACTING_ATTACK
+        intro = print_text.partition("\n\n")[0] if apg_distracting else options.marked_head_intro(args.book, row["entry"])
+        if apg_distracting or "opens with print's sentence about the mark" in row["note"]:
             if not intro or not starts_with_printed_intro(body, intro):
-                exceptions.append(f"INTRO {row['entry']}: ledger claims a key-marked head but the entry lacks its printed intro")
-        if options.leaked_head_fragment(body, options.marked_head_intro(args.book, row["entry"])):
+                exceptions.append(f"INTRO {row['entry']}: entry lacks its printed keyed introduction")
+        if options.leaked_head_fragment(body, intro):
             exceptions.append(f"HEAD FRAGMENT {row['entry']}: body starts with a leaked key mark or ability-tag fragment")
         if args.book == "pathfinder-unchained" and row["entry"].split("/")[1] == "unchevolution":
             source_book = getattr(options, "SENTENCE_AUDIT_SOURCE", None)
