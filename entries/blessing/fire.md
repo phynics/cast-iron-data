@@ -13,24 +13,23 @@ page = "65"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "fire-strike-minor", level = 1 },
+  { anchor = "armor-of-flame-major", level = 10 },
+]
 +++
 
-**Deities:** [Asmodeus](ref/faith/asmodeus), [Sarenrae](ref/faith/sarenrae)
+**Deity:** [Asmodeus](ref/faith/asmodeus), [Sarenrae](ref/faith/sarenrae).
 
-**Fire Strike (minor)**
+## Fire Strike (minor) {#fire-strike-minor}
 
-**Gained:** At 1st Level
-
-**Flavor:** You can touch one weapon and enhance it with the grandeur of fire.
-
-**Ability:** For 1 minute, this weapon glows red-hot and deals an additional 1d4 points of fire
-damage with each hit. This additional damage doesn't stack with the additional damage from the
-[flaming](ref/magic-enh/flaming) or [flaming burst](ref/magic-enh/flaming-burst) weapon special
+At 1st level, you can touch one weapon and enhance it with the grandeur of fire. For 1 minute, this
+weapon glows red-hot and deals an additional 1d4 points of fire damage with each hit. This
+additional damage doesn't stack with the additional damage from the
+_[flaming](ref/magic-enh/flaming)_ or _[flaming burst](ref/magic-enh/flaming-burst)_ weapon special
 abilities.
 
-**Armor of Flame (major)**
+## Armor of Flame (major) {#armor-of-flame-major}
 
-**Gained:** At 10th Level
-
-**Ability:** You can touch an ally to wreath it in flames. This works as
-[fire shield](ref/spell/fire-shield) (warm shield only) with a duration of 1 minute.
+At 10th level, you can touch an ally to wreath it in flames. This works as
+_[fire shield](ref/spell/fire-shield)_ (warm shield only) with a duration of 1 minute.
