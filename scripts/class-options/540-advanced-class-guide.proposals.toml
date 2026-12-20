@@ -18230,12 +18230,28 @@ anchor = "battle-roar"
 print = "When the character successfully demoralizes an opponent using [intimidating glare](ref/ragepower/intimidating-glare), he also deals 1d6 points of sonic damage to that opponent. A character must be at least 6th level and have the [intimidating glare](ref/ragepower/intimidating-glare) rage power to select this rage power."
 
 [[entry]]
+id = "ref/ragepower/cairn-linnorm-death-curse"
+anchor = "cairn-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of a [cairn linnorm](ref/monster/linnorm-cairn-linnorm). The character's melee attacks deal an additional 1 point of negative energy damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of decay (Will negates). A character must be at least 8th level to select this rage power. _Curse of Decay_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target takes 1 point of Con damage per day and ages at a rate of 1 year per day (eventually incurring all of the penalties of old age but none of the bonuses).'''
+
+[[entry]]
 id = "ref/ragepower/celestial-blood"
 anchor = "celestial-blood"
 print = '''
 The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
 
 While raging, the barbarian gains [resistance](ref/umr/resistance) 5 to acid and cold.'''
+
+[[entry]]
+id = "ref/ragepower/crag-linnorm-death-curse"
+anchor = "crag-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of a [crag linnorm](ref/monster/linnorm-crag-linnorm). The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of fire (Will negates). A character must be at least 4th level to select this rage power. _Curse of Fire_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to fire.'''
 
 [[entry]]
 id = "ref/ragepower/draconic-blood"
@@ -18280,6 +18296,14 @@ _Linnorm Death Curse, Taiga (Su)_: The character channels the power of a taiga l
 _Linnorm Death Curse, Tarn (Su)_: The character channels the power of a tarn linnorm. The character's melee attacks deal an additional 1 point of acid damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of death (Will negates). A character must be at least 4th level to select this rage power. _Curse of Death_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is no longer affected by healing spells and can't heal damage naturally by resting.
 
 _Linnorm Death Curse, Tor (Su)_: The character channels the power of a tor linnorm. The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of boiling blood (Will negates). A character must be at least 8th level to select this rage power.'''
+
+[[entry]]
+id = "ref/ragepower/fjord-linnorm-death-curse"
+anchor = "fjord-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of a [fjord linnorm](ref/monster/linnorm-fjord-linnorm). The character's melee attacks deal an additional 1 point of cold damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of drowning (Will negates). A character must be at least 4th level to select this rage power. _Curse of Drowning_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is unable to breathe water (even with magic), can hold its breath only half as long as normal, and is sickened whenever it holds its breath.'''
 
 [[entry]]
 id = "ref/ragepower/greater-abyssal-blood"
@@ -18338,6 +18362,14 @@ A greater blood rage power can only be taken by a 10th level or higher barbarian
 While raging, the barbarian gains cold [resistance](ref/umr/resistance) 10, as well as DR 10/— against nonlethal damage.'''
 
 [[entry]]
+id = "ref/ragepower/ice-linnorm-death-curse"
+anchor = "ice-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of an [ice linnorm](ref/monster/linnorm-ice-linnorm). The character's melee attacks deal an additional 1 point of cold damage. If the character is knocked unconscious or killed, the attacker suffers the curse of frost. A character must be at least 4th level to select this rage power. _Curse of Frost_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to cold.'''
+
+[[entry]]
 id = "ref/ragepower/infernal-blood"
 anchor = "infernal-blood"
 print = '''
@@ -18384,6 +18416,30 @@ print = "While raging, when the barbarian hits a creature with a [charge](ref/ru
 id = "ref/ragepower/raging-flier"
 anchor = "raging-flier"
 print = "Once per rage, the character can fly up to her base speed as a move action. If she uses the [charge](ref/rule/charge) action, she can use this flight as part of her movement during the charge. A character must be at least 6th level and have the [raging leaper](ref/ragepower/raging-leaper) rage power to select this rage power."
+
+[[entry]]
+id = "ref/ragepower/taiga-linnorm-death-curse"
+anchor = "taiga-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of a [taiga linnorm](ref/monster/linnorm-taiga-linnorm). The character's melee attacks deal an additional 1 point of electricity damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of electricity (Will negates). A character must be at least 4th level to select this rage power. _Curse of Electricity_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to electricity.'''
+
+[[entry]]
+id = "ref/ragepower/tarn-linnorm-death-curse"
+anchor = "tarn-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of a [tarn linnorm](ref/monster/linnorm-tarn-linnorm). The character's melee attacks deal an additional 1 point of acid damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of death (Will negates). A character must be at least 4th level to select this rage power. _Curse of Death_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is no longer affected by healing spells and can't heal damage naturally by resting.'''
+
+[[entry]]
+id = "ref/ragepower/tor-linnorm-death-curse"
+anchor = "tor-linnorm-death-curse"
+print = '''
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
+
+The character channels the power of a [tor linnorm](ref/monster/linnorm-tor-linnorm). The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of boiling blood (Will negates). A character must be at least 8th level to select this rage power. _Curse of Boiling Blood_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to fire and is permanently staggered from the pain of its boiling blood (this is a pain effect).'''
 
 [[entry]]
 id = "ref/ragepower/ultimate-clarity"

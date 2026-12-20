@@ -1882,59 +1882,6 @@ presence as protection from external spiritual attacks.
 '''
 
 [[resolution]]
-id = "ref/discipline/lore"
-name = "Memory Palace (Su)"
-occurrence = 1
-span_sha256 = "c956826cc1b43fa73f48057a50942042fb33b52fa49976722fe4b6edb0fe20cf"
-print = "Occult Adventures p. 67"
-replacement = '''
-**Memory Palace (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** You mentally construct an extradimensional library to house mental constructs representing the volumes of lore you've studied. This ability functions as [mage's magnificent mansion](ref/spell/mages-magnificent-mansion), with the following adjustments: the memory palace is limited in size to a number of 10-foot cubes equal to your psychic level; your memory palace doesn't contain any furniture other than bookcases and a few desks and sofas where you and your visitors can study; and there is no food within, though the memory palace does contain a number of [unseen servants](ref/spell/unseen-servant) equal to 1/2 your psychic level, which function solely as librarians. The library keeps the same layout each time you summon it, though you can alter its appearance each time you gain a level or by spending 15 minutes concentrating. You can reshape the memory palace in your mind, so it doesn't need to currently be in effect for you to alter it.
-
-Choose one type of [Knowledge](ref/skill/knowledge-all) skill when you gain this ability. Consulting
-your memory palace gives anyone who studies within - including you - a +4 circumstance bonus on
-Knowledge checks of that type, and the memory palace counts as an extensive
-[library](ref/rule/using-a-library) for people attempting Knowledge checks of that type untrained.
-You gain a +2 circumstance bonus on checks with the chosen skill when you're not consulting the
-palace (including when the palace isn't in effect).
-
-**Usage:** You can create your memory palace once per day.
-
-**At 14th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 15th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 16th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 17th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 18th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 19th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 20th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-'''
-
-[[resolution]]
-id = "ref/discipline/lore"
-name = "Superior Automatic Writing (Ex)"
-occurrence = 1
-span_sha256 = "8aa389e033399a063b68407b3969cbc35e97afa9ec2581c60dee3b2737a86136"
-print = "Occult Adventures p. 66"
-replacement = '''
-**Superior Automatic Writing (Ex)**
-
-**Gained:** At 5th Level
-
-**Ability:** When attempting checks for the [automatic writing](ref/skill/linguistics) occult skill unlock, you can treat your psychic level + your Wisdom bonus as your number of Linguistics skill ranks.
-
-**At 8th level,** you gain an additional option when using _automatic writing,_ and can attempt a DC 35 check to gain information as though you'd used [commune](ref/spell/commune) instead of _[augury](ref/spell/augury)_ or [divination](ref/spell/divination). This type of _[commune](ref/spell/commune)_ requires no material component, and the duration equals 1 round per psychic class level you possess. You connect to a distant being of great intellect, a fragment of the [Akashic Record](ref/rule/akashic-record), or a similar bastion of knowledge instead of to a deity.
-'''
-
-[[resolution]]
 id = "ref/discipline/mindtech"
 name = "Attune Implants (Su)"
 occurrence = 1
@@ -2002,125 +1949,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/discipline/pain"
-name = "Agonizing Wound (Su)"
-occurrence = 1
-span_sha256 = "10296fa525fa7a23a9b90b0dce5330cd8638833517edce59ca1f2ca99364e4fb"
-print = "Occult Adventures p. 67"
-replacement = '''
-**Agonizing Wound (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** Whenever you cast a spell that deals damage to a creature, you can also make that creature [frightened](ref/misc/frightened) or [sickened](ref/misc/sickened) (your choice) for a number of rounds equal to your Charisma modifier. If you expend two uses of this ability, you can instead have the creature become [dazed](ref/misc/dazed), [nauseated](ref/misc/nauseated), or [panicked](ref/misc/panicked) for 1 round. The creature can attempt a Will saving throw to negate this effect.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Special:** This is a mind-affecting pain effect.
-'''
-
-[[resolution]]
-id = "ref/discipline/pain"
-name = "Live On (Sp)"
-occurrence = 1
-span_sha256 = "16bde0b3c5b13bd9bd28e7cc616fec425fc326e7fe75425d9794c6939c558113"
-print = "Occult Adventures p. 67"
-replacement = '''
-**Live On (Sp)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can use [lay on hands](ref/ability/lay-on-hands) as though you were a [paladin](ref/class/paladin) of 3 levels lower than your psychic level. You also gain access to mercies as though you were a paladin of 3 levels lower than your psychic level. You can target only yourself with _lay on hands_ or _mercies_ gained from this discipline. This stacks with _lay on hands_ abilities gained from other sources.
-'''
-
-[[resolution]]
-id = "ref/discipline/psychedelia"
-name = "Hallucinogenic Aura (Su)"
-occurrence = 1
-span_sha256 = "7c173eceea31c270fd6a555292f5a720e75f873f2f62308159ab84bb5e8a8787"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Hallucinogenic Aura (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** A mental field emanates from you, touching the minds of those nearby.
-
-**Ability:** Any creature within 30 feet of you must succeed at a Will save or be [confused](ref/misc/confused) for 1d4 rounds. A creature that succeeds at its saving throw is immune to your _hallucinogenic aura_ for 24 hours. A creature that fails its save doesn't need to continue making saves while it's confused by this aura, and becomes immune for 24 hours once its confusion ends. This is a mind-affecting effect. You're immune to your own hallucinogenic aura, as well as that of any other psychic.
-
-**Special:** You can brew an antidote that protects the imbiber from your aura. Brewing 1 dose
-requires 1 hour and a successful DC 15 [Craft](ref/skill/craft-any) (alchemy) check. One dose's
-effects last for 1 month.
-'''
-
-[[resolution]]
-id = "ref/discipline/psychedelia"
-name = "Warped Brain (Su)"
-occurrence = 1
-span_sha256 = "1151d8a9c358f0529ed49c45e7188bc9cb3f1967063649838efd0b7a3fb7b2dd"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Warped Brain (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** Your mind becomes difficult to comprehend.
-
-**Ability:** When another creature uses a mind-affecting spell or ability against you, that creature must attempt a Will save. If it fails, it becomes [nauseated](ref/misc/nauseated) for 1 round. This ability triggers even if you succeed at your save (or are otherwise unaffected by the spell or ability), but doesn't apply if you're a willing subject of the spell. This is a mind-affecting effect.
-'''
-
-[[resolution]]
-id = "ref/discipline/rapport"
-name = "Share Memory (Sp)"
-occurrence = 1
-span_sha256 = "12588d0f0cb864895af1ed22391af311504744f08ec6c0c23d169f9a15986d22"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Share Memory (Sp)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can use [share memory](ref/spell/share-memory) at will, but only with a willing target.
-'''
-
-[[resolution]]
-id = "ref/discipline/rapport"
-name = "Shared Skill (Ex)"
-occurrence = 1
-span_sha256 = "fb454b2ad52648543a245c139fe6b75b8d29e4680adde273010c29c7b9167a28"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Shared Skill (Ex)**
-
-**Gained:** At 13th Level
-
-**Ability:** Each time you set up an _emotional bond,_ you can choose one Intelligence- or Charisma-based skill from the list of psychic's class skills. Any subject of your bond can use your bonus instead of his own when attempting checks with that skill as long as the bond lasts.
-
-**Special:** [Bluff](ref/skill/bluff), [Craft](ref/skill/craft-any),
-[Diplomacy](ref/skill/diplomacy), [Fly](ref/skill/fly), [Intimidate](ref/skill/intimidate),
-[Knowledge (all)](ref/skill/knowledge-all), [Linguistics](ref/skill/linguistics),
-[Perception](ref/skill/perception), [Profession](ref/skill/profession-any),
-[Sense Motive](ref/skill/sense-motive), and [Spellcraft](ref/skill/spellcraft) are class skills,
-unless modified by an archetype.
-'''
-
-[[resolution]]
-id = "ref/discipline/rapport"
-name = "Team Player (Ex)"
-occurrence = 1
-span_sha256 = "48e4acdee6343816ee660e289caeb3767245d46c7d7d95e3de45c05b759149ba"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Team Player (Ex)**
-
-**Gained:** At 5th Level
-
-**Ability:** You gain a bonus teamwork feat.
-
-**At 13th level,** you gain another bonus teamwork feat.
-'''
-
-[[resolution]]
 id = "ref/discipline/rivethun"
 name = "Greater Spirit Channeling (Su)"
 occurrence = 1
@@ -2149,52 +1977,6 @@ replacement = '''
 around you.
 
 **Ability:** As part of your meditation to initiate _metamorphosis,_ you can invite a [wandering spirit](ref/ability/shaman-spirits) to share your body as if you were a [shaman](ref/class/shaman). You gain the associated 1st-level _spirit ability_ as long as you maintain your altered form, but your _metamorphosis_ form also exhibits some aspect of the spirit you host, such as vivid red hair for a [flame](ref/shamanspirit/flame) spirit or gauntness for a [bones](ref/shamanspirit/bones) spirit.
-'''
-
-[[resolution]]
-id = "ref/discipline/self-perfection"
-name = "Bodily Purge (Su)"
-occurrence = 1
-span_sha256 = "14a62d9ce0acd361993f3ef0e9d971aecab59c6dcca9ee76dc7ceb64f543ee2c"
-print = "Occult Adventures p. 69"
-replacement = '''
-**Bodily Purge (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** You can heal your own wounds and maladies with the power of thought alone.
-
-**Ability:** You gain access to a daily pool of healing energy. This pool starts with 3d8 dice per day. As a **standard action**, you can use up any number of these dice to regain a number of hit points equal to the result of rolling that many d8s. For example, at 5th level you could regain 3d8 hit points all at once, 1d8 hit points three separate times, or 1d8 hit points once and 2d8 hit points at a different time. In addition, you can expend 2 dice from this pool to instead gain the benefit of [lesser restoration](ref/spell/restoration-lesser) (affecting yourself only).
-
-**At 7th level,** you can expend 3 dice from this pool to instead gain the benefit of [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease), or [restoration](ref/spell/restoration) (affecting yourself only). To use _[restoration](ref/spell/restoration)_ to dispel a permanent [negative level](ref/rule/energy-drain-and-negative-levels), you must expend 4 dice from this pool instead of 3. Your healing pool increases to 4d8.
-
-**At 9th level,** your healing pool increases to 5d8.
-
-**At 11th level,** your healing pool increases to 6d8.
-
-**At 13th level,** your healing pool increases to 7d8.
-
-**At 15th level,** your healing pool increases to 8d8.
-
-**At 17th level,** your healing pool increases to 9d8.
-
-**At 19th level,** your healing pool increases to 10d8.
-
-**Special:** Use your psychic level as your caster level for these effects.
-'''
-
-[[resolution]]
-id = "ref/discipline/self-perfection"
-name = "Pure Body (Ex)"
-occurrence = 1
-span_sha256 = "6cfcf563d3ae5482581ba8a963e924ee7c683c5419cbeda5bd0fcc921114f595"
-print = "Occult Adventures p. 69"
-replacement = '''
-**Pure Body (Ex)**
-
-**Gained:** At 13th Level
-
-**Ability:** You gain immunity to diseases and poisons.
 '''
 
 [[resolution]]
@@ -3069,45 +2851,6 @@ or a triggering condition, after which he awakens.
 '''
 
 [[resolution]]
-id = "ref/mystery/ancestor"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "66d409c3269dbb6f8c8ca164a94e557d785f962ea5461e6d63a15e6ea1bcb9ee"
-print = "Ultimate Magic p. 54"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become one with the spirits of your ancestors.
-
-**Passive:** You gain a bonus on Will saving throws equal to your Charisma modifier, [blindsense](ref/umr/blindsense) out to a range of 60 feet, and a +4 bonus on your caster level for all divination spells.
-
-You can cast _[astral projection](ref/spell/astral-projection)_ as a [spell-like ability](ref/umr/spell-like-abilities) once per day without requiring material components.
-'''
-
-[[resolution]]
-id = "ref/mystery/ancestor"
-name = "Storm of Souls (Su)"
-occurrence = 1
-span_sha256 = "e595690e47175b9b09f2efe3ef69e384a3faacb0dd93c83eecdf96c5f520c885"
-print = "Ultimate Magic p. 54"
-replacement = '''
-**Storm of Souls (Su)**
-
-**Ability:** You can summon the spirits of your ancestors to attack in a ghostly barrage - their
-fury creates physical wounds on creatures in the area. The _storm_ has a range of 100 feet and is a
-20-foot-radius [burst](ref/misc/burst). Objects and creatures in the area take 1d8 hit points of
-damage for every two oracle levels you possess. Undead creatures in the area take 1d8 points of
-damage for every oracle level you possess. A successful Fortitude save reduces the damage to half.
-
-**Usage:** Once per day, plus one additional time per day at 11th level and every four levels
-thereafter.
-
-**Prereq:** 7th-level oracle
-'''
-
-[[resolution]]
 id = "ref/mystery/apocalypse"
 name = "Doomsayer (Su)"
 occurrence = 1
@@ -3171,24 +2914,6 @@ replacement = '''
 You can cast _[animate dead](ref/spell/animate-dead)_ at will without paying a material component cost (although you are still subject to the usual Hit Die control limit).
 
 Once per day, you can cast [power word kill](ref/spell/power-word-kill), but the spell can target a creature with 150 hit points or less.
-'''
-
-[[resolution]]
-id = "ref/mystery/dark-tapestry"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "422f9a2754ddd16f86822f647a58464e25c9ac4ce235d913924cb89ee03abda1"
-print = "Ultimate Magic p. 54"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a truly alien and unnatural creature.
-
-**Ability:** You gain [damage reduction](ref/rule/damage-reduction) 5/- and immunity to acid, critical hits, and sneak attacks.
-
-Once per day, you can cast [shapechange](ref/spell/shapechange) as a [spell-like ability](ref/umr/spell-like-abilities) without requiring a material component.
 '''
 
 [[resolution]]
@@ -3559,22 +3284,6 @@ replacement = '''
 **Ability:** When you speak the name of a creature and a city out loud, you know whether that creature is in that city.
 
 You can also learn about any settlement you are in at will; this functions as [commune with nature](ref/spell/commune-with-nature), operating only in towns and settlements rather than natural terrain.
-'''
-
-[[resolution]]
-id = "ref/mystery/time"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "cfffb132d5f8fc0ff34e583f4c4984bfa2fea491ca28133bda653b5fc509a035"
-print = "Ultimate Magic p. 56"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Passive:** You become a true master of time and stop aging. You cannot be magically aged and no longer take penalties to your ability scores for aging. [Age bonuses](ref/rule/age) still accrue, and any aging penalties that you have already accrued remain in place. You cannot die of old age, but you can be killed or die through accident, disease, poison, or other external effects.
-
-In addition, you can cast _[time stop](ref/spell/time-stop)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities).
 '''
 
 [[resolution]]
