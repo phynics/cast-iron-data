@@ -1206,12 +1206,12 @@ print = "[Cayden Cailean](ref/faith/cayden-cailean), [Gorum](ref/faith/gorum), [
 [[entry]]
 id = "ref/mystery/battle"
 anchor = "class-skills"
-print = "An oracle with the battle mystery adds Intimidate, Knowledge (engineering), Perception, and Ride to her list of class skills."
+print = "An oracle with the battle mystery adds [Intimidate](ref/skill/intimidate), [Knowledge (engineering)](ref/skill/knowledge-engineering), [Perception](ref/skill/perception), and [Ride](ref/skill/ride) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/battle"
 anchor = "bonus-spells"
-print = "_enlarge person_ (2nd), _fog cloud_ (4th), _magic vestment_ (6th), _wall of fire_ (8th), _righteous might_ (10th), _mass bull's strength_ (12th), _control weather_ (14th), _earthquake_ (16th), _storm of vengeance_ (18th)."
+print = "_[enlarge person](ref/spell/enlarge-person)_ (2nd), _[fog cloud](ref/spell/fog-cloud)_ (4th), _[magic vestment](ref/spell/magic-vestment)_ (6th), _[wall of fire](ref/spell/wall-of-fire)_ (8th), _[righteous might](ref/spell/righteous-might)_ (10th), _[mass bull's strength](ref/spell/bulls-strength-mass)_ (12th), _[control weather](ref/spell/control-weather)_ (14th), _[earthquake](ref/spell/earthquake)_ (16th), _[storm of vengeance](ref/spell/storm-of-vengeance)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/battle"
@@ -1231,7 +1231,47 @@ print = "Once per day, as an immediate action, whenever you fail a saving throw 
 [[entry]]
 id = "ref/mystery/battle"
 anchor = "combat-healer"
-print = "Whenever you cast a cure spell (a spell with \"cure\" in its name), you can cast it as a swift action, as if using the [Quicken Spell](ref/feat/quicken-spell) feat, by expending two spell slots. This does not increase the level of the spell. You can"
+print = "Whenever you cast a cure spell (a spell with \"cure\" in its name), you can cast it as a swift action, as if using the [Quicken Spell](ref/feat/quicken-spell) feat, by expending two spell slots. This does not increase the level of the spell. You can use this ability once per day at 7th level and one additional time per day for every four levels beyond 7th. You must be at least 7th level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "iron-skin"
+print = "Once per day, your skin hardens and takes on the appearance of iron, granting you DR 10/adamantine. This functions as _[stoneskin](ref/spell/stoneskin)_, using your oracle level as the caster level. At 15th level, you can use this ability twice per day. You must be at least 11th level to select this revelation."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "maneuver-mastery"
+print = "Select one type of combat maneuver (see pages 320–322 of this book and pages 198–201 of the Pathfinder RPG Core Rulebook). When performing the selected maneuver, you treat your oracle level as your base attack bonus (plus the BAB from other classes) when determining your CMB. At 7th level, you gain the Improved feat (such as [Improved Trip](ref/feat/improved-trip)) that grants you a bonus when performing that maneuver. At 11th level, you gain the Greater feat (such as [Greater Trip](ref/feat/greater-trip)) that grants you a bonus when performing that maneuver. You do not need to meet the prerequisites to receive these feats."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "resiliency"
+print = "You are not [disabled](ref/misc/disabled) and you do not gain the [staggered](ref/misc/staggered) condition if you are reduced to exactly 0 hit points. At 7th level, you gain [Diehard](ref/feat/diehard) as a bonus feat. At 11th level, you do not lose a hit point when you take a standard action while [disabled](ref/misc/disabled). You do not need to meet the prerequisite to receive the [Diehard](ref/feat/diehard) feat."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "skill-at-arms"
+print = "You gain proficiency in all martial weapons and heavy armor."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "surprising-charge"
+print = "Once per day, you can move up to your speed as an immediate action. You can use this ability one additional time per day at 7th level and 15th level."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "war-sight"
+print = "Whenever you roll for initiative, you can roll twice and take either result. At 7th level, you can always act in the surprise round, but if you fail to notice the ambush, you act last, regardless of your initiative result (you act in the normal order in following rounds). At 11th level, you can roll for initiative three times and take any one of the results."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "weapon-mastery"
+print = "Select one weapon with which you are proficient. You gain [Weapon Focus](ref/feat/weapon-focus) with that weapon. At 8th level, you gain [Improved Critical](ref/feat/improved-critical) with that weapon. At 12th level, you gain [Greater Weapon Focus](ref/feat/greater-weapon-focus) with that weapon. You do not need to meet the prerequisites to receive these feats."
+
+[[entry]]
+id = "ref/mystery/battle"
+anchor = "sec-final-revelation"
+print = "Upon reaching 20th level, you become an avatar of battle. You can take a full-attack action and move up to your speed as a full-round action (you can move before or after the attacks). Whenever you score a critical hit, you can ignore any DR the target might possess. You gain a +4 insight bonus to your AC for the purpose of confirming critical hits against you. When you are below 0 hit points, you do not die until your negative total is in excess of twice your Constitution score."
 
 [[entry]]
 id = "ref/mystery/bones"
@@ -1241,12 +1281,12 @@ print = "[Norgorber](ref/faith/norgorber), [Pharasma](ref/faith/pharasma), [Urga
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "class-skills"
-print = "An oracle with a bones mystery adds Bluff, Disguise, Intimidate, and Stealth to her list of class skills."
+print = "An oracle with a bones mystery adds [Bluff](ref/skill/bluff), [Disguise](ref/skill/disguise), [Intimidate](ref/skill/intimidate), and [Stealth](ref/skill/stealth) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "bonus-spells"
-print = "_cause fear_ (2nd), _false life_ (4th), _animate dead_ (6th), _fear_ (8th), _slay living_ (10th), _circle of death_ (12th), _control undead_ (14th), _horrid wilting_ (16th), _wail of the banshee_ (18th)."
+print = "_[cause fear](ref/spell/cause-fear)_ (2nd), _[false life](ref/spell/false-life)_ (4th), _[animate dead](ref/spell/animate-dead)_ (6th), _[fear](ref/spell/fear)_ (8th), _[slay living](ref/spell/slay-living)_ (10th), _[circle of death](ref/spell/circle-of-death)_ (12th), _[control undead](ref/spell/control-undead)_ (14th), _[horrid wilting](ref/spell/horrid-wilting)_ (16th), _[wail of the banshee](ref/spell/wail-of-the-banshee)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/bones"
@@ -1261,12 +1301,12 @@ print = "You can conjure armor made of bones that grants you a +4 armor bonus. A
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "bleeding-wounds"
-print = "Whenever a creature takes damage from one of your spells or effects that causes negative energy damage (such as _[inflict light wounds](ref/spell/inflict-light-wounds)_ or the death's touch revelation), it begins to [bleed](ref/rule/bleed), taking 1 point of damage each round. At 5th level, and every five levels thereafter, this damage increases by 1. The bleeding can be stopped by a DC 15 Heal check or any effect that heals damage."
+print = "Whenever a creature takes damage from one of your spells or effects that causes negative energy damage (such as _[inflict light wounds](ref/spell/inflict-light-wounds)_ or the [death's touch](ref/mystery/bones#death-s-touch) revelation), it begins to [bleed](ref/rule/bleed), taking 1 point of damage each round. At 5th level, and every five levels thereafter, this damage increases by 1. The bleeding can be stopped by a DC 15 [Heal](ref/skill/heal) check or any effect that heals damage."
 
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "death-s-touch"
-print = "You can cause terrible wounds to appear on a creature with a melee touch attack. This attack deals 1d6 points of negative energy damage +1 point for every two oracle levels you possess. If used against an undead creature, it heals damage and grants a +2 [channel resistance](ref/rule/channel-resistance) for 1 minute. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "You can cause terrible wounds to appear on a creature with a melee touch attack. This attack deals 1d6 points of negative energy damage +1 point for [every two](ref/misc/fractions-and-rounding) oracle levels you possess. If used against an undead creature, it heals damage and grants a +2 [channel resistance](ref/rule/channel-resistance) for 1 minute. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/mystery/bones"
@@ -1276,7 +1316,7 @@ print = "You gain a +2 insight bonus on saves against diseases, mind-affecting e
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "raise-the-dead"
-print = "As a standard action, you can summon a single [skeleton](ref/template/skeleton) or [zombie](ref/template/zombie) to serve you. The undead creature has a number of Hit Dice equal to your oracle level. It remains for a number of rounds equal to your Charisma modifier. At 7th level, you can summon a bloody skeleton or fast zombie. At 15th level, you can summon an [advanced](ref/template/advanced) skeleton or zombie. You can use this ability once per day plus one additional time per day at 10th level."
+print = "As a standard action, you can summon a single [skeleton](ref/template/skeleton) or [zombie](ref/template/zombie) to serve you. The undead creature has a number of Hit Dice equal to your oracle level. It remains for a number of rounds equal to your Charisma modifier. At 7th level, you can summon a bloody [skeleton](ref/template/skeleton) or fast [zombie](ref/template/zombie). At 15th level, you can summon an [advanced](ref/template/advanced) [skeleton](ref/template/skeleton) or [zombie](ref/template/zombie). You can use this ability once per day plus one additional time per day at 10th level."
 
 [[entry]]
 id = "ref/mystery/bones"
@@ -1286,7 +1326,7 @@ print = "You are treated as an undead creature when you are targeted by positive
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "soul-siphon"
-print = "As a ranged touch attack, you can unleash a ray that causes a target to gain one [negative level](ref/rule/energy-drain-and-negative-levels). The ray has a range of 30 feet. This negative level lasts for a number of minutes equal to your Charisma modifier. Whenever this ability gives a target a negative level, you heal a number of hit points equal to your oracle level. You can use this ability once per day, plus one additional time at 11th level and every four levels thereafter. You must be at least 7th level to select this revelation."
+print = "As a ranged touch attack, you can unleash a ray that causes a target to gain one [negative level](ref/rule/energy-drain-and-negative-levels). The ray has a range of 30 feet. This [negative level](ref/rule/energy-drain-and-negative-levels) lasts for a number of minutes equal to your Charisma modifier. Whenever this ability gives a target a [negative level](ref/rule/energy-drain-and-negative-levels), you heal a number of hit points equal to your oracle level. You can use this ability once per day, plus one additional time at 11th level and every four levels thereafter. You must be at least 7th level to select this revelation."
 
 [[entry]]
 id = "ref/mystery/bones"
@@ -1296,17 +1336,17 @@ print = "As a standard action, you can become incorporeal and invisible. While i
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "undead-servitude"
-print = "You gain Command Undead as a bonus feat. You can [channel negative energy](ref/ability/channel-energy) a number of times per day equal to 3 + your Charisma modifier, but only to use Command Undead. You can take other feats to add to this ability, such as Improved Channeling, but not feats that alter this ability, such as [Alignment Channel](ref/feat/alignment-channel)."
+print = "You gain [Command Undead](ref/feat/command-undead) as a bonus feat. You can [channel negative energy](ref/ability/channel-energy) a number of times per day equal to 3 + your Charisma modifier, but only to use [Command Undead](ref/feat/command-undead). You can take other feats to add to this ability, such as [Improved Channeling](ref/feat/improved-channel), but not feats that alter this ability, such as [Alignment Channel](ref/feat/alignment-channel)."
 
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "voice-of-the-grave"
-print = "You can _[speak with dead](ref/spell/speak-with-dead)_, as per the spell, for a number of rounds per day equal to your oracle level. These rounds do not need to be consecutive. At 5th level, and every five levels thereafter, the dead creature takes a cumulative -2 penalty on its Will save to resist this effect."
+print = "You can _[speak with dead](ref/spell/speak-with-dead)_, as per the spell, for a number of rounds per day equal to your oracle level. These rounds do not need to be consecutive. At 5th level, and every five levels thereafter, the dead creature takes a cumulative –2 penalty on its Will save to resist this effect."
 
 [[entry]]
 id = "ref/mystery/bones"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of death. Once per round, you can cast _bleed_ or _stabilize_ as a free action. If you are brought to below 0 hit points, you automatically stabilize. You can cast _animate dead_ at will without paying a material component cost (although you are still subject to the usual Hit Die control limit). Once per day, you can cast _power word kill_, but the spell can target a creature with 150 hit points or less."
+print = "Upon reaching 20th level, you become a master of death. Once per round, you can cast _[bleed](ref/spell/bleed)_ or _[stabilize](ref/spell/stabilize)_ as a free action. If you are brought to below 0 hit points, you automatically stabilize. You can cast _[animate dead](ref/spell/animate-dead)_ at will without paying a material component cost (although you are still subject to the usual Hit Die control limit). Once per day, you can cast _[power word kill](ref/spell/power-word-kill)_, but the spell can target a creature with 150 hit points or less."
 
 [[entry]]
 id = "ref/mystery/flame"
@@ -1316,12 +1356,12 @@ print = "[Asmodeus](ref/faith/asmodeus), [Sarenrae](ref/faith/sarenrae)."
 [[entry]]
 id = "ref/mystery/flame"
 anchor = "class-skills"
-print = "An oracle with the flame mystery adds Acrobatics, Climb, Intimidate, and Perform to her list of class skills."
+print = "An oracle with the flame mystery adds [Acrobatics](ref/skill/acrobatics), [Climb](ref/skill/climb), [Intimidate](ref/skill/intimidate), and [Perform](ref/skill/perform-any) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/flame"
 anchor = "bonus-spells"
-print = "_burning hands_ (2nd), _resist energy_ (4th), _fireball_ (6th), _wall of fire_ (8th), _summon monster V_ (fire elementals only, 10th), _fire seeds_ (12th), _fire storm_ (14th), _incendiary cloud_ (16th), _fiery body_ (18th)."
+print = "_[burning hands](ref/spell/burning-hands)_ (2nd), _[resist energy](ref/spell/resist-energy)_ (4th), _[fireball](ref/spell/fireball)_ (6th), _[wall of fire](ref/spell/wall-of-fire)_ (8th), _[summon monster V](ref/spell/summon-monster-5)_ (fire elementals only, 10th), _[fire seeds](ref/spell/fire-seeds)_ (12th), _[fire storm](ref/spell/fire-storm)_ (14th), _[incendiary cloud](ref/spell/incendiary-cloud)_ (16th), _[fiery body](ref/spell/fiery-body)_\\* (18th)."
 
 [[entry]]
 id = "ref/mystery/flame"
@@ -1371,7 +1411,7 @@ print = "You gain [resist](ref/umr/resistance) fire 5. This resistance increases
 [[entry]]
 id = "ref/mystery/flame"
 anchor = "touch-of-flame"
-print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of fire damage +1 point for every two oracle levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield is treated as a _[flaming](ref/magic-enh/flaming)_ weapon."
+print = "As a standard action, you can perform a melee touch attack that deals 1d6 points of fire damage +1 point for [every two](ref/misc/fractions-and-rounding) oracle levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. At 11th level, any weapon that you wield is treated as a _[flaming](ref/magic-enh/flaming)_ weapon."
 
 [[entry]]
 id = "ref/mystery/flame"
@@ -1381,7 +1421,7 @@ print = "As a swift action, you can manifest a pair of fiery wings that grant yo
 [[entry]]
 id = "ref/mystery/flame"
 anchor = "sec-final-revelation"
-print = "Upon reaching 20th level, you become a master of fire. You can apply any one of the following feats to any fire spell you cast without increasing the level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. You do not need to possess these feats to use this ability."
+print = "Upon reaching 20th level, you become a master of fire. You can apply any one of the following feats to any fire spell you cast without increasing the level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). You do not need to possess these feats to use this ability."
 
 [[entry]]
 id = "ref/mystery/heavens"
@@ -1461,17 +1501,17 @@ print = "Upon achieving 20th level, your rapport with the heavens grants you per
 [[entry]]
 id = "ref/mystery/life"
 anchor = "deities"
-print = "[Gozreh](ref/faith/gozreh), Irori, [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)."
+print = "[Gozreh](ref/faith/gozreh), [Irori](ref/faith/irori), [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)."
 
 [[entry]]
 id = "ref/mystery/life"
 anchor = "class-skills"
-print = "An oracle with the life mystery adds Handle Animal, Knowledge (nature), and Survival to her list of class skills."
+print = "An oracle with the life mystery adds [Handle Animal](ref/skill/handle-animal), [Knowledge (nature)](ref/skill/knowledge-nature), and [Survival](ref/skill/survival) to her list of class skills."
 
 [[entry]]
 id = "ref/mystery/life"
 anchor = "bonus-spells"
-print = "_detect undead_ (2nd), _lesser restoration_ (4th), _neutralize poison_ (6th), _restoration_ (8th), _breath of life_ (10th), _heal_ (12th), _greater restoration_ (14th), _mass heal_ (16th), _true resurrection_ (18th)."
+print = "_[detect undead](ref/spell/detect-undead)_ (2nd), _[lesser restoration](ref/spell/restoration-lesser)_ (4th), _[neutralize poison](ref/spell/neutralize-poison)_ (6th), _[restoration](ref/spell/restoration)_ (8th), _[breath of life](ref/spell/breath-of-life)_ (10th), _[heal](ref/spell/heal)_ (12th), _[greater restoration](ref/spell/restoration-greater)_ (14th), _[mass heal](ref/spell/heal-mass)_ (16th), _[true resurrection](ref/spell/true-resurrection)_ (18th)."
 
 [[entry]]
 id = "ref/mystery/life"
@@ -1486,7 +1526,7 @@ print = "You can [channel positive energy](ref/ability/channel-energy) like a cl
 [[entry]]
 id = "ref/mystery/life"
 anchor = "combat-healer"
-print = "As the [battle](ref/mystery/battle) mystery revelation."
+print = "As the [battle](ref/mystery/battle#combat-healer) mystery revelation."
 
 [[entry]]
 id = "ref/mystery/life"
@@ -1506,7 +1546,7 @@ print = "Whenever you cast a cure spell, the maximum number of hit points healed
 [[entry]]
 id = "ref/mystery/life"
 anchor = "healing-hands"
-print = "You gain a +4 bonus on [Heal](ref/skill/heal) checks. You may provide first aid to two people or treat two people for poison as a standard action (make a separate Heal check for each creature). When using the Heal skill to treat wounds from [caltrops](ref/eq-misc/caltrops) (and so on), treat deadly wounds, treat poison, treat disease, or treat long-term care, you may treat double the normal number of people you may treat at the same time. You may provide long-term care for yourself."
+print = "You gain a +4 bonus on [Heal](ref/skill/heal) checks. You may provide first aid to two people or treat two people for poison as a standard action (make a separate [Heal](ref/skill/heal) check for each creature). When using the [Heal](ref/skill/heal) skill to treat wounds from [caltrops](ref/eq-misc/caltrops) (and so on), treat deadly wounds, treat poison, treat disease, or treat long-term care, you may treat double the normal number of people you may treat at the same time. You may provide long-term care for yourself."
 
 [[entry]]
 id = "ref/mystery/life"
@@ -1526,7 +1566,7 @@ print = "Whenever you cast a spell that cures the target of hit point damage, yo
 [[entry]]
 id = "ref/mystery/life"
 anchor = "spirit-boost"
-print = "Whenever your healing spells heal a target up to its maximum hit points, any excess points persist for 1 round per level as [temporary hit points](ref/rule/temporary-hit-points) (up to a maximum number of temporary hit points equal to your oracle level)."
+print = "Whenever your healing spells heal a target up to its maximum hit points, any excess points persist for 1 round per level as [temporary hit points](ref/rule/temporary-hit-points) (up to a maximum number of [temporary hit points](ref/rule/temporary-hit-points) equal to your oracle level)."
 
 [[entry]]
 id = "ref/mystery/life"
