@@ -4567,42 +4567,6 @@ Once per day, you can automatically succeed at one caster level check made to ov
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/draconic"
-name = "Power of Wyrms (Su)"
-occurrence = 1
-span_sha256 = "ea0d5e5887559256a735d98662ab1d3b48a8307f674ef7d6d3cc2d517107fcb5"
-print = "Core Rulebook p. 75"
-replacement = '''
-**Power of Wyrms (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** Your draconic heritage becomes manifest.
-
-**Passive:** You gain immunity to paralysis, sleep, and damage of your energy type.
-
-You also gain [blindsense](ref/rule/blindsight-and-blindsense) 60 feet.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/fey"
-name = "Soul of the Fey (Su)"
-occurrence = 1
-span_sha256 = "9500295f6d8d7e36ff389a4cc14f35def795cd6ca2bc501ada6b1c63b6ca54f6"
-print = "Core Rulebook p. 76"
-replacement = '''
-**Soul of the Fey (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** Your soul becomes one with the world of the fey.
-
-**Passive:** You gain immunity to poison and DR 10/cold iron. Creatures of the animal type do not attack you unless compelled to do so through magic.
-
-Once per day, you can cast [shadow walk](ref/spell/shadow-walk) as a [spell-like ability](ref/umr/spell-like-abilities) using your sorcerer level as your caster level.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/ghoul"
 name = "Ghoulish Claws (Su)"
 occurrence = 1
