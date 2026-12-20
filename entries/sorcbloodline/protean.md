@@ -16,125 +16,91 @@ page = "70"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "protoplasm", level = 1 },
+  { anchor = "protean-resistances", level = 3 },
+  { anchor = "reality-wrinkle", level = 9 },
+  { anchor = "spatial-tear", level = 15 },
+  { anchor = "avatar-of-chaos", level = 20 },
+]
 +++
 
 You have in your veins the ever-changing wildness of primal chaos, the raw essence of unbound
 creation. Your mind and spirit burst with the constant inspiration of consummate freedom, though you
 have difficulty following through on a task when another, new and exciting, catches your interest.
 
-**Gained class skills:** [Knowledge (planes)](ref/skill/knowledge-planes)
+**Class Skill:** [Knowledge (planes)](ref/skill/knowledge-planes).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Entropic shield (3rd)
-
-**Spells:** Blur (5th)
-
-**Spells:** Gaseous form (7th)
-
-**Spells:** Confusion (9th)
-
-**Spells:** Major creation (11th)
-
-**Spells:** Disintegrate (13th)
-
-**Spells:** Greater polymorph (15th)
-
-**Spells:** Polymorph any object (17th)
-
-**Spells:** Shapechange (19th)
+**Bonus Spells:** _entropic shield_ (3rd), _blur_ (5th), _gaseous form_ (7th), _confusion_ (9th),
+_major creation_ (11th), _disintegrate_ (13th), _greater polymorph_ (15th), _polymorph any object_
+(17th), _shapechange_ (19th).
 
 **Bonus Feats:** [Agile Maneuvers](ref/feat/agile-maneuvers),
 [Defensive Combat Training](ref/feat/defensive-combat-training),
 [Enlarge Spell](ref/feat/enlarge-spell), [Great Fortitude](ref/feat/great-fortitude),
 [Improved Great Fortitude](ref/feat/improved-great-fortitude), [Skill Focus](ref/feat/skill-focus)
-(Craft \[any\]), [Spell Focus](ref/feat/spell-focus), [Toughness](ref/feat/toughness)
+(Craft \[any\]), [Spell Focus](ref/feat/spell-focus), [Toughness](ref/feat/toughness).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Flavor:** Your magic of creation and changing is hard to unravel.
-
-**Passive:** The DC to dispel transmutation or conjuration (creation) spells that you cast is
-increased by +4.
+Your magic of creation and changing is hard to unravel. The DC to [dispel](ref/spell/dispel-magic)
+transmutation or conjuration (creation) spells that you cast is increased by +4.
 
 ### Bloodline Powers
 
 Your ancestral immersion in primordial chaos begets your curiously warped magical talents.
 
-**Protoplasm (Sp)**
+## Protoplasm (Sp) {#protoplasm}
 
-**Gained:** At 1st Level
-
-**Ability:** You can create a ball of entropic protoplasm and hurl it at targets within 30 feet.
+At 1st level, you can create a ball of entropic protoplasm and hurl it at targets within 30 feet.
 This protoplasm acts as a [tanglefoot bag](ref/eq-weapon/tanglefoot-bag) that also inflicts 1 point
 of acid damage per round to a creature entangled by it. The protoplasm dissolves within 1d3 rounds.
+You may use this ability a number of times per day equal to 3 + your Charisma modifier.
 
-**Usage:** 3 + Charisma modifier times/day
+## Protean Resistances (Ex) {#protean-resistances}
 
-**Protean Resistances (Ex)**
+At 3rd level, you gain [resist](ref/umr/resistance) acid 5 and a +2 bonus on saving throws against
+polymorph, petrification, and transmutation spells or effects. At 9th level, you gain resist acid 10
+and your save bonus increases to +4.
 
-**Gained:** At 3rd Level
+## Reality Wrinkle (Sp) {#reality-wrinkle}
 
-**Passive:** You gain [resist](ref/umr/resistance) acid 5 and a +2 bonus on saving throws against
-polymorph, petrification, and transmutation spells or effects.
+At 9th level, you can surround yourself with a mobile, 10-foot-radius
+[emanation](ref/misc/emanation) of mutable reality. This rippling distortion is similar to
+_[solid fog](ref/spell/solid-fog)_ but does not provide [concealment](ref/rule/concealment) or block
+line of sight. Your movement is not slowed by this aura. Attacks from outside the aura suffer a 20%
+miss chance against targets inside the aura. You may use this ability a number of rounds per day
+equal to your sorcerer level, though this duration need not be continuous.
 
-**At 9th level,** you gain resist acid 10 and your save bonus increases to +4.
+## Spatial Tear (Sp) {#spatial-tear}
 
-**Reality Wrinkle (Sp)**
+At 15th level, once per day, you can unravel the fibers of reality and ride along them as they snap
+back into place. This power functions as _[dimension door](ref/spell/dimension-door),_ while also
+creating a mass of _[black tentacles](ref/spell/black-tentacles)_ centered on your former location.
+Both of these effects use your sorcerer level as the caster level. At 20th level, you can use this
+ability twice per day.
 
-**Gained:** At 9th Level
+## Avatar of Chaos (Ex) {#avatar-of-chaos}
 
-**Ability:** You can surround yourself with a mobile, 10-foot-radius [emanation](ref/misc/emanation)
-of mutable reality. This rippling distortion is similar to [solid fog](ref/spell/solid-fog) but does
-not provide [concealment](ref/rule/concealment) or block line of sight. Your movement is not slowed
-by this aura. Attacks from outside the aura suffer a 20% miss chance against targets inside the
-aura.
+At 20th level, you are infused with the essence of raw chaos. You gain immunity to acid,
+petrification, and polymorph effects (except when cast on self), as well as a +2 bonus to save DCs
+and on checks to overcome spell penetration against creatures with the lawful subtype.
 
-**Usage:** 1 time/day per sorcerer level
+## Anarchic {#sec-anarchic-wildblooded-mutation}
 
-**Spatial Tear (Sp)**
-
-**Gained:** At 15th Level
-
-**Ability:** Once per day, you can unravel the fibers of reality and ride along them as they snap
-back into place. This power functions as [dimension door](ref/spell/dimension-door), while also
-creating a mass of [black tentacles](ref/spell/black-tentacles) centered on your former location.
-Both of these effects use your sorcerer level as the caster level.
-
-**At 20th level,** you can use this ability twice per day.
-
-**Avatar of Chaos (Ex)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You are infused with the essence of raw chaos.
-
-**Passive:** You gain immunity to acid, petrification, and polymorph effects (except when cast on
-self), as well as a +2 bonus to save DCs and on checks to overcome spell penetration against
-creatures with the lawful subtype.
-
-### Anarchic (Wildblooded Mutation)
-
-**Sources:** Ultimate Magic pg 70\
 Your magical power taps into pure anarchy.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Protean\*\*.
 
-**Passive:** Whenever you fail a [concentration](ref/rule/concentration) check to cast a spell, a
-cantrip effect is created. Randomly determine one of your cantrips known (for example, if you know 6
-cantrips, roll 1d6). There is a 50% chance this cantrip affects a target of your choice within 60
-feet; otherwise it affects you.
+**Bloodline Arcana:** Whenever you fail a [concentration](ref/rule/concentration) check to cast a
+spell, a cantrip effect is created. Randomly determine one of your cantrips known (for example, if
+you know 6 cantrips, roll 1d6). There is a 50% chance this cantrip affects a target of your choice
+within 60 feet; otherwise it affects you.
 
-### Bloodline Powers
+**Bloodline Powers:** Raw magical energy lashes out when you destroy or negate hostile spells.
 
-Raw magical energy lashes out when you destroy or negate hostile spells.
-
-**Wild Feedback (Su)**
-
-**Gained:** At 3rd Level
-
-**Passive:** When you successfully [dispel](ref/spell/dispel-magic) or
+**Wild Feedback (Su):** At 3rd level, when you successfully [dispel](ref/spell/dispel-magic) or
 [counterspell](ref/rule/counterspells) an opponent's spell, the caster (if it is within 100 feet)
-takes 1d6 points of damage +1 per level of the spell affected.
-
-**Replaces:** Protean resistances
+takes 1d6 points of damage +1 per level of the spell affected. This bloodline power replaces protean
+resistances.

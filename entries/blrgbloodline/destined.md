@@ -13,78 +13,63 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "destined-strike", level = 1 },
+  { anchor = "fated-bloodrager", level = 4 },
+  { anchor = "certain-strike", level = 8 },
+  { anchor = "defy-death", level = 12 },
+  { anchor = "unstoppable", level = 16 },
+  { anchor = "victory-or-death", level = 20 },
+]
 +++
 
 ## Destined Bloodline
 
-Your bloodline is destined for great things. When you _bloodrage,_ you exude a greatness that makes
+Your bloodline is destined for great things. When you bloodrage, you exude a greatness that makes
 all but the most legendary creatures seem lesser.
 
 **Bonus Feats:** [Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance),
 [Improved Initiative](ref/feat/improved-initiative),
 [Intimidating Prowess](ref/feat/intimidating-prowess), [Leadership](ref/feat/leadership),
-[Lightning Reflexes](ref/feat/lightning-reflexes), [Weapon Focus](ref/feat/weapon-focus)
+[Lightning Reflexes](ref/feat/lightning-reflexes), [Weapon Focus](ref/feat/weapon-focus).
 
-**Bonus Spells by Bloodrager Level**
-
-**Spells:** Shield (7th)
-
-**Spells:** Blur (10th)
-
-**Spells:** Protection from energy (13th)
-
-**Spells:** Freedom of movement (16th)
+**Bonus Spells:** _[Shield](ref/spell/shield)_ (7th), _[blur](ref/spell/blur)_ (10th),
+_[protection from energy](ref/spell/protection-from-energy)_ (13th),
+_[freedom of movement](ref/spell/freedom-of-movement)_ (16th).
 
 ### Bloodline Powers
 
 Your future greatness grants you the might to strike your enemies with awe.
 
-**Destined Strike (Su)**
+## Destined Strike (Su) {#destined-strike}
 
-**Gained:** At 1st Level
+At 1st level, as a free action up to three times per day you can grant yourself an insight bonus
+equal to 1/2 your bloodrager level (minimum 1) on one melee attack. At 12th level, you can use this
+ability up to five times per day.
 
-**Free:** You can grant yourself an insight bonus equal to 1/2 your bloodrager level (minimum 1) on
-one melee attack.
+## Fated Bloodrager (Su) {#fated-bloodrager}
 
-**Usage:** 3 times/day.
+At 4th level, you gain a +1 luck bonus to AC and on saving throws. At 8th level and every 4 levels
+thereafter, this bonus increases by 1 (to a maximum of +5 at 20th level).
 
-**At 12th level,** you can use this five times a day.
+## Certain Strike (Su) {#certain-strike}
 
-**Fated Bloodrager (Su)**
-
-**Gained:** At 4th Level
-
-**Passive:** You gain a luck bonus to AC and on saving throws. This bonus is equal to one-fourth of
-your bloodrager level.
-
-**Certain Strike (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** You may reroll an attack roll once during a _bloodrage._ You must decide to use this
+At 8th level, you may reroll an attack roll once during a bloodrage. You must decide to use this
 ability after the die is rolled, but before the GM reveals the results. You must take the second
 result, even if it's worse.
 
-**Defy Death (Su)**
+## Defy Death (Su) {#defy-death}
 
-**Gained:** At 12th Level
+At 12th level, once per day when an attack or spell that deals damage would result in your death,
+you can attempt a DC 20 Fortitude save. If you succeed, you are instead reduced to 1 hit point; if
+you succeed and already have less than 1 hit point, you instead take no damage.
 
-**Ability:** When an attack or spell that deals damage would result in your death, you can attempt a
-DC 20 Fortitude save. If you succeed, you are instead reduced to 1 hit point; if you succeed and
-already have less than 1 hit point, you instead take no damage.
+## Unstoppable (Su) {#unstoppable}
 
-**Usage:** Once a day
-
-**Unstoppable (Su)**
-
-**Gained:** At 16th Level
-
-**Passive:** Any critical threats you score are automatically confirmed. Any critical threats made
+At 16th level, any critical threats you score are automatically confirmed. Any critical threats made
 against you confirm only if the second roll results in a natural 20 (or is automatically confirmed).
 
-**Victory or Death (Su)**
+## Victory or Death (Su) {#victory-or-death}
 
-**Gained:** At 20th Level
-
-**Passive:** You are immune to paralysis and petrification, as well as to the stunned, dazed, and
-staggered conditions. You have these benefits constantly, even while not _bloodraging._
+At 20th level, you are immune to paralysis and petrification, as well as to the stunned, dazed, and
+staggered conditions. You have these benefits constantly, even while not bloodraging.

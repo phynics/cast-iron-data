@@ -13,87 +13,70 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "claws", level = 1 },
+  { anchor = "demonic-bulk", level = 4 },
+  { anchor = "demon-resistances", level = 8 },
+  { anchor = "abyssal-bloodrage", level = 12 },
+  { anchor = "demonic-aura", level = 16 },
+  { anchor = "demonic-immunities", level = 20 },
+]
 +++
 
 ## Abyssal Bloodline
 
 Generations ago, a demon spread its filth into the essence of your bloodline. While it doesn't
-manifest in all of your kin, in those moments when you're _bloodraging,_ you embody its terrifying
+manifest in all of your kin, in those moments when you're bloodraging, you embody its terrifying
 presence.
 
 **Bonus Feats:** [Cleave](ref/feat/cleave), [Great Fortitude](ref/feat/great-fortitude),
 [Improved Bull Rush](ref/feat/improved-bull-rush), [Improved Sunder](ref/feat/improved-sunder),
 [Intimidating Prowess](ref/feat/intimidating-prowess), [Power Attack](ref/feat/power-attack),
-[Toughness](ref/feat/toughness)
+[Toughness](ref/feat/toughness).
 
-**Bonus Spells by Bloodrager Level**
-
-**Spells:** Ray of enfeeblement (7th)
-
-**Spells:** Bull's strength (10th)
-
-**Spells:** Rage (13th)
-
-**Spells:** Stoneskin (16th)
+**Bonus Spells:** _[Ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (7th),
+_[bull's strength](ref/spell/bulls-strength)_ (10th), _[rage](ref/spell/rage)_ (13th),
+_[stoneskin](ref/spell/stoneskin)_ (16th).
 
 ### Bloodline Powers
 
 The power of the Abyss courses through your veins, causing horrific transformations during your
-_bloodrage._
+bloodrage.
 
-**Claws (Su)**
+## Claws (Su) {#claws}
 
-**Gained:** At 1st Level
-
-**Passive:** You grow claws while _bloodraging._ These claws are treated as
+At 1st level, you grow claws while bloodraging. These claws are treated as
 [natural weapons](ref/umr/natural-attacks), allowing you to make two claw attacks as a full attack,
 using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are
-Small) plus your Strength modifier.
+Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the
+purpose of overcoming [damage resistance](ref/rule/damage-reduction). At 8th level, the damage
+increases to 1d8 points (1d6 if you are Small). At 12th level, these claws become
+_[flaming](ref/magic-enh/flaming)_ weapons, which deal an additional 1d6 points of fire damage on a
+hit.
 
-**At 4th level,** your claws are considered magic weapons for the purpose of overcoming
-[damage reduction](ref/rule/damage-reduction).
+## Demonic Bulk (Su) {#demonic-bulk}
 
-**At 8th level,** the base damage your claws deal increases to 1d8 points (1d6 if you are small).
+At 4th level, when entering a bloodrage, you can choose to grow one size category larger than your
+base size (as _[enlarge person](ref/spell/enlarge-person)_) even if you aren't humanoid.
 
-**At 12th level,** your claws become [flaming](ref/magic-enh/flaming) weapons, which deal an
-additional 1d6 points of fire damage on a hit.
+## Demon Resistances (Su) {#demon-resistances}
 
-**Demonic Bulk (Su)**
-
-**Gained:** At 4th Level
-
-**Ability:** When entering a _bloodrage,_ you can choose to grow one size category larger than your
-base size (as [enlarge person](ref/spell/enlarge-person)) even if you aren't humanoid.
-
-**Demon Resistances (Su)**
-
-**Gained:** At 8th Level
-
-**Passive:** You gain [resistance](ref/umr/resistance) 5 to acid, cold, and fire. At 16th level,
+At 8th level, you gain [resistance](ref/umr/resistance) 5 to acid, cold, and fire. At 16th level,
 these resistances increase to 10.
 
-**Abyssal Bloodrage (Su)**
+## Abyssal Bloodrage (Su) {#abyssal-bloodrage}
 
-**Gained:** At 12th Level
+At 12th level, the morale bonus to Strength granted by your bloodrage increases by 2, but the
+penalty to AC becomes -4 instead of -2. At 16th level, this bonus increases by 4 instead. At 20th
+level, it increases by 6 instead.
 
-**Passive:** The morale bonus to Strength granted by your _bloodrage_ increases by 2, but the
-penalty to AC becomes -4 instead of -2.
+## Demonic Aura (Su) {#demonic-aura}
 
-**At 16th level,** the bonus to Strength increases by 4 instead.
-
-**At 20th level,** the bonus increases by 6 instead.
-
-**Demonic Aura (Su)**
-
-**Gained:** At 16th Level
-
-**Ability:** When entering a _bloodrage_ you can choose to exude an aura of fire. The aura is a
+At 16th level, when entering a bloodrage you can choose to exude an aura of fire. The aura is a
 5-foot [burst](ref/misc/burst) centered on you, and deals 2d6 + your Constitution modifier points of
 fire damage to creatures that end their turns within it.
 
-**Demonic Immunities (Su)**
+## Demonic Immunities (Su) {#demonic-immunities}
 
-**Gained:** At 20th Level
-
-**Passive:** You're [immune](ref/umr/immunity) to electricity and poison. You have this benefit
-constantly, even while not _bloodraging._
+At 20th level, you're [immune](ref/umr/immunity) to electricity and poison. You have this benefit
+constantly, even while not bloodraging.
