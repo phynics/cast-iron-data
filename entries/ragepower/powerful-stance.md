@@ -13,9 +13,11 @@ page = "11"
 [fields]
 kind = "class_option"
 group = "rage-power"
-ability_type = "Ex"
 +++
 
-The barbarian can focus her ferocity. She gains a +1 bonus on melee damage rolls and thrown weapon
-damage rolls. This bonus increases by 1 for every 4 levels the barbarian has. This is a stance rage
-power.
+**Powerful Stance (Ex)**
+
+**Flavor:** The barbarian can focus her ferocity.
+
+**Passive:** She gains a bonus on melee damage rolls and thrown weapon damage rolls. This bonus is
+equal to 1 + one-fourth of her barbarian level.

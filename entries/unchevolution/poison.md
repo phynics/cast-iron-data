@@ -13,22 +13,32 @@ page = "37"
 [fields]
 kind = "class_option"
 group = "unchained-summoner-evolution"
-ability_type = "Ex"
 +++
 
-2-Point Evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
+**Poison (Ex)**
 
-The eidolon secretes toxic venom, gaining a poison attack. Select one [bite](ref/unchevolution/bite)
-or [sting](ref/unchevolution/sting) attack. Whenever the selected attack hits, the target is
+**Flavor:** The eidolon secretes toxic venom, gaining a poison attack.
+
+**Ability:** Select one bite or sting attack. Whenever the selected attack hits, the target is
 poisoned.
 
-Eidolon Poison: Injury; _save_ Fort negates; _frequency_ 1/round for 4 rounds; _effect_ 1d4 Str
-damage; _cure_ 1 save.
-
-The save DC is equal to 10 + 1/2 the eidolon's Hit Dice + the eidolon's Constitution modifier. For 2
-additional evolution points, this poison deals Constitution damage instead. This poison can be used
-no more than once per round.
-
-Requirements: Summoner level 7th; [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon),
+**Prereq:** 7th-level unchained summoner; [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon),
 [devil](ref/eidolon/devil), [elemental](ref/eidolon/elemental), or [protean](ref/eidolon/protean)
-subtype; [bite](ref/unchevolution/bite) or [sting](ref/unchevolution/sting) evolution.
+subtype; [bite](ref/unchevolution/bite) or [sting](ref/unchevolution/sting)
+
+**Special:** For 2 additional evolution points, this poison deals Constitution damage instead. This
+poison can be used no more than once per round.
+
+**Eidolon Poison**
+
+**Type:** Poison (Injury)
+
+**Save:** Fortitude 10 + 1/2 the eidolon's HD + its Con modifier
+
+**Frequency:** 1/round for 4 rounds
+
+**Effect:** Strength damage 1d4
+
+**Cure:** 1 save
+
+The save DC is equal to 10 + 1/2 the eidolon's Hit Dice + the eidolon's Constitution modifier.
