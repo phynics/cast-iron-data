@@ -13,9 +13,13 @@ page = "61"
 [fields]
 kind = "class_option"
 group = "paladin-oath"
+features = [
+  { anchor = "holy-reach", level = 2 },
+  { anchor = "hordebreaker", level = 11 },
+]
 trades = [
-  { replaces = "Divine grace", feature = "divine-grace" },
-  { replaces = "Aura of justice", feature = "aura-of-justice" },
+  { replaces = "Divine grace", feature = "divine-grace", by = ["holy-reach"] },
+  { replaces = "Aura of justice", feature = "aura-of-justice", by = ["hordebreaker"] },
 ]
 +++
 
@@ -25,37 +29,25 @@ society from within, such as thieves' and assassins' guilds. More so than other 
 take this oath expect to fight many creatures at once, and develop special abilities to deal with
 these numbers.
 
-**Holy Reach (Su)**
+**Deities:** Abadar, Erastil, Iomedae, Torag.
 
-**Gained:** At 2nd Level
+## Holy Reach (Su) {#holy-reach}
 
-**Ability:** An oathbound paladin can expend one use of her _smite evil_ ability to extend her
+At 2nd level, an oathbound paladin can expend one use of her smite evil ability to extend her
 natural reach by 5 feet for 1 minute. This does not stack with the [Lunge](ref/feat/lunge) feat.
+This ability replaces divine grace.
 
-**Replaces:** Divine grace
+## Hordebreaker (Su) {#hordebreaker}
 
-**Hordebreaker (Su)**
+At 11th level, when the paladin hits an evil humanoid with an attack of opportunity, she deals an
+additional 1d6 points of damage. When using holy reach, the paladin may make a number of additional
+attacks of opportunity per round equal to her Charisma bonus. This increase stacks with similar
+increases from other sources such as [Combat Reflexes](ref/feat/combat-reflexes). This ability
+replaces aura of justice.
 
-**Gained:** At 11th Level
+**Code of Conduct:** Always heed the call of a community in danger from savages. Be the first in
+line to defend a settlement and the last to retreat.
 
-**Ability:** When the paladin hits an evil humanoid with an attack of opportunity, she deals an
-additional 1d6 points of damage. When using _holy reach,_ the paladin may make a number of
-additional attacks of opportunity per round equal to her Charisma bonus. This increase stacks with
-similar increases from other sources such as [Combat Reflexes](ref/feat/combat-reflexes).
-
-**Replaces:** Aura of justice
-
-**Code of Conduct**
-
-**Details:** Always heed the call of a community in danger from savages. Be the first in line to
-defend a settlement and the last to retreat.
-
-**Oath Spells**
-
-**Spells:** Deathwatch (1st)
-
-**Spells:** Protection from arrows (2nd)
-
-**Spells:** Haste (3rd)
-
-**Spells:** Divine power (4th)
+**Oath Spells:** 1st—_[deathwatch](ref/spell/deathwatch)_;
+2nd—_[protection from arrows](ref/spell/protection-from-arrows)_; 3rd—_[haste](ref/spell/haste)_;
+4th—_[divine power](ref/spell/divine-power)_.
