@@ -13,11 +13,11 @@ page = "64"
 [fields]
 kind = "class_option"
 group = "summoner-evolution"
+ability_type = "Ex"
 +++
 
-**Spell Resistance (Ex)**
+4-Point Evolutions: The following evolutions cost 4 points from the eidolon's evolution pool.
 
-**Passive:** An eidolon is protected against magic, gaining spell resistance equal to 11 + the
-summoner's level. This spell resistance does not apply to spells cast by the summoner.
-
-**Prereq:** 9th-level summoner
+An eidolon is protected against magic, gaining spell resistance. The eidolon's spell resistance is
+equal to 11 + the summoner's level. This spell resistance does not apply to spells cast by the
+summoner. The summoner must be at least 9th level before selecting this evolution.

@@ -13,16 +13,13 @@ page = "62"
 [fields]
 kind = "class_option"
 group = "summoner-evolution"
+ability_type = "Su"
 +++
 
-**Immunity (Su)**
+2-Point Evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
 
-**Flavor:** An eidolon's body becomes extremely resilient to one energy type.
-
-**Passive:** Pick one energy type: acid, cold, electricity, fire, or sonic. The eidolon gains
-[immunity](ref/umr/immunity) to that energy type.
-
-**Prereq:** 7th-level summoner
-
-**Special:** This evolution can be selected more than once. Its effects do not stack. Each time it
-applies to a different energy type.
+An eidolon's body becomes extremely resilient to one energy type, gaining
+[immunity](ref/umr/immunity) to that type. Pick one energy type: acid, cold, electricity, fire, or
+sonic. The eidolon gains immunity to that energy type. This evolution can be selected more than
+once. Its effects do not stack. Each time it applies to a different energy type. The summoner must
+be at least 7th level before selecting this evolution.
