@@ -62,3 +62,24 @@ ref/aspect/lizard	alternate-natural-attacks	print	Wilderness Origins p. 8 separa
 ref/aspect/monkey	major-form	print	Bite 1d6, two claws 1d6 and general 30-foot land speed. Preserve the tail restriction and rend. First-print major-form text preserved separately; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
 ref/aspect/monkey	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule, not a separate power of the aspect. Do not import unlisted form abilities.
 ref/aspect/monkey	alternate-natural-attacks	print	Wilderness Origins p. 8 separate natural-form replacement table: Bite (B, P, S).
+ref/aspect/mouse	major-form	print	30-foot land speed fallback and bite 1d4. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/mouse	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/mouse	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Bite (B, P, S).
+ref/aspect/owl	major-form	print	30-foot land speed fallback, fly 60 feet (average), and two 1d6 talons replace claws. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/owl	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/owl	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Bite (B, P, S), talons (S).
+ref/aspect/snake	major-form	print	30-foot land speed fallback and bite 2d6. Retain the 15th-level poison trigger and printed statistics. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/snake	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/snake	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Bite (B, P, S), tail slap (B).
+ref/aspect/stag	major-form	print	Gore 1d6 and two hooves 1d4; keep printed 50-foot speed. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/stag	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/stag	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Gore (P), hoof (B).
+ref/aspect/tiger	major-form	print	Bite 2d6 and two claws 2d4; keep grab on both attack types and pounce. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/tiger	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/tiger	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Bite (B, P, S).
+ref/aspect/wolf	major-form	print	Bite 1d8; keep printed 50-foot speed, bite trip, and 15th-level Improved Natural Attack. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/wolf	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/wolf	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Bite (B, P, S).
+ref/aspect/wolverine	major-form	print	30-foot land speed fallback, bite 1d6, and two claws 1d8. Restore the printed continuation with the 8th-level prerequisite calculation and 15th-level fatigue benefit. First-print text separately archived; Paizo Ultimate Wilderness FAQ, Shifter Major Forms, 2018-02-13.
+ref/aspect/wolverine	functions-as	print	Beast Shape II is the shared Shifter Wild Shape rule; only its size-dependent effects apply alongside the aspect’s listed abilities.
+ref/aspect/wolverine	alternate-natural-attacks	print	Wilderness Origins p. 8, separate shifter claws alternate attack table: Bite (B, P, S).
