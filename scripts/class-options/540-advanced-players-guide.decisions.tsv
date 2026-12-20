@@ -122,3 +122,34 @@ ref/arcaneschool/fire	fire-spells	print	Keep common then school-specific spells 
 ref/arcaneschool/water	water-spells	print	Keep common then school-specific spells in printed order, including all printed component markers.
 ref/arcaneschool/water	opening	print	Focused Arcane Schools and Admixture start after Wave. Exact displaced rows have permanent coverage in Arcane Schools and Evocation.
 ref/arcaneschool/earth	earth-supremacy	print	Use the second-print wording including drag, as directed by the p. 142 errata.
+ref/mystery/battle	battlecry	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	battlefield-clarity	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	combat-healer	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	iron-skin	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	maneuver-mastery	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	resiliency	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	skill-at-arms	print	Visually verified Advanced Player's Guide (second printing), printed p. 45.
+ref/mystery/battle	surprising-charge	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/battle	war-sight	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/battle	weapon-mastery	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/battle	sec-final-revelation	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	armor-of-bones	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	bleeding-wounds	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	death-s-touch	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	raise-the-dead	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	resist-life	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	spirit-walk	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	undead-servitude	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	voice-of-the-grave	print	Visually verified Advanced Player's Guide (second printing), printed p. 46.
+ref/mystery/bones	sec-final-revelation	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	cinder-dance	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	firestorm	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	form-of-flame	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	molten-skin	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	touch-of-flame	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	wings-of-fire	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/flame	sec-final-revelation	print	Visually verified Advanced Player's Guide (second printing), printed p. 47.
+ref/mystery/life	deities	print	Visually verified Advanced Player's Guide (second printing), printed p. 48.
+ref/mystery/life	combat-healer	print	Visually verified Advanced Player's Guide (second printing), printed p. 49.
+ref/mystery/life	delay-affliction	print	Visually verified Advanced Player's Guide (second printing), printed p. 49.
+ref/mystery/life	sec-final-revelation	print	Visually verified Advanced Player's Guide (second printing), printed p. 49.

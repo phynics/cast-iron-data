@@ -13,148 +13,117 @@ page = "48"
 [fields]
 kind = "class_option"
 group = "oracle-mystery"
+features = [
+  { anchor = "channel" },
+  { anchor = "combat-healer" },
+  { anchor = "delay-affliction" },
+  { anchor = "energy-body" },
+  { anchor = "enhanced-cures" },
+  { anchor = "healing-hands" },
+  { anchor = "life-link" },
+  { anchor = "lifesense" },
+  { anchor = "safe-curing" },
+  { anchor = "spirit-boost" },
+  { anchor = "sec-final-revelation", level = 20 },
+]
 +++
 
-**Deities**
-
-**Details:** [Gozreh](ref/faith/gozreh), [Pharasma](ref/faith/pharasma),
+**Deities:** [Gozreh](ref/faith/gozreh), [Irori](ref/faith/irori), [Pharasma](ref/faith/pharasma),
 [Sarenrae](ref/faith/sarenrae).
 
-**Gained class skills:** [Handle Animal](ref/skill/handle-animal),
-[Knowledge (nature)](ref/skill/knowledge-nature), [Survival](ref/skill/survival)
+**Class Skills:** An oracle with the life mystery adds [Handle Animal](ref/skill/handle-animal),
+[Knowledge (nature)](ref/skill/knowledge-nature), and [Survival](ref/skill/survival) to her list of
+class skills.
 
-**Bonus Spells**
-
-**Spells:** Detect undead (2nd)
-
-**Spells:** Lesser restoration (4th)
-
-**Spells:** Neutralize poison (6th)
-
-**Spells:** Restoration (8th)
-
-**Spells:** Breath of life (10th)
-
-**Spells:** Heal (12th)
-
-**Spells:** Greater restoration (14th)
-
-**Spells:** Mass heal (16th)
-
-**Spells:** True resurrection (18th)
+**Bonus Spells:** _[detect undead](ref/spell/detect-undead)_ (2nd),
+_[lesser restoration](ref/spell/restoration-lesser)_ (4th),
+_[neutralize poison](ref/spell/neutralize-poison)_ (6th), _[restoration](ref/spell/restoration)_
+(8th), _[breath of life](ref/spell/breath-of-life)_ (10th), _[heal](ref/spell/heal)_ (12th),
+_[greater restoration](ref/spell/restoration-greater)_ (14th), _[mass heal](ref/spell/heal-mass)_
+(16th), _[true resurrection](ref/spell/true-resurrection)_ (18th).
 
 ### Revelations
 
-An oracle with the Life mystery can choose from any of the following revelations.
+An oracle with the life mystery can choose from any of the following revelations.
 
-**Channel (Su)**
+## Channel (Su) {#channel}
 
-**Ability:** You can [channel positive energy](ref/ability/channel-energy) like a cleric, using your
-oracle level as your effective cleric level when determining the amount of damage healed (or caused
-to undead) and the DC.
+You can [channel positive energy](ref/ability/channel-energy) like a cleric, using your oracle level
+as your effective cleric level when determining the amount of damage healed (or caused to undead)
+and the DC. You can use this ability a number of times per day equal to 1 + your Charisma modifier.
 
-**Usage:** 1 + Charisma modifier times/day
+## Combat Healer (Su) {#combat-healer}
 
-**Combat Healer (Su)**
+As the [battle](ref/mystery/battle#combat-healer) mystery revelation.
 
-**Flavor:** As the [battle](ref/mystery/battle) mystery revelation.
+## Delay Affliction (Su) {#delay-affliction}
 
-**Ability:** Whenever you cast a cure spell (a spell with "cure" in its name), you can cast it as a
-**swift action**, as if using the [Quicken Spell](ref/feat/quicken-spell) feat, by expending two
-spell slots. This does not increase the level of the spell.
+Once per day as an immediate action, whenever you fail a saving throw against a disease or poison,
+you may ignore its effects for 1 hour per level. At 7th and 15th level, you can use this ability one
+additional time per day.
 
-**Usage:** 1 time/day + 1 per 4 oracle levels beyond 7th
+## Energy Body (Su) {#energy-body}
 
-**Prereq:** 7th-level oracle
-
-**Delay Affliction (Su)**
-
-**Immediate:** Once per day, whenever you fail a saving throw against a disease or poison, you may
-ignore its effects for 1 hour per level.
-
-**At 7th level,** you can do this twice a day.
-
-**At 15th level,** you can use this ability three times per day.
-
-**Energy Body (Su)**
-
-**Standard:** You can transform your body into pure life energy, resembling a golden-white
+As a standard action, you can transform your body into pure life energy, resembling a golden-white
 [fire elemental](ref/monster/fire-elemental). In this form, you gain the elemental subtype and give
 off a warm, welcoming light that increases the [light level](ref/rule/vision-and-light) within 10
-feet by one step, up to normal light.
+feet by one step, up to normal light. Any undead creature striking you with its body or a handheld
+weapon deals normal damage, but at the same time the attacker takes 1d6 points of positive energy
+damage + 1 point per oracle level. Creatures wielding melee weapons with reach are not subject to
+this damage if they attack you. If you grapple or attack an undead creature using unarmed strikes or
+natural weapons, you may deal this damage in place of the normal damage for the attack. Once per
+round, if you pass through a living allied creature's square or the ally passes through your square,
+it heals 1d6 hit points + 1 per oracle level. You may use this ability to heal yourself as a move
+action. You choose whether or not to heal a creature when it passes through your space. You may
+return to your normal form as a free action. You may remain in energy body form for a number of
+rounds per day equal to your oracle level.
 
-Any undead creature striking you with its body or a handheld weapon deals normal damage, but at the
-same time the attacker takes 1d6 points of positive energy damage + 1 point per oracle level.
-Creatures wielding melee weapons with reach are not subject to this damage if they attack you.
+## Enhanced Cures (Su) {#enhanced-cures}
 
-If you grapple or attack an undead creature using unarmed strikes or natural weapons, you may deal
-this damage in place of the normal damage for the attack.
-
-Once per round, if you pass through a living allied creature's square or the ally passes through
-your square, it heals 1d6 hit points + 1 per oracle level. You may use this ability to heal yourself
-as a **move action**. You choose whether or not to heal a creature when it passes through your
-space.
-
-You may return to your normal form as a **free action**.
-
-**Special:** You may remain in energy body form for a number of rounds per day equal to your oracle
-level.
-
-**Enhanced Cures (Su)**
-
-**Ability:** Whenever you cast a cure spell, the maximum number of hit points healed is based on
-your oracle level, not the limit based on the spell. For example, an 11th-level oracle of life with
-this revelation may cast [cure light wounds](ref/spell/cure-light-wounds) to heal 1d8+11 hit points
+Whenever you cast a cure spell, the maximum number of hit points healed is based on your oracle
+level, not the limit based on the spell. For example, an 11th-level oracle of life with this
+revelation may cast _[cure light wounds](ref/spell/cure-light-wounds)_ to heal 1d8+11 hit points
 instead of the normal 1d8+5 maximum.
 
-**Healing Hands (Ex)**
+## Healing Hands (Ex) {#healing-hands}
 
-**Passive:** You gain a +4 bonus on [Heal](ref/skill/heal) checks.
-
-You may provide first aid to two people or treat two people for poison as a **standard action**
-(make a separate Heal check for each creature). When using the Heal skill to treat wounds from
+You gain a +4 bonus on [Heal](ref/skill/heal) checks. You may provide first aid to two people or
+treat two people for poison as a standard action (make a separate [Heal](ref/skill/heal) check for
+each creature). When using the [Heal](ref/skill/heal) skill to treat wounds from
 [caltrops](ref/eq-misc/caltrops) (and so on), treat deadly wounds, treat poison, treat disease, or
 treat long-term care, you may treat double the normal number of people you may treat at the same
 time. You may provide long-term care for yourself.
 
-**Life Link (Su)**
+## Life Link (Su) {#life-link}
 
-**Standard:** You may create a bond between yourself and another creature. Each round at the start
-of your turn, if the bonded creature is wounded for 5 or more hit points below its maximum hit
-points, it heals 5 hit points and you take 5 hit points of damage.
+As a standard action, you may create a bond between yourself and another creature. Each round at the
+start of your turn, if the bonded creature is wounded for 5 or more hit points below its maximum hit
+points, it heals 5 hit points and you take 5 hit points of damage. You may have one bond active per
+oracle level. This bond continues until the bonded creature dies, you die, the distance between you
+and the other creature exceeds [medium range](ref/rule/range), or you end it as an immediate action
+(if you have multiple bonds active, you may end as many as you want as part of the same immediate
+action).
 
-You may have one bond active per oracle level. This bond continues until the bonded creature dies,
-you die, the distance between you and the other creature exceeds [medium range](ref/rule/range), or
-you end it as an **immediate action** (if you have multiple bonds active, you may end as many as you
-want as part of the same immediate action).
+## Lifesense (Su) {#lifesense}
 
-**Lifesense (Su)**
+You notice and locate living creatures within 30 feet, just as if you possessed the
+[blindsight](ref/umr/blindsight) ability. You must be at least 11th level to select this revelation.
 
-**Ability:** You notice and locate living creatures within 30 feet, just as if you possessed the
-[blindsight](ref/umr/blindsight) ability.
+## Safe Curing (Su) {#safe-curing}
 
-**Prereq:** 11th-level oracle
+Whenever you cast a spell that cures the target of hit point damage, you do not provoke attacks of
+opportunity for spellcasting.
 
-**Safe Curing (Su)**
+## Spirit Boost (Su) {#spirit-boost}
 
-**Ability:** Whenever you cast a spell that cures the target of hit point damage, you do not provoke
-attacks of opportunity for spellcasting.
+Whenever your healing spells heal a target up to its maximum hit points, any excess points persist
+for 1 round per level as [temporary hit points](ref/rule/temporary-hit-points) (up to a maximum
+number of [temporary hit points](ref/rule/temporary-hit-points) equal to your oracle level).
 
-**Spirit Boost (Su)**
+## Final Revelation {#sec-final-revelation}
 
-**Ability:** Whenever your healing spells heal a target up to its maximum hit points, any excess
-points persist for 1 round per level as [temporary hit points](ref/rule/temporary-hit-points) (up to
-a maximum number of temporary hit points equal to your oracle level).
-
-### Final Revelation
-
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a perfect channel for life energy.
-
-**Passive:** You become immune to bleed, death attacks, exhaustion, fatigue, nausea effects,
-negative levels, and sickened effects. Ability damage and drain cannot reduce you below 1 in any
-ability score. You automatically make saving throws against massive damage. When you are below 0 hit
-points, you do not die until your negative total is in excess of twice your Constitution score.
+Upon reaching 20th level, you become a perfect channel for life energy. You become immune to bleed,
+death attacks, exhaustion, fatigue, nausea effects, negative levels, and sickened effects. Ability
+damage and drain cannot reduce you below 1 in any ability score. You automatically make saving
+throws against massive damage. When you are below 0 hit points, you do not die until your negative
+total is in excess of twice your Constitution score.
