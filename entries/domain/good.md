@@ -23,190 +23,125 @@ page = "225"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "touch-of-good" },
+  { anchor = "holy-lance", level = 8 },
+]
 +++
+
+### Deities
+
+Cayden Cailean, Desna, Erastil, Iomedae, Sarenrae, Shelyn, Torag.
 
 **Granted Powers:** You have pledged your life and soul to goodness and purity.
 
-**Touch of Good (Sp)**
+## Touch of Good (Sp) {#touch-of-good}
 
-**Standard:** You can touch a creature, granting a sacred bonus on attack rolls, skill checks,
-ability checks, and saving throws equal to half your cleric level (minimum 1) for 1 round.
+You can touch a creature as a standard action, granting a sacred bonus on attack rolls, skill
+checks, ability checks, and saving throws equal to half your cleric level (minimum 1) for 1 round.
+You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Holy Lance (Su) {#holy-lance}
 
-**Holy Lance (Su)**
+At 8th level, you can give a weapon you touch the [holy](ref/magic-enh/holy) special weapon quality
+for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th
+level, and an additional time per day for every four levels beyond 8th.
 
-**Gained:** At 8th Level
+**Domain Spells:** 1st—_[protection from evil](ref/spell/protection-from-evil)_,
+2nd—_[align weapon](ref/spell/align-weapon)_ (good only),
+3rd—_[magic circle against evil](ref/spell/magic-circle-against-evil)_,
+4th—_[holy smite](ref/spell/holy-smite)_, 5th—_[dispel evil](ref/spell/dispel-evil)_,
+6th—_[blade barrier](ref/spell/blade-barrier)_, 7th—_[holy word](ref/spell/holy-word)_,
+8th—_[holy aura](ref/spell/holy-aura)_, 9th—_[summon monster IX](ref/spell/summon-monster-9)_ (good
+spell only).
 
-**Standard:** You can give a weapon you touch the [holy](ref/magic-enh/holy) special weapon quality
-for a number of rounds equal to 1/2 your cleric level.
+## Agathion Subdomain {#sec-agathion-subdomain}
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+**Associated Domain:** Good.
 
-**Domain Spells**
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance
+power of the Good domain. [Agathions](ref/family/agathion) are a race of neutral good outsiders (see
+_Pathfinder RPG Bestiary 2_).
 
-1. protection from evil
-1. align weapon (good only)
-1. magic circle against evil
-1. holy smite
-1. dispel evil
-1. blade barrier
-1. holy word
-1. holy aura
-1. summon monster IX (good spell only)
+**Protective Aura (Su):** At 8th level, you can emit a 30-foot protective aura as a standard action.
+Allies in this aura receive a +2 deflection bonus to AC and a +2 resistance bonus on all saving
+throws. In addition, allies in the area gain the benefits of
+_[protection from evil](ref/spell/protection-from-evil)_ (although the AC bonus and saving throw
+bonus do not stack with those granted by this effect). You can use this ability for a number of
+rounds per day equal to your cleric level. These rounds do not have to be consecutive.
 
-### Agathion Subdomain
+**Replacement Domain Spells:** 1st—_[shield of faith](ref/spell/shield-of-faith)_,
+3rd—_[tongues](ref/spell/tongues)_, 6th—_[planar ally](ref/spell/planar-ally)_ (agathions only).
 
-**Sources:** Advanced Player's Guide pg 86
+## Archon Subdomain {#sec-archon-subdomain}
 
-**Associated Deities:** Arshea, Benorus, Bes, Bharnarol, Chaldira, Cihua Couatl, Dalenydra,
-Eritrice, Halcamora, Irez, Isis, Jaidi, Jaidz, Khepri, Korada, Kurgess, Lorris, Lythertida,
-Mazludeh, Neith, Ondisso, Qi Zhong, Rowdrosh, Sarenrae, Seramaydiel, Shei, Shelyn, Shelyn
-(pre-Earthfall), Trudd, Uskyeria, Ylimancha
+**Associated Domains:** Good, Law.
 
-[Agathions](ref/family/agathion) are a race of neutral good outsiders.
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance
+power of the Good domain or the staff of order power of the Law domain. [Archons](ref/family/archon)
+are a race of lawful good outsiders (_Bestiary_, 18).
 
-**Protective Aura (Su)**
+**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action.
+Enemies in this aura take a –2 penalty to AC and on attacks and saves as long as they remain inside
+the aura. You can use this ability for a number of rounds per day equal to your cleric level. These
+rounds do not need to be consecutive.
 
-**Gained:** At 8th Level
+**Replacement Domain Spells:** 1st—_[divine favor](ref/spell/divine-favor)_,
+3rd—_[prayer](ref/spell/prayer)_, 6th—_[planar ally](ref/spell/planar-ally)_ (archon only).
 
-**Standard:** You can emit a 30-foot protective aura. Allies in this aura receive a +2 deflection
-bonus to AC and a +2 resistance bonus on all saving throws. In addition, allies in the area gain the
-benefits of [protection from evil](ref/spell/protection-from-evil) (although the AC bonus and saving
-throw bonus do not stack with those granted by this effect).
+## Azata Subdomain {#sec-azata-subdomain}
 
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
+**Associated Domains:** Chaos, Good.
 
-**Replaces:** The holy lance power of the Good domain
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos
+domain or the touch of good power of the Good domain. [Azatas](ref/family/azata) are a race of
+chaotic good outsiders (Pathfinder RPG Bestiary 23).
 
-**Replacement Domain Spells**
-
-**1st:** shield of faith
-
-**3rd:** tongues
-
-**6th:** planar ally (agathions only)
-
-### Archon Subdomain
-
-**Associated Domains:** Good, Law
-
-**Associated Deities:** Aesocar, Andoletta, Angradd, Apsu, Arqueros, Damerrich, Easivra, Eldas,
-Erastil, Falayna, Folgrit, Ghenshau, Grundinnar, Iomedae, Kelinahat, Kroina, Lymnieris, Mazludeh,
-Myr, Neshen, Olheon, Osiris, Ragathiel, Shizuru, Smiad, Svarozic, Tanagaar, Torag, Tsukiyo, Vildeis,
-Wadjet, Winlas, Zohls
-
-[Archons](ref/family/archon) are a race of lawful good outsiders.
-
-**Aura of Menace (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can emit a 30-foot aura of menace. Enemies in this aura take a -2 penalty to AC
-and on attacks and saves as long as they remain inside the aura.
-
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
-
-**Replaces:** The holy lance power of the Good domain
-
-**Replacement Domain Spells**
-
-**1st:** divine favor
-
-**3rd:** prayer
-
-**6th:** planar ally (archon only)
-
-### Azata Subdomain
-
-**Associated Domains:** Chaos, Good
-
-**Associated Deities:** Ashava, Black Butterfly, Calistria, Cayden Cailean, Cernunnos, Chadali,
-Chucaro, Desna, Elion, Findeladlara, Hathor, Hembad, Immonhiel, Jalaijatali, Keltheald, Ketephys,
-Kofusachi, Lalaci, Marishi, Mazludeh, Milani, Picoperi, Pulura, Reymenda, Selket, Sinashakti, Skode,
-Skrymir, Thisamet, Tolc, Valani, Yuelral
-
-[Azatas](ref/family/azata) are a race of chaotic good outsiders.
-
-**Elysium's Call (Su)**
-
-**Standard:** With a touch, you can imbue creatures with the spirit of Elysium, lifting their
-spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving
-throws against spells and spell-like abilities of the enchantment (charm) and enchantment
+**Elysium's Call (Su):** With a touch, you can imbue creatures with the spirit of Elysium, lifting
+their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed
+saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment
 (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a
 +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of
 difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These
 bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving
-throw reroll only applies when the creature is touched.
+throw reroll only applies when the creature is touched. You can use this ability for a number of
+rounds per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier rounds/day
+**Replacement Domain Spells:** 1st—_[expeditious retreat](ref/spell/expeditious-retreat)_,
+3rd—_[fly](ref/spell/fly)_, 6th—_[planar ally](ref/spell/planar-ally)_ (azata only).
 
-**Replaces:** The touch of good power of the Good domain
+## Friendship Subdomain {#sec-friendship-subdomain}
 
-**Replacement Domain Spells**
+Your faith in your friends bolsters the strength of your faith in your god.
 
-**1st:** expeditious retreat
+**Associated Domain:** Good.
 
-**3rd:** fly
+**Replacement Power:** The following granted power replaces the touch of good power of the Good
+domain.
 
-**6th:** planar ally (azata only)
+**Powerful Bond (Su):** As a free action, you can open a link to communicate telepathically with a
+single ally within 60 feet. The telepathic link is two-way and lasts for 1 minute. Unlike normal
+telepathy, this ability requires a shared language. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-### Friendship Subdomain
+**Replacement Domain Spells:** 2nd—_[shield other](ref/spell/shield-other)_,
+5th—_[telepathic bond](ref/spell/telepathic-bond)_.
 
-**Associated Deities:** Chaldira, Elion, Findeladlara, Grundinnar, Lymnieris, Lythertida, Omrataji,
-Seramaydiel, Sinashakti, Upion and Warrik
+## Redemption Subdomain {#sec-redemption-subdomain}
 
-**Powerful Bond (Su)**
+**Associated Domain:** Good.
 
-**Free:** You can open a link to communicate telepathically with a single ally within 60 feet. The
-telepathic link is two-way and lasts for 1 minute. Unlike normal telepathy, this ability requires a
-shared language.
+**Associated Deities:** Iomedae, Sarenrae.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance
+ability of the Good domain.
 
-**Replaces:** The touch of good power of the Good domain
+**Aura of Sanctification (Su):** At 8th level, as an immediate action, you can emit a 30-foot-radius
+aura of sanctification for a number of rounds per day equal to your cleric level. These rounds do
+not need to be consecutive. Within this aura, effects that are specifically harmful to good-aligned
+creatures are inverted so that they no longer harm good creatures and instead harm evil creatures.
+Similarly, effects that are specifically beneficial to evil creatures instead become beneficial only
+to good creatures.
 
-**Replacement Domain Spells**
-
-**2nd:** shield other
-
-**5th:** telepathic bond
-
-### Redemption Subdomain
-
-**Associated Deities:** Iomedae, Sarenrae
-
-**Aura of Sanctification (Su)**
-
-**Gained:** At 8th Level
-
-**Immediate:** You can emit a 30-foot-radius aura of sanctification. Within this aura, effects that
-are specifically harmful to good-aligned creatures are inverted so that they no longer harm good
-creatures and instead harm evil creatures. Similarly, effects that are specifically beneficial to
-evil creatures instead become beneficial only to good creatures.
-
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
-
-**Replaces:** The holy lance ability of the Good domain
-
-**Replacement Domain Spells**
-
-**2nd:** qualm
-
-**4th:** forced repentance
-
-**5th:** atonement
-
-### Deities
-
-**These Deities Grant This Domain:** Aegirran, Aesocar, Andoletta, Angradd, Apsu, Arqueros, Arshea,
-Ashava, Benorus, Bergelmir, Bes, Bharnarol, Black Butterfly, Bolka, Cayden Cailean, Cernunnos,
-Chadali, Chaldira, Chinostes (Good Aspect), Chucaro, Cihua Couatl, Dalenydra, Damerrich, Desna,
-Easivra, Eldas, Elion, Erastil, Eritrice, Falayna, Findeladlara, Folgrit, Ghenshau, Gruhastha,
-Grundinnar, Halcamora, Hathor, Hembad, Immonhiel, Iomedae, Irez, Isis, Jaidi, Jaidz, Jalaijatali,
-Kazutal, Kelinahat, Kelksiomides, Keltheald, Ketephys, Khepri, Kofusachi, Korada, Kroina, Kurgess,
-Lalaci, Lorris, Lymnieris, Lythertida, Marishi, Mazludeh, Milani, Myr, Neith, Neshen, Olheon,
-Omrataji, Ondisso, Osiris, Picoperi, Pulura, Qi Zhong, Ragathiel, Reymenda, Rowdrosh, Sarenrae,
-Selket, Seramaydiel, Shei, Shelyn, Shelyn (pre-Earthfall), Shizuru, Sinashakti, Skode, Skrymir,
-Smiad, Soralyon, Svarozic, Tanagaar, Thisamet, Tolc, Torag, Trudd, Tsukiyo, Upion and Warrik,
-Uskyeria, Valani, Vildeis, Wadjet, Winlas, Ylimancha, Yuelral, Zohls
+**Replacement Domain Spells:** 2nd—_[qualm](ref/spell/qualm)_ UC,
+4th—_[forced repentance](ref/spell/forced-repentance)_ APG, 5th—_[atonement](ref/spell/atonement)_.

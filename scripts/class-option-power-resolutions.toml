@@ -2068,24 +2068,6 @@ take a -5 penalty on Perception checks and are treated as though they had 2 fewe
 '''
 
 [[resolution]]
-id = "ref/domain/earth"
-name = "Acid Resistance (Ex)"
-occurrence = 1
-span_sha256 = "897507ff9bc8a066543469f92aeccf6e091ed326ffd3d3d1281c95f68dda1b55"
-print = "Core Rulebook p. 43"
-replacement = '''
-**Acid Resistance (Ex)**
-
-**Gained:** At 6th Level
-
-**Ability:** You gain [resist](ref/umr/resistance) acid 10.
-
-**At 12th level,** your acid resistance increases to 20.
-
-**At 20th level,** you gain [immunity](ref/umr/immunity) to acid.
-'''
-
-[[resolution]]
 id = "ref/domain/fire"
 name = "Fire Resistance (Ex)"
 occurrence = 1
