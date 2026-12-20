@@ -22,11 +22,47 @@ ref/discipline/faith	deity	print	Printed pp. 65–66: retain the extraordinary t
 ref/discipline/faith	divine-energy	print	Printed p. 66: Retain both kinds of spell, one conversion per castable spell level, and the Wisdom cap on regained points.
 ref/discipline/faith	resilience-of-the-faithful	print	Printed p. 66: Retain +2 at 5th level with +1 for every five levels beyond 5th.
 ref/discipline/faith	prayer-aura	print	Printed p. 66: Retain the 13th-level gate, free action, daily nonconsecutive rounds and opposing-alignment penalties.
-ref/discipline/lore	illuminating-answers	hold	multi-power: separate reviewed batch
-ref/discipline/pain	painful-reminder	hold	multi-power: separate reviewed batch
-ref/discipline/psychedelia	drug-resistance	hold	multi-power: separate reviewed batch
-ref/discipline/rapport	emotional-bond	hold	multi-power: separate reviewed batch
-ref/discipline/self-perfection	ac-bonus	hold	multi-power: separate reviewed batch
+ref/discipline/lore	opening	print	Printed p. 66: verified within the Lore entry.
+ref/discipline/lore	phrenic-pool-ability	print	Printed p. 66: verified within the Lore entry.
+ref/discipline/lore	bonus-spells	print	Printed p. 66: verified within the Lore entry.
+ref/discipline/lore	discipline-powers	print	Printed p. 66: verified within the Lore entry.
+ref/discipline/lore	illuminating-answers	print	Printed p. 66: verified within the Lore entry.
+ref/discipline/lore	mnemonic-cache	print	Printed p. 66: verified within the Lore entry.
+ref/discipline/lore	superior-automatic-writing	print	Printed pp. 66–67: verified continuation across page break.
+ref/discipline/lore	memory-palace	print	Printed pp. 66–67: verified continuation across page break.
+ref/discipline/pain	opening	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	phrenic-pool-ability	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	bonus-spells	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	discipline-powers	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	painful-reminder	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	power-from-pain	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	live-on	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/pain	agonizing-wound	print	Printed p. 67: verified within the Pain entry.
+ref/discipline/psychedelia	opening	print	Printed p. 67: verified within the Psychedelia entry.
+ref/discipline/psychedelia	phrenic-pool-ability	print	Printed p. 67: verified within the Psychedelia entry.
+ref/discipline/psychedelia	bonus-spells	print	Printed p. 67: verified within the Psychedelia entry.
+ref/discipline/psychedelia	discipline-powers	print	Printed p. 67: verified within the Psychedelia entry.
+ref/discipline/psychedelia	drug-resistance	print	Printed p. 67: verified within the Psychedelia entry.
+ref/discipline/psychedelia	cognatogen	print	Printed pp. 67–68: verified across the page break.
+ref/discipline/psychedelia	warped-brain	print	Printed p. 68: verified within the Psychedelia entry.
+ref/discipline/psychedelia	hallucinogenic-aura	print	Printed p. 68: verified within the Psychedelia entry.
+ref/discipline/rapport	opening	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	phrenic-pool-ability	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	bonus-spells	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	discipline-powers	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	emotional-bond	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	emotional-push	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	share-memory	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	team-player	print	Printed p. 68: verified within the Rapport entry.
+ref/discipline/rapport	shared-skill	print	Printed p. 68: verified within the Rapport entry. The imported Special skill list is outside the printed rule.
+ref/discipline/self-perfection	opening	print	Printed p. 68: verified within Self Perfection.
+ref/discipline/self-perfection	phrenic-pool-ability	print	Printed p. 68: verified within Self Perfection.
+ref/discipline/self-perfection	bonus-spells	print	Printed p. 68: verified within Self Perfection.
+ref/discipline/self-perfection	discipline-powers	print	Printed p. 68 right column: verified in the Self-Perfection entry.
+ref/discipline/self-perfection	ac-bonus	print	Printed p. 68: verified within Self Perfection.
+ref/discipline/self-perfection	physical-push	print	Printed pp. 68–69: starts in the right column, finishes at the top of the next left column. Preserve Wisdom bonus to the check and Wisdom modifier uses per day.
+ref/discipline/self-perfection	bodily-purge	print	Printed p. 69 left column: preserve the 5th-level gate, 3d8 pool, progression, examples, and distinct restoration costs.
+ref/discipline/self-perfection	pure-body	print	Printed p. 69: verified within Self Perfection.
 ref/discipline/tranquility	mental-placidity	hold	multi-power: separate reviewed batch
 ref/emotionalfocus/anger	strength-focus	hold	multi-power: separate reviewed batch
 ref/emotionalfocus/dedication	iron-will	hold	multi-power: separate reviewed batch

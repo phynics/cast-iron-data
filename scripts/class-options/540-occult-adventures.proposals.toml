@@ -143,12 +143,12 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/lore"
 anchor = "bonus-spells"
-print = "_Comprehend languages_ (1st), _hypercognition_ (4th), _dispel magic_ (6th), _mind probe_ (8th), _retrocognition_ (10th), _legend lore_ (12th), _greater arcane sight_ (14th), _moment of prescience_ (16th), _divide mind_ (18th)."
+print = "_[Comprehend languages](ref/spell/comprehend-languages)_ (1st), _[hypercognition](ref/spell/hypercognition)_\\* (4th), _[dispel magic](ref/spell/dispel-magic)_ (6th), _[mind probe](ref/spell/mind-probe)_\\* (8th), _[retrocognition](ref/spell/retrocognition)_\\* (10th), _[legend lore](ref/spell/legend-lore)_ (12th), _[greater arcane sight](ref/spell/arcane-sight-greater)_ (14th), _[moment of prescience](ref/spell/moment-of-prescience)_ (16th), _[divide mind](ref/spell/divide-mind)_\\* (18th)."
 
 [[entry]]
 id = "ref/discipline/lore"
 anchor = "discipline-powers"
-print = "Your powers relate to your extensive knowledge and your ability to alter and adapt your memory."
+print = "Your powers relate to your extensive [knowledge](ref/skill/knowledge-all) and your ability to alter and adapt your memory."
 
 [[entry]]
 id = "ref/discipline/lore"
@@ -172,7 +172,7 @@ You can attempt to sequester a written magical trap (such as _[explosive runes](
 [[entry]]
 id = "ref/discipline/lore"
 anchor = "superior-automatic-writing"
-print = "At 5th level, when attempting checks for the [automatic writing](ref/skill/linguistics) occult skill unlock (see page 194), you can treat your psychic level + your Wisdom bonus as your number of Linguistics skill ranks. At 8th level, you gain an additional option when using automatic writing, and can attempt a DC 35 check to gain information as though you'd used _[commune](ref/spell/commune)_ instead of _[augury](ref/spell/augury)_ or _[divination](ref/spell/divination)_. This type of _[commune](ref/spell/commune)_ requires no material component, and the duration equals 1 round per psychic class level you possess. You connect to a distant being of great intellect, a fragment of the [Akashic Record](ref/rule/akashic-record) (see page 244), or a similar bastion of knowledge instead of to a deity."
+print = "At 5th level, when attempting checks for the [automatic writing](ref/skill/linguistics) occult skill unlock (see page 194), you can treat your psychic level + your Wisdom bonus as your number of Linguistics skill ranks. At 8th level, you gain an additional option when using automatic writing, and can attempt a DC 35 check to gain information as though you'd used _[commune](ref/spell/commune)_ instead of _[augury](ref/spell/augury)_ or _[divination](ref/spell/divination)_. This type of commune requires no material component, and the duration equals 1 round per psychic class level you possess. You connect to a distant being of great intellect, a fragment of the [Akashic Record](ref/rule/akashic-record) (see page 244), or a similar bastion of [knowledge](ref/skill/knowledge-all) instead of to a deity."
 
 [[entry]]
 id = "ref/discipline/lore"
@@ -195,7 +195,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/pain"
 anchor = "bonus-spells"
-print = "_Persuasive goad_ (1st), _pain strike_ (4th), _vampiric touch_ (6th), _mass pain strike_ (8th), _synapse overload_ (10th), _mass inflict pain_ (12th), _waves of exhaustion_ (14th), _horrid wilting_ (16th), _mass suffocation_ (18th)."
+print = "_[Persuasive goad](ref/spell/persuasive-goad)_ (1st), _[pain strike](ref/spell/pain-strike)_ (4th), _[vampiric touch](ref/spell/vampiric-touch)_ (6th), _[mass pain strike](ref/spell/pain-strike-mass)_ (8th), _[synapse overload](ref/spell/synapse-overload)_\\* (10th), _[mass inflict pain](ref/spell/inflict-pain-mass)_\\* (12th), _[waves of exhaustion](ref/spell/waves-of-exhaustion)_ (14th), _[horrid wilting](ref/spell/horrid-wilting)_ (16th), _[mass suffocation](ref/spell/suffocation-mass)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/pain"
@@ -235,7 +235,7 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/psychedelia"
 anchor = "bonus-spells"
-print = "_Polypurpose panacea_ (1st), _mad hallucination_ (4th), _synesthesia_ (6th), _confusion_ (8th), _mirage arcana_ (10th), _joyful rapture_ (12th), _waves of ecstasy_ (14th), _euphoric tranquility_ (16th), _astral projection_ (18th)."
+print = "_[Polypurpose panacea](ref/spell/polypurpose-panacea)_ (1st), _[mad hallucination](ref/spell/mad-hallucination)_ (4th), _[synesthesia](ref/spell/synesthesia)_\\* (6th), _[confusion](ref/spell/confusion)_ (8th), _[mirage arcana](ref/spell/mirage-arcana)_ (10th), _[joyful rapture](ref/spell/joyful-rapture)_ (12th), _[waves of ecstasy](ref/spell/waves-of-ecstasy)_ (14th), _[euphoric tranquility](ref/spell/euphoric-tranquility)_ (16th), _[astral projection](ref/spell/astral-projection)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/psychedelia"
@@ -245,12 +245,12 @@ print = "You distort your own mind and perceptions, and can impress your altered
 [[entry]]
 id = "ref/discipline/psychedelia"
 anchor = "drug-resistance"
-print = "When you ingest [drugs](ref/rule/drugs), you take half as much [ability damage](ref/rule/ability-damage-drain) (minimum 1). You also gain a +4 bonus on saving throws to avoid becoming addicted to a drug or to overcome being addicted (_Pathfinder RPG GameMastery Guide_ 236)."
+print = "When you ingest [drugs](ref/rule/drugs), you take half as much [ability damage](ref/rule/ability-damage-drain) (minimum 1). You also gain a +4 bonus on saving throws to avoid becoming addicted to a drug or to overcome being addicted (Pathfinder RPG GameMastery Guide 236)."
 
 [[entry]]
 id = "ref/discipline/psychedelia"
 anchor = "cognatogen"
-print = "Once per day, you can create a [cognatogen](ref/discovery/cognatogen), a mutagen-like mixture that heightens one mental ability score at the expense of a physical ability score. When you imbibe a cognatogen, you gain a +2 natural armor bonus and a +4 alchemical bonus to the selected ability score for 1 minute per psychic level. In addition, while the cognatogen is in effect, you take a -2 penalty to one of your physical ability scores. If the cognatogen enhances your Intelligence, it applies a penalty to your Strength. If it enhances your Wisdom, it applies a penalty to your Dexterity. If it enhances your Charisma, it applies a penalty to your Constitution. Otherwise, this ability works just like the [alchemist's](ref/class/alchemist) mutagen ability (_Pathfinder RPG Advanced Player's Guide_ 28). When the effect of the cognatogen ends, you take 2 points of ability damage to the ability score penalized by the cognatogen. If you have both alchemist and psychic levels, these levels stack to determine the duration of your cognatogen and the DC of the save a non-alchemist must attempt if he drinks your cognatogen. If you gain discoveries, you can take the [grand cognatogen](ref/discovery/grand-cognatogen) and [greater cognatogen](ref/discovery/greater-cognatogen) discoveries to improve your cognatogen. The [infuse mutagen](ref/discovery/infuse-mutagen) discovery and the persistent mutagen class ability apply to cognatogens. However, even if you have alchemist levels, the duration of your cognatogen remains 1 minute per level (instead of 10 minutes per level) and you can still create only one per day (instead of an unlimited number) unless you also possess the cognatogen discovery."
+print = "Once per day, you can create a [cognatogen](ref/discovery/cognatogen), a mutagen-like mixture that heightens one mental ability score at the expense of a physical ability score. When you imbibe a cognatogen, you gain a +2 natural armor bonus and a +4 alchemical bonus to the selected ability score for 1 minute per psychic level. In addition, while the cognatogen is in effect, you take a -2 penalty to one of your physical ability scores. If the cognatogen enhances your Intelligence, it applies a penalty to your Strength. If it enhances your Wisdom, it applies a penalty to your Dexterity. If it enhances your Charisma, it applies a penalty to your Constitution. Otherwise, this ability works just like the [alchemist's](ref/class/alchemist) mutagen ability (Pathfinder RPG Advanced Player's Guide 28). When the effect of the cognatogen ends, you take 2 points of [ability damage](ref/rule/ability-damage-drain) to the ability score penalized by the cognatogen. If you have both alchemist and psychic levels, these levels stack to determine the duration of your cognatogen and the DC of the save a non-alchemist must attempt if he drinks your cognatogen. If you gain discoveries, you can take the [grand cognatogen](ref/discovery/grand-cognatogen) and [greater cognatogen](ref/discovery/greater-cognatogen) discoveries to improve your cognatogen. The [infuse mutagen](ref/discovery/infuse-mutagen) discovery and the persistent mutagen class ability apply to cognatogens. However, even if you have alchemist levels, the duration of your cognatogen remains 1 minute per level (instead of 10 minutes per level) and you can still create only one per day (instead of an unlimited number) unless you also possess the cognatogen discovery."
 
 [[entry]]
 id = "ref/discipline/psychedelia"
@@ -260,7 +260,7 @@ print = "At 5th level, your mind becomes difficult to comprehend. When another c
 [[entry]]
 id = "ref/discipline/psychedelia"
 anchor = "hallucinogenic-aura"
-print = "At 13th level, a mental field emanates from you, touching the minds of those nearby. Any creature within 30 feet of you must succeed at a Will save or be [confused](ref/misc/confused) for 1d4 rounds. A creature that succeeds at its saving throw is immune to your hallucinogenic aura for 24 hours. A creature that fails its save doesn't need to continue making saves while it's confused by this aura, and becomes immune for 24 hours once its confusion ends. This is a mind-affecting effect. You're immune to your own hallucinogenic aura, as well as that of any other psychic. You can brew an antidote that protects the imbiber from your aura. Brewing 1 dose requires 1 hour and a successful DC 15 [Craft](ref/skill/craft-any) (alchemy) check. One dose's effects last for 1 month."
+print = "At 13th level, a mental field emanates from you, touching the minds of those nearby. Any creature within 30 feet of you must succeed at a Will save or be [confused](ref/misc/confused) for 1d4 rounds. A creature that succeeds at its saving throw is immune to your hallucinogenic aura for 24 hours. A creature that fails its save doesn't need to continue making saves while it's confused by this aura, and becomes immune for 24 hours once its _[confusion](ref/spell/confusion)_ ends. This is a mind-affecting effect. You're immune to your own hallucinogenic aura, as well as that of any other psychic. You can brew an antidote that protects the imbiber from your aura. Brewing 1 dose requires 1 hour and a successful DC 15 [Craft](ref/skill/craft-any) (alchemy) check. One dose's effects last for 1 month."
 
 [[entry]]
 id = "ref/discipline/rapport"
@@ -275,7 +275,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/rapport"
 anchor = "bonus-spells"
-print = "_Charm person_ (1st), _enthrall_ (4th), _coordinated effort_ (6th), _lesser geas_ (8th), _telepathy_ (10th), _battlemind link_ (12th), _mass hold person_ (14th), _mass charm monster_ (16th), _overwhelming presence_ (18th)."
+print = "_[Charm person](ref/spell/charm-person)_ (1st), _[enthrall](ref/spell/enthrall)_ (4th), _[coordinated effort](ref/spell/coordinated-effort)_ (6th), _[lesser geas](ref/spell/geas-lesser)_ (8th), _[telepathy](ref/spell/telepathy)_\\* (10th), _[battlemind link](ref/spell/battlemind-link)_ (12th), _[mass hold person](ref/spell/hold-person-mass)_ (14th), _[mass charm monster](ref/spell/charm-monster-mass)_ (16th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/rapport"
@@ -320,7 +320,7 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/self-perfection"
 anchor = "bonus-spells"
-print = "_Expeditious retreat_ (1st), _bear's endurance_ (4th), _haste_ (6th), _freedom of movement_ (8th), _echolocation_ (10th), _transformation_ (12th), _ethereal jaunt_ (14th), _iron body_ (16th), _akashic form_ (18th)."
+print = "_[Expeditious retreat](ref/spell/expeditious-retreat)_ (1st), _[bear's endurance](ref/spell/bears-endurance)_ (4th), _[haste](ref/spell/haste)_ (6th), _[freedom of movement](ref/spell/freedom-of-movement)_ (8th), _[echolocation](ref/spell/echolocation)_ (10th), _[transformation](ref/spell/transformation)_ (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[iron body](ref/spell/iron-body)_ (16th), _[akashic form](ref/spell/akashic-form)_\\* (18th)."
 
 [[entry]]
 id = "ref/discipline/self-perfection"
@@ -340,7 +340,7 @@ print = "By channeling your psychic energy, you can make your body capable of gr
 [[entry]]
 id = "ref/discipline/self-perfection"
 anchor = "bodily-purge"
-print = "You can heal your own wounds and maladies with the power of thought alone. At 5th level, you gain access to a daily pool of healing energy. This pool starts with 3 d8 dice per day, and gains 1 additional d8 for every 2 psychic levels you possess beyond 5th. As a standard action, you can use up any number of these dice to regain a number of hit points equal to the result of rolling that many d8s. For example, at 5th level you could regain 3d8 hit points all at once, 1d8 hit points three separate times, or 1d8 hit points once and 2d8 hit points at a different time. In addition, you can expend 2 dice from this pool to instead gain the benefit of _[lesser restoration](ref/spell/restoration-lesser)_ (affecting yourself only). At 7th level, you can expend 3 dice from this pool to instead gain the benefit of _[neutralize poison](ref/spell/neutralize-poison)_, _[remove disease](ref/spell/remove-disease)_, or _[restoration](ref/spell/restoration)_ (affecting yourself only). To use _[restoration](ref/spell/restoration)_ to dispel a permanent [negative level](ref/rule/energy-drain-and-negative-levels), you must expend 4 dice from this pool instead of 3. Use your psychic level as your caster level for these effects."
+print = "You can heal your own wounds and maladies with the power of thought alone. At 5th level, you gain access to a daily pool of healing energy. This pool starts with 3d8 dice per day, and gains 1 additional d8 for every 2 psychic levels you possess beyond 5th. As a standard action, you can use up any number of these dice to regain a number of hit points equal to the result of rolling that many d8s. For example, at 5th level you could regain 3d8 hit points all at once, 1d8 hit points three separate times, or 1d8 hit points once and 2d8 hit points at a different time. In addition, you can expend 2 dice from this pool to instead gain the benefit of _[lesser restoration](ref/spell/restoration-lesser)_ (affecting yourself only). At 7th level, you can expend 3 dice from this pool to instead gain the benefit of _[neutralize poison](ref/spell/neutralize-poison)_, _[remove disease](ref/spell/remove-disease)_, or _[restoration](ref/spell/restoration)_ (affecting yourself only). To use restoration to dispel a permanent [negative level](ref/rule/energy-drain-and-negative-levels), you must expend 4 dice from this pool instead of 3. Use your psychic level as your caster level for these effects."
 
 [[entry]]
 id = "ref/discipline/self-perfection"
