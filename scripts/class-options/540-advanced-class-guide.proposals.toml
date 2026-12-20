@@ -18280,22 +18280,7 @@ While raging, when the barbarian [charges](ref/rule/charge), she ignores [diffic
 [[entry]]
 id = "ref/ragepower/fierce-fortitude"
 anchor = "fierce-fortitude"
-print = '''
-The character gains a +4 bonus on saving throws against diseases and poison. A skald must be trained in [Intimidate](ref/skill/intimidate) to select this rage power.
-
-_Linnorm Death Curse, Cairn (Su)_: The character channels the power of a cairn linnorm. The character's melee attacks deal an additional 1 point of negative energy damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of decay (Will negates). A character must be at least 8th level to select this rage power. _Curse of Decay_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target takes 1 point of Con damage per day and ages at a rate of 1 year per day (eventually incurring all of the penalties of old age but none of the bonuses).
-
-_Linnorm Death Curse, Crag (Su)_: The character channels the power of a crag linnorm. The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of fire (Will negates). A character must be at least 4th level to select this rage power. _Curse of Fire_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to fire.
-
-_Linnorm Death Curse, Fjord (Su)_: The character channels the power of a fjord linnorm. The character's melee attacks deal an additional 1 point of cold damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of drowning (Will negates). A character must be at least 4th level to select this rage power. _Curse of Drowning_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is unable to breathe water (even with magic), can hold its breath only half as long as normal, and is sickened whenever it holds its breath.
-
-_Linnorm Death Curse, Ice (Su)_: The character channels the power of an ice linnorm. The character's melee attacks deal an additional 1 point of cold damage. If the character is knocked unconscious or killed, the attacker suffers the curse of frost. A character must be at least 4th level to select this rage power. _Curse of Frost_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to cold.
-
-_Linnorm Death Curse, Taiga (Su)_: The character channels the power of a taiga linnorm. The character's melee attacks deal an additional 1 point of electricity damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of electricity (Will negates). A character must be at least 4th level to select this rage power. _Curse of Electricity_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to electricity.
-
-_Linnorm Death Curse, Tarn (Su)_: The character channels the power of a tarn linnorm. The character's melee attacks deal an additional 1 point of acid damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of death (Will negates). A character must be at least 4th level to select this rage power. _Curse of Death_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is no longer affected by healing spells and can't heal damage naturally by resting.
-
-_Linnorm Death Curse, Tor (Su)_: The character channels the power of a tor linnorm. The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of boiling blood (Will negates). A character must be at least 8th level to select this rage power.'''
+print = "The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.\n\nThe character gains a +4 bonus on saving throws against diseases and poison. A skald must be trained in [Intimidate](ref/skill/intimidate) to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/fjord-linnorm-death-curse"
@@ -18467,7 +18452,7 @@ print = "A shaman charms an animal or humanoid creature within 30 feet by beckon
 [[entry]]
 id = "ref/shamanhex/evil-eye"
 anchor = "evil-eye"
-print = "The shaman causes doubt to creep into the mind of a foe within 30 feet that she can see. The target Spells per Day 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 3 1 — — — — — — — — 4 2 — — — — — — — — 4 2 1 — — — — — — — 4 3 2 — — — — — — — 4 3 2 1 — — — — — — 4 3 3 2 — — — — — — 4 4 3 2 1 — — — — — 4 4 3 3 2 — — — — — 4 4 4 3 2 1 — — — — 4 4 4 3 3 2 — — — — 4 4 4 4 3 2 1 — — — 4 4 4 4 3 3 2 — — — 4 4 4 4 4 3 2 1 — — 4 4 4 4 4 3 3 2 — — 4 4 4 4 4 4 3 2 1 — 4 4 4 4 4 4 3 3 2 — 4 4 4 4 4 4 4 3 2 1 4 4 4 4 4 4 4 3 3 2 4 4 4 4 4 4 4 4 3 3 4 4 4 4 4 4 4 4 4 4 takes a -2 penalty on one of the following (shaman's choice): ability checks, AC, attack rolls, saving throws, or skill checks. This hex lasts a number of rounds equal to 3 + the shaman's Wisdom modifier. A successful Will saving throw reduces this to just 1 round. At 8th level, the penalty increases to -4."
+print = "The shaman causes doubt to creep into the mind of a foe within 30 feet that she can see. The target takes a -2 penalty on one of the following (shaman's choice): ability checks, AC, attack rolls, saving throws, or skill checks. This hex lasts a number of rounds equal to 3 + the shaman's Wisdom modifier. A successful Will saving throw reduces this to just 1 round. At 8th level, the penalty increases to -4. This is a mind-affecting effect."
 
 [[entry]]
 id = "ref/shamanhex/fetish"

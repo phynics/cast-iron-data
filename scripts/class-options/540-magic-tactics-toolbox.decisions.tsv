@@ -15,7 +15,7 @@ ref/blessing/curse	natural-poison-lore	hold	multi-power: separate reviewed batch
 ref/blessing/curse	expert-poisoner	hold	multi-power: separate reviewed batch
 ref/blessing/curse	toxic-shaper	hold	multi-power: separate reviewed batch
 ref/blessing/curse	retributive-curse-major	hold	multi-power: separate reviewed batch
-ref/discovery/alchemical-strike	alchemical-strike	hold	Listed in the feats table on p. 12 only; no descriptive entry or printed head appears in this book.
+ref/discovery/alchemical-strike	alchemical-strike	print	Feat head p12/PDF14; the three-sentence Special on p13/PDF15 supplies the discovery permission and calculation, and ends before Disconcerting Stare. The linked feat owns the Combat tag and benefit.
 ref/invtalent/eldritch-conduit	eldritch-conduit	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
 ref/invtalent/innocent-facade	innocent-facade	print	Dropped the imported Underworld Inspiration prerequisite; print states the prerequisite in its sentence.
 ref/invtalent/just-a-face-in-the-crowd	just-a-face-in-the-crowd	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.

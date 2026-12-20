@@ -13,14 +13,13 @@ page = "27"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Dragon Totem Resilience (Su)**
-
-**Passive:** While _raging,_ the barbarian gains resistance to the energy type that is associated
-with her dragon totem - acid (black, copper, green), cold (silver, white), electricity (blue,
-bronze), or fire (brass, gold, red). This resistance equals double her current DR/- from her
-barbarian _[damage reduction](ref/rule/damage-reduction)_ class feature; this energy resistance
-increases by 2 for each dragon totem rage power she possesses, including this one.
-
-**Prereq:** [Dragon totem](ref/ragepower/dragon-totem), 8th-level barbarian
+While raging, the barbarian gains resistance to the energy type that is associated with her
+[dragon totem](ref/ragepower/dragon-totem)—acid (black, copper, green), cold (silver, white),
+electricity (blue, bronze), or fire (brass, gold, red). This resistance equals double her current
+DR/— from her barbarian [damage reduction](ref/rule/damage-reduction) class feature; this DR
+increases by 2 for each [dragon totem](ref/ragepower/dragon-totem) rage power she possesses,
+including this one. A barbarian must have the [dragon totem](ref/ragepower/dragon-totem) rage power
+and be at least 8th level before selecting this rage power.
