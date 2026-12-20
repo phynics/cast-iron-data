@@ -13,60 +13,45 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "fire-hardened" },
+  { anchor = "all-consuming-flames", level = 8 },
+]
 +++
 
 ## Plane of Fire Domain
 
-**Granted Powers:** You embrace the destructive flames and ever-roaring volcanoes of the
+Granted Powers: You embrace the destructive flames and ever-roaring volcanoes of the
 [Plane of Fire](ref/rule/plane-of-fire), having proven yourself impervious to its heat.
 
-**Wild Empathy**
+## Fire Hardened (Ex) {#fire-hardened}
 
-**Info:** You can use [wild empathy](ref/ability/wild-empathy) to influence a creature with the fire
-subtype if its Intelligence score is 1 or 2.
+You ignore fire damage from the fire-dominant planar trait, and you gain fire resistance 5. If you
+have natural fire resistance, it increases by 5 instead, and if you are naturally immune to fire,
+you heal hit points and [ability damage](ref/rule/ability-damage-drain) at twice the normal rate
+when resting on a fire-dominant plane. You can touch a willing creature to grant these benefits for
+1 hour. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Fire Hardened (Ex)**
+## All-Consuming Flames (Su) {#all-consuming-flames}
 
-**Passive:** You ignore fire damage from the fire-dominant planar trait, and you gain fire
-resistance 5. If you have natural fire resistance, it increases by 5 instead, and if you are
-naturally immune to fire, you heal hit points and [ability damage](ref/rule/ability-damage-drain) at
-twice the normal rate when resting on a fire-dominant plane.
+At 8th level, you can channel the extraplanar heat into your allies’ weapons within 30 feet as a
+standard action. For 1 minute, the affected weapons gain the
+[cold-outsider-bane](ref/magic-enh/bane), fire-outsider-bane, or [flaming](ref/magic-enh/flaming)
+weapon special abilities. You must grant each weapon the same ability, and this ability affects no
+more than two of any ally’s weapons. You can use this ability once per day, plus an additional time
+per day for every four levels beyond 8th.
 
-You can touch a willing creature to grant these benefits for 1 hour.
+**Domain Spells:** 1st—obscuring mist (creates smoke), 2nd—elemental speech (APG), 3rd—ash storm
+(UM), 4th—planar adaptation (APG), 5th—scorching ash form (ARG), 6th—mass planar adaptation (APG),
+7th—delayed blast fireball, 8th—destruction, 9th—fiery body (APG).
 
-**Usage:** 3 + Wisdom modifier times/day
+**Terrain Domains:** The following domains are common among druids who frequent the Elemental
+Planes. Rules for alternative druid domains are on page 33 of Pathfinder RPG Ultimate Magic.
 
-**All-Consuming Flames (Su)**
-
-**Choice:** You can choose between one of two options.
-
-**Gained:** At 8th Level
-
-**Flaming Benefits**
-
-**Standard:** You can channel the extraplanar heat into your allies' weapons within 30 feet. For 1
-minute, the affected weapons gain the cold-outsider-[bane](ref/magic-enh/bane), fire-outsider-bane,
-or [flaming](ref/magic-enh/flaming) weapon special abilities. You must grant each weapon the same
-ability, and this ability affects no more than two of any ally's weapons.
-
-**Usage:** 1 time/day + 1 per 4 druid levels beyond 8th
-
-**Familiar**
-
-**Ability:** You can choose to gain a [Small fire elemental](ref/monster/fire-elemental) as a
-[familiar](ref/sidekick/familiar). as if you possessed the
-[Improved Familiar](ref/feat/improved-familiar) feat. Your effective wizard level for this ability
-is equal to your druid level and stacks with other classes that grant a
+A druid who has any of the following domains can use her [wild empathy](ref/ability/wild-empathy) to
+influence a creature with the respective subtype if its Intelligence score is 1 or 2. Furthermore,
+she can choose to replace the 8th-level power with a [Small elemental](ref/monster/fire-elemental)
+[familiar](ref/sidekick/familiar) that corresponds to her element, as if she possessed the
+[Improved Familiar](ref/feat/improved-familiar) feat. Her effective wizard level for this ability is
+equal to her druid level and stacks with other classes that grant a
 [familiar](ref/ability/familiars).
-
-**Domain Spells**
-
-1. obscuring mist (creates smoke)
-1. elemental speech
-1. ash storm
-1. planar adaptation
-1. scorching ash form
-1. mass planar adaptation
-1. delayed blast fireball
-1. destruction
-1. fiery body

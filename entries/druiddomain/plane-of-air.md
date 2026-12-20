@@ -13,66 +13,47 @@ page = "6"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "aerial-agility" },
+  { anchor = "wind-savant", level = 8 },
+]
 +++
 
 ## Plane of Air Domain
 
-**Granted Powers:** You draw your power from the
-[boundless expanse of air and clouds](ref/rule/plane-of-air).
+Granted Powers: You draw your power from the
+[boundless expanse of air and clouds](ref/rule/plane-of-air). In addition, [Fly](ref/skill/fly) is a
+class skill for you, and you can take ranks in the skill even without first having a reliable means
+to fly or glide.
 
-**Fly**
+## Aerial Agility (Ex) {#aerial-agility}
 
-**Info:** [Fly](ref/skill/fly) is a class skill for you, and you can take ranks in the skill even
-without first having a reliable means to fly or glide.
+You can navigate the air unhindered. As a free action, you automatically succeed at your Wisdom
+check to change your direction in an area of subjective gravity, and you can increase or decrease
+your falling speed by 10 feet per druid level during the first round after you change the direction
+of gravity. When you are in areas of light, normal, or heavy gravity, activating this ability
+instead grants you a bonus equal to your druid level on Fly checks and
+[Acrobatics](ref/skill/acrobatics) checks to jump for a number of rounds equal to your Wisdom
+modifier. You can use this ability a number of times equal to 3 + your Wisdom modifier.
 
-**Wild Empathy**
+## Wind Savant (Su) {#wind-savant}
 
-**Info:** You can use [wild empathy](ref/ability/wild-empathy) to influence a creature with the air
-subtype if its Intelligence score is 1 or 2.
-
-**Aerial Agility (Ex)**
-
-**Flavor:** You can navigate the air unhindered.
-
-**Free:** You automatically succeed at your Wisdom check to change your direction in an area of
-subjective gravity, and you can increase or decrease your falling speed by 10 feet per druid level
-during the first round after you change the direction of gravity.
-
-When you are in areas of light, normal, or heavy gravity, activating this ability instead grants you
-a bonus equal to your druid level on Fly checks and [Acrobatics](ref/skill/acrobatics) checks to
-jump for a number of rounds equal to your Wisdom modifier.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Wind Savant (Su)**
-
-**Choice:** You can choose between one of two options.
-
-**Gained:** At 8th Level
-
-**Wind Benefits**
-
-**Passive:** You treat the penalties from natural or magical [wind](ref/rule/winds) effects as two
+At 8th level, you treat the penalties from natural or magical [wind](ref/rule/winds) effects as two
 steps less severe. In addition, you are surrounded by a cushion of air that grants you a bonus equal
 to 1/2 your druid level on saving throws against gases, gaseous breath weapons, inhaled poisons, and
 similar effects.
 
-**Familiar**
+**Domain Spells:** 1st—feather fall, 2nd—elemental speech (APG), 3rd—fly, 4th—planar adaptation
+(APG), 5th—overland flight, 6th—mass planar adaptation (APG), 7th—mass fly (APG), 8th—mass
+invisibility, 9th—winds of vengeance (APG).
 
-**Ability:** You can choose to gain a [Small air elemental](ref/monster/air-elemental) as a
-[familiar](ref/sidekick/familiar) as if you possessed the
-[Improved Familiar](ref/feat/improved-familiar) feat. Your effective wizard level for this ability
-is equal to your druid level and stacks with other classes that grant a
+**Terrain Domains:** The following domains are common among druids who frequent the Elemental
+Planes. Rules for alternative druid domains are on page 33 of Pathfinder RPG Ultimate Magic.
+
+A druid who has any of the following domains can use her [wild empathy](ref/ability/wild-empathy) to
+influence a creature with the respective subtype if its Intelligence score is 1 or 2. Furthermore,
+she can choose to replace the 8th-level power with a [Small elemental](ref/monster/air-elemental)
+[familiar](ref/sidekick/familiar) that corresponds to her element, as if she possessed the
+[Improved Familiar](ref/feat/improved-familiar) feat. Her effective wizard level for this ability is
+equal to her druid level and stacks with other classes that grant a
 [familiar](ref/ability/familiars).
-
-**Domain Spells**
-
-1. feather fall
-1. elemental speech
-1. fly
-1. planar adaptation
-1. overland flight
-1. mass planar adaptation
-1. mass fly
-1. mass invisibility
-1. winds of vengeance
