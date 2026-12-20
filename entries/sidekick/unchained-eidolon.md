@@ -23,6 +23,16 @@ determines a number of its base statistics and abilities, as well as its overall
 subtype also determines what sort of evolutions the summoner can select for his eidolon using the
 evolution pool. Once the choice of subtype is made, it cannot be changed.
 
+**Name:** This is the name of the eidolon's subtype. The eidolon gains this as a subtype, but unless
+otherwise noted, it does not gain any of the features, abilities, or weaknesses of that subtype.
+
+**Alignment:** The eidolon is a creature of this alignment. If its alignment is chaotic, evil,
+lawful, or good, it gains that subtype.
+
+**Base Form:** Eidolons of some subtypes are restricted in their choice of base form. Restrictions
+are spelled out here. The evolutions listed here are gained automatically, and do not cost points
+from the eidolon's evolution pool. (See page 34.)
+
 **Base Evolutions:** This describes the base evolutions possessed by all eidolons of this subtype.
 Following the entry is a list of evolutions gained as the summoner gains levels; these evolutions
 are gained automatically, and do not cost points from the eidolon's evolution pool. In some cases,
@@ -206,3 +216,15 @@ Strength modifier on damage rolls made with that attack, regardless of the attac
 Evolutions are grouped by their cost in evolution points. Evolution points cannot be saved. All of
 the points must be spent whenever the summoner gains a level. Unless otherwise noted, each evolution
 can be selected only once.
+
+### Eidolons and Alignment
+
+Generally, the summoner controls the actions of his eidolon, even during combat, either through
+verbal commands or through the link ability, but this does not mean that the eidolon is a puppet
+that follows every command without question. Eidolons have been known to refuse actions that are
+against their ethoses or alignments (subject to the GM's discretion) and are quick to chide the
+summoner about such requests. In addition, should the action of the summoner cause a shift in
+alignment such that the summoner's alignment is more than one step away from the eidolon's, the
+eidolon refuses the call of the summoner (although the summoner can still use his summon monster
+class feature). If the summoner manages to restore his alignment, the eidolon returns to his
+service.
