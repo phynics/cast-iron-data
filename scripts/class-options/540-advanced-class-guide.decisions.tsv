@@ -203,3 +203,12 @@ ref/shamanspirit/restoration	healer-s-touch	print	ACG first printing pp. 41–42
 ref/shamanspirit/restoration	true-spirit-ability	print	Healer's Handbook p. 27: printed Restoration specialization.
 ref/shamanspirit/restoration	spirit-of-life	print	Healer's Handbook p. 27: printed Restoration specialization.
 ref/shamanspirit/restoration	sec-manifestation	print	ACG first printing pp. 41–42 with Update 1.0: retained from the Life spirit.
+ref/slayertalent/rogue-and-ninja-advanced-talents	rogue-and-ninja-advanced-talents	print	p55 full replacement per Paizo Update 1.0 and #309, including feat and the repeat-selection limit.
+ref/slayertalent/rogue-talent	rogue-talent	print	p53 print list and markers; Paizo Update 1.0 removes the third sentence and the prerequisite example, retaining the final repeat-selection sentence.
+ref/slayertalent/slayer-camouflage	slayer-camouflage	print	p55 left column, separate advanced talent after Rogue Advanced Talents and Ninja Master Tricks; terrain mastery prerequisite.
+ref/slayertalent/slowing-strike	slowing-strike	print	pp53–54 continuous option with the exact p53 asterisk-keyed rule; excludes the Slayer table.
+ref/swashdeed/derring-do	derring-do	print	p56 right column through the final Dexterity modifier clause; excludes the class table.
+ref/swashdeed/dodging-panache	dodging-panache	print	p57 left column, ending before Opportune Parry and Riposte.
+ref/swashdeed/superior-feint	superior-feint	print	p58 right column, ending before Targeted Strike.
+ref/ragepower/fierce-fortitude	fierce-fortitude	print	First printing p114/PDF115 ends before Cairn; includes the exact shared barbarian/skald applicability and preserves the specifically printed skald Intimidate gate.
+ref/shamanhex/evil-eye	evil-eye	print	First printing p36/PDF37 joins columns before Fetish; Update 1.0 adds the mind-affecting sentence per #309.

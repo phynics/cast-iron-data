@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from dataclasses import replace
 import hashlib
 import importlib.util
 import re
@@ -226,6 +227,62 @@ def compare_spans(expected: str, body: str, run_ins: set[str] | None) -> tuple[t
     return (print_found, print_total, entry_found, entry_total), mismatched
 
 
+# Already reviewed and published in the E-06 representation at 887b99209.
+# Digests bind the exact rendered spans and their independent source proposals.
+PROTECTED_BLOODLINE_VARIANTS = {
+    "ref/sorcbloodline/draconic": (
+        "sec-linnorm-wildblooded-mutation",
+        "18900bdd6373a67dc1b39925674f591ad4ab815365188a0cfc23264a34952e83",
+        "faffe342de0b4c7723f7eb79497938fc88392a1fabacea9a1fde79db735e4536",
+    ),
+    "ref/sorcbloodline/fey": (
+        "sec-sylvan-wildblooded-mutation",
+        "2e9888e83d24c3d3035619e510fdeac824e8478dda3ced6e51e8cd7ba67b402e",
+        "5057bcb3e4858f31d083d61ef61e742f6b3434243b5334164bdd4fd0654d2076",
+    ),
+}
+COMPILED_LINNORM_SHA256 = "ae8c0b38b277e9c6977ee93c50d0eea627175b5119d6389b1a95f7600c86ea0c"
+
+
+def split_protected_bloodline(entry, rows, proposals):
+    anchor, span_hash, proposal_hash = PROTECTED_BLOODLINE_VARIANTS[entry.id]
+    headings = list(RULES.VARIANT_HEADING.finditer(entry.body))
+    keys = [m[1] for heading in headings if (m := re.search(r"\{#([^}]+)\}\s*$", heading[2]))]
+    if len(keys) != len(set(keys)):
+        raise ValueError("duplicate explicit heading key")
+
+    def bounded_span(key, digest):
+        found = [heading for heading in headings if RULES.heading_keys(heading[0]) == {key}]
+        if len(found) != 1 or found[0][1] != "###":
+            raise ValueError(f"{key}: expected one preserved level-3 heading")
+        heading, = found
+        end = next((other.start() for other in headings
+                    if other.start() > heading.start() and len(other[1]) <= 3), len(entry.body))
+        span = entry.body[heading.start():end]
+        if hashlib.sha256(span.encode()).hexdigest() != digest:
+            raise ValueError(f"{key}: preserved span differs from the reviewed baseline")
+        return heading.start(), end, entry.body[heading.end():end].strip()
+
+    row, = [row for row in rows if row["anchor"] == anchor]
+    proposal, = [p["print"] for p in proposals if p["anchor"] == anchor]
+    expected_source = RULES.PARTIAL_VARIANTS[("core-rulebook", entry.id, anchor)]
+    if (row["shape"] != "variant" or row["status"] != RULES.LEDGER or row["span_sha256"]
+            or (row["book"], row["page"]) != expected_source or row["print_sha256"] != proposal_hash or hashlib.sha256(proposal.encode()).hexdigest() != proposal_hash):
+        raise ValueError(f"{anchor}: source proposal or ledger differs from the reviewed baseline")
+    start, end, variant = bounded_span(anchor, span_hash)
+    totals, mismatched = compare_spans(proposal, variant, set())
+    if mismatched or RULES.norm(proposal) != RULES.norm(variant):
+        raise ValueError(f"{anchor}: preserved prose differs from its reviewed source")
+    ranges = [(start, end)]
+    if entry.id == "ref/sorcbloodline/draconic":
+        start, end, _ = bounded_span("sec-compiled-linnorm-table", COMPILED_LINNORM_SHA256)
+        ranges.append((start, end))
+    remainder = entry.body
+    for start, end in sorted(ranges, reverse=True):
+        remainder = remainder[:start] + remainder[end:]
+    return replace(entry, body=remainder), [r for r in rows if r is not row], totals
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corpus", nargs="?", default=str(Path(__file__).resolve().parent.parent))
@@ -282,7 +339,12 @@ def main() -> int:
             continue
         entry = entries[eid]
         try:
-            rendered = reviewed_body(entry, rows, proposals.get(eid, []), args.book)
+            owned = proposals.get(eid, [])
+            protected = (0, 0, 0, 0)
+            if args.book == "core-rulebook" and eid in PROTECTED_BLOODLINE_VARIANTS:
+                entry, rows, protected = split_protected_bloodline(entry, rows, owned)
+                owned = [p for p in owned if p["anchor"] != PROTECTED_BLOODLINE_VARIANTS[eid][0]]
+            rendered = reviewed_body(entry, rows, owned, args.book)
             run_ins = None
             if len(rows) != 1 or rows[0]["shape"] != "single":
                 section_labels = {plain(row["feature"]) for row in rows if row["shape"] == "section"}
@@ -292,10 +354,10 @@ def main() -> int:
             print(f"error: {eid}: {error}")
             failed = True
             continue
-        print_found += p_to_e
-        print_total += n_printed
-        entry_found += e_to_p
-        entry_total += n_actual
+        print_found += p_to_e + protected[0]
+        print_total += n_printed + protected[1]
+        entry_found += e_to_p + protected[2]
+        entry_total += n_actual + protected[3]
         if not n_printed or mismatched:
             failed = True
             spans = ", ".join(mismatched) or "no printed prose"

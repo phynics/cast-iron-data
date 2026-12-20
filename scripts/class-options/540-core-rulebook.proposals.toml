@@ -1560,7 +1560,7 @@ print = "You have mastery over earth, metal, and stone, can fire darts of acid, 
 [[entry]]
 id = "ref/domain/earth"
 anchor = "acid-dart"
-print = "As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged touch attack. This acid dart deals 1d6 points of acid damage + 1 point for every two cleric levels you possess. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged touch attack. This acid dart deals 1d6 points of acid damage + 1 point [for every two](ref/misc/fractions-and-rounding) cleric levels you possess. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/earth"
@@ -1570,34 +1570,12 @@ print = "At 6th level, you gain [resist](ref/umr/resistance) acid 10. This resis
 [[entry]]
 id = "ref/domain/earth"
 anchor = "domain-spells"
-print = "1st—_magic stone_, 2nd—_soften earth and stone_, 3rd—_stone shape_, 4th—_spike stones_, 5th—_wall of stone_, 6th—_stoneskin_, 7th—_elemental body IV_ (earth only), 8th—_earthquake_, 9th—_elemental swarm_ (earth spell only)."
-
-[[entry]]
-id = "ref/domain/earth"
-anchor = "tunnel-runner"
-print = "At 8th level, you can move through tunnels and caves with ease. Activating this ability is a standard action. You can move across any stone surface as if under the effects of _[spider climb](ref/spell/spider-climb)_. You can also see very well in darkness, gaining [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision, extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do not need to be consecutive, but they must be spent in 1-minute increments."
-
-[[entry]]
-id = "ref/domain/earth"
-anchor = "metal-fist"
-print = "As a swift action, you can turn your fists into metal for 1 round, allowing you to make unarmed strikes that deal 1d6 points of bludgeoning damage plus your Strength modifier. These unarmed strikes do not provoke attacks of opportunity, but attacking with both uses the two-weapon fighting rules as normal. In addition, these unarmed strikes ignore the [hardness](ref/umr/hardness) of items with a hardness of 10 or less. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/earth"
-anchor = "fossil-form"
-print = "At the beginning of your turn as a swift action, you can infuse your flesh with minerals, granting you cumbersome security. Until the beginning of your next turn, you are [staggered](ref/misc/staggered), gain [hardness](ref/umr/hardness) 2, and gain a +2 bonus on saving throws against petrification. This hardness increases by 2 and your saving throw bonus increases by 1 for every 4 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "1st—_[magic stone](ref/spell/magic-stone)_, 2nd—_[soften earth and stone](ref/spell/soften-earth-and-stone)_, 3rd—_[stone shape](ref/spell/stone-shape)_, 4th—_[spike stones](ref/spell/spike-stones)_, 5th—_[wall of stone](ref/spell/wall-of-stone)_, 6th—_[stoneskin](ref/spell/stoneskin)_, 7th—_[elemental body IV](ref/spell/elemental-body-4)_ (earth only), 8th—_[earthquake](ref/spell/earthquake)_, 9th—_[elemental swarm](ref/spell/elemental-swarm)_ (earth spell only)."
 
 [[entry]]
 id = "ref/domain/earth"
 anchor = "caves-subdomain"
-print = '''
-**Associated Domain:** Earth.
-
-**Replacement Power:** The following granted power replaces the acid resistance power of the Earth domain.
-
-**Tunnel Runner (Su):** At 8th level, you can move through tunnels and caves with ease. Activating this ability is a standard action. You can move across any stone surface as if under the effects of _[spider climb](ref/spell/spider-climb)_. You can also see very well in darkness, gaining [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision, extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do not need to be consecutive, but they must be spent in 1-minute increments.
-
-**Replacement Domain Spells:** 2nd—_create pit_, 3rd—_spiked pit_, 6th—_hungry pit_.'''
+print = "**Associated Domain:** Earth.\n\n**Replacement Power:** The following granted power replaces the acid resistance power of the Earth domain.\n\n**Tunnel Runner (Su):** At 8th level, you can move through tunnels and caves with ease. Activating this ability is a standard action. You can move across any stone surface as if under the effects of [spider climb](ref/spell/spider-climb). You can also see very well in darkness, gaining [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision, extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do not need to be consecutive, but they must be spent in 1-minute increments.\n\n**Replacement Domain Spells:** 2nd—_[create pit](ref/spell/create-pit)_\\*, 3rd—_[spiked pit](ref/spell/spiked-pit)_\\*, 6th—_[hungry pit](ref/spell/hungry-pit)_\\*."
 
 [[entry]]
 id = "ref/domain/earth"
@@ -1609,12 +1587,14 @@ print = '''
 
 **Metal Fist (Su):** As a swift action, you can turn your fists into metal for 1 round, allowing you to make unarmed strikes that deal 1d6 points of bludgeoning damage plus your Strength modifier. These unarmed strikes do not provoke attacks of opportunity, but attacking with both uses the two-weapon fighting rules as normal. In addition, these unarmed strikes ignore the [hardness](ref/umr/hardness) of items with a hardness of 10 or less. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_heat metal_, 6th—_wall of iron_, 8th—_iron body_.'''
+**Replacement Domain Spells:** 2nd—_[heat metal](ref/spell/heat-metal)_, 6th—_[wall of iron](ref/spell/wall-of-iron)_, 8th—_[iron body](ref/spell/iron-body)_.'''
 
 [[entry]]
 id = "ref/domain/earth"
 anchor = "petrification-subdomain"
 print = '''
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
+
 **Example Apocrypha (Soralyon):** Magnimar is famous for its monuments, many of which impart blessings upon the city's citizens. A faction of Soralyon's worshipers engage in (or have already undergone esoteric rituals to transform themselves and any who request the honor into new monuments. Several copies of their recently recorded philosophies entitled _We Stand Unblinking_ have begun circulating the city. The modest folio suggests that some catastrophe in the distant future will threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone to protect Golarion with their lives.
 
 **Associated Domain:** Earth.
@@ -1625,7 +1605,21 @@ print = '''
 
 **Fossil Form (Su):** At the beginning of your turn as a swift action, you can infuse your flesh with minerals, granting you cumbersome security. Until the beginning of your next turn, you are [staggered](ref/misc/staggered), gain [hardness](ref/umr/hardness) 2, and gain a +2 bonus on saving throws against petrification. This hardness increases by 2 and your saving throw bonus increases by 1 for every 4 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 4th—_calcific touch_, 5th—_stoneskin_, 6th—_flesh to stone_, 8th—_statue_.'''
+**Replacement Domain Spells:** 4th—_[calcific touch](ref/spell/calcific-touch)_ APG, 5th—_[stoneskin](ref/spell/stoneskin)_, 6th—_[flesh to stone](ref/spell/flesh-to-stone)_, 8th—_[statue](ref/spell/statue)_.'''
+
+[[entry]]
+id = "ref/domain/earth"
+anchor = "radiation-subdomain"
+print = '''
+**Associated Domain:** Earth.
+
+**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
+
+**Radiating Touch (Su):** As a standard action that provokes attacks of opportunity, you can irradiate any unattended object for a number of rounds equal to your cleric level. While an object is irradiated, it emits a faint aura of transmutation. Any creature that passes within 5 feet of the aura must succeed at a Will save (DC equal to 10 + 1/2 your cleric level + your Wisdom modifier) or become [sickened](ref/misc/sickened). You're immune to this object's effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_[defoliate](ref/spell/defoliate)_, 4th—_[blight](ref/spell/blight)_, 8th—_[horrid wilting](ref/spell/horrid-wilting)_.
+
+Access is granted by the [Kobold Faith](ref/trait/kobold-faith) trait when the worshiped deity grants the Earth domain.'''
 
 [[entry]]
 id = "ref/domain/evil"
@@ -1635,150 +1629,42 @@ print = "Asmodeus, Lamashtu, Norgorber, Rovagug, Urgathoa, Zon-Kuthon."
 [[entry]]
 id = "ref/domain/evil"
 anchor = "granted-powers"
-print = "You are sinister and cruel, and have wholly pledged your soul to the cause of evil."
+print = "You are sinister and cruel, and have wholly pledged your soul to the cause of [evil](ref/spelldef/evil)."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "touch-of-evil"
-print = "You can cause a creature to become [sickened](ref/misc/sickened) as a melee touch attack. Creatures sickened by your touch count as good for the purposes of spells with the evil descriptor. This ability lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "You can cause a creature to become [sickened](ref/misc/sickened) as a melee touch attack. Creatures sickened by your touch count as good for the purposes of spells with the [evil](ref/spelldef/evil) descriptor. This ability lasts for a number of rounds equal to [1/2](ref/misc/fractions-and-rounding) your cleric level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "scythe-of-evil"
-print = "At 8th level, you can give a weapon touched the _[unholy](ref/magic-enh/unholy)_ special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
+print = "At 8th level, you can give a weapon touched the [unholy](ref/magic-enh/unholy) special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "domain-spells"
-print = "1st—_protection from good_, 2nd—_align weapon_ (evil only), 3rd—_magic circle against good_, 4th—_unholy blight_, 5th—_dispel good_, 6th—_create undead_, 7th—_blasphemy_, 8th—_unholy aura_, 9th—_summon monster IX_ (evil spell only)."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "consume-the-enemy"
-print = "As a full-round action that is considered an [evil](ref/spelldef/evil) act and provokes attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you use this ability against a different creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "spark-malfeasance"
-print = "At 8th level, you can awaken the sinful desires of a target within 30 feet with a ranged touch attack. The target suffers extreme guilt and is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your cleric level. To end the effect earlier, the target can willingly commit an evil act (if it is of good alignment) or attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) at the beginning of its turn each round. Creatures that succeed at their saving throws are immune to this ability for 24 hours. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "whispering-evil"
-print = "At 8th level, as a standard action, you can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you continue the litany. You can use this power a number of rounds per day equal to your cleric level, but these rounds do not need to be consecutive. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "faith-stealing-strike"
-print = "You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "fury-of-the-abyss"
-print = "As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "hell-s-corruption"
-print = "You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "feed-on-fear"
-print = "At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "pain-is-power"
-print = "At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th."
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "touch-of-virulence"
-print = '''
-As a standard action, you can touch a diseased creature and exacerbate its condition.
-
-If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "daemon-subdomain"
-print = '''
-**Associated Domain:** Evil.
-
-**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain. Daemons are a race of neutral evil outsiders (see _Pathfinder RPG Bestiary 2_).
-
-**Whispering Evil (Su):** At 8th level, as a standard action, you can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you continue the litany. You can use this power a number of rounds per day equal to your cleric level, but these rounds do not need to be consecutive. This is a mind-affecting effect.
-
-**Replacement Domain Spells:** 1st—_cause fear_, 3rd—_vampiric touch_, 6th—_planar binding_ (daemons only).'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "demon-subdomain"
-print = '''
-**Associated Domains:** Chaos, Evil.
-
-**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of evil power of the Evil domain. Demons are a race of chaotic evil outsiders (see _Pathfinder RPG Bestiary_, page 56).
-
-**Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_doom_, 3rd—_rage_, 6th—_planar binding_ (demons only).'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "devil-subdomain"
-print = '''
-**Associated Domains:** Evil, Law.
-
-**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain or the touch of law power of the Law domain. Devils are a race of lawful evil outsiders (see _Pathfinder RPG Bestiary_, page 71).
-
-**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_suggestion_, 6th—_planar binding_ (devils only).'''
-
-[[entry]]
-id = "ref/domain/evil"
-anchor = "n-s"
-print = '''
-ewubdomaiNs The following subdomains grant powers to those divine spellcasters whose power comes from patrons of Abaddon, the Abyss, or Hell. Entropy Subdomain Associated Domain: Chaos.
-
-**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos domain.
-
-**Hasten the End (Su):** At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to reduce the remaining duration of all beneficial magical effects currently affecting the target by 1 round, minute, hour, or day—whichever measurement is used to determine the duration of each particular magical effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_entropic shield_, 3rd—_dispel magic_, 5th—_confusion_, 7th—_destruction_. Fear Subdomain Associated Domain: Evil.
-
-**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain.
-
-**Feed on Fear (Su):** At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_cause fear_, 3rd—_scare_, 4th—_fear_. Tyranny Subdomain Associated Domain: Law.
-
-**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
-
-_Delayed Lash (Su)_: At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to hold the damage (but not any other effects of the attack) for up to 24 hours. At any time during those 24 hours you can, as standard action, give instructions to the target as long as it can hear you. If the target refuses to carry them out, or tries to subvert them in any other way, it immediately takes damage equal to twice what you held in abeyance. This is a language-dependent effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_bestow curse_, 7th—_symbol of persuasion_.'''
+print = "1st—_[protection from good](ref/spell/protection-from-good)_, 2nd—_[align weapon](ref/spell/align-weapon)_ (evil only), 3rd—_[magic circle against good](ref/spell/magic-circle-against-good)_, 4th—_[unholy blight](ref/spell/unholy-blight)_, 5th—_[dispel good](ref/spell/dispel-good)_, 6th—_[create undead](ref/spell/create-undead)_, 7th—_[blasphemy](ref/spell/blasphemy)_, 8th—_[unholy aura](ref/spell/unholy-aura)_, 9th—_[summon monster IX](ref/spell/summon-monster-9)_ (evil spell only)."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "cannibalism-subdomain"
 print = '''
-**Associated Domain:** Evil.
+**Associated Domain:** [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Lamashtu, Rovagug, Urgathoa.
 
 **Replacement Power:** The following granted power replaces the touch of evil ability of the Evil domain.
 
-**Consume the Enemy (Su):** As a full-round action that is considered an [evil](ref/spelldef/evil) act and provokes attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you use this ability against a different creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+**Consume the Enemy (Su):** As a full-round action that is considered an evil act and provokes attacks of opportunity, you can bite a helpless living or freshly killed creature, dealing 1d3 points of damage. By consuming the creature's flesh, you gain a +1 profane bonus on saving throw DCs for all spells, spell-like abilities, and supernatural abilities you use against creatures of the same type (and subtype, if humanoid or outsider) as the cannibalized creature. This effect lasts for a number of minutes equal to 1/2 your cleric level or until you use this ability against a different creature. At 5th, 10th, 15th, and 20th level, this bonus increases by 1 (+5 maximum). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_magic fang_, 2nd—_enemy's heart_, 3rd—_greater magic fang_.'''
+**Replacement Domain Spells:** 1st—_[magic fang](ref/spell/magic-fang)_, 2nd—_[enemy's heart](ref/spell/enemys-heart)_ ARG, 3rd—_[greater magic fang](ref/spell/magic-fang-greater)_.'''
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "corruption-subdomain"
 print = '''
-**Associated Domain:** Evil.
+**Associated Domain:** [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Asmodeus, Dahak, General Susumu, Gyronna, Lamashtu, Rovagug, Urgathoa.
 
@@ -1786,13 +1672,25 @@ print = '''
 
 **Spark Malfeasance (Su):** At 8th level, you can awaken the sinful desires of a target within 30 feet with a ranged touch attack. The target suffers extreme guilt and is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your cleric level. To end the effect earlier, the target can willingly commit an evil act (if it is of good alignment) or attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) at the beginning of its turn each round. Creatures that succeed at their saving throws are immune to this ability for 24 hours. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th.
 
-**Replacement Domain Spells:** 2nd—_suggestion_, 6th—_greater bestow curse_.'''
+**Replacement Domain Spells:** 2nd—_[suggestion](ref/spell/suggestion)_, 6th—_[greater bestow curse](ref/spell/bestow-curse-greater)_.'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "daemon-subdomain"
+print = '''
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain. [Daemons](ref/family/daemon) are a race of neutral evil outsiders (see Pathfinder RPG Bestiary 2).
+
+**Whispering Evil (Su):** At 8th level, as a standard action, you can whisper a hypnotizing litany of empty promises. Each enemy within a 30-foot [emanation](ref/misc/emanation) that can hear you must succeed on a Will saving throw or become [fascinated](ref/misc/fascinated) for as long as you continue the litany. You can use this power a number of rounds per day equal to your cleric level, but these rounds do not need to be consecutive. This is a mind-affecting effect.
+
+**Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_, 3rd—_[vampiric touch](ref/spell/vampiric-touch)_, 6th—_[planar binding](ref/spell/planar-binding)_ (daemons only).'''
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "demodand-subdomain"
 print = '''
-**Associated Domains:** Chaos, Evil.
+**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Rovagug, Yaezhing.
 
@@ -1800,37 +1698,80 @@ print = '''
 
 **Faith-Stealing Strike (Su):** You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_align weapon_ (chaos or evil only), 6th—_corrosive consumption_.'''
+**Replacement Domain Spells:** 2nd—_[align weapon](ref/spell/align-weapon)_ (chaos or evil only), 6th—_[corrosive consumption](ref/spell/corrosive-consumption)_ UM.'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "demon-subdomain"
+print = '''
+**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
+
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of evil power of the Evil domain. [Demons](ref/family/demon) are a race of chaotic evil outsiders (see Pathfinder RPG Bestiary, page 56).
+
+**Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a –2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[doom](ref/spell/doom)_, 3rd—_[rage](ref/spell/rage)_, 6th—_[planar binding](ref/spell/planar-binding)_ (demons only).'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "devil-subdomain"
+print = '''
+**Associated Domains:** [Evil](ref/spelldef/evil), Law.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain or the touch of law power of the Law domain. [Devils](ref/family/devil) are a race of lawful evil outsiders (see Pathfinder RPG Bestiary, page 71).
+
+**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a –2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[command](ref/spell/command)_, 3rd—_[suggestion](ref/spell/suggestion)_, 6th—_[planar binding](ref/spell/planar-binding)_ (devils only).'''
+
+[[entry]]
+id = "ref/domain/evil"
+anchor = "fear-subdomain"
+print = "**Associated Domain:** [Evil](ref/spelldef/evil).\n\n**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain.\n\n**Feed on Fear (Su):** At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.\n\n**Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_, 3rd—_[scare](ref/spell/scare)_\\*, 4th—_[fear](ref/spell/fear)_."
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "kyton-subdomain"
 print = '''
-**Associated Domains:** Evil, Law.
+**Associated Domains:** [Evil](ref/spelldef/evil), Law.
 
 **Associated Deities:** Zon-Kuthon.
 
 **Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil domain or the staff of order ability of the Law domain.
 
-**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
+**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a [blessing of fervor](ref/spell/blessing-of-fervor) APG spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
 
-**Replacement Domain Spells:** 1st—_delay pain_, 2nd—_instrument of agony_, 3rd—_agonize_, 5th—_symbol of pain_.'''
+**Replacement Domain Spells:** 1st—_[delay pain](ref/spell/delay-pain)_ UM, 2nd—_[instrument of agony](ref/spell/instrument-of-agony)_ UC, 3rd—_[agonize](ref/spell/agonize)_ UM, 5th—_[symbol of pain](ref/spell/symbol-of-pain)_.'''
 
 [[entry]]
 id = "ref/domain/evil"
 anchor = "plague-subdomain"
 print = '''
-**Associated Domains:** Death, Evil.
+**Associated Domains:** Death, [Evil](ref/spelldef/evil).
 
 **Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa.
 
 **Replacement Power:** The following granted power replaces the death's embrace power of the Death domain or the touch of evil power of the Evil domain.
 
-**Touch of Virulence (Su):** As a standard action, you can touch a diseased creature and exacerbate its condition.
+**Touch of Virulence (Su):** As a standard action, you can touch a diseased creature and exacerbate its condition. If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.
 
-If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.
+**Replacement Domain Spells:** 1st—_[ray of sickening](ref/spell/ray-of-sickening)_ (UM), 3rd—_[contagion](ref/spell/contagion)_, 6th—_[plague storm](ref/spell/plague-storm)_ (UM), 8th—_[horrid wilting](ref/spell/horrid-wilting)_.'''
 
-**Replacement Domain Spells:** 1st—_ray of sickening_, 3rd—_contagion_, 6th—_plague storm_, 8th—_horrid wilting_.'''
+[[entry]]
+id = "ref/domain/evil"
+anchor = "sahkil-subdomain"
+print = '''
+You tap into the fear inherent to the soul of every mortal to further your will.
+
+**Associated Domain:** [Evil](ref/spelldef/evil).
+
+**Associated Deities:** Ah Pook, sahkil tormentors.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain.
+
+**Touch of Paranoia (Su):** You can imbue a target with great suspicion and doubt as a melee touch attack. A creature affected by your touch does not have allies and is not considered to be an ally to any other creature, including other creatures affected by this effect. The affected creature cannot move freely through its allies' spaces, [flank](ref/rule/flanking) creatures with them, cooperate with them using teamwork feats, or give or receive benefits from the [aid another](ref/rule/aid-another) action or any spells or effect that affects only allies. This ability lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_[haunting mists](ref/spell/haunting-mists)_ UM, 4th—_[they know](ref/spell/they-know)_ UI, 6th—_[phobia](ref/spell/phobia)_ HA.'''
 
 [[entry]]
 id = "ref/domain/fire"
@@ -2048,32 +1989,12 @@ print = "You can touch a creature as a standard action, granting a sacred bonus 
 [[entry]]
 id = "ref/domain/good"
 anchor = "holy-lance"
-print = "At 8th level, you can give a weapon you touch the _[holy](ref/magic-enh/holy)_ special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
+print = "At 8th level, you can give a weapon you touch the [holy](ref/magic-enh/holy) special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
 
 [[entry]]
 id = "ref/domain/good"
 anchor = "domain-spells"
-print = "1st—_protection from evil_, 2nd—_align weapon_ (good only), 3rd—_magic circle against evil_, 4th—_holy smite_, 5th—_dispel evil_, 6th—_blade barrier_, 7th—_holy word_, 8th—_holy aura_, 9th—_summon monster IX_ (good spell only)."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "protective-aura"
-print = "At 8th level, you can emit a 30-foot protective aura as a standard action. Allies in this aura receive a +2 deflection bonus to AC and a +2 resistance bonus on all saving throws. In addition, allies in the area gain the benefits of _[protection from evil](ref/spell/protection-from-evil)_ (although the AC bonus and saving throw bonus do not stack with those granted by this effect). You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not have to be consecutive."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "aura-of-menace"
-print = "At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a -2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "elysium-s-call"
-print = "With a touch, you can imbue creatures with the spirit of Elysium, lifting their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving throw reroll only applies when the creature is touched. You can use this ability for a number of rounds per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/good"
-anchor = "powerful-bond"
-print = "As a free action, you can open a link to communicate telepathically with a single ally within 60 feet. The telepathic link is two-way and lasts for 1 minute. Unlike normal telepathy, this ability requires a shared language. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "1st—_[protection from evil](ref/spell/protection-from-evil)_, 2nd—_[align weapon](ref/spell/align-weapon)_ (good only), 3rd—_[magic circle against evil](ref/spell/magic-circle-against-evil)_, 4th—_[holy smite](ref/spell/holy-smite)_, 5th—_[dispel evil](ref/spell/dispel-evil)_, 6th—_[blade barrier](ref/spell/blade-barrier)_, 7th—_[holy word](ref/spell/holy-word)_, 8th—_[holy aura](ref/spell/holy-aura)_, 9th—_[summon monster IX](ref/spell/summon-monster-9)_ (good spell only)."
 
 [[entry]]
 id = "ref/domain/good"
@@ -2081,11 +2002,11 @@ anchor = "agathion-subdomain"
 print = '''
 **Associated Domain:** Good.
 
-**Replacement Power:** The following granted power replaces the holy lance power of the Good domain. Agathions are a race of neutral good outsiders (see _Pathfinder_ RPG _Bestiary 2_).
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance power of the Good domain. [Agathions](ref/family/agathion) are a race of neutral good outsiders (see _Pathfinder RPG Bestiary 2_).
 
 **Protective Aura (Su):** At 8th level, you can emit a 30-foot protective aura as a standard action. Allies in this aura receive a +2 deflection bonus to AC and a +2 resistance bonus on all saving throws. In addition, allies in the area gain the benefits of _[protection from evil](ref/spell/protection-from-evil)_ (although the AC bonus and saving throw bonus do not stack with those granted by this effect). You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not have to be consecutive.
 
-**Replacement Domain Spells:** 1st—_shield of faith_, 3rd—_tongues_, 6th—_planar ally_ (agathions only).'''
+**Replacement Domain Spells:** 1st—_[shield of faith](ref/spell/shield-of-faith)_, 3rd—_[tongues](ref/spell/tongues)_, 6th—_[planar ally](ref/spell/planar-ally)_ (agathions only).'''
 
 [[entry]]
 id = "ref/domain/good"
@@ -2093,11 +2014,11 @@ anchor = "archon-subdomain"
 print = '''
 **Associated Domains:** Good, Law.
 
-**Replacement Power:** The following granted power replaces the holy lance power of the Good domain or the staff of order power of the Law domain. Archons are a race of lawful good outsiders (_Bestiary_, 18).
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance power of the Good domain or the staff of order power of the Law domain. [Archons](ref/family/archon) are a race of lawful good outsiders (_Bestiary_, 18).
 
-**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a -2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
+**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a –2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
 
-**Replacement Domain Spells:** 1st—_divine favor_, 3rd—_prayer_, 6th—_planar ally_ (archon only).'''
+**Replacement Domain Spells:** 1st—_[divine favor](ref/spell/divine-favor)_, 3rd—_[prayer](ref/spell/prayer)_, 6th—_[planar ally](ref/spell/planar-ally)_ (archon only).'''
 
 [[entry]]
 id = "ref/domain/good"
@@ -2105,11 +2026,11 @@ anchor = "azata-subdomain"
 print = '''
 **Associated Domains:** Chaos, Good.
 
-**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of good power of the Good domain. Azatas are a race of chaotic good outsiders (_Pathfinder RPG Bestiary_ 23).
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of good power of the Good domain. [Azatas](ref/family/azata) are a race of chaotic good outsiders (Pathfinder RPG Bestiary 23).
 
 **Elysium's Call (Su):** With a touch, you can imbue creatures with the spirit of Elysium, lifting their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving throw reroll only applies when the creature is touched. You can use this ability for a number of rounds per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_expeditious retreat_, 3rd—_fly_, 6th—_planar ally_ (azata only).'''
+**Replacement Domain Spells:** 1st—_[expeditious retreat](ref/spell/expeditious-retreat)_, 3rd—_[fly](ref/spell/fly)_, 6th—_[planar ally](ref/spell/planar-ally)_ (azata only).'''
 
 [[entry]]
 id = "ref/domain/good"
@@ -2123,7 +2044,21 @@ Your faith in your friends bolsters the strength of your faith in your god.
 
 **Powerful Bond (Su):** As a free action, you can open a link to communicate telepathically with a single ally within 60 feet. The telepathic link is two-way and lasts for 1 minute. Unlike normal telepathy, this ability requires a shared language. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_shield other_, 5th—_telepathic bond_.'''
+**Replacement Domain Spells:** 2nd—_[shield other](ref/spell/shield-other)_, 5th—_[telepathic bond](ref/spell/telepathic-bond)_.'''
+
+[[entry]]
+id = "ref/domain/good"
+anchor = "redemption-subdomain"
+print = '''
+**Associated Domain:** Good.
+
+**Associated Deities:** Iomedae, Sarenrae.
+
+**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance ability of the Good domain.
+
+**Aura of Sanctification (Su):** At 8th level, as an immediate action, you can emit a 30-foot-radius aura of sanctification for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive. Within this aura, effects that are specifically harmful to good-aligned creatures are inverted so that they no longer harm good creatures and instead harm evil creatures. Similarly, effects that are specifically beneficial to evil creatures instead become beneficial only to good creatures.
+
+**Replacement Domain Spells:** 2nd—_[qualm](ref/spell/qualm)_ UC, 4th—_[forced repentance](ref/spell/forced-repentance)_ APG, 5th—_[atonement](ref/spell/atonement)_.'''
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2138,7 +2073,7 @@ print = "Your touch staves off pain and death, and your healing magic is particu
 [[entry]]
 id = "ref/domain/healing"
 anchor = "rebuke-death"
-print = "You can touch a living creature as a standard action, healing it for 1d4 points of damage plus 1 for every two cleric levels you possess. You can only use this ability on a creature that is below 0 hit points. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "You can touch a living creature as a standard action, healing it for 1d4 points of damage plus 1 [for every two](ref/misc/fractions-and-rounding) cleric levels you possess. You can only use this ability on a creature that is below 0 hit points. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2148,38 +2083,15 @@ print = "At 6th level, all of your cure spells are treated as if they were empow
 [[entry]]
 id = "ref/domain/healing"
 anchor = "domain-spells"
-print = "1st—_cure light wounds_, 2nd—_cure moderate wounds_, 3rd—_cure serious wounds_, 4th—_cure critical wounds_, 5th—_breath of life_, 6th—_heal_, 7th—_regenerate_, 8th—_mass cure critical wounds_, 9th—_mass heal_."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "blessed-surgery"
-print = "Your divine patron guides your healing hands, allowing you to perform minor miracles with mundane cures. You can use this ability as a free action when using the Heal skill in order to roll the check twice and take the higher result. When you're using this ability, any use of the Heal skill requiring 1 hour instead takes at most 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "restorative-touch"
-print = "You can touch a creature, letting the healing power of your deity flow through you to relieve the creature of a minor condition. Your touch can remove the [dazed](ref/misc/dazed), [fatigued](ref/misc/fatigued), [shaken](ref/misc/shaken), [sickened](ref/misc/sickened), or [staggered](ref/misc/staggered) condition. You choose which condition is removed. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "gift-of-life"
-print = "At 8th level, you can touch a creature that has died within the past minute to grant it a few moments of life. The dead creature returns to life for a number of rounds equal to your cleric level. Creatures returned to life in this way have a number of hit points equal to half your cleric level, and continue to be affected by any still-active spells, conditions, or afflictions present at the time of their death. At the end of this time, the creature dies again. The creature is free to act as it sees fit during this time. You are granted no control over it. You can use this power once per day at 8th level, plus one additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/healing"
-anchor = "exorcise-haunt"
-print = '''
-You can emit a [burst](ref/misc/burst) of positive energy as a standard action. Any haunt within 15 feet of you takes 1d8 points of damage plus 1 for every 2 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the rebuke death domain power of the Healing domain.'''
+print = "1st—_[cure light wounds](ref/spell/cure-light-wounds)_, 2nd—_[cure moderate wounds](ref/spell/cure-moderate-wounds)_, 3rd—_[cure serious wounds](ref/spell/cure-serious-wounds)_, 4th—_[cure critical wounds](ref/spell/cure-critical-wounds)_, 5th—_[breath of life](ref/spell/breath-of-life)_, 6th—_[heal](ref/spell/heal)_, 7th—_[regenerate](ref/spell/regenerate)_, 8th—_[mass cure critical wounds](ref/spell/cure-critical-wounds-mass)_, 9th—_[mass heal](ref/spell/heal-mass)_."
 
 [[entry]]
 id = "ref/domain/healing"
 anchor = "medicine-subdomain"
 print = '''
-**Example Apocrypha:** 
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
 
-**(Immonhiel):** Following an internecine bout of sectarian violence thousands of years ago, Rahadoum banned all religious expression in its borders, including divine spellcasting. Most who defy this law do so in secret, including a small cult of Immonhiel's priests who recently infiltrated Azir's poorest districts. Referring to themselves as the Silent Surgeons, these faithful willingly eschew holy symbols, spellcasting, and proselytization, yet dedicate themselves to nonmagically healing any who ask. These disciples believe that through selfless dedication to others and personal hardship they can heal Rahadoum's emotional scars and convince the country to acknowledge the gods once more.
+**Example Apocrypha (Immonhiel):** Following an internecine bout of sectarian violence thousands of years ago, Rahadoum banned all religious expression in its borders, including divine spellcasting. Most who defy this law do so in secret, including a small cult of Immonhiel's priests who recently infiltrated Azir's poorest districts. Referring to themselves as the Silent Surgeons, these faithful willingly eschew holy symbols, spellcasting, and proselytization, yet dedicate themselves to nonmagically healing any who ask. These disciples believe that through selfless dedication to others and personal hardship they can heal Rahadoum's emotional scars and convince the country to acknowledge the gods once more.
 
 **Associated Domain:** Healing.
 
@@ -2189,7 +2101,7 @@ print = '''
 
 **Blessed Surgery (Su):** Your divine patron guides your healing hands, allowing you to perform minor miracles with mundane cures. You can use this ability as a free action when using the Heal skill in order to roll the check twice and take the higher result. When you're using this ability, any use of the Heal skill requiring 1 hour instead takes at most 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_diagnose disease_, 2nd—_placebo effect_.'''
+**Replacement Domain Spells:** 1st—_[diagnose disease](ref/spell/diagnose-disease)_ UM, 2nd—_[placebo effect](ref/spell/placebo-effect)_ OA.'''
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2201,7 +2113,7 @@ print = '''
 
 **Restorative Touch (Su):** You can touch a creature, letting the healing power of your deity flow through you to relieve the creature of a minor condition. Your touch can remove the [dazed](ref/misc/dazed), [fatigued](ref/misc/fatigued), [shaken](ref/misc/shaken), [sickened](ref/misc/sickened), or [staggered](ref/misc/staggered) condition. You choose which condition is removed. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_remove disease_, 4th—_neutralize poison_, 5th—_break enchantment_.'''
+**Replacement Domain Spells:** 2nd—_[remove disease](ref/spell/remove-disease)_, 4th—_[neutralize poison](ref/spell/neutralize-poison)_, 5th—_[break enchantment](ref/spell/break-enchantment)_.'''
 
 [[entry]]
 id = "ref/domain/healing"
@@ -2213,13 +2125,17 @@ print = '''
 
 **Gift of Life (Su):** At 8th level, you can touch a creature that has died within the past minute to grant it a few moments of life. The dead creature returns to life for a number of rounds equal to your cleric level. Creatures returned to life in this way have a number of hit points equal to half your cleric level, and continue to be affected by any still-active spells, conditions, or afflictions present at the time of their death. At the end of this time, the creature dies again. The creature is free to act as it sees fit during this time. You are granted no control over it. You can use this power once per day at 8th level, plus one additional time per day for every four levels beyond 8th.
 
-**Replacement Domain Spells:** 5th—_raise dead_, 7th—_resurrection_, 9th—_true resurrection_.'''
+**Replacement Domain Spells:** 5th—_[raise dead](ref/spell/raise-dead)_, 7th—_[resurrection](ref/spell/resurrection)_, 9th—_[true resurrection](ref/spell/true-resurrection)_.'''
 
 [[entry]]
 id = "ref/domain/healing"
-anchor = "irori"
+anchor = "variant-domain-powers"
 print = '''
-Through Irori's teachings, impurities in oneself and in the world are overcome. Irori's followers are some of the most self-disciplined of Golarion's faithful, believing that knowledge is the best weapon one can wield against the shackles of possession. They rarely directly involve themselves in battling those intruding forces, instead hoping the afflicted can overcome their situations through their own force of will. Haunts are the one exception to this mantra of nonintervention. As spirits beyond the mortal cycle, haunts are often targeted by the servants of Irori as being stains on the delicate fabric of the world.
+Presented below are brief notes on six faiths of the Inner Sea region well known for their specific stances for or against spiritual possession and supernatural hauntings. In addition, each featured faith is given a variant domain power for one domain granted by the deity. A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter.
+
+#### Irori
+
+Through [Irori's](ref/faith/irori) teachings, impurities in oneself and in the world are overcome. Irori's followers are some of the most self-disciplined of Golarion's faithful, believing that knowledge is the best weapon one can wield against the shackles of possession. They rarely directly involve themselves in battling those intruding forces, instead hoping the afflicted can overcome their situations through their own force of will. Haunts are the one exception to this mantra of nonintervention. As spirits beyond the mortal cycle, haunts are often targeted by the servants of Irori as being stains on the delicate fabric of the world.
 
 **Exorcise Haunt (Sp):** You can emit a [burst](ref/misc/burst) of positive energy as a standard action. Any haunt within 15 feet of you takes 1d8 points of damage plus 1 for every 2 cleric levels you have. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
@@ -2243,76 +2159,26 @@ print = "You can touch a creature to learn about its abilities and weaknesses. W
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "remote-viewing"
-print = "Starting at 6th level, you can use _[clairvoyance/clairaudience](ref/spell/clairaudience-clairvoyance)_ as a spell-like ability using your cleric level as the caster level. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
+print = "Starting at 6th level, you can use [clairvoyance/clairaudience](ref/spell/clairaudience-clairvoyance) as a spell-like ability using your cleric level as the caster level. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
 
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "domain-spells"
-print = "1st—_comprehend languages_, 2nd—_detect thoughts_, 3rd—_speak with dead_, 4th—_divination_, 5th—_true seeing_, 6th—_find the path_, 7th—_legend lore_, 8th—_discern location_, 9th—_foresight_."
+print = "1st—_[comprehend languages](ref/spell/comprehend-languages)_, 2nd—_[detect thoughts](ref/spell/detect-thoughts)_, 3rd—_[speak with dead](ref/spell/speak-with-dead)_, 4th—_[divination](ref/spell/divination)_, 5th—_[true seeing](ref/spell/true-seeing)_, 6th—_[find the path](ref/spell/find-the-path)_, 7th—_[legend lore](ref/spell/legend-lore)_, 8th—_[discern location](ref/spell/discern-location)_, 9th—_[foresight](ref/spell/foresight)_."
 
 [[entry]]
 id = "ref/domain/knowledge"
-anchor = "class-skills"
-print = "Perception is a class skill for constables. This alters the cavalier's class skills."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "void-form"
-print = "At 6th level, you can become semi-tangible as a standard action. While in this form, you are immune to critical hits and gain a +1 deflection bonus to AC. This bonus increases by 1 at 8th level and every 4 levels thereafter. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "teaching-moment"
-print = "At 8th level, when you or an ally within 30 feet rolls a natural 1 or a natural 20 on an attack roll, an ability check, a skill check, or a saving throw, as an immediate action you can grant all allies within 30 feet special insights that help them overcome similar challenges. Once during the next minute, each affected creature can choose to roll twice and take the better result before attempting an attack roll, ability check, skill check, or saving throw. You can use this ability once per day at 8th level, and one additional time per day for every 4 cleric levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "deep-cover"
-print = "When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "recall"
-print = "With a touch, you can cause a creature to recall some bit of forgotten lore or information. The creature can retry any Knowledge skill check it has made within the past minute, gaining a insight bonus on the check equal to your Wisdom modifier. You can use this ability a number times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "read-minds"
-print = "At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "aeon-susoomaln"
+anchor = "aeon-subdomain"
 print = '''
 **Associated Domain:** Knowledge.
 
 **Associated Deities:** Nethys, Sivanah.
 
-**Replacement Power:** The following granted power replaces the remote viewing ability of the Knowledge domain. Aeons are a race of neutral outsiders (Pathfinder RPG Bestiary z 8).
+**Replacement Power:** The following granted power replaces the remote viewing ability of the Knowledge domain. [Aeons](ref/family/aeon) are a race of neutral outsiders (Pathfinder RPG Bestiary 2).
 
 **Void Form (Su):** At 6th level, you can become semi-tangible as a standard action. While in this form, you are immune to critical hits and gain a +1 deflection bonus to AC. This bonus increases by 1 at 8th level and every 4 levels thereafter. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive.
 
-**Replacement Domain Spells:** 1st-sanctuary, 5th-telepathic bond, 6th-planar bindin9 (aeons only).'''
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "constable-cavalier-archetype"
-print = '''
-Constables keep order in the narrow streets and dark alleys of settlements.
-
-**Class Skills:** Perception is a class skill for constables. This alters the cavalier's class skills.
-
-**Apprehend (Ex):** A constable gains Improved Unarmed Strike as a bonus feat and can attempt a grapple combat maneuver check in place of the attack at the end of a charge. At 2nd level, the constable receives a +1 bonus on Perception checks and combat maneuver checks to disarm, grapple, or trip opponents. At 7th level and every 5 levels thereafter, this bonus improves by 1. At 4th level, the constable does not treat crowds as difficult terrain. This ability replaces mount.
-
-**Squad Commander (Ex):** At 3rd level, a constable can spend 1 minute laying out a plan to activate the tactician ability without having it count against his number of uses per day. The ability must be triggered within 1 hour of the plan being made, and the benefits last for 1 minute per cavalier level he has. The constable can have only one plan at a time, and if a new plan is made, any old plan is lost. This ability replaces cavalier's charge.
-
-**Quick Interrogator (Ex):** At 4th level, a constable can attempt a Diplomacy check to gather information in 1d6 × 5 minutes and attempt a Diplomacy or Intimidate check to change someone's attitude in 5 rounds. This ability replaces expert trainer.
-
-**Badge (Ex):** At 5th level, a constable's badge becomes a powerful symbol of rules and authority. As long as he wears his badge, allies within 30 feet who can see him gain a +2 morale bonus on saving throws against charm, compulsion, and fear effects and a +1 morale bonus on attack rolls against targets the constable has challenged. At 10th level and every 5 levels thereafter, the bonuses increase by 1. This ability replaces banner.
-
-**Instant Order (Ex):** At 11th level, a constable can bark an order to an ally within 30 feet as a standard action. That ally can instantly take a single move or standard action to comply with the order. Taking the action dazes the ally for 1 round afterward. At 20th level, the constable can use this ability as a move action, but no more than once per round. This ability replaces mighty charge and supreme charge.
-
-**Greater Badge (Ex):** At 14th level, a constable can hold his badge aloft as a standard action to inspire his allies to be steadfast. All allies within 30 feet gain a number of temporary hit points equal to twice the constable's cavalier level for 10 minutes. A given ally can benefit from this ability only once per day. This ability replaces greater banner.'''
+**Replacement Domain Spells:** 1st—_[sanctuary](ref/spell/sanctuary)_, 5th—_[telepathic bond](ref/spell/telepathic-bond)_, 6th—_[planar binding](ref/spell/planar-binding)_ (aeons only).'''
 
 [[entry]]
 id = "ref/domain/knowledge"
@@ -2326,7 +2192,7 @@ print = '''
 
 **Teaching Moment (Su):** At 8th level, when you or an ally within 30 feet rolls a natural 1 or a natural 20 on an attack roll, an ability check, a skill check, or a saving throw, as an immediate action you can grant all allies within 30 feet special insights that help them overcome similar challenges. Once during the next minute, each affected creature can choose to roll twice and take the better result before attempting an attack roll, ability check, skill check, or saving throw. You can use this ability once per day at 8th level, and one additional time per day for every 4 cleric levels beyond 8th.
 
-**Replacement Domain Spells:** 1st—_know the enemy_, 2nd—_fox's cunning_, 6th—_battlemind link_, 8th—_circle of clarity_.'''
+**Replacement Domain Spells:** 1st—_[know the enemy](ref/spell/know-the-enemy)_, 2nd—_[fox's cunning](ref/spell/foxs-cunning)_, 6th—_[battlemind link](ref/spell/battlemind-link)_, 8th—_[circle of clarity](ref/spell/circle-of-clarity)_.'''
 
 [[entry]]
 id = "ref/domain/knowledge"
@@ -2338,57 +2204,19 @@ print = '''
 
 **Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain or the copycat power of the Trickery domain.
 
-**Deep Cover (Su):** When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier.
+**Deep Cover (Su):** When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as [detect evil](ref/spell/detect-evil), [detect thoughts](ref/spell/detect-thoughts), or [zone of truth](ref/spell/zone-of-truth)), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + [1/2](ref/misc/fractions-and-rounding) your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 2nd—_anonymous interaction_, 4th—_zone of silence_, 8th—_mind blank_.'''
-
-[[entry]]
-id = "ref/domain/knowledge"
-anchor = "streets-oracle-mystery"
-print = '''
-**Deities:** Cayden Cailean, Milani, Norgorber.
-
-**Class Skills:** An oracle with the streets mystery adds Bluff, Knowledge (local), Perception, and Stealth to her list of class skills.
-
-**Bonus Spells:** _Disguise self_ (2nd), _detect thoughts_ (4th), _glyph of warding_ (6th), _illusory wall_ (8th), _false vision_ (10th), _getaway_ (12th), _screen_ (14th), _mage's magnificent mansion_ (16th), _clone_ (18th).
-
-**Revelations:** An oracle with the streets mystery can choose from any of the following revelations.
-
-**The City Provides (Ex):** Once per day as a full-round action when in an urban environment, you can scrounge up any nonmagical item of your choosing with a value of up to 10 gp per oracle level. You cannot obtain coins or trade goods, and the item is too tattered to resell (though fully functional). If you scrounge a new item, any item previously obtained in this way becomes useless.
-
-**Eyes of the Streets (Su):** Once per day as a full-round action, you can summon a spirit rat, pigeon, or similar tiny creature to serve as your eyes on, above, and beneath the streets—this spirit serves as an _arcane eye_. At 10th level, you can summon multiple such spirits; this ability functions as _prying eyes_. At 15th level, this ability functions as _greater prying eyes_.
-
-**Face in the Crowd (Ex):** You gain a +4 bonus on Stealth checks, and can attempt a Stealth check in a crowd even while being observed.
-
-**Keep to the Corners (Su):** Once per day when you fail a Reflex saving throw, you can reroll the saving throw with a +4 insight bonus. You must take the second result, even if it is worse. At 7th level and 15th level, you can use this ability one additional time per day.
-
-**Knife in the Dark (Ex):** As a standard action, you can make a sneak attack as if you were a rogue of your oracle level. You can use this ability once per day, plus one additional time per day at 5th level and for every 5 levels thereafter.
-
-**Nooks and Crannies (Ex):** You can move through any sort of obstacle or difficult terrain in an urban'''
+**Replacement Domain Spells:** 2nd—_[anonymous interaction](ref/spell/anonymous-interaction)_, 4th—_[zone of silence](ref/spell/zone-of-silence)_, 8th—_[mind blank](ref/spell/mind-blank)_.'''
 
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "memory-subdomain"
-print = '''
-**Associated Domain:** Knowledge.
-
-**Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain.
-
-**Recall (Su):** With a touch, you can cause a creature to recall some bit of forgotten lore or information. The creature can retry any Knowledge skill check it has made within the past minute, gaining a insight bonus on the check equal to your Wisdom modifier. You can use this ability a number times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_memory lapse_, 6th—_modify memory_, 8th—_moment of prescience_.'''
+print = "**Associated Domain:** Knowledge.\n\n**Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain.\n\n**Recall (Su):** With a touch, you can cause a creature to recall some bit of forgotten lore or information. The creature can retry any Knowledge skill check it has made within the past minute, gaining an insight bonus on the check equal to your Wisdom modifier. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.\n\n**Replacement Domain Spells:** 2nd—_[memory lapse](ref/spell/memory-lapse)_\\*, 6th—_[modify memory](ref/spell/modify-memory)_, 8th—_[moment of prescience](ref/spell/moment-of-prescience)_."
 
 [[entry]]
 id = "ref/domain/knowledge"
 anchor = "thought-subdomain"
-print = '''
-**Associated Domain:** Knowledge.
-
-**Replacement Power:** The following granted power replaces the remote viewing power of the Knowledge domain.
-
-**Read Minds (Su):** At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
-
-**Replacement Domain Spells:** 3rd—_seek thoughts_, 5th—_telepathic bond_, 8th—_mind blank_.'''
+print = "**Associated Domain:** Knowledge.\n\n**Replacement Power:** The following granted power replaces the remote viewing power of the Knowledge domain.\n\n**Read Minds (Su):** At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.\n\n**Replacement Domain Spells:** 3rd—_[seek thoughts](ref/spell/seek-thoughts)_\\*, 5th—_[telepathic bond](ref/spell/telepathic-bond)_, 8th—_[mind blank](ref/spell/mind-blank)_."
 
 [[entry]]
 id = "ref/domain/law"
@@ -4350,12 +4178,12 @@ print = "There is a taint in your blood, one that is alien and bizarre. You tend
 [[entry]]
 id = "ref/sorcbloodline/aberrant"
 anchor = "class-skill"
-print = "Knowledge (dungeoneering)."
+print = "[Knowledge (dungeoneering)](ref/skill/knowledge-dungeoneering)."
 
 [[entry]]
 id = "ref/sorcbloodline/aberrant"
 anchor = "bonus-spells"
-print = "_enlarge person_ (3rd), _see invisibility_ (5th), _tongues_ (7th), _black tentacles_ (9th), _feeblemind_ (11th), _veil_ (13th), _plane shift_ (15th), _mind blank_ (17th), _shapechange_ (19th)."
+print = "_[enlarge person](ref/spell/enlarge-person)_ (3rd), _[see invisibility](ref/spell/see-invisibility)_ (5th), _[tongues](ref/spell/tongues)_ (7th), _[black tentacles](ref/spell/black-tentacles)_ (9th), _[feeblemind](ref/spell/feeblemind)_ (11th), _[veil](ref/spell/veil)_ (13th), _[plane shift](ref/spell/plane-shift)_ (15th), _[mind blank](ref/spell/mind-blank)_ (17th), _[shapechange](ref/spell/shapechange)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/aberrant"
@@ -4375,7 +4203,7 @@ print = "Aberrant sorcerers show increasing signs of their tainted heritage as t
 [[entry]]
 id = "ref/sorcbloodline/aberrant"
 anchor = "acidic-ray"
-print = "Starting at 1st level, you can fire an acidic ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. The acidic ray deals 1d6 points of acid damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can fire an acidic ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. The acidic ray deals 1d6 points of acid damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/aberrant"
@@ -4399,52 +4227,34 @@ print = "At 20th level, your body becomes truly unnatural. You are immune to cri
 
 [[entry]]
 id = "ref/sorcbloodline/aberrant"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell of the polymorph subschool, one target of your choice may receive one random effect from the Warped Polymorph Benefits table (see below). This bonus lasts as long as the polymorph effect on the target."
-
-[[entry]]
-id = "ref/sorcbloodline/aberrant"
-anchor = "warp-touch"
-print = '''
-Starting at 1st level, you create brief, disorienting changes in a creature's physical form. This ability affects one creature within 30 feet, which is [dazed](ref/misc/dazed) for 1 round (Fortitude negates; DC 10 + 1/2 your sorcerer level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces acidic ray.
-
-Table 1–4: Warped Polymorph Benefits d12 Effect 1 Double-Jointed: +2 on Escape Artist checks.
-
-2 Webbed Digits: +2 on Swim checks.
-
-3 Iron Grip: +2 on Climb checks and to CMD against [disarm](ref/rule/disarm) maneuvers.
-
-4 Bug Eyes: +2 on Perception checks.
-
-5 Camouflage: +2 on Stealth checks.
-
-6 Tough Hide: +1 natural armor bonus.
-
-7 Hardy: +1 on Fortitude saving throws.
-
-8 Lively: +1 on Reflex saving throws.
-
-9 Astute: +1 on Will saves.
-
-10 Quick: +5 ft. movement rate.
-
-11 Vicious: +1 on melee attack rolls.
-
-12 Eagle Eyes: +1 on ranged attack rolls.'''
-
-[[entry]]
-id = "ref/sorcbloodline/aberrant"
 anchor = "warped-wildblooded-mutation"
 print = '''
 The alien taint in your blood causes malformations and mutations in others.
 
 **Associated Bloodline:** Aberrant.
 
-**Bloodline Arcana:** Whenever you cast a spell of the polymorph subschool, one target of your choice may receive one random effect from the Warped Polymorph Benefits table (see below). This bonus lasts as long as the polymorph effect on the target.
+**Bloodline Arcana:** Whenever you cast a spell of the [polymorph](ref/spelldef/polymorph) subschool, one target of your choice may receive one random effect from the Warped Polymorph Benefits table (see below). This bonus lasts as long as the polymorph effect on the target.
 
 **Bloodline Powers:** Your strange blood brings out the worst in people.
 
-**Warp Touch (Sp):** Starting at 1st level, you create brief, disorienting changes in a creature's physical form. This ability affects one creature within 30 feet, which is dazed for 1 round (Fortitude negates; DC 10 + 1/2 your sorcerer level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces acidic ray.'''
+**Warp Touch (Sp):** Starting at 1st level, you create brief, disorienting changes in a creature's physical form. This ability affects one creature within 30 feet, which is [dazed](ref/misc/dazed) for 1 round (Fortitude negates; DC 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces acidic ray.
+
+#### Table 1–4: Warped Polymorph Benefits
+
+|d12|Effect|
+| --- | --- |
+|1|Double-Jointed: +2 on Escape Artist checks.|
+|2|Webbed Digits: +2 on Swim checks.|
+|3|Iron Grip: +2 on Climb checks and to CMD against [disarm](ref/rule/disarm) maneuvers.|
+|4|Bug Eyes: +2 on Perception checks.|
+|5|Camouflage: +2 on Stealth checks.|
+|6|Tough Hide: +1 natural armor bonus.|
+|7|Hardy: +1 on Fortitude saving throws.|
+|8|Lively: +1 on Reflex saving throws.|
+|9|Astute: +1 on Will saves.|
+|10|Quick: +5 ft. movement rate.|
+|11|Vicious: +1 on melee attack rolls.|
+|12|Eagle Eyes: +1 on ranged attack rolls.|'''
 
 [[entry]]
 id = "ref/sorcbloodline/abyssal"
@@ -4775,17 +4585,17 @@ print = "At some point in your family's history, a dragon interbred with your bl
 [[entry]]
 id = "ref/sorcbloodline/draconic"
 anchor = "class-skill"
-print = "Perception."
+print = "[Perception](ref/skill/perception)."
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
 anchor = "bonus-spells"
-print = "_mage armor_ (3rd), _resist energy_ (5th), _fly_ (7th), _fear_ (9th), _spell resistance_ (11th), _form of the dragon I_ (13th), _form of the dragon II_ (15th), _form of the dragon III_ (17th), _wish_ (19th)."
+print = "_[mage armor](ref/spell/mage-armor)_ (3rd), _[resist energy](ref/spell/resist-energy)_ (5th), _[fly](ref/spell/fly)_ (7th), _[fear](ref/spell/fear)_ (9th), _[spell resistance](ref/rule/spell-resistance)_ (11th), _[form of the dragon I](ref/spell/form-of-the-dragon-1)_ (13th), _[form of the dragon II](ref/spell/form-of-the-dragon-2)_ (15th), _[form of the dragon III](ref/spell/form-of-the-dragon-3)_ (17th), _[wish](ref/spell/wish)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
 anchor = "bonus-feats"
-print = "[Blind-Fight](ref/feat/blind-fight), [Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative), [Power Attack](ref/feat/power-attack), [Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Fly), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[arcana\\]), [Toughness](ref/feat/toughness)."
+print = "[Blind-Fight](ref/feat/blind-fight), [Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative), [Power Attack](ref/feat/power-attack), [Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Fly), Skill Focus (Knowledge \\[arcana\\]), [Toughness](ref/feat/toughness)."
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
@@ -4796,9 +4606,20 @@ print = "Whenever you cast a spell with an energy descriptor that matches your d
 id = "ref/sorcbloodline/draconic"
 anchor = "bloodline-powers"
 print = '''
-The power of dragons flows through you and manifests in a number of ways. At 1st level, you must select one of the chromatic or metallic dragon types (see the _Pathfinder RPG Bestiary_). This choice cannot be changed. A number of your abilities grant resistances and deal damage based on your dragon type, as noted on the following table.
+The power of dragons flows through you and manifests in a number of ways. At 1st level, you must select one of the chromatic or metallic dragon types (see the Pathfinder RPG Bestiary). This choice cannot be changed. A number of your abilities grant resistances and deal damage based on your dragon type, as noted on the following table.
 
-Dragon Type Energy Type Breath Shape [Black](ref/family/dragon-black) Acid 60-foot line [Blue](ref/family/dragon-blue) Electricity 60-foot line [Green](ref/family/dragon-green) Acid 30-foot cone [Red](ref/family/dragon-red) Fire 30-foot cone [White](ref/family/dragon-white) Cold 30-foot cone [Brass](ref/family/dragon-brass) Fire 60-foot line [Bronze](ref/family/dragon-bronze) Electricity 60-foot line [Copper](ref/family/dragon-copper) Acid 60-foot line [Gold](ref/family/dragon-gold) Fire 30-foot cone [Silver](ref/family/dragon-silver) Cold 30-foot cone'''
+|Dragon Type|Energy Type|Breath Shape|
+| --- | --- | --- |
+|[Black](ref/family/dragon-black)|Acid|60-foot line|
+|[Blue](ref/family/dragon-blue)|Electricity|60-foot line|
+|[Green](ref/family/dragon-green)|Acid|30-foot cone|
+|[Red](ref/family/dragon-red)|Fire|30-foot cone|
+|[White](ref/family/dragon-white)|Cold|30-foot cone|
+|[Brass](ref/family/dragon-brass)|Fire|60-foot line|
+|[Bronze](ref/family/dragon-bronze)|Electricity|60-foot line|
+|[Copper](ref/family/dragon-copper)|Acid|60-foot line|
+|[Gold](ref/family/dragon-gold)|Fire|30-foot cone|
+|[Silver](ref/family/dragon-silver)|Cold|30-foot cone|'''
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
@@ -4813,7 +4634,7 @@ print = "At 3rd level, you gain [resist](ref/umr/resistance) 5 against your ener
 [[entry]]
 id = "ref/sorcbloodline/draconic"
 anchor = "breath-weapon"
-print = "At 9th level, you gain a breath weapon. This breath weapon deals 1d6 points of damage of your energy type per sorcerer level. Those caught in the area of the breath receive a Reflex save for half damage. The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. The shape of the breath weapon depends on your dragon type (as indicated on the above chart). At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day."
+print = "At 9th level, you gain a breath weapon. This breath weapon deals 1d6 points of damage of your energy type per sorcerer level. Those caught in the area of the breath receive a Reflex save for half damage. The DC of this save is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level + your Charisma modifier. The shape of the breath weapon depends on your dragon type (as indicated on the above chart). At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day."
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
@@ -4827,52 +4648,8 @@ print = "At 20th level, your draconic heritage becomes manifest. You gain immuni
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
-anchor = "variant-bloodline-arcana"
-print = "When selecting spells known, you can choose spells from the psychic class spell list (_Pathfinder RPG Occult Adventures_ 69). The psychic spells you select must normally be unavailable to your class. You can know only a number of psychic spells equal to the highest level spell you can cast from your class spell list, based on your current class level. When you're casting these spells, they function as [psychic magic](ref/rule/psychic-magic) instead of arcane. You use thought and emotion components (_Occult Adventures_ 144) instead of verbal and somatic components when casting these spells. Dragon Type Energy Type Breath Shape [Astral](ref/monster/dragon-esoteric-astral-adult-astral-dragon) Bludgeoning 60-foot line [Dream](ref/monster/dragon-esoteric-dream-adult-dream-dragon) Electricity 30-foot cone [Etheric](ref/monster/dragon-esoteric-etheric-adult-etheric-dragon) Bludgeoning 60-foot line [Nightmare](ref/monster/dragon-esoteric-nightmare-adult-nightmare-dragon) Acid 30-foot cone [Occult](ref/monster/dragon-esoteric-occult-adult-occult-dragon) Cold or fire 30-foot cone \\* Choose one when the bloodline is first selected."
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "variant-bloodline-arcana"
-print = "Whenever you cast a spell that affects a creature with the shaken, frightened, or panicked condition, increase the spell's save DC by 1. Dragon Type Energy Type Breath Shape [Forest](ref/family/dragon-imperial-forest) Piercing 30-foot cone [Sea](ref/family/dragon-imperial-sea) Fire 30-foot cone [Sky](ref/family/dragon-imperial-sky) Electricity 30-foot cone [Sovereign](ref/family/dragon-imperial-sovereign) Bludgeoning 30-foot cone [Underworld](ref/family/dragon-imperial-underworld) Fire 60-foot line"
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "variant-bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your draconic bloodline's energy type, if a creature is damaged by the spell, that creature cannot take a 5-foot step for 1 round. This effect occurs only when you're using spells that require an attack roll (such as _[chill touch](ref/spell/chill-touch)_ or _[scorching ray](ref/spell/scorching-ray)_) or spells that allow a save (such as _[fireball](ref/spell/fireball)_ or _[lightning bolt](ref/spell/lightning-bolt)_). A successful save against the damage or effects of the spell also negates this additional effect. Dragon Type Energy Type Breath Shape [Lunar](ref/family/dragon-outer-lunar) Cold 60-foot line [Solar](ref/family/dragon-outer-solar) Fire 60-foot line [Time](ref/family/dragon-outer-time) Electricity 30-foot cone [Void](ref/family/dragon-outer-void) Cold 30-foot cone [Vortex](ref/family/dragon-outer-vortex) Fire 30-foot cone"
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "variant-bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your draconic bloodline's energy type, you can reroll a number of damage dice equal to half the spell's level. Dragon Type Energy Type Breath Shape [Brine](ref/family/dragon-primal-brine) Acid 60-foot line [Cloud](ref/family/dragon-primal-cloud) Electricity 30-foot cone [Crystal](ref/family/dragon-primal-crystal) Piercing 30-foot cone [Magma](ref/family/dragon-primal-magma) Fire 30-foot cone [Umbral](ref/family/dragon-primal-umbral) Cold 30-foot cone"
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "esoteric-dragons"
-print = "Though many of the enigmatic esoteric dragons remain aloof or intentionally distant from mortal affairs, occult dragons are the most likely to imprint their bloodline onto humanoids. Often such draconic blood is the result of ongoing experimentation. Scions of other esoteric dragons are far more unusual; such bloodlines usually result from explorers traveling the realms where these distant dragons dwell and being exposed to some spectacular and ill-understood power.\n\n**Variant Bloodline Arcana:** When selecting spells known, you can choose spells from the psychic class spell list (_Pathfinder RPG Occult Adventures_ 69). The psychic spells you select must normally be unavailable to your class. You can know only a number of psychic spells equal to the highest level spell you can cast from your class spell list, based on your current class level. When you're casting these spells, they function as psychic magic instead of arcane. You use thought and emotion components (_Occult Adventures_ 144) instead of verbal and somatic components when casting these spells. Dragon Type Energy Type Breath Shape Astral Bludgeoning 60-foot line Dream Electricity 30-foot cone Etheric Bludgeoning 60-foot line Nightmare Acid 30-foot cone Occult Cold or fire 30-foot cone \\* Choose one when the bloodline is first selected."
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "imperial-dragons"
-print = '''
-The blood of imperial dragons is well known throughout the lands of Tian Xia, where such dragons form a strong part of much of the continent's mythology. This is particularly true in Xa Hoi, where imperial dragons rule. Imperial dragons in other lands may vary in their interactions with humanoids, but universally accept the praise (and fear) of those around them. Their connection to the land makes the blood of these dragons a powerful arcane catalyst in the making of heroes.
-
-**Variant Bloodline Arcana:** Whenever you cast a spell that affects a creature with the shaken, frightened, or panicked condition, increase the spell's save DC by 1. Dragon Type Energy Type Breath Shape Forest Piercing 30-foot cone Sea Fire 30-foot cone Sky Electricity 30-foot cone Sovereign Bludgeoning 30-foot cone Underworld Fire 60-foot line'''
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "outer-dragons"
-print = '''
-The interests of outer dragons take them across the cosmos. Strange devices or experimentation are most likely to lead to the addition of outer dragon blood into a world's ecosystem. The hidden blood of an outer dragon in a family's lineage is difficult to detect or stamp out. On Golarion, these dragons most commonly find themselves drawn to the fabled land of Numeria and its alien technology, though they usually refuse to share any of their insights with that nation's residents.
-
-**Variant Bloodline Arcana:** Whenever you cast a spell with an energy descriptor that matches your draconic bloodline's energy type, if a creature is damaged by the spell, that creature cannot take a 5-foot step for 1 round. This effect occurs only when you're using spells that require an attack roll (such as _chill touch_ or _scorching ray_) or spells that allow a save (such as _fireball_ or _lightning bolt_). A successful save against the damage or effects of the spell also negates this additional effect. Dragon Type Energy Type Breath Shape Lunar Cold 60-foot line Solar Fire 60-foot line Time Electricity 30-foot cone Void Cold 30-foot cone Vortex Fire 30-foot cone'''
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "primal-dragons"
-print = '''
-Born from the elemental planes or the Shadow Plane, primal dragons are infused with primeval power. These dragons traveled to the Material Plane in ages past, and many of their kind continue to spread their blood and magical influence among the humanoid races of the world. Even the malign umbral dragons prosper in the caverns of the Darklands and the mountains of Nidal. Any exposure to or experimentation with primal magics may introduce primal dragon blood into a lineage.
-
-**Variant Bloodline Arcana:** Whenever you cast a spell with an energy descriptor that matches your draconic bloodline's energy type, you can reroll a number of damage dice equal to half the spell's level. Dragon Type Energy Type Breath Shape [Brine](ref/family/dragon-primal-brine) Acid 60-foot line [Cloud](ref/family/dragon-primal-cloud) Electricity 30-foot cone [Crystal](ref/family/dragon-primal-crystal) Piercing 30-foot cone [Magma](ref/family/dragon-primal-magma) Fire 30-foot cone [Umbral](ref/family/dragon-primal-umbral) Cold 30-foot cone'''
+anchor = "sec-expanded-bloodlines"
+print = "Chromatic and metallic dragons remain the most common dragons to impart their legacy onto other species. The bloodrager and sorcerer classes each include a draconic bloodline that assumes the character's lineage is somehow connected with the power of a chromatic or metallic dragon. Presented below are expanded options for the existing draconic bloodlines, increasing the selection of heritages to include the numerous new true dragons presented in the many Pathfinder RPG Bestiary volumes. Each of the draconic bloodlines below alters the bloodrager's or sorcerer's bloodline arcana.\n\n**Energy Types:** Several of these new draconic bloodline options include nonstandard damage types. For the sake of game balance, many of the damage types available to the bloodlines below somewhat differ from those produced by the parent dragon. Specifically, force energy, negative energy, and sonic energy have been altered to different types of energy.\n\nIn cases where a dragon's energy type is listed as physical damage (such as bludgeoning or piercing), use that damage type when determining your breath weapon damage. For the purpose of the dragon resistance bloodline power, you gain DR equal to half the energy resistance you would normally gain against all attacks of that specific damage type. A character with the power of wyrms bloodline power gains immunity to her bloodline's damage type. For all other purposes, such as archetypes, bloodline powers, and feats, treat that dragon's energy type as fire.\n\n#### Esoteric Dragons\n\nThough many of the enigmatic esoteric dragons remain aloof or intentionally distant from mortal affairs, [occult](ref/monster/dragon-esoteric-occult-adult-occult-dragon) dragons are the most likely to imprint their bloodline onto humanoids. Often such draconic blood is the result of ongoing experimentation. Scions of other esoteric dragons are far more unusual; such bloodlines usually result from explorers traveling the realms where these distant dragons dwell and being exposed to some spectacular and ill-understood power.\n\n**Variant Bloodline Arcana:** When selecting spells known, you can choose spells from the psychic class spell list (Pathfinder RPG Occult Adventures 69). The psychic spells you select must normally be unavailable to your class. You can know only a number of psychic spells equal to the highest level spell you can cast from your class spell list, based on your current class level. When you're casting these spells, they function as [psychic magic](ref/rule/psychic-magic) instead of arcane. You use thought and emotion components (Occult Adventures 144) instead of verbal and somatic components when casting these spells.\n\n|Dragon Type|Energy Type|Breath Shape|\n| --- | --- | --- |\n|[Astral](ref/monster/dragon-esoteric-astral-adult-astral-dragon)|Bludgeoning|60-foot line|\n|[Dream](ref/monster/dragon-esoteric-dream-adult-dream-dragon)|Electricity|30-foot cone|\n|[Etheric](ref/monster/dragon-esoteric-etheric-adult-etheric-dragon)|Bludgeoning|60-foot line|\n|[Nightmare](ref/monster/dragon-esoteric-nightmare-adult-nightmare-dragon)|Acid|30-foot cone|\n|Occult|Cold or fire\\*|30-foot cone|\n\n_Choose one when the bloodline is first selected._\n\n#### Imperial Dragons\n\nThe blood of imperial dragons is well known throughout the lands of Tian Xia, where such dragons form a strong part of much of the continent's mythology. This is particularly true in Xa Hoi, where imperial dragons rule. Imperial dragons in other lands may vary in their interactions with humanoids, but universally accept the praise (and fear) of those around them. Their connection to the land makes the blood of these dragons a powerful arcane catalyst in the making of heroes.\n\n**Variant Bloodline Arcana:** Whenever you cast a spell that affects a creature with the shaken, frightened, or panicked condition, increase the spell's save DC by 1.\n\n|Dragon Type|Energy Type|Breath Shape|\n| --- | --- | --- |\n|[Forest](ref/family/dragon-imperial-forest)|Piercing|30-foot cone|\n|[Sea](ref/family/dragon-imperial-sea)|Fire|30-foot cone|\n|[Sky](ref/family/dragon-imperial-sky)|Electricity|30-foot cone|\n|[Sovereign](ref/family/dragon-imperial-sovereign)|Bludgeoning|30-foot cone|\n|[Underworld](ref/family/dragon-imperial-underworld)|Fire|60-foot line|\n\n#### Outer Dragons\n\nThe interests of outer dragons take them across the cosmos. Strange devices or experimentation are most likely to lead to the addition of outer dragon blood into a world's ecosystem. The hidden blood of an outer dragon in a family's lineage is difficult to detect or stamp out. On Golarion, these dragons most commonly find themselves drawn to the fabled land of Numeria and its alien technology, though they usually refuse to share any of their insights with that nation's residents.\n\n**Variant Bloodline Arcana:** Whenever you cast a spell with an energy descriptor that matches your draconic bloodline's energy type, if a creature is damaged by the spell, that creature cannot take a 5-foot step for 1 round. This effect occurs only when you're using spells that require an attack roll (such as _[chill touch](ref/spell/chill-touch)_ or _[scorching ray](ref/spell/scorching-ray)_) or spells that allow a save (such as _[fireball](ref/spell/fireball)_ or _[lightning bolt](ref/spell/lightning-bolt)_). A successful save against the damage or effects of the spell also negates this additional effect.\n\n|Dragon Type|Energy Type|Breath Shape|\n| --- | --- | --- |\n|[Lunar](ref/family/dragon-outer-lunar)|Cold|60-foot line|\n|[Solar](ref/family/dragon-outer-solar)|Fire|60-foot line|\n|[Time](ref/family/dragon-outer-time)|Electricity|30-foot cone|\n|[Void](ref/family/dragon-outer-void)|Cold|30-foot cone|\n|[Vortex](ref/family/dragon-outer-vortex)|Fire|30-foot cone|\n\n#### Primal Dragons\n\nBorn from the elemental planes or the Shadow Plane, primal dragons are infused with primeval power. These dragons traveled to the Material Plane in ages past, and many of their kind continue to spread their blood and magical influence among the humanoid races of the world. Even the malign [umbral](ref/family/dragon-primal-umbral) dragons prosper in the caverns of the Darklands and the mountains of Nidal. Any exposure to or experimentation with primal magics may introduce primal dragon blood into a lineage.\n\n**Variant Bloodline Arcana:** Whenever you cast a spell with an energy descriptor that matches your draconic bloodline's energy type, you can reroll a number of damage dice equal to half the spell's level.\n\n|Dragon Type|Energy Type|Breath Shape|\n| --- | --- | --- |\n|[Brine](ref/family/dragon-primal-brine)|Acid|60-foot line|\n|[Cloud](ref/family/dragon-primal-cloud)|Electricity|30-foot cone|\n|[Crystal](ref/family/dragon-primal-crystal)|Piercing|30-foot cone|\n|[Magma](ref/family/dragon-primal-magma)|Fire|30-foot cone|\n|Umbral|Cold|30-foot cone|"
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
@@ -4898,12 +4675,12 @@ print = "The power of the elements resides in you, and at times you can hardly c
 [[entry]]
 id = "ref/sorcbloodline/elemental"
 anchor = "class-skill"
-print = "Knowledge (planes)."
+print = "[Knowledge (planes)](ref/skill/knowledge-planes)."
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
 anchor = "bonus-spells"
-print = "_burning hands_ (3rd), _scorching ray_ (5th), _protection from energy_ (7th), _elemental body I_ (9th), _elemental body II_ (11th), _elemental body III_ (13th), _elemental body IV_ (15th), _summon monster VIII_ (elementals only) (17th), _elemental swarm_ (19th).\n\n\\*These spells always deal a type of damage determined by your element. In addition, the subtype of these spells changes to match the energy type of your element."
+print = "_[burning hands](ref/spell/burning-hands)_\\* (3rd), _[scorching ray](ref/spell/scorching-ray)_\\* (5th), _[protection from energy](ref/spell/protection-from-energy)_ (7th), _[elemental body I](ref/spell/elemental-body-1)_ (9th), _[elemental body II](ref/spell/elemental-body-2)_ (11th), _[elemental body III](ref/spell/elemental-body-3)_ (13th), _[elemental body IV](ref/spell/elemental-body-4)_ (15th), _[summon monster VIII](ref/spell/summon-monster-8)_ (elementals only) (17th), _[elemental swarm](ref/spell/elemental-swarm)_ (19th).\n\n\\*These spells always deal a type of damage determined by your element. In addition, the subtype of these spells changes to match the energy type of your element."
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
@@ -4921,12 +4698,17 @@ anchor = "bloodline-powers"
 print = '''
 One of the four elements infuses your being, and you can draw upon its power in times of need. At first level, you must select one of the four elements: air, earth, fire, or water. This choice cannot be changed. A number of your abilities grant resistances and deal damage based on your element, as noted below.
 
-Element Energy Type Elemental Movement Air Electricity Fly 60 feet (average) Earth Acid Burrow 30 feet Fire Fire +30 feet base speed Water Cold Swim 60 feet'''
+|Element|Energy Type|Elemental Movement|
+| --- | --- | --- |
+|Air|Electricity|Fly 60 feet (average)|
+|Earth|Acid|Burrow 30 feet|
+|Fire|Fire|+30 feet base speed|
+|Water|Cold|Swim 60 feet|'''
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
 anchor = "elemental-ray"
-print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of damage of your energy type + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of damage of your energy type + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
@@ -4936,7 +4718,7 @@ print = "At 3rd level, you gain energy [resistance](ref/umr/resistance) 10 again
 [[entry]]
 id = "ref/sorcbloodline/elemental"
 anchor = "elemental-blast"
-print = "At 9th level, you can unleash a blast of elemental power once per day. This 20-foot-radius [burst](ref/misc/burst) does 1d6 points of damage of your energy type per sorcerer level. Those caught in the area of your blast receive a Reflex save for half damage. Creatures that fail their saves gain vulnerability to your energy type until the end of your next turn. The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day. This power has a range of 60 feet."
+print = "At 9th level, you can unleash a blast of elemental power once per day. This 20-foot-radius [burst](ref/misc/burst) does 1d6 points of damage of your energy type per sorcerer level. Those caught in the area of your blast receive a Reflex save for half damage. Creatures that fail their saves gain vulnerability to your energy type until the end of your next turn. The DC of this save is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day. This power has a range of 60 feet."
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
@@ -4947,26 +4729,6 @@ print = "At 15th level, you gain a special movement type or bonus. This ability 
 id = "ref/sorcbloodline/elemental"
 anchor = "elemental-body"
 print = "At 20th level, elemental power surges through your body. You gain immunity to sneak attacks, critical hits, and damage from your energy type."
-
-[[entry]]
-id = "ref/sorcbloodline/elemental"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your elemental bloodline's energy type, that spell deals +1 point of damage per die rolled."
-
-[[entry]]
-id = "ref/sorcbloodline/elemental"
-anchor = "elementalist-summoning"
-print = "At 9th level, whenever you summon a creature, it gains energy [resistance](ref/umr/resistance) 10 against the energy type that matches your elemental bloodline (if it already has such resistance, its resistance increases by +5), and its natural attacks deal an additional 1d6 points of damage of the same energy type. This bloodline power replaces elemental blast."
-
-[[entry]]
-id = "ref/sorcbloodline/elemental"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your elemental bloodline's energy type, that spell deals +1 point of damage per die rolled."
-
-[[entry]]
-id = "ref/sorcbloodline/elemental"
-anchor = "lifewater-stream"
-print = "At 9th level, once per day, you can unleash a surge of restorative elemental water that aids your allies. This ability affects creatures in a 30-foot line extending from your palm, and you can select one of the following conditions to remove from the affected creatures: fatigued, shaken, or sickened. Creatures affected by a more extreme version of the chosen condition (such as exhausted for fatigued, frightened for shaken, and nauseated for sickened) have their condition reduced to the less extreme version. At 17th level, you can use this ability twice per day, and you can choose from the following additional conditions: blinded, deafened, dazed, and staggered. At 20th level, you can use this ability three times per day. This bloodline power replaces elemental blast."
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
@@ -4984,13 +4746,13 @@ Your powers are attuned to the concentrated core of the elemental plane.
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
-anchor = "mutated-bloodlines"
+anchor = "lifewater-wildblooded-mutation"
 print = '''
-The following sorcerer bloodlines are designed for the wildblooded sorcerer archetype detailed in _Pathfinder RPG Ultimate Magic_. These replace the bloodline arcana and bloodline powers of their associated bloodlines at the indicated levels. Your soul is infused with the restorative and life-giving powers of elemental water.
+Your soul is infused with the restorative and life-giving powers of elemental water.
 
 **Associated Bloodline:** Elemental (water).
 
-**Bloodline Arcana:** Anytime you cast a spell with the cold or water descriptor, you gain a number of temporary hit points equal to the level of the spell cast. You can grant up to half of these temporary hit points to an adjacent ally, in which case you gain the remaining temporary hit points. These temporary hit points last 1 minute.
+**Bloodline Arcana:** Anytime you cast a spell with the cold or water descriptor, you gain a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the level of the spell cast. You can grant up to half of these temporary hit points to an adjacent ally, in which case you gain the remaining temporary hit points. These temporary hit points last 1 minute.
 
 **Bloodline Powers:** Your powers are revitalizing rather than destructive.
 
@@ -5004,12 +4766,12 @@ print = "The capricious nature of the fey runs in your family due to some interm
 [[entry]]
 id = "ref/sorcbloodline/fey"
 anchor = "class-skill"
-print = "Knowledge (nature)."
+print = "[Knowledge (nature)](ref/skill/knowledge-nature)."
 
 [[entry]]
 id = "ref/sorcbloodline/fey"
 anchor = "bonus-spells"
-print = "_entangle_ (3rd), _hideous laughter_ (5th), _deep slumber_ (7th), _poison_ (9th), _tree stride_ (11th), _mislead_ (13th), _phase door_ (15th), _irresistible dance_ (17th), _shapechange_ (19th)."
+print = "_[entangle](ref/spell/entangle)_ (3rd), _[hideous laughter](ref/spell/hideous-laughter)_ (5th), _[deep slumber](ref/spell/deep-slumber)_ (7th), _[poison](ref/spell/poison)_ (9th), _[tree stride](ref/spell/tree-stride)_ (11th), _[mislead](ref/spell/mislead)_ (13th), _[phase door](ref/spell/phase-door)_ (15th), _[irresistible dance](ref/spell/irresistible-dance)_ (17th), _[shapechange](ref/spell/shapechange)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/fey"
@@ -5053,17 +4815,7 @@ print = "At 20th level, your soul becomes one with the world of the fey. You gai
 
 [[entry]]
 id = "ref/sorcbloodline/fey"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell with the curse subtype, increase the spell's DC by 2."
-
-[[entry]]
-id = "ref/sorcbloodline/fey"
-anchor = "fey-fascination"
-print = "At 1st level, as a standard action, you can force one target within 30 feet to make a Will save (DC = 10 + 1/2 your sorcerer level + your Charisma modifier) or be [fascinated](ref/misc/fascinated) for 1 round for every 2 sorcerer levels you possess (minimum 1). This is a mind-affecting, illusion (pattern) effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces laughing touch."
-
-[[entry]]
-id = "ref/sorcbloodline/fey"
-anchor = "dark-fe-y"
+anchor = "dark-fey-wildblooded-mutation"
 print = '''
 Your powers were born of malevolent trickery and shadowy First World magic.
 
@@ -5073,7 +4825,7 @@ Your powers were born of malevolent trickery and shadowy First World magic.
 
 **Bloodline Powers:** In your presence, senses are deceived.
 
-**Fey Fascination (Su):** At 1st level, as a standard action, you can force one target within 30 feet to make a Will save (DC = 10 + 1/2 your sorcerer level + your Charisma modifier) or be [fascinated](ref/misc/fascinated) for 1 round for every 2 sorcerer levels you possess (minimum 1). This is a mind-affecting, illusion (pattern) effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces laughing touch.'''
+**Fey Fascination (Su):** At 1st level, as a standard action, you can force one target within 30 feet to make a Will save (DC = 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level + your Charisma modifier) or be [fascinated](ref/misc/fascinated) for 1 round for every 2 sorcerer levels you possess (minimum 1). This is a mind-affecting, illusion (pattern) effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces laughing touch.'''
 
 [[entry]]
 id = "ref/sorcbloodline/fey"

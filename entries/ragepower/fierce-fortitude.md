@@ -13,10 +13,10 @@ page = "114"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Fierce Fortitude (Ex)**
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
 
-**Passive:** The character gains a +4 bonus on saving throws against diseases and poison.
-
-**Prereq:** Trained in [Intimidate](ref/skill/intimidate)
+The character gains a +4 bonus on saving throws against diseases and poison. A skald must be trained
+in [Intimidate](ref/skill/intimidate) to select this rage power.

@@ -18280,22 +18280,7 @@ While raging, when the barbarian [charges](ref/rule/charge), she ignores [diffic
 [[entry]]
 id = "ref/ragepower/fierce-fortitude"
 anchor = "fierce-fortitude"
-print = '''
-The character gains a +4 bonus on saving throws against diseases and poison. A skald must be trained in [Intimidate](ref/skill/intimidate) to select this rage power.
-
-_Linnorm Death Curse, Cairn (Su)_: The character channels the power of a cairn linnorm. The character's melee attacks deal an additional 1 point of negative energy damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of decay (Will negates). A character must be at least 8th level to select this rage power. _Curse of Decay_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target takes 1 point of Con damage per day and ages at a rate of 1 year per day (eventually incurring all of the penalties of old age but none of the bonuses).
-
-_Linnorm Death Curse, Crag (Su)_: The character channels the power of a crag linnorm. The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of fire (Will negates). A character must be at least 4th level to select this rage power. _Curse of Fire_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to fire.
-
-_Linnorm Death Curse, Fjord (Su)_: The character channels the power of a fjord linnorm. The character's melee attacks deal an additional 1 point of cold damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of drowning (Will negates). A character must be at least 4th level to select this rage power. _Curse of Drowning_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is unable to breathe water (even with magic), can hold its breath only half as long as normal, and is sickened whenever it holds its breath.
-
-_Linnorm Death Curse, Ice (Su)_: The character channels the power of an ice linnorm. The character's melee attacks deal an additional 1 point of cold damage. If the character is knocked unconscious or killed, the attacker suffers the curse of frost. A character must be at least 4th level to select this rage power. _Curse of Frost_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to cold.
-
-_Linnorm Death Curse, Taiga (Su)_: The character channels the power of a taiga linnorm. The character's melee attacks deal an additional 1 point of electricity damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of electricity (Will negates). A character must be at least 4th level to select this rage power. _Curse of Electricity_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target gains vulnerability to electricity.
-
-_Linnorm Death Curse, Tarn (Su)_: The character channels the power of a tarn linnorm. The character's melee attacks deal an additional 1 point of acid damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of death (Will negates). A character must be at least 4th level to select this rage power. _Curse of Death_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is no longer affected by healing spells and can't heal damage naturally by resting.
-
-_Linnorm Death Curse, Tor (Su)_: The character channels the power of a tor linnorm. The character's melee attacks deal an additional 1 point of fire damage. If the character is knocked unconscious or killed by an attack or spell, the attacker suffers the curse of boiling blood (Will negates). A character must be at least 8th level to select this rage power.'''
+print = "The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.\n\nThe character gains a +4 bonus on saving throws against diseases and poison. A skald must be trained in [Intimidate](ref/skill/intimidate) to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/fjord-linnorm-death-curse"
@@ -18467,7 +18452,7 @@ print = "A shaman charms an animal or humanoid creature within 30 feet by beckon
 [[entry]]
 id = "ref/shamanhex/evil-eye"
 anchor = "evil-eye"
-print = "The shaman causes doubt to creep into the mind of a foe within 30 feet that she can see. The target Spells per Day 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 3 1 — — — — — — — — 4 2 — — — — — — — — 4 2 1 — — — — — — — 4 3 2 — — — — — — — 4 3 2 1 — — — — — — 4 3 3 2 — — — — — — 4 4 3 2 1 — — — — — 4 4 3 3 2 — — — — — 4 4 4 3 2 1 — — — — 4 4 4 3 3 2 — — — — 4 4 4 4 3 2 1 — — — 4 4 4 4 3 3 2 — — — 4 4 4 4 4 3 2 1 — — 4 4 4 4 4 3 3 2 — — 4 4 4 4 4 4 3 2 1 — 4 4 4 4 4 4 3 3 2 — 4 4 4 4 4 4 4 3 2 1 4 4 4 4 4 4 4 3 3 2 4 4 4 4 4 4 4 4 3 3 4 4 4 4 4 4 4 4 4 4 takes a -2 penalty on one of the following (shaman's choice): ability checks, AC, attack rolls, saving throws, or skill checks. This hex lasts a number of rounds equal to 3 + the shaman's Wisdom modifier. A successful Will saving throw reduces this to just 1 round. At 8th level, the penalty increases to -4."
+print = "The shaman causes doubt to creep into the mind of a foe within 30 feet that she can see. The target takes a -2 penalty on one of the following (shaman's choice): ability checks, AC, attack rolls, saving throws, or skill checks. This hex lasts a number of rounds equal to 3 + the shaman's Wisdom modifier. A successful Will saving throw reduces this to just 1 round. At 8th level, the penalty increases to -4. This is a mind-affecting effect."
 
 [[entry]]
 id = "ref/shamanhex/fetish"
@@ -19533,20 +19518,22 @@ print = "The slayer selects a ranger [combat style](ref/ability/combat-styles) (
 [[entry]]
 id = "ref/slayertalent/rogue-and-ninja-advanced-talents"
 anchor = "rogue-and-ninja-advanced-talents"
-print = "A slayer can select any of the following advanced ninja or rogue talents in place of an advanced slayer talent: [deadly sneak](ref/talent/deadly-sneak), [evasion](ref/ninjatrick/evasion), [hunter's surprise](ref/talent/hunters-surprise), [knock-out blow](ref/talent/knock-out-blow), [master of disguise](ref/talent/master-of-disguise), [opportunist](ref/talent/opportunist), and [stealthy sniper](ref/talent/stealthy-sniper). A slayer can select this advanced talent multiple times _Slayer Camouflage (Ex)_: A slayer can use the Stealth skill to hide in any of his favored terrains, even if the terrain doesn't grant cover or concealment. A slayer must have the terrain mastery talent to select this talent."
+print = "A slayer can select one of the following rogue advanced talents or ninja master tricks in place of a slayer advanced talent: [deadly sneak](ref/talent/deadly-sneak), [evasion](ref/ninjatrick/evasion), [feat](ref/ninjatrick/feat), [hunter's surprise](ref/talent/hunters-surprise), [knock-out blow](ref/talent/knock-out-blow), [master of disguise](ref/talent/master-of-disguise), [opportunist](ref/talent/opportunist), and [stealthy sniper](ref/talent/stealthy-sniper). A slayer can select multiple rogue advanced talents or ninja master tricks by taking this slayer advanced talent multiple times, but can't select the same one more than once."
 
 [[entry]]
 id = "ref/slayertalent/rogue-talent"
 anchor = "rogue-talent"
-print = "A slayer can select one of the following rogue talents in place of a slayer talent: [bleeding attack](ref/talent/bleeding-attack), [camouflage](ref/talent/camouflage), [combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth), [finesse rogue](ref/talent/finesse-rogue), [firearm training](ref/talent/firearm-training), [grit](ref/talent/grit), [hard to fool](ref/talent/hard-to-fool), [lasting poison](ref/talent/lasting-poison), [powerful sneak](ref/talent/powerful-sneak), [rogue crawl](ref/talent/rogue-crawl), [slow reactions](ref/talent/slow-reactions), [snap shot](ref/talent/snap-shot), [sniper's eye](ref/talent/snipers-eye), [surprise attack](ref/talent/surprise-attack), [swift poison](ref/talent/swift-poison), [terrain mastery](ref/talent/terrain-mastery), [trap spotter](ref/talent/trap-spotter), [unwitting ally](ref/talent/unwitting-ally), or [weapon training](ref/talent/weapon-training). Any talent effects based on rogue level use the slayer's class level. A slayer can select this talent multiple times. If the rogue talent has a prerequisite (such as the major magic rogue talent requiring the minor magic talent), the slayer must fulfill the prerequisite before taking that rogue talent. This talent can be selected multiple times; each time, it grants the slayer a new rogue talent."
+print = "A slayer can select one of the following rogue talents in place of a slayer talent: [bleeding attack](ref/talent/bleeding-attack)\\*, [camouflage](ref/talent/camouflage), [combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth), [finesse rogue](ref/talent/finesse-rogue), [firearm training](ref/talent/firearm-training), [grit](ref/talent/grit), [hard to fool](ref/talent/hard-to-fool), [lasting poison](ref/talent/lasting-poison), [powerful sneak](ref/talent/powerful-sneak), [rogue crawl](ref/talent/rogue-crawl), [slow reactions](ref/talent/slow-reactions)\\*, [snap shot](ref/talent/snap-shot), [sniper's eye](ref/talent/snipers-eye), [surprise attack](ref/talent/surprise-attack), [swift poison](ref/talent/swift-poison), [terrain mastery](ref/talent/terrain-mastery), [trap spotter](ref/talent/trap-spotter), [unwitting ally](ref/talent/unwitting-ally), or [weapon training](ref/talent/weapon-training). Any talent effects based on rogue level use the slayer's class level. If the rogue talent has a prerequisite, the slayer must fulfill the prerequisite before taking that rogue talent. This talent can be selected multiple times; each time, it grants the slayer a new rogue talent."
+
+[[entry]]
+id = "ref/slayertalent/slayer-camouflage"
+anchor = "slayer-camouflage"
+print = "A slayer can use the Stealth skill to hide in any of his [favored terrains](ref/ability/favored-terrain), even if the terrain doesn't grant cover or concealment. A slayer must have the [terrain mastery](ref/talent/terrain-mastery) talent to select this talent."
 
 [[entry]]
 id = "ref/slayertalent/slowing-strike"
 anchor = "slowing-strike"
-print = '''
-Talents marked with an asterisk add effects to a slayer’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision of which to use must be made before the attack roll is made.
-
-An opponent damaged by the slayer's sneak attack has its speed halved for 1d4 rounds. A successful Fortitude saving throw negates this effect Table 1–12: Slayer Base Attack Fort Ref Will Level Bonus Save Save Save Special 1st +1 +2 +2 +0 1st studied target, track 2nd +2 +3 +3 +0 Slayer talent 3rd +3 +3 +3 +1 Sneak attack +1d6 4th +4 +4 +4 +1 Slayer talent 5th +5 +4 +4 +1 2nd studied target 6th +6/+1 +5 +5 +2 Slayer talent, sneak attack +2d6 7th +7/+2 +5 +5 +2 Stalker 8th +8/+3 +6 +6 +2 Slayer talent 9th +9/+4 +6 +6 +3 Sneak attack +3d6 10th +10/+5 +7 +7 +3 3rd studied target, advanced talents, slayer talent 11th +11/+6/+1 +7 +7 +3 Swift tracker 12th +12/+7/+2 +8 +8 +4 Slayer talent, sneak attack +4d6 13th +13/+8/+3 +8 +8 +4 Slayer's advance 1/day 14th +14/+9/+4 +9 +9 +4 Quarry, slayer talent 15th +15/+10/+5 +9 +9 +5 4th studied target, sneak attack +5d6 16th +16/+11/+6/+1 +10 +10 +5 Slayer talent 17th +17/+12/+7/+2 +10 +10 +5 Slayer's advance 2/day 18th +18/+13/+8/+3 +11 +11 +6 Slayer talent, sneak attack +6d6 19th +19/+14/+9/+4 +11 +11 +6 Improved quarry 20th +20/+15/+10/+5 +12 +12 +6 5th studied target, master slayer, slayer talent (DC = 10 + 1/2 of the slayer's level + the slayer's Intelligence modifier). Against creatures with multiple types of movement, the slayer must choose which movement type to affect. If the slayer affects a creature's flight movement, its maneuverability is reduced by one step; if it's airborne at the time, it falls unless it succeeds at a DC 10 Fly check. If the slayer targets a creature already affected by this ability, its speed and maneuverability are not further reduced; the slayer may either extend the duration of that effect by 1d4 rounds or choose another movement type to affect (keeping track of the duration of each affected movement separately).'''
+print = "Talents marked with an asterisk add effects to a slayer’s sneak attack. Only one of these talents can be applied to an individual attack, and the decision of which to use must be made before the attack roll is made.\n\nAn opponent damaged by the slayer's sneak attack has its speed halved for 1d4 rounds. A successful Fortitude saving throw negates this effect (DC = 10 + 1/2 of the slayer's level + the slayer's Intelligence modifier). Against creatures with multiple types of movement, the slayer must choose which movement type to affect. If the slayer affects a creature's flight movement, its maneuverability is reduced by one step; if it's airborne at the time, it falls unless it succeeds at a DC 10 Fly check. If the slayer targets a creature already affected by this ability, its speed and maneuverability are not further reduced; the slayer may either extend the duration of that effect by 1d4 rounds or choose another movement type to affect (keeping track of the duration of each affected movement separately)."
 
 [[entry]]
 id = "ref/slayertalent/trapfinding"
@@ -19576,15 +19563,17 @@ print = "At 19th level, when the swashbuckler confirms a critical hit with a lig
 [[entry]]
 id = "ref/swashdeed/derring-do"
 anchor = "derring-do"
-print = '''
-At 1st level, a swashbuckler can spend 1 panache point when she makes an Acrobatics, Climb, Escape Artist, Fly, Ride, or Swim check to roll 1d6 and add the result to the check. She can do this after she makes the check but before the result is revealed. If the result of the d6 roll is a natural 6, she rolls another 1d6 and adds it to the check. She can continue to do this as long as she rolls natural 6s, up to a number of times equal to her Dexterity modifier (minimum 1).
-
-Table 1–13: Swashbuckler Base Attack Fort Ref Will Level Bonus Save Save Save Special 1st +1 +0 +2 +0 Deeds, panache, swashbuckler finesse 2nd +2 +0 +3 +0 Charmed life 3/day 3rd +3 +1 +3 +1 Deeds, nimble +1 4th +4 +1 +4 +1 Bonus feat 5th +5 +1 +4 +1 Swashbuckler weapon training +1 6th +6/+1 +2 +5 +2 Charmed life 4/day 7th +7/+2 +2 +5 +2 Deeds, nimble +2 8th +8/+3 +2 +6 +2 Bonus feat 9th +9/+4 +3 +6 +3 Swashbuckler weapon training +2 10th +10/+5 +3 +7 +3 Charmed life 5/day 11th +11/+6/+1 +3 +7 +3 Deeds, nimble +3 12th +12/+7/+2 +4 +8 +4 Bonus feat 13th +13/+8/+3 +4 +8 +4 Swashbuckler weapon training +3 14th +14/+9/+4 +4 +9 +4 Charmed life 6/day 15th +15/+10/+5 +5 +9 +5 Deeds, nimble +4 16th +16/+11/+6/+1 +5 +10 +5 Bonus feat 17th +17/+12/+7/+2 +5 +10 +5 Swashbuckler weapon training +4 18th +18/+13/+8/+3 +6 +11 +6 Charmed life 7/day 19th +19/+14/+9/+4 +6 +11 +6 Deeds, nimble +5 20th +20/+15/+10/+5 +6 +12 +6 Bonus feat, swashbuckler weapon mastery _Dodging Panache (Ex)_: At 1st level, when an opponent attempts a melee attack against the swashbuckler, the swashbuckler can as an immediate action spend 1 panache point to move 5 feet; doing so grants the swashbuckler a dodge bonus to AC equal to her Charisma modifier (minimum 0) against the triggering attack. This movement doesn't negate the attack, which is still resolved as if the swashbuckler had not moved from the original square. This movement is not a 5-foot step; it provokes attacks of opportunity from creatures other than the one who triggered this deed. The swashbuckler can only perform this deed while wearing light or no armor, and while carrying no heavier than a light load.'''
+print = "At 1st level, a swashbuckler can spend 1 panache point when she makes an Acrobatics, Climb, Escape Artist, Fly, Ride, or Swim check to roll 1d6 and add the result to the check. She can do this after she makes the check but before the result is revealed. If the result of the d6 roll is a natural 6, she rolls another 1d6 and adds it to the check. She can continue to do this as long as she rolls natural 6s, up to a number of times equal to her Dexterity modifier (minimum 1)."
 
 [[entry]]
 id = "ref/swashdeed/dizzying-defense"
 anchor = "dizzying-defense"
 print = "At 15th level, while wielding a light or one-handed piercing melee weapon in one hand, the swashbuckler can spend 1 panache point to take the [fighting defensively](ref/misc/fighting-defensively) action as a swift action instead of a standard action. When fighting defensively in this manner, the dodge bonus to AC gained from that action increases to +4, and the penalty to attack rolls is reduced to -2."
+
+[[entry]]
+id = "ref/swashdeed/dodging-panache"
+anchor = "dodging-panache"
+print = "At 1st level, when an opponent attempts a melee attack against the swashbuckler, the swashbuckler can as an immediate action spend 1 panache point to move 5 feet; doing so grants the swashbuckler a dodge bonus to AC equal to her Charisma modifier (minimum 0) against the triggering attack. This movement doesn't negate the attack, which is still resolved as if the swashbuckler had not moved from the original square. This movement is not a 5-foot step; it provokes attacks of opportunity from creatures other than the one who triggered this deed. The swashbuckler can only perform this deed while wearing light or no armor, and while carrying no heavier than a light load."
 
 [[entry]]
 id = "ref/swashdeed/evasive"
@@ -19632,20 +19621,7 @@ print = "At 11th level, while a swashbuckler has at least 1 panache point, she i
 [[entry]]
 id = "ref/swashdeed/superior-feint"
 anchor = "superior-feint"
-print = '''
-At 7th level, a swashbuckler with at least 1 panache point can, as a standard action, purposefully miss a creature she could make a melee attack against with a wielded light or one-handed piercing weapon. When she does, the creature is denied its Dexterity bonus to AC until the start of the swashbuckler's next turn.
-
-_Targeted Strike (Ex)_: At 7th level, as a full-round action the swashbuckler can spend 1 panache point to make an attack with a single light or one-handed piercing melee weapon that cripples part of a foe's body.
-
-The swashbuckler chooses a part of the body to target. If the attack succeeds, in addition to the attack's normal damage, the target suffers one of the following effects based on the part of the body targeted. If a creature doesn't have one of the listed body locations, that body part cannot be targeted. Creatures that are immune to sneak attacks are also immune to targeted strikes. Items or abilities that protect a creature from critical hits also protect a creature from targeted strikes.
-
-• _Arms_: The target takes no damage from the attack, but it drops one carried item of the swashbuckler's choice, even if the item is wielded with two hands. Items held in a locked gauntlet cannot be chosen.
-
-• _Head_: The target is confused for 1 round.
-
-This is a mind-affecting effect.
-
-• _Legs_: The target is knocked prone. Creatures with four or more legs or that are immune to trip attacks are immune to this effect. • _Torso or Wings_: The target is staggered for 1 round.'''
+print = "At 7th level, a swashbuckler with at least 1 panache point can, as a standard action, purposefully miss a creature she could make a melee attack against with a wielded light or one-handed piercing weapon. When she does, the creature is denied its Dexterity bonus to AC until the start of the swashbuckler's next turn."
 
 [[entry]]
 id = "ref/swashdeed/swashbuckler-initiative"

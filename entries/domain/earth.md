@@ -23,163 +23,119 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "acid-dart" },
+  { anchor = "acid-resistance", level = 6 },
+]
 +++
+
+### Deities
+
+Abadar, Torag.
 
 **Granted Powers:** You have mastery over earth, metal, and stone, can fire darts of acid, and
 command earth creatures.
 
-**Acid Dart (Sp)**
+## Acid Dart (Sp) {#acid-dart}
 
-**Standard:** As a standard action, you can unleash an acid dart targeting any foe within 30 feet as
-a ranged touch attack. This acid dart deals an amount of acid damage equal to 1d6 +
-[half](ref/misc/fractions-and-rounding) of your cleric level.
+As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged
+touch attack. This acid dart deals 1d6 points of acid damage + 1 point
+[for every two](ref/misc/fractions-and-rounding) cleric levels you possess. You can use this ability
+a number of times per day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Acid Resistance (Ex) {#acid-resistance}
 
-**Acid Resistance (Ex)**
+At 6th level, you gain [resist](ref/umr/resistance) acid 10. This resistance increases to 20 at 12th
+level. At 20th level, you gain [immunity](ref/umr/immunity) to acid.
 
-**Gained:** At 6th Level
+**Domain Spells:** 1st—_[magic stone](ref/spell/magic-stone)_,
+2nd—_[soften earth and stone](ref/spell/soften-earth-and-stone)_,
+3rd—_[stone shape](ref/spell/stone-shape)_, 4th—_[spike stones](ref/spell/spike-stones)_,
+5th—_[wall of stone](ref/spell/wall-of-stone)_, 6th—_[stoneskin](ref/spell/stoneskin)_,
+7th—_[elemental body IV](ref/spell/elemental-body-4)_ (earth only),
+8th—_[earthquake](ref/spell/earthquake)_, 9th—_[elemental swarm](ref/spell/elemental-swarm)_ (earth
+spell only).
 
-**Ability:** You gain [resist](ref/umr/resistance) acid 10.
+## Caves Subdomain {#sec-caves-subdomain}
 
-**At 12th level,** your acid resistance increases to 20.
+**Associated Domain:** Earth.
 
-**At 20th level,** you gain [immunity](ref/umr/immunity) to acid.
+**Replacement Power:** The following granted power replaces the acid resistance power of the Earth
+domain.
 
-**Domain Spells**
-
-1. magic stone
-1. soften earth and stone
-1. stone shape
-1. spike stones
-1. wall of stone
-1. stoneskin
-1. elemental body IV (earth only)
-1. earthquake
-1. elemental swarm (earth spell only)
-
-### Caves Subdomain
-
-**Sources:** Advanced Player's Guide pg 87
-
-**Associated Deities:** Abhoth, Ashukharma, Ayrzul, Benorus, Bes, Cyth-V'sug, Draghignazzo,
-Fandarra, Ioramvol, Mhar, Murnath, Nalmungder, Nivi Rhombodazzle, Orgesh, Soralyon, The Green
-Mother, Torag, Xoveron, Yamasoth, Yamatsumi, Yuelral
-
-**Tunnel Runner (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can choose to move through tunnels and caves with ease. While this ability is
-active, you can move across any stone surface as if under the effects of
+**Tunnel Runner (Su):** At 8th level, you can move through tunnels and caves with ease. Activating
+this ability is a standard action. You can move across any stone surface as if under the effects of
 [spider climb](ref/spell/spider-climb). You can also see very well in darkness, gaining
 [darkvision](ref/rule/darkvision) out to a range of 60 feet. If you already possess darkvision,
 extend the range by 60 feet. While underground, you also gain an insight bonus equal to your cleric
 level on Stealth skill checks and an insight bonus equal to your Wisdom modifier on initiative
-checks.
+checks. You can use this ability for 1 minute per day per cleric level you possess. These minutes do
+not need to be consecutive, but they must be spent in 1-minute increments.
 
-**Usage:** 1 minute/day per cleric level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
+**Replacement Domain Spells:** 2nd—_[create pit](ref/spell/create-pit)_\*,
+3rd—_[spiked pit](ref/spell/spiked-pit)_\*, 6th—_[hungry pit](ref/spell/hungry-pit)_\*.
 
-**Replaces:** The acid resistance power of the Earth domain
+## Metal Subdomain {#sec-metal-subdomain}
 
-**Replacement Domain Spells**
+**Associated Domain:** Earth.
 
-**2nd:** create pit
+**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
 
-**3rd:** spiked pit
+**Metal Fist (Su):** As a swift action, you can turn your fists into metal for 1 round, allowing you
+to make unarmed strikes that deal 1d6 points of bludgeoning damage plus your Strength modifier.
+These unarmed strikes do not provoke attacks of opportunity, but attacking with both uses the
+two-weapon fighting rules as normal. In addition, these unarmed strikes ignore the
+[hardness](ref/umr/hardness) of items with a hardness of 10 or less. You can use this ability a
+number of times per day equal to 3 + your Wisdom modifier.
 
-**6th:** hungry pit
+**Replacement Domain Spells:** 2nd—_[heat metal](ref/spell/heat-metal)_,
+6th—_[wall of iron](ref/spell/wall-of-iron)_, 8th—_[iron body](ref/spell/iron-body)_.
 
-### Metal Subdomain
+## Petrification Subdomain {#sec-petrification-subdomain}
 
-**Associated Deities:** Abadar, Anubis, Ayrzul, Benorus, Brigh, Cixyron, Eldas, Imbrex, Kaikyton,
-Mammon, Minderhal, Murnath, Omrataji, Onos, Orgesh, Ptah, Quindiovatos, Torag, Ushitora, Varg,
-Wylgart
+The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine
+Anthology p. 22.
 
-**Metal Fist (Su)**
+**Example Apocrypha (Soralyon):** Magnimar is famous for its monuments, many of which impart
+blessings upon the city's citizens. A faction of Soralyon's worshipers engage in (or have already
+undergone esoteric rituals to transform themselves and any who request the honor into new monuments.
+Several copies of their recently recorded philosophies entitled _We Stand Unblinking_ have begun
+circulating the city. The modest folio suggests that some catastrophe in the distant future will
+threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone to protect
+Golarion with their lives.
 
-**Swift:** You can turn your fists into metal for 1 round, allowing you to make unarmed strikes that
-deal 1d6 points of bludgeoning damage plus your Strength modifier. These unarmed strikes do not
-provoke attacks of opportunity, but attacking with both uses the two-weapon fighting rules as
-normal. In addition, these unarmed strikes ignore the [hardness](ref/umr/hardness) of items with a
-hardness of 10 or less.
+**Associated Domain:** Earth.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Associated Deities:** Ayrzul, Minderhal, Soralyon, Xoveron.
 
-**Replaces:** The acid dart power of the Earth domain
+**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
 
-**Replacement Domain Spells**
+**Fossil Form (Su):** At the beginning of your turn as a swift action, you can infuse your flesh
+with minerals, granting you cumbersome security. Until the beginning of your next turn, you are
+[staggered](ref/misc/staggered), gain [hardness](ref/umr/hardness) 2, and gain a +2 bonus on saving
+throws against petrification. This hardness increases by 2 and your saving throw bonus increases by
+1 for every 4 cleric levels you have. You can use this ability a number of times per day equal to
+3 + your Wisdom modifier.
 
-**2nd:** heat metal
+**Replacement Domain Spells:** 4th—_[calcific touch](ref/spell/calcific-touch)_ APG,
+5th—_[stoneskin](ref/spell/stoneskin)_, 6th—_[flesh to stone](ref/spell/flesh-to-stone)_,
+8th—_[statue](ref/spell/statue)_.
 
-**6th:** wall of iron
+## Radiation Subdomain {#sec-radiation-subdomain}
 
-**8th:** iron body
+**Associated Domain:** Earth.
 
-### Petrification Subdomain
+**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
 
-**Prerequisites:** This subdomain requires the
-[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait to access.
+**Radiating Touch (Su):** As a standard action that provokes attacks of opportunity, you can
+irradiate any unattended object for a number of rounds equal to your cleric level. While an object
+is irradiated, it emits a faint aura of transmutation. Any creature that passes within 5 feet of the
+aura must succeed at a Will save (DC equal to 10 + 1/2 your cleric level + your Wisdom modifier) or
+become [sickened](ref/misc/sickened). You're immune to this object's effect. You can use this
+ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Associated Deities:** Ayrzul, Minderhal, Soralyon, Xoveron
+**Replacement Domain Spells:** 2nd—_[defoliate](ref/spell/defoliate)_,
+4th—_[blight](ref/spell/blight)_, 8th—_[horrid wilting](ref/spell/horrid-wilting)_.
 
-**Fossil Form (Su)**
-
-**Swift:** At the beginning of your turn, you can infuse your flesh with minerals, granting you
-cumbersome security. Until the beginning of your next turn, you are [staggered](ref/misc/staggered),
-gain [hardness](ref/umr/hardness) 2, and gain a +2 bonus on saving throws against petrification.
-This hardness increases by 2 and your saving throw bonus increases by 1 for every 4 cleric levels
-you have.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The acid dart power of the Earth domain
-
-**Replacement Domain Spells**
-
-**4th:** calcific touch
-
-**5th:** stoneskin
-
-**6th:** flesh to stone
-
-**8th:** statue
-
-### Radiation Subdomain
-
-**Associated Deities:** N/A
-
-**Replacement Power:** Note: Only creatures with the [Kobold Faith](ref/trait/kobold-faith) trait
-can take this subdomain.
-
-**Radiating Touch (Su)**
-
-**Standard:** You can irradiate any unattended object for a number of rounds equal to your cleric
-level. While an object is irradiated, it emits a faint aura of transmutation. Any creature that
-passes within 5 feet of the aura must succeed at a Will save (DC equal to 10 + 1/2 your cleric
-level + your Wisdom modifier) or become [sickened](ref/misc/sickened). You're immune to this
-object's effect.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The acid dart power of the Earth domain
-
-**Provokes attack of opportunity:** Yes
-
-**Replacement Domain Spells**
-
-**2nd:** defoliate
-
-**4th:** blight
-
-**8th:** horrid wilting
-
-### Deities
-
-**These Deities Grant This Domain:** Abadar, Abhoth, Anubis, Ashukharma, Ayrzul, Benorus, Bes,
-Brigh, Cixyron, Cyth-V'sug, Draghignazzo, Eldas, Fandarra, Green Faith, Imbrex, Ioramvol, Jerishall,
-Kaikyton, Magrim, Mammon, Mhar, Minderhal, Murnath, Nalmungder, Nivi Rhombodazzle, Omrataji, Onos,
-Orgesh, Phlegyas, Ptah, Quindiovatos, Scal, Soralyon, The Green Mother, Torag, Trelmarixian,
-Ushitora, Valani, Varg, Vavaalrav, Venkelvore, Wylgart, Xoveron, Yamasoth, Yamatsumi, Yuelral,
-Zipacna
+Access is granted by the [Kobold Faith](ref/trait/kobold-faith) trait when the worshiped deity
+grants the Earth domain.
