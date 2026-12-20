@@ -13,11 +13,10 @@ page = "76"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Ex"
 +++
 
-**Inspire Ferocity (Ex)**
-
-**Move:** While _raging,_ the barbarian can impart her _reckless abandon_ modifier to all willing
-allies within 30 feet for a number of rounds equal to her Charisma modifier (minimum 1).
-
-**Prereq:** [Reckless abandon](ref/ragepower/reckless-abandon)
+While raging, the barbarian can use a move action to impart her
+[reckless abandon](ref/ragepower/reckless-abandon) modifier to all willing allies within 30 feet for
+a number of rounds equal to her Charisma modifier (minimum 1). A barbarian must have the
+[reckless abandon](ref/ragepower/reckless-abandon) rage power to select this rage power.

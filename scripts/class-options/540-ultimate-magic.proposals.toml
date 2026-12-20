@@ -2095,17 +2095,17 @@ print = "1st—_wrath_; 2nd—_confess_; 3rd—_blessing of fervor_; 4th—_orde
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "opening"
-print = "Misfortune, pestilence, and nightmares follow your family like vermin drawn to carrion. Somewhere in your family history, a hag's foul influence entered your bloodline. You may actually be related to the hag, or you may still be suffering the effects of a curse that a hag laid upon your kin in generations past. Now the hag's powers are part of your heritage."
+print = "Misfortune, pestilence, and nightmares follow your family like vermin drawn to carrion. Somewhere in your family history, a [hag's](ref/family/hag) foul influence entered your bloodline. You may actually be related to the hag, or you may still be suffering the effects of a curse that a hag laid upon your kin in generations past. Now the hag's powers are part of your heritage."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "class-skill"
-print = "Perception."
+print = "[Perception](ref/skill/perception)."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "bonus-spells"
-print = "_ray of enfeeblement_ (3rd), _touch of idiocy_ (5th), _ray of exhaustion_ (7th), _bestow curse_ (9th), _feeblemind_ (11th), _eyebite_ (13th), _insanity_ (15th), _dimensional lock_ (17th), _energy drain_ (19th)."
+print = "_[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (3rd), _[touch of idiocy](ref/spell/touch-of-idiocy)_ (5th), _[ray of exhaustion](ref/spell/ray-of-exhaustion)_ (7th), _[bestow curse](ref/spell/bestow-curse)_ (9th), _[feeblemind](ref/spell/feeblemind)_ (11th), _[eyebite](ref/spell/eyebite)_ (13th), _[insanity](ref/spell/insanity)_ (15th), _[dimensional lock](ref/spell/dimensional-lock)_ (17th), _[energy drain](ref/spell/energy-drain)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2115,7 +2115,7 @@ print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "bloodline-arcana"
-print = "You count as a hag for the purpose of joining a hag's [coven](ref/hex/coven). The coven must contain at least one hag. In addition, whenever you are within 30 feet of another sorcerer with this bloodline or a [witch](ref/class/witch) with the coven hex, you can use the [aid another](ref/rule/aid-another-2) action to grant a +1 bonus to the other spellcaster's caster level for 1 round."
+print = "You count as a hag for the purpose of joining a [hag's](ref/family/hag) [coven](ref/hex/coven). The coven must contain at least one hag. In addition, whenever you are within 30 feet of another sorcerer with this bloodline or a [witch](ref/class/witch) with the coven hex, you can use the [aid another](ref/rule/aid-another-2) action to grant a +1 bonus to the other spellcaster's caster level for 1 round."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2125,7 +2125,7 @@ print = "The source of your power isn't pretty, but it does allow you to emulate
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "horrific-visage"
-print = "At 1st level, you can draw upon your hag ancestor to cause one target to perceive you as having a horrifying appearance. As a standard action, you can force one target within 30 feet to make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [shaken](ref/misc/shaken) for 1 round for every 2 sorcerer levels you possess (minimum 1 round). This is a mind-affecting, fear-based ability. This fear does not stack with other fear effects. You may use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "At 1st level, you can draw upon your hag ancestor to cause one target to perceive you as having a horrifying appearance. As a standard action, you can force one target within 30 feet to make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [shaken](ref/misc/shaken) for 1 round [for every 2](ref/misc/fractions-and-rounding) sorcerer levels you possess (minimum 1 round). This is a mind-affecting, fear-based ability. This fear does not stack with other fear effects. You may use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2135,12 +2135,12 @@ print = "At 3rd level, you gain a +2 bonus on all saving throws against charm, c
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "dread-gaze"
-print = "At 9th level, you gain a form of the [green hag's](ref/monster/hag-green-hag) evil eye power. As a standard action, you may fix your gaze on any one creature within 60 feet. The target must make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [staggered](ref/misc/staggered) for 1 round for every 2 sorcerer levels you possess. You may use this ability once per day at 9th level. At 17th level, you can use this ability twice per day. At 20th level, you may use this ability three times per day."
+print = "At 9th level, you gain a form of the [green hag's](ref/monster/hag-green-hag) evil eye power. As a standard action, you may fix your gaze on any one creature within 60 feet. The target must make a Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) or be [staggered](ref/misc/staggered) for 1 round [for every 2](ref/misc/fractions-and-rounding) sorcerer levels you possess. You may use this ability once per day at 9th level. At 17th level, you can use this ability twice per day. At 20th level, you may use this ability three times per day."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
 anchor = "dream-walking"
-print = "At 15th level, you can enter the ethereal plane. This functions like _[ethereal jaunt](ref/spell/ethereal-jaunt)_, but with a duration of 1 minute for every 2 sorcerer levels you possess. Once during this trip, you may cast _[nightmare](ref/spell/nightmare)_ as a [spell-like ability](ref/umr/spell-like-abilities) on a creature you see on the Material Plane. (This is an exception to the normal rule that ethereal creatures cannot affect targets on the Material Plane)."
+print = "At 15th level, you can enter the ethereal plane. This functions like _[ethereal jaunt](ref/spell/ethereal-jaunt)_, but with a duration of 1 minute [for every 2](ref/misc/fractions-and-rounding) sorcerer levels you possess. Once during this trip, you may cast _[nightmare](ref/spell/nightmare)_ as a [spell-like ability](ref/umr/spell-like-abilities) on a creature you see on the Material Plane. (This is an exception to the normal rule that ethereal creatures cannot affect targets on the Material Plane)."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"
@@ -2150,22 +2150,22 @@ print = "At 20th level, your hag-blood gives you considerable resilience. You ga
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "opening"
-print = "You were born with the power of air genies, and the magic of the djinn is strong in you."
+print = "You were born with the power of air genies, and the magic of the [djinn](ref/monster/genie-djinni) is strong in you."
 
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "class-skill"
-print = "Knowledge (planes)."
+print = "[Knowledge (planes)](ref/skill/knowledge-planes)."
 
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "bonus-spells"
-print = "_shocking grasp_ (3rd), _invisibility_ (5th), _fly_ (7th), _minor creation_ (9th), _overland flight_ (11th), _chain lightning_ (13th), _plane shift_ (15th), _greater planar binding_ (17th), _wish_ (19th)."
+print = "_[shocking grasp](ref/spell/shocking-grasp)_ (3rd), _[invisibility](ref/spell/invisibility)_ (5th), _[fly](ref/spell/fly)_ (7th), _[minor creation](ref/spell/minor-creation)_ (9th), _[overland flight](ref/spell/overland-flight)_ (11th), _[chain lightning](ref/spell/chain-lightning)_ (13th), _[plane shift](ref/spell/plane-shift)_ (15th), _[greater planar binding](ref/spell/planar-binding-greater)_ (17th), _[wish](ref/spell/wish)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "bonus-feats"
-print = "[Dodge](ref/feat/dodge), [Empower Spell](ref/feat/empower-spell), [Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative), [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[planes\\]), Weapon Finesse."
+print = "[Dodge](ref/feat/dodge), [Empower Spell](ref/feat/empower-spell), [Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative), [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[planes\\]), [Weapon Finesse](ref/feat/weapon-finesse)."
 
 [[entry]]
 id = "ref/sorcbloodline/djinni"
@@ -2180,7 +2180,7 @@ print = "Like a djinni, you have both natural power over air and several other g
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "electricity-ray"
-print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of electricity damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of electricity damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/djinni"
@@ -2190,7 +2190,7 @@ print = "At 3rd level, you gain electricity [resistance](ref/umr/resistance) 10.
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "whirlwind"
-print = "At 9th level, you gain the ability to turn into a 10-foot-high whirlwind once per day for 1 round per sorcerer level (see page 306 of the _Pathfinder RPG Bestiary_)."
+print = "At 9th level, you gain the ability to turn into a 10-foot-high [whirlwind](ref/umr/whirlwind) once per day for 1 round per sorcerer level (see page 306 of the _Pathfinder RPG Bestiary_)."
 
 [[entry]]
 id = "ref/sorcbloodline/djinni"
@@ -2200,25 +2200,22 @@ print = "At 15th level, you gain a fly speed of 60 feet with average maneuverabi
 [[entry]]
 id = "ref/sorcbloodline/djinni"
 anchor = "power-of-the-djinn"
-print = '''
-At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You also become immune to electricity damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Air.'''
+print = "At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words \"I wish,\" and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component. You also become immune to electricity damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Air."
 
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
 anchor = "opening"
-print = "You were born with the power of fire genies, and the magic of the efreet is strong in you."
+print = "You were born with the power of fire genies, and the magic of the [efreet](ref/monster/genie-efreeti) is strong in you."
 
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
 anchor = "class-skill"
-print = "Knowledge (planes)."
+print = "[Knowledge (planes)](ref/skill/knowledge-planes)."
 
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
 anchor = "bonus-spells"
-print = "_enlarge person_ (3rd), _scorching ray_ (5th), _fireball_ (7th), _wall of fire_ (9th), _persistent image_ (11th), _planar binding_ (13th), _plane shift_ (15th), _giant form II_ (17th), _wish_ (19th)."
+print = "_[enlarge person](ref/spell/enlarge-person)_ (3rd), _[scorching ray](ref/spell/scorching-ray)_ (5th), _[fireball](ref/spell/fireball)_ (7th), _[wall of fire](ref/spell/wall-of-fire)_ (9th), _[persistent image](ref/spell/persistent-image)_ (11th), _[planar binding](ref/spell/planar-binding)_ (13th), _[plane shift](ref/spell/plane-shift)_ (15th), _[giant form II](ref/spell/giant-form-2)_ (17th), _[wish](ref/spell/wish)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
@@ -2238,7 +2235,7 @@ print = "Like an efreeti, you have both natural power over air and several other
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
 anchor = "fire-ray"
-print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of fire damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of fire damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
@@ -2258,30 +2255,27 @@ print = "At 15th level, your base speed increases by +30 feet."
 [[entry]]
 id = "ref/sorcbloodline/efreeti"
 anchor = "power-of-the-efreet"
-print = '''
-At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You also become immune to fire damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Fire.'''
+print = "At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words \"I wish,\" and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component. You also become immune to fire damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Fire."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "opening"
-print = "The spiritual power of art and song runs strongly through your family line. This may be the result of ancient pacts made with azata patrons, or even an inheritance from a lillend or trumpet archon ancestor. It could also be the lingering taint of a less savory heritage, such as from a harpy or a forefather driven to madness by the disquieting gibbering of a shoggoth. However it came to be, your family's artistic bent shows itself strongly in your magic."
+print = "The spiritual power of art and song runs strongly through your family line. This may be the result of ancient pacts made with [azata](ref/family/azata) patrons, or even an inheritance from a lillend or trumpet [archon](ref/family/archon) ancestor. It could also be the lingering taint of a less savory heritage, such as from a [harpy](ref/monster/harpy) or a forefather driven to madness by the disquieting gibbering of a [shoggoth](ref/monster/shoggoth). However it came to be, your family's artistic bent shows itself strongly in your magic."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "class-skill"
-print = "Perform."
+print = "[Perform](ref/skill/perform-any)."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "bonus-spells"
-print = "_ventriloquism_ (3rd), _hideous laughter_ (5th), _suggestion_ (7th), _shout_ (9th), _dominate person_ (11th), _mass suggestion_ (13th), _power word blind_ (15th), _greater shout_ (17th), _wail of the banshee_ (19th)."
+print = "_[ventriloquism](ref/spell/ventriloquism)_ (3rd), _[hideous laughter](ref/spell/hideous-laughter)_ (5th), _[suggestion](ref/spell/suggestion)_ (7th), _[shout](ref/spell/shout)_ (9th), _[dominate person](ref/spell/dominate-person)_ (11th), _[mass suggestion](ref/spell/suggestion-mass)_ (13th), _[power word blind](ref/spell/power-word-blind)_ (15th), _[greater shout](ref/spell/shout-greater)_ (17th), _[wail of the banshee](ref/spell/wail-of-the-banshee)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "bonus-feats"
-print = "[Deceitful](ref/feat/deceitful), [Greater Spell Focus](ref/feat/greater-spell-focus) (enchantment), [Lingering Performance](ref/feat/lingering-performance), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) (Perform), [Spell Focus](ref/feat/spell-focus) (enchantment), [Spellsong](ref/feat/spellsong), [Still Spell](ref/feat/still-spell)."
+print = "[Deceitful](ref/feat/deceitful), [Greater Spell Focus](ref/feat/greater-spell-focus) (enchantment), [Lingering Performance](ref/feat/lingering-performance), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) ([Perform](ref/skill/perform-any)), [Spell Focus](ref/feat/spell-focus) (enchantment), [Spellsong](ref/feat/spellsong), [Still Spell](ref/feat/still-spell)."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
@@ -2301,7 +2295,7 @@ print = "At 1st level, you can use the sound of your voice to lull a target crea
 [[entry]]
 id = "ref/sorcbloodline/maestro"
 anchor = "fascinate"
-print = "At 3rd level, you gain the ability to use a Perform skill to cause one or more creatures to become fascinated with you. This acts as the [fascinate](ref/performance/fascinate) bardic perform ability, except the save DC is 10 + 1/2 your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day at 3rd level, twice per day at 8th level, three times per day at 13th level, and four times per day at 18th level."
+print = "At 3rd level, you gain the ability to use a [Perform](ref/skill/perform-any) skill to cause one or more creatures to become fascinated with you. This acts as the [fascinate](ref/performance/fascinate) bardic perform ability, except the save DC is 10 + 1/2 your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day at 3rd level, twice per day at 8th level, three times per day at 13th level, and four times per day at 18th level."
 
 [[entry]]
 id = "ref/sorcbloodline/maestro"
@@ -2321,17 +2315,17 @@ print = "At 20th level, the power of pure magic music flows through you. You cas
 [[entry]]
 id = "ref/sorcbloodline/marid"
 anchor = "opening"
-print = "You were born with the power of water genies, and the magic of the marids is strong in you."
+print = "You were born with the power of water genies, and the magic of the [marids](ref/monster/genie-marid) is strong in you."
 
 [[entry]]
 id = "ref/sorcbloodline/marid"
 anchor = "class-skill"
-print = "Knowledge (planes)."
+print = "[Knowledge (planes)](ref/skill/knowledge-planes)."
 
 [[entry]]
 id = "ref/sorcbloodline/marid"
 anchor = "bonus-spells"
-print = "_obscuring mist_ (3rd), _see invisibility_ (5th), _gaseous form_ (7th), _wall of ice_ (9th), _persistent image_ (11th), _elemental body III_ (13th), _plane shift_ (15th), _polar ray_ (17th), _wish_ (19th)."
+print = "_[obscuring mist](ref/spell/obscuring-mist)_ (3rd), _[see invisibility](ref/spell/see-invisibility)_ (5th), _[gaseous form](ref/spell/gaseous-form)_ (7th), _[wall of ice](ref/spell/wall-of-ice)_ (9th), _[persistent image](ref/spell/persistent-image)_ (11th), _[elemental body III](ref/spell/elemental-body-3)_ (13th), _[plane shift](ref/spell/plane-shift)_ (15th), _[polar ray](ref/spell/polar-ray)_ (17th), _[wish](ref/spell/wish)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/marid"
@@ -2351,7 +2345,7 @@ print = "Like a marid, you have both natural power over water and several other 
 [[entry]]
 id = "ref/sorcbloodline/marid"
 anchor = "frost-ray"
-print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of cold damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of cold damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/marid"
@@ -2371,49 +2365,38 @@ print = "At 15th level, you gain a swim speed of 60 feet."
 [[entry]]
 id = "ref/sorcbloodline/marid"
 anchor = "power-of-the-marid"
+print = "At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words \"I wish,\" and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component. You become immune to cold damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Water."
+
+[[entry]]
+id = "ref/sorcbloodline/marid"
+anchor = "sec-shahzada-wildblooded-mutation"
 print = '''
-At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You become immune to cold damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Water.'''
-
-[[entry]]
-id = "ref/sorcbloodline/marid"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell with the water descriptor, you gain a swim speed of 30 feet for a number of rounds equal to double the level of the spell cast."
-
-[[entry]]
-id = "ref/sorcbloodline/marid"
-anchor = "sweeping-waves"
-print = "At 15th level, you can summon a wave of water from within, which pours from your mouth and violently sweeps creatures away from you on all sides. Creatures within 5 feet of you must succeed at a Reflex save (the DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier) or take a number of points of damage equal to 1d6 + 1 per 2 sorcerer levels you possess. Additionally, the waves of water [bull rush](ref/rule/bull-rush) each affected creature, using your caster level as your base attack bonus and your Charisma modifier as your Strength modifier to determine the CMB of the bull rush. A successful save halves the damage and negates the bull rush. This bloodline power replaces elemental movement."
-
-[[entry]]
-id = "ref/sorcbloodline/marid"
-anchor = "s"
-print = '''
-hahzada You are descended from the ranks of noble marids, making your blood royal as well as magical.
+You are descended from the ranks of noble [marids](ref/monster/genie-marid), making your blood royal as well as magical.
 
 **Associated Bloodline:** Marid (_Pathfinder RPG Ultimate Magic_ 68).
 
 **Bloodline Arcana:** Whenever you cast a spell with the water descriptor, you gain a swim speed of 30 feet for a number of rounds equal to double the level of the spell cast.
 
-**Bloodline Powers:** Your mastery over water is coupled with the power to alter it.
+### Bloodline Powers {#sec-bloodline-powers-2}
 
-**Sweeping Waves (Su):** At 15th level, you can summon a wave of water from within, which pours from your mouth and violently sweeps creatures away from you on all sides. Creatures within 5 feet of you must succeed at a Reflex save (the DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier) or take a number of points of damage equal to 1d6 + 1 per 2 sorcerer levels you possess. Additionally, the waves of water bull rush each affected creature, using your caster level as your base attack bonus and your Charisma modifier as your Strength modifier to determine the CMB of the bull rush. A successful save halves the damage and negates the bull rush. This bloodline power replaces elemental movement.'''
+Your mastery over water is coupled with the power to alter it.
+
+**Sweeping Waves (Su):** At 15th level, you can summon a wave of water from within, which pours from your mouth and violently sweeps creatures away from you on all sides. Creatures within 5 feet of you must succeed at a Reflex save (the DC is equal to 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level + your Charisma modifier) or take a number of points of damage equal to 1d6 + 1 per 2 sorcerer levels you possess. Additionally, the waves of water [bull rush](ref/rule/bull-rush) each affected creature, using your caster level as your base attack bonus and your Charisma modifier as your Strength modifier to determine the CMB of the bull rush. A successful save halves the damage and negates the bull rush. This bloodline power replaces elemental movement.'''
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "opening"
-print = "At some point in your family's history, one of your ancestors was tainted by the influence of a rakshasa. Though most of your family seem entirely normal, you have always felt your own skin is a prison from which magic allows you to escape. Your birthright is a secret you may be forced to keep from societies that would never deal with you if your heritage were known."
+print = "At some point in your family's history, one of your ancestors was tainted by the influence of [a rakshasa](ref/family/rakshasa). Though most of your family seem entirely normal, you have always felt your own skin is a prison from which magic allows you to escape. Your birthright is a secret you may be forced to keep from societies that would never deal with you if your heritage were known."
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "class-skill"
-print = "Disguise."
+print = "[Disguise](ref/skill/disguise)."
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "bonus-spells"
-print = "_charm person_ (3rd), _invisibility_ (5th), _suggestion_ (7th), _detect scrying_ (9th), _prying eyes_ (11th), _mass suggestion_ (13th), _greater polymorph_ (15th), _mind blank_ (17th), _dominate monster_ (19th)."
+print = "_[charm person](ref/spell/charm-person)_ (3rd), _[invisibility](ref/spell/invisibility)_ (5th), _[suggestion](ref/spell/suggestion)_ (7th), _[detect scrying](ref/spell/detect-scrying)_ (9th), _[prying eyes](ref/spell/prying-eyes)_ (11th), _[mass suggestion](ref/spell/suggestion-mass)_ (13th), _[greater polymorph](ref/spell/polymorph-greater)_ (15th), _[mind blank](ref/spell/mind-blank)_ (17th), _[dominate monster](ref/spell/dominate-monster)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
@@ -2448,22 +2431,27 @@ print = "At 9th level, you can conceal yourself from prying magic. This ability 
 [[entry]]
 id = "ref/sorcbloodline/rakshasa"
 anchor = "alter-self"
-print = "At 15th level, you can change your shape into that of any humanoid at will. This ability acts like _[alter self](ref/spell/alter-self)_, except you may remain in a chosen form as long as you want. _Outsider (Su)_: At 20th level, your natural form becomes that of an animal-headed humanoid, like a true rakshasa. This does not affect your ability to speak or cast spells. You can use your _alter self_ or other disguise and polymorph abilities to assume your original form or other forms when it suits you. You are forevermore treated as a native outsider rather than as a humanoid (or whatever your original type was) for the purpose of spells and other magical effects. Unlike other outsiders, you can still be brought back from the dead as if you were a member of your previous creature type. You gain DR 10/piercing."
+print = "At 15th level, you can change your shape into that of any humanoid at will. This ability acts like _[alter self](ref/spell/alter-self)_, except you may remain in a chosen form as long as you want."
+
+[[entry]]
+id = "ref/sorcbloodline/rakshasa"
+anchor = "outsider"
+print = "At 20th level, your natural form becomes that of an animal-headed humanoid, like a true rakshasa. This does not affect your ability to speak or cast spells. You can use your _[alter self](ref/spell/alter-self)_ or other [disguise](ref/skill/disguise) and polymorph abilities to assume your original form or other forms when it suits you. You are forevermore treated as a native outsider rather than as a humanoid (or whatever your original type was) for the purpose of spells and other magical effects. Unlike other outsiders, you can still be brought back from the dead as if you were a member of your previous creature type. You gain DR 10/piercing."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
 anchor = "opening"
-print = "You were born with the power of earth genies, and the magic of the shaitans is strong in you."
+print = "You were born with the power of earth genies, and the magic of the [shaitans](ref/monster/genie-shaitan) is strong in you."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
 anchor = "class-skill"
-print = "Knowledge (planes)."
+print = "[Knowledge (planes)](ref/skill/knowledge-planes)."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
 anchor = "bonus-spells"
-print = "_true strike_ (3rd), _glitterdust_ (5th), _greater magic weapon_ (7th), _stoneskin_ (9th), _wall of stone_ (11th), _wall of iron_ (13th), _plane shift_ (15th), _iron body_ (17th), _wish_ (19th)."
+print = "_[true strike](ref/spell/true-strike)_ (3rd), _[glitterdust](ref/spell/glitterdust)_ (5th), _[greater magic weapon](ref/spell/magic-weapon-greater)_ (7th), _[stoneskin](ref/spell/stoneskin)_ (9th), _[wall of stone](ref/spell/wall-of-stone)_ (11th), _[wall of iron](ref/spell/wall-of-iron)_ (13th), _[plane shift](ref/spell/plane-shift)_ (15th), _[iron body](ref/spell/iron-body)_ (17th), _[wish](ref/spell/wish)_ (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
@@ -2483,7 +2471,7 @@ print = "Like a shaitan, you have both natural power over earth, and several oth
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
 anchor = "acid-ray"
-print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of acid damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of acid damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
@@ -2503,406 +2491,4 @@ print = "At 15th level, you gain a burrow speed of 30 feet."
 [[entry]]
 id = "ref/sorcbloodline/shaitan"
 anchor = "power-of-the-shaitan"
-print = '''
-At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words "I wish," and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component.
-
-You become immune to acid damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Earth.'''
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "crossblooded-archetype"
-print = '''
-A crossblooded bloodline combines the powers of two distinct heritages. In most cases, sorcerers with this bloodline are the offspring of two sorcerers from different ancestries, but occasionally a crossblooded sorcerer arises from the conjunction of other powers. A draconic sorcerer who is also the culmination of a great destiny, an abyssal sorcerer from a family that dealt with devils, and an arcane sorcerer raised from birth by fey are all possible sources for crossblooded bloodlines.
-
-A crossblooded sorcerer selects two different bloodlines. The sorcerer may gain access to the skills, feats, and some of the powers of both bloodlines she is descended from, but at the cost of reduced mental clarity and choice (see Drawbacks).'''
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "class-skill"
-print = "A crossblooded sorcerer receives the bonus class skill from both of her bloodlines. If these are the same skill, this does not grant any additional benefit."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bonus-spells"
-print = '''
-A crossblooded sorcerer may select her bonus spells from either of her bloodlines. The sorcerer also has the choice to learn a lower-level bonus spell she did not choose in place of the higher-level bonus spell she would normally gain. Lower-level bonus spells learned this way always use the spell level that they would be if the sorcerer had learned them with the appropriate bonus spell.
-
-_Example_: A 3rd-level aberrant/abyssal crossblooded sorcerer has the choice of learning _cause fear_ or _enlarge person_ as her bloodline bonus spell. If she selected _cause fear_ as her 3rd-level bonus spell, at 5th level she could use her new bonus spell to learn _enlarge person_ instead of _bull's strength_ or _see invisibility_, and she would add it to her list of 1st-level spells known (just as if she had learned it as her 3rd-level bonus spell).'''
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bonus-feat"
-print = "A crossblooded sorcerer combines the bonus feat lists from both of her bloodlines and may select her bloodline bonus feats from this combined list."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "A crossblooded sorcerer gains the bloodline arcana of both her bloodlines."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "At 1st, 3rd, 9th, 15th, and 20th levels, a crossblooded sorcerer gains one of the two new bloodline powers available to her at that level. She may instead select a lower-level bloodline power she did not choose in place of one of these higher-level powers."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "drawbacks"
-print = "A crossblooded sorcerer has one fewer spell known at each spell level (including cantrips) than is presented on Table 3-15: Sorcerer Spells Known on page 73 of the _Core Rulebook_. Furthermore, the conf licting urges created by the divergent nature of the crossblooded sorcerer's dual heritage forces her to constantly take some mental effort just to remain focused on her current situation and needs. This leaves her with less mental resolve to deal with external threats. A crossblooded sorcerer always takes a -2 penalty on Will saves."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "wildblooded-archetype"
-print = "A wildblooded sorcerer has a mutated version of a more common bloodline, with one arcana and at least one bloodline power that are different from those of an unmutated bloodline. When creating a wildblooded sorcerer, select an existing bloodline (such as one from the _Core Rulebook_, the _Advanced Player's Guide_, or this book), then select one of the following mutated bloodlines associated with that bloodline. Use the normal bloodline's class skill, bonus spells, and bonus feats, and the mutated bloodline's bloodline arcana. Use the normal bloodline's bloodline powers, except when the mutated bloodline replaces one of those powers."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "anarchic"
-print = "Your magical power taps into pure anarchy."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Protean."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you fail a concentration check to cast a spell, a cantrip effect is created. Randomly determine one of your cantrips known (for example, if you know 6 cantrips, roll 1d6). There is a 50% chance this cantrip affects a target of your choice within 60 feet; otherwise it affects you."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Raw magical energy lashes out when you destroy or negate hostile spells."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "wild-feedback"
-print = "At 3rd level, when you successfully dispel or counterspell an opponent's spell, the caster (if it is within 100 feet) takes 1d6 points of damage +1 per level of the spell affected. This bloodline power replaces protean resistances."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "aerial"
-print = "Your magic is more focused on the power of air and rain than on lightning and thunder."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Stormborn."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever outdoors during any form of precipitation, your effective caster level is increased by 2."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "The greatest storms bring ruin through wind, not electricity."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "windcaller"
-print = "At 9th level, you can call the winds to obey your commands for 1 minute per level. This functions like _control winds_, except that you may choose to be immune to any increased wind effects you create. The ability's duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces thunderbolt."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bedrock"
-print = "Your earth magic is more defensive than offensive."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Deep Earth."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell of the summoning subschool, the creatures summoned gain DR/adamantine equal to 1/2 your sorcerer level (minimum 1). This does not stack with any DR the creature might have."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Rock is timeless; it endures."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "iron-hide"
-print = "At 9th level, as a swift action, you can grant yourself DR 10/adamantine for a number of rounds per day equal to your sorcerer level. The rounds do not need to be used consecutively. This bloodline power replaces crystal shard."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "brutal"
-print = "The powers of the Abyss can vary radically, even for similar fiends."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Abyssal."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell that deals hit point damage, one target of your choice affected by the spell takes 2 additional hit points of damage. This ability has no effect on spells that do not deal hit point damage (such as ability score damage)."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Flight is often the key to survival."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "wings-of-the-abyss"
-print = '''
-At 9th level, you can sprout leathery wings and fly for a number of minutes per day equal to your sorcerer level, with a speed of 60 feet and good maneuverability.
-
-This duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces strength of the abyss.'''
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "empyreal"
-print = "Your heavenly power derives from insight rather than force of personality."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Celestial."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Unlike most sorcerers whose innate magic is powered by force of personality, you use pure willpower to master and fuel your magic. You use your Wisdom, rather than your Charisma, to determine all class features and effects relating to your sorcerer class, such as bonus spells per day, maximum spell level you can cast, and the save DCs of your spells. You gain a +2 bonus on all Heal and Knowledge (religion) checks."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Your quasi-divine nature gives you strange powers."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "sacred-cistern"
-print = "At 9th level, your bloodline makes you a natural receptacle of divine energy. You can channel energy once per day as a cleric of your sorcerer level - 4. This bloodline power replaces wings of heaven."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "envenomed"
-print = "The ophidian source of your bloodline has more to do with stealth and assassination than it does with leadership and alliances."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Serpentine."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "You gain a +2 bonus on Acrobatics, Climb, and Stealth checks."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "The stink of poison taints your magic."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "envenom"
-print = "At 3rd level, as a swift action, you can lick or bite a melee weapon to imbue it with 1 dose of black adder venom (see page 558 of the _Core Rulebook_). The poison's DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. You may use this ability once per day at 3rd level, and one additional time per day for every three additional levels. The poison cannot be removed or stored, and the weapon loses the benefit of the poison after the first successful attack or 1 hour has passed. The bloodline power replaces serpentfriend."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "groveborn"
-print = "Some plant magic is more green, while some is more brown, like hardwood."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Verdant."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Your powers of compulsion can affect even plant creatures. Whenever you cast a mind-affecting or language-dependent spell, it affects creatures of the plant type as if they were humanoids that understood your language."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Your nature powers create tough, resilient minions."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "lush-summoning"
-print = "At 3rd level, whenever you summon creatures with a conjuration (summoning) spell, you can decide that they appear green and leafy. The natural armor bonus of such creatures is increased by +2, and they gain a +4 bonus on saves against paralysis, poison, polymorph, sleep, and stunning. This bloodline power replaces photosynthesis."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "karmic"
-print = "The universe punishes those who interfere with destiny."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Destined."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "If you are casting defensively because a creature is threatening you and you fail your concentration check, one of the creatures that is threatening you provokes an attack of opportunity from you or from one ally who is adjacent to the enemy. You decide which creature provokes this attack and which of its adjacent opponents may make the attack."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Your blood responds angrily when you are attacked."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "fate-s-retribution"
-print = "Starting at 1st level, when you are hit by a melee attack, as an immediate action, you can curse the creature that struck you. The target takes a -2 penalty on all attack and damage rolls for 1d4 rounds. A Will save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) negates this effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces touch of destiny."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "pit-touched"
-print = "Your diabolic corruption is from a source in the deepest parts of Hell."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Infernal."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell, you gain a bonus on Intimidate checks equal to the spell's level for 1 round."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "The crushing weight of evil has given you the strength to endure."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "tough-as-hell"
-print = "At 9th level, you gain a +2 inherent bonus to your Constitution. This bonus increases to +4 at 13th level, and to +6 at 17th level. This bloodline power replaces hellfire."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "primal"
-print = "Your powers are attuned to the concentrated core of the elemental plane."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Elemental."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your elemental bloodline's energy type, that spell deals +1 point of damage per die rolled."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "You can infuse raw energy into your summoned minions."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "elementalist-summoning"
-print = "At 9th level, whenever you summon a creature, it gains energy resistance 10 against the energy type that matches your elemental bloodline (if it already has such resistance, its resistance increases by +5), and its natural attacks deal an additional 1d6 points of damage of the same energy type. This bloodline power replaces elemental blast."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "rime-blooded"
-print = "The wintry origin of your magic flows like ice water in your veins."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Boreal."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with the cold descriptor, you may select one target of the spell to be slowed (as the spell) for 1 round. A Fortitude save (DC 10 + the level of cold spell + your Charisma modifier) negates the effect."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Sometimes you must bring the cold to your enemies."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "freezing-bolt"
-print = "At 9th level, you can cause the air to erupt in freezing sleet. This 10-foot-radius burst does 1d6 points of cold damage per sorcerer level (Reflex half). The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day. This power has a range of 60 feet. This bloodline power replaces snow shroud."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "sage"
-print = "Scholars of the arcane are always creating new means to use magic."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Arcane."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Unlike most sorcerers, whose innate magic is powered by force of personality, you use your intellect to understand and master your mystic powers. You use your Intelligence, rather than your Charisma, to determine all class features and effects relating to your sorcerer class, such as bonus spells per day, the maximum spell level you can cast, the save DCs of your spells, and the number of daily uses of your bloodline powers. You gain a +2 bonus on all Knowledge (arcana) and Spellcraft checks."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Your preferred focus is a bolt of mind-spun magic."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "arcane-bolt"
-print = "Starting at 1st level, you can unleash a ray of magic force as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d4 points of damage + 1 for every two sorcerer levels you possess. This damage is treated as a spell of a level equal to half your sorcerer level, and is a force effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces arcane bond."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "sanguine"
-print = "The power of undeath can derive from cold blood as well as hard bone."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Undead."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell of the necromancy school, your effective caster level is increased by 1."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "Your magic emulates that of the hungry dead."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "the-blood-is-the-life"
-print = "At 1st level, you can gain sustenance from the blood of the recently dead. As a standard action, you can drink the blood of a creature that died within the past minute. The creature must be corporeal, must be at least the same size as you, and must have blood. This ability heals you 1d6 hit points and nourishes you as if you'd had a full meal. You may use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces grave touch."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "seaborn"
-print = "Your powers rise like the tides."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "associated-bloodline"
-print = "Aquatic."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-arcana"
-print = "When you are in a body of water large enough to float in, your effective caster level is increased by 1."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "bloodline-powers"
-print = "You prefer to attack with water rather than to leech it away."
-
-[[entry]]
-id = "ref/sorcbloodline/shaitan"
-anchor = "water-blast"
-print = "As a standard action, you can fire a bolt of water at a foe within 30 feet as a ranged touch attack. The foe is knocked prone, and at your option may be pushed 5 feet directly away from you. A reflex save (DC 10 +1/2 your sorcerer level + your Charisma modifier) negates this effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces dehydrating touch."
+print = "At 20th level, you gain the power of genies to grant wishes. Once per day, you can cast _[limited wish](ref/spell/limited-wish)_ as a [spell-like ability](ref/umr/spell-like-abilities). Such wishes must begin with the words \"I wish,\" and cannot duplicate a wish you have granted within the past 24 hours. If you use this ability to duplicate a spell with a costly material component, you must provide that component. You become immune to acid damage, and can use _[plane shift](ref/spell/plane-shift)_ once per day to travel to or from the Plane of Earth."

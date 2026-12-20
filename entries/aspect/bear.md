@@ -30,7 +30,7 @@ and at 15th level it increases to +6.
 ## Major Form {#major-form}
 
 Your shape changes to that of a [dire bear](ref/monster/bear-dire-bear-cave-bear). While in this
-form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision)
+form, you gain a base speed of 40 feet, [low-light vision](ref/rule/low-light-vision) and
 [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d8 damage), and two
 claw attacks (1d6 damage) with the [grab](ref/umr/grab) ability. At 8th level, you gain
 [Improved Natural Attack](ref/feat/improved-natural-attack) with your claws. At 15th level, the
