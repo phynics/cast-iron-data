@@ -13,25 +13,27 @@ page = "97"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "lasting-breath-minor", level = 1 },
+  { anchor = "tsunami-burst-major", level = 10 },
+]
 +++
 
-**Deities:** Evil deities that offer the [Water](ref/blessing/water) blessing or nonevil deities
-with disasters in their portfolios
+Evil deities that offer the Air, Earth, Fire, and [Water](ref/blessing/water) blessings or nonevil
+deities with disasters in their portfolios might also offer these disaster blessings as options for
+their warpriests.
 
-**Lasting Breath (minor)**
+You see proof of your convictions in the churning waters of a flood.
 
-**Gained:** At 1st Level
+## Lasting Breath (minor) {#lasting-breath-minor}
 
-**Flavor:** You can touch an ally to bless it with an extra reserve of breath.
+You can touch an ally to bless it with an extra reserve of breath. For 1 minute, while the ally
+[holds its breath](ref/misc/hold-your-breath), standard and full-round actions don't decrease the
+number of rounds the ally can hold its breath (see page 445 of _Pathfinder RPG Core Rulebook_).
 
-**Ability:** For 1 minute, while the ally [holds its breath](ref/misc/hold-your-breath), standard
-and full-round actions don't decrease the number of rounds the ally can hold its breath.
+## Tsunami Burst (major) {#tsunami-burst-major}
 
-**Tsunami Burst (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you are hit by a melee attack, you can invoke this blessing as an **immediate
-action**. A wave of water blasts out from you at your attacker, attempting a
+At 10th level, when you are hit by a melee attack, you can invoke this blessing as an immediate
+action. A wave of water blasts out from you at your attacker, attempting a
 [bull rush](ref/rule/bull-rush) combat maneuver check using your CMB but adding your Wisdom modifier
 instead of your Strength modifier.
