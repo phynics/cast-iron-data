@@ -13,57 +13,44 @@ page = "14"
 [fields]
 kind = "class_option"
 group = "medium-spirit"
+features = [
+  { anchor = "slip-the-surly-bonds" },
+  { anchor = "gift-of-flight", level = 13 },
+]
 +++
 
 An [azata](ref/family/azata) is a whimsical outsider from Elysium, a living embodiment of freedom
 and goodness.
 
-**Alignment**
+**Alignment:** Chaotic good.
 
-**Details:** Neutral
+**Spirits:** [Bralani](ref/monster/azata-bralani) (champion), [ghaele](ref/monster/azata-ghaele)
+(hierophant), [lillend](ref/monster/azata-lillend) (marshal), [raelis](ref/monster/azata-raelis)
+(archmage), [uinuja](ref/monster/azata-uinuja) (guardian), and [yamah](ref/monster/azata-yamah)
+(trickster).
 
-**Spirits**
-
-**Details:**
-
-- **Archmage**: [Raelis](ref/monster/azata-raelis)
-- **Champion**: [Bralani](ref/monster/azata-bralani)
-- **Guardian**: [Uinuja](ref/monster/azata-uinuja)
-- **Hierophant**: [Ghaele](ref/monster/azata-ghaele)
-- **Marshal**: [Lillend](ref/monster/azata-lillend)
-- **Trickster**: [Yamah](ref/monster/azata-yamah)
-
-**Taboos**
-
-**Details:** Choose one of the following:
-
-- Whenever you encounter fine art, food, or performances, you must take no actions for 1d4+1 rounds
-  other than to indulge in your find or until you see a potential or obvious threat (as per the
-  fascinated condition).
-- You must attempt any challenge or obstacle that blocks your path unless doing so would be
-  obviously harmful to you or those under your care.
-- You must always offer support and protection to any nonevil creature that is unable to protect
-  itself.
+**Taboos:** Choose one of the following: whenever you encounter fine art, food, or performances, you
+must take no actions for 1d4+1 rounds other than to indulge in your find or until you see a
+potential or obvious threat (as per the fascinated condition); you must attempt any challenge or
+obstacle that blocks your path unless doing so would be obviously harmful to you or those under your
+care; you must always offer support and protection to any nonevil creature that is unable to protect
+itself.
 
 ### Intermediate Spirit Power
 
-**Slip the Surly Bonds (Sp)**
+#### Slip the Surly Bonds (Sp) {#slip-the-surly-bonds}
 
-**Flavor:** You can ignore impediments to your mobility.
-
-**Ability:** For a number of rounds per day equal to your medium level, you can move normally
-regardless of magical effects that impede movement, as if you were affected by
-[freedom of movement](ref/spell/freedom-of-movement).
-
-You can cast [liberating command](ref/spell/liberating-command) as a
+You can ignore impediments to your mobility. For a number of rounds per day equal to your medium
+level, you can move normally regardless of magical effects that impede movement, as if you were
+affected by _[freedom of movement](ref/spell/freedom-of-movement)_. In addition, you can cast
+_[liberating command](ref/spell/liberating-command)_ (UC) as a
 [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to your Charisma
 modifier, using your medium level as the spell's caster level.
 
 ### Gift
 
-**Gift of Flight (Ex)**
+#### Gift of Flight (Ex) {#gift-of-flight}
 
-**Swift:** You grow feathery wings, which otherwise function as per [fly](ref/spell/fly).
-
-**Usage:** 1 minute/day per medium level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
+You grow feathery wings as a swift action, which otherwise function as per _[fly](ref/spell/fly)_.
+You can use this ability for a number of minutes each day equal to your medium level. These minutes
+don't need to be consecutive, but must be used in 1-minute increments.
