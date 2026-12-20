@@ -29,12 +29,12 @@ and normal people don't really understand you.
 
 ### Bonus Spells
 
-_[Polypurpose panacea](ref/spell/polypurpose-panacea)_ (1st),
-_[mad hallucination](ref/spell/mad-hallucination)_ (4th), _[synesthesia](ref/spell/synesthesia)_\*
-(6th), _[confusion](ref/spell/confusion)_ (8th), _[mirage arcana](ref/spell/mirage-arcana)_ (10th),
-_[joyful rapture](ref/spell/joyful-rapture)_ (12th),
-_[waves of ecstasy](ref/spell/waves-of-ecstasy)_ (14th),
-_[euphoric tranquility](ref/spell/euphoric-tranquility)_ (16th),
+_[Polypurpose panacea](ref/spell/polypurpose-panacea)_ (UM) (1st),
+_[mad hallucination](ref/spell/mad-hallucination)_ (UM) (4th),
+_[synesthesia](ref/spell/synesthesia)_\* (6th), _[confusion](ref/spell/confusion)_ (8th),
+_[mirage arcana](ref/spell/mirage-arcana)_ (10th), _[joyful rapture](ref/spell/joyful-rapture)_ (UM)
+(12th), _[waves of ecstasy](ref/spell/waves-of-ecstasy)_ (UM) (14th),
+_[euphoric tranquility](ref/spell/euphoric-tranquility)_ (APG) (16th),
 _[astral projection](ref/spell/astral-projection)_ (18th).
 
 **Discipline Powers:** You distort your own mind and perceptions, and can impress your altered

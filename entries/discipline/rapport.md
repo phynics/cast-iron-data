@@ -31,11 +31,12 @@ own mental gaps and develop new psychic powers.
 ### Bonus Spells
 
 _[Charm person](ref/spell/charm-person)_ (1st), _[enthrall](ref/spell/enthrall)_ (4th),
-_[coordinated effort](ref/spell/coordinated-effort)_ (6th), _[lesser geas](ref/spell/geas-lesser)_
-(8th), _[telepathy](ref/spell/telepathy)_\* (10th), _[battlemind link](ref/spell/battlemind-link)_
-(12th), _[mass hold person](ref/spell/hold-person-mass)_ (14th),
+_[coordinated effort](ref/spell/coordinated-effort)_ (APG) (6th),
+_[lesser geas](ref/spell/geas-lesser)_ (8th), _[telepathy](ref/spell/telepathy)_\* (10th),
+_[battlemind link](ref/spell/battlemind-link)_ (UM) (12th),
+_[mass hold person](ref/spell/hold-person-mass)_ (14th),
 _[mass charm monster](ref/spell/charm-monster-mass)_ (16th),
-_[overwhelming presence](ref/spell/overwhelming-presence)_ (18th).
+_[overwhelming presence](ref/spell/overwhelming-presence)_ (UM) (18th).
 
 **Discipline Powers:** Your powers meld several minds together, or allow you to more easily
 influence others.

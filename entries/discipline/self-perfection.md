@@ -32,7 +32,7 @@ otherwise tending to your body broadens your psychic powers.
 _[Expeditious retreat](ref/spell/expeditious-retreat)_ (1st),
 _[bear's endurance](ref/spell/bears-endurance)_ (4th), _[haste](ref/spell/haste)_ (6th),
 _[freedom of movement](ref/spell/freedom-of-movement)_ (8th),
-_[echolocation](ref/spell/echolocation)_ (10th), _[transformation](ref/spell/transformation)_
+_[echolocation](ref/spell/echolocation)_ (UM) (10th), _[transformation](ref/spell/transformation)_
 (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[iron body](ref/spell/iron-body)_
 (16th), _[akashic form](ref/spell/akashic-form)_\* (18th).
 

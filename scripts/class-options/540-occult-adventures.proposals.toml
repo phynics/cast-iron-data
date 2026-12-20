@@ -195,7 +195,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/pain"
 anchor = "bonus-spells"
-print = "_[Persuasive goad](ref/spell/persuasive-goad)_ (1st), _[pain strike](ref/spell/pain-strike)_ (4th), _[vampiric touch](ref/spell/vampiric-touch)_ (6th), _[mass pain strike](ref/spell/pain-strike-mass)_ (8th), _[synapse overload](ref/spell/synapse-overload)_\\* (10th), _[mass inflict pain](ref/spell/inflict-pain-mass)_\\* (12th), _[waves of exhaustion](ref/spell/waves-of-exhaustion)_ (14th), _[horrid wilting](ref/spell/horrid-wilting)_ (16th), _[mass suffocation](ref/spell/suffocation-mass)_ (18th)."
+print = "_[Persuasive goad](ref/spell/persuasive-goad)_ (UM) (1st), _[pain strike](ref/spell/pain-strike)_ (APG) (4th), _[vampiric touch](ref/spell/vampiric-touch)_ (6th), _[mass pain strike](ref/spell/pain-strike-mass)_ (APG) (8th), _[synapse overload](ref/spell/synapse-overload)_\\* (10th), _[mass inflict pain](ref/spell/inflict-pain-mass)_\\* (12th), _[waves of exhaustion](ref/spell/waves-of-exhaustion)_ (14th), _[horrid wilting](ref/spell/horrid-wilting)_ (16th), _[mass suffocation](ref/spell/suffocation-mass)_ (APG) (18th)."
 
 [[entry]]
 id = "ref/discipline/pain"
@@ -235,7 +235,7 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/psychedelia"
 anchor = "bonus-spells"
-print = "_[Polypurpose panacea](ref/spell/polypurpose-panacea)_ (1st), _[mad hallucination](ref/spell/mad-hallucination)_ (4th), _[synesthesia](ref/spell/synesthesia)_\\* (6th), _[confusion](ref/spell/confusion)_ (8th), _[mirage arcana](ref/spell/mirage-arcana)_ (10th), _[joyful rapture](ref/spell/joyful-rapture)_ (12th), _[waves of ecstasy](ref/spell/waves-of-ecstasy)_ (14th), _[euphoric tranquility](ref/spell/euphoric-tranquility)_ (16th), _[astral projection](ref/spell/astral-projection)_ (18th)."
+print = "_[Polypurpose panacea](ref/spell/polypurpose-panacea)_ (UM) (1st), _[mad hallucination](ref/spell/mad-hallucination)_ (UM) (4th), _[synesthesia](ref/spell/synesthesia)_\\* (6th), _[confusion](ref/spell/confusion)_ (8th), _[mirage arcana](ref/spell/mirage-arcana)_ (10th), _[joyful rapture](ref/spell/joyful-rapture)_ (UM) (12th), _[waves of ecstasy](ref/spell/waves-of-ecstasy)_ (UM) (14th), _[euphoric tranquility](ref/spell/euphoric-tranquility)_ (APG) (16th), _[astral projection](ref/spell/astral-projection)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/psychedelia"
@@ -275,7 +275,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/rapport"
 anchor = "bonus-spells"
-print = "_[Charm person](ref/spell/charm-person)_ (1st), _[enthrall](ref/spell/enthrall)_ (4th), _[coordinated effort](ref/spell/coordinated-effort)_ (6th), _[lesser geas](ref/spell/geas-lesser)_ (8th), _[telepathy](ref/spell/telepathy)_\\* (10th), _[battlemind link](ref/spell/battlemind-link)_ (12th), _[mass hold person](ref/spell/hold-person-mass)_ (14th), _[mass charm monster](ref/spell/charm-monster-mass)_ (16th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (18th)."
+print = "_[Charm person](ref/spell/charm-person)_ (1st), _[enthrall](ref/spell/enthrall)_ (4th), _[coordinated effort](ref/spell/coordinated-effort)_ (APG) (6th), _[lesser geas](ref/spell/geas-lesser)_ (8th), _[telepathy](ref/spell/telepathy)_\\* (10th), _[battlemind link](ref/spell/battlemind-link)_ (UM) (12th), _[mass hold person](ref/spell/hold-person-mass)_ (14th), _[mass charm monster](ref/spell/charm-monster-mass)_ (16th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (UM) (18th)."
 
 [[entry]]
 id = "ref/discipline/rapport"
@@ -320,7 +320,7 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/self-perfection"
 anchor = "bonus-spells"
-print = "_[Expeditious retreat](ref/spell/expeditious-retreat)_ (1st), _[bear's endurance](ref/spell/bears-endurance)_ (4th), _[haste](ref/spell/haste)_ (6th), _[freedom of movement](ref/spell/freedom-of-movement)_ (8th), _[echolocation](ref/spell/echolocation)_ (10th), _[transformation](ref/spell/transformation)_ (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[iron body](ref/spell/iron-body)_ (16th), _[akashic form](ref/spell/akashic-form)_\\* (18th)."
+print = "_[Expeditious retreat](ref/spell/expeditious-retreat)_ (1st), _[bear's endurance](ref/spell/bears-endurance)_ (4th), _[haste](ref/spell/haste)_ (6th), _[freedom of movement](ref/spell/freedom-of-movement)_ (8th), _[echolocation](ref/spell/echolocation)_ (UM) (10th), _[transformation](ref/spell/transformation)_ (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[iron body](ref/spell/iron-body)_ (16th), _[akashic form](ref/spell/akashic-form)_\\* (18th)."
 
 [[entry]]
 id = "ref/discipline/self-perfection"

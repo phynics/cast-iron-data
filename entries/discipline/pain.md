@@ -28,13 +28,14 @@ only when you suffer pain.
 
 ### Bonus Spells
 
-_[Persuasive goad](ref/spell/persuasive-goad)_ (1st), _[pain strike](ref/spell/pain-strike)_ (4th),
-_[vampiric touch](ref/spell/vampiric-touch)_ (6th), _[mass pain strike](ref/spell/pain-strike-mass)_
-(8th), _[synapse overload](ref/spell/synapse-overload)_\* (10th),
+_[Persuasive goad](ref/spell/persuasive-goad)_ (UM) (1st), _[pain strike](ref/spell/pain-strike)_
+(APG) (4th), _[vampiric touch](ref/spell/vampiric-touch)_ (6th),
+_[mass pain strike](ref/spell/pain-strike-mass)_ (APG) (8th),
+_[synapse overload](ref/spell/synapse-overload)_\* (10th),
 _[mass inflict pain](ref/spell/inflict-pain-mass)_\* (12th),
 _[waves of exhaustion](ref/spell/waves-of-exhaustion)_ (14th),
 _[horrid wilting](ref/spell/horrid-wilting)_ (16th),
-_[mass suffocation](ref/spell/suffocation-mass)_ (18th).
+_[mass suffocation](ref/spell/suffocation-mass)_ (APG) (18th).
 
 **Discipline Powers:** Your powers allow you to cause and endure pain.
 
