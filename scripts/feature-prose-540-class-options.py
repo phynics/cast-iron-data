@@ -581,7 +581,8 @@ BLOOD_PREREQUISITE_INTROS = {
 
 def marked_head_intro(book: str, entry_id: str) -> str:
     """The printed intro sentence for a marked head, read from its book during --compare."""
-    text, _ = INTRO_MARK_TEXT.get((book, entry_id.split("/")[1]), INTRO_MARK.get("by", {}).get(entry_id.split("/")[1], ("", 0)))
+    family = entry_id.split("/")[1]
+    text, _ = INTRO_MARK_TEXT.get((book, entry_id), INTRO_MARK_TEXT.get((book, family), INTRO_MARK.get("by", {}).get(family, ("", 0))))
     if book == "ultimate-wilderness" and entry_id.split("/")[1] == "discovery" and not text:
         text = "Discoveries marked with a dagger (†) modify bombs and do not stack."
     text = text.replace("(*)", r"(\*)")
@@ -1207,13 +1208,27 @@ class SingleOptionRegion:
     end: str
     intro: tuple[int, int, int, int] | None = None
     intro_start: str = ""
+    region_folios: tuple[int, ...] = ()
+    continuations: tuple[int, ...] = ()
 
 
 # PDF text rectangles (first/last x and y), verified against the printed folios.
 # Seek the Taken's two rectangles continue the same paragraph across columns.
 LION_TALENT_INTRO = (176, 446, 184, 238)
 ANTHOLOGY_EXPLOIT_INTRO = (468, 800, 186, 240)
+APG_ACID_BOMB = "ref/discovery/acid-bomb"
 SINGLE_OPTION_REGIONS = {
+    APG_ACID_BOMB: SingleOptionRegion(
+        "advanced-players-guide", 29, "Acid Bomb", "Acid bomb*:",
+        ((108, 445, 618, 672),), "round later.", region_folios=(29,)),
+    "ref/exploit/bloodline-development": SingleOptionRegion(
+        "advanced-class-guide", 10, "Bloodline Development", "Bloodline Development:",
+        ((108, 445, 834, 996), (108, 445, 1014, 1050), (468, 800, 582, 654), (468, 800, 672, 744)),
+        "of her bloodline.", region_folios=(10, 10, 10, 10), continuations=(2,)),
+    "ref/exploit/lingering-acid": SingleOptionRegion(
+        "advanced-class-guide", 13, "Lingering Acid (Su)", "Lingering Acid (Su):",
+        ((468, 800, 978, 1050), (108, 445, 546, 726)), "jet exploit to select this exploit.",
+        region_folios=(13, 14), continuations=(1,)),
     "ref/arcanedisc/bonded-mask": SingleOptionRegion(
         "pathfinder-80-empty-graves", 26, "Bonded Mask", "Bonded Mask:",
         ((122, 445, 277, 421),), "allow saving throws.",
@@ -1275,12 +1290,84 @@ def region_runs(source, physical, bounds):
     return fp.merge_runs(out)
 
 
+def unique_pdf_folio(source, folio, entry_id):
+    pages = [page for page, printed in source.printed.items() if printed == folio]
+    if len(pages) != 1:
+        raise ValueError(f"{entry_id}: could not locate printed folio {folio} exactly once")
+    return pages[0]
+
+
+PURITY_INQUISITIONS = {
+    "ref/inquisition/final-rest": (
+        "Final Rest", (22,), ((477, 801, 621, 621), (468, 801, 639, 675),
+                             (468, 801, 693, 747), (468, 801, 765, 855)),
+        ("Deities", "Granted Powers", "Disrupt Animation (Sp)", "Unravel Animation (Su)"),
+        "your Wisdom modifier."),
+    "ref/inquisition/recovery": (
+        "Recovery", (22, 23), ((468, 801, 909, 909), (468, 801, 927, 945),
+                               (468, 801, 963, 1089), (107, 444, 423, 459), (107, 444, 477, 531)),
+        ("Deities", "Granted Powers", "Focused Search (Ex)", "Locate Focus (Sp)"),
+        "1 mile per level."),
+}
+
+
+def purity_inquisition_section(source, entry_id):
+    """Use the visually verified right column of p. 22 and Recovery's continuation on p. 23."""
+    title, folios, boxes, heads, end = PURITY_INQUISITIONS[entry_id]
+    first = folios[0] + 2
+    last = folios[-1] + 2
+    paras = [region_runs(source, first if i < 3 else last, box) for i, box in enumerate(boxes)]
+    if first != last:
+        paras[2].extend([(" ", False, False), *paras.pop(3)])
+    blocks = [fp.Para("title", [(title, True, False)], folios[0], 0)]
+    for i, (runs, head) in enumerate(zip(paras, heads, strict=True)):
+        raw = " ".join("".join(text for text, _, _ in runs).split())
+        raw = re.sub(r"\bi(?=\s*(?:/2|minute|mile)\b)", "1", raw)
+        if not raw.startswith(head + ":"):
+            raise ValueError(f"{entry_id}: missing verified printed head {head!r}")
+        text = raw[len(head) + 1:].strip()
+        if i == 0 and not text.endswith("."):
+            text += "."  # The run-in deity list omits a terminal stop.
+        blocks.append(fp.Para("para", [(head, True, False), (": " + text, False, False)],
+                              folios[-1] if i == 3 else folios[0], 0))
+    if not blocks[-1].plain().endswith(end):
+        raise ValueError(f"{entry_id}: the printed end boundary changed")
+    return blocks
+
+
+def read_apg_bomb_mark(source):
+    # The two keyed sentences share lines with the surrounding Discovery rules.
+    physical = unique_pdf_folio(source, 28, APG_ACID_BOMB)
+    runs = region_runs(source, physical, (468, 800, 960, 1014))
+    text = clean_full_printed_head("".join(part for part, _, _ in runs))
+    matches = re.findall(
+        r"Discoveries that modify bombs that are marked with an asterisk \(\*\) do not stack\. "
+        r"Only one such discovery can be applied to an individual bomb\.", text)
+    if len(matches) != 1:
+        raise ValueError("Advanced Player's Guide p. 28: could not verify the bomb asterisk rule")
+    INTRO_MARK_TEXT[("advanced-players-guide", APG_ACID_BOMB)] = (matches[0], 28)
+    return marked_head_intro("advanced-players-guide", APG_ACID_BOMB)
+
+
 def single_option_region_print(source, entry_id, page, links=()):
     spec = SINGLE_OPTION_REGIONS[entry_id]
+    if page not in (None, spec.page):
+        raise ValueError(f"{entry_id}: expected printed folio {spec.page}")
     physical = spec.page + 2
-    if page not in (None, spec.page) or source.printed.get(physical) != spec.page:
-        raise ValueError(f"{entry_id}: expected printed folio {spec.page} at PDF page {physical}")
-    paras = [region_runs(source, physical, box) for box in spec.regions]
+    if spec.region_folios:
+        physical = unique_pdf_folio(source, spec.page, entry_id)
+        pages = [unique_pdf_folio(source, folio, entry_id) for folio in spec.region_folios]
+    else:
+        if source.printed.get(physical) != spec.page:
+            raise ValueError(f"{entry_id}: expected printed folio {spec.page} at PDF page {physical}")
+        pages = [physical] * len(spec.regions)
+    paras = []
+    for i, (pdf_page, box) in enumerate(zip(pages, spec.regions, strict=True)):
+        runs = region_runs(source, pdf_page, box)
+        if i in spec.continuations:
+            paras[-1].extend([(" ", False, False), *runs])
+        else:
+            paras.append(runs)
     raw = "".join(text for text, _, _ in paras[0])
     match = re.match(r"\s*" + r"\s+".join(re.escape(word) for word in spec.printed_label.split()), raw)
     end = clean_full_printed_head("".join(text for text, _, _ in paras[-1]))
@@ -1307,6 +1394,8 @@ def single_option_region_print(source, entry_id, page, links=()):
     lost = intro_lost + body_lost
     if lost:
         raise ValueError(f"{entry_id}: could not place original links: {', '.join(lost)}")
+    if entry_id == APG_ACID_BOMB:
+        intro_printed = read_apg_bomb_mark(source)
     return prepend_intro(printed, intro_printed), spec.head
 
 
@@ -1321,12 +1410,17 @@ def compare_single_option_region(entry, source):
     note = f"Verified printed folio {spec.page} and bounded option text"
     if spec.intro:
         note += ", including the applicable introduction"
+    if entry.id == APG_ACID_BOMB:
+        note += "; opens with print's sentence about the mark (the section intro)"
     if entry.id == "ref/hkdiscipline/seek-the-taken":
         note += ". Corrects the printed article in 'when a Order' to 'when an Order'"
     if reviewed:
         note += f". Retires the resolution of #537 ({reviewed})"
+    last = spec.region_folios[-1] if spec.region_folios else spec.page
+    citation = str(spec.page) if last == spec.page else f"{spec.page}-{last}"
     return [dict(entry=entry.id, feature=head, anchor=fp.anchor_of(imported), shape="single", section="",
-                 book=spec.book, page=str(spec.page), by="", level_import="", level="", ability_tag=ability_tag_of(head),
+                 book=spec.book, page=citation,
+                 by="", level_import="", level="", ability_tag=ability_tag_of(head),
                  verdict="differ", reviewed_537="yes" if reviewed else "", status="print", links_lost="", print=printed,
                  span_sha256=span, print_sha256=hashlib.sha256(printed.encode()).hexdigest(), note=note + ".")]
 
@@ -4313,6 +4407,15 @@ def run_audit(args) -> int:
     return 0
 
 
+def select_entries(entries, ids):
+    if not ids:
+        return entries
+    missing = set(ids) - {entry.id for entry in entries}
+    if missing:
+        raise SystemExit("class options outside the selected book or families: " + ", ".join(sorted(missing)))
+    return [entry for entry in entries if entry.id in ids]
+
+
 def run_compare(args) -> int:
     global CORPUS_ROOT
     corpus = Path(args.corpus).resolve()
@@ -4422,6 +4525,7 @@ def run_compare(args) -> int:
     entries = [x for x in everything if not families or x.id.split("/")[1] in families]
     if book == "ranged-tactics-toolbox":
         entries = [x for x in entries if x.id in RANGED_SINGLE_OPTIONS]
+    entries = select_entries(entries, args.entries)
     cen = census(entries)
     rows, props = [], {}
     for e in entries:
@@ -4468,9 +4572,9 @@ def run_compare(args) -> int:
     entries_by_id = {entry.id: entry for entry in everything}
     compared = {r["entry"] for r in rows}
     selected = {e.id for e in entries}
-    # Preserve pending reviews only for families outside this comparison.
+    # Preserve pending reviews outside a scoped comparison.
     kept = [r for r in ledger_before if r["entry"] not in compared and
-            (r["status"] == LEDGER or (families and r["entry"] in entries_by_id and r["entry"] not in selected))]
+            (r["status"] == LEDGER or ((args.entries or (families and r["entry"] in entries_by_id)) and r["entry"] not in selected))]
     kept_keys = {(eid, f["anchor"]) for eid, features in ledger_props.items() for f in features if f["print"]}
     for r in kept:
         if counts_for_duplicate_check(r) and (r["entry"], r["anchor"]) in kept_keys:
@@ -4488,9 +4592,9 @@ def run_compare(args) -> int:
                              or (book == "ultimate-combat" or book in INTRIGUE_INQUISITIONS) and families == {"inquisition"}
                              or book == "blood-of-shadows" and families and families <= {"blessing", "blrgbloodline", "discipline"})
     props.update(retained_proposals(corpus, book, kept, ledger_props, bk, entries_by_id,
-                                    refresh_written=not bounded_families_only))
+                                    refresh_written=not (args.entries or bounded_families_only)))
     if book == "inner-sea-world-guide":
-        for row in kept + rows:
+        for row in (rows if args.entries else kept + rows):
             if row["entry"].startswith("ref/hkdiscipline/") and not row["note"] and row["status"] in (*SETTLED, LEDGER):
                 row["note"] = f"The Inner Sea World Guide p. {row['page'].split('-')[0]} gives the order in the discipline heading."
     write_tsv(tsv_file(corpus, book), sorted(kept + rows, key=lambda r: r["entry"]))
@@ -4933,6 +5037,9 @@ def refresh_written_proposal(corpus: Path, book: str, row: dict, original: str, 
     if book == "pathfinder-unchained":
         printed = pathfinder_unchained_links(entry_id, clean_pathfinder_unchained_print(printed))
     printed = class_option_errata(corpus, entry_id, printed)
+    if book == "advanced-players-guide" and entry_id == APG_ACID_BOMB and bk is not None:
+        # Keep p. 29 as the option folio while refreshing the keyed rule from p. 28.
+        return prepend_intro(printed, read_apg_bomb_mark(bk))
     if has_printed_group_line(book, entry_id) and bk is not None and entries_by_id is not None:
         entry = entries_by_id.get(entry_id)
         page_match = re.match(r"\d+", row["page"])
@@ -5143,7 +5250,7 @@ def run_write(args) -> int:
     by_entry: dict[str, list[dict]] = {}
     for r in rows:
         by_entry.setdefault(r["entry"], []).append(r)
-    entries = load_class_options(corpus, book, families)
+    entries = select_entries(load_class_options(corpus, book, families), args.entries)
     props = {}
     for e in entries:
         mine = by_entry.get(e.id, [])
@@ -5184,7 +5291,8 @@ def run_write(args) -> int:
                 )
                 if book == "monster-hunters-handbook" and "marked with an asterisk" in intro:
                     body = e.body if norm(e.body).startswith(norm(intro)) else prepend_intro(e.body, intro)
-                elif book in {"champions-of-purity", "blood-of-the-moon"} and has_intro and keyed_intro_present(e.body, intro):
+                elif (book in {"champions-of-purity", "blood-of-the-moon"}
+                      or (book == "advanced-players-guide" and e.id == APG_ACID_BOMB)) and has_intro and keyed_intro_present(e.body, intro):
                     body = e.body
                 elif has_intro or has_group_intro:
                     assert proposal.startswith(intro), f"{e.id}: proposal lacks the printed intro for its marked head or group line"
@@ -5435,6 +5543,29 @@ def self_test() -> int:
     rejects(lambda: single_option_region_print(invoke_book, invoke, 46), "a different cited folio cannot bind the sidebar")
     truncated_book = dataclasses.replace(invoke_book, pages={49: invoke_page[:-1]})
     rejects(lambda: single_option_region_print(truncated_book, invoke, 47), "a truncated sidebar cannot settle")
+
+    apg_intro = [(960, 468, 1, "as uncovering other discoveries. Discoveries that modify", 332),
+                 (978, 468, 1, "bombs that are marked with an asterisk (*) do not stack.", 332),
+                 (996, 468, 1, "Only one such discovery can be applied to an individual", 332),
+                 (1014, 468, 1, "bomb. The DC of any saving throw called for by a discovery", 332)]
+    apg_option = [(618, 122, 1, "<i>Acid bomb*</i>: The alchemist creates a bomb.", 318),
+                   (636, 468, 1, "Delayed bomb belongs to the other column.", 332),
+                   (672, 108, 1, "It deals more damage 1 round later.", 332),
+                   (690, 122, 1, "Combine extracts begins here.", 318)]
+    apg = fp.Book({"1": 12}, {29: apg_intro, 30: apg_option}, {29: 28, 30: 29}, set())
+    eq(single_option_region_print(apg, APG_ACID_BOMB, 29),
+       ("Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. "
+        "Only one such discovery can be applied to an individual bomb.\n\n"
+        "The alchemist creates a bomb. It deals more damage 1 round later.", "Acid Bomb"),
+       "APG Acid bomb preserves the exact two keyed sentences and excludes both neighboring spans")
+    unmarked = [(top, left, font, raw.replace("bomb*", "bomb"), width)
+                for top, left, font, raw, width in apg_option]
+    rejects(lambda: single_option_region_print(dataclasses.replace(apg, pages={29: apg_intro, 30: unmarked}),
+                                                APG_ACID_BOMB, 29),
+            "APG Acid bomb requires the printed star before applying the keyed rule")
+    eq(marked_head_intro("advanced-players-guide", "ref/discovery/precise-bombs"), "",
+       "the APG Acid bomb rule does not attach to an unrelated option")
+    INTRO_MARK_TEXT.pop(("advanced-players-guide", APG_ACID_BOMB))
 
     def um_block(label, prose="", page=34):
         runs = [(label, True, False)]
@@ -6596,7 +6727,7 @@ def self_test() -> int:
         eq(run_check(argparse.Namespace(corpus=str(root), book="advanced-players-guide")), 1, "run_check --book fails when plain text differs from proposal")
     with tempfile.TemporaryDirectory() as td:
         root = Path(td)
-        args = argparse.Namespace(corpus=td, book="fixture", families=None, checker=None)
+        args = argparse.Namespace(corpus=td, book="fixture", families=None, checker=None, entries=None)
         eid, neighbour = "ref/domain/aquatic", "ref/talent/neighbour"
         anchor = "granted-powers"
         first, last = "The first power grants sight.", "The second power grants flight."
@@ -6673,9 +6804,13 @@ def main() -> int:
     ap.add_argument("--checker", help="the cast-iron-corpus binary: `--write` runs its `fmt` afterwards")
     ap.add_argument("--book")
     ap.add_argument("--families")
+    ap.add_argument("--entry", dest="entries", action="append", help="limit compare or write to this exact entry ID (repeatable)")
     ap.add_argument("--books")
     ap.add_argument("--cache")
     args = ap.parse_args()
+    if args.entries and (not args.book or not (args.compare or args.write)
+                         or args.audit or args.neighbours or args.ability_type or args.headings or args.check):
+        ap.error("--entry requires --book and --compare or --write")
     if args.self_test:
         return self_test()
     if args.audit:
