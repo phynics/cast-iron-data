@@ -13,11 +13,14 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "inspired-rhetoric" },
+  { anchor = "blessed-correction", level = 4 },
+  { anchor = "awaken-discontent", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** Any
+**Deities:** Any.
 
 Moved by divine disapproval of your church's mistakes, you seek to correct them however you can.
 
@@ -25,29 +28,23 @@ Moved by divine disapproval of your church's mistakes, you seek to correct them 
 
 You can speak with divine persuasiveness.
 
-**Inspired Rhetoric (Ex)**
+## Inspired Rhetoric (Ex) {#inspired-rhetoric}
 
-**Ability:** You use your Wisdom modifier in place of your Charisma modifier when making
+You use your Wisdom modifier in place of your Charisma modifier when making
 [Diplomacy](ref/skill/diplomacy), [Intimidate](ref/skill/intimidate), and
 [Perform](ref/skill/perform-any) (oratory) checks. Perform (oratory) is an inquisitor class skill
 for you.
 
-**Blessed Correction (Ex)**
+## Blessed Correction (Ex) {#blessed-correction}
 
-**Gained:** At 4th Level
+At 4th level, when you make a Diplomacy, Intimidate, or Perform (oratory) check, you may roll twice
+and take the more favorable result. You can use this ability a number of times per day equal to your
+Wisdom bonus.
 
-**Passive:** When you make a Diplomacy, Intimidate, or Perform (oratory) check, you may roll twice
-and take the more favorable result.
+## Awaken Discontent (Su) {#awaken-discontent}
 
-**Usage:** Wisdom modifier times/day
-
-**Awaken Discontent (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** You can deliver a stirring speech condemning the mistakes of those in power and calling
-for reform, causing the target of your rhetoric to be affected by
-[charm person](ref/spell/charm-person) with a caster level equal to your inquisitor level and a save
-DC of 10 + 1/2 your inquisitor level + your Wisdom modifier.
-
-**Usage:** Wisdom modifier times/day
+At 8th level, you can deliver a stirring speech condemning the mistakes of those in power and
+calling for reform, causing the target of your rhetoric to be affected by
+_[charm person](ref/spell/charm-person)_ with a caster level equal to your inquisitor level and a
+save DC of 10 + 1/2 your inquisitor level + your Wisdom modifier. You may use this ability a number
+of times per day equal to your Wisdom modifier.

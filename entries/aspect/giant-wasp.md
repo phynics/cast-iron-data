@@ -13,50 +13,35 @@ page = "22"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 The aspect of the wasp grants flight and a venomous sting, as well as great mental resistance. A
 giant wasp's alternate attack is sting (P).
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Passive:** You gain a +4 bonus on Will saves against mind-affecting affects.
+You gain a +4 bonus on Will saves against mind-affecting affects. This bonus increases to +6 at 8th
+level and +8 at 15th level.
 
-**At 8th level,** the bonus increases to +6.
+## Major Form {#major-form}
 
-**At 15th level,** the bonus increases to +8.
+Your shape changes to that of a [giant wasp](ref/monster/wasp-giant-wasp) (_Bestiary_ 275). This
+ability uses the _[vermin shape](ref/spell/vermin-shape-1)_ spell, rather than
+_[beast shape](ref/spell/beast-shape-1)_, for the purposes of wild shape. While in this form, you
+gain a fly speed of 40 feet (clumsy), and swarms and vermin do not attack you unless magically
+commanded to do so. At 8th level, this fly speed increases to 60 feet (average), and you gain a
+sting attack usable a number of times per day equal to 3 + your Wisdom modifier, which applies the
+following poison. At 15th level, your fly speed increases to 80 feet (good), and you can attempt to
+gain control of a mindless swarm as a full-round action. To gain control of the swarm, you must
+succeed at a Charisma check against a DC of 10 + the swarm's CR. You can direct the swarm to
+disperse, remain in a designated location, or attack an opponent. This control lasts for a number of
+rounds equal to [half](ref/misc/fractions-and-rounding) your shifter level.
 
-**Major Form**
+**Wasp Venom (Ex):** Sting—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution
+modifier; _frequency_ 1/round for 4 rounds; _effect_ 1d3 Dex damage; _cure_ 2 consecutive saves.
 
-**Ability:** Your shape changes to that of a [giant wasp](ref/monster/wasp-giant-wasp). This ability
-uses the [vermin shape](ref/spell/vermin-shape-1) spell, rather than
-[beast shape](ref/spell/beast-shape-1), for the purposes of wild shape. While in this form, you gain
-a fly speed of 40 feet (clumsy), and swarms and vermin do not attack you unless magically commanded
-to do so.
-
-**At 8th level,** this fly speed increases to 60 feet (average), and you gain a sting attack usable
-a number of times per day equal to 3 + your Wisdom modifier, which applies the following poison.
-
-**At 15th level,** your fly speed increases to 80 feet (good), and you can attempt to gain control
-of a mindless swarm as a **full-round action**. To gain control of the swarm, you must succeed at a
-Charisma check against a DC of 10 + the swarm's CR. You can direct the swarm to disperse, remain in
-a designated location, or attack an opponent. This control lasts for a number of rounds equal to
-[half](ref/misc/fractions-and-rounding) your shifter level.
-
-**Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
-
-**Wasp Venom**
-
-**Type:** Poison (Sting-injury)
-
-**Save:** Fortitude 10 + 1/2 your shifter level + your Con modifier
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** Dexterity damage 1d3
-
-**Cure:** 2 saves
-
-**Alternate Natural Attacks**
-
-**Details:** Sting (P)
+**Functions As:** _[Vermin Shape II](ref/spell/vermin-shape-2)_.

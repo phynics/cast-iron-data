@@ -1,0 +1,241 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/spirit/aeon"
+anchor = "opening"
+print = "An [aeon](ref/family/aeon) is an inscrutable force that dispassionately seeks to bring perfect balance to the multiverse."
+
+[[entry]]
+id = "ref/spirit/aeon"
+anchor = "alignment"
+print = "Neutral."
+
+[[entry]]
+id = "ref/spirit/aeon"
+anchor = "spirits"
+print = "[Akhana](ref/monster/aeon-akhana) (guardian), [bythos](ref/monster/aeon-bythos) (archmage), [lipika](ref/monster/aeon-lipika) (hierophant), [paracletus](ref/monster/aeon-paracletus) (marshal), and [pleroma](ref/monster/aeon-pleroma) (champion), [theletos](ref/monster/aeon-theletos) (trickster)."
+
+[[entry]]
+id = "ref/spirit/aeon"
+anchor = "taboos"
+print = "Choose one of the following: you must not be the willing target of a spell or ability that grants a morale bonus; you must not consciously lie or attempt to deceive; you must not purposefully end the life or stop the bleeding (through skill or magic) of a dying creature."
+
+[[entry]]
+id = "ref/spirit/aeon"
+anchor = "void-form"
+print = "You gain a +2 deflection bonus to your AC. In addition, there is a 50% chance that a confirmed critical hit against you is negated, and the damage is rolled normally; this chance doesn't stack with any provided by similar abilities, such as from a suit of armor with the light, medium, or heavy [fortification](ref/magic-enh/fortification) special ability."
+
+[[entry]]
+id = "ref/spirit/aeon"
+anchor = "telepathy"
+print = "You can mentally communicate with any other creature within 100 feet that has a language. It is possible to telepathically address multiple creatures at once, although maintaining a telepathic conversation with more than one creature at a time is just as difficult as simultaneously speaking and listening to multiple people at the same time."
+
+[[entry]]
+id = "ref/spirit/agathion"
+anchor = "opening"
+print = "An [agathion](ref/family/agathion) is an animal-like spirit from Nirvana, a defender of innocence and a champion of good."
+
+[[entry]]
+id = "ref/spirit/agathion"
+anchor = "alignment"
+print = "Neutral good."
+
+[[entry]]
+id = "ref/spirit/agathion"
+anchor = "spirits"
+print = "[Avoral](ref/monster/agathion-avoral) (guardian), [bishop](ref/monster/agathion-bishop-agathion) (hierophant), [cervinal](ref/monster/agathion-cervinal) (marshal), [leonal](ref/monster/agathion-leonal) (champion), [reptial](ref/monster/agathion-reptial) (archmage), and [vulpinal](ref/monster/agathion-vulpinal) (trickster)."
+
+[[entry]]
+id = "ref/spirit/agathion"
+anchor = "taboos"
+print = "Choose one of the following: you must act aggressively to best (though not necessarily slay) evil foes; you must provide whatever service you can to promote good in the world and help the innocent, as long as such actions do not impair or prevent you from doing good in the future; you must offer your full protection and support to nonevil innocents who are in need of your service."
+
+[[entry]]
+id = "ref/spirit/agathion"
+anchor = "lay-on-hands"
+print = "You gain the [lay on hands](ref/ability/lay-on-hands) class feature, using your medium level as your effective paladin level."
+
+[[entry]]
+id = "ref/spirit/agathion"
+anchor = "voice-of-nirvana"
+print = "You can speak to beasts and men alike as a standard action, gaining the benefits of _[speak with animals](ref/spell/speak-with-animals)_ and _[tongues](ref/spell/tongues)_ simultaneously. You can use this ability for up to 10 minutes per day per medium level. These minutes don't need to be consecutive, but must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/spirit/angel"
+anchor = "opening"
+print = "An [angel](ref/family/angel) is a servant of the good-aligned planes, a voice of unity and cooperation among celestial beings."
+
+[[entry]]
+id = "ref/spirit/angel"
+anchor = "alignment"
+print = "Any good."
+
+[[entry]]
+id = "ref/spirit/angel"
+anchor = "spirits"
+print = "[Astral deva](ref/monster/angel-astral-deva) (trickster), [balisse](ref/monster/angel-balisse) (hierophant), [empyrean](ref/monster/angel-empyrean) (archmage), [movanic deva](ref/monster/angel-movanic-deva) (champion), [planetar](ref/monster/angel-planetar) (marshal), and [solar](ref/monster/angel-solar) (guardian)."
+
+[[entry]]
+id = "ref/spirit/angel"
+anchor = "taboos"
+print = "Choose one of the following: you must not ignore an opportunity to destroy or hinder an evil creature or organization unless doing so would put innocents in harm's way; you must always offer your foes a chance to peacefully surrender to you, and you must accept and honor any such terms that your foes agree to; you must offer whatever support and assistance you can spare to any creature that asks such service from you, provided your actions do not further the cause of evil."
+
+[[entry]]
+id = "ref/spirit/angel"
+anchor = "protective-aura"
+print = "You gain a +4 deflection bonus to your AC and a +4 resistance bonus on saving throws against attacks made by or effects created by evil creatures. In addition, you are protected from effects created by evil creatures that possess you or exert mental control over you, as per _[protection from evil](ref/spell/protection-from-evil)_. As a standard action, you can project this benefit to allies within 10 feet as an aura. You may use this ability for a number of rounds per day equal to your medium level. These rounds don't need to be consecutive."
+
+[[entry]]
+id = "ref/spirit/angel"
+anchor = "truespeech"
+print = "You gain _[tongues](ref/spell/tongues)_ as a constant [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to your medium level."
+
+[[entry]]
+id = "ref/spirit/archon"
+anchor = "opening"
+print = "An [archon](ref/family/archon) is a celestial defender of Heaven, righteousness and justice personified."
+
+[[entry]]
+id = "ref/spirit/archon"
+anchor = "alignment"
+print = "Lawful good."
+
+[[entry]]
+id = "ref/spirit/archon"
+anchor = "spirits"
+print = "[Codex archon](ref/monster/archon-codex-archon) (archmage), [hound archon](ref/monster/archon-hound-archon) (champion), [shield archon](ref/monster/archon-shield-archon) (guardian), [spyglass archon](ref/monster/archon-spyglass-archon) (trickster), [star archon](ref/monster/archon-star-archon) (hierophant), and [trumpet archon](ref/monster/archon-trumpet-archon) (marshal)."
+
+[[entry]]
+id = "ref/spirit/archon"
+anchor = "taboos"
+print = "Choose one of the following: you must promote and uphold the tenants of law and good, and may never willingly break a law that is fair and just; you must act with honor and integrity at all times; you must eschew all vices and sinful temptations or desires."
+
+[[entry]]
+id = "ref/spirit/archon"
+anchor = "aura-of-menace"
+print = "As a swift action, you activate a righteous aura that embodies your outsider's fury. Hostile creatures within a 20-foot radius of you must succeed at a Will save (DC = 10 + half your medium level + your Charisma modifier) or take a -2 penalty on attack rolls, on saving throws, and to AC. This penalty lasts for 1 minute, or until you become frightened, panicked, paralyzed, stunned, unconscious, or otherwise prevented from participating in the current encounter. Whether or not a creature fails its save, it can't be affected by your aura again for 24 hours."
+
+[[entry]]
+id = "ref/spirit/archon"
+anchor = "teleportation"
+print = "Add _[dimension door](ref/spell/dimension-door)_ to your medium spell list and list of spells known as a 4th-level spell. In addition, you can cast _[dimension door](ref/spell/dimension-door)_ as a [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to your Charisma modifier, using your medium level as the spell's caster level."
+
+[[entry]]
+id = "ref/spirit/azata"
+anchor = "opening"
+print = "An [azata](ref/family/azata) is a whimsical outsider from Elysium, a living embodiment of freedom and goodness."
+
+[[entry]]
+id = "ref/spirit/azata"
+anchor = "alignment"
+print = "Chaotic good."
+
+[[entry]]
+id = "ref/spirit/azata"
+anchor = "spirits"
+print = "[Bralani](ref/monster/azata-bralani) (champion), [ghaele](ref/monster/azata-ghaele) (hierophant), [lillend](ref/monster/azata-lillend) (marshal), [raelis](ref/monster/azata-raelis) (archmage), [uinuja](ref/monster/azata-uinuja) (guardian), and [yamah](ref/monster/azata-yamah) (trickster)."
+
+[[entry]]
+id = "ref/spirit/azata"
+anchor = "taboos"
+print = "Choose one of the following: whenever you encounter fine art, food, or performances, you must take no actions for 1d4+1 rounds other than to indulge in your find or until you see a potential or obvious threat (as per the fascinated condition); you must attempt any challenge or obstacle that blocks your path unless doing so would be obviously harmful to you or those under your care; you must always offer support and protection to any nonevil creature that is unable to protect itself."
+
+[[entry]]
+id = "ref/spirit/azata"
+anchor = "slip-the-surly-bonds"
+print = "You can ignore impediments to your mobility. For a number of rounds per day equal to your medium level, you can move normally regardless of magical effects that impede movement, as if you were affected by _[freedom of movement](ref/spell/freedom-of-movement)_. In addition, you can cast _[liberating command](ref/spell/liberating-command)_ (UC) as a [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to your Charisma modifier, using your medium level as the spell's caster level."
+
+[[entry]]
+id = "ref/spirit/azata"
+anchor = "gift-of-flight"
+print = "You grow feathery wings as a swift action, which otherwise function as per _[fly](ref/spell/fly)_. You can use this ability for a number of minutes each day equal to your medium level. These minutes don't need to be consecutive, but must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/spirit/daemon"
+anchor = "opening"
+print = "A [daemon](ref/family/daemon) is a nihilistic fiend from Abaddon, an entity obsessed with the eradication of mortal life."
+
+[[entry]]
+id = "ref/spirit/daemon"
+anchor = "alignment"
+print = "Neutral evil."
+
+[[entry]]
+id = "ref/spirit/daemon"
+anchor = "spirits"
+print = "[Astradaemon](ref/monster/daemon-astradaemon) (hierophant), [ceustodaemon](ref/monster/daemon-ceustodaemon) (guardian), [derghodaemon](ref/monster/daemon-derghodaemon) (champion), [phasmadaemon](ref/monster/daemon-phasmadaemon) (trickster), [purrodaemon](ref/monster/daemon-purrodaemon) (marshal), and [venedaemon](ref/monster/daemon-venedaemon) (archmage)."
+
+[[entry]]
+id = "ref/spirit/daemon"
+anchor = "taboos"
+print = "Choose one of the following: you must painfully end the life of a single mortal creature (with no fewer than half your Hit Dice) per day, provided that doing so does not jeopardize your own safety; you must take every opportunity to manipulate and coerce others into performing self-deprecating and self-destructive actions; you must consume a bit of every mortal creature you slay, be it flesh or soul."
+
+[[entry]]
+id = "ref/spirit/daemon"
+anchor = "summon-daemon"
+print = "You can summon a servant of Abaddon as a standard action. This functions as per _[summon monster II](ref/spell/summon-monster-2)_, but you can summon only animals with the [fiendish template](ref/template/fiendish) or outsiders with the [daemon](ref/subtype/daemon) subtype—including any daemon from the Expanded Monster Summoning Options table (Pathfinder Player Companion: Monster Summoner's Handbook 28). This ability can summon only one creature, regardless of the list used. For every 2 medium levels beyond 6th, the level of the summon monster spell increases by 1 (to a maximum of summon monster IX at 20th level). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/spirit/daemon"
+anchor = "consume-the-soul"
+print = "You can consume or imprison the soul of a dying creature. You gain the ability to cast _[death knell](ref/spell/death-knell)_ as a [spell-like ability](ref/umr/spell-like-abilities) three times per day using your medium level as the spell's caster level. Instead of gaining the normal benefits of this spell when the target fails its save, you can instead lock the target's soul within a [soul gem](ref/spell/create-soul-gem), functioning like the soul lock ability of a [cacodaemon](ref/monster/daemon-cacodaemon) (Pathfinder RPG Bestiary 2 64). You count as an evil outsider for the purpose of determining whether you receive a benefit when you ingest a soul gem created by the soul lock ability."
+
+[[entry]]
+id = "ref/spirit/demon"
+anchor = "opening"
+print = "A [demon](ref/family/demon) is a fiendish spawn of the fecund Abyss, discord and destruction made flesh."
+
+[[entry]]
+id = "ref/spirit/demon"
+anchor = "alignment"
+print = "Chaotic evil."
+
+[[entry]]
+id = "ref/spirit/demon"
+anchor = "spirits"
+print = "[Glabrezu](ref/monster/demon-glabrezu) (archmage), [incubus](ref/monster/demon-incubus) (guardian), [marilith](ref/monster/demon-marilith) (marshal), [succubus](ref/monster/demon-succubus) (trickster), [vilsteth](ref/monster/demon-vilsteth) (hierophant), and [vrock](ref/monster/demon-vrock) (champion)."
+
+[[entry]]
+id = "ref/spirit/demon"
+anchor = "taboos"
+print = "Choose one of the following: you must not ignore an opportunity to destroy something (or someone) precious to those who actively oppose your plans or goals; you must take every opportunity to tempt or coerce others into embracing their most sinful desires, and you must partake in such delights at every opportunity; you must take every opportunity to inflict physical or emotional pain upon others, provided such indulgences do not detract from your personal goals or safety."
+
+[[entry]]
+id = "ref/spirit/demon"
+anchor = "summon-demon"
+print = "You can summon a horror from the Abyss as a standard action. This functions as per _[summon monster II](ref/spell/summon-monster-2)_, but you can summon only animals with the [fiendish template](ref/template/fiendish) or outsiders with the [demon](ref/subtype/demon) subtype—including any demon from the Expanded Monster Summoning Options table (Pathfinder Player Companion: Monster Summoner's Handbook 28). This ability can summon only one creature, regardless of the list used. For every 2 medium levels beyond 6th, the level of the summon monster spell increases by 1 (to a maximum of summon monster IX at 20th level). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/spirit/demon"
+anchor = "demonic-taint"
+print = "Your natural weapons, as well as any weapons you wield, are treated as chaotic and evil for the purpose of overcoming [damage reduction](ref/rule/damage-reduction)."
+
+[[entry]]
+id = "ref/spirit/devil"
+anchor = "opening"
+print = "A [devil](ref/family/devil) is a legalistic fiend from Hell, nothing less than absolute law and order incarnate."
+
+[[entry]]
+id = "ref/spirit/devil"
+anchor = "alignment"
+print = "Lawful evil."
+
+[[entry]]
+id = "ref/spirit/devil"
+anchor = "spirits"
+print = "[Ayngavhaul](ref/monster/devil-heresy-devil-ayngavhaul) (archmage), [cornugon](ref/monster/devil-horned-devil-cornugon) (champion), [deimavigga](ref/monster/devil-apostate-devil-deimavigga) (hierophant), [erinyes](ref/monster/devil-erinyes) (champion), [hamatula](ref/monster/devil-barbed-devil-hamatula) (guardian), and [osyluth](ref/monster/devil-bone-devil-osyluth) (trickster)."
+
+[[entry]]
+id = "ref/spirit/devil"
+anchor = "taboos"
+print = "Choose one of the following: you must abide by any contracts you sign or verbally agree to, though you are only ever required to obey the letter of these agreements and may twist their intent to your favor; you must tempt others whenever the opportunity arises; you must destroy or despoil all holy sites and relics that you encounter, if doing so would not put you in obvious danger."
+
+[[entry]]
+id = "ref/spirit/devil"
+anchor = "summon-devil"
+print = "You can summon a denizen of Hell as a standard action. This functions as per _[summon monster II](ref/spell/summon-monster-2)_, but you can summon only animals with the [fiendish template](ref/template/fiendish) or outsiders with the [devil](ref/subtype/devil) subtype—including any devil from the Expanded Monster Summoning Options table (Pathfinder Player Companion: Monster Summoner's Handbook 28). This ability can summon only one creature, regardless of the list used. For every 2 medium levels beyond 6th, the level of the summon monster spell increases by 1 (to a maximum of summon monster IX at 20th level). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/spirit/devil"
+anchor = "see-in-darkness"
+print = "You gain [darkvision](ref/rule/darkvision) 30 feet. If you already have darkvision, your darkvision range increases by 30 feet instead. This darkvision allows you to see perfectly in darkness of any kind, even that created by a _[deeper darkness](ref/spell/deeper-darkness)_ spell."

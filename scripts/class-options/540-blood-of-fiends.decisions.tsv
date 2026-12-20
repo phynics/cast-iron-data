@@ -1,0 +1,14 @@
+entry	anchor	decision	note
+ref/inquisition/damnation	deities	print	Deity assignments matched to the inquisition index.
+ref/inquisition/damnation	granted-powers	print	Bounded by the printed Damnation Inquisition and its own powers.
+ref/inquisition/damnation	fear-the-flames	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/damnation	collector-of-souls	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/possession	deities	print	Deity assignments matched to the inquisition index.
+ref/inquisition/possession	granted-powers	print	Bounded by the printed Possession Inquisition and its own powers.
+ref/inquisition/possession	self-control	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/possession	beast-ride	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/possession	body-snatch	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/sin	deities	print	Deity assignments matched to the inquisition index.
+ref/inquisition/sin	granted-powers	print	Bounded by the printed Sin Inquisition and its own powers.
+ref/inquisition/sin	sin-sense	print	Printed power, action, level and limits matched to the imported span.
+ref/inquisition/sin	indulge	print	Printed power, action, level and limits matched to the imported span.

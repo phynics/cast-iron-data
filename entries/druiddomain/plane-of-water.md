@@ -13,64 +13,47 @@ page = "7"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "aquatic-veil" },
+  { anchor = "hydraulic-crush", level = 8 },
+]
 +++
 
 ## Plane of Water Domain
 
-**Granted Powers:** You are at one with the Plane of Water, able to navigate it and weaponize it at
+Granted Powers: You are at one with the Plane of Water, able to navigate it and weaponize it at
 will.
 
-**Wild Empathy**
+## Aquatic Veil (Su) {#aquatic-veil}
 
-**Info:** You can use [wild empathy](ref/ability/wild-empathy) to influence a creature with the
-water subtype if its Intelligence score is 1 or 2.
+As a standard action, you can sheathe your body in a thin layer of water for a number of rounds
+equal to your Wisdom modifier. This grants you a bonus on [Swim](ref/skill/swim) checks equal to 1/2
+your druid level and allows you to breathe normally underwater. You can end the effect when
+delivering a touch spell to create a pseudopod of water that extends your effective reach by 5 feet
+for that attack. When used underwater, the pseudopod instead increases your reach by 10 feet. You
+can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Aquatic Veil (Su)**
+## Hydraulic Crush (Sp) {#hydraulic-crush}
 
-**Standard:** You can sheathe your body in a thin layer of water for a number of rounds equal to
-your Wisdom modifier. This grants you a bonus on [Swim](ref/skill/swim) checks equal to 1/2 your
-druid level and allows you to breathe normally underwater. You can end the effect when delivering a
-touch spell to create a pseudopod of water that extends your effective reach by 5 feet for that
-attack. When used underwater, the pseudopod instead increases your reach by 10 feet.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Hydraulic Crush (Su)**
-
-**Choice:** You can choose between one of two options.
-
-**Gained:** At 8th Level
-
-**Crushing Strike**
-
-**Passive:** You can strike an area with a pressurized blast of water in a 5-foot-radius column 30
+At 8th level, you can strike an area with a pressurized blast of water in a 5-foot-radius column 30
 feet tall with a range of 60 feet. Creatures in the area take 1d6 bludgeoning damage per druid level
-and are knocked [prone](ref/rule/prone).
+and are knocked [prone](ref/rule/prone). When used underwater, the radius and height double, and the
+effect instead creates a powerful eddy that causes affected creatures to lose their Dexterity bonus
+to Armor Class for 1 round instead of knocking them prone. A successful Reflex save halves the
+damage and prevents the secondary effect. You can use this ability once per day, plus an additional
+time for every 6 levels beyond 8th.
 
-When used underwater, the radius and height double, and the effect instead creates a powerful eddy
-that causes affected creatures to lose their Dexterity bonus to Armor Class for 1 round instead of
-knocking them prone.
+**Domain Spells:** 1st—touch of the sea (APG), 2nd—elemental speech (APG), 3rd—water breathing,
+4th—planar adaptation (APG), 5th—solid fog (functions underwater), 6th—mass planar adaptation (APG),
+7th—fluid form (APG), 8th—seamantle (APG), 9th—tsunami (APG).
 
-A successful Reflex save halves the damage and prevents the secondary effect.
+**Terrain Domains:** The following domains are common among druids who frequent the Elemental
+Planes. Rules for alternative druid domains are on page 33 of Pathfinder RPG Ultimate Magic.
 
-**Usage:** 1 time/day + 1 per 6 druid levels beyond 8th
-
-**Familiar**
-
-**Ability:** You can choose to gain a [Small water elemental](ref/monster/water-elemental) as a
-[familiar](ref/sidekick/familiar). as if you possessed the
-[Improved Familiar](ref/feat/improved-familiar) feat. Your effective wizard level for this ability
-is equal to your druid level and stacks with other classes that grant a
+A druid who has any of the following domains can use her [wild empathy](ref/ability/wild-empathy) to
+influence a creature with the respective subtype if its Intelligence score is 1 or 2. Furthermore,
+she can choose to replace the 8th-level power with a [Small elemental](ref/monster/water-elemental)
+[familiar](ref/sidekick/familiar) that corresponds to her element, as if she possessed the
+[Improved Familiar](ref/feat/improved-familiar) feat. Her effective wizard level for this ability is
+equal to her druid level and stacks with other classes that grant a
 [familiar](ref/ability/familiars).
-
-**Domain Spells**
-
-1. touch of the sea
-1. elemental speech
-1. water breathing
-1. planar adaptation
-1. solid fog (functions underwater)
-1. mass planar adaptation
-1. fluid form
-1. seamantle
-1. tsunami

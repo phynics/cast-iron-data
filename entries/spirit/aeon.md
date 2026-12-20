@@ -13,49 +13,40 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "medium-spirit"
+features = [
+  { anchor = "void-form" },
+  { anchor = "telepathy", level = 13 },
+]
 +++
 
 An [aeon](ref/family/aeon) is an inscrutable force that dispassionately seeks to bring perfect
 balance to the multiverse.
 
-**Alignment**
+**Alignment:** Neutral.
 
-**Details:** Neutral
+**Spirits:** [Akhana](ref/monster/aeon-akhana) (guardian), [bythos](ref/monster/aeon-bythos)
+(archmage), [lipika](ref/monster/aeon-lipika) (hierophant),
+[paracletus](ref/monster/aeon-paracletus) (marshal), and [pleroma](ref/monster/aeon-pleroma)
+(champion), [theletos](ref/monster/aeon-theletos) (trickster).
 
-**Spirits**
-
-**Details:**
-
-- **Archmage**: [Bythos](ref/monster/aeon-bythos)
-- **Champion**: [Pleroma](ref/monster/aeon-pleroma)
-- **Guardian**: [Akhana](ref/monster/aeon-akhana)
-- **Hierophant**: [Lipika](ref/monster/aeon-lipika)
-- **Marshal**: [Paracletus](ref/monster/aeon-paracletus)
-- **Trickster**: [Theletos](ref/monster/aeon-theletos)
-
-**Taboos**
-
-**Details:** Choose one of the following:
-
-- You must not be the willing target of a spell or ability that grants a morale bonus.
-- You must not consciously lie or attempt to deceive.
-- You must not purposefully end the life or stop the bleeding (through skill or magic) of a dying
-  creature.
+**Taboos:** Choose one of the following: you must not be the willing target of a spell or ability
+that grants a morale bonus; you must not consciously lie or attempt to deceive; you must not
+purposefully end the life or stop the bleeding (through skill or magic) of a dying creature.
 
 ### Intermediate Spirit Power
 
-**Void Form (Su)**
+#### Void Form (Su) {#void-form}
 
-**Passive:** You gain a +2 deflection bonus to your AC. In addition, there is a 50% chance that a
-confirmed critical hit against you is negated, and the damage is rolled normally; this chance
-doesn't stack with any provided by similar abilities, such as from a suit of armor with the light,
-medium, or heavy [fortification](ref/magic-enh/fortification) special ability.
+You gain a +2 deflection bonus to your AC. In addition, there is a 50% chance that a confirmed
+critical hit against you is negated, and the damage is rolled normally; this chance doesn't stack
+with any provided by similar abilities, such as from a suit of armor with the light, medium, or
+heavy [fortification](ref/magic-enh/fortification) special ability.
 
 ### Gift
 
-**Telepathy (Su)**
+#### Telepathy (Su) {#telepathy}
 
-**Ability:** You can mentally communicate with any other creature within 100 feet that has a
-language. It is possible to telepathically address multiple creatures at once, although maintaining
-a telepathic conversation with more than one creature at a time is just as difficult as
-simultaneously speaking and listening to multiple people at the same time.
+You can mentally communicate with any other creature within 100 feet that has a language. It is
+possible to telepathically address multiple creatures at once, although maintaining a telepathic
+conversation with more than one creature at a time is just as difficult as simultaneously speaking
+and listening to multiple people at the same time.
