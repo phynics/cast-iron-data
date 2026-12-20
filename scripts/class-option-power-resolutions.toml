@@ -1641,38 +1641,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/discipline/ferocity"
-name = "Ferocity (Ex)"
-occurrence = 1
-span_sha256 = "f1b18695bfda31e476e855297a0a02510e72672e028d1976fd6ef29ada070d99"
-print = "Ultimate Wilderness p. 92"
-replacement = '''
-**Ferocity (Ex)**
-
-**Gained:** At 5th Level
-
-**Flavor:** You cling to life with increasing ferocity.
-
-**Ability:** You gain [ferocity](ref/umr/ferocity) as per the universal monster rule. Whenever you have 0 hit points or negative hit points, you gain a +4 morale bonus to your Strength and Dexterity, as well as a +2 morale bonus on Fortitude saves.
-
-**At 8th level,** you are not [staggered](ref/misc/staggered) when you have 0 hit points or negative hit points, and you automatically stabilize when you have negative hit points.
-'''
-
-[[resolution]]
-id = "ref/discipline/ferocity"
-name = "Primal Fury (Su)"
-occurrence = 1
-span_sha256 = "ac0b4a3ca6c124556a2b5a5d1b1d5e1bd0c86bb3b1f75c7a151fc97bb2c9b2e8"
-print = "Ultimate Wilderness p. 93"
-replacement = '''
-**Primal Fury (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** You can unleash a more primal version of yourself as a **free action**. This functions as [transformation](ref/spell/transformation), with the following exceptions. You can use this ability for a number of rounds per day equal to your psychic level. These rounds do not need to be consecutive. You can end the effect as a **free action**. After using this ability, you are [fatigued](ref/misc/fatigued) for a number of rounds equal to twice the number of rounds spent in _primal fury._ You cannot enter a new _primal fury_ while fatigued or [exhausted](ref/misc/exhausted). If you fall [unconscious](ref/misc/unconscious), your _primal fury_ immediately ends.
-'''
-
-[[resolution]]
 id = "ref/discipline/hag-called"
 name = "Curse Mastery (Sp)"
 occurrence = 1
@@ -1937,49 +1905,6 @@ If you are not within the normal range of the spell, then you must spend 1 addit
 your phrenic pool to use this ability. If the spell has a range of personal, then you must instead
 spend 2 additional phrenic points from your pool to use this ability. This ability does not affect
 spells with an instantaneous or permanent duration.
-'''
-
-[[resolution]]
-id = "ref/discipline/symbiosis"
-name = "Animate Trees (Su)"
-occurrence = 1
-span_sha256 = "e7ef1b8bdac3a2110c356586910ff923004e405744c379d2ce2ccbeb1f7b116d"
-print = "Ultimate Wilderness p. 93"
-replacement = '''
-**Animate Trees (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** You can animate a tree within 180 feet as a **standard action**. This functions as a [treant's](ref/monster/treant) _animate trees_ ability, with the following exceptions. Each day, you can animate a number of trees equal to 3 + your Charisma modifier, and you can control up to one tree at a time. A tree remains animated for 10 minutes per level, or until dismissed by you or destroyed.
-
-**At 15th level,** the amount of trees you can control increases to 2.
-
-**At 17th level,** the amount of trees you can control increases to 3.
-
-**At 19th level,** the amount of trees you can control increases to 4.
-'''
-
-[[resolution]]
-id = "ref/discipline/symbiosis"
-name = "Bionetwork (Su)"
-occurrence = 1
-span_sha256 = "e9f680b14358c6071bd9b197c51e70383a297ea84d63f7eda7c6e75a6bbc6a01"
-print = "Ultimate Wilderness p. 93"
-replacement = '''
-**Bionetwork (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** Your mental influence over nature increases.
-
-**Ability:** You can spend 10 minutes to mentally connect with living fungi, leaves, moss, roots, and similar plants or plant-like things. You form a temporary network that functions as an extension of your senses. The network allows you to use one of the following two effects: you can remotely view any familiar or obvious location within a range of 250 feet per psychic level, as per [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance); or you can attempt to locate a creature within the area, as per [scrying](ref/spell/scrying). You don't need a focus to use this effect, and you can't cast spells through the sensor.
-
-This ability doesn't function in areas of sparse vegetation, such as arid deserts, barren caverns,
-or frozen tundras. Buildings and urban areas are generally excluded from your network, but ruins
-reclaimed by nature are connected. While you're underground, roots and fungi function as your
-network, but the radius of the network is only 100 feet per psychic level.
-
-**Usage:** 1 time/day + 1 per 4 psychic levels beyond 5th
 '''
 
 [[resolution]]
@@ -3517,26 +3442,6 @@ be used only once per combat.
 '''
 
 [[resolution]]
-id = "ref/order/order-of-the-green"
-name = "Favored Terrain (Ex)"
-occurrence = 1
-span_sha256 = "ecf163147a7b5f38c576da3d0678cd2477a21a214f9998c0f5dd05639138fcd6"
-print = "Ultimate Wilderness p. 44"
-replacement = '''
-**Favored Terrain (Ex)**
-
-**Gained:** At 2nd Level
-
-**Ability:** An order of the Green cavalier chooses a [favored terrain](ref/ability/favored-terrain) from the list of ranger favored terrains. He gains this as a _favored terrain,_ as the ranger class feature of the same name.
-
-**At 8th level,** he selects another favored terrain, and the skill bonus in any one favored terrain (including the one just selected, if so desired) increases by 2.
-
-**At 14th level,** he selects another favored terrain, and the skill bonus in any one favored terrain (including the one just selected, if so desired) increases by 2.
-
-**At 20th level,** he selects another favored terrain, and the skill bonus in any one favored terrain (including the one just selected, if so desired) increases by 2.
-'''
-
-[[resolution]]
 id = "ref/order/order-of-the-hammer"
 name = "Mighty Bash (Ex)"
 occurrence = 1
@@ -4320,24 +4225,6 @@ replacement = '''
 wind and the first 100 feet of distance.
 
 **At 7th level,** she can, as a **standard action**, hear or see into any area - as [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), using that spell's range - provided that there's an unobstructed path for air to travel between the shaman and the target area. This doesn't require line of effect, meaning the path can turn corners and go through spaces as narrow as 1 inch in diameter. The shaman can use this ability a number of rounds per day equal to her shaman level, but these rounds do not need to be consecutive.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/wood"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "301cc3a9d1662efb84a0bfe8609088d4c64b0e10dafbf009f8c8bdafb34ad737"
-print = "Ultimate Wilderness p. 94"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a living creature of wood.
-
-**Passive:** She is forevermore treated as a [plant creature](ref/type/plant) rather than her original creature type for the purposes of spells and magical effects. Her skin takes on the appearance of polished wood grain, and she gains a +4 natural armor bonus to her Armor Class and [damage reduction](ref/rule/damage-reduction) 10/- against wooden weapons and the natural attacks of wooden and wood-like creatures. She gains immunity to paralysis, poison, polymorph, sleep, and stun.
-
-At will, the shaman can meld with any tree or single block of wood (as per [meld into stone](ref/spell/meld-into-stone), except she can meld only with wood and has no limit on how long she can remain in the wood).
 '''
 
 [[resolution]]
@@ -5472,27 +5359,6 @@ If the eidolon has the biped base form, it also gains a reach of 10 feet. Any
 **Special:** The [ability increase](ref/unchevolution/ability-increase) evolution costs twice as
 much (4 evolution points) when adding to the Strength or Constitution scores of a Large or Huge
 eidolon.
-'''
-
-[[resolution]]
-id = "ref/unchevolution/poison"
-name = "Poison (Ex)"
-occurrence = 1
-span_sha256 = "43f30078ab7c1a5db13d257c7b560bcee55b0d571042a3d6b354423691027227"
-print = "Pathfinder Unchained p. 37"
-replacement = '''
-**Poison (Ex)**
-
-**Flavor:** The eidolon secretes toxic venom, gaining a poison attack.
-
-**Ability:** Select one bite or sting attack. Whenever the selected attack hits, the target is poisoned.
-
-**Prereq:** 7th-level unchained summoner; [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon),
-[devil](ref/eidolon/devil), [elemental](ref/eidolon/elemental), or [protean](ref/eidolon/protean)
-subtype; [bite](ref/unchevolution/bite) or [sting](ref/unchevolution/sting)
-
-**Special:** For 2 additional evolution points, this poison deals Constitution damage instead. This
-poison can be used no more than once per round.
 '''
 
 [[resolution]]
