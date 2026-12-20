@@ -13,34 +13,26 @@ page = "63"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "animal-fury-minor", level = 1 },
+  { anchor = "battle-companion-major", level = 10 },
+]
 +++
 
-**Deities:** [Erastil](ref/faith/erastil), [Gozreh](ref/faith/gozreh)
+**Deities:** [Erastil](ref/faith/erastil), [Gozreh](ref/faith/gozreh).
 
-**Animal Fury (minor)**
+## Animal Fury (minor) {#animal-fury-minor}
 
-**Gained:** At 1st Level
+At 1st level, you can touch one ally and grant it feral features. The ally gains 2 claw attacks that
+each deal 1d6 points of damage if the ally is Medium or 1d4 if it's Small, or 1 bite attack that
+deals 1d8 points of damage if the ally is Medium or 1d6 if it's Small. These are primary
+[natural attacks](ref/umr/natural-attacks) that replace any similar primary
+[natural attacks](ref/umr/natural-attacks) the ally might have. This effect lasts for 1 minute.
 
-**Flavor:** You can touch one ally and grant it feral features.
+## Battle Companion (major) {#battle-companion-major}
 
-**Ability:** The ally gains 2 claw attacks that each deal 1d6 points of damage if the ally is Medium
-or 1d4 if it's Small, or 1 bite attack that deals 1d8 points of damage if the ally is Medium or 1d6
-if it's Small. These are primary [natural attacks](ref/umr/natural-attacks) that replace any similar
-primary natural attacks the ally might have. This effect lasts for 1 minute.
-
-**Battle Companion (major)**
-
-**Gained:** At 10th Level
-
-**Flavor:** You can summon a battle companion.
-
-**Ability:** This ability functions as [summon nature's ally V](ref/spell/summon-natures-ally-5)
-with a duration of 1 minute. This ability can summon only one animal, regardless of the list used.
-
-**At 12th level,** this now behaves as [summon nature's ally VI](ref/spell/summon-natures-ally-6).
-
-**At 14th level,** this now behaves as [summon nature's ally VII](ref/spell/summon-natures-ally-7).
-
-**At 16th level,** this now behaves as [summon nature's ally VIII](ref/spell/summon-natures-ally-8).
-
-**At 18th level,** this now behaves as [summon nature's ally IX](ref/spell/summon-natures-ally-9).
+At 10th level, you can summon a battle companion. This ability functions as
+_[summon nature's ally V](ref/spell/summon-natures-ally-5)_ with a duration of 1 minute. This
+ability can summon only one animal, regardless of the list used. For every 2 levels beyond 10th, the
+level of the _summon nature's ally_ spell increases by 1 (to a maximum of
+_[summon nature's ally IX](ref/spell/summon-natures-ally-9)_ at 18th level).

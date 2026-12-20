@@ -13,27 +13,24 @@ page = "63"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "zephyr-s-gift-minor", level = 1 },
+  { anchor = "soaring-assault-major", level = 10 },
+]
 +++
 
-**Deities:** [Gozreh](ref/faith/gozreh), [Shelyn](ref/faith/shelyn)
+**Deities:** [Gozreh](ref/faith/gozreh), [Shelyn](ref/faith/shelyn).
 
-**Zephyr's Gift (minor)**
+## Zephyr's Gift (minor) {#zephyr-s-gift-minor}
 
-**Gained:** At 1st Level
+At 1st level, you can touch any one ranged weapon and enhance it with the quality of air. For 1
+minute, any attacks made with the weapon take no penalties due to range. In addition, making a
+ranged attack with this weapon doesn't provoke an attack of opportunity.
 
-**Flavor:** You can touch any one ranged weapon and enhance it with the quality of air.
+## Soaring Assault (major) {#soaring-assault-major}
 
-**Ability:** For 1 minute, any attacks made with the weapon take no penalties due to range. In
-addition, making a ranged attack with this weapon doesn't provoke an attack of opportunity.
-
-**Soaring Assault (major)**
-
-**Gained:** At 10th Level
-
-**Flavor:** You can touch an ally and give her the gift of flight for 1 minute (as
-[fly](ref/spell/fly)).
-
-**Ability:** The ally gains a fly speed of 60 feet with average maneuverability. She gains a bonus
-on Fly skill checks equal to your level. Whenever the ally succeeds at a [charge](ref/rule/charge)
-attack while flying, that attack deals an amount of additional electricity damage equal to your
-level.
+At 10th level, you can touch an ally and give her the gift of flight for 1 minute (as
+_[fly](ref/spell/fly)_). The ally gains a fly speed of 60 feet with average maneuverability. She
+gains a bonus on Fly skill checks equal to your level. Whenever the ally succeeds at a
+[charge](ref/rule/charge) attack while flying, that attack deals an amount of additional electricity
+damage equal to your level.
