@@ -16,6 +16,14 @@ page = "73"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "lullaby", level = 1 },
+  { anchor = "combat-precognition" },
+  { anchor = "dreamshaper", level = 9 },
+  { anchor = "eye-of-somnus", level = 15 },
+  { anchor = "solipsism", level = 20 },
+]
 +++
 
 Your family is a long line of dreamers, who dream not as ordinary mortals do but rather as those who
@@ -23,133 +31,82 @@ reach through and touch the supernal realm of dreams and the farthest shores of 
 a gift or curse is not always clear, but your visions of the past and future call you ineluctably to
 a life of adventure.
 
-**Gained class skills:** [Sense Motive](ref/skill/sense-motive)
+**Class Skill:** [Sense Motive](ref/skill/sense-motive).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Sleep (3rd)
-
-**Spells:** Augury (5th)
-
-**Spells:** Deep slumber (7th)
-
-**Spells:** Divination (9th)
-
-**Spells:** Dream (11th)
-
-**Spells:** Shadow walk (13th)
-
-**Spells:** Vision (15th)
-
-**Spells:** Moment of prescience (17th)
-
-**Spells:** Astral projection (19th)
+**Bonus Spells:** _sleep_ (3rd), _augury_ (5th), _deep slumber_ (7th), _divination_ (9th), _dream_
+(11th), _shadow walk_ (13th), _vision_ (15th), _moment of prescience_ (17th), _astral projection_
+(19th).
 
 **Bonus Feats:** [Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight),
 [Combat Expertise](ref/feat/combat-expertise), [Deceitful](ref/feat/deceitful),
 [Heighten Spell](ref/feat/heighten-spell), [Improved Feint](ref/feat/improved-feint),
-[Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) (Sense Motive)
+[Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus)
+([Sense Motive](ref/skill/sense-motive)).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Passive:** Whenever you target a single creature with a spell, you gain an insight bonus equal to
-half the spell's level (minimum +1) for 1 round to your AC and saving throws against any spell or
-attack made by that creature.
+Whenever you target a single creature with a spell, you gain an insight bonus equal to half the
+spell's level (minimum +1) for 1 round to your AC and saving throws against any spell or attack made
+by that creature.
 
 ### Bloodline Powers
 
 You reach out into and through the world of dreams to touch the minds and destinies of those around
 you.
 
-**Lullaby (Sp)**
+## Lullaby (Sp) {#lullaby}
 
-**Gained:** At 1st Level
-
-**Ability:** You can use [lullaby](ref/spell/lullaby) as a
+At 1st level, you can use _[lullaby](ref/spell/lullaby)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to 3 + your
 Charisma modifier. This effect lasts for 1 minute and does not require concentration. The penalty on
 saves versus sleep effects increases to -4.
 
-**Combat Precognition (Su)**
+## Combat Precognition (Su) {#combat-precognition}
 
-**Gained:** At 3rd Level
+Your insight into the future grants you an advantage in combat. At 3rd level and every 4 levels
+thereafter, you gain a +1 insight bonus on initiative checks.
 
-**Flavor:** Your insight into the future grants you an advantage in combat.
+## Dreamshaper (Sp) {#dreamshaper}
 
-**Ability:** You gain a +1 insight bonus on initiative checks.
+At 9th level, you can manipulate the dreamscape of others, drawing forth or tampering with their
+subconscious minds. This power allows you to tamper with the target's memories as if using
+_[modify memory](ref/spell/modify-memory),_ or you may ask questions as if using
+_[speak with dead](ref/spell/speak-with-dead)_ upon a corpse. A successful Will save negates the
+effect. The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier, with
+further modifiers as the _[nightmare](ref/spell/nightmare)_ spell. You can use this ability once per
+day at 9th level. At 17th level you can use this ability twice per day, and at 20th, three times per
+day.
 
-**At 7th level,** this bonus increases to +2.
+## Eye of Somnus (Sp) {#eye-of-somnus}
 
-**At 11th level,** this bonus increases to +3.
+At 15th level, you can project your consciousness as if using _[arcane eye](ref/spell/arcane-eye)_.
+In addition, at any point you can cause the _[arcane eye](ref/spell/arcane-eye)_ to become visible.
+The eye can no longer be moved, but it acts as a _[symbol of sleep](ref/spell/symbol-of-sleep)_ to
+all who see it. You may use this power once per day.
 
-**At 15th level,** this bonus increases to +4.
+## Solipsism (Ex) {#solipsism}
 
-**At 19th level,** this bonus increases to +5.
+At 20th level, you can drift into the dream world, fading from the world around you. You can become
+[incorporeal](ref/subtype/incorporeal) for 1 minute per sorcerer level. You gain the incorporeal
+subtype and take only half damage from corporeal magical attacks (you take no damage from nonmagical
+weapons and objects). Your spells deal only half damage to corporeal creatures, but spells and
+abilities that do not deal damage function normally. The duration need not be continuous, but it
+must be used in 1-minute increments.
 
-**Dreamshaper (Sp)**
+## Visionary {#sec-visionary-wildblooded-mutation}
 
-**Gained:** At 9th Level
-
-**Ability:** Once per day, you can manipulate the dreamscape of others, drawing forth or tampering
-with their subconscious minds. This power allows you to tamper with the target's memories as if
-using [modify memory](ref/spell/modify-memory), or you may ask questions as if using
-[speak with dead](ref/spell/speak-with-dead) upon a corpse. A successful Will save negates the
-effect. The DC of this save is equal to 10 + half your sorcerer level + your Charisma modifier, with
-further modifiers as the [nightmare](ref/spell/nightmare) spell.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times a day.
-
-**Eye of Somnus (Sp)**
-
-**Gained:** At 15th Level
-
-**Ability:** You can project your consciousness as if using [arcane eye](ref/spell/arcane-eye). In
-addition, at any point you can cause the _[arcane eye](ref/spell/arcane-eye)_ to become visible. The
-eye can no longer be moved, but it acts as a [symbol of sleep](ref/spell/symbol-of-sleep) to all who
-see it. You may use this power once per day.
-
-**Solipsism (Ex)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You can drift into the dream world, fading from the world around you.
-
-**Ability:** You can become incorporeal. You gain the [incorporeal](ref/subtype/incorporeal) subtype
-and take only half damage from corporeal magical attacks (you take no damage from nonmagical weapons
-and objects). Your spells deal only half damage to corporeal creatures, but spells and abilities
-that do not deal damage function normally.
-
-**Usage:** 1 minute/day per sorcerer level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-### Visionary (Wildblooded Mutation)
-
-**Sources:** Ultimate Magic pg 73\
 Your dream-magic strongly influences the waking world.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Dreamspun\*\*.
 
-**Ability:** Though you can still only regain spells once per day, you need only a single hour of
-sleep prior to doing so. (You still risk fatigue as normal if you don't receive enough rest.)
+**Bloodline Arcana:** Though you can still only regain spells once per day, you need only a single
+hour of sleep prior to doing so. (You still risk fatigue as normal if you don't receive enough
+rest.)
 
-### Bloodline Powers
+**Bloodline Powers:** Your dreams hint at the future.
 
-Your dreams hint at the future.
-
-**Visions (Sp)**
-
-**Gained:** At 9th Level
-
-**Flavor:** When you sleep, you can gain information through prophetic visions.
-
-**Ability:** Once per day when sleeping, you may gain information about actions taken in the next
-week as if you had cast a _[divination](ref/spell/divination)_ spell. You can gain information about
-a single question.
-
-**At 17th level,** you can have two questions answered while you sleep.
-
-**At 20th level,** you can have three questions answered.
-
-**Replaces:** Dreamshaper
+**Visions (Sp):** At 9th level, when you sleep, you can gain information through prophetic visions.
+Once per day when sleeping, you may gain information about actions taken in the next week as if you
+had cast a [divination](ref/spell/divination) spell. You can gain information about a single
+question at 9th level. At 17th level, you can have two questions answered while you sleep, and at
+20th level, three questions. This bloodline power replaces dreamshaper.

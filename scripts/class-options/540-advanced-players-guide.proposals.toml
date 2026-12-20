@@ -2658,22 +2658,22 @@ print = "Your family traces its heritage back to the ocean depths, whether scion
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "class-skill"
-print = "Swim."
+print = "[Swim](ref/skill/swim)."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "bonus-spells"
-print = "_hydraulic push_ (3rd), _slipstream_ (5th), _aqueous orb_ (7th), _geyser_ (9th), _control water_ (11th), _beast shape IV_ (13th), _summon monster VII_ (15th), _seamantle_ (17th), _world wave_ (19th)."
+print = "_hydraulic push_\\* (3rd), _slipstream_\\* (5th), _aqueous orb_\\* (7th), _geyser_\\* (9th), _control water_ (11th), _beast shape IV_ (13th), _summon monster VII_ (15th), _seamantle_\\* (17th), _world wave_\\* (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "bonus-feats"
-print = "[Athletic](ref/feat/athletic), [Brew Potion](ref/feat/brew-potion), [Defensive Combat Training](ref/feat/defensive-combat-training), [Dodge](ref/feat/dodge), [Mobility](ref/feat/mobility), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) (Swim), [Toughness](ref/feat/toughness)."
+print = "[Athletic](ref/feat/athletic), [Brew Potion](ref/feat/brew-potion), [Defensive Combat Training](ref/feat/defensive-combat-training), [Dodge](ref/feat/dodge), [Mobility](ref/feat/mobility), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) ([Swim](ref/skill/swim)), [Toughness](ref/feat/toughness)."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "bloodline-arcana"
-print = "Whenever you cast a spell of the water type, your effective caster level is increased by one, and summoned creatures with a swim speed or the aquatic or water type gain a +1 morale bonus on attack and damage rolls."
+print = "Whenever you cast a spell of the water type, your effective caster level is increased by one, and summoned creatures with a [swim](ref/skill/swim) speed or the aquatic or water type gain a +1 morale bonus on attack and damage rolls."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
@@ -2683,17 +2683,17 @@ print = "Your seaborn magical talents awaken changes in you, both mystical and p
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "dehydrating-touch"
-print = "Starting at 1st level, you can make a melee touch attack as a standard action that inflicts 1d6 points of nonlethal damage + 1 for every two sorcerer levels you possess and sickens the target for 1 round. Oozes, plants, and creatures with the aquatic or water subtypes suffer lethal damage instead. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "Starting at 1st level, you can make a melee touch attack as a standard action that inflicts 1d6 points of nonlethal damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess and sickens the target for 1 round. Oozes, plants, and creatures with the aquatic or water subtypes suffer lethal damage instead. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "aquatic-adaptation"
-print = "At 3rd level, you gain a swim speed of 30 feet. At 9th level, you gain the [amphibious](ref/umr/amphibious) special quality and develop a fat layer that grants a +1 natural armor bonus and [resist](ref/umr/resistance) cold 5. When immersed in water, you gain [blindsense](ref/umr/blindsense) 30 feet. At 15th level, you gain a swim speed of 60 feet and [blindsense](ref/rule/blindsight-and-blindsense) of 60 feet in water."
+print = "At 3rd level, you gain a [swim](ref/skill/swim) speed of 30 feet. At 9th level, you gain the [amphibious](ref/umr/amphibious) special quality and develop a fat layer that grants a +1 natural armor bonus and [resist](ref/umr/resistance) cold 5. When immersed in water, you gain [blindsense](ref/umr/blindsense) 30 feet. At 15th level, you gain a [swim](ref/skill/swim) speed of 60 feet and [blindsense](ref/rule/blindsight-and-blindsense) of 60 feet in water."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "aquatic-telepathy"
-print = "At 9th level, you gain [telepathy](ref/umr/telepathy) (100 feet) and can communicate with creatures with a swim speed or the aquatic or water types regardless of intelligence. You may cast _[suggestion](ref/spell/suggestion)_ on such creatures a number of times per day equal to your Charisma modifier. This ability is telepathic and does not require audible or visual components. At 15th level, once per day you can telepathically call and request a service from an aquatic, water, or swimming creature as if using _[demand](ref/spell/demand)_ or _[greater planar ally](ref/spell/planar-ally-greater)_."
+print = "At 9th level, you gain [telepathy](ref/umr/telepathy) (100 feet) and can communicate with creatures with a [swim](ref/skill/swim) speed or the aquatic or water types regardless of intelligence. You may cast _[suggestion](ref/spell/suggestion)_ on such creatures a number of times per day equal to your Charisma modifier. This ability is telepathic and does not require audible or visual components. At 15th level, once per day you can telepathically call and request a service from an aquatic, water, or swimming creature as if using _[demand](ref/spell/demand)_ or _[greater planar ally](ref/spell/planar-ally-greater)_."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
@@ -2703,41 +2703,27 @@ print = "At 15th level, you raise water as per _[control water](ref/spell/contro
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "deep-one"
-print = "At 20th level, you gain [blindsense](ref/rule/blindsight-and-blindsense) 60 feet and your body is covered with fine, slippery scales granting DR 10/piercing, resist cold 20, and continuous _[freedom of movement](ref/spell/freedom-of-movement)_. Underwater, you gain evasion and [blindsight](ref/umr/blindsight) 120 feet, and you are immune to [pressure damage](ref/rule/water-dangers) from deep water."
-
-[[entry]]
-id = "ref/sorcbloodline/aquatic"
-anchor = "replacement-bloodline-arcana"
-print = "When you are in a body of water large enough to float in, your effective caster level is increased by 1."
+print = "At 20th level, you gain [blindsense](ref/rule/blindsight-and-blindsense) 60 feet and your body is covered with fine, slippery scales granting DR 10/piercing, [resist](ref/umr/resistance) cold 20, and continuous _[freedom of movement](ref/spell/freedom-of-movement)_. Underwater, you gain evasion and [blindsight](ref/umr/blindsight) 120 feet, and you are immune to [pressure damage](ref/rule/water-dangers) from deep water."
 
 [[entry]]
 id = "ref/sorcbloodline/aquatic"
 anchor = "seaborn-wildblooded-mutation"
-print = '''
-Your powers rise like the tides.
-
-**Associated Bloodline:** Aquatic.
-
-**Bloodline Arcana:** When you are in a body of water large enough to float in, your effective caster level is increased by 1.
-
-**Bloodline Powers:** You prefer to attack with water rather than to leech it away.
-
-**Water Blast (Sp):** As a standard action, you can fire a bolt of water at a foe within 30 feet as a ranged touch attack. The foe is knocked prone, and at your option may be pushed 5 feet directly away from you. A reflex save (DC 10 +1/2 your sorcerer level + your Charisma modifier) negates this effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces dehydrating touch.'''
+print = "Your powers rise like the tides.\n\n**Associated Bloodline:** Aquatic\\*\\*.\n\n**Bloodline Arcana:** When you are in a body of water large enough to float in, your effective caster level is increased by 1.\n\n**Bloodline Powers:** You prefer to attack with water rather than to leech it away.\n\n**Water Blast (Sp):** As a standard action, you can fire a bolt of water at a foe within 30 feet as a ranged touch attack. The foe is knocked [prone](ref/rule/prone), and at your option may be pushed 5 feet directly away from you. A reflex save (DC 10 +1/2 your sorcerer level + your Charisma modifier) negates this effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces dehydrating touch."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "opening"
-print = "Descended from inhabitants of the lands of ice and snow, you count among your ancestors giant-kin, troll-born, and frost-rimed spirits. Their savage and raw energies flow down through generations to infuse you to the marrow with the chill of the polar wind, crackling auroras, and the long winter's night."
+print = "Descended from inhabitants of the lands of ice and snow, you count among your ancestors giant-kin, troll-born, and [frost](ref/magic-enh/frost)-rimed spirits. Their savage and raw energies flow down through generations to infuse you to the marrow with the chill of the polar wind, crackling auroras, and the long winter's night."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "class-skill"
-print = "Survival."
+print = "[Survival](ref/skill/survival)."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "bonus-spells"
-print = "_enlarge person_ (3rd), _rage_ (5th), _elemental aura_ (cold only) (7th), _wall of ice_ (9th), _cone of cold_ (11th), _transformation_ (13th), _giant form I_ (15th), _polar ray_ (17th), _meteor swarm_ (dealing cold damage) (19th)."
+print = "_enlarge person_ (3rd), _rage_ (5th), _elemental aura_\\* (cold only) (7th), _wall of ice_ (9th), _cone of cold_ (11th), _transformation_ (13th), _giant form I_ (15th), _polar ray_ (17th), _meteor swarm_ (dealing cold damage) (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
@@ -2747,12 +2733,12 @@ print = "[Arcane Strike](ref/feat/arcane-strike), [Diehard](ref/feat/diehard), [
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with the cold descriptor, increase the spell's save DC by 1."
+print = "Whenever you cast a spell with the [cold](ref/subtype/cold) descriptor, increase the spell's save DC by 1."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "bloodline-powers"
-print = "Your connection to primeval winters grants you a mastery of cold magic that few can match, and a savagery that fewer still can withstand."
+print = "Your connection to primeval winters grants you a mastery of [cold](ref/subtype/cold) magic that few can match, and a savagery that fewer still can withstand."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
@@ -2762,17 +2748,17 @@ print = "At 1st level, you can touch a weapon or up to 50 pieces of ammunition a
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "icewalker"
-print = "At 3rd level, you gain [resist](ref/umr/resistance) cold 5 and can move across snow and icy surfaces without penalty and without leaving tracks. At 9th level, you gain resist cold 10 and can climb icy surfaces as if using _[spider climb](ref/spell/spider-climb)._"
+print = "At 3rd level, you gain [resist](ref/umr/resistance) [cold](ref/subtype/cold) 5 and can move across snow and icy surfaces without penalty and without leaving tracks. At 9th level, you gain resist [cold](ref/subtype/cold) 10 and can climb icy surfaces as if using _[spider climb](ref/spell/spider-climb)._"
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "snow-shroud"
-print = "At 9th level, you ignore [concealment](ref/rule/concealment) and [Perception](ref/skill/perception) penalties in natural or magical snow, ice, fog, and similar weather conditions. In addition, you can surround yourself with a cloak of swirling snow for a number of rounds per day equal to your sorcerer level. This power acts and deals damage as a _fire shield (chill shield)_ that sheds no light. It provides a 20% miss chance on attacks made against you and grants a bonus on [Stealth](ref/skill/stealth) checks equal to 1/2 your sorcerer level in snowy or icy areas. You can use this ability once per day at 9th level, twice per day at 17th, and three times per day at 20th."
+print = "At 9th level, you ignore [concealment](ref/rule/concealment) and [Perception](ref/skill/perception) penalties in natural or magical snow, ice, fog, and similar weather conditions. In addition, you can surround yourself with a cloak of swirling snow for a number of rounds per day equal to your sorcerer level. This power acts and deals damage as a _[fire shield](ref/spell/fire-shield) (chill shield)_ that sheds no light. It provides a 20% miss chance on attacks made against you and grants a bonus on [Stealth](ref/skill/stealth) checks equal to 1/2 your sorcerer level in snowy or icy areas. You can use this ability once per day at 9th level, twice per day at 17th, and three times per day at 20th."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
 anchor = "blizzard"
-print = "At 15th level, you can create a savage winter storm centered on you. This power acts as _[control winds](ref/spell/control-winds)_, but in addition the entire area (not including the \"eye\" at the center of the storm) is affected as a _[sleet storm](ref/spell/sleet-storm)_ and all in the area are exposed to extreme cold (_Pathfinder RPG Core Rulebook_ 442). You may use this ability once per day."
+print = "At 15th level, you can create a savage winter storm centered on you. This power acts as [control winds](ref/spell/control-winds), but in addition the entire area (not including the “eye” at the center of the storm) is affected as a [sleet storm](ref/spell/sleet-storm) and all in the area are exposed to extreme [cold](ref/subtype/cold) (Pathfinder RPG Core Rulebook 442). You may use this ability once per day."
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
@@ -2781,27 +2767,8 @@ print = "At 20th level, you gain the [cold](ref/subtype/cold) subtype and you be
 
 [[entry]]
 id = "ref/sorcbloodline/boreal"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell with the cold descriptor, you may select one target of the spell to be slowed (as the spell) for 1 round. A Fortitude save (DC 10 + the level of cold spell + your Charisma modifier) negates the effect."
-
-[[entry]]
-id = "ref/sorcbloodline/boreal"
-anchor = "freezing-bolt"
-print = "At 9th level, you can cause the air to erupt in freezing sleet. This 10-foot-radius [burst](ref/misc/burst) does 1d6 points of cold damage per sorcerer level (Reflex half). The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day. This power has a range of 60 feet. This bloodline power replaces snow shroud."
-
-[[entry]]
-id = "ref/sorcbloodline/boreal"
 anchor = "rime-blooded-wildblooded-mutation"
-print = '''
-The wintry origin of your magic flows like ice water in your veins.
-
-**Associated Bloodline:** Boreal.
-
-**Bloodline Arcana:** Whenever you cast a spell with the cold descriptor, you may select one target of the spell to be slowed (as the spell) for 1 round. A Fortitude save (DC 10 + the level of cold spell + your Charisma modifier) negates the effect.
-
-**Bloodline Powers:** Sometimes you must bring the cold to your enemies.
-
-**Freezing Bolt (Sp):** At 9th level, you can cause the air to erupt in freezing sleet. This 10-foot-radius burst does 1d6 points of cold damage per sorcerer level (Reflex half). The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day. This power has a range of 60 feet. This bloodline power replaces snow shroud.'''
+print = "The wintry origin of your magic flows like ice water in your veins.\n\n**Associated Bloodline:** Boreal\\*\\*.\n\n**Bloodline Arcana:** Whenever you cast a spell with the [cold](ref/subtype/cold) descriptor, you may select one target of the spell to be [slowed](ref/spell/slow) (as the spell) for 1 round. A Fortitude save (DC 10 + the level of [cold](ref/subtype/cold) spell + your Charisma modifier) negates the effect.\n\n**Bloodline Powers:** Sometimes you must bring the [cold](ref/subtype/cold) to your enemies.\n\n**Freezing Bolt (Sp):** At 9th level, you can cause the air to erupt in freezing sleet. This 10-foot-radius [burst](ref/misc/burst) does 1d6 points of [cold](ref/subtype/cold) damage per sorcerer level (Reflex [half](ref/misc/fractions-and-rounding)). The DC of this save is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this ability three times per day. This power has a range of 60 feet. This bloodline power replaces snow shroud."
 
 [[entry]]
 id = "ref/sorcbloodline/deep-earth"
@@ -2811,12 +2778,12 @@ print = "The echoing cave-songs and the rumble and creak of primal spirits deep 
 [[entry]]
 id = "ref/sorcbloodline/deep-earth"
 anchor = "class-skill"
-print = "Knowledge (dungeoneering)."
+print = "[Knowledge (dungeoneering)](ref/skill/knowledge-dungeoneering)."
 
 [[entry]]
 id = "ref/sorcbloodline/deep-earth"
 anchor = "bonus-spells"
-print = "_expeditious excavation_ (3rd), _darkvision_ (5th), _shifting sand_ (7th), _stoneskin_ (9th), _spike stones_ (11th), _stone tell_ (13th), _repel metal or stone_ (15th), _earthquake_ (17th), _clashing rocks_ (19th)."
+print = "_expeditious excavation_\\* (3rd), _[darkvision](ref/spell/darkvision)_ (5th), _shifting sand_\\* (7th), _stoneskin_ (9th), _spike stones_ (11th), _stone tell_ (13th), _repel metal or stone_ (15th), _earthquake_ (17th), _clashing rocks_\\* (19th)."
 
 [[entry]]
 id = "ref/sorcbloodline/deep-earth"
@@ -2856,31 +2823,12 @@ print = "At 15th level, you can glide through any sort of natural earth or stone
 [[entry]]
 id = "ref/sorcbloodline/deep-earth"
 anchor = "strength-of-stone"
-print = "At 20th level, your flesh becomes as hard as stone, giving you DR 10/adamantine, and you become immune to petrification. You suffer no penalties while squeezing through tight spaces and are immune to bull rush, drag, grapple, reposition, and trip maneuvers, and to [push](ref/umr/push) and [pull](ref/umr/pull) effects as long as you are standing on the ground."
-
-[[entry]]
-id = "ref/sorcbloodline/deep-earth"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell of the summoning subschool, the creatures summoned gain DR/adamantine equal to 1/2 your sorcerer level (minimum 1). This does not stack with any DR the creature might have."
-
-[[entry]]
-id = "ref/sorcbloodline/deep-earth"
-anchor = "iron-hide"
-print = "At 9th level, as a swift action, you can grant yourself DR 10/adamantine for a number of rounds per day equal to your sorcerer level. The rounds do not need to be used consecutively. This bloodline power replaces crystal shard."
+print = "At 20th level, your flesh becomes as hard as stone, giving you DR 10/adamantine, and you become immune to petrification. You suffer no penalties while squeezing through tight spaces and are immune to bull rush, drag, grapple, reposition, and [trip](ref/rule/trip) maneuvers, and to [push](ref/umr/push) and [pull](ref/umr/pull) effects as long as you are standing on the ground."
 
 [[entry]]
 id = "ref/sorcbloodline/deep-earth"
 anchor = "bedrock-wildblooded-mutation"
-print = '''
-Your earth magic is more defensive than offensive.
-
-**Associated Bloodline:** Deep Earth.
-
-**Bloodline Arcana:** Whenever you cast a spell of the summoning subschool, the creatures summoned gain DR/adamantine equal to 1/2 your sorcerer level (minimum 1). This does not stack with any DR the creature might have.
-
-**Bloodline Powers:** Rock is timeless; it endures.
-
-**Iron Hide (Sp):** At 9th level, as a swift action, you can grant yourself DR 10/adamantine for a number of rounds per day equal to your sorcerer level. The rounds do not need to be used consecutively. This bloodline power replaces crystal shard.'''
+print = "Your earth magic is more defensive than offensive.\n\n**Associated Bloodline:** Deep Earth\\*\\*.\n\n**Bloodline Arcana:** Whenever you cast a spell of the summoning subschool, the creatures summoned gain DR/adamantine equal to 1/2 your sorcerer level (minimum 1). This does not stack with any DR the creature might have.\n\n**Bloodline Powers:** Rock is timeless; it endures.\n\n**Iron Hide (Sp):** At 9th level, as a swift action, you can grant yourself DR 10/adamantine for a number of rounds per day equal to your sorcerer level. The rounds do not need to be used consecutively. This bloodline power replaces crystal shard."
 
 [[entry]]
 id = "ref/sorcbloodline/dreamspun"
@@ -2890,7 +2838,7 @@ print = "Your family is a long line of dreamers, who dream not as ordinary morta
 [[entry]]
 id = "ref/sorcbloodline/dreamspun"
 anchor = "class-skill"
-print = "Sense Motive."
+print = "[Sense Motive](ref/skill/sense-motive)."
 
 [[entry]]
 id = "ref/sorcbloodline/dreamspun"
@@ -2900,7 +2848,7 @@ print = "_sleep_ (3rd), _augury_ (5th), _deep slumber_ (7th), _divination_ (9th)
 [[entry]]
 id = "ref/sorcbloodline/dreamspun"
 anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [Combat Expertise](ref/feat/combat-expertise), [Deceitful](ref/feat/deceitful), [Heighten Spell](ref/feat/heighten-spell), [Improved Feint](ref/feat/improved-feint), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) (Sense Motive)."
+print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [Combat Expertise](ref/feat/combat-expertise), [Deceitful](ref/feat/deceitful), [Heighten Spell](ref/feat/heighten-spell), [Improved Feint](ref/feat/improved-feint), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) ([Sense Motive](ref/skill/sense-motive))."
 
 [[entry]]
 id = "ref/sorcbloodline/dreamspun"
@@ -2939,27 +2887,8 @@ print = "At 20th level, you can drift into the dream world, fading from the worl
 
 [[entry]]
 id = "ref/sorcbloodline/dreamspun"
-anchor = "replacement-bloodline-arcana"
-print = "Though you can still only regain spells once per day, you need only a single hour of sleep prior to doing so. (You still risk fatigue as normal if you don't receive enough rest.)"
-
-[[entry]]
-id = "ref/sorcbloodline/dreamspun"
-anchor = "visions"
-print = "At 9th level, when you sleep, you can gain information through prophetic visions. Once per day when sleeping, you may gain information about actions taken in the next week as if you had cast a _[divination](ref/spell/divination)_ spell. You can gain information about a single question at 9th level. At 17th level, you can have two questions answered while you sleep, and at 20th level, three questions. This bloodline power replaces dreamshaper."
-
-[[entry]]
-id = "ref/sorcbloodline/dreamspun"
 anchor = "visionary-wildblooded-mutation"
-print = '''
-Your dream-magic strongly inf luences the waking world.
-
-**Associated Bloodline:** Dreamspun.
-
-**Bloodline Arcana:** Though you can still only regain spells once per day, you need only a single hour of sleep prior to doing so. (You still risk fatigue as normal if you don't receive enough rest.)
-
-**Bloodline Powers:** Your dreams hint at the future.
-
-**Visions (Sp):** At 9th level, when you sleep, you can gain information through prophetic visions. Once per day when sleeping, you may gain information about actions taken in the next week as if you had cast a _divination_ spell. You can gain information about a single question at 9th level. At 17th level, you can have two questions answered while you sleep, and at 20th level, three questions. This bloodline power replaces dreamshaper.'''
+print = "Your dream-magic strongly influences the waking world.\n\n**Associated Bloodline:** Dreamspun\\*\\*.\n\n**Bloodline Arcana:** Though you can still only regain spells once per day, you need only a single hour of sleep prior to doing so. (You still risk fatigue as normal if you don't receive enough rest.)\n\n**Bloodline Powers:** Your dreams hint at the future.\n\n**Visions (Sp):** At 9th level, when you sleep, you can gain information through prophetic visions. Once per day when sleeping, you may gain information about actions taken in the next week as if you had cast a [divination](ref/spell/divination) spell. You can gain information about a single question at 9th level. At 17th level, you can have two questions answered while you sleep, and at 20th level, three questions. This bloodline power replaces dreamshaper."
 
 [[entry]]
 id = "ref/sorcbloodline/protean"
@@ -2969,7 +2898,7 @@ print = "You have in your veins the ever-changing wildness of primal chaos, the 
 [[entry]]
 id = "ref/sorcbloodline/protean"
 anchor = "class-skill"
-print = "Knowledge (planes)."
+print = "[Knowledge (planes)](ref/skill/knowledge-planes)."
 
 [[entry]]
 id = "ref/sorcbloodline/protean"
@@ -2984,7 +2913,7 @@ print = "[Agile Maneuvers](ref/feat/agile-maneuvers), [Defensive Combat Training
 [[entry]]
 id = "ref/sorcbloodline/protean"
 anchor = "bloodline-arcana"
-print = "Your magic of creation and changing is hard to unravel. The DC to dispel transmutation or conjuration (creation) spells that you cast is increased by +4."
+print = "Your magic of creation and changing is hard to unravel. The DC to [dispel](ref/spell/dispel-magic) transmutation or conjuration (creation) spells that you cast is increased by +4."
 
 [[entry]]
 id = "ref/sorcbloodline/protean"
@@ -3018,27 +2947,8 @@ print = "At 20th level, you are infused with the essence of raw chaos. You gain 
 
 [[entry]]
 id = "ref/sorcbloodline/protean"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you fail a concentration check to cast a spell, a cantrip effect is created. Randomly determine one of your cantrips known (for example, if you know 6 cantrips, roll 1d6). There is a 50% chance this cantrip affects a target of your choice within 60 feet; otherwise it affects you."
-
-[[entry]]
-id = "ref/sorcbloodline/protean"
-anchor = "wild-feedback"
-print = "At 3rd level, when you successfully [dispel](ref/spell/dispel-magic) or [counterspell](ref/rule/counterspells) an opponent's spell, the caster (if it is within 100 feet) takes 1d6 points of damage +1 per level of the spell affected. This bloodline power replaces protean resistances."
-
-[[entry]]
-id = "ref/sorcbloodline/protean"
 anchor = "anarchic-wildblooded-mutation"
-print = '''
-Your magical power taps into pure anarchy.
-
-**Associated Bloodline:** Protean.
-
-**Bloodline Arcana:** Whenever you fail a concentration check to cast a spell, a cantrip effect is created. Randomly determine one of your cantrips known (for example, if you know 6 cantrips, roll 1d6). There is a 50% chance this cantrip affects a target of your choice within 60 feet; otherwise it affects you.
-
-**Bloodline Powers:** Raw magical energy lashes out when you destroy or negate hostile spells.
-
-**Wild Feedback (Su):** At 3rd level, when you successfully dispel or counterspell an opponent's spell, the caster (if it is within 100 feet) takes 1d6 points of damage +1 per level of the spell affected. This bloodline power replaces protean resistances.'''
+print = "Your magical power taps into pure anarchy.\n\n**Associated Bloodline:** Protean\\*\\*.\n\n**Bloodline Arcana:** Whenever you fail a [concentration](ref/rule/concentration) check to cast a spell, a cantrip effect is created. Randomly determine one of your cantrips known (for example, if you know 6 cantrips, roll 1d6). There is a 50% chance this cantrip affects a target of your choice within 60 feet; otherwise it affects you.\n\n**Bloodline Powers:** Raw magical energy lashes out when you destroy or negate hostile spells.\n\n**Wild Feedback (Su):** At 3rd level, when you successfully [dispel](ref/spell/dispel-magic) or [counterspell](ref/rule/counterspells) an opponent's spell, the caster (if it is within 100 feet) takes 1d6 points of damage +1 per level of the spell affected. This bloodline power replaces protean resistances."
 
 [[entry]]
 id = "ref/sorcbloodline/serpentine"
@@ -3048,7 +2958,7 @@ print = "Your bloodline carries the lingering stain of ancient serpent races tha
 [[entry]]
 id = "ref/sorcbloodline/serpentine"
 anchor = "class-skill"
-print = "Diplomacy."
+print = "[Diplomacy](ref/skill/diplomacy)."
 
 [[entry]]
 id = "ref/sorcbloodline/serpentine"
@@ -3097,27 +3007,8 @@ print = "At 20th level, you gain the [shapechanger](ref/subtype/shapechanger) su
 
 [[entry]]
 id = "ref/sorcbloodline/serpentine"
-anchor = "replacement-bloodline-arcana"
-print = "You gain a +2 bonus on Acrobatics, Climb, and Stealth checks."
-
-[[entry]]
-id = "ref/sorcbloodline/serpentine"
-anchor = "envenom"
-print = "At 3rd level, as a swift action, you can lick or bite a melee weapon to imbue it with 1 dose of [black adder venom](ref/eq-poison/black-adder-venom) (see page 558 of the _Core Rulebook_). The poison's DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. You may use this ability once per day at 3rd level, and one additional time per day for every three additional levels. The poison cannot be removed or stored, and the weapon loses the benefit of the poison after the first successful attack or 1 hour has passed. The bloodline power replaces serpentfriend."
-
-[[entry]]
-id = "ref/sorcbloodline/serpentine"
 anchor = "envenomed-wildblooded-mutation"
-print = '''
-The ophidian source of your bloodline has more to do with stealth and assassination than it does with leadership and alliances.
-
-**Associated Bloodline:** Serpentine.
-
-**Bloodline Arcana:** You gain a +2 bonus on Acrobatics, Climb, and Stealth checks.
-
-**Bloodline Powers:** The stink of poison taints your magic.
-
-**Envenom (Su):** At 3rd level, as a swift action, you can lick or bite a melee weapon to imbue it with 1 dose of black adder venom (see page 558 of the _Core Rulebook_). The poison's DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. You may use this ability once per day at 3rd level, and one additional time per day for every three additional levels. The poison cannot be removed or stored, and the weapon loses the benefit of the poison after the first successful attack or 1 hour has passed. The bloodline power replaces serpentfriend.'''
+print = "The ophidian source of your bloodline has more to do with stealth and assassination than it does with leadership and alliances.\n\n**Associated Bloodline:** Serpentine\\*\\*.\n\n**Bloodline Arcana:** You gain a +2 bonus on Acrobatics, Climb, and Stealth checks.\n\n**Bloodline Powers:** The stink of poison taints your magic.\n\n**Envenom (Su):** At 3rd level, as a swift action, you can lick or bite a melee weapon to imbue it with 1 dose of [black adder venom](ref/eq-poison/black-adder-venom) (see page 558 of the Core Rulebook). The poison's DC is equal to 10 + 1/2 your sorcerer level + your Charisma modifier. You may use this ability once per day at 3rd level, and one additional time per day for every three additional levels. The poison cannot be removed or stored, and the weapon loses the benefit of the poison after the first successful attack or 1 hour has passed. The bloodline power replaces serpentfriend."
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
@@ -3127,7 +3018,7 @@ print = "Spirits from the shadow plane dally at times in the world of light, and
 [[entry]]
 id = "ref/sorcbloodline/shadow"
 anchor = "class-skill"
-print = "Stealth."
+print = "[Stealth](ref/skill/stealth)."
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
@@ -3137,12 +3028,12 @@ print = "_ray of enfeeblement_ (3rd), _darkvision_ (5th), _deeper darkness_ (7th
 [[entry]]
 id = "ref/sorcbloodline/shadow"
 anchor = "bonus-feats"
-print = "[Acrobatic](ref/feat/acrobatic), [Blind-Fight](ref/feat/blind-fight), [Dodge](ref/feat/dodge), [Quick Draw](ref/feat/quick-draw), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) (Stealth), [Stealthy](ref/feat/stealthy), [Weapon Finesse](ref/feat/weapon-finesse)."
+print = "[Acrobatic](ref/feat/acrobatic), [Blind-Fight](ref/feat/blind-fight), [Dodge](ref/feat/dodge), [Quick Draw](ref/feat/quick-draw), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) ([Stealth](ref/skill/stealth)), [Stealthy](ref/feat/stealthy), [Weapon Finesse](ref/feat/weapon-finesse)."
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
 anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with the darkness descriptor or the shadow subschool, you gain a circumstance bonus on Stealth checks equal to the spell's level for 1d4 rounds."
+print = "Whenever you cast a spell with the darkness descriptor or the shadow subschool, you gain a circumstance bonus on [Stealth](ref/skill/stealth) checks equal to the spell's level for 1d4 rounds."
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
@@ -3152,7 +3043,7 @@ print = "Your benighted heritage infuses your mastery of magic with the essence 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
 anchor = "shadowstrike"
-print = "At 1st level, you can make a melee touch attack as a standard action that inflicts 1d4 points of nonlethal damage + 1 for every two sorcerer levels you possess. In addition, the target is [dazzled](ref/misc/dazzled) for 1 minute. Creatures with [low-light vision](ref/rule/low-light-vision) or [darkvision](ref/rule/darkvision) are not dazzled by this ability. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+print = "At 1st level, you can make a melee touch attack as a standard action that inflicts 1d4 points of nonlethal damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. In addition, the target is [dazzled](ref/misc/dazzled) for 1 minute. Creatures with [low-light vision](ref/rule/low-light-vision) or [darkvision](ref/rule/darkvision) are not dazzled by this ability. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
@@ -3162,7 +3053,7 @@ print = "At 3rd level, you gain [darkvision](ref/rule/darkvision) 30 feet. At 9t
 [[entry]]
 id = "ref/sorcbloodline/shadow"
 anchor = "shadow-well"
-print = "At 9th level, you can use the Stealth skill even while being observed and without cover or concealment, as long as you are within 10 feet of a shadow other than your own. In addition, when within an area of darkness or [dim light](ref/rule/vision-and-light), as a standard action you may choose to switch places with a willing ally within 60 feet, who must also be in darkness or dim light. At 13th level, you can instead switch the positions of two willing allies, each of whom must be within 60 feet of you. Unless otherwise noted, this travel is identical to _[dimension door](ref/spell/dimension-door)_. You may use the ability to switch places once per day at 9th level, plus one additional time per day at 17th level and 20th level."
+print = "At 9th level, you can use the [Stealth](ref/skill/stealth) skill even while being observed and without cover or concealment, as long as you are within 10 feet of a shadow other than your own. In addition, when within an area of darkness or [dim light](ref/rule/vision-and-light), as a standard action you may choose to switch places with a willing ally within 60 feet, who must also be in darkness or dim light. At 13th level, you can instead switch the positions of two willing allies, each of whom must be within 60 feet of you. Unless otherwise noted, this travel is identical to _[dimension door](ref/spell/dimension-door)_. You may use the ability to switch places once per day at 9th level, plus one additional time per day at 17th level and 20th level."
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
@@ -3176,27 +3067,8 @@ print = "At 20th level, you can see perfectly in natural or magical darkness. Wh
 
 [[entry]]
 id = "ref/sorcbloodline/shadow"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell in an area of dim light or darkness, your effective caster level is increased by 1."
-
-[[entry]]
-id = "ref/sorcbloodline/shadow"
-anchor = "cloak-of-shadows"
-print = "At 1st level, as a standard action, you can grant one target a [cloak of shadows](ref/spell/cloak-of-shadows). This cloak gives the target a bonus on Stealth checks made in areas of dim or no light equal to 1/2 your sorcerer level for 1 round per 2 sorcerer levels you possess (minimum +1 bonus for 1 round). You may use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces shadowstrike."
-
-[[entry]]
-id = "ref/sorcbloodline/shadow"
 anchor = "umbral-wildblooded-mutation"
-print = '''
-Your nature is to gather the darkness into yourself.
-
-**Associated Bloodline:** Shadow.
-
-**Bloodline Arcana:** Whenever you cast a spell in an area of dim light or darkness, your effective caster level is increased by 1.
-
-**Bloodline Powers:** Your shadow magic is more defensive than offensive.
-
-**Cloak of Shadows (Sp):** At 1st level, as a standard action, you can grant one target a cloak of shadows. This cloak gives the target a bonus on Stealth checks made in areas of dim or no light equal to 1/2 your sorcerer level for 1 round per 2 sorcerer levels you possess (minimum +1 bonus for 1 round). You may use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces shadowstrike.'''
+print = "Your nature is to gather the darkness into yourself.\n\n**Associated Bloodline:** Shadow\\*\\*.\n\n**Bloodline Arcana:** Whenever you cast a spell in an area of [dim light](ref/rule/vision-and-light) or darkness, your effective caster level is increased by 1.\n\n**Bloodline Powers:** Your shadow magic is more defensive than offensive.\n\n**Cloak of Shadows (Sp):** At 1st level, as a standard action, you can grant one target a [cloak of shadows](ref/spell/cloak-of-shadows). This cloak gives the target a bonus on [Stealth](ref/skill/stealth) checks made in areas of dim or no light equal to 1/2 your sorcerer level for 1 round per 2 sorcerer levels you possess (minimum +1 bonus for 1 round). You may use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces shadowstrike."
 
 [[entry]]
 id = "ref/sorcbloodline/starsoul"
@@ -3292,7 +3164,7 @@ print = "You trace your heritage to fierce and proud spirits of storm and sky, a
 [[entry]]
 id = "ref/sorcbloodline/stormborn"
 anchor = "class-skill"
-print = "Knowledge (nature)."
+print = "[Knowledge (nature)](ref/skill/knowledge-nature)."
 
 [[entry]]
 id = "ref/sorcbloodline/stormborn"
@@ -3327,7 +3199,7 @@ print = "At 3rd level, you gain [resist](ref/umr/resistance) electricity 5 and r
 [[entry]]
 id = "ref/sorcbloodline/stormborn"
 anchor = "thunderbolt"
-print = "At 9th level, you can command a stroke of lightning to strike from above in a 5-foot-radius cylinder 60 feet high. The thunderbolt inflicts 1d6 points of damage per sorcerer level; half of this damage is electricity and half is sonic. A Reflex save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) halves this damage. Creatures failing their saves are [deafened](ref/misc/deafened) for 1 round. At 9th level, you can use this ability once per day, at 17th twice per day, and at 20th three times per day. This power has a range of 120 feet."
+print = "At 9th level, you can command a stroke of lightning to strike from above in a 5-foot-radius cylinder 60 feet high. The thunderbolt inflicts 1d6 points of damage per sorcerer level; [half](ref/misc/fractions-and-rounding) of this damage is electricity and [half](ref/misc/fractions-and-rounding) is sonic. A Reflex save (DC 10 + 1/2 your sorcerer level + your Charisma modifier) halves this damage. Creatures failing their saves are [deafened](ref/misc/deafened) for 1 round. At 9th level, you can use this ability once per day, at 17th twice per day, and at 20th three times per day. This power has a range of 120 feet."
 
 [[entry]]
 id = "ref/sorcbloodline/stormborn"
@@ -3337,31 +3209,12 @@ print = "At 15th level, as a full-round action you can become a living lightning
 [[entry]]
 id = "ref/sorcbloodline/stormborn"
 anchor = "storm-lord"
-print = "At 20th level, you are one with the storm. You gain immunity to deafness, stunning, and wind effects and gain [blindsight](ref/umr/blindsight) 120 feet against concealment from natural or magical fog, mist, or weather. Once per day, when attacked with an electricity or sonic effect, you may forgo your saving throw and absorb the energies of the attack, healing 1 point of damage for every 3 points of damage the attack would otherwise have dealt."
+print = "At 20th level, you are one with the storm. You gain immunity to deafness, stunning, and [wind](ref/rule/winds) effects and gain [blindsight](ref/umr/blindsight) 120 feet against [concealment](ref/rule/concealment) from natural or magical fog, mist, or weather. Once per day, when attacked with an electricity or sonic effect, you may forgo your saving throw and absorb the energies of the attack, healing 1 point of damage for every 3 points of damage the attack would otherwise have dealt."
 
 [[entry]]
 id = "ref/sorcbloodline/stormborn"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever outdoors during any form of precipitation, your effective caster level is increased by 2."
-
-[[entry]]
-id = "ref/sorcbloodline/stormborn"
-anchor = "windcaller"
-print = "At 9th level, you can call the winds to obey your commands for 1 minute per level. This functions like _[control winds](ref/spell/control-winds)_, except that you may choose to be immune to any increased wind effects you create. The ability's duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces thunderbolt."
-
-[[entry]]
-id = "ref/sorcbloodline/stormborn"
-anchor = "aerial"
-print = '''
-Your magic is more focused on the power of air and rain than on lightning and thunder.
-
-**Associated Bloodline:** Stormborn.
-
-**Bloodline Arcana:** Whenever outdoors during any form of precipitation, your effective caster level is increased by 2.
-
-**Bloodline Powers:** The greatest storms bring ruin through wind, not electricity.
-
-**Windcaller (Sp):** At 9th level, you can call the winds to obey your commands for 1 minute per level. This functions like _control winds_, except that you may choose to be immune to any increased wind effects you create. The ability's duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces thunderbolt.'''
+anchor = "arial-wildblooded-mutation"
+print = "Your magic is more focused on the power of air and rain than on lightning and thunder.\n\n**Associated Bloodline:** Stormborn\\*\\*.\n\n**Bloodline Arcana:** Whenever outdoors during any form of precipitation, your effective caster level is increased by 2.\n\n**Bloodline Powers:** The greatest storms bring ruin through [wind](ref/rule/winds), not electricity.\n\n**Windcaller (Sp):** At 9th level, you can call the winds to obey your commands for 1 minute per level. This functions like [control winds](ref/spell/control-winds), except that you may choose to be immune to any increased [wind](ref/rule/winds) effects you create. The ability's duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces thunderbolt."
 
 [[entry]]
 id = "ref/sorcbloodline/verdant"
@@ -3371,7 +3224,7 @@ print = "Your progenitors infused themselves with raw plant life, binding it int
 [[entry]]
 id = "ref/sorcbloodline/verdant"
 anchor = "class-skill"
-print = "Knowledge (nature)."
+print = "[Knowledge (nature)](ref/skill/knowledge-nature)."
 
 [[entry]]
 id = "ref/sorcbloodline/verdant"
@@ -3411,7 +3264,7 @@ print = "At 9th level, as a full-round action, you can alter the size and health
 [[entry]]
 id = "ref/sorcbloodline/verdant"
 anchor = "rooting"
-print = "At 15th level, as a move action, you can extend roots into the ground. Your speed is reduced to 5 feet, but you gain a +4 bonus to natural armor and a +10 bonus to CMD against [bull rush](ref/rule/bull-rush), [overrun](ref/rule/overrun), [reposition](ref/rule/reposition), and trip maneuvers. You also gain [tremorsense](ref/umr/tremorsense) 30 feet and [fast healing](ref/umr/fast-healing) 1. You can use this power for a number of minutes per day equal to your sorcerer level. This duration need not be consecutive, but it must be used in 1-minute increments."
+print = "At 15th level, as a move action, you can extend roots into the ground. Your speed is reduced to 5 feet, but you gain a +4 bonus to natural armor and a +10 bonus to CMD against [bull rush](ref/rule/bull-rush), [overrun](ref/rule/overrun), [reposition](ref/rule/reposition), and [trip](ref/rule/trip) maneuvers. You also gain [tremorsense](ref/umr/tremorsense) 30 feet and [fast healing](ref/umr/fast-healing) 1. You can use this power for a number of minutes per day equal to your sorcerer level. This duration need not be consecutive, but it must be used in 1-minute increments."
 
 [[entry]]
 id = "ref/sorcbloodline/verdant"
@@ -3420,27 +3273,8 @@ print = "At 20th level, your verdant heritage fully manifests. You gain a +4 nat
 
 [[entry]]
 id = "ref/sorcbloodline/verdant"
-anchor = "replacement-bloodline-arcana"
-print = "Your powers of compulsion can affect even plant creatures. Whenever you cast a mind-affecting or language-dependent spell, it affects creatures of the plant type as if they were humanoids that understood your language."
-
-[[entry]]
-id = "ref/sorcbloodline/verdant"
-anchor = "lush-summoning"
-print = "At 3rd level, whenever you summon creatures with a conjuration (summoning) spell, you can decide that they appear green and leafy. The natural armor bonus of such creatures is increased by +2, and they gain a +4 bonus on saves against paralysis, poison, polymorph, sleep, and stunning. This bloodline power replaces photosynthesis."
-
-[[entry]]
-id = "ref/sorcbloodline/verdant"
 anchor = "groveborn-wildblooded-mutation"
-print = '''
-Some plant magic is more green, while some is more brown, like hardwood.
-
-**Associated Bloodline:** Verdant.
-
-**Bloodline Arcana:** Your powers of compulsion can affect even plant creatures. Whenever you cast a mind-affecting or language-dependent spell, it affects creatures of the plant type as if they were humanoids that understood your language.
-
-**Bloodline Powers:** Your nature powers create tough, resilient minions.
-
-**Lush Summoning (Su):** At 3rd level, whenever you summon creatures with a conjuration (summoning) spell, you can decide that they appear green and leafy. The natural armor bonus of such creatures is increased by +2, and they gain a +4 bonus on saves against paralysis, poison, polymorph, sleep, and stunning. This bloodline power replaces photosynthesis.'''
+print = "Some plant magic is more green, while some is more brown, like hardwood.\n\n**Associated Bloodline:** Verdant\\*\\*.\n\n**Bloodline Arcana:** Your powers of compulsion can affect even plant creatures. Whenever you cast a mind-affecting or language-dependent spell, it affects creatures of the plant type as if they were humanoids that understood your language.\n\n**Bloodline Powers:** Your nature powers create tough, resilient minions.\n\n**Lush Summoning (Su):** At 3rd level, whenever you summon creatures with a conjuration (summoning) spell, you can decide that they appear green and leafy. The natural armor bonus of such creatures is increased by +2, and they gain a +4 bonus on saves against paralysis, poison, polymorph, sleep, and stunning. This bloodline power replaces photosynthesis."
 
 [[entry]]
 id = "ref/talent/another-day"

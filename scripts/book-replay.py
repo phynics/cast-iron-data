@@ -119,7 +119,15 @@ class Replay:
         self.cleanup_paths = {row["path"] for row in self.cleanup}
         compare(len(self.cleanup), self.config["cleanup_count"], "cleanup count")
         compare(len({row["raw_sha256"] for row in self.cleanup}), len(self.cleanup), "unique cleanup records")
-        compare({row["entry"] for row in self.cleanup}, ids, "cleanup ownership")
+        owners = ids
+        if "cleanup_owners" in self.config:
+            declared = self.config["cleanup_owners"]
+            require(isinstance(declared, list) and all(isinstance(owner, str) for owner in declared),
+                    "cleanup_owners must be an array of entry IDs")
+            owners = set(declared)
+            compare(len(owners), len(declared), "unique declared cleanup owners")
+            require(owners <= ids, f"declared cleanup owners outside batch: {sorted(owners - ids)}")
+        compare({row["entry"] for row in self.cleanup}, owners, "cleanup ownership")
         require(self.cleanup_paths <= self.protected, "cleanup outside protected paths")
         self.cleanup_hashes = dict(
             line.split("\t")[::-1] for line in
