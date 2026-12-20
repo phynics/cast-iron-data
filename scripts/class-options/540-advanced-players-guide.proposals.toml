@@ -636,7 +636,7 @@ anchor = "large"
 print = '''
 4-Point Evolutions: The following evolutions cost 4 points from the eidolon's evolution pool.
 
-An eidolon grows in size, becoming Large. The eidolon gains a +8 bonus to Strength, a +4 bonus to Constitution, and a +2 bonus to its natural armor. It takes a -2 penalty to its Dexterity. This size change also gives the creature a -1 size penalty to its AC and on attack rolls, a +1 bonus to its CMB and CMD, a -2 penalty on Fly skill checks, and a -4 penalty on Stealth skill checks. If the eidolon has the biped base form, it also gains 10- foot [reach](ref/evolution/reach). Any reach evolutions the eidolon possesses are added to this total. The eidolon must be Medium to take this evolution. The summoner must be at least 8th level before selecting this evolution.
+An eidolon grows in size, becoming Large. The eidolon gains a +8 bonus to Strength, a +4 bonus to Constitution, and a +2 bonus to its natural armor. It takes a -2 penalty to its Dexterity. This size change also gives the creature a -1 size penalty to its AC and on attack rolls, a +1 bonus to its CMB and CMD, a -2 penalty on Fly skill checks, and a -4 penalty on Stealth skill checks. If the eidolon has the biped base form, it also gains 10-foot [reach](ref/evolution/reach). Any reach evolutions the eidolon possesses are added to this total. The eidolon must be Medium to take this evolution. The summoner must be at least 8th level before selecting this evolution.
 
 If 6 additional evolution points are spent, the eidolon instead becomes Huge. The eidolon gains a +16 bonus to Strength, a +8 bonus to Constitution, and a +5 bonus to its natural armor. It takes a -4 penalty to its Dexterity. This size change also give the creature a -2 size penalty to its AC and attack rolls, a +2 bonus to its CMB and CMD, 10-foot reach, a -4 penalty on Fly skill checks, and a -8 penalty on Stealth skill checks. If the eidolon has the biped base form, its reach increases to 15 feet (10 feet for all other base forms). Any reach evolutions the eidolon possesses are added to this total. These bonuses and penalties replace, and do not stack with, those gained from becoming Large. The summoner must be at least 13th level before selecting this option.
 
@@ -1087,7 +1087,7 @@ print = "The witch can grant a creature within 30 feet a bit of good luck for 1 
 [[entry]]
 id = "ref/hex/hags-eye"
 anchor = "hag-s-eye"
-print = "A witch with this hex can create a magic sensor that she can see through. This functions as per the spell _[arcane eye](ref/spell/arcane-eye)_. If the witch has the [coven](ref/hex/coven) hex, all other"
+print = "A witch with this hex can create a magic sensor that she can see through. This functions as per the spell _[arcane eye](ref/spell/arcane-eye)_. If the witch has the [coven](ref/hex/coven) hex, all other witches within 10 feet who also have the coven hex can see through this sensor as well, although the witch that created it still controls it. The witch can use this eye for a number of minutes per day equal to her level. These minutes do not need to be consecutive, but they must be spent in 1-minute increments."
 
 [[entry]]
 id = "ref/hex/healing"
@@ -1152,10 +1152,7 @@ Will save negates this effect.'''
 [[entry]]
 id = "ref/hex/slumber"
 anchor = "slumber"
-print = '''
-A witch can cause a creature within 30 feet to fall into a deep, magical [sleep](ref/spell/sleep), as per the spell _sleep_. The creature receives a Will save to negate the effect. If the save fails, the creature falls asleep for a number of rounds equal to the witch's level. This hex can affect a creature of any HD. The creature will not wake due to noise or light, but others can rouse it with a standard action.
-
-Table 2–10: Witch Base Attack Fort Ref Will Level Bonus Save Save Save Special 1st +0 +0 +0 +2 Cantrips, hex, witch's familiar 2nd +1 +0 +0 +3 Hex 3rd +1 +1 +1 +3 4th +2 +1 +1 +4 Hex 5th +2 +1 +1 +4 6th +3 +2 +2 +5 Hex 7th +3 +2 +2 +5 8th +4 +2 +2 +6 Hex 9th +4 +3 +3 +6 10th +5 +3 +3 +7 Hex, major hex 11th +5 +3 +3 +7 12th +6/+1 +4 +4 +8 Hex 13th +6/+1 +4 +4 +8 14th +7/+2 +4 +4 +9 Hex 15th +7/+2 +5 +5 +9 16th +8/+3 +5 +5 +10 Hex 17th +8/+3 +5 +5 +10 18th +9/+4 +6 +6 +11 Hex, grand hex 19th +9/+4 +6 +6 +11 20th +10/+5 +6 +6 +12 Hex This hex ends immediately if the creature takes damage. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day.'''
+print = "A witch can cause a creature within 30 feet to fall into a deep, magical sleep, as per the spell _[sleep](ref/spell/sleep)_. The creature receives a Will save to negate the effect. If the save fails, the creature falls asleep for a number of rounds equal to the witch's level. This hex can affect a creature of any HD. The creature will not wake due to noise or light, but others can rouse it with a standard action. This hex ends immediately if the creature takes damage. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
 
 [[entry]]
 id = "ref/hex/tongues"

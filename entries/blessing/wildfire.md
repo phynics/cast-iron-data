@@ -13,23 +13,26 @@ page = "97"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "leaping-flames-minor", level = 1 },
+  { anchor = "fiery-wake-major", level = 10 },
+]
 +++
 
-**Deities:** Evil deities that offer the [Fire](ref/blessing/fire) blessing or nonevil deities with
-disasters in their portfolios
+Evil deities that offer the Air, Earth, [Fire](ref/blessing/fire), and Water blessings or nonevil
+deities with disasters in their portfolios might also offer these disaster blessings as options for
+their warpriests.
 
-**Leaping Flames (minor)**
+In the flames of a wildfire you take inspiration.
 
-**Gained:** At 1st Level
+## Leaping Flames (minor) {#leaping-flames-minor}
 
-**Ability:** You touch an ally to bless it with the speed of a wildfire for 1 minute. The ally gains
-a +10-foot enhancement bonus to its base speed, and the ally gains a +1 dodge bonus to its AC
-against attacks of opportunity.
+You touch an ally to bless it with the speed of a wildfire for 1 minute. The ally gains a +10-foot
+enhancement bonus to its base speed, and the ally gains a +1 dodge bonus to its AC against attacks
+of opportunity.
 
-**Fiery Wake (major)**
+## Fiery Wake (major) {#fiery-wake-major}
 
-**Gained:** At 10th Level
-
-**Ability:** When you move, you can use a **swift action** to invoke a blazing blessing on yourself.
+At 10th level, when you move, you can use a swift action to invoke a blazing blessing on yourself.
 For the rest of your turn, your movement leaves behind a 10-foot-tall wall of opaque fire in your
 path. The wall burns for 1 minute. A creature that touches the wall takes 2d6 points of fire damage.

@@ -661,36 +661,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blessing/earthquake"
-name = "Earth Hammer (major)"
-occurrence = 1
-span_sha256 = "2bfb2dae1cb4869dd16fd42720fc00a5095201cdf6b312216955675cfba5f42c"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Earth Hammer (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can touch a weapon to bless it with the force of a mighty earthquake for 1 minute. When the weapon hits a creature, the target must succeed at a Reflex save or fall [prone](ref/rule/prone); either way, the creature is immune to this ability for 24 hours.
-'''
-
-[[resolution]]
-id = "ref/blessing/earthquake"
-name = "Stone's Base (minor)"
-occurrence = 1
-span_sha256 = "fcaf786a84f133c18367d80074c4a56111d1002bd20b58178148f5ea23ef2035"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Stone's Base (minor)**
-
-**Gained:** At 1st Level
-
-**Flavor:** You can touch an ally to bless it with the stalwart resilience of stone.
-
-**Ability:** For 1 minute, the creature gains a +4 bonus to its CMD against maneuvers that would move the ally or knock it prone.
-'''
-
-[[resolution]]
 id = "ref/blessing/evil"
 name = "Battle Companion (major)"
 occurrence = 1
@@ -758,36 +728,6 @@ replacement = '''
 **Flavor:** You can touch one weapon and enhance it with the grandeur of fire.
 
 **Ability:** For 1 minute, this weapon glows red-hot and deals an additional 1d4 points of fire damage with each hit. This additional damage doesn't stack with the additional damage from the [flaming](ref/magic-enh/flaming) or [flaming burst](ref/magic-enh/flaming-burst) weapon special abilities.
-'''
-
-[[resolution]]
-id = "ref/blessing/flood"
-name = "Lasting Breath (minor)"
-occurrence = 1
-span_sha256 = "d154e6d6030a8b964ef5c8a012a88cfe173a60ebefbabe61a9ff57a68ba625d2"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Lasting Breath (minor)**
-
-**Gained:** At 1st Level
-
-**Flavor:** You can touch an ally to bless it with an extra reserve of breath.
-
-**Ability:** For 1 minute, while the ally [holds its breath](ref/misc/hold-your-breath), standard and full-round actions don't decrease the number of rounds the ally can hold its breath.
-'''
-
-[[resolution]]
-id = "ref/blessing/flood"
-name = "Tsunami Burst (major)"
-occurrence = 1
-span_sha256 = "239043cb0886b8f836de199373f9bb81e26d33ab717a013bad4f8be76746f3a5"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Tsunami Burst (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you are hit by a melee attack, you can invoke this blessing as an **immediate action**. A wave of water blasts out from you at your attacker, attempting a [bull rush](ref/rule/bull-rush) combat maneuver check using your CMB but adding your Wisdom modifier instead of your Strength modifier.
 '''
 
 [[resolution]]
@@ -1418,34 +1358,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blessing/tornado"
-name = "Dust Devil (minor)"
-occurrence = 1
-span_sha256 = "6767374b2f6b476c0a49e2753753f6b4655ebbd0f16943fea26efdf4b48ebec0"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Dust Devil (minor)**
-
-**Gained:** At 1st Level
-
-**Ability:** When you hit with a weapon attack, you can use a **swift action** to cause a sudden burst of wind and debris to swirl around your target. The target is [dazzled](ref/misc/dazzled) for 1 minute.
-'''
-
-[[resolution]]
-id = "ref/blessing/tornado"
-name = "Howling Gale (major)"
-occurrence = 1
-span_sha256 = "0abf5b26694d13a8791d5cdfcd195d8a2a70784f9c3235e076ef0b4eee26130d"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Howling Gale (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can invoke a howling windstorm around yourself as a **standard action**. For 1 minute, any Large or smaller creature takes twice as much movement to enter a space adjacent to you due to the winds, and thus can't [take a 5-foot step](ref/rule/take-5-foot-step) to move adjacent to you.
-'''
-
-[[resolution]]
 id = "ref/blessing/travel"
 name = "Agile Feet (minor)"
 occurrence = 1
@@ -1628,34 +1540,6 @@ replacement = '''
 **Gained:** At 10th Level
 
 **Ability:** You can create a barrier of fast winds around yourself for 1 minute. This acts as a [wind wall](ref/spell/wind-wall) on all sides of your square, protects you with [feather fall](ref/spell/feather-fall), and doesn't interfere with your ranged attacks.
-'''
-
-[[resolution]]
-id = "ref/blessing/wildfire"
-name = "Fiery Wake (major)"
-occurrence = 1
-span_sha256 = "f463f0eac4fb6e5ea482ae1f68f2f258af6abf41ecca911404b1d58ca6c06cfd"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Fiery Wake (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** When you move, you can use a **swift action** to invoke a blazing blessing on yourself. For the rest of your turn, your movement leaves behind a 10-foot-tall wall of opaque fire in your path. The wall burns for 1 minute. A creature that touches the wall takes 2d6 points of fire damage.
-'''
-
-[[resolution]]
-id = "ref/blessing/wildfire"
-name = "Leaping Flames (minor)"
-occurrence = 1
-span_sha256 = "73003ba342e10d165e84867005f519f5a8ed9731206f501f038ef50227303b0f"
-print = "Ultimate Wilderness p. 97"
-replacement = '''
-**Leaping Flames (minor)**
-
-**Gained:** At 1st Level
-
-**Ability:** You touch an ally to bless it with the speed of a wildfire for 1 minute. The ally gains a +10-foot enhancement bonus to its base speed, and the ally gains a +1 dodge bonus to its AC against attacks of opportunity.
 '''
 
 [[resolution]]
@@ -1882,59 +1766,6 @@ presence as protection from external spiritual attacks.
 '''
 
 [[resolution]]
-id = "ref/discipline/lore"
-name = "Memory Palace (Su)"
-occurrence = 1
-span_sha256 = "c956826cc1b43fa73f48057a50942042fb33b52fa49976722fe4b6edb0fe20cf"
-print = "Occult Adventures p. 67"
-replacement = '''
-**Memory Palace (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** You mentally construct an extradimensional library to house mental constructs representing the volumes of lore you've studied. This ability functions as [mage's magnificent mansion](ref/spell/mages-magnificent-mansion), with the following adjustments: the memory palace is limited in size to a number of 10-foot cubes equal to your psychic level; your memory palace doesn't contain any furniture other than bookcases and a few desks and sofas where you and your visitors can study; and there is no food within, though the memory palace does contain a number of [unseen servants](ref/spell/unseen-servant) equal to 1/2 your psychic level, which function solely as librarians. The library keeps the same layout each time you summon it, though you can alter its appearance each time you gain a level or by spending 15 minutes concentrating. You can reshape the memory palace in your mind, so it doesn't need to currently be in effect for you to alter it.
-
-Choose one type of [Knowledge](ref/skill/knowledge-all) skill when you gain this ability. Consulting
-your memory palace gives anyone who studies within - including you - a +4 circumstance bonus on
-Knowledge checks of that type, and the memory palace counts as an extensive
-[library](ref/rule/using-a-library) for people attempting Knowledge checks of that type untrained.
-You gain a +2 circumstance bonus on checks with the chosen skill when you're not consulting the
-palace (including when the palace isn't in effect).
-
-**Usage:** You can create your memory palace once per day.
-
-**At 14th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 15th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 16th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 17th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 18th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 19th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-
-**At 20th level,** choose another Knowledge skill to which your memory palace's library bonuses apply.
-'''
-
-[[resolution]]
-id = "ref/discipline/lore"
-name = "Superior Automatic Writing (Ex)"
-occurrence = 1
-span_sha256 = "8aa389e033399a063b68407b3969cbc35e97afa9ec2581c60dee3b2737a86136"
-print = "Occult Adventures p. 66"
-replacement = '''
-**Superior Automatic Writing (Ex)**
-
-**Gained:** At 5th Level
-
-**Ability:** When attempting checks for the [automatic writing](ref/skill/linguistics) occult skill unlock, you can treat your psychic level + your Wisdom bonus as your number of Linguistics skill ranks.
-
-**At 8th level,** you gain an additional option when using _automatic writing,_ and can attempt a DC 35 check to gain information as though you'd used [commune](ref/spell/commune) instead of _[augury](ref/spell/augury)_ or [divination](ref/spell/divination). This type of _[commune](ref/spell/commune)_ requires no material component, and the duration equals 1 round per psychic class level you possess. You connect to a distant being of great intellect, a fragment of the [Akashic Record](ref/rule/akashic-record), or a similar bastion of knowledge instead of to a deity.
-'''
-
-[[resolution]]
 id = "ref/discipline/mindtech"
 name = "Attune Implants (Su)"
 occurrence = 1
@@ -2002,125 +1833,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/discipline/pain"
-name = "Agonizing Wound (Su)"
-occurrence = 1
-span_sha256 = "10296fa525fa7a23a9b90b0dce5330cd8638833517edce59ca1f2ca99364e4fb"
-print = "Occult Adventures p. 67"
-replacement = '''
-**Agonizing Wound (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** Whenever you cast a spell that deals damage to a creature, you can also make that creature [frightened](ref/misc/frightened) or [sickened](ref/misc/sickened) (your choice) for a number of rounds equal to your Charisma modifier. If you expend two uses of this ability, you can instead have the creature become [dazed](ref/misc/dazed), [nauseated](ref/misc/nauseated), or [panicked](ref/misc/panicked) for 1 round. The creature can attempt a Will saving throw to negate this effect.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Special:** This is a mind-affecting pain effect.
-'''
-
-[[resolution]]
-id = "ref/discipline/pain"
-name = "Live On (Sp)"
-occurrence = 1
-span_sha256 = "16bde0b3c5b13bd9bd28e7cc616fec425fc326e7fe75425d9794c6939c558113"
-print = "Occult Adventures p. 67"
-replacement = '''
-**Live On (Sp)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can use [lay on hands](ref/ability/lay-on-hands) as though you were a [paladin](ref/class/paladin) of 3 levels lower than your psychic level. You also gain access to mercies as though you were a paladin of 3 levels lower than your psychic level. You can target only yourself with _lay on hands_ or _mercies_ gained from this discipline. This stacks with _lay on hands_ abilities gained from other sources.
-'''
-
-[[resolution]]
-id = "ref/discipline/psychedelia"
-name = "Hallucinogenic Aura (Su)"
-occurrence = 1
-span_sha256 = "7c173eceea31c270fd6a555292f5a720e75f873f2f62308159ab84bb5e8a8787"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Hallucinogenic Aura (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** A mental field emanates from you, touching the minds of those nearby.
-
-**Ability:** Any creature within 30 feet of you must succeed at a Will save or be [confused](ref/misc/confused) for 1d4 rounds. A creature that succeeds at its saving throw is immune to your _hallucinogenic aura_ for 24 hours. A creature that fails its save doesn't need to continue making saves while it's confused by this aura, and becomes immune for 24 hours once its confusion ends. This is a mind-affecting effect. You're immune to your own hallucinogenic aura, as well as that of any other psychic.
-
-**Special:** You can brew an antidote that protects the imbiber from your aura. Brewing 1 dose
-requires 1 hour and a successful DC 15 [Craft](ref/skill/craft-any) (alchemy) check. One dose's
-effects last for 1 month.
-'''
-
-[[resolution]]
-id = "ref/discipline/psychedelia"
-name = "Warped Brain (Su)"
-occurrence = 1
-span_sha256 = "1151d8a9c358f0529ed49c45e7188bc9cb3f1967063649838efd0b7a3fb7b2dd"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Warped Brain (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** Your mind becomes difficult to comprehend.
-
-**Ability:** When another creature uses a mind-affecting spell or ability against you, that creature must attempt a Will save. If it fails, it becomes [nauseated](ref/misc/nauseated) for 1 round. This ability triggers even if you succeed at your save (or are otherwise unaffected by the spell or ability), but doesn't apply if you're a willing subject of the spell. This is a mind-affecting effect.
-'''
-
-[[resolution]]
-id = "ref/discipline/rapport"
-name = "Share Memory (Sp)"
-occurrence = 1
-span_sha256 = "12588d0f0cb864895af1ed22391af311504744f08ec6c0c23d169f9a15986d22"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Share Memory (Sp)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can use [share memory](ref/spell/share-memory) at will, but only with a willing target.
-'''
-
-[[resolution]]
-id = "ref/discipline/rapport"
-name = "Shared Skill (Ex)"
-occurrence = 1
-span_sha256 = "fb454b2ad52648543a245c139fe6b75b8d29e4680adde273010c29c7b9167a28"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Shared Skill (Ex)**
-
-**Gained:** At 13th Level
-
-**Ability:** Each time you set up an _emotional bond,_ you can choose one Intelligence- or Charisma-based skill from the list of psychic's class skills. Any subject of your bond can use your bonus instead of his own when attempting checks with that skill as long as the bond lasts.
-
-**Special:** [Bluff](ref/skill/bluff), [Craft](ref/skill/craft-any),
-[Diplomacy](ref/skill/diplomacy), [Fly](ref/skill/fly), [Intimidate](ref/skill/intimidate),
-[Knowledge (all)](ref/skill/knowledge-all), [Linguistics](ref/skill/linguistics),
-[Perception](ref/skill/perception), [Profession](ref/skill/profession-any),
-[Sense Motive](ref/skill/sense-motive), and [Spellcraft](ref/skill/spellcraft) are class skills,
-unless modified by an archetype.
-'''
-
-[[resolution]]
-id = "ref/discipline/rapport"
-name = "Team Player (Ex)"
-occurrence = 1
-span_sha256 = "48e4acdee6343816ee660e289caeb3767245d46c7d7d95e3de45c05b759149ba"
-print = "Occult Adventures p. 68"
-replacement = '''
-**Team Player (Ex)**
-
-**Gained:** At 5th Level
-
-**Ability:** You gain a bonus teamwork feat.
-
-**At 13th level,** you gain another bonus teamwork feat.
-'''
-
-[[resolution]]
 id = "ref/discipline/rivethun"
 name = "Greater Spirit Channeling (Su)"
 occurrence = 1
@@ -2149,52 +1861,6 @@ replacement = '''
 around you.
 
 **Ability:** As part of your meditation to initiate _metamorphosis,_ you can invite a [wandering spirit](ref/ability/shaman-spirits) to share your body as if you were a [shaman](ref/class/shaman). You gain the associated 1st-level _spirit ability_ as long as you maintain your altered form, but your _metamorphosis_ form also exhibits some aspect of the spirit you host, such as vivid red hair for a [flame](ref/shamanspirit/flame) spirit or gauntness for a [bones](ref/shamanspirit/bones) spirit.
-'''
-
-[[resolution]]
-id = "ref/discipline/self-perfection"
-name = "Bodily Purge (Su)"
-occurrence = 1
-span_sha256 = "14a62d9ce0acd361993f3ef0e9d971aecab59c6dcca9ee76dc7ceb64f543ee2c"
-print = "Occult Adventures p. 69"
-replacement = '''
-**Bodily Purge (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** You can heal your own wounds and maladies with the power of thought alone.
-
-**Ability:** You gain access to a daily pool of healing energy. This pool starts with 3d8 dice per day. As a **standard action**, you can use up any number of these dice to regain a number of hit points equal to the result of rolling that many d8s. For example, at 5th level you could regain 3d8 hit points all at once, 1d8 hit points three separate times, or 1d8 hit points once and 2d8 hit points at a different time. In addition, you can expend 2 dice from this pool to instead gain the benefit of [lesser restoration](ref/spell/restoration-lesser) (affecting yourself only).
-
-**At 7th level,** you can expend 3 dice from this pool to instead gain the benefit of [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease), or [restoration](ref/spell/restoration) (affecting yourself only). To use _[restoration](ref/spell/restoration)_ to dispel a permanent [negative level](ref/rule/energy-drain-and-negative-levels), you must expend 4 dice from this pool instead of 3. Your healing pool increases to 4d8.
-
-**At 9th level,** your healing pool increases to 5d8.
-
-**At 11th level,** your healing pool increases to 6d8.
-
-**At 13th level,** your healing pool increases to 7d8.
-
-**At 15th level,** your healing pool increases to 8d8.
-
-**At 17th level,** your healing pool increases to 9d8.
-
-**At 19th level,** your healing pool increases to 10d8.
-
-**Special:** Use your psychic level as your caster level for these effects.
-'''
-
-[[resolution]]
-id = "ref/discipline/self-perfection"
-name = "Pure Body (Ex)"
-occurrence = 1
-span_sha256 = "6cfcf563d3ae5482581ba8a963e924ee7c683c5419cbeda5bd0fcc921114f595"
-print = "Occult Adventures p. 69"
-replacement = '''
-**Pure Body (Ex)**
-
-**Gained:** At 13th Level
-
-**Ability:** You gain immunity to diseases and poisons.
 '''
 
 [[resolution]]
@@ -2657,30 +2323,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/evolution/large"
-name = "Large (Ex)"
-occurrence = 1
-span_sha256 = "a0a9bd5b1c0a3b2d40b94316b1472a23c72b51f31aab65963cd288ae0e451399"
-print = "Advanced Player's Guide p. 64"
-replacement = '''
-**Large (Ex)**
-
-**Ability:** An eidolon grows in size, becoming Large. The eidolon gains a +8 bonus to Strength, a
-+4 bonus to Constitution, and a +2 bonus to its natural armor. It takes a -2 penalty to its
-Dexterity. This size change also gives the creature a -1 size penalty to its AC and on attack rolls,
-a +1 bonus to its CMB and CMD, a -2 penalty on Fly skill checks, and a -4 penalty on Stealth skill
-checks. If the eidolon has the biped base form, it also gains 10-foot reach. Any
-[reach](ref/evolution/reach) evolutions the eidolon possesses are added to this total.
-
-**At 13th level,** if 6 additional evolution points are spent, the eidolon instead becomes Huge. The eidolon gains a +16 bonus to Strength, a +8 bonus to Constitution, and a +5 bonus to its natural armor. It takes a -4 penalty to its Dexterity. This size change also give the creature a -2 size penalty to its AC and attack rolls, a +2 bonus to its CMB and CMD, 10-foot reach, a -4 penalty on Fly skill checks, and a -8 penalty on Stealth skill checks. If the eidolon has the biped base form, its reach increases to 15 feet (10 feet for all other base forms). Any _reach_ evolutions the eidolon possesses are added to this total. These bonuses and penalties replace, and do not stack with, those gained from becoming Large.
-
-**Prereq:** 8th-level summoner, eidolon is Medium-sized
-
-**Special:** The [ability increase](ref/evolution/ability-increase) evolution costs twice as much (4
-evolution points) when adding to the Strength or Constitution scores of a Large or Huge eidolon.
-'''
-
-[[resolution]]
 id = "ref/exploit/armored-mask"
 name = "Armored Mask (Su)"
 occurrence = 1
@@ -2712,29 +2354,6 @@ replacement = '''
 Each morning, when she prepares her spells, the arcanist can expend 1 point from her arcane reservoir to exchange this bonus feat for another metamagic feat, as long as she meets the prerequisites of the new feat.
 
 **Prereq:** [Metamagic knowledge](ref/exploit/metamagic-knowledge)
-'''
-
-[[resolution]]
-id = "ref/hex/blight"
-name = "Blight (Su)"
-occurrence = 1
-span_sha256 = "4962f45b3165914fd8f5613866d9e0bef0fbfda6a62ac0e675ad97246798a001"
-print = "Advanced Player's Guide p. 66"
-replacement = '''
-**Blight (Su)**
-
-**Ability:** The witch can curse an animal, plant creature, or plot of land, causing it to wither and die. Blighting an area takes 1 round, during which time the witch and her familiar must be in contact with the target.
-
-If it's used on a plot of land, the land begins to wither the following day, and over the next week
-all plants in the area die. Nothing will grow in that area so long as the curse persists. A witch
-can affect an area with a radius equal to her class level × 10 feet.
-
-Blighting a creature is a **standard action** that requires a melee touch attack. If used on a
-creature of the animal or plant type, the creature gains the following [curse](ref/rule/curses):
-
-**Special:** Both types of curse can be removed with a [remove curse](ref/spell/remove-curse) or
-similar magic, using the save DC as the DC to remove the curse. A witch can only have one _blight_
-in effect at a time. If another _blight_ hex is made, the first immediately ends.
 '''
 
 [[resolution]]
@@ -2810,29 +2429,6 @@ The witch can user her hexes on the scarred target at a range of up to 1 mile, a
 number of supernatural _scars_ the witch can maintain at once is equal to her Intelligence bonus;
 once she reaches this limit, she must remove the _scar_ from a current victim in order to mark
 another. Effects that remove curses can remove the _scar._
-'''
-
-[[resolution]]
-id = "ref/hex/waxen-image"
-name = "Waxen Image (Su)"
-occurrence = 1
-span_sha256 = "1cb8cc9765e6d9faf2ccedc191a7560a0a19d0d51add9e03f0bf62499641045c"
-print = "Advanced Player's Guide p. 68"
-replacement = '''
-**Waxen Image (Su)**
-
-**Full-round:** The witch can create a crude and unnerving wax duplicate of a creature she can see within 30 feet. Once the image is complete, the subject must make a Will save. If the subject fails, the witch gains a small measure of control over the creature. Whenever she exercises this control, the creature receives a new Will save to end the effect. This effect occurs on the witch's turn and does not impede the creature's actions on its turn.
-
-The witch can use the _waxen image_ a number of times equal to her Intelligence modifier before it
-melts.
-
-As a **standard action**, the witch can cause the subject to do any one of the following things: move up to the creature's speed in any direction, attack itself once with any weapon in hand (this attack automatically hits), lay down on the ground, or drop anything held.
-
-Alternatively, she can spend one of her uses to simply torture the _image,_ causing the creature to
-be both [sickened](ref/misc/sickened) and [staggered](ref/misc/staggered) on its turn.
-
-**Special:** As soon as the creature has succeeded on a saving throw against this effect, it is
-immune to it for 24 hours. The is an enchantment (compulsion) effect.
 '''
 
 [[resolution]]
@@ -4639,85 +4235,6 @@ She can cast [astral projection](ref/spell/astral-projection) as a [spell-like a
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/battle"
-name = "Battle Spirit (Su)"
-occurrence = 1
-span_sha256 = "b22f7e7c1d1be59350e82368716504a7322c6b98e79599bcb10bf13c78c6b114"
-print = "Advanced Class Guide p. 38"
-replacement = '''
-**Battle Spirit (Su)**
-
-**Ability:** A shaman surrounds herself with the spirit of battle. Allies within 30 feet of the shaman (including the shaman) receive a +1 morale bonus on attack rolls and weapon damage rolls.
-
-**Usage:** 3 + Charisma modifier rounds/day; these rounds need not be consecutive
-
-**At 8th level,** this bonus increases to +2.
-
-**At 16th level,** this bonus increases to +3.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/battle"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "bea8987222d5f588a34a4e9de6251428fe29f7718fb4676c261850e5b49cbe3c"
-print = "Advanced Class Guide p. 37"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of battle.
-
-**Full-round:** She can make a full attack and move up to her speed (either before or after the attacks).
-
-**Ability:** Whenever she scores a critical hit, the attack ignores [damage reduction](ref/rule/damage-reduction).
-
-She gains a +4 insight bonus to AC for the purposes of confirming critical hits against her. If she is reduced to below 0 hit points, she does not die until her negative hit point total exceeds double her Constitution score.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/bones"
-name = "Deathly Being (Su)"
-occurrence = 1
-span_sha256 = "0a67cc3ff5b219e3c63134c2ff31c2901959f3090402decd0f05f67675cbee2e"
-print = "Advanced Class Guide p. 39"
-replacement = '''
-**Deathly Being (Su)**
-
-**Passive:** If the shaman is a living creature, she reacts to positive and negative energy as if
-she were undead - positive energy harms her, while negative energy heals her. If she's an undead
-creature or a creature with the [negative energy affinity](ref/umr/negative-energy-affinity)
-ability, she gains a +1 bonus to her [channel resistance](ref/umr/channel-resistance).
-
-**At 8th level,** if she's a living creature she gains a +4 bonus on saves against death effects and effects that [drain energy](ref/rule/energy-drain-and-negative-levels), or if she's an undead creature her bonus to [channel resistance](ref/rule/channel-resistance) increases to +2.
-
-**At 16th level,** if the shaman is a living creature, she takes no penalties from energy drain effects, though she can still be killed if she accrues more negative levels than she has Hit Dice. Furthermore, after 24 hours any negative levels the shaman has are removed without requiring her to succeed at an additional saving throw. If the shaman is an undead creature, her bonus to [channel resistance](ref/rule/channel-resistance) increases to +4.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/bones"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "01ec3ce00864c5af4673ad6a8d491e8f034cb6382113be3d37f7caf7af97b36e"
-print = "Advanced Class Guide p. 38"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of death.
-
-**Free:** Once per round, she can cast [bleed](ref/spell/bleed) or [stabilize](ref/spell/stabilize).
-
-**Passive:** If she is reduced to below 0 hit points, she automatically stabilizes.
-
-She can cast [animate dead](ref/spell/animate-dead) at will without paying a material component cost, although she is still subject to the usual Hit Dice control limit.
-
-Once per day, she can cast [power word kill](ref/spell/power-word-kill), but the spell can target a creature with 150 hit points or fewer.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/dark-tapestry"
 name = "Horrific Glimpse (Sp)"
 occurrence = 1
@@ -4763,24 +4280,6 @@ Once per day, the shaman can cast [shapechange](ref/spell/shapechange) as a [spe
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/flame"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "c8c3fd0bfd21421f89cf173369c16e0796540845813418febadf45a878e72965"
-print = "Advanced Class Guide p. 39"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of flame.
-
-**Passive:** The shaman gains fire resistance 30.
-
-She can apply any one of the following feats to any fire spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/frost"
 name = "Manifestation"
 occurrence = 1
@@ -4796,73 +4295,6 @@ replacement = '''
 **Passive:** The shaman gains immunity to cold.
 
 She can also apply any one of the following feats to any spell with the cold descriptor that she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to have these feats to use this ability.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Guiding Star (Su)"
-occurrence = 1
-span_sha256 = "8abdcbeb4808a355cd9363d99bbe4ac2d325b9978c99218b9b80038b1ac5d2d1"
-print = "Advanced Class Guide p. 40"
-replacement = '''
-**Guiding Star (Su)**
-
-**Ability:** Whenever the shaman can see the open sky at night, she can determine her precise location and can add her Wisdom modifier to her Charisma modifier on all Charisma-based skill checks.
-
-In addition, once per night while outdoors, she can cast one spell as if it were modified by the [Empower Spell](ref/feat/empower-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell) feat without increasing the spell's casting time or level. The shaman doesn't need to possess the feat to use this ability.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Lure of the Heavens (Su)"
-occurrence = 1
-span_sha256 = "ece155d59731272bf4a69069931b26fff2a681523179e4a24bf55686b758bc51"
-print = "Advanced Class Guide p. 41"
-replacement = '''
-**Lure of the Heavens (Su)**
-
-**Gained:** At 1st Level
-
-**Flavor:** The shaman's connection to the skies above is so strong that her feet barely touch the
-ground.
-
-**Ability:** She no longer leaves tracks.
-
-**At 5th level,** she can hover up to 6 inches above the ground or liquid surfaces.
-
-**At 10th level,** the shaman gains the ability to [fly](ref/spell/fly) (as the spell) for a number of minutes per day equal to her shaman level - the duration does not need to be consecutive, but it must be used in 1-minute increments.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Spirit Animal"
-occurrence = 1
-span_sha256 = "44c48533d2959aff3b68fe9fd3f135ee29613331d9b2263137dd1e61a36718fe"
-print = "Advanced Class Guide p. 41"
-replacement = '''
-**Spirit Animal**
-
-**Passive:** The flesh of the shaman's spirit animal accurately reflects the stars that would be visible in the night sky, no matter where the animal is or the time of day. Due to this, it can be used as a star map.
-
-In addition, it gains a fly speed of 5 feet; if the animal already has a fly speed, instead its fly speed increases by 10 feet. While the animal is flying, a small nimbus of light surrounds it.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/lore"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "fff88d637c8ba285289762b49e441baf4a15cae1265c8cc0f52eb3121fa9327f"
-print = "Advanced Class Guide p. 43"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes an unending font of knowledge and lore.
-
-**Ability:** She can take 20 on all Knowledge skill checks, including those she isn't trained in.
-
-Her understanding of the fundamental underpinnings of reality has also become so advanced that she can cast [wish](ref/spell/wish) once per day. This doesn't require a material component, but the wish cannot be used to grant ability score bonuses or replicate spells with expensive material components.
 '''
 
 [[resolution]]

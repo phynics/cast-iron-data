@@ -13,95 +13,58 @@ page = "67"
 [fields]
 kind = "class_option"
 group = "psychic-discipline"
+features = [
+  { anchor = "painful-reminder" },
+  { anchor = "power-from-pain" },
+  { anchor = "live-on", level = 5 },
+  { anchor = "agonizing-wound", level = 13 },
+]
 +++
 
 Mental blocks prevent your immense inborn psychic energies from flowing freely. They are unleashed
 only when you suffer pain.
 
-**Phrenic Pool Ability**
-
-**Details:** Charisma
+**Phrenic Pool Ability:** Charisma.
 
 ### Bonus Spells
 
-**1st Level**
+_[Persuasive goad](ref/spell/persuasive-goad)_ (UM) (1st), _[pain strike](ref/spell/pain-strike)_
+(APG) (4th), _[vampiric touch](ref/spell/vampiric-touch)_ (6th),
+_[mass pain strike](ref/spell/pain-strike-mass)_ (APG) (8th),
+_[synapse overload](ref/spell/synapse-overload)_\* (10th),
+_[mass inflict pain](ref/spell/inflict-pain-mass)_\* (12th),
+_[waves of exhaustion](ref/spell/waves-of-exhaustion)_ (14th),
+_[horrid wilting](ref/spell/horrid-wilting)_ (16th),
+_[mass suffocation](ref/spell/suffocation-mass)_ (APG) (18th).
 
-**Details:** [Persuasive goad](ref/spell/persuasive-goad)
+**Discipline Powers:** Your powers allow you to cause and endure pain.
 
-**4th Level**
+## Painful Reminder (Su) {#painful-reminder}
 
-**Details:** [Pain strike](ref/spell/pain-strike)
+As a swift action, you can cause an enemy to take 1d6 points of nonlethal damage if you dealt damage
+to that enemy with a spell since the start of your previous turn. You can use this ability a number
+of times per day equal to 3 + your Charisma modifier. This damage increases to 2d6 at 8th level and
+to 3d6 at 15th level.
 
-**6th Level**
+## Power from Pain (Su) {#power-from-pain}
 
-**Details:** [Vampiric touch](ref/spell/vampiric-touch)
+If your painful reminder deals at least 5 points of damage, you regain 1 point in your phrenic pool.
+The maximum number of points you can regain in this way per day is equal to your Wisdom modifier.
 
-**8th Level**
+## Live On (Sp) {#live-on}
 
-**Details:** [Mass pain strike](ref/spell/pain-strike-mass)
-
-**10th Level**
-
-**Details:** [Synapse overload](ref/spell/synapse-overload)
-
-**12th Level**
-
-**Details:** [Mass inflict pain](ref/spell/inflict-pain-mass)
-
-**14th Level**
-
-**Details:** [Waves of exhaustion](ref/spell/waves-of-exhaustion)
-
-**16th Level**
-
-**Details:** [Horrid wilting](ref/spell/horrid-wilting)
-
-**18th Level**
-
-**Details:** [Mass suffocation](ref/spell/suffocation-mass)
-
-**Discipline Powers**
-
-**Description:** Your powers allow you to cause and endure pain.
-
-**Painful Reminder (Su)**
-
-**Swift:** You can cause an enemy to take 1d6 points of nonlethal damage if you dealt damage to that
-enemy with a spell since the start of your previous turn.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**At 8th level,** this damage increases to 2d6.
-
-**At 15th level,** the damage becomes 3d6 .
-
-**Power from Pain (Su)**
-
-**Passive:** If your _painful reminder_ deals at least 5 points of damage, you regain 1 point in
-your phrenic pool. The maximum number of points you can regain in this way per day is equal to your
-Wisdom modifier.
-
-**Live On (Sp)**
-
-**Gained:** At 5th Level
-
-**Ability:** You can use [lay on hands](ref/ability/lay-on-hands) as though you were a
+At 5th level, you can use [lay on hands](ref/ability/lay-on-hands) as though you were a
 [paladin](ref/class/paladin) of 3 levels lower than your psychic level. You also gain access to
 mercies as though you were a paladin of 3 levels lower than your psychic level. You can target only
-yourself with _lay on hands_ or _mercies_ gained from this discipline. This stacks with _lay on
-hands_ abilities gained from other sources.
+yourself with lay on hands or mercies gained from this discipline. This stacks with lay on hands
+abilities gained from other sources.
 
-**Agonizing Wound (Su)**
+## Agonizing Wound (Su) {#agonizing-wound}
 
-**Gained:** At 13th Level
-
-**Ability:** Whenever you cast a spell that deals damage to a creature, you can also make that
+At 13th level, whenever you cast a spell that deals damage to a creature, you can also make that
 creature [frightened](ref/misc/frightened) or [sickened](ref/misc/sickened) (your choice) for a
 number of rounds equal to your Charisma modifier. If you expend two uses of this ability, you can
 instead have the creature become [dazed](ref/misc/dazed), [nauseated](ref/misc/nauseated), or
 [panicked](ref/misc/panicked) for 1 round. The creature can attempt a Will saving throw to negate
-this effect.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Special:** This is a mind-affecting pain effect.
+this effect. You can use this ability a number of times per day equal to 3 + your Charisma modifier.
+This is a mind-affecting pain effect.
