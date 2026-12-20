@@ -3122,38 +3122,6 @@ affect artifacts.
 '''
 
 [[resolution]]
-id = "ref/spirit/archon"
-name = "Teleportation (Su)"
-occurrence = 1
-span_sha256 = "9225987d186effda94af711a9f01570f9d174f8167d4c3a3b4466fdf557432a5"
-print = "Psychic Anthology p. 14"
-replacement = '''
-**Teleportation (Su)**
-
-**Ability:** Add [dimension door](ref/spell/dimension-door) to your medium spell list and list of spells known as a 4th-level spell.
-
-You can cast _[dimension door](ref/spell/dimension-door)_ as a [spell-like ability](ref/umr/spell-like-abilities), using your medium level as the spell's caster level.
-
-**Usage:** Charisma modifier times/day
-'''
-
-[[resolution]]
-id = "ref/spirit/azata"
-name = "Slip the Surly Bonds (Sp)"
-occurrence = 1
-span_sha256 = "d7d3aa27ff11b17ed4e046aa124cbdc426da2c38e7da6f3e186135112d094ed0"
-print = "Psychic Anthology p. 14"
-replacement = '''
-**Slip the Surly Bonds (Sp)**
-
-**Flavor:** You can ignore impediments to your mobility.
-
-**Ability:** For a number of rounds per day equal to your medium level, you can move normally regardless of magical effects that impede movement, as if you were affected by [freedom of movement](ref/spell/freedom-of-movement).
-
-You can cast [liberating command](ref/spell/liberating-command) as a [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to your Charisma modifier, using your medium level as the spell's caster level.
-'''
-
-[[resolution]]
 id = "ref/spirit/deceiver"
 name = "Shift Blame (Ex)"
 occurrence = 1
