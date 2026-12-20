@@ -39,3 +39,83 @@ ref/ragepower/ice-linnorm-death-curse	ice-linnorm-death-curse	print	First-printi
 ref/ragepower/taiga-linnorm-death-curse	taiga-linnorm-death-curse	print	First-printing Advanced Class Guide p. 114 (PDF folio 115); Update 1.0 lists no change. The shared introduction allows qualifying barbarians and skalds. Preserve 4th-level prerequisite, electricity damage, and electricity vulnerability.
 ref/ragepower/tarn-linnorm-death-curse	tarn-linnorm-death-curse	print	First-printing Advanced Class Guide p. 114 (PDF folio 115); Update 1.0 lists no change. The shared introduction allows qualifying barbarians and skalds. Preserve 4th-level prerequisite, acid damage, and both healing restrictions.
 ref/ragepower/tor-linnorm-death-curse	tor-linnorm-death-curse	print	First-printing Advanced Class Guide p. 114 (PDF folio 115); Update 1.0 lists no change. The shared introduction allows qualifying barbarians and skalds. Read through the boiling blood curse before Raging Flier. Preserve 8th-level prerequisite, fire vulnerability, and permanent staggering as a pain effect.
+ref/shamanspirit/battle	opening	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	spirit-magic-spells	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	hexes	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	battle-master	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	battle-ward	print	First-printing ACG p. 38: preserve the printed 'defection' typo in the second reference to the bonus.
+ref/shamanspirit/battle	curse-of-suffering	print	First-printing ACG p. 38 and Update 1.0: the 24-hour immunity starts when the hex affects the creature.
+ref/shamanspirit/battle	eyes-of-battle	print	First-printing ACG p. 38: retain cover exclusions and printed 'affects of cover' wording.
+ref/shamanspirit/battle	hampering-hex	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	sec-spirit-animal	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	spirit-ability	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	battle-spirit	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	greater-spirit-ability	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	enemies-bane	print	First-printing ACG pp. 37–38: the three uses of bane describe the weapon ability, linked to its canonical record.
+ref/shamanspirit/battle	true-spirit-ability	print	First-printing ACG pp. 37–38: verified within the Battle spirit.
+ref/shamanspirit/battle	paragon-of-battle	print	First-printing ACG p. 38: retain the UC label after deadly juggernaut.
+ref/shamanspirit/battle	sec-manifestation	print	First-printing ACG p. 38: restore the +4 insight bonus to AC against critical confirmations and the death threshold of negative hit points exceeding double Constitution.
+ref/shamanspirit/bones	opening	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	spirit-magic-spells	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	hexes	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	bone-lock	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	bone-ward	print	First-printing ACG p. 39 and Update 1.0: the 24-hour immunity starts when the hex affects the creature.
+ref/shamanspirit/bones	deathly-being	print	First-printing ACG p. 39: preserve the energy affinity and resistance progression and record the omitted verb as a source typo.
+ref/shamanspirit/bones	fearful-gaze	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	grave-sight	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	sec-spirit-animal	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	spirit-ability	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	touch-of-the-grave	print	First-printing ACG p. 39: restore the visually confirmed order of words in the 11th-level unholy weapon clause.
+ref/shamanspirit/bones	greater-spirit-ability	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	shard-soul	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	true-spirit-ability	print	First-printing ACG pp. 38–39: verified within the Bones spirit.
+ref/shamanspirit/bones	shedding-form	print	First-printing ACG p. 39: retain the nonconsecutive round pool and the printed wording without a daily interval.
+ref/shamanspirit/bones	sec-manifestation	print	First-printing ACG p. 39: retain spell limits, stabilization, Hit Dice control and the 150 hit point threshold.
+ref/shamanspirit/flame	opening	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	spirit-magic-spells	print	First-printing ACG p. 39: retain the fire-elemental restriction inside the fifth-level clause and printed APG label for fiery body.
+ref/shamanspirit/flame	hexes	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	cinder-dance	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	fire-nimbus	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	flame-curse	print	First-printing ACG p. 40 and Update 1.0: the 24-hour immunity starts when the hex affects the creature.
+ref/shamanspirit/flame	gaze-of-flames	print	First-printing ACG p. 40: use clairvoyance, linked to the combined spell.
+ref/shamanspirit/flame	ward-of-flames	print	First-printing ACG p. 40 and Update 1.0: the 24-hour immunity starts when the hex affects the creature.
+ref/shamanspirit/flame	sec-spirit-animal	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	spirit-ability	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	touch-of-flame	print	First-printing ACG p. 40: retain the 1d6 plus 1 per two shaman levels damage formula and the 11th-level clause.
+ref/shamanspirit/flame	greater-spirit-ability	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	fiery-soul	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	true-spirit-ability	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	elemental-form	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/flame	sec-manifestation	print	First-printing ACG pp. 39–40: verified within the Flame spirit.
+ref/shamanspirit/heavens	opening	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	spirit-magic-spells	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	hexes	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	enveloping-void	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	guiding-star	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	heaven-s-leap	print	First-printing ACG pp. 40–41: retain the cross-page source span and the printed ally-only lockout sentence.
+ref/shamanspirit/heavens	lure-of-the-heavens	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	starburn	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	sec-spirit-animal	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	spirit-ability	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	stardust	print	First-printing ACG p. 41: restore the explicit attack and sight-based Perception penalty progression, from -1 to -6 at 20th level.
+ref/shamanspirit/heavens	greater-spirit-ability	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	void-adaptation	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	true-spirit-ability	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	phantasmagoric-display	print	First-printing ACG pp. 40–41: verified within the Heavens spirit.
+ref/shamanspirit/heavens	sec-manifestation	print	First-printing ACG p. 41: retain the printed star child condition without the imported editorial aside.
+ref/shamanspirit/life	opening	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	spirit-magic-spells	print	First-printing ACG p. 41: printed as 'naturalize poison'; retain the printed label with the canonical neutralize poison spell link.
+ref/shamanspirit/life	hexes	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	curse-of-suffering	print	First-printing ACG p. 41 and Update 1.0: the 24-hour immunity starts when the hex affects the creature.
+ref/shamanspirit/life	deny-succor	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	enhanced-cures	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	life-link	print	First-printing ACG p. 41 and Update 1.0: the trigger is five or more hit points below maximum.
+ref/shamanspirit/life	life-sight	print	First-printing ACG pp. 41–42: restore the nonconsecutive shaman-level rounds per day and 12th-level sense. Retain the printed missing comma and infinitive verb.
+ref/shamanspirit/life	sec-spirit-animal	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	spirit-ability	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	channel	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	greater-spirit-ability	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	healer-s-touch	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	true-spirit-ability	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	quick-healing	print	First-printing ACG pp. 41–43: verified within the Life spirit.
+ref/shamanspirit/life	sec-manifestation	print	First-printing ACG pp. 41–43: verified within the Life spirit.

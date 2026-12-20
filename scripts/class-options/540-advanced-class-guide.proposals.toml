@@ -18527,7 +18527,7 @@ print = "A shaman who selects the battle spirit gains scars from every wound she
 [[entry]]
 id = "ref/shamanspirit/battle"
 anchor = "spirit-magic-spells"
-print = "_Enlarge person_ (1st), _fog cloud_ (2nd), _magic vestment_ (3rd), _wall of fire_ (4th), _righteous might_ (5th), _mass bull's strength_ (6th), _control weather_ (7th), _earthquake_ (8th), _storm of vengeance_ (9th)."
+print = "_[Enlarge person](ref/spell/enlarge-person)_ (1st), _[fog cloud](ref/spell/fog-cloud)_ (2nd), _[magic vestment](ref/spell/magic-vestment)_ (3rd), _[wall of fire](ref/spell/wall-of-fire)_ (4th), _[righteous might](ref/spell/righteous-might)_ (5th), _[mass bull's strength](ref/spell/bulls-strength-mass)_ (6th), _[control weather](ref/spell/control-weather)_ (7th), _[earthquake](ref/spell/earthquake)_ (8th), _[storm of vengeance](ref/spell/storm-of-vengeance)_ (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/battle"
@@ -18547,7 +18547,7 @@ print = "The shaman touches a willing creature (including herself) and grants a 
 [[entry]]
 id = "ref/shamanspirit/battle"
 anchor = "curse-of-suffering"
-print = "The shaman causes a creature within 30 feet to take more damage from [bleed](ref/rule/bleed) effects and causes its wounds to heal at a slower rate. When the cursed creature takes bleed damage, it takes 1 additional point of bleed damage (even if the bleed is [ability damage](ref/rule/ability-damage-drain)). Furthermore, when the target is subject to an effect that would restore its hit points, that effect restores only half the normal amount of hit points. This curse lasts for a number of rounds equal to the shaman's level. After the duration ends, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman causes a creature within 30 feet to take more damage from [bleed](ref/rule/bleed) effects and causes its wounds to heal at a slower rate. When the cursed creature takes bleed damage, it takes 1 additional point of bleed damage (even if the bleed is [ability damage](ref/rule/ability-damage-drain)). Furthermore, when the target is subject to an effect that would restore its hit points, that effect restores only half the normal amount of hit points. This curse lasts for a number of rounds equal to the shaman's level. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/battle"
@@ -18582,7 +18582,7 @@ print = "A shaman who chooses the battle spirit as her spirit or wandering spiri
 [[entry]]
 id = "ref/shamanspirit/battle"
 anchor = "enemies-bane"
-print = "As a swift action, the shaman imbues a single weapon she's wielding with the _[bane](ref/spell/bane)_ weapon special ability, choosing the type of creature affected each time she does. The effect lasts for 1 minute. If the weapon already has the _[bane](ref/spell/bane)_ weapon special ability of the type chosen, the additional damage dealt by _bane_ increases to 4d6. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
+print = "As a swift action, the shaman imbues a single weapon she's wielding with the _[bane](ref/magic-enh/bane)_ weapon special ability, choosing the type of creature affected each time she does. The effect lasts for 1 minute. If the weapon already has the _[bane](ref/magic-enh/bane)_ weapon special ability of the type chosen, the additional damage dealt by _bane_ increases to 4d6. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
 
 [[entry]]
 id = "ref/shamanspirit/battle"
@@ -18592,12 +18592,12 @@ print = "A shaman who chooses the battle spirit as her spirit or wandering spiri
 [[entry]]
 id = "ref/shamanspirit/battle"
 anchor = "paragon-of-battle"
-print = "As a standard action, the shaman assumes a form that combines the effects of _[enlarge person](ref/spell/enlarge-person)_ and _[deadly juggernaut](ref/spell/deadly-juggernaut)_ for 1 minute or until dismissed. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
+print = "As a standard action, the shaman assumes a form that combines the effects of _[enlarge person](ref/spell/enlarge-person)_ and _[deadly juggernaut](ref/spell/deadly-juggernaut)_ (UC) for 1 minute or until dismissed. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
 
 [[entry]]
 id = "ref/shamanspirit/battle"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a spirit of battle. As a full-round action, she can make a full attack and move up to her speed (either before or after the attacks). Whenever she scores a critical hit, the attack ignores damage reduction. She gains a +4 insight bonus to AC for the purposes of confirming critical hits against her. If she is reduced to below 0 hit points, she does not die until her negative hit point total exceeds double her Constitution score."
+print = "Upon reaching 20th level, the shaman becomes a spirit of battle. As a full-round action, she can make a full attack and move up to her speed (either before or after the attacks). Whenever she scores a critical hit, the attack ignores [damage reduction](ref/rule/damage-reduction). She gains a +4 insight bonus to AC for the purposes of confirming critical hits against her. If she is reduced to below 0 hit points, she does not die until her negative hit point total exceeds double her Constitution score."
 
 [[entry]]
 id = "ref/shamanspirit/bones"
@@ -18607,7 +18607,7 @@ print = "A shaman who selects the bones spirit is cadaverously thin, with sunken
 [[entry]]
 id = "ref/shamanspirit/bones"
 anchor = "spirit-magic-spells"
-print = "_Cause fear_ (1st), _false life_ (2nd), _animate dead_ (3rd), _fear_ (4th), _slay living_ (5th), _circle of death_ (6th), _control undead_ (7th), _horrid wilting_ (8th), _wail of the banshee_ (9th)."
+print = "_[Cause fear](ref/spell/cause-fear)_ (1st), _[false life](ref/spell/false-life)_ (2nd), _[animate dead](ref/spell/animate-dead)_ (3rd), _[fear](ref/spell/fear)_ (4th), _[slay living](ref/spell/slay-living)_ (5th), _[circle of death](ref/spell/circle-of-death)_ (6th), _[control undead](ref/spell/control-undead)_ (7th), _[horrid wilting](ref/spell/horrid-wilting)_ (8th), _[wail of the banshee](ref/spell/wail-of-the-banshee)_ (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/bones"
@@ -18622,7 +18622,7 @@ print = "With a quick incantation, the shaman causes a creature within 30 feet t
 [[entry]]
 id = "ref/shamanspirit/bones"
 anchor = "bone-ward"
-print = "A shaman touches a willing creature (including herself) and grants a bone ward. The warded creature becomes encircled by a group of flying bones that grant it a +2 deflection bonus to AC for a number of rounds equal to the shaman's level. At 8th level, the ward increases to +3 and lasts for 1 minute. At 16th level, the bonus increases to +4 and lasts for 1 hour. Once the bone ward ends, the creature cannot be the target of the hex again for 24 hours."
+print = "A shaman touches a willing creature (including herself) and grants a bone ward. The warded creature becomes encircled by a group of flying bones that grant it a +2 deflection bonus to AC for a number of rounds equal to the shaman's level. At 8th level, the ward increases to +3 and lasts for 1 minute. At 16th level, the bonus increases to +4 and lasts for 1 hour. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/bones"
@@ -18645,7 +18645,7 @@ print = "The shaman sees the states of life, death, undeath, and general health 
 [[entry]]
 id = "ref/shamanspirit/bones"
 anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal gives off a ghostly glow and seems nearly transparent. The animal is under the constant effects of _blur_, with a caster level equal to the shaman's level."
+print = "The shaman's spirit animal gives off a ghostly glow and seems nearly transparent. The animal is under the constant effects of _[blur](ref/spell/blur)_, with a caster level equal to the shaman's level."
 
 [[entry]]
 id = "ref/shamanspirit/bones"
@@ -18655,7 +18655,7 @@ print = "A shaman who chooses the bones spirit as her spirit or wandering spirit
 [[entry]]
 id = "ref/shamanspirit/bones"
 anchor = "touch-of-the-grave"
-print = "As a standard action, the shaman can make a melee touch attack infused with negative energy that deals 1d4 points of damage + 1 point of damage for every 2 shaman levels she possesses. She can instead touch an undead creature to heal it of the same amount of damage. A shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon t that he shaman wields is treated as an _[unholy](ref/magic-enh/unholy)_ weapon."
+print = "As a standard action, the shaman can make a melee touch attack infused with negative energy that deals 1d4 points of damage + 1 point of damage for every 2 shaman levels she possesses. She can instead touch an undead creature to heal it of the same amount of damage. A shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon that the shaman wields is treated as an _[unholy](ref/magic-enh/unholy)_ weapon."
 
 [[entry]]
 id = "ref/shamanspirit/bones"
@@ -18665,7 +18665,7 @@ print = "A shaman who chooses the bones spirit as her spirit or wandering spirit
 [[entry]]
 id = "ref/shamanspirit/bones"
 anchor = "shard-soul"
-print = "The shaman gains DR 3/magic. This DR increases by 1 for every 4 shaman levels she possesses beyond 8th. In addition, as a standard action she can cause jagged pieces of bone to explode from her body in a 10-foot-radius [burst](ref/misc/burst). This deals 1d6 points of piercing damage for every 2 shaman levels she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
+print = "The shaman gains DR 3/magic. This DR increases by 1 for every 4 shaman levels she possesses beyond 8th. In addition, as a standard action she can cause jagged pieces of bone to explode from her body in a 10-foot-radius [burst](ref/misc/burst). This deals 1d6 points of piercing damage for every 2 shaman levels she possesses. A successful Reflex saving throw [halves](ref/misc/fractions-and-rounding) this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
 
 [[entry]]
 id = "ref/shamanspirit/bones"
@@ -18680,7 +18680,7 @@ print = "As a standard action, the shaman sheds her body and becomes incorporeal
 [[entry]]
 id = "ref/shamanspirit/bones"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a spirit of death. Once per round, she can cast _bleed_ or _stabilize_ as a free action. If she is reduced to below 0 hit points, she automatically stabilizes. She can cast _animate dead_ at will without paying a material component cost, although she is still subject to the usual Hit Dice control limit. Once per day, she can cast _power word kill_, but the spell can target a creature with 150 hit points or fewer."
+print = "Upon reaching 20th level, the shaman becomes a spirit of death. Once per round, she can cast _[bleed](ref/spell/bleed)_ or _[stabilize](ref/spell/stabilize)_ as a free action. If she is reduced to below 0 hit points, she automatically stabilizes. She can cast _[animate dead](ref/spell/animate-dead)_ at will without paying a material component cost, although she is still subject to the usual Hit Dice control limit. Once per day, she can cast _[power word kill](ref/spell/power-word-kill)_, but the spell can target a creature with 150 hit points or fewer."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
@@ -18690,7 +18690,7 @@ print = "A shaman who selects the flame spirit has a radiant light behind her ey
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "spirit-magic-spells"
-print = "_Burning hands_ (1st), _resist energy_ (2nd), _fireball_ (3rd), _wall of fire_ (4th), _summon monster V_ (fire elementals only, 5th), _fire seeds_ (6th), _fire storm_ (7th), _incendiary cloud_ (8th), _fiery body_ (9th)."
+print = "_[Burning hands](ref/spell/burning-hands)_ (1st), _[resist energy](ref/spell/resist-energy)_ (2nd), _[fireball](ref/spell/fireball)_ (3rd), _[wall of fire](ref/spell/wall-of-fire)_ (4th), _[summon monster V](ref/spell/summon-monster-5)_ (fire elementals only, 5th), _[fire seeds](ref/spell/fire-seeds)_ (6th), _[fire storm](ref/spell/fire-storm)_ (7th), _[incendiary cloud](ref/spell/incendiary-cloud)_ (8th), _[fiery body](ref/spell/fiery-body)_ (APG) (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
@@ -18710,22 +18710,22 @@ print = "The shaman causes a creature within 30 feet to gain a nimbus of fire. T
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "flame-curse"
-print = "The shaman causes a creature within 30 feet to become [vulnerable](ref/umr/vulnerabilities) to fire until the end of the shaman's next turn (_Pathfinder RPG Bestiary_ 305). If the creature is already vulnerable to fire, this hex has no effect. Fire immunity and resistances apply as normal, and any saving throw allowed by the effect that caused the damage reduces it as normal. At 8th and 16th levels, the duration of this hex is extended by 1 round. After the vulnerability ends, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman causes a creature within 30 feet to become [vulnerable](ref/umr/vulnerabilities) to fire until the end of the shaman's next turn (_Pathfinder RPG Bestiary_ 305). If the creature is already vulnerable to fire, this hex has no effect. Fire immunity and resistances apply as normal, and any saving throw allowed by the effect that caused the damage reduces it as normal. At 8th and 16th levels, the duration of this hex is extended by 1 round. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "gaze-of-flames"
-print = "The shaman sees through fire, fog, and smoke without penalty as long as there is enough light to otherwise allow her to see normally. At 7th level, the shaman can gaze through any source of flame within 10 feet per shaman level, as _clairvoyance_. The shaman can use this ability a number of rounds per day equal to her shaman level, but these rounds do not need to be consecutive."
+print = "The shaman sees through fire, fog, and smoke without penalty as long as there is enough light to otherwise allow her to see normally. At 7th level, the shaman can gaze through any source of flame within 10 feet per shaman level, as _[clairvoyance](ref/spell/clairaudience-clairvoyance)_. The shaman can use this ability a number of rounds per day equal to her shaman level, but these rounds do not need to be consecutive."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "ward-of-flames"
-print = "The shaman touches a willing creature (including herself) and grants a ward of flames. The next time the warded creature is struck with a melee attack, the creature making the attack takes 1d6 points of fire damage + 1 point of fire damage for every 2 shaman levels she possesses. This ward lasts for 1 minute, after which it fades away if not already expended. At 8th and 16th levels, the ward lasts for one additional attack. Once this ward ends, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman touches a willing creature (including herself) and grants a ward of flames. The next time the warded creature is struck with a melee attack, the creature making the attack takes 1d6 points of fire damage + 1 point of fire damage for every 2 shaman levels she possesses. This ward lasts for 1 minute, after which it fades away if not already expended. At 8th and 16th levels, the ward lasts for one additional attack. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal is surrounded by a nimbus of flame that gives off light like a candle. This nimbus is warm to the touch, but doesn't cause any damage. The animal is immune to fire damage, but is vulnerable to cold damage (_Bestiary_ 305)."
+print = "The shaman's spirit animal is surrounded by a nimbus of flame that gives off light like a [candle](ref/eq-misc/candle). This nimbus is warm to the touch, but doesn't cause any damage. The animal is immune to fire damage, but is vulnerable to cold damage (_Bestiary_ 305)."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
@@ -18745,7 +18745,7 @@ print = "A shaman who chooses the flame spirit as her spirit or wandering spirit
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "fiery-soul"
-print = "The shaman gains fire [resistance](ref/umr/resistance) 10. In addition, as a standard action she can unleash a 15-foot cone of flame from her mouth, dealing 1d4 points of fire damage per shaman level she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
+print = "The shaman gains fire [resistance](ref/umr/resistance) 10. In addition, as a standard action she can unleash a 15-foot cone of flame from her mouth, dealing 1d4 points of fire damage per shaman level she possesses. A successful Reflex saving throw [halves](ref/misc/fractions-and-rounding) this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
 
 [[entry]]
 id = "ref/shamanspirit/flame"
@@ -18760,7 +18760,7 @@ print = "As a standard action, the shaman assumes the form of a Huge (or smaller
 [[entry]]
 id = "ref/shamanspirit/flame"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a spirit of flame. The shaman gains fire resistance 30. She can also apply any one of the following feats to any fire spell she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to possess these feats to use this ability."
+print = "Upon reaching 20th level, the shaman becomes a spirit of flame. The shaman gains fire resistance 30. She can also apply any one of the following feats to any fire spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability."
 
 [[entry]]
 id = "ref/shamanspirit/heavens"
@@ -18770,7 +18770,7 @@ print = "A shaman who selects the heavens spirit has eyes that sparkle like star
 [[entry]]
 id = "ref/shamanspirit/heavens"
 anchor = "spirit-magic-spells"
-print = "_Color spray_ (1st), _hypnotic pattern_ (2nd), _daylight_ (3rd), _rainbow pattern_ (4th), _overland flight_ (5th), _chain lightning_ (6th), _prismatic spray_ (7th), _sunburst_ (8th), _meteor swarm_ (9th)."
+print = "_[Color spray](ref/spell/color-spray)_ (1st), _[hypnotic pattern](ref/spell/hypnotic-pattern)_ (2nd), _[daylight](ref/spell/daylight)_ (3rd), _[rainbow pattern](ref/spell/rainbow-pattern)_ (4th), _[overland flight](ref/spell/overland-flight)_ (5th), _[chain lightning](ref/spell/chain-lightning)_ (6th), _[prismatic spray](ref/spell/prismatic-spray)_ (7th), _[sunburst](ref/spell/sunburst)_ (8th), _[meteor swarm](ref/spell/meteor-swarm)_ (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/heavens"
@@ -18840,7 +18840,7 @@ print = "The shaman can cast _[prismatic wall](ref/spell/prismatic-wall)_ and _[
 [[entry]]
 id = "ref/shamanspirit/heavens"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes the spirit of heaven. She receives a bonus on all saving throws equal to her Wisdom modifier. She automatically stabilizes if she is reduced to below 0 hit points. She's immune to fear effects, and she automatically confirms all critical hits she threatens. If she dies, she's reborn 3 days later in the form of a star child, maturing over the course of 7 days (as _reincarnate_)."
+print = "Upon reaching 20th level, the shaman becomes the spirit of heaven. She receives a bonus on all saving throws equal to her Wisdom modifier. She automatically stabilizes if she is reduced to below 0 hit points. She's immune to fear effects, and she automatically confirms all critical hits she threatens. If she dies, she's reborn 3 days later in the form of a star child, maturing over the course of 7 days (as _[reincarnate](ref/spell/reincarnate)_)."
 
 [[entry]]
 id = "ref/shamanspirit/life"
@@ -18850,7 +18850,7 @@ print = "A shaman who selects the life spirit appears more vibrant than most mor
 [[entry]]
 id = "ref/shamanspirit/life"
 anchor = "spirit-magic-spells"
-print = "_Detect undead_ (1st), _lesser restoration_ (2nd), _naturalize poison_ (3rd), _restoration_ (4th), _breath of life_ (5th), _heal_ (6th), _greater restoration_ (7th), _mass heal_ (8th), _true resurrection_ (9th)."
+print = "_[Detect undead](ref/spell/detect-undead)_ (1st), _[lesser restoration](ref/spell/restoration-lesser)_ (2nd), _[naturalize poison](ref/spell/neutralize-poison)_ (3rd), _[restoration](ref/spell/restoration)_ (4th), _[breath of life](ref/spell/breath-of-life)_ (5th), _[heal](ref/spell/heal)_ (6th), _[greater restoration](ref/spell/restoration-greater)_ (7th), _[mass heal](ref/spell/heal-mass)_ (8th), _[true resurrection](ref/spell/true-resurrection)_ (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/life"
@@ -18860,7 +18860,7 @@ print = "A shaman who chooses the life spirit can select from the following hexe
 [[entry]]
 id = "ref/shamanspirit/life"
 anchor = "curse-of-suffering"
-print = "The shaman causes a creature within 30 feet to take more damage from [bleed](ref/rule/bleed) effects and causes its wounds to heal at a slower rate. When the cursed creature takes bleed damage, it takes 1 additional point of bleed damage (even if the bleed is [ability damage](ref/rule/ability-damage-drain)). Furthermore, when the target is subject to an effect that would restore its hit points, that effect restores only half the normal amount of hit points. This curse lasts for a number of rounds equal to the shaman's level. After the duration ends, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman causes a creature within 30 feet to take more damage from [bleed](ref/rule/bleed) effects and causes its wounds to heal at a slower rate. When the cursed creature takes bleed damage, it takes 1 additional point of bleed damage (even if the bleed is [ability damage](ref/rule/ability-damage-drain)). Furthermore, when the target is subject to an effect that would restore its hit points, that effect restores only half the normal amount of hit points. This curse lasts for a number of rounds equal to the shaman's level. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/life"
@@ -18875,7 +18875,7 @@ print = "When the shaman casts a cure spell, the maximum number of hit points he
 [[entry]]
 id = "ref/shamanspirit/life"
 anchor = "life-link"
-print = "The shaman creates a bond between herself and another creature within 30 feet. Each round at the start of the shaman's turn, if the bonded creature's hit points are reduced to -5 or fewer, it heals 5 hit points and the shaman takes 5 points of damage. The shaman can have one bond active per shaman level. The bond continues until the bonded creature dies, the shaman dies, the distance between her and the bonded creature exceeds 100 feet, or the shaman ends it as an immediate action. If the shaman has multiple bonds active, she can end as many as she wants with the same immediate action."
+print = "The shaman creates a bond between herself and another creature within 30 feet. Each round at the start of the shaman's turn, if the bonded creature is wounded for 5 or more hit points below its maximum hit points, it heals 5 hit points and the shaman takes 5 points of damage. The shaman can have one bond active per shaman level. The bond continues until the bonded creature dies, the shaman dies, the distance between her and the bonded creature exceeds 100 feet, or the shaman ends it as an immediate action. If the shaman has multiple bonds active, she can end as many as she wants with the same immediate action."
 
 [[entry]]
 id = "ref/shamanspirit/life"
@@ -18885,7 +18885,7 @@ print = "The shaman can see the states of life, death, and general health of tho
 [[entry]]
 id = "ref/shamanspirit/life"
 anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal appears to be a beautiful and very healthy version of its species, and seems especially vibrant and full of life. Her animal companion gains fast healing 1 (_Bestiary_ 300); if the spirit animal already has fast healing, instead its fast healing increases by 1."
+print = "The shaman's spirit animal appears to be a beautiful and very healthy version of its species, and seems especially vibrant and full of life. Her animal companion gains [fast healing](ref/umr/fast-healing) 1 (_Bestiary_ 300); if the spirit animal already has fast healing, instead its fast healing increases by 1."
 
 [[entry]]
 id = "ref/shamanspirit/life"
