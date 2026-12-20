@@ -18930,7 +18930,7 @@ print = "A shaman who selects the lore spirit appears far wiser and knowing that
 [[entry]]
 id = "ref/shamanspirit/lore"
 anchor = "spirit-magic-spells"
-print = "_Identify_ (1st), _tongues_ (2nd), _locate object_ (3rd), _legend lore_ (4th), _contact other plane_ (5th), _mass owl's wisdom_ (6th), _vision_ (7th), _moment of prescience_ (8th), _time stop_ (9th)."
+print = "_[Identify](ref/spell/identify)_ (1st), _[tongues](ref/spell/tongues)_ (2nd), _[locate object](ref/spell/locate-object)_ (3rd), _[legend lore](ref/spell/legend-lore)_ (4th), _[contact other plane](ref/spell/contact-other-plane)_ (5th), _[mass owl's wisdom](ref/spell/owls-wisdom-mass)_ (6th), _[vision](ref/spell/vision)_ (7th), _[moment of prescience](ref/spell/moment-of-prescience)_ (8th), _[time stop](ref/spell/time-stop)_ (9th)."
 
 [[entry]]
 id = "ref/shamanspirit/lore"
@@ -18960,7 +18960,7 @@ print = "The shaman's command of lore can cause weaker minds to become mired in 
 [[entry]]
 id = "ref/shamanspirit/lore"
 anchor = "share-knowledge"
-print = "The shaman targets a single willing ally within 30 feet and shares her knowledge and experience with that target for a number of minutes equal to her Charisma modifier. During that time, the subject knows the languages that the shaman does and uses the shaman's skill modifier on all Knowledge checks instead of its own. Once this duration ends, the creature cannot be the target of this hex again for 24 hours."
+print = "The shaman targets a single willing ally within 30 feet and shares her knowledge and experience with that target for a number of minutes equal to her Charisma modifier. During that time, the subject knows the languages that the shaman does and uses the shaman's skill modifier on all Knowledge checks instead of its own. A creature affected by this hex cannot be affected by it again for 24 hours."
 
 [[entry]]
 id = "ref/shamanspirit/lore"
@@ -19000,7 +19000,7 @@ print = "The shaman gains the benefit of the _[tongues](ref/spell/tongues)_ spel
 [[entry]]
 id = "ref/shamanspirit/lore"
 anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes an unending font of knowledge and lore. She can take 20 on all Knowledge skill checks, including those she isn't trained in. Her understanding of the fundamental underpinnings of reality has also become so advanced that she can cast _wish_ once per day. This doesn't require a material component, but the _wish_ cannot be used to grant ability score bonuses or replicate spells with expensive material components."
+print = "Upon reaching 20th level, the shaman becomes an unending font of knowledge and lore. She can take 20 on all Knowledge skill checks, including those she isn't trained in. Her understanding of the fundamental underpinnings of reality has also become so advanced that she can cast _[wish](ref/spell/wish)_ once per day. This doesn't require a material component, but the _[wish](ref/spell/wish)_ cannot be used to grant ability score bonuses or replicate spells with expensive material components."
 
 [[entry]]
 id = "ref/shamanspirit/nature"
