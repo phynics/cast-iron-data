@@ -1876,7 +1876,7 @@ print = "1st—_[true strike](ref/spell/true-strike)_; 2nd—_[acute senses](ref
 [[entry]]
 id = "ref/oath/fiends"
 anchor = "opening"
-print = "A paladin who takes an oath against demons, devils, daemons, and other evil outsiders is constantly on the lookout for malicious fiendish insurgence into the world, and faces it with swift and unwavering defiance. Often she works closely with inquisitors, searching for signs of outsider manipulation and possession."
+print = "A paladin who takes an oath against [demons](ref/family/demon), [devils](ref/family/devil), [daemons](ref/family/daemon), and other evil outsiders is constantly on the lookout for malicious fiendish insurgence into the world, and faces it with swift and unwavering defiance. Often she works closely with [inquisitors](ref/class/inquisitor), searching for signs of outsider manipulation and possession."
 
 [[entry]]
 id = "ref/oath/fiends"
@@ -1896,17 +1896,17 @@ This ability replaces aura of resolve.'''
 [[entry]]
 id = "ref/oath/fiends"
 anchor = "holy-vessel"
-print = "At 9th level, a paladin whose divine bond is with a weapon can also use her divine bond to augment her armor or shield with enhancement bonuses, or add any of the following armor or shield properties: _[bashing](ref/magic-enh/bashing)_, _[fortification](ref/magic-enh/fortification)_, and _[spell resistance](ref/magic-enh/spell-resistance)_. Adding these properties consumes an amount of bonus equal to the property's cost (see Tables 15–4 and 15–5 in the _Core Rulebook_). She can divide her bonuses from the divine bond ability among her weapon, armor, and shield as she sees fit. This ability has no effect for a paladin whose divine bond is with a mount. This ability replaces the mercy gained at 9th level."
+print = "At 9th level, a paladin whose divine bond is with a weapon can also use her divine bond to augment her armor or shield with enhancement bonuses, or add any of the following armor or shield properties: _[bashing](ref/magic-enh/bashing)_, _[fortification](ref/magic-enh/fortification)_, and _[spell resistance](ref/magic-enh/spell-resistance)_. Adding these properties consumes an amount of bonus equal to the property's cost (see [Tables 15–4 and 15–5 in the _Core Rulebook_](ref/rule/magic-armor)). She can divide her bonuses from the divine bond ability among her weapon, armor, and shield as she sees fit. This ability has no effect for a paladin whose divine bond is with a mount. This ability replaces the mercy gained at 9th level."
 
 [[entry]]
 id = "ref/oath/fiends"
 anchor = "code-of-conduct"
-print = "Never suffer an evil outsider to live if it is in your power to destroy it. Banish fiends you cannot kill. Purge the evil from those possessed by fiends"
+print = "Never suffer an evil outsider to live if it is in your power to destroy it. Banish fiends you cannot kill. Purge the evil from those possessed by fiends."
 
 [[entry]]
 id = "ref/oath/fiends"
 anchor = "oath-spells"
-print = "1st—_resist energy_; 2nd—_detect thoughts_; 3rd—_invisibility purge_; 4th—_plane shift_."
+print = "1st—_[resist energy](ref/spell/resist-energy)_; 2nd—_[detect thoughts](ref/spell/detect-thoughts)_; 3rd—_[invisibility purge](ref/spell/invisibility-purge)_; 4th—_[plane shift](ref/spell/plane-shift)_."
 
 [[entry]]
 id = "ref/oath/loyalty"
@@ -1939,7 +1939,7 @@ print = "Keep all promises. Never make an oath or promise lightly. Never go back
 [[entry]]
 id = "ref/oath/loyalty"
 anchor = "oath-spells"
-print = "1st—_wrath_; 2nd—_aid_; 3rd—_helping hand_; 4th—_sending_."
+print = "1st—_[wrath](ref/spell/wrath)_\\*\\*; 2nd—_[aid](ref/spell/aid)_; 3rd—_[helping hand](ref/spell/helping-hand)_; 4th—_[sending](ref/spell/sending)_."
 
 [[entry]]
 id = "ref/oath/savagery"
@@ -1969,12 +1969,12 @@ print = "Always heed the call of a community in danger from savages. Be the firs
 [[entry]]
 id = "ref/oath/savagery"
 anchor = "oath-spells"
-print = "1st—_deathwatch_; 2nd—_protection from arrows_; 3rd—_haste_; 4th—_divine power_."
+print = "1st—_[deathwatch](ref/spell/deathwatch)_; 2nd—_[protection from arrows](ref/spell/protection-from-arrows)_; 3rd—_[haste](ref/spell/haste)_; 4th—_[divine power](ref/spell/divine-power)_."
 
 [[entry]]
 id = "ref/oath/the-wyrm"
 anchor = "opening"
-print = "Few dragons see the smaller races of the world as their equals—to most, humanoids are either food or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic bloodline) in their oath and team up with inquisitors to root out those whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers for the cause of good, channeling their divine power in ways that allow them to take on their powerful foes head on."
+print = "Few dragons see the smaller races of the world as their equals—to most, humanoids are either food or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic bloodline) in their oath and team up with [inquisitors](ref/class/inquisitor) to root out those whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers for the cause of good, channeling their divine power in ways that allow them to take on their powerful foes head on."
 
 [[entry]]
 id = "ref/oath/the-wyrm"
@@ -2004,7 +2004,7 @@ print = "Slay evil dragons, as well as other dangerous dragons whether or not th
 [[entry]]
 id = "ref/oath/the-wyrm"
 anchor = "oath-spells"
-print = "1st—_enlarge person_; 2nd—_bear's endurance_; 3rd—_fly_; 4th—_stoneskin_."
+print = "1st—_[enlarge person](ref/spell/enlarge-person)_; 2nd—_[bear's endurance](ref/spell/bears-endurance)_; 3rd—_[fly](ref/spell/fly)_; 4th—_[stoneskin](ref/spell/stoneskin)_."
 
 [[entry]]
 id = "ref/oath/undeath"
@@ -2047,7 +2047,7 @@ print = "Destroy all undead. Put to rest the poor souls turned against their wil
 [[entry]]
 id = "ref/oath/undeath"
 anchor = "oath-spells"
-print = "1st—_sanctify corpse_; 2nd—_[darkvision](ref/rule/darkvision)_; 3rd—_searing light_; 4th—_halt undead_."
+print = "1st—_[sanctify corpse](ref/spell/sanctify-corpse)_\\*; 2nd—_[darkvision](ref/spell/darkvision)_; 3rd—_[searing light](ref/spell/searing-light)_; 4th—_[halt undead](ref/spell/halt-undead)_."
 
 [[entry]]
 id = "ref/oath/vengeance"
@@ -2077,7 +2077,7 @@ print = "Never let lesser evils distract you from your pursuit of just vengeance
 [[entry]]
 id = "ref/oath/vengeance"
 anchor = "oath-spells"
-print = "1st—_wrath_; 2nd—_confess_; 3rd—_blessing of fervor_; 4th—_order's wrath_."
+print = "1st—_[wrath](ref/spell/wrath)_\\*\\*; 2nd—_[confess](ref/spell/confess)_\\*\\*; 3rd—_[blessing of fervor](ref/spell/blessing-of-fervor)_\\*\\*; 4th—_[order's wrath](ref/spell/orders-wrath)_."
 
 [[entry]]
 id = "ref/sorcbloodline/accursed"

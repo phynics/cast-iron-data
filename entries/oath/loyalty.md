@@ -13,8 +13,12 @@ page = "63"
 [fields]
 kind = "class_option"
 group = "paladin-oath"
+features = [
+  { anchor = "loyal-oath", level = 1 },
+  { anchor = "loyal-guardian", level = 8 },
+]
 trades = [
-  { replaces = "Smite evil", feature = "smite-evil" },
+  { replaces = "Smite evil", feature = "smite-evil", by = ["loyal-oath"] },
 ]
 +++
 
@@ -23,42 +27,29 @@ this oath put that ideal to the test every day. The oathbound paladin's word is 
 bond, and also greater power in the cause of law and good. She is careful with her words, lest she
 agree to something she cannot fully support.
 
-**Loyal Oath (Su)**
+**Deities:** Abadar, Iomedae, Sarenrae, Shelyn, Torag.
 
-**Gained:** At 1st Level
+## Loyal Oath (Su) {#loyal-oath}
 
-**Swift:** An oathbound paladin can choose a willing creature within line of sight as the target of
-her _loyal oath._ When the paladin is adjacent to the target of her _loyal oath,_ she grants the
-target a sacred bonus on saving throws and to Armor Class equal to the paladin's Charisma bonus. The
-_loyal oath_ lasts 1 minute, or until the paladin dismisses it (a **free action**) or discharges it
-(see below), whichever comes first.
+Starting at 1st level, once per day as a swift action, an oathbound paladin can choose a willing
+creature within line of sight as the target of her loyal oath. When the paladin is adjacent to the
+target of her loyal oath, she grants the target a sacred bonus on saving throws and to Armor Class
+equal to the paladin's Charisma bonus. The loyal oath lasts 1 minute, or until the paladin dismisses
+it (a free action) or discharges it (see below), whichever comes first.
 
-While a _loyal oath_ is active and the target is struck by an enemy and the paladin is adjacent to
-that enemy, she may make a single melee attack against that enemy; making this attack ends the
-_loyal oath._
+If the target is struck by an enemy and the paladin is adjacent to that enemy, as an immediate
+action she may make a single melee attack against that enemy; making this attack ends the loyal
+oath. At 4th level and every three levels thereafter, the paladin may use her loyal oath one
+additional time per day. This ability replaces smite evil.
 
-**Usage:** 1 time/day + 1 per 3 paladin levels beyond 1st
+## Loyal Guardian (Su) {#loyal-guardian}
 
-**Replaces:** Smite evil
+At 8th level, whenever the target of the paladin's loyal oath is hit with a melee or ranged attack,
+if the paladin is adjacent to the target, she can spend an immediate action to have the attack
+automatically hit her instead of the intended target. This ends the loyal oath.
 
-**Loyal Guardian (Su)**
+**Code of Conduct:** Keep all promises. Never make an oath or promise lightly. Never go back on an
+oath.
 
-**Gained:** At 8th Level
-
-**Immediate:** Whenever the target of the paladin's _loyal oath_ is hit with a melee or ranged
-attack, if the paladin is adjacent to the target, she can have the attack automatically hit her
-instead of the intended target. This ends the _loyal oath._
-
-**Code of Conduct**
-
-**Details:** Keep all promises. Never make an oath or promise lightly. Never go back on an oath.
-
-**Oath Spells**
-
-**Spells:** Wrath (1st)
-
-**Spells:** Aid (2nd)
-
-**Spells:** Helping hand (3rd)
-
-**Spells:** Sending (4th)
+**Oath Spells:** 1st—_[wrath](ref/spell/wrath)_\*\*; 2nd—_[aid](ref/spell/aid)_;
+3rd—_[helping hand](ref/spell/helping-hand)_; 4th—_[sending](ref/spell/sending)_.
