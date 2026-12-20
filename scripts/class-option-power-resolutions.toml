@@ -3069,45 +3069,6 @@ or a triggering condition, after which he awakens.
 '''
 
 [[resolution]]
-id = "ref/mystery/ancestor"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "66d409c3269dbb6f8c8ca164a94e557d785f962ea5461e6d63a15e6ea1bcb9ee"
-print = "Ultimate Magic p. 54"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become one with the spirits of your ancestors.
-
-**Passive:** You gain a bonus on Will saving throws equal to your Charisma modifier, [blindsense](ref/umr/blindsense) out to a range of 60 feet, and a +4 bonus on your caster level for all divination spells.
-
-You can cast _[astral projection](ref/spell/astral-projection)_ as a [spell-like ability](ref/umr/spell-like-abilities) once per day without requiring material components.
-'''
-
-[[resolution]]
-id = "ref/mystery/ancestor"
-name = "Storm of Souls (Su)"
-occurrence = 1
-span_sha256 = "e595690e47175b9b09f2efe3ef69e384a3faacb0dd93c83eecdf96c5f520c885"
-print = "Ultimate Magic p. 54"
-replacement = '''
-**Storm of Souls (Su)**
-
-**Ability:** You can summon the spirits of your ancestors to attack in a ghostly barrage - their
-fury creates physical wounds on creatures in the area. The _storm_ has a range of 100 feet and is a
-20-foot-radius [burst](ref/misc/burst). Objects and creatures in the area take 1d8 hit points of
-damage for every two oracle levels you possess. Undead creatures in the area take 1d8 points of
-damage for every oracle level you possess. A successful Fortitude save reduces the damage to half.
-
-**Usage:** Once per day, plus one additional time per day at 11th level and every four levels
-thereafter.
-
-**Prereq:** 7th-level oracle
-'''
-
-[[resolution]]
 id = "ref/mystery/apocalypse"
 name = "Doomsayer (Su)"
 occurrence = 1
@@ -3171,24 +3132,6 @@ replacement = '''
 You can cast _[animate dead](ref/spell/animate-dead)_ at will without paying a material component cost (although you are still subject to the usual Hit Die control limit).
 
 Once per day, you can cast [power word kill](ref/spell/power-word-kill), but the spell can target a creature with 150 hit points or less.
-'''
-
-[[resolution]]
-id = "ref/mystery/dark-tapestry"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "422f9a2754ddd16f86822f647a58464e25c9ac4ce235d913924cb89ee03abda1"
-print = "Ultimate Magic p. 54"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a truly alien and unnatural creature.
-
-**Ability:** You gain [damage reduction](ref/rule/damage-reduction) 5/- and immunity to acid, critical hits, and sneak attacks.
-
-Once per day, you can cast [shapechange](ref/spell/shapechange) as a [spell-like ability](ref/umr/spell-like-abilities) without requiring a material component.
 '''
 
 [[resolution]]
@@ -3559,22 +3502,6 @@ replacement = '''
 **Ability:** When you speak the name of a creature and a city out loud, you know whether that creature is in that city.
 
 You can also learn about any settlement you are in at will; this functions as [commune with nature](ref/spell/commune-with-nature), operating only in towns and settlements rather than natural terrain.
-'''
-
-[[resolution]]
-id = "ref/mystery/time"
-name = "Final Revelation"
-occurrence = 1
-span_sha256 = "cfffb132d5f8fc0ff34e583f4c4984bfa2fea491ca28133bda653b5fc509a035"
-print = "Ultimate Magic p. 56"
-replacement = '''
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Passive:** You become a true master of time and stop aging. You cannot be magically aged and no longer take penalties to your ability scores for aging. [Age bonuses](ref/rule/age) still accrue, and any aging penalties that you have already accrued remain in place. You cannot die of old age, but you can be killed or die through accident, disease, poison, or other external effects.
-
-In addition, you can cast _[time stop](ref/spell/time-stop)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities).
 '''
 
 [[resolution]]
