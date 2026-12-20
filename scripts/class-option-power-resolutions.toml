@@ -1604,28 +1604,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/order/order-of-the-seal"
-name = "Keeper (Ex)"
-occurrence = 1
-span_sha256 = "55f81fd85e566b86f56075c897cb7490275b3bfd4a69512208d9ababe7b75915"
-print = "Ultimate Combat p. 35"
-replacement = '''
-**Keeper (Ex)**
-
-**Gained:** At 2nd Level
-
-**Ability:** Once per day the cavalier must select a location, or a secret that he has sworn to protect.
-
-If he chooses a location, he gains a +2 morale bonus on attack rolls when directly defending his
-charge.
-
-If he chooses a secret, he gains a +2 morale bonus on saving throws and opposed checks to resist
-revealing information about his charge.
-
-**Special:** He gains these bonuses until he picks a new object, location, or secret to protect.
-'''
-
-[[resolution]]
 id = "ref/order/order-of-the-songbird"
 name = "Versatile Performance (Ex)"
 occurrence = 2
