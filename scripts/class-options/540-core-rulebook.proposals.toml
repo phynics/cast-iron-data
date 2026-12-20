@@ -834,7 +834,7 @@ print = "You can repair damage to objects, animate objects with life, and create
 [[entry]]
 id = "ref/domain/artifice"
 anchor = "artificer-s-touch"
-print = "You can cast _[mending](ref/spell/mending)_ at will, using your cleric level as the caster level to repair damaged objects. In addition, you can cause damage to objects and construct creatures by striking them with a melee touch attack. Objects and constructs take 1d6 points of damage +1 for every two cleric levels you possess. This attack bypasses an amount of damage reduction and hardness equal to your cleric level. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+print = "You can cast _[mending](ref/spell/mending)_ at will, using your cleric level as the caster level to repair damaged objects. In addition, you can cause damage to objects and construct creatures by striking them with a melee touch attack. Objects and constructs take 1d6 points of damage + [1 for every two cleric levels](ref/misc/fractions-and-rounding) you possess. This attack bypasses an amount of damage reduction and hardness equal to your cleric level. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/artifice"
@@ -848,33 +848,10 @@ print = "1st—_animate rope_, 2nd—_wood shape_, 3rd—_stone shape_, 4th—_m
 
 [[entry]]
 id = "ref/domain/artifice"
-anchor = "divine-alchemy"
-print = "You can perform a 1-minute ritual that infuses a flask of water with one of your prepared spells, creating an improvised potion that lasts until consumed or the next time you prepare spells. You can use this ability only with spells that target one or more creatures, and the maximum spell level you can infuse in this way is equal to 1 + 1 for every 4 cleric levels you have. These potions are treated as [alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/artifice"
-anchor = "animate-servant"
-print = "At 8th level, as a standard action, you can give life to inanimate objects. This ability functions as _[animate objects](ref/spell/animate-objects)_ using your cleric level as the caster level. You can use this ability once per day at 8th level, and one additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/artifice"
-anchor = "aura-of-efficiency"
-print = "At 8th level, you can emit a 30-foot-radius aura that grants your allies a +4 bonus on all saving throws against effects that inflict the [fatigued](ref/misc/fatigued) or [exhausted](ref/misc/exhausted) condition. Any equipment wielded by your allies within this area gets a bonus to hardness equal to 1/2 your cleric level, and your allies' attacks against targets within this area ignore an equal amount of hardness. You can use this aura for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/artifice"
-anchor = "aura-of-repetition"
-print = "At 8th level, you can emit a 30-foot aura of repetition for a number of rounds per day equal to your cleric level. All enemies within this aura must make a Will save each round or repeat their action from the previous round (if possible). Creatures that attacked on the previous round attack again on the following round, although they may change their target. Creatures that moved the previous round must take the same move action again, although they may change their route. Creatures that drank a potion must do so again, even they can only drink from an empty bottle. Actions that cannot be repeated are wasted. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/artifice"
-anchor = "supernatural-trap"
-print = "At 8th level, select a supernatural ranger trap (Patlifinder RPG Ultimate Ma9ic 64). You can use this trap a number of times per day equal to your Wisdom bonus. The DCs for Perception checks, Disable Device checks, and saving throws against the trap are equal to 10 + 1/2 your character level + your Wisdom bonus. The trap lasts for 1 hour or until triggered."
-
-[[entry]]
-id = "ref/domain/artifice"
 anchor = "alchemy-subdomain"
 print = '''
+The [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) faith trait can grant access to this subdomain if it is associated with the character's patron deity.
+
 **Example Apocrypha (Qi Zhong):** Just as the samsarans of Zi Ha know that they will be reborn to perform more good deeds, so too can their alchemists store divine power through the transmutation and rebirth of mundane elements in simple tonics. More than a millennium ago, a sect of Qi Zhong's faithful began combining their god's healing magic with the enduring science of alchemy. In the intervening years, they have codified their composite art in the five scrolls known as The Five-Spoked Cycle, now in its 22nd official revision.
 
 **Associated Domains:** Artifice, Magic.
@@ -883,7 +860,7 @@ print = '''
 
 **Replacement Power:** The following granted power replaces the artificer's touch power of the Artifice domain or the hand of the acolyte power of the Magic domain.
 
-**Divine Alchemy (Su):** You can perform a 1-minute ritual that infuses a flask of water with one of your prepared spells, creating an improvised potion that lasts until consumed or the next time you prepare spells. You can use this ability only with spells that target one or more creatures, and the maximum spell level you can infuse in this way is equal to 1 + 1 for every 4 cleric levels you have. These potions are treated as [alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+**Divine Alchemy (Su):** You can perform a 1-minute ritual that infuses a flask of water with one of your prepared spells, creating an improvised potion that lasts until consumed or the next time you prepare spells. You can use this ability only with spells that target one or more creatures, and the maximum spell level you can infuse in this way is equal to 1 + [1 for every 4 cleric levels](ref/misc/fractions-and-rounding) you have. These potions are treated as [alchemist](ref/class/alchemist) extracts for the purpose of your domain spells. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
 **Replacement Domain Spells:** 2nd—_touch injection_, 4th—_amplify elixir_, 6th—_delayed consumption_.'''
 
@@ -901,6 +878,20 @@ print = '''
 
 [[entry]]
 id = "ref/domain/artifice"
+anchor = "industry-subdomain"
+print = '''
+**Associated Domain:** Artifice.
+
+**Associated Deities:** Brigh, Daikitsu, Torag.
+
+**Replacement Power:** The following granted power replaces the dancing weapon power of the Artifice domain.
+
+**Aura of Efficiency (Su):** At 8th level, you can emit a 30-foot-radius aura that grants your allies a +4 bonus on all saving throws against effects that inflict the [fatigued](ref/misc/fatigued) or [exhausted](ref/misc/exhausted) condition. Any equipment wielded by your allies within this area gets a bonus to hardness equal to 1/2 your cleric level, and your allies' attacks against targets within this area ignore an equal amount of hardness. You can use this aura for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
+
+**Replacement Domain Spells:** 1st—_crafter's fortune_, 7th—_mage's magnificent mansion_, 9th—_wooden phalanx_.'''
+
+[[entry]]
+id = "ref/domain/artifice"
 anchor = "toil-subdomain"
 print = '''
 **Associated Domain:** Artifice.
@@ -913,43 +904,22 @@ print = '''
 
 [[entry]]
 id = "ref/domain/artifice"
-anchor = "industry-subdomain"
+anchor = "trap-subdomain"
 print = '''
-**Associated Domain:** Artifice.
+The [Kobold Faith](ref/trait/kobold-faith) trait unlocks this subdomain if the character's deity grants the Artifice domain.
 
-**Associated Deities:** Brigh, Daikitsu, Torag.
-
-**Replacement Power:** The following granted power replaces the dancing weapon power of the Artifice domain.
-
-**Aura of Efficiency (Su):** At 8th level, you can emit a 30-foot-radius aura that grants your allies a +4 bonus on all saving throws against effects that inf lict the fatigued or exhausted condition. Any equipment wielded by your allies within this area gets a bonus to hardness equal to 1/2 your cleric level, and your allies' attacks against targets within this area ignore an equal amount of hardness. You can use this aura for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
-
-**Replacement Domain Spells:** 1st—_crafter's fortune_, 7th—_mage's magnificent mansion_, 9th—_wooden phalanx_.'''
-
-[[entry]]
-id = "ref/domain/artifice"
-anchor = "new-subooma1ns"
-print = '''
-Even kobolds who worship the same deities as surface dwellers put a kobold spin on their religious practices. This results in some rare subdomains which are accessible only to kobold followers of that faith. The following race trait grants access to the subdomains detailed below.
-
-Kobold Faith (race trait): You are one of the diehard kobold faithful, respected in your kobold community. You gain a +2 trait bonus on Diplomacy checks when dealing with other kobolds. Additionally, if your deity grants the Artifice, Earth, or Trickery domain, then your kobold faith unlocks a corresponding subdomain: Trap, Radiation, or Ambush. Associated Domain: Trickery.
-
-**Replacement Power:** The following granted power replaces the copycat power of the Trickery domain.
-
-**Chameleon Aspect (Su):** As a swift action, you can subtly alter the color of your scales, blending them with the surrounding environment. While under the effect of this power, you gain concealment from creatures more than 10 feet away (attacks have a 20% miss chance), and total concealment from creatures more than 40 feet away (attacks have a 50% miss chance). You can use this ability a number of rounds per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st-alarm, 5th-illusory wall, 6th-veil. Associated Subdomain: Earth.
-
-**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
-
-**Radiatin9 Touch (Su):** As a standard action that provokes attacks of opportunity, you can irradiate any unattended object for a number of rounds equal to your cleric level. While an object is irradiated, it emits a faint aura of transmutation. Any creature that passes within 5 feet of the aura must succeed at a Will save (DC equal to 10 + 1/2 your cleric level + your Wisdom modifier) or become sickened. You're immune to this object's effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd-defoliate, 4th-bli9ht, 8th-horrid wiltin9. Associated Subdomain: Artifice.
+**Associated Subdomain:** Artifice.
 
 **Replacement Power:** The following granted power replaces the dancing weapons power of the Artifice domain.
 
-**Supernatural Trap (Su):** At 8th level, select a supernatural ranger trap (Patlifinder RPG Ultimate Ma9ic 64). You can use this trap a number of times per day equal to your Wisdom bonus. The DCs for Perception checks, Disable Device checks, and saving throws against the trap are equal to 10 + 1/2 your character level + your Wisdom bonus. The trap lasts for 1 hour or until triggered.
+**Supernatural Trap (Su):** At 8th level, select a supernatural ranger trap (_Pathfinder RPG Ultimate Magic_ 64). You can use this trap a number of times per day equal to your Wisdom bonus. The DCs for Perception checks, Disable Device checks, and saving throws against the trap are equal to 10 + 1/2 your character level + your Wisdom bonus. The trap lasts for 1 hour or until triggered.
 
-**Replacement Domain Spells:** 2nd-snare, 3rd-improve trap, 7th-teleport trap. The role s that follow illustrate s ome of the desires and personalities most common to kobolds, but kobold characters may range from ruthle s s and outward-lo oking rogues who realize the p otential of working with lesser races, to canny witches supported by draconic patrons bent on prying secrets from the hidden corners of Golarion, to noble paladins who shrug off the violent and mercile s s ways of their kin to become shining beacons of Apsu, proving that metallic dragons de s erve as much reverence and respect as their chromatic counterparts do fear.'''
+**Replacement Domain Spells:** 2nd—_snare_, 3rd—_[improve trap](ref/spell/improve-trap)_, 7th—_teleport trap_.'''
+
+[[entry]]
+id = "ref/domain/artifice"
+anchor = "anointings"
+print = "Clerics with the artifice domain can select an [anointing](ref/ability/annointings) in place of their 8th-level domain ability. In each of these cases, the character treats levels in the class used to select the [anointing](ref/ability/annointings) as his alchemist level for all relevant anointing calculations."
 
 [[entry]]
 id = "ref/domain/chaos"
@@ -978,62 +948,11 @@ print = "1st—_protection from law_, 2nd—_align weapon_ (chaos only), 3rd—_
 
 [[entry]]
 id = "ref/domain/chaos"
-anchor = "elysium-s-call"
-print = "With a touch, you can imbue creatures with the spirit of Elysium, lifting their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving throw reroll only applies when the creature is touched. You can use this ability for a number of rounds per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "faith-stealing-strike"
-print = "You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "fury-of-the-abyss"
-print = "As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "hasten-the-end"
-print = "At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to reduce the remaining duration of all beneficial magical effects currently affecting the target by 1 round, minute, hour, or day—whichever measurement is used to determine the duration of each particular magical effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "aura-of-chaos"
-print = "At 8th level, you can surround yourself with a field wild energies. Thee energies manifest as a 30-foot aura of chaos for a number of rounds per day equal to your cleric level. All enemies within this aura must declare one type of action at the start of their turn (attack, cast a spell, move, use an item, or activate a special ability) and make a Will save. Creatures that fail the Will save must take an action other than their declared action. If they succeed, they must take the declared action. Creatures cannot select actions that they cannot perform."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "intense-celebration"
-print = "At 8th level, spells you cast that confer a morale effect upon you or your allies are automatically affected as if by the [Extend Spell](ref/feat/extend-spell) metamagic feat, but with no increase in spell level."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "aura-of-bedlam"
-print = '''
-At 8th level, you can emit a 30-foot-radius aura of chaos and strife for 1 round per cleric level. Enemies in the aura take a -4 penalty on [concentration](ref/rule/concentration) checks and are treated as experiencing vigorous motion (concentration DC = 10 + spell level) when attempting to cast spells. This penalty increases by 1 for every 2 cleric levels you have beyond 8th.
-
-This is a mind-affecting effect. These rounds need not be consecutive.'''
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "unexpected-whimsy"
-print = "As a standard action, you dance, act like a buffoon, or commit some other act of whimsy. When you do, enemies within 30 feet of you that can see and hear you must succeed a Will saving throw (DC = 10 + 1/2 your cleric level + half your Wisdom modifier) or they collapse into gales of manic laughter, falling prone. Those who fail their saving throws can take no actions other than laughing for 1 round, but are not considered [helpless](ref/misc/helpless). You can use this ability once per day at 8th level and one additional time for every 4 levels you possess beyond 8th."
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "drunken-autonomy"
-print = '''
-As a swift action, whenever under the effects of mind-affecting magic, possession, or similar external control, you can channel the unrestricted nature of your god. Instead of acting under the compulsion, you instead act as though you had the [confused](ref/misc/confused) condition for 1 round. Producing the "act normally" result allows you to act free of mental compulsion for that round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the touch of chaos domain power of the Chaos domain.'''
-
-[[entry]]
-id = "ref/domain/chaos"
 anchor = "azata-subdomain"
 print = '''
 **Associated Domains:** Chaos, Good.
 
-**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of good power of the Good domain. Azatas are a race of chaotic good outsiders (_Pathfinder RPG Bestiary_ 23).
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of good power of the Good domain. [Azatas](ref/family/azata) are a race of chaotic good outsiders (_Pathfinder RPG Bestiary_ 23).
 
 **Elysium's Call (Su):** With a touch, you can imbue creatures with the spirit of Elysium, lifting their spirits and freeing them from bonds. The creatures touched can immediately reroll any failed saving throws against spells and spell-like abilities of the enchantment (charm) and enchantment (compulsion) subschools. In addition, targets receive a +2 sacred bonus on such saving throws and a +2 sacred bonus on CMB checks to escape a grapple. Finally, targets can ignore up to 5 feet of difficult terrain each round, as if they had the [Nimble Moves](ref/feat/nimble-moves) feat. These bonuses last for a number of rounds equal to 1/2 your cleric level (minimum 1), although the saving throw reroll only applies when the creature is touched. You can use this ability for a number of rounds per day equal to 3 + your Wisdom modifier.
 
@@ -1041,11 +960,25 @@ print = '''
 
 [[entry]]
 id = "ref/domain/chaos"
+anchor = "demodand-subdomain"
+print = '''
+**Associated Domains:** Chaos, Evil.
+
+**Associated Deities:** Rovagug, Yaezhing.
+
+**Replacement Power:** The following granted power replaces the touch of evil ability of the Evil domain or the touch of chaos ability of the Chaos domain.
+
+**Faith-Stealing Strike (Su):** You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_align weapon_ (chaos or evil only), 6th—_[corrosive consumption](ref/spell/corrosive-consumption)_.'''
+
+[[entry]]
+id = "ref/domain/chaos"
 anchor = "demon-subdomain"
 print = '''
 **Associated Domains:** Chaos, Evil.
 
-**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of evil power of the Evil domain. Demons are a race of chaotic evil outsiders (see _Pathfinder RPG Bestiary_, page 56).
+**Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos domain or the touch of evil power of the Evil domain. [Demons](ref/family/demon) are a race of chaotic evil outsiders (see _Pathfinder RPG Bestiary_, page 56).
 
 **Fury of the Abyss (Su):** As a swift action, you can give yourself an enhancement bonus equal to 1/2 your cleric level (minimum +1) on melee attacks, melee damage rolls, and combat maneuver checks. This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
 
@@ -1053,39 +986,27 @@ print = '''
 
 [[entry]]
 id = "ref/domain/chaos"
-anchor = "protean-subdomain"
+anchor = "entropy-subdomain"
 print = '''
 **Associated Domain:** Chaos.
-
-**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos domain. Proteans are a race of chaotic neutral outsiders (see _Pathfinder RPG Bestiary 2_).
-
-**Aura of Chaos (Su):** At 8th level, you can surround yourself with a field wild energies. Thee energies manifest as a 30-foot aura of chaos for a number of rounds per day equal to your cleric level. All enemies within this aura must declare one type of action at the start of their turn (attack, cast a spell, move, use an item, or activate a special ability) and make a Will save. Creatures that fail the Will save must take an action other than their declared action. If they succeed, they must take the declared action. Creatures cannot select actions that they cannot perform.
-
-**Replacement Domain Spells:** 1st—_confusion (lesser)_, 3rd—_displacement_, 6th—_planar binding_ (proteans only).'''
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "n-s"
-print = '''
-ewubdomaiNs The following subdomains grant powers to those divine spellcasters whose power comes from patrons of Abaddon, the Abyss, or Hell. Entropy Subdomain Associated Domain: Chaos.
 
 **Replacement Power:** The following granted power replaces the chaos blade power of the Chaos domain.
 
 **Hasten the End (Su):** At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to reduce the remaining duration of all beneficial magical effects currently affecting the target by 1 round, minute, hour, or day—whichever measurement is used to determine the duration of each particular magical effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
 
-**Replacement Domain Spells:** 1st—_entropic shield_, 3rd—_dispel magic_, 5th—_confusion_, 7th—_destruction_. Fear Subdomain Associated Domain: Evil.
+**Replacement Domain Spells:** 1st—_entropic shield_, 3rd—_dispel magic_, 5th—_confusion_, 7th—_destruction_.'''
 
-**Replacement Power:** The following granted power replaces the scythe of evil power of the Evil domain.
+[[entry]]
+id = "ref/domain/chaos"
+anchor = "protean-subdomain"
+print = '''
+**Associated Domain:** Chaos.
 
-**Feed on Fear (Su):** At 8th level, as an immediate action upon successfully striking a creature with a melee attack that already suffers from any sort of fear condition, you can choose to deal 2d6 extra points of damage. You gain a number of temporary hit points equal to the bonus damage dealt this way. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
+**Replacement Power:** The following granted power replaces the chaos blade power of the Chaos domain. [Proteans](ref/family/protean) are a race of chaotic neutral outsiders (see _Pathfinder RPG Bestiary 2_).
 
-**Replacement Domain Spells:** 1st—_cause fear_, 3rd—_scare_, 4th—_fear_. Tyranny Subdomain Associated Domain: Law.
+**Aura of Chaos (Su):** At 8th level, you can surround yourself with a field wild energies. Thee energies manifest as a 30-foot aura of chaos for a number of rounds per day equal to your cleric level. All enemies within this aura must declare one type of action at the start of their turn (attack, cast a spell, move, use an item, or activate a special ability) and make a Will save. Creatures that fail the Will save must take an action other than their declared action. If they succeed, they must take the declared action. Creatures cannot select actions that they cannot perform.
 
-**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
-
-_Delayed Lash (Su)_: At 8th level, as an immediate action upon successfully striking an opponent with a melee attack, you can choose to hold the damage (but not any other effects of the attack) for up to 24 hours. At any time during those 24 hours you can, as standard action, give instructions to the target as long as it can hear you. If the target refuses to carry them out, or tries to subvert them in any other way, it immediately takes damage equal to twice what you held in abeyance. This is a language-dependent effect. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_bestow curse_, 7th—_symbol of persuasion_.'''
+**Replacement Domain Spells:** 1st—_confusion (lesser)_, 3rd—_displacement_, 6th—_planar binding_ (proteans only).'''
 
 [[entry]]
 id = "ref/domain/chaos"
@@ -1103,30 +1024,6 @@ You know how to best celebrate the good times in life and find inspiration and p
 
 [[entry]]
 id = "ref/domain/chaos"
-anchor = "demodand-subdomain"
-print = '''
-**Associated Domains:** Chaos, Evil.
-
-**Associated Deities:** Rovagug, Yaezhing.
-
-**Replacement Power:** The following granted power replaces the touch of evil ability of the Evil domain or the touch of chaos ability of the Chaos domain.
-
-**Faith-Stealing Strike (Su):** You can make a single melee attack using your highest base attack bonus against a creature capable of casting divine spells. If you damage the creature, it must succeed at a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier) or be unable to cast any divine spells for 1 round. If you do not damage your target with the attack, this ability is expended with no effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_align weapon_ (chaos or evil only), 6th—_corrosive consumption_.'''
-
-[[entry]]
-id = "ref/domain/chaos"
-anchor = "cayden-cailean"
-print = '''
-Cayden Cailean stands opposed to any force that denies free will. Servants of Cayden make unique exorcists, as their methods radically differ from those of other churches, despite often using similar spells and items. Spirited consumption of alcohol usually precedes any formal activity, and while it may seem to onlookers that Caydenites are feckless drunks, the devoted use this time to elicit truthful statements about the possessed from those with whom they drink. In this way, the servants of Cayden ensure they have all the proper information before moving against a supernatural threat, which they undoubtedly do with a (mostly) sober head.
-
-**Drunken Autonomy (Su):** As a swift action, whenever under the effects of mind-affecting magic, possession, or similar external control, you can channel the unrestricted nature of your god. Instead of acting under the compulsion, you instead act as though you had the [confused](ref/misc/confused) condition for 1 round. Producing the "act normally" result allows you to act free of mental compulsion for that round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the touch of chaos domain power of the Chaos domain.'''
-
-[[entry]]
-id = "ref/domain/chaos"
 anchor = "riot-subdomain"
 print = '''
 **Associated Domain:** Chaos.
@@ -1139,9 +1036,7 @@ print = '''
 
 This is a mind-affecting effect. These rounds need not be consecutive.
 
-**Replacement Domain:** 
-
-**Spells:** 4th—_confusion_, 7th—_song of discord_, 9th—_symbol of strife_. Cities speak and tell tales of their fortunes. Sometimes a city chooses a soul to hear these whispered stories.'''
+**Replacement Domain Spells:** 4th—_confusion_, 7th—_song of discord_, 9th—_[symbol of strife](ref/spell/symbol-of-strife)_.'''
 
 [[entry]]
 id = "ref/domain/chaos"
@@ -1153,9 +1048,24 @@ You find the humor in all things, and enjoy spreading laughter through pranks an
 
 **Replacement Power:** The following granted power replaces the chaos blade of the Chaos domain.
 
-**Unexpected Whimsy (Su):** As a standard action, you dance, act like a buffoon, or commit some other act of whimsy. When you do, enemies within 30 feet of you that can see and hear you must succeed a Will saving throw (DC = 10 + 1/2 your cleric level + half your Wisdom modifier) or they collapse into gales of manic laughter, falling prone. Those who fail their saving throws can take no actions other than laughing for 1 round, but are not considered [helpless](ref/misc/helpless). You can use this ability once per day at 8th level and one additional time for every 4 levels you possess beyond 8th.
+**Unexpected Whimsy (Su):** As a standard action, you dance, act like a buffoon, or commit some other act of whimsy. When you do, enemies within 30 feet of you that can see and hear you must succeed a Will saving throw (DC = 10 + 1/2 your cleric level + [half](ref/misc/fractions-and-rounding) your Wisdom modifier) or they collapse into gales of manic laughter, falling prone. Those who fail their saving throws can take no actions other than laughing for 1 round, but are not considered [helpless](ref/misc/helpless). You can use this ability once per day at 8th level and one additional time for every 4 levels you possess beyond 8th.
 
-**Replacement Domain Spells:** 1st—_hideous laughter_, 4th—_confusion_, 6th—_cloak of dreams_.'''
+**Replacement Domain Spells:** 1st—_hideous laughter_, 4th—_confusion_, 6th—_[cloak of dreams](ref/spell/cloak-of-dreams)_.'''
+
+[[entry]]
+id = "ref/domain/chaos"
+anchor = "variant-domain-powers"
+print = "A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter."
+
+[[entry]]
+id = "ref/domain/chaos"
+anchor = "cayden-cailean"
+print = '''
+Cayden Cailean stands opposed to any force that denies free will. Servants of Cayden make unique exorcists, as their methods radically differ from those of other churches, despite often using similar spells and items. Spirited consumption of alcohol usually precedes any formal activity, and while it may seem to onlookers that Caydenites are feckless drunks, the devoted use this time to elicit truthful statements about the possessed from those with whom they drink. In this way, the servants of Cayden ensure they have all the proper information before moving against a supernatural threat, which they undoubtedly do with a (mostly) sober head.
+
+**Drunken Autonomy (Su):** As a swift action, whenever under the effects of mind-affecting magic, possession, or similar external control, you can channel the unrestricted nature of your god. Instead of acting under the compulsion, you instead act as though you had the [confused](ref/misc/confused) condition for 1 round. Producing the "act normally" result allows you to act free of mental compulsion for that round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+This replaces the touch of chaos domain power of the Chaos domain.'''
 
 [[entry]]
 id = "ref/domain/charm"
@@ -1444,7 +1354,7 @@ print = "You can cause the living to bleed at a touch, and find comfort in the p
 [[entry]]
 id = "ref/domain/death"
 anchor = "bleeding-touch"
-print = "As a melee touch attack, you can cause a living creature to take 1d6 points of damage per round. This effect persists for a number of rounds equal to 1/2 your cleric level (minimum 1) or until stopped with a DC 15 Heal check or any spell or effect that heals damage."
+print = "As a melee touch attack, you can cause a living creature to take 1d6 points of damage per round. This effect persists for a number of rounds equal to 1/2 your cleric level (minimum 1) or until stopped with a DC 15 Heal check or any spell or effect that heals damage. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
 
 [[entry]]
 id = "ref/domain/death"
@@ -1458,101 +1368,16 @@ print = "1st—_cause fear_, 2nd—_death knell_, 3rd—_animate dead_, 4th—_d
 
 [[entry]]
 id = "ref/domain/death"
-anchor = "killing-blow"
-print = "At 8th level, weapons you use become infused with the power of death. Whenever you confirm a critical hit with a melee or ranged weapon, your attack deals an additional amount of [bleed](ref/rule/bleed) damage equal to half your cleric level. You can use this ability once per day at 8th level, plus one additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "touch-of-virulence"
+anchor = "pharasma-friendly-death-domain"
 print = '''
-As a standard action, you can touch a diseased creature and exacerbate its condition.
+For a version of the Death domain more in line with Pharasma's tenets, use the following spells in place of the standard domain spells at these levels.
 
-If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.'''
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "spirit-touch"
-print = "At 6th level, as a swift action, you can give your natural weapons or any weapons you wield the 9host touch weapon special ability. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive."
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "whispering-shadows"
-print = "You can darken the shadows around you and cause them to hiss, confounding and distracting your enemies. As an immediate action, you can force a target within 30 feet to reroll a miss chance due to [concealment](ref/rule/concealment) or a saving throw against an illusion or necromancy spell. The target of this ability must keep the result of the second roll, even if it is worse than the original roll. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "death-s-kiss"
-print = "You can cause a creature to take on some of the traits of the undead with a melee touch attack. Touched creatures are treated as undead for the purposes of effects that heal or cause damage based on positive and negative energy. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). It does not apply to the [Turn Undead](ref/feat/turn-undead) or [Command Undead](ref/feat/command-undead) feats. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "necrotic-tending"
-print = '''
-You can touch an undead creature or area affected by a haunt as a standard action, restoring 1d8 hit points + 1 for every 2 cleric levels you have. This ability has no effect on other creatures. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the bleeding touch domain power of the Death domain.'''
+**Replacement Domain Spells:** 3rd—_[speak with dead](ref/spell/speak-with-dead)_, 6th—_[antilife shell](ref/spell/antilife-shell)_, 8th—_[symbol of death](ref/spell/symbol-of-death)_.'''
 
 [[entry]]
 id = "ref/domain/death"
 anchor = "murder-subdomain"
-print = '''
-**Associated Domain:** Death.
-
-**Replacement Power:** The following granted power replaces the death's embrace power of the Death domain.
-
-**Killing Blow (Su):** At 8th level, weapons you use become infused with the power of death. Whenever you confirm a critical hit with a melee or ranged weapon, your attack deals an additional amount of [bleed](ref/rule/bleed) damage equal to half your cleric level. You can use this ability once per day at 8th level, plus one additional time per day for every four levels beyond 8th.
-
-**Replacement Domain Spells:** 3rd—_keen edge_, 5th—_suffocation_, 9th—_suffocation (mass)_.'''
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "undead-subdomain"
-print = '''
-**Associated Domain:** Death.
-
-**Replacement Power:** The following granted power replaces the bleeding touch power of the Death domain.
-
-**Death's Kiss (Su):** You can cause a creature to take on some of the traits of the undead with a melee touch attack. Touched creatures are treated as undead for the purposes of effects that heal or cause damage based on positive and negative energy. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). It does not apply to the [Turn Undead](ref/feat/turn-undead) or [Command Undead](ref/feat/command-undead) feats. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_ghoul touch_, 4th—_enervation_, 9th—_energy drain_.'''
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "shadow-subdomain"
-print = '''
-**Associated Domains:** Darkness, Death.
-
-**Deities:** Nocticula, Norgorber, Urgathoa, Zon-Kuthon.
-
-**Granted Powers:** The following granted power replaces the touch of darkness ability of the Darkness domain or the bleeding touch ability of the Death domain.
-
-**Whispering Shadows (Su):** You can darken the shadows around you and cause them to hiss, confounding and distracting your enemies. As an immediate action, you can force a target within 30 feet to reroll a miss chance due to [concealment](ref/rule/concealment) or a saving throw against an illusion or necromancy spell. The target of this ability must keep the result of the second roll, even if it is worse than the original roll. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_ray of enfeeblement_, 4th—_phantasmal killer_, 8th—_orb of the void_'''
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "psychopomp-susoomaln"
-print = '''
-**Associated Domains:** Death, Repose.
-
-**Associated Deity:** Pharasma.
-
-**Replacement Power:** The following granted power replaces the death's embrace ability of the Death domain or the ward against death ability of the Repose domain. Psychopomps are a race of neutral outsiders (Pathfinder RPG Bestiary 4 217).
-
-**Spirit Touch (Su):** At 6th level, as a swift action, you can give your natural weapons or any weapons you wield the 9host touch weapon special ability. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive.
-
-**Replacement Domain Spells:** 3rd-chains of perdition, 6th-planar ally (psychopomps only), 8th-trap the soul.'''
-
-[[entry]]
-id = "ref/domain/death"
-anchor = "urgathoa"
-print = '''
-A risen spirit is akin to a plant that must be tended. Such are the teachings of Urgathoa, the goddess who is believed to be the first undead creature. Unlike many of her deific counterparts, Urgathoa champions the shepherding and protection of haunts and possessing spirits, even to the danger and detriment of her own followers. The faithful of the Pallid Princess believe that by prolonging the torment and tortured existence of a spirit, they create something akin to a beautiful piece of artwork. In a similar manner, servants of Urgathoa view the possession of a mortal body by a deceased spirit as a blessing.
-
-**Necrotic Tending (Sp):** You can touch an undead creature or area affected by a haunt as a standard action, restoring 1d8 hit points + 1 for every 2 cleric levels you have. This ability has no effect on other creatures. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the bleeding touch domain power of the Death domain.'''
+print = "**Associated Domain:** Death.\n\n**Replacement Power:** The following granted power replaces the death's embrace power of the Death domain.\n\n**Killing Blow (Su):** At 8th level, weapons you use become infused with the power of death. Whenever you confirm a critical hit with a melee or ranged weapon, your attack deals an additional amount of [bleed](ref/rule/bleed) damage equal to half your cleric level. You can use this ability once per day at 8th level, plus one additional time per day for every four levels beyond 8th.\n\n**Replacement Domain Spells:** 3rd—_keen edge_, 5th—_suffocation_\\*, 9th—_suffocation (mass)_\\*.\n\n\\* These spells are detailed in Chapter 5 of the Advanced Player's Guide."
 
 [[entry]]
 id = "ref/domain/death"
@@ -1569,6 +1394,61 @@ print = '''
 If it fails a Fortitude save (DC = 10 + 1/2 your cleric level + your Wisdom modifier), the creature takes damage as though it had failed its Fortitude save against the disease and any remaining onset time for the disease ends. You can use this ability once per day at 8th level, plus one additional time per day at 14th level and 20th level.
 
 **Replacement Domain Spells:** 1st—_ray of sickening_, 3rd—_contagion_, 6th—_plague storm_, 8th—_horrid wilting_.'''
+
+[[entry]]
+id = "ref/domain/death"
+anchor = "psychopomp-subdomain"
+print = '''
+**Associated Domains:** Death, Repose.
+
+**Associated Deity:** Pharasma.
+
+**Replacement Power:** The following granted power replaces the death's embrace ability of the Death domain or the ward against death ability of the Repose domain. [Psychopomps](ref/family/psychopomp) are a race of neutral outsiders (Pathfinder RPG Bestiary 4 217).
+
+**Spirit Touch (Su):** At 6th level, as a swift action, you can give your natural weapons or any weapons you wield the [ghost touch](ref/magic-enh/ghost-touch-weapon) weapon special ability. You can use this power a number of rounds per day equal to your cleric level. These rounds need not be consecutive.
+
+**Replacement Domain Spells:** 3rd—_chains of perdition_, 6th—_planar ally_ (psychopomps only), 8th—_trap the soul_.'''
+
+[[entry]]
+id = "ref/domain/death"
+anchor = "shadow-subdomain"
+print = '''
+**Associated Domains:** Darkness, Death.
+
+**Deities:** Nocticula, Norgorber, Urgathoa, Zon-Kuthon.
+
+**Granted Powers:** The following granted power replaces the touch of darkness ability of the Darkness domain or the bleeding touch ability of the Death domain.
+
+**Whispering Shadows (Su):** You can darken the shadows around you and cause them to hiss, confounding and distracting your enemies. As an immediate action, you can force a target within 30 feet to reroll a miss chance due to [concealment](ref/rule/concealment) or a saving throw against an illusion or necromancy spell. The target of this ability must keep the result of the second roll, even if it is worse than the original roll. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_ray of enfeeblement_, 4th—_phantasmal killer_, 8th—_orb of the void_.'''
+
+[[entry]]
+id = "ref/domain/death"
+anchor = "undead-subdomain"
+print = '''
+**Associated Domain:** Death.
+
+**Replacement Power:** The following granted power replaces the bleeding touch power of the Death domain.
+
+**Death's Kiss (Su):** You can cause a creature to take on some of the traits of the undead with a melee touch attack. Touched creatures are treated as undead for the purposes of effects that heal or cause damage based on positive and negative energy. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). It does not apply to the [Turn Undead](ref/feat/turn-undead) or [Command Undead](ref/feat/command-undead) feats. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_ghoul touch_, 4th—_enervation_, 9th—_energy drain_.'''
+
+[[entry]]
+id = "ref/domain/death"
+anchor = "variant-domain-powers"
+print = "A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter."
+
+[[entry]]
+id = "ref/domain/death"
+anchor = "urgathoa"
+print = '''
+A risen spirit is akin to a plant that must be tended. Such are the teachings of Urgathoa, the goddess who is believed to be the first undead creature. Unlike many of her deific counterparts, Urgathoa champions the shepherding and protection of haunts and possessing spirits, even to the danger and detriment of her own followers. The faithful of the Pallid Princess believe that by prolonging the torment and tortured existence of a spirit, they create something akin to a beautiful piece of artwork. In a similar manner, servants of Urgathoa view the possession of a mortal body by a deceased spirit as a blessing.
+
+**Necrotic Tending (Sp):** You can touch an undead creature or area affected by a haunt as a standard action, restoring 1d8 hit points + [1 for every 2 cleric levels](ref/misc/fractions-and-rounding) you have. This ability has no effect on other creatures. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+This replaces the bleeding touch domain power of the Death domain.'''
 
 [[entry]]
 id = "ref/domain/destruction"
