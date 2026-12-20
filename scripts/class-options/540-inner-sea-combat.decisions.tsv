@@ -1,2 +1,18 @@
 entry	anchor	decision	note
 ref/talent/disabling-stunt	disabling-stunt	print	Inner Sea Combat p. 16 states that the standard action does not provoke attacks of opportunity, matching the imported No row.
+ref/order/order-of-the-beast-isc	opening	print	Printed text matches the bounded order section.
+ref/order/order-of-the-beast-isc	edicts	print	Printed text matches the bounded order section.
+ref/order/order-of-the-beast-isc	challenge	print	Use the printed initial modifier and progression every four cavalier levels.
+ref/order/order-of-the-beast-isc	skills	print	Include the printed skill ability abbreviations.
+ref/order/order-of-the-beast-isc	order-abilities	print	Printed text matches the bounded order section.
+ref/order/order-of-the-beast-isc	vandal	print	Printed text matches the bounded order section.
+ref/order/order-of-the-beast-isc	havoc	print	Retain the Natural Attacks link on the printed Bestiary Table 3-1 reference.
+ref/order/order-of-the-beast-isc	unstoppable-ravager	print	Printed text matches the bounded order section.
+ref/order/order-of-the-guard	opening	print	Printed text matches the bounded order section.
+ref/order/order-of-the-guard	edicts	print	Printed text matches the bounded order section.
+ref/order/order-of-the-guard	challenge	print	Use the printed initial modifier and progression every four cavalier levels.
+ref/order/order-of-the-guard	skills	print	Printed text matches the bounded order section.
+ref/order/order-of-the-guard	order-abilities	print	Printed text matches the bounded order section.
+ref/order/order-of-the-guard	prepared-for-the-journey	print	Use the printed six-level progression from 8th level.
+ref/order/order-of-the-guard	close-at-hand	print	Restore the attack, damage, save and speed increases at 12th level and every four levels thereafter.
+ref/order/order-of-the-guard	quick-retort	print	Printed text matches the bounded order section.

@@ -2036,12 +2036,7 @@ print = "Whenever an order of the dragon cavalier issues a challenge, his allies
 [[entry]]
 id = "ref/order/order-of-the-dragon"
 anchor = "skills"
-print = "An order of the dragon cavalier adds [Perception](ref/skill/perception) (Wis) and [Survival](ref/skill/survival) (Wis) to his list of class skills. In addition, whenever an order of the dragon cavalier uses Survival to"
-
-[[entry]]
-id = "ref/order/order-of-the-dragon"
-anchor = "save-special"
-print = "+0 Challenge 1/day, mount, order, tactician +0 Order ability +1 Cavalier's charge +1 Challenge 2/day, expert trainer +1 Banner +2 Bonus feat +2 Challenge 3/day +2 Order ability +3 Greater tactician +3 Challenge 4/day +3 Mighty charge +4 Bonus feat, demanding challenge +4 Challenge 5/day +4 Greater banner +5 Order ability +5 Challenge 6/day +5 Master tactician +6 Bonus feat +6 Challenge 7/day +6 Supreme charge provide food and water for his allies or to protect his allies from harsh weather, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1)."
+print = "An order of the dragon cavalier adds [Perception](ref/skill/perception) (Wis) and [Survival](ref/skill/survival) (Wis) to his list of class skills. In addition, whenever an order of the dragon cavalier uses Survival to provide food and water for his allies or to protect his allies from harsh weather, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1)."
 
 [[entry]]
 id = "ref/order/order-of-the-dragon"

@@ -291,3 +291,27 @@ ref/sorcbloodline/verdant	massmorph	print	Bounded advanced-players-guide p. 141.
 ref/sorcbloodline/verdant	rooting	print	Bounded advanced-players-guide p. 141.
 ref/sorcbloodline/verdant	shepherd-of-the-trees	print	Bounded advanced-players-guide p. 141.
 ref/sorcbloodline/verdant	groveborn-wildblooded-mutation	print	Bounded ultimate-magic p. 71; complete mutation and printed replacements.
+ref/order/order-of-the-dragon	opening	print	Printed text matches the bounded order section.
+ref/order/order-of-the-dragon	edicts	print	Printed text matches the bounded order section.
+ref/order/order-of-the-dragon	challenge	print	Use the printed initial modifier and progression every four cavalier levels.
+ref/order/order-of-the-dragon	skills	print	Include the printed skill ability abbreviations. The intervening table cells belong to the Cavalier class table.
+ref/order/order-of-the-dragon	order-abilities	print	Printed text matches the bounded order section.
+ref/order/order-of-the-dragon	aid-allies	print	Use the printed six-level progression from 8th level.
+ref/order/order-of-the-dragon	strategy	print	Preserve the printed action and timing in the power text.
+ref/order/order-of-the-dragon	act-as-one	print	Preserve the printed action and timing in the power text.
+ref/order/order-of-the-lion	opening	print	Printed text matches the bounded order section.
+ref/order/order-of-the-lion	edicts	print	Printed text matches the bounded order section.
+ref/order/order-of-the-lion	challenge	print	Use the printed initial modifier and progression every four cavalier levels.
+ref/order/order-of-the-lion	skills	print	Include the printed skill ability abbreviations.
+ref/order/order-of-the-lion	order-abilities	print	Printed text matches the bounded order section.
+ref/order/order-of-the-lion	lion-s-call	print	Preserve the printed action and timing in the power text.
+ref/order/order-of-the-lion	for-the-king	print	Preserve the printed action and timing in the power text.
+ref/order/order-of-the-lion	shield-of-the-liege	print	Preserve the printed action and timing in the power text.
+ref/order/order-of-the-shield	opening	print	Printed text matches the bounded order section.
+ref/order/order-of-the-shield	edicts	print	Printed text matches the bounded order section.
+ref/order/order-of-the-shield	challenge	print	Use the printed initial modifier and progression every four cavalier levels.
+ref/order/order-of-the-shield	skills	print	Include the printed skill ability abbreviations.
+ref/order/order-of-the-shield	order-abilities	print	Printed text matches the bounded order section.
+ref/order/order-of-the-shield	resolute	print	Use the printed four-level increases from 6th level.
+ref/order/order-of-the-shield	stem-the-tide	print	Printed text matches the bounded order section.
+ref/order/order-of-the-shield	protect-the-meek	print	Preserve the printed action and timing in the power text.

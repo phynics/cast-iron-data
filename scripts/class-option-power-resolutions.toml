@@ -1574,38 +1574,6 @@ The cavalier can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver a
 '''
 
 [[resolution]]
-id = "ref/order/order-of-the-beast-isc"
-name = "Havoc (Ex)"
-occurrence = 1
-span_sha256 = "26863dc0bc0311bd3f4e6aed46d54b1d69198cb1fdc0fba0865a1498a593b06e"
-print = "Inner Sea Combat p. 30"
-replacement = '''
-**Havoc (Ex)**
-
-**Gained:** At 8th Level
-
-**Ability:** The cavalier's mount gains the [trample](ref/umr/trample) monster special ability. If the cavalier's mount has trample from another source, damage from the mount's trample attack instead increases as though the mount were one size category larger (see [Natural Attacks](ref/rule/natural-attacks)); this does not alter the damage dealt by the mount's slam attack.
-
-A creature that attempts a Reflex saving throw to avoid damage from the mount's trample attack provokes an attack of opportunity from the cavalier.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-beast-isc"
-name = "Vandal (Ex)"
-occurrence = 1
-span_sha256 = "9ea688b621b73d3bac27d1e07e4ecc7bfe37b4b3725b9dfb24a5da74241274e1"
-print = "Inner Sea Combat p. 30"
-replacement = '''
-**Vandal (Ex)**
-
-**Gained:** At 2nd Level
-
-**Ability:** The cavalier gains [Improved Sunder](ref/feat/improved-sunder) as a bonus feat. In addition, when dealing damage to objects (including when using the [sunder](ref/rule/sunder) combat maneuver), he adds half his cavalier level to the damage roll.
-
-If an order of the beast cavalier successfully breaks an object, he receives a +2 morale bonus on all attack rolls until the end of his next turn.
-'''
-
-[[resolution]]
 id = "ref/order/order-of-the-blossom"
 name = "Curse of the First World (Su)"
 occurrence = 1
@@ -1690,28 +1658,6 @@ replacement = '''
 **At 16th level,** your unarmed strike now deals 2d6 (Small), 2d8 (Medium), or 3d8 (Large) damage.
 
 **At 20th level,** your unarmed strike now deals 2d8 (Small), 2d10 (Medium), or 4d8 (Large) damage.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-lion"
-name = "Shield of the Liege (Ex)"
-occurrence = 1
-span_sha256 = "39f4094f7b631287c913afaaaa9c137441135159d88b50bd072dfb6d1b0ceeca"
-print = "Advanced Player's Guide p. 36"
-replacement = '''
-**Shield of the Liege (Ex)**
-
-**Gained:** At 15th Level
-
-**Flavor:** An order of the lion cavalier can protect those around him.
-
-**Passive:** Allies that are adjacent to the cavalier receive a +2 shield bonus to their AC.
-
-**Immediate:** The cavalier can redirect an attack made at a creature adjacent to himself, as long
-as the creature making the attack is within the cavalier's reach. This ability must be declared
-before the attack roll is made. The attack is made against the cavalier's AC and defenses, even if
-the creature could not normally reach or attack the cavalier. The cavalier loses any cover or
-concealment bonuses when subject to the redirected attack.
 '''
 
 [[resolution]]

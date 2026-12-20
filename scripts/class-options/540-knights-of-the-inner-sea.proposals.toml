@@ -1,0 +1,121 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "opening"
+print = "There are some cavaliers who dedicate themselves to the land and the people who inhabit the rural areas between urban centers. These cavaliers often lead untrained militias of revolutionaries in backwoods towns, fighting against oppressive governments or the savage elements that threaten citizens in their daily lives. Self-reliance and the ability to make do with sparse resources are hallmarks of a cavalier who follows the order of the land."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "edicts"
+print = "The cavalier must always strive to protect the common folk from the depredations of oppressive regimes. He must not decline any duty or mission because he is not properly equipped for it."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "challenge"
+print = "Whenever an order of the land cavalier issues a challenge, he receives a +1 morale bonus on ranged attack rolls against the target of his challenge. This bonus increases by +1 for every four levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "skills"
+print = "An order of the land cavalier adds [Knowledge (local)](ref/skill/knowledge-local) (Int) and [Survival](ref/skill/survival) (Wis) to his list of class skills. In addition, whenever an order of the land cavalier makes a Survival check to avoid getting lost, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1)."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the land gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "adaptive-strike"
+print = "At 2nd level, the cavalier receives [Catch Off-Guard](ref/feat/catch-off-guard) as a bonus feat. As a swift action, he can cause an armed opponent to become flat-footed against any attacks he makes during that round with an improvised weapon. This ability can be used once per combat."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "terrain-training"
+print = "At 8th level, the cavalier may select a terrain type from the ranger [Favored Terrains](ref/ability/favored-terrain) table (Core Rulebook 65). As a standard action, he can shout orders that grant all allies within 60 feet a competence bonus equal to his Charisma modifier on initiative checks and [Knowledge (geography)](ref/skill/knowledge-geography), [Perception](ref/skill/perception), and Survival checks while they are in this terrain for a number of rounds equal to 1/2 his cavalier level. At 12th level and every four levels thereafter, the cavalier may select a new terrain type that this ability can affect."
+
+[[entry]]
+id = "ref/order/order-of-the-land"
+anchor = "wild-charge"
+print = "At 15th level, the cavalier and his mount can ignore [difficult terrain](ref/rule/terrain-and-obstacles) for the purpose of making a [charge](ref/rule/charge) attack. In addition, if the charge attack is successful and both he and his opponent are occupying squares with difficult terrain, the cavalier gains a +2 competence bonus when using his mighty charge ability to make a bull rush, disarm, sunder, or trip [combat maneuver](ref/rule/combat-maneuvers)."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "opening"
+print = "Not all knights begin their careers as nobles' children or as squires. Some start out as thieves, murderers, or cheats, and only after they see the suffering caused by their crimes do they dedicate themselves to honorable service. Cavaliers who follow this order seek to make up for the crimes they've committed in the past, and do whatever they can to restore their tainted honor."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "edicts"
+print = "The cavalier must be merciful to wrongdoers and show unfettered fairness whenever he passes judgment. He must assume that only the most heinous monsters are irrevocably evil, and must deliver all foes capable of fair trial to the appropriate local law enforcers."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "challenge"
+print = "Whenever an order of the penitent cavalier issues a challenge, he receives a +1 morale bonus to his CMD against combat maneuvers made by the target of his challenge whenever he is threatening the target. This bonus increases by +1 for every four levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "skills"
+print = "An order of the penitent cavalier adds [Escape Artist](ref/skill/escape-artist) (Dex) and [Sense Motive](ref/skill/sense-motive) (Wis) to his list of class skills. Whenever he makes an Escape Artist check, the cavalier may add his Strength bonus to the check in addition to his Dexterity modifier."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "order-abilities"
+print = "An order of the penitent cavalier gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "expert-captor"
+print = "At 2nd level, as long as he has rope, the cavalier can tie up a [grappled](ref/rule/grapple-conditions) opponent, even if the opponent is not pinned, otherwise restrained, or unconscious, and he does not take the usual -10 penalty on his combat maneuver check to do so. When determining the DC to escape bonds secured by the cavalier, the cavalier's Combat Maneuver Bonus increases by 1/2 his cavalier level."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "adept-disarmer"
+print = "At 8th level, the cavalier gains [Improved Disarm](ref/feat/improved-disarm) as a bonus feat. In addition, whenever he makes a successful [disarm](ref/rule/disarm) check, as long as he has at least one hand free and the dropped item can be held in one hand, he can automatically pick up the dropped item in his free hand."
+
+[[entry]]
+id = "ref/order/order-of-the-penitent"
+anchor = "saving-grace"
+print = "At 15th level, whenever he would strike a creature with a melee attack that deals lethal damage and would bring the creature's hit points below 0, the cavalier can, as a free action, change the type of damage dealt to nonlethal damage. The cavalier can use this ability once per round."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "opening"
+print = "Cavaliers belonging to the order of the staff dedicate their lives to guarding and assisting spellcasters, especially wizards and druids, and to overcoming those who seek to destroy items and locations of magical import."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "edicts"
+print = "The cavalier cannot refuse a spellcaster's request for aid unless it will interfere with his existing duties, or he believes the spellcaster seeks to directly oppose the cavalier's aims and goals."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "challenge"
+print = "Whenever an order of the staff cavalier issues a challenge, his target takes a -1 penalty on saving throws against spells and [spell-like abilities](ref/umr/spell-like-abilities) for 1 round after the cavalier successfully damages the target. This penalty increases by 1 for every four levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "skills"
+print = "An order of the staff cavalier adds [Knowledge (arcana)](ref/skill/knowledge-arcana) (Int) and [Knowledge (nature)](ref/skill/knowledge-nature) (Int) to his list of class skills. He may use Knowledge (arcana) to identify spells being cast by arcane spellcasters as if he were using [Spellcraft](ref/skill/spellcraft), and may do the same with Knowledge (nature) for divine spellcasters. If the cavalier readies an action to strike a creature when it casts a spell, and identifies the spell to be cast with the appropriate Knowledge check, he gains a +1 bonus on the attack roll."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "order-abilities"
+print = "A cavalier who belongs to the order of the staff gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "spell-aid"
+print = "At 2nd level, whenever the cavalier uses the [aid another](ref/rule/aid-another) action to assist one of his allies, the ally receives a +2 competence bonus on the next [concentration](ref/rule/concentration) check, _[dispel](ref/spell/dispel-magic)_ check, or caster level check she makes (whichever comes first). At 8th level and every six levels thereafter, this bonus increases by an additional +1."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "arcane-vessel"
+print = "At 8th level, whenever the cavalier gains a bonus on attack rolls, saving throws, or damage rolls from a spell or [spell-like ability](ref/umr/spell-like-abilities) cast by another creature, the cavalier also gains a number of [temporary hit points](ref/rule/temporary-hit-points) equal to the level of the spell or spell-like ability. Temporary hit points gained from this ability from different spells stack, but only to a maximum number of temporary hit points equal to the cavalier's level. These temporary hit points last for 10 minutes."
+
+[[entry]]
+id = "ref/order/order-of-the-staff"
+anchor = "synchronized-smash"
+print = "At 15th level, the cavalier can utilize the power of his spellcasting allies to make devastating attacks against the allies' targets. If the cavalier is adjacent to an enemy affected by a targeted or area spell or [spell-like ability](ref/umr/spell-like-abilities) cast by one of the cavalier's allies, he can make an immediate attack of opportunity against the affected creature. If the cavalier is also affected by the spell (such as by being caught in the area of the same _[fireball](ref/spell/fireball)_ spell), during the rest of that round he automatically confirms any critical hits made against the affected creature while using this ability."
