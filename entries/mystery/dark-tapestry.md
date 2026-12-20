@@ -13,176 +13,131 @@ page = "54"
 [fields]
 kind = "class_option"
 group = "oracle-mystery"
+features = [
+  { anchor = "brain-drain" },
+  { anchor = "cloak-of-darkness" },
+  { anchor = "dweller-in-darkness" },
+  { anchor = "gift-of-madness" },
+  { anchor = "interstellar-void" },
+  { anchor = "many-forms" },
+  { anchor = "pierce-the-veil" },
+  { anchor = "read-the-tapestry" },
+  { anchor = "touch-of-the-void" },
+  { anchor = "wings-of-darkness" },
+  { anchor = "sec-final-revelation", level = 20 },
+]
 +++
 
-**Deities**
-
-**Details:** [Lamashtu](ref/faith/lamashtu), [Norgorber](ref/faith/norgorber),
+**Deities:** [Lamashtu](ref/faith/lamashtu), [Norgorber](ref/faith/norgorber),
 [Zon-Kuthon](ref/faith/zon-kuthon).
 
-**Gained class skills:** [Disguise](ref/skill/disguise), [Intimidate](ref/skill/intimidate),
-[Knowledge (arcana)](ref/skill/knowledge-arcana), [Stealth](ref/skill/stealth)
+**Class Skills:** An oracle with the dark tapestry mystery adds [Disguise](ref/skill/disguise),
+[Intimidate](ref/skill/intimidate), [Knowledge (arcana)](ref/skill/knowledge-arcana), and
+[Stealth](ref/skill/stealth) to her list of class skills.
 
-**Bonus Spells**
-
-**Spells:** Entropic shield (2nd)
-
-**Spells:** Dust of twilight (4th)
-
-**Spells:** Tongues (6th)
-
-**Spells:** Black tentacles (8th)
-
-**Spells:** Feeblemind (10th)
-
-**Spells:** Planar binding (12th)
-
-**Spells:** Insanity (14th)
-
-**Spells:** Reverse gravity (16th)
-
-**Spells:** Interplanetary teleport (18th)
+**Bonus Spells:** _[entropic shield](ref/spell/entropic-shield)_ (2nd),
+_[dust of twilight](ref/spell/dust-of-twilight)_ (4th), _[tongues](ref/spell/tongues)_ (6th),
+_[black tentacles](ref/spell/black-tentacles)_ (8th), _[feeblemind](ref/spell/feeblemind)_ (10th),
+_[planar binding](ref/spell/planar-binding)_ (12th), _[insanity](ref/spell/insanity)_ (14th),
+_[reverse gravity](ref/spell/reverse-gravity)_ (16th),
+_[interplanetary teleport](ref/spell/interplanetary-teleport)_ (18th).
 
 ### Revelations
 
-An oracle with the Dark Tapestry mystery can choose from any of the following revelations.
+An oracle with the dark tapestry mystery can choose from any of the following revelations.
 
-**Brain Drain (Su)**
+## Brain Drain (Su) {#brain-drain}
 
-**Standard:** You can violently probe the mind of a single intelligent enemy within 100 feet. The
-target receives a Will save to negate the effect and immediately knows the source of this harmful
-mental prying. Those who fail this save are wracked with pain, taking 1d4 points of damage for every
-oracle level you possess.
+You can take a standard action to violently probe the mind of a single intelligent enemy within 100
+feet. The target receives a Will save to negate the effect and immediately knows the source of this
+harmful mental prying. Those who fail this save are wracked with pain, taking 1d4 points of damage
+for every oracle level you possess. After successfully attacking with this ability, you may use a
+full-round action to sort through the jumble of stolen thoughts and memories to make a single
+[Knowledge](ref/skill/knowledge-all) check using the victim's skill bonus. The randomly stolen
+thoughts remain in your mind for a number of rounds equal to your Charisma modifier. Treat the
+knowledge gained as if you had used _[detect thoughts](ref/spell/detect-thoughts)_. This is a
+mind-affecting effect. You can use this ability once per day at 1st level, plus one additional time
+per day at 5th level and for every five levels beyond 5th.
 
-After successfully attacking with this ability, you may use a **full-round action** to sort through
-the jumble of stolen thoughts and memories to make a single [Knowledge](ref/skill/knowledge-all)
-check using the victim's skill bonus.
+## Cloak of Darkness (Su) {#cloak-of-darkness}
 
-**Usage:** 1 time/day + 1 per 5 oracle levels
+You conjure a cloak of shadowy darkness that grants you a +4 armor bonus and a +2 circumstance bonus
+on [Stealth](ref/skill/stealth) checks. At 7th level, and every four levels thereafter, these
+bonuses increase by +2. You can use this cloak for 1 hour per day per oracle level. The duration
+does not need to be consecutive, but it must be spent in 1-hour increments.
 
-**Special:** The randomly stolen thoughts remain in your mind for a number of rounds equal to your
-Charisma modifier. Treat the knowledge gained as if you had used
-[detect thoughts](ref/spell/detect-thoughts). This is a mind-affecting effect.
+## Dweller in Darkness (Sp) {#dweller-in-darkness}
 
-**Cloak of Darkness (Su)**
+Once per day, you cast your psyche into the void of space to attract the attention of a terrible
+otherworldly being. The dweller in darkness behaves in all ways as if you had cast
+_[phantasmal killer](ref/spell/phantasmal-killer)_. At 17th level, the dweller in darkness can be
+perceived by more than one creature, as if you had cast _[weird](ref/spell/weird)_. You must be at
+least 11th level to choose this revelation.
 
-**Ability:** You conjure a cloak of shadowy darkness that grants you a +4 armor bonus and a +2
-circumstance bonus on [Stealth](ref/skill/stealth) checks.
+## Gift of Madness (Su) {#gift-of-madness}
 
-**Usage:** 1 hour/day per oracle level; these hours need not be consecutive, but must be spent in
-1-hour increments
+You tap into the unthinkable void between the stars and cause a single living creature within 30
+feet to become [confused](ref/misc/confused) for 1 round. A successful Will save negates the effect.
+This is a mind-affecting compulsion effect. At 7th level, the confusion lasts for a number of rounds
+equal to your oracle level. You can use this ability a number of times per day equal to 3 + your
+Charisma modifier.
 
-**Dweller in Darkness (Sp)**
+## Interstellar Void (Su) {#interstellar-void}
 
-**Ability:** Once per day, you cast your psyche into the void of space to attract the attention of a
-terrible otherworldly being. The _dweller in darkness_ behaves in all ways as if you had cast
-[phantasmal killer](ref/spell/phantasmal-killer).
+You call upon the frigid depths of outer space to bring a terrible chill to your enemies. As a
+standard action, one target within 30 feet is cloaked in the void and takes 1d6 points of cold
+damage for every oracle level you possess. A successful Fortitude save halves this damage. At 10th
+level, the interstellar void is so extreme that a creature that fails its save is
+[fatigued](ref/misc/fatigued). At 15th level, a creature that fail its save is
+[exhausted](ref/misc/exhausted) and [stunned](ref/misc/stunned) for 1 round. You can use this
+ability once per day plus one additional time per day at 10th level.
 
-**At 17th level,** the _dweller in darkness_ can be perceived by more than one creature, as if you
-had cast [weird](ref/spell/weird).
+## Many Forms (Su) {#many-forms}
 
-**Prereq:** 11th-level oracle
+As a standard action, you can assume the form of a Small or Medium humanoid, as the
+_[alter self](ref/spell/alter-self)_ spell. At 7th level, you can assume the form of a Small or
+Medium animal, as _[beast shape I](ref/spell/beast-shape-1)_. At 11th level, you can assume the form
+of a Small or Medium magical beast, as _[beast shape III](ref/spell/beast-shape-3)_. At 15th level,
+you can assume a variety of forms, as _[greater polymorph](ref/spell/polymorph-greater)_. You can
+use this ability for 1 minute per day per oracle level. This duration does not need to be
+consecutive, but it must be spent in 1-minute increments. You must be at least 3rd level to select
+this revelation.
 
-**Gift of Madness (Su)**
+## Pierce the Veil (Su) {#pierce-the-veil}
 
-**Ability:** You tap into the unthinkable void between the stars and cause a single living creature
-within 30 feet to become [confused](ref/misc/confused) for 1 round. A successful Will save negates
-the effect.
+Your bond with the alien denizens of the Dark Tapestry allows you to see in even the deepest
+darkness. You gain [darkvision](ref/rule/darkvision) 60 feet. At 11th level, you can see perfectly
+in darkness of any kind, even in absolute darkness or the darkness created by a
+_[deeper darkness](ref/spell/deeper-darkness)_ spell.
 
-**Usage:** 3 + Charisma modifier times/day
+## Read the Tapestry (Sp) {#read-the-tapestry}
 
-**At 7th level,** the confusion lasts for a number of rounds equal to your oracle level.
+Once per day, you can spend 10 minutes meditating on the mysteries of the Dark Tapestry to send your
+mind to another plane and communicate with the strange or alien beings there. This functions as the
+_[contact other plane](ref/spell/contact-other-plane)_ spell. You must be at least 7th level to
+select this revelation.
 
-**Special:** This is a mind-affecting compulsion effect.
+## Touch of the Void (Su) {#touch-of-the-void}
 
-**Interstellar Void (Su)**
+As a standard action, you can perform a melee touch attack that deals 1d6 points of cold damage + 1
+point for every two oracle levels you possess. At 7th level, the touched creature must also make a
+Fortitude saving throw or be [fatigued](ref/misc/fatigued) for a number of rounds equal to
+[1/2](ref/misc/fractions-and-rounding) your oracle level. This has no effect on a creature that is
+already fatigued. You can use this ability a number of times per day equal to 3 + your Charisma
+modifier.
 
-**Flavor:** You call upon the frigid depths of outer space to bring a terrible chill to your
-enemies.
+## Wings of Darkness (Su) {#wings-of-darkness}
 
-**Standard:** One target within 30 feet is cloaked in the void and takes 1d6 points of cold damage
-for every oracle level you possess. A successful Fortitude save halves this damage.
+As a swift action, you can manifest a set of translucent, inky wings that grant you a fly speed of
+60 feet with good maneuverability. You can use these wings for 1 minute per day per oracle level.
+This duration does not need to be consecutive, but it must be spent in 1-minute increments. At 11th
+level, you can use these wings to fly as if with _[overland flight](ref/spell/overland-flight)_ once
+per day. Used in this way, the ability lasts for up to 1 hour per level, and counts as your total
+use of this ability for the day. You must be at least 7th level to select this revelation.
 
-**Usage:** Once per day.
+## Final Revelation {#sec-final-revelation}
 
-**At 10th level,** you can use this ability twice a day.
-
-**At 15th level,** a creature that fail its save is [exhausted](ref/misc/exhausted) and
-[stunned](ref/misc/stunned) for 1 round.
-
-**Many Forms (Su)**
-
-**Standard:** You can assume the form of a Small or Medium humanoid, as the
-[alter self](ref/spell/alter-self) spell.
-
-**Usage:** 1 minute/day per oracle level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**At 7th level,** you can assume the form of a Small or Medium animal, as
-[beast shape I](ref/spell/beast-shape-1).
-
-**At 11th level,** you can assume the form of a Small or Medium magical beast, as
-[beast shape III](ref/spell/beast-shape-3).
-
-**At 15th level,** you can assume a variety of forms, as
-[greater polymorph](ref/spell/polymorph-greater).
-
-**Prereq:** 3rd-level oracle
-
-**Pierce the Veil (Su)**
-
-**Flavor:** Your bond with the alien denizens of the Dark Tapestry allows you to see in even the
-deepest darkness.
-
-**Ability:** You gain [darkvision](ref/rule/darkvision) 60 feet.
-
-**At 11th level,** you can see perfectly in darkness of any kind, even in absolute darkness or the
-darkness created by a [deeper darkness](ref/spell/deeper-darkness) spell.
-
-**Read the Tapestry (Sp)**
-
-**Ability:** Once per day, you can spend 10 minutes meditating on the mysteries of the Dark Tapestry
-to send your mind to another plane and communicate with the strange or alien beings there. This
-functions as the [contact other plane](ref/spell/contact-other-plane) spell.
-
-**Prereq:** 7th-level oracle
-
-**Touch of the Void (Su)**
-
-**Standard:** You can perform a melee touch attack that deals an amount of cold damage equal to
-1d6 + [half](ref/misc/fractions-and-rounding) of your oracle level.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**At 7th level,** the touched creature must also make a Fortitude saving throw or be
-[fatigued](ref/misc/fatigued) for a number of rounds equal to
-[half](ref/misc/fractions-and-rounding) your oracle level. This has no effect on a creature that is
-already fatigued.
-
-**Wings of Darkness (Su)**
-
-**Swift:** You can manifest a set of translucent, inky wings that grant you a fly speed of 60 feet
-with good maneuverability.
-
-**Usage:** 1 minute/day per oracle level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**At 11th level,** you can use these wings to fly as if with
-[overland flight](ref/spell/overland-flight) once per day. Used in this way, the ability lasts for
-up to 1 hour per level, and counts as your total use of this ability for the day.
-
-**Prereq:** 7th-level oracle
-
-### Final Revelation
-
-**Final Revelation**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a truly alien and unnatural creature.
-
-**Ability:** You gain [damage reduction](ref/rule/damage-reduction) 5/- and immunity to acid,
-critical hits, and sneak attacks.
-
-Once per day, you can cast [shapechange](ref/spell/shapechange) as a
+Upon reaching 20th level, you become a truly alien and unnatural creature. You gain
+[damage reduction](ref/rule/damage-reduction) 5/— and immunity to acid, critical hits, and sneak
+attacks. Once per day, you can cast _[shapechange](ref/spell/shapechange)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) without requiring a material component.
