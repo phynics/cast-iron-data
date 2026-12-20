@@ -15,8 +15,8 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
-**Acid Bomb**
+Discoveries that modify bombs that are marked with an asterisk (\*) do not stack. Only one such
+discovery can be applied to an individual bomb.
 
-**Ability:** When the alchemist creates a bomb, he can choose to have it inflict acid damage.
-Creatures that take a direct hit from an _acid bomb_ take an additional 1d6 points of acid damage 1
-round later.
+When the alchemist creates a bomb, he can choose to have it inflict acid damage. Creatures that take
+a direct hit from an acid bomb take an additional 1d6 points of acid damage 1 round later.
