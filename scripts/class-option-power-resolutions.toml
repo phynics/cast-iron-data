@@ -3079,20 +3079,6 @@ affect artifacts.
 '''
 
 [[resolution]]
-id = "ref/spirit/deceiver"
-name = "Shift Blame (Ex)"
-occurrence = 1
-span_sha256 = "accff7ec6f832203ea308aaa69fb43e3ae5946c0a343b1a54f598fc526e456c0"
-print = "Horror Adventures p. 58"
-replacement = '''
-**Shift Blame (Ex)**
-
-**Ability:** When you provoke an attack of opportunity from a given enemy, you can divert that attack of opportunity to another target of your choice within the attacker's reach. Afterward, the foe whose attack you diverted becomes immune to this ability for 24 hours.
-
-When you target a creature with a spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability, or when you fail a Bluff, Diplomacy, or Intimidate check, you can allow the Deceiver to gain 1 point of influence over you to make the target believe another creature adjacent to you created the effect or attempted to lie to, convince, or bully the target.
-'''
-
-[[resolution]]
 id = "ref/spirit/father-of-legends"
 name = "Saga of Future Kings (Su)"
 occurrence = 1
@@ -3169,20 +3155,6 @@ Additionally, you can allow Sulesh to gain 1 point of influence over you and exp
 **Usage:** 1 time/day per 2 medium levels
 
 **Replaces:** Arcane surge
-'''
-
-[[resolution]]
-id = "ref/spirit/terminator"
-name = "Bloodless (Su)"
-occurrence = 1
-span_sha256 = "2dfe6857746cd514c81f7882d4dedd031d9216b6dfa04ba30c21cc5f9e845dc2"
-print = "Horror Adventures p. 59"
-replacement = '''
-**Bloodless (Su)**
-
-**Passive:** You automatically [stabilize](ref/misc/stable) when at negative hit points, and you are killed only if your negative hit point total exceeds double your Constitution score.
-
-You can allow the Terminator to gain 1 point of influence over you to automatically end any [bleed](ref/umr/bleed) or [blood drain](ref/umr/blood-drain) effect or effect with the pain descriptor. Doing so is not an action, so you can do this even if you are unconscious.
 '''
 
 [[resolution]]
