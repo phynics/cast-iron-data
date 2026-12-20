@@ -4123,22 +4123,6 @@ She can also apply any one of the following feats to any spell with the cold des
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/tribe"
-name = "Guardian of the Tribe (Su)"
-occurrence = 1
-span_sha256 = "ef9181d748ff6a313e3292c3fbda3538d9e87f135910ef1de8c8865871bf8c1c"
-print = "Wilderness Origins p. 25"
-replacement = '''
-**Guardian of the Tribe (Su)**
-
-**Ability:** The shaman can cast a harmless spell with a range of touch on a member of her _tribal bond_ as long as that creature is within 30 feet.
-
-In addition, she is constantly aware of the condition of all members of her _tribal bond_ ability, as [status](ref/spell/status).
-
-**Usage:** Charisma modifier times/day
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/wind"
 name = "Manifestation"
 occurrence = 1
