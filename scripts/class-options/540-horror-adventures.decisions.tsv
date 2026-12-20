@@ -2,3 +2,40 @@ entry	anchor	decision	note
 ref/ragepower/greater-cult-totem	greater-cult-totem	print	Horror Adventures p. 46 prints Greater Cult Totem (Su) and requires 10th level and both earlier cult totem powers.
 ref/ragepower/greater-daemon-totem	greater-daemon-totem	print	Horror Adventures p. 46 requires 10th level and both earlier daemon totem powers.
 ref/ragepower/flight-response	flight-response	print	Pages 46–47 print Fight Response (Ex), including the immediate action, 3-round cost and skald restriction. Ruling #291 keeps the permanent flight-response ID.
+ref/spirit/butcher	opening	print	Verified bounded print scope, p. 58.
+ref/spirit/butcher	base-legend	print	Verified bounded print scope, p. 58.
+ref/spirit/butcher	gaining-favor	print	Verified bounded print scope, p. 58.
+ref/spirit/butcher	favored-locations	print	Verified bounded print scope, p. 58.
+ref/spirit/butcher	taboos	print	Verified bounded print scope, p. 58.
+ref/spirit/butcher	bladesharp	print	Verified bounded print scope, p. 58.
+ref/spirit/butcher	bloodletter	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	opening	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	base-legend	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	gaining-favor	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	spirit-bonus	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	favored-locations	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	skilled-deceiver	print	Verified bounded print scope, p. 58.
+ref/spirit/deceiver	shift-blame	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	opening	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	base-legend	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	gaining-favor	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	spirit-bonus	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	seance-boon	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	favored-locations	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	heresy	print	Verified bounded print scope, p. 58.
+ref/spirit/heretic	false-font	print	Verified bounded print scope, p. 59.
+ref/spirit/heretic	stolen-grace	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	opening	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	base-legend	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	gaining-favor	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	seance-boon	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	favored-locations	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	taboos	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	necromantic-arcana	print	Verified bounded print scope, p. 59.
+ref/spirit/lich	lesser-lichdom	print	Verified bounded print scope, p. 59.
+ref/spirit/terminator	opening	print	Verified bounded print scope, p. 59.
+ref/spirit/terminator	base-legend	print	Verified bounded print scope, p. 59.
+ref/spirit/terminator	gaining-favor	print	Verified bounded print scope, p. 59.
+ref/spirit/terminator	favored-locations	print	Verified bounded print scope, p. 59.
+ref/spirit/terminator	bloodless	print	Verified bounded print scope, p. 59.
+ref/spirit/terminator	emotionless-killer	print	Verified bounded print scope, p. 59.

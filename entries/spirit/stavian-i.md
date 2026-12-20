@@ -13,46 +13,43 @@ page = "71"
 [fields]
 kind = "class_option"
 group = "medium-spirit"
+features = [
+  { anchor = "magical-purge" },
+  { anchor = "confiscate-healing" },
+]
 +++
 
 The Bounty Prince was blessed with many advantages: great charm, noble leadership, and adamant will.
-His stalwart defense of Taldor against the perceived incursions and offenses of the Sarenites -
-starting with those whose divinations sparked strife between Stavian and his own brothers - showed
-his resolve for protecting the nation against the might of divine magic in enemy hands. While some
-have questioned the necessity of the Great Purge, none can argue the effectiveness with which
-Stavian pursued his enemies. His spirit has since been called by any number of Taldans who oppose
-the divine, whether fighting worshipers of evil deities or continuing Stavian's crusade against
-Qadiran Sarenites.
+His stalwart defense of Taldor against the perceived incursions and offenses of the
+Sarenites—starting with those whose divinations sparked strife between Stavian and his own
+brothers—showed his resolve for protecting the nation against the might of divine magic in enemy
+hands. While some have questioned the necessity of the Great Purge, none can argue the effectiveness
+with which Stavian pursued his enemies. His spirit has since been called by any number of Taldans
+who oppose the divine, whether fighting worshipers of evil deities or continuing Stavian's crusade
+against Qadiran Sarenites.
 
-**Base Legend**
+**Base Legend:** [Guardian](ref/spirit/guardian).
 
-**Details:** [Guardian](ref/spirit/guardian)
-
-**Gaining Favor**
-
-**Details:** Stavian tolerates no ambivalence toward or acceptance of an enemy's faith. To gain
-Stavian's favor, you must destroy an altar or other permanent fixture dedicated to a deity or
+**Gaining Favor:** Stavian tolerates no ambivalence toward or acceptance of an enemy's faith. To
+gain Stavian's favor, you must destroy an altar or other permanent fixture dedicated to a deity or
 religion whose followers have wronged you. You must then completely submerge yourself in purifying
 waters for as long as you can; this requires a Constitution check. If you succeed, Stavian answers
 your call.
 
-**Taboos**
-
-**Details:** If you accept a _taboo_ while channeling Stavian, you must relentlessly oppose your
-enemies and never consort with them.
+**Taboo:** If you accept a taboo while channeling Stavian, you must relentlessly oppose your enemies
+and never consort with them.
 
 ### Intermediate Spirit Power
 
-**Magical Purge (Su)**
+#### Magical Purge (Su) {#magical-purge}
 
-**Flavor:** Stavian grants you protection against the magical power of your enemies.
-
-**Passive:** You gain [spell resistance](ref/rule/spell-resistance) equal to 11 + your medium level.
+Stavian grants you protection against the magical power of your enemies. You gain
+[spell resistance](ref/rule/spell-resistance) equal to 11 + your medium level.
 
 ### Greater Spirit Power
 
-**Confiscate Healing (Su)**
+#### Confiscate Healing (Su) {#confiscate-healing}
 
-**Immediate:** When a creature within 30 feet would benefit from magical healing, you can allow
-Stavian to gain 1 point of influence over you to redirect the benefits of that healing from the
-original target to yourself.
+As an immediate action, when a creature within 30 feet would benefit from magical healing, you can
+allow Stavian to gain 1 point of influence over you to redirect the benefits of that healing from
+the original target to yourself.

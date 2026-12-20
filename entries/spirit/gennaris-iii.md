@@ -13,6 +13,10 @@ page = "71"
 [fields]
 kind = "class_option"
 group = "medium-spirit"
+features = [
+  { anchor = "conqueror-s-weapons" },
+  { anchor = "conquered-blades" },
+]
 +++
 
 If Taldaris was the greatest leader of the empire's history, then Grand Prince Gennaris III was
@@ -24,35 +28,29 @@ excellence to which Taldan warriors have since aspired. Those seeking to channel
 legendary spirit know they must prove their own worth before they merit the attention of Gennaris's
 spirit.
 
-**Base Legend**
+**Base Legend:** [Champion](ref/spirit/champion).
 
-**Details:** [Champion](ref/spirit/champion)
-
-**Gaining Favor**
-
-**Details:** To gain the favor of Gennaris, you must gather six weapons, each from defeating a
+**Gaining Favor:** To gain the favor of Gennaris, you must gather six weapons, each from defeating a
 significant enemy (a foe whose CR equals at least your character level - 3). Surrounded by the
 assembled weapons, you must recount the tales of the battles in which you obtained them and swear an
 oath that you will become a master of each of them. This requires a Strength check. If you succeed,
 Gennaris answers your call.
 
-**Taboos**
-
-**Details:** If you accept a _taboo_ while channeling Gennaris, you must face your opponents with
+**Taboo:** If you accept a taboo while channeling Gennaris, you must face your opponents with
 confidence and never retreat from a fight out of cowardice.
 
 ### Lesser Spirit Power
 
-**Conqueror's Weapons (Su)**
+#### Conqueror's Weapons (Su) {#conqueror-s-weapons}
 
-**Ability:** You are considered proficient with the weapon types you gathered in order to gain favor
-with this spirit (such as longswords or hand crossbows).
+You are considered proficient with the weapon types you gathered in order to gain favor with this
+spirit (such as longswords or hand crossbows).
 
 ### Greater Spirit Power
 
-**Conquered Blades (Su)**
+#### Conquered Blades (Su) {#conquered-blades}
 
-**Ability:** You gain [Improved Critical](ref/feat/improved-critical) with the weapon types you
-gathered to gain favor with this spirit. In addition, your attacks with such weapons ignore up to 5
-points of [damage reduction](ref/rule/damage-reduction), except for damage reduction without a type
-(such as DR 10/-).
+You gain [Improved Critical](ref/feat/improved-critical) with the weapon types you gathered to gain
+favor with this spirit. In addition, your attacks with such weapons ignore up to 5 points of
+[damage reduction](ref/rule/damage-reduction), except for damage reduction without a type (such as
+DR 10/—).
