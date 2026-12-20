@@ -1,7 +1,27 @@
 entry	anchor	decision	note
-ref/discipline/abomination	dark-half	hold	multi-power: separate reviewed batch
-ref/discipline/dream	dream-leech	hold	multi-power: separate reviewed batch
-ref/discipline/faith	divine-energy	hold	multi-power: separate reviewed batch
+ref/discipline/abomination	opening	print	Printed p. 64: complete entry opening; shared Psychic Disciplines introduction stays with Psychic.
+ref/discipline/abomination	phrenic-pool-ability	print	Printed p. 64: Charisma is bound to the Abomination title region despite the repeated section heading.
+ref/discipline/abomination	bonus-spells	print	Printed p. 64: retain nine ordered linked spells, their levels, and both Chapter 4 asterisks.
+ref/discipline/abomination	discipline-powers	print	Printed p. 64: retain the complete power introduction.
+ref/discipline/abomination	dark-half	print	Printed pp. 64–65: keep action, spell DC, saves, bleed progression, skill restrictions, reversion and rounds per day in their printed order.
+ref/discipline/abomination	morphic-form	print	Printed p. 65: retain the random damage reduction table and its 1–35 lower range.
+ref/discipline/abomination	psychic-safeguard	print	Printed p. 65: retain the 13th-level gate and both spell resistance formulas.
+ref/discipline/dream	opening	print	Printed p. 65: Retain the complete Dream opening.
+ref/discipline/dream	phrenic-pool-ability	print	Printed p. 65: Bind Charisma to Dream's titled region.
+ref/discipline/dream	bonus-spells	print	Printed p. 65: Retain nine ordered linked spells, their levels and all three Chapter 4 asterisks.
+ref/discipline/dream	discipline-powers	print	Printed p. 65: Retain the complete power introduction.
+ref/discipline/dream	dream-leech	print	Printed p. 65: Retain the swift action, save, immunity, skill bonus, point regained and both frequency caps.
+ref/discipline/dream	oneiromancy	print	Printed p. 65: Retain the standard action, skill checks, adjacency or spell casting, timing, daily uses and immunity.
+ref/discipline/dream	mind-heist	print	Printed p. 65: Retain the 5th-level gate, adjacent target or spell route, three rounds, dream scan cross-reference, Will save and daily uses.
+ref/discipline/dream	waking-dream	print	Printed p. 65: Retain the 13th-level gate, control and return rules, immunity and Charisma bonus wording.
+ref/discipline/faith	opening	print	Printed p. 65: Retain the complete Faith opening.
+ref/discipline/faith	phrenic-pool-ability	print	Printed p. 65: Bind Wisdom to Faith's titled region.
+ref/discipline/faith	bonus-spells	print	Printed p. 65: Retain nine ordered linked spells, their levels and the Chapter 4 asterisk.
+ref/discipline/faith	discipline-powers	print	Printed p. 65: Retain the complete power introduction.
+ref/discipline/faith	deity	print	Printed pp. 65–66: retain the extraordinary type, 1st-level selection and one-step alignment gate.
+ref/discipline/faith	divine-energy	print	Printed p. 66: Retain both kinds of spell, one conversion per castable spell level, and the Wisdom cap on regained points.
+ref/discipline/faith	resilience-of-the-faithful	print	Printed p. 66: Retain +2 at 5th level with +1 for every five levels beyond 5th.
+ref/discipline/faith	prayer-aura	print	Printed p. 66: Retain the 13th-level gate, free action, daily nonconsecutive rounds and opposing-alignment penalties.
 ref/discipline/lore	illuminating-answers	hold	multi-power: separate reviewed batch
 ref/discipline/pain	painful-reminder	hold	multi-power: separate reviewed batch
 ref/discipline/psychedelia	drug-resistance	hold	multi-power: separate reviewed batch
