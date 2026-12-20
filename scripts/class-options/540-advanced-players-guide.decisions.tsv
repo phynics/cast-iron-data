@@ -116,3 +116,9 @@ ref/oraclecurse/clouded-vision	clouded-vision	print	Advanced Player’s Guide se
 ref/oraclecurse/deaf	deaf	print	Advanced Player’s Guide second printing p. 44 (PDF folio 45), after the class table and before Haunted. Keep the base deafened and Silent Spell effects, unchanged spell level and casting time, and all 5th/10th/15th progression in printed prose; no Update 1.0 change.
 ref/talent/cunning-trigger	cunning-trigger	print	Advanced Player’s Guide second printing p. 130 (PDF folio 131). Unmarked rogue talent; retain swift action, own constructed trap and 30-foot range. No erratum in Update 1.0.
 ref/talent/distracting-attack	distracting-attack	print	Advanced Player’s Guide second printing p. 130 (PDF folio 131). The printed double-asterisk rogue talent supplies the shared sneak-attack limiter and pre-roll decision. The same-named p. 128 ranger trick is a different option. No Update 1.0 change.
+ref/arcaneschool/air	air-spells	print	Keep common then school-specific spells in printed order, including all printed component markers.
+ref/arcaneschool/earth	earth-spells	print	Keep common then school-specific spells in printed order, including all printed component markers.
+ref/arcaneschool/fire	fire-spells	print	Keep common then school-specific spells in printed order, including all printed component markers.
+ref/arcaneschool/water	water-spells	print	Keep common then school-specific spells in printed order, including all printed component markers.
+ref/arcaneschool/water	opening	print	Focused Arcane Schools and Admixture start after Wave. Exact displaced rows have permanent coverage in Arcane Schools and Evocation.
+ref/arcaneschool/earth	earth-supremacy	print	Use the second-print wording including drag, as directed by the p. 142 errata.

@@ -79,26 +79,6 @@ action. In addition, you receive a bonus on initiative checks equal to 1/2 your 
 '''
 
 [[resolution]]
-id = "ref/arcaneschool/earth"
-name = "Earth Supremacy (Su)"
-occurrence = 1
-span_sha256 = "987e873df4bd56996cc5ba098c20bc1ee1a4dd0ee8cb3d121d757aa9ddc861d7"
-print = "Advanced Player's Guide p. 142"
-replacement = '''
-**Earth Supremacy (Su)**
-
-**Gained:** At 1st Level
-
-**Passive:** You gain an enhancement bonus to your CMD to resist [bull rush](ref/rule/bull-rush),
-[reposition](ref/rule/reposition), [trip](ref/rule/trip), and [overrun](ref/rule/overrun) attempts
-as long as you are touching the ground. This bonus is equal to 2 + one-fifth of your wizard level.
-In addition, you gain a +1 insight bonus on melee attack and damage rolls whenever both you and your
-foe are touching the ground.
-
-**At 20th level,** earth and stone do not block the line of effect of your spells, although they do still block your line of sight.
-'''
-
-[[resolution]]
 id = "ref/arcaneschool/enchantment"
 name = "Force of Will (Su)"
 occurrence = 1
