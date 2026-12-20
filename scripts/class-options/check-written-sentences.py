@@ -369,6 +369,8 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             if audit_region and entry.id == APG_GREATER_SPIRIT_TOTEM:
                 printed = options.prepend_intro(printed, apg_totem_restriction(source))
             elif audit_region and entry.id == APG_DISTRACTING_ATTACK:
+                # The PDF text layer splits this printed ligature.
+                printed = printed.replace("subtle f lourishes", "subtle flourishes")
                 printed = options.prepend_intro(printed, apg_double_asterisk_rogue_rule(source))
             texts[(entry.id, row["anchor"])] = printed, head
             continue
