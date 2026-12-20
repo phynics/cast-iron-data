@@ -13,47 +13,34 @@ page = "5"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 The aspect of the scorpion invokes a hidden menace with a poisonous sting.
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Passive:** You gain a +2 competence bonus on Stealth checks and [grapple](ref/rule/grapple) combat
-maneuver checks.
+You gain a +2 competence bonus on Stealth checks and [grapple](ref/rule/grapple) combat maneuver
+checks. This bonus increases to +4 at 8th level and +6 at 15th level.
 
-**At 8th level,** this bonus increases to +4.
+## Major Form {#major-form}
 
-**At 15th level,** this bonus increases to +6.
-
-**Major Form**
-
-**Ability:** Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion).
-While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet,
+Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion) (_Bestiary_
+242). While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet,
 [tremorsense](ref/umr/tremorsense) with a range of 10 feet, two primary
 [claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability, and a secondary
-sting attack (1d6).
+sting attack (1d6). At 8th level, the range of your [tremorsense](ref/umr/tremorsense) increases to
+20 feet, and you gain a +4 racial bonus on Climb and Perception checks. At 15th level, when you make
+an attack of opportunity with your sting attack or maintain a grapple and deal damage with your
+sting attack, that attack also applies the following poison.
 
-**At 8th level,** the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet, and you
-gain a +4 racial bonus on Climb and Perception checks.
+**Poison (Ex):** Sting—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution
+modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Strength damage; _cure_ 2 consecutive
+saves.
 
-**At 15th level,** when you make an attack of opportunity with your sting attack or maintain a
-grapple and deal damage with your sting attack, that attack also applies the following poison.
+**Functions As:** _[Vermin Shape II](ref/spell/vermin-shape-2)_.
 
-**Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
-
-**Poison**
-
-**Type:** Poison (Sting-injury)
-
-**Save:** Fortitude 10 + 1/2 your shifter level + your Con modifier
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1d3
-
-**Cure:** 2 consecutive saves
-
-**Alternate Natural Attacks**
-
-**Details:** Pincers (B), sting (P)
+**Alternate Natural Attacks:** Pincers (B), sting (P).
