@@ -3,7 +3,7 @@
 [[entry]]
 id = "ref/discipline/abomination"
 anchor = "opening"
-print = "Your mind is impure, tainted by outside forces. These might be monstrous ancestors whose blood still flows within you, or powerful and unknowable psychic forces that intrude upon your mind. Like a psychic disease, this influence consumes part of your brain, creating a dark counterpart to your normal self. Every time you call forth a psychic spell, you're drawing on this dangerous force—and potentially giving it a greater hold on you. This malign influence might stem from creatures like rakshasas and aboleths, or perhaps malign entities that dwell in the voids between the stars."
+print = "Your mind is impure, tainted by outside forces. These might be monstrous ancestors whose blood still flows within you, or powerful and unknowable psychic forces that intrude upon your mind. Like a psychic disease, this influence consumes part of your brain, creating a dark counterpart to your normal self. Every time you call forth a psychic spell, you're drawing on this dangerous force—and potentially giving it a greater hold on you. This malign influence might stem from creatures like [rakshasas](ref/family/rakshasa) and [aboleths](ref/monster/alghollthu-aboleth), or perhaps malign entities that dwell in the voids between the stars."
 
 [[entry]]
 id = "ref/discipline/abomination"
@@ -13,7 +13,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/abomination"
 anchor = "bonus-spells"
-print = "_Ray of enfeeblement_ (1st), _alter self_ (4th), _excruciating deformation_ (6th), _black tentacles_ (8th), _explode head_ (10th), _repulsion_ (12th), _insanity_ (14th), _orb of the void_ (16th), _telekinetic storm_ (18th)."
+print = "_[Ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (1st), _[alter self](ref/spell/alter-self)_ (4th), _[excruciating deformation](ref/spell/excruciating-deformation)_ (6th), _[black tentacles](ref/spell/black-tentacles)_ (8th), _[explode head](ref/spell/explode-head)_\\* (10th), _[repulsion](ref/spell/repulsion)_ (12th), _[insanity](ref/spell/insanity)_ (14th), _[orb of the void](ref/spell/orb-of-the-void)_ (16th), _[telekinetic storm](ref/spell/telekinetic-storm)_\\* (18th)."
 
 [[entry]]
 id = "ref/discipline/abomination"
@@ -23,12 +23,19 @@ print = "Your powers allow the dark influences to take over, and it can be diffi
 [[entry]]
 id = "ref/discipline/abomination"
 anchor = "dark-half"
-print = "By allowing the dark forces to overcome you, you can enter a state of instinctual cruelty as a swift action. While you're manifesting your dark half, you increase the DCs of your psychic spells by 1, gain a +2 morale bonus on Will saves, and become immune to fear effects. Whenever you cast a spell that deals damage while manifesting your dark half, you can cause one creature that took damage from the spell to also take 1 point of [bleed](ref/rule/bleed) damage. The amount of bleed damage increases to 2 points at 5th level and to 1d6 points at 13th level. While manifesting your dark half, you can't use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or [concentration](ref/rule/concentration) other than casting spells using psychic magic, using phrenic amplifications, or attempting to return to normal. You can attempt to return to your normal self as a free action, but must succeed at a concentration check with a DC equal to 10 + your caster level. If you fail, you continue to manifest your dark half and can't attempt to change back for 1 round. You can manifest your dark half for a number of rounds per day equal to 3 + 1/2 your psychic level + your Charisma modifier; when these rounds are expended, you return to your normal self without requiring a concentration check."
+print = "By allowing the dark forces to overcome you, you can enter a state of instinctual cruelty as a swift action. While you're manifesting your dark half, you increase the DCs of your psychic spells by 1, gain a +2 morale bonus on Will saves, and become immune to fear effects. Whenever you cast a spell that deals damage while manifesting your dark half, you can cause one creature that took damage from the spell to also take 1 point of [bleed](ref/rule/bleed) damage. The amount of bleed damage increases to 2 points at 5th level and to 1d6 points at 13th level. While manifesting your dark half, you can't use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration other than casting spells using psychic magic, using phrenic amplifications, or attempting to return to normal. You can attempt to return to your normal self as a free action, but must succeed at a [concentration](ref/rule/concentration) check with a DC equal to 10 + your caster level. If you fail, you continue to manifest your dark half and can't attempt to change back for 1 round. You can manifest your dark half for a number of rounds per day equal to 3 + 1/2 your psychic level + your Charisma modifier; when these rounds are expended, you return to your normal self without requiring a concentration check."
 
 [[entry]]
 id = "ref/discipline/abomination"
 anchor = "morphic-form"
-print = "At 5th level, while manifesting your dark half, you gain DR 5. This [damage reduction](ref/rule/damage-reduction) can be overcome by a random type of damage each time you manifest your dark half, determined by rolling on the table below. d% Damage Reduction 1–35 DR 5/bludgeoning 36–60 DR 5/cold iron 61–100 DR 5/magic"
+print = '''
+At 5th level, while manifesting your dark half, you gain DR 5. This [damage reduction](ref/rule/damage-reduction) can be overcome by a random type of damage each time you manifest your dark half, determined by rolling on the table below.
+
+|d%|Damage Reduction|
+| --- | --- |
+|1–35|DR 5/bludgeoning|
+|36–60|DR 5/cold iron|
+|61–100|DR 5/magic|'''
 
 [[entry]]
 id = "ref/discipline/abomination"
@@ -48,7 +55,7 @@ print = "Charisma."
 [[entry]]
 id = "ref/discipline/dream"
 anchor = "bonus-spells"
-print = "_Sleep_(1st),_oneiric horror_ (4th), _deep slumber_(6th), _sleepwalk_ (8th),_nightmare_ (10th),_cloak of dreams_ (12th),_ethereal jaunt_ (14th), _dream voyage_ (16th),_microcosm_ (18th)."
+print = "_[Sleep](ref/spell/sleep)_ (1st), _[oneiric horror](ref/spell/oneiric-horror)_\\* (4th), _[deep slumber](ref/spell/deep-slumber)_ (6th), _[sleepwalk](ref/spell/sleepwalk)_ (8th), _[nightmare](ref/spell/nightmare)_ (10th), _[cloak of dreams](ref/spell/cloak-of-dreams)_ (12th), _[ethereal jaunt](ref/spell/ethereal-jaunt)_ (14th), _[dream voyage](ref/spell/dream-voyage)_\\* (16th), _[microcosm](ref/spell/microcosm)_\\* (18th)."
 
 [[entry]]
 id = "ref/discipline/dream"
@@ -63,13 +70,13 @@ print = "While adjacent to a sleeping or unconscious creature, you can take a sw
 [[entry]]
 id = "ref/discipline/dream"
 anchor = "oneiromancy"
-print = "As a standard action, you can tamper with the minds of sleeping creatures. You plant a subconscious thought in a sleeping creature's mind by attempting a [Diplomacy](ref/skill/diplomacy) or [Intimidate](ref/skill/intimidate) check to modify the sleeping creature's attitude or request a service from it. If you succeed, when the creature wakes it behaves in the way you dictated with the normal restrictions for the Diplomacy or Intimidate skill. The target of oneiromancy remains unaware of this manipulation, though if you fail your Diplomacy check the subject might have its starting attitude toward you negatively impacted, as normal. You must be adjacent to the sleeping creature to use this ability. Alternatively, you can use this ability as part of the casting of_dream, minor dream,_or _[nightmare](ref/spell/nightmare)._In this case, the oneiromancy effect takes place when the spell is cast. You can use this ability a number of times per day equal to 3 + your Charisma modifier. Creatures that don't [dream](ref/spell/dream) are immune to this effect."
+print = "As a standard action, you can tamper with the minds of sleeping creatures. You plant a subconscious thought in a sleeping creature's mind by attempting a [Diplomacy](ref/skill/diplomacy) or [Intimidate](ref/skill/intimidate) check to modify the sleeping creature's attitude or request a service from it. If you succeed, when the creature wakes it behaves in the way you dictated with the normal restrictions for the Diplomacy or Intimidate skill. The target of oneiromancy remains unaware of this manipulation, though if you fail your Diplomacy check the subject might have its starting attitude toward you negatively impacted, as normal. You must be adjacent to the sleeping creature to use this ability. Alternatively, you can use this ability as part of the casting of _[dream](ref/spell/dream)_, _[minor dream](ref/spell/minor-dream)_, or _[nightmare](ref/spell/nightmare)_. In this case, the oneiromancy effect takes place when the spell is cast. You can use this ability a number of times per day equal to 3 + your Charisma modifier. Creatures that don't dream are immune to this effect."
 
 [[entry]]
 id = "ref/discipline/dream"
 anchor = "mind-heist"
 print = '''
-At 5th level, you can delve into the subconscious mind of a sleeping target. You can cast_[detect thoughts](ref/spell/detect-thoughts)_as a [spell-like ability](ref/umr/spell-like-abilities) on any adjacent sleeping creature. Additionally, you can gain the benefit of_[detect thoughts](ref/spell/detect-thoughts)_on a target of your_dream, minor dream,_or _[nightmare](ref/spell/nightmare)_spells as if you had studied the target for 3 rounds. If you cast _[dream scan](ref/spell/dream-scan)_ (see page 166), you know whether you received false information from the dream.
+At 5th level, you can delve into the subconscious mind of a sleeping target. You can cast _[detect thoughts](ref/spell/detect-thoughts)_ as a [spell-like ability](ref/umr/spell-like-abilities) on any adjacent sleeping creature. Additionally, you can gain the benefit of _[detect thoughts](ref/spell/detect-thoughts)_ on a target of your _[dream](ref/spell/dream)_, _[minor dream](ref/spell/minor-dream)_, or _[nightmare](ref/spell/nightmare)_ spells as if you had studied the target for 3 rounds. If you cast _[dream scan](ref/spell/dream-scan)_ (see page 166), you know whether you received false information from the dream.
 
 A successful Will save negates mind heist.
 
@@ -79,9 +86,9 @@ You can use this ability a number of times per day equal to your Charisma modifi
 id = "ref/discipline/dream"
 anchor = "waking-dream"
 print = '''
-At 13th level, as a standard action, you can take control of the body of a sleeping creature within 30 feet for 1 hour per level. This ability functions like _[magic jar](ref/spell/magic-jar)_,except that your soul travels directly into the sleeping target with no receptacle necessary and the target creature's consciousness remains dreaming and unaware of its body's actions.
+At 13th level, as a standard action, you can take control of the body of a sleeping creature within 30 feet for 1 hour per level. This ability functions like _[magic jar](ref/spell/magic-jar)_, except that your soul travels directly into the sleeping target with no receptacle necessary and the target creature's consciousness remains dreaming and unaware of its body's actions.
 
-When waking dream ends or the host body is destroyed, you immediately wake up in your body regardless of the distance from the host body, provided your body hasn't been destroyed. You can use this ability a number of times per day equal to your Charisma bonus. Creatures that don't dream are immune to this effect.'''
+When _waking dream_ ends or the host body is destroyed, you immediately wake up in your body regardless of the distance from the host body, provided your body hasn't been destroyed. You can use this ability a number of times per day equal to your Charisma bonus. Creatures that don't dream are immune to this effect.'''
 
 [[entry]]
 id = "ref/discipline/faith"
@@ -96,7 +103,7 @@ print = "Wisdom."
 [[entry]]
 id = "ref/discipline/faith"
 anchor = "bonus-spells"
-print = "_Bless_ (1st), _spiritual weapon_ (4th), _magic vestment_ (6th), _guardian of faith_ (8th), _commune_ (10th), _psychic surgery_ (12th), _greater scrying_ (14th), _greater planar ally_ (16th), _miracle_ (18th)."
+print = "_[Bless](ref/spell/bless)_ (1st), _[spiritual weapon](ref/spell/spiritual-weapon)_ (4th), _[magic vestment](ref/spell/magic-vestment)_ (6th), _[guardian of faith](ref/spell/guardian-of-faith)_ (8th), _[commune](ref/spell/commune)_ (10th), _[psychic surgery](ref/spell/psychic-surgery)_\\* (12th), _[greater scrying](ref/spell/scrying-greater)_ (14th), _[greater planar ally](ref/spell/planar-ally-greater)_ (16th), _[miracle](ref/spell/miracle)_ (18th)."
 
 [[entry]]
 id = "ref/discipline/faith"
@@ -116,7 +123,7 @@ print = "You can channel spell energy into cure or inflict spells. This ability 
 [[entry]]
 id = "ref/discipline/faith"
 anchor = "resilience-of-the-faithful"
-print = "At 5th level, you gain a +2 resistance bonus on all saving throws. This bonus increases by 1 for every 5 levels you possess beyond 5th."
+print = "At 5th level, you gain a +2 resistance bonus on all saving throws. This bonus increases by 1 for [every 5 levels](ref/misc/fractions-and-rounding) you possess beyond 5th."
 
 [[entry]]
 id = "ref/discipline/faith"

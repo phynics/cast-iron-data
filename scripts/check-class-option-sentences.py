@@ -79,7 +79,16 @@ def self_test() -> int:
     expected = template % (alpha, beta)
     swapped = template % (beta, alpha)
     misplaced = expected.replace(intro, "The gods grant their favor.").replace(run_in, f"**Deities:** {intro}")
+    alias_entry = argparse.Namespace(id="ref/domain/example", body="### Deity {#sec-deities}\n\nMilani and Pharasma.")
+    alias_rows = [dict(anchor="deity", feature="Deity", shape="section")]
+    alias_proposals = [dict(anchor="deity", print="Milani and Pharasma.")]
+    repeated = "## Alpha {#alpha}\n\n**Granted Powers:** %s\n\n## Beta {#beta}\n\n**Granted Powers:** %s"
     checks = [
+        (reviewed_body(alias_entry, alias_rows, alias_proposals, "core-rulebook"), "\n" + alias_entry.body + "\n"),
+        (compare_spans(repeated % (alpha, beta), repeated % (alpha, beta), {"Granted Powers"}),
+         ((2, 2, 2, 2), [])),
+        (compare_spans(repeated % (alpha, beta), repeated % (beta, alpha), {"Granted Powers"}),
+         ((0, 2, 0, 2), ["alpha/Granted Powers", "beta/Granted Powers"])),
         (compare_spans(expected, expected, {"Deities"})[0], (4, 4, 4, 4)),
         (compare_spans(expected, expected.replace("**Deities:**", "Deities:"), {"Deities"})[0], (4, 4, 4, 4)),
         (compare_spans(expected, swapped, {"Deities"}), ((2, 4, 2, 4), ["alpha", "beta"])),
@@ -127,9 +136,15 @@ def reviewed_body(entry, rows, proposals, book: str) -> str:
             continue
         slug = RULES.fp.slugify(RULES.fp.ABILITY_TAG.sub("", row["feature"]))
         label = re.escape(row["feature"])
+        alias = RULES.SECTION_ALIASES.get(slug)
         heading = re.search(rf"^(#{{1,6}}) .+ \{{#sec-{re.escape(row['anchor'])}\}}$", entry.body, re.M)
         if heading:
             levels[slug] = len(heading[1])
+        if alias:
+            retained = re.search(rf"^(#{{1,6}}) .+ \{{#sec-{re.escape(alias)}\}}$", entry.body, re.M)
+            if retained:
+                levels.pop(slug, None)
+                levels[alias] = len(retained[1])
         printed[key] = re.sub(rf"^\*{{0,2}}{label}:\*{{0,2}}\s*", "", printed[key], flags=re.I)
     body, _ = RULES.convert_multi(entry.id, rows, printed, RULES.heading_keys(entry.body), levels, book)
     return body
@@ -137,21 +152,24 @@ def reviewed_body(entry, rows, proposals, book: str) -> str:
 
 def sentence_spans(body: str, run_ins: set[str]) -> dict[tuple[str, str], list[str]]:
     """Assign every prose line once to the preamble, a heading key or a reviewed run-in."""
-    key = ("preamble", "")
-    spans: dict[tuple[str, str], list[str]] = {key: []}
+    key = ("preamble", "", "")
+    parent = ""
+    spans: dict[tuple[str, str, str], list[str]] = {key: []}
     for line in body.splitlines():
         heading = HEADING.fullmatch(line)
         prefix, colon, _ = line.partition(":")
         label = plain(prefix) if colon else ""
         if heading:
-            key = ("heading", heading[2] or "sec-" + RULES.fp.slugify(heading[1]))
+            parent = heading[2] or "sec-" + RULES.fp.slugify(heading[1])
+            key = ("heading", parent, "")
         elif label in run_ins:
-            key = ("run-in", label)
+            key = ("run-in", label, parent)
         else:
             spans[key].append(line)
             continue
         if key in spans:
-            raise ValueError(f"duplicate {key[0]} {key[1]!r}")
+            location = f" under {key[2]!r}" if key[2] else ""
+            raise ValueError(f"duplicate {key[0]} {key[1]!r}{location}")
         spans[key] = [] if heading else [line]
     return {key: sentences("\n".join(lines)) for key, lines in spans.items()}
 
@@ -159,8 +177,8 @@ def sentence_spans(body: str, run_ins: set[str]) -> dict[tuple[str, str], list[s
 def compare_spans(expected: str, body: str, run_ins: set[str] | None) -> tuple[tuple[int, int, int, int], list[str]]:
     if run_ins is None:
         # A single-power ledger row owns the entire entry body.
-        printed = {("single", ""): sentences(expected)}
-        actual = {("single", ""): sentences(body)}
+        printed = {("single", "", ""): sentences(expected)}
+        actual = {("single", "", ""): sentences(body)}
     else:
         printed = sentence_spans(expected, run_ins)
         actual = sentence_spans(body, run_ins)
@@ -174,7 +192,8 @@ def compare_spans(expected: str, body: str, run_ins: set[str] | None) -> tuple[t
         entry_found += e_to_p
         entry_total += len(target)
         if key not in printed or key not in actual or p_to_e != len(source) or e_to_p != len(target):
-            mismatched.append(key[1] or key[0])
+            name = key[1] or key[0]
+            mismatched.append(f"{key[2]}/{name}" if key[2] else name)
     return (print_found, print_total, entry_found, entry_total), mismatched
 
 
