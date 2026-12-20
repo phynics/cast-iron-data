@@ -486,6 +486,57 @@ def select_written(rows: list[dict], requested: list[str] | None) -> list[dict]:
     return [row for row in rows if row["entry"] in requested]
 
 
+ELEMENTAL_SCHOOL_WINDOWS = {
+    ("elemental-masters-handbook", "ref/arcaneschool/aether"): (
+        "Aether", 20, (108, 445, 198, 198),
+        ((20, (108, 445, 222, 402)), (20, (468, 800, 150, 1086)), (21, (108, 445, 96, 151))),
+        (21, (108, 445, 180, 180), "Focused Arcane Schools"), "etherealness, telekinetic storm.",
+    ),
+    ("dragon-empires-primer", "ref/arcaneschool/void"): (
+        "Void", 29, (108, 445, 125, 131),
+        ((29, (108, 445, 150, 1050)), (29, (468, 800, 132, 510))),
+        (29, (468, 800, 539, 545), "New Spell"), "foresight, mage's disjunction, time stop.",
+    ),
+}
+
+
+def elemental_school_window(source, book, entry):
+    """Read the complete school and its ordered spell list from verified print regions."""
+    name, page, heading, regions, (next_page, next_box, next_title), end = ELEMENTAL_SCHOOL_WINDOWS[book, entry.id]
+    if source is None:
+        raise ValueError(f"{entry.id}: missing the source PDF")
+    last = regions[-1][0]
+    expected_folios = [page] if last == page else [page, last]
+    if [int(folio) for folio in re.findall(r"\d+", entry.page)] != expected_folios:
+        raise ValueError(f"{entry.id}: the entry does not cite the verified school folios {expected_folios}")
+
+    def text(folio, box):
+        physical = CLASS_OPTIONS.unique_pdf_folio(source, folio, entry.id)
+        runs = CLASS_OPTIONS.region_runs(source, physical, box)
+        return CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+
+    def title_text(folio, box):
+        # Small caps in decorative titles have different top coordinates on the same line.
+        physical = CLASS_OPTIONS.unique_pdf_folio(source, folio, entry.id)
+        x0, x1, y0, y1 = box
+        runs = sorted((left, raw) for top, left, _, raw, _ in source.pages[physical]
+                      if x0 <= left <= x1 and y0 <= top <= y1)
+        return "".join(part for _, raw in runs for part, _, _ in CLASS_OPTIONS.fp.runs_of(raw))
+
+    title = f"{name} Elemental School"
+    if squashed(title_text(page, heading)) != squashed(title) or squashed(title_text(next_page, next_box)) != squashed(next_title):
+        raise ValueError(f"{entry.id}: its printed school or following heading changed")
+    printed = " ".join(text(folio, box) for folio, box in regions)
+    if not squashed(printed).endswith(squashed(end)):
+        raise ValueError(f"{entry.id}: the final printed spells changed")
+    printed, separator, spells = printed.partition(f"{name} Elementalist Wizard Spells:")
+    written, count = re.subn(rf"(?m)^### {name} (?:Elementalist Wizard Spells|Spell List|Spells)\s*$", "", entry.body)
+    if not separator or count != 1:
+        raise ValueError(f"{entry.id}: its ordered school spell list has no unique heading")
+    head = CLASS_OPTIONS.fp.Para("title", [(title, True, False)], page, 0)
+    return head, [CLASS_OPTIONS.fp.Para("para", [(printed + spells, False, False)], page, 0)], written
+
+
 def multi_audit(args) -> int:
     """The two-way sentence audit of the written multi-power entries (ruling 66): the sentences of the printed window of the entry (the title of the
     entry to the next title) and of each variant section that another book prints, read from the pages again, against the sentences of the entry."""
@@ -557,6 +608,12 @@ def multi_audit(args) -> int:
         elif book == "champions-of-purity" and eid in options.PURITY_INQUISITIONS:
             try:
                 head, *window = options.purity_inquisition_section(load_pub(book), eid)
+            except ValueError as error:
+                exceptions.append(f"{eid}: {error}")
+                continue
+        elif (book, eid) in ELEMENTAL_SCHOOL_WINDOWS:
+            try:
+                head, window, body_for_audit = elemental_school_window(load_pub(book), book, entry)
             except ValueError as error:
                 exceptions.append(f"{eid}: {error}")
                 continue
@@ -653,6 +710,22 @@ def self_test() -> int:
             print(f"FAIL: {label}: {actual!r} != {expected!r}")
             return False
         return True
+
+    school_source = CLASS_OPTIONS.fp.Book({"1": 12}, {
+        22: [(198, 108, 1, "AETHER ELEMENTAL SCHOOL", 200),
+             (222, 108, 1, "The wizard gains a power.", 200),
+             (942, 552, 1, "Aether Elementalist Wizard Spells: 9th—", 200)],
+        23: [(96, 108, 1, "etherealness, telekinetic storm.", 200),
+             (180, 108, 1, "FOCUSED ARCANE SCHOOLS", 200),
+             (204, 108, 1, "A separate section starts here.", 200)],
+    }, {22: 20, 23: 21}, set())
+    school_entry = argparse.Namespace(id="ref/arcaneschool/aether", page="20-21",
+                                      body="The wizard gains a power.\n\n### Aether Spell List\n\n- 9th—etherealness, telekinetic storm")
+    _, school_window, _ = elemental_school_window(school_source, "elemental-masters-handbook", school_entry)
+    if not eq(squashed(window_text(school_window)),
+              squashed("The wizard gains a power. 9th—etherealness, telekinetic storm."),
+              "elemental school includes the last spell row and stops before the next section"):
+        return 1
 
     good = [
         ("A linked [rule](ref/rule) applies.", ["a linked rule applies."]),
