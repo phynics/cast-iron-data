@@ -13,6 +13,14 @@ page = "20"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "elemental-strikes", level = 1 },
+  { anchor = "elemental-resistance", level = 4 },
+  { anchor = "elemental-movement", level = 8 },
+  { anchor = "power-of-the-elements", level = 12 },
+  { anchor = "elemental-form", level = 16 },
+  { anchor = "elemental-body", level = 20 },
+]
 +++
 
 ## Elemental Bloodline
@@ -24,30 +32,23 @@ or your ancestors were exposed to a powerful elemental force or cataclysm.
 **Bonus Feats:** [Cleave](ref/feat/cleave), [Dodge](ref/feat/dodge),
 [Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative),
 [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack),
-[Weapon Focus](ref/feat/weapon-focus)
+[Weapon Focus](ref/feat/weapon-focus).
 
-**Bonus Spells by Bloodrager Level**
+**Bonus Spells:** _[Burning hands](ref/spell/burning-hands)_\* (7th),
+_[scorching ray](ref/spell/scorching-ray)_\* (10th),
+_[protection from energy](ref/spell/protection-from-energy)_ (13th),
+_[elemental body I](ref/spell/elemental-body-1)_ (16th).
 
-**Info:** Spells marked with an asterisk (\*) always deal a type of energy damage determined by your
+(Spells marked with an asterisk \[\*\] always deal a type of energy damage determined by your
 element, regardless of the spell's normal effects. In addition, the subtype of these spells changes
-to match the energy type of your element.
-
-**Spells:** Burning hands\* (7th)
-
-**Spells:** Scorching ray\* (10th)
-
-**Spells:** Protection from energy (13th)
-
-**Spells:** Elemental body I (16th)
+to match the energy type of your element.)
 
 ### Bloodline Powers
 
-One of the four elements infuses your being, and you can draw upon its power while _bloodraging._ At
+One of the four elements infuses your being, and you can draw upon its power while bloodraging. At
 first level, you must select an element: air, earth, fire, or water. Once chosen, this cannot be
 changed. A number of your abilities deal damage and grant resistances based on your element, as
 noted below.
-
-**Element:** Choose one.
 
 |Element|Energy Type|Elemental Movement|
 | --- | --- | --- |
@@ -56,54 +57,35 @@ noted below.
 |Fire|Fire|+30 feet base land speed|
 |Water|Cold|Swim 60 feet|
 
-**Elemental Strikes (Su)**
+## Elemental Strikes (Su) {#elemental-strikes}
 
-**Gained:** At 1st Level
+At 1st level, three times a day as a swift action you can imbue your melee attacks with elemental
+energy. For 1 round, your melee attacks deal 1d6 points of additional damage of your energy type. At
+8th level, you can use this ability up to five times per day. At 20th level, all your melee attacks
+deal this damage, and this ability no longer requires a swift action to activate.
 
-**Swift:** You can imbue your melee attacks with elemental energy. For 1 round, your melee attacks
-deal 1d6 points of additional damage of your energy type.
+## Elemental Resistance (Ex) {#elemental-resistance}
 
-**Usage:** 3 times/day.
+At 4th level, you gain energy [resistance](ref/umr/resistance) 10 against your energy type.
 
-**At 8th level,** you can now use this five times a day.
+## Elemental Movement (Su) {#elemental-movement}
 
-**At 20th level,** all of your melee attacks deal this damage, and this ability no longer requires a
-swift action to activate.
+At 8th level, you gain a special movement type or bonus based on your chosen element, as indicated
+on the above table.
 
-**Elemental Resistance (Ex)**
+## Power of the Elements (Su) {#power-of-the-elements}
 
-**Gained:** At 4th Level
-
-**Passive:** You gain energy [resistance](ref/umr/resistance) 10 against your energy type.
-
-**Elemental Movement (Su)**
-
-**Gained:** At 8th Level
-
-**Passive:** You gain a special movement type or bonus based on your chosen element, as indicated on
-the above table.
-
-**Power of the Elements (Su)**
-
-**Gained:** At 12th Level
-
-**Passive:** The energy damage done by your _elemental strikes_ bloodline ability bypasses
-resistance to that energy type, and still deals half damage to creatures with
+At 12th level, the energy damage done by your elemental strikes bloodline ability bypasses
+[resistance](ref/umr/resistance) to that energy type, and still deals half damage to creatures with
 [immunity](ref/umr/immunity) to energy of that type.
 
-**Elemental Form (Su)**
+## Elemental Form (Su) {#elemental-form}
 
-**Gained:** At 16th Level
+At 16th level, once per day when entering a bloodrage you can take an elemental form as
+_[elemental body IV](ref/spell/elemental-body-4)_.
 
-**Ability:** When entering a _bloodrage_ you can take an elemental form as
-[elemental body IV](ref/spell/elemental-body-4).
+## Elemental Body (Su) {#elemental-body}
 
-**Usage:** Once a day.
-
-**Elemental Body (Su)**
-
-**Gained:** At 20th Level
-
-**Passive:** Elemental power surges through your body. You gain immunity to
+At 20th level, elemental power surges through your body. You gain [immunity](ref/umr/immunity) to
 [sneak attacks](ref/ability/sneak-attack), critical hits, and damage from your energy type. You have
-this benefit constantly, even while not _bloodraging._
+this benefit constantly, even while not bloodraging.

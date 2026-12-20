@@ -141,49 +141,6 @@ or [elemental body I](ref/spell/elemental-body-1).
 '''
 
 [[resolution]]
-id = "ref/aspect/electric-eel"
-name = "Major Form"
-occurrence = 1
-span_sha256 = "4a0e4730ccc15b6e257345cb14b406bfb94abb81e82683382f43f12b8d39eaab"
-print = "Wilderness Origins p. 4"
-replacement = '''
-**Major Form**
-
-**Ability:** Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel). While in
-this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision),
-electricity [resistance](ref/umr/resistance) 5, a [bite attack](ref/umr/natural-attacks) (1d6), and
-a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage).
-
-**At 8th level,** your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist checks.
-
-**At 15th level,** on a critical hit with your tail attack, the creature struck must succeed at a Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be [stunned](ref/misc/stunned) for 1d4 rounds.
-
-**Functions As:** [Beast Shape II](ref/spell/beast-shape-2)
-'''
-
-[[resolution]]
-id = "ref/aspect/scorpion"
-name = "Major Form"
-occurrence = 1
-span_sha256 = "9cb61773052b2fe688b6793894e8144f78fe6a0a191b3d9593f2435325d5b263"
-print = "Wilderness Origins p. 5"
-replacement = '''
-**Major Form**
-
-**Ability:** Your shape changes to that of a [giant scorpion](ref/monster/scorpion-giant-scorpion).
-While in this form, you gain [darkvision](ref/rule/darkvision) with a range of 60 feet,
-[tremorsense](ref/umr/tremorsense) with a range of 10 feet, two primary
-[claw attacks](ref/umr/natural-attacks) (1d6) with the [grab](ref/umr/grab) ability, and a secondary
-sting attack (1d6).
-
-**At 8th level,** the range of your [tremorsense](ref/umr/tremorsense) increases to 20 feet, and you gain a +4 racial bonus on Climb and Perception checks.
-
-**At 15th level,** when you make an attack of opportunity with your sting attack or maintain a grapple and deal damage with your sting attack, that attack also applies the following poison.
-
-**Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
-'''
-
-[[resolution]]
 id = "ref/blessing/curse"
 name = "Hexing Attack (minor)"
 occurrence = 1
@@ -666,26 +623,6 @@ replacement = '''
 **Ability:** You gain [tremorsense](ref/umr/tremorsense) with a range of 30 feet in water.
 
 **At 12th level,** you instead gain [tremorsense](ref/umr/tremorsense) with a range of 60 feet when in water.
-'''
-
-[[resolution]]
-id = "ref/blrgbloodline/fey"
-name = "One with Nature (Su)"
-occurrence = 1
-span_sha256 = "c2974da769f009c8f21794e348a15ff08d3a92d71fe3c21cabe28f4cbb09afb5"
-print = "Advanced Class Guide p. 21"
-replacement = '''
-**One with Nature (Su)**
-
-**Gained:** At 16th Level
-
-**Passive:** Creatures of the animal or plant types don't attack you unless compelled to do so by magic or you attack them first.
-
-**Move:** You can transport yourself from one tree to another tree, as [tree stride](ref/spell/tree-stride) with half the transport range.
-
-You gain these abilities even while not _bloodraging._
-
-**Usage:** Three times a day.
 '''
 
 [[resolution]]
