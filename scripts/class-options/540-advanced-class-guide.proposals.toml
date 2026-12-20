@@ -7016,7 +7016,7 @@ print = "Gain 1/6 of a new bonus combat feat."
 
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
-anchor = "opening"
+anchor = "aberrant-bloodline"
 print = "There is a taint in your blood that is both alien and bizarre. When you bloodrage, this manifests in peculiar and terrifying ways."
 
 [[entry]]
@@ -7027,7 +7027,7 @@ print = "[Combat Reflexes](ref/feat/combat-reflexes), [Great Fortitude](ref/feat
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
 anchor = "bonus-spells"
-print = "_Enlarge person_ (7th), _see invisibility_ (10th), _displacement_ (13th), _black tentacles_ (16th)."
+print = "_[Enlarge person](ref/spell/enlarge-person)_ (7th), _[see invisibility](ref/spell/see-invisibility)_ (10th), _[displacement](ref/spell/displacement)_ (13th), _[black tentacles](ref/spell/black-tentacles)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
@@ -7046,8 +7046,8 @@ print = "At 4th level, your limbs elongate; your reach increases by 5 feet."
 
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
-anchor = "spells-per-day-1st-2nd-3rd-4th"
-print = "— — — — — — — — — — — — 1 — — — 1 — — — 1 — — — 1 1 — — 1 1 — — 2 1 — — 2 1 1 — 2 1 1 — 2 2 1 — 3 2 1 1 3 2 1 1 3 2 2 1 3 3 2 1 4 3 2 1 4 3 2 2 4 3 3 2 4 4 3 2 _Aberrant Fortitude (Su)_: At 8th level, you become immune to the sickened and nauseated conditions."
+anchor = "aberrant-fortitude"
+print = "At 8th level, you become immune to the [sickened](ref/misc/sickened) and [nauseated](ref/misc/nauseated) conditions."
 
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
@@ -7057,7 +7057,7 @@ print = "At 12th level, your internal anatomy shifts and changes, giving you a 5
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
 anchor = "aberrant-resistance"
-print = "At 16th level, you are immune to disease, exhaustion, fatigue, and poison, and to the staggered condition."
+print = "At 16th level, you are immune to disease, exhaustion, fatigue, and poison, and to the [staggered](ref/misc/staggered) condition."
 
 [[entry]]
 id = "ref/blrgbloodline/aberrant"
@@ -7066,7 +7066,7 @@ print = "At 20th level, your body becomes truly unnatural. You are immune to cri
 
 [[entry]]
 id = "ref/blrgbloodline/abyssal"
-anchor = "opening"
+anchor = "abyssal-bloodline"
 print = "Generations ago, a demon spread its filth into the essence of your bloodline. While it doesn't manifest in all of your kin, in those moments when you're bloodraging, you embody its terrifying presence."
 
 [[entry]]
@@ -7077,7 +7077,7 @@ print = "[Cleave](ref/feat/cleave), [Great Fortitude](ref/feat/great-fortitude),
 [[entry]]
 id = "ref/blrgbloodline/abyssal"
 anchor = "bonus-spells"
-print = "_Ray of enfeeblement_ (7th), _bull's strength_ (10th), _rage_ (13th), _stoneskin_ (16th)."
+print = "_[Ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (7th), _[bull's strength](ref/spell/bulls-strength)_ (10th), _[rage](ref/spell/rage)_ (13th), _[stoneskin](ref/spell/stoneskin)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/abyssal"
@@ -7087,7 +7087,7 @@ print = "The power of the Abyss courses through your veins, causing horrific tra
 [[entry]]
 id = "ref/blrgbloodline/abyssal"
 anchor = "claws"
-print = "At 1st level, you grow claws while bloodraging. These claws are treated as [natural weapons](ref/umr/natural-attacks), allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming damage resistance. At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, these claws become _[flaming](ref/magic-enh/flaming)_ weapons, which deal an additional 1d6 points of fire damage on a hit."
+print = "At 1st level, you grow claws while bloodraging. These claws are treated as [natural weapons](ref/umr/natural-attacks), allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming [damage resistance](ref/rule/damage-reduction). At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, these claws become _[flaming](ref/magic-enh/flaming)_ weapons, which deal an additional 1d6 points of fire damage on a hit."
 
 [[entry]]
 id = "ref/blrgbloodline/abyssal"
@@ -7116,18 +7116,18 @@ print = "At 20th level, you're [immune](ref/umr/immunity) to electricity and poi
 
 [[entry]]
 id = "ref/blrgbloodline/arcane"
-anchor = "opening"
+anchor = "arcane-bloodline"
 print = "While others of your kin may be powerful wizards and sorcerers, the eldritch nature of the blood coursing through your veins transforms you into a spell-breaking terror."
 
 [[entry]]
 id = "ref/blrgbloodline/arcane"
 anchor = "bonus-feats"
-print = "[Combat Reflexes](ref/feat/combat-reflexes), [Disruptive](ref/feat/disruptive), [Improved Initiative](ref/feat/improved-initiative), [Iron Will](ref/feat/iron-will), [Power Attack](ref/feat/power-attack), [Quick Draw](ref/feat/quick-draw), [Spellbreaker](ref/feat/spellbreaker). (Your bloodrager levels count as fighter levels for the purposes of qualifying for any feats marked with an asterisk \\[\\*\\].) This stacks with any levels in fighter you have."
+print = "[Combat Reflexes](ref/feat/combat-reflexes), [Disruptive](ref/feat/disruptive)\\*, [Improved Initiative](ref/feat/improved-initiative), [Iron Will](ref/feat/iron-will), [Power Attack](ref/feat/power-attack), [Quick Draw](ref/feat/quick-draw), [Spellbreaker](ref/feat/spellbreaker)\\*. (Your bloodrager levels count as fighter levels for the purposes of qualifying for any feats marked with an asterisk \\[\\*\\].) This stacks with any levels in fighter you have."
 
 [[entry]]
 id = "ref/blrgbloodline/arcane"
 anchor = "bonus-spells"
-print = "_Magic missile_ (7th), _invisibility_ (10th), _lightning bolt_ (13th), _dimension door_ (16th)."
+print = "_[Magic missile](ref/spell/magic-missile)_ (7th), _[invisibility](ref/spell/invisibility)_ (10th), _[lightning bolt](ref/spell/lightning-bolt)_ (13th), _[dimension door](ref/spell/dimension-door)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/arcane"
@@ -7142,12 +7142,32 @@ print = "At 1st level, the DC to [cast spells defensively](ref/rule/concentratio
 [[entry]]
 id = "ref/blrgbloodline/arcane"
 anchor = "arcane-bloodrage"
-print = "At 4th level, when entering a bloodrage you can choose one of the following spells and apply its effects to yourself: _[blur](ref/spell/blur)_, _[protection from arrows](ref/spell/protection-from-arrows)_, _resist_"
+print = "At 4th level, when entering a bloodrage you can choose one of the following spells and apply its effects to yourself: _[blur](ref/spell/blur)_, _[protection from arrows](ref/spell/protection-from-arrows)_, _[resist energy](ref/spell/resist-energy)_ (choose one energy type), or _[spider climb](ref/spell/spider-climb)_. These effects last for as long as you continue bloodraging, regardless of the spell's normal duration."
+
+[[entry]]
+id = "ref/blrgbloodline/arcane"
+anchor = "greater-arcane-bloodrage"
+print = "At 8th level, when entering a bloodrage, you can choose to apply the effects of either _[displacement](ref/spell/displacement)_ or _[haste](ref/spell/haste)_ to yourself. This is in addition to arcane bloodrage, and otherwise works as that ability."
+
+[[entry]]
+id = "ref/blrgbloodline/arcane"
+anchor = "caster-s-scourge"
+print = "At 12th level, you gain a number of extra attacks of opportunity equal to your Dexterity modifier (minimum 1). You can use these attacks of opportunity only against spellcasters in your threatened area who cast or attempt to cast defensively. The [Spellbreaker](ref/feat/spellbreaker) feat, the caster's bane bloodrage power (see below), or some similar effect is still required to make attacks of opportunity against spellcasters who are casting defensively. You have this ability constantly, even while not bloodraging."
+
+[[entry]]
+id = "ref/blrgbloodline/arcane"
+anchor = "true-arcane-bloodrage"
+print = "At 16th level, when entering a bloodrage you can choose one of the following spells and apply its effects to yourself: _[beast shape IV](ref/spell/beast-shape-4)_ (choose a creature your size or larger only), _[form of the dragon I](ref/spell/form-of-the-dragon-1)_, or _[transformation](ref/spell/transformation)_. This is in addition to arcane bloodrage and greater arcane bloodrage, and otherwise works as those abilities."
+
+[[entry]]
+id = "ref/blrgbloodline/arcane"
+anchor = "caster-s-bane"
+print = "At 20th level, spellcasters with a caster level lower than your bloodrager level always provoke attacks of opportunity within your threatened area, even when casting defensively. You have this ability constantly, even while not bloodraging."
 
 [[entry]]
 id = "ref/blrgbloodline/celestial"
-anchor = "opening"
-print = "By way of a celestial ancestor or divine intervention, the blood of angels fills your body with a holy potency, granting you a majestic visage and angelic powers when you enter your bloodrage."
+anchor = "celestial-bloodline"
+print = "By way of a celestial ancestor or divine intervention, the blood of angels fills your body with a [holy](ref/magic-enh/holy) potency, granting you a majestic visage and angelic powers when you enter your bloodrage."
 
 [[entry]]
 id = "ref/blrgbloodline/celestial"
@@ -7157,7 +7177,7 @@ print = "[Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initia
 [[entry]]
 id = "ref/blrgbloodline/celestial"
 anchor = "bonus-spells"
-print = "_Bless_ (7th), _resist energy_ (10th), _heroism_ (13th), _holy smite_ (16th)."
+print = "_[Bless](ref/spell/bless)_ (7th), _[resist energy](ref/spell/resist-energy)_ (10th), _[heroism](ref/spell/heroism)_ (13th), _[holy smite](ref/spell/holy-smite)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/celestial"
@@ -7187,16 +7207,16 @@ print = "At 12th level, you can choose to sprout feathery wings and fly with a s
 [[entry]]
 id = "ref/blrgbloodline/celestial"
 anchor = "angelic-protection"
-print = "At 16th level, you gain a +4 deflection bonus to AC and a +4 resistance bonus on saving throws against attacks made or effects created by evil creatures. In addition, you are affected as if subject to a _[protection from evil](ref/spell/protection-from-evil)_ spell. This effect cannot be dispelled."
+print = "At 16th level, you gain a +4 deflection bonus to AC and a +4 [resistance](ref/umr/resistance) bonus on saving throws against attacks made or effects created by evil creatures. In addition, you are affected as if subject to a _[protection from evil](ref/spell/protection-from-evil)_ spell. This effect cannot be dispelled."
 
 [[entry]]
 id = "ref/blrgbloodline/celestial"
 anchor = "ascension"
-print = "At 20th level, you become infused with the power of the heavens. You gain [immunity](ref/umr/immunity) to acid, cold, and petrification. You also gain resistance 10 to electricity and fire, as well as a +4 racial bonus on saving throws against poison. You have these benefits constantly, even while not bloodraging."
+print = "At 20th level, you become infused with the power of the heavens. You gain [immunity](ref/umr/immunity) to acid, cold, and petrification. You also gain [resistance](ref/umr/resistance) 10 to electricity and fire, as well as a +4 racial bonus on saving throws against poison. You have these benefits constantly, even while not bloodraging."
 
 [[entry]]
 id = "ref/blrgbloodline/destined"
-anchor = "opening"
+anchor = "destined-bloodline"
 print = "Your bloodline is destined for great things. When you bloodrage, you exude a greatness that makes all but the most legendary creatures seem lesser."
 
 [[entry]]
@@ -7207,7 +7227,7 @@ print = "[Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance), [Improved
 [[entry]]
 id = "ref/blrgbloodline/destined"
 anchor = "bonus-spells"
-print = "_Shield_ (7th), _blur_ (10th), _protection from energy_ (13th), _freedom of movement_ (16th)."
+print = "_[Shield](ref/spell/shield)_ (7th), _[blur](ref/spell/blur)_ (10th), _[protection from energy](ref/spell/protection-from-energy)_ (13th), _[freedom of movement](ref/spell/freedom-of-movement)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/destined"
@@ -7291,7 +7311,7 @@ print = "At 20th level, you gain [immunity](ref/umr/immunity) to paralysis, slee
 
 [[entry]]
 id = "ref/blrgbloodline/elemental"
-anchor = "opening"
+anchor = "elemental-bloodline"
 print = "The power of the elements resides in you, and at times you can hardly control its fury. This influence comes either from an elemental outsider in your family history or from a moment when you or your ancestors were exposed to a powerful elemental force or cataclysm."
 
 [[entry]]
@@ -7302,12 +7322,25 @@ print = "[Cleave](ref/feat/cleave), [Dodge](ref/feat/dodge), [Great Fortitude](r
 [[entry]]
 id = "ref/blrgbloodline/elemental"
 anchor = "bonus-spells"
-print = "_Burning hands_\\* (7th), _scorching ray_\\* (10th), _protection from energy_ (13th), _elemental body I_ (16th).\n\n(Spells marked with an asterisk \\[\\*\\] always deal a type of energy damage determined by your element, regardless of the spell's normal effects. In addition, the subtype of these spells changes to match the energy type of your element.)"
+print = "_[Burning hands](ref/spell/burning-hands)_\\* (7th), _[scorching ray](ref/spell/scorching-ray)_\\* (10th), _[protection from energy](ref/spell/protection-from-energy)_ (13th), _[elemental body I](ref/spell/elemental-body-1)_ (16th).\n\n(Spells marked with an asterisk \\[\\*\\] always deal a type of energy damage determined by your element, regardless of the spell's normal effects. In addition, the subtype of these spells changes to match the energy type of your element.)"
 
 [[entry]]
 id = "ref/blrgbloodline/elemental"
 anchor = "bloodline-powers"
-print = "One of the four elements infuses your being, and you can draw upon its power while bloodraging. At first level, you must select an element: air, earth, fire, or water. Once chosen, this cannot be changed. A number of your abilities deal damage and grant resistances based on your element, as noted below. Element Energy Type Elemental Movement Air Electricity Fly 60 feet (good) Earth Acid Burrow 30 feet Fire Fire +30 feet base land speed Water Cold Swim 60 feet _Elemental Strikes (Su)_: At 1st level, three times a day as a swift action you can imbue your melee attacks with elemental energy. For 1 round, your melee attacks deal 1d6 points of additional damage of your energy type. At 8th level, you can use this ability up to five times per day. At 20th level, all your melee attacks deal this damage, and this ability no longer requires a swift action to activate."
+print = '''
+One of the four elements infuses your being, and you can draw upon its power while bloodraging. At first level, you must select an element: air, earth, fire, or water. Once chosen, this cannot be changed. A number of your abilities deal damage and grant resistances based on your element, as noted below.
+
+|Element|Energy Type|Elemental Movement|
+| --- | --- | --- |
+|Air|Electricity|Fly 60 feet (good)|
+|Earth|Acid|Burrow 30 feet|
+|Fire|Fire|+30 feet base land speed|
+|Water|Cold|Swim 60 feet|'''
+
+[[entry]]
+id = "ref/blrgbloodline/elemental"
+anchor = "elemental-strikes"
+print = "At 1st level, three times a day as a swift action you can imbue your melee attacks with elemental energy. For 1 round, your melee attacks deal 1d6 points of additional damage of your energy type. At 8th level, you can use this ability up to five times per day. At 20th level, all your melee attacks deal this damage, and this ability no longer requires a swift action to activate."
 
 [[entry]]
 id = "ref/blrgbloodline/elemental"
@@ -7322,7 +7355,7 @@ print = "At 8th level, you gain a special movement type or bonus based on your c
 [[entry]]
 id = "ref/blrgbloodline/elemental"
 anchor = "power-of-the-elements"
-print = "At 12th level, the energy damage done by your elemental strikes bloodline ability bypasses resistance to that energy type, and still deals half damage to creatures with [immunity](ref/umr/immunity) to energy of that type."
+print = "At 12th level, the energy damage done by your elemental strikes bloodline ability bypasses [resistance](ref/umr/resistance) to that energy type, and still deals half damage to creatures with [immunity](ref/umr/immunity) to energy of that type."
 
 [[entry]]
 id = "ref/blrgbloodline/elemental"
@@ -7332,12 +7365,12 @@ print = "At 16th level, once per day when entering a bloodrage you can take an e
 [[entry]]
 id = "ref/blrgbloodline/elemental"
 anchor = "elemental-body"
-print = "At 20th level, elemental power surges through your body. You gain immunity to [sneak attacks](ref/ability/sneak-attack), critical hits, and damage from your energy type. You have this benefit constantly, even while not bloodraging."
+print = "At 20th level, elemental power surges through your body. You gain [immunity](ref/umr/immunity) to [sneak attacks](ref/ability/sneak-attack), critical hits, and damage from your energy type. You have this benefit constantly, even while not bloodraging."
 
 [[entry]]
 id = "ref/blrgbloodline/fey"
-anchor = "opening"
-print = "One of your ancestors was fey, or the fey realm somehow intermixed with your bloodline. It affects your bloodrage in tricky and surprising ways."
+anchor = "fey-bloodline"
+print = "One of your ancestors was [fey](ref/type/fey), or the [fey](ref/type/fey) realm somehow intermixed with your bloodline. It affects your bloodrage in tricky and surprising ways."
 
 [[entry]]
 id = "ref/blrgbloodline/fey"
@@ -7347,7 +7380,7 @@ print = "[Combat Reflexes](ref/feat/combat-reflexes), [Dodge](ref/feat/dodge), [
 [[entry]]
 id = "ref/blrgbloodline/fey"
 anchor = "bonus-spells"
-print = "_Entangle_ (7th), _hideous laughter_ (10th), _haste_ (13th), _confusion_ (16th)."
+print = "_[Entangle](ref/spell/entangle)_ (7th), _[hideous laughter](ref/spell/hideous-laughter)_ (10th), _[haste](ref/spell/haste)_ (13th), _[confusion](ref/spell/confusion)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/fey"
@@ -7357,7 +7390,7 @@ print = "The power of the natural world saturates your being, and manifests itse
 [[entry]]
 id = "ref/blrgbloodline/fey"
 anchor = "confusing-critical"
-print = "At 1st level, fey power courses through your attacks. Each time you confirm a critical hit, the target must succeed at a Will saving throw or be [confused](ref/misc/confused) for 1 round. The DC of this save is equal to 10 + 1/2 your bloodrager level + your Constitution modifier. This is a mind-affecting compulsion effect."
+print = "At 1st level, [fey](ref/type/fey) power courses through your attacks. Each time you confirm a critical hit, the target must succeed at a Will saving throw or be [confused](ref/misc/confused) for 1 round. The DC of this save is equal to 10 + 1/2 your bloodrager level + your Constitution modifier. This is a mind-affecting compulsion effect."
 
 [[entry]]
 id = "ref/blrgbloodline/fey"
@@ -7386,8 +7419,8 @@ print = "At 20th level, when entering a bloodrage you can choose one type of cre
 
 [[entry]]
 id = "ref/blrgbloodline/infernal"
-anchor = "opening"
-print = "The Pit lives in your blood. Maybe one of your ancestors was seduced by the powers of Hell or made a deal with a devil. Either way, its corruption seethes within your lineage."
+anchor = "infernal-bloodline"
+print = "The Pit lives in your blood. Maybe one of your ancestors was seduced by the powers of [Hell](ref/rule/hell) or made a deal with a [devil](ref/family/devil). Either way, its corruption seethes within your lineage."
 
 [[entry]]
 id = "ref/blrgbloodline/infernal"
@@ -7397,7 +7430,7 @@ print = "[Blind-Fight](ref/feat/blind-fight), [Combat Reflexes](ref/feat/combat-
 [[entry]]
 id = "ref/blrgbloodline/infernal"
 anchor = "bonus-spells"
-print = "_Protection from good_ (7th), _scorching ray_ (10th), _suggestion_ (13th), _fire shield_ (16th)."
+print = "_[Protection from good](ref/spell/protection-from-good)_ (7th), _[scorching ray](ref/spell/scorching-ray)_ (10th), _[suggestion](ref/spell/suggestion)_ (13th), _[fire shield](ref/spell/fire-shield)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/infernal"
@@ -7422,21 +7455,21 @@ print = "At 8th level, you gain a +4 bonus on saving throws against enchantment 
 [[entry]]
 id = "ref/blrgbloodline/infernal"
 anchor = "dark-wings"
-print = "At 12th level, when entering a bloodrage you can choose to have batlike wings grow from your back, giving you a fly speed of 60 feet with average maneuverability. At 16th level, your fly speed increases to 80 feet with good maneuverability. At 20th level, your fly speed increases to 80 feet with good maneuverability."
+print = "At 12th level, when entering a bloodrage you can choose to have batlike wings grow from your back, giving you a fly speed of 60 feet with average maneuverability. At 16th level, your fly speed increases to 80 feet with good maneuverability."
 
 [[entry]]
 id = "ref/blrgbloodline/infernal"
 anchor = "hellfire-charge"
-print = "At 16th level, when you [charge](ref/rule/charge) the attack you make at the end of the charge gains the benefit of your hellfire strike without expending a use of it. If you already have hellfire strike active, the fire damage ignores fire resistance of 10 or lower."
+print = "At 16th level, when you [charge](ref/rule/charge) the attack you make at the end of the charge gains the benefit of your hellfire strike without expending a use of it. If you already have hellfire strike active, the fire damage ignores fire [resistance](ref/umr/resistance) of 10 or lower."
 
 [[entry]]
 id = "ref/blrgbloodline/infernal"
 anchor = "fiend-of-the-pit"
-print = "At 20th level, you gain [immunity](ref/umr/immunity) to fire and poison. You also gain resistance 10 to acid and cold, and gain the [see in darkness](ref/umr/see-in-darkness) ability. You have these benefits constantly, even while not bloodraging."
+print = "At 20th level, you gain [immunity](ref/umr/immunity) to fire and poison. You also gain [resistance](ref/umr/resistance) 10 to acid and cold, and gain the [see in darkness](ref/umr/see-in-darkness) ability. You have these benefits constantly, even while not bloodraging."
 
 [[entry]]
 id = "ref/blrgbloodline/undead"
-anchor = "opening"
+anchor = "undead-bloodline"
 print = "The foul corruption of undeath is a part of you. Somewhere in the past, death became infused with your lineage. Your connection to the attributes of the undead bestows frightening power when your bloodrage."
 
 [[entry]]
@@ -7447,7 +7480,7 @@ print = "[Diehard](ref/feat/diehard), [Dodge](ref/feat/dodge), [Endurance](ref/f
 [[entry]]
 id = "ref/blrgbloodline/undead"
 anchor = "bonus-spells"
-print = "_Chill touch_ (7th), _false life_ (10th), _vampiric touch_ (13th), _enervation_ (16th)."
+print = "_[Chill touch](ref/spell/chill-touch)_ (7th), _[false life](ref/spell/false-life)_ (10th), _[vampiric touch](ref/spell/vampiric-touch)_ (13th), _[enervation](ref/spell/enervation)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/undead"
@@ -7457,7 +7490,7 @@ print = "When you enter a bloodrage, the powers of undeath manifest, empowering 
 [[entry]]
 id = "ref/blrgbloodline/undead"
 anchor = "frightful-charger"
-print = "At 1st level, when you hit a creature with a [charge](ref/rule/charge) attack, that creature becomes [shaken](ref/misc/shaken) for a number of rounds equal to 1/2 your bloodrager level (minimum 1). This effect does not cause an existing shaken or frightened condition (from this ability or another source) to turn into frightened or panicked. This is a mind-affecting fear effect."
+print = "At 1st level, when you hit a creature with a [charge](ref/rule/charge) attack, that creature becomes [shaken](ref/misc/shaken) for a number of rounds equal to 1/2 your bloodrager level (minimum 1). This effect does not cause an existing shaken or [frightened](ref/misc/frightened) condition (from this ability or another source) to turn into [frightened](ref/misc/frightened) or [panicked](ref/misc/panicked). This is a mind-affecting fear effect."
 
 [[entry]]
 id = "ref/blrgbloodline/undead"
@@ -7472,7 +7505,7 @@ print = "At 8th level, you gain cold [resistance](ref/umr/resistance) 10, as wel
 [[entry]]
 id = "ref/blrgbloodline/undead"
 anchor = "frightful-strikes"
-print = "At 12th level, as a swift action once per bloodrage you can empower your melee attacks with fear. For 1 round, creatures you hit with your melee attacks become shaken. Creatures who are already shaken become [frightened](ref/misc/frightened). At 16th level, those who are already frightened become [panicked](ref/misc/panicked). This is a mind-affecting fear effect."
+print = "At 12th level, as a swift action once per bloodrage you can empower your melee attacks with fear. For 1 round, creatures you hit with your melee attacks become [shaken](ref/misc/shaken). Creatures who are already [shaken](ref/misc/shaken) become [frightened](ref/misc/frightened). At 16th level, those who are already frightened become [panicked](ref/misc/panicked). This is a mind-affecting fear effect."
 
 [[entry]]
 id = "ref/blrgbloodline/undead"
@@ -7483,31 +7516,6 @@ print = "At 16th level, once per day you can choose to become [incorporeal](ref/
 id = "ref/blrgbloodline/undead"
 anchor = "one-foot-in-the-grave"
 print = "At 20th level, you gain [immunity](ref/umr/immunity) to cold, nonlethal damage, paralysis, and sleep. The DR from your [damage reduction](ref/rule/damage-reduction) ability increases to 8. Unintelligent undead don't notice you unless you attack them. You gain a +4 morale bonus on saving throws made against spells and [spell-like abilities](ref/umr/spell-like-abilities) cast by undead. You have these benefits constantly, even while not bloodraging."
-
-[[entry]]
-id = "ref/blrgbloodline/undead"
-anchor = "bloodrager-spells"
-print = "Bloodragers gain access to the following spells. While most of these spells are found in the _Core Rulebook_, those with superscripts are drawn from other sources. Those marked with an asterisk (\\*) appear in Chapter 4 of this book."
-
-[[entry]]
-id = "ref/blrgbloodline/undead"
-anchor = "1st-level-bloodrager-spells"
-print = "_Blade lash_\\*, _blurred movement_\\*, _break_, _burning hands_, _cause fear_, _chill touch_, _color spray_, _corrosive touch_, _ear-piercing scream_, _endure elements_, _enlarge person_, _expeditious retreat_, _feather fall_, _flare burst_, _frostbite_, _hydraulic push_, _icicle dagger_, _jump_, _line in the sand_\\*, _long arm_\\*, _mage armor_, _magic missile_, _magic weapon_, _marid's mastery_, _mirror strike_, _mount_, _mudball_, _phantom blood_\\*, _protection from chaos/evil/good/law_, _ray of enfeeblement_, _ray of sickening_, _reduce person_, _returning weapon_, _shadow weapon_, _shield_, _shock shield_, _shocking grasp_, _stone fist_, _stone shield_, _strong wings_, _sundering shards_\\*, _thunderstomp_\\*, _touch of combustion_, _touch of gracelessness_, _touch of the sea_, _true strike_, _unerring weapon_, _warding weapon_, _wave shield_\\*, _web bolt_, _windy escape_, _winter feathers_."
-
-[[entry]]
-id = "ref/blrgbloodline/undead"
-anchor = "2nd-level-bloodrager-spells"
-print = "_Ablative barrier_, _acid arrow_, _adhesive blood_\\*, _animal aspect_, _bear's endurance_, _blindness/deafness_, _blood armor_\\*, _blood blaze_, _boiling blood_, _brow gasher_, _bullet shield_, _bull's strength_, _burning gaze_, _cat's grace_, _certain grip_, _daze monster_, _death from below_, _defensive shock_, _delay pain_, _disfiguring touch_, _dust of twilight_, _eagle's splendor_, _elemental touch_, _extreme flexibility_\\*, _false life_, _fire breath_, _flaming sphere_, _frigid touch_, _ghoul touch_, _glitterdust_, _gust of wind_, _gusting sphere_, _imbue with elemental might_, _mirror image_, _molten orb_\\*, _protection from arrows_, _pyrotechnics_, _resist energy_, _scorching ray_, _see invisibility_, _shatter_, _slipstream_, _sonic scream_\\*, _spider climb_, _steal breath_, _stone call_, _stone discus_\\*, _touch of idiocy_, _unshakable chill_."
-
-[[entry]]
-id = "ref/blrgbloodline/undead"
-anchor = "3rd-level-bloodrager-spells"
-print = "_Air geyser_\\*, _animal aspect (greater)_, _aqueous orb_, _beast shape I_, _blood biography_, _blood scent_, _burrow_, _burst of speed_, _chain of perdition_, _cloak of winds_, _countless eyes_, _draconic reservoir_, _elemental aura_, _eruptive pustules_, _excruciating deformation_, _fire trail_, _fireball_, _firestream_, _flame arrow_, _fly_, _force hook charge_, _force punch_, _gloomblind bolts_, _haste_, _heroism_, _hold person_, _hostile levitation_, _howling agony_, _hydraulic torrent_, _keen edge_, _lightning bolt_, _locate weakness_, _magic weapon (greater)_, _monstrous physique I_, _pain strike_, _paragon surge_, _phantom steed_, _protection from energy_, _rage_, _raging rubble_, _ray of exhaustion_, _resinous skin_, _silver darts_\\*, _sleet storm_, _slow_, _stinking cloud_, _thunderstomp (greater)_\\*, _twilight knife_, _undead anatomy I_, _vampiric touch_, _versatile weapon_, _vision of hell_, _water breathing_, _wind wall_."
-
-[[entry]]
-id = "ref/blrgbloodline/undead"
-anchor = "4th-level-bloodrager-spells"
-print = "_Absorbing inhalation_, _ball lightning_, _beast shape II_, _bestow curse_, _black tentacles_, _calcific touch_, _confusion_, _contagion_, _crushing despair_, _detonate_, _dragon's breath_, _earth glide_, _elemental body I_, _enervation_, _enlarge person (mass)_, _false life (greater)_, _fear_, _fire shield_, _firefall_, _flaming sphere (greater)_\\*, _ghost wolf_, _hellmouth lash_, _ice storm_, _monstrous physique II_, _moonstruck_, _pellet blast_, _phantasmal killer_, _reduce person (mass)_, _ride waves_, _river of wind_, _shocking image_, _shout_, _slow_, _stoneskin_, _telekinetic charge_, _touch of slime_, _vermin shape I_, _vitriolic mist_, _volcanic storm_, _wall of fire_, _wall of ice_, _wall of sound_, _wreath of blades_."
 
 [[entry]]
 id = "ref/discovery/grand-inspiring-cognatogen"

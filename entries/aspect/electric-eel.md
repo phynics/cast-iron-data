@@ -13,35 +13,31 @@ page = "4"
 [fields]
 kind = "class_option"
 group = "shifter-aspect"
+features = [
+  { anchor = "minor-form" },
+  { anchor = "major-form" },
+]
 +++
 
 The aspect of the electric eel imparts the ability to charge attacks with electricity and to slip
 effortlessly out of danger.
 
-**Minor Form**
+## Minor Form {#minor-form}
 
-**Ability:** Your attacks deal 1 point of electricity damage in addition to their normal damage.
+Your attacks deal 1 point of electricity damage in addition to their normal damage. This additional
+electricity damage increases to 1d3 at 8th level and 1d6 at 15th level.
 
-**At 8th level,** the extra damage becomes 1d3.
+## Major Form {#major-form}
 
-**At 15th level,** the extra damage increases to 1d6.
-
-**Major Form**
-
-**Ability:** Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel). While in
-this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision),
+Your shape changes to that of an [electric eel](ref/monster/eel-electric-eel) (_Bestiary_ 119).
+While in this form, you gain a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision),
 electricity [resistance](ref/umr/resistance) 5, a [bite attack](ref/umr/natural-attacks) (1d6), and
-a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage).
-
-**At 8th level,** your electricity resistance increases to 10 and you gain a +4 racial bonus on
-Escape Artist checks.
-
-**At 15th level,** on a critical hit with your tail attack, the creature struck must succeed at a
-Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be
+a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage). At 8th
+level, your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist
+checks. At 15th level, on a critical hit with your tail attack, the creature struck must succeed at
+a Fortitude save (DC = 10 + half your shifter level + your Constitution modifier) or be
 [stunned](ref/misc/stunned) for 1d4 rounds.
 
-**Functions As:** [Beast Shape II](ref/spell/beast-shape-2)
+**Functions As:** _[Beast Shape II](ref/spell/beast-shape-2)_.
 
-**Alternate Natural Attacks**
-
-**Details:** Bite (B, P, S), tail slap (B)
+**Alternate Natural Attacks:** Bite (B, P, S), tail slap (B).
