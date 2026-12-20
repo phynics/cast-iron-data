@@ -27,7 +27,7 @@ ref/discovery/immolation-bomb	immolation-bomb	print	The printed asterisk is a so
 ref/discovery/poison-conversion	poison-conversion	print	The print text for this entry ends before the separately headed Siege Bomb. Ultimate Combat p. 24.
 ref/discovery/siege-bomb	siege-bomb	print	The printed asterisk is a source mark and does not change the head match. Ultimate Combat p. 24.
 ref/inquisition/black-powder	granted-powers	hold	multi-power: separate reviewed batch
-ref/ninjatrick/advanced-talent	advanced-talent	hold	“Advanced Talents” introduces selectable talents rather than one separately named power. Ultimate Combat p. 16.
+ref/ninjatrick/advanced-talent	advanced-talent	print	Third printing p16/PDF17, plural run-in under Master Tricks (10th level and every two thereafter); stable route retained. The p71 rogue erratum grants the reverse cross-class selection.
 ref/ninjatrick/deflect-arrows	deflect-arrows	print	The imported prerequisite adds “whether from ... or not,” which is absent from print; the printed prerequisite/effect is used. Ultimate Combat p. 15.
 ref/ninjatrick/flurry-of-stars	flurry-of-stars	print	The imported “full-attack attack” wording is corrected to the printed “full attack.” Ultimate Combat p. 15.
 ref/ninjatrick/ki-charge	ki-charge	print	The printed wording and listed progression are used under ruling 8; the printed maximum-level statement is retained as printed. Ultimate Combat p. 15.
@@ -54,7 +54,7 @@ ref/ragepower/bleeding-blow	bleeding-blow	print	Printed prerequisite and effect 
 ref/ragepower/crippling-blow	crippling-blow	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 26.
 ref/ragepower/deadly-accuracy	deadly-accuracy	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 26.
 ref/ragepower/dragon-totem	dragon-totem	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 26.
-ref/ragepower/dragon-totem-resilience	dragon-totem-resilience	hold	Print says this DR increases by 2 for each dragon totem power; the corpus says energy resistance increases. Ultimate Combat p. 27.
+ref/ragepower/dragon-totem-resilience	dragon-totem-resilience	print	Third printing p27/PDF28; preserve printed increase to DR itself, dragon totem prerequisite, and 8th-level barbarian gate; no Update 2.0 change.
 ref/ragepower/dragon-totem-wings	dragon-totem-wings	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 27.
 ref/ragepower/eater-of-magic	eater-of-magic	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 27.
 ref/ragepower/ghost-rager	ghost-rager	print	The printed word is “abover”; it is corrected under ruling 43. Ultimate Combat p. 27.
