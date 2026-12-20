@@ -4235,85 +4235,6 @@ She can cast [astral projection](ref/spell/astral-projection) as a [spell-like a
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/battle"
-name = "Battle Spirit (Su)"
-occurrence = 1
-span_sha256 = "b22f7e7c1d1be59350e82368716504a7322c6b98e79599bcb10bf13c78c6b114"
-print = "Advanced Class Guide p. 38"
-replacement = '''
-**Battle Spirit (Su)**
-
-**Ability:** A shaman surrounds herself with the spirit of battle. Allies within 30 feet of the shaman (including the shaman) receive a +1 morale bonus on attack rolls and weapon damage rolls.
-
-**Usage:** 3 + Charisma modifier rounds/day; these rounds need not be consecutive
-
-**At 8th level,** this bonus increases to +2.
-
-**At 16th level,** this bonus increases to +3.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/battle"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "bea8987222d5f588a34a4e9de6251428fe29f7718fb4676c261850e5b49cbe3c"
-print = "Advanced Class Guide p. 37"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of battle.
-
-**Full-round:** She can make a full attack and move up to her speed (either before or after the attacks).
-
-**Ability:** Whenever she scores a critical hit, the attack ignores [damage reduction](ref/rule/damage-reduction).
-
-She gains a +4 insight bonus to AC for the purposes of confirming critical hits against her. If she is reduced to below 0 hit points, she does not die until her negative hit point total exceeds double her Constitution score.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/bones"
-name = "Deathly Being (Su)"
-occurrence = 1
-span_sha256 = "0a67cc3ff5b219e3c63134c2ff31c2901959f3090402decd0f05f67675cbee2e"
-print = "Advanced Class Guide p. 39"
-replacement = '''
-**Deathly Being (Su)**
-
-**Passive:** If the shaman is a living creature, she reacts to positive and negative energy as if
-she were undead - positive energy harms her, while negative energy heals her. If she's an undead
-creature or a creature with the [negative energy affinity](ref/umr/negative-energy-affinity)
-ability, she gains a +1 bonus to her [channel resistance](ref/umr/channel-resistance).
-
-**At 8th level,** if she's a living creature she gains a +4 bonus on saves against death effects and effects that [drain energy](ref/rule/energy-drain-and-negative-levels), or if she's an undead creature her bonus to [channel resistance](ref/rule/channel-resistance) increases to +2.
-
-**At 16th level,** if the shaman is a living creature, she takes no penalties from energy drain effects, though she can still be killed if she accrues more negative levels than she has Hit Dice. Furthermore, after 24 hours any negative levels the shaman has are removed without requiring her to succeed at an additional saving throw. If the shaman is an undead creature, her bonus to [channel resistance](ref/rule/channel-resistance) increases to +4.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/bones"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "01ec3ce00864c5af4673ad6a8d491e8f034cb6382113be3d37f7caf7af97b36e"
-print = "Advanced Class Guide p. 38"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of death.
-
-**Free:** Once per round, she can cast [bleed](ref/spell/bleed) or [stabilize](ref/spell/stabilize).
-
-**Passive:** If she is reduced to below 0 hit points, she automatically stabilizes.
-
-She can cast [animate dead](ref/spell/animate-dead) at will without paying a material component cost, although she is still subject to the usual Hit Dice control limit.
-
-Once per day, she can cast [power word kill](ref/spell/power-word-kill), but the spell can target a creature with 150 hit points or fewer.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/dark-tapestry"
 name = "Horrific Glimpse (Sp)"
 occurrence = 1
@@ -4359,24 +4280,6 @@ Once per day, the shaman can cast [shapechange](ref/spell/shapechange) as a [spe
 '''
 
 [[resolution]]
-id = "ref/shamanspirit/flame"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "c8c3fd0bfd21421f89cf173369c16e0796540845813418febadf45a878e72965"
-print = "Advanced Class Guide p. 39"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes a spirit of flame.
-
-**Passive:** The shaman gains fire resistance 30.
-
-She can apply any one of the following feats to any fire spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability.
-'''
-
-[[resolution]]
 id = "ref/shamanspirit/frost"
 name = "Manifestation"
 occurrence = 1
@@ -4392,73 +4295,6 @@ replacement = '''
 **Passive:** The shaman gains immunity to cold.
 
 She can also apply any one of the following feats to any spell with the cold descriptor that she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to have these feats to use this ability.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Guiding Star (Su)"
-occurrence = 1
-span_sha256 = "8abdcbeb4808a355cd9363d99bbe4ac2d325b9978c99218b9b80038b1ac5d2d1"
-print = "Advanced Class Guide p. 40"
-replacement = '''
-**Guiding Star (Su)**
-
-**Ability:** Whenever the shaman can see the open sky at night, she can determine her precise location and can add her Wisdom modifier to her Charisma modifier on all Charisma-based skill checks.
-
-In addition, once per night while outdoors, she can cast one spell as if it were modified by the [Empower Spell](ref/feat/empower-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell) feat without increasing the spell's casting time or level. The shaman doesn't need to possess the feat to use this ability.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Lure of the Heavens (Su)"
-occurrence = 1
-span_sha256 = "ece155d59731272bf4a69069931b26fff2a681523179e4a24bf55686b758bc51"
-print = "Advanced Class Guide p. 41"
-replacement = '''
-**Lure of the Heavens (Su)**
-
-**Gained:** At 1st Level
-
-**Flavor:** The shaman's connection to the skies above is so strong that her feet barely touch the
-ground.
-
-**Ability:** She no longer leaves tracks.
-
-**At 5th level,** she can hover up to 6 inches above the ground or liquid surfaces.
-
-**At 10th level,** the shaman gains the ability to [fly](ref/spell/fly) (as the spell) for a number of minutes per day equal to her shaman level - the duration does not need to be consecutive, but it must be used in 1-minute increments.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/heavens"
-name = "Spirit Animal"
-occurrence = 1
-span_sha256 = "44c48533d2959aff3b68fe9fd3f135ee29613331d9b2263137dd1e61a36718fe"
-print = "Advanced Class Guide p. 41"
-replacement = '''
-**Spirit Animal**
-
-**Passive:** The flesh of the shaman's spirit animal accurately reflects the stars that would be visible in the night sky, no matter where the animal is or the time of day. Due to this, it can be used as a star map.
-
-In addition, it gains a fly speed of 5 feet; if the animal already has a fly speed, instead its fly speed increases by 10 feet. While the animal is flying, a small nimbus of light surrounds it.
-'''
-
-[[resolution]]
-id = "ref/shamanspirit/lore"
-name = "Manifestation"
-occurrence = 1
-span_sha256 = "fff88d637c8ba285289762b49e441baf4a15cae1265c8cc0f52eb3121fa9327f"
-print = "Advanced Class Guide p. 43"
-replacement = '''
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes an unending font of knowledge and lore.
-
-**Ability:** She can take 20 on all Knowledge skill checks, including those she isn't trained in.
-
-Her understanding of the fundamental underpinnings of reality has also become so advanced that she can cast [wish](ref/spell/wish) once per day. This doesn't require a material component, but the wish cannot be used to grant ability score bonuses or replicate spells with expensive material components.
 '''
 
 [[resolution]]
