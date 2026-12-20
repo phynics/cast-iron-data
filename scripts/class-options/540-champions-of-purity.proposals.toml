@@ -137,3 +137,43 @@ print = "A rogue who makes a successful Reflex save against an area effect can i
 id = "ref/talent/stem-the-flow"
 anchor = "stem-the-flow"
 print = "When making a successful sneak attack against a creature with the ability to [channel energy](ref/ability/channel-energy), the rogue may forgo 3d6 points of sneak attack damage to instead prevent the target from channeling energy for a number of rounds equal to half her rogue level."
+
+[[entry]]
+id = "ref/inquisition/final-rest"
+anchor = "deities"
+print = "[Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)."
+
+[[entry]]
+id = "ref/inquisition/final-rest"
+anchor = "granted-powers"
+print = "The dead have paid their dues; there is no need, and no excuse, for them to walk. You protect their rest personally."
+
+[[entry]]
+id = "ref/inquisition/final-rest"
+anchor = "disrupt-animation"
+print = "You can use _[disrupt undead](ref/spell/disrupt-undead)_ as a [spell-like ability](ref/umr/spell-like-abilities), adding your wisdom modifier to the damage. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/final-rest"
+anchor = "unravel-animation"
+print = "At 8th level, when you activate your _[bane](ref/class/inquisitor#bane)_ ability with undead as the creature type, you can choose for your weapon to instead gain the [disruption](ref/magic-enh/disruption) weapon special ability. The DC to resist this effect is equal to 10 + 1/2 your inquisitor level + your Wisdom modifier."
+
+[[entry]]
+id = "ref/inquisition/recovery"
+anchor = "deities"
+print = "[Abadar](ref/faith/abadar), [Erastil](ref/faith/erastil), [Nivi Rhombodazzle](ref/faith/nivi-rhombodazzle), [Shelyn](ref/faith/shelyn)."
+
+[[entry]]
+id = "ref/inquisition/recovery"
+anchor = "granted-powers"
+print = "Some hunt down secrets, but you focus on the search for more tangible items."
+
+[[entry]]
+id = "ref/inquisition/recovery"
+anchor = "focused-search"
+print = "Once per day, you may designate a person or object as your _focus_. This takes 1 minute of concentration, during which time you must either picture this item or person if familiar to you, or meditate on the item's or person's description if not. Until you choose a new _focus_, you gain a bonus equal to half your inquisitor level on [Perception](ref/skill/perception) checks to see or hear your _focus_, or when using [Survival](ref/skill/survival) to track your _focus_ or a creature with your _focus_ in its possession. This bonus stacks with that gained from the _[track](ref/class/inquisitor#track)_ special ability."
+
+[[entry]]
+id = "ref/inquisition/recovery"
+anchor = "locate-focus"
+print = "At 8th level, once per day you may use either _[locate creature](ref/spell/locate-creature)_ or _[locate object](ref/spell/locate-object)_ as a [spell-like ability](ref/umr/spell-like-abilities) using your current _focus_ as the target. The range of this effect is 1 mile per level."
