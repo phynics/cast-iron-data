@@ -57,9 +57,9 @@ attacking creature is reduced to fewer than 0 hit points, whichever occurs first
 
 **Gained:** At 7th Level
 
-**Swift:** The phantom can emit a 10-foot-radius aura that grants protection to nearby allies.
-Allies within the aura gain a +2 deflection bonus to AC and a +2 bonus to CMD and on all saving
-throws. Deactivating the aura is a **free action**.
+**Swift:** At will, the phantom can emit a 10-foot-radius aura that grants protection to nearby
+allies. Allies within the aura gain a +2 deflection bonus to AC and a +2 bonus to CMD and on all
+saving throws. Deactivating the aura is a **free action**.
 
 **Devoted Servant (Su)**
 

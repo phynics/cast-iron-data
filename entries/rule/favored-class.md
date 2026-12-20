@@ -2,7 +2,7 @@
 id = "ref/rule/favored-class"
 kind = "rule"
 title = "Favored Class"
-source_ids = ["core-rulebook", "advanced-players-guide"]
+source_ids = ["core-rulebook", "advanced-players-guide", "occult-adventures"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "favored_class", path = "json/rules_basics01.json" },
 ]
@@ -12,6 +12,9 @@ page = "31"
 [[sources]]
 publication = "advanced-players-guide"
 page = "8"
+[[sources]]
+publication = "occult-adventures"
+page = "84"
 
 [fields]
 kind = "none"
@@ -60,3 +63,39 @@ and characters may freely alternate between them.
 
 As with any alternate or optional rule, consult with your GM to determine whether exchanging normal
 favored class benefits will be allowed.
+
+### Racial Favored Class Options (Occult Adventures)
+
+The racial favored class options in _Pathfinder RPG Occult Adventures_ allow members of races from
+the _Pathfinder RPG Core Rulebook_ to take alternate rewards when they gain a level in a favored
+class from _Occult Adventures_. The racial favored class options listed in _Pathfinder RPG Advanced
+Race Guide_ cover the classes from the _Core Rulebook_, _Pathfinder RPG Advanced Player's Guide_,
+_Pathfinder RPG Ultimate Combat_, and _Pathfinder RPG Ultimate Magic_. Such options for the classes
+presented in the _Pathfinder RPG Advanced Class Guide_ are covered in that volume.
+
+Each of these rewards replaces the normal reward for having a level in a favored class (gaining 1
+extra hit point or 1 extra skill rank). Unlike those general rewards, the alternate favored class
+options speak directly to the features of specific classes and the general tendencies of various
+races.
+
+Whenever you gain a level in a favored class, you can choose which favored class option you take.
+Unless otherwise noted, these benefits always stack with themselves.
+
+Many of these alternate class rewards add only 1/2, 1/3, 1/4, or 1/6 to a roll (rather than 1) each
+time the reward is selected, or add 1/2, 1/3, 1/4, or 1/6 to a class ability (such as adding to a
+mesmerist's number of mesmerist tricks per day or the total number of points in a psychic's phrenic
+pool). When applying such a benefit to a die roll or class ability, always round down (to a minimum
+of 0). You may thus need to select such an option several times before the benefit takes effect. If
+an alternate favored class option modifies a class feature or ability, it can't be taken before the
+character has that class feature or ability. For example, if a class gains a class feature at 6th
+level, a character couldn't take a racial favored class option that applies to that class feature
+until 6th level, even if the benefit from that option wouldn't be high enough to add a bonus until a
+later level.
+
+Some options may have a fixed numerical limit, after which selecting that favored class reward again
+has no effect. In these cases, you can always select from among the standard rewards when taking a
+level in a favored class (gaining 1 extra hit point or 1 extra skill rank).
+
+Abilities from favored class options that increase a character's caster level for the purpose of
+determining the duration of certain spells apply this increase after other effects that adjust a
+spell's duration, such as [Extend Spell](ref/feat/extend-spell).
