@@ -1,0 +1,33 @@
+entry	feature	anchor	shape	section	book	page	level_import	level	by	ability_tag	verdict	reviewed_537	status	links_lost	print_sha256	span_sha256	note
+ref/mystery/outer-rifts	(opening)	opening	section		inner-sea-magic	31							written		e5e050ff645ff0501a3e75190b26ae9848b67814dc976ce311227b5ee0ccbf67		Original printed source, folio 31.
+ref/mystery/outer-rifts	Deities	deities	section		inner-sea-magic	31							written		6ad4f6fcd0a50ff5b4e0456e5e40f31e5007baccdb30e185093ff0cb0cc73519		Original printed source, folio 31.
+ref/mystery/outer-rifts	Skills	class-skills	section		inner-sea-magic	31							written		9874478698a2aef5923d2c4b2e7b5b4e1600e56787bf418f10bae50d07d0514c		Original printed source, folio 31.
+ref/mystery/outer-rifts	Bonus Spells	bonus-spells	section		inner-sea-magic	31							written		3fbf840c756831578801b6eab33a0752e6b2ed2835c8f5b802aa53dafb33d8d4		Original printed source, folio 31.
+ref/mystery/outer-rifts	Revelations	revelations	section		inner-sea-magic	31							written		977fa7fed53c2158f2311cdd57d83fc1a7728a96f810f9141e0c8130a9380415		Original printed source, folio 31.
+ref/mystery/outer-rifts	Balefire (Su)	balefire	multi	Revelations	inner-sea-magic	31				Su			written		fc42dfe4a8e557bdffb347a5fb01e51decc70d63009d065cc7296bc1bd96d414		Original printed source, folio 31.
+ref/mystery/outer-rifts	Demonhide (Su)	demonhide	multi	Revelations	inner-sea-magic	31				Su			written		fbf12ba242ab677b8be9927e0deeb122a227b49117a0c69e9eb6d2845c853629		Original printed source, folio 31.
+ref/mystery/outer-rifts	Dread Resilience (Ex)	dread-resilience	multi	Revelations	inner-sea-magic	31				Ex			written		1ea17a296a08445ec7c3335322eb5c63b8127ed013257ddc0b2b8035ef7c3956		Original printed source, folio 31.
+ref/mystery/outer-rifts	Planar Haze (Su)	planar-haze	multi	Revelations	inner-sea-magic	31				Su			written		96626236d65cb8110b0b8ebdb763d5648115fde3e95d6be8f49c09de382c1d64		Original printed source, folio 31.
+ref/mystery/outer-rifts	Planar Infusion (Su)	planar-infusion	multi	Revelations	inner-sea-magic	31				Su			written		cd52815703bc870c9e8f97dd4c251baadf99e73ca2de1cb2f4105da0920bef85		Original printed source, folio 31.
+ref/mystery/outer-rifts	Rift Magic (Su)	rift-magic	multi	Revelations	inner-sea-magic	31				Su			written		42cd2f2c8011d3745d97f4764e2fe41f3d3affede98b649804964961cc4c5590		Original printed source, folio 31.
+ref/mystery/outer-rifts	Rift Weapon (Su)	rift-weapon	multi	Revelations	inner-sea-magic	31				Su			written		2f774eb76314a69475baaef5d5debb60407c8d6814862bf0c961b9718a194619		Original printed source, folio 31.
+ref/mystery/outer-rifts	Telepathy (Su)	telepathy	multi	Revelations	inner-sea-magic	31				Su			written		7de1ef83c8374cbdd5dc8a015ca7c3733c6811d1686246e1db1d65012c660ede		Original printed source, folio 31.
+ref/mystery/outer-rifts	Unearthly Terrain (Su)	unearthly-terrain	multi	Revelations	inner-sea-magic	31				Su			written		289cbca0aaf2b1feab2a4ebee0a17e240c34b75c77e7bb047ae328af0f70572c		Original printed source, folio 31.
+ref/mystery/outer-rifts	Wings of Terror (Su)	wings-of-terror	multi	Revelations	inner-sea-magic	31				Su			written		fd032e9e7114ff6fbb5198c9d412def46fc50d4e36970fd4da08834aa34b074c		Original printed source, folio 31.
+ref/mystery/outer-rifts	Final Revelation	sec-final-revelation	multi	Final Revelation	inner-sea-magic	31		20					written		ee5cc0ef7b5aed1961dab10bfa1be37b8ed1aceb940a8c3e23aa9fc04523990b		Original printed source, folio 31.
+ref/mystery/spellscar	(opening)	opening	section		inner-sea-magic	30							written		43d51ea783138dd12c9f04375cd516b477f0ab3213a118447e2e8795df288ac0		Original printed source, folio 30.
+ref/mystery/spellscar	Deities	deities	section		inner-sea-magic	30							written		25fb67aebb6b6d3a20ec531d8133f0608335e8bdcc51670fee511b67ec130124		Original printed source, folio 30.
+ref/mystery/spellscar	Skills	class-skills	section		inner-sea-magic	30							written		c9c2a26128d900d82670504d6352ee3ba58396bce825a2821a7d1b8bfb8e9af3		Original printed source, folio 30.
+ref/mystery/spellscar	Bonus Spells	bonus-spells	section		inner-sea-magic	30							written		6b8a731b325015959157ae21cebbe62a5c93fd77b19d995bea4c137372b6fa73		Original printed source, folio 30.
+ref/mystery/spellscar	Revelations	revelations	section		inner-sea-magic	30							written		dced50ca11e3aca0636707b4b078de4d873ebac7eaae79f4d243c3dd6a2291f7		Original printed source, folio 30.
+ref/mystery/spellscar	Animate Primal Forces (Su)	animate-primal-forces	multi	Revelations	inner-sea-magic	30				Su			written		c8c83a88033a177c0f7965a502ab3b70a178cb486cb28b0f2dda17c11265779e		Original printed source, folio 30.
+ref/mystery/spellscar	Eldritch Bolt (Su)	eldritch-bolt	multi	Revelations	inner-sea-magic	30				Su			written		377db2addfcfd0fc60768052c6fd8940a41c33959bf0530ae6c68c26e6565807		Original printed source, folio 30.
+ref/mystery/spellscar	Eldritch Resistance (Su)	eldritch-resistance	multi	Revelations	inner-sea-magic	30				Su			written		646ea535841718856f195be3d6e9f1748b352dc1bdaffe5918e648605de69369		Original printed source, folio 30.
+ref/mystery/spellscar	Eldritch Scar (Su)	eldritch-scar	multi	Revelations	inner-sea-magic	30				Su			written		1a9bf82994eb52a9aa2932b0b559d6679d633c626e96f0b35f092e3840dd94c2		Original printed source, folio 30.
+ref/mystery/spellscar	Magic Penetration (Ex)	magic-penetration	multi	Revelations	inner-sea-magic	30				Ex			written		dc4c79910a70afb0d5bf20ff6211abac92a3ddd6c32ee427fea73edf5c4cf13a		Original printed source, folio 30.
+ref/mystery/spellscar	Mystic Null (Ex)	mystic-null	multi	Revelations	inner-sea-magic	30				Ex			written		fc493bcb8fb1a7fae80821069a654a411f70431727a03840e4c32afc91a3db7f		Original printed source, folio 30.
+ref/mystery/spellscar	Primal Manipulation (Su)	primal-manipulation	multi	Revelations	inner-sea-magic	30				Su			written		2cb3acf6240a390dfec0009be5919e191a277e50cfc38f6b207d97c8d4189365		Original printed source, folio 30.
+ref/mystery/spellscar	Primal Mastery (Su)	primal-mastery	multi	Revelations	inner-sea-magic	30				Su			written		f7f63316fbf55c349aa7e18b9275f14bb64f72e719599d667b77bd4192f89877		Original printed source, folio 30.
+ref/mystery/spellscar	Trigger Primal Magic Event (Su)	trigger-primal-magic-event	multi	Revelations	inner-sea-magic	30				Su			written		fb8c74e020ab97021a379da8f9707e9c6d2156ff9d9a985a6b758c59e9f5b004		Original printed source, folio 30.
+ref/mystery/spellscar	Spell Resistance (Ex)	spell-resistance	multi	Revelations	inner-sea-magic	30				Ex			written		0588504e4a876c7eeacf904e4857fdd619f0c008e82a1b7a519f1202a4189c01		Original printed source, folio 30.
+ref/mystery/spellscar	Final Revelation	sec-final-revelation	multi	Final Revelation	inner-sea-magic	30		20					written		d05a0b99600b7af850d91a57d50bfeea1110e764642759947c08c76716a18744		Original printed source, folio 30.
