@@ -224,7 +224,12 @@ def source_page(front: str, book: str) -> str:
     return match.group(1) if match else ""
 
 
-APG_WRITTEN_HEX_REGIONS = {
+APG_GREATER_SPIRIT_TOTEM = "ref/ragepower/greater-spirit-totem"
+APG_WRITTEN_OPTION_REGIONS = {
+    APG_GREATER_SPIRIT_TOTEM: CLASS_OPTIONS.SingleOptionRegion(
+        "advanced-players-guide", 77, "Spirit Totem, Greater (Su)", "Spirit Totem, Greater (Su):",
+        ((108, 445, 978, 1050), (468, 800, 708, 762)), "least 10th level to select this rage power.",
+        region_folios=(77, 77), continuations=(1,)),
     "ref/hex/hags-eye": CLASS_OPTIONS.SingleOptionRegion(
         "advanced-players-guide", 67, "Hag’s Eye (Su)", "Hag’s Eye (Su):",
         ((468, 800, 1014, 1050), (108, 445, 780, 870)), "spent in 1-minute increments.",
@@ -234,6 +239,23 @@ APG_WRITTEN_HEX_REGIONS = {
         ((468, 800, 942, 1050), (108, 445, 600, 636)), "be the target of this hex again for 1 day.",
         region_folios=(66, 67), continuations=(1,)),
 }
+
+
+def apg_totem_restriction(source):
+    page = CLASS_OPTIONS.unique_pdf_folio(source, 74, APG_GREATER_SPIRIT_TOTEM)
+    runs = CLASS_OPTIONS.region_runs(source, page, (108, 445, 456, 546))
+    text = CLASS_OPTIONS.clean_full_printed_head("".join(part for part, _, _ in runs))
+    start = "Totem rage powers grant powers in a theme."
+    _, marker, tail = text.partition(start)
+    expected_tail = (
+        " A barbarian cannot select from more than one group of totem rage powers."
+        " For example, a barbarian that selects a beast totem rage power cannot later chose"
+        " to gain any of the spirit totem rage powers."
+    )
+    if not marker or tail != expected_tail:
+        raise ValueError("Advanced Player's Guide p. 74: the printed totem introduction changed")
+    return marker + tail
+
 
 
 def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, requested: list[str] | None = None) -> tuple[dict[tuple[str, str], tuple[str, str]], object, object]:
@@ -308,11 +330,14 @@ def extract_print(corpus: Path, book: str, books_dir: Path, cache_dir: Path, req
             texts[(entry.id, row["anchor"])] = (PRINT_REGION_TEXT[(book, entry.id)], "Elemental Imbalance")
             continue
         page, last_page = page_numbers[0], page_numbers[-1]
-        audit_region = APG_WRITTEN_HEX_REGIONS.get(entry.id) if book == "advanced-players-guide" else None
+        audit_region = APG_WRITTEN_OPTION_REGIONS.get(entry.id) if book == "advanced-players-guide" else None
         if audit_region or options.has_single_option_region(book, entry.id):
             # Render links from the entry so the same linked book references are omitted as on write.
             links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", entry.body)
-            texts[(entry.id, row["anchor"])] = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
+            printed, head = options.single_option_region_print(source, entry.id, page, links, region=audit_region)
+            if audit_region and entry.id == APG_GREATER_SPIRIT_TOTEM:
+                printed = options.prepend_intro(printed, apg_totem_restriction(source))
+            texts[(entry.id, row["anchor"])] = printed, head
             continue
         if book == "plane-hoppers-handbook" and entry.id in options.PLANE_HOPPER_EXPLOITS:
             texts[(entry.id, row["anchor"])] = options.plane_hopper_printed_single(source, entry.id, last_page)
@@ -808,6 +833,22 @@ def self_test() -> int:
               "Deities may offer these disaster blessings as options for their warpriests. "
               "Use your Wisdom modifier instead of your Strength modifier.",
               "Flood includes the shared intro and right-column continuation before Tornado"):
+        return 1
+
+    totem = CLASS_OPTIONS.fp.Book({"1": 12}, {75: [
+        (456, 108, 1, "taken by any barbarian that meets the prerequisites. Totem", 332),
+        (474, 108, 1, "rage powers grant powers in a theme. A barbarian cannot", 332),
+        (492, 108, 1, "select from more than one group of totem rage powers.", 332),
+        (510, 108, 1, "For example, a barbarian that selects a beast totem rage", 332),
+        (528, 108, 1, "power cannot later chose to gain any of the spirit totem", 332),
+        (546, 108, 1, "rage powers.", 71),
+    ]}, {75: 74}, set())
+    if not eq(apg_totem_restriction(totem),
+              "Totem rage powers grant powers in a theme. "
+              "A barbarian cannot select from more than one group of totem rage powers. "
+              "For example, a barbarian that selects a beast totem rage power cannot later chose "
+              "to gain any of the spirit totem rage powers.",
+              "Greater Spirit Totem includes only the three marked totem introduction sentences"):
         return 1
 
     good = [
