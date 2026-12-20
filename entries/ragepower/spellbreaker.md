@@ -15,9 +15,6 @@ kind = "class_option"
 group = "rage-power"
 +++
 
-**Spellbreaker**
-
-**Ability:** When _raging,_ the barbarian gains [Spellbreaker](ref/feat/spellbreaker) as a bonus
-feat.
-
-**Prereq:** 12th-level barbarian, [disruptive](ref/ragepower/disruptive)
+When raging, the barbarian gains [Spellbreaker](ref/feat/spellbreaker) as a bonus feat. A barbarian
+must have the [disruptive](ref/ragepower/disruptive) rage power and be at least 12th level to select
+this rage power.
