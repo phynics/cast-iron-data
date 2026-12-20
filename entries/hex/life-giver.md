@@ -13,9 +13,9 @@ page = "69"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Su"
 +++
 
-**Life Giver (Su)**
-
-**Full-round:** Once per day the witch can touch a dead creature and bring it back to life. This
-functions as [resurrection](ref/spell/resurrection), but it does not require a material component.
+Once per day the witch can, as a full round action, touch a dead creature and bring it back to life.
+This functions as _[resurrection](ref/spell/resurrection)_, but it does not require a material
+component.
