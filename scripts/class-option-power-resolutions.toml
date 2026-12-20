@@ -141,28 +141,6 @@ or [elemental body I](ref/spell/elemental-body-1).
 '''
 
 [[resolution]]
-id = "ref/aspect/giant-wasp"
-name = "Major Form"
-occurrence = 1
-span_sha256 = "1f2f91c3656ef74dd0320d2d8c3b460efde3a406d0c37e4ca053764306c3f2fc"
-print = "Heroes of Golarion p. 22"
-replacement = '''
-**Major Form**
-
-**Ability:** Your shape changes to that of a [giant wasp](ref/monster/wasp-giant-wasp). This ability
-uses the [vermin shape](ref/spell/vermin-shape-1) spell, rather than
-[beast shape](ref/spell/beast-shape-1), for the purposes of wild shape. While in this form, you gain
-a fly speed of 40 feet (clumsy), and swarms and vermin do not attack you unless magically commanded
-to do so.
-
-**At 8th level,** this fly speed increases to 60 feet (average), and you gain a sting attack usable a number of times per day equal to 3 + your Wisdom modifier, which applies the following poison.
-
-**At 15th level,** your fly speed increases to 80 feet (good), and you can attempt to gain control of a mindless swarm as a **full-round action**. To gain control of the swarm, you must succeed at a Charisma check against a DC of 10 + the swarm's CR. You can direct the swarm to disperse, remain in a designated location, or attack an opponent. This control lasts for a number of rounds equal to [half](ref/misc/fractions-and-rounding) your shifter level.
-
-**Functions As:** [Vermin Shape II](ref/spell/vermin-shape-2)
-'''
-
-[[resolution]]
 id = "ref/blessing/curse"
 name = "Hexing Attack (minor)"
 occurrence = 1
@@ -632,22 +610,6 @@ replacement = '''
 '''
 
 [[resolution]]
-id = "ref/blrgbloodline/aquatic"
-name = "Watersense (Ex)"
-occurrence = 1
-span_sha256 = "740ccd68690d00f923659bd1f88f99e896b300265da5dceb5225084bd2e4e354"
-print = "Aquatic Adventures p. 50"
-replacement = '''
-**Watersense (Ex)**
-
-**Gained:** At 8th Level
-
-**Ability:** You gain [tremorsense](ref/umr/tremorsense) with a range of 30 feet in water.
-
-**At 12th level,** you instead gain [tremorsense](ref/umr/tremorsense) with a range of 60 feet when in water.
-'''
-
-[[resolution]]
 id = "ref/blrgbloodline/sphinx"
 name = "Desert Fortitude (Su)"
 occurrence = 1
@@ -945,22 +907,6 @@ replacement = '''
 **Immediate:** Once per day when you succeed at a saving throw against such an effect, you can gain a surge of self-confidence that grants you a number of [temporary hit points](ref/rule/temporary-hit-points) equal to your cleric level and a +2 morale bonus on attack rolls, skill checks, and saving throws; both effects last for 1 minute.
 
 **Replaces:** The liberation power of the Liberation domain
-'''
-
-[[resolution]]
-id = "ref/druiddomain/plane-of-fire"
-name = "Fire Hardened (Ex)"
-occurrence = 1
-span_sha256 = "a79b49481ba6f40632bbb8cfca5dbe72ce16a493cc19d00fc8d3a80099eeb281"
-print = "Planes of Power p. 7"
-replacement = '''
-**Fire Hardened (Ex)**
-
-**Passive:** You ignore fire damage from the fire-dominant planar trait, and you gain fire resistance 5. If you have natural fire resistance, it increases by 5 instead, and if you are naturally immune to fire, you heal hit points and [ability damage](ref/rule/ability-damage-drain) at twice the normal rate when resting on a fire-dominant plane.
-
-You can touch a willing creature to grant these benefits for 1 hour.
-
-**Usage:** 3 + Wisdom modifier times/day
 '''
 
 [[resolution]]
@@ -1612,38 +1558,6 @@ The cavalier can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver a
 '''
 
 [[resolution]]
-id = "ref/order/order-of-the-beast-isc"
-name = "Havoc (Ex)"
-occurrence = 1
-span_sha256 = "26863dc0bc0311bd3f4e6aed46d54b1d69198cb1fdc0fba0865a1498a593b06e"
-print = "Inner Sea Combat p. 30"
-replacement = '''
-**Havoc (Ex)**
-
-**Gained:** At 8th Level
-
-**Ability:** The cavalier's mount gains the [trample](ref/umr/trample) monster special ability. If the cavalier's mount has trample from another source, damage from the mount's trample attack instead increases as though the mount were one size category larger (see [Natural Attacks](ref/rule/natural-attacks)); this does not alter the damage dealt by the mount's slam attack.
-
-A creature that attempts a Reflex saving throw to avoid damage from the mount's trample attack provokes an attack of opportunity from the cavalier.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-beast-isc"
-name = "Vandal (Ex)"
-occurrence = 1
-span_sha256 = "9ea688b621b73d3bac27d1e07e4ecc7bfe37b4b3725b9dfb24a5da74241274e1"
-print = "Inner Sea Combat p. 30"
-replacement = '''
-**Vandal (Ex)**
-
-**Gained:** At 2nd Level
-
-**Ability:** The cavalier gains [Improved Sunder](ref/feat/improved-sunder) as a bonus feat. In addition, when dealing damage to objects (including when using the [sunder](ref/rule/sunder) combat maneuver), he adds half his cavalier level to the damage roll.
-
-If an order of the beast cavalier successfully breaks an object, he receives a +2 morale bonus on all attack rolls until the end of his next turn.
-'''
-
-[[resolution]]
 id = "ref/order/order-of-the-blossom"
 name = "Curse of the First World (Su)"
 occurrence = 1
@@ -1728,28 +1642,6 @@ replacement = '''
 **At 16th level,** your unarmed strike now deals 2d6 (Small), 2d8 (Medium), or 3d8 (Large) damage.
 
 **At 20th level,** your unarmed strike now deals 2d8 (Small), 2d10 (Medium), or 4d8 (Large) damage.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-lion"
-name = "Shield of the Liege (Ex)"
-occurrence = 1
-span_sha256 = "39f4094f7b631287c913afaaaa9c137441135159d88b50bd072dfb6d1b0ceeca"
-print = "Advanced Player's Guide p. 36"
-replacement = '''
-**Shield of the Liege (Ex)**
-
-**Gained:** At 15th Level
-
-**Flavor:** An order of the lion cavalier can protect those around him.
-
-**Passive:** Allies that are adjacent to the cavalier receive a +2 shield bonus to their AC.
-
-**Immediate:** The cavalier can redirect an attack made at a creature adjacent to himself, as long
-as the creature making the attack is within the cavalier's reach. This ability must be declared
-before the attack roll is made. The attack is made against the cavalier's AC and defenses, even if
-the creature could not normally reach or attack the cavalier. The cavalier loses any cover or
-concealment bonuses when subject to the redirected attack.
 '''
 
 [[resolution]]
@@ -3079,52 +2971,6 @@ affect artifacts.
 '''
 
 [[resolution]]
-id = "ref/spirit/archon"
-name = "Teleportation (Su)"
-occurrence = 1
-span_sha256 = "9225987d186effda94af711a9f01570f9d174f8167d4c3a3b4466fdf557432a5"
-print = "Psychic Anthology p. 14"
-replacement = '''
-**Teleportation (Su)**
-
-**Ability:** Add [dimension door](ref/spell/dimension-door) to your medium spell list and list of spells known as a 4th-level spell.
-
-You can cast _[dimension door](ref/spell/dimension-door)_ as a [spell-like ability](ref/umr/spell-like-abilities), using your medium level as the spell's caster level.
-
-**Usage:** Charisma modifier times/day
-'''
-
-[[resolution]]
-id = "ref/spirit/azata"
-name = "Slip the Surly Bonds (Sp)"
-occurrence = 1
-span_sha256 = "d7d3aa27ff11b17ed4e046aa124cbdc426da2c38e7da6f3e186135112d094ed0"
-print = "Psychic Anthology p. 14"
-replacement = '''
-**Slip the Surly Bonds (Sp)**
-
-**Flavor:** You can ignore impediments to your mobility.
-
-**Ability:** For a number of rounds per day equal to your medium level, you can move normally regardless of magical effects that impede movement, as if you were affected by [freedom of movement](ref/spell/freedom-of-movement).
-
-You can cast [liberating command](ref/spell/liberating-command) as a [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to your Charisma modifier, using your medium level as the spell's caster level.
-'''
-
-[[resolution]]
-id = "ref/spirit/deceiver"
-name = "Shift Blame (Ex)"
-occurrence = 1
-span_sha256 = "accff7ec6f832203ea308aaa69fb43e3ae5946c0a343b1a54f598fc526e456c0"
-print = "Horror Adventures p. 58"
-replacement = '''
-**Shift Blame (Ex)**
-
-**Ability:** When you provoke an attack of opportunity from a given enemy, you can divert that attack of opportunity to another target of your choice within the attacker's reach. Afterward, the foe whose attack you diverted becomes immune to this ability for 24 hours.
-
-When you target a creature with a spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability, or when you fail a Bluff, Diplomacy, or Intimidate check, you can allow the Deceiver to gain 1 point of influence over you to make the target believe another creature adjacent to you created the effect or attempted to lie to, convince, or bully the target.
-'''
-
-[[resolution]]
 id = "ref/spirit/father-of-legends"
 name = "Saga of Future Kings (Su)"
 occurrence = 1
@@ -3201,20 +3047,6 @@ Additionally, you can allow Sulesh to gain 1 point of influence over you and exp
 **Usage:** 1 time/day per 2 medium levels
 
 **Replaces:** Arcane surge
-'''
-
-[[resolution]]
-id = "ref/spirit/terminator"
-name = "Bloodless (Su)"
-occurrence = 1
-span_sha256 = "2dfe6857746cd514c81f7882d4dedd031d9216b6dfa04ba30c21cc5f9e845dc2"
-print = "Horror Adventures p. 59"
-replacement = '''
-**Bloodless (Su)**
-
-**Passive:** You automatically [stabilize](ref/misc/stable) when at negative hit points, and you are killed only if your negative hit point total exceeds double your Constitution score.
-
-You can allow the Terminator to gain 1 point of influence over you to automatically end any [bleed](ref/umr/bleed) or [blood drain](ref/umr/blood-drain) effect or effect with the pain descriptor. Doing so is not an action, so you can do this even if you are unconscious.
 '''
 
 [[resolution]]

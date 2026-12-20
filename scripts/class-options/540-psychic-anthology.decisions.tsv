@@ -1,0 +1,49 @@
+entry	anchor	decision	note
+ref/spirit/aeon	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/aeon	alignment	print	Printed alignment Neutral. Baseline lists Neutral.
+ref/spirit/aeon	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/aeon	taboos	print	Three taboo choices in print order.
+ref/spirit/aeon	void-form	print	Intermediate spirit power with printed type and action.
+ref/spirit/aeon	telepathy	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/agathion	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/agathion	alignment	print	Printed alignment Neutral good. Baseline lists Neutral.
+ref/spirit/agathion	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/agathion	taboos	print	Three taboo choices in print order.
+ref/spirit/agathion	lay-on-hands	print	Intermediate spirit power with printed type and action.
+ref/spirit/agathion	voice-of-nirvana	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/angel	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/angel	alignment	print	Printed alignment Any good. Baseline lists Neutral.
+ref/spirit/angel	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/angel	taboos	print	Three taboo choices in print order.
+ref/spirit/angel	protective-aura	print	Intermediate spirit power with printed type and action.
+ref/spirit/angel	truespeech	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/archon	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/archon	alignment	print	Printed alignment Lawful good. Baseline lists Neutral.
+ref/spirit/archon	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/archon	taboos	print	Three taboo choices in print order.
+ref/spirit/archon	aura-of-menace	print	Intermediate spirit power with printed type and action. Continues onto p. 14.
+ref/spirit/archon	teleportation	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/azata	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/azata	alignment	print	Printed alignment Chaotic good. Baseline lists Neutral.
+ref/spirit/azata	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/azata	taboos	print	Three taboo choices in print order.
+ref/spirit/azata	slip-the-surly-bonds	print	Intermediate spirit power with printed type and action.
+ref/spirit/azata	gift-of-flight	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/daemon	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/daemon	alignment	print	Printed alignment Neutral evil. Baseline lists Neutral.
+ref/spirit/daemon	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/daemon	taboos	print	Three taboo choices in print order.
+ref/spirit/daemon	summon-daemon	print	Intermediate spirit power with printed type and action. Preserve table reference, single creature cap and scaling through IX.
+ref/spirit/daemon	consume-the-soul	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/demon	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/demon	alignment	print	Printed alignment Chaotic evil. Baseline lists Neutral.
+ref/spirit/demon	spirits	print	Six assignments in source order, matched by both name and spirit role.
+ref/spirit/demon	taboos	print	Three taboo choices in print order.
+ref/spirit/demon	summon-demon	print	Intermediate spirit power with printed type and action. Preserve table reference, single creature cap and scaling through IX.
+ref/spirit/demon	demonic-taint	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/spirit/devil	opening	print	Opening description matched to this outsider subtype.
+ref/spirit/devil	alignment	print	Printed alignment Lawful evil. Baseline lists Neutral.
+ref/spirit/devil	spirits	print	Six assignments in source order, matched by both name and spirit role. Both cornugon and erinyes are champion as printed.
+ref/spirit/devil	taboos	print	Three taboo choices in print order.
+ref/spirit/devil	summon-devil	print	Intermediate spirit power with printed type and action. Preserve table reference, single creature cap and scaling through IX.
+ref/spirit/devil	see-in-darkness	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.

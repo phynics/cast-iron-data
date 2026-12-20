@@ -902,8 +902,8 @@ print = "When you perform a grapple combat maneuver, you gain a +1 bonus on chec
 
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
-anchor = "opening"
-print = "Contact with the black blood of Orv—by you or one of your ancestors—transformed your bloodline. This necromantic taint in your blood mutates you into something peculiar."
+anchor = "black-blood-bloodline"
+print = "Contact with the [black blood of Orv](ref/magic-artifact/black-blood-of-orv)—by you or one of your ancestors—transformed your bloodline. This necromantic taint in your blood mutates you into something peculiar."
 
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
@@ -913,7 +913,7 @@ print = "[Combat Reflexes](ref/feat/combat-reflexes), [Diehard](ref/feat/diehard
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
 anchor = "bonus-spells"
-print = "_Chill touch_ (7th), _unshakable chill_ (10th), _elemental aura_ (cold only) (13th), _black tentacles_ (16th)."
+print = "_[Chill touch](ref/spell/chill-touch)_ (7th), _[unshakable chill](ref/spell/unshakable-chill)_ (UM) (10th), _[elemental aura](ref/spell/elemental-aura)_ (APG) (cold only) (13th), _[black tentacles](ref/spell/black-tentacles)_ (16th)."
 
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
@@ -923,7 +923,7 @@ print = "The insidious magic of black blood grants you profane powers and hideou
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
 anchor = "black-blood"
-print = "At 1st level, your blood runs black with the blood of Orv. You are immune to the effects (both beneficial and destructive) of black blood. You have this benefit constantly, even while not bloodraging. When you take damage from a slashing or piercing attack while bloodraging, as an immediate action you can grant your melee attacks the _frost_ weapon special ability for 2 rounds. You can use this ability three times per day."
+print = "At 1st level, your blood runs black with the blood of Orv. You are immune to the effects (both beneficial and destructive) of black blood. You have this benefit constantly, even while not bloodraging. When you take damage from a slashing or piercing attack while bloodraging, as an immediate action you can grant your melee attacks the _[frost](ref/magic-enh/frost)_ weapon special ability for 2 rounds. You can use this ability three times per day."
 
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
@@ -938,7 +938,7 @@ print = "At 8th level, you gain [resistance](ref/umr/resistance) 5 to cold and a
 [[entry]]
 id = "ref/blrgbloodline/black-blood"
 anchor = "retributive-spray"
-print = "At 12th level, whenever you're hit by an attack or spell that deals slashing or piercing damage, your black blood sprays up to 10 feet toward the opponent who attacked you, striking the first creature along its path. That creature takes 1d8 points of cold damage + 1 point of cold damage for every 2 bloodrager levels you possess. A successful Reflex save (DC = 10 + 1/2 your bloodrager level + your Constitution modifier) halves the damage."
+print = "At 12th level, whenever you're hit by an attack or spell that deals slashing or piercing damage, your black blood sprays up to 10 feet toward the opponent who attacked you, striking the first creature along its path. That creature takes 1d8 points of cold damage + 1 point of cold damage [for every 2](ref/misc/fractions-and-rounding) bloodrager levels you possess. A successful Reflex save (DC = 10 + 1/2 your bloodrager level + your Constitution modifier) halves the damage."
 
 [[entry]]
 id = "ref/blrgbloodline/black-blood"

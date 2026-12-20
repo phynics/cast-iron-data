@@ -13,49 +13,40 @@ page = "13"
 [fields]
 kind = "class_option"
 group = "medium-spirit"
+features = [
+  { anchor = "lay-on-hands" },
+  { anchor = "voice-of-nirvana", level = 13 },
+]
 +++
 
 An [agathion](ref/family/agathion) is an animal-like spirit from Nirvana, a defender of innocence
 and a champion of good.
 
-**Alignment**
+**Alignment:** Neutral good.
 
-**Details:** Neutral
+**Spirits:** [Avoral](ref/monster/agathion-avoral) (guardian),
+[bishop](ref/monster/agathion-bishop-agathion) (hierophant),
+[cervinal](ref/monster/agathion-cervinal) (marshal), [leonal](ref/monster/agathion-leonal)
+(champion), [reptial](ref/monster/agathion-reptial) (archmage), and
+[vulpinal](ref/monster/agathion-vulpinal) (trickster).
 
-**Spirits**
-
-**Details:**
-
-- **Archmage**: [Reptial](ref/monster/agathion-reptial)
-- **Champion**: [Leonal](ref/monster/agathion-leonal)
-- **Guardian**: [Avoral](ref/monster/agathion-avoral)
-- **Hierophant**: [Bishop agathion](ref/monster/agathion-bishop-agathion)
-- **Marshal**: [Cervinal](ref/monster/agathion-cervinal)
-- **Trickster**: [Vulpinal](ref/monster/agathion-vulpinal)
-
-**Taboos**
-
-**Details:** Choose one of the following:
-
-- You must act aggressively to best (though not necessarily slay) evil foes.
-- You must provide whatever service you can to promote good in the world and help the innocent, as
-  long as such actions do not impair or prevent you from doing good in the future.
-- You must offer your full protection and support to nonevil innocents who are in need of your
-  service.
+**Taboos:** Choose one of the following: you must act aggressively to best (though not necessarily
+slay) evil foes; you must provide whatever service you can to promote good in the world and help the
+innocent, as long as such actions do not impair or prevent you from doing good in the future; you
+must offer your full protection and support to nonevil innocents who are in need of your service.
 
 ### Intermediate Spirit Power
 
-**Lay on Hands (Su)**
+#### Lay on Hands (Su) {#lay-on-hands}
 
-**Ability:** You gain the [lay on hands](ref/ability/lay-on-hands) class feature, using your medium
-level as your effective paladin level.
+You gain the [lay on hands](ref/ability/lay-on-hands) class feature, using your medium level as your
+effective paladin level.
 
 ### Gift
 
-**Voice of Nirvana (Su)**
+#### Voice of Nirvana (Su) {#voice-of-nirvana}
 
-**Standard:** You can speak to beasts and men alike, gaining the benefits of
-[speak with animals](ref/spell/speak-with-animals) and [tongues](ref/spell/tongues) simultaneously.
-
-**Usage:** 10 minutes/day per medium level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
+You can speak to beasts and men alike as a standard action, gaining the benefits of
+_[speak with animals](ref/spell/speak-with-animals)_ and _[tongues](ref/spell/tongues)_
+simultaneously. You can use this ability for up to 10 minutes per day per medium level. These
+minutes don't need to be consecutive, but must be used in 1-minute increments.

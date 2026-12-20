@@ -13,11 +13,13 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "inquisition"
+features = [
+  { anchor = "touch-of-silence" },
+  { anchor = "excommunicate", level = 8 },
+]
 +++
 
-**Associated Deities**
-
-**Details:** Any
+**Deities:** Any.
 
 Marked by your deity for your impressive will, you are among the few with the wherewithal to carry
 out the necessary work of removing dangerous influences from your church.
@@ -26,20 +28,17 @@ out the necessary work of removing dangerous influences from your church.
 
 You can repulse the influence of confused divine servants.
 
-**Touch of Silence (Su)**
+## Touch of Silence (Su) {#touch-of-silence}
 
-**Ability:** With a melee touch attack, you render a target silent (as the spell
-[silence](ref/spell/silence), but only affecting the target) for 1 round.
+With a melee touch attack, you render a target silent (as the spell _[silence](ref/spell/silence)_,
+but only affecting the target) for 1 round. You can use this ability a number of times per day equal
+to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Excommunicate (Su) {#excommunicate}
 
-**Excommunicate (Su)**
-
-**Gained:** At 8th Level
-
-**Standard:** Once per day, you can silence a creature within 30 feet. A Will save against DC = 10 +
-1/2 your inquisitor level + your Wisdom modifier negates the effect. A creature that fails its save
-gets a second save 1 round later. If it fails the second save, the target cannot speak, provide
-verbal components for spells, make use of language-dependent effects, write, pantomime, or take any
-other action meant to communicate anything more complex than a simple affirmative or negative for 1
-day.
+At 8th level, once per day, you can silence a creature within 30 feet as a standard action. A Will
+save against DC = 10 + 1/2 your inquisitor level + your Wisdom modifier negates the effect. A
+creature that fails its save gets a second save 1 round later. If it fails the second save, the
+target cannot speak, provide verbal components for spells, make use of language-dependent effects,
+write, pantomime, or take any other action meant to communicate anything more complex than a simple
+affirmative or negative for 1 day.
