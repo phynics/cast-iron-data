@@ -13,21 +13,14 @@ page = "114"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Taiga Linnorm Death Curse (Su)**
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
 
-**Ability:** The character channels the power of a
-[taiga linnorm](ref/monster/linnorm-taiga-linnorm). The character's melee attacks deal an additional
-1 point of electricity damage. If the character is knocked unconscious or killed by an attack or
-spell, the attacker suffers the _curse of electricity_ (Will negates).
-
-**Prereq:** 4th-level barbarian
-
-**Curse of Electricity**
-
-**Type:** Curse
-
-**Save:** Will 10 + 1/2 the character's level + their Charisma modifier
-
-**Effect:** Target gains vulnerability to electricity
+The character channels the power of a [taiga linnorm](ref/monster/linnorm-taiga-linnorm). The
+character's melee attacks deal an additional 1 point of electricity damage. If the character is
+knocked unconscious or killed by an attack or spell, the attacker suffers the curse of electricity
+(Will negates). A character must be at least 4th level to select this rage power. _Curse of
+Electricity_: _save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_
+target gains vulnerability to electricity.

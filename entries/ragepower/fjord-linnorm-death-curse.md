@@ -13,22 +13,15 @@ page = "114"
 [fields]
 kind = "class_option"
 group = "rage-power"
+ability_type = "Su"
 +++
 
-**Fjord Linnorm Death Curse (Su)**
+The following new rage powers can be taken by any barbarian or skald who meets the prerequisites.
 
-**Ability:** The character channels the power of a
-[fjord linnorm](ref/monster/linnorm-fjord-linnorm). The character's melee attacks deal an additional
-1 point of cold damage. If the character is knocked unconscious or killed by an attack or spell, the
-attacker suffers the _curse of drowning_ (Will negates).
-
-**Prereq:** 4th-level barbarian
-
-**Curse of Drowning**
-
-**Type:** Curse
-
-**Save:** Will 10 + 1/2 the character's level + their Charisma modifier
-
-**Effect:** Target is unable to breathe water (even with magic), can hold its breath only half as
-long as normal, and is sickened whenever it holds its breath
+The character channels the power of a [fjord linnorm](ref/monster/linnorm-fjord-linnorm). The
+character's melee attacks deal an additional 1 point of cold damage. If the character is knocked
+unconscious or killed by an attack or spell, the attacker suffers the curse of drowning (Will
+negates). A character must be at least 4th level to select this rage power. _Curse of Drowning_:
+_save_ Will DC 10 + 1/2 character's level + character's Charisma bonus; _effect_ target is unable to
+breathe water (even with magic), can hold its breath only half as long as normal, and is sickened
+whenever it holds its breath.
