@@ -8,3 +8,95 @@ ref/hkdiscipline/shadow-step	shadow-step	print	Path of the Hellknight p. 59 make
 ref/hkdiscipline/summon-servant-of-law	summon-servant-of-law	print	Path of the Hellknight p. 59 makes this discipline available to members of any Hellknight order.
 ref/hkdiscipline/trace	trace	print	Path of the Hellknight p. 59 makes this discipline available to members of any Hellknight order.
 ref/hkdiscipline/versatile-intimidation	versatile-intimidation	print	Path of the Hellknight p. 59 makes this discipline available to members of any Hellknight order.
+ref/hkorder/order-of-the-chain	symbol	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	headquarters	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	leader	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	members	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	armor-features	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	favored-weapon	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	reckoning	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	opening	print	Path of the Hellknight p. 15, bounded printed order material.
+ref/hkorder/order-of-the-chain	tenets	print	Path of the Hellknight p. 15, bounded printed order material.
+ref/hkorder/order-of-the-chain	boons	print	Path of the Hellknight p. 10, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-chain	taken-alive	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	pierce-disguise	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-chain	true-identities	print	Path of the Hellknight p. 10, bounded printed order material.
+ref/hkorder/order-of-the-gate	symbol	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	headquarters	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	leader	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	members	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	armor-features	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	favored-weapon	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	reckoning	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	opening	print	Path of the Hellknight p. 21, bounded printed order material.
+ref/hkorder/order-of-the-gate	tenets	print	Path of the Hellknight p. 21, bounded printed order material.
+ref/hkorder/order-of-the-gate	boons	print	Path of the Hellknight p. 16, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-gate	focus-of-mind	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	armored-spellcasting	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-gate	unfathomable-gaze	print	Path of the Hellknight p. 16, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	symbol	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	headquarters	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	leader	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	members	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	armor-features	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	favored-weapon	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	reckoning	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	opening	print	Path of the Hellknight p. 27, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	tenets	print	Path of the Hellknight p. 27, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	boons	print	Path of the Hellknight p. 22, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-godclaw	pentamic-zeal	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	tireless-judgment	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-godclaw	blessing-of-the-five	print	Path of the Hellknight p. 22, bounded printed order material.
+ref/hkorder/order-of-the-nail	symbol	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	headquarters	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	leader	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	members	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	armor-features	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	favored-weapon	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	reckoning	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	opening	print	Path of the Hellknight p. 33, bounded printed order material.
+ref/hkorder/order-of-the-nail	tenets	print	Path of the Hellknight p. 33, bounded printed order material.
+ref/hkorder/order-of-the-nail	boons	print	Path of the Hellknight p. 28, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-nail	domination	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	identification	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-nail	end-superstition	print	Path of the Hellknight p. 28, bounded printed order material.
+ref/hkorder/order-of-the-pyre	symbol	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	headquarters	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	leader	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	members	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	armor-features	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	favored-weapon	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	reckoning	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	opening	print	Path of the Hellknight p. 39, bounded printed order material.
+ref/hkorder/order-of-the-pyre	tenets	print	Path of the Hellknight p. 39, bounded printed order material.
+ref/hkorder/order-of-the-pyre	boons	print	Path of the Hellknight p. 34, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-pyre	favored-cult	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	immolation	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-pyre	quell-zealotry	print	Path of the Hellknight p. 34, bounded printed order material.
+ref/hkorder/order-of-the-rack	symbol	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	headquarters	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	leader	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	members	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	armor-features	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	favored-weapon	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	reckoning	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	opening	print	Path of the Hellknight p. 45, bounded printed order material.
+ref/hkorder/order-of-the-rack	tenets	print	Path of the Hellknight p. 45, bounded printed order material.
+ref/hkorder/order-of-the-rack	boons	print	Path of the Hellknight p. 40, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-rack	mute	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	dismantle	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-rack	ruin	print	Path of the Hellknight p. 40, bounded printed order material.
+ref/hkorder/order-of-the-scourge	symbol	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	headquarters	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	leader	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	members	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	armor-features	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	favored-weapon	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	reckoning	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	opening	print	Path of the Hellknight p. 51, bounded printed order material.
+ref/hkorder/order-of-the-scourge	tenets	print	Path of the Hellknight p. 51, bounded printed order material.
+ref/hkorder/order-of-the-scourge	scourge	print	Path of the Hellknight p. 48, bounded printed order material.
+ref/hkorder/order-of-the-scourge	boons	print	Path of the Hellknight p. 46, printed Boons heading with existing linked label.
+ref/hkorder/order-of-the-scourge	spill-guilty-blood	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	terrible-justice	print	Path of the Hellknight p. 46, bounded printed order material.
+ref/hkorder/order-of-the-scourge	reason-to-fear	print	Path of the Hellknight p. 46, bounded printed order material.

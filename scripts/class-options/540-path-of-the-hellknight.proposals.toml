@@ -151,3 +151,521 @@ print = "As a standard action, you can call upon [Torag](ref/faith/torag)'s prot
 id = "ref/mystery/godclaw"
 anchor = "sec-final-revelation"
 print = "Upon reaching 20th level, you can cast _[detect chaos](ref/spell/detect-chaos)_, _[detect law](ref/spell/detect-law)_, and _[discern lies](ref/spell/discern-lies)_ at will as [spell-like abilities](ref/umr/spell-like-abilities), using your oracle level as your caster level. You no longer take armor check penalties for wearing armor, and your armor's maximum Dexterity bonus increases by 5. Once per day, you can cast _[crushing hand](ref/spell/crushing-hand)_ as a [spell-like ability](ref/umr/spell-like-abilities) without requiring a focus component, treating your oracle level as your caster level. This hand manifests as a massive, spiked gauntlet."
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "symbol"
+print = "hand wrapped in chains."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "headquarters"
+print = "Citadel Gheradesca, near Corentyn."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "leader"
+print = "Lictor Uro Adom (LN male human fighter 5/Hellknight (ISWG) 7)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "members"
+print = "guards, sleuths, trackers, victims of outlaws."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "armor-features"
+print = "lock-and-chain design, manacle-like gauntlets, helms reminiscent of iron prisoners' masks."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "favored-weapon"
+print = "flail."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "reckoning"
+print = "Crush your limbs with tightened chains. Gain a +2 bonus on combat maneuver checks when attempting to [disarm](ref/rule/disarm), [grapple](ref/rule/grapple), or [trip](ref/rule/trip) opponents."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "opening"
+print = "Hellknights of the Chain value social order and responsibility, seeking to root out anarchists and fugitives. They have reputations as relentless hunters who drag lawbreakers away in chains. These Hellknights keep meticulous count of the number of criminals they've brought to justice; they never abandon the pursuit of a fugitive, and they believe everyone has a specific, crucial role to play in society."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "tenets"
+print = '''
+Order of the Scourge Hellknights work to uphold the following tenets.
+
+- I will remove those who create barriers to the people's future greatness.
+- My desires are secondary to the good of my order, my nation, and my people. They will not distract me from my tasks.
+- I will remove the foes of the people, both those who call themselves enemies and who call themselves friends.
+- My quarry and my captives are my charges. I am responsible for their deeds, their lives, and their deaths.
+- Those in my charge deserve neither mercy nor cruelty.
+- I will warden first and judge second. I will uphold the law, no matter the cost.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "taken-alive"
+print = "You are an expert in hunting your quarry and capturing it alive. You take no penalty on attack rolls for using a flail to deal nonlethal damage. Additionally, while performing your reckoning, you can focus on understanding one specific individual. For the next 24 hours, you gain a +4 bonus on [Perception](ref/skill/perception), [Sense Motive](ref/skill/sense-motive), and [Survival](ref/skill/survival) checks that relate to noticing, seeing through the disguises of, interrogating others about the location of, or tracking that individual, or any activity directly related to doing so."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "pierce-disguise"
+print = "You are suspicious of everyone, and your wariness grants you senses others do not have. You can use _[true seeing](ref/spell/true-seeing)_ as a [spell-like ability](ref/umr/spell-like-abilities) for a number of minutes each day equal to half your character level. These minutes do not need to be used consecutively, but they must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-chain"
+anchor = "true-identities"
+print = "You are not easily fooled by those who would hide their true natures. You gain a +4 bonus on Will saving throws to disbelieve illusions. Three times per day, when you successfully disbelieve an illusion that has a duration of longer than instantaneous (normally or using _[true seeing](ref/spell/true-seeing)_), you can attempt to dispel the illusion as a free action. Treat this as a targeted dispel, as per the spell _[dispel magic](ref/spell/dispel-magic)_, but targeting only illusions and with your caster level equal to your character level."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "symbol"
+print = "infernal eye staring out from a swirling portal."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "headquarters"
+print = "Citadel Enferac, east of Pezzack."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "leader"
+print = "Vicarius Giordano Torchia (LE male human wizard 11/Hellknight (ISWG) 2)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "members"
+print = "devil worshipers, intellectuals, planar-blooded outcasts, spellcasters."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "armor-features"
+print = "helm with a vortex-like pattern, crimson robes."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "favored-weapon"
+print = "[dagger](ref/eq-weapon/dagger)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "reckoning"
+print = "Etch complex symbols of penitence into your flesh with a dagger. Gain a +4 bonus on Will saving throws to resist divination spells and [spell-like abilities](ref/umr/spell-like-abilities)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "opening"
+print = "Order of the Gate Hellknights seek to curb and prevent lawlessness through magic and manipulation. They have reputations as mysterious, emotionless, and sometimes cruel magic-users. Many are convinced that the Order of the Gate's Hellknights are spying on them or already know their secrets. Sometimes this fear is true, as the order's members prefer preventing crime to punishing it and often use manipulation, information-gathering, and spying to further their agenda."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "tenets"
+print = '''
+Individual Order of the Gate Hellknights work to uphold the following tenets.
+
+- Lawlessness is a failing of the leaderless and unwatched. I will mind those who would go unnoticed.
+- My power is a gift, not to me, but to the world. It is my responsibility to use it to forge greatness.
+- I will pursue perfection, ever knowing that I will truly master nothing.
+- Knowledge is not the same as wisdom. I will hone my iron judgment upon the stones of experience and worldliness.
+- There is cleverness in chaos. There is deceit in ruin. I will never underestimate either.
+- My face must be forged of iron. It must never crack, regardless of the circumstance.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "focus-of-mind"
+print = "You gain one gaze ability from the list detailed as part of the assiduous gaze class feature of the [Hellknight signifer](ref/pclass/hellknight-signifer) prestige class (Pathfinder Campaign Setting: Paths of Prestige 29). You can choose only a gaze that a Hellknight signifer could choose at 4th level. If you already have the assiduous gaze ability, you can select one additional gaze. Additionally, if you do not already have one, you receive the mask described in the prestige class's signifer mask class feature (and also detailed on page 63), as well as the benefits of the Hellknight signifer prestige class's signifer mask supernatural ability; you must be wearing a [signifer mask](ref/eq-misc/signifer-mask) to use this ability."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "armored-spellcasting"
+print = "You have mastered the delicate and yet taxing art of casting spells in your Hellknight armor. You can ignore the spell failure chance of any armor with \"Hellknight\" in the name."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-gate"
+anchor = "unfathomable-gaze"
+print = "You are able to focus your staunch Hellknight training into a spell-like ritual that allows you to glean information that could be vital to your mission of enforcing the law. Once per day, while wearing a signifer mask, you can use _[vision](ref/spell/vision)_ as a [spell-like ability](ref/umr/spell-like-abilities), treating your total character level as your caster level. Unlike casting the spell normally, you are not fatigued after this ability is complete, as your training allows you to shake off what might tire lesser individuals."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "symbol"
+print = "five-pointed iron star."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "headquarters"
+print = "Citadel Dinyar, in the Aspodell Mountains."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "leader"
+print = "Lictor Resarc Ountor (LN male fighter 4/cleric 2/Hellknight (ISWG) 6)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "members"
+print = "crusaders, religious zealots."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "armor-features"
+print = "breastplate with clawlike vambraces, clawlike helm."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "favored-weapon"
+print = "[morningstar](ref/eq-weapon/morningstar)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "reckoning"
+print = "Flagellate yourself with a five-tailed lash. Whenever you are the target of a lawful divine caster's spell that heals hit point damage, you heal 1 additional point per die rolled. Additionally, if you cast divine spells, you can use the holy symbols of Abadar, Asmodeus, Iomedae, Irori, and Torag interchangeably."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "opening"
+print = "Order of the Godclaw Hellknights enforce law with a crusader's zeal, going where they're needed most in the fight against the forces of chaos. They know no bounds or borders in the quest for absolute order. To Hellknights of the Godclaw, the cause of order is a holy mandate for which they will travel far to battle chaos in lands that know little of civilization. To others, these Hellknights' faith is likely inexplicable—some believe the members of the order are experts in all five individual faiths or even that they are heretics."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "tenets"
+print = '''
+Individual Order of the Godclaw Hellknights work to uphold the following tenets.
+
+- I will eliminate chaos, whatever its form and wherever it exists, resting only when the world is right.
+- I will destroy those who root lawlessness in weak hearts and minds.
+- I will strive to be worthy of not one, but five.
+- I will seek the great principles behind life, the truths spoken through many voices.
+- I will be a paragon of order—an unassailable example that others might follow.
+- I will commit what I don't know or can't understand to the judgment of the five.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "pentamic-zeal"
+print = "You can cast _[bane](ref/spell/bane)_, _[bless](ref/spell/bless)_, _[tireless pursuit](ref/spell/tireless-pursuit)_ (APG), or _[wrath](ref/spell/wrath)_ (APG) as a [spell-like ability](ref/umr/spell-like-abilities) three times per day, with your effective CL equal to your character level."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "tireless-judgment"
+print = "Three times per day as a swift action, you can gain a +3 sacred bonus on attack rolls, and a +6 sacred bonus to confirm critical hits. At 20th level, you can use this ability four times per day, and the bonuses increase to +4 and +8. Otherwise, this functions as the [inquisitor's](ref/class/inquisitor) justice judgment (APG). If you already have access to [judgments](ref/ability/judgments), you can use the justice judgment three times per day (four times at 20th level) without it counting toward your daily uses, or you can add the justice judgment's effects to another judgment without it counting as a second or third judgment."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-godclaw"
+anchor = "blessing-of-the-five"
+print = "Once per day as a standard action, you can brandish a holy symbol to heal all living creatures in a 30-foot-radius [burst](ref/misc/burst) centered on you. Creatures in the area heal 10d6 points of damage. You can choose up to three creatures in the area that are not healed. Additionally, if a creature in the area has died within 1 round and this brings its hit point total to a negative amount less than its Constitution score, the creature returns to life and [stabilizes](ref/misc/stable). This ability can only revive one creature per use, and a revived creature gains a temporary [negative level](ref/rule/energy-drain-and-negative-levels) that lasts for 1 day. This ability cannot be modified using any feats or other abilities that affect channeled energy."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "symbol"
+print = "thick nails forming a sunburst."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "headquarters"
+print = "Citadel Vraid, near Korvosa."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "leader"
+print = "Lictor Severs \"Boneclaw\" DiViri (LE male fighter 4/rogue 2/Hellknight (ISWG) 4)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "members"
+print = "frontiersmen, settlers, victims of barbarian and monster attacks."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "armor-features"
+print = "breastplate emblazoned with a fiendish face, horned helm."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "favored-weapon"
+print = "[lance](ref/eq-weapon/lance) or [halberd](ref/eq-weapon/halberd)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "reckoning"
+print = "Pierce your flesh with sharp metal. Gain a +4 bonus on [Knowledge (geography)](ref/skill/knowledge-geography) checks. Additionally, if you are trained in Knowledge (geography), you automatically succeed at attempts to use that skill to identify a creature's ethnicity or accent, as long as you are familiar with that ethnicity or accent."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "opening"
+print = "Order of the Nail Hellknights idealize the civilized society of southern Avistan and seek to unite all people in advancing that cultural baseline. In fact, the Order of the Nail's members preach that anyone who doesn't embrace Chelish culture is a criminal and heathen who must be destroyed. The order's members idealize the lifestyles and challenges of frontier settlers, no matter the displacement, indignation, or cruelty they might visit on those who were there before."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "tenets"
+print = '''
+Individual Order of the Nail Hellknights work to uphold the following tenets.
+
+- I will strike against civilization's foes, braving both thicket and darkness.
+- I will rid the world of threats to civilization and make it fit for the law to flourish.
+- I will fear no creature, though the enemies of order are terrible.
+- I will not be merciful, though the enemies of order may bear familiar guises—and may even be individuals I have considered dear.
+- I will seek allies and advantage, confounding luck with wisdom.
+- I will be the face that monsters dread: fierce, sharp, and unflinching.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "domination"
+print = "Select a creature type from the ranger [favored enemies](ref/ability/favored-enemy) table. You treat that creature type as your favored enemy, as per the ranger ability. If you choose humanoid (human), you can select one of the following ethnicities: Kellid, Mwangi, Shoanti, or Ulfen (or another clannish or tribal ethnicity, at the GM's discretion). If you choose an ethnicity, the bonuses on skill checks, weapon attack, and weapon damage rolls increase to +4, but you do not gain any bonuses against other humans. These bonuses stack with any favored enemy bonuses gained from other classes."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "identification"
+print = "Three times per day as a swift action, you can choose a living creature within sight and know its creature type, ethnicity (if any), and alignment. Additionally, for a number of hours equal to your character level, that creature is treated as though you had cast the spell _[status](ref/spell/status)_ upon it. Though unaware of your probing, the target can attempt a Will saving throw to negate this ability (DC = 10 + 1/2 your Hit Dice + your Charisma modifier). Spells such as _[undetectable alignment](ref/spell/undetectable-alignment)_ may prevent a portion of this information from being gleaned, while spells such as _[nondetection](ref/spell/nondetection)_ stymie this effect entirely. This is a divination effect."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-nail"
+anchor = "end-superstition"
+print = "Once per day, you can cast _[mage's disjunction](ref/spell/mages-disjunction)_, using your character level as your caster level."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "symbol"
+print = "tower rising from flames."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "headquarters"
+print = "Citadel Krane, near Ostenso."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "leader"
+print = "Lictor Rouen Stought (LN female human ranger 6/Hellknight (ISWG) 4)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "members"
+print = "atheists, former cultists, members of mainstream religions, victims of dangerous radicals."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "armor-features"
+print = "bladed armor, horned and skull-like helm."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "favored-weapon"
+print = "[glaive](ref/eq-weapon/glaive)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "reckoning"
+print = "Burn yourself over an open flame. Once per day as an immediate action, you can gain fire [resistance](ref/umr/resistance) 10 for 10 minutes. This does not stack with _[resist energy](ref/spell/resist-energy)_ or any other abilities that provide fire resistance and overlaps with protection from energy."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "opening"
+print = "Hellknights of the Order of the Pyre seek to combat outlandish faiths and beliefs, preventing them from gaining purchase in the Inner Sea region. They are cult hunters first and foremost, but also fight to repress other philosophies they deem dangerous. These Hellknights hate and vocally condemn cultists, priests of rare religions, and followers of mystical orders."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "tenets"
+print = '''
+Order of the Pyre Hellknights work to uphold the following tenets.
+
+- I will not tolerate the weight of unfit gods upon mortal shoulders.
+- My fire will burn those thickets of philosophy that crowd the path of progress.
+- Blasphemy knows no borders—land or sea. I will pursue it where I must, and where I find it, I will be relentless.
+- Zealots walk the path of destruction, regardless of the names on their lips.
+- I will not mistake clever trickery for power or power for divinity.
+- Manipulators of divine magic and esoteric eldritch powers must prove their trustworthiness to me, for trust breeds dangerous complacency.
+- I will focus my iron scrutiny on any faith I find appealing. Whatever I worship must be worthy of me.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "favored-cult"
+print = "You can hone your skills to become a bane to those who worship a divinity you hate. Each day while performing your obedience, choose a divine power that grants four or fewer domains. You gain +2 bonus on [Intimidate](ref/skill/intimidate), [Knowledge](ref/skill/knowledge-all), [Sense Motive](ref/skill/sense-motive), and [Survival](ref/skill/survival) checks against those who worship that power. Additionally, you get a +1 bonus on weapon attack rolls and weapon damage rolls against the worshipers of that deity."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "immolation"
+print = "You can channel your wrath into power that can scorch your foes. Once per day, you can cast _[delayed blast fireball](ref/spell/delayed-blast-fireball)_ using your character level as your caster level."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-pyre"
+anchor = "quell-zealotry"
+print = "You can tear the divine power from the grasp of those who would use it to stand against you. Once per day as a standard action, you can target a divine spellcaster within 100 feet. If your target fails a Will saving throw (DC = 10 + 1/2 your Hit Dice + your Charisma bonus), it loses access to any spellcasting and all the supernatural and [spell-like abilities](ref/umr/spell-like-abilities) it gains from any of its divine spellcasting classes for a number of rounds equal to [half](ref/misc/fractions-and-rounding) your character level. When a creature under the effects of this ability tries to use an ability to which it no longer has access, instead of its god's favor, it feels only a profound, black emptiness, as if its deity no longer existed."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "symbol"
+print = "a spiked wheel."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "headquarters"
+print = "Citadel Rivad, near Westcrown."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "leader"
+print = "Lictor Darcyne Wrens (LN female human sorcerer 10/Hellknight (ISWG) 1)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "members"
+print = "denigrators of art and poetry, patriots, technology-haters, traditionalists."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "armor-features"
+print = "muscular design, sleek helm, flayed cloak."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "favored-weapon"
+print = "[longsword](ref/eq-weapon/longsword) or [whip](ref/eq-weapon/whip)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "reckoning"
+print = "Endure internal burns. Gain a +4 bonus on Fortitude saving throws to resist poison. This increases to +6 against ingested poisons."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "opening"
+print = "Order of the Rack Hellknights hate wastefulness of both thought and deed. They crush pointless dreams, end rebellions, and trample frivolous or dangerous inventions. They also closely observe individuals, seeking hints of destructive ambitions and wasteful vices, and are skilled at destroying seditious writing and strange inventions."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "tenets"
+print = '''
+Order of the Rack Hellknights work to uphold the following tenets.
+
+- I will seek the chaos that manifests in common words and thoughts.
+- Those who lack direction will find guidance by my hand—whether the palm or the fist.
+- I will take the tools from the grasp of those who would craft their own dooms, whether they would do so intentionally or unintentionally.
+- Though the flag of no nation has my alliance, every rebel is my foe.
+- My discipline is the same as my honor. I will make myself worthy of our brethren's tradition of greatness.
+- My mere presence will represent the pinnacle of orderliness. I will save my words and deeds for when they are needed most.
+- I will not allow the shedding of tears to rust the wheels of progress.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "mute"
+print = "Three times per day as a standard action, you can target a single creature within 100 feet. If the creature fails a Will saving throw (DC = 10 + 1/2 your Hit Dice + your Charisma modifier), the creature cannot make any sounds for a number of rounds equal to your character level. This prevents the target from speaking, otherwise making noise, casting spells with verbal components, and using similar abilities with auditory effects. Each round on its turn, the target can attempt a new saving throw to end the effect. This effect is [dismissable](ref/misc/dismissible). It does not make the target immune to sonic or language-based attacks, spells, or effects."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "dismantle"
+print = "Once per day as a standard action, you can cause a cloud of thick, brown fog to arise from a chosen point within 200 feet. This cloud functions as per _[fog cloud](ref/spell/fog-cloud)_, using your character level as your caster level, except the fog [spreads](ref/misc/spread) in a 10-foot radius, and every creature or object within is affected as per _[rusting grasp](ref/spell/rusting-grasp)_, without any touch attacks required. Attended metal objects, including weapons and armor, receive a Fortitude saving throw to negate this effect using their wielder's Fortitude saving throw bonus (DC = 10 + 1/2 your Hit Dice + your Charisma modifier). Creatures within the cloud are affected by the rusting effect only once, not every round, but creatures that move back into the area are exposed again. You and your possessions can enter the cloud and not be affected. This effect is dismissable."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-rack"
+anchor = "ruin"
+print = "Once per day as a standard action, you can use _[greater shout](ref/spell/shout-greater)_ as a [spell-like ability](ref/umr/spell-like-abilities) (DC = 18 + your Charisma modifier)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "symbol"
+print = "star of bleeding lashes."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "headquarters"
+print = "Citadel Demain, near Egorian."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "leader"
+print = "Lictor Toulon Vidoc (LN male human rogue 2/fighter 4/Hellknight (ISWG) 10)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "members"
+print = "constables, informants, the poor, victims of organized crime."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "armor-features"
+print = "serrated breastplate, horned helm."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "favored-weapon"
+print = "[heavy mace](ref/eq-weapon/heavy-mace), scourge (see page 48), or [whip](ref/eq-weapon/whip)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "reckoning"
+print = "Lash yourself with a scourge or whip. Take 1 fewer point of [bleed](ref/rule/bleed) damage per round when you are affected by an ability or effect that causes bleed damage and gain a +4 bonus on [Heal](ref/skill/heal) checks to stop bleeding."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "opening"
+print = "Hellknights of the Scourge seek out corruption within order and laws not fit for the lawful. They question and seek to determine the difference between what is legal and what is for the greater good—owing allegiance to no one nation or ruler. Their quests for order often take them places that other Hellknights cannot tread, both physically and philosophically. As a result, their commitment to the Measure and the Chain must be beyond reproach."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "tenets"
+print = '''
+Order of the Scourge Hellknights work to uphold the following tenets.
+
+- I will hunt down those who pervert the law to serve selfish ends.
+- Laws are not lawful merely by virtue of being laws; they must be examined lest they be corrupted.
+- Those who don't fear justice will fear me.
+- A broken law is a broken vow, and penance must be paid in blood.
+- My fist will strike only the enemies of order, not their neighbors if they are innocents.
+- I will be mindful of danger, for every street and hall is a battlefield.
+- In my armor or without it, I am first and always a Hellknight.'''
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "scourge"
+print = "A scourge—also known as a [cat-o'-nine-tails](ref/eq-weapon/cat-o-nine-tails)—can be used in combat. When used as an actual weapon, it functions as a light melee martial weapon that costs 1 gp and weighs 1 pound. A Small scourge deals 1d3 points of slashing damage, while a Medium scourge deals 1d4 points of slashing damage. It has a ×2 critical modifier and the disarm and nonlethal special abilities. Most scourges consist mainly of knotted lengths of leather, though those utilized by Hellknights of the Scourge often have tiny metal barbs or sculpted tokens woven into them—painful trophies symbolizing an individual Hellknight's victories and failures."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "boons"
+print = ""
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "spill-guilty-blood"
+print = "The end of a lawbreaker invigorates you like nothing else. Twice per day, you can cast _[death knell](ref/spell/death-knell)_ as a [spell-like ability](ref/umr/spell-like-abilities), using your character level as your caster level (DC = 12 + your Charisma modifier). If you do not have a caster level, instead of a +1 increase in effective caster level, this ability provides you a +1 bonus on attack and damage rolls for 10 minutes per Hit Die of the target. If you have a caster level, you can choose to gain this bonus on attack and damage rolls instead of to your effective caster level."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "terrible-justice"
+print = "You end a foe's life with a brutal display of force. Three times per day, when you perform a coup de grace, all foes within 30 feet must succeed at a Will saving throw or be affected as per the spell _[fear](ref/spell/fear)_ (DC = 14 + your Charisma modifier)."
+
+[[entry]]
+id = "ref/hkorder/order-of-the-scourge"
+anchor = "reason-to-fear"
+print = "You fear nothing, as you know you are a source of nightmares. You are immune to fear (magical or otherwise). Three times per day, when you are the target of a fear effect or within a fear effect's area, you can target the creature from which the fear effect originated with a _[phantasmal killer](ref/spell/phantasmal-killer)_ spell effect (DC = 14 + your Charisma modifier) as a free action when you strike it with a weapon. You must deal at least 1 point of damage to use this ability. This functions in all other ways as if your weapon were a [spell storing](ref/magic-enh/spell-storing) weapon with a _[phantasmal killer](ref/spell/phantasmal-killer)_ spell stored within."
