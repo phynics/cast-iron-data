@@ -13,15 +13,14 @@ page = "61"
 [fields]
 kind = "class_option"
 group = "summoner-evolution"
+ability_type = "Ex"
 +++
 
-**Slam (Ex)**
+1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
 
-**Ability:** An eidolon can deliver a devastating [slam attack](ref/umr/natural-attacks). This
-attack is a primary attack. The slam deals 1d8 points of damage (2d6 if Large, 2d8 if Huge).
-
-**Prereq:** [Limbs](ref/evolution/limbs) (arms) evolution, or its base form has
-[claws](ref/evolution/claws) (this evolution replaces the claws)
-
-**Special:** This evolution can be selected more than once, but the eidolon must possess an equal
-number of the _limbs_ evolution.
+An eidolon can deliver a devastating [slam attack](ref/umr/natural-attacks). This attack is a
+primary attack. The slam deals 1d8 points of damage (2d6 if Large, 2d8 if Huge). The eidolon must
+have the [limbs](ref/evolution/limbs) (arms) evolution to take this evolution. Alternatively, the
+eidolon can replace the [claws](ref/evolution/claws) from its base form with this slam attack (this
+still costs 1 evolution point). This evolution can be selected more than once, but the eidolon must
+possess an equal number of the [limbs](ref/evolution/limbs) evolution.

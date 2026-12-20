@@ -13,12 +13,9 @@ page = "66"
 [fields]
 kind = "class_option"
 group = "witch-hex"
+ability_type = "Su"
 +++
 
-**Disguise (Sp)**
-
-**Ability:** A witch can change her appearance, as if using
-[disguise self](ref/spell/disguise-self).
-
-**Usage:** 1 hour/day per witch level; these hours need not be consecutive, but must be spent in
-1-hour increments
+A witch can change her appearance for a number of hours equal to her class level, as if using
+_[disguise self](ref/spell/disguise-self)_. These hours do not need to be consecutive, but they must
+be spent in 1-hour increments.

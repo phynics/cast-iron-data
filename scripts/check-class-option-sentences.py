@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import re
 import sys
@@ -118,6 +119,34 @@ def self_test() -> int:
         (sentences("### Revelations\n\nThe first option.\n\n#### Final Revelation {#sec-final-revelation}\n\nThe last option."),
          ["The first option.", "The last option."]),
     ]
+    book = "core-rulebook"
+    eid = "ref/sorcbloodline/draconic"
+    anchor = "sec-linnorm-wildblooded-mutation"
+    proposal = "This variant replaces claws.\n\n#### Bloodline Powers\n\nThe power deals damage."
+    body = ("**Claws (Su)**\n\n**Ability:** You gain claws.\n\n"
+            f"### Linnorm (Wildblooded Mutation) {{#{anchor}}}\n\n{proposal}\n\n"
+            "### Editorial note\n\nThis lies outside the variant.")
+    entry = argparse.Namespace(id=eid, body=body)
+    _, span = RULES.powers_of(entry)[0]
+    variant = dict(anchor=anchor, shape="variant", status="written", span_sha256="", book="ultimate-magic", page="71",
+                   print_sha256=hashlib.sha256(proposal.encode()).hexdigest())
+    held = dict(anchor="claws", shape="multi", status="hold", span_sha256=span)
+    props = [{"anchor": anchor, "print": proposal}]
+    checks.append((RULES.partial_variant_body(entry, book, [variant, held], props, anchor), (proposal, proposal)))
+    for invalid_entry, invalid_rows, invalid_props in (
+        (argparse.Namespace(id=eid, body=body.replace(f"{{#{anchor}}}", "{#wrong}")), [variant, held], props),
+        (argparse.Namespace(id=eid, body=body + f"\n\n### Again {{#{anchor}}}"), [variant, held], props),
+        (argparse.Namespace(id=eid, body=body.replace("The power deals damage.", "**Effect:** Extra import.")), [variant, held], props),
+        (entry, [variant, {**held, "status": "written"}], props),
+        (entry, [variant, {**held, "span_sha256": "foreign span"}], props),
+        (entry, [variant, held], [{"anchor": anchor, "print": "Unbound text."}]),
+    ):
+        try:
+            RULES.partial_variant_body(invalid_entry, book, invalid_rows, invalid_props, anchor)
+        except ValueError:
+            checks.append((True, True))
+        else:
+            checks.append((False, True))
     for actual, expected in checks:
         if actual != expected:
             raise AssertionError(f"sentence-check self-test: got {actual!r}, expected {expected!r}")
@@ -201,7 +230,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corpus", nargs="?", default=str(Path(__file__).resolve().parent.parent))
     parser.add_argument("--book", default="advanced-class-guide")
-    parser.add_argument("--entry", action="append", help="check this exact written entry ID (repeatable)")
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument("--entry", action="append", help="check this exact written entry ID (repeatable)")
+    scope.add_argument("--variant", action="append", metavar="ENTRY#ANCHOR",
+                       help="check an approved written variant within a held parent (repeatable)")
     parser.add_argument("--self-test", action="store_true")
     args = parser.parse_args()
     if args.self_test:
@@ -214,6 +246,27 @@ def main() -> int:
         by_entry.setdefault(row["entry"], []).append(row)
     written = {eid: rows for eid, rows in by_entry.items() if any(r["status"] == "written" for r in rows)}
     entries = {e.id: e for e in RULES.load_class_options(corpus, args.book)}
+    if args.variant:
+        failed = False
+        for selector in dict.fromkeys(args.variant):
+            eid, sep, anchor = selector.partition("#")
+            if not sep or eid not in entries:
+                parser.error(f"invalid variant selector {selector!r}; expected a known ENTRY#ANCHOR")
+            try:
+                printed, body = RULES.partial_variant_body(entries[eid], args.book, by_entry.get(eid, []),
+                                                           proposals.get(eid, []), anchor)
+            except ValueError as error:
+                print(f"error: {error}")
+                failed = True
+                continue
+            totals, mismatched = compare_spans(printed, body, set())
+            p_to_e, n_printed, e_to_p, n_actual = totals
+            same = bool(n_printed) and not mismatched and RULES.norm(printed) == RULES.norm(body)
+            failed |= not same
+            result = "verified" if same else "mismatch"
+            print(f"{selector}: {result}, proposal → entry {p_to_e}/{n_printed}, "
+                  f"entry → proposal {e_to_p}/{n_actual}; parent held")
+        return int(failed)
     if args.entry:
         missing = set(args.entry) - written.keys()
         if missing:

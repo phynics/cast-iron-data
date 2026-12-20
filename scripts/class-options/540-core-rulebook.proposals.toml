@@ -4847,16 +4847,6 @@ print = "Whenever you cast a spell with an energy descriptor that matches your d
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
-anchor = "replacement-bloodline-arcana"
-print = "Whenever you cast a spell with an energy descriptor that matches your linnorm bloodline's energy type, you gain a natural armor bonus equal to the spell's level for 1d4 rounds."
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
-anchor = "elemental-spit"
-print = "Starting at 1st level, you can fire an elemental ray that matches your linnorm bloodline's energy type as a standard action, targeting any foe within 30 feet as a ranged touch attack. The ray deals 1d6 points of damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces claws."
-
-[[entry]]
-id = "ref/sorcbloodline/draconic"
 anchor = "esoteric-dragons"
 print = "Though many of the enigmatic esoteric dragons remain aloof or intentionally distant from mortal affairs, occult dragons are the most likely to imprint their bloodline onto humanoids. Often such draconic blood is the result of ongoing experimentation. Scions of other esoteric dragons are far more unusual; such bloodlines usually result from explorers traveling the realms where these distant dragons dwell and being exposed to some spectacular and ill-understood power.\n\n**Variant Bloodline Arcana:** When selecting spells known, you can choose spells from the psychic class spell list (_Pathfinder RPG Occult Adventures_ 69). The psychic spells you select must normally be unavailable to your class. You can know only a number of psychic spells equal to the highest level spell you can cast from your class spell list, based on your current class level. When you're casting these spells, they function as psychic magic instead of arcane. You use thought and emotion components (_Occult Adventures_ 144) instead of verbal and somatic components when casting these spells. Dragon Type Energy Type Breath Shape Astral Bludgeoning 60-foot line Dream Electricity 30-foot cone Etheric Bludgeoning 60-foot line Nightmare Acid 30-foot cone Occult Cold or fire 30-foot cone \\* Choose one when the bloodline is first selected."
 
@@ -4886,7 +4876,7 @@ Born from the elemental planes or the Shadow Plane, primal dragons are infused w
 
 [[entry]]
 id = "ref/sorcbloodline/draconic"
-anchor = "linnorm-wildblooded-mutation"
+anchor = "sec-linnorm-wildblooded-mutation"
 print = '''
 Your draconic heritage stems from a mighty, primordial linnorm rather than from the more common, somewhat civilized dragons.
 
@@ -4894,9 +4884,11 @@ Your draconic heritage stems from a mighty, primordial linnorm rather than from 
 
 **Bloodline Arcana:** Whenever you cast a spell with an energy descriptor that matches your linnorm bloodline's energy type, you gain a natural armor bonus equal to the spell's level for 1d4 rounds.
 
-**Bloodline Powers:** True dragons blast their foes with rays of energy.
+#### Bloodline Powers
 
-**Elemental Spit (Su):** Starting at 1st level, you can fire an elemental ray that matches your linnorm bloodline's energy type as a standard action, targeting any foe within 30 feet as a ranged touch attack. The ray deals 1d6 points of damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces claws.'''
+True dragons blast their foes with rays of energy.
+
+**Elemental Spit (Su):** Starting at 1st level, you can fire an elemental ray that matches your linnorm bloodline's energy type as a standard action, targeting any foe within 30 feet as a ranged touch attack. The ray deals 1d6 points of damage + 1 [for every two](ref/misc/fractions-and-rounding) sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces claws.'''
 
 [[entry]]
 id = "ref/sorcbloodline/elemental"
@@ -5085,7 +5077,7 @@ Your powers were born of malevolent trickery and shadowy First World magic.
 
 [[entry]]
 id = "ref/sorcbloodline/fey"
-anchor = "sylvan-wildblooded-mutation"
+anchor = "sec-sylvan-wildblooded-mutation"
 print = '''
 Your ties to nature have more to do with creatures than with capriciousness.
 
@@ -5093,11 +5085,13 @@ Your ties to nature have more to do with creatures than with capriciousness.
 
 **Bloodline Arcana:** See bloodline powers.
 
-**Bloodline Powers:** Your magic shows a kinship to that of the beast-talkers and shapechanger fey.
+#### Bloodline Powers
 
-**Animal Companion (Ex):** You gain an animal companion. Your effective druid level for this ability is equal to your sorcerer level - 3 (minimum 1st). This bloodline power counts as your bloodline arcana and also replaces laughing touch.
+Your magic shows a kinship to that of the beast-talkers and shapechanger fey.
 
-**Fey Wings (Su):** At 15th level, you can grow insectlike wings from your back and become one size category smaller (as if you had used _reduce person_), gaining a fly speed of 60 feet with average maneuverability. You can maintain this form for 1 minute per level. This duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces fey magic.'''
+**Animal Companion (Ex):** You gain an [animal companion](ref/sidekick/animal-companion). Your effective druid level for this ability is equal to your sorcerer level – 3 (minimum 1st). This bloodline power counts as your bloodline arcana and also replaces laughing touch.
+
+**Fey Wings (Su):** At 15th level, you can grow insectlike wings from your back and become one size category smaller (as if you had used _[reduce person](ref/spell/reduce-person)_), gaining a fly speed of 60 feet with average maneuverability. You can maintain this form for 1 minute per level. This duration does not need to be consecutive, but it must be used in 1-minute increments. This bloodline power replaces fey magic.'''
 
 [[entry]]
 id = "ref/sorcbloodline/infernal"

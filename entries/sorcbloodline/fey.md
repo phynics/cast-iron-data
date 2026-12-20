@@ -14,7 +14,7 @@ publication = "people-of-the-river"
 page = "11"
 [[sources]]
 publication = "ultimate-magic"
-page = "72"
+page = "73"
 
 [fields]
 kind = "class_option"
@@ -137,38 +137,24 @@ a mind-affecting, illusion (pattern) effect.
 
 **Replaces:** Laughing touch
 
-### Sylvan (Wildblooded Mutation)
+### Sylvan (Wildblooded Mutation) {#sec-sylvan-wildblooded-mutation}
 
 Your ties to nature have more to do with creatures than with capriciousness.
 
-**Replacement Bloodline Arcana**
+**Associated Bloodline:** Fey.
 
-**Info:** See bloodline powers.
+**Bloodline Arcana:** See bloodline powers.
 
-### Bloodline Powers
+#### Bloodline Powers
 
 Your magic shows a kinship to that of the beast-talkers and shapechanger fey.
 
-**Animal Companion (Ex)**
+**Animal Companion (Ex):** You gain an [animal companion](ref/sidekick/animal-companion). Your
+effective druid level for this ability is equal to your sorcerer level – 3 (minimum 1st). This
+bloodline power counts as your bloodline arcana and also replaces laughing touch.
 
-**Gained:** At 1st Level
-
-**Ability:** You gain an [animal companion](ref/sidekick/animal-companion). Your effective druid
-level for this ability is equal to your sorcerer level - 3 (minimum 1st).
-
-**Replaces:** Laughing touch, bloodline arcana
-
-**Special:** This bloodline power counts as your bloodline arcana.
-
-**Fey Wings (Su)**
-
-**Gained:** At 15th Level
-
-**Ability:** You can grow insect-like wings from your back and become one size category smaller (as
-if you had used [reduce person](ref/spell/reduce-person)), gaining a fly speed of 60 feet with
-average maneuverability.
-
-**Usage:** 1 minute/day per sorcerer level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**Replaces:** Fey magic
+**Fey Wings (Su):** At 15th level, you can grow insectlike wings from your back and become one size
+category smaller (as if you had used _[reduce person](ref/spell/reduce-person)_), gaining a fly
+speed of 60 feet with average maneuverability. You can maintain this form for 1 minute per level.
+This duration does not need to be consecutive, but it must be used in 1-minute increments. This
+bloodline power replaces fey magic.
