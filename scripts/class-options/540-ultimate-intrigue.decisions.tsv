@@ -11,9 +11,6 @@ ref/vigtalent/fist-of-the-avenger	fist-of-the-avenger	print	Ultimate Intrigue p.
 ref/vigtalent/foe-collision	foe-collision	print	Ultimate Intrigue p. 13-14: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/heavy-training	heavy-training	print	Ultimate Intrigue p. 14: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/hide-in-plain-sight	hide-in-plain-sight	print	Ultimate Intrigue p. 14: the printed prerequisite is retained under ruling 60.
-ref/vigtalent/inspired-vigilante	inspiration	hold	multi-power: separate reviewed batch
-ref/vigtalent/inspired-vigilante	inspired-vigilante	hold	multi-power: separate reviewed batch
-ref/vigtalent/inspired-vigilante	opening	hold	multi-power: separate reviewed batch
 ref/vigtalent/leave-an-opening	leave-an-opening	print	Ultimate Intrigue p. 13-14: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/mad-rush	mad-rush	print	Ultimate Intrigue p. 15: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/mighty-ambush	mighty-ambush	print	Ultimate Intrigue p. 13-15: the printed prerequisite is retained under ruling 60.
@@ -29,3 +26,4 @@ ref/vigtalent/throat-jab	throat-jab	print	Ultimate Intrigue p. 13-16: the printe
 ref/vigtalent/twisting-fear	twisting-fear	print	Ultimate Intrigue p. 16: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/unkillable	unkillable	print	Ultimate Intrigue p. 16: the printed prerequisite is retained under ruling 60.
 ref/vigtalent/up-close-and-personal	up-close-and-personal	print	Ultimate Intrigue p. 17: the printed prerequisite is retained under ruling 60.
+ref/vigtalent/inspired-vigilante	inspired-vigilante	print	Link left out: The import repeats the rule of the investigator's inspiration, which has its own entry; print only refers to it.

@@ -1,20 +1,6 @@
 entry	anchor	decision	note
 ref/arcanedisc/faith-magic	faith-magic	print	Dropped the imported “Worship a deity” prerequisite because print does not include it.
 ref/arcanedisc/psychic-preparation	psychic-preparation	print	label rows removed; wording unchanged
-ref/blessing/curse	deities	hold	multi-power: separate reviewed batch
-ref/blessing/curse	hexing-attack-minor	hold	multi-power: separate reviewed batch
-ref/blessing/curse	divine-scourge-cleric-archetype	hold	multi-power: separate reviewed batch
-ref/blessing/curse	curser	hold	multi-power: separate reviewed batch
-ref/blessing/curse	divine-hexes	hold	multi-power: separate reviewed batch
-ref/blessing/curse	overseer-sha-m-an-archetype	hold	multi-power: separate reviewed batch
-ref/blessing/curse	controlling-magic	hold	multi-power: separate reviewed batch
-ref/blessing/curse	spirit-surge	hold	multi-power: separate reviewed batch
-ref/blessing/curse	toxicologist-druid-archetype	hold	multi-power: separate reviewed batch
-ref/blessing/curse	expanded-repertoire	hold	multi-power: separate reviewed batch
-ref/blessing/curse	natural-poison-lore	hold	multi-power: separate reviewed batch
-ref/blessing/curse	expert-poisoner	hold	multi-power: separate reviewed batch
-ref/blessing/curse	toxic-shaper	hold	multi-power: separate reviewed batch
-ref/blessing/curse	retributive-curse-major	hold	multi-power: separate reviewed batch
 ref/discovery/alchemical-strike	alchemical-strike	print	Feat head p12/PDF14; the three-sentence Special on p13/PDF15 supplies the discovery permission and calculation, and ends before Disconcerting Stare. The linked feat owns the Combat tag and benefit.
 ref/invtalent/eldritch-conduit	eldritch-conduit	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
 ref/invtalent/innocent-facade	innocent-facade	print	Dropped the imported Underworld Inspiration prerequisite; print states the prerequisite in its sentence.
@@ -36,3 +22,6 @@ ref/talent/spell-storing	spell-storing	print	Dropped the imported Trained in Use
 ref/talent/superior-sniper	superior-sniper	print	Print p. 27 names Expert Sniper (Dirty Tactics Toolbox 10); retained the feat link and dropped the source-book citation beside it.
 ref/talent/the-whole-time	the-whole-time	print	Ruling 69: copied the shared print span verbatim, including print’s class wording and eligible-class sentence.
 ref/talent/unlock-ki	unlock-ki	print	Dropped the imported Has a ki pool prerequisite; print states the prerequisite and the printed ability tag.
+ref/blessing/curse	deities	print	Printed text matches the import.
+ref/blessing/curse	hexing-attack-minor	print	Print has no sentence with a level for Hexing Attack; the import has 1st level.
+ref/blessing/curse	retributive-curse-major	print	Print's wording and order.

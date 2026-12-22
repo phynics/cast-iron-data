@@ -11,394 +11,6 @@ anchor = "shadow-form"
 print = "## New Evolutions\n\nThe following evolutions are available to all summoners.\n\n## 2-Point Evolutions\n\nThe eidolon's body becomes shadowy and more indistinct. This shadow form grants the eidolon constant [concealment](ref/rule/concealment) (20% miss chance), and its melee attacks affect incorporeal creatures as if it had the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon property. The eidolon's melee attacks deal only half damage to corporeal creatures."
 
 [[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "opening"
-print = "free themselves, the weight of slavery still bears down on their souls, making them eager to please and prone to sudden fits of fear. These halflings have the craven and ingratiating alternate racial traits. The following favored options are available to all halflings who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the class reward."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "alchemist"
-print = "Add one extract formula from the alchemist's list to the alchemist's formula book. This formula must be at least one level below the highest formula level the alchemist can create."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "barbarian"
-print = "Add a +1/2 bonus to trap sense or +1/3 to the bonus from the surprise accuracy rage power."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "bard"
-print = "Add +1/2 on Bluff checks to pass secret messages, +1/2 on Diplomacy checks to gather information, and +1/2 on Disguise checks to appear as an elven, half-elven, or human child."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "cavalier"
-print = "Add +1/2 to the cavalier's effective class level for the purposes of determining the damage he deals when making an attack of opportunity against a challenged foe."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "cleric"
-print = "Select one domain power granted at 1st level that is normally usable a number of times per day equal to 3 + the cleric's Wisdom modifier. The cleric adds +1/2 to the number of uses per day of that domain power."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "druid"
-print = "Add a +1/4 luck bonus on the saving throws of the druid's animal companion."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "fighter"
-print = "Add +1 to the fighter's CMD when resisting a trip or grapple attempt."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "gunslinger"
-print = "Add +1/4 to the dodge bonus to AC granted by the nimble class feature (maximum +2) or +1/4 to the AC bonus gained when using the gunslinger's dodge deed."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "inquisitor"
-print = "Add +1/4 to the number of times per day that an inquisitor can change her most recent teamwork feat."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "magus"
-print = "The magus gains 1/6 of a new magus arcana."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "monk"
-print = "Add +1 to the monk's CMD when resisting a grapple and +1/2 to the number of stunning attacks he can attempt per day."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "oracle"
-print = "Add +1/2 to the oracle's level for the purpose of determining the effects of the oracle's curse ability."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "paladin"
-print = "Add +1/2 hit point to the paladin's lay on hands ability (whether using it to heal or harm)."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "ranger"
-print = "Add a +1/4 dodge bonus to Armor Class against the ranger's favored enemies."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "rogue"
-print = "Choose a weapon from the following list: sling, dagger, or any weapon with \"halfling\" in its name. Add a +1/2 bonus on critical hit confirmation rolls with that weapon (maximum bonus +4). This bonus does not stack with Critical Focus."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "sorcerer"
-print = "Select one bloodline power at 1st level that is normally usable a number of times per day equal to 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that bloodline power."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "summoner"
-print = "Add +1 skill rank to the summoner's eidolon."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "witch"
-print = "Add +1/4 to the witch's caster level when determining the effects of the spells granted to her by her patron."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "wizard"
-print = "Add +1/2 to the wizard's effective class level for the purposes of determining his familiar's natural armor adjustment, Intelligence, and special abilities. The following racial order and racial archetypes are available to halflings."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "community-guardian-oracle"
-print = "The community guardian is chosen to protect and succor the weak and innocent within her community. Her calling also allows her to draw upon and focus the collective will in order to achieve those goals. A community guardian has the following class features."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "alignment"
-print = "Any good."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "recommended-mysteries"
-print = "ancestor (_Ultimate Magic_ 53), life, lore, nature."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "class-skills"
-print = "A community guardian adds Knowledge (local), Linguistics, Perception, and Survival to her list of class skills. These replace the additional class skills from her mystery."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "bonus-spells"
-print = "_bless water_ (2nd), _consecrate_ (4th), _remove disease_ (6th), _hallow_ (10th), _heroes' feast_ (12th). These bonus spells replace the oracle's mystery bonus spells from these levels."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "revelations"
-print = '''
-A community guardian must take the following revelations at the listed levels.
-
-_Spirit of Community (Ex)_: As a move action, you call upon the spirits of community. For the next round, you grant every ally within 30 feet a +1 competence bonus on a single skill check (of the ally's choice) that it makes before the end of this revelation's duration. Furthermore, allies within 30 feet can, as a free action, choose to forgo this bonus, and instead grant a single ally a +1 increase to its competence bonus granted by this ability (maximum +5). You can use this ability a number of times per day equal to 3 + your Charisma modifier. You must take this revelation at 1st level.
-
-_Renewing Radiance (Su)_: Once per day you can produce a burst of swirling white light that provides a measure of protection and renewal to allies within 30 feet for 1 round. On their turn, the allies can choose either to gain a +1 sacred bonus to AC for 1 round or to heal a number of hit points equal to 1d6 + your Charisma bonus (their choice). If an ally is dying, it is stabilized instead. At 7th level, the bonus to AC increases to +2, and the healing increases to 2d6 + your Charisma bonus hit points, and at 14th level the bonus to AC increases to +3, and the healing increases to 3d6 + your Charisma bonus hit points. You must take this revelation at 3rd level.'''
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "filcher-rogue"
-print = "A filcher steals valuables without their owners even realizing it. Whether cutting purses in the midst of combat or replacing prized items with fakes under the noses of their owners, the filcher is the master of the quick and quiet steal. A filcher has the following class features."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "quicker-than-the-eye"
-print = "At 2nd level, a filcher develops an amazingly swift and delicate touch. When she uses Sleight of Hand, creatures take a penalty on their Perception checks to notice the attempt equal to half the filcher's class level. The filcher also subtracts her class level from the normal -20 penalty when attempting to make a Sleight of Hand check as a move action instead of as a standard action. Lastly, the filcher can withdraw an object hidden on her person, including a weapon, as a move action instead of the usual standard action. This ability replaces evasion."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "rummage"
-print = '''
-At 3rd level, a filcher learns how to assess the value of items at the quickest glance. She can even make startlingly accurate guesses about particular items merely by observing the bulges they make in pouches, backpacks, or similar containers. She gains a +1 bonus on Appraise checks and an additional +1 bonus every three levels thereafter.
-
-As a swift action, a filcher can make an Appraise check in order to determine the relative value of each object carried by her target (DC = 10 + 1 for every object the filcher is trying to ascertain the relative value of). Though she never learns the actual prices of items when using rummage, she does gain enough information to list these items in order, from the most valuable to the least valuable. She can, by taking a -20 penalty on the check, add to this assessment any items carried by her target that she cannot see. This ability replaces trap sense +1, +2, +3, +4, +5, and +6.'''
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "filch"
-print = "At 4th level, a filcher learns how pluck items off her opponents even in combat. She gains Improved Steal (_Advanced Player's Guide_ 163) as a bonus feat and can use her Sleight of Hand bonus instead of her CMB when performing a steal combat maneuver (_Advanced Player's Guide_ 322). If the filcher gains bonuses on combat maneuver checks from any feats, spells, magic items, or similar effects, they are added to the Sleight of Hand bonus when using the steal maneuver. This ability replaces uncanny dodge."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "superior-filching"
-print = "At 8th level, a filcher becomes a master at separating owners from their property. She gains Greater Steal as a bonus feat, and opponents do not gain a +5 bonus to their CMD when she tries to remove items fastened to them. This ability replaces improved uncanny dodge."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "rogue-talents"
-print = "The following rogue talents complement the filcher archetype: fast stealth, slow reactions (_Core Rulebook_); fast fingers, fast getaway (_Advanced Player's Guide_); black market connections, deft palm (_Ultimate Combat_)."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "advanced-talents"
-print = "The following advanced rogue talents complement the filcher archetype: skill mastery (_Core Rulebook_); fast tumble (_Advanced Player's Guide_); weapon snatcher (_Ultimate Combat_)."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "order-of-the-paw-cavalier"
-print = "Only dog- or wolf-riding halflings are eligible to join this order of cavaliers. When they do, they pledge to defend halflings, halfling settlements, and other innocent folks by patrolling the wilderness and seeking out possible threats to both individuals and whole communities. These cavaliers hunt down potential danger with a ruthless efficiency and determination that non-halflings find surprising and even somewhat alarming."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "edicts"
-print = "The cavalier must strive to protect his community from rampaging monsters and fearsome conquers alike. His first priority is to aid halfling communities, but he also is sworn to protect those who cannot protect themselves from such threats in the wild. He must never take any action that would put a halfling community or an innocent creature in jeopardy. An order of the paw cavalier must take either a [wolf](ref/companion/wolf) or a [dog](ref/companion/dog) as his mount."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "challenge"
-print = "Whenever an order of the paw cavalier issues a challenge, his mount gains a +1 dodge bonus to AC as long it is threatening the target of the cavalier's challenge and the cavalier is riding the mount. This bonus increases by +1 for every four levels the cavalier possesses."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "skills"
-print = "An order of the paw cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature) and [Survival](ref/skill/survival) to his list of class skills. He can make Knowledge (nature) checks untrained. Also, an order of the paw cavalier is adept at following tracks while mounted, using his mount's speed rather than his own to determine the penalty for tracking while moving, whether he is mounted or not."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "order-abilities"
-print = "A cavalier belonging to the order of the paw gains the following abilities as he increases in level."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "danger-ward"
-print = "At 2nd level, the cavalier can ready his allies for impending danger. As a standard action, he can ready all allies within 30 feet of the danger ahead, granting a bonus on a single type of saving throw (Fortitude, Reflex or Will) that he chooses when he grants this boon. At any point in the next minute, when these allies fail a saving throw of that type, they can choose to reroll the saving throw with a +4 competence bonus as an immediate action, but must take the results of the reroll even if it is worse. He can use this ability up to three times per day, once for each type of saving throw."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "canine-ferocity"
-print = "At 8th level, when the cavalier uses his wolf or dog mount to perform a [bull rush](ref/rule/bull-rush) or [overrun](ref/rule/overrun) maneuver, the mount is considered to be one size category larger for the purposes of determining the size of creature it is maneuvering against and the mount's CMB. He also receives a bonus feat, chosen from the following list: [Mounted Combat](ref/feat/mounted-combat), [Ride-By Attack](ref/feat/ride-by-attack), [Skill Focus](ref/feat/skill-focus) (Ride), [Spirited Charge](ref/feat/spirited-charge), [Trample](ref/feat/trample) (the mount can make a bite attack in place of a hoof attack), or [Unseat](ref/feat/unseat). He must qualify for the feat selected."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "giant-slayer"
-print = "At 15th level, when the cavalier hits the target of his challenge with a melee attack, and that target is at least two size categories larger than the cavalier, he gains a bonus on damage rolls equal to 1/2 his cavalier level. This damage is multiplied on a critical hit."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "underfoot-adept-monk"
-print = "An underfoot adept turns his diminutive stature and unorthodox footwork into a powerful weapon. Effortlessly moving across the battlefield, he ducks under the legs of larger creatures and then topples them with surprising attacks. An underfoot adept has the following class features."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "underfoot-grace"
-print = "At 1st level, an underfoot adept uses his size and grace to avoid the attacks of those he passes. When using the Acrobatics skill to avoid attacks of opportunity by moving through a threatened area or an enemy's space, he only takes a -5 penalty when doing so at full speed, instead of the normal -10 penalty. This ability replaces the bonus feat gained at 1st level."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "underfoot-trip"
-print = "At 1st level, an underfoot adept learns a number of maneuvers and grabs that can cause even the largest opponents to stumble and fall. He gains Improved Trip as a bonus feat, even if he does not meet the requirements. At 4th level, and every four levels thereafter, he acts as if he is one size larger for the purposes of determining the maximum size of creatures he can trip and when determining his CMB and CMD for purposes of a trip combat maneuver. This ability replaces stunning fist."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "improved-underfoot-grace"
-print = "At 5th level, an underfoot adept's ability to avoid attacks of opportunity against those he passes improves. When using the Acrobatics skill to avoid attacks of opportunity, while moving through a threatened area or through an enemy's space, he takes no penalty when doing so at full speed. This ability replaces high jump."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "new-racial-rules"
-print = "The following options are available to halflings. At the GM's discretion, other appropriate races may also make use of some of these. Halflings have access to the following equipment."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "alchemical-preserves"
-print = "Each small tin of this specially treated jam contains just enough of the gooey stuff to provide a halfling with a single serving of revitalizing nourishment. While any creature can eat these preserves as a standard action, it only affects halflings in a beneficial way. Halflings who eat the preserves recover from fatigue. Non-halflings who eat alchemical preserves become sickened for 1 round."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "billow-cape"
-print = "This silk cape is constructed of many carefully arranged overlapping layers that are loosely stitched together. When exposed to a sudden inf lux of air, like that caused by falling, the cloak unfolds like a crude parachute. When falling, a creature wearing a billow cape is treated as if he had deliberately jumped from the height (_Core Rulebook_ 443). When worn in areas of strong wind or greater (_Core Rulebook_ 439), a billow cape hampers movement. In such wind conditions, the wearer treats all terrain as difficult terrain and takes a -4 penalty on Fly checks. Because of the strange and somewhat fragile construction of this cape, only Small or smaller billow capes function properly. Larger billow capes take all the penalties resulting from high winds, but grant none of the benefits when the wearer falls."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "halfling-jugglesticks"
-print = "This group of four brightly colored sticks is adorned with colorful streamers that can be juggled and manipulated to create displays and patterns. Halflings use them to even greater effect, gaining a +2 circumstance bonus on Perform (comedy) checks."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "roar-cord"
-print = "This thin length of rope has many oddly shaped bits of hollow metal fixed along its length. As a standard action, a creature can swing a roar cord over its head to generate a variety of eerie noises. For the next round, any creature within 60 feet of the roar cord takes a -2 penalty on Perception checks that rely on sound and a -1 penalty on saving throws against fear effects. The roar cord can be used as a bardic instrument (string instrument) that grants the bard a +2 bonus on Perform checks when using the countersong bardic performance. Halfling Equipment Halflings have access to the following feats. Adaptive Fortune Your luck takes on almost legendary proportions."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Fortunate One, adaptable luck racial trait, character level 10th, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "Increase the number of times per day you can use the adaptable luck racial trait by 1. Furthermore, when you use adaptable luck, increase the luck bonus for each type of use by 2. Blundering Defense (Combat) Your feverish and sometimes comical defensive techniques offer enough distraction to aid allies."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Cautious Fighter, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "Whenever you fight defensively or use the total defense action, allies gain a luck bonus to AC and CMD equal to 1/2 the dodge bonus you gain from the action you are taking. Allies only gain this bonus while they are adjacent to you. Cautious Fighter (Combat) You care more about survival than victory."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisite"
-print = "Halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "When fighting defensively or using total defense, your dodge bonus to AC increases by 2. Courageous Resolve Even when others run, you tend to stand your ground."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Craven racial trait or fearless racial trait, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "If you have the fearless racial trait, your racial bonus on saving throws against fear effects increases to +4. If you have the craven racial trait, you still take the -2 penalty on fear saves, but you can gain the benefit of morale bonuses on saving throws against fear effects. Desperate Swing (Combat) You land your most telling blows in desperate situations."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Cautious Fighter, base attack bonus +1, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "Once per day, you can make a single melee attack while taking the total defense action. You take a -4 penalty on attack rolls when making this attack. You also gain a +4 bonus on critical confirmation rolls made while fighting defensively or making an attack of opportunity using this feat. Fortunate One You have an even greater knack than most halflings for adaptable luck."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Adaptable luck racial trait, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "The number of times per day you can use the adaptable luck racial trait increases by 1. Improved Low Blow (Combat) You are adept at hitting larger opponents where it hurts."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Base attack bonus +4, halfling, low-blow racial trait."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "Your bonus to confirm critical hits against opponents larger than yourself improves to +2. Furthermore, once per day, after you fail to hit with a critical hit confirmation roll, you can reroll the confirmation roll, but must take the new result even if it is worse. Lucky Healer Your luck allows you to draw from magical healing far more efficiently than most."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Adaptive luck racial trait, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "When a magical healing effect (such as a spell with \"cure\" in the title or channel energy) cures you, you can spend one use of your adaptable luck racial trait to reroll the amount of damage cured. You regain a number of hit points equal to the new roll or the original roll, whichever is greater. Other creatures healed by the effect do not gain this benefit. Lucky Strike (Combat) Your luck increases the potency of your weapon attacks."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Base attack bonus +5, adaptive luck racial trait, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "Spend a use of your adaptive luck racial trait to reroll the damage from a single weapon attack. You deal damage equal to the new damage roll, or the original roll, whichever is greater. Risky Striker (Combat) You can make yourself a little more vulnerable to larger creatures in order to land a devastating blow."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Base attack bonus +1, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "You can choose to take a -1 penalty to AC to gain a +2 bonus on melee damage rolls against creatures two or more size categories larger than you. When your base attack bonus reaches +4 and every 4 levels thereafter, the penalty increases by -1 and the damage bonus increases by 2. The bonus damage is multiplied in the case of a critical hit. You can only choose to use this feat when you declare that you are making an attack action or a full-attack action with a melee weapon. The effects last until your next turn. Sure and Fleet You are both fast and careful."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Fleet of foot racial trait, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "You gain a +2 racial bonus on Acrobatics and Climb checks. Surprise Strike (Combat) You actually seem to do more damage when frantically trying to avoid your enemies."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Cautious Fighter, Desperate Swing, base attack bonus +6, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "Once per day, when fighting defensively or making an attack of opportunity while taking the total defense action with the Desperate Swing feat, you take no penalty on the attack roll. Uncanny Defense (Combat) Your instinct for self-preservation gives you many advantages."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "prerequisites"
-print = "Cautious Fighter, base attack bonus +3, halfling."
-
-[[entry]]
-id = "ref/order/order-of-the-paw"
-anchor = "benefit"
-print = "While fighting defensively or taking the total defense action, you gain a bonus on your Reflex saving throws and to your CMD equal to 1/2 of the dodge bonus to AC you gained from taking that action. Halflings have access to the following magic items."
-
-[[entry]]
 id = "ref/sorcbloodline/imperious"
 anchor = "opening"
 print = '''
@@ -1233,3 +845,43 @@ print = "After muddling another's account using [obfuscate story](ref/talent/obf
 id = "ref/talent/vicious-claws"
 anchor = "vicious-claws"
 print = "A [catfolk](ref/race/catfolk) with this talent uses d8s to roll sneak attack damage instead of d6s, but only when she uses her claws to make the sneak attack. A [catfolk](ref/race/catfolk) rogue must have the cat's claws racial trait before taking this talent."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "opening"
+print = "Only [dog](ref/companion/dog)- or [wolf](ref/companion/wolf)-riding halflings are eligible to join this order of cavaliers. When they do, they pledge to defend halflings, halfling settlements, and other innocent folks by patrolling the wilderness and seeking out possible threats to both individuals and whole communities. These cavaliers hunt down potential danger with a ruthless efficiency and determination that non-halflings find surprising and even somewhat alarming."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "edicts"
+print = "The cavalier must strive to protect his community from rampaging monsters and fearsome conquers alike. His first priority is to aid halfling communities, but he also is sworn to protect those who cannot protect themselves from such threats in the wild. He must never take any action that would put a halfling community or an innocent creature in jeopardy. An order of the paw cavalier must take either a [wolf](ref/companion/wolf) or a [dog](ref/companion/dog) as his mount."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "challenge"
+print = "Whenever an order of the paw cavalier issues a challenge, his mount gains a +1 dodge bonus to AC as long as it is threatening the target of the cavalier's challenge and the cavalier is riding the mount. This bonus increases by +1 for every four levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "skills"
+print = "An order of the paw cavalier adds [Knowledge (nature)](ref/skill/knowledge-nature) and [Survival](ref/skill/survival) to his list of class skills. He can make Knowledge (nature) checks untrained. Also, an order of the paw cavalier is adept at following tracks while mounted, using his mount's speed rather than his own to determine the penalty for tracking while moving, whether he is mounted or not."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the paw gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "danger-ward"
+print = "At 2nd level, the cavalier can ready his allies for impending danger. As a standard action, he can ready all allies within 30 feet of the danger ahead, granting a bonus on a single type of saving throw (Fortitude, Reflex or Will) that he chooses when he grants this boon. At any point in the next minute, when these allies fail a saving throw of that type, they can choose to reroll the saving throw with a +4 competence bonus as an immediate action, but must take the results of the reroll even if it is worse. He can use this ability up to three times per day, once for each type of saving throw."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "canine-ferocity"
+print = "At 8th level, when the cavalier uses his wolf or dog mount to perform a [bull rush](ref/rule/bull-rush) or [overrun](ref/rule/overrun) maneuver, the mount is considered to be one size category larger for the purposes of determining the size of creature it is maneuvering against and the mount's CMB. He also receives a bonus feat, chosen from the following list: [Mounted Combat](ref/feat/mounted-combat), [Ride-By Attack](ref/feat/ride-by-attack), [Skill Focus](ref/feat/skill-focus) (Ride), [Spirited Charge](ref/feat/spirited-charge), [Trample](ref/feat/trample) (the mount can make a bite attack in place of a hoof attack), or [Unseat](ref/feat/unseat). He must qualify for the feat selected."
+
+[[entry]]
+id = "ref/order/order-of-the-paw"
+anchor = "giant-slayer"
+print = "At 15th level, when the cavalier hits the target of his challenge with a melee attack, and that target is at least two size categories larger than the cavalier, he gains a bonus on damage rolls equal to [1/2](ref/misc/fractions-and-rounding) his cavalier level. This damage is multiplied on a critical hit."

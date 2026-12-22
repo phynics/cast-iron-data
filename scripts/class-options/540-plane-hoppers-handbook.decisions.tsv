@@ -16,3 +16,7 @@ ref/eidolon/void	opening	print	Bounded Plane-Hopper's Handbook source p. 25.
 ref/eidolon/void	alignment	print	Bounded Plane-Hopper's Handbook source p. 25.
 ref/eidolon/void	base-form	print	Bounded Plane-Hopper's Handbook source p. 25.
 ref/eidolon/void	base-evolutions	print	Bounded Plane-Hopper's Handbook source p. 25.
+ref/eidolon/storykin	opening	print	Print gives these book citations; the import names neither and states no rule, so there is no number to compare beyond the page.
+ref/eidolon/storykin	alignment	print	Print's wording and order.
+ref/eidolon/storykin	base-form	print	Printed text matches the import.
+ref/eidolon/storykin	base-evolutions	print	Print's wording and order.

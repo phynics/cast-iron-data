@@ -79,8 +79,6 @@ ref/implement/evocation	intense-focus	hold	multi-power: separate reviewed batch
 ref/implement/illusion	distortion	hold	multi-power: separate reviewed batch
 ref/implement/necromancy	necromantic-focus	hold	multi-power: separate reviewed batch
 ref/implement/transmutation	physical-enhancement	hold	multi-power: separate reviewed batch
-ref/order/order-of-the-eastern-star	guarded	hold	multi-power: separate reviewed batch
-ref/order/order-of-the-shroud	spiritual-shield	hold	multi-power: separate reviewed batch
 ref/sorcbloodline/ectoplasm	bloodline-arcana	hold	multi-power: separate reviewed batch
 ref/sorcbloodline/psychic	psychic-strike	hold	multi-power: separate reviewed batch
 ref/spirit/archmage	archmage-arcana	hold	multi-power: separate reviewed batch
@@ -134,3 +132,20 @@ ref/trick/spectral-smoke	spectral-smoke	print	Ruling 8: print’s 10-foot base r
 ref/trick/spell-anticipation	spell-anticipation	print	The reviewed #537 resolution supplies the printed text for this trick; the text was checked against Occult Adventures p. 44.
 ref/trick/vanish-arrow	vanish-arrow	print	The prose matches print word for word after import row labels are removed; only row formatting differs, with no number or rule-word change (Occult Adventures p. 42).
 ref/trick/vision-of-blood	vision-of-blood	print	The prose matches print word for word after import row labels are removed; only row formatting differs, with no number or rule-word change (Occult Adventures p. 44).
+ref/order/order-of-the-eastern-star	opening	print	Printed text matches the import.
+ref/order/order-of-the-eastern-star	edicts	print	Printed text matches the import.
+ref/order/order-of-the-eastern-star	challenge	print	Compared at 1st to 3rd level (+1) and 4th to 7th level (+2) in both; the step of one bonus for every 4 levels is the same rule.
+ref/order/order-of-the-eastern-star	skills	print	Printed text matches the import.
+ref/order/order-of-the-eastern-star	feats	print	Printed text matches the import.
+ref/order/order-of-the-eastern-star	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-eastern-star	guarded	print	Print gives the DR steps as 6th, 10th, 14th and 18th level, the import lists the same four levels with DR 2, 3, 4 and 5.
+ref/order/order-of-the-eastern-star	pierce-the-guard	print	Print's wording and order.
+ref/order/order-of-the-eastern-star	one-purpose	print	Print's wording and order.
+ref/order/order-of-the-shroud	opening	print	Printed text matches the import.
+ref/order/order-of-the-shroud	edicts	print	Printed text matches the import.
+ref/order/order-of-the-shroud	challenge	print	Compared at 1st to 3rd level (+1) and 4th to 7th level (+2) in both; the one-bonus-per-4-levels step is the same rule.
+ref/order/order-of-the-shroud	skills	print	Print's wording and order.
+ref/order/order-of-the-shroud	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-shroud	spiritual-shield	print	Both give one use per day, taken as an immediate action before the attack roll.
+ref/order/order-of-the-shroud	destroyer-of-the-undead	print	Print's wording and order.
+ref/order/order-of-the-shroud	stand-against-darkness	print	Print's wording and order.

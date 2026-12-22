@@ -352,3 +352,44 @@ ref/blrgbloodline/undead	death-s-gift	print	Bounded advanced-class-guide p. 22.
 ref/blrgbloodline/undead	frightful-strikes	print	Bounded advanced-class-guide p. 22.
 ref/blrgbloodline/undead	incorporeal-bloodrager	print	Bounded advanced-class-guide p. 22.
 ref/blrgbloodline/undead	one-foot-in-the-grave	print	Bounded advanced-class-guide p. 22.
+ref/blessing/plant	deities	print	Printed text matches the import.
+ref/blessing/plant	creeping-vines-minor	print	Print's wording and order.
+ref/blessing/plant	battle-companion-major	print	Compared the import's steps at real levels: IV at 10th, V at 12th, VI at 14th, VII at 16th, VIII at 18th, IX at 20th. Print's rule of one more level per 2 levels beyond 10th gives the same levels: 12 is 10 plus 2, 14 is 10 plus 4, 16 is 10 plus 6, 18 is 10 plus 8, 20 is 10 plus 10. Link left out: Print does not name summon nature's ally V; the rule of one level per 2 levels covers it. Link left out: Print does not name summon nature's ally VI; the rule of one level per 2 levels covers it. Link left out: Print does not name summon nature's ally VII; the rule of one level per 2 levels covers it.
+ref/blessing/protection	deities	print	Printed text matches the import.
+ref/blessing/protection	increased-defense-minor	print	Print's wording and order.
+ref/blessing/protection	aura-of-protection-major	print	Print's wording and order.
+ref/blessing/repose	deities	print	Printed text matches the import.
+ref/blessing/repose	gentle-rest-minor	print	Print's wording and order.
+ref/blessing/repose	back-to-the-grave-major	print	Print's wording and order.
+ref/blessing/rune	deities	print	Printed text matches the import.
+ref/blessing/rune	blast-rune-minor	print	Print's wording and order.
+ref/blessing/rune	spell-storing-weapon-major	print	Print's wording and order.
+ref/blessing/strength	deities	print	Printed text matches the import.
+ref/blessing/strength	strength-surge-minor	print	Print's wording and order.
+ref/blessing/strength	strength-of-will-major	print	Print's wording and order.
+ref/blessing/sun	deities	print	Printed text matches the import.
+ref/blessing/sun	blinding-strike-minor	print	Print's wording and order.
+ref/blessing/sun	cleansing-fire-major	print	Print's wording and order.
+ref/blessing/travel	deities	print	Printed text matches the import.
+ref/blessing/travel	agile-feet-minor	print	Print's wording and order.
+ref/blessing/travel	dimensional-hop-major	print	Print's wording and order.
+ref/blessing/trickery	deities	print	Printed text matches the import.
+ref/blessing/trickery	double-minor	print	The last sentence follows the Paizo errata for Advanced Class Guide (p. 68); the first printing says "additional damage".
+ref/blessing/trickery	greater-invisibility-major	print	Print's wording and order.
+ref/blessing/war	deity	print	Printed text matches the import.
+ref/blessing/war	war-mind-minor	print	Print's wording and order.
+ref/blessing/war	battle-lust-major	print	Print's wording and order.
+ref/blessing/water	deities	print	Printed text matches the import.
+ref/blessing/water	ice-strike-minor	print	Print's wording and order.
+ref/blessing/water	armor-of-ice-major	print	print's Armor of Flame (major) in the Fire Blessing has the same sentence, "This works as fire shield (warm shield only) with a duration of 1 minute", so the word "of" is missing here.
+ref/blessing/weather	deities	print	Printed text matches the import.
+ref/blessing/weather	storm-strike-minor	print	Print's wording and order.
+ref/blessing/weather	wind-barrier-major	print	Print's wording and order.
+ref/order/order-of-the-beast-acg	opening	print	Printed text matches the import.
+ref/order/order-of-the-beast-acg	edicts	print	The words "of the" stand twice in a row; the same entry in print reads "An order of the beast cavalier" in its Class Skills paragraph.
+ref/order/order-of-the-beast-acg	challenge	print	The words "of the" stand twice in a row; the same entry in print reads "An order of the beast cavalier" in its Class Skills paragraph. Compared at 1st to 3rd level (+1) and 4th to 7th level (+2) in both; the one-bonus-per-4-levels step is the same rule.
+ref/order/order-of-the-beast-acg	class-skills	print	Printed text matches the import.
+ref/order/order-of-the-beast-acg	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-beast-acg	wild-empathy	print	Print's wording and order.
+ref/order/order-of-the-beast-acg	wild-mount-shape	print	The words "of the" stand twice in a row; the same entry in print reads "An order of the beast cavalier" in its Class Skills paragraph. At 10th, 14th and 18th level both give 2, 3 and 4 uses per day, and 1 use before that.
+ref/order/order-of-the-beast-acg	ferocious-charge	print	Print's wording and order.

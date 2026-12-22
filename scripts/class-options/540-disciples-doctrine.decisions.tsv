@@ -10,3 +10,14 @@ ref/invtalent/greater-numerical-strike	greater-numerical-strike	print	hand revie
 ref/invtalent/masterful-numerical-strike	masterful-numerical-strike	print	hand review against Disciple's Doctrine p. 17: inverted printed name normalized to Masterful Numerical Strike; include shared asterisk rule; preserve (Ex) and prerequisites
 ref/invtalent/numerical-strike	numerical-strike	print	hand review against Disciple's Doctrine p. 17: include shared asterisk rule before the three starred talents; preserve (Ex) and prerequisite
 ref/vigtalent/weapon-familiarity	weapon-familiarity	print	hand review against Disciple's Doctrine p. 23: retain the final sentence restricting selection to avenger vigilantes
+ref/blessing/godclaw	deities	print	Printed text matches the import.
+ref/blessing/godclaw	command-obedience-minor	print	Print has no sentence with a level for Command Obedience; the import has 1st level.
+ref/blessing/godclaw	tactical-readiness-major	print	Print's wording and order.
+ref/order/order-of-the-monument	opening	print	Printed text matches the import.
+ref/order/order-of-the-monument	edicts	print	Printed text matches the import.
+ref/order/order-of-the-monument	challenge	print	The import has 1 + one-fourth of the cavalier level; print has +1 and one more for every 4 levels, which gives the same bonus at each level. Print writes "This bonus" in the singular after it names two bonuses; it is read as both, as the import does.
+ref/order/order-of-the-monument	skills	print	Print's wording and order.
+ref/order/order-of-the-monument	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-monument	sworn-defender	print	Print's wording and order.
+ref/order/order-of-the-monument	protector-of-the-people	print	The import has 1/day plus 1 per 4 levels beyond 8th; print gives one more at 12th level and every 4 levels after, which is the same at each level.
+ref/order/order-of-the-monument	bastion-of-the-monument	print	The import has 1 round per day per 2 cavalier levels; print has half the cavalier level, the same number at each level.

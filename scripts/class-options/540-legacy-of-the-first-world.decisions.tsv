@@ -9,9 +9,6 @@ ref/discipline/sorrow	numb-to-the-pain	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	despair	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	wave-of-gloom	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	fortress-of-sorrow	hold	deferred to #419 multi-power scope
-ref/order/order-of-the-blossom	sneak-attack	hold	deferred to #419 multi-power scope
-ref/order/order-of-the-blossom	fey-enchantments	hold	deferred to #419 multi-power scope
-ref/order/order-of-the-blossom	curse-of-the-first-world	hold	deferred to #419 multi-power scope
 ref/sorcbloodline/shapechanger	bloodline-arcana	hold	deferred to #419 multi-power scope
 ref/sorcbloodline/shapechanger	hardened-fists	hold	deferred to #419 multi-power scope
 ref/sorcbloodline/shapechanger	mutable-flesh	hold	deferred to #419 multi-power scope
@@ -24,3 +21,15 @@ ref/unchevolution/extra-feat	extra-feat	print	Print p. 19 confirms the 2-point h
 ref/unchevolution/shared-evolution	shared-evolution	print	Print p. 19 confirms the 1-point heading, cost, option text, twinned-summoner eligibility and aspect restriction; use the complete printed evolution.
 ref/hex/mothers-eye	mother-s-eye	print	Legacy of the First World p. 17 confirms Mother's Eyes (Su), the greensight effect, and the witch-level daily duration spent in 1-minute increments.
 ref/oraclecurse/pranked	pranked	print	Legacy of the First World p. 10 confirms the initiative and retrieval penalties, spells known through 15th level, and the possessed oracle's alternative to haunted.
+ref/eidolon/twinned	opening	print	Printed text matches the import.
+ref/eidolon/twinned	alignment	print	Printed text matches the import.
+ref/eidolon/twinned	base-form	print	Printed text matches the import.
+ref/eidolon/twinned	base-evolutions	print	Print's wording and order.
+ref/order/order-of-the-blossom	opening	print	Printed text matches the import.
+ref/order/order-of-the-blossom	edicts	print	Printed text matches the import.
+ref/order/order-of-the-blossom	challenge	print	The import has a penalty of 1 + one-fourth of the cavalier level; print has –1 and one more for every 4 levels, which gives the same penalty at each level (2 at 4th level, 3 at 8th).
+ref/order/order-of-the-blossom	skills	print	Printed text matches the import.
+ref/order/order-of-the-blossom	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-blossom	sneak-attack	print	The import gives the steps of the bonus damage; print says the damage increases by 1d6 at 8th level and every 6 levels thereafter, which is 8th, 14th and 20th level, the same steps.
+ref/order/order-of-the-blossom	fey-enchantments	print	Print's wording and order.
+ref/order/order-of-the-blossom	curse-of-the-first-world	print	Print's wording and order.

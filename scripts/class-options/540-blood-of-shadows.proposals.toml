@@ -104,331 +104,6 @@ anchor = "adumbration"
 print = "At 13th level, shadows move to conceal you. You gain a bonus on [Stealth](ref/skill/stealth) checks equal to half your level. In addition, you can use the Stealth skill even while being observed and without [cover](ref/rule/cover) or concealment, as long as you are within 10 feet of a shadow other than your own. You gain no benefit from adumbration in areas of [bright light](ref/rule/vision-and-light)."
 
 [[entry]]
-id = "ref/eidolon/shadow"
-anchor = "opening"
-print = "Wayang history has been stained with forlorn sorrow since the end of the Age of Darkness, when the sun's return dissolved the interplanar corridors their kind used to trespass on Golarion from the Shadow Plane. Now trapped on the Material Plane, mostly in Tian Xia, wayangs toil on Golarion by night, only to scurry away to hidden villages when the sun rises. Despite centuries of existence in their new home, wayangs still think of themselves as creatures of shadow, and some are still able to hear the faint whispers of shadowy patrons present in their original home. Generations of being trapped on a world of inhospitable brightness has left most wayangs with dour attitudes toward life, culminating with a philosophy known as \"The Dissolution,\" assuring wayangs that, upon their passing, their souls will finally escape the Material Plane by forever dissolving into the Shadow Plane. But while many wayangs are content to endure until the day they join their ancestors in endless night, others are drawn to leave their communes in exploration of the bright unknown, perhaps following the same otherworldly call that brought the first wayangs to Golarion millennia ago."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wayang-alternate-racial-traits"
-print = "The following racial traits can be selected instead of existing wayang racial traits."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "scion-of-shadows"
-print = "Some wayangs retain an uncommonly powerful connection to the Plane of Shadow. A wayang with this racial trait counts as an outsider (native) and a humanoid (wayang) for any effect related to race, including feat prerequisites and spells that affect humanoids. In addition, attacks made against such a wayang in dim light have a 50% miss chance instead of the normal 20% miss chance. This ability doesn't grant total concealment; it only increases the miss chance. This racial trait replaces light and dark and shadow resistance."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-inheritor"
-print = "Wayangs with exceptional ties to their shadowy heritage have great skill at manipulating shadows. A wayang with this trait treats his caster level as being 1 higher for all level-based calculations of illusion spells he casts with the darkness or shadow descriptor, powers of the Darkness domain, bloodline powers of the shadow bloodline, and revelations of the oracle's shadow mystery (see page 12). This trait doesn't give wayangs early access to level-based powers; it affects their effective level only for powers they could already use without this trait. This racial trait replaces shadow magic."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-speaker"
-print = "Countless whispers of powerful beings from the Shadow Plane—long since dead or deeply dreaming—echo in the minds of wayangs with strong spiritual connections to the darkness. These faint voices hint at revelations of things to come and suggest actions for receptive listeners to undertake. Three times per day as a free action, but no more than once per turn, a wayang with this racial trait can heed these uncanny whispers to gain a +2 insight bonus on an ability check, attack roll, caster level check, concentration check, saving throw, or skill check. The wayang must choose to use this ability before making the appropriate die roll. This racial trait replaces shadow magic."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wayang-favored-class-options"
-print = "The following options are available to all wayangs who have the listed favored class, and, unless otherwise stated, the bonus applies each time you select the favored class reward."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "barbarian"
-print = "Add a +1/4 bonus to weapon damage rolls that the barbarian makes against opponents that are within dim light or darkness."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "cleric"
-print = "Add a +1/2 bonus to damage rolls the cleric makes when using channel energy and casting spells that deal negative energy damage or positive energy damage, including cure and inflict spells. This bonus does not apply to healing via negative energy effects or positive energy effects."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "druid"
-print = "Select one domain power granted at 1st level that is normally usable a number of times per day equal to 3 + the druid's Wisdom modifier. The druid adds +1/2 to the number of uses per day of that domain power. In addition, a druid that selects this bonus at 1st level can choose the Darkness domain with her natural bond ability."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "fighter"
-print = "Add a +1/4 bonus on Stealth checks and on weapon damage rolls against flat-footed opponents."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "kineticist"
-print = "Add 1/4 to the save DC of the kineticist's void infusions and wild talents (_Pathfinder Player Companion: Occult Origins_ 6)."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "medium"
-print = "When gaining a taboo, the medium can use spirit surge without incurring influence an additional 1/4 time per day."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "monk"
-print = "Add 1/6 to the monk's AC bonus."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "paladin"
-print = "Add 1/3 hit point to the paladin's channel energy and lay on hands abilities (whether using it to heal or harm)."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "ranger"
-print = "Gain 1/6 of an additional favored terrain. Gaining a favored terrain in this manner does not increase the bonuses provided by his other favored terrains."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "rogue"
-print = "The rogue gains 1/6 of a new rogue talent."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shaman"
-print = "Add one spell from the sorcerer/wizard spell list that isn't on the shaman spell list to the list of spells the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can cast and be of the illusion (shadow) subschool or have the darkness descriptor."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "slayer"
-print = "Add 1/4 to the studied target bonus on Bluff and Perception checks. When the slayer gains the stalker class feature, he also adds this amount to the studied target bonus on Stealth checks."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "spiritualist"
-print = "Add 1/4 to the number of rounds that the spiritualist's incorporeal phantom can be out of sight and line of effect before being sent back to the Ethereal Plane."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "witch"
-print = "Add one spell from the sorcerer/wizard spell list that isn't on the witch spell list to the list of spells the witch knows. This spell must be at least 1 level below the highest spell level the witch can cast and be of the illusion (shadow) subschool or have the darkness descriptor."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wizard"
-print = "Add one spell from the wizard spell list to the wizard's spellbook. The spell must be an illusion spell of the shadow subschool or have the darkness descriptor."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wayang-feats"
-print = "As trespassers upon the Material Plane, wayangs possess a variety of strange traits and features that are absent from Golarion's other inhabitants. The following feats represent wayang command over shadows and darkness, and can be taken by any wayang character that meets the prerequisites."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "extra-light-and-dark"
-print = "You can twist the effects of positive and negative energy for longer periods of time."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "prerequisite"
-print = "Light and dark racial trait, wayang."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "benefit"
-print = "Your light and dark ability lasts 1 additional minute per day."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "special"
-print = "You can take this feat multiple times. Its effects stack."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wayang-soothsayer"
-print = "You embody the ideals of wayang society and culture."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "prerequisite"
-print = "Wayang."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "benefit"
-print = "You gain the shadow speaker racial trait (see page 10). If you already have the shadow speaker racial trait, you can increase the number of times per day that you can use shadow speaker by 1, and increase the insight bonus granted from each type of use by 1."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "special"
-print = "This feat can be taken once at 1st level, and again at 11th level."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wayang-spells"
-print = "Wayangs have access to the following spell. Because it draws on the wayangs' unique physiology, spellcasters of other races cannot cast this spell. FIRST WORLD REVISIONS School transmutation (polymorph); Level alchemist 2, antipaladin 3, cleric 2, medium 2, psychic 2, sorcerer/wizard 3, witch 2 Target willing wayang touched This spell functions as _ancestral regression_, except as noted above and as follows. The wayang loses her darkvision racial trait and gains the low-light vision racial trait in its place. The alignment and personality of the wayang are not affected by the transformation, but the spell conceals her alignment as per _undetectable alignment_. Unlike _ancestral regression_, this spell grants the target a +20 bonus on Disguise checks to pass as a gnome; even though the wayang appears as a gnomish analog of herself, the differences between gnomes and wayangs are great enough that she cannot be mistaken for a gnome by other wayangs who know her."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "other-character-options"
-print = "The following options were pioneered by wayang oracles and summoners, but thousand of years of adapting them to the inhospitable brightness has enabled characters of any race to select them."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-eidolon-unchained-summoner"
-print = "Shadow is a new eidolon subtype available to the variant of the summoner class presented in _Pathfinder RPG Pathfinder Unchained_. Summoned from the dreary shadowscapes of the Shadow Plane, shadow eidolons are grim, colorless mockeries of creatures that inhabit the Material Plane. Shadow eidolons resent being pulled into the unbearable brightness of the Material Plane. Despite this, shadow eidolons serve their summoners with somberness, acknowledging that shadow cannot exist without light."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "alignment"
-print = "Any nongood."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "base-form"
-print = "Biped ([claws](ref/unchevolution/claws), [limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\]), quadruped (limbs \\[legs, 2\\], [bite](ref/unchevolution/bite)), or serpentine (bite, [improved natural armor](ref/unchevolution/improved-natural-armor), [reach](ref/unchevolution/reach) \\[bite\\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap))."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "base-evolutions"
-print = '''
-At 1st level, shadow eidolons gain the [resistance](ref/unchevolution/resistance) (cold) and resistance (electricity) evolutions. They also gain the ability to cast _[darkness](ref/spell/darkness)_ as a [spell-like ability](ref/umr/spell-like-abilities) three times per day. The caster level for this [spell-like ability](ref/umr/spell-like-abilities) is equal to the eidolon's Hit Dice.
-
-At 4th level, shadow eidolons effortlessly blend into the shadows, giving them [concealment](ref/rule/concealment) (20% miss chance) in any illumination other than bright light. In [dim light](ref/rule/vision-and-light) or [darkness](ref/spell/darkness), shadow eidolons have a 50% miss chance instead of the normal 20% miss chance; this doesn't grant the eidolons total concealment. A shadow eidolon can suspend or resume this ability as a free action.
-
-At 8th level, shadow eidolons gain DR 5/magic and increase the range of their [darkvision](ref/rule/darkvision) to 90 feet. In addition, they add 1 point to their evolution pools.
-
-At 12th level, shadow eidolons lose the ability to cast _darkness_ as a [spell-like ability](ref/umr/spell-like-abilities) and instead gain the ability to cast _[deeper darkness](ref/spell/deeper-darkness)_ as a spell-like ability three times per day. In addition, they gain the [see in darkness](ref/umr/see-in-darkness) universal monster ability.
-
-At 16th level, shadow eidolons' [damage reduction](ref/rule/damage-reduction) increases to DR 10/magic and they gain the [spell resistance](ref/unchevolution/spell-resistance) evolution.
-
-At 20th level, shadow eidolons increase the range of their [darkvision](ref/rule/darkvision) to 120 feet and gain the ability to cast _[shadow step](ref/spell/shadow-step)_ as a spell-like ability at will. Three times per day, a shadow eidolon can quicken this spell-like ability, functioning as the [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) feat.'''
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-ink-tattoos"
-print = "Wayangs are known for ritualistically scarring themselves, and this form of artistic expression has led to the widespread use of the following magical tattoos across Tian Xia and beyond."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "mesmerizing-tattooprice"
-print = '''
-10,800 GP SLOT noneCL 5thWEIGHT — AURA faint enchantment This shadowy tattoo is drawn in a spiraling pattern down one of the bearer's arms. If the tattoo is visible, the wearer gains a +2 circumstance bonus on Diplomacy checks.
-
-Whenever the bearer uses the hypnotism occult skill unlock, casts an enchantment spell that targets a single creature, or uses the hypnotic stare class feature, her target takes a -1 penalty on Will saving throws for the ability's duration and the DC to affect the target with the hypnotism occult skill unlock is reduced by 1. This is a mind-affecting effect. CONSTRUCTION REQUIREMENTSCOST 5,400 GP Inscribe Magical Tattoo (_Pathfinder Campaign Setting: Inner Sea Magic_ 16), _suggestion_'''
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "penumbra-tattooprice"
-print = "24,000 GP SLOT noneCL 3rdWEIGHT — AURA faint evocation This ritualistic scar is infused with shadowstuff that shifts and writhes within the bearer's skin. Whenever the bearer is exposed to illumination brighter than dim light, the tattoo emits a vapor, shrouding the bearer in a dusky haze that provides the benefits of _protective penumbra_. CONSTRUCTION REQUIREMENTSCOST 12,000 GP Inscribe Magical Tattoo (_Inner Sea Magic_ 16), _protective penumbra_"
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "swirling-smoke-tattooprice"
-print = "12,500 GP SLOT noneCL 5thWEIGHT — AURA faint enchantment This simple tattoo emits a constant haze of odorless, shadowy smoke around the limbs of its bearer that she can animate with a thought, hiding herself behind a screen of smoke. If the tattoo is visible when the bearer is hit by a melee or ranged attack or when the bearer fails a Reflex save, the wearer can activate the tattoo to shroud herself in mist as an immediate action. This imposes a 20% miss chance on attacks made against the bearer. On a failed Reflex save, it grants the ability to reroll the Reflex save and gain a +4 bonus. The bearer can use this ability three times per day. CONSTRUCTION REQUIREMENTSCOST 6,250 GP Inscribe Magical Tattoo (_Inner Sea Magic_ 16), _blur_"
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "deities"
-print = "Groetus, Lao Shu Po, Tsukiyo, Zon-Kuthon."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "class-skills"
-print = "An oracle with this mystery adds Bluff, Disguise, Knowledge (dungeoneering), and Stealth to her list of class skills."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "bonus-spells"
-print = "_Blurred movement_ (2nd), _invisibility_ (4th), _deeper darkness_ (6th), _shadow step_ (8th), _vampiric shadow shield_ (10th), _shadow walk_ (12th), _mass invisibility_ (14th), _greater shadow evocation_ (16th), _shades_ (18th)."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "revelations"
-print = "An oracle with the shadow mystery can choose from any of the following revelations."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "army-of-darkness"
-print = "Whenever you cast a _summon monster_ spell and summon a creature that normally has the celestial or fiendish template, you can instead summon it with the shadow creature template (_Pathfinder RPG Bestiary 4_ 238). This revelation counts as having the Spell Focus (conjuration) feat for the purpose of meeting the prerequisites of the Augment Summoning feat, as well as any feat that lists Augment Summoning as a prerequisite."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "cloak-of-darkness"
-print = "This ability functions as the dark tapestry mystery revelation of the same name."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "dark-secrets"
-print = "You learn the hidden secrets surrounding the casting of shadow spells. You can add a number of spells from the sorcerer/wizard spell list equal to your Charisma modifier (minimum 1, maximum equal to half your oracle level) to your spell list and your list of spells known as divine spells. These have a spell level equal to their sorcerer/wizard spell level. You can add only illusion spells from the shadow subschool or spells with the darkness descriptor to your list of spells known in this manner. Each time you gain an oracle level after taking this revelation, you can choose to replace one of these spells for a new appropriate spell on the sorcerer/wizard spell list."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "living-shadow"
-print = "Your body dissolves, and you become a living shadow. This ability functions as _gaseous form_. At 14th level, this ability functions as _shadow body_ instead, except you also gain DR 10/magic and become immune to poison, sneak attacks, and critical hits as if also using _gaseous form_. You can use this ability a number of minutes per day equal to your oracle level. This duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 7th level to choose this revelation."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "pierce-the-shadows"
-print = "The shadows step aside from your baleful gaze, affording you sight in even the deepest darkness. You gain darkvision 60 feet. If you already have darkvision, increase your existing darkvision by 60 feet instead. At 11th level, you can see perfectly in darkness of any kind, even in absolute darkness or the darkness created by a _deeper darkness_ spell."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-armament"
-print = "You can create a quasi-real simple or martial masterwork weapon appropriate for your current size. You are considered proficient with this weapon. The first time you hit a creature with this weapon, that creature can attempt a Will save to disbelieve; failure means the weapon deals damage normally, while success means the creature takes only 1 point of damage from the weapon's attacks. The weapon deals only 1 point of damage to objects. At 3rd level, and again at 11th level and 19th level, the weapon gains a cumulative +1 enhancement bonus. At 7th level, the weapon gains either the _frost_ or _keen_ weapon special ability, chosen when the weapon is created. These abilities don't function against a target that succeeds at its Will save. At 15th level, the weapon deals minimum damage (as if it had rolled a 1 on each of its damage dice) against targets that succeed at their saves instead of 1 point of damage. You can use this ability for a number of minutes per day equal to your oracle level. This duration does not need to be consecutive, but it must be used in 1-minute increments. The weapon disappears after 1 round if it leaves your grasp."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-mastery"
-print = "Whenever you cast an illusion spell from the shadow subschool, increase the strength of such spells by 1% per oracle level you have. You must be at least 7th level to choose this revelation."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "shadow-projection"
-print = "You infuse your life force and psyche into your shadow, causing it to separate from your body and act as an independent creature. This ability functions as _shadow projection_ except as follows. Your shadow has the outsider type and the phantom subtype instead of the undead type. As a result, this ability does not have the evil descriptor and your shadow cannot be turned or affected as undead (though it can be affected as an outsider). You can use this ability for a number of hours per day equal to half your oracle level. These hours don't need to be consecutive, but they must be spent in 1-hour increments. Your shadow's hit points are not replenished between uses, although your shadow can be healed in the same manner as any other outsider. When this ability isn't in use, any healing done to you also heals your shadow for an equal amount. You must be at least 7th level to choose this revelation."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "stealth-mastery"
-print = "You gain Skill Focus with the Stealth skill. At 8th level, you gain Signature Skill with the Stealth skill, even if you don't meet the feat's prerequisites. At 16th level, you gain the hide in plain sight shadowdancer class feature."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "wings-of-darkness"
-print = "This ability functions as the dark tapestry mystery revelation of the same name. You must be at least 7th level to select this revelation."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "final-revelation"
-print = '''
-Upon reaching 20th level, your body becomes permanently suffused with the essence of the Shadow Plane. You gain regeneration 5 while in dim light or darkness and immunity to cold, critical hits, and sneak attacks. Your regeneration is suppressed while in any level of illumination brighter than dim light. In addition, any spells you cast of the shadow subschool or with the darkness descriptor are automatically enlarged without affecting their spell level. For millennia, the drow have reigned as one of the most powerful races of the Darklands. As the ancient elves fled the destruction of Earthfall, the inhospitable darkness of their new subterranean home left them vulnerable to divine and demonic influences. Over time, the surviving elves adapted to their lightless refuge, bodies and souls warped by powerful magic as they embraced barbarism and slavery. Deep below the sunlit world, vast cities like Zirnakaynin now occupy immense caverns in Sekamina, the middle layer of the Darklands. Today, a dark elf that ascends to the surface of Golarion hails from a culture that sacrificed its elven heritage on the brutal, bloody altar of survival.
-
-The drow divide "surface seekers" into two categories. Rejects flee the Darklands in search of an easier life. Unable to stomach the hard truths of survival among a master race, they abandon their families to find peace and shelter. Only marginally more respected are the upstarts, who see opportunity in the soft underbellies of surface civilizations. To upstart drow, humans and other common races weigh themselves down with laws and moral structures, expanding the gap in power between themselves and the drow who take advantage of their vulnerabilities.'''
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "drow-or-half-elf-alternate-racial-traits"
-print = '''
-There is perhaps no lonelier creature than a half-elf with a drow parent. Viewed as an insult to family by the drow and as alien and villainous to humans, half-drow are as likely as any to flee their homes and traverse the Darklands (in either direction) in search of a place to call home. The majority of these are regarded by drow as upstarts—runts lacking the natural superiority of their purebred siblings. Unfortunately, half-drow find little solace under the sun, frequently greeted as precursors to slave raids or pitied as if their elven heritages were a disease.
-
-Drow or half-elves can select from among the following racial traits instead of existing drow or half-elf racial traits, either to represent drow with non-drow influences in their physiology or half-elves with drow lineages.'''
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "daylight-adaptation"
-print = "Some drow with a hint of other racial heritages spend significant time on the surface and maintain their darkvision, but no longer have the light blindness trait. This racial trait replaces spell resistance."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "drow-heritage"
-print = "Half-elves with this trait count as drow for the purposes of any effect related to race, including prerequisites. This racial trait replaces the ability to choose any language as a bonus language, instead limiting the character to the bonus languages offered to drow."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "flexible-half-breed"
-print = "Once per day, half-elves with this trait can use _alter self_ as a spell-like ability to appear as humans, drow, or elves. The half-elf can change the race of this form each time she uses this ability, but the specific form for each race is static. She gains a +10 bonus to Disguise checks to appear as a member of the chosen race. The caster level for this ability is equal to the character's Hit Dice. This racial trait replaces multitalented."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "hidden-half-breed"
-print = "In benign communities, half-elves endure assumptions and bigotry based on ignorance and suspicion. In drow society, public knowledge of one's mixed ancestry can mean a cruel death. Half-elves with this trait gain a +2 bonus on Bluff and Disguise checks to pass as full-blooded drow, elves, or humans. This racial trait replaces the ability to choose any language as a bonus language, instead limiting the character to the bonus languages offered to drow."
-
-[[entry]]
-id = "ref/eidolon/shadow"
-anchor = "lesser-spell-like-abilities"
-print = "Half-elves with this trait can cast _dancing lights_, _darkness_, and _faerie fire_ once each per day."
-
-[[entry]]
 id = "ref/mystery/shadow"
 anchor = "deities"
 print = "[Groetus](ref/faith/groetus), [Lao Shu Po](ref/faith/lao-shu-po), [Tsukiyo](ref/faith/tsukiyo), [Zon-Kuthon](ref/faith/zon-kuthon)."
@@ -608,3 +283,34 @@ An item created with this ability remains until the rogue is no longer touching 
 id = "ref/talent/underhanded-trick"
 anchor = "underhanded-trick"
 print = "A rogue who selects this talent gains [Improved Dirty Trick](ref/feat/improved-dirty-trick) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites for [Greater Dirty Trick](ref/feat/greater-dirty-trick) (although she must take the feat as normal). If she succeeds in giving her target the [blinded](ref/misc/blinded) condition, the target cannot remove the condition during the first round of blindness."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "opening"
+print = "Shadow is a new eidolon subtype available to the variant of the summoner class presented in _Pathfinder RPG Pathfinder Unchained_. Summoned from the dreary shadowscapes of the Shadow Plane, shadow eidolons are grim, colorless mockeries of creatures that inhabit the Material Plane. Shadow eidolons resent being pulled into the unbearable brightness of the Material Plane. Despite this, shadow eidolons serve their summoners with somberness, acknowledging that shadow cannot exist without light."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "alignment"
+print = "Any nongood."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "base-form"
+print = "Biped ([claws](ref/unchevolution/claws), [limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\]), quadruped (limbs \\[legs, 2\\], [bite](ref/unchevolution/bite)), or serpentine (bite, [improved natural armor](ref/unchevolution/improved-natural-armor), [reach](ref/unchevolution/reach) \\[bite\\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap))."
+
+[[entry]]
+id = "ref/eidolon/shadow"
+anchor = "base-evolutions"
+print = '''
+At 1st level, shadow eidolons gain the [resistance](ref/unchevolution/resistance) (cold) and resistance (electricity) evolutions. They also gain the ability to cast _[darkness](ref/spell/darkness)_ as a [spell-like ability](ref/umr/spell-like-abilities) three times per day. The caster level for this spell-like ability is equal to the eidolon's Hit Dice.
+
+At 4th level, shadow eidolons effortlessly blend into the shadows, giving them [concealment](ref/rule/concealment) (20% miss chance) in any illumination other than bright light. In [dim light](ref/rule/vision-and-light) or darkness, shadow eidolons have a 50% miss chance instead of the normal 20% miss chance; this doesn't grant the eidolons total concealment. A shadow eidolon can suspend or resume this ability as a free action.
+
+At 8th level, shadow eidolons gain DR 5/magic and increase the range of their [darkvision](ref/rule/darkvision) to 90 feet. In addition, they add 1 point to their evolution pools.
+
+At 12th level, shadow eidolons lose the ability to cast _[darkness](ref/spell/darkness)_ as a [spell-like ability](ref/umr/spell-like-abilities) and instead gain the ability to cast _[deeper darkness](ref/spell/deeper-darkness)_ as a spell-like ability three times per day. In addition, they gain the [see in darkness](ref/umr/see-in-darkness) universal monster ability.
+
+At 16th level, shadow eidolons' [damage reduction](ref/rule/damage-reduction) increases to DR 10/magic and they gain the [spell resistance](ref/unchevolution/spell-resistance) evolution.
+
+At 20th level, shadow eidolons increase the range of their [darkvision](ref/rule/darkvision) to 120 feet and gain the ability to cast _[shadow step](ref/spell/shadow-step)_ as a [spell-like ability](ref/umr/spell-like-abilities) at will. Three times per day, a shadow eidolon can quicken this spell-like ability, functioning as the [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) feat.'''

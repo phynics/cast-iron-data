@@ -19,3 +19,4 @@ ref/sorcbloodline/astral	peerless-speed	print	The printed progression gives the 
 ref/sorcbloodline/astral	astral-voyager	print	At levels 2, 4, 6, 8, 10, 12, 14, 16, 18, and 20 both give 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 creatures, and at odd levels both give the same rounded-down count.
 ref/sorcbloodline/astral	arrest-the-flow	print	Print's wording and order.
 ref/sorcbloodline/astral	timeless-soul	print	Print's wording and order.
+ref/discovery/anguish-bomb	anguish-bomb	print	Link left out: The import repeats the anguish bomb of the mnemostiller archetype, which has its own entry; print only refers to it.

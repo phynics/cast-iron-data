@@ -34,3 +34,8 @@ print = "A rogue with this talent gains an alchemist's discovery that modifies a
 id = "ref/talent/without-a-trace"
 anchor = "without-a-trace"
 print = "When the rogue successfully uses [evasion](ref/ability/evasion) or [improved evasion](ref/talent/improved-evasion) to avoid taking damage, she can attempt to hide as an immediate action. The rogue attempts a Stealth check with a -20 penalty, but gains a +1 bonus on her check for every die of damage the avoided attack would have dealt. The rogue can attempt this check even while being observed, as long as she has [cover](ref/rule/cover) or [concealment](ref/rule/concealment) or an ability that allows her to use the Stealth skill while being observed without cover or concealment."
+
+[[entry]]
+id = "ref/talent/bomber"
+anchor = "bomber"
+print = "A rogue with this talent can make a number of bombs per day equal to her Intelligence modifier (minimum 1). These bombs act as [alchemist's](ref/class/alchemist) bombs, except they deal damage equal to the damage dealt by the rogue's [sneak attack](ref/ability/sneak-attack) (the rogue doesn't add her Intelligence modifier to this damage)."

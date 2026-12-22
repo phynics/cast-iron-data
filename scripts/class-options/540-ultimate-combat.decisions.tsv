@@ -61,8 +61,6 @@ ref/order/order-of-the-warrior	order-abilities	print	Third printing, p. 21.
 ref/order/order-of-the-warrior	honor-in-all-things	print	Third printing, p. 21.
 ref/order/order-of-the-warrior	way-of-the-samurai	print	Third printing, p. 21.
 ref/order/order-of-the-warrior	strike-true	print	Third printing, p. 21.
-ref/order/ronin	chosen-destiny	hold	multi-power: separate reviewed batch
-ref/order/ronin	self-reliant	hold	multi-power: separate reviewed batch
 ref/ragepower/auspicious-mark	auspicious-mark	print	The printed cost wording states the same 2-round rage expenditure; print wording is used. Ultimate Combat p. 26.
 ref/ragepower/bestial-climber	bestial-climber	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 26.
 ref/ragepower/bestial-leaper	bestial-leaper	print	Printed prerequisite and effect text were checked against the cited page; the differences are import row structure or wording. Ultimate Combat p. 26.
@@ -98,3 +96,20 @@ ref/talent/familiar	familiar	print	Printed prerequisite and effect text were che
 ref/talent/hard-minded	hard-minded	print	The printed repeated “again” is a certain misprint; corrected under ruling 43. Ultimate Combat p. 70.
 ref/talent/rumormonger	rumormonger	print	The settlement and DC table is printed as a table in the option; print says “through,” correcting the import typo “though.” Ultimate Combat p. 71.
 ref/talent/underhanded	underhanded	print	The printed rule for asterisk-marked talents opens the entry. Ultimate Combat p. 69.
+ref/order/order-of-the-tome	opening	print	Printed text matches the import.
+ref/order/order-of-the-tome	edicts	print	Printed text matches the import.
+ref/order/order-of-the-tome	challenge	print	Printed text matches the import.
+ref/order/order-of-the-tome	skills	print	Printed text matches the import.
+ref/order/order-of-the-tome	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-tome	specialized-knowledge	print	Print's wording and order.
+ref/order/order-of-the-tome	powerful-knowledge	print	Compared at 8th, 9th, 10th, 14th, 15th, 19th and 20th level: print gives +1, +1, +2, +2, +3, +3, +4 and the import gives 1, 1, 2, 2, 3, 3, 4 (one-fifth, rounded down).
+ref/order/order-of-the-tome	defensive-knowledge	print	Print's wording and order.
+ref/order/ronin	opening	print	Printed text matches the import.
+ref/order/ronin	becoming-ronin	print	Printed text matches the import.
+ref/order/ronin	edicts	print	Printed text matches the import.
+ref/order/ronin	challenge	print	Compared at 4th, 8th and 20th level: print gives +2, +3 and +6 and the import gives 2, 3 and 6 (1 + one-fourth), so the numbers agree at each level.
+ref/order/ronin	skills	print	Print's wording and order.
+ref/order/ronin	order-abilities	print	Printed text matches the import.
+ref/order/ronin	self-reliant	print	Print's wording and order.
+ref/order/ronin	without-master	print	Print's wording and order.
+ref/order/ronin	chosen-destiny	print	Print's wording and order.

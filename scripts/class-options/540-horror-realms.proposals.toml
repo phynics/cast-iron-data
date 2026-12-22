@@ -21,217 +21,6 @@ anchor = "uskbond-spells"
 print = "1st—_delay pain_, 2nd—_lesser curse terrain_, 3rd—_excruciating deformation_, 4th—_curse terrain_, 5th—_symbol of pain_, 6th—_greater curse terrain_ 7th—_verminous transformation_, 8th—_supreme curse terrain_, 9th—_maze of madness and suffering_ (haunted forest only)."
 
 [[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "spirits-of-the-dark-tapestry"
-print = "Shamans open themselves up to the spirit world on a daily basis, seeking to speak to the spirits and gain insight and power. Yet, not all spirits are those of the natural world. Just as the Dark Tapestry exists far from the realm of sanity in this world, so spirits from the Dark Tapestry lurk in the outermost reaches of that realm."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "dark-tapestry-shaman-spirit"
-print = '''
-A shaman who selects the Dark Tapestry spirit is often a misanthropic loner. While she may well work with others, she rarely does so of her own volition. Instead, she seeks out the aid of a small group (such as a party of adventurers) as a result of an obscure vision or other influence from the Dark Tapestry that she might not fully comprehend. More often, though, a Dark Tapestry shaman is encountered not as a member of a group, but as the leader of a cult in a remote region—these shamans, of course, work best as NPC villains and not as PCs.
-
-The spirits of the Dark Tapestry have often been known to whisper dangerous secrets to mortals who dwell on sane worlds. Such spirits might be found anywhere touched by the light of baleful stars, but they are most frequently found lurking around unfathomably ancient ruins of aberrant civilizations with links to the Dark Tapestry. On Golarion, these spirits can often be found near old ruins in Osirion or the Sodden Lands, although they are also quite active throughout the county of Versex in Ustalav. Many shamans who invoke the spirits of the Dark Tapestry also worship one or several of the Outer Gods or Great Old Ones of the Elder Mythos, be it out of fear or misinformed adoration. Other entities associated with the Dark Tapestry, particularly the Dominion of the Black, seem less likely to be associated with that realm's spirits, so it may well be that the spirits that shamans call upon when they turn to the Dark Tapestry for power are in fact the idle thoughts of horrors such as Nyarlathotep, Yog-Sothoth, or even Azathoth.'''
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "spirit-magic-spells"
-print = "_entropic shield_ (1st), _contact entity I_ (2nd), _contact entity II_ (3rd), _black tentacles_ (4th), _contact entity III_ (5th), _feeblemind_ (6th), _contact entity IV_ (7th), _insanity_ (8th), _interplanetary teleport_ (9th)."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "hexes"
-print = "A shaman who chooses the Dark Tapestry spirit can select from the following hexes. As with all hexes, the DC to save against the special abilities granted by this spirit is equal to 10 + 1/2 the shaman's level + the shaman's Wisdom modifier."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "alien-summons"
-print = "Whenever the shaman calls or summons one or more creatures, one creature of her choice arrives with the advanced creature simple template. The creature presents a distorted mockery of the usual creature summoned, its body deformed and alien in nature. This chosen creature's anatomy is so confounding that it is immune to the additional damage from critical hits or precision damage (such as that granted by sneak attack)."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "brain-drain"
-print = '''
-As a standard action, the shaman can violently probe the mind of a single intelligent creature within 60 feet. The target can attempt a Will save to negate the effect and immediately know the source of this harmful mental prying. Creatures that fail their saving throws are racked with pain, taking 1d6 points of damage for every 2 shaman levels the shaman has. After successfully damaging a creature with this ability, the shaman can sort through the jumble of stolen thoughts and memories as a full-round action and then attempt a single Knowledge check using the victim's skill bonus rather than her own. If the victim wasn't trained in the Knowledge skill the shaman wishes to use, then this check must be attempted as if untrained as well. The randomly stolen thoughts remain in the shaman's mind for a number of rounds equal to her Wisdom modifier, and the shaman can attempt one Knowledge check per round using these drained thoughts. This ability does not give access to memories or other personal information known by the victim. Brain drain is a mind-affecting effect.
-
-The shaman can use this ability once per day at 1st level, plus one additional time per day at 5th level and for every 5 levels beyond 5th, to a maximum of five times per day at 20th level.'''
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "cloak-of-darkness"
-print = "The shaman conjures a cloak of semisolid shadowy darkness that grants her a +4 armor bonus. At 7th level and every 4 levels thereafter, this bonus increases by 2. This bonus is from a force effect. She can use this cloak for 1 hour per day per shaman level. The duration does not need to be consecutive, but it must be spent in 1-hour increments."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "maddening-whispers"
-print = "At will as a standard action, the shaman can invoke whispers from spirits of the Dark Tapestry to speak directly into the mind of a single target within 30 feet. These whispers utilize no known language, yet the victim nevertheless feels convinced that, somehow, it was almost able to comprehend the message. The target must succeed at a Will saving throw or be confused for 1 round. At 8th level and again at 16th level, the confusion caused by this hex lasts for 1 additional round. Whether or not the save is successful, the shaman cannot target that creature with this hex again for 24 hours. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "pierce-the-veil"
-print = "The shaman gains darkvision to a range of up to 30 feet. If the shaman already has darkvision, its range increases by 30 feet. At 8th level, this ability becomes enhanced, allowing the shaman to see perfectly in darkness of any kind, even that created by _deeper darkness_."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "spirit-animal"
-print = "The shaman's spirit animal has an alien physiology, including twitching tentacles, additional but blind eyes, or strangely deformed limbs. The spirit animal gains the shaman's choice of a swim speed or a climb speed equal to its highest speed, and one of its natural weapons increases in reach by 5 feet. If it did not have a natural weapon, it gains a tentacle attack as a secondary natural weapon with 5-foot reach. Damage for this tentacle is standard for a creature of the spirit animal's size (1d2 for a Tiny spirit animal, or 1d3 for a Small one)."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "spirit-ability"
-print = "A shaman who chooses the Dark Tapestry spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "touch-of-the-void"
-print = "As a standard action, the shaman is able to perform a melee touch attack that deals 1d6 points of cold damage + 1 point for every 2 shaman levels she has. At 10th level, any creature the shaman strikes with this touch or with a melee weapon must succeed at a Fortitude saving throw or be fatigued for a number of rounds equal to 1/2 the shaman's level. This has no effect on creatures that are already fatigued. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the Dark Tapestry spirit as her spirit or wandering spirit acquires the following ability upon gaining access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "horrific-glimpse"
-print = '''
-Once per day, the shaman can gain the effects of _contact other plane_ after 1 hour of meditation. No components are required in order to use this ability, but the shaman does not get to select which plane she contacts. Instead, this version of the spell contacts an alien mind from somewhere in the Dark Tapestry, be it a hive mind of alien monstrosities, the disembodied sentience of a dead planet, or even the slumbering and insane mind of a Great Old One or Outer God. The shaman must succeed at a DC 16 Wisdom check rather than an Intelligence check to avoid a decrease in Intelligence or Charisma when using this ability. If she fails the check, her Intelligence and Charisma scores each fall to 8 for 5 weeks, as the alien minds thus contacted prove as destructive to mortal thoughts as direct contact with the most powerful of deities. The types of answers provided by the horrific glimpse, be they true answers, ignorance, lies, or random answers, are considered equal to those of a greater deity if the questions being asked concern the Material Plane, but they are equal to those of a demigod if the questions posed concern any other plane.
-
-Also once per day (but only after first using this ability as per _contact other plane_), the shaman can reveal a fragment of this horrific vision to another creature, as per _phantasmal killer_, except that the target takes 1d4+1 points of Wisdom damage regardless of the results of any of its saving throws. The body of a creature slain by this effect is always hideously mutilated and savaged, making spells like _speak with dead_ useless.'''
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the Dark Tapestry spirit as her spirit or wandering spirit acquires the following ability upon gaining access to the true version of that spirit."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "unbound-form"
-print = "The shaman can assume a variety of forms, as per _greater polymorph_, for 1 minute per day per shaman level. The minutes need not be consecutive, but they must be spent in 1-minute increments. When she assumes these forms, some element of the new shape always sets it apart from a typical specimen, such as strangely colored eyes, limbs that bend in unusual ways, or a slimy coating of mucus over the flesh."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "manifestation"
-print = '''
-Upon reaching 20th level, the shaman becomes an unnatural spirit of the Dark Tapestry. She gains damage reduction 5/— and immunity to acid, critical hits, and sneak attacks. While she retains much of her original appearance, several minor cosmetic changes leave no doubt as to her now-alien nature. Her eyes might appear as solid spheres of blackness, her fingers might writhe like tentacles, or her legs might bend backward at the knees.
-
-Once per day, the shaman can cast _shapechange_ as a spell-like ability without requiring a material component, but the form the shaman assumes via this spell-like ability is never something that looks of natural origin to the shaman's home world.'''
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "aberrant-eidolons"
-print = '''
-Alien entities from the farthest stars, the lightless depths of the Darklands, the sea itself, or even a lunatic's nightmares have long intrigued summoners who become obsessed with the monstrous form. While most summoners call upon outsiders from the Great Beyond, some discover the secret to summoning alien entities from strange corners of the Material Plane. These summoned minions are known as aberrant eidolons. Aberrant eidolons share many abilities and physical features with the nonoutsider aberrations that dwell in forgotten or nameless reaches of reality, but these malformed entities are still outsiders like any other eidolon for the purposes of determining which spells affect them.
-
-The following rules for aberrant eidolons are designed for the unchained summoner—see _Pathfinder RPG Pathfinder Unchained_ for more details on this optional variant of the summoner class.'''
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "alignment"
-print = "Chaotic evil, chaotic neutral, neutral, or neutral evil."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "base-form"
-print = "Aberrant ([bite](ref/unchevolution/bite), [grab](ref/unchevolution/grab) \\[tentacle mass\\], [tentacle mass](ref/unchevolution/tentacle-mass)), biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam)), quadruped (bite, limbs \\[legs, 2\\]), or serpentine (bite, grab \\[bite\\], [reach](ref/unchevolution/reach) \\[bite\\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap))."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "base-evolutions"
-print = '''
-Starting at 1st level, aberrant eidolons gain the following class skills in place of those normally gained by eidolons: [Escape Artist](ref/skill/escape-artist), [Intimidate](ref/skill/intimidate), [Knowledge](ref/skill/knowledge-all) (pick one), [Perception](ref/skill/perception), [Stealth](ref/skill/stealth), and [Climb](ref/skill/climb), [Fly](ref/skill/fly), or [Swim](ref/skill/swim) (pick one). The summoner can choose four additional skills to be class skills for his eidolon. Aberrant eidolons count as both aberrations and outsiders for spells and effects. They gain a +4 racial bonus on saving throws against mind-affecting effects.
-
-At 4th level, aberrant eidolons add 1 point to their evolution pools.
-
-At 8th level, aberrant eidolons gain immunity to mind-affecting effects (including morale bonuses).
-
-At 12th level, aberrant eidolons gain DR 5/slashing. They also gain the [blindsense](ref/unchevolution/blindsense) evolution as a bonus evolution.
-
-At 16th level, aberrant eidolons gain the [blindsight](ref/unchevolution/blindsight) evolution. They also gain [telepathy](ref/umr/telepathy) with a range of up to 100 feet.
-
-At 20th level, aberrant eidolons gain the ability to use _[transmogrify](ref/spell/transmogrify)_ as a [quickened spell-like ability](ref/feat/quicken-spell-like-ability) once per day. These eidolons can gain the benefit of a _[transmogrify](ref/spell/transmogrify)_ spell any number of times per day.'''
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "aberrant-base-form"
-print = "The following base form is used by aberration eidolons as well as equally strange entities; this form is available to the following eidolon subtypes: aberrant, daemon, demon, and elemental."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "starting-statistics"
-print = "Size Medium; Speed 20 ft., swim 20 ft.; AC +2 natural armor; Saves Fort (good), Ref (poor), Will (good); Attack bite (1d6), tentacles (1d6); Ability Scores Str 12, Dex 13, Con 16, Int 7, Wis 10, Cha 11."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "aberrant-evolutions"
-print = "The following evolutions are used by aberrant eidolons and other strange eidolons."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "1-point-evolutions"
-print = "The following evolutions cost 1 point from the eidolon's evolution pool."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "basic-psychic-magic"
-print = "Select one spell from the following list: _dancing lights_, _detect magic_, _ghost sound_, _grave words_, _know direction_, _lullaby_, _mage hand_, _open/close_, or _telekinetic projectile_. The eidolon can cast that spell as a psychic spell at will. The spell requires thought and emotion components as normal for psychic magic (_Pathfinder RPG Occult Adventures_ 144). The eidolon's caster level is equal to the eidolon's Hit Dice - 2 (minimum CL 1st). The save DC equals 10 + 1/2 the eidolon's HD + the eidolon's Charisma modifier. This evolution can be selected more than once, selecting a different spell each time. _Requirements_: Aberrant subtype, Charisma 10."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "tentacle-mass"
-print = "The eidolon grows a thick mass of tentacles that can be used as a primary natural weapon. The tentacles deal 1d8 points of damage if the eidolon is Medium. Eidolons with the grab evolution that is linked to a tentacle mass can use that ability to grapple foes of up to the eidolon's size, and they can also use this evolution in place of the serpentine base form to qualify for the constrict evolution. _Requirements_: Aberrant subtype."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "2-point-evolutions"
-print = "The following evolutions cost 2 points from the eidolon's evolution pool."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "blood-frenzy"
-print = "When the eidolon is dealt damage, it enters a blood frenzy. It gains a +2 morale bonus on attack rolls and weapon damage rolls and attacks the nearest creature each round, friend or foe, although it ceases attacking its summoner after hitting once. The frenzy lasts for 5 rounds or until the eidolon can perceive no creatures. At the end of that time, the eidolon is fatigued for 1 minute. It cannot enter a blood frenzy while fatigued. _Requirements_: Aberrant, daemon, or demon subtype; summoner level 7th."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "intermediate-psychic-magic"
-print = "The eidolon gains 2 points of psychic energy that it can spend each day. Select one spell from the following list: _compel hostility_, _lesser confusion_, _hypnotism_, _mind thrust I_, or _vanish_. The eidolon can use that spell thereafter as a psychic spell by spending 1 point of psychic energy. The caster level and save DC are the same as for basic psychic magic. This evolution can be selected more than once, selecting a different spell each time. The eidolon's amount of psychic energy available to spend each day does not stack—it uses only the highest number of points granted by its most powerful psychic magic evolution. _Requirements_: Aberrant subtype; basic psychic magic evolution; Charisma 11; summoner level 5th."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "3-point-evolutions"
-print = "The following evolutions cost 3 points from the eidolon's evolution pool."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "advanced-psychic-magic"
-print = "The eidolon gains 5 points of psychic energy that it can spend each day. Select one spell from the following list: _darkness_, _detect thoughts_, _disfiguring touch, id insinuation I_, _mind thrust II_, or _touch of idiocy_. The eidolon can cast that spell as a psychic spell by spending 2 points of psychic energy. The caster level and save DC are the same as for basic psychic magic. This evolution can be selected more than once, selecting a different spell each time. The eidolon's amount of psychic energy available to spend each day does not stack—it uses only the highest number of points granted by its most powerful psychic magic evolution. _Requirements_: Aberrant subtype; intermediate psychic magic evolution; Charisma 12; summoner level 7th."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "alien-consciousness"
-print = "The eidolon's mind is dangerously incomprehensible to mortals who contact it. Nonaberrations that read the eidolon's mind or make mental contact with it take 1d4 points of Wisdom damage (or 1d8 points of sanity damage, if you use the sanity rules from _Horror Adventures_). This contact also includes communication via telepathy—an eidolon that has telepathic capability must initiate this particular contact as a swift action against a single target in order to force its alien consciousness on another creature. A successful Will saving throw (DC = 10 + 1/2 the eidolon's HD + the eidolon's Charisma modifier) halves the damage. Once a creature has been subjected to the eidolon's alien consciousness, it is immune to further damage from that eidolon's alien consciousness for 24 hours. The eidolon's summoner is immune to his own eidolon's alien consciousness, but he can still be affected by other eidolons' alien consciousnesses. This is a mind-affecting effect. _Requirements_: Aberrant or protean subtype; summoner level 9th."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "4-point-evolutions"
-print = "The following evolutions cost 4 points from the eidolon's evolution pool."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "amorphous"
-print = "The eidolon's biology lacks discernible weak points. It is not subject to critical hits and sneak attacks. _Requirements_: Aberrant or elemental subtype; summoner level 9th."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "disease"
-print = "One of the eidolon's natural weapons carries a disease chosen from the following list: bubonic plague, filth fever, leprosy, red ache, or shakes. Each hit forces a saving throw against the disease's normal effects. The disease has no onset, however. The save DC equals 10 + 1/2 the eidolon's Hit Dice + the eidolon's Constitution modifier. The eidolon can expose a creature to its disease no more than once per round. By spending 2 additional evolution points, you can instead choose the following additional diseases: demon fever (only if the eidolon has the demon subtype), devil chills (only if the eidolon has the devil subtype), or slimy doom. _Requirements_: Aberrant, daemon, demon, or devil subtype or the undead appearance evolution; summoner level 7th."
-
-[[entry]]
-id = "ref/eidolon/aberrant"
-anchor = "superior-psychic-magic"
-print = "The eidolon has 7 points of psychic magic to spend each day. Select one spell from the following list: _confusion_, _deeper darkness_, _displacement_, _jester's jaunt_, _id insinuation II_, or _mind thrust III_. The eidolon can cast that spell as a psychic spell by spending 3 points of psychic energy. The caster level and save DC are the same as for basic psychic magic. This evolution can be selected more than once, selecting a different spell each time. The eidolon's amount of psychic energy available to spend each day does not stack; it uses only the highest number of points granted by its most powerful psychic magic evolution. _Requirements_: Aberrant subtype; advanced psychic magic evolution; summoner level 11th; Charisma 13."
-
-[[entry]]
 id = "ref/oraclecurse/aboleth"
 anchor = "aboleth"
 print = "Your mind is marked by [aboleth](ref/monster/alghollthu-aboleth) tampering, either as a result of a close encounter with one of these creatures while you were a child, or even through an ancestor, close family member, or one of your sisters or brothers in faith—this associate's interaction with the aboleths may be all that it takes to infect you. You take a -2 penalty on saving throws against mind-affecting effects and add _[charm person](ref/spell/charm-person)_ and _[hypnotism](ref/spell/hypnotism)_ to your list of 1st-level oracle spells known. At 5th level, add _[minor image](ref/spell/minor-image)_ to your list of 2nd-level oracle spells known. At 10th level, add _[modify memory](ref/spell/modify-memory)_ to your list of 4th-level oracle spells known. At 15th level, add _[veil](ref/spell/veil)_ to your list of 6th-level oracle spells known."
@@ -521,3 +310,37 @@ print = '''
 1-point evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
 
 The eidolon grows a thick mass of tentacles that can be used as a primary [natural weapon](ref/umr/natural-attacks). The tentacles deal 1d8 points of damage if the eidolon is Medium. Eidolons with the [grab](ref/unchevolution/grab) evolution that is linked to a tentacle mass can use that ability to [grapple](ref/rule/grapple) foes of up to the eidolon's size, and they can also use this evolution in place of the serpentine base form to qualify for the [constrict](ref/unchevolution/constrict) evolution. _Requirements_: [Aberrant](ref/eidolon/aberrant) subtype.'''
+
+[[entry]]
+id = "ref/eidolon/aberrant"
+anchor = "opening"
+print = '''
+Alien entities from the farthest stars, the lightless depths of the Darklands, the sea itself, or even a lunatic's nightmares have long intrigued summoners who become obsessed with the monstrous form. While most summoners call upon outsiders from the Great Beyond, some discover the secret to summoning alien entities from strange corners of the Material Plane. These summoned minions are known as aberrant eidolons. Aberrant eidolons share many abilities and physical features with the nonoutsider aberrations that dwell in forgotten or nameless reaches of reality, but these malformed entities are still outsiders like any other eidolon for the purposes of determining which spells affect them.
+
+The following rules for aberrant eidolons are designed for the unchained summoner—see _Pathfinder RPG Pathfinder Unchained_ for more details on this optional variant of the summoner class.'''
+
+[[entry]]
+id = "ref/eidolon/aberrant"
+anchor = "alignment"
+print = "Chaotic evil, chaotic neutral, neutral, or neutral evil."
+
+[[entry]]
+id = "ref/eidolon/aberrant"
+anchor = "base-form"
+print = "Aberrant ([bite](ref/unchevolution/bite), [grab](ref/unchevolution/grab) \\[tentacle mass\\], [tentacle mass](ref/unchevolution/tentacle-mass)), biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam)), quadruped (bite, limbs \\[legs, 2\\]), or serpentine (bite, grab \\[bite\\], [reach](ref/unchevolution/reach) \\[bite\\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap))."
+
+[[entry]]
+id = "ref/eidolon/aberrant"
+anchor = "base-evolutions"
+print = '''
+Starting at 1st level, aberrant eidolons gain the following class skills in place of those normally gained by eidolons: [Escape Artist](ref/skill/escape-artist), [Intimidate](ref/skill/intimidate), [Knowledge](ref/skill/knowledge-all) (pick one), [Perception](ref/skill/perception), [Stealth](ref/skill/stealth), and [Climb](ref/skill/climb), [Fly](ref/skill/fly), or [Swim](ref/skill/swim) (pick one). The summoner can choose four additional skills to be class skills for his eidolon. Aberrant eidolons count as both aberrations and outsiders for spells and effects. They gain a +4 racial bonus on saving throws against mind-affecting effects.
+
+At 4th level, aberrant eidolons add 1 point to their evolution pools.
+
+At 8th level, aberrant eidolons gain immunity to mind-affecting effects (including morale bonuses).
+
+At 12th level, aberrant eidolons gain DR 5/slashing. They also gain the [blindsense](ref/unchevolution/blindsense) evolution as a bonus evolution.
+
+At 16th level, aberrant eidolons gain the [blindsight](ref/unchevolution/blindsight) evolution. They also gain [telepathy](ref/umr/telepathy) with a range of up to 100 feet.
+
+At 20th level, aberrant eidolons gain the ability to use _[transmogrify](ref/spell/transmogrify)_ as a [quickened spell-like ability](ref/feat/quicken-spell-like-ability) once per day. These eidolons can gain the benefit of a _[transmogrify](ref/spell/transmogrify)_ spell any number of times per day.'''
