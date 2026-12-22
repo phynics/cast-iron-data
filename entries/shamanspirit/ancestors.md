@@ -13,6 +13,16 @@ page = "19"
 [fields]
 kind = "class_option"
 group = "shaman-spirit"
+features = [
+  { anchor = "ancestral-blessing" },
+  { anchor = "ghost-blade" },
+  { anchor = "intercessor" },
+  { anchor = "might-of-the-fallen" },
+  { anchor = "wisdom-of-the-ages" },
+  { anchor = "ancestor-s-council" },
+  { anchor = "ancestral-weapon" },
+  { anchor = "ancestral-guardian" },
+]
 +++
 
 A shaman that selects the ancestors spirit has wise eyes and thick white or silver hair. Fine
@@ -20,149 +30,101 @@ wrinkles line the shaman's face, becoming more obvious when she smiles or glower
 upon one of this spirit's abilities, her hair glows as though lit from within, rustling of its own
 accord.
 
-**Spirit Magic Spells**
-
-**Info:** The shaman gains these spells at the listed spell levels.
-
-**Spells:** Unseen servant (1st)
-
-**Spells:** Spiritual weapon (2nd)
-
-**Spells:** Heroism (3rd)
-
-**Spells:** Spiritual ally (4th)
-
-**Spells:** Telekinesis (5th)
-
-**Spells:** Greater heroism (6th)
-
-**Spells:** Ethereal jaunt (7th)
-
-**Spells:** Vision (8th)
-
-**Spells:** Astral projection (9th)
+**Spirit Magic Spells:** _unseen servant_ (2nd), _spiritual weapon_ (4th), _heroism_ (6th),
+_spiritual ally_ (8th), _telekinesis_ (10th), _greater heroism_ (12th), _ethereal jaunt_ (14th),
+_vision_ (16th), _astral projection_ (18th).
 
 ### Hexes
 
-A shaman who chooses the Ancestors spirit can select from the following hexes.
+A shaman who chooses the ancestors spirit can select from the following hexes.
 
-**Ancestral Blessing (Su)**
+#### Ancestral Blessing (Su) {#ancestral-blessing}
 
-**Ability:** The shaman can grant the blessings of her ancestors to any ally within 30 feet. The
-blessed creature receives a competence bonus on attack and damage rolls equal to 1 +
-[one-eighth](ref/misc/fractions-and-rounding) of her shaman level. This blessing lasts until the
-blessed creature hits with an attack or deals damage to a target.
+The shaman can grant the blessings of her ancestors to any ally within 30 feet. The blessed creature
+receives a +1 competence bonus on attack and damage rolls. This blessing lasts until the blessed
+creature hits with an attack or deals damage to a target. The shaman can have only one ancestral
+blessing active at a time. If the shaman uses this ability again, the previous blessing immediately
+ends. At 8th level and 16th level, the bonuses provided by this blessing increase by 1.
 
-**Special:** The shaman can have only one ancestral blessing active at a time. If the shaman uses
-this ability again, the previous blessing immediately ends.
+#### Ghost Blade (Su) {#ghost-blade}
 
-**Ghost Blade (Su)**
+The shaman can touch a creature to grant all of her weapons the
+_[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon property for a number of rounds equal to
+her Charisma bonus. Once a creature has been the target of this ability, it cannot be the target of
+this ability again for 24 hours.
 
-**Ability:** The shaman can touch a creature to grant all of her weapons the
-[ghost touch](ref/magic-enh/ghost-touch-weapon) weapon property for a number of rounds equal to her
-Charisma bonus.
+#### Intercessor (Sp) {#intercessor}
 
-**Special:** Once a creature has been the target of this ability, it cannot be the target of this
-ability again for 24 hours.
+The shaman can invoke an ancestor spirit into an intact, humanoid or monstrous humanoid corpse to
+learn what the body knew in life. The hex acts as _[speak with dead](ref/spell/speak-with-dead)_,
+but the shaman may ask only a single question. If an animated corpse or undead is targeted with this
+ability, the hex immediately fails. Once a corpse has answered a single question, it cannot be
+targeted with this ability again.
 
-**Intercessor (Sp)**
+#### Might of the Fallen (Su) {#might-of-the-fallen}
 
-**Ability:** The shaman can invoke an ancestor spirit into an intact, humanoid or monstrous humanoid
-corpse to learn what the body knew in life. The acts as
-[speak with dead](ref/spell/speak-with-dead), but the shaman may ask only a single question.
+The shaman can call upon the ancestral heroes of her family to bolster ailing allies. As a standard
+action, the shaman can cure 1 point of temporary [ability damage](ref/rule/ability-damage-drain)
+affecting the creature touched. At 7th level, this increases to 1d4 points of temporary ability
+damage. Once a creature has been the target of this hex, it cannot be the target of this hex again
+for 24 hours.
 
-**Special:** If an animated corpse or undead is targeted with this ability, the hex immediately
-fails. Once a corpse has answered a single question, it cannot be targeted with this ability again.
+#### Wisdom of the Ages (Su) {#wisdom-of-the-ages}
 
-**Might of the Fallen (Su)**
-
-**Flavor:** The shaman can call upon the ancestral heroes of her family to bolster ailing allies.
-
-**Standard:** The shaman can cure 1 point of temporary
-[ability damage](ref/rule/ability-damage-drain) affecting the creature touched.
-
-**At 7th level,** this increases to 1d4 points of temporary ability damage.
-
-**Special:** Once a creature has been the target of this hex, it cannot be the target of this hex
-again for 24 hours.
-
-**Wisdom of the Ages (Su)**
-
-**Flavor:** The shaman can call upon her ancestors for lore and guidance.
-
-**Passive:** The shaman can use her Wisdom modifier instead of her Intelligence modifier on all
-Intelligence-based skill checks.
+The shaman can call upon her ancestors for lore and guidance. She can use her Wisdom modifier
+instead of her Intelligence modifier on all Intelligence-based skill checks.
 
 ### Spirit Animal
 
-**Spirit Animal**
-
-**Flavor:** The shaman's spirit animal has streaks of gray or silver hide, hair, or fur, and long
-facial hair that appears similar to a wispy mustache or bushy eyebrows.
-
-**Ability:** The spirit animal can speak and understand a number of bonus languages equal to the
-shaman's Charisma bonus.
+The shaman's spirit animal has streaks of gray or silver hide, hair, or fur, and long facial hair
+that appears similar to a wispy mustache or bushy eyebrows. The spirit animal can speak and
+understand a number of bonus languages equal to the shaman's Charisma bonus.
 
 ### Spirit Ability
 
-A shaman who chooses the Ancestors spirit as her _spirit_ or _wandering spirit_ gains the following
+A shaman who chooses the ancestors spirit as her spirit or wandering spirit gains the following
 ability.
 
-**Ancestor's Council (Su)**
+#### Ancestor's Council (Su) {#ancestor-s-council}
 
-**Standard:** The shaman can call upon her ancestors to provide advice and assistance to one ally
-within 30 feet. The ally gains a +2 bonus on any attack roll, saving throw, ability check, or skill
-check made before the beginning of the shaman's next turn.
-
-**Usage:** 3 + Charisma modifier times/day
+As a standard action the shaman can call upon her ancestors to provide advice and assistance to one
+ally within 30 feet. The ally gains a +2 bonus on any attack roll, saving throw, ability check, or
+skill check made before the beginning of the shaman's next turn. The shaman can use this ability a
+number of times per day equal to 3 + her Charisma bonus.
 
 ### Greater Spirit Ability
 
-A shaman who chooses the Ancestors spirit as her _spirit_ or _wandering spirit_ gains the following
+A shaman who chooses the ancestors spirit as her spirit or wandering spirit gains the following
 ability upon having access to the greater version of that spirit.
 
-**Ancestral Weapon (Su)**
+#### Ancestral Weapon (Su) {#ancestral-weapon}
 
-**Standard:** The shaman can summon an appropriately-sized simple or martial weapon with a +1
-enhancement bonus from her family's history. She is always considered proficient with this weapon.
-
-**Usage:** 1 minute/day per shaman level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**At 11th level,** the weapon gains the [ghost touch](ref/magic-enh/ghost-touch-weapon) weapon
-property.
-
-**At 15th level,** the enhancement bonus increases to +2.
-
-**At 19th level,** the enhancement bonus increases to +3.
+As a standard action, the shaman can summon an appropriately-sized simple or martial weapon with a
++1 enhancement bonus from her family's history. She is always considered proficient with this
+weapon. At 15th level and 19th level, the weapon's enhancement bonus increases by 1. At 11th level,
+the weapon gains the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon property. The shaman
+can use this ability for a number of minutes per day equal to her shaman level. This duration does
+not need to be consecutive, but it must be used in 1-minute increments. The weapon disappears 1
+round after leaving the shaman's grasp.
 
 ### True Spirit Ability
 
-A shaman who chooses the Ancestors spirit as her _spirit_ or _wandering spirit_ gains the following
+A shaman who chooses the ancestors spirit as her spirit or wandering spirit gains the following
 ability upon having access to the true version of that spirit.
 
-**Ancestral Guardian (Sp)**
+#### Ancestral Guardian (Sp) {#ancestral-guardian}
 
-**Flavor:** The shaman can call on the ancient allies of her ancestors to physically appear and
-assist her, even if they have moved on to new roles in the cosmos.
-
-**Standard:** Once per day, the shaman can cast [planar ally](ref/spell/planar-ally). Although there
-is no cost to use the [spell-like ability](ref/umr/spell-like-abilities), the planar ally demands
-payment for services it performs as normal for the spell.
+The shaman can call on the ancient allies of her ancestors to physically appear and assist her, even
+if they have moved on to new roles in the cosmos. Once per day as a standard action, the shaman can
+cast _[planar ally](ref/spell/planar-ally)_. Although there is no cost to use the
+[spell-like ability](ref/umr/spell-like-abilities), the planar ally demands payment for services it
+performs as normal for the spell.
 
 ### Manifestation
 
-**Manifestation**
-
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes one with the spirits of her ancestors.
-
-**Passive:** She gains a bonus on Will saving throws equal to her Charisma modifier and a +4 bonus
-to her caster level for all divination spells.
-
-She gains [blindsense](ref/umr/blindsense) out to a range of 60 feet.
-
-She can cast [astral projection](ref/spell/astral-projection) as a
+Upon reaching 20th level, the shaman becomes one with the spirits of her ancestors. She gains a
+bonus on Will saving throws equal to her Charisma modifier, [blindsense](ref/umr/blindsense) out to
+a range of 60 feet, and a +4 bonus to her caster level for all divination spells. She can cast
+_[astral projection](ref/spell/astral-projection)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) once per day without requiring material
 components.

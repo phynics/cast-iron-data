@@ -5214,8 +5214,8 @@ def convert_multi(eid: str, rows: list[dict], props: dict, old_keys: frozenset |
             continue
         key = "sec-" + r["anchor"] if ("sec-" + r["anchor"]) in old_keys and r["anchor"] not in old_keys else r["anchor"]
         depth = "###" if entry_book == "ultimate-magic" and eid.startswith("ref/druiddomain/") else "##"
-        if eid.startswith("ref/spirit/"):
-            depth = "####"                                      # a spirit's power stands under its `### Lesser Spirit Power` heading, whose key must not move
+        if eid.startswith(("ref/spirit/", "ref/shamanspirit/")):
+            depth = "####"                                      # the power stands under a `###` heading (`Lesser Spirit Power`, `Hexes`), whose key must not move
         parts += [f"{depth} {head} {{#{key}}}", text]
         if r["shape"] == "multi":
             features.append((key, int(r["level"]) if r["level"] else None))

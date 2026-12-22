@@ -393,3 +393,19 @@ ref/order/order-of-the-beast-acg	order-abilities	print	Printed text matches the 
 ref/order/order-of-the-beast-acg	wild-empathy	print	Print's wording and order.
 ref/order/order-of-the-beast-acg	wild-mount-shape	print	The words "of the" stand twice in a row; the same entry in print reads "An order of the beast cavalier" in its Class Skills paragraph. At 10th, 14th and 18th level both give 2, 3 and 4 uses per day, and 1 use before that.
 ref/order/order-of-the-beast-acg	ferocious-charge	print	Print's wording and order.
+ref/shamanspirit/wind	opening	print	Printed text matches the import.
+ref/shamanspirit/wind	spirit-magic-spells	print	Print has no sentence on the level at which the spells are gained, so the import sentence goes away; the spell levels themselves agree.
+ref/shamanspirit/wind	hexes	print	Printed text matches the import.
+ref/shamanspirit/wind	air-barrier	print	Print's steps fall at 7th, 11th, 15th and 19th level, giving +6, +8, +10 and +12: the same as the import. The import limits the use to 1 hour per day per shaman level; print gives no daily limit.
+ref/shamanspirit/wind	sparking-aura	print	Compared at levels 1, 2, 4, 10 and 20: the import gives 0, 1, 2, 5 and 10 rounds (half rounded down); print gives 0, 1, 2, 5 and 10 rounds. The article "a" stands before a number, and "ever" is "every" with letters missing; the rule is one round for each two shaman levels, as the import gives it. The Paizo errata for Advanced Class Guide (p. 47) corrects this sentence.
+ref/shamanspirit/wind	vortex-spells	print	Printed text matches the import.
+ref/shamanspirit/wind	wind-sight	print	Print's wording and order.
+ref/shamanspirit/wind	wind-ward	print	Compared at levels 7, 8, 15 and 16: the import and print both give a 20% miss chance up to 15th level and 50% at 16th, and 1 minute per shaman level from 8th. Same.
+ref/shamanspirit/wind	spirit-animal	print	Printed text matches the import.
+ref/shamanspirit/wind	spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/wind	shocking-touch	print	Compared at levels 4, 10 and 20: the import gives 1d6+2, +5 and +10; print gives 1d6+2, +5 and +10.
+ref/shamanspirit/wind	greater-spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/wind	spark-soul	print	Print's wording and order.
+ref/shamanspirit/wind	true-spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/wind	elemental-form	print	Print's wording and order.
+ref/shamanspirit/wind	manifestation	print	Print's wording and order.

@@ -13,10 +13,15 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "paladin-oath"
+features = [
+  { anchor = "detect-chaos" },
+  { anchor = "smite-chaos" },
+  { anchor = "order-of-good", level = 4 },
+]
 trades = [
-  { replaces = "Detect evil", feature = "detect-evil" },
-  { replaces = "Smite evil", feature = "smite-evil" },
-  { replaces = "Channel positive energy", feature = "channel-positive-energy" },
+  { replaces = "Detect evil", feature = "detect-evil", by = ["detect-chaos"] },
+  { replaces = "Smite evil", feature = "smite-evil", by = ["smite-chaos"] },
+  { replaces = "Channel positive energy", feature = "channel-positive-energy", by = ["order-of-good"] },
 ]
 +++
 
@@ -25,43 +30,28 @@ Cheliax count a number of paladins among their ranks, especially the
 [Order of the Godclaw](ref/hkorder/order-of-the-godclaw). Typically these paladins reconcile their
 allegiance to the Hellknights by dedication to the rule of law above all other things.
 
-**Detect Chaos (Su)**
+**Deities:** Abadar, Erastil, Iomedae, Torag.
 
-**Ability:** This ability works like the standard paladin ability to
-_[detect evil](ref/spell/detect-evil),_ except as [detect chaos](ref/spell/detect-chaos) instead of
-_[detect evil](ref/spell/detect-evil)._
+## Detect Chaos (Su) {#detect-chaos}
 
-**Replaces:** Detect evil
+This ability works like the standard paladin ability to _[detect evil](ref/spell/detect-evil)_,
+except as _[detect chaos](ref/spell/detect-chaos)_ instead of
+_[detect evil](ref/spell/detect-evil)_. This ability replaces _detect evil_.
 
-**Smite Chaos (Su)**
+## Smite Chaos (Su) {#smite-chaos}
 
-**Ability:** This ability works like the standard paladin ability to _smite evil,_ except the
-paladin gains bonuses against targets with chaotic alignments instead of evil. The paladin deals
-additional damage against outsiders with the chaotic subtype, chaotic-aligned dragons, and
-aberrations, instead of against evil outsiders, evil dragons, and undead.
+This ability works like the standard paladin ability to smite evil, except the paladin gains bonuses
+against targets with chaotic alignments instead of evil. The paladin deals additional damage against
+outsiders with the chaotic subtype, chaotic-aligned dragons, and aberrations, instead of against
+evil outsiders, evil dragons, and undead. This ability replaces smite evil.
 
-**Replaces:** Smite evil
+## Order of Good (Su) {#order-of-good}
 
-**Order of Good (Su)**
+When an oathbound paladin reaches 4th level, she gains the ability to spend one use of her lay on
+hands ability when using her smite chaos ability to instead smite evil, as the paladin ability of
+the same name. This ability replaces channel positive energy.
 
-**Gained:** At 4th Level
+**Code of Conduct:** Spread the order of law wherever you go, so long as the law is just; do not
+serve as a tool of tyranny. Fight vigilantly the servants of chaos.
 
-**Ability:** She gains the ability to spend one use of her _lay on hands_ ability when using her
-_smite chaos_ ability to instead _smite evil,_ as the paladin ability of the same name.
-
-**Replaces:** Channel positive energy
-
-**Code of Conduct**
-
-**Details:** Spread the order of law wherever you go, so long as the law is just; do not serve as a
-tool of tyranny. Fight vigilantly the servants of chaos.
-
-**Oath Spells**
-
-**Spells:** Command (1st)
-
-**Spells:** Calm emotions (2nd)
-
-**Spells:** Suggestion (3rd)
-
-**Spells:** Order's wrath (4th)
+**Oath Spells:** 1st—_command_; 2nd—_calm emotions_; 3rd—_suggestion_; 4th—_order's wrath_.

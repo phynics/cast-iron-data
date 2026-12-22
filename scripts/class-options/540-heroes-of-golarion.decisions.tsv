@@ -117,3 +117,19 @@ ref/spirit/psomeira	intermediate-spirit-power	print	Printed text matches the imp
 ref/spirit/psomeira	divine-vengeance	print	Print makes this an intermediate power, so the heading above it is Intermediate Spirit Power; the heading keeps its old key.
 ref/spirit/psomeira	greater-spirit-power	print	Printed text matches the import.
 ref/spirit/psomeira	spiritual-force	print	Printed text matches the import.
+ref/shamanspirit/frost	opening	print	Printed text matches the import.
+ref/shamanspirit/frost	spirit-magic-spells	print	Print has no sentence on the level at which the spells are gained, so the import sentence goes away; the spell levels themselves agree.
+ref/shamanspirit/frost	hexes	print	Printed text matches the import.
+ref/shamanspirit/frost	biting-frost	print	Print's wording and order.
+ref/shamanspirit/frost	hypothermia	print	Compared at levels 1, 8, 15, 16 and 20: the import gives 2, 3, 3, 4, 4 rounds; print gives 2, 3, 3, 4, 4 rounds.
+ref/shamanspirit/frost	sluggish	print	Print's wording and order.
+ref/shamanspirit/frost	tundra-dweller	print	Compared at levels 1, 8, 15 and 16: the import gives +0, +1, +1, +2 rounds; print gives +0, +1, +1, +2 rounds, the second step adding to the first.
+ref/shamanspirit/frost	wilds-attuned	print	Printed text matches the import.
+ref/shamanspirit/frost	spirit-animal	print	Print's wording and order.
+ref/shamanspirit/frost	spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/frost	ice-splinter	print	Compared at levels 4, 10 and 20: the import gives 1d6+2, +5 and +10; print gives 1d6+2, +5 and +10.
+ref/shamanspirit/frost	greater-spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/frost	frigid-blast	print	Print's wording and order.
+ref/shamanspirit/frost	true-spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/frost	guardian-of-the-north	print	Print's wording and order.
+ref/shamanspirit/frost	manifestation	print	Print's wording and order.

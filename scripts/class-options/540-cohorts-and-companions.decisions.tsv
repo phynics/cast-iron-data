@@ -9,3 +9,19 @@ ref/talent/got-your-back	got-your-back	print	Cohorts and Companions p. 27 confir
 ref/talent/heads-up	heads-up	print	Cohorts and Companions p. 27 confirms the printed power and applicable shared eligibility.
 ref/talent/set-up	set-up	print	Cohorts and Companions p. 27 confirms the printed power and applicable shared eligibility.
 ref/talent/shove-aside	shove-aside	print	Cohorts and Companions p. 27 confirms the printed power and applicable shared eligibility.
+ref/shamanspirit/ancestors	opening	print	Printed text matches the import.
+ref/shamanspirit/ancestors	spirit-magic-spells	print	The import gives spell levels from 1st to 9th; print gives the level at which each spell is gained, from 2nd to 18th. The import's "Info" sentence goes with the spell levels it describes.
+ref/shamanspirit/ancestors	hexes	print	Printed text matches the import.
+ref/shamanspirit/ancestors	ancestral-blessing	print	Compared at shaman levels 4, 8, 12, 16 and 20. The import gives +1, +2, +2, +3, +3 (fraction rounded down); print gives +1, +2, +2, +3, +3 (+1 base, +1 at 8th, +1 at 16th). Same. Link left out: The import links one-eighth. Print has no word for the fraction; it gives the steps at 8th and 16th level.
+ref/shamanspirit/ancestors	ghost-blade	print	Print's wording and order.
+ref/shamanspirit/ancestors	intercessor	print	The sentence has no subject before "acts as". The same paragraph calls the power a hex ("the hex immediately fails"), so the missing word is "hex".
+ref/shamanspirit/ancestors	might-of-the-fallen	print	Print's wording and order.
+ref/shamanspirit/ancestors	wisdom-of-the-ages	print	Print's wording and order.
+ref/shamanspirit/ancestors	spirit-animal	print	Print's wording and order.
+ref/shamanspirit/ancestors	spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/ancestors	ancestor-s-council	print	Charisma modifier and Charisma bonus are the same number, so the count is 3 + the modifier at every level.
+ref/shamanspirit/ancestors	greater-spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/ancestors	ancestral-weapon	print	Compared at 15th and 19th level. Print gives +1, +2 at 15th, +3 at 19th; the import gives the same totals. The import does not have this sentence. Print adds it; it does not conflict with a number of the import.
+ref/shamanspirit/ancestors	true-spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/ancestors	ancestral-guardian	print	Print's wording and order.
+ref/shamanspirit/ancestors	manifestation	print	Print's wording and order.

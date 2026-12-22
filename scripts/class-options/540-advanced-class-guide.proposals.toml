@@ -2391,161 +2391,6 @@ anchor = "sec-manifestation"
 print = "Upon reaching 20th level, the shaman becomes a master of cold and water. The shaman gains cold resistance 30. She can also apply any one of the following feats to any cold or water spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability."
 
 [[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "opening"
-print = "A shaman who selects the wind spirit appears windswept, and her movements seem lithe and carefree."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "spirit-magic-spells"
-print = "_Alter winds_ (1st), _gust of wind_ (2nd), _cloak of winds_ (3rd), _river of wind_ (4th), _control winds_ (5th), _sirocco_ (6th), _control weather_ (7th), _whirlwind_ (8th), _winds of vengeanc_e (9th)."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "hexes"
-print = "A shaman who chooses the wind spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "air-barrier"
-print = "The shaman creates an invisible shell of air that grants her a +4 armor bonus to AC. At 7th level and every 4 levels thereafter, this bonus increases by 2. At 13th level, this barrier causes incoming arrows, rays, and other ranged attacks requiring an attack roll against her to suffer a 50% miss chance. The shaman can use this barrier for 1 hour per shaman level. This duration does not need to be consecutive, but it must be spent in 1-hour increments."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "sparking-aura"
-print = "The shaman causes a creature within 30 feet to spark and shimmer with electrical energy. Though this does not harm the creature, it does cause the creature to emit light like a [torch](ref/eq-misc/torch), preventing it from gaining any benefit from [concealment](ref/rule/concealment) or invisibility. Furthermore, while the aura lasts, whenever the target is hit with a metal melee weapon, it also takes an amount of electricity damage equal to the shaman's Charisma modifier. The sparking aura lasts a 1 round for ever 2 shaman levels the shaman possesses. Once the aura ends, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "vortex-spells"
-print = "Whenever the shaman confirms a critical hit against an opponent with a spell, the target is [staggered](ref/misc/staggered) for 1 round. At 11th level, the duration increases to 1d4 rounds."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "wind-sight"
-print = "The shaman ignores the penalties on [Perception](ref/skill/perception) checks caused by wind and the first 100 feet of distance. At 7th level she can, as a standard action, hear or see into any area—as _clairaudience_ or _clairvoyance_, using that spell's range—provided that there's an unobstructed path for air to travel between the shaman and the target area. This doesn't require line of effect, meaning the path can turn corners and go through spaces as narrow as 1 inch in diameter. The shaman can use this ability a number of rounds per day equal to her shaman level, but these rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "wind-ward"
-print = "The shaman can touch a willing creature (including herself) and grants a ward of wind. This ward lasts for a number of rounds equal to the shaman's level. When a warded creature is attacked with an arrow, ray, or other ranged attack that requires an attack roll, that attack suffers a 20% miss chance. At 8th level, the ward lasts for 1 minute for every level the shaman possesses. At 16th level, the miss chance increases to 50%. Once affected, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal crackles with electrical energy when it moves, giving off light like a candle. This electricity deals no damage to the animal or any creature that touches the animal. The animal gains electricity resistance 10."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "spirit-ability"
-print = "A shaman who chooses the wind spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "shocking-touch"
-print = "As a standard action, the shaman can make a melee touch attack that deals 1d6 points of electricity damage + 1 point for every 2 shaman levels she possesses. A shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _shocking_ weapon."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the wind spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "spark-soul"
-print = "The shaman gains electricity resistance 10. In addition, as a standard action she can unleash a 20- foot line of sparks from her fingertips, dealing 1d4 points of electricity damage per shaman level she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the wind spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "elemental-form"
-print = "As a standard action, the shaman assumes the form of a Huge (or smaller) [lightning elemental](ref/monster/lightning-elemental), as if using _[elemental body IV](ref/spell/elemental-body-4)_ with a duration of 1 hour per level. The shaman can use this ability once per day."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a being of air and electricity. The shaman gains electricity resistance 30. She can also apply any one of the following feats to any air or electricity spell she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to possess these feats to use this ability."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "spirit-animal"
-print = '''
-By communing with the incredible powers of her spirit, the shaman forges a cherished bond with one specific servant of that spirit—known as a spirit animal. A spirit animal is a creature chosen by a shaman to serve as a conduit, allowing her to more fully access the magic of her spirit on a daily basis. The shaman's spirit animal also grants her special powers. This ability uses the same rules as the wizard's arcane bond class feature and is treated as a familiar (see pages 78 and 82 of the _Core Rulebook_), except as noted below.
-
-A shaman uses her level as her effective wizard level when determining the abilities of her spirit animal. A shaman can select any familiar available to wizards to serve as her spirit animal, although her spirit animal is augmented by the power of her chosen spirit. Once selected, the spirit animal cannot be changed. Although a shaman's spirit animal uses the statistics of a specific animal, it is treated as an outsider with the native subtype for the purposes of spells and abilities that affect it.
-
-Levels of different classes that are entitled to familiars stack with shaman levels for the purpose of determining any spirit animal abilities that depend on the shaman's level. If a shaman possesses such levels in other classes, her spirit animal always uses the shaman rules for spirit animals, not those used by familiars of other classes (such as witches, wizards, or sorcerers with the arcane bloodline). If the shaman has witch levels, her spirit animal also serves as the conduit to her patron and stores her witch spells. The shaman's spirit animal is treated as a familiar for the purposes of all spells, effects, and abilities that affect familiars.
-
-If a spirit animal is lost or dies, it can be replaced after 24 hours through a special ritual that consumes material components worth 500 gp per shaman level. The ritual takes 8 hours to complete. The new spirit animal must be of the same sort of creature as the previous one.'''
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "spirit-animal"
-print = '''
-At 1st level, a shaman's spirit animal gains specific abilities, depending upon the type of spirit selected by the shaman using her spirit class feature. These abilities affect the animal's appearance and grant it special abilities that can aid it in serving the shaman and the spirit it represents and is connected to. These abilities are described in the spirit animal section of each individual spirit description.
-
-_Deliver Touch Spells (Su)_: If a shaman is 3rd level or higher, her spirit animal can deliver touch spells or hexes for her. If the shaman and the spirit animal are in contact at the time the shaman casts a touch spell, she can designate her animal as the "toucher." The spirit animal can then deliver the touch spell just as the shaman would. If the shaman casts another spell before the touch is delivered, the touch spell dissipates. If the shaman activates a hex, her spirit animal can be used to make the touch; she doesn't have to be in contact with the animal to use this ability with hexes.'''
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "shaman-spells"
-print = "Shamans gain access to the following spells. While most of these spells are found in the _Core Rulebook_, those with superscripts are drawn from other sources. Those marked with an asterisk (\\*) appear in Chapter 4 of this book."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "0-level-shaman-spells"
-print = "_Arcane mark_, _bleed_, _create water_, _dancing lights_, _daze_, _detect magic_, _detect poison_, _guidance_, _know direction_, _light_, _mending_, _purify food and drink_, _read magic_, _resistance_, _stabilize_, _touch of fatigue_, _virtue_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "1st-level-shaman-spells"
-print = "_Bane_, _blend_, _bless_, _burning hands_, _calm animals_, _cause fear_, _charm animal_, _charm person_, _chill touch_, _comprehend languages_, _cure light wounds_, _dancing lantern_, _detect animals or plants_, _detect chaos/evil/good/law_, _detect undead_, _discern next of kin_\\*, _doom_, _endure elements_, _entangle_, _frostbite_, _gentle breeze_\\*, _goodberry_, _heightened awareness_\\*, _hex vulnerability_\\*, _hex ward_, _hide from animals_, _hydraulic push_, _inflict light wounds_, _magic stone_, _magic weapon_, _monkey fish_\\*, _obscuring mist_, _pass without trace_, _produce flame_, _protection from chaos/evil/good/law_, _remove fear_, _sense spirit magic_\\*, _sleep_, _stone shield_, _thorn javelin_\\*, _wave shield_\\*."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "2nd-level-shaman-spells"
-print = "_Aid_, _alter self_, _animal messenger_, _animal purpose training_\\*, _animate dead (lesser)_, _augury_, _barkskin_, _bear's endurance_, _beastspeak_\\*, _bull's strength_, _buoyancy_\\*, _burning gaze_, _calm emotions_, _commune with birds_, _cure moderate wounds_, _darkness_, _delay poison_, _eagle eye_, _eagle's splendor_, _enthrall_, _false life_, _flame blade_, _focused scrutiny_\\*, _fog cloud_, _gentle repose_, _ghostbane dirge_, _glide_, _guiding star_, _hold person_, _imbue with elemental might_, _inflict moderate wounds_, _levitate_, _life pact_\\*, _owl's wisdom_, _remove paralysis_, _resist energy_, _restoration (lesser)_, _scare_, _shield companion_\\*, _sickening entanglement_\\*, _spiritual weapon_, _summon swarm_, _tree shape_, _warp wood_, _web shelter_, _wood shape_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "3rd-level-shaman-spells"
-print = "_Anchored step_\\*, _animate dead_, _aura sight_\\*, _bestow curse_, _blindness/deafness_, _call lightning_, _clairvoyance/clairaudience_, _create food and water_, _cure serious wounds_, _daylight_, _deep slumber_, _deeper darkness_, _dispel magic_, _dominate animal_, _fins to feet_, _fly_, _font of spirit magic_\\*, _hex glyph_\\*, _inflict serious wounds_, _magic circle against chaos/evil/good/law_, _magic vestment_, _mantle of calm_\\*, _mindlocked messenger_\\*, _nauseating trail_\\*, _pierce disguise_\\*, _polymorph familiar_\\*, _protection from energy_, _remove blindness/deafness_, _remove curse_, _sleet storm_, _speak with dead_, _speak with haunt_\\*, _stench of prey_\\*, _stinking cloud_, _stone shape_, _stricken heart_\\*, _thorny entanglement_\\*, _ward of the season_, _water breathing_, _water walk_, _wind wall_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "4th-level-shaman-spells"
-print = "_Adjustable polymorph_\\*, _air geyser_\\*, _anti-incorporeal shell_\\*, _ball lightning_, _command plants_, _control water_, _cure critical wounds_, _curse of burning sleep_\\*, _detect scrying_, _dismissal_, _divination_, _divine power_, _earth glide_, _false life (greater)_, _familiar melding_, _fear_, _giant vermin_, _ice storm_, _imbue with spell ability_, _inflict critical wounds_, _magic weapon (greater)_, _neutralize poison_, _persistent vigor_\\*, _planar ally (lesser)_, _poison_, _rain of frogs_, _reincarnate_, _repel vermin_, _restoration_, _ride the waves_, _sands of time_, _scrying_, _sending_, _slowing mud_\\*, _solid fog_, _spike stones_, _spit venom_, _thorn body_, _tongues_, _wandering star motes_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "5th-level-shaman-spells"
-print = "_Animal growth_, _baleful polymorph_, _blight_, _break enchantment_, _breath of life_, _call lightning storm_, _commune_, _commune with nature_, _control winds_, _cure light wounds (mass)_, _curse (major)_, _dispel chaos/evil/good/law_, _dominate person_, _feast on fear_\\*, _flame strike_, _ghostbane dirge (mass)_, _grove of respite_, _hex glyph (greater)_\\*, _inflict light wounds (mass)_, _insect plague_, _overland flight_, _rest eternal_, _stoneskin_, _true seeing_, _wall of fire_, _wall of thorns_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "6th-level-shaman-spells"
-print = "_Antilife shell_, _awaken_, _banishment_, _bear's endurance (mass)_, _bull's strength (mass)_, _cone of cold_, _create undead_, _cure moderate wounds (mass)_, _dispel magic (greater)_, _eagle's splendor (mass)_, _find the path_, _fire seeds_, _flesh to stone_, _inflict moderate wounds (mass)_, _owl's wisdom (mass)_, _planar ally_, _raise dead_, _slay living_, _snake staff_, _stone to flesh_, _wall of stone_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "7th-level-shaman-spells"
-print = "_Animate plants_, _cloak of dreams_, _control weather_, _creeping doom_, _cure serious wounds (mass)_, _fairy ring retreat_\\*, _harm_, _heal_, _ice body_, _inflict serious wounds (mass)_, _liveoak_, _plane shift_, _regenerate_, _restoration (greater)_, _scrying (greater)_, _stone tell_, _sunbeam_, _transport via plants_, _vision_, _vortex_, _wind walk_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "8th-level-shaman-spells"
-print = "_Animal shapes_, _blood mist_, _circle of clarity_, _create greater undead_, _cure critical wounds (mass)_, _destruction_, _discern location_, _earthquake_, _fire storm_, _horrid wilting_, _inflict critical wounds (mass)_, _irresistible dance_, _planar ally (greater)_, _resurrection_, _stormbolts_, _sunburst_, _whirlwind_."
-
-[[entry]]
-id = "ref/shamanspirit/wind"
-anchor = "9th-level-shaman-spells"
-print = "_Elemental swarm_, _energy drain_, _etherealness_, _foresight_, _heal (mass)_, _polar midnight_, _shamble_, _shapechange_, _soul bind_, _storm of vengeance_, _tsunami_, _wail of the banshee_, _winds of vengeance_."
-
-[[entry]]
 id = "ref/slayertalent/assassinate"
 anchor = "assassinate"
 print = "A slayer with this advanced talent can kill foes that are unable to defend themselves. To attempt to assassinate a target, the slayer must first study his target for 1 round as a standard action. On the following round, if the slayer makes a sneak attack against the target and that target is denied its Dexterity bonus to AC, the sneak attack has the additional effect of possibly killing the target. This attempt automatically fails if the target recognizes the slayer as an enemy. If the sneak attack is successful, the target must attempt a Fortitude saving throw with a DC equal to 10 + 1/2 the slayer's level + the slayer's Intelligence modifier. If the target fails this save, it dies; otherwise, the target takes the sneak attack damage as normal and is then immune to that slayer's assassinate ability for 24 hours."
@@ -2902,3 +2747,83 @@ At 15th level, the cavalier can use wild mount shape to change his mount into a 
 id = "ref/order/order-of-the-beast-acg"
 anchor = "ferocious-charge"
 print = "At 15th level, the cavalier is the embodiment of nature's fury. When the cavalier [charges](ref/rule/charge) a creature, he can attempt an [Intimidate](ref/skill/intimidate) check to demoralize his enemy as a free action. If he succeeds, the target is [frightened](ref/misc/frightened)."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "opening"
+print = "A shaman who selects the wind spirit appears windswept, and her movements seem lithe and carefree."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "spirit-magic-spells"
+print = "_Alter winds_ (1st), _gust of wind_ (2nd), _cloak of winds_ (3rd), _river of wind_ (4th), _control winds_ (5th), _sirocco_ (6th), _control weather_ (7th), _whirlwind_ (8th), _winds of vengeance_ (9th)."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "hexes"
+print = "A shaman who chooses the wind spirit can select from the following hexes."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "air-barrier"
+print = "The shaman creates an invisible shell of air that grants her a +4 armor bonus to AC. At 7th level and every 4 levels thereafter, this bonus increases by 2. At 13th level, this barrier causes incoming arrows, rays, and other ranged attacks requiring an attack roll against her to suffer a 50% miss chance. The shaman can use this barrier for 1 hour per shaman level. This duration does not need to be consecutive, but it must be spent in 1-hour increments."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "sparking-aura"
+print = "The shaman causes a creature within 30 feet to spark and shimmer with electrical energy. Though this does not harm the creature, it does cause the creature to emit light like a [torch](ref/eq-misc/torch), preventing it from gaining any benefit from [concealment](ref/rule/concealment) or invisibility. Furthermore, while the aura lasts, whenever the target is hit with a metal melee weapon, it also takes an amount of electricity damage equal to the shaman's Charisma modifier. The sparking aura lasts 1 round [for every 2 shaman levels](ref/misc/fractions-and-rounding) the shaman possesses. A creature affected by this hex cannot be affected by it again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "vortex-spells"
+print = "Whenever the shaman confirms a critical hit against an opponent with a spell, the target is [staggered](ref/misc/staggered) for 1 round. At 11th level, the duration increases to 1d4 rounds."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "wind-sight"
+print = "The shaman ignores the penalties on [Perception](ref/skill/perception) checks caused by wind and the first 100 feet of distance. At 7th level she can, as a standard action, hear or see into any area—as _[clairaudience](ref/spell/clairaudience-clairvoyance)_ or _clairvoyance_, using that spell's range—provided that there's an unobstructed path for air to travel between the shaman and the target area. This doesn't require line of effect, meaning the path can turn corners and go through spaces as narrow as 1 inch in diameter. The shaman can use this ability a number of rounds per day equal to her shaman level, but these rounds do not need to be consecutive."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "wind-ward"
+print = "The shaman can touch a willing creature (including herself) and grants a ward of wind. This ward lasts for a number of rounds equal to the shaman's level. When a warded creature is attacked with an arrow, ray, or other ranged attack that requires an attack roll, that attack suffers a 20% miss chance. At 8th level, the ward lasts for 1 minute for every level the shaman possesses. At 16th level, the miss chance increases to 50%. Once affected, the creature cannot be the target of this hex again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "spirit-animal"
+print = "The shaman's spirit animal crackles with electrical energy when it moves, giving off light like a [candle](ref/eq-misc/candle). This electricity deals no damage to the animal or any creature that touches the animal. The animal gains electricity resistance 10."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "spirit-ability"
+print = "A shaman who chooses the wind spirit as her spirit or wandering spirit gains the following ability."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "shocking-touch"
+print = "As a standard action, the shaman can make a melee touch attack that deals 1d6 points of electricity damage + 1 point [for every 2 shaman levels](ref/misc/fractions-and-rounding) she possesses. A shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _[shocking](ref/magic-enh/shock)_ weapon."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "greater-spirit-ability"
+print = "A shaman who chooses the wind spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "spark-soul"
+print = "The shaman gains electricity resistance 10. In addition, as a standard action she can unleash a 20-foot line of sparks from her fingertips, dealing 1d4 points of electricity damage per shaman level she possesses. A successful Reflex saving throw halves this damage. The shaman can use this ability three times per day, but she must wait 1d4 rounds between each use."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "true-spirit-ability"
+print = "A shaman who chooses the wind spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "elemental-form"
+print = "As a standard action, the shaman assumes the form of a Huge (or smaller) [lightning elemental](ref/monster/lightning-elemental), as if using _[elemental body IV](ref/spell/elemental-body-4)_ with a duration of 1 hour per level. The shaman can use this ability once per day."
+
+[[entry]]
+id = "ref/shamanspirit/wind"
+anchor = "manifestation"
+print = "Upon reaching 20th level, the shaman becomes a being of air and electricity. The shaman gains electricity resistance 30. She can also apply any one of the following feats to any air or electricity spell she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to possess these feats to use this ability."

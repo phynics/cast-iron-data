@@ -14,3 +14,19 @@ ref/eidolon/aberrant	opening	print	Print has the paragraph; it states no number 
 ref/eidolon/aberrant	alignment	print	Printed text matches the import.
 ref/eidolon/aberrant	base-form	print	Printed text matches the import.
 ref/eidolon/aberrant	base-evolutions	print	Print's wording and order.
+ref/shamanspirit/dark-tapestry	opening	print	Printed text matches the import.
+ref/shamanspirit/dark-tapestry	spirit-magic-spells	print	Print has no sentence on the level at which the spells are gained, so the import sentence goes away; the spell levels themselves agree.
+ref/shamanspirit/dark-tapestry	hexes	print	The import lacks this sentence. Print adds it; it conflicts with no number of the import.
+ref/shamanspirit/dark-tapestry	alien-summons	print	Printed text matches the import.
+ref/shamanspirit/dark-tapestry	brain-drain	print	Compared at levels 1, 5, 10, 15 and 20: the import gives 1, 2, 3, 4, 5 uses per day; print gives 1, 2, 3, 4, 5.
+ref/shamanspirit/dark-tapestry	cloak-of-darkness	print	Print's steps fall at 7th, 11th, 15th and 19th level, giving +6, +8, +10, +12: the same as the import. The import lacks this sentence. Print adds it; it conflicts with no number of the import.
+ref/shamanspirit/dark-tapestry	maddening-whispers	print	Compared at levels 4, 8, 12, 16 and 20: the import gives 1, 2, 2, 3, 3 rounds (fraction rounded down); print gives 1, 2, 2, 3, 3 rounds. Link left out: The import links one-eighth. Print has no word for the fraction; it gives the steps at 8th and 16th level.
+ref/shamanspirit/dark-tapestry	pierce-the-veil	print	Printed text matches the import.
+ref/shamanspirit/dark-tapestry	spirit-animal	print	Print's wording and order.
+ref/shamanspirit/dark-tapestry	spirit-ability	print	Printed text matches the import.
+ref/shamanspirit/dark-tapestry	touch-of-the-void	print	Compared at levels 4, 10 and 20: the import gives 1d6+2, +5 and +10; print gives 1d6+2, +5 and +10.
+ref/shamanspirit/dark-tapestry	greater-spirit-ability	print	Print's wording and order.
+ref/shamanspirit/dark-tapestry	horrific-glimpse	print	Printed text matches the import.
+ref/shamanspirit/dark-tapestry	true-spirit-ability	print	Print's wording and order.
+ref/shamanspirit/dark-tapestry	unbound-form	print	Print's wording and order.
+ref/shamanspirit/dark-tapestry	manifestation	print	Print's wording and order.

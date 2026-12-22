@@ -13,13 +13,23 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "shaman-spirit"
+features = [
+  { anchor = "alien-summons" },
+  { anchor = "brain-drain" },
+  { anchor = "cloak-of-darkness" },
+  { anchor = "maddening-whispers" },
+  { anchor = "pierce-the-veil" },
+  { anchor = "touch-of-the-void" },
+  { anchor = "horrific-glimpse" },
+  { anchor = "unbound-form" },
+]
 +++
 
 A shaman who selects the Dark Tapestry spirit is often a misanthropic loner. While she may well work
 with others, she rarely does so of her own volition. Instead, she seeks out the aid of a small group
 (such as a party of adventurers) as a result of an obscure vision or other influence from the Dark
 Tapestry that she might not fully comprehend. More often, though, a Dark Tapestry shaman is
-encountered not as a member of a group, but as the leader of a cult in a remote region - these
+encountered not as a member of a group, but as the leader of a cult in a remote region—these
 shamans, of course, work best as NPC villains and not as PCs.
 
 The spirits of the Dark Tapestry have often been known to whisper dangerous secrets to mortals who
@@ -35,190 +45,139 @@ shamans call upon when they turn to the Dark Tapestry for power are in fact the 
 horrors such as [Nyarlathotep](ref/faith/nyarlathotep-faceless-sphinx),
 [Yog-Sothoth](ref/faith/yog-sothoth), or even [Azathoth](ref/faith/azathoth).
 
-**Spirit Magic Spells**
-
-**Info:** The shaman gains these spells at the listed spell levels.
-
-**Spells:** Entropic shield (1st)
-
-**Spells:** Contact entity I (2nd)
-
-**Spells:** Contact entity II (3rd)
-
-**Spells:** Black tentacles (4th)
-
-**Spells:** Contact entity III (5th)
-
-**Spells:** Feeblemind (6th)
-
-**Spells:** Contact entity IV (7th)
-
-**Spells:** Insanity (8th)
-
-**Spells:** Interplanetary teleport (9th)
+**Spirit Magic Spells:** _entropic shield_ (1st), _contact entity I_ (2nd), _contact entity II_
+(3rd), _black tentacles_ (4th), _contact entity III_ (5th), _feeblemind_ (6th), _contact entity IV_
+(7th), _insanity_ (8th), _interplanetary teleport_ (9th).
 
 ### Hexes
 
-A shaman who chooses the Dark Tapestry spirit can select from the following hexes.
+A shaman who chooses the Dark Tapestry spirit can select from the following hexes. As with all
+hexes, the DC to save against the special abilities granted by this spirit is equal to 10 + 1/2 the
+shaman's level + the shaman's Wisdom modifier.
 
-**Alien Summons (Su)**
+#### Alien Summons (Su) {#alien-summons}
 
-**Ability:** Whenever the shaman calls or summons one or more creatures, one creature of her choice
-arrives with the [advanced](ref/template/advanced) creature simple template. The creature presents a
-distorted mockery of the usual creature summoned, its body deformed and alien in nature. This chosen
+Whenever the shaman calls or summons one or more creatures, one creature of her choice arrives with
+the [advanced](ref/template/advanced) creature simple template. The creature presents a distorted
+mockery of the usual creature summoned, its body deformed and alien in nature. This chosen
 creature's anatomy is so confounding that it is immune to the additional damage from critical hits
 or precision damage (such as that granted by [sneak attack](ref/ability/sneak-attack)).
 
-**Brain Drain (Su)**
+#### Brain Drain (Su) {#brain-drain}
 
-**Standard:** The shaman can violently probe the mind of a single intelligent creature within 60
-feet. The target can attempt a Will save to negate the effect and immediately know the source of
-this harmful mental prying. Creatures that fail their saving throws are racked with pain, taking 1d6
-points of damage for every 2 shaman levels the shaman has.
+As a standard action, the shaman can violently probe the mind of a single intelligent creature
+within 60 feet. The target can attempt a Will save to negate the effect and immediately know the
+source of this harmful mental prying. Creatures that fail their saving throws are racked with pain,
+taking 1d6 points of damage for every 2 shaman levels the shaman has. After successfully damaging a
+creature with this ability, the shaman can sort through the jumble of stolen thoughts and memories
+as a full-round action and then attempt a single Knowledge check using the victim's skill bonus
+rather than her own. If the victim wasn't trained in the Knowledge skill the shaman wishes to use,
+then this check must be attempted as if untrained as well. The randomly stolen thoughts remain in
+the shaman's mind for a number of rounds equal to her Wisdom modifier, and the shaman can attempt
+one Knowledge check per round using these drained thoughts. This ability does not give access to
+memories or other personal information known by the victim. Brain drain is a mind-affecting effect.
 
-After successfully damaging a creature with this ability, the shaman can sort through the jumble of
-stolen thoughts and memories as a **full-round action** and then attempt a single Knowledge check
-using the victim's skill bonus rather than her own. If the victim wasn't trained in the Knowledge
-skill the shaman wishes to use, then this check must be attempted as if untrained as well.
+The shaman can use this ability once per day at 1st level, plus one additional time per day at 5th
+level and for every 5 levels beyond 5th, to a maximum of five times per day at 20th level.
 
-The randomly stolen thoughts remain in the shaman's mind for a number of rounds equal to her Wisdom
-modifier, and the shaman can attempt one Knowledge check per round using these drained thoughts.
+#### Cloak of Darkness (Su) {#cloak-of-darkness}
 
-**Usage:** 1 time/day + 1 per 5 shaman levels
+The shaman conjures a cloak of semisolid shadowy darkness that grants her a +4 armor bonus. At 7th
+level and every 4 levels thereafter, this bonus increases by 2. This bonus is from a force effect.
+She can use this cloak for 1 hour per day per shaman level. The duration does not need to be
+consecutive, but it must be spent in 1-hour increments.
 
-**Special:** This ability does not give access to memories or other personal information known by
-the victim. _Brain drain_ is a mind-affecting effect.
+#### Maddening Whispers (Su) {#maddening-whispers}
 
-**Cloak of Darkness (Su)**
+At will as a standard action, the shaman can invoke whispers from spirits of the Dark Tapestry to
+speak directly into the mind of a single target within 30 feet. These whispers utilize no known
+language, yet the victim nevertheless feels convinced that, somehow, it was almost able to
+comprehend the message. The target must succeed at a Will saving throw or be
+[confused](ref/misc/confused) for 1 round. At 8th level and again at 16th level, the confusion
+caused by this hex lasts for 1 additional round. Whether or not the save is successful, the shaman
+cannot target that creature with this hex again for 24 hours. This is a mind-affecting effect.
 
-**Ability:** The shaman conjures a cloak of semi-solid shadowy darkness that grants her a +4 armor
-bonus.
+#### Pierce the Veil (Su) {#pierce-the-veil}
 
-**Usage:** 1 hour/day per shaman level; these hours need not be consecutive, but must be spent in
-1-hour increments
-
-**At 7th level,** this bonus increases to +6.
-
-**At 11th level,** this bonus increases to +8.
-
-**At 15th level,** this bonus increases to +10.
-
-**At 19th level,** this bonus increases to +12.
-
-**Maddening Whispers (Su)**
-
-**Standard:** At will, the shaman can invoke whispers from spirits of the Dark Tapestry to speak
-directly into the mind of a single target within 30 feet. These whispers utilize no known language,
-yet the victim nevertheless feels convinced that, somehow, it was almost able to comprehend the
-message. The target must succeed at a Will saving throw or be [confused](ref/misc/confused) for a
-number of rounds equal to 1 + [one-eighth](ref/misc/fractions-and-rounding) of her shaman level.
-
-**Special:** Whether or not the save is successful, the shaman cannot target that creature with this
-hex again for 24 hours. This is a mind-affecting effect.
-
-**Pierce the Veil (Su)**
-
-**Ability:** The shaman gains [darkvision](ref/rule/darkvision) to a range of up to 30 feet. If the
-shaman already has darkvision, its range increases by 30 feet.
-
-**At 8th level,** this ability becomes enhanced, allowing the shaman to
-[see perfectly in darkness](ref/umr/see-in-darkness) of any kind, even that created by
-[deeper darkness](ref/spell/deeper-darkness).
+The shaman gains [darkvision](ref/rule/darkvision) to a range of up to 30 feet. If the shaman
+already has darkvision, its range increases by 30 feet. At 8th level, this ability becomes enhanced,
+allowing the shaman to [see perfectly in darkness](ref/umr/see-in-darkness) of any kind, even that
+created by _[deeper darkness](ref/spell/deeper-darkness)_.
 
 ### Spirit Animal
 
-**Spirit Animal**
-
-**Flavor:** The shaman's spirit animal has an alien physiology, including twitching tentacles,
-additional but blind eyes, or strangely deformed limbs.
-
-**Ability:** The spirit animal gains the shaman's choice of a swim speed or a climb speed equal to
-its highest speed, and one of its natural weapons increases in reach by 5 feet. If it did not have a
-natural weapon, it gains a tentacle attack as a secondary [natural weapon](ref/umr/natural-attacks)
-with 5-foot reach. Damage for this tentacle is standard for a creature of the spirit animal's size
-(1d2 for a Tiny spirit animal, or 1d3 for a Small one).
+The shaman's spirit animal has an alien physiology, including twitching tentacles, additional but
+blind eyes, or strangely deformed limbs. The spirit animal gains the shaman's choice of a swim speed
+or a climb speed equal to its highest speed, and one of its natural weapons increases in reach by 5
+feet. If it did not have a natural weapon, it gains a tentacle attack as a secondary
+[natural weapon](ref/umr/natural-attacks) with 5-foot reach. Damage for this tentacle is standard
+for a creature of the spirit animal's size (1d2 for a Tiny spirit animal, or 1d3 for a Small one).
 
 ### Spirit Ability
 
-A shaman who chooses the Dark Tapestry spirit as her _spirit_ or _wandering spirit_ gains the
-following ability.
+A shaman who chooses the Dark Tapestry spirit as her spirit or wandering spirit gains the following
+ability.
 
-**Touch of the Void (Su)**
+#### Touch of the Void (Su) {#touch-of-the-void}
 
-**Standard:** The shaman is able to perform a melee touch attack that deals an amount of cold damage
-equal to 1d6 + [half](ref/misc/fractions-and-rounding) her shaman level.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**At 10th level,** any creature the shaman strikes with this touch or with a melee weapon must
-succeed at a Fortitude saving throw or be [fatigued](ref/misc/fatigued) for a number of rounds equal
-to half the shaman's level. This has no effect on creatures that are already fatigued.
+As a standard action, the shaman is able to perform a melee touch attack that deals 1d6 points of
+cold damage + 1 point [for every 2 shaman levels](ref/misc/fractions-and-rounding) she has. At 10th
+level, any creature the shaman strikes with this touch or with a melee weapon must succeed at a
+Fortitude saving throw or be [fatigued](ref/misc/fatigued) for a number of rounds equal to 1/2 the
+shaman's level. This has no effect on creatures that are already fatigued. The shaman can use this
+ability a number of times per day equal to 3 + her Charisma modifier.
 
 ### Greater Spirit Ability
 
-A shaman who chooses the Dark Tapestry spirit as her _spirit_ or _wandering spirit_ gains the
-following ability upon having access to the greater version of that spirit.
+A shaman who chooses the Dark Tapestry spirit as her spirit or wandering spirit acquires the
+following ability upon gaining access to the greater version of that spirit.
 
-**Horrific Glimpse (Sp)**
+#### Horrific Glimpse (Sp) {#horrific-glimpse}
 
-**Ability:** Once per day, the shaman can gain the effects of
-[contact other plane](ref/spell/contact-other-plane) after 1 hour of meditation. No components are
+Once per day, the shaman can gain the effects of
+_[contact other plane](ref/spell/contact-other-plane)_ after 1 hour of meditation. No components are
 required in order to use this ability, but the shaman does not get to select which plane she
 contacts. Instead, this version of the spell contacts an alien mind from somewhere in the Dark
 Tapestry, be it a hive mind of alien monstrosities, the disembodied sentience of a dead planet, or
-even the slumbering and insane mind of a Great Old One or Outer God.
-
-The shaman must succeed at a DC 16 Wisdom check rather than an Intelligence check to avoid a
-decrease in Intelligence or Charisma when using this ability. If she fails the check, her
-Intelligence and Charisma scores each fall to 8 for 5 weeks, as the alien minds thus contacted prove
-as destructive to mortal thoughts as direct contact with the most powerful of deities.
-
-The types of answers provided by the horrific glimpse, be they true answers, ignorance, lies, or
-random answers, are considered equal to those of a greater deity if the questions being asked
-concern the Material Plane, but they are equal to those of a demigod if the questions posed concern
-any other plane.
+even the slumbering and insane mind of a Great Old One or Outer God. The shaman must succeed at a DC
+16 Wisdom check rather than an Intelligence check to avoid a decrease in Intelligence or Charisma
+when using this ability. If she fails the check, her Intelligence and Charisma scores each fall to 8
+for 5 weeks, as the alien minds thus contacted prove as destructive to mortal thoughts as direct
+contact with the most powerful of deities. The types of answers provided by the horrific glimpse, be
+they true answers, ignorance, lies, or random answers, are considered equal to those of a greater
+deity if the questions being asked concern the Material Plane, but they are equal to those of a
+demigod if the questions posed concern any other plane.
 
 Also once per day (but only after first using this ability as per
 _[contact other plane](ref/spell/contact-other-plane)_), the shaman can reveal a fragment of this
-horrific vision to another creature, as per [phantasmal killer](ref/spell/phantasmal-killer), except
-that the target takes 1d4+1 points of [Wisdom damage](ref/rule/ability-damage-drain) regardless of
-the results of any of its saving throws. The body of a creature slain by this effect is always
-hideously mutilated and savaged, making spells like [speak with dead](ref/spell/speak-with-dead)
-useless.
+horrific vision to another creature, as per _[phantasmal killer](ref/spell/phantasmal-killer)_,
+except that the target takes 1d4+1 points of [Wisdom damage](ref/rule/ability-damage-drain)
+regardless of the results of any of its saving throws. The body of a creature slain by this effect
+is always hideously mutilated and savaged, making spells like
+_[speak with dead](ref/spell/speak-with-dead)_ useless.
 
 ### True Spirit Ability
 
-A shaman who chooses the Dark Tapestry spirit as her _spirit_ or _wandering spirit_ gains the
-following ability upon having access to the true version of that spirit.
+A shaman who chooses the Dark Tapestry spirit as her spirit or wandering spirit acquires the
+following ability upon gaining access to the true version of that spirit.
 
-**Unbound Form (Su)**
+#### Unbound Form (Su) {#unbound-form}
 
-**Ability:** The shaman can assume a variety of forms, as per
-[greater polymorph](ref/spell/polymorph-greater), for 1 minute per day per shaman level. The minutes
-need not be consecutive, but they must be spent in 1-minute increments.
-
-**Usage:** 1 minute/day per shaman level; these minutes need not be consecutive, but must be spent
-in 1-minute increments
-
-**Special:** When she assumes these forms, some element of the new shape always sets it apart from a
-typical specimen, such as strangely colored eyes, limbs that bend in unusual ways, or a slimy
-coating of mucus over the flesh.
+The shaman can assume a variety of forms, as per _[greater polymorph](ref/spell/polymorph-greater)_,
+for 1 minute per day per shaman level. The minutes need not be consecutive, but they must be spent
+in 1-minute increments. When she assumes these forms, some element of the new shape always sets it
+apart from a typical specimen, such as strangely colored eyes, limbs that bend in unusual ways, or a
+slimy coating of mucus over the flesh.
 
 ### Manifestation
 
-**Manifestation**
+Upon reaching 20th level, the shaman becomes an unnatural spirit of the Dark Tapestry. She gains
+[damage reduction](ref/rule/damage-reduction) 5/— and immunity to acid, critical hits, and sneak
+attacks. While she retains much of her original appearance, several minor cosmetic changes leave no
+doubt as to her now-alien nature. Her eyes might appear as solid spheres of blackness, her fingers
+might writhe like tentacles, or her legs might bend backward at the knees.
 
-**Gained:** At 20th Level
-
-**Flavor:** The shaman becomes an unnatural spirit of the Dark Tapestry. While she retains much of
-her original appearance, several minor cosmetic changes leave no doubt as to her now-alien nature.
-Her eyes might appear as solid spheres of blackness, her fingers might writhe like tentacles, or her
-legs might bend backward at the knees.
-
-**Ability:** She gains [damage reduction](ref/rule/damage-reduction) 5/- and immunity to acid,
-critical hits, and sneak attacks.
-
-Once per day, the shaman can cast [shapechange](ref/spell/shapechange) as a
+Once per day, the shaman can cast _[shapechange](ref/spell/shapechange)_ as a
 [spell-like ability](ref/umr/spell-like-abilities) without requiring a material component, but the
 form the shaman assumes via this spell-like ability is never something that looks of natural origin
 to the shaman's home world.

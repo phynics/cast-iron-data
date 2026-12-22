@@ -16,3 +16,16 @@ ref/order/order-of-the-guard	order-abilities	print	Printed text matches the boun
 ref/order/order-of-the-guard	prepared-for-the-journey	print	Use the printed six-level progression from 8th level.
 ref/order/order-of-the-guard	close-at-hand	print	Restore the attack, damage, save and speed increases at 12th level and every four levels thereafter.
 ref/order/order-of-the-guard	quick-retort	print	Printed text matches the bounded order section.
+ref/oath/chaos	opening	print	Printed text matches the import.
+ref/oath/chaos	deities	print	Print names the deities of the oath; the import has no deities line. No rule of the import contradicts it.
+ref/oath/chaos	detect-chaos	print	Print's wording and order.
+ref/oath/chaos	smite-chaos	print	Print's wording and order.
+ref/oath/chaos	order-of-good	print	Print's wording and order.
+ref/oath/chaos	code-of-conduct	print	Printed text matches the import.
+ref/oath/chaos	oath-spells	print	Print's wording and order.
+ref/oath/grotesquery	opening	print	Printed text matches the import.
+ref/oath/grotesquery	deity	print	Print names the deity of the oath; the import has no deity line. No rule of the import contradicts it.
+ref/oath/grotesquery	beauty-unyielding	print	Print's wording and order.
+ref/oath/grotesquery	restore-true-beauty	print	Print's wording and order.
+ref/oath/grotesquery	code-of-conduct	print	Printed text matches the import.
+ref/oath/grotesquery	oath-spells	print	Print's wording and order.
