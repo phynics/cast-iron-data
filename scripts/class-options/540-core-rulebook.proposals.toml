@@ -560,63 +560,6 @@ print = '''
 **Bolster (Sp):** As a standard action, you can touch an undead creature and infuse it with negative energy. It gains a +1 profane bonus on all attack rolls and saving throws, as well as 1 temporary hit point per Hit Die and a +2 bonus to its turn resistance. The bonus on attack rolls and saving throws increases by +1 for every 5 wizard levels you possess. These bonuses last for a number of rounds equal to 1/2 your wizard level (minimum 1 round). The bonuses and temporary hit points are immediately dispelled if the creature is within the area of a _[consecrate](ref/spell/consecrate)_ spell. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.'''
 
 [[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "opening"
-print = "Transmuters use magic to change the world around them."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "physical-enhancement"
-print = "You gain a +1 enhancement bonus to one physical ability score (Strength, Dexterity, or Constitution). This bonus increases by +1 for every five wizard levels you possess to a maximum of +5 at 20th level. You can change this bonus to a new ability score when you prepare spells. At 20th level, this bonus applies to two physical ability scores of your choice."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "telekinetic-fist"
-print = "As a standard action you can strike with a telekinetic fist, targeting any foe within 30 feet as a ranged touch attack. The telekinetic fist deals 1d4 points of bludgeoning damage + 1 for every two wizard levels you possess. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "change-shape"
-print = "At 8th level, you can change your shape for a number of rounds per day equal to your wizard level. These rounds do not need to be consecutive. This ability otherwise functions like _[beast shape II](ref/spell/beast-shape-2)_ or _[elemental body I](ref/spell/elemental-body-1)_. At 12th level, this ability functions like _[beast shape III](ref/spell/beast-shape-3)_ or _[elemental body II](ref/spell/elemental-body-2)_."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "augment"
-print = "As a standard action, you can touch a creature and grant it either a +2 enhancement bonus to a single ability score of your choice or a +1 bonus to natural armor that stacks with any natural armor the creature might possess. At 10th level, the enhancement bonus to one ability score increases to +4. The natural armor bonus increases by +1 for every five wizard levels you possess, to a maximum of +5 at 20th level. This augmentation lasts a number of rounds equal to 1/2 your wizard level (minimum 1 round). You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "perfection-of-self"
-print = "At 8th level, as a swift action you can grant yourself an enhancement bonus to a single ability score equal to 1/2 your wizard level (maximum +10) for one round. You may use this ability for a number of times per day equal to your wizard level."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "battleshaping"
-print = "As a swift action, you grow a single [natural weapon](ref/umr/natural-attacks). The natural weapon lasts for 1 round and has a +1 enhancement bonus on attack and damage rolls for every four wizard levels you possess. You can grow a claw, a bite, or a gore attack. These attacks deal the normal damage for a creature of your size (see page 302 of the _Pathfinder RPG Bestiary_). At 11th level, you can shape two natural weapons. You may not grow additional limbs or a tail with this ability. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "enhancement-school"
-print = '''
-**Associated School:** Transmutation.
-
-**Replacement Powers:** The following school powers replace the telekinetic fist and change shape powers of the transmutation school.
-
-**Augment (Sp):** As a standard action, you can touch a creature and grant it either a +2 enhancement bonus to a single ability score of your choice or a +1 bonus to natural armor that stacks with any natural armor the creature might possess. At 10th level, the enhancement bonus to one ability score increases to +4. The natural armor bonus increases by +1 for every five wizard levels you possess, to a maximum of +5 at 20th level. This augmentation lasts a number of rounds equal to 1/2 your wizard level (minimum 1 round). You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
-
-**Perfection of Self (Su):** At 8th level, as a swift action you can grant yourself an enhancement bonus to a single ability score equal to 1/2 your wizard level (maximum +10) for one round. You may use this ability for a number of times per day equal to your wizard level.'''
-
-[[entry]]
-id = "ref/arcaneschool/transmutation"
-anchor = "shapechange-school"
-print = '''
-**Associated School:** Transmutation.
-
-**Replacement Power:** The following school power replaces the telekinetic fist power of the transmutation school.
-
-**Battleshaping (Su):** As a swift action, you grow a single [natural weapon](ref/umr/natural-attacks). The natural weapon lasts for 1 round and has a +1 enhancement bonus on attack and damage rolls for every four wizard levels you possess. You can grow a claw, a bite, or a gore attack. These attacks deal the normal damage for a creature of your size (see page 302 of the _Pathfinder RPG Bestiary_). At 11th level, you can shape two natural weapons. You may not grow additional limbs or a tail with this ability. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.'''
-
-[[entry]]
 id = "ref/arcaneschool/universalist"
 anchor = "opening"
 print = "Wizards who do not specialize (known as as universalists) have the most diversity of all arcane spellcasters."
@@ -2219,213 +2162,6 @@ anchor = "thought-subdomain"
 print = "**Associated Domain:** Knowledge.\n\n**Replacement Power:** The following granted power replaces the remote viewing power of the Knowledge domain.\n\n**Read Minds (Su):** At 8th level, you can broaden your mental spectrum to encompass those around you. Doing so allows you to read the mind of every creature within 30 feet as if you had cast _[detect thoughts](ref/spell/detect-thoughts)_. This ability allows you to read the surface thoughts of any creature that you are aware of after only 1 round of concentration. Creatures in this area are allowed a Will save to negate the effect. The DC of this Will save is 10 + 1/2 your cleric level + your Wisdom modifier. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.\n\n**Replacement Domain Spells:** 3rd—_[seek thoughts](ref/spell/seek-thoughts)_\\*, 5th—_[telepathic bond](ref/spell/telepathic-bond)_, 8th—_[mind blank](ref/spell/mind-blank)_."
 
 [[entry]]
-id = "ref/domain/law"
-anchor = "deities"
-print = "Abadar, Asmodeus, Erastil, Iomedae, Irori, Torag, Zon-Kuthon."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "granted-powers"
-print = "You follow a strict and ordered code of laws, and in so doing, achieve enlightenment."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "touch-of-law"
-print = "You can touch a willing creature as a standard action, infusing it with the power of divine order and allowing it to treat all attack rolls, skill checks, ability checks, and saving throws for 1 round as if the natural d20 roll resulted in an 11. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "staff-of-order"
-print = "At 8th level, you can give a weapon touched the _[axiomatic](ref/magic-enh/axiomatic)_ special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "domain-spells"
-print = "1st—_protection from chaos_, 2nd—_align weapon_ (law only), 3rd—_magic circle against chaos_, 4th—_order's wrath_, 5th—_dispel chaos_, 6th—_hold monster_, 7th—_dictum_, 8th—_shield of law_, 9th—_summon monster IX_ (law spell only)."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "aura-of-menace"
-print = "At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a -2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "hell-s-corruption"
-print = "You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "command"
-print = "As a standard action, you can give a creature an emotionless yet undeniable order, as per the spell _[command](ref/spell/command)_. A Will save negates this effect. You cannot target a creature more than once per day with this ability. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "chastisement"
-print = "As a standard action, you can cast a"
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "pain-is-power"
-print = "At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "prohibition"
-print = '''
-As a standard action, you can command a creature within 30 feet to refrain from committing a particular action (including any referenced in the spell _[forbid action](ref/spell/forbid-action)_). If the creature performs the named action before the beginning of your next turn, it takes 1d6 points of damage + 1 point for every 2 cleric levels you possess and the effect ends. This is a language-dependent effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-If you have the spell rune domain power, you can attach a spell effect to the prohibition as if it were the spell rune domain ability; the spell takes effect if the creature performs the named action. This spell must be of at least 1 level lower than the highest-level cleric spell you can cast, and it must target one or more creatures. Regardless of the number of targets the spell can normally affect, it affects only the creature that triggers the rune. Attaching a spell in this way extends the duration of the prohibition by a number of rounds equal to the spell's level, or until it is discharged.'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "master-s-yoke"
-print = "At 8th level, you can attempt to assert your dominance over any visible creature within 30 feet by declaring the target your property. The target can resist this effect with a successful Will save (DC = 10 + half your class level + your Wisdom modifier). If the target fails the save, it is affected as if by _[dominate monster](ref/spell/dominate-monster)_ for a number of rounds equal to half your class level. The target can choose to ignore any order you give and instead take 2 points of Constitution damage and become [staggered](ref/misc/staggered) for 1 round. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th. This is a language-based mind-affecting effect."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "demand-subjugation"
-print = "At 8th level, you can force a defeated creature to accept a binding pact as a condition of its surrender, as if you are using _lesser geas_, except the creature must have a number of Hit Dice equal to or less than your cleric level. At 16th level, this ability functions as per _[geas/quest](ref/spell/geas-quest)_. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "tyrannical-strike"
-print = "At 8th level, as an immediate action upon successfully landing a melee attack on an opponent, you can choose to forgo the damage (but not any other effects of the attack) to instead affect the creature you hit as per a _greater command_ spell, with a caster level equal to your class level. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "archon-subdomain"
-print = '''
-**Associated Domains:** Good, Law.
-
-**Replacement Power:** The following granted power replaces the holy lance power of the Good domain or the staff of order power of the Law domain. Archons are a race of lawful good outsiders (_Bestiary_, 18).
-
-**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a -2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
-
-**Replacement Domain Spells:** 1st—_divine favor_, 3rd—_prayer_, 6th—_planar ally_ (archon only).'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "devil-subdomain"
-print = '''
-**Associated Domains:** Evil, Law.
-
-**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain or the touch of law power of the Law domain. Devils are a race of lawful evil outsiders (see _Pathfinder RPG Bestiary_, page 71).
-
-**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_suggestion_, 6th—_planar binding_ (devils only).'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "inevitable-subdomain"
-print = '''
-**Associated Domain:** Law.
-
-**Replacement Power:** The following granted power replaces the touch of law power of the Law domain. Inevitables are a race of lawful neutral outsiders (see _Pathfinder RPG Bestiary 2_).
-
-**Command (Su):** As a standard action, you can give a creature an emotionless yet undeniable order, as per the spell _[command](ref/spell/command)_. A Will save negates this effect. You cannot target a creature more than once per day with this ability. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 3rd—_command undead_, 5th—_command (greater)_, 6th—_planar binding_ (inevitables only).'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "slavery-subdomain"
-print = '''
-You believe the natural order of the world is for the strong to subjugate the weak, so you work to spread slavery.
-
-**Associated Domain:** Law.
-
-**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
-
-**Master's Yoke (Su):** At 8th level, you can attempt to assert your dominance over any visible creature within 30 feet by declaring the target your property. The target can resist this effect with a successful Will save (DC = 10 + half your class level + your Wisdom modifier). If the target fails the save, it is affected as if by _[dominate monster](ref/spell/dominate-monster)_ for a number of rounds equal to half your class level. The target can choose to ignore any order you give and instead take 2 points of Constitution damage and become [staggered](ref/misc/staggered) for 1 round. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th. This is a language-based mind-affecting effect.
-
-**Replacement Domain Spells:** 1st—_charm person_, 5th—_dominate person_, 8th—_binding_.'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "tyranny-subdomain"
-print = '''
-Nothing—not even the suffering of others—stands between you and the power you seek.
-
-**Associated Domain:** Law.
-
-**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
-
-**Tyrannical Strike (Su):** At 8th level, as an immediate action upon successfully landing a melee attack on an opponent, you can choose to forgo the damage (but not any other effects of the attack) to instead affect the creature you hit as per a _greater command_ spell, with a caster level equal to your class level. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th.
-
-**Replacement Domain Spells:** 1st—_command_, 3rd—_bestow curse_, 7th—_symbol of persuasion_.'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "kyton-subdomain"
-print = '''
-**Associated Domains:** Evil, Law.
-
-**Associated Deities:** Zon-Kuthon.
-
-**Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil domain or the staff of order ability of the Law domain.
-
-**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
-
-**Replacement Domain Spells:** 1st—_delay pain_, 2nd—_instrument of agony_, 3rd—_agonize_, 5th—_symbol of pain_.'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "sovereignty-subdomain"
-print = '''
-**Associated Domain:** Law.
-
-**Associated Deities:** Asmodeus, Dispater, Iomedae, Lissala, Zon-Kuthon.
-
-**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
-
-**Demand Subjugation (Sp):** At 8th level, you can force a defeated creature to accept a binding pact as a condition of its surrender, as if you are using _lesser geas_, except the creature must have a number of Hit Dice equal to or less than your cleric level. At 16th level, this ability functions as per _[geas/quest](ref/spell/geas-quest)_. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_castigate_, 5th—_mass castigate_, 9th—_overwhelming presence_.'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "legislation-subdomain"
-print = '''
-**Associated Domains:** Law, Rune.
-
-**Associated Deities:** Abadar, Asmodeus, Dispater, Lissala, Winlas.
-
-**Replacement Power:** The following granted power replaces the touch of law power of the Law domain or the blast rune power of the Rune domain.
-
-**Prohibition (Su):** As a standard action, you can command a creature within 30 feet to refrain from committing a particular action (including any referenced in the spell _[forbid action](ref/spell/forbid-action)_). If the creature performs the named action before the beginning of your next turn, it takes 1d6 points of damage + 1 point for every 2 cleric levels you possess and the effect ends. This is a language-dependent effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-If you have the spell rune domain power, you can attach a spell effect to the prohibition as if it were the spell rune domain ability; the spell takes effect if the creature performs the named action. This spell must be of at least 1 level lower than the highest-level cleric spell you can cast, and it must target one or more creatures. Regardless of the number of targets the spell can normally affect, it affects only the creature that triggers the rune. Attaching a spell in this way extends the duration of the prohibition by a number of rounds equal to the spell's level, or until it is discharged.
-
-**Replacement Domain Spells:** 1st—_forbid action_, 5th—_greater forbid action_, 9th—_mass hold monster_.'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "judgment-subdomain"
-print = '''
-The balance of law is paramount to you, and you ensure that transgressions are punished appropriately.
-
-**Associated Domain:** Law.
-
-**Replacement Power:** The following granted power replaces the touch of law ability of the Law domain.
-
-**Chastisement (Su):** As a standard action, you can cast a'''
-
-[[entry]]
-id = "ref/domain/law"
-anchor = "loyalty-subdomain"
-print = '''
-Nothing can dissuade you and your allies from fulfilling your sworn duty.
-
-**Associated Domain:** Law.
-
-**Replacement Power:** The following granted power replaces the touch of law power of the Law domain.
-
-**Touch of Loyalty (Su):** As a standard action, you can touch a willing creature, granting it a +4 sacred bonus on saving throws to resist charm, compulsion, and fear effects for 1 hour. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_[remove fear](ref/spell/remove-fear)_, 5th—_[greater command](ref/spell/command-greater)_.'''
-
-[[entry]]
 id = "ref/domain/liberation"
 anchor = "deity"
 print = "Desna."
@@ -2897,103 +2633,6 @@ As a standard action, you can grant a single leshy within 30 feet a +4 sacred bo
 **Replacement Domain Spells:** 1st—_tree shape_, 5th—_commune with nature_.'''
 
 [[entry]]
-id = "ref/domain/protection"
-anchor = "deities"
-print = "Abadar, Nethys, Shelyn, Torag."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "granted-powers"
-print = "Your faith is your greatest source of protection, and you can use that faith to defend others. In addition, you receive a +1 resistance bonus on saving throws. This bonus increases by 1 for every 5 levels you possess."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "resistant-touch"
-print = "As a standard action, you can touch an ally to grant him your resistance bonus for 1 minute. When you use this ability, you lose your resistance bonus granted by the Protection domain for 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "aura-of-protection"
-print = "At 8th level, you can emit a 30-foot aura of protection for a number of rounds per day equal to your cleric level. You and your allies within this aura gain a +1 deflection bonus to AC and [resistance](ref/umr/resistance) 5 against all elements (acid, cold, electricity, fire, and sonic). The deflection bonus increases by +1 for every four cleric levels you possess beyond 8th. At 14th level, the resistance against all elements increases to 10. These rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "domain-spells"
-print = "1st—_sanctuary_, 2nd—_shield other_, 3rd—_protection from energy_, 4th—_spell immunity_, 5th—_[spell resistance](ref/rule/spell-resistance)_, 6th—_antimagic field_, 7th—_repulsion_, 8th—_mind blank_, 9th—_prismatic sphere_."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "deflection-aura"
-print = "Once each day, you can emit a 20-foot aura for a number of rounds equal to your cleric level. Allies within the aura gain a +2 deflection bonus to AC and combat maneuver defense."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "sheltering-walls"
-print = "As a standard action, you can touch an ally to summon a floating blockade of stone, granting the ally the benefits of partial [cover](ref/rule/cover) for 1 round plus 1 round for every 6 cleric levels you possess. This ability does not grant the ally enough cover to attempt a Stealth check or avoid provoking attacks of opportunity. If the ally benefits from any other form of cover against an attack, the bonuses to AC and on Reflex saving throws increase by 1. You can use this power a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "purifying-touch"
-print = "At 8th level, you can touch a willing creature with divine power, giving it a saving throw against each effect currently affecting it, using the original saving throw DC of the effect. Each successful saving throw ends the related effect. The creature can choose not to make a save against an effect. You can use this ability once per day at 8th level, plus one additional time per day at 14th and 20th level."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "taboo"
-print = "When a creature touches you or strikes you with a melee attack, you can activate this power as an immediate action. That creature takes a -1 penalty on saving throws for 1 minute. This penalty increases by 1 for every 5 levels you possess. When you use this ability, you lose your resistance bonus granted by the Protection domain for 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "defense-subdomain"
-print = '''
-**Associated Domain:** Protection.
-
-**Replacement Power:** The following granted power replaces the resistant touch power of the Protection domain.
-
-**Def lection Aura (Su):** Once each day, you can emit a 20-foot aura for a number of rounds equal to your cleric level. Allies within the aura gain a +2 deflection bonus to AC and combat maneuver defense.
-
-**Replacement Domain Spells:** 1st—_shield_, 2nd—_barkskin_, 7th—_deflection_.'''
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "purity-subdomain"
-print = '''
-**Associated Domain:** Protection.
-
-**Replacement Power:** The following granted power replaces the aura of protection power of the Protection domain.
-
-**Purifying Touch (Su):** At 8th level, you can touch a willing creature with divine power, giving it a saving throw against each effect currently affecting it, using the original saving throw DC of the effect. Each successful saving throw ends the related effect. The creature can choose not to make a save against an effect. You can use this ability once per day at 8th level, plus one additional time per day at 14th and 20th level.
-
-**Replacement Domain Spells:** 1st—_protection from chaos/evil/good/law_, 3rd—_remove blindness/deafness_, 5th—_atonement_.'''
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "soutude-susoomaln"
-print = '''
-**Associated Domain:** Protection.
-
-**Associated Deities:** Nethys, Yamatsumi.
-
-**Replacement Power:** The following granted power replaces the resistant touch ability of the Protection domain.
-
-**Taboo (Su):** When a creature touches you or strikes you with a melee attack, you can activate this power as an immediate action. That creature takes a -1 penalty on saving throws for 1 minute. This penalty increases by 1 for every 5 levels you possess. When you use this ability, you lose your resistance bonus granted by the Protection domain for 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd-silence, 4th-detect scryin9, 5th-mira9e arcana, 9th-weater Create demiplane. Neutral characters favor methods that are effective, whether or not they are perceived as moral. Some may call such beings mercenary, but most neutral characters prefer to think of themselves as pragmatic.'''
-
-[[entry]]
-id = "ref/domain/protection"
-anchor = "fortifications-subdomain"
-print = '''
-**Associated Domain:** Protection.
-
-**Associated Deities:** Abadar, Arqueros, Torag.
-
-**Replacement Power:** The following granted power replaces the resistant touch power of the Protection domain.
-
-**Sheltering Walls (Sp):** As a standard action, you can touch an ally to summon a floating blockade of stone, granting the ally the benefits of partial [cover](ref/rule/cover) for 1 round plus 1 round for every 6 cleric levels you possess. This ability does not grant the ally enough cover to attempt a Stealth check or avoid provoking attacks of opportunity. If the ally benefits from any other form of cover against an attack, the bonuses to AC and on Reflex saving throws increase by 1. You can use this power a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st—_hold portal_, 5th—_wall of stone_, 9th—_prismatic wall_.'''
-
-[[entry]]
 id = "ref/domain/repose"
 anchor = "deity"
 print = "Pharasma."
@@ -3415,177 +3054,6 @@ print = '''
 **Travel as One (Su):** When you cast a spell with the teleportation descriptor, treat your caster level as 3 higher for the purpose of determining how many additional creatures you can bring with you. In addition, you and any creatures you teleport gain a number of temporary hit points equal to your level that disappear after you reach your destination; these offset any damage you might take from teleportation mishaps or attempting to teleport into a solid body.
 
 **Replacement Domain Spells:** 1st—_open and shut_, 2nd—_knock_, 3rd—_urban step_, 9th—_teleportation circle_.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "deities"
-print = "Asmodeus, Calistria, Lamashtu, Norgorber."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "granted-powers"
-print = "You are a master of illusions and deceptions. Bluff, Disguise, and Stealth are class skills."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "copycat"
-print = "You can create an illusory double of yourself as a move action. This double functions as a single _[mirror image](ref/spell/mirror-image)_ and lasts for a number of rounds equal to your cleric level, or until the illusory duplicate is dispelled or destroyed. You can have no more than one copycat at a time. This ability does not stack with the _[mirror image](ref/spell/mirror-image)_ spell. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "master-s-illusion"
-print = "At 8th level, you can create an illusion that hides the appearance of yourself and any number of allies within 30 feet for 1 round per cleric level. The save DC to disbelieve this effect is equal to 10 + 1/2 your cleric level + your Wisdom modifier. This ability otherwise functions like the spell _[veil](ref/spell/veil)_. The rounds do not need to be consecutive."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "domain-spells"
-print = "1st—_disguise self_, 2nd—_invisibility_, 3rd—_nondetection_, 4th—_confusion_, 5th—_false vision_, 6th—_mislead_, 7th—_screen_, 8th—_mass invisibility_, 9th—_time stop_."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "class-skills"
-print = "Perception is a class skill for constables. This alters the cavalier's class skills."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "chameleon-aspect"
-print = "As a swift action, you can subtly alter the color of your scales, blending them with the surrounding environment. While under the effect of this power, you gain [concealment](ref/rule/concealment) from creatures more than 10 feet away (attacks have a 20% miss chance), and total concealment from creatures more than 40 feet away (attacks have a 50% miss chance). You can use this ability a number of rounds per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "sudden-shift"
-print = "In the blink of an eye, you can appear somewhere else. As an immediate action, after you are missed by a melee attack, you can teleport up to 10 feet to a space that you can see. This space must be inside the reach of the creature that attacked you. You can use this power a number of times each day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "deep-cover"
-print = "When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "more-for-me"
-print = "When another character within 30 feet casts a spell with a range greater than touch, you can attempt a caster level check as an immediate action (DC = 15 + the spell's level). If you succeed at the check, you receive the spell's benefit instead of one of the spell's intended targets (chosen by you). If you are already a target of the spell, you are affected as though you were targeted by the same spell twice (which may or may not benefit you; remember that bonuses from the same source do not stack). This ability does not grant you knowledge of the spell being cast. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "thief-of-the-gods"
-print = "At 8th level, when you make a Disable Device or Sleight of Hand check, you can roll twice and take the higher result. Using this ability is a free action. You can use this ability once per day at 8th level, plus one additional time per day for every 2 levels beyond 8th."
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "deceptive-reprieve"
-print = '''
-When you touch a creature under direct mental control (such as that granted via _[dominate person](ref/spell/dominate-person)_, but not via _[charm person](ref/spell/charm-person)_) or the victim of [possession](ref/rule/possession), that creature can attempt a new Will save against the control or possession effect with a +2 bonus. If the creature succeeds, the effect or possession is temporarily halted, as per _[protection from evil](ref/spell/protection-from-evil)_, for a number of rounds equal to 1/2 your character level. While this ability is active, the target takes a -2 penalty on saves against new mind-affecting effects and new attempts at possession. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the copycat domain power of the Trickery domain.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "deception-subdomain"
-print = '''
-**Associated Domain:** Trickery.
-
-**Replacement Power:** The following granted power replaces the copycat power of the Trickery domain.
-
-**Sudden Shift (Sp):** In the blink of an eye, you can appear somewhere else. As an immediate action, after you are missed by a melee attack, you can teleport up to 10 feet to a space that you can see. This space must be inside the reach of the creature that attacked you. You can use this power a number of times each day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_mirror image_, 7th—_project image_.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "thievery-subdomain"
-print = '''
-**Associated Domain:** Trickery.
-
-**Replacement Power:** The following granted power replaces the master's illusions power of the Trickery domain.
-
-**Thief of the Gods (Su):** At 8th level, when you make a Disable Device or Sleight of Hand check, you can roll twice and take the higher result. Using this ability is a free action. You can use this ability once per day at 8th level, plus one additional time per day for every 2 levels beyond 8th.
-
-**Replacement Domain Spells:** 3rd—_locate object_, 7th—_ethereal jaunt_.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "greed-subdomain"
-print = '''
-**Associated Domain:** Trickery.
-
-**Associated Deities:** Asmodeus, Dahak, Lao Shu Po, Norgorber.
-
-**Replacement Power:** The following granted power replaces the copycat ability of the Trickery domain.
-
-**More for Me (Su):** When another character within 30 feet casts a spell with a range greater than touch, you can attempt a caster level check as an immediate action (DC = 15 + the spell's level). If you succeed at the check, you receive the spell's benefit instead of one of the spell's intended targets (chosen by you). If you are already a target of the spell, you are affected as though you were targeted by the same spell twice (which may or may not benefit you; remember that bonuses from the same source do not stack). This ability does not grant you knowledge of the spell being cast. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_masterwork transformation_, 6th—_guards and wards_, 8th—_create demiplane_.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "asmodeus"
-print = '''
-While the church of Asmodeus periodically endorses the use of possession for certain reasons, it is usually vehemently against unsanctioned possession and the creation of uncontrolled undead forces. Asmodeans have a particular hatred for celestials who partake in acts of possession. Such outsiders are hunted down, and the Church of Asmodeus may offer its exorcising agents' services pro bono for the chance to strike at a particularly hated celestial. The eventual consequence of such arrangements—often left unsaid—is that Asmodeans track those they have helped in this way, and often return to force those individuals to host a devil for a period of predetermined length as recompense for their prior service.
-
-**Deceptive Reprieve (Sp):** When you touch a creature under direct mental control (such as that granted via _[dominate person](ref/spell/dominate-person)_, but not via _[charm person](ref/spell/charm-person)_) or the victim of [possession](ref/rule/possession), that creature can attempt a new Will save against the control or possession effect with a +2 bonus. If the creature succeeds, the effect or possession is temporarily halted, as per _[protection from evil](ref/spell/protection-from-evil)_, for a number of rounds equal to 1/2 your character level. While this ability is active, the target takes a -2 penalty on saves against new mind-affecting effects and new attempts at possession. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-This replaces the copycat domain power of the Trickery domain.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "constable-cavalier-archetype"
-print = '''
-Constables keep order in the narrow streets and dark alleys of settlements.
-
-**Class Skills:** Perception is a class skill for constables. This alters the cavalier's class skills.
-
-**Apprehend (Ex):** A constable gains Improved Unarmed Strike as a bonus feat and can attempt a grapple combat maneuver check in place of the attack at the end of a charge. At 2nd level, the constable receives a +1 bonus on Perception checks and combat maneuver checks to disarm, grapple, or trip opponents. At 7th level and every 5 levels thereafter, this bonus improves by 1. At 4th level, the constable does not treat crowds as difficult terrain. This ability replaces mount.
-
-**Squad Commander (Ex):** At 3rd level, a constable can spend 1 minute laying out a plan to activate the tactician ability without having it count against his number of uses per day. The ability must be triggered within 1 hour of the plan being made, and the benefits last for 1 minute per cavalier level he has. The constable can have only one plan at a time, and if a new plan is made, any old plan is lost. This ability replaces cavalier's charge.
-
-**Quick Interrogator (Ex):** At 4th level, a constable can attempt a Diplomacy check to gather information in 1d6 × 5 minutes and attempt a Diplomacy or Intimidate check to change someone's attitude in 5 rounds. This ability replaces expert trainer.
-
-**Badge (Ex):** At 5th level, a constable's badge becomes a powerful symbol of rules and authority. As long as he wears his badge, allies within 30 feet who can see him gain a +2 morale bonus on saving throws against charm, compulsion, and fear effects and a +1 morale bonus on attack rolls against targets the constable has challenged. At 10th level and every 5 levels thereafter, the bonuses increase by 1. This ability replaces banner.
-
-**Instant Order (Ex):** At 11th level, a constable can bark an order to an ally within 30 feet as a standard action. That ally can instantly take a single move or standard action to comply with the order. Taking the action dazes the ally for 1 round afterward. At 20th level, the constable can use this ability as a move action, but no more than once per round. This ability replaces mighty charge and supreme charge.
-
-**Greater Badge (Ex):** At 14th level, a constable can hold his badge aloft as a standard action to inspire his allies to be steadfast. All allies within 30 feet gain a number of temporary hit points equal to twice the constable's cavalier level for 10 minutes. A given ally can benefit from this ability only once per day. This ability replaces greater banner.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "espionage-subdomain"
-print = '''
-**Associated Domains:** Knowledge, Trickery.
-
-**Associated Deities:** Droskar, Erecura, Kelinahat, Norgorber.
-
-**Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain or the copycat power of the Trickery domain.
-
-**Deep Cover (Su):** When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd—_anonymous interaction_, 4th—_zone of silence_, 8th—_mind blank_.'''
-
-[[entry]]
-id = "ref/domain/trickery"
-anchor = "new-subooma1ns"
-print = '''
-Even kobolds who worship the same deities as surface dwellers put a kobold spin on their religious practices. This results in some rare subdomains which are accessible only to kobold followers of that faith. The following race trait grants access to the subdomains detailed below.
-
-Kobold Faith (race trait): You are one of the diehard kobold faithful, respected in your kobold community. You gain a +2 trait bonus on Diplomacy checks when dealing with other kobolds. Additionally, if your deity grants the Artifice, Earth, or Trickery domain, then your kobold faith unlocks a corresponding subdomain: Trap, Radiation, or Ambush. Associated Domain: Trickery.
-
-**Replacement Power:** The following granted power replaces the copycat power of the Trickery domain.
-
-**Chameleon Aspect (Su):** As a swift action, you can subtly alter the color of your scales, blending them with the surrounding environment. While under the effect of this power, you gain [concealment](ref/rule/concealment) from creatures more than 10 feet away (attacks have a 20% miss chance), and total concealment from creatures more than 40 feet away (attacks have a 50% miss chance). You can use this ability a number of rounds per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 1st-alarm, 5th-illusory wall, 6th-veil. Associated Subdomain: Earth.
-
-**Replacement Power:** The following granted power replaces the acid dart power of the Earth domain.
-
-**Radiatin9 Touch (Su):** As a standard action that provokes attacks of opportunity, you can irradiate any unattended object for a number of rounds equal to your cleric level. While an object is irradiated, it emits a faint aura of transmutation. Any creature that passes within 5 feet of the aura must succeed at a Will save (DC equal to 10 + 1/2 your cleric level + your Wisdom modifier) or become sickened. You're immune to this object's effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
-
-**Replacement Domain Spells:** 2nd-defoliate, 4th-bli9ht, 8th-horrid wiltin9. Associated Subdomain: Artifice.
-
-**Replacement Power:** The following granted power replaces the dancing weapons power of the Artifice domain.
-
-**Supernatural Trap (Su):** At 8th level, select a supernatural ranger trap (Patlifinder RPG Ultimate Ma9ic 64). You can use this trap a number of times per day equal to your Wisdom bonus. The DCs for Perception checks, Disable Device checks, and saving throws against the trap are equal to 10 + 1/2 your character level + your Wisdom bonus. The trap lasts for 1 hour or until triggered.
-
-**Replacement Domain Spells:** 2nd-snare, 3rd-improve trap, 7th-teleport trap. The role s that follow illustrate s ome of the desires and personalities most common to kobolds, but kobold characters may range from ruthle s s and outward-lo oking rogues who realize the p otential of working with lesser races, to canny witches supported by draconic patrons bent on prying secrets from the hidden corners of Golarion, to noble paladins who shrug off the violent and mercile s s ways of their kin to become shining beacons of Apsu, proving that metallic dragons de s erve as much reverence and respect as their chromatic counterparts do fear.'''
 
 [[entry]]
 id = "ref/domain/war"
@@ -4993,3 +4461,409 @@ print = "Whenever a rogue with this talent comes within 10 feet of a trap, she r
 id = "ref/talent/weapon-training"
 anchor = "weapon-training"
 print = "A rogue that selects this talent gains [Weapon Focus](ref/feat/weapon-focus) as a bonus feat."
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "opening"
+print = "Transmuters use magic to change the world around them."
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "physical-enhancement"
+print = "You gain a +1 enhancement bonus to one physical ability score (Strength, Dexterity, or Constitution). This bonus increases by +1 [for every five wizard levels](ref/misc/fractions-and-rounding) you possess to a maximum of +5 at 20th level. You can change this bonus to a new ability score when you prepare spells. At 20th level, this bonus applies to two physical ability scores of your choice."
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "telekinetic-fist"
+print = "As a standard action you can strike with a telekinetic fist, targeting any foe within 30 feet as a ranged touch attack. The telekinetic fist deals 1d4 points of bludgeoning damage + 1 [for every two wizard levels](ref/misc/fractions-and-rounding) you possess. You can use this ability a number of times per day equal to 3 + your Intelligence modifier."
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "change-shape"
+print = "At 8th level, you can change your shape for a number of rounds per day equal to your wizard level. These rounds do not need to be consecutive. This ability otherwise functions like _[beast shape II](ref/spell/beast-shape-2)_ or _[elemental body I](ref/spell/elemental-body-1)_. At 12th level, this ability functions like _[beast shape III](ref/spell/beast-shape-3)_ or _[elemental body II](ref/spell/elemental-body-2)_."
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "enhancement-school"
+print = '''
+**Associated School:** Transmutation.
+
+**Replacement Powers:** The following school powers replace the telekinetic fist and [change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape) powers of the transmutation school.
+
+**Augment (Sp):** As a standard action, you can touch a creature and grant it either a +2 enhancement bonus to a single ability score of your choice or a +1 bonus to natural armor that stacks with any natural armor the creature might possess. At 10th level, the enhancement bonus to one ability score increases to +4. The natural armor bonus increases by +1 [for every five wizard levels](ref/misc/fractions-and-rounding) you possess, to a maximum of +5 at 20th level. This augmentation lasts a number of rounds equal to 1/2 your wizard level (minimum 1 round). You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+
+**Perfection of Self (Su):** At 8th level, as a swift action you can grant yourself an enhancement bonus to a single ability score equal to 1/2 your wizard level (maximum +10) for one round. You may use this ability for a number of times per day equal to your wizard level.'''
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "shapechange-school"
+print = '''
+**Associated School:** Transmutation.
+
+**Replacement Power:** The following school power replaces the telekinetic fist power of the transmutation school.
+
+**Battleshaping (Su):** As a swift action, you grow a single [natural weapon](ref/umr/natural-attacks). The natural weapon lasts for 1 round and has a +1 enhancement bonus on attack and damage rolls [for every four wizard levels](ref/misc/fractions-and-rounding) you possess. You can grow a claw, a bite, or a gore attack. These attacks deal the normal damage for a creature of your size (see page 302 of the _Pathfinder RPG Bestiary_). At 11th level, you can shape two natural weapons. You may not grow additional limbs or a tail with this ability. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.'''
+
+[[entry]]
+id = "ref/arcaneschool/transmutation"
+anchor = "anointings"
+print = "Transmuter wizards can gain [anointings](ref/ability/annointings) in place of wizard bonus feats. Witches with transformation patrons can gain a single anointing in place of a major hex. In each of these cases, the character treats levels in the class used to select the [anointing](ref/ability/annointings) as his alchemist level for all relevant anointing calculations."
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "deities"
+print = "Abadar, Asmodeus, Erastil, Iomedae, Irori, Torag, Zon-Kuthon."
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "granted-powers"
+print = "You follow a strict and ordered code of laws, and in so doing, achieve enlightenment."
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "touch-of-law"
+print = "You can touch a willing creature as a standard action, infusing it with the power of divine order and allowing it to treat all attack rolls, skill checks, ability checks, and saving throws for 1 round as if the natural d20 roll resulted in an 11. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "staff-of-order"
+print = "At 8th level, you can give a weapon touched the [axiomatic](ref/magic-enh/axiomatic) special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th."
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "domain-spells"
+print = "1st—_protection from chaos_, 2nd—_align weapon_ (law only), 3rd—_magic circle against chaos_, 4th—_order's wrath_, 5th—_dispel chaos_, 6th—_hold monster_, 7th—_dictum_, 8th—_shield of law_, 9th—_summon monster IX_ (law spell only)."
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "archon-subdomain"
+print = '''
+**Associated Domains:** Good, Law.
+
+**Replacement Power:** The following granted power replaces the holy lance power of the Good domain or the staff of order power of the Law domain. [Archons](ref/family/archon) are a race of lawful good outsiders (_Bestiary_, 18).
+
+**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action. Enemies in this aura take a –2 penalty to AC and on attacks and saves as long as they remain inside the aura. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
+
+**Replacement Domain Spells:** 1st—_divine favor_, 3rd—_prayer_, 6th—_planar ally_ (archon only).'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "devil-subdomain"
+print = '''
+**Associated Domains:** Evil, Law.
+
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil domain or the touch of law power of the Law domain. [Devils](ref/family/devil) are a race of lawful evil outsiders (see _Pathfinder RPG Bestiary_, page 71).
+
+**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a melee touch attack. Creatures touched take a –2 penalty on all saving throws and must roll all opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_command_, 3rd—_suggestion_, 6th—_planar binding_ (devils only).'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "inevitable-subdomain"
+print = '''
+**Associated Domain:** Law.
+
+**Replacement Power:** The following granted power replaces the touch of law power of the Law domain. [Inevitables](ref/family/inevitable) are a race of lawful neutral outsiders (see _Pathfinder RPG Bestiary 2_).
+
+**Command (Su):** As a standard action, you can give a creature an emotionless yet undeniable order, as per the spell _[command](ref/spell/command)_. A Will save negates this effect. You cannot target a creature more than once per day with this ability. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 3rd—_command undead_, 5th—_command_ (greater), 6th—_planar binding_ (inevitables only).'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "judgment-subdomain"
+print = '''
+The balance of law is paramount to you, and you ensure that transgressions are punished appropriately.
+
+**Associated Domain:** Law.
+
+**Replacement Power:** The following granted power replaces the touch of law ability of the Law domain.
+
+**Chastisement (Su):** As a standard action, you can cast a strengthened spell against a creature that damaged you since your last turn. This spell must target the creature that damaged you, and is cast at +1 caster level. Area of effect spells cannot be used in conjunction with this ability, but other spells that target multiple creatures may be. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_castigate_, 4th—_rebuke_, 5th—_mark of justice_.'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "kyton-subdomain"
+print = '''
+**Associated Domains:** Evil, Law.
+
+**Associated Deities:** Zon-Kuthon.
+
+**Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil domain or the staff of order ability of the Law domain.
+
+**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25 [concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
+
+**Replacement Domain Spells:** 1st—_delay pain_, 2nd—_instrument of agony_, 3rd—_agonize_, 5th—_symbol of pain_.'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "legislation-subdomain"
+print = '''
+**Associated Domains:** Law, Rune.
+
+**Associated Deities:** Abadar, Asmodeus, Dispater, Lissala, Winlas.
+
+**Replacement Power:** The following granted power replaces the touch of law power of the Law domain or the blast rune power of the Rune domain.
+
+**Prohibition (Su):** As a standard action, you can command a creature within 30 feet to refrain from committing a particular action (including any referenced in the spell _[forbid action](ref/spell/forbid-action)_). If the creature performs the named action before the beginning of your next turn, it takes 1d6 points of damage + 1 point [for every 2 cleric levels](ref/misc/fractions-and-rounding) you possess and the effect ends. This is a language-dependent effect. You can use this ability a number of times per day equal to 3 + your Wisdom modifier. If you have the spell rune domain power, you can attach a spell effect to the prohibition as if it were the spell rune domain ability; the spell takes effect if the creature performs the named action. This spell must be of at least 1 level lower than the highest-level cleric spell you can cast, and it must target one or more creatures. Regardless of the number of targets the spell can normally affect, it affects only the creature that triggers the rune. Attaching a spell in this way extends the duration of the prohibition by a number of rounds equal to the spell's level, or until it is discharged.
+
+**Replacement Domain Spells:** 1st—_forbid action_, 5th—_greater forbid action_, 9th—_mass hold monster_.'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "loyalty-subdomain"
+print = '''
+Nothing can dissuade you and your allies from fulfilling your sworn duty.
+
+**Associated Domain:** Law.
+
+**Associated Deities:** Aesocar, Ghenshau, Grundinnar, Kols, Matravash, Sicva, Winlas
+
+**Replacement Power:** The following granted power replaces the touch of law power of the Law domain.
+
+#### Touch of Loyalty (Su) {#touch-of-loyalty}
+
+As a standard action, you can touch a willing creature, granting it a +4 sacred bonus on saving throws to resist charm, compulsion, and fear effects for 1 hour. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_[remove fear](ref/spell/remove-fear)_, 5th—_[greater command](ref/spell/command-greater)_.'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "slavery-subdomain"
+print = '''
+You believe the natural order of the world is for the strong to subjugate the weak, so you work to spread slavery.
+
+**Associated Domain:** Law.
+
+**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
+
+**Master's Yoke (Su):** At 8th level, you can attempt to assert your dominance over any visible creature within 30 feet by declaring the target your property. The target can resist this effect with a successful Will save (DC = 10 + half your class level + your Wisdom modifier). If the target fails the save, it is affected as if by _[dominate monster](ref/spell/dominate-monster)_ for a number of rounds equal to half your class level. The target can choose to ignore any order you give and instead take 2 points of Constitution damage and become [staggered](ref/misc/staggered) for 1 round. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th. This is a language-based mind-affecting effect.
+
+**Replacement Domain Spells:** 1st—_charm person_, 5th—_dominate person_, 8th—_binding_.'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "sovereignty-subdomain"
+print = '''
+**Associated Domain:** Law.
+
+**Associated Deities:** Asmodeus, Dispater, Iomedae, Lissala, Zon-Kuthon.
+
+**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
+
+**Demand Subjugation (Sp):** At 8th level, you can force a defeated creature to accept a binding pact as a condition of its surrender, as if you are using _lesser geas_, except the creature must have a number of Hit Dice equal to or less than your cleric level. At 16th level, this ability functions as per _[geas/quest](ref/spell/geas-quest)_. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_castigate_, 5th—_mass castigate_, 9th—_overwhelming presence_.'''
+
+[[entry]]
+id = "ref/domain/law"
+anchor = "tyranny-subdomain"
+print = '''
+Nothing—not even the suffering of others—stands between you and the power you seek.
+
+**Associated Domain:** Law.
+
+**Replacement Power:** The following granted power replaces the staff of order power of the Law domain.
+
+**Tyrannical Strike (Su):** At 8th level, as an immediate action upon successfully landing a melee attack on an opponent, you can choose to forgo the damage (but not any other effects of the attack) to instead affect the creature you hit as per a _greater command_ spell, with a caster level equal to your class level. You can use this ability once per day at 8th level, and an additional time per day for every 4 levels beyond 8th.
+
+**Replacement Domain Spells:** 1st—_command_, 3rd—_bestow curse_, 7th—_symbol of persuasion_.'''
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "deities"
+print = "Abadar, Nethys, Shelyn, Torag."
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "granted-powers"
+print = "Your faith is your greatest source of protection, and you can use that faith to defend others. In addition, you receive a +1 resistance bonus on saving throws. This bonus increases by 1 [for every 5 levels](ref/misc/fractions-and-rounding) you possess."
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "resistant-touch"
+print = "As a standard action, you can touch an ally to grant him your resistance bonus for 1 minute. When you use this ability, you lose your resistance bonus granted by the Protection domain for 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "aura-of-protection"
+print = "At 8th level, you can emit a 30-foot aura of protection for a number of rounds per day equal to your cleric level. You and your allies within this aura gain a +1 deflection bonus to AC and [resistance](ref/umr/resistance) 5 against all elements (acid, cold, electricity, fire, and sonic). The deflection bonus increases by +1 for every four cleric levels you possess beyond 8th. At 14th level, the resistance against all elements increases to 10. These rounds do not need to be consecutive."
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "domain-spells"
+print = "1st—_sanctuary_, 2nd—_shield other_, 3rd—_protection from energy_, 4th—_spell immunity_, 5th—_[spell resistance](ref/rule/spell-resistance)_, 6th—_antimagic field_, 7th—_repulsion_, 8th—_mind blank_, 9th—_prismatic sphere_."
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "defense-subdomain"
+print = '''
+**Associated Domain:** Protection.
+
+**Replacement Power:** The following granted power replaces the resistant touch power of the Protection domain.
+
+**Deflection Aura (Su):** Once each day, you can emit a 20-foot aura for a number of rounds equal to your cleric level. Allies within the aura gain a +2 deflection bonus to AC and combat maneuver defense.
+
+**Replacement Domain Spells:** 1st—_shield_, 2nd—_barkskin_, 7th—_deflection_.'''
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "fortifications-subdomain"
+print = '''
+**Associated Domain:** Protection.
+
+**Associated Deities:** Abadar, Arqueros, Torag.
+
+**Replacement Power:** The following granted power replaces the resistant touch power of the Protection domain.
+
+**Sheltering Walls (Sp):** As a standard action, you can touch an ally to summon a floating blockade of stone, granting the ally the benefits of partial [cover](ref/rule/cover) for 1 round plus 1 round [for every 6 cleric levels](ref/misc/fractions-and-rounding) you possess. This ability does not grant the ally enough cover to attempt a Stealth check or avoid provoking attacks of opportunity. If the ally benefits from any other form of cover against an attack, the bonuses to AC and on Reflex saving throws increase by 1. You can use this power a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_hold portal_, 5th—_wall of stone_, 9th—_prismatic wall_.'''
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "purity-subdomain"
+print = '''
+**Associated Domain:** Protection.
+
+**Replacement Power:** The following granted power replaces the aura of protection power of the Protection domain.
+
+**Purifying Touch (Su):** At 8th level, you can touch a willing creature with divine power, giving it a saving throw against each effect currently affecting it, using the original saving throw DC of the effect. Each successful saving throw ends the related effect. The creature can choose not to make a save against an effect. You can use this ability once per day at 8th level, plus one additional time per day at 14th and 20th level.
+
+**Replacement Domain Spells:** 1st—_protection from chaos/evil/good/law_, 3rd—_remove blindness/deafness_, 5th—_atonement_.'''
+
+[[entry]]
+id = "ref/domain/protection"
+anchor = "solitude-subdomain"
+print = '''
+**Associated Domain:** Protection.
+
+**Associated Deities:** Nethys, Yamatsumi.
+
+**Replacement Power:** The following granted power replaces the resistant touch ability of the Protection domain.
+
+**Taboo (Su):** When a creature touches you or strikes you with a melee attack, you can activate this power as an immediate action. That creature takes a –1 penalty on saving throws for 1 minute. This penalty increases by 1 for every 5 levels you possess. When you use this ability, you lose your resistance bonus granted by the Protection domain for 1 minute. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_silence_, 4th—_detect scrying_, 5th—_mirage arcana_, 9th—_greater create demiplane_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "deities"
+print = "Asmodeus, Calistria, Lamashtu, Norgorber."
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "granted-powers"
+print = "You are a master of illusions and deceptions. Bluff, Disguise, and Stealth are class skills."
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "copycat"
+print = "You can create an illusory double of yourself as a move action. This double functions as a single _[mirror image](ref/spell/mirror-image)_ and lasts for a number of rounds equal to your cleric level, or until the illusory duplicate is dispelled or destroyed. You can have no more than one copycat at a time. This ability does not stack with the _[mirror image](ref/spell/mirror-image)_ spell. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "master-s-illusion"
+print = "At 8th level, you can create an illusion that hides the appearance of yourself and any number of allies within 30 feet for 1 round per cleric level. The save DC to disbelieve this effect is equal to 10 + 1/2 your cleric level + your Wisdom modifier. This ability otherwise functions like the spell _[veil](ref/spell/veil)_. The rounds do not need to be consecutive."
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "domain-spells"
+print = "1st—_disguise self_, 2nd—_invisibility_, 3rd—_nondetection_, 4th—_confusion_, 5th—_false vision_, 6th—_mislead_, 7th—_screen_, 8th—_mass invisibility_, 9th—_time stop_."
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "ambush-subdomain"
+print = '''
+The [Kobold Faith](ref/trait/kobold-faith) trait unlocks this subdomain if the character's deity grants the Trickery domain.
+
+**Associated Domain:** Trickery.
+
+**Replacement Power:** The following granted power replaces the copycat power of the Trickery domain.
+
+**Chameleon Aspect (Su):** As a swift action, you can subtly alter the color of your scales, blending them with the surrounding environment. While under the effect of this power, you gain [concealment](ref/rule/concealment) from creatures more than 10 feet away (attacks have a 20% miss chance), and total concealment from creatures more than 40 feet away (attacks have a 50% miss chance). You can use this ability a number of rounds per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 1st—_alarm_, 5th—_illusory wall_, 6th—_veil_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "deception-subdomain"
+print = '''
+**Associated Domain:** Trickery.
+
+**Replacement Power:** The following granted power replaces the copycat power of the Trickery domain.
+
+**Sudden Shift (Sp):** In the blink of an eye, you can appear somewhere else. As an immediate action, after you are missed by a melee attack, you can teleport up to 10 feet to a space that you can see. This space must be inside the reach of the creature that attacked you. You can use this power a number of times each day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_mirror image_, 7th—_project image_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "espionage-subdomain"
+print = '''
+**Associated Domains:** Knowledge, Trickery.
+
+**Associated Deities:** Droskar, Erecura, Kelinahat, Norgorber.
+
+**Replacement Power:** The following granted power replaces the lore keeper power of the Knowledge domain or the copycat power of the Trickery domain.
+
+**Deep Cover (Su):** When you prepare your spells, you can also choose one cover identity—whether that of a real person or a fictitious one. You can assume the disguise of your cover identity in half the normal amount of time. When targeted by a spell or effect that would compromise your chosen disguise (such as _[detect evil](ref/spell/detect-evil)_, _[detect thoughts](ref/spell/detect-thoughts)_, or _[zone of truth](ref/spell/zone-of-truth)_), as an immediate action you can force the creature using the ability to attempt a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). If the creature fails, it gains false information in keeping with your cover identity. You can use this false information ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_anonymous interaction_, 4th—_zone of silence_, 8th—_mind blank_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "greed-subdomain"
+print = '''
+**Associated Domain:** Trickery.
+
+**Associated Deities:** Asmodeus, Dahak, Lao Shu Po, Norgorber.
+
+**Replacement Power:** The following granted power replaces the copycat ability of the Trickery domain.
+
+**More for Me (Su):** When another character within 30 feet casts a spell with a range greater than touch, you can attempt a caster level check as an immediate action (DC = 15 + the spell's level). If you succeed at the check, you receive the spell's benefit instead of one of the spell's intended targets (chosen by you). If you are already a target of the spell, you are affected as though you were targeted by the same spell twice (which may or may not benefit you; remember that bonuses from the same source do not stack). This ability does not grant you knowledge of the spell being cast. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_masterwork transformation_, 6th—_guards and wards_, 8th—_create demiplane_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "innuendo-subdomain"
+print = '''
+**Associated Domain:** Trickery.
+
+**Associated Deities:** Besmara, Calistria, Sivanah, Sun Wukong.
+
+**Replacement Power:** The following granted power replaces the copycat ability of the Trickery domain.
+
+**Fool's Privilege (Su):** You can use this power as a swift action when you fail a Bluff, Diplomacy, or Intimidate check outside of combat. You suffer no negative effects due to the failed check, and the next round you can attempt the check again without the usual penalty for a failed attempt. You can use this ability once per day, and one additional time per day for every 4 levels beyond 1st.
+
+**Replacement Domain Spells:** 1st—_sow thought_, 3rd—_suggestion_, 6th—_mass suggestion_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "thievery-subdomain"
+print = '''
+**Associated Domain:** Trickery.
+
+**Replacement Power:** The following granted power replaces the master's illusion power of the Trickery domain.
+
+**Thief of the Gods (Su):** At 8th level, when you make a Disable Device or Sleight of Hand check, you can roll twice and take the higher result. Using this ability is a free action. You can use this ability once per day at 8th level, plus one additional time per day for every 2 levels beyond 8th.
+
+**Replacement Domain Spells:** 3rd—_locate object_, 7th—_ethereal jaunt_.'''
+
+[[entry]]
+id = "ref/domain/trickery"
+anchor = "variant-domain-powers"
+print = '''
+Presented below are brief notes on six faiths of the Inner Sea region well known for their specific stances for or against spiritual possession and supernatural hauntings. In addition, each featured faith is given a variant domain power for one domain granted by the deity. A cleric (or any other character capable of selecting a domain) who worships the deity in question can choose to gain the variant domain power upon first gaining the domain in question, but the choice to replace the domain power must be made immediately upon gaining access to that domain and cannot be changed thereafter.
+
+#### Asmodeus
+
+While the church of Asmodeus periodically endorses the use of possession for certain reasons, it is usually vehemently against unsanctioned possession and the creation of uncontrolled undead forces. Asmodeans have a particular hatred for celestials who partake in acts of possession. Such outsiders are hunted down, and the Church of Asmodeus may offer its exorcising agents' services pro bono for the chance to strike at a particularly hated celestial. The eventual consequence of such arrangements—often left unsaid—is that Asmodeans track those they have helped in this way, and often return to force those individuals to host a [devil](ref/family/devil) for a period of predetermined length as recompense for their prior service.
+
+**Deceptive Reprieve (Sp):** When you touch a creature under direct mental control (such as that granted via _[dominate person](ref/spell/dominate-person)_, but not via _[charm person](ref/spell/charm-person)_) or the victim of [possession](ref/rule/possession), that creature can attempt a new Will save against the control or possession effect with a +2 bonus. If the creature succeeds, the effect or possession is temporarily halted, as per _[protection from evil](ref/spell/protection-from-evil)_, for a number of rounds equal to 1/2 your character level. While this ability is active, the target takes a –2 penalty on saves against new mind-affecting effects and new attempts at possession. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+This replaces the copycat domain power of the Trickery domain.'''

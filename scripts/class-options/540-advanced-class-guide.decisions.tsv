@@ -409,3 +409,14 @@ ref/shamanspirit/wind	spark-soul	print	Print's wording and order.
 ref/shamanspirit/wind	true-spirit-ability	print	Printed text matches the import.
 ref/shamanspirit/wind	elemental-form	print	Print's wording and order.
 ref/shamanspirit/wind	manifestation	print	Print's wording and order.
+ref/blrgbloodline/draconic	opening	print	Printed text matches the import.
+ref/blrgbloodline/draconic	bonus-feats	print	Printed text matches the import.
+ref/blrgbloodline/draconic	bonus-spells	print	Print's wording and order.
+ref/blrgbloodline/draconic	bloodline-powers	print	Print's wording and order.
+ref/blrgbloodline/draconic	claws	print	Print: At 1st level, 1d6 (1d4 if Small) per claw; at 4th level magic; at 8th 1d8 (1d6 if Small); at 12th an additional 1d6. Import: Passive, the same dice and levels. Same numbers.
+ref/blrgbloodline/draconic	draconic-resistance	print	Print: At 4th level, resistance 5 and +1 natural armor; at 8th, resistance 10 and +2; at 16th, +4. Import: the same values at the same levels. Same numbers.
+ref/blrgbloodline/draconic	breath-weapon	print	The import says standard action; print gives no action for the power. The print text stays, as printed. Print and import give the same dice, DC, and uses: once per day, twice per day at 16th, three times per day at 20th. Same numbers.
+ref/blrgbloodline/draconic	dragon-wings	print	Print: at 12th level 60 feet average maneuverability; at 16th level 80 feet good. Import: Ability at 12th, the same speeds and maneuverability. Same numbers.
+ref/blrgbloodline/draconic	dragon-form	print	Print's wording and order.
+ref/blrgbloodline/draconic	power-of-wyrms	print	Print's wording and order.
+ref/blrgbloodline/draconic	expanded-bloodlines	print	Print's wording and order.

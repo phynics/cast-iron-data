@@ -75,3 +75,72 @@ print = "When you cast cure spells (any spells with \"cure\" in their name) to d
 id = "ref/inquisition/true-death"
 anchor = "hallowed-rite"
 print = "At 8th level, you gain the ability to conduct a sacred funeral rite. This rite takes 1 day, during which you perform the necessary chants and prayers and burn incense. At the end of the rite you must oversee the burial of the corpse. The burial must take place within 24 hours of the preparation or the ritual fails. Once the body is interred, it cannot be turned into an undead creature, as if it were under the effect of a _[hallow](ref/spell/hallow)_ spell (caster level equal to your inquisitor level)."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "opening"
+print = "One of your ancestors paid the ultimate price for her beliefs. This distant relative martyred herself out of her devout belief in a cause, and that sacrifice echoed down to her descendants, infusing them with arcane power. Your bloodline confers abilities that allow you to endure pain, resist torture, and inspire others."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "class-skill"
+print = "[Perform (oratory)](ref/skill/perform-any)."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "bonus-spells"
+print = "_endure elements_ (3rd), _surmount affliction_ (5th), _heroism_ (7th), _blessing of fervor_ (9th), _death ward_ (11th), _greater heroism_ (13th), _joyful rapture_ (15th), _mind blank_ (17th), _overwhelming presence_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "bonus-feats"
+print = "[Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance), [Heroic Defiance](ref/feat/heroic-defiance), [Heroic Recovery](ref/feat/heroic-recovery), [Leadership](ref/feat/leadership), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) (Perform), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "bloodline-arcana"
+print = "Whenever you take damage in battle, your effective caster level increases by 1 during your next turn. This effect does not apply more than once per round."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "bloodline-powers"
+print = "You draw upon the power of your ancestor's self-sacrifice."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "sacrificial-boon"
+print = "At 1st level, as an immediate action, you can sacrifice 1 hit point in exchange for a +1 sacred bonus on the next damage roll, saving throw, or skill check you make. This bonus only applies as long as you use it by or during your next turn—otherwise both your sacrificed hit point and the bonus are wasted. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "rallying-cry"
+print = "At 3rd level, as a standard action once per day, you can shout a cry instilled with the noble sacrifices of your ancestor. You and any allies within 30 feet who can hear you gain a +1 morale bonus on attack and damage rolls for a number of rounds equal to [half](ref/misc/fractions-and-rounding) your sorcerer level (minimum 1). At 7th level and every four levels thereafter, this bonus increases by +1, to a maximum of +5 at 19th level."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "gift-of-blood"
+print = "At 9th level, as a standard action, you can choose to sacrifice some of your hit points to grant an ally double that number in [temporary hit points](ref/rule/temporary-hit-points). You can sacrifice up to your character level in hit points when using this ability. These temporary hit points last up to 1 minute per sorcerer level. You cannot heal your sacrificed hit points until your target has lost its temporary hit points. At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "sacrificial-exchange"
+print = "At 15th level, as a swift action once per day, you can take 2 points of temporary ability damage to one of your ability scores and add a temporary +2 inherent bonus to any other ability score. This bonus lasts for a maximum of 1 hour per sorcerer level or until you choose to prematurely dismiss it (a free action), during which time the temporary ability damage cannot be healed by any means. After this effect ends, you can heal the ability damage normally. At 20th level, you can use this ability twice per day."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "eternal-martyr"
+print = "At 20th level, your ancestor's act of martyrdom infuses your spirit. You become immune to death effects. Material components for spells and effects to bring you back to life (such as _[raise dead](ref/spell/raise-dead)_ or _[resurrection](ref/spell/resurrection)_) cost half as much as normal. Your body cannot be turned into an undead creature, as though you were affected by a permanent _[hallow](ref/spell/hallow)_ effect (caster level equal to your sorcerer level)."
+
+[[entry]]
+id = "ref/sorcbloodline/martyred"
+anchor = "retribution-wildblooded-mutation"
+print = '''
+One of your ancestors was unjustly executed, and your soul is infused with this forebear's vengeful spirit.
+
+**Associated Bloodline:** Martyred (_Pathfinder Player Companion: Blood of Angels_ 29).
+
+**Bloodline Arcana:** Whenever a creature damages you, until the end of your next turn if you apply a metamagic feat to a spell that targets that creature, reduce the spell level increase of that metamagic feat by 1 (minimum 0).
+
+**Bloodline Powers:** You never forgive those who wrong you.
+
+**Vengeful Strike (Su):** At 9th level, once per day after a foe has damaged you in melee, as an immediate action you can deal the same amount and type of damage to your foe (maximum amount of damage equal to double your character level). At 17th level, you can use this ability twice per day. This bloodline power replaces gift of blood.'''

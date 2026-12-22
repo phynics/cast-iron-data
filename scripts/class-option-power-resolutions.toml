@@ -122,25 +122,6 @@ The DC to save against these feats is equal to 10 + 1/2 your wizard level + your
 '''
 
 [[resolution]]
-id = "ref/arcaneschool/transmutation"
-name = "Change Shape (Sp)"
-occurrence = 1
-span_sha256 = "2fac8fd180e0c2cbf99c171c04683d386765414be0d9b243b097b9ed034bbe85"
-print = "Core Rulebook p. 82; Arcane Anthology p. 23"
-replacement = '''
-**Change Shape (Sp)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can change your shape, functioning like [beast shape II](ref/spell/beast-shape-2)
-or [elemental body I](ref/spell/elemental-body-1).
-
-**Usage:** A number of rounds per day equal to your wizard level. These rounds do not need to be consecutive.
-
-**At 12th level,** this ability functions like [beast shape III](ref/spell/beast-shape-3) or [elemental body II](ref/spell/elemental-body-2).
-'''
-
-[[resolution]]
 id = "ref/deed/dead-shot"
 name = "Dead Shot (Ex)"
 occurrence = 1
@@ -1190,45 +1171,6 @@ replacement = '''
 **Passive:** Any critical threats made against you only confirm if the second roll results in a natural 20 on the die. Any critical threats you score with a spell are automatically confirmed.
 
 Once per day, you can automatically succeed at one caster level check made to overcome [spell resistance](ref/rule/spell-resistance). You must use this ability before making the roll.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/martyred"
-name = "Sacrificial Exchange (Su)"
-occurrence = 1
-span_sha256 = "b2ebfcacd777153081d60c724d9da54169a1c7f849e4f9893bac9aaf54f299eb"
-print = "Blood of Angels p. 29"
-replacement = '''
-**Sacrificial Exchange (Su)**
-
-**Gained:** At 15th Level
-
-**Swift:** Once per day, you can take 2 points of temporary ability damage to one of your ability
-scores and add a temporary +2 inherent bonus to any other ability score.
-
-This bonus lasts for a maximum of 1 hour per sorcerer level or until you choose to prematurely
-dismiss it (a **free action**), during which time the temporary ability damage cannot be healed by
-any means.
-
-After this effect ends, you can heal the ability damage normally.
-
-**At 20th level,** you can use this ability twice per day.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/starsoul"
-name = "Breaching the Gulf (Sp)"
-occurrence = 1
-span_sha256 = "4e0b7c0021ee8743cdae47ca61c12b503e620e6bf393aaf6d49d62cd41fdae8e"
-print = "Advanced Player's Guide p. 140"
-replacement = '''
-**Breaching the Gulf (Sp)**
-
-**Gained:** At 15th Level
-
-**Passive:** Your caster level is increased by 3 when casting spells of the teleportation subschool.
-
-Once per day you can teleport a single creature within 30 feet into the void of space if it fails a Will save. The save DC is equal to 10 + half your sorcerer level + your Charisma modifier. The target can attempt a new saving throw as a full-round action each round to return. While trapped in the airless void, the target takes 6d6 points of cold damage per round and must [hold its breath](ref/misc/hold-your-breath) or begin to suffocate.
 '''
 
 [[resolution]]
