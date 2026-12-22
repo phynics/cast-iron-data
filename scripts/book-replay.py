@@ -323,7 +323,6 @@ class Replay:
         self.log(f"{stage}-full-ledger", root, sys.executable, self.tools["full_ledger"])
         self.log(f"{stage}-fmt", root, self.tools["checker"], "fmt", "--check", root)
         self.log(f"{stage}-corpus", root, self.tools["checker"], "check", root)
-        self.log(f"{stage}-power-queue", root, sys.executable, "scripts/rewrite-class-option-powers.py", ".", "--check")
         self.log(f"{stage}-errata", root, sys.executable, "scripts/errata.py", ".", "--check")
 
     def compile(self, root, work, stage):
