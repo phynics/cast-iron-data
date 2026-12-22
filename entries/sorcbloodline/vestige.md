@@ -13,155 +13,90 @@ page = "6"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "bonded-object", level = 1 },
+  { anchor = "restored-glory", level = 3 },
+  { anchor = "call-ancestor", level = 9 },
+  { anchor = "eternal-past", level = 15 },
+  { anchor = "manifest-memory", level = 20 },
+]
 +++
 
 You trace your ancestry to a bygone civilization and can call upon its forgotten people or places
 for power.
 
-**Gained class skills:** [Knowledge (history)](ref/skill/knowledge-history)
+**Class Skill:** [Knowledge (history)](ref/skill/knowledge-history).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Identify (3rd)
-
-**Spells:** Share memory (5th)
-
-**Spells:** Arcane sight (7th)
-
-**Spells:** Hypercognition (9th)
-
-**Spells:** Telepathic bond (11th)
-
-**Spells:** Analyze dweomer (13th)
-
-**Spells:** Vision (15th)
-
-**Spells:** Discern location (17th)
-
-**Spells:** Foresight (19th)
+**Bonus Spells:** _Identify_ (3rd), _share memory_ (5th), _arcane sight_ (7th), _hypercognition_
+(9th), _telepathic bond_ (11th), _analyze dweomer_ (13th), _vision_ (15th), _discern location_
+(17th), _foresight_ (19th).
 
 **Bonus Feats:** [Arcane Strike](ref/feat/arcane-strike),
 [Augment Summoning](ref/feat/augment-summoning),
 [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Echoing Spell](ref/feat/echoing-spell),
 [Iron Will](ref/feat/iron-will), [Leadership](ref/feat/leadership),
-[Skill Focus](ref/feat/skill-focus) (Knowledge \[history\]), [Spell Focus](ref/feat/spell-focus)
+[Skill Focus](ref/feat/skill-focus) (Knowledge \[history\]), [Spell Focus](ref/feat/spell-focus).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Passive:** Whenever you cast a spell of the divination school, you see into the past. You gain an
-insight bonus equal to the divination spell's level on the next Appraise, Craft, or Knowledge skill
-check you attempt within 24 hours.
+Whenever you cast a spell of the divination school, you see into the past. You gain an insight bonus
+equal to the divination spell's level on the next Appraise, Craft, or Knowledge skill check you
+attempt within 24 hours.
 
 ### Bloodline Powers
 
 Your connection to your past allows you to tap into ancient secrets and power.
 
-**Bonded Object (Sp)**
+## Bonded Object (Sp) {#bonded-object}
 
-**Gained:** At 1st Level
-
-**Ability:** You gain an _arcane bond,_ per a [wizard](ref/class/wizard) equal to your sorcerer
+At 1st level, you gain an arcane bond, per a [wizard](ref/class/wizard) equal to your sorcerer
 level, with an object constructed by a long-lost civilization. Your sorcerer levels stack with any
-wizard levels you have when determining the powers of your _bonded object._ This ability does not
-allow you to have both a familiar and a _bonded object._ Once per day, your _bonded object_ allows
-you to cast any one of your spells known and increase the save DC of that spell by 1.
+wizard levels you have when determining the powers of your bonded object. This ability does not
+allow you to have both a familiar and a bonded object. Once per day, your bonded object allows you
+to cast any one of your spells known and increase the save DC of that spell by 1.
 
-**Bonded Object**
+## Restored Glory (Su) {#restored-glory}
 
-**Ability:** You begin play with a _bonded object_ at no cost. Objects that are the subject of an
-arcane bond must fall into one of the following categories: amulet, ring, staff, wand, or weapon.
-These objects are always masterwork quality. Weapons acquired at 1st level are not made of any
-special material. If the object is an amulet or ring, it must be worn to have effect, while staves,
-wands, and weapons must be wielded. If you attempt to cast a spell without your bonded object worn
-or in hand, you must make a [concentration](ref/rule/concentration) check or lose the spell. The DC
-for this check is equal to 20 + the spell's level. If the object is a ring or amulet, it occupies
-the [ring or neck slot](ref/rule/magic-items-on-the-body) accordingly.
-
-You can add additional magic abilities to your bonded object as if you have the required item
-creation feats and if you meet the level prerequisites of the feat. For example, a wizard with a
-bonded dagger must be at least 5th level to add magic abilities to the dagger (see
-[Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor)). If the bonded object is a wand,
-it loses its wand abilities when its last charge is consumed, but it is not destroyed and it retains
-all of its bonded object properties and can be used to craft a new wand. The magic properties of a
-bonded object, including any magic abilities added to the object, only function for the wizard who
-owns it. If a bonded object's owner dies, or the item is replaced, the object reverts to being an
-ordinary masterwork item of the appropriate type.
-
-If a bonded object is damaged, it is restored to full hit points the next time you prepare your
-spells. If the object of an arcane bond is lost or destroyed, it can be replaced after 1 week in a
-special ritual that costs 200 gp per wizard level plus the cost of the masterwork item. This ritual
-takes 8 hours to complete. Items replaced in this way do not possess any of the additional
-enchantments of the previous bonded item. You can designate an existing magic item as your bonded
-item. This functions in the same way as replacing a lost or destroyed item except that the new magic
-item retains its abilities while gaining the benefits and drawbacks of becoming a bonded item.
-
-**Restored Glory (Su)**
-
-**Gained:** At 3rd Level
-
-**Passive:** Objects in your possession with the [broken](ref/misc/broken) condition function as if
+At 3rd level, objects in your possession with the [broken](ref/misc/broken) condition function as if
 they did not have the broken condition, though if they reach 0 hit points they are destroyed as
-normal.
-
-**At 9th level,** destroyed objects (objects with 0 hit points) in your possession function and
+normal. At 9th level, destroyed objects (objects with 0 hit points) in your possession function and
 appear as if they had only the broken condition, though if they reach a number of negative hit
 points equal to your level, they become fully destroyed and don't function at all, even in your
-possession.
+possession. At 15th level, destroyed objects in your possession function and appear as if fully
+repaired, though they can become fully destroyed as described above. Destroyed objects must have
+physical pieces left to be affected by this ability. Objects that leave your possession are affected
+normally by these conditions. This ability does not affect artifacts.
 
-**At 15th level,** destroyed objects in your possession function and appear as if fully repaired,
-though they can become fully destroyed as described above.
+## Call Ancestor (Sp) {#call-ancestor}
 
-**Special:** Destroyed objects must have physical pieces left to be affected by this ability.
-Objects that leave your possession are affected normally by these conditions. This ability does not
-affect artifacts.
+At 9th level, once per day, you can spend a standard action to grant a long-dead relative a brief
+facsimile of life. This functions as the _[lesser simulacrum](ref/spell/simulacrum-lesser)_ spell,
+except the simulacrum lasts only 1 round per sorcerer level you have, has the same statistics as
+you, and always has the likeness of an ancestor. In addition, the simulacrum has lost knowledge from
+the past. When summoning the simulacrum, select one Knowledge skill. The simulacrum is considered
+trained in that skill and has a bonus on Knowledge checks of this type equal to twice your level
+plus your Intelligence modifier. The simulacrum is under your control, but it cannot attack or take
+hostile actions. At 17th level, you can use this ability twice per day. At 20th level, you can use
+this ability three times per day. You cannot have more than one ancestor simulacrum active at any
+one time.
 
-**Call Ancestor (Sp)**
+## Eternal Past (Su) {#eternal-past}
 
-**Gained:** At 9th Level
-
-**Standard:** Once per day, you can grant a long-dead relative a brief facsimile of life. This
-functions as the [lesser simulacrum](ref/spell/simulacrum-lesser) spell, except the simulacrum lasts
-only 1 round per sorcerer level you have, has the same statistics as you, and always has the
-likeness of an ancestor.
-
-In addition, the simulacrum has lost knowledge from the past. When summoning the simulacrum, select
-one Knowledge skill. The simulacrum is considered trained in that skill and has a bonus on Knowledge
-checks of this type equal to twice your level plus your Intelligence modifier. The simulacrum is
-under your control, but it cannot attack or take hostile actions.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times a day.
-
-**Special:** You cannot have more than one ancestor simulacrum active at any one time.
-
-**Eternal Past (Su)**
-
-**Gained:** At 15th Level
-
-**Flavor:** You gain an immersive mindscape.
-
-**Ability:** This functions as a permanent
-[greater create mindscape](ref/spell/create-mindscape-greater) spell, except it must appear as a
-lost civilization, and you do not target any other creatures when the mindscape is created. You can
-open a conduit to your mindscape as a **standard action** at will (per the
-[mindscape door](ref/spell/mindscape-door) spell), allowing you or other creatures to enter or
-leave.
-
-The mindscape is only as detailed as your knowledge of the lost civilization but still holds
+At 15th level, you gain an immersive mindscape (_Pathfinder RPG Occult Adventures_ 235). This
+functions as a permanent _[greater create mindscape](ref/spell/create-mindscape-greater)_ spell,
+except it must appear as a lost civilization, and you do not target any other creatures when the
+mindscape is created. You can open a conduit to your mindscape as a standard action at will (per the
+_[mindscape door](ref/spell/mindscape-door)_ spell), allowing you or other creatures to enter or
+leave. The mindscape is only as detailed as your knowledge of the lost civilization but still holds
 valuable secrets. The mindscape functions as a [library](ref/rule/research) for all Knowledge
 skills; while within your mindscape, you can spend 1d4 hours researching to use a
 [Knowledge (history)](ref/skill/knowledge-history) check in place of any other Knowledge check.
 
-**Manifest Memory (Su)**
+## Manifest Memory (Su) {#manifest-memory}
 
-**Gained:** At 20th Level
-
-**Flavor:** You can overlay portions of your mindscape onto the world around you.
-
-**Ability:** This functions as the [mirage arcana](ref/spell/mirage-arcana) spell, except all
-structures and terrain created must be places appearing within your mindscape. You can use this
-ability at will, but you can maintain only a single _manifest memory_ at any one time.
-
-**Special:** You can allow any creature you can see who has previously entered your mindscape to
-automatically disbelieve the illusion as a **free action**.
+At 20th level, you can overlay portions of your mindscape onto the world around you. This functions
+as the _[mirage arcana](ref/spell/mirage-arcana)_ spell, except all structures and terrain created
+must be places appearing within your mindscape. You can use this ability at will, but you can
+maintain only a single manifest memory at any one time. You can allow any creature you can see who
+has previously entered your mindscape to automatically disbelieve the illusion as a free action.

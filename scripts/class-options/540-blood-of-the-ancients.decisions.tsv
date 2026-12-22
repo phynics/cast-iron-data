@@ -9,3 +9,14 @@ ref/blrgbloodline/vestige	legacy-style	print	Print's wording and order.
 ref/blrgbloodline/vestige	war-s-memory	print	Print's wording and order.
 ref/blrgbloodline/vestige	legacy-conduit	print	Print's wording and order.
 ref/blrgbloodline/vestige	call-to-arms	print	Compared the numbers: once per day in both, a ghostly army of Constitution-modifier allies, caster level equal to your level. The import's Standard label names an action that print does not name; print's text is kept and nothing is added.
+ref/sorcbloodline/vestige	opening	print	Printed text matches the import.
+ref/sorcbloodline/vestige	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/vestige	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/vestige	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/vestige	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/vestige	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/vestige	bonded-object	print	Print has the head Bonded Object (Sp). The import has a second head with this anchor, Bonded Object, which is the copy of the wizard's arcane-bond rule; print does not have it, so the copy goes and only the head of print stays. Print gives the level in the first sentence of the power, as the first block of the import does; the second head of the import has no level, because it is the copy. Print has none of these rules. They are the copy of another rule that print only refers to, so the copy goes: the numbers 20, 5, 200 and 8 and the words armor and hours are in the copy only. Link left out: T
+ref/sorcbloodline/vestige	restored-glory	print	Print's wording and order.
+ref/sorcbloodline/vestige	call-ancestor	print	Print's wording and order.
+ref/sorcbloodline/vestige	eternal-past	print	Print's wording and order.
+ref/sorcbloodline/vestige	manifest-memory	print	Print's wording and order.

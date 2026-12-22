@@ -106,702 +106,6 @@ anchor = "functions-as"
 print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
 
 [[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "blydos"
-print = "Iblydos is a land of legend, myth, and magic. Made up of dozens of small islands, it's home to one of the oldest civilizations on Golarion, with a legacy of mythic heroes. The Iblydan archipelago is located off the coast of Casmaron in the Obari Ocean. Bustling port cities make for common stopping points on the Obari Crossing, but the waters that surround the islands and allow them to prosper also hold the nation's greatest dangers. Still, the magic of Iblydan ancestors flows through its people to this day, making them formidable adventurers. More information about Iblydos can be found in _Pathfinder Campaign Setting: Distant Shores_."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "oracle"
-print = "The following oracle curse is available for oracles from Iblydos, or who otherwise have a tumultuous relationship with the gods."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "god-meddled"
-print = "The isle of Iblydos is populated and watched over by hero-gods, some of whom are known for entangling mortals in their own affairs. The gods' interference in your life has left you with strange, unpredictable powers dependent on divine whim. Bizarre side effects occur whenever you are affected by a spell from a divine caster—for better or for worse. Once per round, when a creature casts a divine spell including you as a target, roll 1d20 and consult the table below. The effect resulting from this roll begins at the end of that enemy's turn. This effect targets only you, even if other creatures were included as targets of the triggering spell. At 5th level, you gain a +2 competence bonus on saving throws to resist divine spells. At 10th level, you become immune to the confused condition. At 15th level, you gain a +4 competence bonus on saving throws to resist mind-affecting effects."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "medium-legendary-spirits"
-print = "Aelyosos is a vibrant metropolis on the northwestern coast of the Iblydan archipelago. Trade has made the city prosper, but a threat ever looms from the depths of the Obari Ocean: a thalassic behemoth called Ousmariku, who destroyed Aelyosos's sister city Liachora centuries ago and demands yearly tribute. The safety of the city lies in the hands of the only two hero-gods who survived Ousmariku's wrath—Kelksiomides and Psomeira."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "kelksiomides-hierophant"
-print = '''
-Kelksiomides spent his early years working in his family's vineyard. He was selected by his village to be blessed by the cyclopes of the isle, who told the young vintner that tragedy would precede his mythic ascension. Sure enough, Kelksiomides returned home to find his whole village slaughtered. The culprits were captured, but Kelksiomides forgave them, an act that was rewarded by the gods. Kelksiomides stands for hope in the face of despair, for new growth, and for redemption.
-
-To gain Kelksiomides's favor, you must travel to the hills of Pol-Ptirmeios, where the hero-god was born. There you must swear to never bear a grudge against another, even if you have been grievously wronged. You must then succeed at a Wisdom check, and if you do, Kelksiomides will answer your call.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "spirit-bonus"
-print = "When you channel Kelksiomides, your spirit bonus applies on Wisdom checks, Wisdom-based skill checks, and saving throws against spells with the evil descriptor."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "favored-locations"
-print = "Farms, gardens, orchards, and wooded areas."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Kelksiomides, you may not deal lethal damage."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "student-of-the-earth-lesser-su"
-print = "This power functions as the archmage arcana spirit power, except that you add spells from the druid spell list instead of the sorcerer/wizard spell list. When you cast these spells, they count as divine."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "divine-overseer-greater-su"
-print = "You can allow Kelksiomides to gain 1 point of influence over you as a swift action to enable you to channel positive energy as a cleric of your level and automatically restore or deal the maximum amount your channel permits (for example, 6 points if you roll 1d6 when you channel). You can use this channel energy ability a number of times per day equal to your Charisma modifier (minimum 1)."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "psomeira-champion"
-print = '''
-Psomeira was a prodigy captain in the Liachoran guard. It was her spear that forced the beast Ousmariku back into the sea, though not before it laid the city to ruin. Psomeira went missing following the battle and was presumed dead, but she returned a decade later in Aelyosos, and quickly stepped up to train the city for the battle against Ousmariku which she feels is inevitable.
-
-To gain Psomeira's favor, you first must travel to the ruins of Liachora. On the beach where Psomeira fought the sea monster Ousmariku, you must swear an oath to defend civilization from senseless violence wherever you find it. You must then succeed at a Strength check, and if you do, Psomeira will answer your call.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "seance-boon"
-print = "You gain a +2 morale bonus on attack rolls against creatures that are at least one size category larger than you."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Psomeira, you must attack any hostile Huge or larger creature on sight."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "divine-vengeance-intermediate-su"
-print = "As a divine warrior, you can cast each of the following spells once per day: _align weapon_ (lawful), _magic weapon_, and _shield of faith_. Use your medium level in place of a cleric level. These spells do not count toward your regular allotment of spells per day, but you must have a Charisma score of at least 10 + the spell's level to cast them."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "spiritual-force-greater-su"
-print = "Add _divine power_, _greater magic weapon_, and _magic vestment_ to the list of spells you can cast once per day, following the same rules as the divine vengeance spirit power."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "iblydan-witch-hexes"
-print = "The myths of ancient Iblydos tell of powerful (and often vengeful) witches, fierce women and men who used their magic to shape the world around them to their will. Some used their dire powers out of desperation, seeking freedom from those who would control them. Others warped the minds and bodies of their foes for their own amusement. Regardless of their intentions, the legacy of the Iblydan witches lives on, and a witch from Iblydos can use her connection to the unknown to learn the secrets of her forebears."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "hexes"
-print = "The following hexes are available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "combat-hypnosis"
-print = "The witch can lull her enemies into a trance, even in the chaos of combat. This hex functions as _hypnotism_, except it can affect only one creature at a time, and the target creature does not receive the usual +2 bonus on its saving throw while in combat. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "dark-apothecary"
-print = "The witches of ancient Iblydos were masters of herbalism, crafting potent drugs and poisons. The witch receives a +4 insight bonus on checks to craft and apply poison."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "minor-prophecy"
-print = "The witch can call on her prophetic ancestors to cast _augury_ once per day. She can spend a full hour casting the spell to negate the need for material components, but this reduces the accuracy of the spell by 5%."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "swine"
-print = "The witch can partially transform an enemy into a pig. The effects of the transformation are mostly cosmetic and do not change the creature's size category or overall shape, but the affected creature takes a -2 penalty on Will saving throws for a number of rounds equal to the witch's Intelligence modifier (Will negates). At 8th level, the affected creature's hands (or paws) turn into hooves, preventing it from using claw attacks or taking any action that would require the creature to use its fingers."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "major-hexes"
-print = "The following major hexes are available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "beast-s-gift"
-print = "The witch can use her magic to grant her allies ferocious animal abilities. The witch can partially transform a willing ally, granting him natural attacks for a number of minutes equal to the witch's level. Choose one: the creature gains one bite attack that deals 1d8 points of damage and one secondary attack of the witch's choice that deals 1d6 points of damage, or the creature gains two claw attacks that deal 1d4 points of damage each. These attacks follow the standard rules for natural attacks."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "drugged"
-print = "The witch can combine her magic with her poisons to weaken her enemies' minds. When the witch creates a poison, she can require the target of the poison to attempt a Will save rather than a Fortitude save. The witch must use this hex when she crafts the poison, and once used, the hex can't be undone without remaking the poison."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "false-hospitality"
-print = "The witches of Iblydos are known for greeting travelers with warmth only to reveal their powers once their enemies have lowered their defenses. A witch can use this hex to gain the benefits of _glibness_ with a caster level equal to the witch's level. This hex can be used once per day."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "prophecy"
-print = "The witch can call on her prophetic ancestors and cast _divination_ once per day. She can spend a full hour casting the spell in place of providing the usual material components."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "grand-hex"
-print = "The following grand hex is available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "animal-servant"
-print = "The witch can use this hex to turn a humanoid enemy into an animal and rob it of its free will. The transformation works as _beast shape II_ and is negated by a successful Will save. The transformed creature retains its Intelligence score and known languages, if any, but the witch controls its mind. This effect functions as _dominate monster_, except the creature does not receive further saving throws to resist the hex. The effect can be removed only with _wish_ or similar magic, although slaying the witch also ends the effect. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "medusa-bloodrager-bloodline"
-print = "No magical creature is more iconic in Iblydan lore than the medusa. Perhaps your lineage traces back to a medusa, or an ancestor survived a medusa's petrifying gaze and was forever changed by the experience. However the medusa's influence entered your bloodline, when you bloodrage, you gain fearsome and ancient powers."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), Greater Fortitude, [Improved Initiative](ref/feat/improved-initiative), [Improved Unarmed Strike](ref/feat/improved-unarmed-strike), [Intimidating Prowess](ref/feat/intimidating-prowess), [Toughness](ref/feat/toughness)."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "bonus-spells"
-print = "_Cause fear_ (7th), _resist energy_ (10th), _hold person_ (13th), _stoneskin_ (16th)."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "bloodline-powers"
-print = "The cold fury of your cursed rage can freeze others in their tracks."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "gaze"
-print = "At 1st level, you can harness the power of the medusa through your gaze. As a standard action, choose a creature within your line of sight who is within 30 feet of you. The creature must succeed at a Fortitude saving throw or have its speed halved for a number of rounds equal to your Constitution modifier (minimum 1 round). The DC of this save is equal to 10 + half your bloodrager level + your Constitution modifier."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "gift-of-the-ancients"
-print = "At 4th level, you gain a +2 resistance bonus on saving throws against [gaze](ref/umr/gaze) attacks and to resist poison. You also gain a +2 competence bonus on Perception checks. At 8th level, these bonuses increase by 2."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "staggering-gaze"
-print = "At 8th level, when a creature is affected by your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) bloodline power, it is [staggered](ref/misc/staggered) in addition to being slowed."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "viper-s-touch"
-print = "At 12th level, you grow two sets of venomous claws resembling the teeth of a serpent. These claws are primary [natural attacks](ref/umr/natural-attacks) that deal 1d8 points of damage (1d6 if you are Small). The claws also gain the following poison ability: _Viper's Venom:_ Claw—injury; _save_ Fort DC 10 + half the bloodrager's level + the bloodrager's Constitution modifier; _frequency_ 1/round for 4 rounds; _effect_ 1d3 Str damage; _cure_ 1 save."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "stone-resistance"
-print = "At 16th level, you gain acid [resistance](ref/umr/resistance) 10 and are immune to disease, poison, and the [sickened](ref/misc/sickened) and staggered conditions. You also cannot be [flanked](ref/rule/flanking)."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "true-petrification"
-print = "At 20th level, you can use your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) bloodline ability to permanently turn a creature to stone, as _[flesh to stone](ref/spell/flesh-to-stone)_. You can still use the less powerful versions of your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) if you do not wish to turn the target to stone, but you must declare this at the time of the attack."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "priest-of-the-fallen-spiritualist-archetype"
-print = "Countless hero-gods have risen and fallen through Iblydos's long history, leaving behind mighty spirits. Those attuned to these fallen hero-gods can become conduits for their restless souls and agents acting out their divine will. The result is a priest of the fallen, a spiritualist who channels her land's legends and provides a vessel for mighty heroes to perform heroic acts once more."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "mythmaker"
-print = "A priest of the fallen can channel many different hero-god phantoms, though only one at a time. These spirits will not suffer being confined in a mortal's consciousness and must be manifested in ectoplasmic or incorporeal form or they return to the Ethereal Plane. They each have an emotional focus depending on their personality and retain some of their hero-god powers, determined by their mythic archetype. A priest of the fallen can channel a hero-god phantom with a ritual that takes 1 minute to perform. A priest of the fallen can channel only one hero-god phantom per 24 hours, but once channeled, a hero-god phantom remains until a new one is channeled."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "archmage"
-print = "The phantom gains _magic missile_ and _sleep_ as spell-like abilities. It can use each spell-like ability a number of times per day equal to its Hit Dice, which it uses in place of a caster level. At 12th level, it can also cast _fireball_ and _hold person_ each once per day."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "champion"
-print = "The phantom gains Weapon Focus (slam) as a bonus feat. At 12th level, it gains Greater Weapon Focus (slam) and Weapon Specialization (slam) as bonus feats."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "guardian"
-print = "The phantom gains a +2 natural armor bonus when it manifests in its ectoplasmic form, and a +2 deflection bonus to AC when it manifests in its incorporeal form. At 12th level, the phantom increases its maximum hit points by twice its number of Hit Dice."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "hierophant"
-print = "The phantom gains _bane_ and _bless_ as spell-like abilities. It can use each spell-like ability a number of times per day equal to its Hit Dice, which it uses in place of a caster level. At 12th level, it can also cast _prayer_ and _searing light_ each once per day."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "marshal"
-print = "The phantom can fill its allies with its triumphant spirit as a standard action, granting them a +1 morale bonus on saving throws against charm and fear effects and a +1 competence bonus on attack and weapon damage rolls for a number of rounds per day equal to 2 + its Charisma modifier. These rounds need not be consecutive. At 12th level, if the phantom is hit by an attack of opportunity, it can use an immediate action to allow an ally to make an attack of opportunity against the creature that attacked the phantom if it's within the ally's melee reach."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "trickster"
-print = '''
-The phantom gains the sneak attack rogue class feature as a rogue of a level equal to the phantom's Hit Dice. It can use the sneak attack ability a number of times per day equal to its Dexterity modifier (minimum 1). At 12th level, whenever the phantom is in darkness or dim light, it can move at full speed without taking a penalty on Stealth checks.
-
-This alters phantom and replaces shared consciousness.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "channel-energy"
-print = '''
-At 3rd level, a priest of the fallen can channel her phantom's divine energy. This functions as the cleric's channel energy class feature, except that the amount of damage dealt or hit points restored is equal to 1d6 points plus an additional 1d6 points for every 2 spiritualist levels beyond 3rd. The priest of the fallen decides to channel positive or negative energy based on her alignment. A neutral priest of the fallen can channel either positive or negative energy, but once this choice is made, it cannot be changed. She can use this ability a number of times per day equal to her Charisma modifier (minimum 1).
-
-This replaces bonded manifestation.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "phantom-call"
-print = '''
-At 6th level, once per day, a priest of the fallen can summon a fully manifested hero-god phantom from the Ethereal Plane as a standard action. If she already has a hero-god phantom manifested, that phantom vanishes back to the Ethereal Plane.
-
-This replaces phantom recall.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "fused-consciousness"
-print = '''
-At 10th level, this ability functions as usual, except the phantom retreats to the Ethereal Plane rather than the priest's consciousness.
-
-This alters fused consciousness.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "masterful-faith"
-print = '''
-At 17th level, a priest of the fallen chooses any two cleric domains and receives their full benefits, treating her spiritualist level as her cleric level. She adds the domain spells to her spells known.
-
-This replaces dual bond.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "true-legend"
-print = '''
-At 20th level, a priest of the fallen is strong enough to confine a phantom in her consciousness as a standard action. On the start of her following turn, she gains access to all standard spiritualist abilities involving a confined phantom. She can confine her phantom for a number of rounds per day equal to 4 + her Wisdom modifier.
-
-This alters empowered consciousness.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "eroesofarund"
-print = "Garund holds many civilizations, both ancient and modern, and the people there use sophisticated technology, magic, and social customs to command the respect of other nations."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "alkenstar-guns-and-ammunition"
-print = "The following new guns and ammunition are available to players with access to firearms technology from Alkenstar. See _Pathfinder RPG Ultimate Combat_ for more on firearms."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "air-repeater"
-print = "This long-barreled firearm is powered by a removable compressed air reservoir. A misfire while an air repeater has the broken condition does not cause the firearm to explode, but it does destroy the air reservoir. An air repeater can fire 6 shots before the air reservoir is depleted. An air repeater comes with three air reservoirs. Replacing the air reservoir requires 1 minute. The Rapid Reload feat reduces this to a full-round action."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "air-reservoir"
-print = "A spare reservoir of compressed air comes with 6 pieces of ammunition to be used with an air repeater."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "alchemical-cartridges"
-print = '''
-Alkenstar's inventors have devised alchemical cartridges enabling their gunslingers to suppress and disrupt enemy spellcasters in other lands.
-
-_Gray Dust Cartridge:_ Packed with mysterious magic-suppressing dust from the Mana Wastes, these rounds burst on impact and inhibit spellcasting. When a gray dust cartridge strikes a target, it deals only half damage, but the creature struck takes a -10 penalty on concentration checks to cast spells for 1d4 rounds and cannot cast defensively.
-
-_Gray Dust Shot Cartridge:_ This version of the gray dust cartridge can be loaded only into a weapon with the scatter quality. It functions similarly to a gray dust cartridge, except upon impact it bursts into a 20-foot-radius cloud. Creatures within the cloud take a -5 penalty on concentration checks to cast spells. This cloud dissipates in 1d6 rounds in still air. Light wind disperses the cloud in 1 round.
-
-_Smoke Cartridge:_ This cartridge can be loaded only into a weapon with the scatter quality. Upon striking a target, it deals no damage, but instead bursts into a cloud of smoke in a 20-foot radius. This smoke impairs sight beyond 5 feet; any creature farther away gains concealment (20% miss chance). The cloud disperses after 1d4 rounds, or in 1 round in light wind.
-
-_Bullet, Screaming:_ This ammunition makes a piercing scream when fired. If fired as part of an Intimidate check, it imparts a +5 bonus on the check. If used with the startling shot deed, the target is flat-footed for an additional round.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "breech-loader"
-print = "This double-barreled pistol variant has its barrel attached to its stock by a hinge, enabling ammunition to be loaded quickly and easily. Reloading a breech-loader is a standard action that reloads both barrels; the Rapid Reload feat reduces this to a move action."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "alkenstar-ammunition-dispelling-bullet-holomog-demolitionist-investigator-archetype"
-print = "Holomog is an ancient nation built on even more ancient ruins. Its renowned civil engineers develop skills that allow them to take full advantage of their environments."
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "structural-knowledge"
-print = '''
-At 2nd level, a Holomog demolitionist gains Improved Sunder as a bonus feat, even if he does not meet the prerequisites.
-
-This replaces poison lore.'''
-
-[[entry]]
-id = "ref/blrgbloodline/medusa"
-anchor = "structural-insight"
-print = "At 2nd level, a Holomog demolitionist gains an insight bonus equal to his investigator level on Acrobatics checks to move through difficult terrain. At 5th level, when attempting to damage objects and structures, he ignores the first 5 points of hardness. At 8th level, the Holomog demolitionist gains a +2 insight bonus on attack rolls when attempting to sunder an item. At 11th level, he can attempt a sunder combat maneuver check against a wall no more than 5 feet thick. If the damage from the sunder combat maneuver exceeds the wall's hardness,"
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "beast-speaker"
-print = "You have trained in the ways that the beast speakers of the Tekritani once used to ally themselves with magical beasts."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "prerequisites"
-print = "Handle Animal 7 ranks, animal companion with effective druid level 7."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "benefit"
-print = '''
-You can select a creature from the list of magical beasts to serve as your animal companion. You acquire and advance this beast companion in the same way as an animal companion detailed in the class feature that grants you access to your animal companion. You can also dismiss the creature, as dictated by your class feature.
-
-You must meet additional prerequisites to select a companion with an Intelligence score of 3 or higher, as described in each creature's entry.'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "beast-speaker-mastery"
-print = "Your magical beast has developed abilities that only its wild kin would normally have."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "prerequisites"
-print = "Beast Speaker, character level equal to or higher than that listed in your companion's mastery entry."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "benefit"
-print = "Your beast companion gains the abilities and bonuses listed in the mastery entry in its stat block. You must be of at least the indicated level for the companion to use these abilities, so if you dismiss a companion and gain a new beast companion of a different type, you retain the feat but might not yet be of sufficient level for the new companion to gain its mastery benefits."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "normal"
-print = "A beast companion is unable to use its mastery abilities regardless of its advancement."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "beast-companion-choices"
-print = "The following creatures can be chosen as beast companions by a character with the Beast Speaker feat. Their entries and advancement are the same as for animal companions, with two exceptions. First, creatures with an Intelligence score of 3 or higher have one or more additional prerequisites the character must meet to select the companion. Second, each beast companion has a mastery ability that it can use only if the character it is bonded to has the Beast Speaker Mastery feat. The minimum level to gain this ability is listed in parentheses. The save DC for any of a beast companion's special abilities is 10 + half the beast companion's HD + the beast companion's Constitution modifier."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "basilisk"
-print = '''
-Starting Statistics: Size Medium; Speed 20 ft.; AC +4 natural armor; Attack bite (1d4); Ability Scores Str 16, Dex 10, Con 15, Int 2, Wis 13, Cha 11; Special Qualities darkvision 60 ft., low-light vision, gaze (one target within 30 ft., paralysis 1d4 rounds, Fortitude negates, once per day).
-
-9th-Level Advancement: AC +2 natural armor; Ability Scores Dex +4, Con +4; Attack bite (1d6); Special Qualities gaze (three times per day).'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "mastery-11th-level"
-print = "The basilisk's gaze attack functions as _flesh to stone_ (caster level equals basilisk's HD) instead of inflicting paralysis."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "prerequisites"
-print = '''
-Diplomacy or Intimidate 7 ranks, Knowledge (arcana) 7 ranks.
-
-Starting Statistics: Size Medium; Speed 40 ft., climb 20 ft.; AC +6 natural armor; Attack bite (1d6); Ability Scores Str 16, Dex 12, Con 16, Int 7, Wis 14, Cha 12; Special Attacks breath weapon (20-ft. line, 4d6 electricity damage, Reflex half, once per day), grab; Special Qualities electricity resistance 10.
-
-Mastery (11th level): Size Large; AC +2 natural armor; Attack bite (1d8); Ability Scores Str +4, Dex -2, Con +2; Special Attacks breath weapon (three times per day), constrict 1d8; Special Qualities immune to electricity.'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bulette"
-print = '''
-Starting Statistics: Size Medium; Speed 40 ft., burrow 20 ft.; AC +4 natural armor; Attack bite (1d6), 2 claws (1d4); Ability Scores Str 16, Dex 14, Con 16, Int 2, Wis 13, Cha 6.
-
-Mastery (11th level): Size Large; AC +4 natural armor; Attack bite (1d8), claws (1d6); Ability Scores Str +4, Dex -2, Con +2; Special Attacks leap (When charging, it can attempt a DC 20 Acrobatics check to jump into the air and land next to its enemies. If successful, it can make four claw attacks against foes in reach but cannot make a bite attack).'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "prerequisite"
-print = "Survival 7 ranks.\n\nStarting Statistics: Size Medium; Speed 20 ft., burrow 20 ft.; AC +6 natural armor; Attack bite (1d6 plus poison); Ability Scores Str 16, Dex 14, Con 16, Int 3, Wis 10, Cha 5; Special Attacks poison (_frequency_ 1 round \\[6\\]; _effect_ 1d2 Con damage; _cure_ 2 saves, Con-based DC); Special Qualities acid resistance 10, darkvision 60 ft., low-light vision, tremorsense 60 ft., electricity resistance 10.\n\nMastery (11th level): Size Large; AC +4 natural armor; Attack bite (1d8 plus poison); Attack Ability Scores Str +4, Dex -2, Con +2; Special Attacks breath weapon (30-ft. line, 8d6 acid damage, Reflex half, once per day); Special Qualities immune to acid, immune to electricity."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "prerequisites"
-print = '''
-Diplomacy 7 ranks, Knowledge (arcana) or Knowledge (religion) 7 ranks.
-
-Starting Statistics: Size Tiny; Speed 10 ft., fly 60 ft. (good); AC +2 natural armor; Attack talons (1d4 plus burn); Ability Scores Str 10, Dex 17, Con 12, Int 5, Wis 14, Cha 15; Special Attacks breath weapon (30-ft. line, 3d6 fire, Reflex half, once per day), burn (1d4).
-
-9th-Level Advancement: Size Small; AC 19 +4 natural armor; Attack talons (1d6 plus burn); Ability Scores Str +2, Con +4, Cha +2; Special Attacks breath weapon (three times per day), burn (1d6).'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "mastery-11th-level"
-print = "Three times per day, the sun falcon can blast an intense wave of heat and light in a 20-foot cone as a standard action. Creatures within this area must succeed at a Reflex save or take 1d6 points of fire damage and be blinded for 1d4+1 rounds. Creatures that succeed at this save take no fire damage and are instead dazzled for 1 round. The save DC is Charisma-based."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "hearundiilds"
-print = "Garund is a massive continent with many biomes. Its environs run the gamut from deserts to rain forests to magic-twisted badlands. Characters of classes at home in the wild draw inspiration from the beasts of these lands to develop new forms and techniques."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "garundi-animal-aspects"
-print = "Most shifters take aspects suited to the environments in which they find themselves. Deinonychus and monkey aspects are common in the Mwangi Expanse. Shifters in the Sodden Lands take frog and snake forms, while in the deserts of Osirion and Thuvia, they roam the wilds as bulls and falcons. Heroes from the deserts of northern Garund might choose the horse or lion aspects, while those in the southern jungles take the shapes of giant wasps or snapping turtles. Each of the following aspects has an entry for shifters using the alternate natural attacks rules found on page 8 of _Pathfinder Player Companion: Wilderness Origins_."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "elephant"
-print = "The elephant is a symbol of both power and wisdom in Garund and Vudra. Shifters who take this aspect learn the value of applying their strength with precision. An elephant's alternate attacks are gore (P) and slam (B)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "minor-form"
-print = "You gain a +4 enhancement bonus on bull rush and overrun combat maneuver checks. At 8th level, this bonus increases to +6, and at 15th level it increases to +8."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "major-form"
-print = "Your shape changes to that of a Large adolescent elephant (as an elephant, but with a space of 10 feet). While in this form, you gain low-light vision, scent, a gore attack (1d6 damage), and a slam attack (1d8 damage) with a 5-foot reach. You also gain a +2 racial bonus to Strength and to natural armor. While in this form, you can carry a Medium bipedal creature on your back, allowing you to act as the creature's mount. At 8th level, you gain trample, as the universal monster rule, dealing your shifter claw damage. At 15th level, you gain Improved Bull Rush as a bonus feat, and your racial bonus to Strength and natural armor increases to +4."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "horse"
-print = "The aspect of the horse grants speed and maneuverability. A horse's alternate attack is hoof (B)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "minor-form"
-print = "You gain the Endurance feat as well as an enhancement bonus of +5 feet to your base speed. At 8th level, you gain the Run feat. If you already have the Run feat, you instead can run at 6 times your base speed when using the Run feat. At 15th level, your enhancement bonus to your base speed increases to +15."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "major-form"
-print = "Your shape changes to that of a horse (_Pathfinder RPG Bestiary_ 177). While in this form, you gain a base speed of 50 feet, low-light vision, scent (30 feet), and the ability to move before and after an attack, as if you had the Ride-By Attack feat. At 8th level, you can move through threatened squares without provoking attacks of opportunity, and you gain trample, as the universal monster rule, dealing your shifter claw damage. At 15th level, you gain Improved Overrun as a bonus feat, even if you do not meet the prerequisites."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "lion"
-print = "Lions hunt in prides, cooperating to bring down large opponents and defend their territory. A lion's alternate attack is bite (B, P, S)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "minor-form"
-print = "You gain a +4 competence bonus on Intimidate checks. This bonus increases to +6 at 8th level and +8 at 15th level."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "major-form"
-print = "Your shape changes to that of a dire lion (_Bestiary_ 193). While in this form, you gain a base speed of 40 feet, low-light vision, and scent (30 feet). Once per day for every 2 shifter levels you have, you can utter a mighty roar, allowing you to attempt an Intimidate check with a +5 circumstance bonus to demoralize enemies within 30 feet. Allies gain a +1 morale bonus on attack and damage rolls against creatures affected by this ability. At 8th level, you gain one of the following teamwork feats as a bonus feat: Outflank, Pack Attack, Paired Opportunists, or Shake It Off. You can grant allies within 30 feet the benefits of this feat as a swift action for a number of rounds equal to 3 + your Wisdom modifier. At 15th level, you provide a flanking bonus to any ally who threatens the same opponent as you do, and you can change places with an adjacent ally as a move action that does not provoke an attack of opportunity, as if using the Swap Places feat."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "giant-wasp"
-print = "The aspect of the wasp grants flight and a venomous sting, as well as great mental resistance. A giant wasp's alternate attack is sting (P)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "minor-form"
-print = "You gain a +4 bonus on Will saves against mind-affecting affects. This bonus increases to +6 at 8th level and +8 at 15th level."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "major-form"
-print = "Your shape changes to that of a giant wasp (_Bestiary_ 275). This ability uses the _vermin shape_ spell, rather than _beast shape_, for the purposes of wild shape. While in this form, you gain a fly speed of 40 feet (clumsy), and swarms and vermin do not attack you unless magically commanded to do so. At 8th level, this fly speed increases to 60 feet (average), and you gain a sting attack usable a number of times per day equal to 3 + your Wisdom modifier, which applies the following poison."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "wasp-venom"
-print = '''
-Sting—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution modifier; _frequency_ 1/round for 4 rounds; _effect_ 1d3 Dex damage; _cure_ 2 consecutive saves.
-
-At 15th level, your fly speed increases to 80 feet (good), and you can attempt to gain control of a mindless swarm as a full-round action. To gain control of the swarm, you must succeed at a Charisma check against a DC of 10 + the swarm's CR. You can direct the swarm to disperse, remain in a designated location, or attack an opponent. This control lasts for a number of rounds equal to half your shifter level.'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "snapping-turtle"
-print = "Long-lived and resilient, turtles embody wisdom and endurance in many cultures. Those who take this aspect gain profound insight as well as remarkable resilience. A snapping turtle's alternate attack is bite (B, P, S)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "minor-form"
-print = "You gain a +2 enhancement bonus to Wisdom. At 8th level, this bonus increases to +4, and at 15th level, it increases to +6."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "major-form"
-print = "Your shape changes to that of a Large giant snapping turtle (_Pathfinder RPG Bestiary 2_ 273). While in this form, you gain low-light vision, scent (30 feet), a swim speed of 20 feet, and a bite attack (1d8 + 1-1/2 your Strength modifier damage). At 8th level, you gain an insight bonus equal to your Wisdom modifier to your CMD against bull rush, drag, overrun, reposition, and trip attempts. At 15th level, you gain DR 5/silver."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "sphinx-bloodrager-bloodline"
-print = "Those who successfully traded riddles with sphinxes sometimes find themselves or their descendants exhibiting both arcane power and violent fury. These bloodragers find being outwitted or outmaneuvered especially infuriating; though they are usually scholarly and erudite, their fits of frenzied rage are all the more terrifying in comparison."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), [Dazzling Display](ref/feat/dazzling-display), [Improved Critical](ref/feat/improved-critical), [Iron Will](ref/feat/iron-will), [Rending Fury](ref/feat/rending-fury), [Skill Focus](ref/feat/skill-focus) (Intimidate), [Voice of the Sibyl](ref/feat/voice-of-the-sibyl)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bonus-spells"
-print = "_Divine favor_ (7th), _touch of idiocy_ (10th), _searing light_ (13th), _bestow curse_ (16th)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bloodline-powers"
-print = "You gain the ruthless claws and implacable voice of the [sphinx](ref/family/sphinx) while bloodraging."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "claws"
-print = "At 1st level, you grow claws while bloodraging. These claws are treated as [natural weapons](ref/umr/natural-attacks), allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, the critical threat range for these claws increases to 19–20."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "roar"
-print = "At 4th level, the bloodrager learns the secrets of the sphinx's roar. He can roar as a standard action a number of times per day equal to 3 + his Charisma modifier. Enemies within 60 feet of the bloodrager that can hear the roar must succeed at a Will save (DC = 10 + half the bloodrager's character level + his Charisma modifier) or become [frightened](ref/misc/frightened) for 1d6 rounds. At 10th level, the bloodrager can instead cause the targets to be [panicked](ref/misc/panicked) or [stunned](ref/misc/stunned) (bloodrager's choice) and [deafened](ref/misc/deafened) for the duration; at 16th level, the bloodrager can instead cause the targets to be [paralyzed](ref/rule/paralyzed) for 1 round. Whether or not the save is successful, a creature cannot be the target of the bloodrager's roar again for 24 hours."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "desert-fortitude"
-print = "At 8th level, you gain [resistance](ref/umr/resistance) 5 to electricity and fire. In addition, you gain _[endure elements](ref/spell/endure-elements)_ as a constant [spell-like ability](ref/umr/spell-like-abilities) and a +2 competence bonus on saves against arcane spells. At 16th level, your resistance to electricity and fire increases to 10."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "rending-rage"
-print = "At 12th level, you gain a [rend](ref/umr/rend) attack, as the universal monster rule, that deals extra damage equal to 2d4 + 1-1/2 times your Strength modifier. At 18th level, this damage increases to 2d6 + 1-1/2 times your Strength modifier."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "master-of-mysteries"
-print = "At 16th level, you can cast either _[maze](ref/spell/maze)_ or _[symbol of insanity](ref/spell/symbol-of-insanity)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to your character level. You also gain [spell resistance](ref/rule/spell-resistance) equal to 11 + your level."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "final-riddle"
-print = "At 20th level, you gain [immunity](ref/umr/immunity) to fire and electricity and ignore environmental penalties due to temperature. Your competence bonus on saving throws against arcane spells increases to +6. You have these benefits constantly, even while not raging."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "eroesofiania"
-print = "Tian culture encompasses more than a dozen nations, each with its own unique customs emerging from thousands of years of history, but the rise and fall of uniting empires and the steady flow of diplomats, merchants, philosophers, priests, and warriors have forged conventions and legends that are familiar among nearly all of the people of Tian Xia. Nomadic tribes wandering the great deserts of Shaguang and the citizens of the great metropolis of Kasai might have little in common, but they may still respect certain shared traditions and venerate cultural heroes whose deeds are told across the entirety of the continent."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "phoenix-sorcerer-bloodline"
-print = "One of your ancestors bore witness to a phoenix's resurrection and formed a bond with the magical creature. The resurrecting flames still course through your veins, surging with power."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "class-skill"
-print = "Knowledge (Arcana)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bonus-spells"
-print = "_Color spray_ (3rd), _see invisibility_ (5th), _magic circle against evil_ (7th), _wall of fire_ (9th), _break enchantment_ (11th), _path of the winds_ (13th), _firebrand_ (15th), _prismatic wall_ (17th), _fiery body_ (19th)."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bonus-feats"
-print = "Dodge, Elemental Focus (fire), Fast Healer, Improved Initiative, Iron Will, Mobility, Quicken Spell, Skill Focus (Knowledge \\[arcana\\])."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bloodline-arcana"
-print = "When casting any spell that deals fire damage, you can instead heal your targets. The spell deals no damage, and living creatures affected by the spell instead regain a number of hit points equal to half the fire damage the spell would normally deal."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "bloodline-powers"
-print = "The phoenix is an elemental creature of sky and primal fire, and its blood within you sings with a similar power."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "the-unseen-world"
-print = "At 1st level, you gain _detect magic_ and _read magic_ as spells known. At 5th level, the phoenix's blood drives you to find and save lost knowledge and magical items. As a swift action, you can automatically identify the properties of a non-cursed magic item you hold; you must still identify a cursed item as normal to correctly identify it as cursed. You can use this ability a number of times equal to your Charisma modifier per day."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "immolation"
-print = "At 3rd level, you gain the ability to surround yourself in fire as a swift action. This fire burns for a number of rounds per day equal to your character level plus your Charisma bonus. These rounds do not have to be consecutive. Any unarmed attacks you make while affected by immolation deal an additional 1d6 points of fire damage, and any creature that ends its turn adjacent to you while you're affected by immolation also takes 1d6 points of fire damage."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "vermilion-wings"
-print = "At 9th level, you gain the ability to grow a pair of phoenix wings from your back as a standard action. The wings grant you a fly speed of 60 feet with good maneuverability. You can dismiss the wings as a free action."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "restoring-flames"
-print = "At 15th level, you can cast _greater restoration_ once per day as a spell-like ability."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "rebirth"
-print = "At 20th level, the full power of a phoenix erupts from within you if you perish. When you die, you are brought back to life, as _true resurrection,_ after 1 minute. This ability can be used only once every 24 hours, and if you are slain again within this period, your death is permanent."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "spirit-eater-medium-archetype"
-print = "Shenmen is a ghost-haunted nation trapped in the shadow of the Gossamer Mountains and held beneath the yoke of jorogumo witches. The mediums of Shenmen face brazen yokai that hunger for the living, and these mediums have learned to devour them instead. Guardians of their communities, spirit eaters absorb the dead to channel their power and serve as a line of defense against all manner of incorporeal yokai."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "ectoplasmic-strikes"
-print = '''
-At 3rd level, a spirit eater medium treats his attacks as if they had the _ghost touch_ weapon property.
-
-This replaces haunt channeler.'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "consume-spirit"
-print = '''
-At 7th level, a spirit eater can attempt to consume an incorporeal creature and house it within his body. If he reduces an incorporeal creature to 0 hit points or fewer, he can instead leave the creature at 1 hit point and consume the creature as an immediate action. A consumed creature is contained in the spirit eater's body and grants him a +1 bonus on either attack rolls, saving throws, or skill checks, chosen by the spirit eater, and a number of temporary hit points equal to the consumed creature's Hit Dice.
-
-A spirit eater's body can hold a number of creatures equal to his spirit bonus. If he attempts to consume another creature after this point, he releases the creature that has been contained in his body longest. He can release a consumed creature as a free action. A consumed creature attempts to escape after 24 hours. The spirit eater can attempt to keep a consumed creature in his body by attempting a Will save (DC = 10 + half the spirit eater's level + twice the number of the creatures he has contained in his body). If he succeeds, the consumed creatures remain, but they grant the spirit eater's channeled spirit 1 point of influence over him. A released creature is destroyed as if it were reduced to 0 hit points and can reconstitute again later, if able.
-
-This replaces location channel and connection channel.'''
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "tian-alchemy"
-print = "The alchemists from the many nations of Tian Xia have developed unique subcultures around the processing and application of inks and dyes. Their use of these materials allows them to develop unique alchemical creations not seen outside of the Dragon Empires. The following discoveries are available to alchemists."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "constructive-dyes"
-print = "The alchemist's dyes congeal and solidify, allowing him to make physical objects from them. The alchemist can expend two uses of his daily bombs to create a nonmagical object, as _minor creation_, using his alchemist level as the spell's caster level. The alchemist must be at least 8th level and have the divine inks discovery before selecting this discovery."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "divine-inks"
-print = "The alchemist can develop special pigments and combine them with his alchemical reagents to create unique dyes that cling to the empty space around him, allowing him to paint images in the air to fool his enemies. By expending two daily uses of his bombs, he can use the dyes to create an image in a space adjacent to him, as _silent image_, using his alchemist level as the spell's caster level. The image he creates remains for a number of minutes equal to his alchemist level. He can dismiss this image as a standard action."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "explosive-calligraphy"
-print = "The alchemist can create especially volatile pigments that detonate when agitated. This requires expending one daily use of his bombs, but otherwise functions as _explosive runes_ except that it deals damage as one of the alchemist's bombs. The alchemist can expend an additional daily use of his bombs to apply one discovery that applies to his bombs, such as acid bomb or dispelling bomb, to the runes created with this discovery. An alchemist must be at least 6th level before selecting this discovery."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "greater-constructive-dyes"
-print = "The alchemist expands the set of objects he can create with his constructive dyes. The alchemist can expend one additional use of his daily bombs when using his constructive dyes discovery to create objects, as _major creation_. The alchemist must be at least 10th level and have the constructive dyes and divine inks discoveries before selecting this discovery."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "greater-divine-inks"
-print = "The alchemist's unique dyes allow him to create lifelike images. If he expends an additional daily use of his bombs, the image he creates with the divine inks discovery also produces sound, smell, and heat, as _major image_. The alchemist must be at least 6th level and must have the divine inks and improved divine inks discoveries before selecting this discovery."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "improved-divine-inks"
-print = "The alchemist's unique dyes allow him to create images accompanied by sound. If he expends an additional daily use of his bombs, the image he creates with the divine inks discovery also produces minor sounds, as _minor image_. The alchemist must be at least 4th level and must have the divine inks discovery before selecting this discovery."
-
-[[entry]]
-id = "ref/blrgbloodline/sphinx"
-anchor = "living-pigment"
-print = "The alchemist infuses his inks and dyes with a spark of animating force. As a standard action, he can expend one daily use of his bombs and a 1st-level extract he has prepared to create a creature, as _summon monster I_, using his level as the spell's caster level. The extract is expended as if the alchemist had consumed it. The alchemist can expend a higher-level extract when using this ability to create a creature using a _summon monster_ spell of a level equal to the level of extract expended. For example, if the alchemist expends a 4th-level extract, he can create a creature as if using _summon monster IV_. Additionally, the alchemist can expend an additional use of his daily bombs when creating a creature in this way to grant the creature the celestial or fiendish template. The alchemist must have the divine inks discovery before selecting this discovery."
-
-[[entry]]
 id = "ref/discovery/constructive-dyes"
 anchor = "constructive-dyes"
 print = "The alchemist's dyes congeal and solidify, allowing him to make physical objects from them. The alchemist can expend two uses of his daily bombs to create a nonmagical object, as _[minor creation](ref/spell/minor-creation)_, using his alchemist level as the spell's caster level. The alchemist must be at least 8th level and have the [divine inks](ref/discovery/divine-inks) discovery before selecting this discovery."
@@ -1438,724 +742,6 @@ print = "The vigilante gains [low-light vision](ref/rule/low-light-vision). If h
 id = "ref/soctalent/songbird"
 anchor = "songbird"
 print = "The vigilante gains the use of _[animal messenger](ref/spell/animal-messenger)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his character level. He also gains [Handle Animal](ref/skill/handle-animal) as a class skill."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "hearundiilds"
-print = "Garund is a massive continent with many biomes. Its environs run the gamut from deserts to rain forests to magic-twisted badlands. Characters of classes at home in the wild draw inspiration from the beasts of these lands to develop new forms and techniques."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "garundi-animal-aspects"
-print = "Most shifters take aspects suited to the environments in which they find themselves. Deinonychus and monkey aspects are common in the Mwangi Expanse. Shifters in the Sodden Lands take frog and snake forms, while in the deserts of Osirion and Thuvia, they roam the wilds as bulls and falcons. Heroes from the deserts of northern Garund might choose the horse or lion aspects, while those in the southern jungles take the shapes of giant wasps or snapping turtles. Each of the following aspects has an entry for shifters using the alternate natural attacks rules found on page 8 of _Pathfinder Player Companion: Wilderness Origins_."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "elephant"
-print = "The elephant is a symbol of both power and wisdom in Garund and Vudra. Shifters who take this aspect learn the value of applying their strength with precision. An elephant's alternate attacks are gore (P) and slam (B)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "minor-form"
-print = "You gain a +4 enhancement bonus on bull rush and overrun combat maneuver checks. At 8th level, this bonus increases to +6, and at 15th level it increases to +8."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "major-form"
-print = "Your shape changes to that of a Large adolescent elephant (as an elephant, but with a space of 10 feet). While in this form, you gain low-light vision, scent, a gore attack (1d6 damage), and a slam attack (1d8 damage) with a 5-foot reach. You also gain a +2 racial bonus to Strength and to natural armor. While in this form, you can carry a Medium bipedal creature on your back, allowing you to act as the creature's mount. At 8th level, you gain trample, as the universal monster rule, dealing your shifter claw damage. At 15th level, you gain Improved Bull Rush as a bonus feat, and your racial bonus to Strength and natural armor increases to +4."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "horse"
-print = "The aspect of the horse grants speed and maneuverability. A horse's alternate attack is hoof (B)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "minor-form"
-print = "You gain the Endurance feat as well as an enhancement bonus of +5 feet to your base speed. At 8th level, you gain the Run feat. If you already have the Run feat, you instead can run at 6 times your base speed when using the Run feat. At 15th level, your enhancement bonus to your base speed increases to +15."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "major-form"
-print = "Your shape changes to that of a horse (_Pathfinder RPG Bestiary_ 177). While in this form, you gain a base speed of 50 feet, low-light vision, scent (30 feet), and the ability to move before and after an attack, as if you had the Ride-By Attack feat. At 8th level, you can move through threatened squares without provoking attacks of opportunity, and you gain trample, as the universal monster rule, dealing your shifter claw damage. At 15th level, you gain Improved Overrun as a bonus feat, even if you do not meet the prerequisites."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "lion"
-print = "Lions hunt in prides, cooperating to bring down large opponents and defend their territory. A lion's alternate attack is bite (B, P, S)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "minor-form"
-print = "You gain a +4 competence bonus on Intimidate checks. This bonus increases to +6 at 8th level and +8 at 15th level."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "major-form"
-print = "Your shape changes to that of a dire lion (_Bestiary_ 193). While in this form, you gain a base speed of 40 feet, low-light vision, and scent (30 feet). Once per day for every 2 shifter levels you have, you can utter a mighty roar, allowing you to attempt an Intimidate check with a +5 circumstance bonus to demoralize enemies within 30 feet. Allies gain a +1 morale bonus on attack and damage rolls against creatures affected by this ability. At 8th level, you gain one of the following teamwork feats as a bonus feat: Outflank, Pack Attack, Paired Opportunists, or Shake It Off. You can grant allies within 30 feet the benefits of this feat as a swift action for a number of rounds equal to 3 + your Wisdom modifier. At 15th level, you provide a flanking bonus to any ally who threatens the same opponent as you do, and you can change places with an adjacent ally as a move action that does not provoke an attack of opportunity, as if using the Swap Places feat."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "giant-wasp"
-print = "The aspect of the wasp grants flight and a venomous sting, as well as great mental resistance. A giant wasp's alternate attack is sting (P)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "minor-form"
-print = "You gain a +4 bonus on Will saves against mind-affecting affects. This bonus increases to +6 at 8th level and +8 at 15th level."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "major-form"
-print = "Your shape changes to that of a giant wasp (_Bestiary_ 275). This ability uses the _vermin shape_ spell, rather than _beast shape_, for the purposes of wild shape. While in this form, you gain a fly speed of 40 feet (clumsy), and swarms and vermin do not attack you unless magically commanded to do so. At 8th level, this fly speed increases to 60 feet (average), and you gain a sting attack usable a number of times per day equal to 3 + your Wisdom modifier, which applies the following poison."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "wasp-venom"
-print = '''
-Sting—injury; _save_ Fort DC = 10 + half your shifter level + your Constitution modifier; _frequency_ 1/round for 4 rounds; _effect_ 1d3 Dex damage; _cure_ 2 consecutive saves.
-
-At 15th level, your fly speed increases to 80 feet (good), and you can attempt to gain control of a mindless swarm as a full-round action. To gain control of the swarm, you must succeed at a Charisma check against a DC of 10 + the swarm's CR. You can direct the swarm to disperse, remain in a designated location, or attack an opponent. This control lasts for a number of rounds equal to half your shifter level.'''
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "snapping-turtle"
-print = "Long-lived and resilient, turtles embody wisdom and endurance in many cultures. Those who take this aspect gain profound insight as well as remarkable resilience. A snapping turtle's alternate attack is bite (B, P, S)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "minor-form"
-print = "You gain a +2 enhancement bonus to Wisdom. At 8th level, this bonus increases to +4, and at 15th level, it increases to +6."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "major-form"
-print = "Your shape changes to that of a Large giant snapping turtle (_Pathfinder RPG Bestiary 2_ 273). While in this form, you gain low-light vision, scent (30 feet), a swim speed of 20 feet, and a bite attack (1d8 + 1-1/2 your Strength modifier damage). At 8th level, you gain an insight bonus equal to your Wisdom modifier to your CMD against bull rush, drag, overrun, reposition, and trip attempts. At 15th level, you gain DR 5/silver."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "sphinx-bloodrager-bloodline"
-print = "Those who successfully traded riddles with sphinxes sometimes find themselves or their descendants exhibiting both arcane power and violent fury. These bloodragers find being outwitted or outmaneuvered especially infuriating; though they are usually scholarly and erudite, their fits of frenzied rage are all the more terrifying in comparison."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bonus-feats"
-print = "Alertness, Combat Casting, Dazzling Display, Improved Critical, [Iron Will](ref/feat/iron-will), Rending Fury, [Skill Focus](ref/feat/skill-focus) (Intimidate), Voice of the Sibyl."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bonus-spells"
-print = "_Divine favor_ (7th), _touch of idiocy_ (10th), _searing light_ (13th), _bestow curse_ (16th)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bloodline-powers"
-print = "You gain the ruthless claws and implacable voice of the sphinx while bloodraging."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "claws"
-print = "At 1st level, you grow claws while bloodraging. These claws are treated as natural weapons, allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming damage reduction. At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, the critical threat range for these claws increases to 19–20."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "roar"
-print = "At 4th level, the bloodrager learns the secrets of the sphinx's roar. He can roar as a standard action a number of times per day equal to 3 + his Charisma modifier. Enemies within 60 feet of the bloodrager that can hear the roar must succeed at a Will save (DC = 10 + half the bloodrager's character level + his Charisma modifier) or become frightened for 1d6 rounds. At 10th level, the bloodrager can instead cause the targets to be panicked or stunned (bloodrager's choice) and deafened for the duration; at 16th level, the bloodrager can instead cause the targets to be paralyzed for 1 round. Whether or not the save is successful, a creature cannot be the target of the bloodrager's roar again for 24 hours."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "desert-fortitude"
-print = "At 8th level, you gain resistance 5 to electricity and fire. In addition, you gain _endure elements_ as a constant spell-like ability and a +2 competence bonus on saves against arcane spells. At 16th level, your resistance to electricity and fire increases to 10."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "rending-rage"
-print = "At 12th level, you gain a rend attack, as the universal monster rule, that deals extra damage equal to 2d4 + 1-1/2 times your Strength modifier. At 18th level, this damage increases to 2d6 + 1-1/2 times your Strength modifier."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "master-of-mysteries"
-print = "At 16th level, you can cast either _maze_ or _symbol of insanity_ once per day as a spell-like ability, with a caster level equal to your character level. You also gain spell resistance equal to 11 + your level."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "final-riddle"
-print = "At 20th level, you gain immunity to fire and electricity and ignore environmental penalties due to temperature. Your competence bonus on saving throws against arcane spells increases to +6. You have these benefits constantly, even while not raging."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "eroesofiania"
-print = "Tian culture encompasses more than a dozen nations, each with its own unique customs emerging from thousands of years of history, but the rise and fall of uniting empires and the steady flow of diplomats, merchants, philosophers, priests, and warriors have forged conventions and legends that are familiar among nearly all of the people of Tian Xia. Nomadic tribes wandering the great deserts of Shaguang and the citizens of the great metropolis of Kasai might have little in common, but they may still respect certain shared traditions and venerate cultural heroes whose deeds are told across the entirety of the continent."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "phoenix-sorcerer-bloodline"
-print = "One of your ancestors bore witness to a phoenix's resurrection and formed a bond with the magical creature. The resurrecting flames still course through your veins, surging with power."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "class-skill"
-print = "Knowledge (Arcana)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bonus-spells"
-print = "_Color spray_ (3rd), _see invisibility_ (5th), _magic circle against evil_ (7th), _wall of fire_ (9th), _break enchantment_ (11th), _path of the winds_ (13th), _firebrand_ (15th), _prismatic wall_ (17th), _fiery body_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bonus-feats"
-print = "Dodge, Elemental Focus (fire), Fast Healer, Improved Initiative, Iron Will, Mobility, Quicken Spell, Skill Focus (Knowledge \\[arcana\\])."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bloodline-arcana"
-print = "When casting any spell that deals fire damage, you can instead heal your targets. The spell deals no damage, and living creatures affected by the spell instead regain a number of hit points equal to half the fire damage the spell would normally deal."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "bloodline-powers"
-print = "The phoenix is an elemental creature of sky and primal fire, and its blood within you sings with a similar power."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "the-unseen-world"
-print = "At 1st level, you gain _[detect magic](ref/spell/detect-magic)_ and _[read magic](ref/spell/read-magic)_ as spells known. At 5th level, the phoenix's blood drives you to find and save lost knowledge and magical items. As a swift action, you can automatically identify the properties of a non-cursed magic item you hold; you must still identify a cursed item as normal to correctly identify it as cursed. You can use this ability a number of times equal to your Charisma modifier per day."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "immolation"
-print = "At 3rd level, you gain the ability to surround yourself in fire as a swift action. This fire burns for a number of rounds per day equal to your character level plus your Charisma bonus. These rounds do not have to be consecutive. Any unarmed attacks you make while affected by immolation deal an additional 1d6 points of fire damage, and any creature that ends its turn adjacent to you while you're affected by immolation also takes 1d6 points of fire damage."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "vermilion-wings"
-print = "At 9th level, you gain the ability to grow a pair of phoenix wings from your back as a standard action. The wings grant you a fly speed of 60 feet with good maneuverability. You can dismiss the wings as a free action."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "restoring-flames"
-print = "At 15th level, you can cast _greater restoration_ once per day as a [spell-like ability](ref/umr/spell-like-abilities)."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "rebirth"
-print = "At 20th level, the full power of a phoenix erupts from within you if you perish. When you die, you are brought back to life, as _[true resurrection](ref/spell/true-resurrection),_ after 1 minute. This ability can be used only once every 24 hours, and if you are slain again within this period, your death is permanent."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "spirit-eater-medium-archetype"
-print = "Shenmen is a ghost-haunted nation trapped in the shadow of the Gossamer Mountains and held beneath the yoke of jorogumo witches. The mediums of Shenmen face brazen yokai that hunger for the living, and these mediums have learned to devour them instead. Guardians of their communities, spirit eaters absorb the dead to channel their power and serve as a line of defense against all manner of incorporeal yokai."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "ectoplasmic-strikes"
-print = '''
-At 3rd level, a spirit eater medium treats his attacks as if they had the _ghost touch_ weapon property.
-
-This replaces haunt channeler.'''
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "consume-spirit"
-print = '''
-At 7th level, a spirit eater can attempt to consume an incorporeal creature and house it within his body. If he reduces an incorporeal creature to 0 hit points or fewer, he can instead leave the creature at 1 hit point and consume the creature as an immediate action. A consumed creature is contained in the spirit eater's body and grants him a +1 bonus on either attack rolls, saving throws, or skill checks, chosen by the spirit eater, and a number of temporary hit points equal to the consumed creature's Hit Dice.
-
-A spirit eater's body can hold a number of creatures equal to his spirit bonus. If he attempts to consume another creature after this point, he releases the creature that has been contained in his body longest. He can release a consumed creature as a free action. A consumed creature attempts to escape after 24 hours. The spirit eater can attempt to keep a consumed creature in his body by attempting a Will save (DC = 10 + half the spirit eater's level + twice the number of the creatures he has contained in his body). If he succeeds, the consumed creatures remain, but they grant the spirit eater's channeled spirit 1 point of influence over him. A released creature is destroyed as if it were reduced to 0 hit points and can reconstitute again later, if able.
-
-This replaces location channel and connection channel.'''
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "tian-alchemy"
-print = "The alchemists from the many nations of Tian Xia have developed unique subcultures around the processing and application of inks and dyes. Their use of these materials allows them to develop unique alchemical creations not seen outside of the Dragon Empires. The following discoveries are available to alchemists."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "constructive-dyes"
-print = "The alchemist's dyes congeal and solidify, allowing him to make physical objects from them. The alchemist can expend two uses of his daily bombs to create a nonmagical object, as _minor creation_, using his alchemist level as the spell's caster level. The alchemist must be at least 8th level and have the divine inks discovery before selecting this discovery."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "divine-inks"
-print = "The alchemist can develop special pigments and combine them with his alchemical reagents to create unique dyes that cling to the empty space around him, allowing him to paint images in the air to fool his enemies. By expending two daily uses of his bombs, he can use the dyes to create an image in a space adjacent to him, as _silent image_, using his alchemist level as the spell's caster level. The image he creates remains for a number of minutes equal to his alchemist level. He can dismiss this image as a standard action."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "explosive-calligraphy"
-print = "The alchemist can create especially volatile pigments that detonate when agitated. This requires expending one daily use of his bombs, but otherwise functions as _explosive runes_ except that it deals damage as one of the alchemist's bombs. The alchemist can expend an additional daily use of his bombs to apply one discovery that applies to his bombs, such as acid bomb or dispelling bomb, to the runes created with this discovery. An alchemist must be at least 6th level before selecting this discovery."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "greater-constructive-dyes"
-print = "The alchemist expands the set of objects he can create with his constructive dyes. The alchemist can expend one additional use of his daily bombs when using his constructive dyes discovery to create objects, as _major creation_. The alchemist must be at least 10th level and have the constructive dyes and divine inks discoveries before selecting this discovery."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "greater-divine-inks"
-print = "The alchemist's unique dyes allow him to create lifelike images. If he expends an additional daily use of his bombs, the image he creates with the divine inks discovery also produces sound, smell, and heat, as _major image_. The alchemist must be at least 6th level and must have the divine inks and improved divine inks discoveries before selecting this discovery."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "improved-divine-inks"
-print = "The alchemist's unique dyes allow him to create images accompanied by sound. If he expends an additional daily use of his bombs, the image he creates with the divine inks discovery also produces minor sounds, as _minor image_. The alchemist must be at least 4th level and must have the divine inks discovery before selecting this discovery."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "living-pigment"
-print = "The alchemist infuses his inks and dyes with a spark of animating force. As a standard action, he can expend one daily use of his bombs and a 1st-level extract he has prepared to create a creature, as _summon monster I_, using his level as the spell's caster level. The extract is expended as if the alchemist had consumed it. The alchemist can expend a higher-level extract when using this ability to create a creature using a _summon monster_ spell of a level equal to the level of extract expended. For example, if the alchemist expends a 4th-level extract, he can create a creature as if using _summon monster IV_. Additionally, the alchemist can expend an additional use of his daily bombs when creating a creature in this way to grant the creature the celestial or fiendish template. The alchemist must have the divine inks discovery before selecting this discovery."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "ineticistsofthe"
-print = "Tian Xia is a land famous for its people's connections to the spirits and elements, and as a result, many races and cultures native to the Dragon Empires have developed unique traditions that allow them to brandish elemental power in styles all their own."
-
-[[entry]]
-id = "ref/sorcbloodline/phoenix"
-anchor = "ancestral-wild-talents"
-print = "Kineticists throughout Tian Xia have mastered a variety of unique traditions that enable them to wield elemental power in tandem with their races' unique physiologies. The following utility wild talents represent several unique powers that kineticists of different stripes from the Dragon Empires have mastered."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "vistanandtherown"
-print = "Avistan is home to some of the most powerful nations on Golarion, from prosperous Qadira to tyrannical Cheliax. But the continent contains much more than the famous trade-nations bordering the Inner Sea. Strange and unique realms reside within the lush forests stretching across central Avistan. The north teems with danger, from the ghosts of Ustalav to the demonic scourge of the Worldwound. Even farther north, the Crown of the World connects Avistan to Tian Xia, making it a popular (if treacherous) trade route; this frozen continent is home to the Erutaki people, whose clans each have their own distinct cultures and ways of thriving in a hostile environment."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "oftheorld-speaker-of-the-palatine-eye-bard-archetype"
-print = '''
-Working from the shadows of Ustalav's high society, the Esoteric Order of the Palatine Eye is a mystical cult built around the quest for immortality. Founded by a count who claimed to have been enlightened by angels, the Order follows a strict hierarchy, and membership is open only to the elite. The more money a member provides the Order, the more secrets he learns to aid his path toward angelic ascension. More information on the Esoteric Order of the Palatine Eye can be found in _Pathfinder Adventure Path #44: Trial of the Beast_.
-
-A speaker of the Palatine Eye influences others using his occult knowledge rather than the boisterous enthusiasm of most bards. He must be a worshipper of Pharasma, but he may worship additional deities as well.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "angelic-grace"
-print = '''
-Members of the Order of the Palatine Eye carry themselves with the austerity and import their heavenly aspirations demand. A speaker of the Palatine Eye does not have Acrobatics or Escape Artist as class skills, but he gains Celestial as a bonus language. This does not count toward the number of languages he is otherwise able to learn.
-
-This alters the bard's class skills.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "spells"
-print = '''
-A speaker of the Palatine Eye draws his powers from the mysterious rites of the Esoteric Order of the Palatine Eye. He casts psychic spells from the mesmerist list instead of arcane spells from the bard spell list. He otherwise casts spells, learns spells, and determines his spell allotment and spell DCs as a bard.
-
-This alters spells.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "corpse-speaker"
-print = '''
-A speaker of the Palatine Eye can make it appear as if a corpse is speaking, similar to _ventriloquism_. A creature must succeed at a Will saving throw (DC = 10 + half the bard's level + the bard's Charisma modifier) to see through the ruse. A creature that fails the saving throw is convinced that the corpse is speaking of its own volition.
-
-This replaces countersong.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "keen-ritualist"
-print = '''
-At 10th level, a speaker of the Palatine Eye reduces the number of secondary casters required to cast a ritual by 2. At 16th level, the DCs of skill checks the speaker of the Palatine Eye attempts during a ritual are reduced by 2. At 19th level, a speaker of the Palatine Eye can perform any ritual by himself without needing to satisfy any secondary caster requirements. The DCs of skill checks he attempts during a ritual are reduced by an additional 2, for a maximum DC reduction of 4.
-
-This replaces jack-of-all-trades.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "blind-mesmerists"
-print = "Though the Darklands are spoken of with fear across Golarion, this vast subterranean realm is home not only to monsters. The ordinary folk of the Darklands, whether drow peasants or races largely unknown to surface dwellers, must adapt to the low light and unique hazards of the Darklands in order to survive. The following mesmerist options are useful to blind characters or those who are accustomed to dwelling in dark or subterranean areas, though they can be taken by any character who meets the prerequisites."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "blind-mesmerist-feats"
-print = "The following feats are available to blind mesmerists."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "mental-stare-stare"
-print = "Blind mesmerists have learned to navigate the world without relying on sight and can use their hypnotic stare regardless of their sight level."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisite"
-print = "Hypnotic stare class feature."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "You can use your hypnotic stare ability without relying on sight and do not have to attempt concentration checks to use this ability while blinded."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "overpowering-stare-stare"
-print = "Your painful stare overwhelms your foe's mind."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisites"
-print = "Mesmerist level 11th, painful stare class feature."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "Whenever you use your painful stare, the target must succeed at a Will saving throw (DC = 10 + half your mesmerist level + your Charisma modifier) or become confused for 1 round. Whether or not the save is successful, a creature cannot be affected by this ability again for 24 hours."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "mesmerist-tricks"
-print = "The following tricks are available to mesmerists and can be selected whenever they would normally select a trick."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "psychic-impression"
-print = "Objects retain psychic impressions of those who come in contact with them, and a powerful mind can read these impressions. The mesmerist can trigger this trick when the subject touches an object that another creature with an Intelligence score of 3 or more has touched in the last 10 minutes. The mesmerist receives a psychic impression of the emotional state of the last such creature to touch the object. This impression contains no images or languages and can't show the mesmerist who the creature was if the mesmerist doesn't already know."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "telepathic-link"
-print = "The subject can communicate telepathically with the mesmerist during a crisis. The mesmerist can trigger this trick when the subject and her allies are outnumbered in combat. For 1 minute per mesmerist level, the subject and the mesmerist can communicate telepathically. If the subject and the mesmerist are more than a medium distance (100 feet + 10 feet per level) apart, the telepathic connection is severed and cannot be regained unless the trick is implanted again. The mesmerist and the subject must share a language to be able to communicate."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "voice-of-reason"
-print = "The subject can more easily pierce sight-based illusions with the mesmerist's aid. The mesmerist can trigger this trick when the subject attempts a saving throw to disbelieve a sight-based illusion effect, but only so long as the mesmerist is not affected by or has disbelieved the illusion himself. The subject receives an insight bonus on her saving throw to disbelieve the illusion equal to the mesmerist's Charisma modifier. This trick cannot be used for illusions that do not allow a saving throw."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "bold-stares"
-print = "The following bold stares are available to mesmerists and can be selected whenever they would normally select a bold stare."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "distracted"
-print = "The hypnotic stare penalty also applies to concentration checks."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "sensed"
-print = "The hypnotic stare penalty also applies to Stealth checks."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "unaided"
-print = "The target of the hypnotic stare is not able to grant or receive flanking bonuses."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "heroic-goblin-feats"
-print = "From the Hookback Tribe living in the depths of the caverns under Isger's Chitterwood to the Frostfurs of far northern Irrisen, goblins can be found all across Avistan. While many goblins live in tribes that thrive on destruction and clash with their neighbors, more and more goblins are leaving home and striking out to become adventurers. These goblins may be met with suspicion by the outside world, but a goblin can be an invaluable member of an adventuring team. The following feats provide options for goblins to use the quirkiness they are known for as an asset to their allies."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "glorious-blaze"
-print = "The goddess Sarenrae welcomes all who seek good in the world into her fold, and some goblins are drawn to worship her, in part due to her incarnation as a giant ball of fire."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisites"
-print = "Goblin, worshipper of Sarenrae."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "If the sun is visible, you can spend 1 round performing a wild dance in worship of the Dawnflower. Starting at the beginning of your next turn, allies who can see you gain a +1 morale bonus on attack rolls, skill checks, and saving throws. This effect lasts for a number of rounds equal to half your character level + your Wisdom modifier (minimum 1 round). At 9th level, this bonus increases to +2."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "mental-derail"
-print = "Your logic is so ridiculous it can cause people's brains to shut down in self-defense."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisite"
-print = "Goblin."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "You can shout nonsense as a swift action to throw off an enemy. Choose a single target that can hear you. It must attempt a Will saving throw (DC = 10 + half your level + your Charisma modifier). On a failed save, the target is caught off guard, and it takes a -2 penalty on attack rolls and Strength- and Dexterity-based skill checks until the end of its turn. Whether or not the save is successful, a creature cannot be the target of this ability again for 24 hours. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "piercing-chant"
-print = "Music plays a key role in goblin culture—at the very least, goblins are fond of cacophonous chants describing the last enemy they slew or what they're roasting for dinner. You have gathered, however, that non-goblins don't appreciate your songs very much."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisite"
-print = "Goblin."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "As a full-round action, you can sing a song so terrible and ear-splitting that each enemy within 15 feet of you that hears it must succeed at a Will save or be dazed for 1 round. The DC of this saving throw is equal to 10 + half your level + your Charisma modifier. Whether or not the initial save is successful, a creature cannot be affected by this ability again for 24 hours. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "robust-stench"
-print = "Your questionable hygiene choices may offend your allies, but exposure has inured them to other, deadlier effects."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisite"
-print = "Goblin."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "Allies within 5 feet of you receive a +2 morale bonus on Fortitude saving throws. This bonus ends as soon as they move more than 5 feet away from you. This bonus applies only to allies you have fought alongside at least once before."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "sacred-pyromania"
-print = "Your faith in Sarenrae and the power of flame allows you to lace fire with holy power and burn things that normally can't be burned."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "prerequisites"
-print = "Goblin, worshipper of Sarenrae."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "benefit"
-print = "Whenever you make an attack or cast a spell that deals fire damage, the fire damage applies to incorporeal creatures, regardless of whether the fire is magical. An incorporeal creature's 50% reduction in damage from corporeal sources does not apply to any fire damage that you deal."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "unicorn-sorcerer-bloodline"
-print = "The deep forests of Avistan, such as those found in Molthune and Nirmathas, are a haven for one of Golarion's most fabled creatures: unicorns. Deeply empathetic and fiercely protective, unicorns on occasion form close bonds with humans, often young and noble-hearted women. When the two have a particularly strong bond, the unicorn's magic can become a part of the bonded human, and sometimes is even passed on to her children. These children, blessed by their parent's connection to that force of true good, grow up to become sorcerers of the unicorn bloodline."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "class-skill"
-print = "Heal."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "bonus-spells"
-print = "_Cure light wounds_ (3rd), _cure moderate wounds_ (5th), _cure serious wounds_ (7th), _atonement_ (11th), _heal_ (13th), _greater restoration_ (15th), _mass cure critical wounds_ (17th), _mass heal_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Animal Affinity](ref/feat/animal-affinity), [Brew Potion](ref/feat/brew-potion), [Fleet](ref/feat/fleet), Greater Fortitude, [Improved Counterspell](ref/feat/improved-counterspell), [Self-Sufficient](ref/feat/self-sufficient), [Skill Focus](ref/feat/skill-focus) (Heal)."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "bloodline-arcana"
-print = "Every time you cast a spell, you can restore a number of hit points equal to double the level of the spell you cast to one target of your choice that you can see. A creature at its maximum hit points cannot be affected by this ability. Healing a [dying](ref/misc/dying) creature with this ability does not automatically [stabilize](ref/misc/stable) the creature unless its hit points are brought to 0 or above."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "bloodline-powers"
-print = "Your connection to the unicorns' blessing shapes you as you grow, empowering you with the forces of good and restoration."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "safekeeping"
-print = "At 1st level, you can touch a creature as a standard action, granting it a +2 insight bonus to AC for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "pure-of-mind"
-print = "At 3rd level, you gain a +2 bonus on saving throws against charm effects and a +4 bonus on saving throws against spells with the evil descriptor. At 9th level, your bonus on saving throws against charm effects increases to +4 and your bonus on saving throws against spells with the evil descriptor increases to +6."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "righteous-fury"
-print = "At 9th level, once per day you can create a spear of pure light and throw it at a creature within 60 feet as a standard action. This is a ranged touch attack that uses your Charisma modifier in place of your Dexterity modifier to determine the attack bonus. The spear deals 1d6 points of damage per sorcerer level and ignores all [damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness). This damage increases to 1d8 points of damage per sorcerer level against an evil creature. At 13th level, you can use this ability twice per day. At 17th level, you can use this ability three times per day."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "friend-to-nature"
-print = "At 15th level, creatures with the animal or magical beast type and a nonevil alignment instinctually trust you. Such creatures automatically have a starting attitude of indifferent or better toward you unless you or a creature allied with you has attacked or otherwise threatened violence against such a creature."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "blessing"
-print = "At 20th level, you gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor. You can also cast _[magic circle against evil](ref/spell/magic-circle-against-evil)_ at will with a caster level equal to your sorcerer level."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "frost-shaman-spirit"
-print = '''
-Far to the north, Erutaki tribes have adapted to life in the bitter cold of the Crown of the World. The frost spirit is seen by some Erutaki as a protector of their way of life, and shamans who commune with the spirit are shown great respect in their communities.
-
-A shaman who selects the frost spirit has coarse white hair and always feels cold to the touch.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "spirit-magic-spells"
-print = "_Frostbite_ (1st), _elemental touch_ (cold only, 2nd), _elemental aura_ (cold only, 3rd), _ice storm_ (4th), _summon monster V_ (ice elementals only, 5th), _freezing sphere_ (6th), _ice body_ (7th), _polar ray_ (8th), _mass icy prison_ (9th)."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "hexes"
-print = "A shaman who chooses the frost spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "biting-frost"
-print = "The shaman turns the air frigid around a target within 30 feet for a number of rounds equal to the shaman's Charisma modifier (minimum 1). The target must attempt a Fortitude saving throw at the beginning of each turn or be damaged by exposure to the extreme cold. On a failed save, the target takes 1d6 points of nonlethal damage. On a successful save, the effect ends immediately. Whether or not the initial save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "hypothermia"
-print = "The shaman afflicts a creature within 30 feet with hypothermia. The target must attempt a Fortitude saving throw. On a failed save, the target is fatigued for 2 rounds. At 8th and 16th levels, the duration of this hex is extended by 1 round. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "sluggish"
-print = "The shaman causes the speed of a creature within 30 feet to be halved. The target can attempt a Fortitude saving throw to negate this effect. The penalty lasts for a number of rounds equal to the shaman's character level and does not stack with other effects that reduce speed. Whether or not the save is successful, the creature can't be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "tundra-dweller"
-print = "The shaman touches a willing creature and grants it cold resistance 10 for a number of rounds equal to her Charisma modifier (minimum 1). This resistance does not stack with any other cold resistance, such as from special abilities or magical items. At 8th and 16th levels, the duration of this hex is extended by 1 round. A creature targeted by this hex cannot be affected by it again for 24 hours."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "wilds-attuned"
-print = "The shaman receives Animal Affinity as a bonus feat and gains a +4 insight bonus on Knowledge (nature) checks when in a cold climate."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "spirit-animal"
-print = "The shaman's spirit animal is covered in a light layer of glimmering frost, and its breath comes out as mist regardless of the temperature. The animal has resistance 5 to cold and electricity."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "spirit-ability"
-print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "ice-splinter"
-print = "As a standard action, the shaman can shoot razor-sharp icicles at an enemy within 30 feet as a ranged touch attack. This barrage deals 1d6 points of piercing damage + 1 point for every 2 shaman levels she has. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _frost_ weapon."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "frigid-blast"
-print = "The shaman gains cold resistance 10. In addition, as a standard action, she can summon an icy blast in a 20-foot-radius burst originating from a point she can see within 30 feet. This blast deals cold damage equal to 1d6 per shaman level she has to each creature caught in the burst. Each target can attempt a Reflex saving throw to halve this damage. The shaman can use this ability three times per day, but she must wait at least 1d4 rounds between each use."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "guardian-of-the-north"
-print = "As a standard action, the shaman assumes the form, as _beast shape IV_, of one of the following animals: dire bear, dire tiger, mastodon, or woolly rhinoceros. The duration of this transformation is 1 hour per level. The shaman can use this ability once per day."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "manifestation"
-print = "Upon reaching 20th level, the shaman becomes a being of ice and snow. The shaman gains immunity to cold. She can also apply any one of the following feats to any spell with the cold descriptor that she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to have these feats to use this ability."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "eroesofasmaron"
-print = "From the cold, plague-ravaged lands of northern Casmaron to the psychic colleges of ancient Vudra in the far south, the people of Casmaron and their heroes are closely linked to the unique needs of their land. These heroes set aside their own glory and take on duties that their communities cannot shoulder, despite the risks involved."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "holy-beast-shifter-archetype"
-print = "Thousands of gods are venerated in Vudra, and devoted followers might have personal relationships with their chosen deities. Holy beast shifters pledge to hunt down their deity's enemies to earn that deity's blessing. These shifters tend to take on the aspect of their deity's sacred animal, and many of them seek to destroy rakshasas."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "beast-s-blessing"
-print = "A holy beast must worship a deity."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "blessed-claws"
-print = '''
-This ability functions as the shifter's claws class feature, except the holy beast shifter's default claws are long and thin, dealing piercing damage. At 3rd level, her claws are treated as one type of aligned weapon (chaotic, evil, good, or lawful) within one step of her deity's alignment in addition to ignoring DR/cold iron, DR/magic, and DR/silver. If multiple alignment components are available to the holy beast, she selects one; this choice cannot be changed later.
-
-This alters shifter claws.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "divine-fury"
-print = '''
-A holy beast shifter focuses entirely on hunting down specific outsiders on behalf of her deity. She gains the ranger's favored enemy class feature, except she can select only an outsider type from the favored enemy table. The bonus against her favored enemy automatically increases by 1 at 5th level and every 5 levels thereafter. At 5th level and every 5 levels thereafter, she can forgo gaining an additional shifter aspect to instead gain an additional outsider type as her favored enemy. Her bonuses from the favored enemy feature against new outsider types chosen in this way are equal to the bonus for the type chosen at 1st level.
-
-This replaces wild empathy, track, woodland stride, and trackless step.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "plague-eater-spiritualist-archetype"
-print = "Iobaria has been ravaged by plague for centuries, and many of its dead do not rest. These ghosts often flock around specialized spiritualists called plague eaters. Such a spiritualist bears the weight of many souls within her consciousness, spirits that remember the devastation of disease and seek to protect their host from infections, cleanse others of plague, and use disease itself as a weapon."
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "plague-ward"
-print = '''
-A plague eater does not bond with a single spirit, but rather a group of spirits gathered around her psychic presence. The spiritualist can meditate on an emotional focus during her 8-hour rest and bond with a spirit from her community with a matching focus. A spirit associated with the chosen emotion links with the spiritualist and acts as her phantom until the plague eater changes her emotional focus with another 8-hour rest. The changing roster of spirits dilutes the bond between the plague eater and her community, and the manifesting phantom has a level 1 lower than the spiritualist's level (minimum level 1).
-
-While a phantom is confined in a plague eater's consciousness (but not while it's fully manifested or banished to the Ethereal Plane), it grants a +4 bonus on saving throws against disease. At 12th level, this bonus increases to +8. In addition, the phantom grants the plague eater the Skill Focus feat in one of the skills determined by the phantom's emotional focus. This skill is chosen by the plague eater the first time she confines the phantom tied to that particular emotional focus. Once this choice is made for a given emotional focus, it cannot be changed.
-
-This alters phantom and shared consciousness.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "spiritual-inoculation"
-print = '''
-At 4th level, whenever a plague eater is within reach of her ectoplasmic manifested phantom, she gains a +4 circumstance bonus on saving throws against disease.
-
-This alters spiritual interference.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "remove-sickness"
-print = '''
-At 5th level, a plague eater's understanding of disease grows to the point where she can cast _remove sickness_ at will as a spell-like ability with a caster level equal to her spiritualist level.
-
-This replaces detect undead.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "disfiguring-touch"
-print = '''
-At 7th level, a plague eater can inflict upon others the superficial disfigurement associated with plague by casting _disfiguring touch_ as a spell-like ability once per day. At 11th level and every 4 levels thereafter, the spiritualist can use this ability an additional time per day (to a maximum of four times per day at 19th level).
-
-This replaces calm spirit.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "remove-disease"
-print = '''
-At 9th level, a plague eater gains the ability to purge disease from herself and others. She gains the ability to cast _remove disease_ as a spell-like ability three times per day.
-
-This ability replaces see invisibility'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "fused-well-being"
-print = '''
-At 10th level, a plague eater always gains the benefits of bonded senses when her phantom is manifested. She also gains the skill ranks and bonus to resist disease granted by the spirit's emotional focus, even when her phantom is manifested.
-
-This replaces fused consciousness.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "greater-spiritual-inoculation"
-print = '''
-At 12th level, the plague eater becomes immune to disease, including supernatural and magical diseases. In addition, whenever a manifested phantom is in ectoplasmic form, each of the plague eater's allies within the phantom's reach gains a +4 circumstance bonus on saving throws against disease.
-
-This ability alters greater spiritual interference.'''
-
-[[entry]]
-id = "ref/sorcbloodline/unicorn"
-anchor = "withdraw-affliction"
-print = "At 16th level, a plague eater can reach into a body, remove an affliction directly from the flesh, and use the diseased matter as a weapon. She can cast"
 
 [[entry]]
 id = "ref/spirit/ardril-the-would-be-king"
@@ -3625,3 +2211,219 @@ print = "Your shape changes to that of a Small [peafowl](ref/monster/familiar-pe
 id = "ref/aspect/peafowl"
 anchor = "functions-as"
 print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "opening"
+print = '''
+## Medusa Bloodline
+
+No magical creature is more iconic in Iblydan lore than the [medusa](ref/monster/medusa). Perhaps your lineage traces back to a medusa, or an ancestor survived a medusa's petrifying gaze and was forever changed by the experience. However the medusa's influence entered your bloodline, when you bloodrage, you gain fearsome and ancient powers.'''
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [Greater Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative), [Improved Unarmed Strike](ref/feat/improved-unarmed-strike), [Intimidating Prowess](ref/feat/intimidating-prowess), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "bonus-spells"
+print = "_Cause fear_ (7th), _resist energy_ (10th), _hold person_ (13th), _stoneskin_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "bloodline-powers"
+print = "The cold fury of your cursed rage can freeze others in their tracks."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "gaze"
+print = "At 1st level, you can harness the power of the medusa through your gaze. As a standard action, choose a creature within your line of sight who is within 30 feet of you. The creature must succeed at a Fortitude saving throw or have its speed halved for a number of rounds equal to your Constitution modifier (minimum 1 round). The DC of this save is equal to 10 + half your bloodrager level + your Constitution modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "gift-of-the-ancients"
+print = "At 4th level, you gain a +2 resistance bonus on saving throws against [gaze](ref/umr/gaze) attacks and to resist poison. You also gain a +2 competence bonus on Perception checks. At 8th level, these bonuses increase by 2."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "staggering-gaze"
+print = "At 8th level, when a creature is affected by your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) bloodline power, it is [staggered](ref/misc/staggered) in addition to being slowed."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "viper-s-touch"
+print = "At 12th level, you grow two sets of venomous claws resembling the teeth of a serpent. These claws are primary [natural attacks](ref/umr/natural-attacks) that deal 1d8 points of damage (1d6 if you are Small). The claws also gain the following poison ability: _Viper's Venom:_ Claw—injury; _save_ Fort DC 10 + half the bloodrager's level + the bloodrager's Constitution modifier; _frequency_ 1/round for 4 rounds; _effect_ 1d3 Str damage; _cure_ 1 save."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "stone-resistance"
+print = "At 16th level, you gain acid [resistance](ref/umr/resistance) 10 and are immune to disease, poison, and the [sickened](ref/misc/sickened) and staggered conditions. You also cannot be [flanked](ref/rule/flanking)."
+
+[[entry]]
+id = "ref/blrgbloodline/medusa"
+anchor = "true-petrification"
+print = "At 20th level, you can use your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) bloodline ability to permanently turn a creature to stone, as _[flesh to stone](ref/spell/flesh-to-stone)_. You can still use the less powerful versions of your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) if you do not wish to turn the target to stone, but you must declare this at the time of the attack."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "opening"
+print = '''
+## Sphinx Bloodline
+
+Those who successfully traded riddles with sphinxes sometimes find themselves or their descendants exhibiting both arcane power and violent fury. These bloodragers find being outwitted or outmaneuvered especially infuriating; though they are usually scholarly and erudite, their fits of frenzied rage are all the more terrifying in comparison.'''
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), [Dazzling Display](ref/feat/dazzling-display), [Improved Critical](ref/feat/improved-critical), [Iron Will](ref/feat/iron-will), [Rending Fury](ref/feat/rending-fury), [Skill Focus](ref/feat/skill-focus) (Intimidate), [Voice of the Sibyl](ref/feat/voice-of-the-sibyl)."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "bonus-spells"
+print = "_Divine favor_ (7th), _touch of idiocy_ (10th), _searing light_ (13th), _bestow curse_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "bloodline-powers"
+print = "You gain the ruthless claws and implacable voice of the [sphinx](ref/family/sphinx) while bloodraging."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "claws"
+print = "At 1st level, you grow claws while bloodraging. These claws are treated as [natural weapons](ref/umr/natural-attacks), allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, the critical threat range for these claws increases to 19–20."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "roar"
+print = "At 4th level, the bloodrager learns the secrets of the sphinx's roar. He can roar as a standard action a number of times per day equal to 3 + his Charisma modifier. Enemies within 60 feet of the bloodrager that can hear the roar must succeed at a Will save (DC = 10 + half the bloodrager's character level + his Charisma modifier) or become [frightened](ref/misc/frightened) for 1d6 rounds. At 10th level, the bloodrager can instead cause the targets to be [panicked](ref/misc/panicked) or [stunned](ref/misc/stunned) (bloodrager's choice) and [deafened](ref/misc/deafened) for the duration; at 16th level, the bloodrager can instead cause the targets to be [paralyzed](ref/rule/paralyzed) for 1 round. Whether or not the save is successful, a creature cannot be the target of the bloodrager's roar again for 24 hours."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "desert-fortitude"
+print = "At 8th level, you gain [resistance](ref/umr/resistance) 5 to electricity and fire. In addition, you gain _[endure elements](ref/spell/endure-elements)_ as a constant [spell-like ability](ref/umr/spell-like-abilities) and a +2 competence bonus on saves against arcane spells. At 16th level, your resistance to electricity and fire increases to 10."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "rending-rage"
+print = "At 12th level, you gain a [rend](ref/umr/rend) attack, as the universal monster rule, that deals extra damage equal to 2d4 + 1-1/2 times your Strength modifier. At 18th level, this damage increases to 2d6 + 1-1/2 times your Strength modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "master-of-mysteries"
+print = "At 16th level, you can cast either _[maze](ref/spell/maze)_ or _[symbol of insanity](ref/spell/symbol-of-insanity)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to your character level. You also gain [spell resistance](ref/rule/spell-resistance) equal to 11 + your level."
+
+[[entry]]
+id = "ref/blrgbloodline/sphinx"
+anchor = "final-riddle"
+print = "At 20th level, you gain [immunity](ref/umr/immunity) to fire and electricity and ignore environmental penalties due to temperature. Your competence bonus on saving throws against arcane spells increases to +6. You have these benefits constantly, even while not raging."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "opening"
+print = "One of your ancestors bore witness to a [phoenix's](ref/monster/phoenix) resurrection and formed a bond with the magical creature. The resurrecting flames still course through your veins, surging with power."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "class-skill"
+print = "[Knowledge (Arcana)](ref/skill/knowledge-arcana)."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "bonus-spells"
+print = "_Color spray_ (3rd), _see invisibility_ (5th), _magic circle against evil_ (7th), _wall of fire_ (9th), _break enchantment_ (11th), _path of the winds_ (13th), _firebrand_ (15th), _prismatic wall_ (17th), _fiery body_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "bonus-feats"
+print = "[Dodge](ref/feat/dodge), [Elemental Focus](ref/feat/elemental-focus) (fire), [Fast Healer](ref/feat/fast-healer), [Improved Initiative](ref/feat/improved-initiative), [Iron Will](ref/feat/iron-will), [Mobility](ref/feat/mobility), [Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[arcana\\])."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "bloodline-arcana"
+print = "When casting any spell that deals fire damage, you can instead heal your targets. The spell deals no damage, and living creatures affected by the spell instead regain a number of hit points equal to half the fire damage the spell would normally deal."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "bloodline-powers"
+print = "The phoenix is an elemental creature of sky and primal fire, and its blood within you sings with a similar power."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "the-unseen-world"
+print = "At 1st level, you gain _[detect magic](ref/spell/detect-magic)_ and _[read magic](ref/spell/read-magic)_ as spells known. At 5th level, the phoenix's blood drives you to find and save lost knowledge and magical items. As a swift action, you can automatically identify the properties of a non-cursed magic item you hold; you must still identify a cursed item as normal to correctly identify it as cursed. You can use this ability a number of times equal to your Charisma modifier per day."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "immolation"
+print = "At 3rd level, you gain the ability to surround yourself in fire as a swift action. This fire burns for a number of rounds per day equal to your character level plus your Charisma bonus. These rounds do not have to be consecutive. Any unarmed attacks you make while affected by immolation deal an additional 1d6 points of fire damage, and any creature that ends its turn adjacent to you while you're affected by immolation also takes 1d6 points of fire damage."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "vermilion-wings"
+print = "At 9th level, you gain the ability to grow a pair of phoenix wings from your back as a standard action. The wings grant you a fly speed of 60 feet with good maneuverability. You can dismiss the wings as a free action."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "restoring-flames"
+print = "At 15th level, you can cast _[greater restoration](ref/spell/restoration-greater)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities)."
+
+[[entry]]
+id = "ref/sorcbloodline/phoenix"
+anchor = "rebirth"
+print = "At 20th level, the full power of a phoenix erupts from within you if you perish. When you die, you are brought back to life, as _[true resurrection](ref/spell/true-resurrection)_, after 1 minute. This ability can be used only once every 24 hours, and if you are slain again within this period, your death is permanent."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "opening"
+print = "The deep forests of Avistan, such as those found in Molthune and Nirmathas, are a haven for one of Golarion's most fabled creatures: [unicorns](ref/monster/unicorn). Deeply empathetic and fiercely protective, unicorns on occasion form close bonds with humans, often young and noble-hearted women. When the two have a particularly strong bond, the unicorn's magic can become a part of the bonded human, and sometimes is even passed on to her children. These children, blessed by their parent's connection to that force of true good, grow up to become sorcerers of the unicorn bloodline."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "class-skill"
+print = "[Heal](ref/skill/heal)."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "bonus-spells"
+print = "_Cure light wounds_ (3rd), _cure moderate wounds_ (5th), _cure serious wounds_ (7th), _neutralize poison_ (9th), _atonement_ (11th), _heal_ (13th), _greater restoration_ (15th), _mass cure critical wounds_ (17th), _mass heal_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Animal Affinity](ref/feat/animal-affinity), [Brew Potion](ref/feat/brew-potion), [Fleet](ref/feat/fleet), [Greater Fortitude](ref/feat/great-fortitude), [Improved Counterspell](ref/feat/improved-counterspell), [Self-Sufficient](ref/feat/self-sufficient), [Skill Focus](ref/feat/skill-focus) (Heal)."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "bloodline-arcana"
+print = "Every time you cast a spell, you can restore a number of hit points equal to double the level of the spell you cast to one target of your choice that you can see. A creature at its maximum hit points cannot be affected by this ability. Healing a [dying](ref/misc/dying) creature with this ability does not automatically [stabilize](ref/misc/stable) the creature unless its hit points are brought to 0 or above."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "bloodline-powers"
+print = "Your connection to the unicorns' blessing shapes you as you grow, empowering you with the forces of good and restoration."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "safekeeping"
+print = "At 1st level, you can touch a creature as a standard action, granting it a +2 insight bonus to AC for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "pure-of-mind"
+print = "At 3rd level, you gain a +2 bonus on saving throws against charm effects and a +4 bonus on saving throws against spells with the evil descriptor. At 9th level, your bonus on saving throws against charm effects increases to +4 and your bonus on saving throws against spells with the evil descriptor increases to +6."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "righteous-fury"
+print = "At 9th level, once per day you can create a spear of pure light and throw it at a creature within 60 feet as a standard action. This is a ranged touch attack that uses your Charisma modifier in place of your Dexterity modifier to determine the attack bonus. The spear deals 1d6 points of damage per sorcerer level and ignores all [damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness). This damage increases to 1d8 points of damage per sorcerer level against an evil creature. At 13th level, you can use this ability twice per day. At 17th level, you can use this ability three times per day."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "friend-to-nature"
+print = "At 15th level, creatures with the animal or magical beast type and a nonevil alignment instinctually trust you. Such creatures automatically have a starting attitude of indifferent or better toward you unless you or a creature allied with you has attacked or otherwise threatened violence against such a creature."
+
+[[entry]]
+id = "ref/sorcbloodline/unicorn"
+anchor = "blessing"
+print = "At 20th level, you gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor. You can also cast _[magic circle against evil](ref/spell/magic-circle-against-evil)_ at will with a caster level equal to your sorcerer level."

@@ -51,81 +51,6 @@ anchor = "black-blood-immunity"
 print = "At 20th level, you gain [immunity](ref/umr/immunity) to cold, nonlethal damage, critical hits, and [sneak attacks](ref/ability/sneak-attack). You have this benefit constantly, even when not bloodraging."
 
 [[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "opening"
-print = "In the shadowy land of Nidal, the influence of Zon-Kuthon and the Midnight Lord's favored servants—the kytons—taints the land and its inhabitants. Just as an eclipse drives animals wild, so too does the darkness unleash a madness from deep within you."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [Exotic Weapon Proficiency](ref/feat/exotic-weapon-proficiency) (spiked chain), [Great Fortitude](ref/feat/great-fortitude), [Improved Dirty Trick](ref/feat/improved-dirty-trick), [Iron Will](ref/feat/iron-will), [Toughness](ref/feat/toughness)."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "bonus-spells"
-print = "_Persuasive goad_ (7th), _pain strike_ (10th), _deeper darkness_ (13th), _fear_ (16th)."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "bloodline-powers"
-print = "The sadistic power of the kytons flows through you, twisting you into a creature of pain and darkness when you bloodrage."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "painful-strike"
-print = "At 1st level, when you confirm a critical hit, the target is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your bloodrager level (minimum 1). During this time,"
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "bloodrager-spells"
-print = "The bloodrager spell list includes the following spells."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "1st-level-bloodrager-spells"
-print = "_Deadeye's arrow_, _face of the Devourer_, _firebelly_, _Gorum's armor_, _ice armor_, _infernal healing_, _touch of bloodletting_, _tracking mark_."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "2nd-level-bloodrager-spells"
-print = "_Arcane disruption_ (see page 30), Gozreh's _trident_, _Rovagug's fury_."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "3rd-level-bloodrager-spells"
-print = "_Blade snare_, _blood salvation_ (see page 30), _channel vigor_, _fractions of heal and harm_, _monstrous extremities_, _sky swim_, _vermin shape I_."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "4th-level-bloodrager-spells"
-print = "_Baphomet's blessing_, _caustic blood_, _sadomasochism_, _vermin shape II_. the creature must succeed at a concentration check (DC = 15 + the spell's level) in order to cast a spell."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "grasping-chains"
-print = "At 4th level, chains cover your body and extend from your arms, grasping at the air around you and granting you a +4 bonus on Climb skill checks. At 9th level, this bonus increases to +8 and you gain a Climb speed equal to 1/2 your base speed."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "armor-of-chains"
-print = "At 8th level, you gain [resistance](ref/umr/resistance) 5 to cold and the chains covering your body provide a +4 armor bonus to AC with no armor check penalty, maximum Dexterity bonus, or additional weight. At 16th level, the resistance increases to 10 and the armor bonus increases to +8."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "agony-s-embrace"
-print = "At 12th level, whenever you're hit by a critical hit, your morale bonus to Strength from your bloodrage increases by 2 for 1d6 rounds or until your rage ends. The bonus to Strength instead increases by 4 at 16th level and by +6 at 20th level."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "unnerving-gaze"
-print = "At 16th level, your foes begin to see flashes of the faces of dead loved ones when they look at your face. You gain a [gaze](ref/umr/gaze) attack with a range of 30 feet. All foes who fail a Will save (DC = 10 + 1/2 your bloodrager level + your Charisma modifier) become [shaken](ref/misc/shaken) for 1d3 rounds."
-
-[[entry]]
-id = "ref/blrgbloodline/kyton"
-anchor = "kyton-immunities"
-print = "At 20th level, you gain [immunity](ref/umr/immunity) to cold and DR 10/good and silver. You have this benefit constantly, even when not bloodraging."
-
-[[entry]]
 id = "ref/exploit/eldritch-aid"
 anchor = "eldritch-aid"
 print = "You have been trained to expend your own spell energy to boost the effects of an ally’s spell. An arcanist can select Eldritch Aid as an exploit."
@@ -225,3 +150,56 @@ print = "At 1st level, with a successful melee touch attack you can steal the br
 id = "ref/blessing/void"
 anchor = "deny-gravity-major"
 print = "At 10th level, as a standard action you can touch an ally to allow her to ignore the effects of gravity for 1 minute (as _[fly](ref/spell/fly)_). The ally gains a fly speed of 40 feet with average maneuverability. The ally is also immune to dangerous environmental conditions (as _[life bubble](ref/spell/life-bubble)_) for 1 minute."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "opening"
+print = '''
+## Kyton Bloodline
+
+In the shadowy land of Nidal, the influence of [Zon-Kuthon](ref/faith/zon-kuthon) and the Midnight Lord's favored servants—the [kytons](ref/family/kyton)—taints the land and its inhabitants. Just as an eclipse drives animals wild, so too does the darkness unleash a madness from deep within you.'''
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [Exotic Weapon Proficiency](ref/feat/exotic-weapon-proficiency) (spiked chain), [Great Fortitude](ref/feat/great-fortitude), [Improved Dirty Trick](ref/feat/improved-dirty-trick), [Iron Will](ref/feat/iron-will), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "bonus-spells"
+print = "_Persuasive goad_ (7th), _pain strike_ (10th), _deeper darkness_ (13th), _fear_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "bloodline-powers"
+print = "The sadistic power of the kytons flows through you, twisting you into a creature of pain and darkness when you bloodrage."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "painful-strike"
+print = "At 1st level, when you confirm a critical hit, the target is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your bloodrager level (minimum 1). During this time, the creature must succeed at a [concentration](ref/rule/concentration) check (DC = 15 + the spell's level) in order to cast a spell."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "grasping-chains"
+print = "At 4th level, chains cover your body and extend from your arms, grasping at the air around you and granting you a +4 bonus on Climb skill checks. At 9th level, this bonus increases to +8 and you gain a Climb speed equal to 1/2 your base speed."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "armor-of-chains"
+print = "At 8th level, you gain [resistance](ref/umr/resistance) 5 to cold and the chains covering your body provide a +4 armor bonus to AC with no armor check penalty, maximum Dexterity bonus, or additional weight. At 16th level, the resistance increases to 10 and the armor bonus increases to +8."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "agony-s-embrace"
+print = "At 12th level, whenever you're hit by a critical hit, your morale bonus to Strength from your bloodrage increases by 2 for 1d6 rounds or until your rage ends. The bonus to Strength instead increases by 4 at 16th level and by +6 at 20th level."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "unnerving-gaze"
+print = "At 16th level, your foes begin to see flashes of the faces of dead loved ones when they look at your face. You gain a [gaze](ref/umr/gaze) attack with a range of 30 feet. All foes who fail a Will save (DC = 10 + 1/2 your bloodrager level + your Charisma modifier) become [shaken](ref/misc/shaken) for 1d3 rounds."
+
+[[entry]]
+id = "ref/blrgbloodline/kyton"
+anchor = "kyton-immunities"
+print = "At 20th level, you gain [immunity](ref/umr/immunity) to cold and DR 10/good and silver. You have this benefit constantly, even when not bloodraging."

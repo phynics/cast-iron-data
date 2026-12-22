@@ -13,6 +13,13 @@ page = "81"
 [fields]
 kind = "class_option"
 group = "emotional-focus"
+features = [
+  { anchor = "power-from-despair" },
+  { anchor = "miserable-strike" },
+  { anchor = "aura-of-despair", level = 7 },
+  { anchor = "despairing-shout", level = 12 },
+  { anchor = "inescapable-despair", level = 17 },
+]
 +++
 
 Some creatures die in such horrific ways, or live such pointless and senseless lives, that despair
@@ -21,55 +28,41 @@ the gloom of the phantoms' continued existence. Despair phantoms often appear tw
 showing the grisly circumstances of their demise. Their coloration tends to have a grayish or sickly
 green cast. When they speak, they do so in terrifying whispers or high-pitched screeches.
 
-**Skills**
+**Skills:** The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and
+[Stealth](ref/skill/stealth) equal to its number of Hit Dice. While confined in the spiritualist's
+consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of
+these skills.
 
-**Details:** The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and
-[Stealth](ref/skill/stealth) equal to its Hit Dice. While confined in its spiritualist's
-consciensness, it grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of those
-skills.
+**Good Saves:** Fortitude and Will.
 
-**Good Saves**
+## Power from Despair {#power-from-despair}
 
-**Details:** Fortitude and Will
+The phantom gains a +2 bonus on attack and damage rolls against creatures that are shaken,
+frightened, panicked, cowering, or subject to effects such as aura of despair or
+_[crushing despair](ref/spell/crushing-despair)_.
 
-**Power from Despair**
+## Miserable Strike (Su) {#miserable-strike}
 
-**Passive:** The phantom gains a +2 bonus on attack and damage rolls against creatures that are
-shaken, frightened, panicked, cowering, or subject to effects such as _aura of despair_ or
-_[crushing despair](ref/spell/crushing-despair)._
+If the phantom hits a creature with a slam attack, that creature must succeed at a Will saving throw
+(DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or take a –2 penalty on
+attack and damage rolls for 1 round. This is a mind-affecting fear and emotion effect. Penalties
+from multiple hits don't stack with themselves.
 
-**Miserable Strike (Su)**
+## Aura of Despair (Su) {#aura-of-despair}
 
-**Ability:** If the phantom hits a creature with a slam attack, that creature must succeed at a Will
-saving throw (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or take a -2
-penalty on attack and damage rolls for 1 round.
+When the spiritualist reaches 7th level, as a swift action, the phantom can emit a 10-foot aura of
+despair. Enemies within the aura take a –2 penalty on all saving throws. This is a fear effect.
+Deactivating the aura is a free action.
 
-**Special:** This is a mind-affecting fear and emotion effect. Penalties from multiple hits don't
-stack with themselves.
+## Despairing Shout (Su) {#despairing-shout}
 
-**Aura of Despair (Su)**
+When the spiritualist reaches 12th level, three times per day as a standard action, the phantom can
+emit a shout that acts as _[crushing despair](ref/spell/crushing-despair)_. The phantom uses its Hit
+Dice as its caster level for the effect, and the DC of the effect equals 10 + 1/2 the phantom's Hit
+Dice + the phantom's Charisma modifier. The phantom can use this ability in either ectoplasmic or
+incorporeal form.
 
-**Gained:** At 7th Level
+## Inescapable Despair (Su) {#inescapable-despair}
 
-**Swift:** The phantom can emit a 10-foot aura of despair. Enemies within the aura take a -2 penalty
-on all saving throws.
-
-**Special:** This is a fear effect. Deactivating the aura is a **free action**.
-
-**Despairing Shout (Su)**
-
-**Gained:** At 12th Level
-
-**Standard:** Three times per day, the phantom can emit a shout that acts as
-[crushing despair](ref/spell/crushing-despair). The phantom uses its Hit Dice as its caster level
-for the effect, and the DC of the effect equals 10 + 1/2 the phantom's Hit Dice + the phantom's
-Charisma modifier.
-
-**Special:** The phantom can use this ability in either ectoplasmic or incorporeal form.
-
-**Inescapable Despair (Su)**
-
-**Gained:** At 17th Level
-
-**Passive:** If the phantom hits with its slam attack, the creature hit doesn't get a save to resist
-the effects of _miserable strike._
+When the spiritualist reaches 17th level, if the phantom hits with its slam attack, the creature hit
+doesn't get a save to resist the effects of miserable strike.

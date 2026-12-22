@@ -81,41 +81,6 @@ anchor = "physical-regression"
 print = "At 13th level, you can spend 2 points from your phrenic pool as a standard action once per day to take on the form of one of your previous incarnations. This ability functions as the _[polymorph](ref/spell/polymorph)_ spell, but its range is personal and its duration becomes 10 minutes per caster level."
 
 [[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "opening"
-print = "Spirits of creatures that died with heavy weights upon their consciences manifest with the remorse emotional focus. These phantoms, whose forms are often darkened by shadows, force foes to experience their regret and self-loathing. A spiritualist with the fated guide archetype (see page 18) must choose remorse as her phantom's emotional focus, but other spiritualists can also select this emotional focus for their phantoms."
-
-[[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "skills"
-print = "The phantom gains a number of ranks in [Perception](ref/skill/perception) and [Sense Motive](ref/skill/sense-motive) equal to its Hit Dice. While confined in the spiritualist's consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
-
-[[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "good-saves"
-print = "Fortitude and Will."
-
-[[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "antagonistic"
-print = "The phantom gains [Antagonize](ref/feat/antagonize) as a bonus feat."
-
-[[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "long-suffering-strike"
-print = "When a phantom with this focus hits a creature with its slam attack, that creature must succeed at a Will saving throw (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or any attacks targeting the creature gain a +1 bonus on their attack rolls and damage rolls until the beginning of the phantom's next turn. Penalties from multiple hits don't stack with themselves."
-
-[[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "aura-of-regret"
-print = "When the spiritualist reaches 7th level, her phantom can emit a 10-foot-radius aura of regret as a swift action. Enemies within the aura take a -2 penalty on skill checks, on caster level checks, on combat maneuver checks, and to CMD. Ending the aura is a free action. The phantom can use this ability in either ectoplasmic or incorporeal form."
-
-[[entry]]
-id = "ref/emotionalfocus/remorse"
-anchor = "keening"
-print = "When the spiritualist reaches 12th level, her phantom can wail about its misdeeds once per day as a"
-
-[[entry]]
 id = "ref/phrenicamp/biokinetic-healing"
 anchor = "biokinetic-healing"
 print = "When the psychic casts a linked spell from the transmutation school, she can spend 1 point from her phrenic pool to regain 2 hit points per level of the linked spell."
@@ -210,3 +175,43 @@ print = '''
 The subject gains the ability to tell one undetectable lie.
 
 When the subject attempts to lie, the mesmerist can trigger this trick. That particular lie resists truth-detecting magic, and creatures attempting to use such magic must succeed at a caster level check against a DC equal to 15 + the mesmerist's class level to succeed; failure means the magic doesn't detect the subject's lie or force her to speak only the truth.'''
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "opening"
+print = "Spirits of creatures that died with heavy weights upon their consciences manifest with the remorse emotional focus. These phantoms, whose forms are often darkened by shadows, force foes to experience their regret and self-loathing. A spiritualist with the [fated guide](ref/arc-spiritualist/fated-guide) archetype (see page 18) must choose remorse as her phantom's emotional focus, but other spiritualists can also select this emotional focus for their phantoms."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Perception](ref/skill/perception) and [Sense Motive](ref/skill/sense-motive) equal to its Hit Dice. While confined in the spiritualist's consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "good-saves"
+print = "Fortitude and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "antagonistic"
+print = "The phantom gains [Antagonize](ref/feat/antagonize) as a bonus feat."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "long-suffering-strike"
+print = "When a phantom with this focus hits a creature with its slam attack, that creature must succeed at a Will saving throw (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or any attacks targeting the creature gain a +1 bonus on their attack rolls and damage rolls until the beginning of the phantom's next turn. Penalties from multiple hits don't stack with themselves."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "aura-of-regret"
+print = "When the spiritualist reaches 7th level, her phantom can emit a 10-foot-radius aura of regret as a swift action. Enemies within the aura take a –2 penalty on skill checks, on caster level checks, on combat maneuver checks, and to CMD. Ending the aura is a free action. The phantom can use this ability in either ectoplasmic or incorporeal form."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "keening"
+print = "When the spiritualist reaches 12th level, her phantom can wail about its misdeeds once per day as a standard action, affecting all creatures within a 30-foot cone with the _[terrible remorse](ref/spell/terrible-remorse)_ spell. The phantom uses its Hit Dice as its caster level for the effect, and the DC equals 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier. The phantom can use this ability in either ectoplasmic or incorporeal form."
+
+[[entry]]
+id = "ref/emotionalfocus/remorse"
+anchor = "utter-misery"
+print = "When the spiritualist reaches 17th level, her phantom's long-suffering strike also causes a creature that fails its save to become [stunned](ref/misc/stunned) until the beginning of the phantom's next turn."

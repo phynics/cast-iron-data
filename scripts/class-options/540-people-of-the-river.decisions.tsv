@@ -14,3 +14,14 @@ ref/order/order-of-vengeance	order-abilities	print	Printed text matches the impo
 ref/order/order-of-vengeance	air-grievances	print	Print's wording and order.
 ref/order/order-of-vengeance	eye-for-an-eye	print	Print's wording and order.
 ref/order/order-of-vengeance	retribution	print	Print gives the ability by reference to the order of the star; the import had copied the text of that order.
+ref/sorcbloodline/nanite	opening	print	Printed text matches the import.
+ref/sorcbloodline/nanite	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/nanite	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/nanite	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/nanite	bloodline-arcana	print	Print and the import both give a duration increase of 50% for a transmutation spell that targets only the caster; the same number.
+ref/sorcbloodline/nanite	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/nanite	nanite-strike	print	The import repeats the poison in its own block with Fortitude 10 + half your sorcerer level, frequency 1/round for 6 rounds, Strength damage 1 and cure 1 save. Print gives the same poison in its parenthesis; the numbers are the same. The import gives 3 + Charisma modifier rounds per day; print gives a number of rounds per day equal to 3 + your Charisma modifier. The same rule.
+ref/sorcbloodline/nanite	nanite-surge	print	Print's wording and order.
+ref/sorcbloodline/nanite	nanite-resurgence	print	Print's wording and order.
+ref/sorcbloodline/nanite	distributed-body	print	Print's wording and order.
+ref/sorcbloodline/nanite	living-swarm	print	Print's wording and order.

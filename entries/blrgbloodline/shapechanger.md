@@ -13,6 +13,14 @@ page = "20"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "shifting-aspect", level = 1 },
+  { anchor = "spontaneous-change", level = 4 },
+  { anchor = "evolving-aspect", level = 8 },
+  { anchor = "beastskin", level = 12 },
+  { anchor = "shed-skin", level = 16 },
+  { anchor = "true-shapechanger", level = 20 },
+]
 +++
 
 ## Shapechanger Bloodline
@@ -25,71 +33,51 @@ other shapechangers courses through your veins.
 [Improved Initiative](ref/feat/improved-initiative),
 [Improved Unarmed Strike](ref/feat/improved-unarmed-strike),
 [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack),
-[Weapon Focus](ref/feat/weapon-focus)
+[Weapon Focus](ref/feat/weapon-focus).
 
-**Bonus Spells by Bloodrager Level**
-
-**Spells:** Enlarge person (7th)
-
-**Spells:** Alter self (10th)
-
-**Spells:** Fly (13th)
-
-**Spells:** Stoneskin (16th)
+**Bonus Spells:** _Enlarge person_ (7th), _alter self_ (10th), _fly_ (13th), _stoneskin_ (16th).
 
 ### Bloodline Powers
 
-Transformative powers in your blood emerge when you _bloodrage._
+Transformative powers in your blood emerge when you bloodrage.
 
-**Shifting Aspect (Su)**
+## Shifting Aspect (Su) {#shifting-aspect}
 
-**Gained:** At 1st Level
+At 1st level, you gain the benefit of the [Aspect of the Beast](ref/feat/aspect-of-the-beast) feat
+while bloodraging. As part of the action to enter a bloodrage, you can choose any one of the four
+manifestations to affect you for the duration of your bloodrage.
 
-**Ability:** You gain the benefit of the [Aspect of the Beast](ref/feat/aspect-of-the-beast) feat
-while _bloodraging._ As part of the action to enter a _bloodrage,_ you can choose any one of the
-four manifestations to affect you for the duration of your _bloodrage._
+## Spontaneous Change (Sp) {#spontaneous-change}
 
-**Spontaneous Change (Sp)**
+At 4th level, when entering a bloodrage, you can cast a transmutation spell that affects only you as
+a swift action, provided that the spell's normal casting time is 1 round or shorter. The spell lasts
+for as long as you continue bloodraging, regardless of the spell's normal duration. You can use this
+ability only to cast bloodrager spells you know.
 
-**Gained:** At 4th Level
+## Evolving Aspect (Su) {#evolving-aspect}
 
-**Swift:** When entering a _bloodrage,_ you can cast a transmutation spell that affects only you,
-provided that the spell's normal casting time is 1 round or shorter. The spell lasts for as long as
-you continue _bloodraging,_ regardless of the spell's normal duration. You can use this ability only
-to cast bloodrager spells you know.
+At 8th level, you gain Aspect of the Beast as a bonus feat even if you don't meet the prerequisites.
+As normal for the feat, you must choose one of the manifestations, and you gain its benefits even
+while not bloodraging. When you enter a bloodrage, you can choose a second manifestation to affect
+you simultaneously for the duration of your bloodrage.
 
-**Evolving Aspect (Su)**
+## Beastskin (Su) {#beastskin}
 
-**Gained:** At 8th Level
-
-**Ability:** You gain _Aspect of the Beast_ as a bonus feat even if you don't meet the
-prerequisites. As normal for the feat, you must choose one of the manifestations, and you gain its
-benefits even while not _bloodraging._ When you enter a _bloodrage,_ you can choose a second
-manifestation to affect you simultaneously for the duration of your _bloodrage._
-
-**Beastskin (Su)**
-
-**Gained:** At 12th Level
-
-**Ability:** When entering a _bloodrage,_ you can cause your skin to grow thicker and more bestial.
+At 12th level, when entering a bloodrage, you can cause your skin to grow thicker and more bestial.
 Your [damage reduction](ref/rule/damage-reduction) from your bloodrager levels increases by 2, but
 it can be bypassed with silver weapons. Your natural attacks (including unarmed strikes) are then
 treated as silver for the purpose of overcoming damage reduction.
 
-**Shed Skin (Su)**
+## Shed Skin (Su) {#shed-skin}
 
-**Gained:** At 16th Level
+At 16th level, when your bloodrage ends, you can choose one spell or
+[spell-like ability](ref/umr/spell-like-abilities) affecting you and attempt to shake it off as an
+immediate action. Attempt a dispel check (1d20 + your bloodrager level) as if you were casting
+_[dispel magic](ref/spell/dispel-magic)_. If you succeed, the effect is dispelled.
 
-**Immediate:** When your _bloodrage_ ends, you can choose one spell or
-[spell-like ability](ref/umr/spell-like-abilities) affecting you and attempt to shake it off.
-Attempt a dispel check (1d20 + your bloodrager level) as if you were casting
-[dispel magic](ref/spell/dispel-magic). If you succeed, the effect is dispelled.
+## True Shapeshifter (Sp) {#true-shapechanger}
 
-**True Shapechanger (Su)**
-
-**Gained:** At 20th Level
-
-**Passive:** You are immune to all transmutation spells and effects unless you are a willing target.
-You can also use [greater polymorph](ref/spell/polymorph-greater) at will as a
+At 20th level, you are immune to all transmutation spells and effects unless you are a willing
+target. You can also use _[greater polymorph](ref/spell/polymorph-greater)_ at will as a
 [spell-like ability](ref/umr/spell-like-abilities) with a caster level equal to your bloodrager
-level targeting only yourself. These effects function even while you're not _bloodraging._
+level targeting only yourself. These effects function even while you're not bloodraging.

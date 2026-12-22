@@ -13,6 +13,14 @@ page = "16"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "gaze", level = 1 },
+  { anchor = "gift-of-the-ancients", level = 4 },
+  { anchor = "staggering-gaze", level = 8 },
+  { anchor = "viper-s-touch", level = 12 },
+  { anchor = "stone-resistance", level = 16 },
+  { anchor = "true-petrification", level = 20 },
+]
 +++
 
 ## Medusa Bloodline
@@ -20,88 +28,58 @@ group = "bloodrager-bloodline"
 No magical creature is more iconic in Iblydan lore than the [medusa](ref/monster/medusa). Perhaps
 your lineage traces back to a medusa, or an ancestor survived a medusa's petrifying gaze and was
 forever changed by the experience. However the medusa's influence entered your bloodline, when you
-_bloodrage,_ you gain fearsome and ancient powers.
+bloodrage, you gain fearsome and ancient powers.
 
 **Bonus Feats:** [Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight),
-[Great Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative),
+[Greater Fortitude](ref/feat/great-fortitude), [Improved Initiative](ref/feat/improved-initiative),
 [Improved Unarmed Strike](ref/feat/improved-unarmed-strike),
-[Intimidating Prowess](ref/feat/intimidating-prowess), [Toughness](ref/feat/toughness)
+[Intimidating Prowess](ref/feat/intimidating-prowess), [Toughness](ref/feat/toughness).
 
-**Bonus Spells by Bloodrager Level**
-
-**Spells:** Cause fear (7th)
-
-**Spells:** Resist energy (10th)
-
-**Spells:** Hold person (13th)
-
-**Spells:** Stoneskin (16th)
+**Bonus Spells:** _Cause fear_ (7th), _resist energy_ (10th), _hold person_ (13th), _stoneskin_
+(16th).
 
 ### Bloodline Powers
 
 The cold fury of your cursed rage can freeze others in their tracks.
 
-**Gaze (Su)**
+## Gaze (Su) {#gaze}
 
-**Gained:** At 1st Level
+At 1st level, you can harness the power of the medusa through your gaze. As a standard action,
+choose a creature within your line of sight who is within 30 feet of you. The creature must succeed
+at a Fortitude saving throw or have its speed halved for a number of rounds equal to your
+Constitution modifier (minimum 1 round). The DC of this save is equal to 10 + half your bloodrager
+level + your Constitution modifier.
 
-**Standard:** You can harness the power of the medusa through your gaze. Choose a creature within
-your line of sight who is within 30 feet of you. The creature must succeed at a Fortitude saving
-throw or have its speed halved for a number of rounds equal to your Constitution modifier (minimum 1
-round). The DC of this save is equal to 10 + half your bloodrager level + your Constitution
-modifier.
+## Gift of the Ancients (Su) {#gift-of-the-ancients}
 
-**Gift of the Ancients (Su)**
+At 4th level, you gain a +2 resistance bonus on saving throws against [gaze](ref/umr/gaze) attacks
+and to resist poison. You also gain a +2 competence bonus on Perception checks. At 8th level, these
+bonuses increase by 2.
 
-**Gained:** At 4th Level
+## Staggering Gaze (Su) {#staggering-gaze}
 
-**Passive:** You gain a +2 resistance bonus on saving throws against [gaze](ref/umr/gaze) attacks
-and to resist poison. You also gain a +2 competence bonus on Perception checks.
-
-**At 8th level,** these bonuses increase to +4.
-
-**Staggering Gaze (Su)**
-
-**Gained:** At 8th Level
-
-**Passive:** When a creature is affected by your
-_[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze)_ bloodline power, it is
+At 8th level, when a creature is affected by your
+[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) bloodline power, it is
 [staggered](ref/misc/staggered) in addition to being slowed.
 
-**Viper's Touch (Su)**
+## Viper's Touch (Su) {#viper-s-touch}
 
-**Gained:** At 12th Level
+At 12th level, you grow two sets of venomous claws resembling the teeth of a serpent. These claws
+are primary [natural attacks](ref/umr/natural-attacks) that deal 1d8 points of damage (1d6 if you
+are Small). The claws also gain the following poison ability: _Viper's Venom:_ Claw—injury; _save_
+Fort DC 10 + half the bloodrager's level + the bloodrager's Constitution modifier; _frequency_
+1/round for 4 rounds; _effect_ 1d3 Str damage; _cure_ 1 save.
 
-**Passive:** You grow two sets of venomous claws resembling the teeth of a serpent. These claws are
-primary [natural attacks](ref/umr/natural-attacks) that deal 1d8 points of damage (1d6 if you are
-Small). The claws also gain the following poison ability.
+## Stone Resistance (Su) {#stone-resistance}
 
-**Viper's Venom**
-
-**Type:** Poison (Claw-injury)
-
-**Save:** Fortitude 10 + 1/2 your bloodrager level + your Con modifier
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** Strength damage 1d3
-
-**Cure:** 1 save
-
-**Stone Resistance (Su)**
-
-**Gained:** At 16th Level
-
-**Passive:** You gain acid [resistance](ref/umr/resistance) 10 and are immune to disease, poison,
+At 16th level, you gain acid [resistance](ref/umr/resistance) 10 and are immune to disease, poison,
 and the [sickened](ref/misc/sickened) and staggered conditions. You also cannot be
 [flanked](ref/rule/flanking).
 
-**True Petrification (Su)**
+## True Petrification (Su) {#true-petrification}
 
-**Gained:** At 20th Level
-
-**Standard:** You can use your _[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze)_
+At 20th level, you can use your [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze)
 bloodline ability to permanently turn a creature to stone, as
-[flesh to stone](ref/spell/flesh-to-stone). You can still use the less powerful versions of your
-_[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze)_ if you do not wish to turn the
+_[flesh to stone](ref/spell/flesh-to-stone)_. You can still use the less powerful versions of your
+[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) if you do not wish to turn the
 target to stone, but you must declare this at the time of the attack.

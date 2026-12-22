@@ -63,14 +63,6 @@ ref/discipline/self-perfection	ac-bonus	print	Printed p. 68: verified within Sel
 ref/discipline/self-perfection	physical-push	print	Printed pp. 68–69: starts in the right column, finishes at the top of the next left column. Preserve Wisdom bonus to the check and Wisdom modifier uses per day.
 ref/discipline/self-perfection	bodily-purge	print	Printed p. 69 left column: preserve the 5th-level gate, 3d8 pool, progression, examples, and distinct restoration costs.
 ref/discipline/self-perfection	pure-body	print	Printed p. 69: verified within Self Perfection.
-ref/discipline/tranquility	mental-placidity	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/anger	strength-focus	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/dedication	iron-will	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/despair	power-from-despair	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/fear	stealthy	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/hatred	weapon-finesse	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/jealousy	deceitful	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/zeal	tracking	hold	multi-power: separate reviewed batch
 ref/implement/abjuration	warding-talisman	hold	multi-power: separate reviewed batch
 ref/implement/conjuration	casting-focus	hold	multi-power: separate reviewed batch
 ref/implement/divination	third-eye	hold	multi-power: separate reviewed batch
@@ -79,8 +71,6 @@ ref/implement/evocation	intense-focus	hold	multi-power: separate reviewed batch
 ref/implement/illusion	distortion	hold	multi-power: separate reviewed batch
 ref/implement/necromancy	necromantic-focus	hold	multi-power: separate reviewed batch
 ref/implement/transmutation	physical-enhancement	hold	multi-power: separate reviewed batch
-ref/sorcbloodline/ectoplasm	bloodline-arcana	hold	multi-power: separate reviewed batch
-ref/sorcbloodline/psychic	psychic-strike	hold	multi-power: separate reviewed batch
 ref/spirit/archmage	archmage-arcana	hold	multi-power: separate reviewed batch
 ref/spirit/champion	champion-s-prowess	hold	multi-power: separate reviewed batch
 ref/spirit/guardian	guardian-s-shield	hold	multi-power: separate reviewed batch
@@ -149,3 +139,88 @@ ref/order/order-of-the-shroud	order-abilities	print	Printed text matches the imp
 ref/order/order-of-the-shroud	spiritual-shield	print	Both give one use per day, taken as an immediate action before the attack roll.
 ref/order/order-of-the-shroud	destroyer-of-the-undead	print	Print's wording and order.
 ref/order/order-of-the-shroud	stand-against-darkness	print	Print's wording and order.
+ref/sorcbloodline/ectoplasm	opening	print	Printed text matches the import.
+ref/sorcbloodline/ectoplasm	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/ectoplasm	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/ectoplasm	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/ectoplasm	bloodline-arcana	print	Print and the import both give 75% of the damage from damaging spells and two rolls for non-damaging spells, taking the lower result. The numbers 75% and twice match.
+ref/sorcbloodline/ectoplasm	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/ectoplasm	entangling-ectoplasm	print	Print's wording and order.
+ref/sorcbloodline/ectoplasm	ectoplasmic-reach	print	Print's wording and order.
+ref/sorcbloodline/ectoplasm	ectoplasmic-form	print	Print: minutes per day equal to sorcerer level. Import: 1 minute/day per sorcerer level. At 9th level both give 9 minutes per day; the same rule.
+ref/sorcbloodline/ectoplasm	malevolent-ectoplasm	print	Print gives a number of rounds per day equal to sorcerer level; the import gives uses per day with no duration unit. At 15th level print gives 15 rounds per day, the import 15 uses per day.
+ref/sorcbloodline/ectoplasm	ectoplasmic-body	print	Print's wording and order.
+ref/sorcbloodline/psychic	opening	print	Printed text matches the import.
+ref/sorcbloodline/psychic	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/psychic	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/psychic	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/psychic	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/psychic	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/psychic	psychic-strike	print	Print and the import both give one point per two sorcerer levels: half the level and one point for every two levels are the same at every level (2 gives +1, 4 gives +2, 20 gives +10).
+ref/sorcbloodline/psychic	mental-resistance	print	Print's wording and order.
+ref/sorcbloodline/psychic	undercasting-prodigy	print	Print's wording and order.
+ref/sorcbloodline/psychic	thoughtsense	print	Print's wording and order.
+ref/sorcbloodline/psychic	true-thought-form	print	Print's wording and order.
+ref/emotionalfocus/anger	opening	print	Printed text matches the import.
+ref/emotionalfocus/anger	skills	print	Print's wording and order.
+ref/emotionalfocus/anger	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/anger	strength-focus	print	Printed text matches the import.
+ref/emotionalfocus/anger	powerful-strike	print	Print's wording and order.
+ref/emotionalfocus/anger	aura-of-fury	print	Print's wording and order.
+ref/emotionalfocus/anger	ferocious-mien	print	Print adds the page of the Bestiary where frightful presence is described. The rule is the same: range 30 feet and duration 5d6 rounds in both.
+ref/emotionalfocus/anger	furious-wail	print	Print's wording and order.
+ref/emotionalfocus/dedication	opening	print	Printed text matches the import.
+ref/emotionalfocus/dedication	skill	print	Print's wording and order.
+ref/emotionalfocus/dedication	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/dedication	iron-will	print	Printed text matches the import.
+ref/emotionalfocus/dedication	dutiful-strike	print	Print's wording and order.
+ref/emotionalfocus/dedication	defending-aura	print	Print's wording and order.
+ref/emotionalfocus/dedication	devoted-servant	print	Print's wording and order.
+ref/emotionalfocus/dedication	steadfast-devotion	print	Print refers to the page where possession is described. The rule is the same; the page reference is print's own text.
+ref/emotionalfocus/despair	opening	print	Printed text matches the import.
+ref/emotionalfocus/despair	skills	print	Print's wording and order.
+ref/emotionalfocus/despair	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/despair	power-from-despair	print	Printed text matches the import.
+ref/emotionalfocus/despair	miserable-strike	print	Print's wording and order.
+ref/emotionalfocus/despair	aura-of-despair	print	Print's wording and order.
+ref/emotionalfocus/despair	despairing-shout	print	Print's wording and order.
+ref/emotionalfocus/despair	inescapable-despair	print	Print's wording and order.
+ref/emotionalfocus/fear	opening	print	Printed text matches the import.
+ref/emotionalfocus/fear	skills	print	Print's wording and order.
+ref/emotionalfocus/fear	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/fear	stealthy	print	Printed text matches the import.
+ref/emotionalfocus/fear	horrifying-strike	print	Printed text matches the import.
+ref/emotionalfocus/fear	increase-fear	print	Print's wording and order.
+ref/emotionalfocus/fear	frightful-attack	print	Print's wording and order.
+ref/emotionalfocus/fear	shelter-allies	print	Print's wording and order.
+ref/discipline/tranquility	opening	print	Printed text matches the import.
+ref/discipline/tranquility	phrenic-pool-ability	print	Printed text matches the import.
+ref/discipline/tranquility	bonus-spells	print	Print's wording and order.
+ref/discipline/tranquility	discipline-powers	print	Printed text matches the import.
+ref/discipline/tranquility	mental-placidity	print	Print's wording and order.
+ref/discipline/tranquility	calming-presence	print	Print's wording and order.
+ref/discipline/tranquility	purge-disquiet	print	Print's wording and order.
+ref/emotionalfocus/hatred	opening	print	Printed text matches the import.
+ref/emotionalfocus/hatred	skills	print	Print's wording and order.
+ref/emotionalfocus/hatred	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/hatred	weapon-finesse	print	Printed text matches the import.
+ref/emotionalfocus/hatred	hated-target	print	Print gives the 7th level in a later sentence of the power, not in its first sentence; the level is the same as the import gives. The import says Move: where print says take a move action; the swift action at 7th level is the same. Numbers: +2 and –2 attack, damage 1/2 HD with minimum 1, 1 minute out of sight, the 7th level, all as in print.
+ref/emotionalfocus/hatred	hateful-aura	print	Print's wording and order.
+ref/emotionalfocus/hatred	sneak-attack	print	Print calls the designated creature a hated enemy; the import calls it a hated target. It is the same creature. Numbers: +3d6 at 12th level, +5d6 at 18th level, the same in both.
+ref/emotionalfocus/hatred	shared-hatred	print	The designated creature is the hated target of the hated target ability, which print also calls the hated enemy. Numbers: 17th level, +2 attack, +4 damage, the same in both.
+ref/emotionalfocus/jealousy	opening	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	skills	print	Print's wording and order.
+ref/emotionalfocus/jealousy	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	deceitful	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	jealous-combatant	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	resentful-aura	print	Print's wording and order.
+ref/emotionalfocus/jealousy	retribution	print	Print's wording and order.
+ref/emotionalfocus/jealousy	mine-to-take	print	Print's wording and order.
+ref/emotionalfocus/zeal	opening	print	Printed text matches the import.
+ref/emotionalfocus/zeal	skills	print	Print's wording and order.
+ref/emotionalfocus/zeal	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/zeal	tracking	print	Printed text matches the import.
+ref/emotionalfocus/zeal	ruthless-combatant	print	Print gives the 11th level in a later sentence of the power, not in its first sentence; the level is the same as the import gives. Compared the numbers: the import and print both give the threat on a roll of 19–20 with slam attacks, and the ×3 critical modifier at 11th level. Only the dash of the roll differs in form.
+ref/emotionalfocus/zeal	determination-aura	print	Print's wording and order.
+ref/emotionalfocus/zeal	steadfast-servant	print	Print's wording and order.
+ref/emotionalfocus/zeal	zeal-s-resolve	print	Print's wording and order.

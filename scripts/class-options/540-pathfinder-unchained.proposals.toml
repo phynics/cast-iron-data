@@ -950,14 +950,6 @@ anchor = "burrow"
 print = "The eidolon grows thick and gnarled claws, allowing it to move through the earth. The eidolon gains a burrow speed equal to 1/2 its base speed. It can use this speed to move through clay, dirt, earth, and sand. It does not leave a hole behind, nor is its passage marked on the surface. _Requirements_: Summoner level 9th."
 
 [[entry]]
-id = "ref/unchevolution/claws"
-anchor = "claws"
-print = '''
-1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
-
-The eidolon has a pair of vicious claws at the ends of its [limbs](ref/unchevolution/limbs), giving it two [claw attacks](ref/umr/natural-attacks). These attacks are primary attacks. The claws deal 1d4 points of damage (1d6 if Large, 1d8 if Huge). The eidolon must have the limbs evolution to take this evolution. This evolution can be selected more than once, up to the number of limbs evolutions the eidolon possesses. This evolution can be applied to any number of limbs (arms) evolutions, but no more than one limbs (legs) evolution. _Requirements_: [Agathion](ref/eidolon/agathion), [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon), [devil](ref/eidolon/devil), [div](ref/eidolon/div), [elemental](ref/eidolon/elemental), [protean](ref/eidolon/protean), or [psychopomp](ref/eidolon/psychopomp) subtype.'''
-
-[[entry]]
 id = "ref/unchevolution/climb"
 anchor = "climb"
 print = "The eidolon becomes a skilled climber, gaining a climb speed equal to its base speed. This evolution can be selected more than once. Each additional time it is selected, increase the eidolon's climb speed by 20 feet."
@@ -1178,3 +1170,11 @@ print = "The eidolon gains a pair of spinnerets, giving it the ability to spin w
 id = "ref/unchevolution/wing-buffet"
 anchor = "wing-buffet"
 print = "The eidolon learns to use its wings to batter foes, granting it two [wing buffet attacks](ref/umr/natural-attacks). These attacks are secondary attacks. The wing buffets deal 1d4 points of damage (1d6 if Large, 1d8 if Huge). _Requirements_: [Flight](ref/unchevolution/flight) (wings) evolution."
+
+[[entry]]
+id = "ref/unchevolution/claws"
+anchor = "claws"
+print = '''
+1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
+
+The eidolon has a pair of vicious claws at the ends of its limbs, giving it two [claw attacks](ref/umr/natural-attacks). These attacks are primary attacks. The claws deal 1d4 points of damage (1d6 if Large, 1d8 if Huge). The eidolon must have the [limbs](ref/unchevolution/limbs) evolution to take this evolution. This evolution can be selected more than once, up to the number of limbs evolutions the eidolon possesses. This evolution can be applied to any number of limbs (arms) evolutions, but no more than one limbs (legs) evolution. _Requirements_: [Agathion](ref/eidolon/agathion), [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon), [devil](ref/eidolon/devil), [div](ref/eidolon/div), [elemental](ref/eidolon/elemental), [protean](ref/eidolon/protean), or [psychopomp](ref/eidolon/psychopomp) subtype.'''

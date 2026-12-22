@@ -22,3 +22,14 @@ ref/order/order-of-the-scales	order-abilities	print	Printed text matches the imp
 ref/order/order-of-the-scales	mobile-wall	print	Both give +1, +2, +3, +4 and +5 at 2nd, 6th, 10th, 14th and 18th level.
 ref/order/order-of-the-scales	seek-retribution	print	Print gives the action type in the text and the import in its label; both are a swift action.
 ref/order/order-of-the-scales	sworn-oathkeeper	print	The article is missing in print; the sentence needs it before "cavalier".
+ref/sorcbloodline/impossible	opening	print	Print and the import have the same opening text.
+ref/sorcbloodline/impossible	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/impossible	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/impossible	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/impossible	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/impossible	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/impossible	disorienting-touch	print	Print: 1/2 your sorcerer level (minimum 1). Import: half your sorcerer level (minimum 1). 1/2 is half; the same rule.
+ref/sorcbloodline/impossible	spontaneous-generation	print	Print has a sentence the import lacks: an additional ignored prerequisite at 9th, 15th and 20th levels. It adds to the rule and contradicts nothing.
+ref/sorcbloodline/impossible	distracting-pattern	print	Print: 1/2 your sorcerer level. Import: half your sorcerer level. The same number. Print: once per day at 9th, twice at 17th, three times at 20th. Import: once per day, twice at 17th, three times at 20th. The same counts.
+ref/sorcbloodline/impossible	relativity	print	Print's wording and order.
+ref/sorcbloodline/impossible	living-paradox	print	Print's wording and order.

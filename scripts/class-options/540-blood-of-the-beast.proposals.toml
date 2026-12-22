@@ -1,111 +1,6 @@
 # The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
 
 [[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "opening"
-print = "The blood of the powerful, serpentine aberrations known as nagas runs through your veins, fueling your bloodrage."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), [Combat Reflexes](ref/feat/combat-reflexes), [Dodge](ref/feat/dodge), [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack), [Stealthy](ref/feat/stealthy)."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bonus-spells"
-print = "_Ray of enfeeblement_ (7th), _invisibility_ (10th), _lightning bolt_ (13th), _poison_ (16th)."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bloodline-powers"
-print = "When you bloodrage, arcane power surges through your body, infusing you with the aberrant power and terrible strength of the nagas."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "serpent-fangs"
-print = "At 1st level, you grow serpentine fangs. These fangs are treated as a [natural weapon](ref/umr/natural-attacks), granting you a bite attack as a primary natural weapon. This attack deals damage equal to 1d8 (1d6 if you are Small) + your Strength modifier. At 4th level, your fangs are considered magic weapons for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). At 8th level, the damage increases to 1d10 (1d8 if you are Small) + your Strength modifier."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "serpentine-swim"
-print = "At 4th level, you can swim sinuously, like a snake. You gain a swim speed equal to your base speed."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "naga-defenses"
-print = "At 8th level, when entering a bloodrage, you gain a +2 enhancement bonus to your natural armor bonus and a +4 bonus on saves against poison. At 16th level, the bonus to your natural armor increases to +4 and the bonus on saves against poison increases to +8. At 20th level, the bonus to your natural armor increases to +6, and you gain immunity to poison."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "poison-fangs"
-print = "At 12th level, you gain the [poison](ref/umr/poison) special attack, tied to your bite attack. Your poison is as follows: bite—injury; _save_ Fort DC = 10 + 1/2 your bloodrager level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage; _cure_ 1 save."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "naga-form"
-print = "At 16th level, when entering a bloodrage, you can assume the form of a naga (as per _[naga shape III](ref/spell/naga-shape-3)_; see page 19)."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "naga-thoughts"
-print = "At 20th level, when entering a bloodrage, you become immune to charm effects and all forms of mind reading, you gain a +2 bonus on saving throws against other mind-affecting effects, you gain the effects of the spell _[see invisibility](ref/spell/see-invisibility)_, and you can use _[detect thoughts](ref/spell/detect-thoughts)_ at will."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "naga-sorcerer-bloodline"
-print = "Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "class-skill"
-print = "Knowledge (dungeoneering)."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bonus-spells"
-print = "_Ray of enfeeblement_ (3rd), _invisibility_ (5th), _lightning bolt_ (7th), _poison_ (9th), _dominate person_ (11th), _veil_ (13th), _limited wish_ (15th), _mass charm monster_ (17th), _shapechange_ (19th)."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bonus-feats"
-print = "Alertness, Blind-Fight, Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Skill Focus (Knowledge \\[dungeoneering\\]), Stealthy."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with the poison descriptor, increase the spell's DC by 2."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "bloodline-powers"
-print = "You can draw upon the ancient magic of the nagas to ensnare the minds of lesser creatures and destroy those who would defy your will."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "vanishing"
-print = "At 1st level, you can cloak yourself in illusory magic as a standard action, making you invisible (as per _invisibility_) for a number of rounds per day equal to your sorcerer level + your Charisma bonus (if any). These rounds need not be used consecutively."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "naga-resistances"
-print = "At 3rd level, you gain a +2 bonus on saving throws against mind-affecting effects and poison effects. At 9th level, this bonus increases to +4."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "ensnaring-eyes"
-print = "At 9th level, add 2 to the save DC of any spell, spell-like ability, or supernatural ability you use that causes a target to become fascinated or that belongs to the charm subschool."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "cast-without-hands"
-print = "At 15th level, you learn to eschew the use of your hands when casting spells, as a naga would. Whenever you cast an arcane spell with a somatic component, you can do so even with your hands full, by twisting and gyrating your body. This doubles the arcane spell failure chance from your armor (if any), and you can't use this ability if you are pinned or immobile."
-
-[[entry]]
-id = "ref/blrgbloodline/naga"
-anchor = "power-of-the-naga"
-print = "At 20th level, your form becomes enhanced by the power of the naga. You gain immunity to charm effects, mind-reading effects, and poison. In addition, you can also assume the shape of a naga at will as if using _naga shape III_ (see page 19)."
-
-[[entry]]
 id = "ref/discipline/warp"
 anchor = "opening"
 print = "Ratfolk mythology claims they were appointed by the gods to sniff out the ragged edges of creation. Whether the art of ranatagi descended from this glorious role or formed the source of such myths, this psychic tradition among the ratfolk of Vudra and eastern Casmaron unlocks the psychic potential in trainees, teaching them to sniff out folds and tears in reality. Ancient practitioners of ranatagi even claimed that the art once allowed ratfolk to guide great caravans to the stars."
@@ -225,111 +120,6 @@ anchor = "transformation-sequence"
 print = "The vigilante's transformation between identities is assisted by magic. This makes it faster than usual, but also more noticeable. The vigilante can complete the switch between his identities in 5 rounds, improving to a standard action if he has the [quick change](ref/soctalent/quick-change) social talent, and to a swift action if he has the [immediate change](ref/soctalent/immediate-change) social talent. However, the transformation causes quite a spectacle, involving loud sounds or music, brilliant colorful energies, and swift motions. A vigilante can select this talent only if he is able to cast spells or [spell-like abilities](ref/umr/spell-like-abilities) (this needn't be from his vigilante class). A vigilante with the [magical child](ref/arc-vigilante/magical-child) archetype effectively gets this social talent for free at 1st level."
 
 [[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "opening"
-print = "The blood of the powerful, serpentine aberrations known as nagas runs through your veins, fueling your bloodrage."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bonus-feats"
-print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), Combat Reflexes, [Dodge](ref/feat/dodge), [Lightning Reflexes](ref/feat/lightning-reflexes), Power Attack, [Stealthy](ref/feat/stealthy)."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bonus-spells"
-print = "_Ray of enfeeblement_ (7th), _invisibility_ (10th), _lightning bolt_ (13th), _poison_ (16th)."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bloodline-powers"
-print = "When you bloodrage, arcane power surges through your body, infusing you with the aberrant power and terrible strength of the nagas."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "serpent-fangs"
-print = "At 1st level, you grow serpentine fangs. These fangs are treated as a natural weapon, granting you a bite attack as a primary natural weapon. This attack deals damage equal to 1d8 (1d6 if you are Small) + your Strength modifier. At 4th level, your fangs are considered magic weapons for the purpose of overcoming damage reduction. At 8th level, the damage increases to 1d10 (1d8 if you are Small) + your Strength modifier."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "serpentine-swim"
-print = "At 4th level, you can swim sinuously, like a snake. You gain a swim speed equal to your base speed."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "naga-defenses"
-print = "At 8th level, when entering a bloodrage, you gain a +2 enhancement bonus to your natural armor bonus and a +4 bonus on saves against poison. At 16th level, the bonus to your natural armor increases to +4 and the bonus on saves against poison increases to +8. At 20th level, the bonus to your natural armor increases to +6, and you gain immunity to poison."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "poison-fangs"
-print = "At 12th level, you gain the poison special attack, tied to your bite attack. Your poison is as follows: bite—injury; _save_ Fort DC = 10 + 1/2 your bloodrager level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage; _cure_ 1 save."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "naga-form"
-print = "At 16th level, when entering a bloodrage, you can assume the form of a naga (as per _naga shape III_; see page 19)."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "naga-thoughts"
-print = "At 20th level, when entering a bloodrage, you become immune to charm effects and all forms of mind reading, you gain a +2 bonus on saving throws against other mind-affecting effects, you gain the effects of the spell _see invisibility_, and you can use _detect thoughts_ at will."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "naga-sorcerer-bloodline"
-print = "Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "class-skill"
-print = "Knowledge (dungeoneering)."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bonus-spells"
-print = "_Ray of enfeeblement_ (3rd), _invisibility_ (5th), _lightning bolt_ (7th), _poison_ (9th), _dominate person_ (11th), _veil_ (13th), _limited wish_ (15th), _mass charm monster_ (17th), _shapechange_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bonus-feats"
-print = "Alertness, Blind-Fight, Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Skill Focus (Knowledge \\[dungeoneering\\]), Stealthy."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bloodline-arcana"
-print = "Whenever you cast a spell with the [poison descriptor](ref/spelldef/poison), increase the spell's DC by 2."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "bloodline-powers"
-print = "You can draw upon the ancient magic of the nagas to ensnare the minds of lesser creatures and destroy those who would defy your will."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "vanishing"
-print = "At 1st level, you can cloak yourself in illusory magic as a standard action, making you invisible (as per _invisibility_) for a number of rounds per day equal to your sorcerer level + your Charisma bonus (if any). These rounds need not be used consecutively."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "naga-resistances"
-print = "At 3rd level, you gain a +2 bonus on saving throws against mind-affecting effects and poison effects. At 9th level, this bonus increases to +4."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "ensnaring-eyes"
-print = "At 9th level, add 2 to the save DC of any spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability you use that causes a target to become [fascinated](ref/misc/fascinated) or that belongs to the [charm subschool](ref/spelldef/charm)."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "cast-without-hands"
-print = "At 15th level, you learn to eschew the use of your hands when casting spells, as a naga would. Whenever you cast an arcane spell with a somatic component, you can do so even with your hands full, by twisting and gyrating your body. This doubles the arcane spell failure chance from your armor (if any), and you can't use this ability if you are pinned or immobile."
-
-[[entry]]
-id = "ref/sorcbloodline/naga"
-anchor = "power-of-the-naga"
-print = "At 20th level, your form becomes enhanced by the power of the naga. You gain immunity to charm effects, mind-reading effects, and poison. In addition, you can also assume the shape of a naga at will as if using _[naga shape III](ref/spell/naga-shape-3)_ (see page 19)."
-
-[[entry]]
 id = "ref/stylestrike/dirty-strikes"
 anchor = "dirty-strikes"
 print = "The monk fights dirty with his style strike, attempting to strike in places where his attack will negatively impact his foes' performance in combat. If the attack hits, the monk can perform a free [dirty trick](ref/rule/dirty-trick) combat maneuver against the target of this strike (using the base attack bonus of the attack used to hit the foe) with a -5 penalty. This dirty trick combat maneuver does not provoke an attack of opportunity."
@@ -380,3 +170,111 @@ The vigilante can use this ability again before the duration expires to replace 
 If a feat temporarily gained in this way has a daily use limitation, any uses of that feat while using this ability count toward that feat's daily limit.
 
 This vigilante talent can be selected multiple times. Each time it is selected after the first, the vigilante can use this ability to gain the benefits of one additional racial feat at the same time, or to reduce the action required to activate this talent by one step (a move action becomes a swift action, a swift action becomes a free action, and a free action becomes an immediate action). If the vigilante chooses to gain the benefits of multiple feats, the feats selected must share the same racial prerequisite. He can use one of these feats to meet a prerequisite of a second feat; doing so means he cannot replace a feat currently fulfilling another's prerequisite without also replacing those feats that require it. Each individual feat selected counts toward his daily uses of this ability.'''
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "opening"
+print = '''
+## Naga Bloodline
+
+The blood of the powerful, serpentine aberrations known as nagas runs through your veins, fueling your bloodrage.'''
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Combat Casting](ref/feat/combat-casting), [Combat Reflexes](ref/feat/combat-reflexes), [Dodge](ref/feat/dodge), [Lightning Reflexes](ref/feat/lightning-reflexes), [Power Attack](ref/feat/power-attack), [Stealthy](ref/feat/stealthy)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (7th), _invisibility_ (10th), _lightning bolt_ (13th), _poison_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "bloodline-powers"
+print = "When you bloodrage, arcane power surges through your body, infusing you with the aberrant power and terrible strength of the nagas."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "serpent-fangs"
+print = "At 1st level, you grow serpentine fangs. These fangs are treated as a natural weapon, granting you a bite attack as a primary [natural weapon](ref/umr/natural-attacks). This attack deals damage equal to 1d8 (1d6 if you are Small) + your Strength modifier. At 4th level, your fangs are considered magic weapons for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). At 8th level, the damage increases to 1d10 (1d8 if you are Small) + your Strength modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "serpentine-swim"
+print = "At 4th level, you can swim sinuously, like a snake. You gain a swim speed equal to your base speed."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-defenses"
+print = "At 8th level, when entering a bloodrage, you gain a +2 enhancement bonus to your natural armor bonus and a +4 bonus on saves against poison. At 16th level, the bonus to your natural armor increases to +4 and the bonus on saves against poison increases to +8. At 20th level, the bonus to your natural armor increases to +6, and you gain immunity to poison."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "poison-fangs"
+print = "At 12th level, you gain the [poison](ref/umr/poison) special attack, tied to your bite attack. Your poison is as follows: bite—injury; _save_ Fort DC = 10 + 1/2 your bloodrager level + your Constitution modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage; _cure_ 1 save."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-form"
+print = "At 16th level, when entering a bloodrage, you can assume the form of a naga (as per _[naga shape III](ref/spell/naga-shape-3)_; see page 19)."
+
+[[entry]]
+id = "ref/blrgbloodline/naga"
+anchor = "naga-thoughts"
+print = "At 20th level, when entering a bloodrage, you become immune to charm effects and all forms of mind reading, you gain a +2 bonus on saving throws against other mind-affecting effects, you gain the effects of the spell _[see invisibility](ref/spell/see-invisibility)_, and you can use _[detect thoughts](ref/spell/detect-thoughts)_ at will."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "opening"
+print = "Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "class-skill"
+print = "[Knowledge (dungeoneering)](ref/skill/knowledge-dungeoneering)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bonus-spells"
+print = "_Ray of enfeeblement_ (3rd), _invisibility_ (5th), _lightning bolt_ (7th), _poison_ (9th), _dominate person_ (11th), _veil_ (13th), _limited wish_ (15th), _mass charm monster_ (17th), _shapechange_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bonus-feats"
+print = "[Alertness](ref/feat/alertness), [Blind-Fight](ref/feat/blind-fight), [Combat Casting](ref/feat/combat-casting), [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative), [Lightning Reflexes](ref/feat/lightning-reflexes), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[dungeoneering\\]), [Stealthy](ref/feat/stealthy)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bloodline-arcana"
+print = "Whenever you cast a spell with the [poison descriptor](ref/spelldef/poison), increase the spell's DC by 2."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "bloodline-powers"
+print = "You can draw upon the ancient magic of the nagas to ensnare the minds of lesser creatures and destroy those who would defy your will."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "vanishing"
+print = "At 1st level, you can cloak yourself in illusory magic as a standard action, making you invisible (as per _invisibility_) for a number of rounds per day equal to your sorcerer level + your Charisma bonus (if any). These rounds need not be used consecutively."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "naga-resistances"
+print = "At 3rd level, you gain a +2 bonus on saving throws against mind-affecting effects and poison effects. At 9th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "ensnaring-eyes"
+print = "At 9th level, add 2 to the save DC of any spell, [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability you use that causes a target to become [fascinated](ref/misc/fascinated) or that belongs to the [charm subschool](ref/spelldef/charm)."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "cast-without-hands"
+print = "At 15th level, you learn to eschew the use of your hands when casting spells, as a naga would. Whenever you cast an arcane spell with a somatic component, you can do so even with your hands full, by twisting and gyrating your body. This doubles the arcane spell failure chance from your armor (if any), and you can't use this ability if you are pinned or immobile."
+
+[[entry]]
+id = "ref/sorcbloodline/naga"
+anchor = "power-of-the-naga"
+print = "At 20th level, your form becomes enhanced by the power of the naga. You gain immunity to charm effects, mind-reading effects, and poison. In addition, you can also assume the shape of a naga at will as if using _[naga shape III](ref/spell/naga-shape-3)_ (see page 19)."

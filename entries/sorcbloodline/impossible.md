@@ -13,6 +13,14 @@ page = "21"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "disorienting-touch", level = 1 },
+  { anchor = "spontaneous-generation", level = 3 },
+  { anchor = "distracting-pattern", level = 9 },
+  { anchor = "relativity", level = 15 },
+  { anchor = "living-paradox", level = 20 },
+]
 +++
 
 You can see beyond the mundane, and are capable of visualizing the improbable, and even the
@@ -20,38 +28,22 @@ impossible. This ability derives from an equally unlikely source, such as the go
 axiomites or the monad of aeons. If this expanded perception doesn't drive you mad, you may learn to
 make the impossible into reality.
 
-**Gained class skills:** [Knowledge (engineering)](ref/skill/knowledge-engineering)
+**Class Skill:** [Knowledge (engineering)](ref/skill/knowledge-engineering).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Lesser confusion (3rd)
-
-**Spells:** Make whole (5th)
-
-**Spells:** Shrink item (7th)
-
-**Spells:** Confusion (9th)
-
-**Spells:** Fabricate (11th)
-
-**Spells:** Animate objects (13th)
-
-**Spells:** Insanity (15th)
-
-**Spells:** Polymorph any object (17th)
-
-**Spells:** Wish (19th)
+**Bonus Spells:** _lesser confusion_ (3rd), _make whole_ (5th), _shrink item_ (7th), _confusion_
+(9th), _fabricate_ (11th), _animate objects_ (13th), _insanity_ (15th), _polymorph any object_
+(17th), _wish_ (19th).
 
 **Bonus Feats:** [Craft Construct](ref/feat/craft-construct),
 [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor),
 [Deft Hands](ref/feat/deft-hands), [Exotic Weapon Proficiency](ref/feat/exotic-weapon-proficiency),
 [Far Shot](ref/feat/far-shot), [Iron Will](ref/feat/iron-will),
 [Point-Blank Shot](ref/feat/point-blank-shot), [Skill Focus](ref/feat/skill-focus) (Knowledge
-\[engineering\])
+\[engineering\]).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Passive:** Constructs are susceptible to your enchantment (compulsion) spells as if they were not
+Constructs are susceptible to your enchantment (compulsion) spells as if they were not
 mind-affecting. Constructs are treated as living creatures for the purposes of determining which
 spells affect them.
 
@@ -59,54 +51,39 @@ spells affect them.
 
 You see the world differently from others, and can mold it to suit your needs.
 
-**Disorienting Touch (Sp)**
+## Disorienting Touch (Sp) {#disorienting-touch}
 
-**Gained:** At 1st Level
+At 1st level, as a melee touch attack, you can cause a creature to doubt its sense of depth and
+direction. The target is [sickened](ref/misc/sickened) for a number of rounds equal to 1/2 your
+sorcerer level (minimum 1). Multiple touches do not stack, but they do add to the duration. You can
+use this ability a number of times per day equal to 3 + your Charisma modifier.
 
-**Ability:** As a melee touch attack, you can cause a creature to doubt its sense of depth and
-direction. The target is [sickened](ref/misc/sickened) for a number of rounds equal to half your
-sorcerer level (minimum 1). Multiple touches do not stack, but they do add to the duration.
+## Spontaneous Generation {#spontaneous-generation}
 
-**Usage:** 3 + Charisma modifier times/day
+At 3rd level, you gain [Craft Wondrous Item](ref/feat/craft-wondrous-item) as a bonus feat. In
+addition, when you craft a magic item (except a potion, a spell-trigger item, or a spell-completion
+item), you may ignore one spell prerequisite without increasing the creation DC. You can ignore an
+additional spell prerequisite at 9th, 15th, and 20th levels.
 
-**Spontaneous Generation**
+## Distracting Pattern (Su) {#distracting-pattern}
 
-**Gained:** At 3rd Level
+At 9th level, you can distort the scenery around you for a number of rounds equal to your sorcerer
+level. This ability provides a 20% miss chance on ranged attacks made against you and grants you a
+bonus on [Stealth](ref/skill/stealth) checks equal to 1/2 your sorcerer level. You can use this
+ability once per day at 9th level, twice per day at 17th level, and three times per day at 20th
+level.
 
-**Ability:** You gain [Craft Wondrous Item](ref/feat/craft-wondrous-item) as a bonus feat.
+## Relativity (Su) {#relativity}
 
-In addition, when you craft a magic item (except a potion, a spell-trigger item, or a spell
-completion item), you may ignore one spell prerequisite without increasing the creation DC.
-
-**Distracting Pattern (Su)**
-
-**Gained:** At 9th Level
-
-**Ability:** Once per day, you can distort the scenery around you for a number of rounds equal to
-your sorcerer level. This ability provides a 20% miss chance on ranged attacks made against you and
-grants you a bonus on [Stealth](ref/skill/stealth) checks equal to half your sorcerer level.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times a day.
-
-**Relativity (Su)**
-
-**Gained:** At 15th Level
-
-**Flavor:** You can traverse vertical surfaces as easily as you walk on the ground.
-
-**Ability:** When climbing, you move at your normal land speed and take none of the penalties
-associated with climbing. The surface must be able to support your weight, and
+At 15th level, you can traverse vertical surfaces as easily as you walk on the ground. When
+climbing, you move at your normal land speed and take none of the penalties associated with
+climbing. The surface must be able to support your weight, and
 [difficult terrain](ref/rule/terrain-and-obstacles) affects your speed as normal. You are also
-immune to [reverse gravity](ref/spell/reverse-gravity) and similar effects.
+immune to _[reverse gravity](ref/spell/reverse-gravity)_ and similar effects.
 
-**Living Paradox (Ex)**
+## Living Paradox (Ex) {#living-paradox}
 
-**Gained:** At 20th Level
-
-**Flavor:** Your outward appearance remains the same, but beneath your skin lies not flesh and blood
-but clockwork gears, miniature galaxies, or something equally uncanny.
-
-**Passive:** You gain immunity to disease and poison. You take no additional damage from bleed
-effects, critical hits, and sneak attacks.
+At 20th level, your outward appearance remains the same, but beneath your skin lies not flesh and
+blood but clockwork gears, miniature galaxies, or something equally uncanny. You gain immunity to
+disease and poison. You take no additional damage from bleed effects, critical hits, and sneak
+attacks.

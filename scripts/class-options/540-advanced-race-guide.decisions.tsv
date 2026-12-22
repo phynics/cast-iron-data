@@ -30,3 +30,27 @@ ref/order/order-of-the-paw	order-abilities	print	Printed text matches the import
 ref/order/order-of-the-paw	danger-ward	print	Print's wording and order.
 ref/order/order-of-the-paw	canine-ferocity	print	Print's wording and order.
 ref/order/order-of-the-paw	giant-slayer	print	Print's wording and order.
+ref/sorcbloodline/imperious	opening	print	Print and the import read the same sentences; the import's apostrophes are straight.
+ref/sorcbloodline/imperious	prerequisites	print	Printed text matches the import.
+ref/sorcbloodline/imperious	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/imperious	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/imperious	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/imperious	bloodline-arcana	print	The import's sentence has the same rule as print: an Intimidate bonus equal to the spell's level until the end of the next turn.
+ref/sorcbloodline/imperious	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/imperious	student-of-humanity	print	Print's wording and order.
+ref/sorcbloodline/imperious	heroic-echo	print	Print: once per day, plus one per three levels after 3rd. Import: 1 time/day per 3 sorcerer levels. At 3rd level both give 1 use, at 6th 2, at 9th 3; the same rule.
+ref/sorcbloodline/imperious	take-your-best-shot	print	Print's wording and order.
+ref/sorcbloodline/imperious	heroic-legends	print	Print's wording and order.
+ref/sorcbloodline/imperious	immortal-legend	print	Print's wording and order.
+ref/sorcbloodline/kobold-sorcerer	opening	print	Printed text matches the import.
+ref/sorcbloodline/kobold-sorcerer	prerequisites	print	Printed text matches the import.
+ref/sorcbloodline/kobold-sorcerer	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/kobold-sorcerer	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/kobold-sorcerer	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/kobold-sorcerer	bloodline-arcana	print	Print and the import give the same rule and the same number, +2 to the DC.
+ref/sorcbloodline/kobold-sorcerer	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/kobold-sorcerer	trap-rune	print	Print: 1/2 your sorcerer level. Import: half your sorcerer level. 1/2 is half; the same rule.
+ref/sorcbloodline/kobold-sorcerer	trap-sense	print	Print raises the Perception bonus with the other two; the import leaves it at +2. The Reflex and dodge bonuses are the same at every level.
+ref/sorcbloodline/kobold-sorcerer	arcane-ambush	print	Print: one ally per four sorcerer levels, to a maximum of five at 20th. Import: one-fourth of your sorcerer level. At 9th level both give 2 allies; at 20th both give 5.
+ref/sorcbloodline/kobold-sorcerer	earth-glide	print	Print's wording and order.
+ref/sorcbloodline/kobold-sorcerer	nimble-walker	print	Print's wording and order.

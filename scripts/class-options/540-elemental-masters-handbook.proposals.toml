@@ -44,308 +44,9 @@ print = '''
 - 9th—_[etherealness](ref/spell/etherealness)_, _[telekinetic storm](ref/spell/telekinetic-storm)_'''
 
 [[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "opening"
-print = "Salamanders are fierce warriors and master smiths, and you wield their might and mastery of metal by birthright."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bonus-feats"
-print = "[Cleave](ref/feat/cleave), [Improved Grapple](ref/feat/improved-grapple), [Improved Iron Will](ref/feat/improved-iron-will), [Iron Will](ref/feat/iron-will), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Perception), [Toughness](ref/feat/toughness)."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bonus-spells"
-print = "_Lead blades_ (7th), _make whole_ (10th), _versatile weapon_ (13th), _fire shield_ (warm only) (16th)."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bloodline-powers"
-print = "When you bloodrage, you gain the form and flame of the [salamander](ref/monster/salamander) and the following powers."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "serpent-s-tail"
-print = "At 1st level, your legs twist together into a slithering serpentine tail. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be [tripped](ref/rule/trip). Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap [natural attack](ref/umr/natural-attacks) that deals 1d6 points of damage (1d4 if you are Small) + your Strength modifier. At 4th level, your speed is no longer reduced by 10 feet. At 8th level, your tail slap's damage increases to 1d8 (1d6 if you are Small) + your Strength modifier. At 12th level, your reach with your tail slap increases by 5 feet."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "salamander-scales"
-print = "At 4th level, you gain fire [resistance](ref/umr/resistance) 5 and a +1 natural armor bonus to AC. At 8th level, your fire resistance increases to 10 and your natural armor bonus increases to +2. At 16th level, your fire resistance increases to 20 and your natural armor bonus increases to +3."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bloodsmith"
-print = "At 8th level, when entering a bloodrage, you can choose one manufactured weapon you wield, shield you wield, or piece of armor you wear to gain the benefit of _[greater magic weapon](ref/spell/magic-weapon-greater)_ (weapon) or _[magic vestment](ref/spell/magic-vestment)_ (shield or armor). The caster level of this effect is equal to your bloodrager level, and its effects end when your bloodrage ends or when you no longer wear or wield the weapon, shield, or armor."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "scorching-heat"
-print = "At 12th level, your weapons conduct heat. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. You also deal 2d6 points of fire damage per round to any creature you [grapple](ref/rule/grapple). This does not damage your equipment."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "master-bloodsmith"
-print = "At 16th level, you can affect up to two items simultaneously with your bloodsmith bloodline power. At 20th level, you can affect up to three items."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "essence-of-fire"
-print = "At 20th level, you become [immune](ref/umr/immunity) to fire damage. In addition, your bloodrager [damage reduction](ref/rule/damage-reduction) increases by 5. If you don't have bloodrager damage reduction, you gain DR 10/magic instead. You have these benefits constantly, even while you are not bloodraging."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "salamander-sorcerer-bloodline"
-print = "You are descended from the elemental outsiders known as salamanders. You wield flame as a weapon and a tool, and your smithing skills are unrivaled."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "class-skill"
-print = "Acrobatics."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bonus-spells"
-print = "_Magic weapon_ (3rd), _molten orb_ (5th), _magic vestment_ (7th), _fire shield_ (warm shield) (9th), _fire snake_ (11th), _tar pool_ (13th), _firebrand_ (15th), _wall of lava_ (17th), _meteor swarm_ (19th)."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bonus-feats"
-print = "Cleave, Craft Wondrous Item, Iron Will, Power Attack, Prodigy, Skill Focus (Acrobatics), Skill Focus (Perception), Toughness."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bloodline-arcana"
-print = "The DCs of your sorcerer spells increase by 2 against creatures that are suffering ongoing fire damage."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "bloodline-powers"
-print = "Your salamander blood gives you great skill at crafting, even as it reshapes your form."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "ember"
-print = "At 1st level, when making a Craft check involving metal, you can expend any number of uses of this ability (up to half your sorcerer level, minimum one use) to gain a circumstance bonus on the check equal to twice the number of uses expended. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "forge-and-fire"
-print = "At 3rd level, you gain Craft Magic Arms and Armor as a bonus feat. In addition, whenever you cast a nonpermanent, noninstantaneous spell that improves or enhances a manufactured weapon, you can also give that weapon the _flaming_ special ability for the spell's duration. (This has no effect if the weapon already has the _flaming_ special ability.)"
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "serpent-s-tail"
-print = "At 9th level, you can transform your legs into a slithering serpentine tail as a free action. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap natural attack that deals 1d8 points of damage (1d6 if you are Small) + your Strength modifier. At 15th level, your reach with your tail slap increases by 5 feet. These effects last a number of minutes per day equal to your sorcerer level; the duration does not need to be consecutive, but it must be used in 1-minute increments."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "searing-heat"
-print = "At 15th level, your body becomes as hot as a salamander's. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. In addition, you deal 2d6 points of fire damage per round to any creature you grapple. This heat does not damage your equipment. You can activate or deactivate this effect as a free action."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "reforged-flesh"
-print = "At 20th level, you become immune to fire damage and gain DR 10/adamantine and magic."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "lands-of-fire"
-print = "Some parts of Golarion are imbued with fire's power, and natives of these lands learn to draw upon the elemental legacy of their homes. Each region presented below includes a new feat suitable for characters who hail from or are inspired by those regions."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "asuulek-s-mouth"
-print = "The mighty volcano known as Asuulek's Mouth stands in southwestern Osirion. Eruptions are frequent and powerful, raining volcanic bombs for miles around the peak. The wide caldera contains a lava lake engulfed by poisonous, superheated air. The powerful red dragon Asuulek ranges from his home in the peak to scour the land. Despite the volcano's activity and Asuulek's rampages, the area around Asuulek's Mouth is far from lifeless; small communities work its fertile soil while keeping a wary eye on the skies."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "growth-in-ash"
-print = "You're aware that when fire passes, growth can begin."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "benefit"
-print = "When you succeed at a Reflex save to avoid catching on fire, or when you cease taking ongoing fire damage from a spell or effect, you can smear ash on yourself as an immediate action to gain fast healing 1 for 3 rounds. For every Hit Die you have beyond 3, extend the duration of this fast healing by an additional round."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "droskar-s-crag"
-print = '''
-Golarion's highest known volcano, Droskar's Crag, exploded in a catastrophic eruption called the Rending in 3980 ar. Before, the volcano had only a single peak, but now it has two separate peaks called the Hammer and the Anvil. Although many dwarves lived within the mountain prior to the Rending, dwarves today shun the peaks, and its caves are inhabited by monsters. Most of these creatures, such as azers and fire mephits, enjoy the volcano's heat.
-
-Although Droskar's Crag hasn't erupted since the Rending, it still vents gas and smoke, and earthquakes occasionally shake the area. The volcano's flanks are high and cold enough that several glaciers cling to its sides, their constant chill masking the violent heat that still lurks within.'''
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "hammer-guards-the-anvil-teamwork"
-print = "Your allies cover you when your guard is down."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "benefit"
-print = "Creatures threatened by an ally with this feat cannot make attacks of opportunity against you when you pick up an item from the ground, retrieve a stored item, sheathe a weapon, or stand up from prone."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "flume-warrens"
-print = "Nestled in the Darklands below eastern Varisia's rugged Cinderlands is a fiery reach of caverns known as the Flume Warrens—a region that serves as home to warring tribes of azers and salamanders. Explorers have long sought out the Flume Warrens to ferret out hidden secrets of elemental fire, particularly since certain rune-carved stones within can reveal potent methods of both enhancing fire magic and bolstering the fire that makes the blood boil in the veins of a furious bloodrager."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "flumefire-rage"
-print = "Your meditation before a rune-engraved stone in the Flume Warrens unlocks the secret of its blazing flame."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "prerequisites"
-print = "Cha 15; bloodrage class feature, elemental focus class feature, or Varisian Tattoo (evocation) (_Pathfinder Campaign Setting: The Inner Sea World Guide_ 289)."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "benefit"
-print = '''
-When casting an evocation spell that deals fire damage, you can deal +1 point of fire damage per die. If you do, you must succeed at a Fortitude save (DC = 15 + the spell or blast's level) or become fatigued. You cannot use this feat while fatigued or if you cannot become fatigued.
-
-If you are raging (such as when using bloodrage or affected by the _rage_ spell), this damage increases to +2 points per die and you roll twice when attempting the Fortitude save and take the better result. This feat does not otherwise grant you the ability to cast spells while raging.'''
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "osirian-desert"
-print = "One of the largest and least hospitable deserts in the Inner Sea region is the Osirian Desert. The desert's scouring winds and shifting dunes conceal ancient ruins. Although humanoid settlements in the region are rare—mostly sheltering in the desert's few rocky outcroppings—the deep desert is the home of warring clans of savage elementals. Seekers of wisdom leverage ancient pacts between these clans to learn of hidden treasures and eldritch secrets."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "sunblade"
-print = "You can channel your deity's solar wrath through your blade."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "prerequisites"
-print = "Word of Healing, paladin level 5th, worshiper of a deity that grants the Fire or Sun domain."
-
-[[entry]]
-id = "ref/blrgbloodline/salamander"
-anchor = "benefit"
-print = "You can expend a use of lay on hands as a standard action to launch a blast of flame from your weapon. This acts as the kineticist's fire blast (_Pathfinder RPG Occult Adventures_ 15), with an effective kineticist level equal to your paladin level - 4. You do not need a free hand to use this ability, but you must be wielding a manufactured melee weapon. You use your Charisma modifier instead of your Constitution modifier to determine the blast's damage. This blast cannot be modified by infusions or other effects that specifically improve a kineticist's blast, even if you have them from other classes."
-
-[[entry]]
 id = "ref/discovery/elemental-destabilizers"
 anchor = "elemental-destabilizers"
 print = "The alchemist is able to concoct reactive chemical compounds that affect elementals like poisons. The alchemist can craft poisons that affect only outsiders with the elemental subtype, bypassing their inherent immunity. Magical effects that negate poisons still apply. If a creature fails its saving throw, the poison acts as normal, but it may have no effect on the creature depending on the effect of the poison (such as dealing fire damage to a [fire elemental](ref/monster/fire-elemental)). An alchemist must be at least 8th level before selecting this discovery."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "opening"
-print = "A phantom with this emotional focus died desperate and panicking—a victim of drowning, suffocation, or some other inexorable and traumatic death. The phantom relives its horrific demise over and over, futilely clawing at its foes to save itself and dragging them down with it. Desperation phantoms often hold power over water, though a phantom that died in a cave-in might display powers that are reminiscent of pressing rock instead. Desperation phantoms eschew coherent forms, usually appearing as a cloud of grasping hands and screaming faces. A blue-gray aura tends to surround these phantoms when they manifest."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "skills"
-print = "The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and [Escape Artist](ref/skill/escape-artist) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, such a phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "good-saves"
-print = "Reflex and Will."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "combat-reflexes"
-print = "The phantom gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. Furthermore, when the phantom is within its master's consciousness, it grants the benefits of Combat Reflexes to its master (if its master doesn't have that feat)."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "frantic-grip"
-print = "The phantom can add its Dexterity modifier instead of its Strength modifier to its combat maneuver bonus when attempting to [grapple](ref/rule/grapple). When the phantom is below half its total hit points, it gains a +4 bonus on grapple attempts and to its CMD against grapple combat maneuvers."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "aura-of-desperation"
-print = "When the spiritualist reaches 7th level, the phantom can emit a 10-foot-radius aura that fills its foes with the sensation of drowning, suffocation, or another terrible impending death. It can activate this aura as a swift action. Enemies attempting to cast a spell with a verbal component within the aura must succeed at a [concentration](ref/rule/concentration) check (DC = 10 + half the phantom's Hit Dice + the level of the spell being cast) or lose the spell. This is a mind-affecting effect. Deactivating the aura is a free action."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "clutch-of-terror"
-print = "When the spiritualist reaches 12th level, the phantom can summon a mass of hands to grapple an enemy within 60 feet as a standard action. The hands immediately attempt a grapple combat maneuver against the target using the phantom's statistics (including the phantom's CMB), except the hands are collectively considered to be the same size as the target. On following rounds, the hands attempt to maintain the grapple (the hands cannot pin the target, however). Each round that the hands successfully grapple a target, the hands also deal the phantom's normal slam damage to the target. The hands immediately disappear and the effect ends if the hands fail to grapple their target, if the target escapes the grapple or dies, or if the phantom ceases to be manifested. The effect also ends if the phantom uses this ability against a different target. The phantom can use this ability three times per day."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "burst-of-desperation"
-print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can affect itself and the spiritualist with the effects of _[haste](ref/spell/haste)_. The caster level of this effect is equal to the spiritualist's caster level. The phantom or the spiritualist can dismiss this effect as a free action. The duration of this ability must be used all at once, and any of the effect's remaining rounds per day are lost after this ability is dismissed."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "spells-of-water"
-print = "The following new spells are intended for masters of water. The sorcerer/wizard spells below also belong to the water elemental school, which is described on page 143 of the _Pathfinder RPG Advanced Player's Guide_; elementalist wizard spell lists are on pages 194–196 of the _Advanced Player's Guide._ EXPEL BLOOD School conjuration \\[evil, water\\]; Level sorcerer/wizard 7, summoner 6, witch 7 Casting Time 1 round Components V, S, M (a drop of blood from each of three different creatures) Range close (25 ft. + 5 ft./2 levels) Target one Small or larger living creature Duration instantaneous and 1 round/level; see text Saving Throw Fortitude negates; Spell Resistance yes You animate a portion of the target's blood, causing it to force itself out of the victim's body and form a corrupted water elemental. The target takes 2d4 points of Constitution damage unless it succeeds at a Fortitude saving throw. Additionally, if the target fails the saving throw, blood (or an analogous internal fluid, such as ichor) pours from the target's body and pools in an empty adjacent square of your choice. The fluids immediately form into a fiendish water elemental (_Pathfinder RPG Bestiary_ 294, 126) of the same size as the target (but not larger than a Large fiendish water elemental). This fiendish water elemental does not have the vortex ability, but it has the blood drain special attack (_Pathfinder RPG Bestiary 2_ 294), which deals 1d3 points of Constitution damage at the end of the water elemental's turn if it grapples a foe. The elemental gains Improved Grapple as a bonus feat. You have no control over the fiendish water elemental once it is summoned, though the water elemental does not attack you under any circumstances.\n\nThis spell does not affect creatures that are Small or smaller or those that don't have blood or some analogous internal fluid. RISING WATER School conjuration \\[water\\]; Level bloodrager 3, druid 4, magus 4, occultist 4, psychic 4, ranger 3, shaman 4, sorcerer/wizard 4, summoner 4 Casting Time 1 standard action Components V, S, M (a lily pad) Range medium (100 ft. + 10 ft./level) Area cylinder (20-ft. radius, 10 ft. high) Duration 1 round/level (D) Saving Throw none; Spell Resistance no You conjure a cylinder of calm water on an area of solid ground or on top of a body of water. The water forms quickly but displaces only air; it doesn't push away objects or creatures, though anything in the area when the spell is cast is submerged. Unconscious air-breathing creatures caught in the area immediately begin to drown, but other air-breathing creatures can hold their breath while in the cylinder. Movement through the cylinder at normal speed requires a successful DC 10 Swim check (otherwise, creatures move at one-quarter speed). If conjured in an area with insufficient room for the entire cylinder, the cylinder attains its maximum possible size. It retains its shape in defiance of gravity for the spell's duration, and any creature can enter or exit the cylinder's sides as easily as stepping into or out of a pool of ordinary water.\n\nThe water disappears at the end of the spell's duration, so creatures swimming in the water immediately fall to the ground. SPEAK WITH WAVES School divination \\[water\\]; Level druid 6, shaman 7 Casting Time 10 minutes Components V, S, DF Range personal Target you Duration 1 minute/level This spell functions as _stone tell_ but allows conversations only with a body of standing or flowing fresh water at least as large as you are. Flowing water can generally speak about events happening upstream but not events happening downstream. SPINDRIFT SPRITZ School conjuration (healing) \\[water\\]; Level cleric 2, druid 2, inquisitor 2, paladin 1, ranger 1, shaman 2, spiritualist 2 Casting Time 1 immediate action Components V, S Range close (25 ft. + 5 ft./2 levels) Target one creature Duration instantaneous Saving Throw Will negates (harmless); Spell Resistance yes (harmless) You can cast this spell only as a response to a target attempting a saving throw against an effect that would cause the fatigued, shaken, sickened, or staggered conditions. The target can roll its saving throw twice and take the higher result. SPINDRIFT SPRITZ, MASS School conjuration (healing) \\[water\\]; Level cleric 4, druid 4, inquisitor 4, paladin 3, ranger 3, shaman 4, spiritualist 4 Range close (25 ft. + 5 ft./2 levels) Targets one creature/level, no two of which can be more than 20 ft. apart This spell functions as _spindrift spritz_, except as noted above. WATERPROOF School abjuration \\[water\\]; Level alchemist 1, bard 1, bloodrager 1, cleric 1, druid 1, magus 1, ranger 1, shaman 1, sorcerer/wizard 1, witch 1 Casting Time 1 standard action Components V, S Range touch Target one touched creature, or one touched object of up to 10 lbs/level Duration 24 hours Saving Throw Will negates (harmless); Spell Resistance yes (harmless) This spell renders a touched object waterproof for the duration of the spell. The object must be no larger than 10 pounds per caster level. The spell protects the object from any mundane liquids (such as alcohol or oil) but not from magically created liquids.\n\nIf this spell is cast on a creature, all of that creature's equipment is rendered waterproof as long as it is carried by the target creature. If the creature drops or discards an item, the item is no longer protected by this spell, even if the targeted creature picks it up later.\n\nMundane combustibles under the effects of this spell still need exposure to air in order to ignite."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "lands-of-water"
-print = "Certain regions of Golarion have a strong connection with water, requiring those who live there to connect with or combat the element. The following are examples of regions closely connected to the element of water, and each presents a new feat intended for characters hailing from or traveling through that region."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "arcadian-ocean"
-print = "The wide Arcadian Ocean is bordered by the continents of Arcadia to the west and Avistan and Garund to the east. Between these distant coasts is the shattered continent of Azlant, which draws explorers and treasure hunters from all over the world. Hurricanes are fierce on the Arcadian Ocean; as a result, spellcasters who can control water and the tides are in high demand. The unending Eye of Abendego remains the fiercest hurricane on the Arcadian Ocean, having proven wholly resistant to magical attempts to tame it."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benthic-spell-metamagic"
-print = "Explorers in the depths of the Arcadian Ocean have learned that deadly pressure can be just as lethal as any flame."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = '''
-You can modify a spell that deals acid, cold, electricity, or fire damage to deal damage through high-pressure water instead. The spell gains the water descriptor, and you can either replace the spell's normal damage with bludgeoning damage or split the spell's damage so that half is bludgeoning and half is of its normal type. Creatures with damage reduction apply their damage reduction to bludgeoning damage from a benthic spell, but the spell counts as bludgeoning and magic for the purposes of bypassing damage reduction.
-
-A benthic spell uses up a spell slot one level higher than the spell's actual level.'''
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "outsea"
-print = "Outsea is a saltwater expanse in a freshwater river of the River Kingdoms, maintained by cunning engineering, an intricate series of locks and gates, and magical spells. Its underwater inhabitants are the descendants of two great aquatic armies once forced to parlay with each other to survive. Merfolk, nagas, sahuagin, tritons, and other aquatic races live in peace alongside one another in Outsea, having shed their racial animosities over centuries of working together to preserve their unusual home."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "brackish-spell-metamagic"
-print = "You can conjure a seawater orb to protect yourself."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = "This feat can be applied only to spells with the water descriptor. You can modify the spell to surround you with a thin sheath of brackish salt water in addition to the spell's normal effect. You gain DR/piercing equal to the spell's level for 1 round after you finish casting the spell. After this round, the water collapses into a briny puddle and the effect ends. A brackish spell does not use up a higher-level spell slot than the spell's actual level."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "the-shackles"
-print = "The Shackles consists of a stretch of land and nearby islands in western Garund. Though little is known of the early history of this region, the Shackles is now a haven for pirates. Originally drawn to the area to prey upon trade between Sargava and Cheliax, the corsairs now raid merchant ships, using their familiarity with the islands and the strange local currents to escape pursuit."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "bilge-rat"
-print = "Keeping a sailing vessel afloat means moving constantly between bright sunlight and darkened holds. You wear an eye patch, out of convenience rather than necessity, to make one of your eyes used to the dark and the other to the light."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = "If you are wearing an eye patch when you are dazzled or blinded as a result of eye damage or a visual stimulus (such as from fireworks or a _glitterdust_ spell), you can remove or switch your eye patch as a move action to favor the eye you had kept covered. Switching your eye patch allows you to ignore the dazzled condition or to reduce the blinded condition to dazzled until the effect ends, at which time you regain the ability to use this feat."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "the-sodden-lands"
-print = "The nations of Lirgen and Yamasa were destroyed by the Eye of Abendego, the massive hurricane that appeared upon Aroden's death more than a century ago. The resulting Sodden Lands are now dominated by boggards, lizardfolk, and other monsters, but ruins of the ancient civilizations that once lived in the region have not been completely erased. Scavengers and treasure hunters remain in the region, eking out a living in the scarred and brutal land in the shadow of the hurricane."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "storm-breaker"
-print = "After the Eye of Abendego, no other storm, magic or mundane, can faze you."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = "You are treated as two sizes larger than your actual size when calculating whether you can be moved by wind or currents, including the vortex and whirlwind special abilities of monsters. If you have at least 11 Hit Dice, you cannot be moved by nonmagical wind unless you so choose."
 
 [[entry]]
 id = "ref/invtalent/castling"
@@ -478,192 +179,6 @@ anchor = "unbalancing-trick"
 print = "The slayer gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
 
 [[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "opening"
-print = "Salamanders are fierce warriors and master smiths, and you wield their might and mastery of metal by birthright."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bonus-feats"
-print = "[Cleave](ref/feat/cleave), Improved Grapple, Improved [Iron Will](ref/feat/iron-will), Iron Will, [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Perception), [Toughness](ref/feat/toughness)."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bonus-spells"
-print = "_Lead blades_ (7th), _make whole_ (10th), _versatile weapon_ (13th), _fire shield_ (warm only) (16th)."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bloodline-powers"
-print = "When you bloodrage, you gain the form and flame of the salamander and the following powers."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "serpent-s-tail"
-print = "At 1st level, your legs twist together into a slithering serpentine tail. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a [tail slap](ref/umr/natural-attacks) natural attack that deals 1d6 points of damage (1d4 if you are Small) + your Strength modifier. At 4th level, your speed is no longer reduced by 10 feet. At 8th level, your tail slap's damage increases to 1d8 (1d6 if you are Small) + your Strength modifier. At 12th level, your reach with your tail slap increases by 5 feet."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "salamander-scales"
-print = "At 4th level, you gain fire resistance 5 and a +1 natural armor bonus to AC. At 8th level, your fire resistance increases to 10 and your natural armor bonus increases to +2. At 16th level, your fire resistance increases to 20 and your natural armor bonus increases to +3."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bloodsmith"
-print = "At 8th level, when entering a bloodrage, you can choose one manufactured weapon you wield, shield you wield, or piece of armor you wear to gain the benefit of _greater magic weapon_ (weapon) or _magic vestment_ (shield or armor). The caster level of this effect is equal to your bloodrager level, and its effects end when your bloodrage ends or when you no longer wear or wield the weapon, shield, or armor."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "scorching-heat"
-print = "At 12th level, your weapons conduct heat. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. You also deal 2d6 points of fire damage per round to any creature you grapple. This does not damage your equipment."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "master-bloodsmith"
-print = "At 16th level, you can affect up to two items simultaneously with your bloodsmith bloodline power. At 20th level, you can affect up to three items."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "essence-of-fire"
-print = "At 20th level, you become immune to fire damage. In addition, your bloodrager damage reduction increases by 5. If you don't have bloodrager damage reduction, you gain DR 10/magic instead. You have these benefits constantly, even while you are not bloodraging."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "salamander-sorcerer-bloodline"
-print = "You are descended from the elemental outsiders known as salamanders. You wield flame as a weapon and a tool, and your smithing skills are unrivaled."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "class-skill"
-print = "Acrobatics."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bonus-spells"
-print = "_Magic weapon_ (3rd), _molten orb_ (5th), _magic vestment_ (7th), _fire shield_ (warm shield) (9th), _fire snake_ (11th), _tar pool_ (13th), _firebrand_ (15th), _wall of lava_ (17th), _meteor swarm_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bonus-feats"
-print = "Cleave, Craft Wondrous Item, Iron Will, Power Attack, Prodigy, Skill Focus (Acrobatics), Skill Focus (Perception), Toughness."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bloodline-arcana"
-print = "The DCs of your sorcerer spells increase by 2 against creatures that are suffering ongoing fire damage."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "bloodline-powers"
-print = "Your salamander blood gives you great skill at crafting, even as it reshapes your form."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "ember"
-print = "At 1st level, when making a [Craft](ref/skill/craft-any) check involving metal, you can expend any number of uses of this ability (up to half your sorcerer level, minimum one use) to gain a circumstance bonus on the check equal to twice the number of uses expended. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "forge-and-fire"
-print = "At 3rd level, you gain [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) as a bonus feat. In addition, whenever you cast a nonpermanent, noninstantaneous spell that improves or enhances a manufactured weapon, you can also give that weapon the _[flaming](ref/magic-enh/flaming)_ special ability for the spell's duration. (This has no effect if the weapon already has the _flaming_ special ability.)"
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "serpent-s-tail"
-print = "At 9th level, you can transform your legs into a slithering serpentine tail as a free action. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap natural attack that deals 1d8 points of damage (1d6 if you are Small) + your Strength modifier. At 15th level, your reach with your tail slap increases by 5 feet. These effects last a number of minutes per day equal to your sorcerer level; the duration does not need to be consecutive, but it must be used in 1-minute increments."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "searing-heat"
-print = "At 15th level, your body becomes as hot as a salamander's. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. In addition, you deal 2d6 points of fire damage per round to any creature you [grapple](ref/rule/grapple). This heat does not damage your equipment. You can activate or deactivate this effect as a free action."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "reforged-flesh"
-print = "At 20th level, you become immune to fire damage and gain DR 10/adamantine and magic."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "lands-of-fire"
-print = "Some parts of Golarion are imbued with fire's power, and natives of these lands learn to draw upon the elemental legacy of their homes. Each region presented below includes a new feat suitable for characters who hail from or are inspired by those regions."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "asuulek-s-mouth"
-print = "The mighty volcano known as Asuulek's Mouth stands in southwestern Osirion. Eruptions are frequent and powerful, raining volcanic bombs for miles around the peak. The wide caldera contains a lava lake engulfed by poisonous, superheated air. The powerful red dragon Asuulek ranges from his home in the peak to scour the land. Despite the volcano's activity and Asuulek's rampages, the area around Asuulek's Mouth is far from lifeless; small communities work its fertile soil while keeping a wary eye on the skies."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "growth-in-ash"
-print = "You're aware that when fire passes, growth can begin."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "benefit"
-print = "When you succeed at a Reflex save to avoid catching on fire, or when you cease taking ongoing fire damage from a spell or effect, you can smear ash on yourself as an immediate action to gain fast healing 1 for 3 rounds. For every Hit Die you have beyond 3, extend the duration of this fast healing by an additional round."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "droskar-s-crag"
-print = '''
-Golarion's highest known volcano, Droskar's Crag, exploded in a catastrophic eruption called the Rending in 3980 ar. Before, the volcano had only a single peak, but now it has two separate peaks called the Hammer and the Anvil. Although many dwarves lived within the mountain prior to the Rending, dwarves today shun the peaks, and its caves are inhabited by monsters. Most of these creatures, such as azers and fire mephits, enjoy the volcano's heat.
-
-Although Droskar's Crag hasn't erupted since the Rending, it still vents gas and smoke, and earthquakes occasionally shake the area. The volcano's flanks are high and cold enough that several glaciers cling to its sides, their constant chill masking the violent heat that still lurks within.'''
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "hammer-guards-the-anvil-teamwork"
-print = "Your allies cover you when your guard is down."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "benefit"
-print = "Creatures threatened by an ally with this feat cannot make attacks of opportunity against you when you pick up an item from the ground, retrieve a stored item, sheathe a weapon, or stand up from prone."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "flume-warrens"
-print = "Nestled in the Darklands below eastern Varisia's rugged Cinderlands is a fiery reach of caverns known as the Flume Warrens—a region that serves as home to warring tribes of azers and salamanders. Explorers have long sought out the Flume Warrens to ferret out hidden secrets of elemental fire, particularly since certain rune-carved stones within can reveal potent methods of both enhancing fire magic and bolstering the fire that makes the blood boil in the veins of a furious bloodrager."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "flumefire-rage"
-print = "Your meditation before a rune-engraved stone in the Flume Warrens unlocks the secret of its blazing flame."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "prerequisites"
-print = "Cha 15; bloodrage class feature, elemental focus class feature, or Varisian Tattoo (evocation) (_Pathfinder Campaign Setting: The Inner Sea World Guide_ 289)."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "benefit"
-print = '''
-When casting an evocation spell that deals fire damage, you can deal +1 point of fire damage per die. If you do, you must succeed at a Fortitude save (DC = 15 + the spell or blast's level) or become fatigued. You cannot use this feat while fatigued or if you cannot become fatigued.
-
-If you are raging (such as when using bloodrage or affected by the _rage_ spell), this damage increases to +2 points per die and you roll twice when attempting the Fortitude save and take the better result. This feat does not otherwise grant you the ability to cast spells while raging.'''
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "osirian-desert"
-print = "One of the largest and least hospitable deserts in the Inner Sea region is the Osirian Desert. The desert's scouring winds and shifting dunes conceal ancient ruins. Although humanoid settlements in the region are rare—mostly sheltering in the desert's few rocky outcroppings—the deep desert is the home of warring clans of savage elementals. Seekers of wisdom leverage ancient pacts between these clans to learn of hidden treasures and eldritch secrets."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "sunblade"
-print = "You can channel your deity's solar wrath through your blade."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "prerequisites"
-print = "Word of Healing, paladin level 5th, worshiper of a deity that grants the Fire or Sun domain."
-
-[[entry]]
-id = "ref/sorcbloodline/salamander"
-anchor = "benefit"
-print = "You can expend a use of lay on hands as a standard action to launch a blast of flame from your weapon. This acts as the kineticist's fire blast (_Pathfinder RPG Occult Adventures_ 15), with an effective kineticist level equal to your paladin level - 4. You do not need a free hand to use this ability, but you must be wielding a manufactured melee weapon. You use your Charisma modifier instead of your Constitution modifier to determine the blast's damage. This blast cannot be modified by infusions or other effects that specifically improve a kineticist's blast, even if you have them from other classes."
-
-[[entry]]
 id = "ref/talent/against-the-wall"
 anchor = "against-the-wall"
 print = "A rogue with this talent is considered to be [flanking](ref/rule/flanking) any opponent adjacent to a stone wall (whether the stone is worked or unworked)."
@@ -736,3 +251,151 @@ At 12th level, genie eidolons lose the resistance evolution gained at 1st level 
 At 16th level, once per day as a standard action, genie eidolons can cast _[cleanse](ref/spell/cleanse)_ or _[greater evolution surge](ref/spell/evolution-surge-greater)_ (CL 16th) on themselves as a [spell-like ability](ref/umr/spell-like-abilities), but only in response to their masters' spoken wish (such as "I wish you were stronger"). The master can make such a wish as a free action.
 
 At 20th level, genie eidolons gain the 20th-level base evolutions of an [elemental](ref/eidolon/elemental) eidolon of any one element.'''
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "opening"
+print = '''
+## Salamander Bloodline
+
+Salamanders are fierce warriors and master smiths, and you wield their might and mastery of metal by birthright.'''
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bonus-feats"
+print = "[Cleave](ref/feat/cleave), [Improved Grapple](ref/feat/improved-grapple), [Improved Iron Will](ref/feat/improved-iron-will), [Iron Will](ref/feat/iron-will), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Perception), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bonus-spells"
+print = "_Lead blades_ (7th), _make whole_ (10th), _versatile weapon_ (13th), _fire shield_ (warm only) (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bloodline-powers"
+print = "When you bloodrage, you gain the form and flame of the [salamander](ref/monster/salamander) and the following powers."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "serpent-s-tail"
+print = "At 1st level, your legs twist together into a slithering serpentine tail. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be [tripped](ref/rule/trip). Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a tail slap [natural attack](ref/umr/natural-attacks) that deals 1d6 points of damage (1d4 if you are Small) + your Strength modifier. At 4th level, your speed is no longer reduced by 10 feet. At 8th level, your tail slap's damage increases to 1d8 (1d6 if you are Small) + your Strength modifier. At 12th level, your reach with your tail slap increases by 5 feet."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "salamander-scales"
+print = "At 4th level, you gain fire [resistance](ref/umr/resistance) 5 and a +1 natural armor bonus to AC. At 8th level, your fire resistance increases to 10 and your natural armor bonus increases to +2. At 16th level, your fire resistance increases to 20 and your natural armor bonus increases to +3."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "bloodsmith"
+print = "At 8th level, when entering a bloodrage, you can choose one manufactured weapon you wield, shield you wield, or piece of armor you wear to gain the benefit of _[greater magic weapon](ref/spell/magic-weapon-greater)_ (weapon) or _[magic vestment](ref/spell/magic-vestment)_ (shield or armor). The caster level of this effect is equal to your bloodrager level, and its effects end when your bloodrage ends or when you no longer wear or wield the weapon, shield, or armor."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "scorching-heat"
+print = "At 12th level, your weapons conduct heat. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. You also deal 2d6 points of fire damage per round to any creature you [grapple](ref/rule/grapple). This does not damage your equipment."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "master-bloodsmith"
+print = "At 16th level, you can affect up to two items simultaneously with your bloodsmith bloodline power. At 20th level, you can affect up to three items."
+
+[[entry]]
+id = "ref/blrgbloodline/salamander"
+anchor = "essence-of-fire"
+print = "At 20th level, you become [immune](ref/umr/immunity) to fire damage. In addition, your bloodrager [damage reduction](ref/rule/damage-reduction) increases by 5. If you don't have bloodrager damage reduction, you gain DR 10/magic instead. You have these benefits constantly, even while you are not bloodraging."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "opening"
+print = "You are descended from the elemental outsiders known as [salamanders](ref/monster/salamander). You wield flame as a weapon and a tool, and your smithing skills are unrivaled."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "class-skill"
+print = "[Acrobatics](ref/skill/acrobatics)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bonus-spells"
+print = "_Magic weapon_ (3rd), _molten orb_ (5th), _magic vestment_ (7th), _fire shield_ (warm shield) (9th), _fire snake_ (11th), _tar pool_ (13th), _firebrand_ (15th), _wall of lava_ (17th), _meteor swarm_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bonus-feats"
+print = "[Cleave](ref/feat/cleave), [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Iron Will](ref/feat/iron-will), [Power Attack](ref/feat/power-attack), [Prodigy](ref/feat/prodigy), [Skill Focus](ref/feat/skill-focus) (Acrobatics), [Skill Focus](ref/feat/skill-focus) (Perception), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bloodline-arcana"
+print = "The DCs of your sorcerer spells increase by 2 against creatures that are suffering ongoing fire damage."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "bloodline-powers"
+print = "Your salamander blood gives you great skill at crafting, even as it reshapes your form."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "ember"
+print = "At 1st level, when making a [Craft](ref/skill/craft-any) check involving metal, you can expend any number of uses of this ability (up to half your sorcerer level, minimum one use) to gain a circumstance bonus on the check equal to twice the number of uses expended. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "forge-and-fire"
+print = "At 3rd level, you gain [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) as a bonus feat. In addition, whenever you cast a nonpermanent, noninstantaneous spell that improves or enhances a manufactured weapon, you can also give that weapon the _[flaming](ref/magic-enh/flaming)_ special ability for the spell's duration. (This has no effect if the weapon already has the _flaming_ special ability.)"
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "serpent-s-tail"
+print = "At 9th level, you can transform your legs into a slithering serpentine tail as a free action. Your speed is reduced by 10 feet (to a minimum of 5 feet), and you can't be tripped. Your footwear melds into your body and is nonfunctional unless it provides a constant bonus and does not need to be activated. You also gain a [tail slap](ref/umr/natural-attacks) natural attack that deals 1d8 points of damage (1d6 if you are Small) + your Strength modifier. At 15th level, your reach with your tail slap increases by 5 feet. These effects last a number of minutes per day equal to your sorcerer level; the duration does not need to be consecutive, but it must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "searing-heat"
+print = "At 15th level, your body becomes as hot as a salamander's. You deal 1d6 additional points of fire damage with natural weapons and melee attacks made with metal weapons. In addition, you deal 2d6 points of fire damage per round to any creature you [grapple](ref/rule/grapple). This heat does not damage your equipment. You can activate or deactivate this effect as a free action."
+
+[[entry]]
+id = "ref/sorcbloodline/salamander"
+anchor = "reforged-flesh"
+print = "At 20th level, you become immune to fire damage and gain DR 10/adamantine and magic."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "opening"
+print = "A phantom with this emotional focus died desperate and panicking—a victim of drowning, suffocation, or some other inexorable and traumatic death. The phantom relives its horrific demise over and over, futilely clawing at its foes to save itself and dragging them down with it. Desperation phantoms often hold power over water, though a phantom that died in a cave-in might display powers that are reminiscent of pressing rock instead. Desperation phantoms eschew coherent forms, usually appearing as a cloud of grasping hands and screaming faces. A blue-gray aura tends to surround these phantoms when they manifest."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and [Escape Artist](ref/skill/escape-artist) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, such a phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "good-saves"
+print = "Reflex and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "combat-reflexes"
+print = "The phantom gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. Furthermore, when the phantom is within its master's consciousness, it grants the benefits of Combat Reflexes to its master (if its master doesn't have that feat)."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "frantic-grip"
+print = "The phantom can add its Dexterity modifier instead of its Strength modifier to its combat maneuver bonus when attempting to [grapple](ref/rule/grapple). When the phantom is below half its total hit points, it gains a +4 bonus on grapple attempts and to its CMD against grapple combat maneuvers."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "aura-of-desperation"
+print = "When the spiritualist reaches 7th level, the phantom can emit a 10-foot-radius aura that fills its foes with the sensation of drowning, suffocation, or another terrible impending death. It can activate this aura as a swift action. Enemies attempting to cast a spell with a verbal component within the aura must succeed at a [concentration](ref/rule/concentration) check (DC = 10 + half the phantom's Hit Dice + the level of the spell being cast) or lose the spell. This is a mind-affecting effect. Deactivating the aura is a free action."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "clutch-of-terror"
+print = "When the spiritualist reaches 12th level, the phantom can summon a mass of hands to grapple an enemy within 60 feet as a standard action. The hands immediately attempt a grapple combat maneuver against the target using the phantom's statistics (including the phantom's CMB), except the hands are collectively considered to be the same size as the target. On following rounds, the hands attempt to maintain the grapple (the hands cannot pin the target, however). Each round that the hands successfully grapple a target, the hands also deal the phantom's normal slam damage to the target. The hands immediately disappear and the effect ends if the hands fail to grapple their target, if the target escapes the grapple or dies, or if the phantom ceases to be manifested. The effect also ends if the phantom uses this ability against a different target. The phantom can use this ability three times per day."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "burst-of-desperation"
+print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can affect itself and the spiritualist with the effects of _[haste](ref/spell/haste)_. The caster level of this effect is equal to the spiritualist's caster level. The phantom or the spiritualist can dismiss this effect as a free action. The duration of this ability must be used all at once, and any of the effect's remaining rounds per day are lost after this ability is dismissed."
