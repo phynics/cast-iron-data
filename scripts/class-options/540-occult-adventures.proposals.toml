@@ -6433,187 +6433,6 @@ anchor = "will-of-the-dead"
 print = "Even undead creatures can be affected by the psychic's mind-affecting spells. The psychic can spend 2 points from her phrenic pool to overcome an undead creature's immunity to mind-affecting effects for the purposes of the linked spell. This ability functions even on mindless undead, but has no effect on creatures that aren't undead. This amplification can be linked only to spells that have the mind-affecting descriptor."
 
 [[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "opening"
-print = "Your family has a connection with the ethereal substance known as ectoplasm, whether from communing with the spirits or battling the spiritual undead. The power of the Ethereal Plane thrums in your mind and pulls at your flesh."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "class-skill"
-print = "Stealth."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bonus-spells"
-print = "_Obscuring mist_ (3rd), _ghost whip_ (5th), _ectoplasmic snare_ (7th), _spirit-bound blade_ (9th), _wall of ectoplasm_ (11th), _ethereal jaunt_ (13th), _ectoplasmic eruption_ (15th), _create demiplane_ (17th), _etherealness_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bonus-feats"
-print = "[Blind-Fight](ref/feat/blind-fight), [Dodge](ref/feat/dodge), [Ectoplasmic Spell](ref/feat/ectoplasmic-spell), [Lingering Spell](ref/feat/lingering-spell), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) (Fly), [Skill Focus](ref/feat/skill-focus) (Stealth), [Spell Focus](ref/feat/spell-focus)."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bloodline-arcana"
-print = "Incorporeal creatures take 75% of the normal amount of damage from your damaging spells, and when incorporeal creatures attempt saving throws against your non-damaging spells, they roll twice and must take the lower result."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bloodline-powers"
-print = "You can control and emit ectoplasm, leaving you less grounded in the physical world."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "entangling-ectoplasm"
-print = '''
-At 1st level, you can create a ball of ectoplasm and hurl it at targets within 30 feet. This ectoplasm acts as a [tanglefoot bag](ref/eq-weapon/tanglefoot-bag) that can also entangle incorporeal creatures.
-
-The ectoplasm dissipates within 1d3 rounds. You can use this ability a number of times per day equal to 3 + your Charisma modifier.'''
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "ectoplasmic-reach"
-print = '''
-At 3rd level, you can exude small tendrils of ectoplasm that can be used to make melee touch attacks as part of a spell with a range of touch. You can make melee touch attacks as if you had an additional 5 feet of reach. You must have a free hand with which to direct the ectoplasm.
-
-This ability does not otherwise increase your threatened area. At 11th level, this additional reach increases to 10 feet. At 17th level, this additional reach increases to 15 feet.'''
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "ectoplasmic-form"
-print = "At 9th level, you can transform into a cloud of ectoplasm. Treat this as _[gaseous form](ref/spell/gaseous-form)_, except that you can fly at a speed of 30 feet, and you can solidify your form sufficiently to carry small objects, though fine manipulation is impossible. You can use this ability for a number of minutes per day equal to your sorcerer level. These minutes need not be consecutive, but must be used in 1-minute increments."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "malevolent-ectoplasm"
-print = "At 15th level, your ectoplasmic tendrils can lash out at creatures around you. Treat this as a _[black tentacles](ref/spell/black-tentacles)_ effect centered on your position, but the tentacles can also grapple ethereal and incorporeal creatures, and they do not affect you (though they still affect your allies). You can use this ability a number of rounds per day equal to your sorcerer level. These rounds need not be consecutive."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "ectoplasmic-body"
-print = "At 20th level, you are more ectoplasm than flesh. You become immune to sneak attacks and critical hits and gain DR 5/slashing."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "psychic-sorcerer-bloodline"
-print = "Psychic power runs thorough your blood, whether it be from a familial predisposition to psychic power or exposure to a powerful psychic phenomenon. Whatever the source of this power, your mind is a dangerous weapon."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "class-skill"
-print = "Sense Motive."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bonus-spells"
-print = "_Mind thrust I_ (3rd), _id insinuation I_ (5th), _ego whip I_ (7th), _intellect fortress I_ (9th), _psychic crush I_ (11th), _mental barrier V_ (13th), _tower of iron will III_ (15th), _bilocation_ (17th), _microcosm_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bonus-feats"
-print = "Focused Spell, Heighten Spell, Intuitive Spell, Iron Will, Logical Spell, Persuasive, Quicken Spell, Skill Focus (Sense Motive), Spell Focus."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bloodline-arcana"
-print = "Your sorcerer spells and spell-like abilities count as psychic instead of arcane. You use thought and emotion components instead of verbal and somatic components when casting your spells."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "bloodline-powers"
-print = "Your psychic powers make you a master mentalist, but your soul struggles with the urge to transcend into a pure thought-form."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "psychic-strike"
-print = "At 1st level, you can overwhelm the minds of those nearby. You can target one creature within 30 feet that you can see; that creature must succeed at a Will saving throw (DC = 10 + 1/2 your sorcerer level + your Charisma modifier) or it takes 1d6 points of damage + 1 point for every 2 sorcerer levels you possess and becomes shaken for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "mental-resistance"
-print = "At 3rd level, your mind blocks attempts to assail it. You gain a +2 bonus on saving throws against mind-affecting effects. At 9th level, this bonus increases to +4."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "undercasting-prodigy"
-print = "Starting at 9th level, whenever you gain a new level of spells, you automatically replace any psychic bloodline spells that can be undercast with the highest-level version you can cast in your list of spells known. For example, at 9th level, you would replace _mind thrust I_, _id insinuation I_, and _ego whip I_ with _mind thrust IV_, _id insinuation III_, and _ego whip II_, respectively, as spells known."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "thoughtsense"
-print = "At 15th level, you can detect the thoughts of others around you, as a constant _thoughtsense_ effect with a range of 30 feet instead of 60 feet."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "true-thought-form"
-print = "At 20th level, you can shed the restrictions of the flesh and become a thought-form—a being that exists independently of its substance. Whenever a creature would kill you, you can attempt to use _mind swap_ against that creature as an immediate action just before dying."
-
-[[entry]]
-id = "ref/sorcbloodline/ectoplasm"
-anchor = "witch-patrons"
-print = "Some witches draw their spells from mysterious patrons connected to the mind or the Ethereal Plane. Such esoteric patrons grant unusual powers for their own strange and inscrutable reasons."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "opening"
-print = "Psychic power runs thorough your blood, whether it be from a familial predisposition to psychic power or exposure to a powerful psychic phenomenon. Whatever the source of this power, your mind is a dangerous weapon."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "class-skill"
-print = "Sense Motive."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "bonus-spells"
-print = "_Mind thrust I_ (3rd), _id insinuation I_ (5th), _ego whip I_ (7th), _intellect fortress I_ (9th), _psychic crush I_ (11th), _mental barrier V_ (13th), _tower of iron will III_ (15th), _bilocation_ (17th), _microcosm_ (19th)."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "bonus-feats"
-print = "[Focused Spell](ref/feat/focused-spell), [Heighten Spell](ref/feat/heighten-spell), [Intuitive Spell](ref/feat/intuitive-spell), [Iron Will](ref/feat/iron-will), [Logical Spell](ref/feat/logical-spell), [Persuasive](ref/feat/persuasive), [Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Sense Motive), [Spell Focus](ref/feat/spell-focus)."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "bloodline-arcana"
-print = "Your sorcerer spells and [spell-like abilities](ref/umr/spell-like-abilities) count as [psychic](ref/rule/psychic-magic) instead of arcane. You use thought and emotion components instead of verbal and somatic components when casting your spells."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "bloodline-powers"
-print = "Your psychic powers make you a master mentalist, but your soul struggles with the urge to transcend into a pure thought-form."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "psychic-strike"
-print = "At 1st level, you can overwhelm the minds of those nearby. You can target one creature within 30 feet that you can see; that creature must succeed at a Will saving throw (DC = 10 + 1/2 your sorcerer level + your Charisma modifier) or it takes 1d6 points of damage + 1 point for every 2 sorcerer levels you possess and becomes [shaken](ref/misc/shaken) for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "mental-resistance"
-print = "At 3rd level, your mind blocks attempts to assail it. You gain a +2 bonus on saving throws against mind-affecting effects. At 9th level, this bonus increases to +4."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "undercasting-prodigy"
-print = "Starting at 9th level, whenever you gain a new level of spells, you automatically replace any psychic bloodline spells that can be undercast with the highest-level version you can cast in your list of spells known. For example, at 9th level, you would replace _mind thrust I_, _id insinuation I_, and _[ego whip I](ref/spell/ego-whip-1)_ with _[mind thrust IV](ref/spell/mind-thrust-4)_, _[id insinuation III](ref/spell/id-insinuation-3)_, and _[ego whip II](ref/spell/ego-whip-2)_, respectively, as spells known."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "thoughtsense"
-print = "At 15th level, you can detect the thoughts of others around you, as a constant _[thoughtsense](ref/umr/thoughtsense)_ effect with a range of 30 feet instead of 60 feet."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "true-thought-form"
-print = "At 20th level, you can shed the restrictions of the flesh and become a thought-form—a being that exists independently of its substance. Whenever a creature would kill you, you can attempt to use _[mind swap](ref/spell/mind-swap)_ against that creature as an immediate action just before dying."
-
-[[entry]]
-id = "ref/sorcbloodline/psychic"
-anchor = "witch-patrons"
-print = "Some witches draw their spells from mysterious patrons connected to the mind or the Ethereal Plane. Such esoteric patrons grant unusual powers for their own strange and inscrutable reasons."
-
-[[entry]]
 id = "ref/spirit/archmage"
 anchor = "opening"
 print = "An archmage spirit is a font of knowledge and arcane power."
@@ -7155,3 +6974,116 @@ print = "At 8th level, the cavalier's weapons are treated as having the cavalier
 id = "ref/order/order-of-the-shroud"
 anchor = "stand-against-darkness"
 print = "At 15th level, the cavalier can take revenge on undead that dare strike him or those he seeks to protect. Whenever an undead creature that is the subject of his challenge hits the cavalier or an adjacent ally with a melee attack, the creature provokes an attack of opportunity from the cavalier. The cavalier gains a +2 morale bonus on attacks of opportunity provoked as a result of this ability. If an undead subject of the cavalier's challenge threatens a critical hit against the cavalier, the cavalier gains a deflection bonus equal to his Charisma modifier against the confirmation roll. This bonus functions as a supernatural ability."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "opening"
+print = "Your family has a connection with the ethereal substance known as ectoplasm, whether from communing with the spirits or battling the spiritual undead. The power of the Ethereal Plane thrums in your mind and pulls at your flesh."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "class-skill"
+print = "[Stealth](ref/skill/stealth)."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "bonus-spells"
+print = "_Obscuring mist_ (3rd), _ghost whip_ (5th), _ectoplasmic snare_ (7th), _spirit-bound blade_ (9th), _wall of ectoplasm_ (11th), _ethereal jaunt_ (13th), _ectoplasmic eruption_ (15th), _create demiplane_ (17th), _etherealness_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "bonus-feats"
+print = "[Blind-Fight](ref/feat/blind-fight), [Dodge](ref/feat/dodge), [Ectoplasmic Spell](ref/feat/ectoplasmic-spell), [Lingering Spell](ref/feat/lingering-spell), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) (Fly), [Skill Focus](ref/feat/skill-focus) (Stealth), [Spell Focus](ref/feat/spell-focus)."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "bloodline-arcana"
+print = "Incorporeal creatures take 75% of the normal amount of damage from your damaging spells, and when incorporeal creatures attempt saving throws against your non-damaging spells, they roll twice and must take the lower result."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "bloodline-powers"
+print = "You can control and emit ectoplasm, leaving you less grounded in the physical world."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "entangling-ectoplasm"
+print = "At 1st level, you can create a ball of ectoplasm and hurl it at targets within 30 feet. This ectoplasm acts as a [tanglefoot bag](ref/eq-weapon/tanglefoot-bag) that can also entangle incorporeal creatures. The ectoplasm dissipates within 1d3 rounds. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "ectoplasmic-reach"
+print = '''
+At 3rd level, you can exude small tendrils of ectoplasm that can be used to make melee touch attacks as part of a spell with a range of touch. You can make melee touch attacks as if you had an additional 5 feet of reach. You must have a free hand with which to direct the ectoplasm.
+
+This ability does not otherwise increase your threatened area. At 11th level, this additional reach increases to 10 feet. At 17th level, this additional reach increases to 15 feet.'''
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "ectoplasmic-form"
+print = "At 9th level, you can transform into a cloud of ectoplasm. Treat this as _[gaseous form](ref/spell/gaseous-form)_, except that you can fly at a speed of 30 feet, and you can solidify your form sufficiently to carry small objects, though fine manipulation is impossible. You can use this ability for a number of minutes per day equal to your sorcerer level. These minutes need not be consecutive, but must be used in 1-minute increments."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "malevolent-ectoplasm"
+print = "At 15th level, your ectoplasmic tendrils can lash out at creatures around you. Treat this as a _[black tentacles](ref/spell/black-tentacles)_ effect centered on your position, but the tentacles can also grapple ethereal and incorporeal creatures, and they do not affect you (though they still affect your allies). You can use this ability a number of rounds per day equal to your sorcerer level. These rounds need not be consecutive."
+
+[[entry]]
+id = "ref/sorcbloodline/ectoplasm"
+anchor = "ectoplasmic-body"
+print = "At 20th level, you are more ectoplasm than flesh. You become immune to sneak attacks and critical hits and gain DR 5/slashing."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "opening"
+print = "Psychic power runs thorough your blood, whether it be from a familial predisposition to psychic power or exposure to a powerful psychic phenomenon. Whatever the source of this power, your mind is a dangerous weapon."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "class-skill"
+print = "[Sense Motive](ref/skill/sense-motive)."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "bonus-spells"
+print = "_Mind thrust I_ (3rd), _id insinuation I_ (5th), _ego whip I_ (7th), _intellect fortress I_ (9th), _psychic crush I_ (11th), _mental barrier V_ (13th), _tower of iron will III_ (15th), _bilocation_ (17th), _microcosm_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "bonus-feats"
+print = "[Focused Spell](ref/feat/focused-spell), [Heighten Spell](ref/feat/heighten-spell), [Intuitive Spell](ref/feat/intuitive-spell), [Iron Will](ref/feat/iron-will), [Logical Spell](ref/feat/logical-spell), [Persuasive](ref/feat/persuasive), [Quicken Spell](ref/feat/quicken-spell), [Skill Focus](ref/feat/skill-focus) (Sense Motive), [Spell Focus](ref/feat/spell-focus)."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "bloodline-arcana"
+print = "Your sorcerer spells and [spell-like abilities](ref/umr/spell-like-abilities) count as [psychic](ref/rule/psychic-magic) instead of arcane. You use thought and emotion components instead of verbal and somatic components when casting your spells."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "bloodline-powers"
+print = "Your psychic powers make you a master mentalist, but your soul struggles with the urge to transcend into a pure thought-form."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "psychic-strike"
+print = "At 1st level, you can overwhelm the minds of those nearby. You can target one creature within 30 feet that you can see; that creature must succeed at a Will saving throw (DC = 10 + [1/2](ref/misc/fractions-and-rounding) your sorcerer level + your Charisma modifier) or it takes 1d6 points of damage + 1 point for every 2 sorcerer levels you possess and becomes [shaken](ref/misc/shaken) for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "mental-resistance"
+print = "At 3rd level, your mind blocks attempts to assail it. You gain a +2 bonus on saving throws against mind-affecting effects. At 9th level, this bonus increases to +4."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "undercasting-prodigy"
+print = "Starting at 9th level, whenever you gain a new level of spells, you automatically replace any psychic bloodline spells that can be undercast with the highest-level version you can cast in your list of spells known. For example, at 9th level, you would replace _mind thrust I_, _id insinuation I_, and _[ego whip I](ref/spell/ego-whip-1)_ with _[mind thrust IV](ref/spell/mind-thrust-4)_, _[id insinuation III](ref/spell/id-insinuation-3)_, and _[ego whip II](ref/spell/ego-whip-2)_, respectively, as spells known."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "thoughtsense"
+print = "At 15th level, you can detect the thoughts of others around you, as a constant _[thoughtsense](ref/umr/thoughtsense)_ effect with a range of 30 feet instead of 60 feet."
+
+[[entry]]
+id = "ref/sorcbloodline/psychic"
+anchor = "true-thought-form"
+print = "At 20th level, you can shed the restrictions of the flesh and become a thought-form—a being that exists independently of its substance. Whenever a creature would kill you, you can attempt to use _[mind swap](ref/spell/mind-swap)_ against that creature as an immediate action just before dying."

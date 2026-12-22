@@ -16,3 +16,24 @@ ref/discipline/warp	planar-scent	print	Verified against the bounded warp print s
 ref/discipline/warp	rift-reach	print	Verified against the bounded warp print scope, p. 23.
 ref/discipline/warp	sidestep	print	Verified against the bounded warp print scope, p. 23.
 ref/discipline/warp	turn-aside	print	Verified against the bounded warp print scope, p. 23.
+ref/blrgbloodline/naga	opening	print	Printed text matches the import.
+ref/blrgbloodline/naga	bonus-feats	print	Printed text matches the import.
+ref/blrgbloodline/naga	bonus-spells	print	Print's wording and order.
+ref/blrgbloodline/naga	bloodline-powers	print	Printed text matches the import.
+ref/blrgbloodline/naga	serpent-fangs	print	Print gives the same damage at 8th level as the import, with the same Small case.
+ref/blrgbloodline/naga	serpentine-swim	print	Print's wording and order.
+ref/blrgbloodline/naga	naga-defenses	print	Print's wording and order.
+ref/blrgbloodline/naga	poison-fangs	print	The import abbreviates Constitution and drops the equal sign; the formula, the half and the save are the same.
+ref/blrgbloodline/naga	naga-form	print	The import has no page reference; the naga shape III form and its level match print.
+ref/blrgbloodline/naga	naga-thoughts	print	Print's wording and order.
+ref/sorcbloodline/naga	opening	print	Printed text matches the import.
+ref/sorcbloodline/naga	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/naga	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/naga	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/naga	bloodline-arcana	print	Print and the import give the same rule and the same number, +2 to the DC.
+ref/sorcbloodline/naga	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/naga	vanishing	print	Print's wording and order.
+ref/sorcbloodline/naga	naga-resistances	print	Print's wording and order.
+ref/sorcbloodline/naga	ensnaring-eyes	print	Print's wording and order.
+ref/sorcbloodline/naga	cast-without-hands	print	Print's wording and order.
+ref/sorcbloodline/naga	power-of-the-naga	print	Print's wording and order.

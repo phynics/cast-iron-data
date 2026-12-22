@@ -1,163 +1,6 @@
 # The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
 
 [[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "opening"
-print = "Hags interbreed with other races frequently, and those children who escape their grasp may pass their heritage on to later generations before it reemerges. The potent humors that accompany hag blood are better suited to a bloodrager's ferocity than to traditional spellcasting."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "bonus-feats"
-print = "[Blind-Fight](ref/feat/blind-fight), [Deceitful](ref/feat/deceitful), [Great Fortitude](ref/feat/great-fortitude), [Improved Natural Attack](ref/feat/improved-natural-attack), [Intimidating Prowess](ref/feat/intimidating-prowess), [Mother's Gift](ref/feat/mothers-gift)."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "bonus-spells"
-print = "_chill touch_ (7th), _blindness/deafness_ (10th), _bestow curse_ (13th), _charm monster_ (16th)."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "bloodline-powers"
-print = "While bloodraging, you manifest the physical power and arcane corruption of your hag ancestor."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "evil-eye"
-print = "At 1st level, you can curse an opponent with a wicked glance. As a standard action, you can afflict one target within 30 feet that you can see, causing it to take a -2 penalty to AC and on attack rolls for 1 round per class level or until the target hits you with an attack. The target can negate this effect with a successful Will saving throw (DC = 10 + half your bloodrager level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "hag-fortitude"
-print = "At 4th level, you become immune to mundane and magical diseases. At 8th level, you also become immune to poison."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "hag-transformation"
-print = "At 12th level, your form grows more twisted and powerful while bloodraging, but clumsy, blind aggression clouds your mind. Your morale bonus to Strength increases by 2, and you gain [low-light vision](ref/rule/low-light-vision) and [darkvision](ref/rule/darkvision) (60 feet), but you take a -2 penalty to both Dexterity and Wisdom for the duration of your bloodrage. At 16th level, you apply your morale bonus on Will saving throws while bloodraging to Fortitude and Reflex saving throws against spells and [spell-like abilities](ref/umr/spell-like-abilities)."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "covenguard"
-print = "At 16th level, you can cast _[bestow curse](ref/spell/bestow-curse)_ three times per day as a [spell-like ability](ref/umr/spell-like-abilities). You count as a hag for the purposes of joining a coven; the coven must contain at least one hag."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "curse-conduit"
-print = "At 20th level, you gain immunity to negative energy damage and all spells with the curse descriptor. Whenever you confirm a critical hit with a melee weapon, you can immediately target your opponent with a _[bestow curse](ref/spell/bestow-curse)_ spell or [spell-like ability](ref/umr/spell-like-abilities) as a free action."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "hexbreaker-magus-archetype"
-print = "Hexbreakers—sometimes called witch-hammers for their proclivity toward warhammers—have borne witness to the damage of unrestrained arcane power and hone their own arcane arts to battle such abuse. They train themselves to shatter the curses and dark transformations that can haunt others for a lifetime."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "repel-curse"
-print = '''
-At 4th level, a hexbreaker has the chance to protect others from being cursed. As an immediate action when a spell with the curse descriptor or a curse-style effect (such as a witch's evil eye or misfortune hex or a sea hag's evil eye) targets a creature within 30 feet of him, a hexbreaker can spend 1 point from his arcane pool to attempt to dispel that effect, as if he had cast _remove curse_. This ability has no effect on ongoing effects, such as a sea hag's horrific appearance or a pugwampi's unluck aura.
-
-The magus adds _remove curse_ to his spell list as a 3rd-level spell and adds _break enchantment_ as a 4th-level spell.
-
-This replaces spell recall.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "counter-curse"
-print = '''
-At 11th level, whenever a hexbreaker successfully dispels a curse effect or spell with the curse descriptor using his repel curse ability, he can immediately spend 2 points from his arcane pool to reflect the spell back on the original caster. This otherwise functions as _spell turning_.
-
-This replaces improved spell recall.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "hexbreaker-arcana"
-print = '''
-A hexbreaker can select from the following arcana in addition to those normally available.
-
-_Improved Remove Curse (Su):_ The hexbreaker can spend additional points from his arcane pool to improve his ability to remove a curse. Each point spent while casting _remove curse_ or _break enchantment_ grants a +2 bonus to his caster level check. He can use this arcana after rolling the caster level check, but only before the results are revealed. This can be used with the hexbreaker's repel curse and counter curse abilities.
-
-_Wracking Dispel (Su):_ Whenever the hexbreaker successfully dispels a spell using _break enchantment_, _dispel magic_, or _remove curse_, he can expend 1 point from his arcane pool to wrack the original caster with pain, dealing 1d4 points of damage per spell level of the effect dispelled. If the target succeeds at a Will save (DC = 15 + the level of the spell dispelled + the hexbreaker's Intelligence modifier) it takes only 1 point of damage per spell level. The hexbreaker cannot target the same caster more than once per round with this ability, regardless of how many effects he dispels.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "magus-arcana"
-print = "The following magus arcana complement the hexbreaker: bane blade, dispelling strike, disruptive, lingering pain, spellbreaker, and reflection."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "malice-binder-investigator-archetype"
-print = "A lock of hair, a bit of blood, even a footprint is enough to grant a wily witch hunter an edge. Malice binders often rise from the ranks of the common folk rather than from wealthy nobles or the church. Their magic is old and crude, but devastatingly effective against those they hunt."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "witch-lore"
-print = '''
-Malice binders hunt and kill those who would plague the world with supernatural power. A malice binder can use inspiration on Knowledge (arcana), Spellcraft, Sleight of Hand, and Survival checks without expending a use of inspiration, provided he is trained in the skill, rather than on any Knowledge and Linguistics checks. He can later spend an investigator talent to gain the ability to use inspiration on any Knowledge and Linguistics checks.
-
-This alters inspiration.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "take-a-bit"
-print = '''
-The malice binder gains Improved Steal as a bonus feat at 1st level. At 3rd level, he can use inspiration to improve a steal combat maneuver check by spending one use of inspiration rather than two.
-
-This replaces trapfinding and trap sense.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "fettering"
-print = '''
-A malice binder forgoes alchemy for the study of sympathetic magic that allows him to hinder foes. Fetters rely on the magical resonance of creatures capable of casting spells (spellcasters and creatures with spell-like abilities) which saturates even their hair and clothing. Fetters cannot target a creature with no magical ability. The malice binder knows one fetter at 1st level and gains another at 4th level and every 2 levels thereafter.
-
-Every fetter requires a token taken from his desired target: a few hairs, a lost tooth, nail clippings, a scrap of clothing, or a small treasured possession with some significance. An investigator can obtain a single token in any of the following ways: a successful Sleight of Hand check against an unsuspecting target, a successful steal combat maneuver, or a successful Perception check (DC = 15 + the creature's CR) to search an area his target occupied for at least 2 hours. Malice binders can search such a location for additional tokens, but each subsequent Perception check increases the DC by 5, regardless of success or failure. Tokens rely on the magic that clings to spellcasters and creatures with spell-like abilities; they must be carefully preserved as soon as they are recovered and before they can be used. Preparing a token requires a move action, and a malice binder can maintain one prepared token per class level. Each token can be used only to power a fetter targeting the creature it came from, and it is consumed in the process. At 7th level, the malice binder can instead prepare a token as a swift action.
-
-The DC to resist a fetter is equal to 10 + half the investigator's class level + the investigator's Charisma bonus. Activating a fetter is a standard action that provokes attacks of opportunity, and unless otherwise stated the target must be within 30 feet, plus 5 feet per 2 levels. Once a creature has been the target of a specific fetter, it is immune to that effect for 24 hours.
-
-This replaces alchemy.
-
-_Divine Dread (Su):_ Binding a token to a holy symbol anathema to the target fills the creature with supernatural dread, imposing the shaken condition for 1 round per class level. At 6th level, the target is frightened instead. At 11th level, the target becomes panicked instead. On a successful Will saving throw, the target is instead shaken for a single round.
-
-_Hexing Shield (Su):_ By placing a token between two shiny copper coins and then putting them in a creature's mouth, the malice binder can ward himself or others. This fetter grants whoever holds it in his mouth a +2 resistance bonus on Will saving throws against the target's spells, supernatural abilities, and spell-like abilities. The fetter lasts 10 minutes per class level, but whoever holds it in his mouth cannot eat, drink, speak, or cast spells with verbal components without ending the effect early. At 4th level and every 3 levels thereafter, the resistance bonus granted improves by 1, to a maximum of +8 at 19th level. The malice binder can have only one hexing shield active at a time.
-
-_Incapacitate (Su):_ By rubbing soot into a token, the malice binder clouds his target's senses or stifles the target's tongue. This fetter deafens or silences the target for 1 round per 2 class levels (minimum 1 round). Silenced creatures cannot speak or cast spells with verbal components, but they are otherwise unrestricted from making sounds. At 6th level, a malice binder can either blind his target or both silence and deafen it. On a successful Will saving throw, the target is instead dazzled for a single round.
-
-_Repulse (Su):_ By binding a token to a bit of rancid meat, the malice binder can impede his target's approach. Once activated, this fetter forces its target to spend twice the normal amount of movement to approach the fetter while within range of its effect; it does not affect the target's ability to move away. At 11th level, the fetter's target cannot physically approach within 10 feet of the fetter, as if affected by a _repulsion_ spell. This fetter remains active for 1 minute per class level and can be handed to another creature or left somewhere to ward against a witch's entry. A target can overcome this effect with a successful Will saving throw when the fetter is first activated.
-
-_Salting Wounds (Su):_ The malice binder can rub salt into a wound—his own or that of an adjacent ally—treating the wound as a token to protect the injured creature from the danger that threatens it. This fetter grants a +2 deflection bonus to AC against attacks from the creature that caused the original wound, which is treated as the fetter's target for the purposes of how often it can be used. At 5th level and every 5 levels thereafter, the deflection bonus to AC increases by 1, to a maximum of +6 at 20th level. This fetter is painful to whom it protects, sickening the protected creature while the fetter remains in effect.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "shackle"
-print = '''
-Binding a token to manacles or a length of rope causes the restraints to fly out and entangle the target. A target can avoid this fetter with a successful Reflex save. An entangled target can attempt to escape as a standard action with either an Escape Artist check or a combat maneuver check using the same DC as the initial saving throw. Using masterwork manacles in this fetter increases the escape DC by 2.
-
-_Temptation (Su):_ Anointing a token with incense or scented oils creates a supernaturally appealing object to attract a target's attention. Once activated, this fetter lasts for 1 minute per class level. If the target approaches within the fetter's area of effect, it is compelled to approach the fetter and pick it up; the compulsion can be negated with a successful Will save. This effect ends immediately if the target picks up the fetter or the fetter moves more than 30 feet plus 5 feet per 2 levels away from the target. At 11th level, the fetter fascinates its target once picked up, affecting it as if by the spell _hypnotism_ for 1 round per class level; this fetter is not limited by the target's Hit Dice.
-
-_Witch Compass (Su):_ Placing a token on top of a compass causes the needle to point toward the malice binder's target for 1 hour per class level, granting a +10 circumstance bonus on Survival checks to track that creature. The target must be within 1 mile per class level, or else the needle spins aimlessly.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "wrack"
-print = "The binder can drive an iron nail through a token to leave his target sickened with pain until the end of the malice binder's next turn. At 6th level, the target is instead staggered until the end of the malice binder's next turn. The target can negate this fetter with a successful Fortitude save. For this fetter, a binder can use a clear footprint as a token; finding an appropriate footprint requires a successful Survival skill check to track the target."
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "take-a-bit-more"
-print = '''
-At 8th level, taking a bit of clothing or hair to use as a token becomes second nature for the malice binder. He gains Quick Steal as a bonus feat. When attempting to steal a token, he gains a +2 competence bonus on combat maneuver checks.
-
-This replaces poison resistance.'''
-
-[[entry]]
-id = "ref/blrgbloodline/hag"
-anchor = "witch-trapper"
-print = '''
-Beginning at 11th level, whenever the malice binder would gain a fetter, he can instead select a ranger trap (_Pathfinder RPG Ultimate Magic_ 64), treating his investigator level as his ranger level for the purpose of determining the trap's effect.
-
-This replaces poison immunity.'''
-
-[[entry]]
 id = "ref/discipline/hag-called"
 anchor = "opening"
 print = "A [hag's](ref/family/hag) call echoes through your mind like a siren's song, enticing you to surrender and become something horrible. Even after you've resisted the call or even killed your hag mother, those echoes remain, shaping your mind into something else and telling you who you were meant to be. While you're almost certainly a [changeling](ref/race/changeling), you might be a latent psychic who came into accidental psychic contact with a hag's call through a changeling associate, or your dreams might have long been infested by a night hag's machinations."
@@ -268,3 +111,51 @@ print = '''
 Special patron categories listed on page 15 swap out the spells normally provided by a patron theme at specific levels, and grant a specific hex and drawback at 1st level. These categories are limited in the patron themes they can provide; their witches must select from one of the four listed for each entry.
 
 Your powers hail from an incomprehensible being from beyond the stars, whose motivations and needs erode your psyche. You gain the [unnerve beasts](ref/hex/unnerve-beasts) hex at 1st level, but you take a -2 penalty on saving throws against confusion and emotion effects and are affected by such effects for at least 1 round even on a successful saving throw. _Available Patron Themes:_ [Insanity](ref/patron/insanity), [Occult](ref/patron/occult), [Stars](ref/patron/stars), [Transformation](ref/patron/transformation); 2nd—_lesser confusion_, 8th—_dreadscape_, 10th—_compelling rant_.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "opening"
+print = '''
+## Hag Bloodline
+
+[Hags](ref/family/hag) interbreed with other races frequently, and those children who escape their grasp may pass their heritage on to later generations before it reemerges. The potent humors that accompany hag blood are better suited to a bloodrager's ferocity than to traditional spellcasting.'''
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "bonus-feats"
+print = "[Blind-Fight](ref/feat/blind-fight), [Deceitful](ref/feat/deceitful), [Great Fortitude](ref/feat/great-fortitude), [Improved Natural Attack](ref/feat/improved-natural-attack), [Intimidating Prowess](ref/feat/intimidating-prowess), [Mother's Gift](ref/feat/mothers-gift)."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "bonus-spells"
+print = "_chill touch_ (7th), _blindness/deafness_ (10th), _bestow curse_ (13th), _charm monster_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "bloodline-powers"
+print = "While bloodraging, you manifest the physical power and arcane corruption of your hag ancestor."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "evil-eye"
+print = "At 1st level, you can curse an opponent with a wicked glance. As a standard action, you can afflict one target within 30 feet that you can see, causing it to take a –2 penalty to AC and on attack rolls for 1 round per class level or until the target hits you with an attack. The target can negate this effect with a successful Will saving throw (DC = 10 + half your bloodrager level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "hag-fortitude"
+print = "At 4th level, you become immune to mundane and magical diseases. At 8th level, you also become immune to poison."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "hag-transformation"
+print = "At 12th level, your form grows more twisted and powerful while bloodraging, but clumsy, blind aggression clouds your mind. Your morale bonus to Strength increases by 2, and you gain [low-light vision](ref/rule/low-light-vision) and [darkvision](ref/rule/darkvision) (60 feet), but you take a –2 penalty to both Dexterity and Wisdom for the duration of your bloodrage. At 16th level, you apply your morale bonus on Will saving throws while bloodraging to Fortitude and Reflex saving throws against spells and [spell-like abilities](ref/umr/spell-like-abilities)."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "covenguard"
+print = "At 16th level, you can cast _[bestow curse](ref/spell/bestow-curse)_ three times per day as a [spell-like ability](ref/umr/spell-like-abilities). You count as a hag for the purposes of joining a coven; the coven must contain at least one hag."
+
+[[entry]]
+id = "ref/blrgbloodline/hag"
+anchor = "curse-conduit"
+print = "At 20th level, you gain immunity to negative energy damage and all spells with the curse descriptor. Whenever you confirm a critical hit with a melee weapon, you can immediately target your opponent with a _[bestow curse](ref/spell/bestow-curse)_ spell or [spell-like ability](ref/umr/spell-like-abilities) as a free action."

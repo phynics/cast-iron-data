@@ -76,21 +76,6 @@ anchor = "alternate-natural-attacks"
 print = "Gore (P), hoof (B), slam (B)."
 
 [[entry]]
-id = "ref/aspect/deinonychus"
-anchor = "opening"
-print = "The deinonychus is adept at racing from ambush to deliver grievous wounds with its talons. This aspect infuses the shifter with an enhanced ability to surprise foes and strike first in battle."
-
-[[entry]]
-id = "ref/aspect/deinonychus"
-anchor = "minor-form"
-print = "You gain a +2 bonus on Initiative checks. This bonus increases to +4 at 8th level and +6 at 15th level."
-
-[[entry]]
-id = "ref/aspect/deinonychus"
-anchor = "major-form"
-print = "Your shape changes to that of a [deinonychus](ref/monster/dinosaur-deinonychus). While in this form, you gain a base speed of 60 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks), and two talon attacks (your talon attacks can use your shifter claws damage), and [pounce](ref/umr/pounce). At 8th level, you gain two foreclaw attacks (these attacks cannot use your shifter claws damage) and a +4 racial bonus on Acrobatics checks. At 15th level, you gain a +1 dodge bonus to AC and [Spring Attack](ref/feat/spring-attack) as a bonus feat."
-
-[[entry]]
 id = "ref/aspect/falcon"
 anchor = "opening"
 print = "The falcon senses all and has the speed to hunt down even the most elusive prey. Those who take this aspect gain enhanced abilities to perceive and reconnoiter the wilderness—little escapes this shifter's attention."
@@ -1511,3 +1496,28 @@ print = "The slayer gains a +5 bonus on Acrobatics checks to move on narrow surf
 id = "ref/slayertalent/toxin-training"
 anchor = "toxin-training"
 print = "The slayer builds resistance to certain poisons over time. Each time he chooses this talent, he chooses one ability score. He gains a +4 bonus on saving throws against poisons that deal damage to the chosen ability score. The slayer can choose this talent multiple times. Each time he does, he chooses a new ability score and gains the bonus on saves against poisons that target that ability. The slayer must be at least 4th level and have the [poison use](ref/slayertalent/poison-use) talent to select this talent."
+
+[[entry]]
+id = "ref/aspect/deinonychus"
+anchor = "opening"
+print = "The deinonychus is adept at racing from ambush to deliver grievous wounds with its talons. This aspect infuses the shifter with an enhanced ability to surprise foes and strike first in battle."
+
+[[entry]]
+id = "ref/aspect/deinonychus"
+anchor = "minor-form"
+print = "You gain a +2 bonus on Initiative checks. This bonus increases to +4 at 8th level and +6 at 15th level."
+
+[[entry]]
+id = "ref/aspect/deinonychus"
+anchor = "major-form"
+print = "Your shape changes to that of a [deinonychus](ref/monster/dinosaur-deinonychus). While in this form, you gain a base speed of 60 feet, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent) (30 feet), a [bite attack](ref/umr/natural-attacks) (1d8 damage), and two talon attacks (1d8 damage; your talon attacks can use your shifter claws damage), and [pounce](ref/umr/pounce). At 8th level, you gain two foreclaw attacks (1d4 damage; these attacks cannot use your shifter claws damage) and a +4 racial bonus on Acrobatics checks. At 15th level, you gain a +1 dodge bonus to AC and [Spring Attack](ref/feat/spring-attack) as a bonus feat."
+
+[[entry]]
+id = "ref/aspect/deinonychus"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/deinonychus"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), talon (S)."

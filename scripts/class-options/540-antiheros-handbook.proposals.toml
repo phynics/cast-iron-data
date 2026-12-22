@@ -102,3 +102,56 @@ When the spiritualist reaches 18th level, as an immediate action when fully mani
 id = "ref/emotionalfocus/suffering"
 anchor = "willing-martyr"
 print = "When the spiritualist reaches 17th level, the phantom begins to anticipate when the spiritualist or her allies would fall into grave bodily danger and can take those wounds itself. Whenever the phantom is fully manifested and the spiritualist or an ally is reduced to one-quarter or fewer hit points, as long as the phantom is within 30 feet, it must take any hit point damage or ability score damage in place of the injured spiritualist or ally. This hit point damage or ability score damage bypasses the phantom's defensive abilities (although it is still subject to the defensive abilities of the originally targeted spiritualist or ally) and afflicts the phantom as it would the spiritualist or ally. After the phantom becomes the target of one attack or effect in place of the injured spiritualist or ally, the spiritualist can command the phantom to suppress this ability as a free action. Reactivating this ability is a swift action."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "opening"
+print = '''
+## Martyred Bloodline
+
+One of your ancestors paid the ultimate price for her beliefs. This distant relative martyred herself out of a devout dedication to some specific cause, and that sacrifice has infused you with power that you can use for good—or for ill. When you bloodrage, an inspiring fury conjures echoes of your forebear's incredible determination and selfless dedication, both offering you protection and amplifying your ability to punish any who dare incur your wrath.'''
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "bonus-feats"
+print = "[Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance), [Heroic Defiance](ref/feat/heroic-defiance), [Heroic Recovery](ref/feat/heroic-recovery), [Leadership](ref/feat/leadership), [Persuasive](ref/feat/persuasive), [Toughness](ref/feat/toughness)."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "bonus-spells"
+print = "_Endure elements_ (7th), _surmount affliction_ (10th), _heroism_ (13th), _blessing of fervor_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "bloodline-powers"
+print = "When you bloodrage, you channel the power of your ancestor's self-sacrifice to urge yourself and your allies on to greater feats of strength than would otherwise be possible."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "ancestral-strikes"
+print = "At 1st level, three times per day as a swift action, you can imbue your melee attacks with a measure of your ancestor's power. For 1 round, your melee attacks deal 1d6 additional points of good-aligned damage if you are good, or they deal 1d6 additional points of evil-aligned damage if you are evil. If you are neutral, you must choose which type of damage this ability deals when you choose this bloodline, and the decision cannot be changed later. At 8th level, you can use this ability up to five times per day. At 20th level, all your melee attacks deal this additional damage, and you don't need to activate this ability."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "martyr-s-resistances"
+print = "At 4th level, you gain fire [resistance](ref/umr/resistance) 5 and you gain a +2 bonus on saving throws against fear and pain effects (_Ultimate Magic_ 138). At 8th level, your fire resistance increases to 10, and the bonus on saving throws against fear and pain effects increases to +4."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "forebear-s-reserves"
+print = "At 8th level, you can reroll a saving throw once during a bloodrage. You must decide to use this ability after the die is rolled but before the GM reveals the result. You must take the second result, even if it's worse."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "ancestral-champion"
+print = "At 12th level, when your ancestral strikes target a creature whose alignment is opposite to the type of damage the strikes deal, your ancestral strikes instead deal 2d6 additional points of damage of that type."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "sacrificial-exchange"
+print = "At 16th level, as a swift action once per day while you are bloodraging, you can take a –2 penalty to Armor Class to grant one ally within 30 feet a +4 morale bonus to one ability score. (This penalty to your AC stacks with the penalty from your bloodrage.) The penalty and bonus last for the duration of your bloodrage. At 20th level, the penalty this ability imposes changes to –4, and the ally's bonus increases to +6."
+
+[[entry]]
+id = "ref/blrgbloodline/martyred"
+anchor = "eternal-martyr"
+print = "Your ancestor's sacrifice transcends time and space, keeping you alive when you otherwise shouldn't be and sanctifying your form. At 20th level, your ancestor's act of martyrdom infuses your spirit. You become immune to death effects. Material components for spells and effects to bring you back to life (such as _[raise dead](ref/spell/raise-dead)_ or _[resurrection](ref/spell/resurrection)_) cost half as much as normal. Your body cannot be turned into an undead creature, as though you were affected by a permanent _[hallow](ref/spell/hallow)_ effect (caster level = your bloodrager level). You have these benefits constantly, even while not bloodraging."

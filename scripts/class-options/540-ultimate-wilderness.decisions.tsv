@@ -90,3 +90,8 @@ ref/eidolon/plant	opening	print	Use the Plant Eidolon Subtype opening, excluding
 ref/shamanspirit/wood	bloody-roots	print	Ultimate Wilderness p. 94 prints (Sp). The separately presented Heroes of the Wild text prints (Su).
 ref/shamanspirit/wood	wood-shaman-spirit	print	Retain Heroes of the Wild pp. 26–27 as a separate, untyped variant with its original Wisdom modifiers and ability types.
 ref/order/order-of-the-green	order-of-the-green-cavalier-order	print	Preserve the earlier Heroes of the Wild p. 13 text separately, including the alternate Challenge result selection and Class Skills prey types.
+ref/aspect/deinonychus	opening	print	Printed text matches the import.
+ref/aspect/deinonychus	minor-form	print	The import has the same bonuses at the same levels.
+ref/aspect/deinonychus	major-form	print	A later printing of Ultimate Wilderness gives the damage dice; owner ruling 68 keeps the revised text. A later printing of Ultimate Wilderness gives the damage dice; owner ruling 68 keeps the revised text.
+ref/aspect/deinonychus	functions-as	print	Printed text matches the import.
+ref/aspect/deinonychus	alternate-natural-attacks	print	Printed text matches the import.

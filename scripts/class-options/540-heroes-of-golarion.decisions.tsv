@@ -42,3 +42,34 @@ ref/aspect/peafowl	opening	print	The import gives the Alternate Natural Attacks 
 ref/aspect/peafowl	minor-form	print	Print's wording and order.
 ref/aspect/peafowl	major-form	print	The word "natural" of the import stands in its line for the alternate natural attacks; print has that rule in its introduction.
 ref/aspect/peafowl	functions-as	print	Printed text matches the import.
+ref/blrgbloodline/medusa	opening	print	Printed text matches the import.
+ref/blrgbloodline/medusa	bonus-feats	print	Print names the feat Greater Fortitude; the import gives Great Fortitude in the same place of the list, and the link goes to that feat.
+ref/blrgbloodline/medusa	bonus-spells	print	Print's wording and order.
+ref/blrgbloodline/medusa	bloodline-powers	print	Printed text matches the import.
+ref/blrgbloodline/medusa	gaze	print	Print's wording and order.
+ref/blrgbloodline/medusa	gift-of-the-ancients	print	The bonus is +2 at 4th level; an increase by 2 gives +4 at 8th level, as the import has it (increase to +4).
+ref/blrgbloodline/medusa	staggering-gaze	print	Print's wording and order.
+ref/blrgbloodline/medusa	viper-s-touch	print	Fort is the short form of Fortitude, and half and 1/2 are the same fraction; the Constitution modifier is the same in both texts.
+ref/blrgbloodline/medusa	stone-resistance	print	Print's wording and order.
+ref/blrgbloodline/medusa	true-petrification	print	Print's wording and order.
+ref/blrgbloodline/sphinx	opening	print	Printed text matches the import.
+ref/blrgbloodline/sphinx	bonus-feats	print	Printed text matches the import.
+ref/blrgbloodline/sphinx	bonus-spells	print	Print's wording and order.
+ref/blrgbloodline/sphinx	bloodline-powers	print	Printed text matches the import.
+ref/blrgbloodline/sphinx	claws	print	Print's wording and order.
+ref/blrgbloodline/sphinx	roar	print	Print names the targets of the 10th-level choice without the failed-save condition; the roar section already applies the save, so the targets are the creatures that failed it, as in the import. Print leaves out the failed save at 16th level; the roar already asks for the Will save, so the targets are the creatures that failed it.
+ref/blrgbloodline/sphinx	desert-fortitude	print	Print's wording and order.
+ref/blrgbloodline/sphinx	rending-rage	print	Print's wording and order.
+ref/blrgbloodline/sphinx	master-of-mysteries	print	Print's wording and order.
+ref/blrgbloodline/sphinx	final-riddle	print	Print's wording and order.
+ref/sorcbloodline/phoenix	opening	print	Printed text matches the import.
+ref/sorcbloodline/phoenix	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/phoenix	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/phoenix	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/phoenix	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/phoenix	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/phoenix	the-unseen-world	print	Print's wording and order.
+ref/sorcbloodline/phoenix	immolation	print	Print's wording and order.
+ref/sorcbloodline/phoenix	vermilion-wings	print	Print's wording and order.
+ref/sorcbloodline/phoenix	restoring-flames	print	Print's wording and order.
+ref/sorcbloodline/phoenix	rebirth	print	Print's wording and order.

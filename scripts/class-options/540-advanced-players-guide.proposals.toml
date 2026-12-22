@@ -484,14 +484,6 @@ and earth. It does not leave a hole behind, nor is its passage marked on the sur
 must be at least 9th level before selecting this evolution.'''
 
 [[entry]]
-id = "ref/evolution/claws"
-anchor = "claws"
-print = '''
-1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
-
-An eidolon has a pair of vicious claws at the end of its [limbs](ref/evolution/limbs), giving it two [claw attacks](ref/umr/natural-attacks). These attacks are primary attacks. The claws deal 1d4 points of damage (1d6 if Large, 1d8 if Huge). The eidolon must have the [limbs](ref/evolution/limbs) evolution to take this evolution. This evolution can only be applied to the limbs (legs) evolution once This evolution can be selected more than once, but the eidolon must possess an equal number of the [limbs](ref/evolution/limbs) evolution.'''
-
-[[entry]]
 id = "ref/evolution/climb"
 anchor = "climb"
 print = '''
@@ -3481,3 +3473,11 @@ print = "A rogue with this talent can apply poison to a weapon as a move action,
 id = "ref/talent/thoughtful-reexamining"
 anchor = "thoughtful-reexamining"
 print = "Once per day, a rogue with this talent can reroll a [Knowledge](ref/skill/knowledge-all), [Sense Motive](ref/skill/sense-motive), or [Perception](ref/skill/perception) skill check to try to gain new or better information from the roll. This reroll can be made any time during the same day as the original check."
+
+[[entry]]
+id = "ref/evolution/claws"
+anchor = "claws"
+print = '''
+1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
+
+An eidolon has a pair of vicious claws at the end of its limbs, giving it two [claw attacks](ref/umr/natural-attacks). These attacks are primary attacks. The claws deal 1d4 points of damage (1d6 if Large, 1d8 if Huge). The eidolon must have the [limbs](ref/evolution/limbs) evolution to take this evolution. This evolution can only be applied to the limbs (legs) evolution once. This evolution can be selected more than once, but the eidolon must possess an equal number of the limbs evolution.'''

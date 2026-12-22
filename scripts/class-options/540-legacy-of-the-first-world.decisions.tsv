@@ -1,20 +1,8 @@
 entry	anchor	decision	note
-ref/blrgbloodline/shapechanger	shifting-aspect	hold	deferred to #419 multi-power scope
-ref/blrgbloodline/shapechanger	spontaneous-change	hold	deferred to #419 multi-power scope
-ref/blrgbloodline/shapechanger	evolving-aspect	hold	deferred to #419 multi-power scope
-ref/blrgbloodline/shapechanger	beastskin	hold	deferred to #419 multi-power scope
-ref/blrgbloodline/shapechanger	shed-skin	hold	deferred to #419 multi-power scope
-ref/blrgbloodline/shapechanger	true-shapechanger	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	numb-to-the-pain	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	despair	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	wave-of-gloom	hold	deferred to #419 multi-power scope
 ref/discipline/sorrow	fortress-of-sorrow	hold	deferred to #419 multi-power scope
-ref/sorcbloodline/shapechanger	bloodline-arcana	hold	deferred to #419 multi-power scope
-ref/sorcbloodline/shapechanger	hardened-fists	hold	deferred to #419 multi-power scope
-ref/sorcbloodline/shapechanger	mutable-flesh	hold	deferred to #419 multi-power scope
-ref/sorcbloodline/shapechanger	vortex-of-flesh	hold	deferred to #419 multi-power scope
-ref/sorcbloodline/shapechanger	superior-transformation	hold	deferred to #419 multi-power scope
-ref/sorcbloodline/shapechanger	amorphous-anatomy	hold	deferred to #419 multi-power scope
 ref/discovery/grand-fey-mutagen	grand-fey-mutagen	print	Print p. 7 directly confirms the feature requires at least 16th level and the greater fey mutagen discovery; use the complete printed feature.
 ref/ragepower/master-of-the-deep	master-of-the-deep	print	Print p. 29 directly confirms the standard-action text and the 8th-level prerequisite; use the complete printed feature.
 ref/unchevolution/extra-feat	extra-feat	print	Print p. 19 confirms the 2-point heading, cost, option text, twinned-summoner eligibility and aspect restriction; use the complete printed evolution.
@@ -33,3 +21,24 @@ ref/order/order-of-the-blossom	order-abilities	print	Printed text matches the im
 ref/order/order-of-the-blossom	sneak-attack	print	The import gives the steps of the bonus damage; print says the damage increases by 1d6 at 8th level and every 6 levels thereafter, which is 8th, 14th and 20th level, the same steps.
 ref/order/order-of-the-blossom	fey-enchantments	print	Print's wording and order.
 ref/order/order-of-the-blossom	curse-of-the-first-world	print	Print's wording and order.
+ref/blrgbloodline/shapechanger	opening	print	Printed text matches the import.
+ref/blrgbloodline/shapechanger	bonus-feats	print	Printed text matches the import.
+ref/blrgbloodline/shapechanger	bonus-spells	print	Print's wording and order.
+ref/blrgbloodline/shapechanger	bloodline-powers	print	Printed text matches the import.
+ref/blrgbloodline/shapechanger	shifting-aspect	print	Print's wording and order.
+ref/blrgbloodline/shapechanger	spontaneous-change	print	The import has the action as a label; print has it in the sentence. The rule is the same.
+ref/blrgbloodline/shapechanger	evolving-aspect	print	Print's wording and order.
+ref/blrgbloodline/shapechanger	beastskin	print	Print's wording and order.
+ref/blrgbloodline/shapechanger	shed-skin	print	The import has the action as a label; print has it in the sentence. The rule is the same.
+ref/blrgbloodline/shapechanger	true-shapechanger	print	Print names the power so and tags it (Sp). The anchor is kept, so links and bookmarks still reach it. The import has the level as a label; print has it in the sentence. The immunity, the greater polymorph at will and the caster level are the same in both.
+ref/sorcbloodline/shapechanger	opening	print	Printed text matches the import.
+ref/sorcbloodline/shapechanger	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/shapechanger	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/shapechanger	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/shapechanger	bloodline-arcana	print	Print's wording and order.
+ref/sorcbloodline/shapechanger	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/shapechanger	hardened-fists	print	Both give 3 + Charisma modifier rounds per day. Print adds that the rounds need not be consecutive, which the import lacks; that is not a change of the number.
+ref/sorcbloodline/shapechanger	mutable-flesh	print	Print's wording and order.
+ref/sorcbloodline/shapechanger	vortex-of-flesh	print	Print's wording and order.
+ref/sorcbloodline/shapechanger	superior-transformation	print	Print's wording and order.
+ref/sorcbloodline/shapechanger	amorphous-anatomy	print	Print's wording and order.

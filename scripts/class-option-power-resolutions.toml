@@ -141,25 +141,6 @@ or [elemental body I](ref/spell/elemental-body-1).
 '''
 
 [[resolution]]
-id = "ref/blrgbloodline/sphinx"
-name = "Desert Fortitude (Su)"
-occurrence = 1
-span_sha256 = "1f704707af4265606ead5342287f404cac6c243d2560da71c0570f6b97238c80"
-print = "Heroes of Golarion p. 23"
-replacement = '''
-**Desert Fortitude (Su)**
-
-**Gained:** At 8th Level
-
-**Passive:** You gain [resistance](ref/umr/resistance) 5 to electricity and fire. In addition, you
-gain [endure elements](ref/spell/endure-elements) as a constant
-[spell-like ability](ref/umr/spell-like-abilities) and a +2 competence bonus on saves against arcane
-spells.
-
-**At 16th level,** your resistance to electricity and fire increases to 10.
-'''
-
-[[resolution]]
 id = "ref/deed/dead-shot"
 name = "Dead Shot (Ex)"
 occurrence = 1
@@ -1741,62 +1722,6 @@ Once per day, you can automatically succeed at one caster level check made to ov
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/imperious"
-name = "Heroic Echo (Su)"
-occurrence = 1
-span_sha256 = "fc2297630989d11679e4c7ca0a0459916af61848946f18ecf4b75be026e5b872"
-print = "Advanced Race Guide p. 75"
-replacement = '''
-**Heroic Echo (Su)**
-
-**Gained:** At 3rd Level
-
-**Passive:** When you receive a morale bonus from any spell,
-[spell-like ability](ref/umr/spell-like-abilities), or magic item, including those you cast on
-yourself, that bonus increases by +1.
-
-**Immediate:** If you receive a morale effect that affects an area or multiple targets, you can
-share your increased bonus with all other recipients. This increase to other participants lasts a
-number of rounds equal to your Charisma bonus.
-
-**Usage:** 1 time/day per 3 sorcerer levels
-
-**At 9th level,** these abilities also apply to competence bonuses.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/impossible"
-name = "Spontaneous Generation"
-occurrence = 1
-span_sha256 = "1b66cf80b4e34787a71c766332c62ef3988551810ace3c3d2560b4a5958b4adf"
-print = "Champions of Balance p. 21"
-replacement = '''
-**Spontaneous Generation**
-
-**Gained:** At 3rd Level
-
-**Ability:** You gain [Craft Wondrous Item](ref/feat/craft-wondrous-item) as a bonus feat.
-
-In addition, when you craft a magic item (except a potion, a spell-trigger item, or a spell completion item), you may ignore one spell prerequisite without increasing the creation DC.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/kobold-sorcerer"
-name = "Nimble Walker (Su)"
-occurrence = 1
-span_sha256 = "675926f8517059f7a93d3a5e009dda1fba8d9b92bbafdf1d2daeb563d457424d"
-print = "Advanced Race Guide p. 135"
-replacement = '''
-**Nimble Walker (Su)**
-
-**Gained:** At 20th Level
-
-**Passive:** You gain a +5 racial bonus on Reflex saving throws and on [Acrobatics](ref/skill/acrobatics) checks made to move through a creature's threatened area or through its space.
-
-You also gain the ability to breathe while passing through earth using your _[earth glide](ref/spell/earth-glide)_ ability.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/martyred"
 name = "Sacrificial Exchange (Su)"
 occurrence = 1
@@ -1817,151 +1742,6 @@ any means.
 After this effect ends, you can heal the ability damage normally.
 
 **At 20th level,** you can use this ability twice per day.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/naga"
-name = "Power of the Naga (Su)"
-occurrence = 1
-span_sha256 = "aba70a517511ee959d24fdaf15930ade120f737ab9ae929b8075c22bab30ab9b"
-print = "Blood of the Beast p. 17"
-replacement = '''
-**Power of the Naga (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** Your form becomes enhanced by the power of the naga.
-
-**Passive:** You gain immunity to charm effects, mind-reading effects, and poison.
-
-In addition, you can also assume the shape of a naga at will as if using [naga shape III](ref/spell/naga-shape-3).
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/nanite"
-name = "Living Swarm (Su)"
-occurrence = 1
-span_sha256 = "f7793f66fb451fe7cbaf5c537ea07ce11c4ec687c6d238243b5d782cc042f9c4"
-print = "People of the River p. 19"
-replacement = '''
-**Living Swarm (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You and the machines within you become one.
-
-**Passive:** Your nanites consume and replicate your body, allowing swift and radical physical
-alterations with little more than a thought. You become immune to bleed effects, diseases, and
-poisons, and gain DR 5/-.
-
-At will, you can break down your body and move in a shimmering stream of flying nanites, as if affected by _[gaseous form](ref/spell/gaseous-form)._
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/nanite"
-name = "Nanite Strike (Ex)"
-occurrence = 1
-span_sha256 = "53d2aef137a6dceca28a3950226de3615a356f723939df72eaeda6990a3f79ec"
-print = "People of the River p. 19"
-replacement = '''
-**Nanite Strike (Ex)**
-
-**Gained:** At 1st Level
-
-**Free:** You can cause nanites to flow from your body and coat the striking end of any manufactured melee weapon you wield. When you hit with a melee attack using this weapon, some of the nanites infect the blood of the victim.
-
-**Usage:** 3 + Charisma modifier rounds/day
-
-**At 5th level,** weapons you use with this ability are treated as magical for the purposes of overcoming DR, and the poison also deals 1 point of [Constitution damage](ref/rule/ability-damage-drain).
-
-**At 7th level,** the damage increases to 1d2 points of Constitution damage and 1d2 points of Strength damage.
-
-**At 11th level,** the cure becomes two successful saves.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/phoenix"
-name = "The Unseen World (Su)"
-occurrence = 1
-span_sha256 = "cfca6d35f812628307e5db8045525445502f1e0697dd3b877c2810b2b4bee364"
-print = "Heroes of Golarion p. 24"
-replacement = '''
-**The Unseen World (Su)**
-
-**Gained:** At 1st Level
-
-**Flavor:** The phoenix's blood drives you to find and save lost knowledge and magical items.
-
-**Ability:** You gain [detect magic](ref/spell/detect-magic) and [read magic](ref/spell/read-magic) as spells known.
-
-**At 5th level,** as a **swift action**, you can automatically identify the properties of a non-cursed magic item you hold; you must still identify a cursed item as normal to correctly identify it as cursed. You can use this ability a number of times equal to your Charisma modifier per day.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/shapechanger"
-name = "Amorphous Anatomy (Su)"
-occurrence = 1
-span_sha256 = "de27b169eebc468f2358acb76b6507608558c1e4f172650eedb70a63cff5c50e"
-print = "Legacy of the First World p. 21"
-replacement = '''
-**Amorphous Anatomy (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** Your vital organs shift position, and as a rule they are constantly changing their shape
-and size to best protect you.
-
-**Passive:** You gain immunity to critical hits and sneak attacks and also [damage reduction](ref/rule/damage-reduction) 5/-.
-
-You gain [blindsight](ref/umr/blindsight) with a range of 60 feet.
-
-**Special:** You automatically recover from physical [blindness](ref/misc/blinded) or
-[deafness](ref/misc/deafened) after 1 round by growing new sensory organs to replace the compromised
-ones; you cannot otherwise regenerate lost body parts.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/shapechanger"
-name = "Superior Transformation (Su)"
-occurrence = 1
-span_sha256 = "7f84aa34577a50a55ddc0409e8969f5529d07bd5c67f11571630b17f9dbeb237"
-print = "Legacy of the First World p. 21"
-replacement = '''
-**Superior Transformation (Su)**
-
-**Gained:** At 15th Level
-
-**Flavor:** You become master of your own shape and you fully understand the intricacies of all
-shapechanging magic.
-
-**Ability:** You are immune to polymorph effects unless you are a willing target.
-
-Once per day when you cast a polymorph spell on yourself, in addition to the normal effects of the spell, you can choose to gain a fly speed of 60 feet (average maneuverability), a swim speed of 60 feet, or an increase to your base land speed of 30 feet.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/shapechanger"
-name = "Vortex of Flesh (Su)"
-occurrence = 1
-span_sha256 = "a166327eebfc7eb564975053fcbcafac37bdf4b1742fd88e5d77737f8b655abe"
-print = "Legacy of the First World p. 21"
-replacement = '''
-**Vortex of Flesh (Su)**
-
-**Gained:** At 9th Level
-
-**Standard:** Once per day, you can momentarily change into an amalgam of erratic geometric shapes
-once per day, lashing out at every creature in a 20-foot-radius [spread](ref/misc/spread) around
-you. This attack deals 1d6 points of bludgeoning, piercing, and slashing damage per sorcerer level.
-
-If you benefit from a spell or effect that allows you to overcome damage resistance with your
-natural attacks (such as magic fang), this attack ignores DR of the same type. Those caught in the
-area can attempt a Reflex saving throw (DC = 10 + half your sorcerer level + your Charisma modifier)
-for half damage.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times a day.
 '''
 
 [[resolution]]
@@ -1994,58 +1774,6 @@ replacement = '''
 **Passive:** You gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor.
 
 You can cast [magic circle against evil](ref/spell/magic-circle-against-evil) at will with a caster level equal to your sorcerer level.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/vestige"
-name = "Call Ancestor (Sp)"
-occurrence = 1
-span_sha256 = "c377108840ba90ad22538189fda0d0084bccbc4ed77e4df6e55cbf383701f540"
-print = "Blood of the Ancients p. 6"
-replacement = '''
-**Call Ancestor (Sp)**
-
-**Gained:** At 9th Level
-
-**Standard:** Once per day, you can grant a long-dead relative a brief facsimile of life. This
-functions as the [lesser simulacrum](ref/spell/simulacrum-lesser) spell, except the simulacrum lasts
-only 1 round per sorcerer level you have, has the same statistics as you, and always has the
-likeness of an ancestor.
-
-In addition, the simulacrum has lost knowledge from the past. When summoning the simulacrum, select
-one Knowledge skill. The simulacrum is considered trained in that skill and has a bonus on Knowledge
-checks of this type equal to twice your level plus your Intelligence modifier. The simulacrum is
-under your control, but it cannot attack or take hostile actions.
-
-**At 17th level,** you can use this ability twice per day.
-
-**At 20th level,** you can use this ability three times a day.
-
-**Special:** You cannot have more than one ancestor simulacrum active at any one time.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/vestige"
-name = "Restored Glory (Su)"
-occurrence = 1
-span_sha256 = "6fc6c01dda71b71c28f4ffc8d89b7ef6a4b009850d12834788cc6bbdfc8840b6"
-print = "Blood of the Ancients p. 6"
-replacement = '''
-**Restored Glory (Su)**
-
-**Gained:** At 3rd Level
-
-**Passive:** Objects in your possession with the [broken](ref/misc/broken) condition function as if
-they did not have the broken condition, though if they reach 0 hit points they are destroyed as
-normal.
-
-**At 9th level,** destroyed objects (objects with 0 hit points) in your possession function and appear as if they had only the broken condition, though if they reach a number of negative hit points equal to your level, they become fully destroyed and don't function at all, even in your possession.
-
-**At 15th level,** destroyed objects in your possession function and appear as if fully repaired, though they can become fully destroyed as described above.
-
-**Special:** Destroyed objects must have physical pieces left to be affected by this ability.
-Objects that leave your possession are affected normally by these conditions. This ability does not
-affect artifacts.
 '''
 
 [[resolution]]
@@ -2364,43 +2092,6 @@ replacement = '''
 within 10 feet of an area of [dim light](ref/rule/vision-and-light), a shadowdancer can hide herself
 from view in the open without anything to actually hide behind. She cannot, however, hide in her own
 shadow.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/vestige"
-name = "Bonded Object"
-occurrence = 1
-span_sha256 = "be0eeda2b241d515589a31059ac369b48b5e698ac6fc00796e635d7575fd855a"
-print = "Blood of the Ancients p. 6"
-replacement = '''
-**Bonded Object**
-
-**Ability:** You begin play with a _bonded object_ at no cost. Objects that are the subject of an
-arcane bond must fall into one of the following categories: amulet, ring, staff, wand, or weapon.
-These objects are always masterwork quality. Weapons acquired at 1st level are not made of any
-special material. If the object is an amulet or ring, it must be worn to have effect, while staves,
-wands, and weapons must be wielded. If you attempt to cast a spell without your bonded object worn
-or in hand, you must make a [concentration](ref/rule/concentration) check or lose the spell. The DC
-for this check is equal to 20 + the spell's level. If the object is a ring or amulet, it occupies
-the [ring or neck slot](ref/rule/magic-items-on-the-body) accordingly.
-
-You can add additional magic abilities to your bonded object as if you have the required item
-creation feats and if you meet the level prerequisites of the feat. For example, a wizard with a
-bonded dagger must be at least 5th level to add magic abilities to the dagger (see
-[Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor)). If the bonded object is a wand,
-it loses its wand abilities when its last charge is consumed, but it is not destroyed and it retains
-all of its bonded object properties and can be used to craft a new wand. The magic properties of a
-bonded object, including any magic abilities added to the object, only function for the wizard who
-owns it. If a bonded object's owner dies, or the item is replaced, the object reverts to being an
-ordinary masterwork item of the appropriate type.
-
-If a bonded object is damaged, it is restored to full hit points the next time you prepare your
-spells. If the object of an arcane bond is lost or destroyed, it can be replaced after 1 week in a
-special ritual that costs 200 gp per wizard level plus the cost of the masterwork item. This ritual
-takes 8 hours to complete. Items replaced in this way do not possess any of the additional
-enchantments of the previous bonded item. You can designate an existing magic item as your bonded
-item. This functions in the same way as replacing a lost or destroyed item except that the new magic
-item retains its abilities while gaining the benefits and drawbacks of becoming a bonded item.
 '''
 
 [[resolution]]
