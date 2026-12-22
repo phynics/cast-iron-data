@@ -151,3 +151,68 @@ print = "At 8th level, when the cavalier is within 30 feet of his ward, he gains
 id = "ref/order/order-of-the-guard"
 anchor = "quick-retort"
 print = "At 15th level, the cavalier can strike out at those who mean his ward harm. Whenever a creature attacks the cavalier's ward, or attempts to steal, sunder, or otherwise wrest control of it from the cavalier or his allies, the attacking creature provokes an attack of opportunity from the cavalier. The cavalier receives a +2 bonus on attacks of opportunity he makes against such creatures."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "opening"
+print = "Despite the seemingly inherent contradiction, the militant [Hellknights](ref/rule/aff-lawknights) of Cheliax count a number of paladins among their ranks, especially the [Order of the Godclaw](ref/hkorder/order-of-the-godclaw). Typically these paladins reconcile their allegiance to the Hellknights by dedication to the rule of law above all other things."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "deities"
+print = "Abadar, Erastil, Iomedae, Torag."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "detect-chaos"
+print = "This ability works like the standard paladin ability to _[detect evil](ref/spell/detect-evil)_, except as _[detect chaos](ref/spell/detect-chaos)_ instead of _[detect evil](ref/spell/detect-evil)_. This ability replaces _detect evil_."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "smite-chaos"
+print = "This ability works like the standard paladin ability to smite evil, except the paladin gains bonuses against targets with chaotic alignments instead of evil. The paladin deals additional damage against outsiders with the chaotic subtype, chaotic-aligned dragons, and aberrations, instead of against evil outsiders, evil dragons, and undead. This ability replaces smite evil."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "order-of-good"
+print = "When an oathbound paladin reaches 4th level, she gains the ability to spend one use of her lay on hands ability when using her smite chaos ability to instead smite evil, as the paladin ability of the same name. This ability replaces channel positive energy."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "code-of-conduct"
+print = "Spread the order of law wherever you go, so long as the law is just; do not serve as a tool of tyranny. Fight vigilantly the servants of chaos."
+
+[[entry]]
+id = "ref/oath/chaos"
+anchor = "oath-spells"
+print = "1st—_command_; 2nd—_calm emotions_; 3rd—_suggestion_; 4th—_order's wrath_."
+
+[[entry]]
+id = "ref/oath/grotesquery"
+anchor = "opening"
+print = "For paladins of the Eternal Rose, beauty is synonymous with virtue, and it is the lens through which all goodness is filtered. For champions of [Shelyn](ref/faith/shelyn), who are aware that aesthetics is subjective, beauty is the form inviolate."
+
+[[entry]]
+id = "ref/oath/grotesquery"
+anchor = "deity"
+print = "Shelyn."
+
+[[entry]]
+id = "ref/oath/grotesquery"
+anchor = "beauty-unyielding"
+print = "At 3rd level, a paladin gains [spell resistance](ref/rule/spell-resistance) equal to 11 + her paladin level, but only against non-harmless transmutation effects. This spell resistance can be lowered as a standard action. Additionally, whenever the paladin would take Charisma damage or suffer Charisma drain, she reduces the amount of damage or drain by 1 (minimum 0). This ability replaces divine health."
+
+[[entry]]
+id = "ref/oath/grotesquery"
+anchor = "restore-true-beauty"
+print = "At 14th level, a paladin can expend two uses of her lay on hands ability to attempt to dispel any non-harmless transmutation effect on a target, as _[break enchantment](ref/spell/break-enchantment)_. Additionally, the paladin can expend two uses of her lay on hands ability to remove all of the target's temporary [Charisma damage](ref/rule/ability-damage-drain) and restore all points drained from its Charisma score, as _[restoration](ref/spell/restoration)_. This ability replaces aura of faith."
+
+[[entry]]
+id = "ref/oath/grotesquery"
+anchor = "code-of-conduct"
+print = "Respect the innate beauty in all things, and strive to preserve it from corruption and perversion. Never willfully cause damage to crafted objects or works of art, nor cause a creature or object to be deformed in any way."
+
+[[entry]]
+id = "ref/oath/grotesquery"
+anchor = "oath-spells"
+print = "1st—_sanctuary_; 2nd—_make whole_; 3rd—_banish seeming_; 4th—_true form_."

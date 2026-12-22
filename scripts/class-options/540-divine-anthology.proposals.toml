@@ -12,3 +12,104 @@ When casting a spell, the arcanist can spend 1 point from her arcane reservoir t
 id = "ref/talent/expert-cypher"
 anchor = "expert-cypher"
 print = "A rogue with this ability can attempt a Linguistics check to decipher a single page of text as a full-round action instead of taking 1 minute as normal. In addition, when the rogue attempts a [Use Magic Device](ref/skill/use-magic-device) check to cast a spell from a scroll, she is treated as though she had the minimum score in the appropriate ability score to cast that spell. Finally, the rogue can choose to add her Intelligence modifier to her Use Magic Device skill checks instead of her Charisma modifier."
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "opening"
+print = "The [Eagle Knights](ref/rule/aff-vangard) and the people of Andoran hold their elected officials to extremely high standards of conduct. Paladins swearing the oath of the People's Council serve the common good by finding and thwarting those who abuse their authority. Many seek specifically to emulate Talmandor, the agathion patron of Andoran."
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "deities"
+print = "[Abadar](ref/faith/abadar), [Erastil](ref/faith/erastil), [Iomedae](ref/faith/iomedae), [Ragathiel](ref/faith/ragathiel), [Shelyn](ref/faith/shelyn), [Vildeis](ref/faith/vildeis)."
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "skills"
+print = "The oathbound paladin's class skills include [Linguistics](ref/skill/linguistics), [Perception](ref/skill/perception), and [Perform](ref/skill/perform-any), but not [Handle Animal](ref/skill/handle-animal), [Ride](ref/skill/ride), or [Spellcraft](ref/skill/spellcraft)."
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "stirring-monologue"
+print = '''
+At 1st level, the paladin can deliver a stirring monologue on the ideals of justice and fairness, motivating allies and persuading others. This functions as bardic performance as per a bard of her paladin level using Perform (oratory). All the effects are language-dependent even if they would not normally be. The paladin gains the following performances at the indicated levels: [inspire courage](ref/performance/inspire-courage) (1st), [fascinate](ref/performance/fascinate) (4th), [inspire competence](ref/performance/inspire-competence) (5th), [suggestion](ref/performance/suggestion) (7th), [dirge of doom](ref/performance/dirge-of-doom) (10th), [inspire greatness](ref/performance/inspire-greatness) (13th), [frightening tune](ref/performance/frightening-tune) (16th), and [mass suggestion](ref/performance/mass-suggestion) (19th).
+
+This ability replaces smite evil.'''
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "aura-of-truth"
+print = '''
+At 11th level, the paladin automatically succeeds at saving throws to disbelieve illusions of the phantasm subschool and automatically gains a saving throw to disbelieve figment illusions when she observes them. Allies within 30 feet gain a +4 bonus on saving throws to disbelieve illusions of the phantasm subschool.
+
+This ability replaces aura of justice.'''
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "champion-of-andoran"
+print = '''
+At 20th level, an oathbound paladin becomes a champion of the people of Andoran. Her DR increases to 10/evil. Whenever she uses her stirring monologue, up to four creatures (including the paladin herself) affected by the monologue gain SR 30 against spells with the evil descriptor or [spell-like abilities](ref/umr/spell-like-abilities) cast by evil outsiders or undead. Weapons wielded by those affected by her stirring monologue are treated as good, silver, and cold iron for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). In addition, whenever the oathbound paladin channels positive energy or uses lay on hands to heal a creature, she heals it the maximum possible amount.
+
+This ability alters holy champion.'''
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "code-of-conduct"
+print = "Know the laws of Andoran and do not exempt authorities from the application of the law."
+
+[[entry]]
+id = "ref/oath/the-peoples-council"
+anchor = "oath-spells"
+print = "1st—_comprehend languages_; 2nd—_locate object_; 3rd—_tongues_; 4th—_true seeing_."
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "opening"
+print = "The dwarven people look to the legendary Sky Citadels as beacons of dwarven culture. Paladins with the oath of the skyseeker swear to defend those citadels their people retain and to help reclaim those the dwarves have lost, hoping to one day rebuild them on the greatest, most honorable ideals of the dwarven gods."
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "deities"
+print = "[Angradd](ref/faith/angradd), [Folgrit](ref/faith/folgrit), [Kols](ref/faith/kols), [Torag](ref/faith/torag), [Trudd](ref/faith/trudd)."
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "smite-evil-hordes"
+print = '''
+When the paladin or an ally defeats the target of the paladin's smite evil ability, the paladin can change the target of her smite to a different target within 30 feet of the previously defeated target without using an action. The new target must be of the same creature type and subtype as the previous target. If no applicable target is within 30 feet, then the smite evil effect ends. The paladin's smite does not deal more damage to evil outsiders, dragons, or undead than to other evil creatures.
+
+This ability alters smite evil.'''
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "divine-bond"
+print = '''
+At 5th level, the paladin adds _[mighty cleaving](ref/magic-enh/mighty-cleaving)_ to the list of weapon special abilities that can be added to her weapon and removes _flaming_ from the list.
+
+This ability alters divine bond.'''
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "mercy-for-the-lost"
+print = '''
+At 11th level, the paladin can use the Sky Citadels as a beacon leading her on the path to her deity. If she is on the Material Plane, the paladin can use _[find the path](ref/spell/find-the-path)_ once per day at her paladin level, but only to find her way to a known Sky Citadel. If she is not on the Material Plane, she can instead use this ability to use _[plane shift](ref/spell/plane-shift)_ as per the spell to travel to a known Sky Citadel. If she is in a Sky Citadel, she can expend her daily use of this ability to use _[plane shift](ref/spell/plane-shift)_ to travel to the realm of her deity.
+
+This ability replaces aura of justice.'''
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "stalwart"
+print = '''
+At 14th level, the paladin's quest has strengthened her body and mind. If she succeeds at a Fortitude or Will saving throw against an effect that has a reduced effect on a successful save, she instead avoids the effect entirely. A [helpless](ref/misc/helpless) paladin does not gain the benefit of the stalwart ability.
+
+This ability replaces aura of faith.'''
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "code-of-conduct"
+print = "Reclaim a Sky Citadel in the name of honorable dwarven ideals. Defend Sky Citadels already held by dwarves."
+
+[[entry]]
+id = "ref/oath/the-skyseeker"
+anchor = "oath-spells"
+print = "1st—_enlarge person_; 2nd—_find traps_; 3rd—_spiritual ally_; 4th—_blessing of fervor_."
