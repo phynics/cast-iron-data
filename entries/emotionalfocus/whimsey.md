@@ -13,6 +13,13 @@ page = "17"
 [fields]
 kind = "class_option"
 group = "emotional-focus"
+features = [
+  { anchor = "tricky-combatant" },
+  { anchor = "colorful-burst" },
+  { anchor = "aura-of-laughter", level = 7 },
+  { anchor = "telekinetic-prankster", level = 12 },
+  { anchor = "invoke-laughter", level = 17 },
+]
 +++
 
 Phantoms with this emotional focus carry a simplistic, childlike wonder and are fond of games and
@@ -21,59 +28,46 @@ bleachling spiritualists, the phantom may even be a psychic vestige of the bleac
 childlike nature. Among other races, most phantoms with the whimsy focus are the spirits of those
 who died as children and carried their childlike nature into the afterlife.
 
-**Skills**
+**Skills:** The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and
+[Perception](ref/skill/perception) equal to its number of Hit Dice. While confined in the
+spiritualist's consciousness, the phantom grants the spiritualist
+[Skill Focus](ref/feat/skill-focus) in each of these skills.
 
-**Details:** The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and
-[Perception](ref/skill/perception) equal to its Hit Dice. While confined in its spiritualist's
-consciensness, it grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of those
-skills.
+**Good Saves:** Reflex and Will.
 
-**Good Saves**
+## Tricky Combatant {#tricky-combatant}
 
-**Details:** Reflex and Will
+A phantom with the whimsy focus gains [Improved Dirty Trick](ref/feat/improved-dirty-trick) as a
+bonus feat, even if it does not meet the prerequisites.
 
-**Tricky Combatant**
+## Colorful Burst (Sp) {#colorful-burst}
 
-**Ability:** A phantom with the whimsy focus gains
-[Improved Dirty Trick](ref/feat/improved-dirty-trick) as a bonus feat, even if it does not meet the
-prerequisites.
+Once per day, a phantom with this focus can produce an explosion of bright colors in a 15-foot cone.
+This functions as the spell _[color spray](ref/spell/color-spray)_, except that creatures with fewer
+HD than the phantom are treated as if they had 2 HD or less, creatures with HD equal to that of the
+phantom are treated as if they had 3 or 4 HD, and creatures with more HD than the phantom are
+treated as if they had 5 or more HD. A creature can negate this effect with a successful Will saving
+throw (DC = 10 + half the phantom's Hit Dice + the phantom's Charisma modifier).
 
-**Colorful Burst (Sp)**
+## Aura of Laughter (Sp) {#aura-of-laughter}
 
-**Ability:** Once per day, a phantom with this focus can produce an explosion of bright colors in a
-15-foot cone. This functions as the spell [color spray](ref/spell/color-spray), except that
-creatures with fewer HD than the phantom are treated as if they had 2 HD or less, creatures with HD
-equal to that of the phantom are treated as if they had 3 or 4 HD, and creatures with more HD than
-the phantom are treated as if they had 5 or more HD. A creature can negate this effect with a
-successful Will saving throw (DC = 10 + half the phantom's Hit Dice + the phantom's Charisma
-modifier).
+When the spiritualist reaches 7th level, the phantom can emit a 10-foot aura of childish laughter as
+a swift action. Enemies within the aura are distracted by the laughter, taking a –2 penalty on
+attack and damage rolls and a –5 penalty on [Perception](ref/skill/perception) checks. This ability
+has no effect on creatures that cannot hear.
 
-**Aura of Laughter (Sp)**
+## Telekinetic Prankster (Sp) {#telekinetic-prankster}
 
-**Gained:** At 7th Level
-
-**Swift:** The phantom can emit a 10-foot aura of childish laughter. Enemies within the aura are
-distracted by the laughter, taking a -2 penalty on attack and damage rolls and a -5 penalty on
-[Perception](ref/skill/perception) checks. This ability has no effect on creatures that cannot hear.
-
-**Telekinetic Prankster (Sp)**
-
-**Gained:** At 12th Level
-
-**Flavor:** The phantom gains the ability to use limited telekinesis to trip up its foes.
-
-**Ability:** The phantom can perform combat maneuvers against creatures up to 15 feet away. When
+When the spiritualist reaches 12th level, the phantom gains the ability to use limited telekinesis
+to trip up its foes. It can perform combat maneuvers against creatures up to 15 feet away. When
 doing so, it can use its Charisma modifier in place of its Strength modifier on its combat maneuver
 checks.
 
-**Invoke Laughter (Sp)**
+## Invoke Laughter (Sp) {#invoke-laughter}
 
-**Gained:** At 17th Level
-
-**Standard:** Once per day, the phantom can cause nearby creatures to fall into fits of
-uncontrollable laughter. Each creature in a 30-foot-radius [burst](ref/misc/burst) centered on the
-phantom must succeed at a Will save (DC = 10 + half the phantom's Hit Dice + the phantom's Charisma
-modifier) or begin laughing uncontrollably, as the spell
-[hideous laughter](ref/spell/hideous-laughter).
-
-**Special:** The phantom can use this ability in either ectoplasmic or incorporeal form.
+When the spiritualist reaches 17th level, once per day as a standard action, the phantom can cause
+nearby creatures to fall into fits of uncontrollable laughter. Each creature in a 30-foot-radius
+[burst](ref/misc/burst) centered on the phantom must succeed at a Will save (DC = 10 + half the
+phantom's Hit Dice + the phantom's Charisma modifier) or begin laughing uncontrollably, as the spell
+_[hideous laughter](ref/spell/hideous-laughter)_. The phantom can use this ability in either
+ectoplasmic or incorporeal form.

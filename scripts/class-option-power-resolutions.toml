@@ -1475,26 +1475,6 @@ language. This does not interfere with spellcasting, but it does apply to spells
 '''
 
 [[resolution]]
-id = "ref/order/order-of-the-asp"
-name = "Indiscriminate (Ex)"
-occurrence = 1
-span_sha256 = "2afdaaac2395a9455497bd011ebd1f881543e317dc54e6037247035229a1a4cb"
-print = "Adventurer's Guide p. 34"
-replacement = '''
-**Indiscriminate (Ex)**
-
-**Gained:** At 2nd Level
-
-**Free:** Whenever the order of the asp cavalier uses [Intimidate](ref/skill/intimidate) to
-demoralize one or more creatures, she can attempt to demoralize an equal number of allies within 30
-feet.
-
-**Passive:** While within 30 feet of an ally with the [shaken](ref/misc/shaken) condition, the cavalier gains a morale bonus on saving throws. This bonus is equal to 1 + one-sixth of his cavalier level.
-
-The cavalier can perform a [dirty trick](ref/rule/dirty-trick) combat maneuver against creatures with the shaken condition without provoking an attack of opportunity.
-'''
-
-[[resolution]]
 id = "ref/order/order-of-the-blossom"
 name = "Curse of the First World (Su)"
 occurrence = 1
@@ -1510,27 +1490,6 @@ replacement = '''
 **Passive:** His melee attacks count as chaotic-aligned for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
 
 In addition, whenever he confirms a critical hit against a target under an enchantment effect, that target is [confused](ref/misc/confused) for 1d6 rounds. Each round the confused creature rolls to determine its action, it rolls twice and the cavalier chooses which result to use. This is a mind-affecting effect.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-ennead-star"
-name = "Subjugate (Ex)"
-occurrence = 1
-span_sha256 = "8f064a3a17aff8bced38dffe4a986e462f4577c342cd32209b809e84cf2e21ad"
-print = "Path of the Hellknight p. 59"
-replacement = '''
-**Subjugate (Ex)**
-
-**Gained:** At 8th Level
-
-**Passive:** Whenever the cavalier confirms a critical hit with a melee weapon against a creature of
-chaotic alignment with an Intelligence score of 3 or higher, or against a creature that the cavalier
-has witnessed committing a crime within the past hour, he adds his Charisma modifier to the total
-critical hit damage.
-
-**Immediate:** If the critical hit kills the creature or renders it unconscious, the cavalier can
-attempt an Intimidate check to demoralize all foes within 15 feet who can see him. This ability can
-be used only once per combat.
 '''
 
 [[resolution]]
@@ -1709,54 +1668,6 @@ replacement = '''
 **Gained:** At 2nd Level
 
 **Ability:** An order of the tome cavalier chooses either Knowledge (arcana) or Knowledge (religion). He can make the chosen skill checks untrained. He cannot change his chosen skill later. If he has ranks in his chosen skill, he receives a bonus on the check equal to [half](ref/misc/fractions-and-rounding) his cavalier level (minimum +1) as long as that check involves a book, tome, scroll, or any other form of written knowledge.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-waves"
-name = "Explore the Seas (Ex)"
-occurrence = 1
-span_sha256 = "abe7d312f9df2cb5658ab6a9e9def2b9df8da75f45ca7114a5b32ea8c31d7cca"
-print = "Aquatic Adventures p. 53"
-replacement = '''
-**Explore the Seas (Ex)**
-
-**Gained:** At 15th Level
-
-**Ability:** The cavalier gains [Pressure Adept](ref/feat/pressure-adept) as a bonus feat and adds two oceanic zones to his native range instead of one.
-
-When exploring a new location underwater, he gains a +2 morale bonus on initiative checks and Perception checks, and can always act in the surprise round.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-waves"
-name = "Waverider (Ex)"
-occurrence = 1
-span_sha256 = "3cd341d0610782b0335ac3444b632852a10f9b082464adfa5cc765d01d5fb961"
-print = "Aquatic Adventures p. 53"
-replacement = '''
-**Waverider (Ex)**
-
-**Gained:** At 2nd Level
-
-**Ability:** The cavalier gains a swim speed equal to his unmodified base land speed. If he already has a swim speed, his swim speed increases by 10 feet, and if he and his mount both have a swim speed, the mount's swim speed also increases by 10 feet.
-
-He gains a +1 morale bonus on damage rolls when underwater.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-whip"
-name = "Whip Crack (Ex)"
-occurrence = 1
-span_sha256 = "cef1f7728889f5cec472418623119af08d9d6cff9ec21c812d5ea8c5d1d647ce"
-print = "Villain Codex p. 20"
-replacement = '''
-**Whip Crack (Ex)**
-
-**Gained:** At 2nd Level
-
-**Ability:** The cavalier becomes proficient with a [whip](ref/eq-weapon/whip) and gains [Whip Mastery](ref/feat/whip-mastery) as a bonus feat.
-
-When a creature whose number of Hit Dice is less than or equal to 1/2 the cavalier's level takes nonlethal damage from the cavalier's whip, it is [shaken](ref/misc/shaken) for 1 round. This does not stack with other fear effects.
 '''
 
 [[resolution]]
@@ -3276,29 +3187,6 @@ replacement = '''
 within 10 feet of an area of [dim light](ref/rule/vision-and-light), a shadowdancer can hide herself
 from view in the open without anything to actually hide behind. She cannot, however, hide in her own
 shadow.
-'''
-
-[[resolution]]
-id = "ref/order/order-of-vengeance"
-name = "Retribution (Ex)"
-occurrence = 1
-span_sha256 = "e7c496463dd979da449d2236630c5bbe469dff8bcc616f4fdb1630cb4fe1f9eb"
-print = "People of the River p. 10"
-replacement = '''
-**Retribution (Ex)**
-
-**Gained:** At 15th Level
-
-**Flavor:** The cavalier gains retribution, as the [order of the star](ref/order/order-of-the-star) ability of the same name.
-
-**Ability:** Whenever an enemy makes a successful melee attack against the cavalier or an adjacent
-ally devoted to the same faith as the cavalier, the enemy provokes an attack of opportunity from the
-cavalier. The cavalier receives a +2 morale bonus on the attack of opportunity.
-
-If the attack made by the enemy was a critical hit, the cavalier may treat the enemy as the target
-of his _challenge_ for the attack of opportunity.
-
-The cavalier can use this ability once per round.
 '''
 
 [[resolution]]

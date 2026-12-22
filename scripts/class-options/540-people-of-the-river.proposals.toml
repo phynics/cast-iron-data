@@ -34,3 +34,43 @@ print = "While raging, the barbarian grapples her foes with the power and viciou
 id = "ref/ragepower/water-sense"
 anchor = "water-sense"
 print = "The barbarian's senses are no longer fooled by the rippling surface and confounding reflections seen in water that is being used as [cover](ref/rule/cover) by her foes. While the barbarian is raging and on land, opponents in the water gain only partial cover from her attacks, instead of improved cover. In addition, while on land and targeting an opponent in water, she takes only a -1 penalty on attacks with ranged weapons (including thrown weapons) for every 5 feet of water they pass through (instead of the usual -2 penalty for every 5 feet of water)."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "opening"
+print = "Often affiliated with the church of Calistria, those ex-Galtan cavaliers who subscribe to the order of vengeance seek not only to reclaim their rightful homeland, but to punish those who betrayed them."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "edicts"
+print = "The cavalier must seek retaliation (legal or otherwise) for any unjustified harm to her person or property. She may not forgive even the slightest insult."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "challenge"
+print = "Whenever a cavalier of the order of vengeance issues a challenge against a creature whose kind she has encountered in the past 24 hours, the cavalier gains a +1 morale bonus on attack rolls made against the target of her challenge. This bonus increases by +1 for every 4 levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "skills"
+print = "A cavalier of the order of vengeance adds [Knowledge (local)](ref/skill/knowledge-local) and [Knowledge (nobility)](ref/skill/knowledge-nobility) to her list of class skills. Whenever the cavalier uses [Diplomacy](ref/skill/diplomacy) to gather information, she receives a bonus on the check equal to 1/2 her cavalier level (minimum +1)."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "order-abilities"
+print = "A cavalier that belongs to the order of vengeance gains the following abilities as she increases in level."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "air-grievances"
+print = "At 2nd level, when the cavalier attempts to demoralize an opponent using [Intimidate](ref/skill/intimidate), the cavalier gains a bonus on her Intimidate check equal to [1/2](ref/misc/fractions-and-rounding) her cavalier level. At 8th level and every 6 levels thereafter, the penalties a cavalier's target takes for being demoralized increase by 1."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "eye-for-an-eye"
+print = "At 8th level, the cavalier gains [Critical Focus](ref/feat/critical-focus) as a bonus feat. The cavalier can grant a critical feat (in place of a teamwork feat) to her allies using the tactician ability."
+
+[[entry]]
+id = "ref/order/order-of-vengeance"
+anchor = "retribution"
+print = "At 15th level, the cavalier gains retribution, as the [order of the star](ref/order/order-of-the-star) ability of the same name."

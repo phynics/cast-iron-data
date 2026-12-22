@@ -13,3 +13,9 @@ ref/inquisition/reformation	granted-powers	print	Bounded by the printed Reformat
 ref/inquisition/reformation	inspired-rhetoric	print	Printed power, action, level and limits matched to the imported span.
 ref/inquisition/reformation	blessed-correction	print	Use the printed Wisdom bonus for daily uses in place of the imported Wisdom modifier.
 ref/inquisition/reformation	awaken-discontent	print	Printed power, action, level and limits matched to the imported span.
+ref/druiddomain/crocodile	opening	print	Printed text matches the import.
+ref/druiddomain/crocodile	granted-powers	print	Printed text matches the import.
+ref/druiddomain/crocodile	familiar	print	Old gives the same familiar, effective level and stacking; print only adds the source citation in parentheses, which restates no rule.
+ref/druiddomain/crocodile	death-roll	print	Identical numbers, size limit, prone effect and uses per day in print and old; only the abbreviation for combat maneuver bonus is in question (see scan note).
+ref/druiddomain/crocodile	ambush	print	Old: +1d6 at 6th, +2d6 at 11th, +3d6 at 16th. Print gives +1d6 at levels 6-10, +2d6 at 11-15 (one 5-level step beyond 6th), +3d6 at 16th (two steps), the same at every level.
+ref/druiddomain/crocodile	domain-spells	print	Old lists the same nine spells in the same order with no levels; print assigns them 1st to 9th in that order, and the dotted letters (sava.ge, stron.g, le.gend, seein.g, re.generate) are scan damage for the same names.

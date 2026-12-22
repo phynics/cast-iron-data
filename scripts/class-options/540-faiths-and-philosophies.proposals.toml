@@ -195,3 +195,33 @@ print = "At 4th level, when you make a Diplomacy, Intimidate, or Perform (orator
 id = "ref/inquisition/reformation"
 anchor = "awaken-discontent"
 print = "At 8th level, you can deliver a stirring speech condemning the mistakes of those in power and calling for reform, causing the target of your rhetoric to be affected by _[charm person](ref/spell/charm-person)_ with a caster level equal to your inquisitor level and a save DC of 10 + 1/2 your inquisitor level + your Wisdom modifier. You may use this ability a number of times per day equal to your Wisdom modifier."
+
+[[entry]]
+id = "ref/druiddomain/crocodile"
+anchor = "opening"
+print = "## Crocodile Domain"
+
+[[entry]]
+id = "ref/druiddomain/crocodile"
+anchor = "granted-powers"
+print = "You are connected with the primal forces of creation and destruction and with the crocodile spirit's ancient wisdom."
+
+[[entry]]
+id = "ref/druiddomain/crocodile"
+anchor = "familiar"
+print = "You gain a [dwarf caiman](ref/monster/familiar-dwarf-caiman) [familiar](ref/sidekick/familiar). Your effective wizard level for this ability is equal to your druid level. Your druid level stacks with levels from other classes that grant familiars when determining the powers of your familiar."
+
+[[entry]]
+id = "ref/druiddomain/crocodile"
+anchor = "death-roll"
+print = "While grappling an enemy up to one size category larger than you, you may make a grapple check to roll wildly, knocking your enemy [prone](ref/rule/prone) and dealing 1d8 points of damage. When using this ability, you gain a bonus to your CMB equal to one half your druid level (minimum 1). You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/druiddomain/crocodile"
+anchor = "ambush"
+print = "At 6th level, you gain [sneak attack](ref/ability/sneak-attack) +1d6. This increase to sneak attack damage stacks with sneak attack damage you may have from other sources. This sneak attack damage increases by +1d6 for every 5 druid levels you possess beyond 6th, to a maximum of +3d6 at 16th level."
+
+[[entry]]
+id = "ref/druiddomain/crocodile"
+anchor = "domain-spells"
+print = "1st—_touch of the sea_, 2nd—_savage maw_, 3rd—_water walk_, 4th—_strong jaw_, 5th—_legend lore_, 6th—_mass owl's wisdom_, 7th—_true seeing_, 8th—_mass heal_, 9th—_regenerate_."

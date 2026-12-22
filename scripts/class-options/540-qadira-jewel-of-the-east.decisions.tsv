@@ -1,3 +1,12 @@
 entry	anchor	decision	note
 ref/ragepower/sun-totem	sun-totem	print	Qadira p. 29 requires lesser sun totem and 6th level.
 ref/ragepower/greater-sun-totem	greater-sun-totem	print	Qadira p. 29 requires sun totem and 10th level.
+ref/order/order-of-the-saddle	opening	print	Printed text matches the import.
+ref/order/order-of-the-saddle	restriction	print	Print's wording and order.
+ref/order/order-of-the-saddle	edicts	print	Printed text matches the import.
+ref/order/order-of-the-saddle	challenge	print	Print's wording and order.
+ref/order/order-of-the-saddle	skills	print	Printed text matches the import.
+ref/order/order-of-the-saddle	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-saddle	mounted-synergy	print	Print's wording and order.
+ref/order/order-of-the-saddle	stalwart-mount	print	Print's wording and order.
+ref/order/order-of-the-saddle	protective-partner	print	Print's wording and order.

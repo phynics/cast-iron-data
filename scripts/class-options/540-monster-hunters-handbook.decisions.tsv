@@ -1,2 +1,10 @@
 entry	anchor	decision	note
 ref/discovery/flesh-eating-bomb	flesh-eating-bomb	print	Monster Hunter's Handbook p. 17 ends the rule at half damage. The import adds an empty aside.
+ref/order/order-of-the-hero	opening	print	Printed text matches the import.
+ref/order/order-of-the-hero	edicts	print	Printed text matches the import.
+ref/order/order-of-the-hero	challenge	print	At cavalier levels 1-3 both give +1, at levels 4-7 both give +2, and at each later group of four levels both increase by 1, so the printed progression gives the same bonus as the import formula.
+ref/order/order-of-the-hero	skills	print	Print's wording and order.
+ref/order/order-of-the-hero	order-abilities	print	Printed text matches the import.
+ref/order/order-of-the-hero	monster-expert	print	Print's wording and order.
+ref/order/order-of-the-hero	resist-energy	print	At 8th level both give resistance 5 and 1 use per day; at 12th level both give resistance 10 (5 plus 5) and 2 uses per day; at 16th level both give resistance 15 and 3 uses per day; and at 20th level both give resistance 20 and 4 uses per day, so the printed steps give the same values as the import at every level.
+ref/order/order-of-the-hero	counterstriking-challenge	print	Print's wording and order.

@@ -62,3 +62,43 @@ print = "The barbarian gains a +1 bonus on ranged attack rolls with thrown weapo
 id = "ref/ragepower/two-fanged-pounce"
 anchor = "two-fanged-pounce"
 print = "If the barbarian is wielding a pair of [daggers](ref/eq-weapon/dagger), [kukris](ref/eq-weapon/kukri), or [punching daggers](ref/eq-weapon/punching-dagger), she can attack once with each of the two weapons when she [charges](ref/rule/charge). If she does, she loses the bonus on attack rolls for charging and takes an additional -2 penalty to her AC, and she applies precision damage or effects that occur on a hit only once, even if she hits with both attacks."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "opening"
+print = "A cavalier who belongs to this order has pledged himself to cruelty and malice, serving only those who grant him free rein to cause suffering. Cavaliers of this order inflict pain upon those they engage and capture those who submit."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "edicts"
+print = "The cavalier must seek out those weaker than himself to punish and torture. He must force others to obey his commands without question. He must strive to cause pain and suffering wherever possible. Since these edicts are evil, he must be of an evil alignment."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "challenge"
+print = "Whenever an order of the whip cavalier issues a challenge, he receives a +1 morale bonus on all melee damage rolls against the target of his challenge as long as he damaged the creature in the previous round. This bonus increases by +1 for every 4 levels the cavalier has (to a maximum of +5 at 17th level)."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "skills"
+print = "An order of the whip cavalier adds [Knowledge (local)](ref/skill/knowledge-local) and [Knowledge (nobility)](ref/skill/knowledge-nobility) to his list of class skills. Whenever an order of the whip cavalier uses [Intimidate](ref/skill/intimidate) to force another creature to do what he says, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1)."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "order-abilities"
+print = "A cavalier who belongs to the order of the whip gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "whip-crack"
+print = "At 2nd level, the cavalier becomes proficient with a [whip](ref/eq-weapon/whip) and gains [Whip Mastery](ref/feat/whip-mastery) as a bonus feat. When a creature whose number of Hit Dice is less than or equal to 1/2 the cavalier's level takes nonlethal damage from the cavalier's whip, it is [shaken](ref/misc/shaken) for 1 round. This does not stack with other fear effects."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "inspiring-pain"
+print = "At 8th level, the cavalier can inspire brutal malice among his allies. As a swift action, the cavalier can allow allies within 30 feet to deal nonlethal damage with their weapons without taking the usual –4 penalty (the weapon must still be capable of dealing nonlethal damage). Affected allies gain a +2 bonus on nonlethal weapon damage rolls. This effect lasts for 1 round and can be used once every 5 minutes."
+
+[[entry]]
+id = "ref/order/order-of-the-whip"
+anchor = "assert-authority"
+print = "At 15th level, the cavalier demonstrates his ruthlessness against those who strike the cavalier or his slaves. Whenever an enemy makes a melee attack against the cavalier or one of his adjacent slaves or servants, that enemy provokes an attack of opportunity from the cavalier, and the cavalier gains a +2 morale bonus on this attack of opportunity. If the enemy's attack was a confirmed critical hit, the cavalier counts the enemy as if it were the target of his challenge for this attack of opportunity."
