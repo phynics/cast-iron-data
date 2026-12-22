@@ -30,6 +30,8 @@ special_qualities = "mount (horse), mounted archer, order of the warrior (honor 
 abilities = ["16", "10", "16", "12", "10", "15"]
 +++
 
+## Hobgoblin Commander {#stat-hobgoblin-commander}
+
 **Hobgoblin [samurai](ref/class/samurai) 13**
 
 ::: statblock
@@ -98,29 +100,50 @@ Environment: temperate hills
 The commanders of hobgoblin armies are among the most formidable warriors and military tacticians
 the world over.
 
-### Commander's Warhorse
+## Commander's Warhorse {#stat-commanders-warhorse}
 
 Horse animal companion\
-N Large animal\
-**Init** +3; **Senses** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent);
-Perception +15
+N Large animal
 
-_Defense_\
-**AC** 28, touch 12, flat-footed 25 (+4 armor, +3 Dex, +12 natural, -1 size)\
-**hp** 93 (11d8+44)\
-**Fort** +10, **Reflex** +10, **Will** +6
+::: statblock
+Challenge rating: -
+Init: +3
+Senses: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent); Perception +15
+:::
 
-_Offense_\
-**Speed** 50 ft.\
-**Melee** bite +13 (1d4+6), 2 hooves +8 (1d6+3)\
-**Space** 10 ft.; **Reach** 5 ft.
+### Defense
 
-_Statistics_\
-**Str** 22, **Dex** 17, **Con** 17, **Int** 2, **Wis** 12, **Cha** 6\
-**Base Atk** +8; **CMB** +15; **CMD** 28 (32 vs. trip)\
-**Feats** [Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance), Iron Will, Light Armor
-Proficiency, [Power Attack](ref/feat/power-attack), [Run](ref/feat/run), Toughness\
-**Skills** Perception +15\
-**SQ** combat trained, tricks (attack, come, defend, down, fetch, guard, heel, seek, stay, track,
-work)\
-**Gear** [leather lamellar](ref/eq-armor/lamellar-leather) [barding](ref/eq-armor/barding)
+::: statblock
+AC: 28, touch 12, flat-footed 25 (+4 armor, +3 Dex, +12 natural, -1 size)
+hp: 93 (11d8+44)
+Fort: +10
+Reflex: +10
+Will: +6
+:::
+
+### Offense
+
+::: statblock
+Speed: 50 ft.
+Melee: bite +13 (1d4+6), 2 hooves +8 (1d6+3)
+Space: 10 ft.
+Reach: 5 ft.
+:::
+
+### Statistics
+
+::: statblock
+Str: 22
+Dex: 17
+Con: 17
+Int: 2
+Wis: 12
+Cha: 6
+Base Atk: +8
+CMB: +15
+CMD: 28 (32 vs. trip)
+Feats: [Diehard](ref/feat/diehard), [Endurance](ref/feat/endurance), Iron Will, Light Armor Proficiency, [Power Attack](ref/feat/power-attack), [Run](ref/feat/run), Toughness
+Skills: Perception +15
+SQ: combat trained, tricks (attack, come, defend, down, fetch, guard, heel, seek, stay, track, work)
+Gear: [leather lamellar](ref/eq-armor/lamellar-leather) [barding](ref/eq-armor/barding)
+:::

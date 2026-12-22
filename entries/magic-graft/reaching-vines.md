@@ -17,7 +17,11 @@ price = "4,000 gp"
 slot = "wrists"
 +++
 
-**Price** 4,000 gp; **Slot** wrists\
+::: statblock
+Price: 4,000 gp
+Slot: wrists
+:::
+
 Cytillesh spores seeded beneath the subject's skin enable the subject to extend and contract fungal
 vines from its wrists and forearms at will. The subject gains two vine attacks per round, which
 count as secondary [natural attacks](ref/umr/natural-attacks) with a reach of 10 feet. These vines

@@ -30,6 +30,8 @@ special_qualities = "exotic mount (shark), greater tactician (3/day, 8 rounds, s
 abilities = ["20", "16", "20", "13", "12", "10"]
 +++
 
+## Sahuagin Prince {#stat-sahuagin-prince}
+
 **Four-armed sahuagin [cavalier](ref/class/cavalier) ([beast rider](ref/arc-cavalier/beast-rider))
 10**
 
@@ -102,30 +104,51 @@ Environment: temperate or warm ocean
 
 A sahuagin prince is a paragon of ferocity and political skill.
 
-### Shark Mount
+## Shark Mount {#stat-shark-mount}
 
 Shark animal companion\
-N Large animal (aquatic)\
-**Init** +2; **Senses** [blindsense](ref/umr/blindsense) 30 ft.,
-[low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent); Perception +12
+N Large animal (aquatic)
 
-_Defense_\
-**AC** 26, touch 12, flat-footed 23 (+4 armor, +2 Dex, +1 dodge, +10 natural, -1 size)\
-**hp** 85 (9d8+45)\
-**Fort** +10, **Reflex** +10, **Will** +6\
-**Defensive Abilities** devotion, [evasion](ref/ability/evasion)
+::: statblock
+Challenge rating: -
+Init: +2
+Senses: [blindsense](ref/umr/blindsense) 30 ft., [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent); Perception +12
+:::
 
-_Offense_\
-**Speed** swim 60 ft.\
-**Melee** bite +11/+6 (2d6+9)\
-**Space** 10 ft.; **Reach** 5 ft.
+### Defense
 
-_Statistics_\
-**Str** 22, **Dex** 14, **Con** 19, **Int** 3, **Wis** 12, **Cha** 2\
-**Base Atk** +6; **CMB** +13; **CMD** 26\
-**Feats** [Dodge](ref/feat/dodge), [Improved Natural Attack](ref/feat/improved-natural-attack)
-(bite), [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes),
-Toughness\
-**Skills** Perception +12\~Swim +18\
-**Languages** AquanX\
-**SQ** link
+::: statblock
+AC: 26, touch 12, flat-footed 23 (+4 armor, +2 Dex, +1 dodge, +10 natural, -1 size)
+hp: 85 (9d8+45)
+Fort: +10
+Reflex: +10
+Will: +6
+Defensive Abilities: devotion, [evasion](ref/ability/evasion)
+:::
+
+### Offense
+
+::: statblock
+Speed: swim 60 ft.
+Melee: bite +11/+6 (2d6+9)
+Space: 10 ft.
+Reach: 5 ft.
+:::
+
+### Statistics
+
+::: statblock
+Str: 22
+Dex: 14
+Con: 19
+Int: 3
+Wis: 12
+Cha: 2
+Base Atk: +6
+CMB: +13
+CMD: 26
+Feats: [Dodge](ref/feat/dodge), [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes), Toughness
+Skills: Perception +12\~Swim +18
+Languages: AquanX
+SQ: link
+:::

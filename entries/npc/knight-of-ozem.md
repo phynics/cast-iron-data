@@ -15,54 +15,70 @@ kind = "creature"
 cr = "7"
 +++
 
-**Challenge rating:** 7
-
-**XP** 3,200\
 Human [paladin](ref/class/paladin) of [Iomedae](ref/faith/iomedae) 5/Knight of Ozem 3\
-LG Medium humanoid (human)\
-**Init** +0; **Senses** Perception +6\
-Aura courage (10 ft.)
+LG Medium humanoid (human)
+
+::: statblock
+Challenge rating: 7
+XP: 3,200
+Init: +0
+Senses: Perception +6
+Aura: courage (10 ft.)
+:::
 
 ### Defense
 
-**AC** 24, touch 10, flat-footed 24 (+10 armor, +4 shield)\
-**hp** 69 (8d10+21)\
-**Fort** +12, **Ref** +6, **Will** +10\
-**Immune** disease
+::: statblock
+AC: 24, touch 10, flat-footed 24 (+10 armor, +4 shield)
+hp: 69 (8d10+21)
+Fort: +12
+Ref: +6
+Will: +10
+Immune: disease
+:::
 
 ### Offense
 
-**Speed** 20 ft.\
-**Melee** +1 longsword +13/+8 (1d8+4/19-20)\
-**Ranged** javelin +8 (1d6+3)\
-**Special Attacks** channel positive energy (DC 15, 3d6), favored enemy (undead +2), smite evil
-2/day (+3 attack and AC, +5 damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 5th; concentration +8)\
-_At will_-[detect evil](ref/spell/detect-evil)\
-**Paladin Spells Prepared** (CL 2nd; concentration +5)\
-_1st_-[bless weapon](ref/spell/bless-weapon), [detect undead](ref/spell/detect-undead)
+::: statblock
+Speed: 20 ft.
+Melee: +1 longsword +13/+8 (1d8+4/19-20)
+Ranged: javelin +8 (1d6+3)
+Special Attacks: channel positive energy (DC 15, 3d6), favored enemy (undead +2), smite evil 2/day (+3 attack and AC, +5 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 5th
+Concentration: +8
+At will: [detect evil](ref/spell/detect-evil)
+:::
+
+::: statblock
+title = "Paladin Spells Prepared"
+Caster level: 2nd
+Concentration: +5
+1st: [bless weapon](ref/spell/bless-weapon), [detect undead](ref/spell/detect-undead)
+:::
 
 ### Statistics
 
-**Str** 16, **Dex** 10, **Con** 14, **Int** 8, **Wis** 12, **Cha** 16\
-**Base Atk** +8; **CMB** +11; **CMD** 21\
-**Feats** [Extra Mercy](ref/feat/extra-mercy),
-[Improved Shield Bash](ref/feat/improved-shield-bash), [Power Attack](ref/feat/power-attack),
-[Shield Focus](ref/feat/shield-focus), [Shield Wall](ref/feat/shield-wall),
-[Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (longsword)\
-**Skills** Diplomacy +14, Heal +5, Knowledge (religion) +7, Perception +6, Sense Motive +7\
-**Languages** Common\
-**SQ** aura, code of conduct, divine bond (weapon +1, 1/day),
-[lay on hands](ref/ability/lay-on-hands) (2d6, 5/day), mercy ([shaken](ref/mercy/shaken),
-[sickened](ref/mercy/sickened)), sentinel against undeath +1\
-**Combat Gear** potion of [eagle's splendor](ref/spell/eagles-splendor), potion of
-[lesser restoration](ref/spell/restoration-lesser), [holy water](ref/eq-weapon/holy-water); **Other
-Gear** +1 [full plate](ref/eq-armor/full-plate), +1
-[heavy steel shield](ref/eq-armor/heavy-steel-shield), +1 [longsword](ref/eq-weapon/longsword),
-[javelins](ref/eq-weapon/javelin) (4),
-[cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1),
-[silver holy symbol](ref/eq-misc/holy-symbol-silver) of Iomedae, [sunrods](ref/eq-misc/sunrod) (2),
-7 gp
+::: statblock
+Str: 16
+Dex: 10
+Con: 14
+Int: 8
+Wis: 12
+Cha: 16
+Base Atk: +8
+CMB: +11
+CMD: 21
+Feats: [Extra Mercy](ref/feat/extra-mercy), [Improved Shield Bash](ref/feat/improved-shield-bash), [Power Attack](ref/feat/power-attack), [Shield Focus](ref/feat/shield-focus), [Shield Wall](ref/feat/shield-wall), [Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (longsword)
+Skills: Diplomacy +14, Heal +5, Knowledge (religion) +7, Perception +6, Sense Motive +7
+Languages: Common
+SQ: aura, code of conduct, divine bond (weapon +1, 1/day), [lay on hands](ref/ability/lay-on-hands) (2d6, 5/day), mercy ([shaken](ref/mercy/shaken), [sickened](ref/mercy/sickened)), sentinel against undeath +1
+Combat Gear: potion of [eagle's splendor](ref/spell/eagles-splendor), potion of [lesser restoration](ref/spell/restoration-lesser), [holy water](ref/eq-weapon/holy-water)
+Other Gear: +1 [full plate](ref/eq-armor/full-plate), +1 [heavy steel shield](ref/eq-armor/heavy-steel-shield), +1 [longsword](ref/eq-weapon/longsword), [javelins](ref/eq-weapon/javelin) (4), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [silver holy symbol](ref/eq-misc/holy-symbol-silver) of Iomedae, [sunrods](ref/eq-misc/sunrod) (2), 7 gp
+:::
 
 ### Special Abilities
 

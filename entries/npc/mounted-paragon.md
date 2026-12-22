@@ -15,36 +15,55 @@ kind = "creature"
 cr = "15"
 +++
 
-**Challenge rating:** 15
-
-**XP** 51,200\
 Human [paladin](ref/class/paladin) 16\
-LG Medium humanoid (human)\
-**Init** +1; **Senses** Perception +15\
-Aura courage (10 ft.), faith (10 ft.), justice (10 ft.), resolve (10 ft.)
+LG Medium humanoid (human)
+
+::: statblock
+Challenge rating: 15
+XP: 51,200
+Init: +1
+Senses: Perception +15
+Aura: courage (10 ft.), faith (10 ft.), justice (10 ft.), resolve (10 ft.)
+:::
 
 ### Defense
 
-**AC** 28, touch 12, flat-footed 27 (+11 armor, +1 deflection, +1 Dex, +1 natural, +4 shield)\
-**hp** 148 (16d10+56)\
-**Fort** +17, **Ref** +10, **Will** +13\
-**Immune** charm, disease, fear, poison; **Resist** fire 30
+::: statblock
+AC: 28, touch 12, flat-footed 27 (+11 armor, +1 deflection, +1 Dex, +1 natural, +4 shield)
+hp: 148 (16d10+56)
+Fort: +17
+Ref: +10
+Will: +13
+Immune: charm, disease, fear, poison
+Resist: fire 30
+:::
 
 ### Offense
 
-**Speed** 20 ft.\
-**Melee** +1 holy lance +24/+19/+14/+9 (1d8+7/19-20/×3) or +1 heavy mace +23/+18/+13/+8 (1d8+7)\
-**Space** 5 ft., **Reach** 5 ft. (10 ft. with lance)\
-**Special Attacks** channel positive energy (DC 20, 8d6), smite evil 6/day (+2 attack and AC, +16
-damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 16th; concentration +18)\
-_At will_-[detect evil](ref/spell/detect-evil)\
-**Paladin Spells Prepared** (CL 13th; concentration +15)\
-_4th_-[holy sword](ref/spell/holy-sword)\
-_3rd_-[heal mount](ref/spell/heal-mount), [prayer](ref/spell/prayer)\
-_2nd_-[delay poison](ref/spell/delay-poison), [eagle's splendor](ref/spell/eagles-splendor),
-[remove paralysis](ref/spell/remove-paralysis), [resist energy](ref/spell/resist-energy)\
-_1st_-[bless](ref/spell/bless) (2), [divine favor](ref/spell/divine-favor) (2)
+::: statblock
+Speed: 20 ft.
+Melee: +1 holy lance +24/+19/+14/+9 (1d8+7/19-20/×3) or +1 heavy mace +23/+18/+13/+8 (1d8+7)
+Space: 5 ft.
+Reach: 5 ft. (10 ft. with lance)
+Special Attacks: channel positive energy (DC 20, 8d6), smite evil 6/day (+2 attack and AC, +16 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 16th
+Concentration: +18
+At will: [detect evil](ref/spell/detect-evil)
+:::
+
+::: statblock
+title = "Paladin Spells Prepared"
+Caster level: 13th
+Concentration: +15
+4th: [holy sword](ref/spell/holy-sword)
+3rd: [heal mount](ref/spell/heal-mount), [prayer](ref/spell/prayer)
+2nd: [delay poison](ref/spell/delay-poison), [eagle's splendor](ref/spell/eagles-splendor), [remove paralysis](ref/spell/remove-paralysis), [resist energy](ref/spell/resist-energy)
+1st: [bless](ref/spell/bless) (2), [divine favor](ref/spell/divine-favor) (2)
+:::
 
 ### Tactics
 
@@ -58,19 +77,21 @@ charm, disease, fear; **Resist** none.
 
 ### Statistics
 
-**Str** 22, **Dex** 12, **Con** 16, **Int** 10, **Wis** 8, **Cha** 14\
-**Base Atk** +16; **CMB** +22 (+24 overrun); **CMD** 34 (36 vs. overrun)\
-**Feats** [Improved Critical](ref/feat/improved-critical) (lance),
-[Improved Overrun](ref/feat/improved-overrun), [Mounted Combat](ref/feat/mounted-combat),
-[Power Attack](ref/feat/power-attack), [Ride-By Attack](ref/feat/ride-by-attack),
-[Spirited Charge](ref/feat/spirited-charge), [Trample](ref/feat/trample),
-[Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (lance)\
-**Skills** Handle Animal +9, Heal +6, Intimidate +10, Perception +15, Ride +15 (+17 to stay in the
-saddle), Sense Motive +10\
-**Languages** Common\
-**SQ** aura, code of conduct, divine bond (mount), [lay on hands](ref/ability/lay-on-hands) (8d6,
-10/day), mercies ([fatigued](ref/mercy/fatigued), [frightened](ref/mercy/frightened),
-[paralyzed](ref/mercy/paralyzed), [shaken](ref/mercy/shaken), [staggered](ref/mercy/staggered))
+::: statblock
+Str: 22
+Dex: 12
+Con: 16
+Int: 10
+Wis: 8
+Cha: 14
+Base Atk: +16
+CMB: +22 (+24 overrun)
+CMD: 34 (36 vs. overrun)
+Feats: [Improved Critical](ref/feat/improved-critical) (lance), [Improved Overrun](ref/feat/improved-overrun), [Mounted Combat](ref/feat/mounted-combat), [Power Attack](ref/feat/power-attack), [Ride-By Attack](ref/feat/ride-by-attack), [Spirited Charge](ref/feat/spirited-charge), [Trample](ref/feat/trample), [Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (lance)
+Skills: Handle Animal +9, Heal +6, Intimidate +10, Perception +15, Ride +15 (+17 to stay in the saddle), Sense Motive +10
+Languages: Common
+SQ: aura, code of conduct, divine bond (mount), [lay on hands](ref/ability/lay-on-hands) (8d6, 10/day), mercies ([fatigued](ref/mercy/fatigued), [frightened](ref/mercy/frightened), [paralyzed](ref/mercy/paralyzed), [shaken](ref/mercy/shaken), [staggered](ref/mercy/staggered))
+:::
 
 ### Description
 

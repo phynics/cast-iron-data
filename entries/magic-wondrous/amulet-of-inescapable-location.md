@@ -37,6 +37,7 @@ divination spells.
 
 ### Construction
 
-**Requirements**
-[amulet of proof against detection and location](ref/magic-wondrous/amulet-of-proof-against-detection-and-location);
-**Cost** -
+::: statblock
+Requirements: [amulet of proof against detection and location](ref/magic-wondrous/amulet-of-proof-against-detection-and-location)
+Cost: -
+:::

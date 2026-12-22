@@ -135,7 +135,7 @@ N5b Header parts (owner ruling 8 of 2026-11-23). The parts of a header are `CL n
 N6  The linked label `[Spell-Like Abilities](ref/umr/spell-like-abilities)` becomes the plain title
     `Spell-Like Abilities`; the link is dropped. Any other label with markup is queued.
 N7  Queue. Anything else queues the whole file, unchanged: an unlabelled line outside N3 (an
-    `Aura …` line after `Init`), two labels with no `;` between them, a `,` before another label,
+    other than an `Aura …` line, N9), two labels with no `;` between them, a `,` before another label,
     a level line outside a spell list, prose, a quote or a list in a statistics section, a
     section printed twice, a value with an edge escape.
 N8  Spell block labels (owner ruling of 2026-11-23). The two header rows take the labels of the
@@ -150,6 +150,10 @@ the `;` or `,` before a label, the parentheses and `;` of a spell list header, t
 level label, the one link of N6, and the two renamed labels of N8. A row adds the colon after its label. Every other word,
 spell name, count and number must be found again, in order; the unlabelled lead lines are checked
 as moved. `npc_proof_words` does this reading on its own, apart from the converter.
+
+N9  The unlabelled `Aura …` line (the 25 entries queued for hand review, each checked against
+    print on 2026-12-22: print sets the label `Aura` on the line after `Init`, above `Defense`).
+    Directly after the labelled lead rows it is the row `Aura: …`; the only change is the colon.
 
 Rules for the item pass (rulings of 2026-11-23)
 -----------------------------------------------
@@ -1606,6 +1610,9 @@ def convert_npc(body: str) -> str:
                 for label, value in npc_rows(segment):
                     add(label, value)
                 continue
+            if zone == "lead" and flat.startswith("Aura ") and block is not None and block[0] is None:
+                add("Aura", npc_value("Aura", flat[5:]))  # N9
+                continue
             level = NPC_LEVEL.fullmatch(flat)
             if flat.startswith("_") and level:
                 if not spell_rows:
@@ -1673,6 +1680,8 @@ def npc_proof_words(body: str) -> list[str]:
                     for piece in NPC_HEADER_SEPARATOR.split(header.group(2))
                 ]
                 flat = header.group(1) + " " + " ".join(pieces)
+            elif flat.startswith("Aura "):
+                flat = "Aura: " + flat[5:]  # N9
             elif flat.startswith("_"):
                 flat = re.sub(r"^_([^_]+)_-", r"\1: ", flat)  # bold in a value stays, and is compared
             else:
@@ -2239,6 +2248,7 @@ def prove_variants(
     swaps: dict[int, list[str]],
     commas: tuple[str, ...],
     printed_before: dict[int, str] | None = None,
+    headed: dict[int, str] | None = None,
 ) -> None:
     """Every changed paragraph is one of `swaps` (old index -> the new paragraphs), the new body is
     the old one with exactly those swaps, the words and the link targets of each swap are the same
@@ -2246,6 +2256,7 @@ def prove_variants(
     label of the paragraph above them (`**Shield Bash Attacks:**`): the title is then the one added
     word group, and the paragraph above must open with it."""
     printed_before = printed_before or {}
+    headed = headed or {}
     texts = ["\n".join(chunk) for chunk in cs]
     rebuilt = "\n" + "\n\n".join("\n\n".join(swaps[i]) if i in swaps else text for i, text in enumerate(texts)) + "\n"
     if rebuilt != new_body:
@@ -2257,8 +2268,13 @@ def prove_variants(
             if not texts[index - 1].startswith(f"**{printed_before[index]}:**"):
                 raise ProofFailed("the title is not the label of the paragraph above: " + printed_before[index])
             added = (printed_before[index] + ":").split()
-        if added + variant_tokens(old_text, commas) != variant_tokens(new_text, commas):
-            expected, actual = added + variant_tokens(old_text, commas), variant_tokens(new_text, commas)
+        expected, actual = added + variant_tokens(old_text, commas), variant_tokens(new_text, commas)
+        if index in headed:
+            head, _, rest = old_text.partition("\\\n")
+            if not head.startswith(f"**{headed[index]}:** ") or new[0] != head:
+                raise ProofFailed("the title is not the label of the line that stays above: " + headed[index])
+            expected = variant_tokens(head, commas) + (headed[index] + ":").split() + variant_tokens(rest, commas)
+        if expected != actual:
             at = next((i for i, (a, b) in enumerate(zip(expected, actual)) if a != b), min(len(expected), len(actual)))
             raise ProofFailed(f"words differ at {at}: {expected[at:at + 6]} / {actual[at:at + 6]}")
         check_weapon_group_rows(new_text)
@@ -2344,6 +2360,7 @@ def convert_variants(body: str, plan, commas: tuple[str, ...] = ()) -> str:
         return body
     swaps: dict[int, list[str]] = {}
     printed_before: dict[int, str] = {}
+    headed: dict[int, str] = {}
     out: list[str] = []
     for index, chunk in enumerate(cs):
         if index not in chosen:
@@ -2351,7 +2368,12 @@ def convert_variants(body: str, plan, commas: tuple[str, ...] = ()) -> str:
             continue
         spec = chosen[index]
         lines = chunk[1:] if spec.get("drop_first") else chunk
-        tail = None
+        tail = head = None
+        if spec.get("head"):
+            head, _, rest = "\n".join(lines).partition("\\\n")
+            if has_source_label(join_wrapped(head.split("\n"))):
+                raise Queue("sources-line-in-variant", head[:40])
+            lines = rest.split("\n")
         if spec.get("tail"):
             # The lines up to the first one without a label are the block; the rest stays a paragraph below it.
             segments = "\n".join(lines).split("\\\n")
@@ -2368,15 +2390,16 @@ def convert_variants(body: str, plan, commas: tuple[str, ...] = ()) -> str:
         if restates_own_row(out, block):
             out.append(texts[index])  # ruling 2: the paragraph stays prose
             continue
-        lead_first(out, len(out), labels, spec.get("lead_labels", ()))
-        swaps[index] = [block] + ([tail] if tail else [])
+        if not head:  # a headed variant belongs to an entry without statistics of its own
+            lead_first(out, len(out), labels, spec.get("lead_labels", ()))
+        swaps[index] = ([head] if head else []) + [block] + ([tail] if tail else [])
         if spec.get("printed_before"):
             printed_before[index] = spec["title"]
-        out.append(block)
-        if tail:
-            out.append(tail)
+        if head:
+            headed[index] = spec["title"]
+        out.extend(swaps[index])
     new_body = "\n" + "\n\n".join(out) + "\n"
-    prove_variants(body, new_body, cs, swaps, commas, printed_before)
+    prove_variants(body, new_body, cs, swaps, commas, printed_before, headed)
     return new_body
 
 
@@ -2563,8 +2586,25 @@ def plan_singles(cs: list[list[str]]) -> dict[int, dict]:
     return chosen
 
 
+def plan_headed(cs: list[list[str]]) -> dict[int, dict]:
+    """K-headed (the siege engines with colon size labels and the alchemical cartridges). A paragraph
+    of one line of prose that opens with `**Name:**`, then a break and the statistics lines, the
+    first of them `**Cost**`: the prose line stays a paragraph, and the lines below become a block
+    titled with the printed name. The prose may wrap; it ends at the first hard break. These entries
+    have no statistics of their own, so no lead block is asked for (every `Weight` is `-`, as the
+    field is)."""
+    chosen: dict[int, dict] = {}
+    for index, chunk in enumerate(cs):
+        head, _, rest = "\n".join(chunk).partition("\\\n")
+        name = re.match(r"\*\*([^*\[\]]+):\*\* ", head)
+        if name and rest.startswith("**Cost** "):
+            chosen[index] = {"title": name.group(1), "head": True}
+    return chosen
+
+
 # name -> (the folders of the pass, its plan, the labels that may follow a comma). A new kind is one line.
 VARIANT_KINDS = {
+    "headed": (("eq-siegeengine", "eq-weapon"), plan_headed, ()),
     "singles": (("magic-artifact", "magic-enh"), plan_singles, ()),
     "pricevar": (("eq-misc",), plan_pricevar, ()),
     "techcons": (("tech-armor", "tech-artifact", "tech-cyber", "tech-misc", "tech-pharma", "tech-weapon"), plan_techcons, ()),
@@ -3235,7 +3275,7 @@ def main(argv: list[str]) -> int:
     args = list(argv)
     if "--self-test" in args:
         suite = unittest.TestSuite(
-            unittest.defaultTestLoader.loadTestsFromTestCase(case) for case in (SelfTest, NpcSelfTest, ItemSelfTest, SiegeSelfTest, VariantSelfTest, RecipeSelfTest, TearawaySelfTest, IntelligentSelfTest, IounSelfTest, SpellbookSelfTest, FigurineSelfTest, CostSelfTest, TrapSelfTest, TechconsSelfTest, PricevarSelfTest, SinglesSelfTest, SourcesSelfTest)
+            unittest.defaultTestLoader.loadTestsFromTestCase(case) for case in (SelfTest, NpcSelfTest, ItemSelfTest, SiegeSelfTest, VariantSelfTest, RecipeSelfTest, TearawaySelfTest, IntelligentSelfTest, IounSelfTest, SpellbookSelfTest, FigurineSelfTest, CostSelfTest, TrapSelfTest, TechconsSelfTest, PricevarSelfTest, SinglesSelfTest, HeadedSelfTest, SourcesSelfTest)
         )
         return 0 if unittest.TextTestRunner(verbosity=1).run(suite).wasSuccessful() else 1
     mode = "survey"
@@ -3664,6 +3704,10 @@ Prose with **Bold** words; and _3rd_-level slots.
 
 
 class NpcSelfTest(unittest.TestCase):
+    def test_unlabelled_aura_line_is_a_row(self):
+        body = "\n**Challenge rating:** 1\n\n**Init** +1; **Senses** Perception +1\\\nAura courage (10 ft.)\n\n### Defense\n\n**AC** 10\n\n### Statistics\n\n**Str** 10\n"
+        self.assertIn("Senses: Perception +1\nAura: courage (10 ft.)\n:::", convert_npc(body))
+
     def queued(self, body: str) -> str:
         with self.assertRaises(Queue) as caught:
             classify_npc(body)
@@ -3690,7 +3734,7 @@ class NpcSelfTest(unittest.TestCase):
 
     def test_what_the_npc_rules_do_not_cover_is_queued(self):
         cases = [
-            ("unlabelled-line", NPC_SAMPLE.replace("Perception +6\n", "Perception +6\\\nAura courage (10 ft.)\n", 1)),
+            ("unlabelled-line", NPC_SAMPLE.replace("Perception +6\n", "Perception +6\\\nCourage aura (10 ft.)\n", 1)),
             ("unlabelled-line", NPC_SAMPLE.replace("**hp** 33", "hp 33")),
             ("unlabelled-line", NPC_SAMPLE.replace("**D** Domain spell", "D Domain spell")),
             ("spell-header", NPC_SAMPLE.replace("concentration +9)\\\n_3rd_", "concentration +9; 25% spell failure)\\\n_3rd_")),
@@ -4554,6 +4598,23 @@ class SinglesSelfTest(unittest.TestCase):
         with self.assertRaises(Queue) as caught:
             convert_variants("\n### Construction\n\n- **Sloth:** Mixed humors\n\n**Requirements** see above; **Price** -\n", plan_singles)
         self.assertEqual(caught.exception.reason, "no-lead-row")
+
+
+class HeadedSelfTest(unittest.TestCase):
+    BODY = "\n## Thing\n\n**Light:** A light\nthing.\\\n**Cost** 5 gp **Weight** -\\\n**Category** Ammunition; **Proficiency** Exotic\n"
+
+    def test_converts(self):
+        self.assertEqual(
+            convert_variants(self.BODY, plan_headed),
+            '\n## Thing\n\n**Light:** A light\nthing.\n\n::: statblock\ntitle = "Light"\nCost: 5 gp\nWeight: -\nCategory: Ammunition\nProficiency: Exotic\n:::\n',
+        )
+
+    def test_proof_catches_a_changed_value(self):
+        new = convert_variants(self.BODY, plan_headed)
+        cs = chunks(self.BODY.split("\n"))
+        swapped = new.split("\n\n", 2)[2].rstrip("\n").replace("5 gp", "6 gp").split("\n\n")
+        with self.assertRaises(ProofFailed):
+            prove_variants(self.BODY, new.replace("5 gp", "6 gp"), cs, {1: swapped}, (), {}, {1: "Light"})
 
 
 class SourcesSelfTest(unittest.TestCase):
