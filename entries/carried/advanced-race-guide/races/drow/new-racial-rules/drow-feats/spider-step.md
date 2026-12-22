@@ -1,7 +1,7 @@
 +++
 id = "ref/carried/advanced-race-guide/races/drow/new-racial-rules/drow-feats/spider-step"
 kind = "feat"
-title = "Spider Step"
+title = "Spider Climber"
 source_ids = ["advanced-race-guide"]
 section = ["Races", "Drow", "New Racial Rules", "Drow Feats"]
 tags = ["general"]

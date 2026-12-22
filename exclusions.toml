@@ -55959,6 +55959,10 @@ path = "ref/arc-ranger/sword-devil"
 reason = "no publication with a Section 15 notice or a notice-pending decision (pathfinder-worldscape-1); redistribution cannot be established"
 
 [[rejected]]
+path = "ref/carried/ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/stone-coat"
+reason = "duplicate of ref/eq-armor/lamellar-stone"
+
+[[rejected]]
 path = "ref/eq-material/pyre-steel"
 reason = "no publication with a Section 15 notice or a notice-pending decision (pathfinder-goblins-5); redistribution cannot be established"
 

@@ -108,7 +108,7 @@ head = [
 body = [
   [
     { text = "Aasimar" },
-    { text = "60 years" },
+    { text = "20 years" },
     { text = "+4d6" },
     { text = "+6d6" },
     { text = "+8d6" },
@@ -122,7 +122,7 @@ body = [
   ],
   [
     { text = "Dhampir" },
-    { text = "110 years" },
+    { text = "20 years" },
     { text = "+4d6" },
     { text = "+6d6" },
     { text = "+10d6" },
@@ -206,7 +206,7 @@ body = [
   ],
   [
     { text = "Tiefling" },
-    { text = "60 years" },
+    { text = "20 years" },
     { text = "+4d6" },
     { text = "+6d6" },
     { text = "+8d6" },
@@ -431,10 +431,10 @@ head = [
 body = [
   [
     { text = "Aasimar" },
-    { text = "150 years" },
-    { text = "200 years" },
-    { text = "250 years" },
-    { text = "250 + 6d% years" },
+    { text = "35 years" },
+    { text = "53 years" },
+    { text = "70 years" },
+    { text = "70 + 2d20 years" },
   ],
   [
     { text = "Catfolk" },
@@ -445,10 +445,10 @@ body = [
   ],
   [
     { text = "Dhampir" },
-    { text = "175 years" },
-    { text = "263 years" },
-    { text = "350 years" },
-    { text = "350 + 4d% years" },
+    { text = "35 years" },
+    { text = "53 years" },
+    { text = "70 years" },
+    { text = "70 + 2d20 years" },
   ],
   [
     { text = "Drow" },
@@ -536,10 +536,10 @@ body = [
   ],
   [
     { text = "Tiefling" },
-    { text = "150 years" },
-    { text = "200 years" },
-    { text = "250 years" },
-    { text = "250 + 6d% years" },
+    { text = "35 years" },
+    { text = "53 years" },
+    { text = "70 years" },
+    { text = "70 + 2d20 years" },
   ],
   [
     { text = "Undine" },

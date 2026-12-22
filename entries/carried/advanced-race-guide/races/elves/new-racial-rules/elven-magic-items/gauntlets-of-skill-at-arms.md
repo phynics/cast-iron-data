@@ -4,7 +4,7 @@ kind = "item"
 title = "Gauntlets of Skill at Arms"
 source_ids = ["advanced-race-guide"]
 section = ["Races", "Elves", "New Racial Rules", "Elven Magic Items"]
-tags = ["wrist", "wrists"]
+tags = ["hands"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Advanced Race Guide/Races/Elves/New Racial Rules/Elven Magic Items/Gauntlets of Skill at Arms", path = "advanced_race_guide/item/wrist/gauntlets_of_skill_at_arms.json" },
 ]
@@ -12,26 +12,26 @@ provenance = [
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "30,000 gp"
+price = "30,302 gp"
 weight = "1 lb."
-slot = "wrists"
+slot = "hands"
 aura = "moderate transmutation"
 caster_level = "8th"
 attributes = [
-  { label = "Construction: Cost", value = "15,000 gp" },
-  { label = "Construction: Requirements", value = "Craft Wondrous Item, Craft Magic Arms and Armor, creator must be an elf" },
+  { label = "Construction: Cost", value = "15,302 gp" },
+  { label = "Construction: Requirements", value = "Craft Magic Arms and Armor, creator must be an elf" },
 ]
 +++
 
 ::: statblock
-Type: wrist
-Slot: wrists
+Type: hands
+Slot: hands
 Aura: moderate transmutation
 CL: 8th
-Price: 30,000 gp
+Price: 30,302 gp
 Weight: 1 lb.
-Construction\: Cost: 15,000 gp
-Construction\: Requirements: Craft Wondrous Item, Craft Magic Arms and Armor, creator must be an elf
+Construction\: Cost: 15,302 gp
+Construction\: Requirements: Craft Magic Arms and Armor, creator must be an elf
 :::
 
 ## Description {#description}
@@ -41,4 +41,4 @@ buckles at the wrist and forearm. The gloves enable the wearer to use any tradit
 (longbows, composite longbows, longswords, rapiers, shortbows, composite shortbows, and any weapon
 with the word "elven" in its name) as if he were proficient in its use. If he uses such a weapon and
 is already proficient with it, he gains a +1 competence bonus on attack and damage rolls. Both
-gloves must be worn for the magic to be effective.
+gauntlets must be worn for the magic to be effective.

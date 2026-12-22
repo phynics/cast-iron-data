@@ -1348,7 +1348,7 @@ Camouflage 1 RP
 #### Movement Racial Traits {#movement-racial-traits-2}
 
 ::: paragraph indented
-Climb 1 RP
+Climb 2 RP
 :::
 
 ::: paragraph indented
@@ -1370,7 +1370,7 @@ Weapon familiarity 1 RP
 #### Total {#total-16}
 
 ::: paragraph statline
-6 RP
+7 RP
 :::
 
 ### Hobgoblins {#hobgoblins}
@@ -2322,7 +2322,7 @@ Elemental affinity (water) 1 RP
 #### Movement Racial Traits {#movement-racial-traits-3}
 
 ::: paragraph indented
-Swim 1 RP
+Swim 2 RP
 :::
 
 #### Senses Racial Traits {#senses-racial-traits-26}
@@ -2334,7 +2334,7 @@ Swim 1 RP
 #### Total {#total-28}
 
 ::: paragraph statline
-7 RP
+8 RP
 :::
 
 ### Vanaras {#vanaras}
@@ -2396,7 +2396,7 @@ Skill bonus (Stealth) 2 RP
 #### Movement Racial Traits {#movement-racial-traits-4}
 
 ::: paragraph indented
-Climb 1 RP
+Climb 2 RP
 :::
 
 #### Senses Racial Traits {#senses-racial-traits-27}
@@ -2414,7 +2414,7 @@ Prehensile tail 2 RP
 #### Total {#total-29}
 
 ::: paragraph statline
-8 RP
+9 RP
 :::
 
 ### Vishkanyas {#vishkanyas}

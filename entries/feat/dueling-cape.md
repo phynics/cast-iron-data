@@ -1,7 +1,7 @@
 +++
 id = "ref/feat/dueling-cape"
 kind = "feat"
-title = "Dueling Cape"
+title = "Dueling Cape Deed"
 source_ids = ["advanced-class-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dueling_cape", path = "json/feat05.json" },

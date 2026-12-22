@@ -240,11 +240,12 @@ gain a +2 racial bonus on saving throws made against enchantment spells and effe
 Abbrev: 1 RP
 :::
 
-_Prerequisite_: Outsider (native) with ties to an elemental plane; _Benefit_: Pick one of the
-following energy types that corresponds to the plane the race has ties to: acid (earth), cold
-(water), electricity (air), or fire (fire). Members of this race have resistance 5 to the
-corresponding energy type. _Special_: This trait can be taken more than once. Each time it is taken,
-select an additional energy type that corresponds to another elemental plane the race has ties to.
+_Prerequisite_: Dragon with ties to a dragon type that grants energy resistance or outsider (native)
+with ties to an elemental plane; _Benefit_: Pick one of the following energy types that corresponds
+to the dragon type or plane the race has ties to: acid (earth), cold (water), electricity (air), or
+fire (fire). Members of this race have resistance 5 to the corresponding energy type. _Special_:
+This trait can be taken more than once. Each time it is taken, select an additional energy type that
+corresponds to another dragon type or elemental plane the race has ties to.
 
 #### Eternal Hope {#eternal-hope}
 
@@ -812,13 +813,13 @@ is spoiled, or identify a potion by taste.
 #### Shards of the Past {#shards-of-the-past}
 
 ::: statblock
-Abbrev: 4 RP
+Abbrev: 5 RP
 :::
 
 _Prerequisites_: None; _Benefit_: Members of this race have past lives that grant them two
-particular Knowledge skills. Each member of this race picks two Knowledge skills. The member of this
-race gains a +2 racial bonus on both of these skills, and those skills are treated as class skills
-regardless of what class the member of this race actually takes.
+particular skills. Each member of this race picks two skills. The member of this race gains a +2
+racial bonus on both of these skills, and those skills are treated as class skills regardless of
+what class the member of this race actually takes.
 
 #### Silent Hunter {#silent-hunter}
 
@@ -1685,7 +1686,8 @@ can be taken more than once).
 >
 > _Increased Damage_\*: Increase the damage by an additional d6.
 >
-> _Powerful Breath_: The breath weapon deals half damage on a failed saving throw.
+> _Powerful Breath_: Those who succeed at their saving throws against the breath weapon take half
+> damage.
 
 #### Celestial Crusader {#celestial-crusader}
 

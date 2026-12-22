@@ -108,7 +108,7 @@ body = [
   ],
   [
     { text = "Kikko armor" },
-    { text = "30 gp" },
+    { text = "250 gp" },
     { text = "+5" },
     { text = "+4" },
     { text = "–3" },
@@ -130,7 +130,7 @@ body = [
   ],
   [
     { text = "Four-mirror armor" },
-    { text = "45 gp" },
+    { text = "125 gp" },
     { text = "+6" },
     { text = "+2" },
     { text = "–5" },
@@ -187,6 +187,17 @@ body = [
     { text = "50 lbs." },
   ],
   [
+    { text = "Lamellar, stone" },
+    { text = "500 gp" },
+    { text = "+8" },
+    { text = "0" },
+    { text = "–7" },
+    { text = "40%" },
+    { text = "20 ft." },
+    { text = "15 ft." },
+    { text = "45 lbs." },
+  ],
+  [
     { text = "Tatami-do" },
     { text = "1,000 gp" },
     { text = "+7" },
@@ -204,17 +215,6 @@ body = [
     { text = "+2" },
     { text = "–6" },
     { text = "35%" },
-    { text = "20 ft." },
-    { text = "15 ft." },
-    { text = "45 lbs." },
-  ],
-  [
-    { text = "Stone coat" },
-    { text = "500 gp" },
-    { text = "+8" },
-    { text = "0" },
-    { text = "–7" },
-    { text = "40%" },
     { text = "20 ft." },
     { text = "15 ft." },
     { text = "45 lbs." },
@@ -270,11 +270,6 @@ title = "O-Yoroi"
 ::: entry-link
 target = "ref/eq-armor/silken-ceremonial"
 title = "Silken Ceremonial Armor"
-:::
-
-::: entry-link
-target = "ref/carried/ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/stone-coat"
-title = "Stone Coat"
 :::
 
 ::: entry-link
@@ -765,13 +760,13 @@ body = [
   [
     { text = "Katana, double walking stick" },
     { text = "50 gp" },
-    { text = "1d4/1d4" },
-    { text = "1d6/1d6" },
-    { text = "×3" },
+    { text = "1d4" },
+    { text = "1d6" },
+    { text = "19–20/×2" },
     { text = "—" },
     { text = "6 lbs." },
-    { text = "B" },
-    { text = "double" },
+    { text = "S" },
+    { text = "—" },
   ],
   [
     { text = "Kusarigama (sickle and chain)" },

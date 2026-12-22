@@ -39,4 +39,4 @@ fragile quality.
 
 Gold can be fashioned into light or medium metal armor. The softness and the weight of the metal
 decrease the armor/shield bonus by 2, and increase the armor check penalty by 2. Gold armor has a
-[hardness](ref/umr/hardness) of 5.
+[hardness](ref/umr/hardness) of 5 and the fragile quality.

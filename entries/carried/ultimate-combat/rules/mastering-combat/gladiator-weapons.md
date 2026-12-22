@@ -129,8 +129,8 @@ body = [
   [
     { text = "Aklys" },
     { text = "5 gp" },
+    { text = "1d4" },
     { text = "1d6" },
-    { text = "1d8" },
     { text = "×2" },
     { text = "20 ft." },
     { text = "2 lbs." },

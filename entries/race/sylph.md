@@ -121,7 +121,7 @@ Add a +1/2 bonus on Stealth checks while motionless and on opposed Perception ch
 
 ### Oracle {#oracle}
 
-Add +1/2 to the oracle's level for the purpose of determining the effects of one revelation.
+Add +1/6 to the oracle's level for the purpose of determining the effects of one revelation.
 
 ### Rogue {#rogue}
 
@@ -130,7 +130,7 @@ Add a +1/2 bonus on Acrobatics checks to jump and a +1/2 bonus on Sense Motive c
 ### Sorcerer {#sorcerer}
 
 Choose a bloodline power from the djinni or elemental (air) bloodline that the sorcerer can use. The
-sorcerer treats her class level as though it were +1/2 higher (to a maximum of +4) when determining
+sorcerer treats her class level as though it were +1/6 higher (to a maximum of +2) when determining
 the effects of that power.
 
 ### Witch {#witch}
@@ -141,5 +141,5 @@ ever replaces her familiar, the new familiar gains these bonus skill ranks.
 ### Wizard {#wizard}
 
 Select one arcane school power from the air or wood elemental schools that the wizard can currently
-use. The wizard treats her class level as though it were +1/2 higher (to a maximum of +4) when
+use. The wizard treats her class level as though it were +1/6 higher (to a maximum of +2) when
 determining the effects of that power.

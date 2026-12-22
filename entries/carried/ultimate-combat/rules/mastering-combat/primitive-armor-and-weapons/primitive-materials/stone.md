@@ -27,7 +27,8 @@ of their type do.
 
 ## Weapons {#weapons}
 
-Light and one-handed bludgeoning weapons, spears, and arrowheads can all be made of stone.
+Light and one-handed bludgeoning weapons, spears, axes, daggers, and arrowheads can all be made of
+stone.
 
 Weapons made of stone have half the [hardness](ref/umr/hardness) of their base weapons, and have the
 fragile condition.

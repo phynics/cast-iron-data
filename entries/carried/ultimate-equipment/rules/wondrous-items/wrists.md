@@ -261,7 +261,7 @@ body = [
   ],
   [
     { text = "31–45" },
-    { text = "_Gauntlets of skill at arms_" },
+    { text = "_High elven bracers_" },
     { text = "30,000 gp" },
   ],
   [
@@ -384,7 +384,7 @@ title = "Duelist's Vambraces"
 
 ::: entry-link
 target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
-title = "Gauntlets of Skill at Arms"
+title = "High Elven Bracers"
 :::
 
 ::: entry-link

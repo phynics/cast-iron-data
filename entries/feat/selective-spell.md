@@ -28,4 +28,5 @@ psychics, witches, and wizards; Wisdom for adepts, clerics, druids, hunters, inq
 shamans, spiritualists, and warpriests). These targets are excluded from the effects of your spell.
 A selective spell uses up a spell slot one level higher than the spell's actual level.
 
-Spells that do not have an area of effect do not benefit from this feat.
+Spells that do not have an area of effect or a duration of instantaneous do not benefit from this
+feat.

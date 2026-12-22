@@ -50,7 +50,9 @@ Value: 4,555 gp (6,355 gp with the preparation ritual)
 - 2nd-[arrow eruption](ref/spell/arrow-eruption)^[1](ref/eq-spellbook/insights-of-far-seeing-taernis#footnote-s)^,
   [daze monster](ref/spell/daze-monster),
   [dust of twilight](ref/spell/dust-of-twilight)^[1](ref/eq-spellbook/insights-of-far-seeing-taernis#footnote-s)^,
+  fantastic reach,
   [glitterdust](ref/spell/glitterdust)^[1](ref/eq-spellbook/insights-of-far-seeing-taernis#footnote-s)^,
+  metabolize^[1](ref/eq-spellbook/insights-of-far-seeing-taernis#footnote-s)^,
   [shatter](ref/spell/shatter),
   [stone call](ref/spell/stone-call)^[1](ref/eq-spellbook/insights-of-far-seeing-taernis#footnote-s)^
 - 1st-[comprehend languages](ref/spell/comprehend-languages)^[2](ref/eq-spellbook/insights-of-far-seeing-taernis#footnote-op)^,

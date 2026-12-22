@@ -82,7 +82,7 @@ prodigious strength and self-discipline.
 
 **Spell-Like Ability:** Oreads can use [magic stone](ref/spell/magic-stone) 1/day as
 [spell-like ability](ref/umr/spell-like-abilities) (with a caster level equal to the oread's
-character level).
+character level; DC 11 + Charisma modifier).
 
 **Energy Resistance:** Oreads have acid resistance 5.
 

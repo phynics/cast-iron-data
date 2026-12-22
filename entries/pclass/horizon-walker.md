@@ -176,8 +176,8 @@ new terrain dominance he may, if he prefers, instead pick an additional terrain 
 > to have his weapons bypass damage reduction as if they were that special material. If he selects
 > this plane more than once for his terrain dominance ability, his attacks count as an additional
 > alignment or special material (such as "good and silver" or "chaotic and good").\
-> **Swamp:** The horizon walker gains tremorsense with a 30-foot range. He must be 5th level before
-> selecting this power.\
+> **Swamp:** The horizon walker gains tremorsense with a 30-foot range. He must be at least 5th
+> level before selecting this power.\
 > **Underground:** The horizon walker gains [darkvision](ref/rule/darkvision) with a range of 60
 > feet. If he already has darkvision 60 feet, its range extends by 60 feet.\
 > **Urban:** The horizon walker gains [charm person](ref/spell/charm-person) as a spell-like ability

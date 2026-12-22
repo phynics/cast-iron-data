@@ -53,9 +53,9 @@ spells known (just as if he had learned it as his 7th-level bonus spell).
 
 ## Bloodline Powers {#bloodline-powers}
 
-At 1st level and every 4 levels thereafter, a crossblooded rager gains one of the two new bloodline
-powers available to him at that level. He can instead select a lower-level bloodline power he did
-not choose in place of one of these high-level powers.
+At 1st, 4th, 8th, 12th, 16th, and 20th levels, a crossblooded rager gains one of the two new
+bloodline powers available to him at that level. He can instead select a lower-level bloodline power
+he did not choose in place of one of these high-level powers.
 
 ## Drawbacks {#drawbacks}
 

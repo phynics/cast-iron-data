@@ -80,8 +80,8 @@ destructive.
 **Darkvision:** Ifrits can see in the dark up to 60 feet.
 
 **Spell-Like Ability:** Ifrits can use [burning hands](ref/spell/burning-hands) 1/day as a
-[spell-like ability](ref/umr/spell-like-abilities) (caster level equals the ifrit's character
-level).
+[spell-like ability](ref/umr/spell-like-abilities) (caster level equals the ifrit's character level;
+DC 11 + Charisma modifier).
 
 **Energy Resistance:** Ifrits have fire resistance 5.
 
@@ -125,7 +125,7 @@ on Knowledge (planes) checks relating to the Plane of Fire.
 
 ### Oracle {#oracle}
 
-Add +1/2 to the oracle's level for the purpose of determining the effects of one revelation.
+Add +1/6 to the oracle's level for the purpose of determining the effects of one revelation.
 
 ### Rogue {#rogue}
 
@@ -135,5 +135,5 @@ enemies.
 ### Sorcerer {#sorcerer}
 
 Choose a bloodline power from the elemental (fire) bloodline or the efreeti bloodline that the
-sorcerer can use. The sorcerer treats her class level as though it were +1/2 higher (to a maximum of
-+4) when determining the effects of that power.
+sorcerer can use. The sorcerer treats her class level as though it were +1/6 higher (to a maximum of
++2) when determining the effects of that power.

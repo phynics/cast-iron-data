@@ -32341,6 +32341,11 @@ target = "ref/eq-armor/silken-ceremonial"
 basis = "shared"
 
 [[entries]]
+old = "ref/carried/ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/stone-coat"
+target = "ref/eq-armor/lamellar-stone"
+basis = "shared"
+
+[[entries]]
 old = "ref/carried/ultimate-combat/rules/mastering-combat/firearms/firearm-descriptions/firearm-ammunition-and-adventuring-gear/bullet"
 target = "ref/eq-weapon/firearm-bullet"
 basis = "shared"
@@ -37557,8 +37562,8 @@ basis = "direct"
 
 [[entries]]
 old = "ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/stone-coat"
-target = "ref/carried/ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/stone-coat"
-basis = "carried"
+target = "ref/eq-armor/lamellar-stone"
+basis = "shared"
 
 [[entries]]
 old = "ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/tatami-do"

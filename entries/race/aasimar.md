@@ -262,7 +262,7 @@ otherwise stated, the bonus applies each time you select the favored class rewar
 
 ### Bard {#bard}
 
-Choose one bardic performance; treat the bard as +1/2 level higher when determining the effects of
+Choose one bardic performance; treat the bard as +1/6 level higher when determining the effects of
 that performance.
 
 ### Cavalier {#cavalier}
@@ -280,7 +280,7 @@ Add +1/2 on Intimidate, Knowledge, and Sense Motive checks made against outsider
 
 ### Oracle {#oracle}
 
-Add +1/2 to the oracle's level for the purpose of determining the effects of one revelation.
+Add +1/6 to the oracle's level for the purpose of determining the effects of one revelation.
 
 ### Paladin {#paladin}
 
