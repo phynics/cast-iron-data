@@ -4612,9 +4612,14 @@ class HeadedSelfTest(unittest.TestCase):
     def test_proof_catches_a_changed_value(self):
         new = convert_variants(self.BODY, plan_headed)
         cs = chunks(self.BODY.split("\n"))
-        swapped = new.split("\n\n", 2)[2].rstrip("\n").replace("5 gp", "6 gp").split("\n\n")
+
+        def prove(text):
+            swapped = text.split("\n\n", 1)[1].rstrip("\n").split("\n\n")
+            prove_variants(self.BODY, text, cs, {1: swapped}, (), {}, {1: "Light"})
+
+        prove(new)  # the unchanged conversion passes, so the next failure is the value's
         with self.assertRaises(ProofFailed):
-            prove_variants(self.BODY, new.replace("5 gp", "6 gp"), cs, {1: swapped}, (), {}, {1: "Light"})
+            prove(new.replace("5 gp", "6 gp"))
 
 
 class SourcesSelfTest(unittest.TestCase):

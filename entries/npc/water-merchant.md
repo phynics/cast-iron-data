@@ -42,7 +42,7 @@ Resist: cold 10
 
 ::: statblock
 Speed: 15 ft.
-Melee: 1 scimitar +7/+2 (1d4-1/18-20)
+Melee: +1 scimitar +7/+2 (1d4-1/18-20)
 Ranged: dart +11/+6 (1d3-2)
 Special Attacks: +1 on attack rolls against goblinoid and reptilian humanoids, wild shape 4/day
 :::
