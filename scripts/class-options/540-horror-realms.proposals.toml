@@ -1,26 +1,6 @@
 # The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
 
 [[entry]]
-id = "ref/druiddomain/the-uskbond"
-anchor = "opening"
-print = "The Uskbond functions as a unique domain with the granted powers and domain spells below. A druid who takes the Uskbond must be neutral evil and worship Zon-Kuthon. A druid who has taken an archetype that alters or replaces nature bond cannot take the Uskbond."
-
-[[entry]]
-id = "ref/druiddomain/the-uskbond"
-anchor = "absorb-pain"
-print = "Whenever you take lethal damage, you can choose as an immediate action to convert a number of points of this damage equal to 1d6 + your Wisdom modifier into nonlethal damage. When you use this ability, you gain a +4 profane bonus on all saving throws versus pain effects during the following round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
-
-[[entry]]
-id = "ref/druiddomain/the-uskbond"
-anchor = "gruesome-display"
-print = "At 8th level, as a standard action you can alter your appearance in such intense, horrific ways that onlookers become [nauseated](ref/misc/nauseated). One creature you select within 30 feet who can see you must succeed at a Will save (DC = 10 + 1/2 your druid level + your Wisdom modifier) or be nauseated for a number of rounds equal to 1/2 your druid level. Every 2 levels beyond 8th, you can affect one additional creature, to a maximum of seven targets within 30 feet at 20th level. Each time you activate your gruesome display, you must affect at least one target, but you can choose to affect fewer targets than your maximum. Once you've targeted the maximum number of creatures granted by level (regardless of whether they successfully save to resist the effect or not), you cannot use gruesome display again for the remainder of the day. This is a mind-affecting fear effect."
-
-[[entry]]
-id = "ref/druiddomain/the-uskbond"
-anchor = "uskbond-spells"
-print = "1st—_delay pain_, 2nd—_lesser curse terrain_, 3rd—_excruciating deformation_, 4th—_curse terrain_, 5th—_symbol of pain_, 6th—_greater curse terrain_ 7th—_verminous transformation_, 8th—_supreme curse terrain_, 9th—_maze of madness and suffering_ (haunted forest only)."
-
-[[entry]]
 id = "ref/oraclecurse/aboleth"
 anchor = "aboleth"
 print = "Your mind is marked by [aboleth](ref/monster/alghollthu-aboleth) tampering, either as a result of a close encounter with one of these creatures while you were a child, or even through an ancestor, close family member, or one of your sisters or brothers in faith—this associate's interaction with the aboleths may be all that it takes to infect you. You take a -2 penalty on saving throws against mind-affecting effects and add _[charm person](ref/spell/charm-person)_ and _[hypnotism](ref/spell/hypnotism)_ to your list of 1st-level oracle spells known. At 5th level, add _[minor image](ref/spell/minor-image)_ to your list of 2nd-level oracle spells known. At 10th level, add _[modify memory](ref/spell/modify-memory)_ to your list of 4th-level oracle spells known. At 15th level, add _[veil](ref/spell/veil)_ to your list of 6th-level oracle spells known."
@@ -290,3 +270,26 @@ print = '''
 Upon reaching 20th level, the shaman becomes an unnatural spirit of the Dark Tapestry. She gains [damage reduction](ref/rule/damage-reduction) 5/— and immunity to acid, critical hits, and sneak attacks. While she retains much of her original appearance, several minor cosmetic changes leave no doubt as to her now-alien nature. Her eyes might appear as solid spheres of blackness, her fingers might writhe like tentacles, or her legs might bend backward at the knees.
 
 Once per day, the shaman can cast _[shapechange](ref/spell/shapechange)_ as a [spell-like ability](ref/umr/spell-like-abilities) without requiring a material component, but the form the shaman assumes via this spell-like ability is never something that looks of natural origin to the shaman's home world.'''
+
+[[entry]]
+id = "ref/druiddomain/the-uskbond"
+anchor = "opening"
+print = '''
+## The Uskbond Domain
+
+The Uskbond functions as a unique domain with the granted powers and domain spells below. A druid who takes the Uskbond must be neutral evil and worship [Zon-Kuthon](ref/faith/zon-kuthon). A druid who has taken an archetype that alters or replaces nature bond cannot take the Uskbond.'''
+
+[[entry]]
+id = "ref/druiddomain/the-uskbond"
+anchor = "absorb-pain"
+print = "Whenever you take lethal damage, you can choose as an immediate action to convert a number of points of this damage equal to 1d6 + your Wisdom modifier into nonlethal damage. When you use this ability, you gain a +4 profane bonus on all saving throws versus pain effects during the following round. You can use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/druiddomain/the-uskbond"
+anchor = "gruesome-display"
+print = "At 8th level, as a standard action you can alter your appearance in such intense, horrific ways that onlookers become [nauseated](ref/misc/nauseated). One creature you select within 30 feet who can see you must succeed at a Will save (DC = 10 + 1/2 your druid level + your Wisdom modifier) or be nauseated for a number of rounds equal to 1/2 your druid level. Every 2 levels beyond 8th, you can affect one additional creature, to a maximum of seven targets within 30 feet at 20th level. Each time you activate your gruesome display, you must affect at least one target, but you can choose to affect fewer targets than your maximum. Once you've targeted the maximum number of creatures granted by level (regardless of whether they successfully save to resist the effect or not), you cannot use gruesome display again for the remainder of the day. This is a mind-affecting fear effect."
+
+[[entry]]
+id = "ref/druiddomain/the-uskbond"
+anchor = "uskbond-spells"
+print = "1st—_delay pain_, 2nd—_lesser curse terrain_, 3rd—_excruciating deformation_, 4th—_curse terrain_, 5th—_symbol of pain_, 6th—_greater curse terrain_, 7th—_verminous transformation_, 8th—_supreme curse terrain_, 9th—_maze of madness and suffering_ (haunted forest only)."

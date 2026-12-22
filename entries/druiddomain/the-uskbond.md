@@ -13,59 +13,38 @@ page = "45"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "absorb-pain" },
+  { anchor = "gruesome-display", level = 8 },
+]
 +++
 
 ## The Uskbond Domain
 
-**Prerequisites:** Must be neutral evil, worship [Zon-Kuthon](ref/faith/zon-kuthon), and have the
-_nature bond_ class feature.
+The Uskbond functions as a unique domain with the granted powers and domain spells below. A druid
+who takes the Uskbond must be neutral evil and worship [Zon-Kuthon](ref/faith/zon-kuthon). A druid
+who has taken an archetype that alters or replaces nature bond cannot take the Uskbond.
 
-**Granted Powers:** The Uskbond functions as a unique domain with the granted powers and domain
-spells below.
+## Absorb Pain (Su) {#absorb-pain}
 
-**Absorb Pain (Su)**
+Whenever you take lethal damage, you can choose as an immediate action to convert a number of points
+of this damage equal to 1d6 + your Wisdom modifier into nonlethal damage. When you use this ability,
+you gain a +4 profane bonus on all saving throws versus pain effects during the following round. You
+can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
-**Immediate:** Whenever you take lethal damage, you can choose to convert a number of points of this
-damage equal to 1d6 + your Wisdom modifier into nonlethal damage. When you use this ability, you
-gain a +4 profane bonus on all saving throws versus pain effects during the following round.
+## Gruesome Display (Ex) {#gruesome-display}
 
-**Usage:** 3 + Wisdom modifier times/day
+At 8th level, as a standard action you can alter your appearance in such intense, horrific ways that
+onlookers become [nauseated](ref/misc/nauseated). One creature you select within 30 feet who can see
+you must succeed at a Will save (DC = 10 + 1/2 your druid level + your Wisdom modifier) or be
+nauseated for a number of rounds equal to 1/2 your druid level. Every 2 levels beyond 8th, you can
+affect one additional creature, to a maximum of seven targets within 30 feet at 20th level. Each
+time you activate your gruesome display, you must affect at least one target, but you can choose to
+affect fewer targets than your maximum. Once you've targeted the maximum number of creatures granted
+by level (regardless of whether they successfully save to resist the effect or not), you cannot use
+gruesome display again for the remainder of the day. This is a mind-affecting fear effect.
 
-**Gruesome Display (Ex)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can alter your appearance in such intense, horrific ways that onlookers become
-[nauseated](ref/misc/nauseated). One creature you select within 30 feet who can see you must succeed
-at a Will save (DC = 10 + 1/2 your druid level + your Wisdom modifier) or be nauseated for a number
-of rounds equal to 1/2 your druid level.
-
-**At 10th level,** you can now affect 2 creatures.
-
-**At 12th level,** you can now affect 3 creatures.
-
-**At 14th level,** you can now affect 4 creatures.
-
-**At 16th level,** you can now affect 5 creatures.
-
-**At 18th level,** you can now affect 6 creatures.
-
-**At 20th level,** you can now affect 7 creatures.
-
-**Special:** Each time you activate your _gruesome display,_ you must affect at least one target,
-but you can choose to affect fewer targets than your maximum. Once you've targeted the maximum
-number of creatures granted by level (regardless of whether they successfully save to resist the
-effect or not), you cannot use _gruesome display_ again for the remainder of the day. This is a
-mind-affecting fear effect.
-
-**Domain Spells**
-
-1. delay pain
-1. lesser curse terrain
-1. excruciating deformation
-1. curse terrain
-1. symbol of pain
-1. greater curse terrain
-1. verminous transformation
-1. supreme curse terrain
-1. maze of madness and suffering (haunted forest only)
+**Uskbond Spells:** 1st—_delay pain_, 2nd—_lesser curse terrain_, 3rd—_excruciating deformation_,
+4th—_curse terrain_, 5th—_symbol of pain_, 6th—_greater curse terrain_, 7th—_verminous
+transformation_, 8th—_supreme curse terrain_, 9th—_maze of madness and suffering_ (haunted forest
+only).

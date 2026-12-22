@@ -30,3 +30,7 @@ ref/shamanspirit/dark-tapestry	horrific-glimpse	print	Printed text matches the i
 ref/shamanspirit/dark-tapestry	true-spirit-ability	print	Print's wording and order.
 ref/shamanspirit/dark-tapestry	unbound-form	print	Print's wording and order.
 ref/shamanspirit/dark-tapestry	manifestation	print	Print's wording and order.
+ref/druiddomain/the-uskbond	opening	print	the import: Must be neutral evil, worship Zon-Kuthon, and have the nature bond class feature. print: A druid who takes the Uskbond must be neutral evil and worship Zon-Kuthon. The entry does not say that the druid must have the nature bond class feature; it only excludes an archetype that alters or replaces nature bond. The import has no such sentence. It is a condition that contradicts nothing; print gives it in the opening text.
+ref/druiddomain/the-uskbond	absorb-pain	print	Print says as an immediate action where the import has an Immediate label; the 1d6 plus Wisdom, the +4 profane bonus and the 3 plus Wisdom uses per day are the same.
+ref/druiddomain/the-uskbond	gruesome-display	print	The import lists 2 creatures at 10th, 3 at 12th, 4 at 14th, 5 at 16th, 6 at 18th and 7 at 20th. Print adds one at each 2 levels beyond 8th: 8th gives 1, 10th gives 2, 12th gives 3, 14th gives 4, 16th gives 5, 18th gives 6, 20th gives 7. The two agree.
+ref/druiddomain/the-uskbond	uskbond-spells	print	Print's wording and order.

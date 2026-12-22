@@ -37,3 +37,7 @@ ref/sorcbloodline/naga	naga-resistances	print	Print's wording and order.
 ref/sorcbloodline/naga	ensnaring-eyes	print	Print's wording and order.
 ref/sorcbloodline/naga	cast-without-hands	print	Print's wording and order.
 ref/sorcbloodline/naga	power-of-the-naga	print	Print's wording and order.
+ref/eidolon/ancestor	opening	print	Printed text matches the import.
+ref/eidolon/ancestor	alignment	print	Printed text matches the import.
+ref/eidolon/ancestor	base-form	print	Printed text matches the import.
+ref/eidolon/ancestor	base-evolutions	print	Print names the book in which the 0-Hit Die races are listed; the import does not. The sentence otherwise agrees with the import.

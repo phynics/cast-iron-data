@@ -29,3 +29,9 @@ ref/druiddomain/vulture	granted-powers	print	Printed text matches the import.
 ref/druiddomain/vulture	death-s-companion	print	Worked the levels out: 6th, 11th and 16th give +4, +6 and +8 in both. Rounds equal to druid level and 3 + Wisdom modifier uses are the same in both.
 ref/druiddomain/vulture	agent-of-rebirth	print	Same cost, same spell, same use limit, same level. The incarnation roll is in both.
 ref/druiddomain/vulture	domain-spells	print	Compared level by level: the nine spells stand at 1st to 9th in both, in the same order. Print gives the level; the import gives only the order.
+ref/druiddomain/badlands	opening	print	Printed text matches the import.
+ref/druiddomain/badlands	granted-powers	print	Printed text matches the import.
+ref/druiddomain/badlands	subsistence	print	Print's wording and order.
+ref/druiddomain/badlands	wasteland-stride	print	Print's wording and order.
+ref/druiddomain/badlands	badlands-spirit	print	Print gives geyser at 8th, sirocco at 12th and scouring winds at 15th; the import gives the same levels and the same once-per-day limit.
+ref/druiddomain/badlands	domain-spells	print	Print gives the level of each spell; the import list has the same nine spells in the same order without levels.

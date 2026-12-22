@@ -98,3 +98,23 @@ print = "You can touch an object or creature as a standard action, healing it of
 id = "ref/inquisition/restoration"
 anchor = "cleanse-impurity"
 print = "At 8th level, choose an alignment (chaotic, evil, good, or lawful) that is opposite to one axis of your own. Once chosen, this cannot be changed. Add your Wisdom bonus on caster level checks to overcome the [spell resistance](ref/rule/spell-resistance) of creatures with the chosen alignment subtype; dispel effects with the chosen alignment descriptor; and remove curses, diseases, and poisons. A neutral inquisitor gains only the bonus on caster level checks to remove curses, diseases, and poisons."
+
+[[entry]]
+id = "ref/inquisition/chivalry"
+anchor = "deities"
+print = "[Erastil](ref/faith/erastil), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae), [Torag](ref/faith/torag)."
+
+[[entry]]
+id = "ref/inquisition/chivalry"
+anchor = "granted-powers"
+print = "You embrace the spirit of chivalry, guarding your honor and training a noble mount."
+
+[[entry]]
+id = "ref/inquisition/chivalry"
+anchor = "mount"
+print = "This ability acts as the [cavalier](ref/class/cavalier) ability of the same name."
+
+[[entry]]
+id = "ref/inquisition/chivalry"
+anchor = "faithful-steed"
+print = "At 8th level, when you use your judgment ability, your mount gains the benefit of one of your selected judgments. At 16th level, your mount gains the benefits of two of your selected judgments."

@@ -17,3 +17,7 @@ ref/inquisition/restoration	deities	print	Deity assignments matched to the inqui
 ref/inquisition/restoration	granted-powers	print	Bounded by the printed Restoration Inquisition and its own powers.
 ref/inquisition/restoration	mend-the-broken	print	Printed power, action, level and limits matched to the imported span.
 ref/inquisition/restoration	cleanse-impurity	print	Use the printed heading Cleanse Impurity (Su) in place of Cleanse Impunity (Su).
+ref/inquisition/chivalry	deities	print	Printed text matches the import.
+ref/inquisition/chivalry	granted-powers	print	Printed text matches the import.
+ref/inquisition/chivalry	mount	print	The import repeats the rule of the cavalier's mount, which has its own entry; print only refers to it. The copy goes. The import gives At 1st Level for the copy of the cavalier's mount, and the cavalier's own entry gives the mount at 1st level. Print itself gives no level here. Link left out: The import repeats the rule of the cavalier's mount, which has its own entry; print only refers to it. The links of the copy go with it; the link to the cavalier stays on the ability that print names.
+ref/inquisition/chivalry	faithful-steed	print	Print's wording and order.

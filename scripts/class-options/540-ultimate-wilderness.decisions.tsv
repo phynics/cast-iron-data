@@ -105,3 +105,8 @@ ref/blrgbloodline/verdant	botanical-plasticity	print	The import has the action a
 ref/blrgbloodline/verdant	verdant-call	print	The import has the action as a label; print has it in the sentence. The rule is the same.
 ref/blrgbloodline/verdant	nature-s-thorns	print	Print's wording and order.
 ref/blrgbloodline/verdant	verdant-apotheosis	print	Print's wording and order.
+ref/druiddomain/vermin	opening	print	Printed text matches the import.
+ref/druiddomain/vermin	granted-powers	print	Printed text matches the import.
+ref/druiddomain/vermin	vermin-whisperer	print	The import has the same rule in its ability text; print and the import agree on the intelligence limit of 2 or lower.
+ref/druiddomain/vermin	sudden-sting	print	The import has 1d4 plus half your druid level. One point for every 2 levels is half the level, rounded down, so the damage is the same; the swift action and the Fortitude save are the same too. The import has 3 plus Wisdom modifier times a day; print says the same number of times per day.
+ref/druiddomain/vermin	domain-spells	print	Print gives the spell level of each spell; the import has the same nine spells in the same order without levels, and the same purple worm limit.

@@ -275,3 +275,33 @@ print = "At 8th level, you may expend a quantity of special oils worth 1,000 gp 
 id = "ref/druiddomain/vulture"
 anchor = "domain-spells"
 print = "1st—_deathwatch_, 2nd—_glide_, 3rd—_death knell_, 4th—_death ward_, 5th—_breath of life_, 6th—_circle of death_, 7th—_resurrection_, 8th—_finger of death_, 9th—_winds of vengeance_."
+
+[[entry]]
+id = "ref/druiddomain/badlands"
+anchor = "opening"
+print = "## Badlands Domain"
+
+[[entry]]
+id = "ref/druiddomain/badlands"
+anchor = "granted-powers"
+print = "Your spirit knows both the harshness of the drying wind and the raw beauty of painted canyons."
+
+[[entry]]
+id = "ref/druiddomain/badlands"
+anchor = "subsistence"
+print = "You can survive on very little food or water while helping others survive in harsh climates. When determining how long you can withstand starvation and thirst, including checks to avoid nonlethal damage, treat your Constitution score as though it were 10 points higher. Additionally, you gain a bonus equal to one half your druid level (minimum 1) on [Survival](ref/skill/survival) checks in dry hills or desert terrain."
+
+[[entry]]
+id = "ref/druiddomain/badlands"
+anchor = "wasteland-stride"
+print = "At 2nd level, you may move through light or dense rubble, as well as up or down steep slopes, at your normal speed without suffering any impairment. Areas that have been magically manipulated to impede motion still affect you, however. This replaces woodland stride."
+
+[[entry]]
+id = "ref/druiddomain/badlands"
+anchor = "badlands-spirit"
+print = "At 8th level, whenever you use wild shape to take on the form of an earth elemental, you also gain the following [spell-like abilities](ref/umr/spell-like-abilities), depending on your druid class level: _[geyser](ref/spell/geyser)_ (8th); _[sirocco](ref/spell/sirocco)_ (12th), _[scouring winds](ref/spell/scouring-winds)_ (15th). Each [spell-like ability](ref/umr/spell-like-abilities) is usable once per day."
+
+[[entry]]
+id = "ref/druiddomain/badlands"
+anchor = "domain-spells"
+print = "1st—_cloak of shade_, 2nd—_feast of ashes_, 3rd—_cloak of winds_, 4th—_spike stones_, 5th—_wind blades_, 6th—_find the path_, 7th—_fire storm_, 8th—_earthquake_, 9th—_storm of vengeance_."

@@ -441,88 +441,6 @@ at which time the hut stops where it is and reverts to its nonmagical state.
 '''
 
 [[resolution]]
-id = "ref/implement/conjuration"
-name = "Psychic Fog (Sp)"
-occurrence = 1
-span_sha256 = "07d9a77b91b942c731d9361e9f7cc29a4bed0439e42ddfc1545849d704aa22ce"
-print = "Occult Adventures p. 51"
-replacement = '''
-**Psychic Fog (Sp)**
-
-**Standard:** You can expend 1 point of mental focus to create a cloud of fog. This fog lasts for 1
-minute per occultist level you possess. It functions as [fog cloud](ref/spell/fog-cloud), except it
-can't be dispersed by wind.
-
-**At 7th level,** you can expend 1 additional point of mental focus when creating this fog, causing it to become more tangible and function as [solid fog](ref/spell/solid-fog), except it doesn't slow down any creature that has psychic powers or that can cast psychic spells. When you create a solid fog in this way, its duration is reduced to 1 round per occultist level you possess.
-
-**Prereq:** 3rd-level occultist
-'''
-
-[[resolution]]
-id = "ref/implement/evocation"
-name = "Light Matrix (Sp)"
-occurrence = 1
-span_sha256 = "2095a76aed99657c110c568c7fa260f5a0ed91f902e1a052245e77c95d0ae2c4"
-print = "Occult Adventures p. 54"
-replacement = '''
-**Light Matrix (Sp)**
-
-**Standard:** You can expend 1 point of mental focus to create a glowing orb of swirling lights that
-obeys your commands. This orb illuminates the area like the [light](ref/spell/light) spell. The orb
-can be commanded to hover over your shoulder, moving with you.
-
-As a **move action**, you can direct it to move up to 30 feet away from you. If the _light matrix_ is ever more than 30 feet away from you, it returns to hover over your shoulder.
-
-**At 5th level,** you can direct the _light matrix_ to make a melee touch attack against one foe within 30 feet. If the attack hits, the target must succeed at a Fortitude save or be [blinded](ref/misc/blinded) for 1d4 rounds by a flash of light. If the attack hits, regardless of whether the target succeeds at the save, the _light matrix_ immediately ends.
-
-**Special:** Unless ended early, the _light matrix_ has a duration of 1 hour per occultist level you
-possess. You can't have more than one _light matrix_ in existence at one time. If you use this power
-again, any previous _light matrices_ immediately end.
-'''
-
-[[resolution]]
-id = "ref/inquisition/chivalry"
-name = "Faithful Steed (Su)"
-occurrence = 1
-span_sha256 = "d0e9d88402d07941f7ede6be08c1754ccb32cceb5e47c6c9f2f2d646d84e6e2a"
-print = "Magical Marketplace p. 10"
-replacement = '''
-**Faithful Steed (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** When you use your _judgment_ ability, your mount gains the benefit of one of your selected _judgments._
-
-**At 16th level,** your mount gains the benefits of two of your selected _judgments._
-'''
-
-[[resolution]]
-id = "ref/inquisition/chivalry"
-name = "Mount (Ex)"
-occurrence = 2
-span_sha256 = "008881228c015971792ed0f630d661c031fecedcb551add2766ba539c7825d61"
-print = "Advanced Player's Guide p. 33; Magical Marketplace p. 10"
-replacement = '''
-**Mount (Ex)**
-
-**Gained:** At 1st Level
-
-**Ability:** You gain the service of a loyal and trusty steed to carry you into battle. This mount functions as a druid's [animal companion](ref/sidekick/animal-companion), using your level as your effective druid level. The creature must be one that you are capable of riding and is suitable as a mount. This mount may come from the following list: **Medium Cavaliers:** [Axe Beak](ref/companion/axe-beak), [Camel](ref/companion/camel), [Elk](ref/companion/elk), [Giraffe](ref/companion/giraffe), [Horse](ref/companion/horse), [Giant Seahorse](ref/companion/seahorse-giant), [Giant Tortoise](ref/companion/tortoise-giant), [Zebra](ref/companion/zebra); **Small Cavaliers:** [Antelope](ref/companion/antelope), [Boar](ref/companion/boar) (requires 4th level), [Capybara](ref/companion/capybara), [Dog](ref/companion/dog) (requires 4th level), [Kangaroo](ref/companion/kangaroo), [Giant Gecko](ref/companion/lizard-giant-gecko), [Pony](ref/companion/pony), [Ram](ref/companion/ram), Reindeer (uses elk statistics), [Stag](ref/companion/stag), [Giant Weasel](ref/companion/weasel-giant), [Wolf](ref/companion/wolf), [Wolfdog](ref/companion/wolfdog)
-
-The GM might approve other animals as suitable mounts.
-
-You do not take an armor check penalty on [Ride](ref/skill/ride) checks while riding your mount. The
-mount is always considered combat trained and begins play with
-[Light Armor Proficiency](ref/feat/armor-proficiency-light) as a bonus feat. Your mount does not
-gain the _share spells_ special ability.
-
-**Special:** Your bond with your mount is strong, with the two of you learning to anticipate each
-other's moods and moves. Should your mount die, you may find another mount to serve you after 1 week
-of mourning. This new mount does not gain the _link, evasion, devotion,_ or _improved evasion_
-special abilities until the next time you gain a level.
-'''
-
-[[resolution]]
 id = "ref/invtalent/empathy"
 name = "Empathy (Ex, Su)"
 occurrence = 1
@@ -665,20 +583,6 @@ replacement = '''
 Infernal, or Terran. Whenever you are in combat, you can only speak and understand the selected
 language. This does not interfere with spellcasting, but it does apply to spells that are
 [language dependent](ref/spelldef/language-dependent).
-'''
-
-[[resolution]]
-id = "ref/order/order-of-the-songbird"
-name = "Versatile Performance (Ex)"
-occurrence = 2
-span_sha256 = "780c8a7addc2f16b1f0507cef87725c5e51dd3c3a5391152dd9169989d2b68ff"
-print = "Core Rulebook p. 38; Heroes from the Fringe p. 15"
-replacement = '''
-**Versatile Performance (Ex)**
-
-**Ability:** You can choose one type of Perform skill, using your bonus in that skill in place of your bonus in associated skills. When substituting in this way, you use your total Perform skill bonus, including class skill bonus, in place of its associated skill's bonus, whether or not you have ranks in that skill or if it is a class skill.
-
-The types of Perform and their associated skills are:
 '''
 
 [[resolution]]
