@@ -25,6 +25,7 @@ features = [
   { anchor = "living-legend", level = 20 },
 ]
 trades = [
+  { replaces = "Taboo", feature = "taboo", by = ["nothing-is-taboo"] },
   { replaces = "Haunt channeler", feature = "haunt-channeler", by = ["ease-passage"] },
   { replaces = "Location channel", feature = "location-channel", by = ["lingering-spirit"] },
   { replaces = "Connection channel", feature = "connection-channel", by = ["spirit-warding"] },

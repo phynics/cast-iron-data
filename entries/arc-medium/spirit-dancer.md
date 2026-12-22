@@ -27,6 +27,7 @@ features = [
 trades = [
   { replaces = "Spirit bonus", feature = "spirit-bonus", by = ["spirit-dance"] },
   { replaces = "spirit surge", feature = "spirit-surge", by = ["spirit-dance"] },
+  { replaces = "Taboo", feature = "taboo", by = ["nothing-is-taboo"] },
   { replaces = "Shared seance", feature = "shared-seance", by = ["spirit-aura"] },
   { replaces = "Trance of three", feature = "trance-of-three", by = ["spirit-troika"] },
   { replaces = "Spacious soul", feature = "spacious-soul", by = ["attacca"] },

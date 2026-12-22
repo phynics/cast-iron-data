@@ -26,6 +26,7 @@ features = [
 trades = [
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["seducer-s-kiss"] },
   { replaces = "Hex gained at 8th level", feature = "hex", levels = [8], by = ["garden-of-delight"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
   { alters = "Hex gained at 1st level", feature = "hex", levels = [1], by = ["fey-charm"] },
 ]
 +++

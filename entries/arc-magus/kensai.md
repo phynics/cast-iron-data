@@ -38,6 +38,7 @@ trades = [
   { replaces = "Heavy armor", feature = "heavy-armor", by = ["iaijutsu-focus"] },
   { replaces = "Greater spell access", feature = "greater-spell-access", by = ["iaijutsu-master"] },
   { replaces = "True magus", feature = "true-magus", by = ["weapon-mastery"] },
+  { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
 ]
 +++
 

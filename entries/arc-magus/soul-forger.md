@@ -33,6 +33,7 @@ trades = [
   { replaces = "Improved spell recall", feature = "improved-spell-recall", by = ["reforge"] },
   { replaces = "Counterstrike", feature = "counterstrike", by = ["destructive-counterstrike"] },
   { replaces = "Greater spell access", feature = "greater-spell-access", by = ["instantaneous-reconstruction"] },
+  { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
   { alters = "Spell combat", feature = "spell-combat", by = ["spell-combat"] },
   { alters = "Spellstrike", feature = "spellstrike", by = ["spellstrike"] },
 ]

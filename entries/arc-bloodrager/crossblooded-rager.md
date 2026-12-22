@@ -20,6 +20,12 @@ features = [
   { anchor = "bloodline-powers", level = 1 },
   { anchor = "drawbacks" },
 ]
+trades = [
+  { alters = "Bloodline powers", feature = "bloodline", power = "bloodline power", by = ["bloodline-powers"] },
+  { alters = "Bloodrage", feature = "bloodrage", by = ["drawbacks"] },
+  { alters = "Greater bloodrage", feature = "greater-bloodrage", by = ["drawbacks"] },
+  { alters = "Mighty bloodrage", feature = "mighty-bloodrage", by = ["drawbacks"] },
+]
 +++
 
 While most bloodragers manifest only one bloodline, there are some that, through some quirk of

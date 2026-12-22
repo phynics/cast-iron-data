@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Fascinate", feature = "bardic-performance", power = "fascinate", by = ["yapping-song"] },
   { replaces = "Dirge of doom", feature = "bardic-performance", power = "dirge of doom", by = ["frightful-song"] },
+  { alters = "Versatile performance", feature = "versatile-performance", levels = [2], by = ["versatile-performance"] },
 ]
 +++
 

@@ -24,6 +24,7 @@ features = [
   { anchor = "summon-pack", level = 6 },
 ]
 trades = [
+  { replaces = "Animal companion", feature = "animal-companion", by = ["solitary"] },
   { replaces = "Hunter tactics", feature = "hunter-tactics", by = ["feral-focus"] },
   { replaces = "speak with master", feature = "speak-with-master", by = ["feral-focus"] },
   { replaces = "Bonus tricks", feature = "bonus-tricks", by = ["wild-shape"] },

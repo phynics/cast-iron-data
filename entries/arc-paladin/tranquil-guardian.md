@@ -30,6 +30,7 @@ trades = [
   { replaces = "Aura of resolve", feature = "aura-of-resolve", by = ["aura-of-calm"] },
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["waves-of-peace"] },
   { replaces = "Holy champion", feature = "holy-champion", by = ["apostle-of-peace"] },
+  { alters = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },
 ]
 +++
 

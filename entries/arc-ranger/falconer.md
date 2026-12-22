@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["feathered-companion"] },
   { replaces = "Combat style feat the ranger gains at 6th level", feature = "combat-style-feat", levels = [6], by = ["swoop-for-the-kill"] },
+  { alters = "Hunter's bond", feature = "hunter-s-bond", by = ["hunter-s-bond"] },
 ]
 +++
 

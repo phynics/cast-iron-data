@@ -23,6 +23,7 @@ features = [
 trades = [
   { replaces = "The bonus spells normally granted by the psychic's discipline", feature = "psychic-discipline", power = "discipline spell", by = ["written-in-the-stars"] },
   { replaces = "The phrenic amplifications gained at 1st and 11th levels", feature = "phrenic-amplifications", levels = [1, 11], by = ["written-in-the-stars"] },
+  { alters = "Major amplifications", feature = "major-amplifications", by = ["major-amplifications"] },
 ]
 +++
 

@@ -24,6 +24,8 @@ features = [
 ]
 trades = [
   { replaces = "1st-level hex", feature = "hex", levels = [1], by = ["sea-creature-empathy"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
+  { alters = "Patron spells", feature = "patron-spells", by = ["spells"] },
 ]
 +++
 

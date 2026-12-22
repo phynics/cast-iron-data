@@ -31,6 +31,7 @@ trades = [
   { replaces = "Revelation gained at 7th level", feature = "revelation", levels = [7], by = ["brutal-trance"] },
   { replaces = "The final revelation of the oracle's mystery", feature = "final-revelation", by = ["final-revelation"] },
   { alters = "Bonus spells granted by the oracle's mystery", feature = "mystery", power = "bonus spells" },
+  { alters = "Oracle's curse", feature = "oracle-s-curse", by = ["oracle-s-curse"] },
   { alters = "Revelations", feature = "revelation", by = ["prescience"] },
 ]
 +++

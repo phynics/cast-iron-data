@@ -25,6 +25,8 @@ features = [
   { anchor = "symphonic-familiar", level = 14 },
 ]
 trades = [
+  { replaces = "Well-versed", feature = "well-versed", by = ["diminished-competency"] },
+  { replaces = "Jack-of-all-trades", feature = "jack-of-all-trades", by = ["diminished-competency"] },
   { replaces = "Bardic knowledge", feature = "bardic-knowledge", by = ["familiar"] },
   { replaces = "Lore master", feature = "lore-master", by = ["performing-familiar"] },
   { replaces = "Dirge of doom", feature = "bardic-performance", power = "dirge of doom", by = ["harmonizing-familiar"] },

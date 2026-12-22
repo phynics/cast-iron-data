@@ -23,7 +23,8 @@ features = [
 ]
 trades = [
   { replaces = "1st-level hex", feature = "hex", levels = [1], by = ["patron-element"] },
-  { replaces = "The witch's hexes from 2nd level on", by = ["infusion"] },
+  { replaces = "Patron", feature = "patron-spells", power = "patron", by = ["patron-element"] },
+  { replaces = "The witch's hexes from 2nd level on", feature = "hex", levels = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20], by = ["infusion"] },
   { replaces = "major hex", feature = "major-hex", by = ["infusion"] },
   { replaces = "grand hex", feature = "grand-hex", by = ["infusion"] },
   { alters = "Familiar", feature = "witch-s-familiar", by = ["patron-element"] },

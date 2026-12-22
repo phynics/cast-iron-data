@@ -24,6 +24,7 @@ features = [
 ]
 trades = [
   { replaces = "Hex gained at 8th level", feature = "hex", levels = [8], by = ["immovability"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
   { alters = "Familiar", feature = "witch-s-familiar", by = ["coral-familiar"] },
   { alters = "Hex", feature = "hex", by = ["waves-spirit-hex"] },
 ]

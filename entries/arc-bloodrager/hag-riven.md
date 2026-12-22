@@ -29,6 +29,7 @@ trades = [
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["sorcerous-claws"] },
   { replaces = "Damage reduction", feature = "damage-reduction", by = ["hexing-claws"] },
   { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies", by = ["arcane-influence"] },
+  { alters = "Bloodline", feature = "bloodline", by = ["arcane-influence"] },
 ]
 +++
 

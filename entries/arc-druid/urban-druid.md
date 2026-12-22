@@ -31,6 +31,7 @@ trades = [
   { replaces = "trackless step", feature = "trackless-step", by = ["lorekeeper"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-temptation"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["mental-strength"] },
+  { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
 ]
 +++
 

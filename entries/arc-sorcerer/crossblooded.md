@@ -23,6 +23,10 @@ features = [
   { anchor = "bloodline-powers", level = 1 },
   { anchor = "drawbacks" },
 ]
+trades = [
+  { alters = "Bloodline powers", feature = "bloodline", power = "bloodline power", by = ["bloodline-powers"] },
+  { alters = "Spells known", feature = "spells", by = ["drawbacks"] },
+]
 +++
 
 A crossblooded bloodline combines the powers of two distinct heritages. In most cases, sorcerers

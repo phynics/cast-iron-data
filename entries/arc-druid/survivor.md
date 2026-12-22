@@ -28,6 +28,7 @@ trades = [
   { replaces = "Wild shape", feature = "wild-shape", by = ["trap"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["launch-trap"] },
   { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
+  { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
 ]
 +++
 

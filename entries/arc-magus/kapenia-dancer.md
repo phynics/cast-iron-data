@@ -22,6 +22,9 @@ features = [
   { anchor = "weapon-focus", level = 1 },
   { anchor = "kapenia-dancer-arcana" },
 ]
+trades = [
+  { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
+]
 +++
 
 For some Varisians, their traditional dances pulse with the power of their ancestors. These dancers

@@ -27,6 +27,7 @@ features = [
 trades = [
   { replaces = "Hexes gained at 1st and 10th levels", feature = "hex", levels = [1, 10], by = ["herb-lore"] },
   { alters = "The witch's patron spells", feature = "patron-spells", power = "patron", by = ["patron-spells"] },
+  { alters = "Hex gained at 2nd level", feature = "hex", levels = [2], by = ["hexes"] },
 ]
 +++
 

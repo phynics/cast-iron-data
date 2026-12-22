@@ -25,6 +25,7 @@ trades = [
   { replaces = "Expanded element", feature = "expanded-element", by = ["elemental-impossibility"] },
   { replaces = "11th- and 19th-level infusions", feature = "infusion", levels = [11, 19], by = ["elemental-impossibility"] },
   { replaces = "Omnikinesis", feature = "omnikinesis", by = ["elemental-apocalypse"] },
+  { alters = "Internal buffer", feature = "internal-buffer", by = ["limited-buffer"] },
 ]
 +++
 

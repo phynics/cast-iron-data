@@ -26,6 +26,7 @@ trades = [
   { replaces = "Hunter's bond", feature = "hunter-s-bond", by = ["mounted-bond"] },
   { replaces = "Camouflage", feature = "camouflage", by = ["strong-bond"] },
   { replaces = "Hide in plain sight", feature = "hide-in-plain-sight", by = ["spiritual-bond"] },
+  { alters = "Combat style feat", feature = "combat-style-feat", by = ["combat-style-feat"] },
 ]
 +++
 

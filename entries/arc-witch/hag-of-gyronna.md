@@ -27,6 +27,8 @@ trades = [
   { replaces = "2nd-level hex", feature = "hex", levels = [2], by = ["curdle-thoughts"] },
   { replaces = "8th-level hex", feature = "hex", levels = [8], by = ["sunder-hope"] },
   { replaces = "12th-level hex", feature = "hex", levels = [12], by = ["hag-crony"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
+  { alters = "Patron spells", feature = "patron-spells", by = ["spells"] },
 ]
 +++
 

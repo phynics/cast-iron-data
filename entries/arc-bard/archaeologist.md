@@ -27,6 +27,7 @@ features = [
   { anchor = "advanced-talent", level = 12 },
 ]
 trades = [
+  { replaces = "Bardic performance", feature = "bardic-performance", by = ["bardic-performance"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["clever-explorer"] },
   { replaces = "Well-versed", feature = "well-versed", by = ["uncanny-dodge"] },
 ]

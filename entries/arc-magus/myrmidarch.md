@@ -33,6 +33,7 @@ trades = [
   { replaces = "Improved spell combat", feature = "improved-spell-combat", by = ["armor-training"] },
   { replaces = "greater spell combat", feature = "greater-spell-combat", by = ["armor-training"] },
   { replaces = "True magus", feature = "true-magus", by = ["armor-mastery"] },
+  { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
 ]
 +++
 

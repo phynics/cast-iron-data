@@ -25,6 +25,7 @@ features = [
 trades = [
   { replaces = "Bonus feat gained at 3rd level", feature = "bonus-feats", levels = [3], by = ["detect-alignment"] },
   { replaces = "Channel energy", feature = "channel-energy", by = ["smite"] },
+  { alters = "Blessings", feature = "blessings", by = ["chosen-alignment"] },
   { alters = "Sacred weapon", feature = "sacred-weapon", by = ["sacred-weapon"] },
 ]
 +++

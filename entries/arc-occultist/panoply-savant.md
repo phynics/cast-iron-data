@@ -30,6 +30,7 @@ trades = [
   { replaces = "Magic circles", feature = "magic-circles", by = ["panoptic-harmony"] },
   { replaces = "Binding circles", feature = "binding-circles", by = ["panoptic-call"] },
   { replaces = "Fast circles", feature = "fast-circles", by = ["combined-powers"] },
+  { alters = "Implements", feature = "implements", by = ["panoply-specialization"] },
 ]
 +++
 

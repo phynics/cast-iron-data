@@ -25,6 +25,7 @@ trades = [
   { replaces = "Eschew Materials", feature = "eschew-materials", by = ["rune-of-warding"] },
   { replaces = "The bloodline spell gained at 3rd level", feature = "bloodline", levels = [3], power = "bloodline spell", by = ["rune-of-warding"] },
   { replaces = "The bloodline feat gained at 7th level", feature = "bloodline", levels = [7], power = "bloodline feat", by = ["rune-of-warding"] },
+  { alters = "Bloodline", feature = "bloodline", by = ["blood-of-the-earth"] },
 ]
 +++
 

@@ -22,6 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Witch's familiar", feature = "witch-s-familiar", by = ["wyrmwitch-s-hoard"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["draconic-patronage"] },
 ]
 +++
 

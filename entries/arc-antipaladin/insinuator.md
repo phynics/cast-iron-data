@@ -46,8 +46,10 @@ trades = [
   { replaces = "Aura of sin", feature = "aura-of-sin", by = ["aura-of-belief"] },
   { replaces = "Aura of depravity", feature = "aura-of-depravity", by = ["aura-of-indomitability"] },
   { replaces = "Unholy champion", feature = "unholy-champion", by = ["personal-champion"] },
+  { alters = "Code of conduct", feature = "code-of-conduct", by = ["code-of-conduct"] },
   { alters = "Detect good", feature = "detect-good", by = ["detect-balance"] },
   { alters = "Channel negative energy", feature = "channel-negative-energy", by = ["channel-energy"] },
+  { alters = "Fiendish boon", feature = "fiendish-boon", by = ["ambitious-bond"] },
 ]
 +++
 

@@ -30,6 +30,7 @@ trades = [
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-water-s-call"] },
   { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["commune-with-water-spirits"] },
+  { alters = "Nature bond", feature = "nature-bond", by = ["domains"] },
 ]
 +++
 
