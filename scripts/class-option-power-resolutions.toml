@@ -1761,22 +1761,6 @@ Once per day you can teleport a single creature within 30 feet into the void of 
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/unicorn"
-name = "Blessing (Su)"
-occurrence = 1
-span_sha256 = "84d44e60597ad509edc6dc69c5713ed5039be6a67ac9146e743526763997daeb"
-print = "Heroes of Golarion p. 10"
-replacement = '''
-**Blessing (Su)**
-
-**Gained:** At 20th Level
-
-**Passive:** You gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor.
-
-You can cast [magic circle against evil](ref/spell/magic-circle-against-evil) at will with a caster level equal to your sorcerer level.
-'''
-
-[[resolution]]
 id = "ref/spirit/father-of-legends"
 name = "Saga of Future Kings (Su)"
 occurrence = 1

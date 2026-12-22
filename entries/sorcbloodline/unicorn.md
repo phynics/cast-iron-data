@@ -13,6 +13,14 @@ page = "10"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "safekeeping", level = 1 },
+  { anchor = "pure-of-mind", level = 3 },
+  { anchor = "righteous-fury", level = 9 },
+  { anchor = "friend-to-nature", level = 15 },
+  { anchor = "blessing", level = 20 },
+]
 +++
 
 The deep forests of Avistan, such as those found in Molthune and Nirmathas, are a haven for one of
@@ -22,95 +30,63 @@ When the two have a particularly strong bond, the unicorn's magic can become a p
 human, and sometimes is even passed on to her children. These children, blessed by their parent's
 connection to that force of true good, grow up to become sorcerers of the unicorn bloodline.
 
-**Gained class skills:** [Heal](ref/skill/heal)
+**Class Skill:** [Heal](ref/skill/heal).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Cure light wounds (3rd)
-
-**Spells:** Cure moderate wounds (5th)
-
-**Spells:** Cure serious wounds (7th)
-
-**Spells:** Neutralize poison (9th)
-
-**Spells:** Atonement (11th)
-
-**Spells:** Heal (13th)
-
-**Spells:** Greater restoration (15th)
-
-**Spells:** Mass cure critical wounds (17th)
-
-**Spells:** Mass heal (19th)
+**Bonus Spells:** _Cure light wounds_ (3rd), _cure moderate wounds_ (5th), _cure serious wounds_
+(7th), _neutralize poison_ (9th), _atonement_ (11th), _heal_ (13th), _greater restoration_ (15th),
+_mass cure critical wounds_ (17th), _mass heal_ (19th).
 
 **Bonus Feats:** [Alertness](ref/feat/alertness), [Animal Affinity](ref/feat/animal-affinity),
 [Brew Potion](ref/feat/brew-potion), [Fleet](ref/feat/fleet),
-[Great Fortitude](ref/feat/great-fortitude),
+[Greater Fortitude](ref/feat/great-fortitude),
 [Improved Counterspell](ref/feat/improved-counterspell),
-[Self-Sufficient](ref/feat/self-sufficient), [Skill Focus](ref/feat/skill-focus) (Heal)
+[Self-Sufficient](ref/feat/self-sufficient), [Skill Focus](ref/feat/skill-focus) (Heal).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Ability:** Every time you cast a spell, you can restore a number of hit points equal to double the
-level of the spell you cast to one target of your choice that you can see. A creature at its maximum
-hit points cannot be affected by this ability.
-
-**Special:** Healing a [dying](ref/misc/dying) creature with this ability does not automatically
-[stabilize](ref/misc/stable) the creature unless its hit points are brought to 0 or above.
+Every time you cast a spell, you can restore a number of hit points equal to double the level of the
+spell you cast to one target of your choice that you can see. A creature at its maximum hit points
+cannot be affected by this ability. Healing a [dying](ref/misc/dying) creature with this ability
+does not automatically [stabilize](ref/misc/stable) the creature unless its hit points are brought
+to 0 or above.
 
 ### Bloodline Powers
 
 Your connection to the unicorns' blessing shapes you as you grow, empowering you with the forces of
 good and restoration.
 
-**Safekeeping (Su)**
+## Safekeeping (Su) {#safekeeping}
 
-**Gained:** At 1st Level
+At 1st level, you can touch a creature as a standard action, granting it a +2 insight bonus to AC
+for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier.
 
-**Standard:** You can touch a creature, granting it a +2 insight bonus to AC for 1 round.
+## Pure of Mind (Su) {#pure-of-mind}
 
-**Usage:** 3 + Charisma modifier times/day
+At 3rd level, you gain a +2 bonus on saving throws against charm effects and a +4 bonus on saving
+throws against spells with the evil descriptor. At 9th level, your bonus on saving throws against
+charm effects increases to +4 and your bonus on saving throws against spells with the evil
+descriptor increases to +6.
 
-**Pure of Mind (Su)**
+## Righteous Fury (Su) {#righteous-fury}
 
-**Gained:** At 3rd Level
+At 9th level, once per day you can create a spear of pure light and throw it at a creature within 60
+feet as a standard action. This is a ranged touch attack that uses your Charisma modifier in place
+of your Dexterity modifier to determine the attack bonus. The spear deals 1d6 points of damage per
+sorcerer level and ignores all [damage reduction](ref/rule/damage-reduction) and
+[hardness](ref/umr/hardness). This damage increases to 1d8 points of damage per sorcerer level
+against an evil creature. At 13th level, you can use this ability twice per day. At 17th level, you
+can use this ability three times per day.
 
-**Passive:** You gain a +2 bonus on saving throws against charm effects and a +4 bonus on saving
-throws against spells with the evil descriptor.
+## Friend to Nature (Su) {#friend-to-nature}
 
-**At 9th level,** your bonus on saving throws against charm effects increases to +4 and your bonus
-on saving throws against spells with the evil descriptor increases to +6.
-
-**Righteous Fury (Su)**
-
-**Gained:** At 9th Level
-
-**Standard:** Once per day you can create a spear of pure light and throw it at a creature within 60
-feet. This is a ranged touch attack that uses your Charisma modifier in place of your Dexterity
-modifier to determine the attack bonus. The spear deals 1d6 points of damage per sorcerer level and
-ignores all [damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness). This
-damage increases to 1d8 points of damage per sorcerer level against an evil creature.
-
-**At 13th level,** you can use this ability twice per day.
-
-**At 17th level,** you can use this ability three times a day.
-
-**Friend to Nature (Su)**
-
-**Gained:** At 15th Level
-
-**Passive:** Creatures with the animal or magical beast type and a nonevil alignment instinctually
+At 15th level, creatures with the animal or magical beast type and a nonevil alignment instinctually
 trust you. Such creatures automatically have a starting attitude of indifferent or better toward you
 unless you or a creature allied with you has attacked or otherwise threatened violence against such
 a creature.
 
-**Blessing (Su)**
+## Blessing (Su) {#blessing}
 
-**Gained:** At 20th Level
-
-**Passive:** You gain immunity to poison, to charm effects, and to spells and weapons with the evil
-descriptor.
-
-You can cast [magic circle against evil](ref/spell/magic-circle-against-evil) at will with a caster
-level equal to your sorcerer level.
+At 20th level, you gain immunity to poison, to charm effects, and to spells and weapons with the
+evil descriptor. You can also cast
+_[magic circle against evil](ref/spell/magic-circle-against-evil)_ at will with a caster level equal
+to your sorcerer level.
