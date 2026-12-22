@@ -13,6 +13,14 @@ page = "82"
 [fields]
 kind = "class_option"
 group = "bloodrager-bloodline"
+features = [
+  { anchor = "dispelling-strikes", level = 1 },
+  { anchor = "heart-of-fire", level = 4 },
+  { anchor = "blazing-vitality", level = 8 },
+  { anchor = "molten-wings", level = 12 },
+  { anchor = "self-resurrection", level = 16 },
+  { anchor = "phoenix-fire", level = 20 },
+]
 +++
 
 ## Phoenix Bloodline
@@ -20,7 +28,7 @@ group = "bloodrager-bloodline"
 One of your ancestors may have witnessed the fiery resurrection of a [phoenix](ref/monster/phoenix)
 or been healed by the grace of this legendary bird. Whatever the case, the flames of the phoenix
 burn brightly within your soul, filling you with an inextinguishable vitality that can withstand the
-most harrowing of assaults. When you _bloodrage,_ vibrant energy boils forth from beneath your skin,
+most harrowing of assaults. When you bloodrage, vibrant energy boils forth from beneath your skin,
 granting you both the soothing warmth to heal a friend's wounds and the brutal power to burn flesh
 from bone. Your rage is an awesome and terrible thing to behold, as the raw power of your untamed
 life force can allow you to pull yourself back from the grasp of death itself.
@@ -28,87 +36,61 @@ life force can allow you to pull yourself back from the grasp of death itself.
 **Bonus Feats:** [Combat Reflexes](ref/feat/combat-reflexes),
 [Critical Focus](ref/feat/critical-focus), [Diehard](ref/feat/diehard), [Dodge](ref/feat/dodge),
 [Endurance](ref/feat/endurance), [Improved Initiative](ref/feat/improved-initiative),
-[Mobility](ref/feat/mobility)
+[Mobility](ref/feat/mobility).
 
-**Bonus Spells by Bloodrager Level**
-
-**Spells:** Burning hands (7th)
-
-**Spells:** Lesser restoration (10th)
-
-**Spells:** Cure serious wounds (13th)
-
-**Spells:** Fire shield (16th)
+**Bonus Spells:** _Burning hands_ (7th), _lesser restoration_ (10th), _cure serious wounds_ (13th),
+_fire shield_ (16th).
 
 ### Bloodline Powers
 
-When you _bloodrage,_ you channel the molten fires of the [phoenix](ref/monster/phoenix) to sear
-your foes and fill your allies with an unquenchable vigor.
+When you bloodrage, you channel the molten fires of the [phoenix](ref/monster/phoenix) to sear your
+foes and fill your allies with an unquenchable vigor.
 
-**Dispelling Strikes (Su)**
+## Dispelling Strikes (Su) {#dispelling-strikes}
 
-**Gained:** At 1st Level
+At 1st level, when you confirm a critical hit against a target, you can also attempt to dispel the
+target as if you had cast _[dispel magic](ref/spell/dispel-magic)_ as a bloodrager spell and used
+the targeted dispel function. You can dispel only a single magical effect per use of this ability,
+and you can use this ability against a particular creature only once per day. At 8th level, you gain
+a +2 bonus on your dispel check when using this ability. At 20th level, you can attempt to dispel
+all magical effects on your target when using this ability.
 
-**Ability:** When you confirm a critical hit against a target, you can also attempt to dispel the
-target as if you had cast [dispel magic](ref/spell/dispel-magic) as a bloodrager spell and used the
-targeted dispel function. You can dispel only a single magical effect per use of this ability.
+## Heart of Fire (Su) {#heart-of-fire}
 
-**Usage:** No limits on usage, except a creature can only be targeted once per day.
+At 4th level, you gain fire [resistance](ref/umr/resistance) 5. Whenever you are subjected to a
+magical healing effect from a cure spell, you regain 1 additional hit point per die rolled. At 8th
+level, your fire resistance increases to 10, and you regain 2 additional hit points per die rolled
+when you are healed by a cure spell.
 
-**At 8th level,** you gain a +2 bonus on your dispel check when using this ability.
+## Blazing Vitality (Su) {#blazing-vitality}
 
-**At 20th level,** you can attempt to dispel all magical effects on your target when using this
-ability.
-
-**Heart of Fire (Su)**
-
-**Gained:** At 4th Level
-
-**Passive:** You gain fire [resistance](ref/umr/resistance) 5. Whenever you are subjected to a
-magical healing effect from a cure spell, you regain 1 additional hit point per die rolled.
-
-**At 8th level,** your fire resistance increases to 10, and you regain 2 additional hit points per
-die rolled when you are healed by a _cure_ spell.
-
-**Blazing Vitality (Su)**
-
-**Gained:** At 8th Level
-
-**Passive:** When tensions run high and your emotions flare, you let forth waves of restorative
-energy from within. You emit a 10-foot-radius aura of energizing fire while _bloodraging._ Any ally
+When tensions run high and your emotions flare, you let forth waves of restorative energy from
+within. At 8th level, you emit a 10-foot-radius aura of energizing fire while bloodraging. Any ally
 that ends their turn within this aura gains a number of
 [temporary hit points](ref/rule/temporary-hit-points) equal to your Constitution modifier. These
 temporary hit points last for 1 minute.
 
-**Molten Wings (Su)**
+## Molten Wings (Su) {#molten-wings}
 
-**Gained:** At 12th Level
+At 12th level, when entering a bloodrage you can choose to have wings of flame sprout from your
+back, giving you a fly speed of 60 feet with average maneuverability. At 16th level, your fly speed
+increases to 80 feet with good maneuverability.
 
-**Ability:** When entering a _bloodrage_ you can choose to have wings of flame sprout from your
-back, giving you a fly speed of 60 feet with average maneuverability.
+## Self-Resurrection (Su) {#self-resurrection}
 
-**At 16th level,** your fly speed increases to 80 feet with good maneuverability.
+From the ashes of your body springs forth new life. At 16th level, once per day when you are reduced
+below 0 hit points while you are bloodraging, you can call upon the power in your blood to pull
+yourself back from death. This functions as a _[breath of life](ref/spell/breath-of-life)_ spell
+cast upon yourself. At 20th level, this instead functions as a _[heal](ref/spell/heal)_ spell,
+except that the healing can return you to life as per _[breath of life](ref/spell/breath-of-life)_,
+using your bloodrager level as your caster level. Using this ability does not take an action. This
+ability does not function if your body is completely destroyed by an effect such as
+_[disintegrate](ref/spell/disintegrate)_.
 
-**Self-Resurrection (Su)**
+## Phoenix Fire (Su) {#phoenix-fire}
 
-**Gained:** At 16th Level
-
-**Passive:** From the ashes of your body springs forth new life. Once per day when you are reduced
-below 0 hit points while you are _bloodraging,_ you can call upon the power in your blood to pull
-yourself back from death. This functions as a [breath of life](ref/spell/breath-of-life) spell cast
-upon yourself. Using this ability does not take an action. This ability does not function if your
-body is completely destroyed by an effect such as [disintegrate](ref/spell/disintegrate).
-
-**At 20th level,** this instead functions as a [heal](ref/spell/heal) spell, except that the healing
-can return you to life as per _[breath of life](ref/spell/breath-of-life),_ using your bloodrager
-level as your caster level.
-
-**Phoenix Fire (Su)**
-
-**Gained:** At 20th Level
-
-**Passive:** The power of the phoenix brings righteous destruction to any who oppose it. While
-_bloodraging,_ you gain the following effects: your melee attacks deal an additional 2d6 points of
+The power of the phoenix brings righteous destruction to any who oppose it. At 20th level, while
+bloodraging, you gain the following effects: your melee attacks deal an additional 2d6 points of
 fire damage, any enemies within 20 feet of you must succeed at a Reflex save (DC = 10 + 1/2 your
 bloodrager level + your Constitution modifier) or take 4d6 points of fire damage at the start of
 their turn, and any creature that attacks you with a natural or non-reach weapon takes 1d6 points of

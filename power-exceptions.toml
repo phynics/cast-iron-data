@@ -2,11 +2,3 @@
 # (phynics/cast-iron#557). `cargo xtask corpus-check` skips a failing power named here; the corpus
 # repository's script (scripts/rewrite-class-option-powers.py) keeps `span_sha256` honest. Each row needs
 # a reason and the book title and page. Never edit an id; remove a row when its power is resolved.
-
-[[exception]]
-id = "ref/sorcbloodline/pestilence"
-name = "Pestilential Breath (Su)"
-occurrence = 1
-span_sha256 = "e469cdc329253b771fd488dc02283802d99074a192a69b7f7e1febd3c98ca8f8"
-reason = "The book is not among the reviewed PDFs, so print cannot settle it. Three paragraphs follow the upgrade lines; print decides whether they continue the effect."
-print = "Pathfinder #29: Mother of Flies p. 29"

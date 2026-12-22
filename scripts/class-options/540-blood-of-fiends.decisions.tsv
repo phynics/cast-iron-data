@@ -12,3 +12,14 @@ ref/inquisition/sin	deities	print	Deity assignments matched to the inquisition i
 ref/inquisition/sin	granted-powers	print	Bounded by the printed Sin Inquisition and its own powers.
 ref/inquisition/sin	sin-sense	print	Printed power, action, level and limits matched to the imported span.
 ref/inquisition/sin	indulge	print	Printed power, action, level and limits matched to the imported span.
+ref/sorcbloodline/daemon	opening	print	Print's wording and order.
+ref/sorcbloodline/daemon	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/daemon	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/daemon	bonus-feats	print	Print's wording and order.
+ref/sorcbloodline/daemon	bloodline-arcana	print	Print's wording and order.
+ref/sorcbloodline/daemon	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/daemon	wasting-ray	print	Print's wording and order.
+ref/sorcbloodline/daemon	daemonic-resistances	print	Print's wording and order.
+ref/sorcbloodline/daemon	age-out	print	Print's wording and order.
+ref/sorcbloodline/daemon	wound-warp	print	Print's wording and order.
+ref/sorcbloodline/daemon	one-with-abaddon	print	Print's wording and order.

@@ -225,3 +225,53 @@ print = "At 6th level, you gain [sneak attack](ref/ability/sneak-attack) +1d6. T
 id = "ref/druiddomain/crocodile"
 anchor = "domain-spells"
 print = "1st—_touch of the sea_, 2nd—_savage maw_, 3rd—_water walk_, 4th—_strong jaw_, 5th—_legend lore_, 6th—_mass owl's wisdom_, 7th—_true seeing_, 8th—_mass heal_, 9th—_regenerate_."
+
+[[entry]]
+id = "ref/druiddomain/panther"
+anchor = "opening"
+print = "## Panther Domain"
+
+[[entry]]
+id = "ref/druiddomain/panther"
+anchor = "granted-powers"
+print = "You share the power of the Hunter in Darkness. The potent magic of an ancient predator spirit flows through you."
+
+[[entry]]
+id = "ref/druiddomain/panther"
+anchor = "hunter-s-senses"
+print = "You gain the ability to augment your senses on command. As a standard action, you grant yourself the [scent](ref/umr/scent) special ability and improved vision. If you have normal vision, you gain [low-light vision](ref/rule/low-light-vision). If you have low-light vision, you gain [darkvision](ref/rule/darkvision) out to a range of 30 feet. If you have darkvision, the range of your darkvision increases by 30 feet. You may use this ability a number of minutes per day equal to your druid level, in 1 minute increments. Dismissing these augmented senses is a free action."
+
+[[entry]]
+id = "ref/druiddomain/panther"
+anchor = "move-in-darkness"
+print = "At 8th level, in areas of normal or magical darkness, you gain a +2 bonus on Stealth skill checks and initiative checks for every 4 druid levels you possess, to a maximum bonus of +10 at 20th level."
+
+[[entry]]
+id = "ref/druiddomain/panther"
+anchor = "domain-spells"
+print = "1st—_true strike_, 2nd—_darkness_, 3rd—_deeper darkness_, 4th—_moonstruck_, 5th—_commune with nature_, 6th—_mislead_, 7th—_true seeing_, 8th—_nine lives_, 9th—_greater spell immunity_."
+
+[[entry]]
+id = "ref/druiddomain/vulture"
+anchor = "opening"
+print = "## Vulture Domain"
+
+[[entry]]
+id = "ref/druiddomain/vulture"
+anchor = "granted-powers"
+print = "Yours is the power of death and rebirth. Your spirit soars above all and moves with the flow of unseen currents."
+
+[[entry]]
+id = "ref/druiddomain/vulture"
+anchor = "death-s-companion"
+print = "Your totem grants you protection from the harbingers of death. As immediate action, you gain a +2 bonus on saving throws against disease, death spells, and death effects that lasts a number of rounds equal to your druid level. This bonus increases by 2 at 6th level and every 5 levels thereafter, to a maximum of +8 at 16th level. You may use this ability a number of times per day equal to 3 + your Wisdom modifier."
+
+[[entry]]
+id = "ref/druiddomain/vulture"
+anchor = "agent-of-rebirth"
+print = "At 8th level, you may expend a quantity of special oils worth 1,000 gp to cast _[reincarnate](ref/spell/reincarnate)_ as a [spell-like ability](ref/umr/spell-like-abilities) usable once per day. Additionally, when using this ability or casting _[reincarnate](ref/spell/reincarnate)_ as a prepared spell, you have some influence over the physical form that the reincarnated spirit will take. When rolling against the spell's incarnation table, you may roll twice and choose between the two results."
+
+[[entry]]
+id = "ref/druiddomain/vulture"
+anchor = "domain-spells"
+print = "1st—_deathwatch_, 2nd—_glide_, 3rd—_death knell_, 4th—_death ward_, 5th—_breath of life_, 6th—_circle of death_, 7th—_resurrection_, 8th—_finger of death_, 9th—_winds of vengeance_."

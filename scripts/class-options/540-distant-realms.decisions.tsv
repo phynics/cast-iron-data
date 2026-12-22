@@ -8,3 +8,14 @@ ref/slayertalent/aligned-sneak-attack	aligned-sneak-attack	print	Distant Realms 
 ref/slayertalent/sever-alignment	sever-alignment	print	Distant Realms p. 13. The shared starred talent restores the suppression of aligned spells and spell-like abilities and the duration of all effects. Keep the class-specific prerequisite link.
 ref/talent/aligned-sneak-attack	aligned-sneak-attack	print	Distant Realms p. 13. The shared unstarred talent reduces qualifying DR by sneak attack dice through the end of the turn.
 ref/talent/sever-alignment	sever-alignment	print	Distant Realms p. 13. The shared starred talent restores the suppression of aligned spells and spell-like abilities and the duration of all effects. Keep the class-specific prerequisite link.
+ref/sorcbloodline/astral	opening	print	Printed text matches the import.
+ref/sorcbloodline/astral	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/astral	bonus-spells-astral	print	Print's wording and order.
+ref/sorcbloodline/astral	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/astral	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/astral	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/astral	astral-warp	print	At every sorcerer level from 1 to 20, one point per 2 levels equals half the level rounded down, so the two damage formulas give the same bonus at every level.
+ref/sorcbloodline/astral	peerless-speed	print	The printed progression gives the same maximum at each listed level as the import's list; print spells Astral where the import has the typo Asgtral.
+ref/sorcbloodline/astral	astral-voyager	print	At levels 2, 4, 6, 8, 10, 12, 14, 16, 18, and 20 both give 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 creatures, and at odd levels both give the same rounded-down count.
+ref/sorcbloodline/astral	arrest-the-flow	print	Print's wording and order.
+ref/sorcbloodline/astral	timeless-soul	print	Print's wording and order.
