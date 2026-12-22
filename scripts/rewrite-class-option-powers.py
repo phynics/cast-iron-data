@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Rewrite class-option powers into the canonical row order (phynics/cast-iron-data#88).
 
+Retired as a check (phynics/cast-iron#779): no power is left to rewrite, `corpus-check` rejects every import
+row, and the queue, resolution and exception files below are deleted. The module stays because
+`feature-prose-540-class-options.py` and `survey-later-book-rules.py` import its block reader.
+
 The spec is the decision `2026-11-20-class-option-power-layout` of phynics/cast-iron (sections 1
 and 2, "Rewrite and survey algorithm", "Fixtures"), its correction
 `2026-11-21-class-option-power-counts` and the owner's answers

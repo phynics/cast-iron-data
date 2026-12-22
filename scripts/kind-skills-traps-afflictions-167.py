@@ -725,7 +725,7 @@ def rewrite_references(root: Path, plan: Plan, entries: dict[str, Entry]) -> lis
     files = sorted(
         p
         for p in list((root / "entries").rglob("*.md"))
-        + [root / name for name in ("option-groups.toml", "power-exceptions.toml", "legal.toml")]
+        + [root / name for name in ("option-groups.toml", "legal.toml")]
         if p.is_file() and p.name not in skip
     )
     gone = {pair.dropped.path for pair in plan.pairs}

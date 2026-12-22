@@ -1,3 +1,0 @@
-# Hand resolutions of class-option powers (phynics/cast-iron-data#88), checked against print.
-# Each applies only to the exact original span (span_sha256); see scripts/rewrite-class-option-powers.py.
-# None left: every power is printed prose since v0.1.79 (#418, #419).
