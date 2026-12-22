@@ -26,6 +26,7 @@ trades = [
   { replaces = "Hex gained at 2nd level", feature = "hex", levels = [2], by = ["dimensional-augmentation"] },
   { replaces = "Hex gained at 8th level", feature = "hex", levels = [8], by = ["commune-with-familiar"] },
   { replaces = "Hex gained at 12th level", feature = "hex", levels = [12], by = ["dimensional-waypoints"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
 ]
 +++
 

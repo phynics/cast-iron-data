@@ -30,7 +30,6 @@ trades = [
   { replaces = "Perfect self", feature = "perfect-self", by = ["genie-apotheosis"] },
   { alters = "Bonus feats", feature = "bonus-feat", by = ["bonus-feat"] },
   { alters = "Class skills" },
-  { replaces = "The monk's ki ability gained at 12th level", by = ["confounding-koan"] },
 ]
 +++
 

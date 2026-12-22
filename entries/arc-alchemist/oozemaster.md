@@ -26,6 +26,7 @@ trades = [
   { replaces = "Poison resistance", feature = "poison-resistance", levels = [2, 5, 8], by = ["ooze-resistance"] },
   { replaces = "poison immunity", feature = "poison-resistance", levels = [10], by = ["ooze-resistance"] },
   { replaces = "The bomb class feature", feature = "bomb", by = ["ooze-bomb"] },
+  { alters = "Discoveries", feature = "discovery", by = ["ooze-bomb"] },
 ]
 +++
 

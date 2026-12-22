@@ -26,6 +26,7 @@ trades = [
   { replaces = "Poison lore", feature = "poison-lore", by = ["item-lore"] },
   { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["swift-search"] },
   { alters = "Alchemy", feature = "alchemy", by = ["relic-magic"] },
+  { alters = "Investigator talents", feature = "investigator-talent", by = ["relic-magic"] },
   { replaces = "Poison resistance and poison immunity", feature = "poison-resistance", by = ["curse-resistance"] },
 ]
 +++

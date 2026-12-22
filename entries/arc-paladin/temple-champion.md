@@ -22,6 +22,7 @@ features = [
   { anchor = "blessing", level = 5 },
 ]
 trades = [
+  { replaces = "Spells", feature = "spells", by = ["spells"] },
   { replaces = "Divine bond", feature = "divine-bond", by = ["blessing"] },
   { replaces = "aura of justice", feature = "aura-of-justice", by = ["blessing"] },
 ]

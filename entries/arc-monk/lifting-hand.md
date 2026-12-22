@@ -26,7 +26,6 @@ trades = [
   { replaces = "Bonus feat gained at 10th level", feature = "bonus-feat", levels = [10], by = ["joint-lock"] },
   { replaces = "Abundant step", feature = "abundant-step", by = ["counter-throw"] },
   { alters = "Bonus feats", feature = "bonus-feat" },
-  { replaces = "The ki power gained at 12th level", by = ["counter-throw"] },
 ]
 +++
 

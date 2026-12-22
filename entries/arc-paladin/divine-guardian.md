@@ -24,6 +24,7 @@ features = [
   { anchor = "bonus-feat", level = 7 },
 ]
 trades = [
+  { replaces = "Spellcasting", feature = "spells", by = ["martial-focus"] },
   { replaces = "Detect evil", feature = "detect-evil", by = ["divine-troth"] },
   { alters = "Lay on hands", feature = "lay-on-hands", by = ["guarding-hands"] },
   { alters = "Aura of courage", feature = "aura-of-courage", by = ["courageous-defense"] },

@@ -32,6 +32,7 @@ trades = [
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["eyes-of-the-storm"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["windlord"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["storm-lord"] },
+  { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
 ]
 +++
 

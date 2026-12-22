@@ -25,6 +25,7 @@ trades = [
   { replaces = "Infusions", feature = "infusion", by = ["kinetic-chirurgery"] },
   { replaces = "Metakinesis", feature = "metakinesis", by = ["metahealer"] },
   { replaces = "infusion specialization", feature = "infusion-specialization", by = ["metahealer"] },
+  { alters = "Elemental focus", feature = "elemental-focus", by = ["kinetic-chirurgery"] },
   { alters = "Internal buffer", feature = "internal-buffer", by = ["healing-buffer"] },
 ]
 +++

@@ -27,7 +27,6 @@ trades = [
   { replaces = "diamond body", feature = "diamond-body", by = ["debilitating-blows"] },
   { replaces = "diamond soul", feature = "diamond-soul", by = ["debilitating-blows"] },
   { alters = "Quivering palm", feature = "quivering-palm", by = ["disabling-palm"] },
-  { replaces = "The ki powers gained at those levels", by = ["debilitating-blows"] },
 ]
 +++
 

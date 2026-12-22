@@ -28,8 +28,6 @@ trades = [
   { replaces = "improved evasion", feature = "improved-evasion", by = ["otherworldly-resilience"] },
   { replaces = "Abundant step", feature = "abundant-step", by = ["spirit-sense"] },
   { replaces = "Quivering palm", feature = "quivering-palm", by = ["yamaraj-s-judgment"] },
-  { replaces = "The ki power gained at 12th level", by = ["spirit-sense"] },
-  { replaces = "The ki power gained at 16th level", by = ["yamaraj-s-judgment"] },
 ]
 +++
 

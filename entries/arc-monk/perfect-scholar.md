@@ -28,7 +28,6 @@ trades = [
   { replaces = "Tongue of the sun and moon", feature = "tongue-of-the-sun-and-moon", by = ["eye-of-the-sun-and-moon"] },
   { alters = "Perfect self", feature = "perfect-self", by = ["walk-with-the-master"] },
   { alters = "Class skills" },
-  { replaces = "The ki power gained at 4th level", by = ["learn-from-failure"] },
 ]
 +++
 

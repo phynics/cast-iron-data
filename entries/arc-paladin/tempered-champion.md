@@ -22,6 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Spellcasting", feature = "spells", by = ["divine-weapon-specialization"] },
+  { alters = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },
 ]
 +++
 

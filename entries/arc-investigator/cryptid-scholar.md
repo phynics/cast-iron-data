@@ -26,6 +26,7 @@ trades = [
   { replaces = "poison resistance", feature = "poison-resistance", by = ["intuitive-monster-lore"] },
   { replaces = "Studied combat", feature = "studied-combat", by = ["opportune-advice"] },
   { replaces = "Studied strike", feature = "studied-strike", by = ["opportune-advice", "knowledgeable-strike"] },
+  { alters = "Investigator talents", feature = "investigator-talent", by = ["opportune-advice"] },
 ]
 +++
 

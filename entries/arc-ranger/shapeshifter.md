@@ -26,6 +26,7 @@ trades = [
   { replaces = "Favored terrain", feature = "favored-terrain", by = ["shifter-s-blessing"] },
   { replaces = "Camouflage", feature = "camouflage", by = ["dual-form-shifter"] },
   { replaces = "Master hunter", feature = "master-hunter", by = ["master-shifter"] },
+  { alters = "Combat style feat", feature = "combat-style-feat", by = ["combat-style-feat"] },
 ]
 +++
 

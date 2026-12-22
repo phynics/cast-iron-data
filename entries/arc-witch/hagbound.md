@@ -30,6 +30,7 @@ trades = [
   { replaces = "The hexes gained at 4th and 12th levels", feature = "hex", levels = [4, 12], by = ["vain-glamour"] },
   { replaces = "Hex gained at 10th level", feature = "hex", levels = [10], by = ["vile-curse"] },
   { replaces = "Hex gained at 20th level", feature = "hex", levels = [20], by = ["hag-transformation"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["hagbound"] },
 ]
 +++
 

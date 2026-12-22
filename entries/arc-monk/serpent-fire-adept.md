@@ -34,8 +34,6 @@ trades = [
   { replaces = "Wholeness of body", feature = "wholeness-of-body", by = ["linked-chakras"] },
   { replaces = "Bonus feats gained at 10th, 14th, and 18th level", feature = "bonus-feat", levels = [10, 14, 18], by = ["chakra-mastery"] },
   { alters = "Class skills" },
-  { replaces = "The 4th-level ki power for the unchained monk", by = ["light-spirit"] },
-  { replaces = "The 8th-level ki power", by = ["linked-chakras"] },
 ]
 +++
 

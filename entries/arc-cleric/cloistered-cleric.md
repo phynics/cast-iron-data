@@ -25,6 +25,7 @@ features = [
 ]
 trades = [
   { alters = "Domains", feature = "domains", by = ["diminished-spellcasting"] },
+  { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
 ]
 +++
 

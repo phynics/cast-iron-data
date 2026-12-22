@@ -27,6 +27,7 @@ trades = [
   { replaces = "The oracle's mystery bonus spells at these levels", feature = "mystery", levels = [2, 10, 12, 14, 16, 18], power = "bonus spells" },
   { replaces = "Oracle's curse", feature = "oracle-s-curse", by = ["tree-bound-curse"] },
   { replaces = "Final revelation", feature = "final-revelation", by = ["tree-soul-revelation"] },
+  { alters = "Revelations", feature = "revelation", levels = [1, 11], by = ["transform-wood", "living-steel-dolls"] },
 ]
 +++
 

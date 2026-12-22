@@ -26,6 +26,7 @@ trades = [
   { replaces = "Utility wild talent gained at 4th level", feature = "wild-talents", levels = [4], by = ["accursed-shadow"] },
   { replaces = "Utility wild talents gained at 6th and 8th levels", feature = "wild-talents", levels = [6, 8], by = ["curse-spinner"] },
   { replaces = "Utility wild talent gained at 13th level", feature = "wild-talents", levels = [13], by = ["accursed-infusion"] },
+  { alters = "Elemental focus", feature = "elemental-focus", by = ["living-curse"] },
 ]
 +++
 

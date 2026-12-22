@@ -28,7 +28,10 @@ trades = [
   { replaces = "The ability score boosts granted by elemental overflow", feature = "elemental-overflow", by = ["personal-resonance"] },
   { alters = "Elemental focus", feature = "elemental-focus", by = ["ioun-focus"] },
   { replaces = "Basic telekinesis utility wild talent granted by the aether element", feature = "elemental-focus", power = "basic utility wild talent", by = ["basic-iounkinesis"] },
+  { alters = "Infusions", feature = "infusion", by = ["ioun-focus"] },
+  { alters = "Wild talents", feature = "wild-talents", by = ["ioun-focus"] },
   { alters = "Internal buffer", feature = "internal-buffer", by = ["ioun-buffer"] },
+  { alters = "Expanded element", feature = "expanded-element", by = ["azlanti-blast"] },
 ]
 +++
 

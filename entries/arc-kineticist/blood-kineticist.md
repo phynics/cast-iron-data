@@ -35,6 +35,7 @@ trades = [
   { replaces = "The 9th-level infusion", feature = "infusion", levels = [9], by = ["gut-wrenching-infusion"] },
   { replaces = "The 11th-level infusion", feature = "infusion", levels = [11], by = ["vampiric-infusion"] },
   { replaces = "Omnikinesis", feature = "omnikinesis", by = ["blood-mastery"] },
+  { alters = "Elemental focus", feature = "elemental-focus", by = ["blood-focus"] },
   { alters = "Expanded element", feature = "expanded-element", by = ["blood-blast"] },
 ]
 +++

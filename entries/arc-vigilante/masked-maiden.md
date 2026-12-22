@@ -26,6 +26,7 @@ trades = [
   { replaces = "Social talents gained at 3rd, 7th, 11th, 15th, and 19th levels", feature = "social-talent", levels = [3, 7, 11, 15, 19], by = ["armor-training"] },
   { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Dual identity", feature = "dual-identity", by = ["imperfect-control"] },
+  { alters = "Vigilante specialization", feature = "vigilante-specialization", by = ["scars-of-the-past"] },
 ]
 +++
 
