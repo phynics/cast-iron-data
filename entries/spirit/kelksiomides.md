@@ -13,6 +13,10 @@ page = "14"
 [fields]
 kind = "class_option"
 group = "medium-spirit"
+features = [
+  { anchor = "student-of-the-earth" },
+  { anchor = "divine-overseer" },
+]
 +++
 
 Kelksiomides spent his early years working in his family's vineyard. He was selected by his village
@@ -22,52 +26,33 @@ whole village slaughtered. The culprits were captured, but Kelksiomides forgave 
 was rewarded by the gods. Kelksiomides stands for hope in the face of despair, for new growth, and
 for redemption.
 
-**Base Legend**
+**Base Legend:** [Hierophant](ref/spirit/hierophant).
 
-**Details:** [Hierophant](ref/spirit/hierophant)
+To gain Kelksiomides's favor, you must travel to the hills of Pol-Ptirmeios, where the hero-god was
+born. There you must swear to never bear a grudge against another, even if you have been grievously
+wronged. You must then succeed at a Wisdom check, and if you do, Kelksiomides will answer your call.
 
-**Gaining Favor**
-
-**Details:** To gain Kelksiomides's favor, you must travel to the hills of Pol-Ptirmeios, where the
-hero-god was born. There you must swear to never bear a grudge against another, even if you have
-been grievously wronged. You must then succeed at a Wisdom check, and if you do, Kelksiomides will
-answer your call.
-
-**Spirit Bonus**
-
-**Details:** When you channel Kelksiomides, your _spirit bonus_ applies on Wisdom checks,
+**Spirit Bonus:** When you channel Kelksiomides, your spirit bonus applies on Wisdom checks,
 Wisdom-based skill checks, and saving throws against spells with the evil descriptor.
 
-**Favored Locations**
+**Favored Locations:** Farms, gardens, orchards, and wooded areas.
 
-**Details:** Farms, gardens, orchards, and wooded areas.
-
-**Taboos**
-
-**Details:** If you accept a _taboo_ while channeling Kelksiomides, you may not deal lethal damage.
+**Taboo:** If you accept a taboo while channeling Kelksiomides, you may not deal lethal damage.
 
 ### Lesser Spirit Power
 
-**Student of the Earth (Su)**
+#### Student of the Earth (Su) {#student-of-the-earth}
 
-**Ability:** You can draw upon the power of nature itself. Instead of your normal spells per day for
-your medium level, you use the spells per day from the [Mesmerist](ref/class/mesmerist) class.
-
-For each level of spell you can now cast (including level 0), each time you channel Kelksiomides,
-select a single spell of that level from the druid spell list to add to your medium spell list and
-spells known until you lose contact with Kelksiomides.
-
-**Special:** When you cast these spells, they count as divine (though not for the purpose of
-fulfilling prerequisites), and thus you must provide verbal and somatic components instead of
-thought and emotion components.
+This power functions as the archmage arcana spirit power, except that you add spells from the druid
+spell list instead of the sorcerer/wizard spell list. When you cast these spells, they count as
+divine.
 
 ### Greater Spirit Power
 
-**Divine Overseer (Su)**
+#### Divine Overseer (Su) {#divine-overseer}
 
-**Swift:** You can allow Kelksiomides to gain 1 point of influence over you to enable you to
+You can allow Kelksiomides to gain 1 point of influence over you as a swift action to enable you to
 [channel positive energy](ref/ability/channel-energy) as a cleric of your level and automatically
 restore or deal the maximum amount your channel permits (for example, 6 points if you roll 1d6 when
-you channel).
-
-**Usage:** Charisma modifier times/day
+you channel). You can use this channel energy ability a number of times per day equal to your
+Charisma modifier (minimum 1).

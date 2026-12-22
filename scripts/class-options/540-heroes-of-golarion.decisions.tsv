@@ -84,3 +84,36 @@ ref/sorcbloodline/unicorn	pure-of-mind	print	Print's wording and order.
 ref/sorcbloodline/unicorn	righteous-fury	print	Print's wording and order.
 ref/sorcbloodline/unicorn	friend-to-nature	print	Print's wording and order.
 ref/sorcbloodline/unicorn	blessing	print	Print's wording and order.
+ref/spirit/ardril-the-would-be-king	opening	print	Printed text matches the import.
+ref/spirit/ardril-the-would-be-king	base-legend	print	Printed text matches the import.
+ref/spirit/ardril-the-would-be-king	gaining-favor	print	Printed text matches the import.
+ref/spirit/ardril-the-would-be-king	taboo	print	Printed text matches the import.
+ref/spirit/ardril-the-would-be-king	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/ardril-the-would-be-king	challenge	print	The import repeats the rule of the cavalier's challenge, which has its own entry; print only refers to it. The copy goes. Print marks this spirit power (Su); the import has the (Ex) of the cavalier's own challenge.
+ref/spirit/ardril-the-would-be-king	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/ardril-the-would-be-king	death-curse	print	Link left out: Print names only the linnorm death curse rage powers, not the seven powers one by one; the import lists them. No word of print names one of them, so no link is placed.
+ref/spirit/father-of-legends	opening	print	Printed text matches the import.
+ref/spirit/father-of-legends	base-legend	print	Printed text matches the import.
+ref/spirit/father-of-legends	gaining-favor	print	Printed text matches the import.
+ref/spirit/father-of-legends	taboo	print	Printed text matches the import.
+ref/spirit/father-of-legends	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/father-of-legends	song-of-valor	print	Print's wording and order.
+ref/spirit/father-of-legends	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/father-of-legends	saga-of-future-kings	print	Printed text matches the import.
+ref/spirit/kelksiomides	opening	print	Printed text matches the import.
+ref/spirit/kelksiomides	base-legend	print	Print's wording and order.
+ref/spirit/kelksiomides	spirit-bonus	print	Printed text matches the import.
+ref/spirit/kelksiomides	favored-locations	print	Printed text matches the import.
+ref/spirit/kelksiomides	taboo	print	Printed text matches the import.
+ref/spirit/kelksiomides	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/kelksiomides	student-of-the-earth	print	Print refers to the archmage arcana power, which gives the same Mesmerist spells per day and component rule, and changes only the spell list to the druid's. The import repeats that power's rule; print's sentence stands. Link left out: The import repeats the rule of the archmage arcana power, which print only refers to; print's sentence has no word for the Mesmerist class.
+ref/spirit/kelksiomides	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/kelksiomides	divine-overseer	print	The import's Swift label and print's "as a swift action" give the same action type. With a Charisma modifier of 0 or less the import gives no use or a negative number of uses per day; print gives at least 1. With Charisma 14 (modifier +2) both give 2 uses per day.
+ref/spirit/psomeira	opening	print	Printed text matches the import.
+ref/spirit/psomeira	base-legend	print	Print's wording and order.
+ref/spirit/psomeira	seance-boon	print	Printed text matches the import.
+ref/spirit/psomeira	taboo	print	Printed text matches the import.
+ref/spirit/psomeira	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/psomeira	divine-vengeance	print	Print makes this an intermediate power, so the heading above it is Intermediate Spirit Power; the heading keeps its old key.
+ref/spirit/psomeira	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/psomeira	spiritual-force	print	Printed text matches the import.

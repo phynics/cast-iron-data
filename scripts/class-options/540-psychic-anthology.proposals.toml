@@ -491,3 +491,43 @@ print = "As an immediate action when an adjacent ally is the target of a spell o
 id = "ref/implement/trappings-of-the-warrior"
 anchor = "warrior-s-resilience"
 print = "As an immediate action when you would be reduced to fewer than 0 hit points, you can expend 1 or more points of mental focus to remain at 0 hit points instead. Using this focus power costs 1 point of mental focus for every 5 points of damage below 0 that you would otherwise be reduced to (rounded up, minimum 1 point of mental focus). This has no effect on anything that would kill you without reducing your hit points below 0, such as a failed saving throw against a death effect."
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "opening"
+print = "A [psychopomp](ref/family/psychopomp) is a steward of souls from the Boneyard, tasked with bringing mortal souls to the afterlife."
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "alignment"
+print = "Neutral."
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "spirits"
+print = "[Ahmuuth](ref/monster/psychopomp-ahmuuth) (hierophant), [catrina](ref/monster/psychopomp-catrina) (marshal), [memitim](ref/monster/psychopomp-memitim) (champion), [morrigna](ref/monster/psychopomp-morrigna) (trickster), [vanth](ref/monster/psychopomp-vanth) (guardian), and [viduus](ref/monster/psychopomp-viduus) (archmage)."
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "taboos"
+print = "Choose one of the following: you must destroy all haunts and undead creatures whose paths you cross and oppose the creation of such creatures; you must destroy all creatures that would seek to imprison or destroy mortal souls, and set trapped souls free at every opportunity; you must wear a mask that covers the entirety of your face, and never allow it to be removed for as long as you channel the psychopomp."
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "intermediate-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "spirit-touch"
+print = "You gain powers that assist in battling evil spirits. You are always granted a saving throw to negate death spells, magical death effects, and energy drain, even if one is not normally allowed. In addition, as a swift action, you can grant your natural weapons, as well as any weapon you wield, the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability for a number of rounds equal to your medium level. These rounds don't need to be consecutive."
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "gift"
+print = ""
+
+[[entry]]
+id = "ref/spirit/psychopomp"
+anchor = "spiritsense"
+print = "You can notice, locate, and distinguish between living and undead creatures within 30 feet, just as if you had the psychopomp's spiritsense ability."

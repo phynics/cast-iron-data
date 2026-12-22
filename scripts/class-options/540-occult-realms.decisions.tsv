@@ -34,3 +34,19 @@ ref/emotionalfocus/pride	flagrant-disregard	print	At base attack bonus 0-3 both 
 ref/emotionalfocus/pride	vainglorious-oration	print	Both wordings apply at 7th level as a swift action, affect enemies within 30 feet who can hear the phantom, persist within 30 feet until the phantom ends the oration as a free action, and cannot make a creature frightened or panicked; print states the 7th-level threshold in the text and adds no other number or limit.
 ref/emotionalfocus/pride	overwhelming-confidence	print	Both wordings apply at 12th level, double morale bonuses while the phantom is immune to fear, and apply those bonuses as penalties after immunity is lost until the shorter of the remaining duration or regained immunity; print states the 12th-level threshold in the text and adds no other number or limit.
 ref/emotionalfocus/pride	illusion-of-perfection	print	Both wordings apply at 17th level as a swift action, give a melee damage bonus equal to the Charisma modifier with the same Will save DC (10 + 1/2 Hit Dice + Charisma modifier) on dealing damage, and allow 1 minute per phantom level per day (Hit Dice minutes in print) in 1-minute increments that need not be consecutive; print states the 17th-level threshold in the text and adds no other number or limit. the pride focus names the greed phantom; the corpus reads "the pride phantom".
+ref/spirit/sulesh-the-great	opening	print	Printed text matches the import.
+ref/spirit/sulesh-the-great	base-legend	print	Printed text matches the import.
+ref/spirit/sulesh-the-great	gaining-favor	print	Printed text matches the import.
+ref/spirit/sulesh-the-great	taboo	print	Printed text matches the import.
+ref/spirit/sulesh-the-great	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/sulesh-the-great	sulesh-s-spells	print	The import's Alters label and print's sentence name the same rule: the power alters the archmage arcana.
+ref/spirit/sulesh-the-great	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/sulesh-the-great	master-summoner	print	At medium level 1 the import gives 0 uses per day and print gives 1. At medium levels 2, 4 and 10 both give 1, 2 and 5 uses per day. The import's Replaces label and print's sentence name the same rule.
+ref/spirit/savith	opening	print	Printed text matches the import.
+ref/spirit/savith	base-legend	print	Printed text matches the import.
+ref/spirit/savith	gaining-favor	print	Printed text matches the import.
+ref/spirit/savith	taboo	print	Printed text matches the import.
+ref/spirit/savith	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/savith	azlanti-heroics	print	The import's Alters labels and print's sentence name the same two rules, champion's prowess and legendary champion.
+ref/spirit/savith	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/savith	toe-to-toe	print	The import's Swift label and print's "spend a swift action" give the same action type. Print has no supreme power for this spirit, so the empty heading after this power goes.

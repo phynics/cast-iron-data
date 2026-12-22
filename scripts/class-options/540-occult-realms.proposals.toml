@@ -230,3 +230,83 @@ print = "When the spiritualist reaches 12th level, as long as the phantom is imm
 id = "ref/emotionalfocus/pride"
 anchor = "illusion-of-perfection"
 print = "When the spiritualist reaches 17th level, the pride phantom can shroud itself in an illusion as a swift action, appearing as a model of absolute physical perfection—its idealized image of itself. The phantom gains a bonus on melee damage rolls equal to its Charisma modifier. However, whenever the phantom deals damage to a creature, the creature can attempt a Will save (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) to disbelieve the effect, reducing the bonus on damage rolls by half if successful. The phantom can use illusion of perfection for a number of minutes per day equal to its Hit Dice. This duration need not be used all at once, but must be expended in 1-minute intervals. This ability is a mind-affecting illusion effect."
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "opening"
+print = "A powerful genie binder from the Padishah Empire of Kelesh, Sulesh the Great created many famed genie seals, including the artifact known as the _[Bottle of the Bound](ref/magic-artifact/bottle-of-the-bound)_, which houses 666 fiends."
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "base-legend"
+print = "[Archmage](ref/spirit/archmage)."
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "gaining-favor"
+print = "To gain Sulesh's favor, you must travel to the Padishah Empire of Kelesh, or to any place where [genie binders](ref/pclass/genie-binder) exist, and prove your knowledge about all manner of genies. This requires a successful Intelligence check. You must then vow to never release a genie from its bonds, even if you did not bind it. Sulesh the Great then answers your call."
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "taboo"
+print = "If you accept a taboo while channeling Sulesh, you must not suffer the presence of a rival's summoned creatures and must target them if possible during combat, even if doing so would be disadvantageous to your allies."
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "lesser-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "sulesh-s-spells"
+print = "Sulesh always grants _[summon monster I–VI](ref/spell/summon-monster-6)_, plus the cantrip _[detect magic](ref/spell/detect-magic)_. This ability alters archmage arcana."
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "intermediate-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/sulesh-the-great"
+anchor = "master-summoner"
+print = "A number of times per day equal to 1/2 your medium level (minimum 1), you can cast any _[summon monster](ref/spell/summon-monster)_ spell as a standard action instead of a full-round action. Additionally, you can allow Sulesh to gain 1 point of influence over you and expend one of your highest-level spell slots to summon a monster that can be summoned with a _[summon monster](ref/spell/summon-monster)_ spell 1 level higher than the highest one you can cast. This ability replaces arcane surge."
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "opening"
+print = "Savith was the Azlanti hero who, during the Age of Legend, descended into the serpentfolk city of Ilmurea and beheaded the evil creatures' god, [Ydersius](ref/faith/ydersius)."
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "base-legend"
+print = "[Champion](ref/spirit/champion)."
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "gaining-favor"
+print = "To gain Savith's favor, you must defeat an evil serpentfolk who is at least 1 level higher than yourself. Using a magic weapon, you must decapitate the creature (which requires a successful Strength check) and toss its head into lava or a massive fire while vowing to never retreat from a battle involving evil serpentfolk or worshipers of Ydersius. Savith then answers your call."
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "taboo"
+print = "If you accept a taboo while channeling Savith, you must never coat any of your natural or manufactured weapons in poison, nor can you ever dose an enemy with any type of poison."
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "lesser-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "azlanti-heroics"
+print = "Savith grants a +1 bonus on all attack rolls when you are wielding a [greatsword](ref/eq-weapon/greatsword) in melee combat against evil monstrous humanoids instead of granting proficiency in an exotic weapon with champion's prowess. For the legendary champion ability, Savith grants any two of the following feats: [Disruptive](ref/feat/disruptive), [Greater Weapon Focus](ref/feat/greater-weapon-focus) (greatsword), [Greater Weapon Specialization](ref/feat/greater-weapon-specialization) (greatsword), [Weapon Focus](ref/feat/weapon-focus) (greatsword), [Weapon Specialization](ref/feat/weapon-specialization) (greatsword), and [Spellbreaker](ref/feat/spellbreaker). This ability alters champion's prowess and legendary champion."
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "intermediate-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/savith"
+anchor = "toe-to-toe"
+print = "When you are in melee combat with a creature that is at least one size category larger than you, if none of your allies are [flanking](ref/rule/flanking) it, you can spend a swift action to increase your own size as if through _[enlarge person](ref/spell/enlarge-person)_, gaining all the effects of that spell. This does not provoke attacks of opportunity, and the effect lasts as long as you are in melee with that creature or until it is dead."

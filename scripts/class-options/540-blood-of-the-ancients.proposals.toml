@@ -107,3 +107,49 @@ print = "At 15th level, you gain an immersive mindscape (_Pathfinder RPG Occult 
 id = "ref/sorcbloodline/vestige"
 anchor = "manifest-memory"
 print = "At 20th level, you can overlay portions of your mindscape onto the world around you. This functions as the _[mirage arcana](ref/spell/mirage-arcana)_ spell, except all structures and terrain created must be places appearing within your mindscape. You can use this ability at will, but you can maintain only a single manifest memory at any one time. You can allow any creature you can see who has previously entered your mindscape to automatically disbelieve the illusion as a free action."
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "opening"
+print = "Not all gods of Ninshabur are forgotten. Prophets of the hero-god Namzaruum claim he rests in the Hall of Slumbering Kings, but will return to lead the faithful to victory."
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "base-legend"
+print = "[Marshal](ref/spirit/marshal)."
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "gaining-favor"
+print = "To gain Namzaruum's favor, journey to his ziggurat at the center of Ezida. There, you must swear to help gather the descendants of Ninshabur and to tell all of Namzaruum's inevitable return. You must also succeed at a Charisma check before Namzaruum will answer your call."
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "taboo"
+print = "If you accept a taboo while channeling Namzaruum, you must take any opportunity to seek out Ninshaburian descendants and proselytize, even if doing so would be disadvantageous."
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "lesser-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "phalanx-defense"
+print = '''
+This functions as the marshal's order ability, except if you or an ally who participated in your seance are adjacent to another ally who participated, you and any applicable allies can also add your spirit surge to your CMD against bull rush, drag, overrun, and trip attempts.
+
+This alters marshal's order.'''
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "greater-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/namzaruum"
+anchor = "slumbering-sword"
+print = '''
+When an ally within 30 feet is attacked, you can allow Namzaruum to gain 1 point of influence over you as an immediate action to provide partial [cover](ref/rule/cover) to that ally for a single attack. The ally must be able to see and hear you for this ability to function. If the attack against your ally misses, your ally can make an attack of opportunity against the enemy who made the attack if that enemy is within your ally's reach. You can use this ability as a standard action to instead grant an ally partial cover for 1 round, but missed attacks against the ally do not provoke attacks of opportunity.
+
+This replaces decisive strike.'''

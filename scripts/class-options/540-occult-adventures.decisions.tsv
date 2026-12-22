@@ -71,12 +71,6 @@ ref/implement/evocation	intense-focus	hold	multi-power: separate reviewed batch
 ref/implement/illusion	distortion	hold	multi-power: separate reviewed batch
 ref/implement/necromancy	necromantic-focus	hold	multi-power: separate reviewed batch
 ref/implement/transmutation	physical-enhancement	hold	multi-power: separate reviewed batch
-ref/spirit/archmage	archmage-arcana	hold	multi-power: separate reviewed batch
-ref/spirit/champion	champion-s-prowess	hold	multi-power: separate reviewed batch
-ref/spirit/guardian	guardian-s-shield	hold	multi-power: separate reviewed batch
-ref/spirit/hierophant	divine-surge	hold	multi-power: separate reviewed batch
-ref/spirit/marshal	marshal-s-order	hold	multi-power: separate reviewed batch
-ref/spirit/trickster	surprise-strike	hold	multi-power: separate reviewed batch
 ref/discovery/promethean-disciple	promethean-disciple	print	Ruling 60: print states the prerequisite as “An alchemist must be at least 6th level before selecting this discovery” and keeps the Core Rulebook p. 549 citation; the import's “6th-level alchemist” row is dropped. (Occult Adventures p. 112).
 ref/phrenicamp/complex-countermeasures	complex-countermeasures	print	The printed head is singular, “Complex Countermeasure (Ex),” matching the entry title; the import head has an extra plural s. The printed paragraph is transcribed (Occult Adventures p. 60).
 ref/phrenicamp/conjured-armor	conjured-armor	print	Ruling 8: print's +2 base deflection bonus, increasing to +3 at 8th level and +4 at 15th, matches the import's values at each level; print's wording is used. (Occult Adventures p. 61).
@@ -224,3 +218,87 @@ ref/emotionalfocus/zeal	ruthless-combatant	print	Print gives the 11th level in a
 ref/emotionalfocus/zeal	determination-aura	print	Print's wording and order.
 ref/emotionalfocus/zeal	steadfast-servant	print	Print's wording and order.
 ref/emotionalfocus/zeal	zeal-s-resolve	print	Print's wording and order.
+ref/spirit/archmage	opening	print	Printed text matches the import.
+ref/spirit/archmage	spirit-bonus	print	Printed text matches the import.
+ref/spirit/archmage	seance-boon	print	Printed text matches the import.
+ref/spirit/archmage	favored-locations	print	Printed text matches the import.
+ref/spirit/archmage	influence-penalty	print	Printed text matches the import.
+ref/spirit/archmage	taboos	print	Printed text matches the import.
+ref/spirit/archmage	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/archmage	archmage-arcana	print	Print names the table that gives the Mesmerist's spells per day in place of the class. The rule is the same: the same spells per day, and no rule number differs; the 1–4 is a table number.
+ref/spirit/archmage	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/archmage	arcane-surge	print	The numbers are the same: one point of influence, and the caster level and DC rise by one at every level of the power; no level changes them.
+ref/spirit/archmage	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/archmage	wild-arcana	print	The number is the same: one point of influence, with no level or duration that changes it.
+ref/spirit/archmage	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/archmage	legendary-archmage	print	Printed text matches the import.
+ref/spirit/champion	opening	print	Printed text matches the import.
+ref/spirit/champion	spirit-bonus	print	Printed text matches the import.
+ref/spirit/champion	seance-boon	print	Printed text matches the import.
+ref/spirit/champion	favored-locations	print	Printed text matches the import.
+ref/spirit/champion	influence-penalty	print	Printed text matches the import.
+ref/spirit/champion	taboos	print	Printed text matches the import.
+ref/spirit/champion	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/champion	champion-s-prowess	print	The number is the same: one exotic weapon, chosen each time you channel a champion spirit.
+ref/spirit/champion	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/champion	sudden-attack	print	The number is the same: one additional attack, made at the highest base attack bonus.
+ref/spirit/champion	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/champion	fleet-charge	print	The action types are the same: the swift action and the full-round action are named the same way in print and the import.
+ref/spirit/champion	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/champion	legendary-champion	print	Printed text matches the import.
+ref/spirit/guardian	opening	print	Printed text matches the import.
+ref/spirit/guardian	spirit-bonus	print	Printed text matches the import.
+ref/spirit/guardian	seance-boon	print	Printed text matches the import.
+ref/spirit/guardian	favored-locations	print	Printed text matches the import.
+ref/spirit/guardian	influence-penalty	print	Printed text matches the import.
+ref/spirit/guardian	taboos	print	Printed text matches the import.
+ref/spirit/guardian	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/guardian	guardian-s-shield	print	Printed text matches the import.
+ref/spirit/guardian	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/guardian	absorb-blow	print	One-half and half are the same fraction at every medium level, so the resistance is the same in both. The 2nd-level spell is the same in both.
+ref/spirit/guardian	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/guardian	sudden-block	print	The action type is the same in both; the import only sets it in bold.
+ref/spirit/guardian	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/guardian	legendary-guardian	print	Print's wording and order.
+ref/spirit/hierophant	opening	print	Printed text matches the import.
+ref/spirit/hierophant	spirit-bonus	print	Printed text matches the import.
+ref/spirit/hierophant	seance-boon	print	Printed text matches the import.
+ref/spirit/hierophant	favored-locations	print	Printed text matches the import.
+ref/spirit/hierophant	influence-penalty	print	Printed text matches the import.
+ref/spirit/hierophant	taboos	print	Printed text matches the import.
+ref/spirit/hierophant	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/hierophant	divine-surge	print	Print refers to the archmage arcana rule, which the import copies in full. The rule is the same, with the cleric/oracle list in place of the sorcerer/wizard list, which the import also says. The level 0 in the copy belongs to the archmage arcana rule, which print does not repeat. Link left out: The import repeats the rule of the archmage arcana, which has its own entry; print only refers to it.
+ref/spirit/hierophant	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/hierophant	energy-font	print	The formula is the same in both, and it has no character level in it: one plus the Charisma modifier, per day.
+ref/spirit/hierophant	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/hierophant	overflowing-grace	print	The bonus is +1 in both, with the same sacred and profane types and one round in both.
+ref/spirit/hierophant	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/hierophant	legendary-hierophant	print	Printed text matches the import.
+ref/spirit/marshal	opening	print	Printed text matches the import.
+ref/spirit/marshal	spirit-bonus	print	Printed text matches the import.
+ref/spirit/marshal	seance-boon	print	Printed text matches the import.
+ref/spirit/marshal	favored-locations	print	Printed text matches the import.
+ref/spirit/marshal	influence-penalty	print	Printed text matches the import.
+ref/spirit/marshal	taboos	print	Printed text matches the import.
+ref/spirit/marshal	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/marshal	marshal-s-order	print	The distance is 30 feet and the limit is one use per round in both; the rule words that the import adds are the same ones print gives.
+ref/spirit/marshal	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/marshal	inspiring-call	print	The bonus type is competence and its size is the spirit bonus, lasting 1 round, in both.
+ref/spirit/marshal	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/marshal	decisive-strike	print	The action type, the one point of influence and the 30-foot range are the same in both. Print states the move action for inspiring call in the Inspiring Call power, which the import has in the Special section of this power; the rule is the same.
+ref/spirit/marshal	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/marshal	legendary-marshal	print	Print gives the swift action for inspiring call in the Inspiring Call power, not in this one; the rule is the same, and the import's Special section repeats it.
+ref/spirit/trickster	opening	print	Printed text matches the import.
+ref/spirit/trickster	spirit-bonus	print	Printed text matches the import.
+ref/spirit/trickster	seance-boon	print	Printed text matches the import.
+ref/spirit/trickster	favored-locations	print	Printed text matches the import.
+ref/spirit/trickster	influence-penalty	print	Printed text matches the import.
+ref/spirit/trickster	taboos	print	Printed text matches the import.
+ref/spirit/trickster	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/trickster	trickster-s-edge	print	Print has this power with its own label, as the import does; it gets a head like the other powers.
+ref/spirit/trickster	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/trickster	surprise-strike	print	The die is 1d6 for every 3 medium levels in both, the flat-footed effect applies once a day in both, and the immunity lasts 24 hours in both.
+ref/spirit/trickster	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/trickster	transfer-magic	print	The number is the same: one point of influence, with no level or duration that changes it.
+ref/spirit/trickster	supreme-spirit-power	print	Printed text matches the import.
+ref/spirit/trickster	legendary-trickster	print	Printed text matches the import.

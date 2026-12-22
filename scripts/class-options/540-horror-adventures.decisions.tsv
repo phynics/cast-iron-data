@@ -39,3 +39,13 @@ ref/spirit/terminator	gaining-favor	print	Verified bounded print scope, p. 59.
 ref/spirit/terminator	favored-locations	print	Verified bounded print scope, p. 59.
 ref/spirit/terminator	bloodless	print	Verified bounded print scope, p. 59.
 ref/spirit/terminator	emotionless-killer	print	Verified bounded print scope, p. 59.
+ref/spirit/warmonger	opening	print	Printed text matches the import.
+ref/spirit/warmonger	base-legend	print	Printed text matches the import.
+ref/spirit/warmonger	gaining-favor	print	Printed text matches the import.
+ref/spirit/warmonger	favored-locations	print	Printed text matches the import.
+ref/spirit/warmonger	lesser-spirit-power	print	Printed text matches the import.
+ref/spirit/warmonger	no-mercy	print	The distance of 30 feet and the seance allies are the same in both.
+ref/spirit/warmonger	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/warmonger	warmonger-s-way	print	Print has this power with its own label, as the import does; it gets a head like the other powers.
+ref/spirit/warmonger	greater-spirit-power	print	Printed text matches the import.
+ref/spirit/warmonger	inspiring-call	print	The import repeats the marshal's inspiring call, which has its own entry; print only refers to it, and the warmonger's version is the move action that print gives. The competence bonus and the one round are the marshal's rule, so the copy goes.
