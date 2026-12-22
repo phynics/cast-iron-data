@@ -15,4 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-The [darkvision](ref/rule/darkvision) range of the \*hypnotic stare'\*s target decreases by 10 feet.
+The [darkvision](ref/rule/darkvision) range of the _hypnotic stare's_ target decreases by 10 feet.

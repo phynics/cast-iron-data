@@ -25,9 +25,9 @@ kind = "none"
 
 ## Cleric (Core Rulebook page 40)
 
-Regardless of alignment, any cleric can release a wave of energy by channeling the power of her
-faith through her holy (or unholy) symbol. This energy can be used to cause or heal damage,
-depending on the type of energy channeled and the creatures targeted.
+**Channel Energy (Su):** Regardless of alignment, any cleric can release a wave of energy by
+channeling the power of her faith through her holy (or unholy) symbol. This energy can be used to
+cause or heal damage, depending on the type of energy channeled and the creatures targeted.
 
 A good cleric (or one who worships a good deity) channels positive energy and can choose to deal
 damage to undead creatures or to heal living creatures. An evil cleric (or one who worships an evil

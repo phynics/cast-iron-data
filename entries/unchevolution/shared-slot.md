@@ -17,8 +17,8 @@ ability_type = "Su"
 +++
 
 Any eidolon that serves a [twinned summoner](ref/arc-unchained-summoner/twinned-summoner) and meets
-the prerequisites can take this evolution. This evolution cannot be selected with the aspect
-ability.
+the prerequisites can take the following new evolutions. These evolutions cannot be selected with
+the aspect ability.
 
 ## 2-Point Evolutions
 
