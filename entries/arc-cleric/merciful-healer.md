@@ -25,6 +25,7 @@ features = [
 ]
 trades = [
   { replaces = "Channel energy", feature = "channel-energy", by = ["channel-energy"] },
+  { alters = "Domains", feature = "domains", by = ["willing-healer"] },
 ]
 +++
 

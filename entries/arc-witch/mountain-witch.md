@@ -23,6 +23,7 @@ features = [
 ]
 trades = [
   { replaces = "Hex gained at 2nd level", feature = "hex", levels = [2], by = ["mountain-beast-empathy"] },
+  { alters = "Patron spells", feature = "patron-spells", by = ["spells"] },
   { alters = "Hex", feature = "hex", by = ["stone-spirit-hex"] },
 ]
 +++

@@ -30,6 +30,7 @@ trades = [
   { replaces = "purity of body", feature = "purity-of-body", by = ["genie-style"] },
   { replaces = "diamond body", feature = "diamond-body", by = ["genie-style"] },
   { alters = "Ki pool", feature = "ki-pool", by = ["elemental-precision"] },
+  { replaces = "The 10th-level ki power", by = ["genie-style"] },
 ]
 +++
 

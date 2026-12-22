@@ -26,6 +26,7 @@ trades = [
   { replaces = "Barbarian's rage power gained at 2nd level", feature = "rage-powers", levels = [2, 8, 14, 20], by = ["favored-enemy"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["feed-the-rage"] },
   { replaces = "Trap sense +3", feature = "trap-sense", levels = [9], by = ["amplified-by-hate"] },
+  { alters = "Rage", feature = "rage", by = ["reduced-rage"] },
 ]
 +++
 

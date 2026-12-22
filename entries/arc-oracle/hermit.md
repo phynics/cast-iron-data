@@ -24,6 +24,9 @@ features = [
 ]
 trades = [
   { replaces = "The oracle's normal mystery bonus spells at these levels", feature = "mystery", levels = [4, 8, 12, 16], power = "bonus spells" },
+  { alters = "Mystery", feature = "mystery", by = ["mystery"] },
+  { alters = "Oracle's curse", feature = "oracle-s-curse", by = ["oracle-s-curse"] },
+  { alters = "Revelations", feature = "revelation", levels = [1, 7], by = ["recluse-s-stride", "fade-from-memory"] },
 ]
 +++
 

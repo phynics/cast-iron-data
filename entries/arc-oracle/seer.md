@@ -22,6 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Mystery bonus spells at these levels", feature = "mystery", levels = [4, 6, 8, 10, 12, 14, 16, 18], power = "bonus spells" },
+  { alters = "Revelations", feature = "revelation", levels = [1, 3], by = ["natural-divination", "gift-of-prophecy"] },
 ]
 +++
 

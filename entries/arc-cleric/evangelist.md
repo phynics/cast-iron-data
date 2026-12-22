@@ -24,6 +24,7 @@ features = [
 ]
 trades = [
   { replaces = "The 1st-, 9th-, and 15th-level channel energy abilities", feature = "channel-energy", levels = [1, 9, 15], by = ["sermonic-performance"] },
+  { alters = "Domains", feature = "domains", by = ["single-minded"] },
   { alters = "Spontaneous casting", feature = "spontaneous-casting", by = ["spontaneous-casting"] },
 ]
 +++

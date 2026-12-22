@@ -27,6 +27,7 @@ trades = [
   { replaces = "Deadeye", feature = "deeds", power = "deadeye", by = ["targeted-blast"] },
   { replaces = "Gunslinger initiative", feature = "deeds", power = "gunslinger initiative", by = ["scattershot"] },
   { replaces = "The gunslinger's normal bonus feats", feature = "bonus-feats" },
+  { alters = "Grit", feature = "grit", by = ["grit"] },
 ]
 +++
 

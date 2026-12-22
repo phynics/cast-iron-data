@@ -28,6 +28,7 @@ trades = [
   { replaces = "Endurance", feature = "endurance", by = ["intercept-arrow"] },
   { replaces = "Quarry", feature = "quarry", by = ["improved-intercept"] },
   { replaces = "Improved quarry", feature = "improved-quarry", by = ["greater-intercept"] },
+  { alters = "Combat style feat", feature = "combat-style-feat", by = ["combat-style-feat"] },
 ]
 +++
 

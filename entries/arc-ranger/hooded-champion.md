@@ -29,6 +29,7 @@ trades = [
   { replaces = "endurance", feature = "endurance", by = ["combat-style"] },
   { replaces = "evasion", feature = "evasion", by = ["combat-style"] },
   { replaces = "improved evasion", feature = "improved-evasion", by = ["combat-style"] },
+  { alters = "Combat style feat", feature = "combat-style-feat", by = ["combat-style"] },
 ]
 +++
 

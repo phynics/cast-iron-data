@@ -23,6 +23,8 @@ features = [
 ]
 trades = [
   { replaces = "Purity of body", feature = "purity-of-body", by = ["infernal-resilience"] },
+  { alters = "Stunning fist", feature = "stunning-fist", by = ["stunning-fist"] },
+  { alters = "Ki pool", feature = "ki-pool", by = ["ki-pool"] },
 ]
 +++
 

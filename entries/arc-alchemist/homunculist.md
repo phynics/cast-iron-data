@@ -22,6 +22,10 @@ features = [
   { anchor = "experimentation", level = 4 },
 ]
 trades = [
+  { replaces = "Poison use", feature = "poison-use", by = ["diminished-poisoning"] },
+  { replaces = "Poison resistance", feature = "poison-resistance", levels = [2, 5, 8], by = ["diminished-poisoning"] },
+  { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["diminished-poisoning"] },
+  { replaces = "Swift poisoning", feature = "swift-poisoning", by = ["diminished-poisoning"] },
   { replaces = "Mutagen", feature = "mutagen", by = ["homunculus-familiar"] },
 ]
 +++

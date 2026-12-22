@@ -27,6 +27,7 @@ features = [
 trades = [
   { replaces = "Detect alignment", feature = "detect-alignment", by = ["eye-of-the-harrow"] },
   { replaces = "True judgment", feature = "true-judgment", by = ["unravel-array"] },
+  { alters = "Domain", feature = "domain", by = ["domain"] },
   { alters = "Judgment", feature = "judgment", by = ["improvised-array"] },
   { alters = "second judgment", feature = "second-judgment", by = ["improvised-array"] },
   { alters = "third judgment", feature = "third-judgment", by = ["improvised-array"] },

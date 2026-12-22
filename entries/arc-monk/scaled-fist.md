@@ -27,6 +27,8 @@ trades = [
   { replaces = "Maneuver training", feature = "maneuver-training", by = ["draconic-fury"] },
   { replaces = "Quivering palm", feature = "quivering-palm", by = ["draconic-breath"] },
   { alters = "Bonus feats", feature = "bonus-feat" },
+  { replaces = "The ki power normally gained at 4th level", by = ["draconic-fury"] },
+  { replaces = "The ki power gained at that level", by = ["draconic-breath"] },
 ]
 +++
 

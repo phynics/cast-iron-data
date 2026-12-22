@@ -23,6 +23,9 @@ features = [
   { anchor = "verbal-instruction", level = 3 },
   { anchor = "scribe-scroll", level = 4 },
 ]
+trades = [
+  { alters = "Domains", feature = "domains", by = ["diminished-spellcasting"] },
+]
 +++
 
 Cloistered clerics typically live in a temple and rarely interact with the outside world. They are

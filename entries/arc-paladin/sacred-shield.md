@@ -28,6 +28,7 @@ trades = [
   { replaces = "Channel positive energy", feature = "channel-positive-energy", by = ["holy-shield"] },
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["improved-bastion"] },
   { replaces = "Holy champion", feature = "holy-champion", by = ["perfect-bastion"] },
+  { alters = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },
 ]
 +++
 

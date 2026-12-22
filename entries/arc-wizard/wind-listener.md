@@ -28,6 +28,7 @@ trades = [
   { replaces = "Bonus feat gained at 5th level", feature = "bonus-feats", levels = [5], by = ["abjuration-sense"] },
   { replaces = "Bonus feat gained at 10th level", feature = "bonus-feats", levels = [10], by = ["wispy-form"] },
   { replaces = "Bonus feat gained at 15th level", feature = "bonus-feats", levels = [15], by = ["listening-to-the-wind"] },
+  { alters = "Arcane school", feature = "arcane-school", by = ["arcane-school"] },
 ]
 +++
 

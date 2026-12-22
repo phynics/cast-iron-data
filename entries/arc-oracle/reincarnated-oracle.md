@@ -23,6 +23,8 @@ features = [
 ]
 trades = [
   { replaces = "Mystery bonus spells at these levels", feature = "mystery", levels = [2, 4, 10, 16, 18], power = "bonus spells" },
+  { alters = "Oracle's curse", feature = "oracle-s-curse", by = ["oracle-s-curse"] },
+  { alters = "Revelations", feature = "revelation", by = ["location-memories", "spirit-memories"] },
 ]
 +++
 

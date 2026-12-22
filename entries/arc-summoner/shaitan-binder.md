@@ -24,6 +24,7 @@ features = [
   { anchor = "noble-eidolon", level = 20 },
 ]
 trades = [
+  { replaces = "Share spells", by = ["base-form"] },
   { replaces = "Shield ally", feature = "shield-ally", by = ["shaitan-magic"] },
   { replaces = "greater shield ally", feature = "greater-shield-ally", by = ["shaitan-magic"] },
   { replaces = "Aspect", feature = "aspect", by = ["earth-glide"] },

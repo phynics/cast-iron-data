@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Bond senses", feature = "bond-senses", by = ["summon-arcana"] },
   { replaces = "Transposition", feature = "transposition", by = ["evolve-base-form"] },
+  { alters = "Eidolon", feature = "eidolon", by = ["storykin-eidolon"] },
 ]
 +++
 

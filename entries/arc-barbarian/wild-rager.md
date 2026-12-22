@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["wild-fighting"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["rage-conversion"] },
+  { alters = "Rage", feature = "rage", by = ["uncontrolled-rage"] },
 ]
 +++
 

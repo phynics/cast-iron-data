@@ -28,7 +28,7 @@ trades = [
   { replaces = "5th-level bonus feat", feature = "bonus-feats", levels = [5], by = ["blood-command"] },
   { replaces = "10th-level bonus feat", feature = "bonus-feats", levels = [10], by = ["blood-desecration"] },
   { replaces = "15th-level bonus feat", feature = "bonus-feats", levels = [15], by = ["blood-ability"] },
-  { replaces = "The 20th-level wizard bonus spell", by = ["perfect-infusion"] },
+  { replaces = "The 20th-level wizard bonus spell", feature = "bonus-feats", levels = [20], by = ["perfect-infusion"] },
 ]
 +++
 

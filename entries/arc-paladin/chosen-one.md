@@ -26,6 +26,7 @@ features = [
   { anchor = "emissary-s-smite", level = 11 },
 ]
 trades = [
+  { replaces = "Divine bond", feature = "divine-bond", by = ["bondless"] },
   { alters = "Divine grace", feature = "divine-grace", by = ["delayed-grace"] },
   { alters = "smite evil", feature = "smite-evil", by = ["delayed-grace"] },
   { alters = "Lay on hands", feature = "lay-on-hands", by = ["lay-on-paws"] },

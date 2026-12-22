@@ -23,6 +23,7 @@ features = [
 trades = [
   { replaces = "Additional class skills from her mystery", feature = "mystery", power = "class skills" },
   { replaces = "Mystery bonus spells at these levels", feature = "mystery", levels = [2, 4, 6, 8, 18], power = "bonus spells" },
+  { alters = "Revelations", feature = "revelation", levels = [1, 7], by = ["guiding-star", "star-chart"] },
 ]
 +++
 

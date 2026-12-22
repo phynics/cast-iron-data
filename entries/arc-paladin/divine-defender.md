@@ -22,6 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Mercy", feature = "mercy", by = ["shared-defense"] },
+  { alters = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },
 ]
 +++
 

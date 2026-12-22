@@ -26,6 +26,7 @@ trades = [
   { replaces = "Hex gained at 2nd level", feature = "hex", levels = [2], by = ["ectoplasmic-aptitude"] },
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["shared-subconscious"] },
   { replaces = "Hex gained at 20th level", feature = "hex", levels = [20], by = ["soul-walker"] },
+  { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
 ]
 +++
 

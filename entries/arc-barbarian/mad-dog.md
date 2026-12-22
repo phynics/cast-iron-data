@@ -30,6 +30,7 @@ trades = [
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["ferocious-fetch"] },
   { replaces = "Indomitable will", feature = "indomitable-will", by = ["throat-cutter"] },
   { alters = "Rage", feature = "rage", by = ["rage"] },
+  { alters = "Damage reduction", feature = "damage-reduction", by = ["damage-reduction"] },
 ]
 +++
 

@@ -26,6 +26,7 @@ trades = [
   { replaces = "Maker's call", feature = "maker-s-call", by = ["detonate"] },
   { replaces = "Transposition", feature = "transposition", by = ["heart-of-earth-and-fire"] },
   { alters = "Spells", feature = "spells", by = ["diminished-spellcasting"] },
+  { alters = "Eidolon", feature = "eidolon", by = ["bound-to-fire"] },
 ]
 +++
 
