@@ -267,448 +267,6 @@ anchor = "whisper-of-ancients"
 print = "The psychic can send her consciousness into the Astral Plane for a glimpse of synchronous information. While casting a linked divination spell, the psychic can spend 1 point from her phrenic pool to gain a +2 bonus on any associated skill check. She can spend 2 points from her phrenic pool to instead gain a +4 bonus."
 
 [[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "vistanandtherown"
-print = "Avistan is home to some of the most powerful nations on Golarion, from prosperous Qadira to tyrannical Cheliax. But the continent contains much more than the famous trade-nations bordering the Inner Sea. Strange and unique realms reside within the lush forests stretching across central Avistan. The north teems with danger, from the ghosts of Ustalav to the demonic scourge of the Worldwound. Even farther north, the Crown of the World connects Avistan to Tian Xia, making it a popular (if treacherous) trade route; this frozen continent is home to the Erutaki people, whose clans each have their own distinct cultures and ways of thriving in a hostile environment."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "oftheorld-speaker-of-the-palatine-eye-bard-archetype"
-print = '''
-Working from the shadows of Ustalav's high society, the Esoteric Order of the Palatine Eye is a mystical cult built around the quest for immortality. Founded by a count who claimed to have been enlightened by angels, the Order follows a strict hierarchy, and membership is open only to the elite. The more money a member provides the Order, the more secrets he learns to aid his path toward angelic ascension. More information on the Esoteric Order of the Palatine Eye can be found in _Pathfinder Adventure Path #44: Trial of the Beast_.
-
-A speaker of the Palatine Eye influences others using his occult knowledge rather than the boisterous enthusiasm of most bards. He must be a worshipper of Pharasma, but he may worship additional deities as well.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "angelic-grace"
-print = '''
-Members of the Order of the Palatine Eye carry themselves with the austerity and import their heavenly aspirations demand. A speaker of the Palatine Eye does not have Acrobatics or Escape Artist as class skills, but he gains Celestial as a bonus language. This does not count toward the number of languages he is otherwise able to learn.
-
-This alters the bard's class skills.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "spells"
-print = '''
-A speaker of the Palatine Eye draws his powers from the mysterious rites of the Esoteric Order of the Palatine Eye. He casts psychic spells from the mesmerist list instead of arcane spells from the bard spell list. He otherwise casts spells, learns spells, and determines his spell allotment and spell DCs as a bard.
-
-This alters spells.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "corpse-speaker"
-print = '''
-A speaker of the Palatine Eye can make it appear as if a corpse is speaking, similar to _ventriloquism_. A creature must succeed at a Will saving throw (DC = 10 + half the bard's level + the bard's Charisma modifier) to see through the ruse. A creature that fails the saving throw is convinced that the corpse is speaking of its own volition.
-
-This replaces countersong.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "keen-ritualist"
-print = '''
-At 10th level, a speaker of the Palatine Eye reduces the number of secondary casters required to cast a ritual by 2. At 16th level, the DCs of skill checks the speaker of the Palatine Eye attempts during a ritual are reduced by 2. At 19th level, a speaker of the Palatine Eye can perform any ritual by himself without needing to satisfy any secondary caster requirements. The DCs of skill checks he attempts during a ritual are reduced by an additional 2, for a maximum DC reduction of 4.
-
-This replaces jack-of-all-trades.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "blind-mesmerists"
-print = "Though the Darklands are spoken of with fear across Golarion, this vast subterranean realm is home not only to monsters. The ordinary folk of the Darklands, whether drow peasants or races largely unknown to surface dwellers, must adapt to the low light and unique hazards of the Darklands in order to survive. The following mesmerist options are useful to blind characters or those who are accustomed to dwelling in dark or subterranean areas, though they can be taken by any character who meets the prerequisites."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "blind-mesmerist-feats"
-print = "The following feats are available to blind mesmerists."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "mental-stare-stare"
-print = "Blind mesmerists have learned to navigate the world without relying on sight and can use their hypnotic stare regardless of their sight level."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisite"
-print = "Hypnotic stare class feature."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "You can use your hypnotic stare ability without relying on sight and do not have to attempt concentration checks to use this ability while blinded."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "overpowering-stare-stare"
-print = "Your painful stare overwhelms your foe's mind."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisites"
-print = "Mesmerist level 11th, painful stare class feature."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "Whenever you use your painful stare, the target must succeed at a Will saving throw (DC = 10 + half your mesmerist level + your Charisma modifier) or become confused for 1 round. Whether or not the save is successful, a creature cannot be affected by this ability again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "mesmerist-tricks"
-print = "The following tricks are available to mesmerists and can be selected whenever they would normally select a trick."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "psychic-impression"
-print = "Objects retain psychic impressions of those who come in contact with them, and a powerful mind can read these impressions. The mesmerist can trigger this trick when the subject touches an object that another creature with an Intelligence score of 3 or more has touched in the last 10 minutes. The mesmerist receives a psychic impression of the emotional state of the last such creature to touch the object. This impression contains no images or languages and can't show the mesmerist who the creature was if the mesmerist doesn't already know."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "telepathic-link"
-print = "The subject can communicate telepathically with the mesmerist during a crisis. The mesmerist can trigger this trick when the subject and her allies are outnumbered in combat. For 1 minute per mesmerist level, the subject and the mesmerist can communicate telepathically. If the subject and the mesmerist are more than a medium distance (100 feet + 10 feet per level) apart, the telepathic connection is severed and cannot be regained unless the trick is implanted again. The mesmerist and the subject must share a language to be able to communicate."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "voice-of-reason"
-print = "The subject can more easily pierce sight-based illusions with the mesmerist's aid. The mesmerist can trigger this trick when the subject attempts a saving throw to disbelieve a sight-based illusion effect, but only so long as the mesmerist is not affected by or has disbelieved the illusion himself. The subject receives an insight bonus on her saving throw to disbelieve the illusion equal to the mesmerist's Charisma modifier. This trick cannot be used for illusions that do not allow a saving throw."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "bold-stares"
-print = "The following bold stares are available to mesmerists and can be selected whenever they would normally select a bold stare."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "distracted"
-print = "The hypnotic stare penalty also applies to concentration checks."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "sensed"
-print = "The hypnotic stare penalty also applies to Stealth checks."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "unaided"
-print = "The target of the hypnotic stare is not able to grant or receive flanking bonuses."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "heroic-goblin-feats"
-print = "From the Hookback Tribe living in the depths of the caverns under Isger's Chitterwood to the Frostfurs of far northern Irrisen, goblins can be found all across Avistan. While many goblins live in tribes that thrive on destruction and clash with their neighbors, more and more goblins are leaving home and striking out to become adventurers. These goblins may be met with suspicion by the outside world, but a goblin can be an invaluable member of an adventuring team. The following feats provide options for goblins to use the quirkiness they are known for as an asset to their allies."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "glorious-blaze"
-print = "The goddess Sarenrae welcomes all who seek good in the world into her fold, and some goblins are drawn to worship her, in part due to her incarnation as a giant ball of fire."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisites"
-print = "Goblin, worshipper of Sarenrae."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "If the sun is visible, you can spend 1 round performing a wild dance in worship of the Dawnflower. Starting at the beginning of your next turn, allies who can see you gain a +1 morale bonus on attack rolls, skill checks, and saving throws. This effect lasts for a number of rounds equal to half your character level + your Wisdom modifier (minimum 1 round). At 9th level, this bonus increases to +2."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "mental-derail"
-print = "Your logic is so ridiculous it can cause people's brains to shut down in self-defense."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisite"
-print = "Goblin."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "You can shout nonsense as a swift action to throw off an enemy. Choose a single target that can hear you. It must attempt a Will saving throw (DC = 10 + half your level + your Charisma modifier). On a failed save, the target is caught off guard, and it takes a -2 penalty on attack rolls and Strength- and Dexterity-based skill checks until the end of its turn. Whether or not the save is successful, a creature cannot be the target of this ability again for 24 hours. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "piercing-chant"
-print = "Music plays a key role in goblin culture—at the very least, goblins are fond of cacophonous chants describing the last enemy they slew or what they're roasting for dinner. You have gathered, however, that non-goblins don't appreciate your songs very much."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisite"
-print = "Goblin."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "As a full-round action, you can sing a song so terrible and ear-splitting that each enemy within 15 feet of you that hears it must succeed at a Will save or be dazed for 1 round. The DC of this saving throw is equal to 10 + half your level + your Charisma modifier. Whether or not the initial save is successful, a creature cannot be affected by this ability again for 24 hours. This is a mind-affecting effect."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "robust-stench"
-print = "Your questionable hygiene choices may offend your allies, but exposure has inured them to other, deadlier effects."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisite"
-print = "Goblin."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "Allies within 5 feet of you receive a +2 morale bonus on Fortitude saving throws. This bonus ends as soon as they move more than 5 feet away from you. This bonus applies only to allies you have fought alongside at least once before."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "sacred-pyromania"
-print = "Your faith in Sarenrae and the power of flame allows you to lace fire with holy power and burn things that normally can't be burned."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "prerequisites"
-print = "Goblin, worshipper of Sarenrae."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "benefit"
-print = "Whenever you make an attack or cast a spell that deals fire damage, the fire damage applies to incorporeal creatures, regardless of whether the fire is magical. An incorporeal creature's 50% reduction in damage from corporeal sources does not apply to any fire damage that you deal."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "unicorn-sorcerer-bloodline"
-print = "The deep forests of Avistan, such as those found in Molthune and Nirmathas, are a haven for one of Golarion's most fabled creatures: unicorns. Deeply empathetic and fiercely protective, unicorns on occasion form close bonds with humans, often young and noble-hearted women. When the two have a particularly strong bond, the unicorn's magic can become a part of the bonded human, and sometimes is even passed on to her children. These children, blessed by their parent's connection to that force of true good, grow up to become sorcerers of the unicorn bloodline."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "class-skill"
-print = "Heal."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "bonus-spells"
-print = "_Cure light wounds_ (3rd), _cure moderate wounds_ (5th), _cure serious wounds_ (7th), _atonement_ (11th), _heal_ (13th), _greater restoration_ (15th), _mass cure critical wounds_ (17th), _mass heal_ (19th)."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "bonus-feats"
-print = "Alertness, Animal Affinity, Brew Potion, Fleet, Greater Fortitude, Improved Counterspell, Self-Sufficient, Skill Focus (Heal)."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "bloodline-arcana"
-print = "Every time you cast a spell, you can restore a number of hit points equal to double the level of the spell you cast to one target of your choice that you can see. A creature at its maximum hit points cannot be affected by this ability. Healing a dying creature with this ability does not automatically stabilize the creature unless its hit points are brought to 0 or above."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "bloodline-powers"
-print = "Your connection to the unicorns' blessing shapes you as you grow, empowering you with the forces of good and restoration."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "safekeeping"
-print = "At 1st level, you can touch a creature as a standard action, granting it a +2 insight bonus to AC for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "pure-of-mind"
-print = "At 3rd level, you gain a +2 bonus on saving throws against charm effects and a +4 bonus on saving throws against spells with the evil descriptor. At 9th level, your bonus on saving throws against charm effects increases to +4 and your bonus on saving throws against spells with the evil descriptor increases to +6."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "righteous-fury"
-print = "At 9th level, once per day you can create a spear of pure light and throw it at a creature within 60 feet as a standard action. This is a ranged touch attack that uses your Charisma modifier in place of your Dexterity modifier to determine the attack bonus. The spear deals 1d6 points of damage per sorcerer level and ignores all damage reduction and hardness. This damage increases to 1d8 points of damage per sorcerer level against an evil creature. At 13th level, you can use this ability twice per day. At 17th level, you can use this ability three times per day."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "friend-to-nature"
-print = "At 15th level, creatures with the animal or magical beast type and a nonevil alignment instinctually trust you. Such creatures automatically have a starting attitude of indifferent or better toward you unless you or a creature allied with you has attacked or otherwise threatened violence against such a creature."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "blessing"
-print = "At 20th level, you gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor. You can also cast _magic circle against evil_ at will with a caster level equal to your sorcerer level."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "frost-shaman-spirit"
-print = '''
-Far to the north, Erutaki tribes have adapted to life in the bitter cold of the Crown of the World. The frost spirit is seen by some Erutaki as a protector of their way of life, and shamans who commune with the spirit are shown great respect in their communities.
-
-A shaman who selects the frost spirit has coarse white hair and always feels cold to the touch.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "spirit-magic-spells"
-print = "_Frostbite_ (1st), _elemental touch_ (cold only, 2nd), _elemental aura_ (cold only, 3rd), _ice storm_ (4th), _summon monster V_ (ice elementals only, 5th), _freezing sphere_ (6th), _ice body_ (7th), _polar ray_ (8th), _mass icy prison_ (9th)."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "hexes"
-print = "A shaman who chooses the frost spirit can select from the following hexes."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "biting-frost"
-print = "The shaman turns the air frigid around a target within 30 feet for a number of rounds equal to the shaman's Charisma modifier (minimum 1). The target must attempt a Fortitude saving throw at the beginning of each turn or be damaged by exposure to the extreme cold. On a failed save, the target takes 1d6 points of nonlethal damage. On a successful save, the effect ends immediately. Whether or not the initial save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "hypothermia"
-print = "The shaman afflicts a creature within 30 feet with hypothermia. The target must attempt a Fortitude saving throw. On a failed save, the target is [fatigued](ref/misc/fatigued) for 2 rounds. At 8th and 16th levels, the duration of this hex is extended by 1 round. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "sluggish"
-print = "The shaman causes the speed of a creature within 30 feet to be halved. The target can attempt a Fortitude saving throw to negate this effect. The penalty lasts for a number of rounds equal to the shaman's character level and does not stack with other effects that reduce speed. Whether or not the save is successful, the creature can't be the target of this hex again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "tundra-dweller"
-print = "The shaman touches a willing creature and grants it cold [resistance](ref/umr/resistance) 10 for a number of rounds equal to her Charisma modifier (minimum 1). This resistance does not stack with any other cold resistance, such as from special abilities or magical items. At 8th and 16th levels, the duration of this hex is extended by 1 round. A creature targeted by this hex cannot be affected by it again for 24 hours."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "wilds-attuned"
-print = "The shaman receives [Animal Affinity](ref/feat/animal-affinity) as a bonus feat and gains a +4 insight bonus on Knowledge (nature) checks when in a cold climate."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "sec-spirit-animal"
-print = "The shaman's spirit animal is covered in a light layer of glimmering frost, and its breath comes out as mist regardless of the temperature. The animal has resistance 5 to cold and electricity."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "spirit-ability"
-print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "ice-splinter"
-print = "As a standard action, the shaman can shoot razor-sharp icicles at an enemy within 30 feet as a ranged touch attack. This barrage deals 1d6 points of piercing damage + 1 point for every 2 shaman levels she has. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _[frost](ref/magic-enh/frost)_ weapon."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "greater-spirit-ability"
-print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "frigid-blast"
-print = "The shaman gains cold resistance 10. In addition, as a standard action, she can summon an icy blast in a 20-foot-radius [burst](ref/misc/burst) originating from a point she can see within 30 feet. This blast deals cold damage equal to 1d6 per shaman level she has to each creature caught in the burst. Each target can attempt a Reflex saving throw to halve this damage. The shaman can use this ability three times per day, but she must wait at least 1d4 rounds between each use."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "true-spirit-ability"
-print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "guardian-of-the-north"
-print = "As a standard action, the shaman assumes the form, as _[beast shape IV](ref/spell/beast-shape-4)_, of one of the following animals: [dire bear](ref/monster/bear-dire-bear-cave-bear), [dire tiger](ref/monster/tiger-dire-tiger-smilodon), [mastodon](ref/monster/elephant-mastodon), or [woolly rhinoceros](ref/monster/rhinoceros-woolly-rhinoceros). The duration of this transformation is 1 hour per level. The shaman can use this ability once per day."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "sec-manifestation"
-print = "Upon reaching 20th level, the shaman becomes a being of ice and snow. The shaman gains immunity to cold. She can also apply any one of the following feats to any spell with the cold descriptor that she casts without increasing the spell's level or casting time: Enlarge Spell, Extend Spell, Silent Spell, or Still Spell. She doesn't need to have these feats to use this ability."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "eroesofasmaron"
-print = "From the cold, plague-ravaged lands of northern Casmaron to the psychic colleges of ancient Vudra in the far south, the people of Casmaron and their heroes are closely linked to the unique needs of their land. These heroes set aside their own glory and take on duties that their communities cannot shoulder, despite the risks involved."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "holy-beast-shifter-archetype"
-print = "Thousands of gods are venerated in Vudra, and devoted followers might have personal relationships with their chosen deities. Holy beast shifters pledge to hunt down their deity's enemies to earn that deity's blessing. These shifters tend to take on the aspect of their deity's sacred animal, and many of them seek to destroy rakshasas."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "beast-s-blessing"
-print = "A holy beast must worship a deity."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "blessed-claws"
-print = '''
-This ability functions as the shifter's claws class feature, except the holy beast shifter's default claws are long and thin, dealing piercing damage. At 3rd level, her claws are treated as one type of aligned weapon (chaotic, evil, good, or lawful) within one step of her deity's alignment in addition to ignoring DR/cold iron, DR/magic, and DR/silver. If multiple alignment components are available to the holy beast, she selects one; this choice cannot be changed later.
-
-This alters shifter claws.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "divine-fury"
-print = '''
-A holy beast shifter focuses entirely on hunting down specific outsiders on behalf of her deity. She gains the ranger's favored enemy class feature, except she can select only an outsider type from the favored enemy table. The bonus against her favored enemy automatically increases by 1 at 5th level and every 5 levels thereafter. At 5th level and every 5 levels thereafter, she can forgo gaining an additional shifter aspect to instead gain an additional outsider type as her favored enemy. Her bonuses from the favored enemy feature against new outsider types chosen in this way are equal to the bonus for the type chosen at 1st level.
-
-This replaces wild empathy, track, woodland stride, and trackless step.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "plague-eater-spiritualist-archetype"
-print = "Iobaria has been ravaged by plague for centuries, and many of its dead do not rest. These ghosts often flock around specialized spiritualists called plague eaters. Such a spiritualist bears the weight of many souls within her consciousness, spirits that remember the devastation of disease and seek to protect their host from infections, cleanse others of plague, and use disease itself as a weapon."
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "plague-ward"
-print = '''
-A plague eater does not bond with a single spirit, but rather a group of spirits gathered around her psychic presence. The spiritualist can meditate on an emotional focus during her 8-hour rest and bond with a spirit from her community with a matching focus. A spirit associated with the chosen emotion links with the spiritualist and acts as her phantom until the plague eater changes her emotional focus with another 8-hour rest. The changing roster of spirits dilutes the bond between the plague eater and her community, and the manifesting phantom has a level 1 lower than the spiritualist's level (minimum level 1).
-
-While a phantom is confined in a plague eater's consciousness (but not while it's fully manifested or banished to the Ethereal Plane), it grants a +4 bonus on saving throws against disease. At 12th level, this bonus increases to +8. In addition, the phantom grants the plague eater the Skill Focus feat in one of the skills determined by the phantom's emotional focus. This skill is chosen by the plague eater the first time she confines the phantom tied to that particular emotional focus. Once this choice is made for a given emotional focus, it cannot be changed.
-
-This alters phantom and shared consciousness.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "spiritual-inoculation"
-print = '''
-At 4th level, whenever a plague eater is within reach of her ectoplasmic manifested phantom, she gains a +4 circumstance bonus on saving throws against disease.
-
-This alters spiritual interference.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "remove-sickness"
-print = '''
-At 5th level, a plague eater's understanding of disease grows to the point where she can cast _remove sickness_ at will as a spell-like ability with a caster level equal to her spiritualist level.
-
-This replaces detect undead.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "disfiguring-touch"
-print = '''
-At 7th level, a plague eater can inflict upon others the superficial disfigurement associated with plague by casting _disfiguring touch_ as a spell-like ability once per day. At 11th level and every 4 levels thereafter, the spiritualist can use this ability an additional time per day (to a maximum of four times per day at 19th level).
-
-This replaces calm spirit.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "remove-disease"
-print = '''
-At 9th level, a plague eater gains the ability to purge disease from herself and others. She gains the ability to cast _remove disease_ as a spell-like ability three times per day.
-
-This ability replaces see invisibility'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "fused-well-being"
-print = '''
-At 10th level, a plague eater always gains the benefits of bonded senses when her phantom is manifested. She also gains the skill ranks and bonus to resist disease granted by the spirit's emotional focus, even when her phantom is manifested.
-
-This replaces fused consciousness.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "greater-spiritual-inoculation"
-print = '''
-At 12th level, the plague eater becomes immune to disease, including supernatural and magical diseases. In addition, whenever a manifested phantom is in ectoplasmic form, each of the plague eater's allies within the phantom's reach gains a +4 circumstance bonus on saving throws against disease.
-
-This ability alters greater spiritual interference.'''
-
-[[entry]]
-id = "ref/shamanspirit/frost"
-anchor = "withdraw-affliction"
-print = "At 16th level, a plague eater can reach into a body, remove an affliction directly from the flesh, and use the diseased matter as a weapon. She can cast"
-
-[[entry]]
 id = "ref/slayertalent/jaguars-grace"
 anchor = "jaguar-s-grace"
 print = "A slayer with this talent does not take the normal -4 penalty when dealing nonlethal damage using a weapon that normally deals lethal damage. Attacks made this way can apply nonlethal sneak attack damage. The slayer must be at least 4th level to select this talent."
@@ -1184,3 +742,86 @@ print = ""
 id = "ref/spirit/psomeira"
 anchor = "spiritual-force"
 print = "Add _[divine power](ref/spell/divine-power)_, _[greater magic weapon](ref/spell/magic-weapon-greater)_, and _[magic vestment](ref/spell/magic-vestment)_ to the list of spells you can cast once per day, following the same rules as the divine vengeance spirit power."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "opening"
+print = '''
+Far to the north, Erutaki tribes have adapted to life in the bitter cold of the Crown of the World. The frost spirit is seen by some Erutaki as a protector of their way of life, and shamans who commune with the spirit are shown great respect in their communities.
+
+A shaman who selects the frost spirit has coarse white hair and always feels cold to the touch.'''
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "spirit-magic-spells"
+print = "_Frostbite_ (1st), _elemental touch_ (cold only, 2nd), _elemental aura_ (cold only, 3rd), _ice storm_ (4th), _summon monster V_ (ice elementals only, 5th), _freezing sphere_ (6th), _ice body_ (7th), _polar ray_ (8th), _mass icy prison_ (9th)."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "hexes"
+print = "A shaman who chooses the frost spirit can select from the following hexes."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "biting-frost"
+print = "The shaman turns the air frigid around a target within 30 feet for a number of rounds equal to the shaman's Charisma modifier (minimum 1). The target must attempt a Fortitude saving throw at the beginning of each turn or be damaged by exposure to the extreme cold. On a failed save, the target takes 1d6 points of nonlethal damage. On a successful save, the effect ends immediately. Whether or not the initial save is successful, the creature cannot be the target of this hex again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "hypothermia"
+print = "The shaman afflicts a creature within 30 feet with hypothermia. The target must attempt a Fortitude saving throw. On a failed save, the target is [fatigued](ref/misc/fatigued) for 2 rounds. At 8th and 16th levels, the duration of this hex is extended by 1 round. Whether or not the save is successful, the creature cannot be the target of this hex again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "sluggish"
+print = "The shaman causes the speed of a creature within 30 feet to be halved. The target can attempt a Fortitude saving throw to negate this effect. The penalty lasts for a number of rounds equal to the shaman's character level and does not stack with other effects that reduce speed. Whether or not the save is successful, the creature can't be the target of this hex again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "tundra-dweller"
+print = "The shaman touches a willing creature and grants it cold [resistance](ref/umr/resistance) 10 for a number of rounds equal to her Charisma modifier (minimum 1). This resistance does not stack with any other cold resistance, such as from special abilities or magical items. At 8th and 16th levels, the duration of this hex is extended by 1 round. A creature targeted by this hex cannot be affected by it again for 24 hours."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "wilds-attuned"
+print = "The shaman receives [Animal Affinity](ref/feat/animal-affinity) as a bonus feat and gains a +4 insight bonus on Knowledge (nature) checks when in a cold climate."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "spirit-animal"
+print = "The shaman's spirit animal is covered in a light layer of glimmering frost, and its breath comes out as mist regardless of the temperature. The animal has resistance 5 to cold and electricity."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "spirit-ability"
+print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "ice-splinter"
+print = "As a standard action, the shaman can shoot razor-sharp icicles at an enemy within 30 feet as a ranged touch attack. This barrage deals 1d6 points of piercing damage + 1 point [for every 2 shaman levels](ref/misc/fractions-and-rounding) she has. The shaman can use this ability a number of times per day equal to 3 + her Charisma modifier. At 11th level, any weapon she wields is treated as a _[frost](ref/magic-enh/frost)_ weapon."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "greater-spirit-ability"
+print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability upon having access to the greater version of that spirit."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "frigid-blast"
+print = "The shaman gains cold resistance 10. In addition, as a standard action, she can summon an icy blast in a 20-foot-radius [burst](ref/misc/burst) originating from a point she can see within 30 feet. This blast deals cold damage equal to 1d6 per shaman level she has to each creature caught in the burst. Each target can attempt a Reflex saving throw to halve this damage. The shaman can use this ability three times per day, but she must wait at least 1d4 rounds between each use."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "true-spirit-ability"
+print = "A shaman who chooses the frost spirit as her spirit or wandering spirit gains the following ability upon having access to the true version of that spirit."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "guardian-of-the-north"
+print = "As a standard action, the shaman assumes the form, as _[beast shape IV](ref/spell/beast-shape-4)_, of one of the following animals: [dire bear](ref/monster/bear-dire-bear-cave-bear), [dire tiger](ref/monster/tiger-dire-tiger-smilodon), [mastodon](ref/monster/elephant-mastodon), or [woolly rhinoceros](ref/monster/rhinoceros-woolly-rhinoceros). The duration of this transformation is 1 hour per level. The shaman can use this ability once per day."
+
+[[entry]]
+id = "ref/shamanspirit/frost"
+anchor = "manifestation"
+print = "Upon reaching 20th level, the shaman becomes a being of ice and snow. The shaman gains immunity to cold. She can also apply any one of the following feats to any spell with the cold descriptor that she casts without increasing the spell's level or casting time: [Enlarge Spell](ref/feat/enlarge-spell), [Extend Spell](ref/feat/extend-spell), [Silent Spell](ref/feat/silent-spell), or [Still Spell](ref/feat/still-spell). She doesn't need to have these feats to use this ability."

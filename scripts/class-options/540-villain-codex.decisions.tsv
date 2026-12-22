@@ -19,3 +19,16 @@ ref/order/order-of-the-whip	order-abilities	print	Printed text matches the impor
 ref/order/order-of-the-whip	whip-crack	print	Print's wording and order.
 ref/order/order-of-the-whip	inspiring-pain	print	Print's wording and order.
 ref/order/order-of-the-whip	assert-authority	print	Print's wording and order.
+ref/mystery/ascetic	deities	print	The line has no full stop; the other paragraphs of the entry end with one.
+ref/mystery/ascetic	class-skills	print	Print gives the key ability of each skill; the import does not. Both name the same four skills.
+ref/mystery/ascetic	bonus-spells	print	Print's wording and order.
+ref/mystery/ascetic	revelations	print	Printed text matches the import.
+ref/mystery/ascetic	absence-of-body	print	Printed text matches the import.
+ref/mystery/ascetic	absence-of-form	print	The import lacks this sentence. Print adds it; it conflicts with no number of the import (1 round per day per oracle level in both).
+ref/mystery/ascetic	ascetic-armor	print	Print's steps fall at 7th, 11th, 15th and 19th level, giving +6, +8, +10 and +12: the same as the import.
+ref/mystery/ascetic	fleet	print	Print's steps fall at 7th, 13th and 19th level, giving +20, +30 and +40 feet: the same as the import.
+ref/mystery/ascetic	martial-disciple	print	Print's wording and order.
+ref/mystery/ascetic	oracular-spellstrike	print	Print's wording and order.
+ref/mystery/ascetic	rapid-convalescence	print	Printed text matches the import.
+ref/mystery/ascetic	spell-deflection	print	Print's wording and order.
+ref/mystery/ascetic	sec-final-revelation	print	Print gives this mystery no final revelation, although every other mystery has one. The import has one, and the owner decided on 2026-12-22 to keep it.
