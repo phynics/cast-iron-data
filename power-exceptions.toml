@@ -1,4 +1,0 @@
-# Class-option powers that print cannot settle and that stay in a non-canonical form on purpose
-# (phynics/cast-iron#557). `cargo xtask corpus-check` skips a failing power named here; the corpus
-# repository's script (scripts/rewrite-class-option-powers.py) keeps `span_sha256` honest. Each row needs
-# a reason and the book title and page. Never edit an id; remove a row when its power is resolved.
