@@ -16,242 +16,6 @@ anchor = "tabris-s-step"
 print = "As a swift action, a magus can spend 1 point from his arcane pool and gain the effects of a _[water walk](ref/spell/water-walk)_ spell for 10 minutes per magus level. If he expends 2 points from his arcane pool, he can affect a total number of touched creatures equal to his magus level. The magus must be at least 6th level to select this arcana."
 
 [[entry]]
-id = "ref/blessing/godclaw"
-anchor = "hellknights-of-the-godclaw"
-print = '''
-The Order of the Godclaw uses an unconventional interpretation of faith to focus on obliterating the forces of chaos. Each member is a devout worshiper of the Godclaw, a pantheon that consists of five lawful deities: Abadar, Asmodeus, Iomedae, Irori, and Torag. The order focuses on these five deities' lawful teachings, resulting in a unique doctrine that is not entirely analogous to any of the individual orthodox faiths.
-
-In the Godclaw, Abadar acts as keeper of the laws, while Asmodeus is the ideal strategist. Iomedae and Torag represent Hellknight-like combatants, concerned respectively with offense and defense. Irori, meanwhile, demonstrates the paragon of discipline. These five deities are represented in the order's symbol as a five-pointed star.
-
-Members of the Order of the Godclaw understand that its unique interpretation of the deities' teachings is often seen as heretical to typical members of each individual god's faiths. To followers of the Godclaw, the pantheon represents an alliance of lawful deities focused on the purity of law and dedication to eradicating all vestiges of chaos. Within this pantheon, all five member deities are equal parts of a complete whole.
-
-While it is common for an Order of the Godclaw Hellknight to carry iconography tied to all five deities in the pantheon, individual Hellknights may find themselves identifying with one deity over the other four. While this sort of affiliation is acceptable, members are expected to venerate the entire Godclaw as a matter of course. Those who become fanatical about one deity at the expense of the others are quickly labeled within the order as extremists, and they often don't last long within the order's ranks.
-
-Citadel Dinyar, in the Aspodell Mountains, is the Order of the Godclaw's headquarters. Yet some Hellknights prefer life outside of the citadel because it exposes them to more of the world's chaos. This gives these questing Hellknights a chance to proselytize, converting promising companions and allies to devotion to law, and offers them greater opportunities to bring order to a chaotic world.
-
-Questing Hellknights tend to work well with a variety of nonchaotic companions, acting as a perfect example of the virtues of law. They often keep their group on a schedule, make tactical decisions before engaging with enemies, organize the setting up and breaking down of campsites, and establish a rotation for nightly watches. With chaotic companions, a Hellknight of the Godclaw typically resorts to establishing a structure of rules to keep them in line, though this often has poor results. Nonevil Hellknights in the Order of the Godclaw often point out their companions' failures as a manifestation of chaos in their lives, reprimanding them for poor behavior and excess. Evil members tend to do the same, but emphasize their message with added violence and pain.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "fist-of-the-godclaw-warpriest-archetype"
-print = "Devoted to the divine control of law above all else, these zealots seek to establish absolute order. Disciplined and precise, they lead their allies against the chaotic hordes."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "alignment"
-print = '''
-A fist of the Godclaw must be of a lawful alignment.
-
-This alters the warpriest's alignment restriction.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "deities"
-print = "A fist of the Godclaw must worship Abadar, Asmodeus, Iomedae, Irori, or Torag. Alternatively, the fist of the Godclaw must venerate the pantheon of these deities known as the Godclaw."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "blessings-of-the-godclaw"
-print = '''
-A fist of the Godclaw must select the Law blessing (_Pathfinder RPG Advanced Class Guide_ 66) and the Godclaw blessing (see below).
-
-This alters blessings.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "detect-chaos"
-print = '''
-At 3rd level, a fist of the Godclaw can cast _detect chaos_ three times per day as a spell-like ability, using his warpriest level as his caster level. If the fist of the Godclaw already has, or later gains, the ability to cast _detect chaos_, then he can cast _detect chaos_ at will as a spell-like ability.
-
-This replaces the bonus feat gained at 3rd level.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "alignment-channel"
-print = '''
-At 6th level, a fist of the Godclaw gains Alignment Channel as a bonus feat. When he uses this feat and spends fervor to channel energy, he can harm only outsiders with the chaotic subtype. Additionally, when using this feat, he expends only one use of his fervor to channel energy and deals 1d6 points of damage for every 2 warpriest levels he has. At 12th level, a fist of the Godclaw can expend an additional use of fervor to channel energy as a move action.
-
-This replaces the bonus feats gained at 6th level and 12th level.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "aspect-of-law"
-print = '''
-At 20th level, a fist of the Godclaw can channel an aspect of law, growing even more inflexible. Once per day as a swift action, a warpriest can treat his level as his base attack bonus, gains DR 20/chaotic, and becomes immune to mind-affecting effects. In addition, he can take the average result on any die roll instead of rolling normally. This ability lasts for 1 minute.
-
-This replaces aspect of war.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "deities"
-print = "Abadar, Asmodeus, Iomedae, Irori, Torag."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "command-obedience-minor"
-print = "You can touch an ally and say a quick word to remind her of her obligations, granting her a new saving throw against each enchantment effect that currently affects her. If the saving throw is successful, the enchantment effect immediately ends. This power affects only effects that allow a saving throw."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "tactical-readiness-major"
-print = "At 10th level, you can rally your allies within 30 feet, allowing each to immediately do one of the following as a free action that does not provoke attacks of opportunity: remove the [flat-footed](ref/rule/flat-footed) condition, [take a 5-foot step](ref/rule/take-5-foot-step), draw a weapon, ready a shield, or gain a +1 dodge bonus to AC for 1 round. You can affect a number of allies equal to your Wisdom bonus. These actions do not count against your allies' total movement or actions on their next turn."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "litanies-of-the-godclaw"
-print = "Inquisitors and paladins of the Godclaw often use the following litanies to further the goals of law. LITANY OF ADMONITION School necromancy \\[language-dependent\\]; Level antipaladin 3, inquisitor 4, paladin 3 Casting Time 1 swift action Components V, S, DF Range close (25 ft. + 5 ft./2 levels) Target one creature Duration 1 round Saving Throw Fortitude negates; Spell Resistance yes You point out your target's faults and failures, staggering the target for 1 round. While subject to this spell, the target cannot be the target of another spell that has the word \"litany\" in the title. LITANY OF DEPENDABILITY School enchantment (compulsion) \\[lawful\\]; Level inquisitor 4, paladin 3 Casting Time 1 immediate action Components V, S, DF Range close (25 ft. + 5 ft./2 levels) Target one creature Duration 1 round Saving Throw Will negates; Spell Resistance yes By uttering this litany, you cause one creature to take the average result of its next attack roll, saving throw, skill check, or ability check. While subject to this spell, the target cannot be the target of another spell that has the word \"litany\" in the title. LITANY OF DUTY School abjuration \\[lawful\\]; Level inquisitor 2, paladin 1 Casting Time 1 immediate action Components V, S, DF Range personal Duration instantaneous You repeat a mantra or phrase that reminds you of your duty. You can immediately reroll a failed saving throw against a spell that would force you to take an action against your will, and you gain a +2 bonus against enchantment effects for 1 round. You can use this spell to reroll only a saving throw that you failed within the past round. While subject to this spell, the target cannot be the target of another spell that has the word \"litany\" in the title. LITANY OF ORDER School evocation \\[lawful, language-dependent\\]; Level inquisitor 3, paladin 2 Casting Time 1 swift action Components V, S, DF Range close (25 ft. + 5 ft./2 levels) Target one creature Duration 1 round Saving Throw Will negates; Spell Resistance yes By shouting a forceful litany of strictures, you make a chaotic creature more susceptible to the attacks of lawful creatures. If the target is chaotic, it takes double the normal damage from attacks made by creatures that have a lawful aura from a class feature or by creatures that have the lawful subtype. If the target also has the chaotic subtype, when it is hit with attacks made by creatures with a lawful aura, it is also sickened for 1 round. If this spell targets a nonchaotic creature (or one that lacks the chaotic subtype), it has no effect and the spell is wasted. While subject to this spell, the target cannot be the target of another spell that has the word \"litany\" in the title."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "magnimarian-mystery-cults"
-print = '''
-Across Golarion, individuals who worship empyreal lords—unique outsiders who have transcended their original forms to become good-aligned demigods—are known as mystery cultists. The term stems from the personal nature of these faiths; mystery cultists often offer prayers at home, at out-of-the-way shrines, or at sacred monuments, rather than at massive temples as part of large congregations, thus shrouding their religion in mystery. These cultists often come from a long line of ancestors who held similar beliefs. (For more about mystery cults, including the mystery cultist prestige class, see pages 41–43 and 48–49 of _Pathfinder Campaign Setting: Chronicle of the Righteous.)_
-
-A city with a long tradition of worshiping empyreal lords is Magnimar, City of Monuments, where the Varisians venerated these good demigods long before the city was founded. The practice continues to this day, with private worship of empyreal lords much more common here than elsewhere in the Inner Sea region. Although this worship remains primarily personal, many mystery cultists also hold one or more of the city's many monuments sacred to their faith. (For more about the mystery cults in Magnimar, including an example of a typical mystery cultist, see pages 22 and 55 of _Pathfinder Campaign Setting:_
-
-_Magnimar, City of Monuments.)_
-
-The most commonly worshiped empyreal lords in Magnimar are Ashava, Soralyon, and Ylimancha, though significant numbers worship Arshea, Ragathiel, and Sinashakti as well. Below is some information about each of these empyreal lords.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "arshea"
-print = "The Spirit of Abandon serves as the empyreal lord of freedom, physical beauty, and sexuality. Arshea supports liberation of the soul and encourages mortals to abandon needlessly constraining beliefs. Arshea's faithful believe that one's gender and role in society are not tied to the physical form, and they often choose gender identities that best suit them after undergoing a long pilgrimage of the self."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "ashava"
-print = "The True Spark is the empyreal lord of dancers, lonely spirits, and moonlight. She serves as a guide to lost spirits, such as those individuals who have died violently or unexpectedly. Ashava dances to hypnotize these spirits and lead them to a peaceful rest. Her followers watch over dangerous areas where travelers may lose their way, and they do their best to destroy foul will-o'-wisps."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "ragathiel"
-print = "Known as the General of Vengeance, Ragathiel serves as the empyreal lord of chivalry, duty, and vengeance. He leads in the battle against Hell's legions, serving as a shining beacon for goodly armies. His followers include knights, soldiers, and others who take sacred vows of duty."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "sinashakti"
-print = "The Immaculate Joy is the empyreal lord of journeys, joy, and messengers. He is a constant wanderer and is known for delivering messages between empyreal lords. He preaches living with an honest, open heart and a devotion to goodness. His blessings fall upon travelers as well as those separated from loved ones. Many good-hearted messengers also find themselves serving Sinashakti in their travels."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "soralyon"
-print = "The Mystic Angel is the empyreal lord of guardians, magic, and monuments. His agents are constantly on the lookout for those who defile sacred monuments. He also intercedes when a mortal seeks to uncover a possibly dangerous monument or bit of ancient lore. Guards pray to him for strength and perseverance to continue with their appointed tasks."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "ylimancha"
-print = "Known as Harborwing, Ylimancha serves as the empyreal lord of coastal waters, fisherfolk, and flying creatures. She watches over the world's coastlines and battles the demon lord Pazuzu for the souls of flying beings. Her agents travel the coastlines of the world, acting as protectors for those who live near water."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "order-of-the-monument-cavalier-order"
-print = "Cavaliers who join the order of the monument dedicate themselves to the protection and service of a particular city or settlement and often follow or respect the faiths of their home locale. Cavaliers belonging to this order hold themselves to their city's laws and customs even when traveling abroad."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "edicts"
-print = "The cavalier must strive to protect the settlement, all those who reside within it, and those travelers who hail from it. He must adhere to the settlement's laws even while away from its borders and promote its populace's overarching ideals and values whenever possible."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "challenge"
-print = "Whenever an order of the monument cavalier issues a challenge, he gains a +1 dodge bonus to his AC against attacks made by the target of his challenge when the cavalier is flanked, as well as a +1 morale bonus on saving throws against fear and mind-affecting effects. This bonus increases by 1 for every 4 levels the cavalier has."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "skills"
-print = "An order of the monument cavalier adds Knowledge (local) and Knowledge (religion) to his list of class skills. An order of the monument cavalier chooses one of these two skills. He can attempt skill checks with his chosen skill untrained. If he has ranks in the skill, he receives a bonus on the check equal to half his cavalier level (minimum +1) as long as the check involves his chosen settlement or a faith with a significant presence in his chosen settlement."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "order-abilities"
-print = "A cavalier belonging to the order of the monument gains the following as he increases in level."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "sworn-defender"
-print = "At 2nd level, the cavalier gains a +1 morale bonus on saving throws to resist effects created by creatures whose alignments are at least two steps away from his settlement's alignment (e.g., a cavalier of a lawful good settlement and an opponent of neutral alignment). If the creature's alignment is three or more steps away from his settlement's alignment, the bonus increases to +2."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "protector-of-the-people"
-print = "At 8th level, the cavalier can inspire the people around him as a swift action. Each creature within 30 feet that is either a resident of his chosen settlement or whose alignment is within one step of the cavalier's settlement gains a morale bonus on saving throws equal to the cavalier's Charisma modifier for 1 round. This bonus doubles if a creature meets both requirements. The cavalier can use this ability once per day, plus one additional time per day at 12th level and every 4 levels thereafter."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "bastion-of-the-monument"
-print = "At 15th level, the cavalier defends his homeland with unmatched ferocity. As a swift action, the cavalier can declare an opponent an enemy of his settlement. This grants the cavalier and his allies a +4 bonus on attack rolls, damage rolls, and ability and skill checks against the opponent, as well as on saving throws to resist effects originating from that opponent. The cavalier can end this ability as a swift action. He can use this ability for a number of rounds per day equal to half his cavalier level. This duration need not be continuous but must be used in 1-round increments."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "variant-channeling"
-print = '''
-Presented here are a number of variant channeling abilities suitable for followers of the empyreal lords popular in Magnimar and beyond, as well as a number of other demigods. Worshipers of other divinities whose portfolios include the following can also select these variant channeling abilities, though the gods indicated in parentheses are the most common patrons of those variant channelers.
-
-The full rules for variant channeling can be found on page 28 of _Pathfinder RPG Ultimate Magic_.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "sexuality-arshea"
-print = "_Heal_—Creatures gain a channel bonus on Perform checks and on either Bluff or Diplomacy checks for 1 minute. _Harm_—For 1 minute, creatures take a channel penalty on saving throws against charm effects and effects that cause the fascinated condition."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "duty-furcas-kols-and-ragathiel"
-print = "_Heal—_Creatures gain a channel bonus on attacks of opportunity and bull rush and disarm attempts until the end of your next turn. _Harm—_ Creatures take a channel penalty on attacks of opportunity and bull rush and disarm attempts until the end of your next turn."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "flying-creatures-pazuzu-and-ylimancha"
-print = "_Heal—_Creatures gain a channel bonus on Fly checks and increase their fly speed (if any) by 10 feet until the end of your next turn. _Harm—_Creatures take a channel penalty on Fly checks and decrease their fly speed (if any) by 10 feet until the end of your next turn."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "journeys-sinashakti"
-print = "_Heal—_Creatures gain a channel bonus to AC against attacks of opportunity until the end of your next turn. _Harm—_Creatures' movement speed is halved until the end of your next turn."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "moonlight-ashava-jezelda-thoth-and-tsukiyo"
-print = "_Heal—_ Until the end of your next turn, creatures gain low-light vision and a channel bonus on attack rolls while in dim or darker light. _Harm—_Until the end of your next turn, creatures are dazzled and take a channel penalty on attack rolls while in dim or darker light."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "monuments-soralyon"
-print = "_Heal—_For 1 minute, creatures gain a channel bonus on saving throws against effects that would in any way reduce their speed or deal ability score damage. _Harm—_Creatures are staggered until the end of your next turn."
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "oracular-council"
-print = '''
-Home to the former capital of the now-defunct empire of Lung Wa, Po Li is a nation that reveres divine magic. However, worship of the gods has long been forbidden here. Rather, Po Li carries forward faith in the so-called Eternal Emperor, master of the ancient Oracular Council, which uses all manner of divinations to make state decisions. In addition to general divination and soothsaying, the council's practices include the divine Path of Numbers, a sacred system of numerology that describes eight basic energies. The interaction of these energies produces 64 possible combinations, and the council holds that these combinations are sufficient to describe the basis of every interaction in the cosmos. The Oracular Council uses the Path of Numbers along with the Dragon Empires zodiac, oneiromancy, extispicy, and other complex or esoteric methods to extract the wisdom that has sustained them since ancient times.
-
-To this day, though the emperor has long fallen, the members of the Oracular Council are the clerical and political rulers of Po Li, and their influence filters into the lives of all who live in the Tian nation. The fact that the previous emperor perished during the fall of Lung Wa has not affected the faith of the Eternal Emperor, which functions like a monotheistic religion. Rather, the oracles claim they are ruling in the place of a yet-to-be-identified living heir, holding the land and its people together only until their rightful ruler is reincarnated and ready to emerge and claim power. Skeptics suggest that the oracles have neglected to identify a living heir to the Eternal Emperor because they're unwilling to relinquish their political control. The faithful, on the other hand, argue that the oracles await a sign from Heaven indicating that the true imperial heir has been reincarnated and is ready to unify the fractured empire. The faithful hold that the oracles' failure to identify an heir is only proof of how committed they are to finally finding the exact individual fated to lead the land to further glory.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "initiation-and-membership"
-print = '''
-Regardless of the council's motivations, hopeful parents often present their children, claiming any host of divine signs that their youngster is the heir the council seeks. Most of these claims are summarily dismissed, and obvious lies risk bringing shame to entire family lines. Some of these children, though, show true promise or might even carry divine signs of a greater fate. The oracles often adopt and raise these youngsters to adulthood among their ranks, training them in their divinatory and political ways.
-
-Many such adoptees eventually become members of the Oracular Council. Some instead become wandering heroes who defend the needy in Po Li and beyond or work on the state's behalf to further the oracles' schemes.
-
-These heroes in turn often take on apprentices of their own, passing on the traditions of the Oracular Council to those worthy of their sacred practices.'''
-
-[[entry]]
-id = "ref/blessing/godclaw"
-anchor = "working-for-the-council"
-print = '''
-Besides producing adventurers and sages who pass along the ways of numerology and related practices to new generations, the council often interacts directly with heroes; specifically, council members often employ heroes to undertake tasks of divine importance to their order and to work on Po Li's behalf.
-
-These tasks include tracking down rumors of children who carry divine portents or exhibit divine traits—after all, not all such children have parents who can journey to the council and present their offspring to the sages as possible heirs. Other times, the council involves adventurers in tracking down mysterious portents or the details of happenings that could shed light on the future threads in the divine cosmic tapestry.
-
-Further, the individual members of the council are also often clandestinely at odds with one another, and each pursues her or his own personal agendas, prejudices, and schemes.
-
-Individual council members often employ heroes for shadowy purposes or to covertly oppose one another, sometimes working through proxies or not revealing the true nature of the adventurers' jobs until absolutely forced to do so.'''
-
-[[entry]]
 id = "ref/discipline/superiority"
 anchor = "opening"
 print = "You know that you are far better than average creatures of your kind. The more you leverage your psychic talents to prove yourself superior, the more powerful you become."
@@ -348,6 +112,46 @@ anchor = "numerical-strike"
 print = "A talent marked with an asterisk (\\*) adds effects to an investigator’s studied combat or studied strike class feature. Only one of these talents can be applied to an individual attack, but the choice can be made when the damage is dealt.\n\nOnce per day when the investigator has confirmed a critical hit with a studied strike, he can deal average damage instead of rolling damage as normal. This includes the damage dealt by the successful attack as well as the additional damage from the studied strike. He can expend a use of inspiration to use this ability a second time per day. Using this ability doesn't require an action. The investigator must be at least 5th level to select this talent."
 
 [[entry]]
+id = "ref/soctalent/ancestral-enlightenment"
+anchor = "ancestral-enlightenment"
+print = "The vigilante can attempt any [Knowledge](ref/skill/knowledge-all) check untrained. If he already has ranks in a particular Knowledge skill, he gains a +4 bonus on checks with that skill. A vigilante must be at least 5th level to select this talent."
+
+[[entry]]
+id = "ref/soctalent/skill-familiarity"
+anchor = "skill-familiarity"
+print = "The vigilante choses four skills when he gains this talent. He can take 10 on checks with his chosen skills even when distracted or threatened. If he takes 10 on checks with these skills while not distracted or threatened, he gains a bonus on the check equal to [one-quarter](ref/misc/fractions-and-rounding) his vigilante level (minimum +2). A vigilante must be at least 9th level to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/magical-familiarity"
+anchor = "magical-familiarity"
+print = "The vigilante taps into a past life's arcane secrets. He selects a 0-level spell from the sorcerer/wizard spell list. The vigilante can cast the chosen spell three times per day as a [spell-like ability](ref/umr/spell-like-abilities), using his vigilante level as his caster level. At 6th level, he chooses a second 0-level spell that he can also use three times per day as a [spell-like ability](ref/umr/spell-like-abilities). At 12th level, in addition to these 0-level spells, he chooses a 1st-level spell that he can cast once per day as a [spell-like ability](ref/umr/spell-like-abilities). At 18th level, he can cast his 1st-level spell three times per day and his 0-level spells at will. The vigilante must have an Intelligence score of at least 10 to select this talent."
+
+[[entry]]
+id = "ref/vigtalent/steely-resolve"
+anchor = "steely-resolve"
+print = "Three times per day, as an immediate action when the vigilante fails a Will saving throw against a mind-affecting effect, the vigilante can delay the effect's onset for a number of rounds equal to [half](ref/misc/fractions-and-rounding) his vigilante level, after which the vigilante is affected as normal by the entire effect. Rounds spent delaying the effect do not count toward the effect's duration."
+
+[[entry]]
+id = "ref/vigtalent/weapon-familiarity"
+anchor = "weapon-familiarity"
+print = "The vigilante selects either two simple or martial weapons or one exotic weapon when he gains this talent. He gains proficiency with his chosen weapon or weapons. At 8th level, he also gains [Weapon Focus](ref/feat/weapon-focus) as a bonus feat for his selected weapon or weapons. Only an avenger vigilante can select this talent."
+
+[[entry]]
+id = "ref/blessing/godclaw"
+anchor = "deities"
+print = "[Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus), [Iomedae](ref/faith/iomedae), [Irori](ref/faith/irori), [Torag](ref/faith/torag)."
+
+[[entry]]
+id = "ref/blessing/godclaw"
+anchor = "command-obedience-minor"
+print = "You can touch an ally and say a quick word to remind her of her obligations, granting her a new saving throw against each enchantment effect that currently affects her. If the saving throw is successful, the enchantment effect immediately ends. This power affects only effects that allow a saving throw."
+
+[[entry]]
+id = "ref/blessing/godclaw"
+anchor = "tactical-readiness-major"
+print = "At 10th level, you can rally your allies within 30 feet, allowing each to immediately do one of the following as a free action that does not provoke attacks of opportunity: remove the [flat-footed](ref/rule/flat-footed) condition, [take a 5-foot step](ref/rule/take-5-foot-step), draw a weapon, ready a shield, or gain a +1 dodge bonus to AC for 1 round. You can affect a number of allies equal to your Wisdom bonus. These actions do not count against your allies' total movement or actions on their next turn."
+
+[[entry]]
 id = "ref/order/order-of-the-monument"
 anchor = "opening"
 print = "Cavaliers who join the order of the monument dedicate themselves to the protection and service of a particular city or settlement and often follow or respect the faiths of their home locale. Cavaliers belonging to this order hold themselves to their city's laws and customs even when traveling abroad."
@@ -386,66 +190,3 @@ print = "At 8th level, the cavalier can inspire the people around him as a swift
 id = "ref/order/order-of-the-monument"
 anchor = "bastion-of-the-monument"
 print = "At 15th level, the cavalier defends his homeland with unmatched ferocity. As a swift action, the cavalier can declare an opponent an enemy of his settlement. This grants the cavalier and his allies a +4 bonus on attack rolls, damage rolls, and ability and skill checks against the opponent, as well as on saving throws to resist effects originating from that opponent. The cavalier can end this ability as a swift action. He can use this ability for a number of rounds per day equal to half his cavalier level. This duration need not be continuous but must be used in 1-round increments."
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "variant-channeling"
-print = '''
-Presented here are a number of variant channeling abilities suitable for followers of the empyreal lords popular in Magnimar and beyond, as well as a number of other demigods. Worshipers of other divinities whose portfolios include the following can also select these variant channeling abilities, though the gods indicated in parentheses are the most common patrons of those variant channelers.
-
-The full rules for variant channeling can be found on page 28 of _Pathfinder RPG Ultimate Magic_.'''
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "sexuality-arshea"
-print = "_Heal_—Creatures gain a channel bonus on Perform checks and on either Bluff or Diplomacy checks for 1 minute. _Harm_—For 1 minute, creatures take a channel penalty on saving throws against charm effects and effects that cause the fascinated condition."
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "duty-furcas-kols-and-ragathiel"
-print = "_Heal—_Creatures gain a channel bonus on attacks of opportunity and bull rush and disarm attempts until the end of your next turn. _Harm—_ Creatures take a channel penalty on attacks of opportunity and bull rush and disarm attempts until the end of your next turn."
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "flying-creatures-pazuzu-and-ylimancha"
-print = "_Heal—_Creatures gain a channel bonus on Fly checks and increase their fly speed (if any) by 10 feet until the end of your next turn. _Harm—_Creatures take a channel penalty on Fly checks and decrease their fly speed (if any) by 10 feet until the end of your next turn."
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "journeys-sinashakti"
-print = "_Heal—_Creatures gain a channel bonus to AC against attacks of opportunity until the end of your next turn. _Harm—_Creatures' movement speed is halved until the end of your next turn."
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "moonlight-ashava-jezelda-thoth-and-tsukiyo"
-print = "_Heal—_ Until the end of your next turn, creatures gain low-light vision and a channel bonus on attack rolls while in dim or darker light. _Harm—_Until the end of your next turn, creatures are dazzled and take a channel penalty on attack rolls while in dim or darker light."
-
-[[entry]]
-id = "ref/order/order-of-the-monument"
-anchor = "monuments-soralyon"
-print = "_Heal—_For 1 minute, creatures gain a channel bonus on saving throws against effects that would in any way reduce their speed or deal ability score damage. _Harm—_Creatures are staggered until the end of your next turn."
-
-[[entry]]
-id = "ref/soctalent/ancestral-enlightenment"
-anchor = "ancestral-enlightenment"
-print = "The vigilante can attempt any [Knowledge](ref/skill/knowledge-all) check untrained. If he already has ranks in a particular Knowledge skill, he gains a +4 bonus on checks with that skill. A vigilante must be at least 5th level to select this talent."
-
-[[entry]]
-id = "ref/soctalent/skill-familiarity"
-anchor = "skill-familiarity"
-print = "The vigilante choses four skills when he gains this talent. He can take 10 on checks with his chosen skills even when distracted or threatened. If he takes 10 on checks with these skills while not distracted or threatened, he gains a bonus on the check equal to [one-quarter](ref/misc/fractions-and-rounding) his vigilante level (minimum +2). A vigilante must be at least 9th level to select this talent."
-
-[[entry]]
-id = "ref/vigtalent/magical-familiarity"
-anchor = "magical-familiarity"
-print = "The vigilante taps into a past life's arcane secrets. He selects a 0-level spell from the sorcerer/wizard spell list. The vigilante can cast the chosen spell three times per day as a [spell-like ability](ref/umr/spell-like-abilities), using his vigilante level as his caster level. At 6th level, he chooses a second 0-level spell that he can also use three times per day as a [spell-like ability](ref/umr/spell-like-abilities). At 12th level, in addition to these 0-level spells, he chooses a 1st-level spell that he can cast once per day as a [spell-like ability](ref/umr/spell-like-abilities). At 18th level, he can cast his 1st-level spell three times per day and his 0-level spells at will. The vigilante must have an Intelligence score of at least 10 to select this talent."
-
-[[entry]]
-id = "ref/vigtalent/steely-resolve"
-anchor = "steely-resolve"
-print = "Three times per day, as an immediate action when the vigilante fails a Will saving throw against a mind-affecting effect, the vigilante can delay the effect's onset for a number of rounds equal to [half](ref/misc/fractions-and-rounding) his vigilante level, after which the vigilante is affected as normal by the entire effect. Rounds spent delaying the effect do not count toward the effect's duration."
-
-[[entry]]
-id = "ref/vigtalent/weapon-familiarity"
-anchor = "weapon-familiarity"
-print = "The vigilante selects either two simple or martial weapons or one exotic weapon when he gains this talent. He gains proficiency with his chosen weapon or weapons. At 8th level, he also gains [Weapon Focus](ref/feat/weapon-focus) as a bonus feat for his selected weapon or weapons. Only an avenger vigilante can select this talent."

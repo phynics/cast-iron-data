@@ -13,25 +13,24 @@ page = "68"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "storm-strike-minor", level = 1 },
+  { anchor = "wind-barrier-major", level = 10 },
+]
 +++
 
-**Deities:** [Gozreh](ref/faith/gozreh), [Rovagug](ref/faith/rovagug)
+**Deities:** [Gozreh](ref/faith/gozreh), [Rovagug](ref/faith/rovagug).
 
-**Storm Strike (minor)**
+## Storm Strike (minor) {#storm-strike-minor}
 
-**Gained:** At 1st Level
+At 1st level, you can touch one weapon and grant it a blessing of stormy weather. For 1 minute, this
+weapon glows with blue or yellow sparks and deals an additional 1d4 points of electricity damage
+with each hit. This additional damage doesn't stack with the additional damage from the
+_[shock](ref/magic-enh/shock)_ or _[shocking burst](ref/magic-enh/shocking-burst)_ weapon special
+abilities.
 
-**Flavor:** You can touch one weapon and grant it a blessing of stormy weather.
+## Wind Barrier (major) {#wind-barrier-major}
 
-**Ability:** For 1 minute, this weapon glows with blue or yellow sparks and deals an additional 1d4
-points of electricity damage with each hit. This additional damage doesn't stack with the additional
-damage from the [shock](ref/magic-enh/shock) or [shocking burst](ref/magic-enh/shocking-burst)
-weapon special abilities.
-
-**Wind Barrier (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** You can create a barrier of fast winds around yourself for 1 minute. This acts as a
-[wind wall](ref/spell/wind-wall) on all sides of your square, protects you with
-[feather fall](ref/spell/feather-fall), and doesn't interfere with your ranged attacks.
+At 10th level, you can create a barrier of fast winds around yourself for 1 minute. This acts as a
+_[wind wall](ref/spell/wind-wall)_ on all sides of your square, protects you with
+_[feather fall](ref/spell/feather-fall)_, and doesn't interfere with your ranged attacks.

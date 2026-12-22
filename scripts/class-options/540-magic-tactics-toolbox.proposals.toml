@@ -11,102 +11,6 @@ anchor = "psychic-preparation"
 print = "You have learned a limited way to access [psychic magic](ref/rule/psychic-magic). When you first prepare your spells for the day, you can prepare one spell as a psychic spell. This spell must be at least 2 levels lower than the highest-level wizard spell you can cast, and takes a slot 1 level higher than the spell's actual level. When you cast this spell, it operates as a psychic spell, including using emotional and thought components in place of somatic and verbal components, and only having expensive material components."
 
 [[entry]]
-id = "ref/blessing/curse"
-anchor = "deities"
-print = "Andirifkhu, Calistria, Desna, Graffiacane, Magdh."
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "hexing-attack-minor"
-print = '''
-You can touch one weapon and enhance it to inflict a minor curse on the next target it strikes. The struck target must succeed at a Will saving throw or take a -2 penalty on attack rolls, saving throws, skill checks, or ability checks (warpriest's choice) for 1 minute. Retributive Curse (major): At 10th level, as a swift or immediate action, you can inflict a curse on any adjacent creature that scores a critical hit against you or deals precision damage to you. The target must succeed at a Will saving throw or be cursed. Select one of the following effects: the target takes a -2 penalty to one ability score of your choice (the ability cannot be reduced below 1); the target takes a -2 penalty on attack rolls, saving throws, ability checks, and skill checks; each turn, the target has a 25% chance of taking no action (otherwise, it acts normally).
-
-This curse lasts for 1 hour. A creature can be subjected to only one instance of retributive curse at a time. This otherwise functions as _bestow curse_.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "divine-scourge-cleric-archetype"
-print = "Some divine servants take on the role of dealing out unique punishments on behalf of their deities, taking pleasure in carrying out their sacrosanct duties. Such divine scourges are most common among worshipers of Abadar (meting out punishment to lawbreakers in concert with local courts), Calistria (punishing those truly deserving of vengeance), and Zon-Kuthon (seeing punishment as an applied form of pain and suffering). Divine scourges make a point of inflicting long-lasting maladies and curses on those deserving of such fates under the tenets of the scourges' religions."
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "curser"
-print = '''
-A divine scourge must take the curse subdomain (_Pathfinder RPG Advanced Player's Guide_ 88) as a domain, regardless of the actual domains offered by her deity. The divine scourge does not receive a second domain.
-
-This ability alters domains.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "divine-hexes"
-print = '''
-At 3rd level and every 4 cleric levels thereafter, a divine scourge can select the following hexes from the witch class hex list, up to a maximum of five hexes at 19th level: blight, cursed wound (_Pathfinder Player Companion: Blood of the Moon_ 15), evil eye, misfortune, scar, slumber, and unnerve beasts.
-
-At 11th level, a divine scourge can instead select from the following list of major hexes: agony, hoarfrost, infected wounds, nightmares, and retributions.
-
-The divine scourge uses her Wisdom modifier instead of her Intelligence modifier to determine the save DCs of her hexes. Any hex that refers to using her Intelligence modifier to determine its duration or effect instead uses her Charisma modifier for that purpose.
-
-This ability replaces channel energy.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "overseer-sha-m-an-archetype"
-print = "While all shamans use their connection to the spirits of the world to draw upon otherworldly magic powers, the shamans of the Lands of the Linnorm Kings have a unique tradition in which they use the power of patron spirits to directly control their enemies. Such overseers may assume roles as religious leaders and protectors of their tribes, turning foes into short-term allies for the tribe's greater good. Other overseers become tyrants who enforce their will upon the weak for personal gain. In combat, an overseer manages the battlefield by debilitating foes using her hexes and specialized spells."
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "controlling-magic"
-print = '''
-The overseer adds the following spells to the list of spells she can cast using spirit magic: _charm person_ (1st), _hideous laughter_ (2nd), _hold person_ (3rd), _crushing despair_ (4th), _feeblemind_ (5th), _mass suggestion_ (6th), _power word blind_ (7th), _irresistible dance_ (8th), and _dominate monster_ (9th).
-
-This ability replaces the spirit magic spells gained from the shaman's spirit.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "spirit-surge"
-print = '''
-At 3rd level, an overseer gains the ability to cast any of her mind-affecting spells that target a single creature through her spirit animal. When she's using this ability, the selected spell's range becomes touch, and she must deliver the spell through the spirit animal via the spirit animal's deliver touch spells supernatural ability. The shaman's effective caster level for these spells is 2 higher than her normal caster level. The overseer can deliver any other spells via the deliver touch spells spirit animal ability.
-
-This alters the deliver touch spells spirit animal ability.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "toxicologist-druid-archetype"
-print = "Druids protect the natural environs of the world, and sometimes that requires forcibly expelling those who would pollute, despoil, or otherwise harm such areas. Single battles may not be enough to win the war, so some druids specialize in the stealthy application of insidious poisons to their targets. In the verdant depths of the Mwangi Expanse or the Valashmai Jungle of Tian Xia, many druids work to root out their enemies by means of powerful toxins, believing word of their foes' horrifying deaths will deter others from attempting similar desecrations of the natural world."
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "expanded-repertoire"
-print = '''
-A toxicologist adds the following extracts and spells to her druid spell list as druid spells of the listed spell level: _poisoned egg_ (1st level, _Pathfinder Campaign Setting: Inner Sea Gods_ 238), _transmute potion to poison_ (2nd level), _stinking cloud_ (3rd level), _toxic gift_ (4th level), and _cloudkill_ (5th level). A toxicologist can channel stored spell energy only into summoning spells she has prepared ahead of time.
-
-This ability alters spells and replaces spontaneous casting.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "natural-poison-lore"
-print = '''
-A toxicologist has a deep understanding of and appreciation for poisons. At 2nd level, she cannot accidentally poison herself when applying poison to a weapon and cannot accidentally poison an animal companion or summoned creature when applying poison to its claws (though poison obviously should not be applied to a creature's bite).
-
-This ability replaces wild empathy and woodland stride.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "expert-poisoner"
-print = '''
-At 4th level, a toxicologist increases the DCs of any spells she casts with the poison descriptor by 1.
-
-This ability replaces trackless step and resist nature's lure.'''
-
-[[entry]]
-id = "ref/blessing/curse"
-anchor = "toxic-shaper"
-print = '''
-A toxicologist never gains the ability to use wild shape to transform into an elemental or plant. At 8th level, a toxicologist can transform into a Small or Medium vermin. When she takes this form, her wild shape functions as _vermin shape I_. At 10th level, a toxicologist can transform into a tiny or large vermin. When she takes this form, her wild shape functions as _vermin shape II_.
-
-This ability alters wild shape.'''
-
-[[entry]]
 id = "ref/discovery/alchemical-strike"
 anchor = "alchemical-strike"
 print = "An alchemist can take [this feat](ref/feat/alchemical-strike) in place of an alchemist discovery. He does not need to meet its prerequisites. The alchemist uses his class level, rather than the base attack bonus granted by the alchemist class, to calculate his total base attack bonus for the purposes of determining the bonus granted by this feat."
@@ -226,3 +130,21 @@ Additionally, if the rogue becomes visible as a result of a weapon or spell atta
 id = "ref/talent/unlock-ki"
 anchor = "unlock-ki"
 print = "A rogue with this advanced talent increases the number of points in the [ki pool](ref/talent/ki-pool) that she gains from the ki pool rogue talent to be equal to 1/2 her rogue level + her highest mental ability score modifier (Intelligence, Wisdom, or Charisma). In addition, she can spend 2 points from her ki pool as a swift action to gain the skill unlocks (_Pathfinder Unchained_ 82) for one skill of her choice as appropriate for her number of ranks in that skill. This benefit lasts for 1 minute. The rogue must have a ki pool before selecting this advanced talent."
+
+[[entry]]
+id = "ref/blessing/curse"
+anchor = "deities"
+print = "[Andirifkhu](ref/faith/andirifkhu), [Calistria](ref/faith/calistria), [Desna](ref/faith/desna), [Graffiacane](ref/faith/graffiacane), [Magdh](ref/faith/magdh)."
+
+[[entry]]
+id = "ref/blessing/curse"
+anchor = "hexing-attack-minor"
+print = "You can touch one weapon and enhance it to inflict a minor curse on the next target it strikes. The struck target must succeed at a Will saving throw or take a –2 penalty on attack rolls, saving throws, skill checks, or ability checks (warpriest's choice) for 1 minute."
+
+[[entry]]
+id = "ref/blessing/curse"
+anchor = "retributive-curse-major"
+print = '''
+At 10th level, as a swift or immediate action, you can inflict a curse on any adjacent creature that scores a critical hit against you or deals precision damage to you. The target must succeed at a Will saving throw or be cursed. Select one of the following effects: the target takes a –2 penalty to one ability score of your choice (the ability cannot be reduced below 1); the target takes a –2 penalty on attack rolls, saving throws, ability checks, and skill checks; each turn, the target has a 25% chance of taking no action (otherwise, it acts normally).
+
+This curse lasts for 1 hour. A creature can be subjected to only one instance of retributive curse at a time. This otherwise functions as _[bestow curse](ref/spell/bestow-curse)_.'''

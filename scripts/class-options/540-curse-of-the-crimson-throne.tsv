@@ -1,0 +1,5 @@
+entry	feature	anchor	shape	section	book	page	level_import	level	by	ability_tag	verdict	reviewed_537	status	links_lost	print_sha256	span_sha256	note
+ref/eidolon/kyton	(opening)	opening	section		curse-of-the-crimson-throne	431					differ		written		633b897a004ff96d98588390694552c8412635b4d66a802cbaa7d72a4c4ba403		Print has this opening paragraph and the import lacks it; it gives a page reference and a note on use, no rule, so the import has no number or rule to compare. The article "a" needs the singular; the other sentences of the subtype say "a kyton eidolon can target".
+ref/eidolon/kyton	Alignment	alignment	section		curse-of-the-crimson-throne	431					agree		written		86b681a7f9ab4013164e9934605097323b16e9e92e0f9836d1a24b7feb2fce72		Printed text matches the import.
+ref/eidolon/kyton	Base Form	base-form	section		curse-of-the-crimson-throne	431					agree		written		79eb124751c3ed6cff98d62236ddf81ce55d28d993cc43f4cf21a9f6d2f3f7cd		Printed text matches the import.
+ref/eidolon/kyton	Base Evolutions	base-evolutions	section		curse-of-the-crimson-throne	431					differ		written		52ac124aa824e9d3e2aa38c9ec965958bc6d035bef6e3d8514d78b235ae0a5e6		Print's wording and order.

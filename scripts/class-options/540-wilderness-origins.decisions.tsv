@@ -53,3 +53,12 @@ ref/aspect/scorpion	alternate-natural-attacks	print	Separate alternate natural a
 ref/aspect/spider	major-form	print	Printed major form with original book references and linked targets.
 ref/aspect/spider	functions-as	print	Shared shifter form rule retained separately from the individual powers.
 ref/aspect/spider	alternate-natural-attacks	print	Separate alternate natural attacks table row for this aspect.
+ref/aspect/octopus	opening	print	Printed text matches the import.
+ref/aspect/octopus	minor-form	print	The import has +6 at 8th level and +8 at 15th level; the numbers match print.
+ref/aspect/octopus	major-form	print	Print's wording and order.
+ref/aspect/octopus	functions-as	print	Printed text matches the import.
+ref/aspect/octopus	alternate-natural-attacks	print	Printed text matches the import.
+ref/eidolon/kami	opening	print	Print gives the book and page in the opening sentence; the import has no such citation and states no rule, so there is no number to compare.
+ref/eidolon/kami	alignment	print	Printed text matches the import.
+ref/eidolon/kami	base-form	print	Printed text matches the import.
+ref/eidolon/kami	base-evolutions	print	Print's wording and order.

@@ -235,302 +235,6 @@ anchor = "elemental-destabilizers"
 print = "The alchemist is able to concoct reactive chemical compounds that affect elementals like poisons. The alchemist can craft poisons that affect only outsiders with the elemental subtype, bypassing their inherent immunity. Magical effects that negate poisons still apply. If a creature fails its saving throw, the poison acts as normal, but it may have no effect on the creature depending on the effect of the poison (such as dealing fire damage to a [fire elemental](ref/monster/fire-elemental)). An alchemist must be at least 8th level before selecting this discovery."
 
 [[entry]]
-id = "ref/eidolon/genie"
-anchor = "opening"
-print = "CONSTRUCTION REQUIREMENTSCOST 8,000 GP Craft Wondrous Item, _fireball_ or _flame strike_, creator must have 10 ranks in Knowledge (planes)"
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "hoarfrost-bones-price"
-print = '''
-85,000 GP SLOT noneCL 13thWEIGHT — AURA strong transmutation The recipient's bones are frozen with elemental rime. She gains fast healing 1 in cold weather (below 40° Fahrenheit) or when submerged at least knee deep in water, and she gains a +1 bonus to her caster level when casting spells with the cold descriptor.
-
-The recipient cannot heal naturally, regardless of the surrounding climate, other than the fast healing provided by the _hoarfrost bones_, although she can still benefit from magical healing as normal. Additionally, the recipient gains vulnerability to sonic damage.
-
-The recipient must have a skeletal structure to receive this elemental augmentation. CONSTRUCTION REQUIREMENTSCOST 42,500 GP Craft Wondrous Item, _ice body_, _simulacrum_, creator must have 13 ranks in Knowledge (planes)'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "quicksilver-blood-price"
-print = '''
-62,000 GP SLOT noneCL 9thWEIGHT — AURA moderate transmutation The recipient's blood is infused with liquid metal that is magically bound to the recipient's system. When the recipient bleeds, the metal clings to itself and turns a bright silver color. The recipient automatically stabilizes when at negative hit points and is immune to continuous damage from bleed attacks (including weapons with the _wounding_ special ability) and ability damage from blood drain. The recipient is considered a ferrous creature for the purposes of spells and effects such as _rusting grasp_ and a rust monster's attack.
-
-This elemental augmentation cannot be applied to a creature without blood. CONSTRUCTION REQUIREMENTSCOST 31,000 GP Craft Wondrous Item, _adhesive blood_, _lesser restoration_, creator must have 9 ranks in Knowledge (planes)'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "smoldering-blood-price"
-print = '''
-8,000 GP SLOT noneCL 7thWEIGHT — AURA moderate abjuration The recipient's blood is infused with elemental fire. Anyone within 5 feet of the recipient who strikes him with a piercing or slashing weapon takes 1d6 points of fire damage from the recipient's molten blood. The recipient suffers no harm from hot and cold environments as per _endure elements_, but he takes a -4 penalty on saving throws against effects that cause fatigue or exhaustion.
-
-This elemental augmentation cannot be applied to a creature without blood. CONSTRUCTION REQUIREMENTSCOST 4,000 GP Craft Wondrous Item, _endure elements, fire shield_, creator must have 7 ranks in Knowledge (planes)'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "vaporous-lungs-price"
-print = '''
-10,800 GP SLOT noneCL 7thWEIGHT — AURA moderate abjuration The recipient's lungs are imbued with tiny pockets that contain elemental air, and his mouth and nose constantly leak thin trails of mist or smoke. Once per day as a standard action, the user can inhale all nonmagical cloud and fog effects within a 20-foot radius, negating their effects. Mundane clouds and fogs in this area are automatically removed when the user inhales. Although prevailing weather conditions may refill the area over time, they rarely do so immediately. The recipient also removes any magical cloud or fog spells in the area, so long as the spell's entire area is within 20 feet of the recipient, though he must succeed at a dispel check (and thus roll 1d20+7) against each spell (DC = 11 + the caster level of the spell). Any cloud or fog effect that provides a penalty or deals damage (such as _acid fog_) does not harm the recipient when inhaled. The effect's normal duration continues while it is inhaled, and if the duration of the effect expires while inhaled, the effect dissipates inside the recipient's lungs.
-
-The recipient must hold his breath to contain the inhaled vapors. Inhaled vapors are expelled, centered on the recipient, when the recipient can no longer hold his breath, when he ceases holding his breath as a free action, or when the effect of _vaporous lungs_ is suppressed or dispelled.
-
-This elemental augmentation cannot be applied to a creature that does not breathe. CONSTRUCTION REQUIREMENTSCOST 5,400 GP Craft Wondrous Item, _gust of wind_, creator must have 7 ranks in Knowledge (planes)'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "whirlpool-maw-price"
-print = '''
-19,000 GP SLOT noneCL 7thWEIGHT — AURA moderate conjuration The user's mouth and throat are linked to an extradimensional whirlpool of water. As a full-round action, the user can swallow an adjacent unattended object up to 10 cubic feet in size. The swallowed object causes no damage to the user and has no weight; while it is swallowed, the object is stored within a nondimensional space similar to that of a _bag of holding_. The user can spend a full-round action to retrieve the object, which is unharmed except for being waterlogged. The recipient can store only one item at a time in his maw. If the _whirlpool maw_'s effect is suppressed or dispelled, the stored item appears instantly. The recipient constantly dribbles water when his mouth is open and halves the duration he can normally hold his breath.
-
-This elemental augmentation cannot be applied to a creature without a mouth. CONSTRUCTION REQUIREMENTSCOST 9,500 GP Craft Wondrous Item, _aqueous orb_, _shrink item_, creator must have 7 ranks in Knowledge (planes)'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "binding-genies"
-print = "Especially powerful conjurers compel genies into service as often as they pay them fairly in treasures or favors."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "genie-binder-prestige-class"
-print = "While genies chafe at being bound and bottled, they respect power—especially masters of the art of genie binding. The greatest of these conjurers was Sulesh the Great, a Keleshite spellcaster who refined the art of genie seals; his students continue to perfect his methods."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "hit-die"
-print = "d6."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "requirements"
-print = "To qualify to become a genie binder, a character must fulfill the following criteria."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "alignment"
-print = "Any nongood."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "feats"
-print = "Persuasive, Spell Focus (conjuration)."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "skills"
-print = "Diplomacy 4 ranks, Knowledge (nobility) 4 ranks, Knowledge (planes) 11 ranks."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "special"
-print = "Able to cast either _planar ally_ or _planar binding_, or able to cast _summon monster VI_ as a spell-like ability."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "class-skills"
-print = "The genie binder's class skills (and the key ability for each skill) are Bluff (Cha), Diplomacy (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (nobility) (Int), Knowledge (planes) (Int), Sense Motive (Wis), and Spellcraft (Int)."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "skill-ranks-at-each-level"
-print = "2 + Int modifier."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "class-features"
-print = "The following are class features of the genie binder prestige class."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "weapon-and-armor-proficiency"
-print = "A genie binder gains no additional weapon or armor proficiencies."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "binding-pool"
-print = "Using a combination of blackmail, contracts, magical finesse, and negotiation, a genie binder can command genies and channel their magic. A genie binder has a binding pool equal to twice her genie binder class level, and the pool recharges each day, typically after she gets a restful night's sleep. As a free action before attempting a Charisma check or Charisma-based skill check to interact with a genie, the genie binder can expend 1 point from her binding pool to add 1d6 to the result."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "genie-binder"
-print = "Level Base Attack Bonus Fort Save Ref Save Will Save 1st +0 +0 +0 +1 2nd +1 +0 +0 +1 3rd +1 +1 +1 +2 4th +2 +1 +1 +2 5th +2 +1 +1 +3"
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-seal"
-print = '''
-By expending 1 point from her binding pool, a genie binder can touch a creature or solid surface to create a powerful rune known as an elemental seal. At 1st level, a genie binder can create a seal of air. At 2nd, 3rd, and 4th levels, she learns how to create seals of earth, fire, and water, respectively. Creating an elemental seal requires a standard action, and placing it on an unwilling target requires a successful melee touch attack. An elemental seal is a writing-based magical effect whose caster level is equal to the genie binder's character level, and any associated saving throw is equal to 10 + the genie binder's class level + the genie binder's Charisma modifier.
-
-At 1st level, a genie binder can maintain only one elemental seal at a time. If she creates another seal beyond that limit, she chooses one of her seals to end immediately. Otherwise, an elemental seal lasts for 24 hours, and a genie binder can expend 1 point from her binding pool each day to extend the duration of an existing seal by 24 hours.
-
-An elemental seal has a different effect depending on whether it's placed on a genie, a non-genie creature, or a solid surface. If a genie binder places an elemental seal on a genie with a matching subtype (such as a seal of air on a djinni), the genie must succeed at a Will save or be affected by _charm monster_ as long as the seal lasts.
-
-If a genie binder places an elemental seal on a non-genie creature, that creature gains several constant benefits, including resistance 10 to one energy type based on the seal's element. A seal of air grants electricity resistance and _feather fall_. A seal of earth grants acid resistance and _barkskin_. A seal of fire grants fire resistance and causes one weapon the creature wields to gain the _flaming_ weapon special ability. A seal of water grants cold resistance, _freedom of movement_, and _water breathing_. At 5th level, the granted energy resistance increases to 20.
-
-When placed on a solid surface, an elemental seal functions as a _glyph of warding_. The seal can duplicate only the effects of a blast glyph and deals a specific type of damage based on the seal: acid (seal of earth), cold (seal of water), electricity (seal of air), or fire (seal of fire).'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "genie-mastery"
-print = "At 1st level, a genie binder must decide whether to bind a genie minion or pursue spellcasting power. Once this decision is made, it can't be changed. If she selects a genie minion, she gains an eidolon with the genie subtype,"
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "special"
-print = "Binding pool, elemental seal (seal of air), genie mastery +1 level of existing spellcasting class, elemental seal (seal of earth), genie summoner Elemental seal (seal of fire), extra seal 1 +1 level of existing spellcasting class, elemental seal (seal of water) +1 level of existing spellcasting class, extra seal 2, unstoppable seal treating her genie binder level as her effective summoner level; her genie binder levels stack with any summoner levels she has for this purpose, but only for an eidolon with the genie subtype. If she selects spellcasting, she gains the benefits of her aligned spellcasting class feature (see below) at 3rd level, in addition to the other indicated levels."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "spells-per-day"
-print = "At the indicated levels, a genie binder gains new spells per day as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class. She does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if she is a spontaneous spellcaster), and an increased effective level of spellcasting. If a character had more than one spellcasting class before becoming a genie binder, she must decide to which class she adds the new level for the purposes of determining spells per day."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "genie-summoner"
-print = "At 2nd level, a genie binder adds several types of genie to the creatures she can summon using the indicated _summon monster_ spells: djinni (_summon monster V_), efreeti or shaitan (_summon monster VI_), or marid (_summon monster VII_). Each time she summons a genie in this way, she must expend 1 point from her binding pool, and summoned genies cannot cast _wish_."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "extra-seal"
-print = "At 3rd level, a geniebinder can maintain up to two elemental seals at a time. At 5th level, she can maintain up to three elemental seals."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "unstoppable-seal"
-print = "At 5th level, when placing an elemental seal on a genie, the genie binder can expend 1 point from her binding pool to increase the saving throw DC to resist the effect by 2."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "genie-eidolon-eidolon-subtype"
-print = '''
-Genies are elemental beings that take humanoid forms, and genie eidolons often vacillate between humble kowtowing and biting observations about the summoner's foibles that make the eidolon look superior.
-
-The following rules are designed for the unchained summoner—see _Pathfinder RPG Pathfinder Unchained_ for more details on this optional variant of the summoner class.'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "alignment"
-print = "Chaotic good, chaotic neutral, lawful evil, lawful neutral, or neutral."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "base-form"
-print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam))."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "base-evolutions"
-print = '''
-At 1st level, genie eidolons gain the 4-point [weapon training](ref/unchevolution/weapon-training) evolution as well as the [resistance](ref/unchevolution/resistance) evolution for any one energy type.
-
-At 4th level, genie eidolons gain the ability to grow in size twice per day as a full-round action. This grants them the [large](ref/unchevolution/large) evolution for 1 round per Hit Die they have, increases the size of their equipment for the duration, and does not stack with other size-changing effects. Genie eidolons who later purchase the large evolution lose this ability, but they add 1 point to their evolution pools.
-
-At 8th level, genie eidolons gain either the [flight](ref/unchevolution/flight) evolution (using magic) with a speed equal to their base speed; the [burrow](ref/unchevolution/burrow) evolution; or the [gills](ref/unchevolution/gills) evolution, plus the [swim](ref/unchevolution/swim) evolution twice, gaining a swim speed equal to their base speed + 20 feet.
-
-At 12th level, genie eidolons lose the resistance evolution gained at 1st level and instead gain the [immunity](ref/unchevolution/immunity) evolution to the selected energy type. They can also cast _[plane shift](ref/spell/plane-shift)_ as a [spell-like ability](ref/umr/spell-like-abilities) once per day (CL 12th), but only to transport willing targets to the Astral Plane, Elemental Planes, or Material Plane.
-
-At 16th level, once per day as a standard action, genie eidolons can cast _[cleanse](ref/spell/cleanse)_ or _[greater evolution surge](ref/spell/evolution-surge-greater)_ (CL 16th) on themselves as a [spell-like ability](ref/umr/spell-like-abilities), but only in response to their masters' spoken wish (such as "I wish you were stronger"). The master can make such a wish as a free action.
-
-At 20th level, genie eidolons gain the 20th-level base evolutions of an [elemental](ref/eidolon/elemental) eidolon of any one element.'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-balance"
-print = "Oracles are legendary for their association with otherworldly forces, including the four classical elements. While an oracle typically channels only a single element, occasionally one arises that acts as a vessel for all four elements in concert. Such oracles often draw upon the elemental oracle mystery."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-oracle-mystery"
-print = "Elemental oracles gain their powers from forces that balance or blend elements together."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "deities"
-print = "Elemental Lords, Gozreh, Nethys, Yamatsumi."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "class-skills"
-print = "An oracle with the elemental mystery adds Acrobatics, Climb, Stealth, and Swim to her list of class skills."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "bonus-spells"
-print = "_Endure elements_ (2nd), _resist energy_ (4th), _elemental aura_ (6th), _elemental body I_ (8th), _elemental body II_ (10th), _elemental body III_ (12th), _elemental body IV_ (14th), _create demiplane_ (16th), _elemental swarm_ (18th)."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "revelations"
-print = "An oracle with the elemental mystery can choose from the following revelations."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "dance-of-whirling-water"
-print = "You dance through the battlefield with all the grace and power of the waves, sweeping up enemies and tossing them away with the powers of air and water entwined. Whenever you succeed at an Acrobatics check to move through an enemy's square, you gain a competence bonus equal to half your oracle level (minimum +1) on trip combat maneuvers against that creature until the start of your next turn. At 11th level, you gain Whirlwind Attack as a bonus feat, and you can make bull rush combat maneuvers in place of any of the attacks granted by Whirlwind Attack; you cannot move with enemies bull rushed this way."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "desert-mirage"
-print = "Air and fire shroud you from your enemies' vision and superheat your strikes in combat. You can surround yourself with heated air as a swift action, gaining concealment (as per the _blur_ spell). At 7th level while you are using this ability, your melee attacks each deal an additional 2 points of fire damage. You can use this ability for 1 minute per oracle level per day; this duration does not need to be consecutive, but it must be spent in 1-minute increments. You must be at least 3rd level to select this revelation."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-aegis"
-print = '''
-When you take this revelation, choose one element: air, earth, fire, or water. You can conjure an enveloping, protective force made of this element that grants you a +4 armor bonus to AC (this manifests as a solid rush of air over your body, rocky plates covering your skin, and the like). At 7th level, and every 4 levels thereafter, this bonus increases by 2. You can use this armor for 1 hour per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-hour increments.
-
-At 13th level, you receive an additional boon depending on the element you chose. If you chose air, you gain a +2 bonus on Reflex saving throws. If you chose earth, you gain a +2 bonus to CMD. If you chose fire, you gain fire resistance 2 (this stacks with any other fire resistance you have). If you chose water, you gain a +4 bonus on Swim checks.'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-allies"
-print = '''
-The beings tied to the fundamental elements can hear your calls plainly when you seek aid from them. When casting _summon monster_ spells to summon elementals with the air, earth, fire, or water subtype, you can cast the spell as a standard action instead of a casting time of 1 round.
-
-You can use this ability a number of times per day equal to your oracle level. You must be at least 7th level to select this revelation.'''
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-channeling"
-print = "You can heal and harm elemental beings. You gain Elemental Channel (your choice of air, earth, fire, or water) as a bonus feat. You gain the cleric's channel energy ability, as a cleric of your oracle level, but only to use Elemental Channel. The DC for this effect is 10 + half your oracle level + your Charisma modifier. At 5th, 10th, and 15th level, you gain Elemental Channel with one of the remaining elemental subtypes as a bonus feat. You can take other feats to add to this ability, such as Improved Channeling, but not feats that alter this ability, such as Alignment Channel. This revelation's effects do not stack with levels in other classes that grant the channel energy ability."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-resistance"
-print = "The forces of the Elemental Planes envelop and inure your flesh against hostile energy. You gain resistance 2 to acid, cold, electricity, and fire (this stacks with any other resistance you have of that type). This resistance increases to 5 at 7th level, 10 at 11th level, and 20 at 17th level."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "flowing-step"
-print = "Fire's hunger and water's flow grant you swiftness and elegance, and you move with breathtaking purpose and grace. You can increase your base speed by 10 feet. At 7th level, while using this ability, you can use Acrobatics to move at full speed through threatened squares or other creatures' squares without increasing the DC by 10. At 11th level, while using this ability, you can walk on liquid as if using _water walk_, and you are immune to damage caused by proximity to (but not immersion in) lava, magma, and similarly heated stone. You can use this ability for 1 hour per day per oracle level. This duration does not need to be consecutive, but it must be spent in 1-hour increments. Oracles with the lame oracle curse cannot select this revelation."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "reforged-arms"
-print = "The forge's fire turns earthen ore into useful metal, and you can hone weapons in the same way. As a standard action, you can touch a metal or stone weapon and transform it into a masterwork equivalent if it is not already a masterwork or magical weapon. At 3rd level, you can also have the weapon act as if it were made of alchemical silver or cold iron (your choice when you activate this ability) for the purpose of bypassing damage reduction. At 7th level, 15th level, and 19th level, the weapon gains a cumulative +1 enhancement bonus, though this bonus does not stack with any enhancement bonus the weapon already has. At 11th level, you can have the weapon act as if it were made of adamantine rather than of alchemical silver or cold iron. This effect lasts for 1 minute per oracle level, and you can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "roiling-soil"
-print = "Combining your mastery of earth and water, you shape the battlefield in your favor, bending the terrain to benefit you and your allies and hinder any who might oppose you. The ground within 5 feet per 2 oracle levels you have shifts and rolls unpredictably; if you use this ability underwater, the surrounding waters churn. This area moves with you, and you and your allies are unaffected by the roiling terrain. Other creatures can move within the area at half speed with a successful DC 10 Acrobatics check. Failure means they stop moving for the round, while failure by 5 or more causes them to fall prone; if underwater, creatures gain the effects of being off-balance (_Pathfinder RPG Core Rulebook_ 433) instead of falling prone. This effect lasts a number of rounds equal to your oracle level, and you can use this ability a number of times per day equal to 3 + your Charisma modifier."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "sweeping-impact"
-print = "You can shake the earth and buffet foes with the roaring force of wind you draw from the Elemental Plane of Air. When performing a bull rush as part of a charge, if you push the target at least 5 feet, you can attempt a trip combat maneuver against that creature as a free action. You are not tripped if you fail this check by 10 or more. At 7th level, you can bull rush or trip creatures two size categories larger than you; for every 4 levels you gain beyond 7th, you can bull rush or trip creatures an additional size category larger."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "final-revelation"
-print = "Upon reaching 20th level, your body undergoes an internal elemental shift, and you become a living conduit of the Elemental Planes. Your external appearance remains the same, although you may take on certain cosmetic elemental traits (such as smoldering hair or pebble-like skin). You become immune to critical hits and precision damage such as from sneak attacks. You no longer need to breathe, eat, or sleep."
-
-[[entry]]
-id = "ref/eidolon/genie"
-anchor = "elemental-imbalance-oracle-curse"
-print = '''
-You wield an element's might, but you are vulnerable to its opposite. Choose air, earth, fire, or water. If you select air, you gain vulnerability to acid, cannot benefit from any acid resistance or immunity, and cannot cast spells with the acid or earth descriptors. If you select earth, you gain vulnerability to electricity, cannot benefit from any electricity resistance or immunity, and cannot cast spells with the air or electricity descriptors. If you select fire, you gain vulnerability to cold, cannot benefit from any cold resistance or immunity, and cannot cast spells with the cold or water descriptors. If you select water, you gain vulnerability to fire, cannot benefit from any fire resistance or immunity, and cannot cast spells with the fire descriptor.
-
-As you advance in level, add the following spells to your oracle spells known based on your chosen element. At 1st level, add _burning hands_ (fire), _grease_ (earth), _hydraulic push_ (water), or _shocking grasp_ (air) to your spells known. At 5th level, add _frigid touch_ (water), _glitterdust_ (earth), _levitate_ (air), or _scorching ray_ (fire) to your spells known. At 10th level, add _ball lightning_ (air), _calcific touch_ (earth), _ice storm_ (water), or _wall of fire_ (fire) to your spells known. At 15th level, add _chain lightning_ (air), _contagious flame_ (fire), _flesh to stone_ (earth), or _freezing sphere_ (water) to your spells known.'''
-
-[[entry]]
 id = "ref/emotionalfocus/desperation"
 anchor = "opening"
 print = "A phantom with this emotional focus died desperate and panicking—a victim of drowning, suffocation, or some other inexorable and traumatic death. The phantom relives its horrific demise over and over, futilely clawing at its foes to save itself and dragging them down with it. Desperation phantoms often hold power over water, though a phantom that died in a cave-in might display powers that are reminiscent of pressing rock instead. Desperation phantoms eschew coherent forms, usually appearing as a cloud of grasping hands and screaming faces. A blue-gray aura tends to surround these phantoms when they manifest."
@@ -998,3 +702,37 @@ print = "A rogue with this talent gains DR 2/adamantine. A rogue can select this
 id = "ref/talent/unbalancing-trick"
 anchor = "unbalancing-trick"
 print = "The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its benefits)."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "opening"
+print = '''
+Genies are elemental beings that take humanoid forms, and genie eidolons often vacillate between humble kowtowing and biting observations about the summoner's foibles that make the eidolon look superior.
+
+The following rules are designed for the unchained summoner—see _Pathfinder RPG Pathfinder Unchained_ for more details on this optional variant of the summoner class.'''
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "alignment"
+print = "Chaotic good, chaotic neutral, lawful evil, lawful neutral, or neutral."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam))."
+
+[[entry]]
+id = "ref/eidolon/genie"
+anchor = "base-evolutions"
+print = '''
+At 1st level, genie eidolons gain the 4-point [weapon training](ref/unchevolution/weapon-training) evolution as well as the [resistance](ref/unchevolution/resistance) evolution for any one energy type.
+
+At 4th level, genie eidolons gain the ability to grow in size twice per day as a full-round action. This grants them the [large](ref/unchevolution/large) evolution for 1 round per Hit Die they have, increases the size of their equipment for the duration, and does not stack with other size-changing effects. Genie eidolons who later purchase the large evolution lose this ability, but they add 1 point to their evolution pools.
+
+At 8th level, genie eidolons gain either the [flight](ref/unchevolution/flight) evolution (using magic) with a speed equal to their base speed; the [burrow](ref/unchevolution/burrow) evolution; or the [gills](ref/unchevolution/gills) evolution, plus the [swim](ref/unchevolution/swim) evolution twice, gaining a swim speed equal to their base speed + 20 feet.
+
+At 12th level, genie eidolons lose the resistance evolution gained at 1st level and instead gain the [immunity](ref/unchevolution/immunity) evolution to the selected energy type. They can also cast _[plane shift](ref/spell/plane-shift)_ as a [spell-like ability](ref/umr/spell-like-abilities) once per day (CL 12th), but only to transport willing targets to the Astral Plane, Elemental Planes, or Material Plane.
+
+At 16th level, once per day as a standard action, genie eidolons can cast _[cleanse](ref/spell/cleanse)_ or _[greater evolution surge](ref/spell/evolution-surge-greater)_ (CL 16th) on themselves as a [spell-like ability](ref/umr/spell-like-abilities), but only in response to their masters' spoken wish (such as "I wish you were stronger"). The master can make such a wish as a free action.
+
+At 20th level, genie eidolons gain the 20th-level base evolutions of an [elemental](ref/eidolon/elemental) eidolon of any one element.'''

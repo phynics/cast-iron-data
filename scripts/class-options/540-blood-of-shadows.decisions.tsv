@@ -10,3 +10,7 @@ ref/discipline/shadow	discipline-powers	print	Verified against the bounded shado
 ref/discipline/shadow	twilight-influence	print	Verified against the bounded shadow print scope, p. 17.
 ref/discipline/shadow	dark-defense	print	Verified against the bounded shadow print scope, p. 17.
 ref/discipline/shadow	adumbration	print	Verified against the bounded shadow print scope, p. 17.
+ref/eidolon/shadow	opening	print	Print has this first sentence and the import lacks it; it names the class variant and states no rule, so the import has nothing to compare.
+ref/eidolon/shadow	alignment	print	Printed text matches the import.
+ref/eidolon/shadow	base-form	print	Printed text matches the import.
+ref/eidolon/shadow	base-evolutions	print	Print's wording and order.

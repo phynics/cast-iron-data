@@ -86,46 +86,6 @@ anchor = "functions-as"
 print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
 
 [[entry]]
-id = "ref/aspect/peafowl"
-anchor = "opening"
-print = "Peafowl are popular ornamental birds due to their spectacular colors, and they are often symbols of royalty or the divine. A shifter using the alternate natural attacks rules on page 8 of _Pathfinder Player Companion: Wilderness Origins_ can select a bite (B, P, S) or tail slap (B) attack."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "minor-form"
-print = "You gain a +2 enhancement bonus to your Charisma score. At 8th level the bonus increases to +4, and at 15th level it increases to +6."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "major-form"
-print = "Your shape changes to that of a Small [peafowl](ref/monster/familiar-peafowl). While in this form you gain [low-light vision](ref/rule/low-light-vision), a fly speed of 40 feet (clumsy), two [talon attacks](ref/umr/natural-attacks) (1d3 damage), and a +4 racial bonus on Stealth checks. A peafowl can't use its fly speed to hover and must end any flying move action by landing or perching on a solid surface. A peafowl can perform a captivating dance targeting all creatures within a 15-foot cone. Each creature in the cone that can see your dance must succeed at a Will save (DC = 10 + half your shifter level + your Charisma modifier) or be [stunned](ref/misc/stunned) for 1 round. At 8th level, the stunned effect lasts for 2 rounds, and at 15th level the duration increases to 4 rounds. Whether or not it succeeds at the initial save, a creature cannot be affected by this ability again for 24 hours."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "vudrani-phrenic-amplifications"
-print = "Countless Vudrani temples and ashrams teach students physical and mental discipline as a path toward self-perfection. But some schools reserve the most exacting methods of self-improvement for psychics."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "mind-s-eye"
-print = "Some psychics train their visual and psychic senses, binding them together into a unified focus to better guide their ranged spells and place them with uncanny precision. While casting a spell that requires a ranged attack roll, the psychic can spend 2 points from her phrenic pool and gain a +4 insight bonus on the attack roll. The psychic can spend 1 additional point to ignore penalties from cover (but not total cover)."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "perfect-body"
-print = "Some practitioners of psychic techniques extend their training to improve their bodies as well as their minds. When the psychic casts a linked transmutation spell, she can spend 1 point from her phrenic pool to gain a +2 bonus on her next Reflex or Fortitude save."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "psychic-defense"
-print = "Reading small, invisible cues allows the psychic to take advantage of social circumstances and subtly influence her target. Casting a linked spell during a social encounter and spending 1 point from her phrenic pool allows the psychic to add a +4 bonus on her next Bluff, Diplomacy, Intimidate, or Sense Motive check."
-
-[[entry]]
-id = "ref/aspect/peafowl"
-anchor = "whisper-of-ancients"
-print = "The psychic can send her consciousness into the Astral Plane for a glimpse of synchronous information. While casting a linked divination spell, the psychic can spend 1 point from her phrenic pool to gain a +2 bonus on any associated skill check. She can spend 2 points from her phrenic pool to instead gain a +4 bonus."
-
-[[entry]]
 id = "ref/aspect/snapping-turtle"
 anchor = "opening"
 print = "Long-lived and resilient, turtles embody wisdom and endurance in many cultures. Those who take this aspect gain profound insight as well as remarkable resilience. A snapping turtle's alternate attack is bite (B, P, S)."
@@ -3645,3 +3605,23 @@ print = "The vigilante must have the [environmental weapon](ref/vigtalent/enviro
 id = "ref/vigtalent/tigers-claws"
 anchor = "tiger-s-claws"
 print = "The vigilante gains the ability to grow claws similar to a [shifter's](ref/class/shifter). These claws are [natural weapons](ref/umr/natural-attacks) that can be extended at will and deal 1d4 points of piercing and slashing damage (1d3 if the vigilante is Small). At 11th level, the damage increases to 1d6 (1d4 if Small)."
+
+[[entry]]
+id = "ref/aspect/peafowl"
+anchor = "opening"
+print = "Peafowl are popular ornamental birds due to their spectacular colors, and they are often symbols of royalty or the divine. A shifter using the alternate natural attacks rules on page 8 of _Pathfinder Player Companion: Wilderness Origins_ can select a bite (B, P, S) or tail slap (B) attack."
+
+[[entry]]
+id = "ref/aspect/peafowl"
+anchor = "minor-form"
+print = "You gain a +2 enhancement bonus to your Charisma score. At 8th level the bonus increases to +4, and at 15th level it increases to +6."
+
+[[entry]]
+id = "ref/aspect/peafowl"
+anchor = "major-form"
+print = "Your shape changes to that of a Small [peafowl](ref/monster/familiar-peafowl). While in this form you gain [low-light vision](ref/rule/low-light-vision), a fly speed of 40 feet (clumsy), two [talon attacks](ref/umr/natural-attacks) (1d3 damage), and a +4 racial bonus on Stealth checks. A peafowl can't use its fly speed to hover and must end any flying move action by landing or perching on a solid surface. A peafowl can perform a captivating dance targeting all creatures within a 15-foot cone. Each creature in the cone that can see your dance must succeed at a Will save (DC = 10 + half your shifter level + your Charisma modifier) or be [stunned](ref/misc/stunned) for 1 round. At 8th level, the stunned effect lasts for 2 rounds, and at 15th level the duration increases to 4 rounds. Whether or not it succeeds at the initial save, a creature cannot be affected by this ability again for 24 hours."
+
+[[entry]]
+id = "ref/aspect/peafowl"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."

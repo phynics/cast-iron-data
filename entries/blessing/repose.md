@@ -13,24 +13,24 @@ page = "67"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "gentle-rest-minor", level = 1 },
+  { anchor = "back-to-the-grave-major", level = 10 },
+]
 +++
 
-**Deities:** [Pharasma](ref/faith/pharasma)
+**Deities:** [Pharasma](ref/faith/pharasma).
 
-**Gentle Rest (minor)**
+## Gentle Rest (minor) {#gentle-rest-minor}
 
-**Gained:** At 1st Level
-
-**Ability:** You can fill a living creature with lethargy by hitting it with a melee touch attack,
+At 1st level, you can fill a living creature with lethargy by hitting it with a melee touch attack,
 causing it to become [staggered](ref/misc/staggered) for 1 round. If the target is already
 staggered, it falls asleep for 1 round instead. An undead creature that's touched is staggered for a
 number of rounds equal to your Wisdom modifier (minimum 1).
 
-**Back to the Grave (major)**
+## Back to the Grave (major) {#back-to-the-grave-major}
 
-**Gained:** At 10th Level
-
-**Ability:** When using [channel energy](ref/ability/channel-energy) to heal living creatures, you
-can take a **swift action** on that same turn to also deal damage to undead creatures (as your
-_channel energy_ ability). Undead take an amount of damage equal to half the amount healed, and can
-attempt the normal saving throw to halve this damage.
+At 10th level, when using [channel energy](ref/ability/channel-energy) to heal living creatures, you
+can take a swift action on that same turn to also deal damage to undead creatures (as your channel
+energy ability). Undead take an amount of damage equal to half the amount healed, and can attempt
+the normal saving throw to halve this damage.

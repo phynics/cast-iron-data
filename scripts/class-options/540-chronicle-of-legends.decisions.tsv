@@ -6,3 +6,5 @@ ref/slayertalent/reaping-stalker	reaping-stalker	print	Print p. 7 says “one si
 ref/slayertalent/swallow-reversal	swallow-reversal	print	Print p. 7 places this entry under Slayer Advanced Talents.
 ref/soctalent/morphic-mask	morphic-mask	print	Print p. 7 confirms the full vigilante-identity description and its talent eligibility wording.
 ref/vigtalent/steel-soldier	steel-soldier	print	Print p. 7 ends with the restriction that only an avenger vigilante can select this talent.
+ref/vigtalent/morphic-weaponry	morphic-weaponry	print	the same requirement. Link left out: The import repeats the rule of the oozemorph's morphic weaponry, which has its own entry; print only refers to it.
+ref/vigtalent/volatile-arrows	volatile-arrows	print	the same limit. The verb after "can" has no s. Link left out: The import repeats the rule of the alchemist's bomb, which has its own entry; print only refers to it.

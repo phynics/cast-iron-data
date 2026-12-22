@@ -10,3 +10,7 @@ ref/unchevolution/disease	disease	print	Compared p. 19 against the complete prin
 ref/unchevolution/intermediate-psychic-magic	intermediate-psychic-magic	print	Compared p. 19 against the complete printed 2-point evolution. Its Requirements sentence gives aberrant subtype, basic psychic magic evolution, Charisma 11, and summoner level 5th; the proposal preserves all of them.
 ref/unchevolution/superior-psychic-magic	superior-psychic-magic	print	Compared p. 19 against the complete printed 4-point evolution. Its Requirements sentence gives aberrant subtype, advanced psychic magic evolution, summoner level 11th, and Charisma 13; the proposal preserves all of them.
 ref/unchevolution/tentacle-mass	tentacle-mass	print	Compared p. 18 against the complete printed 1-point evolution. The proposal preserves the complete effect and the printed Requirements (aberrant subtype); the imported “eidolon” is redundant.
+ref/eidolon/aberrant	opening	print	Print has the paragraph; it states no number or rule, so the import has nothing to compare.
+ref/eidolon/aberrant	alignment	print	Printed text matches the import.
+ref/eidolon/aberrant	base-form	print	Printed text matches the import.
+ref/eidolon/aberrant	base-evolutions	print	Print's wording and order.

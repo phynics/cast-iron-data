@@ -13,26 +13,24 @@ page = "68"
 [fields]
 kind = "class_option"
 group = "warpriest-blessing"
+features = [
+  { anchor = "double-minor", level = 1 },
+  { anchor = "greater-invisibility-major", level = 10 },
+]
 +++
 
 **Deities:** [Asmodeus](ref/faith/asmodeus), [Calistria](ref/faith/calistria),
-[Lamashtu](ref/faith/lamashtu), [Norgorber](ref/faith/norgorber)
+[Lamashtu](ref/faith/lamashtu), [Norgorber](ref/faith/norgorber).
 
-**Double (minor)**
+## Double (minor) {#double-minor}
 
-**Gained:** At 1st Level
+At 1st level, as a move action you can create an illusory double of yourself. This double functions
+as a single _[mirror image](ref/spell/mirror-image)_, and lasts for a number of rounds equal to your
+warpriest level, or until the illusory duplicate is [dispelled](ref/spell/dispel-magic) or
+destroyed. You can have no more than one double at a time. The double created by this ability
+doesn't stack with the additional images from the _mirror image_ spell.
 
-**Ability:** As a **move action** you can create an illusory double of yourself. This double
-functions as a single [mirror image](ref/spell/mirror-image), and lasts for a number of rounds equal
-to your warpriest level, or until the illusory duplicate is [dispelled](ref/spell/dispel-magic) or
-destroyed.
+## Greater Invisibility (major) {#greater-invisibility-major}
 
-**Special:** You can have no more than one double at a time. The double created by this ability
-doesn't stack with the additional images from the mirror image spell.
-
-**Greater Invisibility (major)**
-
-**Gained:** At 10th Level
-
-**Ability:** As a **swift action** you can become invisible for 1 round (as
-[greater invisibility](ref/spell/invisibility-greater)).
+At 10th level, as a swift action you can become invisible for 1 round (as
+_[greater invisibility](ref/spell/invisibility-greater)_).

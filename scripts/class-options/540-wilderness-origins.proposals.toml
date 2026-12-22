@@ -151,24 +151,6 @@ anchor = "alternate-natural-attacks"
 print = "Bite (B, P, S)."
 
 [[entry]]
-id = "ref/aspect/octopus"
-anchor = "opening"
-print = "The octopus is a cunning hunter, able to contort its malleable body with ease."
-
-[[entry]]
-id = "ref/aspect/octopus"
-anchor = "minor-form"
-print = "You gain a +4 competence bonus on Escape Artist checks. It increases to +6 at 8th level and +8 at 15th level."
-
-[[entry]]
-id = "ref/aspect/octopus"
-anchor = "major-form"
-print = '''
-Your shape changes to that of an [octopus](ref/monster/octopus). While in this form, you gain the [aquatic](ref/subtype/aquatic) subtype, a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d3), a tentacles attack (no damage) with the [grab](ref/umr/grab) ability, and [Multiattack](ref/feat/multiattack) as a bonus feat. At 8th level, you gain the [jet](ref/umr/jet) ability (20o feet). At 15th level, you gain the ability to produce an ink cloud (see below) and deal an amount of bludgeoning damage with your tentacles attack equal to the damage dealt by your shifter claws.
-
-_Ink Cloud (Ex):_ While within water, you can emit a 10-foot-radius sphere of ink once per minute as a swift action. This ink provides [total concealment](ref/rule/concealment) and persists for 1 minute.'''
-
-[[entry]]
 id = "ref/aspect/scorpion"
 anchor = "opening"
 print = "The aspect of the scorpion invokes a hidden menace with a poisonous sting."
@@ -222,94 +204,6 @@ print = "_[Vermin Shape II](ref/spell/vermin-shape-2)_."
 id = "ref/aspect/spider"
 anchor = "alternate-natural-attacks"
 print = "Bite (B, P, S)."
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "opening"
-print = "Kami eidolons are spirits of nature bound to an unchained summoner (_Pathfinder RPG Pathfinder Unchained_ 25). They seek to protect their wards, but because of their summoner's bond, they have more flexibility choosing their wards than most of their kind."
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "alignment"
-print = "Any non-evil. Kami eidolons do not have an alignment subtype, instead having the [native](ref/subtype/native) subtype."
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "base-form"
-print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam))."
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "base-evolutions"
-print = '''
-At 1st level, a kami eidolon gains the [resistance](ref/unchevolution/resistance) (fire) evolution and the 4-point [weapon training](ref/unchevolution/weapon-training) evolution (proficiency in martial weapons).
-
-At 4th level, a kami eidolon gains acid resistance 10 and cold resistance 10.
-
-At 8th level, a kami eidolon can declare a ward once per day as a standard action. Its ward must be an object, a plant, or a creature with an Intelligence score of 2 or less, and the ward maintains the designation for 1 hour. So long as a kami eidolon is within 60 feet of its ward, it and its ward gain a +2 sacred bonus on saving throws.
-
-At 12th level, a kami eidolon gains the 4-point version of the [fast healing](ref/unchevolution/fast-healing) evolution and the merge with ward ability (as the [kami subtype](ref/subtype/kami) ability). A kami eidolon automatically emerges from its ward if they are merged when that object or creature ceases to be the eidolon's ward.
-
-At 16th level, kami eidolons are immune to bleed, mind-affecting, petrification, and polymorph effects.
-
-At 20th level, a kami eidolon increases the [fast healing](ref/umr/fast-healing) from its [fast healing](ref/umr/fast-healing) evolution by 2 points whenever it is within 30 feet of its ward; while the kami is merged with its ward, the ward gains the same amount of [fast healing](ref/umr/fast-healing).'''
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "ward-aspects"
-print = '''
-When a character in tune with nature comes upon an area that a kami could ward but that is lacking a guardian, she has the option of making that area her ward in a symbiotic relationship. Whenever a character with the animal focus (_Pathfinder RPG Advanced Class Guide_ 27) class feature is within 100 feet per class level of one of the wards listed below, she can use the associated ward aspect instead of one of the normal options for her animal focus class feature. Hunters can apply the benefits of a ward aspect to themselves, but not to their animal companions.
-
-If a character with the animal focus class feature spends 30 minutes meditating while within 10 feet per class level of the ward, she attunes herself to that ward. A character attuned to a ward can use the associated ward aspect while within 1 mile per class level. A character can be attuned to only one ward at a time, but depending on her surroundings, she could choose from among multiple wards. A character with the second animal focus class feature can still only use one ward aspect at a time, no matter how many aspects she has available to her.
-
-The following ward aspects are available to characters who meet the conditions described above.
-
-_Road:_ The creature gains a +10-foot enhancement bonus to its base speed while running, charging, or withdrawing. This bonus increases to +20 feet at 8th level and +30 feet at 15th level.
-
-_Shrine:_ The creature gains a +2 enhancement bonus to Wisdom. This bonus increases to +4 at 8th level and +6 at 15th level.
-
-_Tree:_ The creature gains a +4 competence bonus on saving throws against death effects and effects that deal negative energy damage. This bonus increases to +6 at 8th level and +8 at 15th level.
-
-_Waymarker:_ The creature gains a +4 competence bonus on attack rolls with improvised weapons. This bonus increases to +6 at 8th level and +8 at 15th level.
-
-_Well:_ The creature gains a +2 shield bonus to AC. This bonus increases to +4 at 8th level and +6 at 15th level.'''
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "ward-spiritualist-spiritualist-archetype"
-print = "While many spiritualists are bound to a departed spirit, a condition more likely to be the result of chance or tragedy than a career choice, there are some individuals who seek out this life. A ward spiritualist ventures into the wilderness and petitions a kami to help her in her travels, either taking an existing ward with her or becoming the kami's new ward."
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "kami-phantom"
-print = '''
-The ward spiritualist's phantom is less powerful than most, but it has an innate connection to its ward. The ward spiritualist's phantom is a kami phantom, functioning as normal for a phantom, except that its base attack bonus is equal to three-quarters its Hit Dice (as a rogue) and its Hit Dice are d8s instead of d10s. Additionally, a kami phantom cannot manifest as incorporeal, only ectoplasmic.
-
-This alters phantom.'''
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "ward-implement"
-print = '''
-The ward spiritualist gains a single implement school of her choice, as an occultist (_Pathfinder RPG Occult Adventures_ 46), along with its resonant focus power and base focus power. The ward spiritualist does not gain additional spells from her ward implement, and it always starts each day with mental focus invested equal to half her class level (minimum 1).
-
-When she gains her ward implement, the ward spiritualist must choose either to have a physical implement or to be the implement herself. If she chooses to have a physical implement, her spiritualist spells include it as a focus component, and she can change what item is her implement when she regains her spells at the start of each day. Her implement must be an item that can be held in one hand, and it cannot be a manufactured weapon. If the ward spiritualist chooses to be her own ward implement, her spiritualist spells always have a somatic component in addition to their other components; this component does not become an emotion component.
-
-She can remove the focus or somatic component of her spells, but this requires a concentration check with a DC equal to 15 + twice the spell level, which is increased for a thought component as normal.
-
-She gains a focus power for her implement school at 2nd level, and again at 6th level and 12th level. She must meet the prerequisites of these focus powers, treating her spiritualist level as her occultist level for focus power prerequisites. She also treats her spiritualist level as her occultist level for feat prerequisites.
-
-This alters spellcasting and replaces bonded senses, phantom recall, and greater spiritual interference.'''
-
-[[entry]]
-id = "ref/eidolon/kami"
-anchor = "merged-manifestation"
-print = '''
-At 3rd level, the ward spiritualist learns how to merge her kami phantom with her ward implement. This functions as bonded manifestation, except that she does not choose ectoplasmic or incorporeal. Instead, she gains different benefits depending on whether she has a physical implement or is her own implement.
-
-If she has a physical implement, when using her merged manifestation, her implement functions as a one-handed improvised weapon of appropriate size, and she does not take the usual penalties associated with wielding an improvised weapon. Additionally, it is considered to have a +1 enhancement bonus for the duration of the merged manifestation. This enhancement bonus increases by 1 at 8th level, and again at 13th level and 18th level. At 8th level, and again at 18th level, it deals damage as a weapon one size category larger. At 13th level, her implement also gains the benefits of _spirit-bound blade_ (_Pathfinder RPG Occult Adventures_ 186) for the duration of the merged manifestation.
-
-If she is her own implement, when using her merged manifestation, she gains the unarmed strike class feature as a 1st level unchained monk (_Pathfinder RPG Pathfinder Unchained_ 14). At 8th level, her unarmed strike damage is that of a 4th-level unchained monk, and she gains flurry of blows as a 1st-level unchained monk. At 13th level, her unarmed damage is that of an 8th-level unchained monk, and her unarmed strikes gain the benefits of _spirit-bound blade_ for the duration of the merged manifestation. At 18th level, her unarmed damage is that of a 12th level unchained monk, and she can use flurry of blows as an 11th-level unchained monk.'''
 
 [[entry]]
 id = "ref/exploit/feral-shifting"
@@ -510,3 +404,62 @@ print = "The shaman can cast a harmless spell with a range of touch on a member 
 id = "ref/shamanspirit/tribe"
 anchor = "sec-manifestation"
 print = "Upon reaching 20th level, the shaman embodies the strength and unity of her tribe. She gains a bonus on all of her saving throws equal to her Charisma modifier and becomes immune to [compulsion](ref/spelldef/compulsion) spells and [spell-like abilities](ref/umr/spell-like-abilities). Once per day as a standard action, she can attempt to revive a creature connected to her by her tribal bond ability who has died within 1 round as _[breath of life](ref/spell/breath-of-life)_, except that the spell can be cast at any range as long as the target is on the same plane, and the target regains a number of hit points equal to 10 × the shaman's level (maximum 200)."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "opening"
+print = "The octopus is a cunning hunter, able to contort its malleable body with ease."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "minor-form"
+print = "You gain a +4 competence bonus on Escape Artist checks. It increases to +6 at 8th level and +8 at 15th level."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "major-form"
+print = '''
+Your shape changes to that of an [octopus](ref/monster/octopus). While in this form, you gain the [aquatic](ref/subtype/aquatic) subtype, a swim speed of 30 feet, [low-light vision](ref/rule/low-light-vision), a [bite attack](ref/umr/natural-attacks) (1d3), a tentacles attack (no damage) with the [grab](ref/umr/grab) ability, and [Multiattack](ref/feat/multiattack) as a bonus feat. At 8th level, you gain the [jet](ref/umr/jet) ability (200 feet). At 15th level, you gain the ability to produce an ink cloud (see below) and deal an amount of bludgeoning damage with your tentacles attack equal to the damage dealt by your shifter claws.
+
+_Ink Cloud (Ex):_ While within water, you can emit a 10-foot-radius sphere of ink once per minute as a swift action. This ink provides [total concealment](ref/rule/concealment) and persists for 1 minute.'''
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "functions-as"
+print = "_[Beast Shape II](ref/spell/beast-shape-2)_."
+
+[[entry]]
+id = "ref/aspect/octopus"
+anchor = "alternate-natural-attacks"
+print = "Bite (B, P, S), tentacle (B)."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "opening"
+print = "[Kami](ref/family/kami) eidolons are spirits of nature bound to an unchained summoner (_Pathfinder RPG Pathfinder Unchained_ 25). They seek to protect their wards, but because of their summoner's bond, they have more flexibility choosing their wards than most of their kind."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "alignment"
+print = "Any non-evil. Kami eidolons do not have an alignment subtype, instead having the [native](ref/subtype/native) subtype."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "base-form"
+print = "Biped ([limbs](ref/unchevolution/limbs) \\[arms\\], limbs \\[legs\\], [slam](ref/unchevolution/slam))."
+
+[[entry]]
+id = "ref/eidolon/kami"
+anchor = "base-evolutions"
+print = '''
+At 1st level, a kami eidolon gains the [resistance](ref/unchevolution/resistance) (fire) evolution and the 4-point [weapon training](ref/unchevolution/weapon-training) evolution (proficiency in martial weapons).
+
+At 4th level, a kami eidolon gains acid resistance 10 and cold resistance 10.
+
+At 8th level, a kami eidolon can declare a ward once per day as a standard action. Its ward must be an object, a plant, or a creature with an Intelligence score of 2 or less, and the ward maintains the designation for 1 hour. So long as a kami eidolon is within 60 feet of its ward, it and its ward gain a +2 sacred bonus on saving throws.
+
+At 12th level, a kami eidolon gains the 4-point version of the [fast healing](ref/unchevolution/fast-healing) evolution and the merge with ward ability (as the [kami subtype](ref/subtype/kami) ability; _Bestiary 3_ 306). A kami eidolon automatically emerges from its ward if they are merged when that object or creature ceases to be the eidolon's ward.
+
+At 16th level, kami eidolons are immune to bleed, mind-affecting, petrification, and polymorph effects.
+
+At 20th level, a kami eidolon increases the [fast healing](ref/umr/fast-healing) from its [fast healing](ref/umr/fast-healing) evolution by 2 points whenever it is within 30 feet of its ward; while the kami is merged with its ward, the ward gains the same amount of [fast healing](ref/umr/fast-healing).'''

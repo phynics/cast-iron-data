@@ -66,123 +66,6 @@ anchor = "redirect-force"
 print = "If the ninja has a feat that allows her to attempt a combat maneuver without provoking attacks of opportunity, she can choose to provoke them anyway when she performs that maneuver. If she does so and takes damage from the attack of opportunity, the ninja adds the damage as a bonus on her attack roll instead of as a penalty."
 
 [[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "opening"
-print = "Members of this cavalier order serve the cause of legal integrity. Many order of the scales cavaliers track and apprehend fleeing lawbreakers so that these vagrants may answer for their crimes and make good on their debts. They often serve as judges or stakeholders, and work to ensure that wherever a bargain is made-whether it is monetary, a life debt, or an oath to be upheld-both ends make good on their promises."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "edicts"
-print = "The cavalier must fulfill all binding agreements he makes with others. If a bargain becomes impossible to fulfill, he must satisfactorily compensate all aggrieved or adversely affected parties involved in the bargain. When serving as a judge or arbiter, the cavalier must make fair, impartial judgments, and if unable to do so, must recuse himself at the earliest possibility. If authorized to enforce an agreement, the cavalier must wholeheartedly strive to accomplish this, remaining unswayed by threats, bribery, and other deterrents."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "challenge"
-print = "Whenever an order of the scales cavalier issues a challenge, he receives a +1 morale bonus on combat maneuvers and attacks of opportunity made against the target of his challenge. This bonus increases by 1 for every 4 levels the cavalier possesses."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "skills"
-print = "An order of the scales cavalier adds [Knowledge (local)](ref/skill/knowledge-local) (Int) and [Linguistics](ref/skill/linguistics) (Int) to his list of class skills. He gains a bonus equal to [half](ref/misc/fractions-and-rounding) his level (minimum +1) on [Sense Motive](ref/skill/sense-motive) checks to determine whether someone bluffing and to determine whether a creature's behavior is being influenced by an enchantment."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "order-abilities"
-print = "A cavalier belonging to the order of the scales gains the following abilities as he increases in level."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "mobile-wall"
-print = "At 2nd level, the cavalier receives [Step Up](ref/feat/step-up) as a bonus feat. He can use this feat while mounted by succeeding at a DC 15 [Ride](ref/skill/ride) check, directing his mount to move rather than himself. The cavalier gains a +1 bonus to his CMD against attempts to tumble through squares he threatens. At 6th level, and every 4 levels thereafter, this bonus increases by an additional +1."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "seek-retribution"
-print = "At 8th level, once per day after receiving a request for aid from a legal authority or an aggrieved party regarding the breaking of an oath, whenever the cavalier encounters the oath-breaking creature, he can choose to vehemently exact retribution. As a swift action, the cavalier can grant himself a competence bonus equal to his Charisma modifier on all attack rolls, weapon damage rolls, and opposed checks against the oath-breaking creature. These bonuses last for 1 round per level."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "sworn-oathkeeper"
-print = "At 15th level, the cavalier can formally witness an oath or agreement between two creatures. If either creature breaks or reneges on the agreement and the cavalier becomes aware of this, he gains the bonuses from his seek retribution ability against that creature at all times. This ability ends when the creature fulfills the conditions of the oath or receives just punishment for breaking the oath. The maximum number of witnessed oaths cavalier can have active at a time is equal to his Charisma modifier (minimum 1)."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "r-age-powers"
-print = "A neutral barbarian may rage in hopes ofinspiring change, for the hedonistic thrill ofit, or simply because such anger is all she has ever known. The following new rage powers are well suited for neutral barbarians."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "impellin9-disarm"
-print = "Once per rage, the barbarian can make a disarm attempt against a target in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the barbarian sends the target's weapon flying-either straight at the target, or spinning away to strike another foe up to 20 feet away. This ranged attack counts as throwing a weapon that isn't designed to be thrown (Pathfinder RPG Core Rulebook 141), even if the weapon disarmed is a thrown weapon. The barbarian makes a ranged attack, which doesn't provoke attacks of opportunity, at either the target of his disarm maneuver or another creature within 20 feet. If the barbarian is aiming for the disarmed creature, the foe doesn't count as being in melee for determining any penalty on the ranged attack from throwing a ranged weapon into melee. If the ranged attack hits, the disarmed weapon deals damage as if the barbarian had thrown it. The barbarian can choose to aim the disarmed weapon at a square rather than at a foe. A barbarian must be at least 4th level to select this rage power."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "sava9e-dirty-trick"
-print = '''
-Once per round while raging, the barbarian can attempt a dirty trick combat maneuver (Pathfinder RPG Advanced Player's Guide 320) in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the target takes an amount of damage equal to the barbarian's Strength modifier and must succeed at a Fortitude save (DC 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or take an additional penalty from the dirty trick based on the type of dirty trick performed and the following table. Initial Penalty Additional Penalty B l 1 n d e d Sta g g e re d Dazzled Dazed Deafe n e d Sta g g e re d Enta n g l e d A n c h 0 re d 1 n p l a ce a n d u n a b l e to m ove f r 0 m t h a t s q u a re S 1 c ke n e d N a useated On a failed Fortitude save, the opponent takes this additional penalty on top of the dirty trick's original effect. The additional penalty lasts for 1 round (though the initial penalty lasts as long as normal), and can be removed with a move action. The initial effect cannot be removed via mundane means until the additional penalty is removed (though magical effects like remove blindness/deafness work). Removing the initial effect also removes the additional penalty. If the target is immune to the initial penalty, then it is unaffected by the additional penalty.
-
-For example, a barbarian using this rage power attempts a dirty trick combat maneuver against her opponent to blind him. She succeeds and her opponent fails his MERCENARY'S CREED Mercenaries a re a l most a l ways neutra l - a l 1 g ned, s 1 nce their f 1 g h t-for-pay l ifestyl e u s u a l l y req u 1 res some l evel of moral fl exi b 1 l ity. This holds espec 1 a l l y true for merce n a ries w h 0 accept a w 1 d e variety of jobs from m u l t 1 p l e e m p l oyers. 1 n order to m a ke sense of t h e 1 r v e n a l, b l ood-soake d w 0 r l d, m a n y lawful n e u tral, n e u t ra l, a n d even chaotic neutral m e rcena ries a d 0 pt a perso n a l creed 0 r c 0 d e by w h 1 c h t h e y a b 1 d e . T h e fo l l ow 1 n g ten ets a re some of the most freq uently a d 0 pted aspects of a merce n a ry's pers 0 n a l cre e d .
-
-Getting Paid 1 s Winning: Fight hard to w 1 n . The victors seize the spoi ls, and it's much h a rder to extract payment from a defeated or dead employer. Some battles cannot be won, so retreat 0 r even su rrender s h 0 u l d not be discounted a s viable options. If captu red, give your parole and seek another contra ct-after a l l, it 1 s better to be a meagerly paid soldier than a prisoner of war earning noth 1 n g .
-
-Respect t h e Contract: Once y 0 u accept a contra ct, you d 0 the work. 1 f the situation c h a n g e s d ra m atica l l y f r 0 m what w a s n e g otiated 0 r circumsta n ces a r 1 s e t h a t g 0 a g a 1 n s t your other p r 1 n c 1 p les, you can l eave t h e contract by ret u r n 1 n g a n y payment along with a n e x p l a n a t 1 0 n .
-
-Tu r n 0 n yo u r e m p l oyers 0 n l y if they a t t e m p t to d eceive 0 r betray you. It may be tem pting to ta ke a conf l 1 c t 1 n g contract f r 0 m a n 0 p p 0 s 1 n g s 1 d e if it p a y s better t h a n your original j 0 b, but a n a ccepted contract should be respected until co m p l et 1 0 n, s 1 n ce few prospective e m p l oyers wo u l d h 1 re a known tu rncoat. C h a n g 1 n g e m p l oyers between contracts, however, 1 s perfectly rea s 0 n a b l e, even if t h 1 s means you e n d u p f 1 g h t 1 n g 0 n both sides of a co nflict.'''
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "uphold-your-reputation"
-print = '''
-Yo u r worth a s a s 0 l d 1 e r-a n d what potential e m p l oyers w 1 l l pay-rests f 1 r m l y 0 n yo u r reputati 0 n . D e f e n d yo u r re putation a n d h 0 n 0 r a g a 1 n s t a n y w h 0 a t t e m p t to s l a n d e r yo u . Treat 1 n g worthy e n e m 1 e s with respect 1 m p roves yo u r reputation, a n d re m e m b e r t h a t 0 n e d a y y 0 u m a y n e e d t 0 f 1 g h t a l 0 n g s 1 d e t h e m . D 1 s re p u ta b l e actions s u c h a s d e m a n d 1 n g extra payment j ust before (0 r even d u ri n g) a battle, betrayi n g a n e m p l oyer, 0 r, w 0 r s t of a l l, fa 1 l 1 n g to co m p l ete a contract may pay off 1 n t h e short term, but t h e resu l t 1 n g d a m a g e to your re putation co u l d negatively affect yo u r future p rospects. Fortitude save, so he becomes staggered as well as blinded. Regardless of whether he had succeeded at his saving throw, the opponent still takes an amount of damage from the barbarian's combat maneuver equal to the barbarian's Strength modifier (unless he has damage reduction or would otherwise be able to prevent this damage). Likewise, if her opponent were immune to blinding effects, he would not suffer from the blindness or the staggering effect, regardless of his saving throw.
-
-This power can only be used once per opponent per rage. A barbarian must be at least 6th level to select this rage power. For some, neutrality isn't a matter of moral impartiality or philosophical stoicism-it's strictly a means of survival, a way oflife that's forced upon one. In harsh and unforgiving regions like the frostbitten Realm of the Mammoth Lords or the sweltering Mwangi Expanse, every day is yet another fight against the odds, a struggle to subsist in a place where mere hesitation over morality or ethics can mean the difference between life and death.'''
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "surv1vor-coru10-archet-ype"
-print = "The survivor embodies the neutral aspect of the natural world and eschews druidic magic in favor of more pragmatic and worldly survival methods."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "class-skills"
-print = "A survivor adds Stealth to her list of class skills."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "weapon-proficiencies"
-print = "In addition to the normal druid weapon proficiencies, a survivor is proficient with the shortbow and longbow."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "diminished-spellcasting"
-print = "A survivor's number of spells per day for each spell level is one less than normal (for example, a 4th-level survivor can cast three cantrips, two 2nd-level spells, and one 1st-level spell per day). If this reduces the number of spells for a level to 0, she gains only the bonus spells for that level she would be entitled to based on her Wisdom score."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "nature-bond"
-print = "At 1st level, a survivor must select an animal companion as her nature bond."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "element-of-surprise"
-print = '''
-At 4th level, if a survivor makes a successful attack during a surprise round against a target that is unaware of her, her victim takes a penalty on its initiative check during the following round equal to half the damage dealt by the survivor's attack (minimum 0, maximum equal to the survivor's class level).
-
-This cannot reduce an initiative result below 1.
-
-This ability replaces resist nature's lure.'''
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "trap"
-print = "At 4th level, a survivor learns how to create a snare trap (Pathfinder RPG Ultimate Magic 65) and one other ranger trap of her choice (see page 25 or _Ultimate Magic_ 64). At 6th level and every 2 levels thereafter, she learns another trap. The survivor can use these traps a total number of times per day equal to 1/2 her druid level + her Wisdom modifier. Once a trap is learned, it can't be unlearned and replaced with a different type of trap. The survivor cannot select an individual trap more than once. This ability replaces wild shape."
-
-[[entry]]
-id = "ref/order/order-of-the-scales"
-anchor = "launch-trap"
-print = "At 9th level, a survivor can affix a magical ranger trap to an arrow or thrown weapon, allowing her to set the trap remotely or use it as a direct attack. Attaching the trap to the projectile is part of the full-round action of creating a new trap. The trapped projectile is fired or thrown in the normal manner. If the projectile is fired at a square, the trap is treated as if the survivor had set the trap in that square, except the DC is 5 lower than normal. If the projectile is fired at a creature, the target takes damage from the ranged weapon and is treated as if it had triggered the trap (saving throw applies, if any). The attack has a"
-
-[[entry]]
 id = "ref/ragepower/impelling-disarm"
 anchor = "impelling-disarm"
 print = "Once per rage, the barbarian can make a [disarm](ref/rule/disarm) attempt against a target in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the barbarian sends the target's weapon flying—either straight at the target, or spinning away to strike another foe up to 20 feet away. This ranged attack counts as [throwing a weapon that isn't designed to be thrown](ref/rule/weapons), even if the weapon disarmed is a thrown weapon. The barbarian makes a ranged attack, which doesn't provoke attacks of opportunity, at either the target of his disarm maneuver or another creature within 20 feet. If the barbarian is aiming for the disarmed creature, the foe doesn't count as being in melee for determining any penalty on the ranged attack from throwing a ranged weapon into melee. If the ranged attack hits, the disarmed weapon deals damage as if the barbarian had thrown it. The barbarian can choose to aim the disarmed weapon at a square rather than at a foe. A barbarian must be at least 4th level to select this rage power."
@@ -465,3 +348,43 @@ print = '''
 Yo u r worth a s a s 0 l d 1 e r-a n d what potential e m p l oyers w 1 l l pay-rests f 1 r m l y 0 n yo u r reputati 0 n . D e f e n d yo u r re putation a n d h 0 n 0 r a g a 1 n s t a n y w h 0 a t t e m p t to s l a n d e r yo u . Treat 1 n g worthy e n e m 1 e s with respect 1 m p roves yo u r reputation, a n d re m e m b e r t h a t 0 n e d a y y 0 u m a y n e e d t 0 f 1 g h t a l 0 n g s 1 d e t h e m . D 1 s re p u ta b l e actions s u c h a s d e m a n d 1 n g extra payment j ust before (0 r even d u ri n g) a battle, betrayi n g a n e m p l oyer, 0 r, w 0 r s t of a l l, fa 1 l 1 n g to co m p l ete a contract may pay off 1 n t h e short term, but t h e resu l t 1 n g d a m a g e to your re putation co u l d negatively affect yo u r future p rospects. Fortitude save, so he becomes staggered as well as blinded. Regardless of whether he had succeeded at his saving throw, the opponent still takes an amount of damage from the barbarian's combat maneuver equal to the barbarian's Strength modifier (unless he has damage reduction or would otherwise be able to prevent this damage). Likewise, if her opponent were immune to blinding effects, he would not suffer from the blindness or the staggering effect, regardless of his saving throw.
 
 This power can only be used once per opponent per rage. A barbarian must be at least 6th level to select this rage power.'''
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "opening"
+print = "Members of this cavalier order serve the cause of legal integrity. Many order of the scales cavaliers track and apprehend fleeing lawbreakers so that these vagrants may answer for their crimes and make good on their debts. They often serve as judges or stakeholders, and work to ensure that wherever a bargain is made—whether it is monetary, a life debt, or an oath to be upheld—both ends make good on their promises."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "edicts"
+print = "The cavalier must fulfill all binding agreements he makes with others. If a bargain becomes impossible to fulfill, he must satisfactorily compensate all aggrieved or adversely affected parties involved in the bargain. When serving as a judge or arbiter, the cavalier must make fair, impartial judgments, and if unable to do so, must recuse himself at the earliest possibility. If authorized to enforce an agreement, the cavalier must wholeheartedly strive to accomplish this, remaining unswayed by threats, bribery, and other deterrents."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "challenge"
+print = "Whenever an order of the scales cavalier issues a challenge, he receives a +1 morale bonus on combat maneuvers and attacks of opportunity made against the target of his challenge. This bonus increases by 1 for every 4 levels the cavalier possesses."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "skills"
+print = "An order of the scales cavalier adds [Knowledge (local)](ref/skill/knowledge-local) (Int) and [Linguistics](ref/skill/linguistics) (Int) to his list of class skills. He gains a bonus equal to [half](ref/misc/fractions-and-rounding) his level (minimum +1) on [Sense Motive](ref/skill/sense-motive) checks to determine whether someone is bluffing and to determine whether a creature's behavior is being influenced by an enchantment."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "order-abilities"
+print = "A cavalier belonging to the order of the scales gains the following abilities as he increases in level."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "mobile-wall"
+print = "At 2nd level, the cavalier receives [Step Up](ref/feat/step-up) as a bonus feat. He can use this feat while mounted by succeeding at a DC 15 [Ride](ref/skill/ride) check, directing his mount to move rather than himself. The cavalier gains a +1 bonus to his CMD against attempts to tumble through squares he threatens. At 6th level, and every 4 levels thereafter, this bonus increases by an additional +1."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "seek-retribution"
+print = "At 8th level, once per day after receiving a request for aid from a legal authority or an aggrieved party regarding the breaking of an oath, whenever the cavalier encounters the oath-breaking creature, he can choose to vehemently exact retribution. As a swift action, the cavalier can grant himself a competence bonus equal to his Charisma modifier on all attack rolls, weapon damage rolls, and opposed checks against the oath-breaking creature. These bonuses last for 1 round per level."
+
+[[entry]]
+id = "ref/order/order-of-the-scales"
+anchor = "sworn-oathkeeper"
+print = "At 15th level, the cavalier can formally witness an oath or agreement between two creatures. If either creature breaks or reneges on the agreement and the cavalier becomes aware of this, he gains the bonuses from his seek retribution ability against that creature at all times. This ability ends when the creature fulfills the conditions of the oath or receives just punishment for breaking the oath. The maximum number of witnessed oaths a cavalier can have active at a time is equal to his Charisma modifier (minimum 1)."
