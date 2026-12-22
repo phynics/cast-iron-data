@@ -15,7 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Nightblindness**
-
-**Info:** The [darkvision](ref/rule/darkvision) range of the \*hypnotic stare'\*s target decreases
-by 10 feet.
+The [darkvision](ref/rule/darkvision) range of the \*hypnotic stare'\*s target decreases by 10 feet.

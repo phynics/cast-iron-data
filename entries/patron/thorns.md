@@ -18,24 +18,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Thorns**
-
-**Info:** The Thorns patron grants the following spells at the listed witch levels.
-
-**Spells:** Thorn javelin (2nd)
-
-**Spells:** Wrath (4th)
-
-**Spells:** Thorny entanglement (6th)
-
-**Spells:** Thorn body (8th)
-
-**Spells:** Wall of thorns (10th)
-
-**Spells:** Blade barrier (12th)
-
-**Spells:** Repulsion (14th)
-
-**Spells:** Mage's sword (16th)
-
-**Spells:** Wooden phalanx (18th)
+2nd—_[thorn javelin](ref/spell/thorn-javelin)_, 4th—_[wrath](ref/spell/wrath)_,
+6th—_[thorny entanglement](ref/spell/thorny-entanglement)_,
+8th—_[thorn body](ref/spell/thorn-body)_, 10th—_[wall of thorns](ref/spell/wall-of-thorns)_,
+12th—_[blade barrier](ref/spell/blade-barrier)_, 14th—_[repulsion](ref/spell/repulsion)_,
+16th—_[mage's sword](ref/spell/mages-sword)_, 18th—_[wooden phalanx](ref/spell/wooden-phalanx)_.

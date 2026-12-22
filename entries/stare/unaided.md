@@ -15,7 +15,5 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Unaided**
-
-**Info:** The target of the _hypnotic stare_ is not able to grant or receive
-[flanking](ref/rule/flanking) bonuses.
+The target of the _hypnotic stare_ is not able to grant or receive [flanking](ref/rule/flanking)
+bonuses.

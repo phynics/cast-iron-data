@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Occult**
-
-**Info:** The Occult patron grants the following spells at the listed witch levels.
-
-**Spells:** Detect undead (2nd)
-
-**Spells:** Command undead (4th)
-
-**Spells:** Twilight knife (6th)
-
-**Spells:** Black tentacles (8th)
-
-**Spells:** Snake staff (10th)
-
-**Spells:** Create undead (12th)
-
-**Spells:** Waves of exhaustion (14th)
-
-**Spells:** Trap the soul (16th)
-
-**Spells:** Gate (18th)
+2nd—_[detect undead](ref/spell/detect-undead)_, 4th—_[command undead](ref/spell/command-undead)_,
+6th—_[twilight knife](ref/spell/twilight-knife)_,
+8th—_[black tentacles](ref/spell/black-tentacles)_, 10th—_[snake staff](ref/spell/snake-staff)_,
+12th—_[create undead](ref/spell/create-undead)_,
+14th—_[waves of exhaustion](ref/spell/waves-of-exhaustion)_,
+16th—_[trap the soul](ref/spell/trap-the-soul)_, 18th—_[gate](ref/spell/gate)_.

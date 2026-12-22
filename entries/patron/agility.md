@@ -15,24 +15,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Agility**
-
-**Info:** The Agility patron grants the following spells at the listed witch levels.
-
-**Spells:** Jump (2nd)
-
-**Spells:** Cat's grace (4th)
-
-**Spells:** Haste (6th)
-
-**Spells:** Freedom of movement (8th)
-
-**Spells:** Polymorph (10th)
-
-**Spells:** Mass cat's grace (12th)
-
-**Spells:** Ethereal jaunt (14th)
-
-**Spells:** Animal shapes (16th)
-
-**Spells:** Shapechange (18th)
+2nd—_[jump](ref/spell/jump)_, 4th—_[cat's grace](ref/spell/cats-grace)_,
+6th—_[haste](ref/spell/haste)_, 8th—_[freedom of movement](ref/spell/freedom-of-movement)_,
+10th—_[polymorph](ref/spell/polymorph)_, 12th—_[mass cat's grace](ref/spell/cats-grace-mass)_,
+14th—_[ethereal jaunt](ref/spell/ethereal-jaunt)_, 16th—_[animal shapes](ref/spell/animal-shapes)_,
+18th—_[shapechange](ref/spell/shapechange)_.

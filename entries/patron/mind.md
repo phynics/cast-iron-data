@@ -15,24 +15,11 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Mind**
-
-**Info:** The Mind patron grants the following spells at the listed witch levels.
-
-**Spells:** Mindlink (2nd)
-
-**Spells:** Mental block (4th)
-
-**Spells:** Mindscape door (6th)
-
-**Spells:** Create mindscape (8th)
-
-**Spells:** Psychic asylum (10th)
-
-**Spells:** Greater create mindscape (12th)
-
-**Spells:** Psychic surgery (14th)
-
-**Spells:** Moment of prescience (16th)
-
-**Spells:** Microcosm (18th)
+2nd—_[mindlink](ref/spell/mindlink)_, 4th—_[mental block](ref/spell/mental-block)_,
+6th—_[mindscape door](ref/spell/mindscape-door)_,
+8th—_[create mindscape](ref/spell/create-mindscape)_,
+10th—_[psychic asylum](ref/spell/psychic-asylum)_,
+12th—_[greater create mindscape](ref/spell/create-mindscape-greater)_,
+14th—_[psychic surgery](ref/spell/psychic-surgery)_,
+16th—_[moment of prescience](ref/spell/moment-of-prescience)_,
+18th—_[microcosm](ref/spell/microcosm)_.

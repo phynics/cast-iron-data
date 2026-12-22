@@ -7,6 +7,9 @@ provenance = [
   { dataset = "pathfinder-data-1-e", record = "transformation", path = "json/class_ability_patrons.json" },
 ]
 [[sources]]
+publication = "advanced-players-guide"
+page = "70"
+[[sources]]
 publication = "arcane-anthology"
 page = "23"
 
@@ -15,27 +18,13 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Transformation**
-
-**Info:** The Transformation patron grants the following spells at the listed witch levels.
-
-**Spells:** Jump (2nd)
-
-**Spells:** Bear's endurance (4th)
-
-**Spells:** Beast shape I (6th)
-
-**Spells:** Beast shape II (8th)
-
-**Spells:** Beast shape III (10th)
-
-**Spells:** Form of the dragon I (12th)
-
-**Spells:** Form of the dragon II (14th)
-
-**Spells:** Form of the dragon III (16th)
-
-**Spells:** Shapechange (18th)
+2nd—_[jump](ref/spell/jump)_, 4th—_[bear's endurance](ref/spell/bears-endurance)_,
+6th—_[beast shape I](ref/spell/beast-shape-1)_, 8th—_[beast shape II](ref/spell/beast-shape-2)_,
+10th—_[beast shape III](ref/spell/beast-shape-3)_,
+12th—_[form of the dragon I](ref/spell/form-of-the-dragon-1)_,
+14th—_[form of the dragon II](ref/spell/form-of-the-dragon-2)_,
+16th—_[form of the dragon III](ref/spell/form-of-the-dragon-3)_,
+18th—_[shapechange](ref/spell/shapechange)_.
 
 ### Anointings
 

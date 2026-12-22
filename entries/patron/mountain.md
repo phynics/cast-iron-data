@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Mountain**
-
-**Info:** The Mountain patron grants the following spells at the listed witch levels.
-
-**Spells:** Stone fist (2nd)
-
-**Spells:** Stone call (4th)
-
-**Spells:** Stone shape (6th)
-
-**Spells:** Spike stones (8th)
-
-**Spells:** Wall of stone (10th)
-
-**Spells:** Flesh to stone (12th)
-
-**Spells:** Stone tell (14th)
-
-**Spells:** Repel metal or stone (16th)
-
-**Spells:** Clashing rocks (18th)
+2nd—_[stone fist](ref/spell/stone-fist)_, 4th—_[stone call](ref/spell/stone-call)_,
+6th—_[stone shape](ref/spell/stone-shape)_, 8th—_[spike stones](ref/spell/spike-stones)_,
+10th—_[wall of stone](ref/spell/wall-of-stone)_, 12th—_[flesh to stone](ref/spell/flesh-to-stone)_,
+14th—_[stone tell](ref/spell/stone-tell)_,
+16th—_[repel metal or stone](ref/spell/repel-metal-or-stone)_,
+18th—_[clashing rocks](ref/spell/clashing-rocks)_.

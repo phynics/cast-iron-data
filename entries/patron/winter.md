@@ -18,24 +18,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Winter**
-
-**Info:** The Winter patron grants the following spells at the listed witch levels.
-
-**Spells:** Unshakable chill (2nd)
-
-**Spells:** Resist energy (cold only) (4th)
-
-**Spells:** Ice storm (6th)
-
-**Spells:** Wall of ice (8th)
-
-**Spells:** Cone of cold (10th)
-
-**Spells:** Freezing sphere (12th)
-
-**Spells:** Control weather (14th)
-
-**Spells:** Polar ray (16th)
-
-**Spells:** Polar midnight (18th)
+2nd—_[unshakable chill](ref/spell/unshakable-chill)_, 4th—_[resist energy](ref/spell/resist-energy)_
+(cold only), 6th—_[ice storm](ref/spell/ice-storm)_, 8th—_[wall of ice](ref/spell/wall-of-ice)_,
+10th—_[cone of cold](ref/spell/cone-of-cold)_, 12th—_[freezing sphere](ref/spell/freezing-sphere)_,
+14th—_[control weather](ref/spell/control-weather)_, 16th—_[polar ray](ref/spell/polar-ray)_,
+18th—_[polar midnight](ref/spell/polar-midnight)_.

@@ -13,13 +13,12 @@ page = "32"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Greater Combat Inspiration (Ex)**
-
-**Choice:** Choose a single weapon type (such as [sword cane](ref/eq-weapon/sword-cane) or
+Choose a single weapon type (such as [sword cane](ref/eq-weapon/sword-cane) or
 [short sword](ref/eq-weapon/short-sword)). As long as the investigator has at least 1 inspiration
-point in his inspiration pool, he no longer has to expend a use of _inspiration_ to use that ability
-with attacks made with this weapon.
-
-**Prereq:** [Combat inspiration](ref/invtalent/combat-inspiration), 19th-level investigator
+point in his inspiration pool, he no longer has to expend a use of inspiration to use that ability
+with attacks made with this weapon. An investigator must have the
+[combat inspiration](ref/invtalent/combat-inspiration) investigator talent and be at least 19th
+level to select this talent.

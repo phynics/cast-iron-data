@@ -15,10 +15,6 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Devilbane Withering**
-
-**Info:** The _hypnotic stare_ penalty also applies to attack rolls and damage rolls, but only if
-the target is an outsider.
-
-**Special:** Unlike most devilbane gazes, this gaze has no effect on creatures not of the outsider
-type, and effect's penalty isn't doubled when it targets outsiders.
+The _hypnotic stare_ penalty also applies to attack rolls and damage rolls, but only if the target
+is an outsider. Unlike most devilbane gazes, this gaze has no effect on creatures not of the
+outsider type, and effect's penalty isn't doubled when it targets outsiders.

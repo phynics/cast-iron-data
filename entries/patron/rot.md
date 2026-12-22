@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Rot**
-
-**Info:** The Rot patron grants the following spells at the listed witch levels.
-
-**Spells:** Decompose corpse (2nd)
-
-**Spells:** Warp wood (4th)
-
-**Spells:** Fungal infestation (6th)
-
-**Spells:** Fleshworm infestation (8th)
-
-**Spells:** Plague carrier (10th)
-
-**Spells:** Epidemic (12th)
-
-**Spells:** Creeping doom (14th)
-
-**Spells:** Horrid wilting (16th)
-
-**Spells:** Cursed earth (18th)
+2nd—_[decompose corpse](ref/spell/decompose-corpse)_, 4th—_[warp wood](ref/spell/warp-wood)_,
+6th—_[fungal infestation](ref/spell/fungal-infestation)_,
+8th—_[fleshworm infestation](ref/spell/fleshworm-infestation)_,
+10th—_[plague carrier](ref/spell/plague-carrier)_, 12th—_[epidemic](ref/spell/epidemic)_,
+14th—_[creeping doom](ref/spell/creeping-doom)_, 16th—_[horrid wilting](ref/spell/horrid-wilting)_,
+18th—_[cursed earth](ref/spell/cursed-earth)_.

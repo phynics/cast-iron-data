@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Spirits**
-
-**Info:** The Spirits patron grants the following spells at the listed witch levels.
-
-**Spells:** Ghostbane dirge (2nd)
-
-**Spells:** Invisibility (4th)
-
-**Spells:** Speak with dead (6th)
-
-**Spells:** Spiritual ally (8th)
-
-**Spells:** Mass ghostbane dirge (10th)
-
-**Spells:** Shadow walk (12th)
-
-**Spells:** Ethereal jaunt (14th)
-
-**Spells:** Planar ally (16th)
-
-**Spells:** Etherealness (18th)
+2nd—_[ghostbane dirge](ref/spell/ghostbane-dirge)_, 4th—_[invisibility](ref/spell/invisibility)_,
+6th—_[speak with dead](ref/spell/speak-with-dead)_,
+8th—_[spiritual ally](ref/spell/spiritual-ally)_,
+10th—_[mass ghostbane dirge](ref/spell/ghostbane-dirge-mass)_,
+12th—_[shadow walk](ref/spell/shadow-walk)_, 14th—_[ethereal jaunt](ref/spell/ethereal-jaunt)_,
+16th—_[planar ally](ref/spell/planar-ally)_, 18th—_[etherealness](ref/spell/etherealness)_.

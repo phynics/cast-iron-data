@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Spring**
-
-**Info:** The Spring patron grants the following spells at the listed witch levels.
-
-**Spells:** Feather fall (2nd)
-
-**Spells:** Alter self (4th)
-
-**Spells:** Pup shape (6th)
-
-**Spells:** True form (8th)
-
-**Spells:** Lightning arc (10th)
-
-**Spells:** Chain lightning (12th)
-
-**Spells:** Control weather (14th)
-
-**Spells:** Stormbolts (16th)
-
-**Spells:** Time stop (18th)
+2nd—_[feather fall](ref/spell/feather-fall)_, 4th—_[alter self](ref/spell/alter-self)_,
+6th—_[pup shape](ref/spell/pup-shape)_, 8th—_[true form](ref/spell/true-form)_,
+10th—_[lightning arc](ref/spell/lightning-arc)_,
+12th—_[chain lightning](ref/spell/chain-lightning)_,
+14th—_[control weather](ref/spell/control-weather)_, 16th—_[stormbolts](ref/spell/stormbolts)_,
+18th—_[time stop](ref/spell/time-stop)_.

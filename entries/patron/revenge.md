@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Revenge**
-
-**Info:** The Revenge patron grants the following spells at the listed witch levels.
-
-**Spells:** Magic fang (2nd)
-
-**Spells:** Slipstream (4th)
-
-**Spells:** Rage (6th)
-
-**Spells:** Moonstruck (8th)
-
-**Spells:** Beast shape III (10th)
-
-**Spells:** Vengeful outrage (12th)
-
-**Spells:** Phantasmal revenge (14th)
-
-**Spells:** Seamantle (16th)
-
-**Spells:** Storm of vengeance (18th)
+2nd—_[magic fang](ref/spell/magic-fang)_, 4th—_[slipstream](ref/spell/slipstream)_,
+6th—_[rage](ref/spell/rage)_, 8th—_[moonstruck](ref/spell/moonstruck)_,
+10th—_[beast shape III](ref/spell/beast-shape-3)_,
+12th—_[vengeful outrage](ref/spell/vengeful-outrage)_,
+14th—_[phantasmal revenge](ref/spell/phantasmal-revenge)_, 16th—_[seamantle](ref/spell/seamantle)_,
+18th—_[storm of vengeance](ref/spell/storm-of-vengeance)_.

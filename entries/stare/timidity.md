@@ -15,6 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Timidity**
-
-**Info:** The _hypnotic stare_ penalty also applies to damage rolls.
+The _hypnotic stare_ penalty also applies to damage rolls.

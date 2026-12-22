@@ -15,24 +15,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Protection**
-
-**Info:** The Protection patron grants the following spells at the listed witch levels.
-
-**Spells:** Sanctuary (2nd)
-
-**Spells:** Resist energy (4th)
-
-**Spells:** Wrathful mantle (6th)
-
-**Spells:** Stoneskin (8th)
-
-**Spells:** Interposing hand (10th)
-
-**Spells:** Forbiddance (12th)
-
-**Spells:** Greater spell immunity (14th)
-
-**Spells:** Prismatic wall (16th)
-
-**Spells:** Freedom (18th)
+2nd—_[sanctuary](ref/spell/sanctuary)_, 4th—_[resist energy](ref/spell/resist-energy)_,
+6th—_[wrathful mantle](ref/spell/wrathful-mantle)_, 8th—_[stoneskin](ref/spell/stoneskin)_,
+10th—_[interposing hand](ref/spell/interposing-hand)_, 12th—_[forbiddance](ref/spell/forbiddance)_,
+14th—_[greater spell immunity](ref/spell/spell-immunity-greater)_,
+16th—_[prismatic wall](ref/spell/prismatic-wall)_, 18th—_[freedom](ref/spell/freedom)_.

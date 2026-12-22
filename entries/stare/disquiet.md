@@ -15,7 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Disquiet**
-
-**Info:** The target of the _hypnotic stare_ is [shaken](ref/misc/shaken) while in areas of total
-darkness.
+The target of the _hypnotic stare_ is [shaken](ref/misc/shaken) while in areas of total darkness.

@@ -15,24 +15,11 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Wisdom**
-
-**Info:** The Wisdom patron grants the following spells at the listed witch levels.
-
-**Spells:** Shield of faith (2nd)
-
-**Spells:** Owl's wisdom (4th)
-
-**Spells:** Magic vestment (6th)
-
-**Spells:** Lesser globe of invulnerability (8th)
-
-**Spells:** Dream (10th)
-
-**Spells:** Globe of invulnerability (12th)
-
-**Spells:** Spell turning (14th)
-
-**Spells:** Protection from spells (16th)
-
-**Spells:** Mage's disjunction (18th)
+2nd—_[shield of faith](ref/spell/shield-of-faith)_, 4th—_[owl's wisdom](ref/spell/owls-wisdom)_,
+6th—_[magic vestment](ref/spell/magic-vestment)_,
+8th—_[lesser globe of invulnerability](ref/spell/globe-of-invulnerability-lesser)_,
+10th—_[dream](ref/spell/dream)_,
+12th—_[globe of invulnerability](ref/spell/globe-of-invulnerability)_,
+14th—_[spell turning](ref/spell/spell-turning)_,
+16th—_[protection from spells](ref/spell/protection-from-spells)_,
+18th—_[mage's disjunction](ref/spell/mages-disjunction)_.

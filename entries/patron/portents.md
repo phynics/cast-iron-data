@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Portents**
-
-**Info:** The Portents patron grants the following spells at the listed witch levels.
-
-**Spells:** Ill omen (2nd)
-
-**Spells:** Locate object (4th)
-
-**Spells:** Blood biography (6th)
-
-**Spells:** Divination (8th)
-
-**Spells:** Contact other plane (10th)
-
-**Spells:** Legend lore (12th)
-
-**Spells:** Vision (14th)
-
-**Spells:** Moment of prescience (16th)
-
-**Spells:** Foresight (18th)
+2nd—_[ill omen](ref/spell/ill-omen)_, 4th—_[locate object](ref/spell/locate-object)_,
+6th—_[blood biography](ref/spell/blood-biography)_, 8th—_[divination](ref/spell/divination)_,
+10th—_[contact other plane](ref/spell/contact-other-plane)_,
+12th—_[legend lore](ref/spell/legend-lore)_, 14th—_[vision](ref/spell/vision)_,
+16th—_[moment of prescience](ref/spell/moment-of-prescience)_,
+18th—_[foresight](ref/spell/foresight)_.

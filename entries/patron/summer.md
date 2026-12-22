@@ -18,24 +18,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Summer**
-
-**Info:** The Summer patron grants the following spells at the listed witch levels.
-
-**Spells:** Goodberry (2nd)
-
-**Spells:** Flaming sphere (4th)
-
-**Spells:** Daylight (6th)
-
-**Spells:** Greater flaming sphere (8th)
-
-**Spells:** Wall of fire (10th)
-
-**Spells:** Sirocco (12th)
-
-**Spells:** Sunbeam (14th)
-
-**Spells:** Sunburst (16th)
-
-**Spells:** Fiery body (18th)
+2nd—_[goodberry](ref/spell/goodberry)_, 4th—_[flaming sphere](ref/spell/flaming-sphere)_,
+6th—_[daylight](ref/spell/daylight)_,
+8th—_[greater flaming sphere](ref/spell/flaming-sphere-greater)_,
+10th—_[wall of fire](ref/spell/wall-of-fire)_, 12th—_[sirocco](ref/spell/sirocco)_,
+14th—_[sunbeam](ref/spell/sunbeam)_, 16th—_[sunburst](ref/spell/sunburst)_,
+18th—_[fiery body](ref/spell/fiery-body)_.

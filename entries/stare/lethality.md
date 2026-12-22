@@ -15,7 +15,5 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Lethality**
-
-**Info:** The _hypnotic stare_ penalty also applies to the target's Fortitude saves versus poison
-and diseases.
+The _hypnotic stare_ penalty also applies to the target's Fortitude saves versus poison and
+diseases.

@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Shadow**
-
-**Info:** The Shadow patron grants the following spells at the listed witch levels.
-
-**Spells:** Silent image (2nd)
-
-**Spells:** Darkness (4th)
-
-**Spells:** Deeper darkness (6th)
-
-**Spells:** Shadow conjuration (8th)
-
-**Spells:** Shadow evocation (10th)
-
-**Spells:** Shadow walk (12th)
-
-**Spells:** Greater shadow conjuration (14th)
-
-**Spells:** Greater shadow evocation (16th)
-
-**Spells:** Shades (18th)
+2nd—_[silent image](ref/spell/silent-image)_, 4th—_[darkness](ref/spell/darkness)_,
+6th—_[deeper darkness](ref/spell/deeper-darkness)_,
+8th—_[shadow conjuration](ref/spell/shadow-conjuration)_,
+10th—_[shadow evocation](ref/spell/shadow-evocation)_, 12th—_[shadow walk](ref/spell/shadow-walk)_,
+14th—_[greater shadow conjuration](ref/spell/shadow-conjuration-greater)_,
+16th—_[greater shadow evocation](ref/spell/shadow-evocation-greater)_,
+18th—_[shades](ref/spell/shades)_.

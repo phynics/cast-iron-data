@@ -15,9 +15,6 @@ kind = "class_option"
 group = "mesmerist-trick"
 +++
 
-**Greater Mask Misery**
-
-**Info:** This trick functions as the _mask misery_ trick, but can be used to ignore _greater
-conditions_ as well.
-
-**Prereq:** [Mask misery](ref/trick/mask-misery)
+This trick functions as the _[mask misery](ref/trick/mask-misery)_ trick, but can be used to ignore
+_greater conditions_ as well. A mesmerist must have the [mask misery](ref/trick/mask-misery)
+mesmerist trick to take greater mask misery.

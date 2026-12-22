@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Devotion**
-
-**Info:** The Devotion patron grants the following spells at the listed witch levels.
-
-**Spells:** Divine favor (2nd)
-
-**Spells:** Martyr's bargain (4th)
-
-**Spells:** Magic vestment (6th)
-
-**Spells:** Greater magic weapon (8th)
-
-**Spells:** Flame strike (10th)
-
-**Spells:** Mass bull's strength (12th)
-
-**Spells:** Bestow grace of the champion (14th)
-
-**Spells:** Holy aura (16th)
-
-**Spells:** Mass heal (18th)
+2nd—_[divine favor](ref/spell/divine-favor)_, 4th—_[martyr's bargain](ref/spell/martyrs-bargain)_,
+6th—_[magic vestment](ref/spell/magic-vestment)_,
+8th—_[greater magic weapon](ref/spell/magic-weapon-greater)_,
+10th—_[flame strike](ref/spell/flame-strike)_,
+12th—_[mass bull's strength](ref/spell/bulls-strength-mass)_,
+14th—_[bestow grace of the champion](ref/spell/bestow-grace-of-the-champion)_,
+16th—_[holy aura](ref/spell/holy-aura)_, 18th—_[mass heal](ref/spell/heal-mass)_.

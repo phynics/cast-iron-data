@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Plague**
-
-**Info:** The Plague patron grants the following spells at the listed witch levels.
-
-**Spells:** Detect undead (2nd)
-
-**Spells:** Command undead (4th)
-
-**Spells:** Contagion (6th)
-
-**Spells:** Animate dead (8th)
-
-**Spells:** Giant vermin (10th)
-
-**Spells:** Create undead (12th)
-
-**Spells:** Control undead (14th)
-
-**Spells:** Create greater undead (16th)
-
-**Spells:** Energy drain (18th)
+2nd—_[detect undead](ref/spell/detect-undead)_, 4th—_[command undead](ref/spell/command-undead)_,
+6th—_[contagion](ref/spell/contagion)_, 8th—_[animate dead](ref/spell/animate-dead)_,
+10th—_[giant vermin](ref/spell/giant-vermin)_, 12th—_[create undead](ref/spell/create-undead)_,
+14th—_[control undead](ref/spell/control-undead)_,
+16th—_[create greater undead](ref/spell/create-greater-undead)_,
+18th—_[energy drain](ref/spell/energy-drain)_.

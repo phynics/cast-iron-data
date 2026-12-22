@@ -15,24 +15,11 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Aurora**
-
-**Info:** The Aurora patron grants the following spells at the listed witch levels.
-
-**Spells:** Color spray (2nd)
-
-**Spells:** Hypnotic pattern (4th)
-
-**Spells:** Wall of nausea (6th)
-
-**Spells:** Rainbow pattern (8th)
-
-**Spells:** Blazing rainbow (10th)
-
-**Spells:** Programmed image (12th)
-
-**Spells:** Prismatic spray (14th)
-
-**Spells:** Prismatic wall (16th)
-
-**Spells:** Polar midnight (18th)
+2nd—_[color spray](ref/spell/color-spray)_, 4th—_[hypnotic pattern](ref/spell/hypnotic-pattern)_,
+6th—_[wall of nausea](ref/spell/wall-of-nausea)_,
+8th—_[rainbow pattern](ref/spell/rainbow-pattern)_,
+10th—_[blazing rainbow](ref/spell/blazing-rainbow)_,
+12th—_[programmed image](ref/spell/programmed-image)_,
+14th—_[prismatic spray](ref/spell/prismatic-spray)_,
+16th—_[prismatic wall](ref/spell/prismatic-wall)_,
+18th—_[polar midnight](ref/spell/polar-midnight)_.

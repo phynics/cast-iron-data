@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Vengeance**
-
-**Info:** The Vengeance patron grants the following spells at the listed witch levels.
-
-**Spells:** Burning hands (2nd)
-
-**Spells:** Burning gaze (4th)
-
-**Spells:** Pain strike (6th)
-
-**Spells:** Shout (8th)
-
-**Spells:** Symbol of pain (10th)
-
-**Spells:** Mass pain strike (12th)
-
-**Spells:** Phantasmal revenge (14th)
-
-**Spells:** Incendiary cloud (16th)
-
-**Spells:** Winds of vengeance (18th)
+2nd—_[burning hands](ref/spell/burning-hands)_, 4th—_[burning gaze](ref/spell/burning-gaze)_,
+6th—_[pain strike](ref/spell/pain-strike)_, 8th—_[shout](ref/spell/shout)_,
+10th—_[symbol of pain](ref/spell/symbol-of-pain)_,
+12th—_[mass pain strike](ref/spell/pain-strike-mass)_,
+14th—_[phantasmal revenge](ref/spell/phantasmal-revenge)_,
+16th—_[incendiary cloud](ref/spell/incendiary-cloud)_,
+18th—_[winds of vengeance](ref/spell/winds-of-vengeance)_.
