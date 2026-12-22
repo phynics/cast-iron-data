@@ -60,19 +60,25 @@ ref/carried/core-rulebook/skills/acrobatics	alias	skill			ref/skill/acrobatics	C
 ref/carried/core-rulebook/skills/appraise	alias	skill			ref/skill/appraise	Core Rulebook p. 90	kept ref/skill/appraise: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/bluff	alias	skill			ref/skill/bluff	Core Rulebook p. 90	kept ref/skill/bluff: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/climb	alias	skill			ref/skill/climb	Core Rulebook p. 90	kept ref/skill/climb: the imported entry holds every fact of the carried entry
+ref/carried/core-rulebook/skills/craft	alias	skill			ref/skill/craft-any	Core Rulebook p. 91	kept ref/skill/craft-any: merged by hand in phynics/cast-iron-data#193
 ref/carried/core-rulebook/skills/craft	row-fix	skill				Core Rulebook p. 88	`Armor Check Penalty: Yes` became `Armor Check Penalty: No`: the imported twin and Table 4-3 (Skill Summary, the Untrained column and the armor check penalty asterisk) agree; the carried stat block said Yes for every skill
 ref/carried/core-rulebook/skills/diplomacy	alias	skill			ref/skill/diplomacy	Core Rulebook p. 93	kept ref/skill/diplomacy: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/disable-device	alias	skill			ref/skill/disable-device	Core Rulebook p. 94	kept ref/skill/disable-device: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/disguise	alias	skill			ref/skill/disguise	Core Rulebook p. 95	kept ref/skill/disguise: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/escape-artist	alias	skill			ref/skill/escape-artist	Core Rulebook p. 95	kept ref/skill/escape-artist: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/fly	alias	skill			ref/skill/fly	Core Rulebook p. 96	kept ref/skill/fly: the imported entry holds every fact of the carried entry
+ref/carried/core-rulebook/skills/handle-animal	alias	skill			ref/skill/handle-animal	Core Rulebook p. 97	kept ref/skill/handle-animal: merged by hand in phynics/cast-iron-data#193
 ref/carried/core-rulebook/skills/handle-animal	row-fix	skill				Core Rulebook p. 88	`Armor Check Penalty: Yes` became `Armor Check Penalty: No`: the imported twin and Table 4-3 (Skill Summary, the Untrained column and the armor check penalty asterisk) agree; the carried stat block said Yes for every skill
 ref/carried/core-rulebook/skills/heal	alias	skill			ref/skill/heal	Core Rulebook p. 98	kept ref/skill/heal: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/intimidate	alias	skill			ref/skill/intimidate	Core Rulebook p. 99	kept ref/skill/intimidate: the imported entry holds every fact of the carried entry
+ref/carried/core-rulebook/skills/knowledge	alias	skill			ref/skill/knowledge-all	Core Rulebook p. 99	kept ref/skill/knowledge-all: merged by hand in phynics/cast-iron-data#193
 ref/carried/core-rulebook/skills/knowledge	row-fix	skill				Core Rulebook p. 88	`Armor Check Penalty: Yes` became `Armor Check Penalty: No`: the imported twin and Table 4-3 (Skill Summary, the Untrained column and the armor check penalty asterisk) agree; the carried stat block said Yes for every skill
+ref/carried/core-rulebook/skills/linguistics	alias	skill			ref/skill/linguistics	Core Rulebook p. 100	kept ref/skill/linguistics: merged by hand in phynics/cast-iron-data#193
 ref/carried/core-rulebook/skills/linguistics	row-fix	skill				Core Rulebook p. 88	`Armor Check Penalty: Yes` became `Armor Check Penalty: No`: the imported twin and Table 4-3 (Skill Summary, the Untrained column and the armor check penalty asterisk) agree; the carried stat block said Yes for every skill
 ref/carried/core-rulebook/skills/perception	alias	skill			ref/skill/perception	Core Rulebook p. 102	kept ref/skill/perception: the imported entry holds every fact of the carried entry
+ref/carried/core-rulebook/skills/perform	alias	skill			ref/skill/perform-any	Core Rulebook p. 102	kept ref/skill/perform-any: merged by hand in phynics/cast-iron-data#193
 ref/carried/core-rulebook/skills/perform	row-fix	skill				Core Rulebook p. 88	`Armor Check Penalty: Yes` became `Armor Check Penalty: No`: the imported twin and Table 4-3 (Skill Summary, the Untrained column and the armor check penalty asterisk) agree; the carried stat block said Yes for every skill
+ref/carried/core-rulebook/skills/profession	alias	skill			ref/skill/profession-any	Core Rulebook p. 103	kept ref/skill/profession-any: merged by hand in phynics/cast-iron-data#193
 ref/carried/core-rulebook/skills/profession	row-fix	skill				Core Rulebook p. 88	`Armor Check Penalty: Yes` became `Armor Check Penalty: No`: the imported twin and Table 4-3 (Skill Summary, the Untrained column and the armor check penalty asterisk) agree; the carried stat block said Yes for every skill
 ref/carried/core-rulebook/skills/ride	alias	skill			ref/skill/ride	Core Rulebook p. 103	kept ref/skill/ride: the imported entry holds every fact of the carried entry
 ref/carried/core-rulebook/skills/sense-motive	alias	skill			ref/skill/sense-motive	Core Rulebook p. 104	kept ref/skill/sense-motive: the imported entry holds every fact of the carried entry
@@ -506,6 +512,7 @@ ref/skill/climb	kind	rule	skill			Core Rulebook p. 90	folder skill
 ref/skill/climb	merge	skill			ref/carried/core-rulebook/skills/climb		merged from the dropped entry: the italic opening line of the carried skill
 ref/skill/craft-any	hold				ref/carried/core-rulebook/skills/craft		titles differ (`Craft (any)`, `Craft`); merged by hand in phynics/cast-iron-data#193
 ref/skill/craft-any	kind	rule	skill			Core Rulebook p. 91	folder skill
+ref/skill/craft-any	merge	skill			ref/carried/core-rulebook/skills/craft		merged from the dropped entry: the table footnote mark, the cross reference to Traps and `(see above)` under Action
 ref/skill/diplomacy	kind	rule	skill			Core Rulebook p. 93	folder skill
 ref/skill/diplomacy	merge	skill			ref/carried/core-rulebook/skills/diplomacy		merged from the dropped entry: the italic opening line of the carried skill
 ref/skill/disable-device	kind	rule	skill			Core Rulebook p. 94	folder skill
@@ -518,12 +525,14 @@ ref/skill/fly	kind	rule	skill			Core Rulebook p. 96	folder skill
 ref/skill/fly	merge	skill			ref/carried/core-rulebook/skills/fly		merged from the dropped entry: the italic opening line of the carried skill
 ref/skill/handle-animal	hold				ref/carried/core-rulebook/skills/handle-animal		each holds text the other lacks: 3 fact(s) only in the carried entry (for example '_You are trained at working with animals, and can teach them tricks, get them to follow yo'), 8 only in the imported one; owner decision of 2026-11-22: two entries for now, merged by hand in phynics/cast-iron-data#193
 ref/skill/handle-animal	kind	rule	skill			Core Rulebook p. 97	folder skill
+ref/skill/handle-animal	merge	skill			ref/carried/core-rulebook/skills/handle-animal		merged from the dropped entry: the italic opening line, the table footnote, the Action paragraph, the trick list, the general purpose list and the cross reference to Feats
 ref/skill/heal	kind	rule	skill			Core Rulebook p. 98	folder skill
 ref/skill/heal	merge	skill			ref/carried/core-rulebook/skills/heal		merged from the dropped entry: the italic opening line of the carried skill
 ref/skill/intimidate	kind	rule	skill			Core Rulebook p. 99	folder skill
 ref/skill/intimidate	merge	skill			ref/carried/core-rulebook/skills/intimidate		merged from the dropped entry: the italic opening line of the carried skill
 ref/skill/knowledge-all	hold				ref/carried/core-rulebook/skills/knowledge		each holds text the other lacks: 33 fact(s) only in the carried entry (for example 'Task Knowledge Skill DC Identify auras while using _[detect magic]_ Arcana 15 + spell leve'), 5 only in the imported one; owner decision of 2026-11-22: two entries for now, merged by hand in phynics/cast-iron-data#193
 ref/skill/knowledge-all	kind	rule	skill			Core Rulebook p. 99	folder skill
+ref/skill/knowledge-all	merge	skill			ref/carried/core-rulebook/skills/knowledge		merged from the dropped entry: `Below are listed typical fields of study`, the sentence on Table 4-6 and the Knowledge Skill DCs table; the title became `Knowledge (any)`
 ref/skill/knowledge-arcana	kind	rule	skill			Core Rulebook p. 99	folder skill
 ref/skill/knowledge-dungeoneering	kind	rule	skill			Core Rulebook p. 99	folder skill
 ref/skill/knowledge-engineering	kind	rule	skill			Core Rulebook p. 99	folder skill
@@ -536,6 +545,7 @@ ref/skill/knowledge-planes	kind	rule	skill			Core Rulebook p. 99	folder skill
 ref/skill/knowledge-religion	kind	rule	skill			Core Rulebook p. 99	folder skill
 ref/skill/linguistics	hold				ref/carried/core-rulebook/skills/linguistics		each holds text the other lacks: 4 fact(s) only in the carried entry (for example '_You are skilled at working with language, in both its spoken and written forms. You can s'), 14 only in the imported one; owner decision of 2026-11-22: two entries for now, merged by hand in phynics/cast-iron-data#193
 ref/skill/linguistics	kind	rule	skill			Core Rulebook p. 100	folder skill
+ref/skill/linguistics	merge	skill			ref/carried/core-rulebook/skills/linguistics		merged from the dropped entry: the italic opening line, the word `Varies` under Action and the language list
 ref/skill/lore-any	kind	rule	skill			Pathfinder Unchained p. 50	folder skill
 ref/skill/perception	kind	rule	skill			Core Rulebook p. 102	folder skill
 ref/skill/perception	merge	skill			ref/carried/core-rulebook/skills/perception		merged from the dropped entry: the italic opening line of the carried skill

@@ -21857,7 +21857,7 @@ basis = "carried"
 
 [[entries]]
 old = "core-rulebook/skills/craft"
-target = "ref/carried/core-rulebook/skills/craft"
+target = "ref/skill/craft-any"
 basis = "carried"
 
 [[entries]]
@@ -21887,7 +21887,7 @@ basis = "carried"
 
 [[entries]]
 old = "core-rulebook/skills/handle-animal"
-target = "ref/carried/core-rulebook/skills/handle-animal"
+target = "ref/skill/handle-animal"
 basis = "carried"
 
 [[entries]]
@@ -21902,12 +21902,12 @@ basis = "carried"
 
 [[entries]]
 old = "core-rulebook/skills/knowledge"
-target = "ref/carried/core-rulebook/skills/knowledge"
+target = "ref/skill/knowledge-all"
 basis = "carried"
 
 [[entries]]
 old = "core-rulebook/skills/linguistics"
-target = "ref/carried/core-rulebook/skills/linguistics"
+target = "ref/skill/linguistics"
 basis = "carried"
 
 [[entries]]
@@ -21917,12 +21917,12 @@ basis = "carried"
 
 [[entries]]
 old = "core-rulebook/skills/perform"
-target = "ref/carried/core-rulebook/skills/perform"
+target = "ref/skill/perform-any"
 basis = "carried"
 
 [[entries]]
 old = "core-rulebook/skills/profession"
-target = "ref/carried/core-rulebook/skills/profession"
+target = "ref/skill/profession-any"
 basis = "carried"
 
 [[entries]]
@@ -31906,6 +31906,11 @@ target = "ref/skill/climb"
 basis = "shared"
 
 [[entries]]
+old = "ref/carried/core-rulebook/skills/craft"
+target = "ref/skill/craft-any"
+basis = "shared"
+
+[[entries]]
 old = "ref/carried/core-rulebook/skills/diplomacy"
 target = "ref/skill/diplomacy"
 basis = "shared"
@@ -31931,6 +31936,11 @@ target = "ref/skill/fly"
 basis = "shared"
 
 [[entries]]
+old = "ref/carried/core-rulebook/skills/handle-animal"
+target = "ref/skill/handle-animal"
+basis = "shared"
+
+[[entries]]
 old = "ref/carried/core-rulebook/skills/heal"
 target = "ref/skill/heal"
 basis = "shared"
@@ -31941,8 +31951,28 @@ target = "ref/skill/intimidate"
 basis = "shared"
 
 [[entries]]
+old = "ref/carried/core-rulebook/skills/knowledge"
+target = "ref/skill/knowledge-all"
+basis = "shared"
+
+[[entries]]
+old = "ref/carried/core-rulebook/skills/linguistics"
+target = "ref/skill/linguistics"
+basis = "shared"
+
+[[entries]]
 old = "ref/carried/core-rulebook/skills/perception"
 target = "ref/skill/perception"
+basis = "shared"
+
+[[entries]]
+old = "ref/carried/core-rulebook/skills/perform"
+target = "ref/skill/perform-any"
+basis = "shared"
+
+[[entries]]
+old = "ref/carried/core-rulebook/skills/profession"
+target = "ref/skill/profession-any"
 basis = "shared"
 
 [[entries]]

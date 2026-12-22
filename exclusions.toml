@@ -56855,6 +56855,10 @@ path = "ref/carried/core-rulebook/skills/climb"
 reason = "duplicate of ref/skill/climb"
 
 [[rejected]]
+path = "ref/carried/core-rulebook/skills/craft"
+reason = "duplicate of ref/skill/craft-any"
+
+[[rejected]]
 path = "ref/carried/core-rulebook/skills/diplomacy"
 reason = "duplicate of ref/skill/diplomacy"
 
@@ -56875,6 +56879,10 @@ path = "ref/carried/core-rulebook/skills/fly"
 reason = "duplicate of ref/skill/fly"
 
 [[rejected]]
+path = "ref/carried/core-rulebook/skills/handle-animal"
+reason = "duplicate of ref/skill/handle-animal"
+
+[[rejected]]
 path = "ref/carried/core-rulebook/skills/heal"
 reason = "duplicate of ref/skill/heal"
 
@@ -56883,8 +56891,24 @@ path = "ref/carried/core-rulebook/skills/intimidate"
 reason = "duplicate of ref/skill/intimidate"
 
 [[rejected]]
+path = "ref/carried/core-rulebook/skills/knowledge"
+reason = "duplicate of ref/skill/knowledge-all"
+
+[[rejected]]
+path = "ref/carried/core-rulebook/skills/linguistics"
+reason = "duplicate of ref/skill/linguistics"
+
+[[rejected]]
 path = "ref/carried/core-rulebook/skills/perception"
 reason = "duplicate of ref/skill/perception"
+
+[[rejected]]
+path = "ref/carried/core-rulebook/skills/perform"
+reason = "duplicate of ref/skill/perform-any"
+
+[[rejected]]
+path = "ref/carried/core-rulebook/skills/profession"
+reason = "duplicate of ref/skill/profession-any"
 
 [[rejected]]
 path = "ref/carried/core-rulebook/skills/ride"

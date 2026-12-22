@@ -1,7 +1,7 @@
 +++
 id = "ref/skill/knowledge-all"
 kind = "skill"
-title = "Knowledge"
+title = "Knowledge (any)"
 source_ids = ["core-rulebook", "spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "knowledge_all", path = "json/skills.json" },
@@ -28,9 +28,7 @@ Optional Background Skill: Varies
 You are educated in a field of study and can answer both simple and complex questions. Like the
 [Craft](ref/skill/craft-any), [Perform](ref/skill/perform-any), and
 [Profession](ref/skill/profession-any) skills, Knowledge actually encompasses a number of different
-specialties.
-
-Here are the ten Knowledge subskills and what they typically cover:
+specialties. Below are listed typical fields of study.
 
 - [Arcana:](ref/skill/knowledge-arcana) ancient mysteries, magic traditions, arcane symbols;
   non-robot [constructs](ref/type/construct), [dragons](ref/type/dragon),
@@ -65,7 +63,48 @@ the DC of such a check equals 10 + the monster's CR. For common monsters, such a
 rare monsters, such as the [tarrasque](ref/monster/herald-tarrasque), the DC of this check equals
 15 + the monster's CR, or more. A successful check allows you to remember a bit of useful
 information about that monster. For every 5 points by which your check result exceeds the DC, you
-recall another piece of useful information.
+recall another piece of useful information. Many of the Knowledge skills have specific uses as noted
+on Table 4-6.
+
+### Table 4-6: Knowledge Skill DCs
+
+|Task|Knowledge Skill|DC|
+| --- | --- | --- |
+|Identify auras while using _[detect magic](ref/spell/detect-magic)_|Arcana|15 + spell level|
+|Identify a spell effect that is in place|Arcana|20 + spell level|
+|Identify materials manufactured by magic|Arcana|20 + spell level|
+|Identify a spell that just targeted you|Arcana|25 + spell level|
+|Identify the spells cast using a specific material component|Arcana|20|
+|Identify underground hazard|Dungeoneering|15 + hazard's CR|
+|Identify mineral, stone, or metal|Dungeoneering|10|
+|Determine slope|Dungeoneering|15|
+|Determine depth underground|Dungeoneering|20|
+|Identify dangerous construction|Engineering|10|
+|Determine a structure's style or age|Engineering|15|
+|Determine a structure's weakness|Engineering|20|
+|Identify a creature's ethnicity or accent|Geography|10|
+|Recognize regional terrain features|Geography|15|
+|Know location of nearest community or noteworthy site|Geography|20|
+|Know recent or historically significant event|History|10|
+|Determine approximate date of a specific event|History|15|
+|Know obscure or ancient historical event|History|20|
+|Know local laws, rulers, and popular locations|Local|10|
+|Know a common rumor or local tradition|Local|15|
+|Know hidden organizations, rulers, and locations|Local|20|
+|Identify natural hazard|Nature|15 + hazard's CR|
+|Identify a common plant or animal|Nature|10|
+|Identify unnatural weather phenomenon|Nature|15|
+|Determine artificial nature of feature|Nature|20|
+|Know current rulers and their symbols|Nobility|10|
+|Know proper etiquette|Nobility|15|
+|Know line of succession|Nobility|20|
+|Know the names of the planes|Planes|10|
+|Recognize current plane|Planes|15|
+|Identify a creature's planar origin|Planes|20|
+|Recognize a common deity's symbol or clergy|Religion|10|
+|Know common mythology and tenets|Religion|15|
+|Recognize an obscure deity's symbol or clergy|Religion|20|
+|Identify a monster's abilities and weaknesses|Varies|10 + monster's CR|
 
 ### Action
 

@@ -631,7 +631,7 @@ entry = "ref/skill/climb"
 
 [[books.chapters.children]]
 title = "Craft"
-entry = "ref/carried/core-rulebook/skills/craft"
+entry = "ref/skill/craft-any"
 
 [[books.chapters.children]]
 title = "Diplomacy"
@@ -655,7 +655,7 @@ entry = "ref/skill/fly"
 
 [[books.chapters.children]]
 title = "Handle Animal"
-entry = "ref/carried/core-rulebook/skills/handle-animal"
+entry = "ref/skill/handle-animal"
 
 [[books.chapters.children]]
 title = "Heal"
@@ -667,11 +667,11 @@ entry = "ref/skill/intimidate"
 
 [[books.chapters.children]]
 title = "Knowledge"
-entry = "ref/carried/core-rulebook/skills/knowledge"
+entry = "ref/skill/knowledge-all"
 
 [[books.chapters.children]]
 title = "Linguistics"
-entry = "ref/carried/core-rulebook/skills/linguistics"
+entry = "ref/skill/linguistics"
 
 [[books.chapters.children]]
 title = "Perception"
@@ -679,11 +679,11 @@ entry = "ref/skill/perception"
 
 [[books.chapters.children]]
 title = "Perform"
-entry = "ref/carried/core-rulebook/skills/perform"
+entry = "ref/skill/perform-any"
 
 [[books.chapters.children]]
 title = "Profession"
-entry = "ref/carried/core-rulebook/skills/profession"
+entry = "ref/skill/profession-any"
 
 [[books.chapters.children]]
 title = "Ride"
