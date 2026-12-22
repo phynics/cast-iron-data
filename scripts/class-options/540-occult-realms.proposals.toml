@@ -110,3 +110,123 @@ print = "Starting at 5th level, you can spend a full-round action once per day t
 id = "ref/discipline/mindtech"
 anchor = "dominate-technology"
 print = "At 13th level, you can meld your mind with a piece of technology and temporarily control it, even if you had no hand in creating it or anything like it. Once per day, you can target one construct with _[control construct](ref/spell/control-construct)_ (UM) (as per the spell), except the DC of the [Spellcraft](ref/skill/spellcraft) check each round to maintain control of the construct is equal to 15 + the construct's HD. If you must attempt opposed Spellcraft checks against the construct's creator, you take a -5 penalty on your Spellcraft checks while you concentrate on this ability."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "opening"
+print = "A phantom with this focus voraciously coveted gold, gems, and hedonistic possessions in life. Such phantoms are still obsessed with hoarding wealth and project that avarice onto the spiritualists to whom they are bonded. Their coloration tends toward yellow, and the sound of jangling coins sometime manifests when they attack."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Appraise](ref/skill/appraise) and [Sleight of Hand](ref/skill/sleight-of-hand) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "good-saves"
+print = "Fortitude and Reflex."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "eye-of-avarice"
+print = "The phantom adds half its number of Hit Dice (minimum 1) as a bonus on its Appraise checks. While it is confined to the spiritualist's consciousness, when the spiritualist attempts to identify the properties of a magic item using _[detect magic](ref/spell/detect-magic)_, the phantom grants the spiritualist this bonus on [Spellcraft](ref/skill/spellcraft) check."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "ruthless-combatant"
+print = "A phantom with this focus threatens a critical hit with its slam attacks on a result of 19–20. At 11th level, its critical multiplier with slam attacks increases to ×3."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "assume-effect"
+print = "When the spiritualist reaches 7th level, when she casts a spell on herself with a range other than personal, the spell can also affect her phantom. The phantom can benefit from this ability once per day, plus one additional time per day when the spiritualist reaches 12th level and a third time when the spiritualist reaches 19th level."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "covetous-aura"
+print = "When the spiritualist reaches 12th level, as a swift action the phantom can emit a 20-foot-radius aura that exemplifies its covetous nature. The aura lasts for a number of rounds per day equal to the phantom's Hit Dice. These rounds need not be used consecutively, and the phantom can dismiss its covetous aura as a free action. Whenever a harmless (so noted by a spell's saving throw description) spell of 2nd level or lower is cast by a creature within the covetous aura, the phantom can immediately gain the benefit of that spell as if the spell had also targeted it. The intended target still gains the effect of the spell."
+
+[[entry]]
+id = "ref/emotionalfocus/greed"
+anchor = "take-it-with-you"
+print = "When the spiritualist reaches 17th level, whenever the phantom is reduced to 0 hit points, a number of harmless spells affecting the phantom equal to the phantom's Charisma modifier are immediately transferred to the spiritualist for the remainder of their duration. If desired, the spiritualist can transfer only some (or none) of the spells affecting the phantom."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "opening"
+print = "A phantom with this focus aches for the intoxicating pleasures it experienced during life. These phantoms often writhe sensuously and whisper promises of unadulterated bliss to those they fight. Lust phantoms are typically deep rose in color, and they sometimes emit musky, exotic scents when they move."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Bluff](ref/skill/bluff) and [Diplomacy](ref/skill/diplomacy) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "good-saves"
+print = "Fortitude and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "constitution-focus"
+print = "A phantom with this focus gains a +2 bonus to Constitution and a –2 penalty to Dexterity. Instead of gaining a bonus to Dexterity as the spiritualist gains levels, a lust-focused phantom gains a bonus to Constitution instead."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "alluring-presence"
+print = "A phantom with this focus can coerce enemies to attack it. As an immediate action, the phantom attempts a Diplomacy check against a creature targeting the spiritualist with an attack or harmful spell, provided the phantom is within the target creature's reach (or range, if the creature is attacking with a ranged weapon or spell). The DC for this check equals 10 + 1/2 the attacking creature's HD + the attacking creature's Wisdom modifier. If successful, the phantom becomes the target of all the creature's attacks for 1 round. This is a mind-affecting compulsion emotion effect."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "mine-alone"
+print = "When the spiritualist reaches 7th level, whenever the spiritualist or the phantom is subject to a charm or compulsion effect, the target of the effect can roll twice for its save—once using the spiritualist's Will save modifier and once using the phantom's—and take the better result."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "aura-of-ecstasy"
+print = "When the spiritualist reaches 12th level, the lust phantom emanates an aura of ecstasy. All creatures adjacent to the phantom must succeed at a Will save (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or be [shaken](ref/misc/shaken) and [staggered](ref/misc/staggered) each round that they remain within the aura of ecstasy. Creatures that succeed at this save are immune to this phantom's aura of ecstasy for 24 hours."
+
+[[entry]]
+id = "ref/emotionalfocus/lust"
+anchor = "sinful-command"
+print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can attempt to assume control of another creature's mind as per the _[dominate monster](ref/spell/dominate-monster)_ spell. The DC of the effect is equal to 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "opening"
+print = "No phantom is as arrogant as a pride phantom, which in life was an insufferable braggart and egotist. These phantoms often puff and posture while fighting, shouting brash taunts and paeans to their own supposed skill in all things. Pride phantoms are often a roiling green in color."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and in [Perception](ref/skill/perception) equal to its number of Hit Dice. While the phantom is confined within the spiritualist's consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "good-saves"
+print = "Reflex and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "resolve"
+print = "A phantom that has this emotional focus is immune to fear effects. However, when the phantom fails an ability check, skill check, or attack roll, it loses this immunity for 1 hour. Multiple failed checks or rolls are not cumulative. Instead, they simply reset the hour of lost immunity."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "flagrant-disregard"
+print = "As a swift action, the phantom can gain a +2 bonus on all attack rolls while taking a –1 penalty to AC for 1 round. [For every 4 points](ref/misc/fractions-and-rounding) of base attack bonus the phantom has, this bonus on attack rolls increases by 1 and the penalty to AC increases by 1."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "vainglorious-oration"
+print = "When the spiritualist reaches 7th level, the phantom can espouse bold lies about its own prowess as a swift action to cause enemies to become [shaken](ref/misc/shaken). To be affected, an enemy must be within 30 feet of the phantom and able to hear it. This effect persists as long as the enemy is within 30 feet (the phantom can end the oration as a free action). This ability cannot cause a creature to become frightened or panicked, even if the target was already shaken from another effect. This is a mind-affecting fear effect that relies on audible components."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "overwhelming-confidence"
+print = "When the spiritualist reaches 12th level, as long as the phantom is immune to fear effects from its resolve ability, any morale bonuses affecting the phantom are doubled. If the phantom loses its immunity to fear, all doubled morale bonuses that are affecting the phantom are instead applied as penalties for the remainder of their duration or until the phantom regains its immunity to fear (whichever comes first)."
+
+[[entry]]
+id = "ref/emotionalfocus/pride"
+anchor = "illusion-of-perfection"
+print = "When the spiritualist reaches 17th level, the pride phantom can shroud itself in an illusion as a swift action, appearing as a model of absolute physical perfection—its idealized image of itself. The phantom gains a bonus on melee damage rolls equal to its Charisma modifier. However, whenever the phantom deals damage to a creature, the creature can attempt a Will save (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) to disbelieve the effect, reducing the bonus on damage rolls by half if successful. The phantom can use illusion of perfection for a number of minutes per day equal to its Hit Dice. This duration need not be used all at once, but must be expended in 1-minute intervals. This ability is a mind-affecting illusion effect."

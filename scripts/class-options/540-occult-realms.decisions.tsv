@@ -10,3 +10,27 @@ ref/discipline/mindtech	discipline-powers	print	Verified against the bounded min
 ref/discipline/mindtech	synergized-energy	print	Verified against the bounded mindtech print scope, p. 13.
 ref/discipline/mindtech	attune-implants	print	Verified against the bounded mindtech print scope, p. 13.
 ref/discipline/mindtech	dominate-technology	print	Verified against the bounded mindtech print scope, p. 13.
+ref/emotionalfocus/greed	opening	print	Printed text matches the import.
+ref/emotionalfocus/greed	skills	print	Old says ranks equal to its Hit Dice and grants Skill Focus in each; print adds only the words number and phantom and spells consciousness where old misspells consciensness. No number changes.
+ref/emotionalfocus/greed	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/greed	eye-of-avarice	print	Printed text matches the import.
+ref/emotionalfocus/greed	ruthless-combatant	print	Printed text matches the import.
+ref/emotionalfocus/greed	assume-effect	print	Old: once per day, twice a day at 12th, three times a day at 19th. Print totals are equal at each level: 1 before 12th, 2 from 12th, 3 from 19th.
+ref/emotionalfocus/greed	covetous-aura	print	Old gives the same level 12 and swift action as import labels and the same radius, duration in rounds, harmless spell of 2nd level or lower, and free action dismissal.
+ref/emotionalfocus/greed	take-it-with-you	print	Old gives the same level 17, trigger at 0 hit points, number equal to Charisma modifier, and option to transfer some or none.
+ref/emotionalfocus/lust	opening	print	Printed text matches the import.
+ref/emotionalfocus/lust	skills	print	Both wordings give ranks equal to the phantom Hit Dice in Bluff and Diplomacy and Skill Focus in each skill while confined; the printed words number of Hit Dice and spiritualist's consciousness (spelled consciensness in the import) change no number, target, or condition.
+ref/emotionalfocus/lust	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/lust	constitution-focus	print	Print's wording and order.
+ref/emotionalfocus/lust	alluring-presence	print	Print's wording and order.
+ref/emotionalfocus/lust	mine-alone	print	Both wordings apply at 7th level, to the spiritualist or the phantom under a charm or compulsion effect, with two rolls and the better result taken; print states the 7th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/lust	aura-of-ecstasy	print	Both wordings apply at 12th level with the same DC formula (10 + 1/2 Hit Dice + Charisma modifier), the same shaken and staggered effects each round, and the same 24 hours of immunity after a successful save; print states the 12th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/lust	sinful-command	print	Both wordings apply at 17th level, once per day as a standard action, with the same DC formula (10 + 1/2 Hit Dice + Charisma modifier); print states the 17th-level threshold and the standard action in the text and adds no other number or limit.
+ref/emotionalfocus/pride	opening	print	Printed text matches the import.
+ref/emotionalfocus/pride	skills	print	Both wordings give ranks equal to the phantom number of Hit Dice in Intimidate and Perception and Skill Focus in each skill while confined; the printed words number of Hit Dice and within the spiritualist's consciousness (spelled consciensness in the import) change no number, target, or condition.
+ref/emotionalfocus/pride	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/pride	resolve	print	Printed text matches the import.
+ref/emotionalfocus/pride	flagrant-disregard	print	At base attack bonus 0-3 both give +2 on attack rolls and a -1 penalty to AC; at base attack bonus 4-7 both give +3 and -2; at base attack bonus 8-11 both give +4 and -3; and at each later group of 4 points of base attack bonus both increase each number by 1, so the printed progression gives the same bonus and penalty as the import formulas.
+ref/emotionalfocus/pride	vainglorious-oration	print	Both wordings apply at 7th level as a swift action, affect enemies within 30 feet who can hear the phantom, persist within 30 feet until the phantom ends the oration as a free action, and cannot make a creature frightened or panicked; print states the 7th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/pride	overwhelming-confidence	print	Both wordings apply at 12th level, double morale bonuses while the phantom is immune to fear, and apply those bonuses as penalties after immunity is lost until the shorter of the remaining duration or regained immunity; print states the 12th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/pride	illusion-of-perfection	print	Both wordings apply at 17th level as a swift action, give a melee damage bonus equal to the Charisma modifier with the same Will save DC (10 + 1/2 Hit Dice + Charisma modifier) on dealing damage, and allow 1 minute per phantom level per day (Hit Dice minutes in print) in 1-minute increments that need not be consecutive; print states the 17th-level threshold in the text and adds no other number or limit. the pride focus names the greed phantom; the corpus reads "the pride phantom".

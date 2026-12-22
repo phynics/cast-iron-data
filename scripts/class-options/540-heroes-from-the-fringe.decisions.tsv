@@ -6,3 +6,11 @@ ref/discipline/bleaching	discipline-powers	print	Verified against the bounded bl
 ref/discipline/bleaching	draining-touch	print	Verified against the bounded bleaching print scope, p. 18.
 ref/discipline/bleaching	emotionally-distant	print	Verified against the bounded bleaching print scope, p. 18.
 ref/discipline/bleaching	drain-vibrancy	print	Verified against the bounded bleaching print scope, p. 18.
+ref/emotionalfocus/whimsey	opening	print	Printed text matches the import.
+ref/emotionalfocus/whimsey	skills	print	Both wordings give ranks equal to the phantom number of Hit Dice in Acrobatics and Perception and Skill Focus in each skill while confined; the printed words number of Hit Dice and consciousness (spelled consciensness in the import) change no number, target, or condition.
+ref/emotionalfocus/whimsey	good-saves	print	Print sets the line without its full stop.
+ref/emotionalfocus/whimsey	tricky-combatant	print	Printed text matches the import.
+ref/emotionalfocus/whimsey	colorful-burst	print	Printed text matches the import.
+ref/emotionalfocus/whimsey	aura-of-laughter	print	Both wordings apply at 7th level as a swift action, use a 10-foot aura, give enemies -2 on attack and damage rolls and -5 on Perception checks, and have no effect on creatures that cannot hear; print states the 7th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/whimsey	telekinetic-prankster	print	Both wordings apply at 12th level, allow combat maneuvers against creatures up to 15 feet away, and substitute the Charisma modifier for the Strength modifier on combat maneuver checks; print states the 12th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/whimsey	invoke-laughter	print	Both wordings apply at 17th level, once per day as a standard action, affect each creature in a 30-foot-radius burst centered on the phantom with the same Will save DC (10 + half Hit Dice + Charisma modifier), produce laughter as hideous laughter on a failed save, and work in either form; print states the 17th-level threshold in the text and adds no other number or limit.

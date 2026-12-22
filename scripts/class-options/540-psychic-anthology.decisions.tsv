@@ -47,3 +47,21 @@ ref/spirit/devil	spirits	print	Six assignments in source order, matched by both 
 ref/spirit/devil	taboos	print	Three taboo choices in print order.
 ref/spirit/devil	summon-devil	print	Intermediate spirit power with printed type and action. Preserve table reference, single creature cap and scaling through IX.
 ref/spirit/devil	see-in-darkness	print	Gift type from the subtype. Level 13 from Outer Channeler, Outsider Invocation.
+ref/emotionalfocus/kindness	opening	print	Printed text matches the import.
+ref/emotionalfocus/kindness	skills	print	Both wordings give ranks equal to the phantom number of Hit Dice in Diplomacy and Heal and Skill Focus in each skill while confined; the printed words number of Hit Dice and consciousness (spelled consciensness in the import) change no number, target, or condition.
+ref/emotionalfocus/kindness	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/kindness	benevolent	print	Printed text matches the import.
+ref/emotionalfocus/kindness	opening-strike	print	Print's wording and order.
+ref/emotionalfocus/kindness	etheric-healing	print	Both wordings apply at 7th level, give lay on hands with effective paladin level equal to the phantom Hit Dice, and allow use on the spiritualist as a swift action; print states the 7th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/kindness	expanded-aid	print	Both wordings apply at 12th level, allow aid another as a move action, and add four mercies available to a 12th-level paladin to lay on hands; print states the 12th-level threshold in the text and adds no other number or limit.
+ref/emotionalfocus/kindness	exceptional-aid	print	Both wordings apply at 17th level, allow aid another as a swift action, and give the ally designated for opening strike a damage bonus equal to the phantom Charisma modifier; print states the 17th-level threshold in the text and adds no other number or limit.
+ref/implement/mages-paraphernalia	opening	print	Printed text matches the import.
+ref/implement/mages-paraphernalia	associated-implements	print	Printed text matches the import.
+ref/implement/mages-paraphernalia	resonant-power	print	Old gives the resonant power under this heading with no different trigger or duration; print's introduction states the usual panoply trigger and duration and changes no number or condition in Scholarly Knowledge.
+ref/implement/mages-paraphernalia	scholarly-knowledge	print	totals, capped at half level: 0-3 points 0, 4-7 points +1, 8-11 points +2, in both one-fourth of the points and +1 for every 4 points; augury times per day and 5th-level condition identical.
+ref/implement/mages-paraphernalia	base-focus-power	print	Introductory sentence only; Arcane Inspiration's costs and conditions are identical in print and old.
+ref/implement/mages-paraphernalia	arcane-inspiration	print	Printed text matches the import.
+ref/implement/mages-paraphernalia	focus-powers	print	Introductory sentence only; the three focus powers that follow have identical costs, actions and effects in print and old apart from the action labels old imports.
+ref/implement/mages-paraphernalia	metamagic-knowledge	print	Print's wording and order.
+ref/implement/mages-paraphernalia	metamagic-master	print	Print's wording and order.
+ref/implement/mages-paraphernalia	spell-power	print	Old: 2 points/+2, at 12th 3 points/+3, at 18th 4 points/+4. Print: 2/+2, then spend an additional point for an additional +1 at 12th (3/+3) and again at 18th (4/+4).

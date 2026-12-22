@@ -13,98 +13,71 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "sorcerer-bloodline"
+features = [
+  { anchor = "bloodline-arcana" },
+  { anchor = "spoiling-touch", level = 1 },
+  { anchor = "div-resistances", level = 3 },
+  { anchor = "corrupting-aura", level = 9 },
+  { anchor = "squander", level = 15 },
+  { anchor = "ahriman-s-favor", level = 20 },
+]
 +++
 
 You can trace your ancestry to one of the foul, corrupted genies known as [divs](ref/family/div).
 
-**Gained class skills:** [Knowledge (planes)](ref/skill/knowledge-planes)
+**Class Skill:** [Knowledge (planes)](ref/skill/knowledge-planes).
 
-**Bonus Spells by Sorcerer Level**
-
-**Spells:** Disguise self (3rd)
-
-**Spells:** Touch of idiocy (5th)
-
-**Spells:** Deeper darkness (7th)
-
-**Spells:** Bestow curse (9th)
-
-**Spells:** Insect plague (11th)
-
-**Spells:** Disintegrate (13th)
-
-**Spells:** Insanity (15th)
-
-**Spells:** Earthquake (17th)
-
-**Spells:** Wish (19th)
+**Bonus Spells:** _disguise self_ (3rd), _touch of idiocy_ (5th), _deeper darkness_ (7th), _bestow
+curse_ (9th), _insect plague_ (11th), _disintegrate_ (13th), _insanity_ (15th), _earthquake_ (17th),
+_wish_ (19th).
 
 **Bonus Feats:** [Blind-Fight](ref/feat/blind-fight), [Deceitful](ref/feat/deceitful),
 [Empower Spell](ref/feat/empower-spell), [Improved Initiative](ref/feat/improved-initiative),
 [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes),
-[Persuasive](ref/feat/persuasive), [Power Attack](ref/feat/power-attack)
+[Persuasive](ref/feat/persuasive), [Power Attack](ref/feat/power-attack).
 
-**Bloodline Arcana**
+## Bloodline Arcana {#bloodline-arcana}
 
-**Passive:** Whenever you deal damage to more than one creature with a spell that affects an area,
-the save DCs of your spells increase by 1 for 1d4 rounds.
+Whenever you deal damage to more than one creature with a spell that affects an area, the save DCs
+of your spells increase by 1 for 1d4 rounds.
 
 ### Bloodline Powers
 
 The corrupt blood within you grants you powers to devastate the works and bonds of mortals.
 
-**Spoiling Touch (Su)**
+## Spoiling Touch (Su) {#spoiling-touch}
 
-**Gained:** At 1st Level
-
-**Ability:** You can impose the [broken](ref/misc/broken) condition upon one Medium or smaller
+At 1st level, you can impose the [broken](ref/misc/broken) condition upon one Medium or smaller
 object by making a successful melee touch attack. Magical items or objects carried or worn by a
 creature are allowed a Fortitude save to resist this effect. Multiple uses of this effect do not
-stack.
+stack. You can use this ability a number of times per day equal to 3 + your Charisma modifier.
 
-**Usage:** 3 + Charisma modifier times/day
+## Div Resistances (Ex) {#div-resistances}
 
-**Div Resistances (Ex)**
+At 3rd level, you gain fire [resistance](ref/umr/resistance) 5 and a +2 bonus on saving throws
+against poison. At 9th level, your resistance to fire increases to 10 and your bonus on saving
+throws against poison increases to +4.
 
-**Gained:** At 3rd Level
+## Corrupting Aura (Ex) {#corrupting-aura}
 
-**Passive:** You gain fire [resistance](ref/umr/resistance) 5 and a +2 bonus on saving throws
-against poison.
-
-**At 9th level,** your resistance to fire increases to 10 and your bonus on saving throws against
-poison increases to +4.
-
-**Corrupting Aura (Ex)**
-
-**Gained:** At 9th Level
-
-**Ability:** Once per day, you can surround yourself with an aura of corrupting energy for a number
-of rounds per day equal to your sorcerer level. Any creature within 10 feet of you takes nonlethal
-damage equal to 1d6 + [half](ref/misc/fractions-and-rounding) of your sorcerer level, and it is
+At 9th level, you can surround yourself with an aura of corrupting energy for a number of rounds per
+day equal to your sorcerer level. Any creature within 10 feet of you takes 1d6 points of nonlethal
+damage + 1 [for every 2 sorcerer levels](ref/misc/fractions-and-rounding) you possess, and it is
 [sickened](ref/misc/sickened) for 1 round. In addition, any creature within the aura that attempts
 casting a divine spell must succeed at a caster level check (DC 15 + double the level of the spell)
-or lose the spell.
+or lose the spell. You can use this ability once per day at 9th level, twice per day at 17th, and
+three times per day at 20th.
 
-**At 17th level,** you can use this ability twice per day.
+## Squander (Su) {#squander}
 
-**At 20th level,** you can use this ability three times a day.
-
-**Squander (Su)**
-
-**Gained:** At 15th Level
-
-**Flavor:** You gain the ability to force others to waste the opportunities they are given.
-
-**Standard:** Once per day, you can cause a target within 30 feet to gain the
+At 15th level, you gain the ability to force others to waste the opportunities they are given. Once
+per day as a standard action, you can cause a target within 30 feet to gain the
 [staggered](ref/misc/staggered) condition for a number of rounds equal to your sorcerer level. The
-duration is halved if the target makes a successful Will save (DC 10 + half your sorcerer level +
+duration is halved if the target makes a successful Will save (DC 10 + 1/2 your sorcerer level +
 your Cha modifier).
 
-**Ahriman's Favor (Su)**
+## Ahriman's Favor (Su) {#ahriman-s-favor}
 
-**Gained:** At 20th Level
-
-**Flavor:** You are filled with [Ahriman's](ref/monster/ahriman) wickedness.
-
-**Ability:** You gain immunity to fire and poison. You also gain acid resistance 10 and electricity
-resistance 10, and the ability to see perfectly in darkness of any kind to a range of 60 feet.
+At 20th level, you are filled with [Ahriman's](ref/monster/ahriman) wickedness. You gain immunity to
+fire and poison. You also gain acid resistance 10 and electricity resistance 10, and the ability to
+see perfectly in darkness of any kind to a range of 60 feet.

@@ -76,3 +76,43 @@ print = "At 5th level, your emotions have atrophied such that you rarely have an
 id = "ref/discipline/bleaching"
 anchor = "drain-vibrancy"
 print = "At 13th level, you can drain the color and vitality from the world around you. Three times per day, as a standard action you can drain vibrancy within a 30-foot radius, causing the area and all creatures within it to become pale and sallow. Each living creature in the area must succeed at a Fortitude save (DC = 10 + half your psychic level + your Wisdom modifier) or take 1 temporary [negative level](ref/rule/energy-drain-and-negative-levels) as their life force drains away. If you're at least 17th level, a creature that fails its saving throw takes 2 temporary negative levels instead."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "opening"
+print = "Phantoms with this emotional focus carry a simplistic, childlike wonder and are fond of games and playing tricks. Whimsical phantoms are often the ghosts of [gnomes](ref/race/gnome); in the case of bleachling spiritualists, the phantom may even be a psychic vestige of the bleachling's own lost childlike nature. Among other races, most phantoms with the whimsy focus are the spirits of those who died as children and carried their childlike nature into the afterlife."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and [Perception](ref/skill/perception) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "good-saves"
+print = "Reflex and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "tricky-combatant"
+print = "A phantom with the whimsy focus gains [Improved Dirty Trick](ref/feat/improved-dirty-trick) as a bonus feat, even if it does not meet the prerequisites."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "colorful-burst"
+print = "Once per day, a phantom with this focus can produce an explosion of bright colors in a 15-foot cone. This functions as the spell _[color spray](ref/spell/color-spray)_, except that creatures with fewer HD than the phantom are treated as if they had 2 HD or less, creatures with HD equal to that of the phantom are treated as if they had 3 or 4 HD, and creatures with more HD than the phantom are treated as if they had 5 or more HD. A creature can negate this effect with a successful Will saving throw (DC = 10 + half the phantom's Hit Dice + the phantom's Charisma modifier)."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "aura-of-laughter"
+print = "When the spiritualist reaches 7th level, the phantom can emit a 10-foot aura of childish laughter as a swift action. Enemies within the aura are distracted by the laughter, taking a –2 penalty on attack and damage rolls and a –5 penalty on [Perception](ref/skill/perception) checks. This ability has no effect on creatures that cannot hear."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "telekinetic-prankster"
+print = "When the spiritualist reaches 12th level, the phantom gains the ability to use limited telekinesis to trip up its foes. It can perform combat maneuvers against creatures up to 15 feet away. When doing so, it can use its Charisma modifier in place of its Strength modifier on its combat maneuver checks."
+
+[[entry]]
+id = "ref/emotionalfocus/whimsey"
+anchor = "invoke-laughter"
+print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can cause nearby creatures to fall into fits of uncontrollable laughter. Each creature in a 30-foot-radius [burst](ref/misc/burst) centered on the phantom must succeed at a Will save (DC = 10 + half the phantom's Hit Dice + the phantom's Charisma modifier) or begin laughing uncontrollably, as the spell _[hideous laughter](ref/spell/hideous-laughter)_. The phantom can use this ability in either ectoplasmic or incorporeal form."
