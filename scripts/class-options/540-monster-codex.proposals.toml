@@ -116,3 +116,61 @@ print = "You can attempt [overrun](ref/rule/overrun) combat maneuvers against op
 id = "ref/mystery/apocalypse"
 anchor = "sec-final-revelation"
 print = "Upon reaching 20th level, you become a herald of the apocalypse and wield the awesome power to fulfill such prophecy. Anytime you successfully cast a spell or use an ability that bestows 1 or more [negative levels](ref/rule/energy-drain-and-negative-levels), the effect bestows 1d4 additional [negative levels](ref/rule/energy-drain-and-negative-levels). Whenever you confirm a critical hit against a creature (including with a melee, ranged, or spell attack), as a swift action you can curse the target of your attack, as the _[bestow curse](ref/spell/bestow-curse)_ spell, except the target doesn't receive a Will saving throw to negate the effects and [spell resistance](ref/rule/spell-resistance) does not apply against this ability."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "opening"
+print = "Your connection to the hungering undead shapes your magic."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "class-skill"
+print = "[Stealth](ref/skill/stealth)."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "bonus-spells"
+print = "_ray of enfeeblement_ (3rd), _feast of ashes_ (5th), _vampiric touch_ (7th), _fear_ (9th), _hungry earth_ (11th), _move earth_ (13th), _control undead_ (15th), _unholy aura_ (17th), _wail of the banshee_ (19th)."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "bonus-feats"
+print = "[Arcane Strike](ref/feat/arcane-strike), [Combat Casting](ref/feat/combat-casting), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Knowledge \\[religion\\]), [Spell Focus](ref/feat/spell-focus) (necromancy), [Toughness](ref/feat/toughness), [Warren Digger](ref/feat/warren-digger), [Weapon Finesse](ref/feat/weapon-finesse)."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "bloodline-arcana"
+print = "Whenever you cast a spell of the necromancy school that deals hit point damage, you are healed of 1 hit point per spell level."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "bloodline-powers"
+print = "The dark energies that fuel your existence and undying hunger form the basis of your power."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "ghoulish-claws"
+print = '''
+Starting at 1st level, you can grow claws as a free action. These claws are treated as [natural weapons](ref/umr/natural-attacks), allowing you to make two claw attacks as a full attack using your full base attack bonus. Each of these attacks deals 1d4 points of damage + your Strength modifier (1d3 if you are Small). At 5th level, creatures damaged with your claw attack are [paralyzed](ref/rule/paralyzed) for 1 round, as the [ghoul](ref/monster/ghoul) ability (Fortitude negates). At 7th level, the duration of the [paralysis](ref/umr/paralysis) increases to 1d4+1 rounds, and the claws are considered magic weapons for the purpose of overcoming DR. You can use your claws for a number of rounds per day equal to 3 + your Charisma modifier. These rounds do not need to be consecutive.
+
+If you're a ghoul with this bloodline, instead of gaining this ability, your levels in sorcerer stack with your racial Hit Dice when determining the DC of your [paralysis](ref/rule/paralysis) and [disease](ref/carried/bestiary/rules/universal-monster-rules/disease) special abilities.'''
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "leathery-skin"
+print = "At 3rd level, you gain cold [resistance](ref/umr/resistance) 5 and a +1 natural armor bonus to AC. At 9th level, your cold resistance increases to 10 and natural armor bonus increases to +2. At 15th level, your natural armor bonus increases to +4."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "ravenous-frenzy"
+print = "At 9th level, you gain the benefits of _[haste](ref/spell/haste)_ for a number of rounds per day equal to your sorcerer level. These rounds don't need to be consecutive. Each time you hit a creature with two or more claw attacks during a full attack while affected by this ability, that creature takes 1d4 points of [bleed](ref/rule/bleed) damage."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "earth-crawler"
+print = "At 15th level, you gain a burrow speed of 30 feet. Additionally, as long as you are surrounded by at least 5 feet of dirt or natural stone on all sides, you gain [fast healing](ref/umr/fast-healing) 10. You can heal a number of hit points per day equal to 10 × your sorcerer level with this ability."
+
+[[entry]]
+id = "ref/sorcbloodline/ghoul"
+anchor = "ghoulish-aspect"
+print = "At 20th level, you take on aspects of the nature and appearance of ghouls. You no longer feel the need to eat and are immune to hunger (though you are still able to consume flesh if you choose to). You gain immunity to cold, nonlethal damage, paralysis, and sleep. You also gain DR 5/-. Additionally, you gain the [stench](ref/umr/stench) ability with a radius of 10 feet. Creatures that fail their Fortitude saving throws are [sickened](ref/misc/sickened) for 1d6+4 minutes. Use [half](ref/misc/fractions-and-rounding) your sorcerer level instead of half your racial Hit Dice to determine the saving throw DC."

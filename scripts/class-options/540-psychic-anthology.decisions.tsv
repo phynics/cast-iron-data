@@ -65,3 +65,33 @@ ref/implement/mages-paraphernalia	focus-powers	print	Introductory sentence only;
 ref/implement/mages-paraphernalia	metamagic-knowledge	print	Print's wording and order.
 ref/implement/mages-paraphernalia	metamagic-master	print	Print's wording and order.
 ref/implement/mages-paraphernalia	spell-power	print	Old: 2 points/+2, at 12th 3 points/+3, at 18th 4 points/+4. Print: 2/+2, then spend an additional point for an additional +1 at 12th (3/+3) and again at 18th (4/+4).
+ref/implement/performers-accoutrements	opening	print	Printed text matches the import.
+ref/implement/performers-accoutrements	associated-implements	print	Printed text matches the import.
+ref/implement/performers-accoutrements	resonant-power	print	The trigger, the implements and the duration until refresh are the same words in both.
+ref/implement/performers-accoutrements	actor-s-skill	print	One point of bonus per three points of focus is one-third of the points, rounded down, as the import states; the cap and the divination bonus are the same.
+ref/implement/performers-accoutrements	base-focus-power	print	Print's sentence adds no rule that conflicts with the import; it names the group that gains the focus powers.
+ref/implement/performers-accoutrements	false-persona	print	Print's wording and order.
+ref/implement/performers-accoutrements	focus-powers	print	Print's sentence adds no rule that conflicts with the import; it says the powers are chosen from the focus powers class feature.
+ref/implement/performers-accoutrements	false-confidence	print	Each number matches the import at the same place, so the rule is the same.
+ref/implement/performers-accoutrements	hypnotic-gaze	print	Each number matches the import at the same place, so the rule is the same.
+ref/implement/performers-accoutrements	puppet-master	print	Each number and the DC formula match the import, so the rule is the same.
+ref/implement/saints-holy-regalia	opening	print	Printed text matches the import.
+ref/implement/saints-holy-regalia	associated-implements	print	Printed text matches the import.
+ref/implement/saints-holy-regalia	resonant-power	print	The import has only the heading. Print adds the rule of the resonant power and its duration; nothing in the import contradicts it.
+ref/implement/saints-holy-regalia	font-of-healing	print	Print's wording and order.
+ref/implement/saints-holy-regalia	base-focus-power	print	The import has only the heading. Print adds who gains the base power; nothing in the import contradicts it.
+ref/implement/saints-holy-regalia	restoring-touch	print	Worked the numbers for whole points: one point for each three levels in print. The import's one-third of the level gives the same points at 3rd (1), 6th (2), 9th (3), 12th (4) and 20th (6) level, so the rule is the same.
+ref/implement/saints-holy-regalia	focus-powers	print	The import has only the heading. Print adds who may select these powers; nothing in the import contradicts it.
+ref/implement/saints-holy-regalia	guardian-aura	print	Compared the numbers: one quarter of the level, minimum +1, in both. The import's one-fourth is print's 1/4.
+ref/implement/saints-holy-regalia	martyr-s-benediction	print	the word "to" is missing before "all allies"; the sentence has no other reading.
+ref/implement/saints-holy-regalia	rebuke-anathema	print	Print's wording and order.
+ref/implement/trappings-of-the-warrior	opening	print	Printed text matches the import.
+ref/implement/trappings-of-the-warrior	associated-implements	print	Printed text matches the import.
+ref/implement/trappings-of-the-warrior	resonant-power	print	The import has only the heading. Print adds the rule of the resonant power and its duration; nothing in the import contradicts it.
+ref/implement/trappings-of-the-warrior	martial-skill	print	Print's wording and order.
+ref/implement/trappings-of-the-warrior	base-focus-power	print	The import has only the heading. Print adds who gains the base power; nothing in the import contradicts it.
+ref/implement/trappings-of-the-warrior	combat-trick	print	Print's wording and order.
+ref/implement/trappings-of-the-warrior	focus-powers	print	The import has only the heading. Print adds who may select these powers; nothing in the import contradicts it.
+ref/implement/trappings-of-the-warrior	counterstrike	print	Print's wording and order.
+ref/implement/trappings-of-the-warrior	shield-ally	print	Print's wording and order.
+ref/implement/trappings-of-the-warrior	warrior-s-resilience	print	Print's wording and order.

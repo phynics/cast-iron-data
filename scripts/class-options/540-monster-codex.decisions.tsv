@@ -3,3 +3,14 @@ ref/discovery/blackstar-bomb	blackstar-bomb	print	Page 32 requires the void bomb
 ref/discovery/void-bomb	void-bomb	print	Page 32 gives the supernatural tag, drow eligibility, dagger restriction and sixth-level requirement.
 ref/hex/mud-witch	mud-witch	print	Page 105 gives goblin eligibility, nonconsecutive one-minute increments and the swamp hag prerequisite.
 ref/oraclecurse/infested	infested	print	Pages 104–105 give the goblin eligibility sentence and the complete curse progression.
+ref/sorcbloodline/ghoul	opening	print	Printed text matches the import.
+ref/sorcbloodline/ghoul	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/ghoul	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/ghoul	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/ghoul	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/ghoul	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/ghoul	ghoulish-claws	print	The import has a DC formula and an elf immunity that print does not give; the paralysis rule in print therefore differs from the import.
+ref/sorcbloodline/ghoul	leathery-skin	print	Print's wording and order.
+ref/sorcbloodline/ghoul	ravenous-frenzy	print	Print gives a number of rounds per day equal to the sorcerer level, where the import counts uses per day. No errata is known for the book, so print stands.
+ref/sorcbloodline/ghoul	earth-crawler	print	Both give the same multiplier of 10 times the sorcerer level, so the daily total is the same at every level.
+ref/sorcbloodline/ghoul	ghoulish-aspect	print	Print's wording and order.

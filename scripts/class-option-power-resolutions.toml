@@ -1092,23 +1092,6 @@ again, any previous _light matrices_ immediately end.
 '''
 
 [[resolution]]
-id = "ref/implement/performers-accoutrements"
-name = "False Confidence (Sp)"
-occurrence = 1
-span_sha256 = "e403b20112305aeefde905afb1446ea2f12bd7d27a5dbb900e500ee040eea051"
-print = "Psychic Anthology p. 27"
-replacement = '''
-**False Confidence (Sp)**
-
-**Standard:** By expending 1 point of mental focus, you can instill incredible, boundless confidence
-in a single living creature with an Intelligence score of 3 or higher within 60 feet, granting that
-creature a +2 morale bonus on ability checks, attack rolls, saving throws, and skill checks for 10
-minutes.
-
-As a **move action**, you can shatter the feeling of confidence, leaving the target feeling hopeless and distraught. If you do, the target can immediately attempt a Will save to negate the effect, with a cumulative -1 penalty for every 2 minutes the creature benefited from the morale bonus. If the target fails this save, it takes a -2 penalty on ability checks, attack rolls, saving throws, and skill checks for the remainder of the effect's duration. If the creature then fails an ability check, attack roll, saving throw, or skill check by 10 or more while subject to this penalty, the penalty changes to -4.
-'''
-
-[[resolution]]
 id = "ref/inquisition/chivalry"
 name = "Faithful Steed (Su)"
 occurrence = 1
@@ -2311,24 +2294,6 @@ You gain a +2 bonus on all Knowledge (arcana) and Spellcraft checks.
 '''
 
 [[resolution]]
-id = "ref/sorcbloodline/astral"
-name = "Timeless Soul (Ex)"
-occurrence = 1
-span_sha256 = "8f478a56e39ddd6424d9eb0357923576364192b7fff0fadd0aa6a1beed99ea46"
-print = "Distant Realms p. 63"
-replacement = '''
-**Timeless Soul (Ex)**
-
-**Gained:** At 20th Level
-
-**Flavor:** The silver skies and conduits of the Astral Plane are permanently connected to you.
-
-**Passive:** You become immune to the retroactive aging side effects incurred when leaving a plane with the [timeless planar trait](ref/rule/time-traits). You do not gain negative levels when slain on the Astral Plane while using _[astral projection](ref/spell/astral-projection),_ and any effect that would sever your silver cord instead returns you to your physical body if you succeed at a Will save (DC = 10 + the CR of the creature or caster level of the effect that severed the cord).
-
-In addition, when applying the [Quicken Spell](ref/feat/quicken-spell) metamagic feat to a spell, it uses up a spell slot only 3 levels higher than the spell's actual level. This ability does not stack with other abilities that would reduce the spell's final adjusted level.
-'''
-
-[[resolution]]
 id = "ref/sorcbloodline/celestial"
 name = "Ascension (Su)"
 occurrence = 1
@@ -2362,80 +2327,6 @@ replacement = '''
 **Passive:** Any critical threats made against you only confirm if the second roll results in a natural 20 on the die. Any critical threats you score with a spell are automatically confirmed.
 
 Once per day, you can automatically succeed at one caster level check made to overcome [spell resistance](ref/rule/spell-resistance). You must use this ability before making the roll.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/ghoul"
-name = "Ghoulish Claws (Su)"
-occurrence = 1
-span_sha256 = "b5d1dbd65a2120ede59420b264b296b35049fb9a408fcd07fb8436663ca642c9"
-print = "Monster Codex p. 80"
-replacement = '''
-**Ghoulish Claws (Su)**
-
-**Gained:** At 1st Level
-
-**Free:** You can grow claws. These claws are treated as [natural weapons](ref/umr/natural-attacks),
-allowing you to make two claw attacks as a full attack using your full base attack bonus. Each of
-these attacks deals 1d4 points of damage + your Strength modifier (1d3 if you are Small).
-
-**Usage:** 3 + Charisma modifier rounds/day
-
-**At 5th level,** creatures damaged with your claw attack are [paralyzed](ref/rule/paralyzed) for 1 round, as the ghoul ability (Fortitude negates).
-
-**At 7th level,** the duration of the paralysis increases to 1d4+1 rounds, and the claws are considered magic weapons for the purpose of overcoming DR.
-
-**Special:** Per the [paralysis](ref/umr/paralysis) ability, the DC is 10 +
-[half](ref/misc/fractions-and-rounding) your level (or Hit Dice) + your Constitution modifier. Per
-the [ghoul](ref/monster/ghoul) entry, elves are immune to this effect.
-
-If you're a ghoul with this bloodline, instead of gaining this ability, your levels in sorcerer
-stack with your racial Hit Dice when determining the DC of your _[paralysis](ref/rule/paralysis)_
-and _[disease](ref/carried/bestiary/rules/universal-monster-rules/disease)_ special abilities.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/harrow"
-name = "Kin to the Old Tales (Su)"
-occurrence = 1
-span_sha256 = "d8d2f56995826d34686be891bc19914ccc3cf8f50d24920a254c0e45f0ac693c"
-print = "The Harrow Handbook p. 29"
-replacement = '''
-**Kin to the Old Tales (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** Your soul becomes host to the otherworldly energies of the harrow.
-
-**Passive:** You gain DR 10/cold iron and immunity to curses, paralysis, and sleep. You can always
-act in the surprise round of combat, and you cannot be caught flat-footed.
-
-You gain unlimited use of your _invoke the harrow_ ability.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/harrow"
-name = "See It Coming (Su)"
-occurrence = 1
-span_sha256 = "26cfd825459c43c87abdc01ac95e2d060a4bc3561ca4189437bded06c98f4e7b"
-print = "The Harrow Handbook p. 29"
-replacement = '''
-**See It Coming (Su)**
-
-**Gained:** At 3rd Level
-
-**Passive:** You gain a +1 luck bonus on the saving throw type of your choice (Fortitude, Reflex, or
-Will).
-
-**Full-round:** You can change which saving throw your luck bonus applies to.
-
-**At 7th level,** the bonus increases to +2.
-
-**At 11th level,** the bonus increases to +3.
-
-**At 15th level,** the bonus increases to +4.
-
-**At 19th level,** the bonus increases to +5.
 '''
 
 [[resolution]]
@@ -2575,56 +2466,6 @@ replacement = '''
 **At 7th level,** the damage increases to 1d2 points of Constitution damage and 1d2 points of Strength damage.
 
 **At 11th level,** the cure becomes two successful saves.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/oni"
-name = "Hedonistic Master (Su)"
-occurrence = 1
-span_sha256 = "c1084c6a691b656dbc8483d823540169ce4f0475bb1dcba918177189964a0f6e"
-print = "Dragon Empires Primer p. 28"
-replacement = '''
-**Hedonistic Master (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You fully embrace your oni heritage to unlock its maximum potential.
-
-**Ability:** You gain the ability to change your shape between your natural form and that of any one Large humanoid creature of the giant subtype at will (as the spell [giant form I](ref/spell/giant-form-1)). You must choose which creature you wish to be able to change into when you reach 20th level; once you make this decision, you cannot change it. You can switch between your forms at will, and can assume your giant form for as long as you want.
-
-In addition, you gain SR equal to 6 + your sorcerer level, and whenever you cast a spell of the [charm](ref/spelldef/charm) or [compulsion](ref/spelldef/compulsion) subschool, the spell's DC increases by +2.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/orc"
-name = "Bloodline Arcana"
-occurrence = 1
-span_sha256 = "0c44064feaf1941c639fb1f1bf1f610cb8fc0d15584c63da3a843b5ecfbe5557"
-print = "Orcs of Golarion p. 14"
-replacement = '''
-**Bloodline Arcana**
-
-**Ability:** You gain the [orc](ref/subtype/orc) subtype, including [darkvision](ref/rule/darkvision) 60 feet and [light sensitivity](ref/umr/light-sensitivity). If you already have darkvision, its range increases to 90 feet.
-
-Whenever you cast a spell that deals damage, that spell deals +1 point of damage per die rolled.
-'''
-
-[[resolution]]
-id = "ref/sorcbloodline/orc"
-name = "Warlord Reborn (Su)"
-occurrence = 1
-span_sha256 = "8e74abf5b1b30d232cf85e46b4b596439f849f0d77face12af1c42cdeba0d8d1"
-print = "Orcs of Golarion p. 14"
-replacement = '''
-**Warlord Reborn (Su)**
-
-**Gained:** At 20th Level
-
-**Flavor:** You become a true orc warlord of legend.
-
-**Passive:** You gain immunity to fire and DR 5/-.
-
-Once per day, you can cast _[transformation](ref/spell/transformation)_ as a [spell-like ability](ref/umr/spell-like-abilities) using your sorcerer level as your caster level.
 '''
 
 [[resolution]]

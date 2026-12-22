@@ -19,3 +19,13 @@ ref/druiddomain/crocodile	familiar	print	Old gives the same familiar, effective 
 ref/druiddomain/crocodile	death-roll	print	Identical numbers, size limit, prone effect and uses per day in print and old; only the abbreviation for combat maneuver bonus is in question (see scan note).
 ref/druiddomain/crocodile	ambush	print	Old: +1d6 at 6th, +2d6 at 11th, +3d6 at 16th. Print gives +1d6 at levels 6-10, +2d6 at 11-15 (one 5-level step beyond 6th), +3d6 at 16th (two steps), the same at every level.
 ref/druiddomain/crocodile	domain-spells	print	Old lists the same nine spells in the same order with no levels; print assigns them 1st to 9th in that order, and the dotted letters (sava.ge, stron.g, le.gend, seein.g, re.generate) are scan damage for the same names.
+ref/druiddomain/panther	opening	print	Printed text matches the import.
+ref/druiddomain/panther	granted-powers	print	Printed text matches the import.
+ref/druiddomain/panther	hunter-s-senses	print	Both give 1 minute per day for each druid level, used in 1-minute increments; the import adds that the minutes need not be consecutive, which the increments already say.
+ref/druiddomain/panther	move-in-darkness	print	Two per four levels gives +4 at 8th, +6 at 12th, +8 at 16th and +10 at 20th, the same numbers as the import at each level.
+ref/druiddomain/panther	domain-spells	print	The nine spells and their levels are the same in both, one per level from 1st to 9th.
+ref/druiddomain/vulture	opening	print	Printed text matches the import.
+ref/druiddomain/vulture	granted-powers	print	Printed text matches the import.
+ref/druiddomain/vulture	death-s-companion	print	Worked the levels out: 6th, 11th and 16th give +4, +6 and +8 in both. Rounds equal to druid level and 3 + Wisdom modifier uses are the same in both.
+ref/druiddomain/vulture	agent-of-rebirth	print	Same cost, same spell, same use limit, same level. The incarnation roll is in both.
+ref/druiddomain/vulture	domain-spells	print	Compared level by level: the nine spells stand at 1st to 9th in both, in the same order. Print gives the level; the import gives only the order.

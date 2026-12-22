@@ -2,3 +2,14 @@ entry	anchor	decision	note
 ref/arcaneschool/void	opening	print	Bounded to the Void Elemental School on Dragon Empires Primer p. 29; Call the Void is adjacent and remains in its own spell entry.
 ref/arcaneschool/void	aura-of-prescience	print	Keep the printed nonconsecutive rounds-per-day pool equal to wizard level; the passage gives no activation action or separate uses per day.
 ref/arcaneschool/void	void-spells	print	Retain the printed spell order, publication markers, and the 3rd-level tapestry's embrace, verified on the rendered folio. No canonical standalone entry exists for that name, so it remains unlinked.
+ref/sorcbloodline/oni	opening	print	Print's wording and order.
+ref/sorcbloodline/oni	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/oni	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/oni	bonus-feats	print	Print names the feat "Weapon Proficiency (katana)"; the katana is an exotic weapon, so it is the feat that the import names.
+ref/sorcbloodline/oni	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/oni	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/oni	touch-of-agony	print	Print's wording and order.
+ref/sorcbloodline/oni	altered-form	print	Print's wording and order.
+ref/sorcbloodline/oni	windborne	print	Print's wording and order.
+ref/sorcbloodline/oni	oni-healing	print	Print's wording and order.
+ref/sorcbloodline/oni	hedonistic-master	print	Print's wording and order.

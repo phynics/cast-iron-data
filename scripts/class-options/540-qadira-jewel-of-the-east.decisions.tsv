@@ -10,3 +10,14 @@ ref/order/order-of-the-saddle	order-abilities	print	Printed text matches the imp
 ref/order/order-of-the-saddle	mounted-synergy	print	Print's wording and order.
 ref/order/order-of-the-saddle	stalwart-mount	print	Print's wording and order.
 ref/order/order-of-the-saddle	protective-partner	print	Print's wording and order.
+ref/sorcbloodline/solar	opening	print	Printed text matches the import.
+ref/sorcbloodline/solar	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/solar	bonus-spells	print	Print names the 9th-level spell "shield of dawn"; the import named it "Shield of the Dawnflower".
+ref/sorcbloodline/solar	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/solar	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/solar	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/solar	sunsight	print	Print's wording and order.
+ref/sorcbloodline/solar	friend-of-fire	print	Print's wording and order.
+ref/sorcbloodline/solar	cleansing-flame	print	Print's wording and order.
+ref/sorcbloodline/solar	healing-fire	print	Print's wording and order.
+ref/sorcbloodline/solar	solar-ascension	print	Print gives a duration and no daily limit; the import gives a limit of once a day and no duration. No errata is known for the book, so print stands.

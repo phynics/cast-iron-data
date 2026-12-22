@@ -1,0 +1,12 @@
+entry	anchor	decision	note
+ref/sorcbloodline/pestilence	opening	print	Printed text matches the import.
+ref/sorcbloodline/pestilence	class-skill	print	Print sets the line without its full stop.
+ref/sorcbloodline/pestilence	bonus-spells	print	Print's wording and order.
+ref/sorcbloodline/pestilence	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/pestilence	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/pestilence	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/pestilence	plague-s-caress	print	Print's wording and order.
+ref/sorcbloodline/pestilence	accustomed-to-awfulness	print	Print's wording and order.
+ref/sorcbloodline/pestilence	shroud-of-vermin	print	Compared the numbers: +1 natural armor at 9th, +2 at 11th, +3 at 17th in both. The action is the same standard action; print says it in words, the import in its label.
+ref/sorcbloodline/pestilence	pestilential-breath	print	Compared the numbers: the same in both (once per day, 30-foot cone, DC 10 + half sorcerer level + Charisma modifier, two diseases, twice at 17th, three times at 20th). Print adds the words about the diseases' frequency and save DC on page 557; the import lacks them and they contradict nothing.
+ref/sorcbloodline/pestilence	plague-carrier	print	Print's wording and order.

@@ -1,0 +1,54 @@
+# The printed text of the powers of the class options of the book, written ones included (the check reads an entry against it). Generated: never edit by hand.
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "opening"
+print = '''
+## Phoenix Bloodline
+
+One of your ancestors may have witnessed the fiery resurrection of a [phoenix](ref/monster/phoenix) or been healed by the grace of this legendary bird. Whatever the case, the flames of the phoenix burn brightly within your soul, filling you with an inextinguishable vitality that can withstand the most harrowing of assaults. When you bloodrage, vibrant energy boils forth from beneath your skin, granting you both the soothing warmth to heal a friend's wounds and the brutal power to burn flesh from bone. Your rage is an awesome and terrible thing to behold, as the raw power of your untamed life force can allow you to pull yourself back from the grasp of death itself.'''
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "bonus-feats"
+print = "[Combat Reflexes](ref/feat/combat-reflexes), [Critical Focus](ref/feat/critical-focus), [Diehard](ref/feat/diehard), [Dodge](ref/feat/dodge), [Endurance](ref/feat/endurance), [Improved Initiative](ref/feat/improved-initiative), [Mobility](ref/feat/mobility)."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "bonus-spells"
+print = "_Burning hands_ (7th), _lesser restoration_ (10th), _cure serious wounds_ (13th), _fire shield_ (16th)."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "bloodline-powers"
+print = "When you bloodrage, you channel the molten fires of the [phoenix](ref/monster/phoenix) to sear your foes and fill your allies with an unquenchable vigor."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "dispelling-strikes"
+print = "At 1st level, when you confirm a critical hit against a target, you can also attempt to dispel the target as if you had cast _[dispel magic](ref/spell/dispel-magic)_ as a bloodrager spell and used the targeted dispel function. You can dispel only a single magical effect per use of this ability, and you can use this ability against a particular creature only once per day. At 8th level, you gain a +2 bonus on your dispel check when using this ability. At 20th level, you can attempt to dispel all magical effects on your target when using this ability."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "heart-of-fire"
+print = "At 4th level, you gain fire [resistance](ref/umr/resistance) 5. Whenever you are subjected to a magical healing effect from a cure spell, you regain 1 additional hit point per die rolled. At 8th level, your fire resistance increases to 10, and you regain 2 additional hit points per die rolled when you are healed by a cure spell."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "blazing-vitality"
+print = "When tensions run high and your emotions flare, you let forth waves of restorative energy from within. At 8th level, you emit a 10-foot-radius aura of energizing fire while bloodraging. Any ally that ends their turn within this aura gains a number of [temporary hit points](ref/rule/temporary-hit-points) equal to your Constitution modifier. These temporary hit points last for 1 minute."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "molten-wings"
+print = "At 12th level, when entering a bloodrage you can choose to have wings of flame sprout from your back, giving you a fly speed of 60 feet with average maneuverability. At 16th level, your fly speed increases to 80 feet with good maneuverability."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "self-resurrection"
+print = "From the ashes of your body springs forth new life. At 16th level, once per day when you are reduced below 0 hit points while you are bloodraging, you can call upon the power in your blood to pull yourself back from death. This functions as a _[breath of life](ref/spell/breath-of-life)_ spell cast upon yourself. At 20th level, this instead functions as a _[heal](ref/spell/heal)_ spell, except that the healing can return you to life as per _[breath of life](ref/spell/breath-of-life)_, using your bloodrager level as your caster level. Using this ability does not take an action. This ability does not function if your body is completely destroyed by an effect such as _[disintegrate](ref/spell/disintegrate)_."
+
+[[entry]]
+id = "ref/blrgbloodline/phoenix"
+anchor = "phoenix-fire"
+print = "The power of the phoenix brings righteous destruction to any who oppose it. At 20th level, while bloodraging, you gain the following effects: your melee attacks deal an additional 2d6 points of fire damage, any enemies within 20 feet of you must succeed at a Reflex save (DC = 10 + 1/2 your bloodrager level + your Constitution modifier) or take 4d6 points of fire damage at the start of their turn, and any creature that attacks you with a natural or non-reach weapon takes 1d6 points of fire damage (no save) with each successful hit."
