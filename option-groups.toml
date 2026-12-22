@@ -12,6 +12,7 @@ classes = ["ref/class/druid"]
 label = "Arcane discoveries"
 singular = "Arcane discovery"
 classes = ["ref/class/wizard"]
+feature = "bonus-feats"
 
 [groups.arcane-school]
 label = "Arcane schools"
