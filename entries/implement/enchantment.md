@@ -16,130 +16,124 @@ page = "15"
 [fields]
 kind = "class_option"
 group = "occultist-implement"
+features = [
+  { anchor = "glorious-presence" },
+  { anchor = "cloud-mind" },
+  { anchor = "binding-pattern" },
+  { anchor = "forced-alliance" },
+  { anchor = "inspired-assault" },
+  { anchor = "mental-discord" },
+  { anchor = "mind-slumber" },
+  { anchor = "obey" },
+  { anchor = "forgotten" },
+]
 +++
 
 Enchantment implements allow the occultist to befuddle the mind and charm his foes.
 
-**Implements**
-
-**Details:** Censer, crown, helm, musical instrument, necklace.
+**Implements:** Censer, crown, helm, musical instrument, necklace.
 
 ### Resonant Power
 
-**Glorious Presence (Su)**
+Each time the occultist invests mental focus into an enchantment implement, the implement grants the
+following resonant power. The implement's bearer gains the benefits of this power until the
+occultist refreshes his focus.
 
-**Flavor:** The implement invokes the presence of those who have worn it in the past.
+## Glorious Presence (Su) {#glorious-presence}
 
-**Passive:** The implement's wearer gains a +1 competence bonus on all Charisma-based skill checks
-and ability checks for every 2 points of mental focus invested in the implement, to a maximum bonus
-of 1 + [one-fourth](ref/misc/fractions-and-rounding) of your occultist level.
+The implement invokes the presence of those who have worn it in the past. The implement's wearer
+gains a +1 competence bonus on all Charisma-based skill checks and ability checks for every 2 points
+of mental focus invested in the implement, to a maximum bonus of 1 + 1
+[for every 4 occultist levels](ref/misc/fractions-and-rounding) you possess.
 
 ### Base Focus Power
 
-**Cloud Mind (Su)**
+All occultists who learn to use enchantment implements gain the following focus power.
 
-**Standard:** You can expend 1 point of mental focus to cloud the mind of one foe within 30 feet.
-That foe is [dazed](ref/misc/dazed) for 1 round if the number of Hit Dice it possesses is less than
-or equal to or your occultist level. If it has more Hit Dice than your occultist level, it is
-[staggered](ref/misc/staggered) for 1 round instead.
+## Cloud Mind (Su) {#cloud-mind}
 
-**Special:** The foe can attempt a Will saving throw to negate the effect. Whether or not it
-succeeds at the save, the target is then immune to this effect for 1 day. This is a mind-affecting
-effect.
+As a standard action, you can expend 1 point of mental focus to cloud the mind of one foe within 30
+feet. That foe is [dazed](ref/misc/dazed) for 1 round if the number of Hit Dice it possesses is less
+than or equal to your occultist level. If it has more Hit Dice than your occultist level, it is
+[staggered](ref/misc/staggered) for 1 round instead. The foe can attempt a Will saving throw to
+negate the effect. Whether or not it succeeds at the save, the target is then immune to this effect
+for 1 day. This is a mind-affecting effect.
 
 ### Focus Powers
 
-**Binding Pattern (Sp)**
+In addition to gaining the base focus power, occultists who learn to use enchantment implements can
+select from the following focus powers when choosing the powers gained from their focus powers class
+feature.
 
-**Standard:** You can expend 1 point of mental focus to create a binding pattern of psychic energy
-that causes a living creature to become [paralyzed](ref/rule/paralyzed). The target must be within
-30 feet of you, and it can attempt a Will saving throw to negate the effect. If it fails the save,
-it is paralyzed for a number of rounds equal to [half](ref/misc/fractions-and-rounding) of your
-occultist level.
+## Binding Pattern (Sp) {#binding-pattern}
 
-**Prereq:** 7th-level occultist
-
-**Special:** At the end of each of its turns, it can attempt another Will save to end the paralyzed
+As a standard action, you can expend 1 point of mental focus to create a binding pattern of psychic
+energy that causes a living creature to become [paralyzed](ref/rule/paralyzed). The target must be
+within 30 feet of you, and it can attempt a Will saving throw to negate the effect. If it fails the
+save, it is paralyzed for 1 round [for every 2 occultist levels](ref/misc/fractions-and-rounding)
+you possess. At the end of each of its turns, it can attempt another Will save to end the paralyzed
 effect and instead be staggered for the remaining duration. This is a mind-affecting compulsion
-effect.
+effect. You must be at least 7th level to select this focus power.
 
-**Forced Alliance (Sp)**
+## Forced Alliance (Sp) {#forced-alliance}
 
-**Standard:** You can alter a living creature's mind, causing it to see you as a friend and ally. If
-the creature is the same creature type as you, this power requires you to expend 1 point of mental
-focus; if it's is not, you must expend 2 points instead. The creature can attempt a Will save to
-negate this effect. If it fails the saving throw, the creature treats you as an ally and doesn't
-attempt to harm you (although your allies are not protected).
+As a standard action, you can alter a living creature's mind, causing it to see you as a friend and
+ally. If the creature is the same creature type as you, this power requires you to expend 1 point of
+mental focus; if it is not, you must expend 2 points instead. The creature can attempt a Will save
+to negate this effect. If it fails the saving throw, the creature treats you as an ally and doesn't
+attempt to harm you (although your allies are not protected). You can call on the creature to aid
+you directly, but while doing so the creature can attempt a new Will save at the end of each round
+to end the effect. This effect otherwise lasts 1 round per occultist level you possess. This is a
+mind-affecting charm effect. You must be at least 5th level to select this focus power.
 
-You can call on the creature to aid you directly, but while doing so the creature can attempt a new
-Will save at the end of each round to end the effect. This effect otherwise lasts 1 round per
-occultist level you possess.
+## Inspired Assault (Sp) {#inspired-assault}
 
-**Prereq:** 5th-level occultist
+As a standard action, you can inspire a living creature with a touch by expending 1 point of mental
+focus. The creature receives a morale bonus on attack rolls equal to 1 + 1 for every 6 occultist
+levels you possess (to a maximum bonus of +4 at 18th level). This bonus also applies on saving
+throws against fear effects. This bonus lasts for 1 minute.
 
-**Special:** This is a mind-affecting charm effect.
+## Mental Discord (Sp) {#mental-discord}
 
-**Inspired Assault (Sp)**
-
-**Standard:** You can inspire a living creature with a touch by expending 1 point of mental focus.
-The creature receives a morale bonus on attack rolls. This bonus is equal to 1 + one-sixth of your
-occultist level. This bonus also applies on saving throws against fear effects. This bonus lasts for
-1 minute.
-
-**Mental Discord (Sp)**
-
-**Standard:** You can expend 1 point of mental focus to disrupt the mind of one living creature
-within 30 feet. The creature can attempt a Will saving throw to negate the effect. If it fails the
-save, the creature can't concentrate on any spell effects and must succeed at a
+As a standard action, you can expend 1 point of mental focus to disrupt the mind of one living
+creature within 30 feet. The creature can attempt a Will saving throw to negate the effect. If it
+fails the save, the creature can't concentrate on any spell effects and must succeed at a
 [concentration](ref/rule/concentration) check to cast any spell (DC = 15 + double the spell level).
-The affected creature takes a -4 penalty on this check if the spell includes a thought component.
-
-The creature takes a -2 penalty on all Will saving throws while under this effect. This effect lasts
+The affected creature takes a –4 penalty on this check if the spell includes a thought component.
+The creature takes a –2 penalty on all Will saving throws while under this effect. This effect lasts
 for 1 round per occultist level you possess.
 
-**Mind Slumber (Sp)**
+## Mind Slumber (Sp) {#mind-slumber}
 
-**Standard:** By expending 1 point of mental focus, you can lull a living creature into a deep
-mental slumber, forcing it to view the world as a dream. The target must be within 30 feet of you,
-and it can attempt a Will saving throw to negate the effect. If it fails the save, the creature
+By expending 1 point of mental focus as a standard action, you can lull a living creature into a
+deep mental slumber, forcing it to view the world as a dream. The target must be within 30 feet of
+you, and it can attempt a Will saving throw to negate the effect. If it fails the save, the creature
 falls asleep, although it still perceives the world around it as a dream. This doesn't cause the
 creature to fall [prone](ref/rule/prone), but it does drop whatever it is holding. The creature
-can't take any actions while in this state, but it isn't [helpless](ref/misc/helpless) - it
-perceives danger as part of its dream.
+can't take any actions while in this state, but it isn't [helpless](ref/misc/helpless)—it perceives
+danger as part of its dream. The creature remains asleep for a number of rounds equal to your
+occultist level or until it takes any amount of damage, which immediately wakes it. At the end of
+each of its turns, it receives another Will saving throw to end the effect. The creature can be
+manipulated or examined without waking it, but it can't be moved from its square without waking it.
+This is a mind-affecting compulsion effect. Regardless of whether it succeeds at the save, the
+target is then immune to this effect for 24 hours. You must be at least 3rd level to select this
+focus power.
 
-The creature remains asleep for a number of rounds equal to your occultist level or until it takes
-any amount of damage, which immediately wakes it. At the end of each of its turns, it receives
-another Will saving throw to end the effect. The creature can be manipulated or examined without
-waking it, but it can't be moved from its square without waking it.
+## Obey (Sp) {#obey}
 
-**Prereq:** 3rd-level occultist
-
-**Special:** This is a mind-affecting compulsion effect. Regardless of whether it succeeds at the
-save, the target is then immune to this effect for 24 hours.
-
-**Obey (Sp)**
-
-**Standard:** You can issue a command to one living creature by expending 1 point of mental focus.
-This functions as [command](ref/spell/command). The target must be within 30 feet and capable of
-understanding your order. The target can attempt a Will save to negate this effect. If the creature
-is the same creature type as you, it takes a -2 penalty on this saving throw.
+As a standard action, you can issue a command to one living creature by expending 1 point of mental
+focus. This functions as _[command](ref/spell/command)_. The target must be within 30 feet and
+capable of understanding your order. The target can attempt a Will save to negate this effect. If
+the creature is the same creature type as you, it takes a –2 penalty on this saving throw.
 
 ### Sacred Implement
 
-**Deity**
+Mournful Eye ([Aroden](ref/faith/aroden)).
 
-**Details:** [Aroden](ref/faith/aroden)
+**Implement School:** enchantment; **Implement:** necklace; **Opposition School:** illusion.
 
-**Implement**
+## Forgotten (Sp) {#forgotten}
 
-**Details:** necklace
-
-**Opposition School**
-
-**Details:** illusion
-
-**Forgotten (Sp)**
-
-**Standard:** You can expend 3 points of mental focus to target a single creature within 30 feet
-using [modify memory](ref/spell/modify-memory). This ability can be used only to cause the target to
-forget the last 5 minutes of interaction with you.
+As a standard action, you can expend 3 points of mental focus to target a single creature within 30
+feet using _[modify memory](ref/spell/modify-memory)_. This ability can be used only to cause the
+target to forget the last 5 minutes of interaction with you.

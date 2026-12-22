@@ -63,13 +63,6 @@ ref/discipline/self-perfection	ac-bonus	print	Printed p. 68: verified within Sel
 ref/discipline/self-perfection	physical-push	print	Printed pp. 68–69: starts in the right column, finishes at the top of the next left column. Preserve Wisdom bonus to the check and Wisdom modifier uses per day.
 ref/discipline/self-perfection	bodily-purge	print	Printed p. 69 left column: preserve the 5th-level gate, 3d8 pool, progression, examples, and distinct restoration costs.
 ref/discipline/self-perfection	pure-body	print	Printed p. 69: verified within Self Perfection.
-ref/implement/abjuration	warding-talisman	hold	multi-power: separate reviewed batch
-ref/implement/conjuration	casting-focus	hold	multi-power: separate reviewed batch
-ref/implement/enchantment	glorious-presence	hold	multi-power: separate reviewed batch
-ref/implement/evocation	intense-focus	hold	multi-power: separate reviewed batch
-ref/implement/illusion	distortion	hold	multi-power: separate reviewed batch
-ref/implement/necromancy	necromantic-focus	hold	multi-power: separate reviewed batch
-ref/implement/transmutation	physical-enhancement	hold	multi-power: separate reviewed batch
 ref/discovery/promethean-disciple	promethean-disciple	print	Ruling 60: print states the prerequisite as “An alchemist must be at least 6th level before selecting this discovery” and keeps the Core Rulebook p. 549 citation; the import's “6th-level alchemist” row is dropped. (Occult Adventures p. 112).
 ref/phrenicamp/complex-countermeasures	complex-countermeasures	print	The printed head is singular, “Complex Countermeasure (Ex),” matching the entry title; the import head has an extra plural s. The printed paragraph is transcribed (Occult Adventures p. 60).
 ref/phrenicamp/conjured-armor	conjured-armor	print	Ruling 8: print's +2 base deflection bonus, increasing to +3 at 8th level and +4 at 15th, matches the import's values at each level; print's wording is used. (Occult Adventures p. 61).
@@ -314,3 +307,115 @@ ref/implement/divination	mind-eye	print	Print's wording and order.
 ref/implement/divination	object-seer	print	Print's wording and order.
 ref/implement/divination	powerful-connection	print	Printed text matches the import.
 ref/implement/divination	watchful-eye	print	Print places the sentence on the larger square last; the import places it before the Special sentence. The rule is the same: 1 more point gives 5 feet more on the side of the square.
+ref/implement/abjuration	opening	print	Printed text matches the import.
+ref/implement/abjuration	implements	print	Printed text matches the import.
+ref/implement/abjuration	resonant-power	print	Print's wording and order.
+ref/implement/abjuration	warding-talisman	print	Print says 1 + 1 for every 4 occultist levels. Both give 1 + 1 at 4th level, 1 + 2 at 8th and 1 + 5 at 20th: the same bonus at every level.
+ref/implement/abjuration	base-focus-power	print	Print's wording and order.
+ref/implement/abjuration	mind-barrier	print	Print's wording and order.
+ref/implement/abjuration	focus-powers	print	Print's wording and order.
+ref/implement/abjuration	aegis	print	Print says 1 + 1 for every 6 occultist levels, to a maximum bonus of +4 at 18th level. Both give +2 at 6th, +3 at 12th and +4 at 18th; the maximum is no limit below 20th level, where both give +4.
+ref/implement/abjuration	energy-shield	print	Print says the power needs at least 3rd level: the same requirement, printed in a sentence.
+ref/implement/abjuration	globe-of-negation	print	Print says the power needs at least 11th level: the same requirement, printed in a sentence.
+ref/implement/abjuration	loci-sentry	print	Print has the same action, save, condition, duration and radius (10 feet + 5 feet per level); only the wording differs.
+ref/implement/abjuration	planar-ward	print	Print has the same numbers: a –4 penalty (the minus is an en dash in print) and a +4 circumstance bonus, for 1 minute.
+ref/implement/abjuration	unraveling	print	Print has the same level requirement and the same +5 bonus; only the wording differs.
+ref/implement/abjuration	sacred-implement	print	Print's wording and order.
+ref/implement/abjuration	implement-school	print	Print's wording and order.
+ref/implement/abjuration	grandmother-s-ward	print	Print gives 1d4 + 1d4 per 2 occultist levels. That is 1d4 at 1st, 2d4 at 2nd, 3d4 at 4th, up to 11d4 at 20th: the same damage as the table of the import.
+ref/implement/conjuration	opening	print	Printed text matches the import.
+ref/implement/conjuration	implements	print	Printed text matches the import.
+ref/implement/conjuration	resonant-power	print	Print labels the section Resonant Powers; the heading of the import, Resonant Power, stays as it is.
+ref/implement/conjuration	casting-focus	print	Print's wording and order.
+ref/implement/conjuration	base-focus-power	print	Print's wording and order.
+ref/implement/conjuration	servitor	print	Print says the level rises at 4th level and every 3 levels thereafter, to summon monster VII at 19th: 7th, 10th, 13th, 16th and 19th are the same six steps as the import's II, III, IV, V, VI and VII. Link left out: Print names summon monster only as I and VII; the import linked each level's spell in its own sentence, and print has no words for those levels.
+ref/implement/conjuration	focus-powers	print	Print's wording and order.
+ref/implement/conjuration	conjure-implement	print	Print's wording and order.
+ref/implement/conjuration	flesh-mend	print	Print gives +1d8 for every 4 levels beyond 3rd: 2d8 at 7th (4 levels beyond 3rd), 3d8 at 11th (8), 4d8 at 15th (12), 5d8 at 19th (16). Same steps as the import from 3rd to 19th level. Print caps the healing at 5d8+19; the import has no cap, which gives 5d8+20 at 20th level.
+ref/implement/conjuration	mind-steed	print	Print gives the same levels (5th, 9th), the same 20 feet, the same 60 feet and good maneuverability, and the same 1 minute per level.
+ref/implement/conjuration	psychic-fog	print	Print gives the same level (7th), the same action, the same 1 round per level and the requirement of 3rd level, in a sentence.
+ref/implement/conjuration	purge-corruption	print	Print says at least 5th level to select this focus power: the same requirement.
+ref/implement/conjuration	side-step	print	Print says at least 7th level, 10 feet per occultist level and 5 feet of movement: the same numbers.
+ref/implement/conjuration	sacred-implement	print	Print's wording and order.
+ref/implement/conjuration	implement-school	print	Print's wording and order.
+ref/implement/conjuration	amber-prison	print	Print's wording and order.
+ref/implement/enchantment	opening	print	Printed text matches the import.
+ref/implement/enchantment	implements	print	Printed text matches the import.
+ref/implement/enchantment	resonant-power	print	Print labels the section Resonant Powers; the heading of the import, Resonant Power, stays as it is.
+ref/implement/enchantment	glorious-presence	print	Print says 1 + 1 for every 4 occultist levels. Both give 1 + 1 at 4th level, 1 + 2 at 8th and 1 + 5 at 20th: the same bonus at every level.
+ref/implement/enchantment	base-focus-power	print	Print's wording and order.
+ref/implement/enchantment	cloud-mind	print	Print has the word "or" once too often.
+ref/implement/enchantment	focus-powers	print	Print's wording and order.
+ref/implement/enchantment	binding-pattern	print	Print says 1 round for every 2 occultist levels. Both give 3 rounds at 7th level, 4 at 8th and 10 at 20th (half the level, rounded down, is one round per two levels): the same duration, in rounds.
+ref/implement/enchantment	forced-alliance	print	Print doubles the verb.
+ref/implement/enchantment	inspired-assault	print	Print says 1 + 1 for every 6 occultist levels, to a maximum of +4 at 18th level. Both give +2 at 6th, +3 at 12th and +4 at 18th; the maximum is no limit below 20th level, where both give +4.
+ref/implement/enchantment	mental-discord	print	Print has the same numbers: DC 15 plus double the spell level, a –4 penalty with a thought component, a –2 penalty on all Will saves and 1 round per occultist level. Only the dash of the minus sign differs.
+ref/implement/enchantment	mind-slumber	print	Print's wording and order.
+ref/implement/enchantment	obey	print	Print's wording and order.
+ref/implement/enchantment	sacred-implement	print	Print's wording and order.
+ref/implement/enchantment	implement-school	print	Print's wording and order.
+ref/implement/enchantment	forgotten	print	Print's wording and order.
+ref/implement/evocation	opening	print	Printed text matches the import.
+ref/implement/evocation	implements	print	Printed text matches the import.
+ref/implement/evocation	resonant-power	print	Print labels the section Resonant Powers; the heading of the import, Resonant Power, stays as it is.
+ref/implement/evocation	intense-focus	print	Print says 1 + 1 for every 2 occultist levels. Both give 2 at 2nd level, 3 at 4th and 10 at 18th: half the level, rounded down, is one per two levels.
+ref/implement/evocation	base-focus-power	print	Print's wording and order.
+ref/implement/evocation	energy-ray	print	Print gives 1d6 + 1d6 for every 2 levels beyond 1st: 2d6 at 3rd (one step), 3d6 at 5th, 10d6 at 19th (nine steps). The same table as the import.
+ref/implement/evocation	focus-powers	print	Print's wording and order.
+ref/implement/evocation	energy-blast	print	Print gives 5d6 + 1d6 for every 2 levels beyond 5th: 6d6 at 7th (one step), 7d6 at 9th, 12d6 at 19th (seven steps). The same table as the import.
+ref/implement/evocation	energy-ward	print	Print: resistance 10, increased by 5 at 13th and again at 19th, to 20: 10 + 5 = 15 at 13th and 15 + 5 = 20 at 19th. The same values as the import.
+ref/implement/evocation	light-matrix	print	Print's wording and order.
+ref/implement/evocation	radiance	print	Print gives level 0 plus 1 for every 2 occultist levels. Both give level 1 at 2nd level, 5 at 10th and 10 at 20th (half the level, rounded down): the same level.
+ref/implement/evocation	shape-mastery	print	Printed text matches the import.
+ref/implement/evocation	wall-of-power	print	Print's wording and order.
+ref/implement/evocation	sacred-implement	print	Print's wording and order.
+ref/implement/evocation	implement-school	print	Print's wording and order.
+ref/implement/evocation	footsteps-of-the-rough-beast	print	Print's wording and order.
+ref/implement/illusion	opening	print	Printed text matches the import.
+ref/implement/illusion	implements	print	Printed text matches the import.
+ref/implement/illusion	resonant-power	print	Print labels the section Resonant Powers; the heading of the import, Resonant Power, stays as it is.
+ref/implement/illusion	distortion	print	Print gives a maximum of 5% + 5% for every 2 occultist levels: 10% at 2nd (5 + 5), 15% at 4th (5 + 10), 50% at 18th (5 + 45). The import's steps are the same.
+ref/implement/illusion	base-focus-power	print	Print's wording and order.
+ref/implement/illusion	minor-figment	print	Print's wording and order.
+ref/implement/illusion	focus-powers	print	Print's wording and order.
+ref/implement/illusion	cloak-image	print	Print's wording and order.
+ref/implement/illusion	color-beam	print	Print's wording and order.
+ref/implement/illusion	masquerade	print	Print's wording and order.
+ref/implement/illusion	mirage	print	Print drops the last letter of "possess".
+ref/implement/illusion	shadow-beast	print	Print gives one more spell level for every 2 levels beyond 9th, to summon monster IX at 17th. That is VI at 11th, VII at 13th, VIII at 15th and IX at 17th, the same steps as the import, from V to 9th level. Link left out: Print names summon monster VI, VII and VIII nowhere; it gives the rule as a progression and names only V and IX. The import linked each level's spell in its own sentence.
+ref/implement/illusion	unseen	print	Print's wording and order.
+ref/implement/illusion	sacred-implement	print	Print's wording and order.
+ref/implement/illusion	implement-school	print	Print's wording and order.
+ref/implement/illusion	psychic-mirage	print	Printed text matches the import.
+ref/implement/necromancy	opening	print	Printed text matches the import.
+ref/implement/necromancy	implements	print	Printed text matches the import.
+ref/implement/necromancy	resonant-power	print	Print labels the section Resonant Powers; the heading of the import, Resonant Power, stays as it is.
+ref/implement/necromancy	necromantic-focus	print	Print's wording and order.
+ref/implement/necromancy	base-focus-power	print	Print's wording and order.
+ref/implement/necromancy	mind-fear	print	Print's wording and order.
+ref/implement/necromancy	focus-powers	print	Print's wording and order.
+ref/implement/necromancy	flesh-rot	print	Print gives 1d8 + 1 per level and one more 1d8 for every 4 levels beyond 3rd: 2d8 at 7th (4 levels beyond 3rd), 3d8 at 11th (8), 4d8 at 15th (12), 5d8 at 19th (16). The same steps as the import.
+ref/implement/necromancy	necromantic-servant	print	Print's wording and order.
+ref/implement/necromancy	pain-wave	print	Print's wording and order.
+ref/implement/necromancy	psychic-curse	print	Print's wording and order.
+ref/implement/necromancy	soulbound-puppet	print	Print's wording and order.
+ref/implement/necromancy	spirit-shroud	print	Print says 1 + 1 for every 4 occultist levels beyond 4th. Both give 1 at 4th to 7th level, 2 at 8th and 5 at 20th: the same bonus at every level.
+ref/implement/necromancy	sacred-implement	print	Print's wording and order.
+ref/implement/necromancy	implement-school	print	Print's wording and order.
+ref/implement/necromancy	wake	print	Print's wording and order.
+ref/implement/transmutation	opening	print	Printed text matches the import.
+ref/implement/transmutation	implements	print	Printed text matches the import.
+ref/implement/transmutation	resonant-power	print	Print labels the section Resonant Powers; the heading of the import, Resonant Power, stays as it is.
+ref/implement/transmutation	physical-enhancement	print	Print gives a maximum of +2 at 1st level plus an additional 2 for every 6 occultist levels: +4 at 6th (2 + 2), +6 at 12th (2 + 4) and +8 at 18th (2 + 6). The same maximum at each level as the import.
+ref/implement/transmutation	base-focus-power	print	Print's wording and order.
+ref/implement/transmutation	legacy-weapon	print	Print says 1 + 1 for every 6 occultist levels, to a maximum of +4 at 18th level. Both give +2 at 6th, +3 at 12th and +4 at 18th; the maximum is no limit below 20th level, where both give +4.
+ref/implement/transmutation	focus-powers	print	Print's wording and order.
+ref/implement/transmutation	mind-over-gravity	print	Print's wording and order.
+ref/implement/transmutation	philosopher-s-touch	print	Print gives one more weapon at 4th level and every 4 levels thereafter: 2 weapons at 4th, 3 at 8th, 4 at 12th, 5 at 16th and 6 at 20th, the same numbers as the import.
+ref/implement/transmutation	quickness	print	Print's wording and order.
+ref/implement/transmutation	size-alteration	print	Print's wording and order.
+ref/implement/transmutation	sudden-speed	print	Print's wording and order.
+ref/implement/transmutation	telekinetic-mastery	print	Print's wording and order.
+ref/implement/transmutation	sacred-implement	print	Print's wording and order.
+ref/implement/transmutation	implement-school	print	Print's wording and order.
+ref/implement/transmutation	parity	print	Print's wording and order.
