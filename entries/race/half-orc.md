@@ -290,4 +290,4 @@ Orc shamans are brutal teachers who sometimes kill or maim their most promising 
 eliminate what could be a potential rival. Half-orcs who survive years of abuse by an orc shaman
 master are deeply scarred and altered by the experience. Shaman trainees learn early that cunning
 and luck are often the only things that offer a chance of survival. They have the shaman's
-apprentice and tribal tattoo alternate racial traits.
+apprentice and sacred tattoo alternate racial traits.

@@ -201,17 +201,17 @@ At 1st level, add the following spells to your wizard spell list at the listed s
 5th—_[rusting grasp](ref/spell/rusting-grasp)_,
 9th—_[repel metal or stone](ref/spell/repel-metal-or-stone)_.
 
-Whenever you cast a spell that deals hit point damage, you deal extra damage to creatures made of
-metal or wearing medium or heavy metal armor. Affected creatures take additional damage equal to 1/2
-your wizard level. This bonus damage is not increased by Empower Spell or similar effects. This
-bonus only applies once to a spell, not once per missile or ray, and cannot be split between
-multiple missiles or rays. The damage is of the same type as the spell.
-
 #### Metal Rending {#metal-rending}
 
 ::: statblock
 Ability Type: Supernatural
 :::
+
+Whenever you cast a spell that deals hit point damage, you deal extra damage to creatures made of
+metal or wearing medium or heavy metal armor. Affected creatures take additional damage equal to 1/2
+your wizard level. This bonus damage is not increased by Empower Spell or similar effects. This
+bonus only applies once to a spell, not once per missile or ray, and cannot be split between
+multiple missiles or rays. The damage is of the same type as the spell.
 
 At 20th level, whenever you cast a spell on a creature made of metal or wearing medium or heavy
 armor, you can roll twice to penetrate the creature's [spell resistance](ref/rule/spell-resistance)

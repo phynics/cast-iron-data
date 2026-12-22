@@ -52,7 +52,7 @@ size bonus on Stealth checks.
 underground. They gain a +2 racial bonus on Craft (alchemy) checks and Perception checks.
 
 **Hatred:** Svirfneblin receive a +1 bonus on attack rolls against humanoid creatures of the
-reptilian and dwarven subtypes due to training against these hated foes.
+reptilian and dwarf subtypes due to training against these hated foes.
 
 **Stonecunning:** Svirfneblin gain the stonecunning trait as dwarves.
 
@@ -62,8 +62,9 @@ equal to 11 + his character level.
 **Svirfneblin Magic:** Svirfneblin add 1 to the DCs of any saving throws to resist illusion spells
 they cast. Svirfneblin also gain the following spell-like abilities:
 constant-[nondetection](ref/spell/nondetection);
-1/day-[blindness/deafness](ref/spell/blindness-deafness), [blur](ref/spell/blur),
-[disguise self](ref/spell/disguise-self); caster level equals the svirfneblin's character level.
+1/day-[blindness/deafness](ref/spell/blindness-deafness) (DC 12 + Charisma modifier),
+[blur](ref/spell/blur), [disguise self](ref/spell/disguise-self); caster level equals the
+svirfneblin's character level.
 
 **Languages:** Svirfneblin begin play speaking Gnome and Undercommon. Svirfneblin with high
 Intelligence scores can choose from the following bonus languages: Aklo, Common, Draconic, Dwarven,

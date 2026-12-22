@@ -390,7 +390,7 @@ head = [
 body = [
   [
     { text = "Changeling, female" },
-    { text = "4 ft. 2 in." },
+    { text = "5 ft. 2 in." },
     { text = "85 lbs." },
     { text = "2d4" },
     { text = "×5 lbs." },

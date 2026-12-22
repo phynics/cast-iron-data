@@ -325,8 +325,8 @@ At 20th level, an oathbound paladin becomes a conduit of holy power. Her DR incr
 Whenever she uses smite evil and successfully strikes a dragon, the dragon is also subject to a
 single-target _[holy word](ref/spell/holy-word)_, using her paladin level +10 as the caster level.
 After the banishment effect and the damage from the attack are resolved, the smite immediately ends.
-In addition, whenever she channels positive energy or uses lay on hands to heal a creature, she
-heals the maximum possible amount. This ability replaces holy champion.
+In addition, whenever she uses lay on hands to heal a creature, she heals the maximum possible
+amount. This ability replaces holy champion.
 
 #### Code of Conduct {#code-of-conduct-6}
 
@@ -491,7 +491,7 @@ her smite's attack bonus or ability to bypass DR. This ability replaces aura of 
 
 #### Code of Conduct {#code-of-conduct-10}
 
-Never let lesser eveils distract you from your pursuit of just vengeance.
+Never let lesser evils distract you from your pursuit of just vengeance.
 
 #### Oath Spells {#oath-spells-10}
 

@@ -166,13 +166,13 @@ Add a +2 bonus on rolls to stabilize when dying.
 
 Add a +1/2 bonus on Intimidate checks to demoralize humanoids.
 
+### Oracle {#oracle}
+
+Add +1/2 point of negative energy damage to spells that deal negative energy damage.
+
 ### Rogue {#rogue}
 
 Add a +1/2 bonus on Stealth checks and Perception checks made in dim light or darkness.
-
-### Sorcerer {#sorcerer}
-
-Add +1/2 point of negative energy damage to spells that deal negative energy damage.
 
 ### Wizard {#wizard}
 

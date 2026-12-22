@@ -141,7 +141,7 @@ Abbrev: Acid
 :::
 
 ::: paragraph statline
-**Duration **2 rounds
+**Duration **1 round/level (see text)
 :::
 
 ::: paragraph statline

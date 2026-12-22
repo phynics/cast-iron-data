@@ -124,7 +124,7 @@ This hex curses a single target touched with horrible scars of the witch's choos
 something as simple as a single letter on the target's forehead or blotchy, burnlike scars on his
 body. The target may make a Will save to resist this hex. These scars do not interfere with the
 target's senses or prevent it from using abilities, but may affect social interactions. The witch
-can user her hexes on the scarred target at a range of up to 1 mile, and she is considered to have a
+can use her hexes on the scarred target at a range of up to 1 mile, and she is considered to have a
 body part from the target for the purpose of _[scrying](ref/spell/scrying)_ and similar divination
 spells. They persist through disguises and shapechanging. The witch can withdraw this hex from a
 target as a move action at any range. The number of supernatural scars the witch can maintain at

@@ -112,14 +112,14 @@ choose anarchic or unholy as his weapon quality).
 The bonuses granted by a magic bow apply as normal to arrows that have been enhanced with this
 ability. Only the larger enhancement bonus applies. Duplicate abilities do not stack.
 
-**Imbue Arrow (Sp):** At 2nd level, an arcane archer gains the ability to place an area spell upon
+**Imbue Arrow (Su):** At 2nd level, an arcane archer gains the ability to place an area spell upon
 an arrow. When the arrow is fired, the spell's area is centered where the arrow lands, even if the
 spell could normally be centered only on the caster. This ability allows the archer to use the bow's
 range rather than the spell's range. A spell cast in this way uses its standard casting time and the
 arcane archer can fire the arrow as part of the casting. The arrow must be fired during the round
 that the casting is completed or the spell is wasted. If the arrow misses, the spell is wasted.
 
-**Seeker Arrow (Sp):** At 4th level, an arcane archer can launch an arrow at a target known to him
+**Seeker Arrow (Su):** At 4th level, an arcane archer can launch an arrow at a target known to him
 within range, and the arrow travels to the target, even around corners. Only an unavoidable obstacle
 or the limit of the arrow's range prevents the arrow's flight. This ability negates cover and
 concealment modifiers, but otherwise the attack is rolled normally. Using this ability is a standard
@@ -127,7 +127,7 @@ action (and shooting the arrow is part of the action). An arcane archer can use 
 per day at 4th level, and one additional time per day for every two levels beyond 4th, to a maximum
 of four times per day at 10th level.
 
-**Phase Arrow (Sp):** At 6th level, an arcane archer can launch an arrow once per day at a target
+**Phase Arrow (Su):** At 6th level, an arcane archer can launch an arrow once per day at a target
 known to him within range, and the arrow travels to the target in a straight path, passing through
 any nonmagical barrier or wall in its way. (Any magical barrier stops the arrow.) This ability
 negates cover, concealment, armor, and shield modifiers, but otherwise the attack is rolled
@@ -135,12 +135,12 @@ normally. Using this ability is a standard action (and shooting the arrow is par
 arcane archer can use this ability once per day at 6th level, and one additional time per day for
 every two levels beyond 6th, to a maximum of three times per day at 10th level.
 
-**Hail of Arrows (Sp):** In lieu of his regular attacks, once per day an arcane archer of 8th level
+**Hail of Arrows (Su):** In lieu of his regular attacks, once per day an arcane archer of 8th level
 or higher can fire an arrow at each and every target within range, to a maximum of one target for
 every arcane archer level she has earned. Each attack uses the archer's primary attack bonus, and
 each enemy may only be targeted by a single arrow.
 
-**Arrow of Death (Sp):** At 10th level, an arcane archer can create a special type of slaying arrow
+**Arrow of Death (Su):** At 10th level, an arcane archer can create a special type of slaying arrow
 that forces the target, if damaged by the arrow's attack, to make a Fortitude save or be slain
 immediately. The DC of this save is equal to 20 + the arcane archer's Charisma modifier. It takes 1
 day to make a slaying arrow, and the arrow only functions for the arcane archer who created it. The

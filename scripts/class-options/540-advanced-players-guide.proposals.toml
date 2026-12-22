@@ -3215,7 +3215,7 @@ print = "Once per day, a rogue with this talent can roll two dice while making a
 [[entry]]
 id = "ref/talent/honeyed-words"
 anchor = "honeyed-words"
-print = "Once per day, the rogue can roll two dice while making a Bluff check, and take the better result. She must choose this talent before making the Bluff check. A rogue can use this ability one additional time per day for every five rogue levels she possesses."
+print = "Once per day, the rogue can roll two dice while making a Bluff check, and take the better result. She must choose to use this talent before making the Bluff check. A rogue can use this ability one additional time per day for every five rogue levels she possesses."
 
 [[entry]]
 id = "ref/talent/hunters-surprise"

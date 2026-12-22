@@ -14,12 +14,12 @@ page = "206"
 kind = "item"
 category = "Miscellaneous Equipment"
 price = "16 gp"
-weight = "31 lbs."
+weight = "44 lbs."
 +++
 
 ::: statblock
 Price: 16 gp
-Weight: 31 lbs.
+Weight: 44 lbs.
 Category: Kits
 :::
 

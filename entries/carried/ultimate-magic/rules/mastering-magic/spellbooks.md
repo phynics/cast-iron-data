@@ -842,8 +842,6 @@ _[protection from chaos](ref/spell/protection-from-chaos)_^S^, _shadow blade_^S,
 _[shield](ref/spell/shield)_^S^, _[shocking grasp](ref/spell/shocking-grasp)_,
 _[touch of gracelessness](ref/spell/touch-of-gracelessness)_
 
-0—standard plus _[disrupt undead](ref/spell/disrupt-undead)_^OP^
-
 #### Value {#value-18}
 
 10,055 gp (13,055 gp with the preparation ritual)
@@ -1261,16 +1259,17 @@ _[power word stun](ref/spell/power-word-stun)_^S^, _[sunburst](ref/spell/sunburs
 7th—_[deflection](ref/spell/deflection)_, _[greater arcane sight](ref/spell/arcane-sight-greater)_,
 _[instant summons](ref/spell/instant-summons)_^OP^, _[limited wish](ref/spell/limited-wish)_,
 _[mass hold person](ref/spell/hold-person-mass)_^S^, _[plane shift](ref/spell/plane-shift)_^OP^,
-_power world blind_^S^, _[resonating word](ref/spell/resonating-word)_,
+_[power word blind](ref/spell/power-word-blind)_^S^, _[resonating word](ref/spell/resonating-word)_,
 _[symbol of stunning](ref/spell/symbol-of-stunning)_^S^
 
 6th—_[cloak of dreams](ref/spell/cloak-of-dreams)_^S, ^, _[contingency](ref/spell/contingency)_,
-_[enemy hammer](ref/spell/enemy-hammer)_, _[greater dispel magic](ref/spell/dispel-magic-greater)_,
-_geas_/_quest_^S^, _[legend lore](ref/spell/legend-lore)_,
-_[mage's lucubration](ref/spell/mages-lucubration)_, _[true seeing](ref/spell/true-seeing)_
+_[enemy hammer](ref/spell/enemy-hammer)_, _[forceful hand](ref/spell/forceful-hand)_,
+_[greater dispel magic](ref/spell/dispel-magic-greater)_, _geas_/_quest_^S^,
+_[legend lore](ref/spell/legend-lore)_, _[mage's lucubration](ref/spell/mages-lucubration)_,
+_[true seeing](ref/spell/true-seeing)_
 
 5th—_[dismissal](ref/spell/dismissal)_, _[dominate person](ref/spell/dominate-person)_^S^,
-_[fabricate](ref/spell/fabricate)_, _forced hand_, _[icy prison](ref/spell/icy-prison)_,
+_[fabricate](ref/spell/fabricate)_, _[icy prison](ref/spell/icy-prison)_,
 _[feeblemind](ref/spell/feeblemind)_^S^,
 _[mage's private sanctum](ref/spell/mages-private-sanctum)_, _[permanency](ref/spell/permanency)_,
 _[prying eyes](ref/spell/prying-eyes)_, _[teleport](ref/spell/teleport)_^OP^

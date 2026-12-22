@@ -32,7 +32,7 @@ Cost: 2,500 gp
 Weight: 11 lbs.
 Damage: 1d10 (small), 1d12 (medium)
 Critical: ×4
-Range: 10 ft.
+Range: 40 ft.
 Type: B and P
 Special: -
 Misfire: 1-3 (5 ft.)

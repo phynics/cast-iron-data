@@ -215,7 +215,7 @@ feature and applies under the same conditions as that feature.
 
 ### Oracle {#oracle}
 
-Add +1/2 to the oracle's level for the purpose of determining the effects of one revelation.
+Add +1/6 to the oracle's level for the purpose of determining the effects of one revelation.
 
 ### Paladin {#paladin}
 

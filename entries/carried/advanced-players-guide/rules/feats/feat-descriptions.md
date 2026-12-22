@@ -123,7 +123,7 @@ body = [
   ],
   [
     { text = "Cockatrice Strike\\*" },
-    { text = "Medusa's Wrath, base attack bonus +16" },
+    { text = "Medusa's Wrath, base attack bonus +14" },
     { text = "Turn a target to stone with a critical hit" },
   ],
   [

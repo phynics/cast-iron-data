@@ -152,8 +152,8 @@ fork, and trident
 
 :aklys, amentum, atlatl, blowgun, bolas, boomerang, chakram, club, dagger, dart, halfling sling
 staff, harpoon, javelin, lasso, kestros, light hammer, net, poisoned sand tube, rope dart,
-shortspear, shuriken, sling, spear, starknife, throwing axe, throwing shield, trident, and wushu
-dart
+shortspear, shuriken, sibat, sling, spear, starknife, throwing axe, throwing shield, trident, and
+wushu dart
 
 ### Siege Engines {#siege-engines}
 

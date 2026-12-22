@@ -181,7 +181,7 @@ Ability Type: Extraordinary
 ::: paragraph indented
 A rogue with this talent can choose a trick from the ninja trick list. The rogue can choose but
 cannot use talents that require _ki_ points, unless she has a _ki_ pool. A rogue can pick this
-talent more than once. The ninja cannot choose a ninja trick with the same name as a rogue talent.
+talent more than once. The rogue cannot choose a ninja trick with the same name as a rogue talent.
 :::
 
 ### Rope Master {#rope-master}
@@ -219,8 +219,7 @@ Ability Type: Extraordinary
 ::: paragraph indented
 A rogue with this talent gains a favored terrain as the ranger ability of the same name, though the
 favored terrain ability does not increase with her level as the ranger's ability does. A rogue can
-take this ability multiple times, each time applying it to a new terrain, and granting all other
-favored terrains a +2 increase to the favored terrain bonus.
+take this ability multiple times, each time applying it to a new terrain.
 :::
 
 ### Underhanded\* {#underhanded}
@@ -299,12 +298,11 @@ Ability Type: Extraordinary
 :::
 
 ::: paragraph indented
-A rogue with this talent is hard to fool with mind-affecting effects. At the start of her turn, if
-she is still subject to any mind-affecting spells or effects, she can make a Will saving throw with
-a standard DC for the effect's level, and if she succeeds at the check, she is no longer subject to
-the mind-affecting effect. She can make this saving throw even against mind-affecting effects that
-normally don't allow a saving throw. In those cases, generate the saving throw as if the spell or
-effect did allow a saving throw.
+A rogue with this talent is hard to fool with illusions. She automatically receives a save to
+disbelieve any illusion she can see each round at the start of her turn, even if she hasn't
+interacted with it. If she fails a saving throw against an illusion that is not to disbelieve, she
+can attempt to save again 1 round later at the same DC. She gets only one extra chance to succeed at
+her saving throw.
 :::
 
 ### Hide in Plain Sight {#hide-in-plain-sight}
@@ -318,6 +316,14 @@ A rogue with this talent can select a single terrain from the ranger's favored t
 a master at hiding in that terrain, and while within that terrain, she can use the Stealth skill to
 hide, even while being observed. A rogue may take this advanced talent more than once, each time
 selecting a different terrain from the favored terrain list.
+:::
+
+### Master Tricks {#master-tricks}
+
+::: paragraph indented
+The rogue can select a ninja trick from the list of master tricks in place of a rogue talent. The
+rogue cannot select a ninja trick that has the same name as a rogue talent. The rogue can choose but
+cannot use tricks that require ki points, unless she has a ki pool.
 :::
 
 ### Rumormonger {#rumormonger}

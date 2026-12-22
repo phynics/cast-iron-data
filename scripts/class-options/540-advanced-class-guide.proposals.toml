@@ -3,12 +3,12 @@
 [[entry]]
 id = "ref/arcana/arcane-deed"
 anchor = "arcane-deed"
-print = "When a magus takes this arcana, he can pick any one deed from the swashbuckler class feature as long as that deed can be used by a swashbuckler of his magus level. The magus can use that deed by using points from his arcane pool as the panache points required for that deed. A magus can take this arcana multiple times, each time gaining a new deed. The magus must have the [flamboyant arcana](ref/arcana/flamboyant-arcana) (see below) to select this arcana."
+print = "When a magus takes this arcana, he can pick any one deed from the swashbuckler class feature as long as that deed can be used by a swashbuckler of his magus level. The magus can use that deed by using points from his arcane pool as the panache points required for that deed. Even if he gains a panache pool through another means, the magus is not considered to have at least 1 point in his panache pool for the purpose of deeds selected with arcane deed, and his effective swashbuckler level for determining such a deed's effect is 0. A magus can take this arcana multiple times, each time gaining a new deed. The magus must have the [flamboyant arcana](ref/arcana/flamboyant-arcana) (see below) to select this arcana."
 
 [[entry]]
 id = "ref/arcana/flamboyant-arcana"
 anchor = "flamboyant-arcana"
-print = "A magus gains the [derring-do](ref/swashdeed/derring-do) and [opportune parry and riposte](ref/swashdeed/opportune-parry-and-riposte) deeds from the swashbuckler's list of deeds. The magus can spend points from his arcane pool as panache points to use these deeds and any other deeds he gains from the deed arcana, but he cannot use points from his arcane pool to use deeds from other classes or those gained by feats, nor can he regain points to his arcane pool as a swashbuckler would regain panache points. Effects that add to, reduce the cost of, or otherwise affect panache or grit don't affect the arcane pool of a magus with this arcana."
+print = "A magus gains the [derring-do](ref/swashdeed/derring-do) and [opportune parry and riposte](ref/swashdeed/opportune-parry-and-riposte) deeds from the swashbuckler's list of deeds. The magus can spend only points from his arcane pool (not panache points) to use these deeds and any other deeds he gains from the deed arcana. He can't use points from his arcane pool to use deeds from other classes or those gained by feats, nor can he regain points to his arcane pool as a swashbuckler would regain panache points. Effects that add to, reduce the cost of, or otherwise affect panache or grit don't affect the arcane pool of a magus with this arcana."
 
 [[entry]]
 id = "ref/blessing/air"
