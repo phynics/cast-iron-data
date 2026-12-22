@@ -744,1420 +744,6 @@ anchor = "songbird"
 print = "The vigilante gains the use of _[animal messenger](ref/spell/animal-messenger)_ once per day as a [spell-like ability](ref/umr/spell-like-abilities), with a caster level equal to his character level. He also gains [Handle Animal](ref/skill/handle-animal) as a class skill."
 
 [[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "opening"
-print = "Golarion's north pole. Consisting of frigid deserts, massive glaciers, and rings of mountains, the Crown of the World is among the most inhospitable places on Golarion, and the only nation that manages to eke out a living there is the dwarven kingdom of Zavaten Gura. Most who live on the Crown of the World dwell in isolated communities or tribal confederations, while caravans from several nations travel along the Path of Aganhei, a trade route linking Avistan and Tian Xia. The Crown of the World is home to large populations of dwarves and snowcaster elves, as well as the Erutaki human ethnic group."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "garund"
-print = "Throughout history, many of Golarion's mightiest nations have existed on Garund, the continent located to the south of the Inner Sea and west of Casmaron. Often divided into four regions—the north, the east, the central west, and the south—Garund is home to an incredibly diverse collection of cultures and creatures. To the north, Garund's deserts host the nations of Katapesh, Osirion, Rahadoum, and Thuvia, while to the east lie Alkenstar, Geb, Jalmeray, and Nex. Sargava, the Shackles, and the Sodden Lands are the most infamous of Garund's western nations, while to the south lie lesser-known nations such as Dehrukani, Droon, Holomog, Kaz'ulu, and Murraseth. Garund is home to large populations of catfolk, dwarves, elves, gripplis, halflings, ifrits, oreads, sulis, sylphs, undines, and wyvarans, as well as the Bekyar, Bonuwat, Caldaru, Garundi, Lirgeni, Mauxi, and Zenj human ethnic groups."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "tian-xia"
-print = "Known to some by its moniker, the Dragon Empires, Tian Xia is an ancient land positioned far east of Avistan and Casmaron, rife with secrets and spirits. Once home to the mighty Lung Wa empire, over a dozen disparate Successor States now vie on Tian Xia's political stage, including Amanandar, Bachuan, Chu Ye, Dtang Ma, Goka, Hwanggot, Kaoling, Kwanlai, Lingshen, Po Li, Quain, Shokuro, Tianjing, and Wanshou, as well as the nations of Minkai, Nagajor, and others. Tian Xia is home to large populations of kitsune, nagaji, samsarans, tengus, and wayangs, as well as the Tian human ethnic group, which includes Tian-Dans, Tian-Dtangs, Tian-Hwans, Tian-Las, Tian-Mins, Tian-Shus, and Tian-Sings."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "others"
-print = "In addition to the continents described above, Golarion bears two other continents. Azlant was once the cradle of human civilization, until the aboleths called the _Starstone_ to crash into the continent's heart, sinking all but its tallest mountains beneath the waves. Sarusan, by contrast, is a mysterious nation that no modern expedition has ever successfully returned from. Any nations that once existed in these continents either have been annihilated or simply do not wish to have contact with greater Golarion."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "rules-index"
-print = "The following rules options in this book are detailed on the indicated pages. A number of new options are grouped together by type or theme. Rules elements that are new to this book that are required as prerequisites are marked with an asterisk (\\*)."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "eroesofrcadia"
-print = "Arcadia is a vast continent far west of the Inner Sea. Few outsiders from the Inner Sea have ever explored the interior nations of Arcadia, and many of their cultures and customs are known only to those born there. Arcadia holds many diverse traditions, martial arts, arcane disciplines, and even deities that most citizens of the Inner Sea know nothing about."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "arcadian-gun-feats"
-print = "Guns are still rare in Arcadia, and Arcadian gunslingers often have difficulty finding ammunition in the wilderness. In response, these gunslingers have developed their own techniques using Arcadian magic."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "dragon-shot-combat-grit"
-print = "You instinctively channel your latent magical abilities through your firearm."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Amateur Gunslinger feat or grit class feature, Spellcraft 5 ranks."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "As a swift action, you can spend 1 grit point to convert your gun's damage into acid, fire, electricity, or cold damage for 1 round. You can choose a different damage type each time you use this ability. This still counts as a ranged weapon attack for critical hit multipliers and abilities such as Deadly Aim."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "infused-spell-cartridges-combat"
-print = "You can improve your arcane ammunition with more powerful magic."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Int 15, Arcane Strike, Spell Cartridges\\*, ability to cast 4th-level arcane spells, proficient with firearms."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "While your gun is imbued with power from the Arcane Strike feat, you can spend a standard action to cast a spell of 3rd level or lower and deliver it via a force bullet. The spell must have a range of touch or produce a ray; if the spell would produce multiple rays, the bullet delivers the effect of only one ray. If the force bullet strikes a target, it deals its force damage and also delivers the effects of the spell. If the force bullet critically hits a target, the spell deals double damage."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "recall-ammunition-combat-grit"
-print = "You use your innate magical abilities to instantly recall a missed shot."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Amateur Gunslinger feat or grit class feature, base attack bonus +9, Spellcraft 5 ranks."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "After missing with a ranged weapon attack using a firearm, you can spend 2 grit points as an immediate action to recall the shot. If you do so, the ammunition from the missed shot is magically loaded back into the firearm and is ready to fire again immediately."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "spell-cartridges-combat"
-print = "You can fire bullets of arcane energy when your ammunition runs low."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Arcane Strike, ability to cast arcane spells, proficient with firearms."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "While your gun is imbued with power from the Arcane Strike feat, you can fire force bullets instead of regular ammunition. A force bullet deals 1d4 points of force damage for every five caster levels you have. Force bullets do not use black powder or ammunition and count as magic for the purpose of bypassing damage reduction."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "jaguar-slayer-talents"
-print = "Kazutal was once a goddess of war and conquest, but she changed when a great calamity threatened her people. Now she is known as Mother Jaguar and revered as a goddess of community, love, and protection. Kazutal's faithful prefer to capture their enemies rather than killing them, offering them the chance to make peace. The following slayer talents are suitable for warriors dedicated to Mother Jaguar."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "jaguar-s-grace"
-print = "A slayer with this talent does not take the normal -4 penalty when dealing nonlethal damage using a weapon that normally deals lethal damage. Attacks made this way can apply nonlethal sneak attack damage. The slayer must be at least 4th level to select this talent."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "jaguar-s-pounce"
-print = "When a slayer with this talent deals sneak attack damage, he can attempt a disarm or trip combat maneuver as an immediate action as if the target were flat-footed (losing its Dexterity bonus to CMD). This combat maneuver does not provoke attacks of opportunity. The slayer must have the jaguar's grace talent to select this talent."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "jaguar-s-protection"
-print = "When a slayer with this talent deals sneak attack damage, he draws the target's attention away from his allies. The affected enemy takes a -2 penalty on attack rolls made against anyone other than the slayer for 1 minute. The slayer must have the jaguar's pounce talent to select this talent."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "valenhall-legendary-spirits"
-print = "The Ulfen colony of Valenhall is one of the few Avistani settlements on Arcadia, and one of the oldest. In the Lands of the Linnorm Kings, Valenhall is considered the legendary resting place of heroes and kings, and so many Ulfen adventurers of great renown brave the journey across the Arcadian Ocean near the end of their lives. In recent years, as the relationship between Ulfen and Arcadians improved, Arcadian mediums have begun to learn more about these legends and feel their spirits. However, the stark differences in their cultures may still lead to some difficulty channeling these spirits. More information on legendary spirits can be found on page 10 of _Pathfinder Campaign Setting: Occult Realms._"
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "ardril-the-would-be-king-champion"
-print = "The Would-Be King is an Ulfen folk hero famous for slaying nearly a dozen linnorms but refusing to rule any nation until she had slain Fafnheir, the father of all linnorms. The Linnorm Kings at the time were fearful of losing their positions and sent their own warriors to kill her. Ardril barely escaped with her life, and she fled her home for Valenhall."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "gaining-favor"
-print = "To gain Ardril's favor, you must defeat an enemy with the dragon type and at least 7 Hit Dice without any aid from allies. After defeating the enemy, you must attempt a Wisdom check as you are bombarded with the memory of a linnorm's curse. If you succeed, Ardril answers your call."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Ardril, you must never seek out or accept any position of power or leadership."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "challenge-lesser-su"
-print = "You gain the challenge ability as a cavalier of your level. When you challenge a foe, your attacks ignore any damage reduction your target has. In addition, you gain a +2 bonus on saving throws until the challenge ends."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "death-curse-supreme-su"
-print = "When you channel Ardril, you can select any two linnorm death curse rage powers (_Pathfinder RPG Advanced Class Guide_ 114). You can select different rage powers each time you channel Ardril. Treat your medium level as your barbarian level for the purpose of meeting prerequisites. You gain the benefit of these rage powers against challenged foes even if you are not raging. For each additional point of damage that would be dealt by a rage power, you deal 1d6 points of damage instead."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "father-of-legends-marshal"
-print = "The Ulfen regard the Father of Legends as the greatest skald of all time. During his life, there was no greater honor than to be immortalized by his song, and several of the most famous Ulfen epics were first sung by him."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "gaining-favor"
-print = "To gain the Father of Legends' favor, you must first compose a song or poem about a heroic event that you witnessed but did not take part in. Then you must perform the piece in front of a crowd of at least 100 people. If you succeed at a Charisma check during the performance, the Father of Legends will answer your call."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "taboo"
-print = "If you accept a taboo while channeling the Father of Legends, you cannot take any actions that would deny an ally an opportunity for glory. This includes killing an enemy that an ally was attempting to defeat or forcibly removing an ally from combat, even when her life is in danger."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "song-of-valor-intermediate-su"
-print = "As a standard action, you can begin a performance that fills allies with power and confidence. Any ally that participated in your seance who can hear your performance receives a morale bonus to Strength and Constitution equal to your spirit bonus. You can maintain this performance for a number of rounds equal to your Charisma modifier plus your spirit bonus. These rounds need not be consecutive. Maintaining your performance is a free action."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "saga-of-future-kings-supreme-su"
-print = "Each ally who benefits from your song of valor gains DR/— equal to your spirit bonus. In addition, when an ally affected by your song would be reduced to fewer than 0 hit points, she can attempt a Fortitude saving throw (DC = 10 + half the damage received). If the ally succeeds, she instead is reduced to 0 hit points."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "yrwoods"
-print = "Wyrwoods (_Pathfinder Campaign Setting: Inner Sea Races_ 189, 254) are a race of living constructs with _ioun stone_ cores, first built hundreds of years ago by wizards to act as minions. After they grew more aware as a species, they rebelled and defeated their creators. Wyrwoods sought to create their own society but were met with distrust throughout the Inner Sea. For their safety, they fled the region and found a new home in Arcadia."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "alternative-racial-traits"
-print = "The following racial traits can be selected instead of typical wyrwood racial traits. Consult your GM before choosing any of these options."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "experimental-body"
-print = '''
-Some wyrwoods have been built from rare materials in an effort to imbue them with special properties. Choose one of the following abilities.
-
-_Blessed:_ These wyrwoods contain divine relics. Wyrwoods with this trait can use _divine favor_ once per day as a spell-like ability with a caster level equal to their Hit Dice.
-
-_Enchanted:_ Crafted from the remnants of broken staves, wands and other items, these wyrwoods have a natural attunement to the arcane. Wyrwoods with this trait treat their Intelligence score as 2 higher for the purpose of determining bonus spells or extracts per day.
-
-_Fey-Touched:_ These wyrwoods have components that create a powerful link to the First World. Wyrwoods with this trait can use _charm animal_ once per day as a spell-like ability with a caster level equal to their Hit Dice.
-
-_Scorched:_ These wyrwoods are built from the ruins of cities and structures destroyed by conflict. Once per day, after a successful melee attack against an enemy, wyrwoods with this trait can deal an additional number of points of damage equal to their Wisdom modifier as a free action.
-
-This replaces darkvision and low-light vision.'''
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "living-machine"
-print = '''
-Through generations of refining the techniques of creation, many young wyrwoods have become closer to organic beings than constructs. These wyrwoods are constructs with the living machine subtype. They gain a Constitution score and can be targeted by spells and effects that target living creatures or constructs, as well as those that require a Fortitude save. They are no longer immune to ability damage, ability drain, energy drain, exhaustion, or fatigue. Wyrwoods with this trait require sleep, but they do not need to breathe or eat. They are not destroyed when reduced to 0 hit points, instead becoming unconscious and stable. They are destroyed when reduced to a negative number of hit points equal to their Constitution score. They can be raised or resurrected when destroyed.
-
-This alters the wyrwood's creature type.'''
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "favored-class-options"
-print = "The following options are available to wyrwoods who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "alchemist"
-print = "Reduce the mental ability score penalty of the alchemist's mutagens by 1/5 (minimum 0)."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "arcanist"
-print = "Add 1/4 to the arcanist's level for the spell resistance exploit."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "cleric"
-print = "Add 1/4 to the cleric's caster level when casting spells or using abilities from the Law domain or one of its subdomains, or when casting spells with the lawful descriptor."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "magus"
-print = "Add 2 rounds to the duration of the magus' arcane pool enhancements."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "oracle"
-print = "Add one spell known from the wizard's evocation school spell list. This spell must be at least 1 level below the highest-level spell the oracle can cast. That spell is treated as 1 level higher unless it is also on the oracle spell list."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "paladin"
-print = "The paladin gains 1/4 of a bonus spell per day of the highest-level spell that the paladin can cast."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "psychic"
-print = "The psychic gains 1/6 of a phrenic amplification."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "rogue"
-print = "The rogue gains 1/6 of a rogue talent."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "slayer"
-print = "The slayer gains 1/6 of a slayer talent."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "wizard"
-print = "The wizard gains 1/6 of a bonus item creation, metamagic, or spell mastery feat."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "feats"
-print = "Wyrwoods were originally designed to act as both familiars and assassins in service of the wizards who created them. Even now, most of them are experts of the arcane arts, subterfuge, or both. Wyrwoods can select from the following feats."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "consume-power"
-print = "You can absorb magic items to gain a boost in power."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Spellcraft 3 ranks, wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "Once per day as a full-round action, you can consume a single magical item in your possession. The item is destroyed upon consumption, but you regain 1d6 hit points + 1 additional hit point per caster level of the item. You also gain a +1 bonus on attack and damage rolls for a number of rounds equal to the caster level of the item."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "expressionless"
-print = "Other races have difficulty reading your wooden features."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisite"
-print = "Wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "Your lack of emotion make it difficult for non-wyrwoods to relate to you. When dealing with any race other than your own, you gain a +2 bonus on Bluff checks. In addition, creatures of other races take a -2 penalty on Diplomacy and Sense Motive checks attempted against you."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "freeze-in-place-combat"
-print = "You become an expert of hiding in plain sight."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Stealth 5 ranks, wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "You gain the freeze universal monster rule (_Pathfinder RPG Bestiary 2_ 297), allowing you to appear as an ordinary statue. If you attack a creature unaware of you while using this ability, you double your critical threat range. This effect doesn't stack with any other effect that expands the threat range of your attacks or weapons."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "ioun-resonance"
-print = "You can create a magic link between your ioun heart and an _ioun stone_ in your possession."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisite"
-print = "Wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "As a standard action, you can create a link between your ioun core and an active _ioun stone_ you hold or carry. For as long as you gain the benefits of the linked stone, any numerical bonuses and penalties granted by the stone are increased by 1. You can maintain a link with only one _ioun stone_ at a time. Creating a link to a new stone ends any previous links."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "lifecrafting-item-creation"
-print = "Your crafting skill and the secret knowledge of your people allows you to create new wyrwoods."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Craft Construct, Leadership, wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "By completing a unique ritual, you can create a wyrwood. While you can use any Small wooden construct to create the base of a wyrwood, infusing it with life and consciousness requires a specific process. The process requires a flawless _ioun stone_ worth at least 10,000 gp. For the ritual to succeed, you must spend 1 month in complete isolation with the construct that will become a wyrwood. Each week, you must succeed at a DC 30 Craft (carpentry) or Craft (sculpture) check. Failure requires you to start again, although the materials can be reused. Over this time, the construct reshapes itself around the _ioun stone_ until it finds the form it will take permanently—thus even non-humanoid constructs become humanoid as they become wyrwoods. While wyrwoods are born as fully formed adults, they lack any skill or training, so they have only 1 level in the commoner class."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "magical-heart-combat"
-print = "Through intense focus, your magical strikes reinforce your ioun heart."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Arcane Strike, Improved Unarmed Strike, wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "While your unarmed strikes are imbued with power from the Arcane Strike feat, a successful hit with an unarmed strike grants you a number of temporary hit points equal to the bonus damage granted by Arcane Strike."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "occult-conduit"
-print = "You can use your body as an implement to focus spells."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Caster level 5th, implements class feature, mental focus class feature, wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "You can invest mental focus in your body rather than an implement. When you invest mental focus this way, you treat your body as an implement of any implement school you know. You do not gain the resonant power for the chosen school, but you treat your occultist level as 1 higher for the purposes of that school's focus powers. You can change which implement school is tied to your body when you invest your chosen implements for the day."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "sword-s-shadow-combat"
-print = "You attack with a second strike before your opponent can recover from the first."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "prerequisites"
-print = "Deft Hands, base attack bonus +7, wyrwood."
-
-[[entry]]
-id = "ref/spirit/ardril-the-would-be-king"
-anchor = "benefit"
-print = "When you successfully damage an enemy with the first attack of a full attack, you can attempt a Sleight of Hand check against that enemy's CMD as an immediate action. If you succeed, you can treat that enemy as flat-footed for the next attack you make as part of the full attack action."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "opening"
-print = "Golarion's north pole. Consisting of frigid deserts, massive glaciers, and rings of mountains, the Crown of the World is among the most inhospitable places on Golarion, and the only nation that manages to eke out a living there is the dwarven kingdom of Zavaten Gura. Most who live on the Crown of the World dwell in isolated communities or tribal confederations, while caravans from several nations travel along the Path of Aganhei, a trade route linking Avistan and Tian Xia. The Crown of the World is home to large populations of dwarves and snowcaster elves, as well as the Erutaki human ethnic group."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "garund"
-print = "Throughout history, many of Golarion's mightiest nations have existed on Garund, the continent located to the south of the Inner Sea and west of Casmaron. Often divided into four regions—the north, the east, the central west, and the south—Garund is home to an incredibly diverse collection of cultures and creatures. To the north, Garund's deserts host the nations of Katapesh, Osirion, Rahadoum, and Thuvia, while to the east lie Alkenstar, Geb, Jalmeray, and Nex. Sargava, the Shackles, and the Sodden Lands are the most infamous of Garund's western nations, while to the south lie lesser-known nations such as Dehrukani, Droon, Holomog, Kaz'ulu, and Murraseth. Garund is home to large populations of catfolk, dwarves, elves, gripplis, halflings, ifrits, oreads, sulis, sylphs, undines, and wyvarans, as well as the Bekyar, Bonuwat, Caldaru, Garundi, Lirgeni, Mauxi, and Zenj human ethnic groups."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "tian-xia"
-print = "Known to some by its moniker, the Dragon Empires, Tian Xia is an ancient land positioned far east of Avistan and Casmaron, rife with secrets and spirits. Once home to the mighty Lung Wa empire, over a dozen disparate Successor States now vie on Tian Xia's political stage, including Amanandar, Bachuan, Chu Ye, Dtang Ma, Goka, Hwanggot, Kaoling, Kwanlai, Lingshen, Po Li, Quain, Shokuro, Tianjing, and Wanshou, as well as the nations of Minkai, Nagajor, and others. Tian Xia is home to large populations of kitsune, nagaji, samsarans, tengus, and wayangs, as well as the Tian human ethnic group, which includes Tian-Dans, Tian-Dtangs, Tian-Hwans, Tian-Las, Tian-Mins, Tian-Shus, and Tian-Sings."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "others"
-print = "In addition to the continents described above, Golarion bears two other continents. Azlant was once the cradle of human civilization, until the aboleths called the _Starstone_ to crash into the continent's heart, sinking all but its tallest mountains beneath the waves. Sarusan, by contrast, is a mysterious nation that no modern expedition has ever successfully returned from. Any nations that once existed in these continents either have been annihilated or simply do not wish to have contact with greater Golarion."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "rules-index"
-print = "The following rules options in this book are detailed on the indicated pages. A number of new options are grouped together by type or theme. Rules elements that are new to this book that are required as prerequisites are marked with an asterisk (\\*)."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "eroesofrcadia"
-print = "Arcadia is a vast continent far west of the Inner Sea. Few outsiders from the Inner Sea have ever explored the interior nations of Arcadia, and many of their cultures and customs are known only to those born there. Arcadia holds many diverse traditions, martial arts, arcane disciplines, and even deities that most citizens of the Inner Sea know nothing about."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "arcadian-gun-feats"
-print = "Guns are still rare in Arcadia, and Arcadian gunslingers often have difficulty finding ammunition in the wilderness. In response, these gunslingers have developed their own techniques using Arcadian magic."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "dragon-shot-combat-grit"
-print = "You instinctively channel your latent magical abilities through your firearm."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Amateur Gunslinger feat or grit class feature, Spellcraft 5 ranks."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "As a swift action, you can spend 1 grit point to convert your gun's damage into acid, fire, electricity, or cold damage for 1 round. You can choose a different damage type each time you use this ability. This still counts as a ranged weapon attack for critical hit multipliers and abilities such as Deadly Aim."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "infused-spell-cartridges-combat"
-print = "You can improve your arcane ammunition with more powerful magic."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Int 15, Arcane Strike, Spell Cartridges\\*, ability to cast 4th-level arcane spells, proficient with firearms."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "While your gun is imbued with power from the Arcane Strike feat, you can spend a standard action to cast a spell of 3rd level or lower and deliver it via a force bullet. The spell must have a range of touch or produce a ray; if the spell would produce multiple rays, the bullet delivers the effect of only one ray. If the force bullet strikes a target, it deals its force damage and also delivers the effects of the spell. If the force bullet critically hits a target, the spell deals double damage."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "recall-ammunition-combat-grit"
-print = "You use your innate magical abilities to instantly recall a missed shot."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Amateur Gunslinger feat or grit class feature, base attack bonus +9, Spellcraft 5 ranks."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "After missing with a ranged weapon attack using a firearm, you can spend 2 grit points as an immediate action to recall the shot. If you do so, the ammunition from the missed shot is magically loaded back into the firearm and is ready to fire again immediately."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "spell-cartridges-combat"
-print = "You can fire bullets of arcane energy when your ammunition runs low."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Arcane Strike, ability to cast arcane spells, proficient with firearms."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "While your gun is imbued with power from the Arcane Strike feat, you can fire force bullets instead of regular ammunition. A force bullet deals 1d4 points of force damage for every five caster levels you have. Force bullets do not use black powder or ammunition and count as magic for the purpose of bypassing damage reduction."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "jaguar-slayer-talents"
-print = "Kazutal was once a goddess of war and conquest, but she changed when a great calamity threatened her people. Now she is known as Mother Jaguar and revered as a goddess of community, love, and protection. Kazutal's faithful prefer to capture their enemies rather than killing them, offering them the chance to make peace. The following slayer talents are suitable for warriors dedicated to Mother Jaguar."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "jaguar-s-grace"
-print = "A slayer with this talent does not take the normal -4 penalty when dealing nonlethal damage using a weapon that normally deals lethal damage. Attacks made this way can apply nonlethal sneak attack damage. The slayer must be at least 4th level to select this talent."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "jaguar-s-pounce"
-print = "When a slayer with this talent deals sneak attack damage, he can attempt a disarm or trip combat maneuver as an immediate action as if the target were flat-footed (losing its Dexterity bonus to CMD). This combat maneuver does not provoke attacks of opportunity. The slayer must have the jaguar's grace talent to select this talent."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "jaguar-s-protection"
-print = "When a slayer with this talent deals sneak attack damage, he draws the target's attention away from his allies. The affected enemy takes a -2 penalty on attack rolls made against anyone other than the slayer for 1 minute. The slayer must have the jaguar's pounce talent to select this talent."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "valenhall-legendary-spirits"
-print = "The Ulfen colony of Valenhall is one of the few Avistani settlements on Arcadia, and one of the oldest. In the Lands of the Linnorm Kings, Valenhall is considered the legendary resting place of heroes and kings, and so many Ulfen adventurers of great renown brave the journey across the Arcadian Ocean near the end of their lives. In recent years, as the relationship between Ulfen and Arcadians improved, Arcadian mediums have begun to learn more about these legends and feel their spirits. However, the stark differences in their cultures may still lead to some difficulty channeling these spirits. More information on legendary spirits can be found on page 10 of _Pathfinder Campaign Setting: Occult Realms._"
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "ardril-the-would-be-king-champion"
-print = "The Would-Be King is an Ulfen folk hero famous for slaying nearly a dozen linnorms but refusing to rule any nation until she had slain Fafnheir, the father of all linnorms. The Linnorm Kings at the time were fearful of losing their positions and sent their own warriors to kill her. Ardril barely escaped with her life, and she fled her home for Valenhall."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "gaining-favor"
-print = "To gain Ardril's favor, you must defeat an enemy with the dragon type and at least 7 Hit Dice without any aid from allies. After defeating the enemy, you must attempt a Wisdom check as you are bombarded with the memory of a linnorm's curse. If you succeed, Ardril answers your call."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Ardril, you must never seek out or accept any position of power or leadership."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "challenge-lesser-su"
-print = "You gain the challenge ability as a cavalier of your level. When you challenge a foe, your attacks ignore any damage reduction your target has. In addition, you gain a +2 bonus on saving throws until the challenge ends."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "death-curse-supreme-su"
-print = "When you channel Ardril, you can select any two linnorm death curse rage powers (_Pathfinder RPG Advanced Class Guide_ 114). You can select different rage powers each time you channel Ardril. Treat your medium level as your barbarian level for the purpose of meeting prerequisites. You gain the benefit of these rage powers against challenged foes even if you are not raging. For each additional point of damage that would be dealt by a rage power, you deal 1d6 points of damage instead."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "father-of-legends-marshal"
-print = "The Ulfen regard the Father of Legends as the greatest skald of all time. During his life, there was no greater honor than to be immortalized by his song, and several of the most famous Ulfen epics were first sung by him."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "gaining-favor"
-print = "To gain the Father of Legends' favor, you must first compose a song or poem about a heroic event that you witnessed but did not take part in. Then you must perform the piece in front of a crowd of at least 100 people. If you succeed at a Charisma check during the performance, the Father of Legends will answer your call."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "taboo"
-print = "If you accept a taboo while channeling the Father of Legends, you cannot take any actions that would deny an ally an opportunity for glory. This includes killing an enemy that an ally was attempting to defeat or forcibly removing an ally from combat, even when her life is in danger."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "song-of-valor-intermediate-su"
-print = "As a standard action, you can begin a performance that fills allies with power and confidence. Any ally that participated in your seance who can hear your performance receives a morale bonus to Strength and Constitution equal to your spirit bonus. You can maintain this performance for a number of rounds equal to your Charisma modifier plus your spirit bonus. These rounds need not be consecutive. Maintaining your performance is a free action."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "saga-of-future-kings-supreme-su"
-print = "Each ally who benefits from your song of valor gains DR/— equal to your spirit bonus. In addition, when an ally affected by your song would be reduced to fewer than 0 hit points, she can attempt a Fortitude saving throw (DC = 10 + half the damage received). If the ally succeeds, she instead is reduced to 0 hit points."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "yrwoods"
-print = "Wyrwoods (_Pathfinder Campaign Setting: Inner Sea Races_ 189, 254) are a race of living constructs with _ioun stone_ cores, first built hundreds of years ago by wizards to act as minions. After they grew more aware as a species, they rebelled and defeated their creators. Wyrwoods sought to create their own society but were met with distrust throughout the Inner Sea. For their safety, they fled the region and found a new home in Arcadia."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "alternative-racial-traits"
-print = "The following racial traits can be selected instead of typical wyrwood racial traits. Consult your GM before choosing any of these options."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "experimental-body"
-print = '''
-Some wyrwoods have been built from rare materials in an effort to imbue them with special properties. Choose one of the following abilities.
-
-_Blessed:_ These wyrwoods contain divine relics. Wyrwoods with this trait can use _divine favor_ once per day as a spell-like ability with a caster level equal to their Hit Dice.
-
-_Enchanted:_ Crafted from the remnants of broken staves, wands and other items, these wyrwoods have a natural attunement to the arcane. Wyrwoods with this trait treat their Intelligence score as 2 higher for the purpose of determining bonus spells or extracts per day.
-
-_Fey-Touched:_ These wyrwoods have components that create a powerful link to the First World. Wyrwoods with this trait can use _charm animal_ once per day as a spell-like ability with a caster level equal to their Hit Dice.
-
-_Scorched:_ These wyrwoods are built from the ruins of cities and structures destroyed by conflict. Once per day, after a successful melee attack against an enemy, wyrwoods with this trait can deal an additional number of points of damage equal to their Wisdom modifier as a free action.
-
-This replaces darkvision and low-light vision.'''
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "living-machine"
-print = '''
-Through generations of refining the techniques of creation, many young wyrwoods have become closer to organic beings than constructs. These wyrwoods are constructs with the living machine subtype. They gain a Constitution score and can be targeted by spells and effects that target living creatures or constructs, as well as those that require a Fortitude save. They are no longer immune to ability damage, ability drain, energy drain, exhaustion, or fatigue. Wyrwoods with this trait require sleep, but they do not need to breathe or eat. They are not destroyed when reduced to 0 hit points, instead becoming unconscious and stable. They are destroyed when reduced to a negative number of hit points equal to their Constitution score. They can be raised or resurrected when destroyed.
-
-This alters the wyrwood's creature type.'''
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "favored-class-options"
-print = "The following options are available to wyrwoods who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "alchemist"
-print = "Reduce the mental ability score penalty of the alchemist's mutagens by 1/5 (minimum 0)."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "arcanist"
-print = "Add 1/4 to the arcanist's level for the spell resistance exploit."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "cleric"
-print = "Add 1/4 to the cleric's caster level when casting spells or using abilities from the Law domain or one of its subdomains, or when casting spells with the lawful descriptor."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "magus"
-print = "Add 2 rounds to the duration of the magus' arcane pool enhancements."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "oracle"
-print = "Add one spell known from the wizard's evocation school spell list. This spell must be at least 1 level below the highest-level spell the oracle can cast. That spell is treated as 1 level higher unless it is also on the oracle spell list."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "paladin"
-print = "The paladin gains 1/4 of a bonus spell per day of the highest-level spell that the paladin can cast."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "psychic"
-print = "The psychic gains 1/6 of a phrenic amplification."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "rogue"
-print = "The rogue gains 1/6 of a rogue talent."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "slayer"
-print = "The slayer gains 1/6 of a slayer talent."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "wizard"
-print = "The wizard gains 1/6 of a bonus item creation, metamagic, or spell mastery feat."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "feats"
-print = "Wyrwoods were originally designed to act as both familiars and assassins in service of the wizards who created them. Even now, most of them are experts of the arcane arts, subterfuge, or both. Wyrwoods can select from the following feats."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "consume-power"
-print = "You can absorb magic items to gain a boost in power."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Spellcraft 3 ranks, wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "Once per day as a full-round action, you can consume a single magical item in your possession. The item is destroyed upon consumption, but you regain 1d6 hit points + 1 additional hit point per caster level of the item. You also gain a +1 bonus on attack and damage rolls for a number of rounds equal to the caster level of the item."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "expressionless"
-print = "Other races have difficulty reading your wooden features."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisite"
-print = "Wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "Your lack of emotion make it difficult for non-wyrwoods to relate to you. When dealing with any race other than your own, you gain a +2 bonus on Bluff checks. In addition, creatures of other races take a -2 penalty on Diplomacy and Sense Motive checks attempted against you."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "freeze-in-place-combat"
-print = "You become an expert of hiding in plain sight."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Stealth 5 ranks, wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "You gain the freeze universal monster rule (_Pathfinder RPG Bestiary 2_ 297), allowing you to appear as an ordinary statue. If you attack a creature unaware of you while using this ability, you double your critical threat range. This effect doesn't stack with any other effect that expands the threat range of your attacks or weapons."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "ioun-resonance"
-print = "You can create a magic link between your ioun heart and an _ioun stone_ in your possession."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisite"
-print = "Wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "As a standard action, you can create a link between your ioun core and an active _ioun stone_ you hold or carry. For as long as you gain the benefits of the linked stone, any numerical bonuses and penalties granted by the stone are increased by 1. You can maintain a link with only one _ioun stone_ at a time. Creating a link to a new stone ends any previous links."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "lifecrafting-item-creation"
-print = "Your crafting skill and the secret knowledge of your people allows you to create new wyrwoods."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Craft Construct, Leadership, wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "By completing a unique ritual, you can create a wyrwood. While you can use any Small wooden construct to create the base of a wyrwood, infusing it with life and consciousness requires a specific process. The process requires a flawless _ioun stone_ worth at least 10,000 gp. For the ritual to succeed, you must spend 1 month in complete isolation with the construct that will become a wyrwood. Each week, you must succeed at a DC 30 Craft (carpentry) or Craft (sculpture) check. Failure requires you to start again, although the materials can be reused. Over this time, the construct reshapes itself around the _ioun stone_ until it finds the form it will take permanently—thus even non-humanoid constructs become humanoid as they become wyrwoods. While wyrwoods are born as fully formed adults, they lack any skill or training, so they have only 1 level in the commoner class."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "magical-heart-combat"
-print = "Through intense focus, your magical strikes reinforce your ioun heart."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Arcane Strike, Improved Unarmed Strike, wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "While your unarmed strikes are imbued with power from the Arcane Strike feat, a successful hit with an unarmed strike grants you a number of temporary hit points equal to the bonus damage granted by Arcane Strike."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "occult-conduit"
-print = "You can use your body as an implement to focus spells."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Caster level 5th, implements class feature, mental focus class feature, wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "You can invest mental focus in your body rather than an implement. When you invest mental focus this way, you treat your body as an implement of any implement school you know. You do not gain the resonant power for the chosen school, but you treat your occultist level as 1 higher for the purposes of that school's focus powers. You can change which implement school is tied to your body when you invest your chosen implements for the day."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "sword-s-shadow-combat"
-print = "You attack with a second strike before your opponent can recover from the first."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "prerequisites"
-print = "Deft Hands, base attack bonus +7, wyrwood."
-
-[[entry]]
-id = "ref/spirit/father-of-legends"
-anchor = "benefit"
-print = "When you successfully damage an enemy with the first attack of a full attack, you can attempt a Sleight of Hand check against that enemy's CMD as an immediate action. If you succeed, you can treat that enemy as flat-footed for the next attack you make as part of the full attack action."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "eroesofasmaron"
-print = "From the cold, plague-ravaged lands of northern Casmaron to the psychic colleges of ancient Vudra in the far south, the people of Casmaron and their heroes are closely linked to the unique needs of their land. These heroes set aside their own glory and take on duties that their communities cannot shoulder, despite the risks involved."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "holy-beast-shifter-archetype"
-print = "Thousands of gods are venerated in Vudra, and devoted followers might have personal relationships with their chosen deities. Holy beast shifters pledge to hunt down their deity's enemies to earn that deity's blessing. These shifters tend to take on the aspect of their deity's sacred animal, and many of them seek to destroy rakshasas."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "beast-s-blessing"
-print = "A holy beast must worship a deity."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "blessed-claws"
-print = '''
-This ability functions as the shifter's claws class feature, except the holy beast shifter's default claws are long and thin, dealing piercing damage. At 3rd level, her claws are treated as one type of aligned weapon (chaotic, evil, good, or lawful) within one step of her deity's alignment in addition to ignoring DR/cold iron, DR/magic, and DR/silver. If multiple alignment components are available to the holy beast, she selects one; this choice cannot be changed later.
-
-This alters shifter claws.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "divine-fury"
-print = '''
-A holy beast shifter focuses entirely on hunting down specific outsiders on behalf of her deity. She gains the ranger's favored enemy class feature, except she can select only an outsider type from the favored enemy table. The bonus against her favored enemy automatically increases by 1 at 5th level and every 5 levels thereafter. At 5th level and every 5 levels thereafter, she can forgo gaining an additional shifter aspect to instead gain an additional outsider type as her favored enemy. Her bonuses from the favored enemy feature against new outsider types chosen in this way are equal to the bonus for the type chosen at 1st level.
-
-This replaces wild empathy, track, woodland stride, and trackless step.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "plague-eater-spiritualist-archetype"
-print = "Iobaria has been ravaged by plague for centuries, and many of its dead do not rest. These ghosts often flock around specialized spiritualists called plague eaters. Such a spiritualist bears the weight of many souls within her consciousness, spirits that remember the devastation of disease and seek to protect their host from infections, cleanse others of plague, and use disease itself as a weapon."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "plague-ward"
-print = '''
-A plague eater does not bond with a single spirit, but rather a group of spirits gathered around her psychic presence. The spiritualist can meditate on an emotional focus during her 8-hour rest and bond with a spirit from her community with a matching focus. A spirit associated with the chosen emotion links with the spiritualist and acts as her phantom until the plague eater changes her emotional focus with another 8-hour rest. The changing roster of spirits dilutes the bond between the plague eater and her community, and the manifesting phantom has a level 1 lower than the spiritualist's level (minimum level 1).
-
-While a phantom is confined in a plague eater's consciousness (but not while it's fully manifested or banished to the Ethereal Plane), it grants a +4 bonus on saving throws against disease. At 12th level, this bonus increases to +8. In addition, the phantom grants the plague eater the Skill Focus feat in one of the skills determined by the phantom's emotional focus. This skill is chosen by the plague eater the first time she confines the phantom tied to that particular emotional focus. Once this choice is made for a given emotional focus, it cannot be changed.
-
-This alters phantom and shared consciousness.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "spiritual-inoculation"
-print = '''
-At 4th level, whenever a plague eater is within reach of her ectoplasmic manifested phantom, she gains a +4 circumstance bonus on saving throws against disease.
-
-This alters spiritual interference.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "remove-sickness"
-print = '''
-At 5th level, a plague eater's understanding of disease grows to the point where she can cast _remove sickness_ at will as a spell-like ability with a caster level equal to her spiritualist level.
-
-This replaces detect undead.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "disfiguring-touch"
-print = '''
-At 7th level, a plague eater can inflict upon others the superficial disfigurement associated with plague by casting _disfiguring touch_ as a spell-like ability once per day. At 11th level and every 4 levels thereafter, the spiritualist can use this ability an additional time per day (to a maximum of four times per day at 19th level).
-
-This replaces calm spirit.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "remove-disease"
-print = '''
-At 9th level, a plague eater gains the ability to purge disease from herself and others. She gains the ability to cast _remove disease_ as a spell-like ability three times per day.
-
-This ability replaces see invisibility'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "fused-well-being"
-print = '''
-At 10th level, a plague eater always gains the benefits of bonded senses when her phantom is manifested. She also gains the skill ranks and bonus to resist disease granted by the spirit's emotional focus, even when her phantom is manifested.
-
-This replaces fused consciousness.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "greater-spiritual-inoculation"
-print = '''
-At 12th level, the plague eater becomes immune to disease, including supernatural and magical diseases. In addition, whenever a manifested phantom is in ectoplasmic form, each of the plague eater's allies within the phantom's reach gains a +4 circumstance bonus on saving throws against disease.
-
-This ability alters greater spiritual interference.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "withdraw-affliction"
-print = '''
-At 16th level, a plague eater can reach into a body, remove an affliction directly from the flesh, and use the diseased matter as a weapon. She can cast _withdraw affliction_ once per day as a spell-like ability with a caster level equal to her spiritualist level.
-
-This replaces call spirit.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "new-shifter-aspect"
-print = "Many Vudrani shifters add the vibrant peafowl to their repertoire of different forms."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "peafowl"
-print = "Peafowl are popular ornamental birds due to their spectacular colors, and they are often symbols of royalty or the divine. A shifter using the alternate natural attacks rules on page 8 of _Pathfinder Player Companion: Wilderness Origins_ can select a bite (B, P, S) or tail slap (B) attack."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "minor-form"
-print = "You gain a +2 enhancement bonus to your Charisma score. At 8th level the bonus increases to +4, and at 15th level it increases to +6."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "major-form"
-print = "Your shape changes to that of a Small peafowl. While in this form you gain low-light vision, a fly speed of 40 feet (clumsy), two talon attacks (1d3 damage), and a +4 racial bonus on Stealth checks. A peafowl can't use its fly speed to hover and must end any flying move action by landing or perching on a solid surface. A peafowl can perform a captivating dance targeting all creatures within a 15-foot cone. Each creature in the cone that can see your dance must succeed at a Will save (DC = 10 + half your shifter level + your Charisma modifier) or be stunned for 1 round. At 8th level, the stunned effect lasts for 2 rounds, and at 15th level the duration increases to 4 rounds. Whether or not it succeeds at the initial save, a creature cannot be affected by this ability again for 24 hours."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "vudrani-phrenic-amplifications"
-print = "Countless Vudrani temples and ashrams teach students physical and mental discipline as a path toward self-perfection. But some schools reserve the most exacting methods of self-improvement for psychics."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "mind-s-eye"
-print = "Some psychics train their visual and psychic senses, binding them together into a unified focus to better guide their ranged spells and place them with uncanny precision. While casting a spell that requires a ranged attack roll, the psychic can spend 2 points from her phrenic pool and gain a +4 insight bonus on the attack roll. The psychic can spend 1 additional point to ignore penalties from cover (but not total cover)."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "perfect-body"
-print = "Some practitioners of psychic techniques extend their training to improve their bodies as well as their minds. When the psychic casts a linked transmutation spell, she can spend 1 point from her phrenic pool to gain a +2 bonus on her next Reflex or Fortitude save."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "psychic-defense"
-print = "Reading small, invisible cues allows the psychic to take advantage of social circumstances and subtly influence her target. Casting a linked spell during a social encounter and spending 1 point from her phrenic pool allows the psychic to add a +4 bonus on her next Bluff, Diplomacy, Intimidate, or Sense Motive check."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "whisper-of-ancients"
-print = "The psychic can send her consciousness into the Astral Plane for a glimpse of synchronous information. While casting a linked divination spell, the psychic can spend 1 point from her phrenic pool to gain a +2 bonus on any associated skill check. She can spend 2 points from her phrenic pool to instead gain a +4 bonus."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "blydos"
-print = "Iblydos is a land of legend, myth, and magic. Made up of dozens of small islands, it's home to one of the oldest civilizations on Golarion, with a legacy of mythic heroes. The Iblydan archipelago is located off the coast of Casmaron in the Obari Ocean. Bustling port cities make for common stopping points on the Obari Crossing, but the waters that surround the islands and allow them to prosper also hold the nation's greatest dangers. Still, the magic of Iblydan ancestors flows through its people to this day, making them formidable adventurers. More information about Iblydos can be found in _Pathfinder Campaign Setting: Distant Shores_."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "oracle"
-print = "The following oracle curse is available for oracles from Iblydos, or who otherwise have a tumultuous relationship with the gods."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "god-meddled"
-print = "The isle of Iblydos is populated and watched over by hero-gods, some of whom are known for entangling mortals in their own affairs. The gods' interference in your life has left you with strange, unpredictable powers dependent on divine whim. Bizarre side effects occur whenever you are affected by a spell from a divine caster—for better or for worse. Once per round, when a creature casts a divine spell including you as a target, roll 1d20 and consult the table below. The effect resulting from this roll begins at the end of that enemy's turn. This effect targets only you, even if other creatures were included as targets of the triggering spell. At 5th level, you gain a +2 competence bonus on saving throws to resist divine spells. At 10th level, you become immune to the confused condition. At 15th level, you gain a +4 competence bonus on saving throws to resist mind-affecting effects."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "medium-legendary-spirits"
-print = "Aelyosos is a vibrant metropolis on the northwestern coast of the Iblydan archipelago. Trade has made the city prosper, but a threat ever looms from the depths of the Obari Ocean: a thalassic behemoth called Ousmariku, who destroyed Aelyosos's sister city Liachora centuries ago and demands yearly tribute. The safety of the city lies in the hands of the only two hero-gods who survived Ousmariku's wrath—Kelksiomides and Psomeira."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "kelksiomides-hierophant"
-print = '''
-Kelksiomides spent his early years working in his family's vineyard. He was selected by his village to be blessed by the cyclopes of the isle, who told the young vintner that tragedy would precede his mythic ascension. Sure enough, Kelksiomides returned home to find his whole village slaughtered. The culprits were captured, but Kelksiomides forgave them, an act that was rewarded by the gods. Kelksiomides stands for hope in the face of despair, for new growth, and for redemption.
-
-To gain Kelksiomides's favor, you must travel to the hills of Pol-Ptirmeios, where the hero-god was born. There you must swear to never bear a grudge against another, even if you have been grievously wronged. You must then succeed at a Wisdom check, and if you do, Kelksiomides will answer your call.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "spirit-bonus"
-print = "When you channel Kelksiomides, your spirit bonus applies on Wisdom checks, Wisdom-based skill checks, and saving throws against spells with the evil descriptor."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "favored-locations"
-print = "Farms, gardens, orchards, and wooded areas."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Kelksiomides, you may not deal lethal damage."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "student-of-the-earth-lesser-su"
-print = "This power functions as the archmage arcana spirit power, except that you add spells from the druid spell list instead of the sorcerer/wizard spell list. When you cast these spells, they count as divine."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "divine-overseer-greater-su"
-print = "You can allow Kelksiomides to gain 1 point of influence over you as a swift action to enable you to channel positive energy as a cleric of your level and automatically restore or deal the maximum amount your channel permits (for example, 6 points if you roll 1d6 when you channel). You can use this channel energy ability a number of times per day equal to your Charisma modifier (minimum 1)."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "psomeira-champion"
-print = '''
-Psomeira was a prodigy captain in the Liachoran guard. It was her spear that forced the beast Ousmariku back into the sea, though not before it laid the city to ruin. Psomeira went missing following the battle and was presumed dead, but she returned a decade later in Aelyosos, and quickly stepped up to train the city for the battle against Ousmariku which she feels is inevitable.
-
-To gain Psomeira's favor, you first must travel to the ruins of Liachora. On the beach where Psomeira fought the sea monster Ousmariku, you must swear an oath to defend civilization from senseless violence wherever you find it. You must then succeed at a Strength check, and if you do, Psomeira will answer your call.'''
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "seance-boon"
-print = "You gain a +2 morale bonus on attack rolls against creatures that are at least one size category larger than you."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Psomeira, you must attack any hostile Huge or larger creature on sight."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "divine-vengeance-intermediate-su"
-print = "As a divine warrior, you can cast each of the following spells once per day: _align weapon_ (lawful), _magic weapon_, and _shield of faith_. Use your medium level in place of a cleric level. These spells do not count toward your regular allotment of spells per day, but you must have a Charisma score of at least 10 + the spell's level to cast them."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "spiritual-force-greater-su"
-print = "Add _divine power_, _greater magic weapon_, and _magic vestment_ to the list of spells you can cast once per day, following the same rules as the divine vengeance spirit power."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "iblydan-witch-hexes"
-print = "The myths of ancient Iblydos tell of powerful (and often vengeful) witches, fierce women and men who used their magic to shape the world around them to their will. Some used their dire powers out of desperation, seeking freedom from those who would control them. Others warped the minds and bodies of their foes for their own amusement. Regardless of their intentions, the legacy of the Iblydan witches lives on, and a witch from Iblydos can use her connection to the unknown to learn the secrets of her forebears."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "hexes"
-print = "The following hexes are available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "combat-hypnosis"
-print = "The witch can lull her enemies into a trance, even in the chaos of combat. This hex functions as _hypnotism_, except it can affect only one creature at a time, and the target creature does not receive the usual +2 bonus on its saving throw while in combat. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "dark-apothecary"
-print = "The witches of ancient Iblydos were masters of herbalism, crafting potent drugs and poisons. The witch receives a +4 insight bonus on checks to craft and apply poison."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "minor-prophecy"
-print = "The witch can call on her prophetic ancestors to cast _augury_ once per day. She can spend a full hour casting the spell to negate the need for material components, but this reduces the accuracy of the spell by 5%."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "swine"
-print = "The witch can partially transform an enemy into a pig. The effects of the transformation are mostly cosmetic and do not change the creature's size category or overall shape, but the affected creature takes a -2 penalty on Will saving throws for a number of rounds equal to the witch's Intelligence modifier (Will negates). At 8th level, the affected creature's hands (or paws) turn into hooves, preventing it from using claw attacks or taking any action that would require the creature to use its fingers."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "major-hexes"
-print = "The following major hexes are available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "beast-s-gift"
-print = "The witch can use her magic to grant her allies ferocious animal abilities. The witch can partially transform a willing ally, granting him natural attacks for a number of minutes equal to the witch's level. Choose one: the creature gains one bite attack that deals 1d8 points of damage and one secondary attack of the witch's choice that deals 1d6 points of damage, or the creature gains two claw attacks that deal 1d4 points of damage each. These attacks follow the standard rules for natural attacks."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "drugged"
-print = "The witch can combine her magic with her poisons to weaken her enemies' minds. When the witch creates a poison, she can require the target of the poison to attempt a Will save rather than a Fortitude save. The witch must use this hex when she crafts the poison, and once used, the hex can't be undone without remaking the poison."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "false-hospitality"
-print = "The witches of Iblydos are known for greeting travelers with warmth only to reveal their powers once their enemies have lowered their defenses. A witch can use this hex to gain the benefits of _glibness_ with a caster level equal to the witch's level. This hex can be used once per day."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "prophecy"
-print = "The witch can call on her prophetic ancestors and cast _divination_ once per day. She can spend a full hour casting the spell in place of providing the usual material components."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "grand-hex"
-print = "The following grand hex is available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "animal-servant"
-print = "The witch can use this hex to turn a humanoid enemy into an animal and rob it of its free will. The transformation works as _beast shape II_ and is negated by a successful Will save. The transformed creature retains its Intelligence score and known languages, if any, but the witch controls its mind. This effect functions as _dominate monster_, except the creature does not receive further saving throws to resist the hex. The effect can be removed only with _wish_ or similar magic, although slaying the witch also ends the effect. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "medusa-bloodrager-bloodline"
-print = "No magical creature is more iconic in Iblydan lore than the medusa. Perhaps your lineage traces back to a medusa, or an ancestor survived a medusa's petrifying gaze and was forever changed by the experience. However the medusa's influence entered your bloodline, when you bloodrage, you gain fearsome and ancient powers."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "bonus-feats"
-print = "Alertness, Blind-Fight, Greater Fortitude, Improved Initiative, Improved Unarmed Strike, Intimidating Prowess, Toughness."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "bonus-spells"
-print = "_Cause fear_ (7th), _resist energy_ (10th), _hold person_ (13th), _stoneskin_ (16th)."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "bloodline-powers"
-print = "The cold fury of your cursed rage can freeze others in their tracks."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "gaze"
-print = "At 1st level, you can harness the power of the medusa through your gaze. As a standard action, choose a creature within your line of sight who is within 30 feet of you. The creature must succeed at a Fortitude saving throw or have its speed halved for a number of rounds equal to your Constitution modifier (minimum 1 round). The DC of this save is equal to 10 + half your bloodrager level + your Constitution modifier."
-
-[[entry]]
-id = "ref/spirit/kelksiomides"
-anchor = "gift-of-the-ancients"
-print = "At 4th level, you gain a +2 resistance bonus on saving throws against gaze attacks and"
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "eroesofasmaron"
-print = "From the cold, plague-ravaged lands of northern Casmaron to the psychic colleges of ancient Vudra in the far south, the people of Casmaron and their heroes are closely linked to the unique needs of their land. These heroes set aside their own glory and take on duties that their communities cannot shoulder, despite the risks involved."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "holy-beast-shifter-archetype"
-print = "Thousands of gods are venerated in Vudra, and devoted followers might have personal relationships with their chosen deities. Holy beast shifters pledge to hunt down their deity's enemies to earn that deity's blessing. These shifters tend to take on the aspect of their deity's sacred animal, and many of them seek to destroy rakshasas."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "beast-s-blessing"
-print = "A holy beast must worship a deity."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "blessed-claws"
-print = '''
-This ability functions as the shifter's claws class feature, except the holy beast shifter's default claws are long and thin, dealing piercing damage. At 3rd level, her claws are treated as one type of aligned weapon (chaotic, evil, good, or lawful) within one step of her deity's alignment in addition to ignoring DR/cold iron, DR/magic, and DR/silver. If multiple alignment components are available to the holy beast, she selects one; this choice cannot be changed later.
-
-This alters shifter claws.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "divine-fury"
-print = '''
-A holy beast shifter focuses entirely on hunting down specific outsiders on behalf of her deity. She gains the ranger's favored enemy class feature, except she can select only an outsider type from the favored enemy table. The bonus against her favored enemy automatically increases by 1 at 5th level and every 5 levels thereafter. At 5th level and every 5 levels thereafter, she can forgo gaining an additional shifter aspect to instead gain an additional outsider type as her favored enemy. Her bonuses from the favored enemy feature against new outsider types chosen in this way are equal to the bonus for the type chosen at 1st level.
-
-This replaces wild empathy, track, woodland stride, and trackless step.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "plague-eater-spiritualist-archetype"
-print = "Iobaria has been ravaged by plague for centuries, and many of its dead do not rest. These ghosts often flock around specialized spiritualists called plague eaters. Such a spiritualist bears the weight of many souls within her consciousness, spirits that remember the devastation of disease and seek to protect their host from infections, cleanse others of plague, and use disease itself as a weapon."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "plague-ward"
-print = '''
-A plague eater does not bond with a single spirit, but rather a group of spirits gathered around her psychic presence. The spiritualist can meditate on an emotional focus during her 8-hour rest and bond with a spirit from her community with a matching focus. A spirit associated with the chosen emotion links with the spiritualist and acts as her phantom until the plague eater changes her emotional focus with another 8-hour rest. The changing roster of spirits dilutes the bond between the plague eater and her community, and the manifesting phantom has a level 1 lower than the spiritualist's level (minimum level 1).
-
-While a phantom is confined in a plague eater's consciousness (but not while it's fully manifested or banished to the Ethereal Plane), it grants a +4 bonus on saving throws against disease. At 12th level, this bonus increases to +8. In addition, the phantom grants the plague eater the Skill Focus feat in one of the skills determined by the phantom's emotional focus. This skill is chosen by the plague eater the first time she confines the phantom tied to that particular emotional focus. Once this choice is made for a given emotional focus, it cannot be changed.
-
-This alters phantom and shared consciousness.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "spiritual-inoculation"
-print = '''
-At 4th level, whenever a plague eater is within reach of her ectoplasmic manifested phantom, she gains a +4 circumstance bonus on saving throws against disease.
-
-This alters spiritual interference.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "remove-sickness"
-print = '''
-At 5th level, a plague eater's understanding of disease grows to the point where she can cast _remove sickness_ at will as a spell-like ability with a caster level equal to her spiritualist level.
-
-This replaces detect undead.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "disfiguring-touch"
-print = '''
-At 7th level, a plague eater can inflict upon others the superficial disfigurement associated with plague by casting _disfiguring touch_ as a spell-like ability once per day. At 11th level and every 4 levels thereafter, the spiritualist can use this ability an additional time per day (to a maximum of four times per day at 19th level).
-
-This replaces calm spirit.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "remove-disease"
-print = '''
-At 9th level, a plague eater gains the ability to purge disease from herself and others. She gains the ability to cast _remove disease_ as a spell-like ability three times per day.
-
-This ability replaces see invisibility'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "fused-well-being"
-print = '''
-At 10th level, a plague eater always gains the benefits of bonded senses when her phantom is manifested. She also gains the skill ranks and bonus to resist disease granted by the spirit's emotional focus, even when her phantom is manifested.
-
-This replaces fused consciousness.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "greater-spiritual-inoculation"
-print = '''
-At 12th level, the plague eater becomes immune to disease, including supernatural and magical diseases. In addition, whenever a manifested phantom is in ectoplasmic form, each of the plague eater's allies within the phantom's reach gains a +4 circumstance bonus on saving throws against disease.
-
-This ability alters greater spiritual interference.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "withdraw-affliction"
-print = '''
-At 16th level, a plague eater can reach into a body, remove an affliction directly from the flesh, and use the diseased matter as a weapon. She can cast _withdraw affliction_ once per day as a spell-like ability with a caster level equal to her spiritualist level.
-
-This replaces call spirit.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "new-shifter-aspect"
-print = "Many Vudrani shifters add the vibrant peafowl to their repertoire of different forms."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "peafowl"
-print = "Peafowl are popular ornamental birds due to their spectacular colors, and they are often symbols of royalty or the divine. A shifter using the alternate natural attacks rules on page 8 of _Pathfinder Player Companion: Wilderness Origins_ can select a bite (B, P, S) or tail slap (B) attack."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "minor-form"
-print = "You gain a +2 enhancement bonus to your Charisma score. At 8th level the bonus increases to +4, and at 15th level it increases to +6."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "major-form"
-print = "Your shape changes to that of a Small peafowl. While in this form you gain low-light vision, a fly speed of 40 feet (clumsy), two talon attacks (1d3 damage), and a +4 racial bonus on Stealth checks. A peafowl can't use its fly speed to hover and must end any flying move action by landing or perching on a solid surface. A peafowl can perform a captivating dance targeting all creatures within a 15-foot cone. Each creature in the cone that can see your dance must succeed at a Will save (DC = 10 + half your shifter level + your Charisma modifier) or be stunned for 1 round. At 8th level, the stunned effect lasts for 2 rounds, and at 15th level the duration increases to 4 rounds. Whether or not it succeeds at the initial save, a creature cannot be affected by this ability again for 24 hours."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "vudrani-phrenic-amplifications"
-print = "Countless Vudrani temples and ashrams teach students physical and mental discipline as a path toward self-perfection. But some schools reserve the most exacting methods of self-improvement for psychics."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "mind-s-eye"
-print = "Some psychics train their visual and psychic senses, binding them together into a unified focus to better guide their ranged spells and place them with uncanny precision. While casting a spell that requires a ranged attack roll, the psychic can spend 2 points from her phrenic pool and gain a +4 insight bonus on the attack roll. The psychic can spend 1 additional point to ignore penalties from cover (but not total cover)."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "perfect-body"
-print = "Some practitioners of psychic techniques extend their training to improve their bodies as well as their minds. When the psychic casts a linked transmutation spell, she can spend 1 point from her phrenic pool to gain a +2 bonus on her next Reflex or Fortitude save."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "psychic-defense"
-print = "Reading small, invisible cues allows the psychic to take advantage of social circumstances and subtly influence her target. Casting a linked spell during a social encounter and spending 1 point from her phrenic pool allows the psychic to add a +4 bonus on her next Bluff, Diplomacy, Intimidate, or Sense Motive check."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "whisper-of-ancients"
-print = "The psychic can send her consciousness into the Astral Plane for a glimpse of synchronous information. While casting a linked divination spell, the psychic can spend 1 point from her phrenic pool to gain a +2 bonus on any associated skill check. She can spend 2 points from her phrenic pool to instead gain a +4 bonus."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "blydos"
-print = "Iblydos is a land of legend, myth, and magic. Made up of dozens of small islands, it's home to one of the oldest civilizations on Golarion, with a legacy of mythic heroes. The Iblydan archipelago is located off the coast of Casmaron in the Obari Ocean. Bustling port cities make for common stopping points on the Obari Crossing, but the waters that surround the islands and allow them to prosper also hold the nation's greatest dangers. Still, the magic of Iblydan ancestors flows through its people to this day, making them formidable adventurers. More information about Iblydos can be found in _Pathfinder Campaign Setting: Distant Shores_."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "oracle"
-print = "The following oracle curse is available for oracles from Iblydos, or who otherwise have a tumultuous relationship with the gods."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "god-meddled"
-print = "The isle of Iblydos is populated and watched over by hero-gods, some of whom are known for entangling mortals in their own affairs. The gods' interference in your life has left you with strange, unpredictable powers dependent on divine whim. Bizarre side effects occur whenever you are affected by a spell from a divine caster—for better or for worse. Once per round, when a creature casts a divine spell including you as a target, roll 1d20 and consult the table below. The effect resulting from this roll begins at the end of that enemy's turn. This effect targets only you, even if other creatures were included as targets of the triggering spell. At 5th level, you gain a +2 competence bonus on saving throws to resist divine spells. At 10th level, you become immune to the confused condition. At 15th level, you gain a +4 competence bonus on saving throws to resist mind-affecting effects."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "medium-legendary-spirits"
-print = "Aelyosos is a vibrant metropolis on the northwestern coast of the Iblydan archipelago. Trade has made the city prosper, but a threat ever looms from the depths of the Obari Ocean: a thalassic behemoth called Ousmariku, who destroyed Aelyosos's sister city Liachora centuries ago and demands yearly tribute. The safety of the city lies in the hands of the only two hero-gods who survived Ousmariku's wrath—Kelksiomides and Psomeira."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "kelksiomides-hierophant"
-print = '''
-Kelksiomides spent his early years working in his family's vineyard. He was selected by his village to be blessed by the cyclopes of the isle, who told the young vintner that tragedy would precede his mythic ascension. Sure enough, Kelksiomides returned home to find his whole village slaughtered. The culprits were captured, but Kelksiomides forgave them, an act that was rewarded by the gods. Kelksiomides stands for hope in the face of despair, for new growth, and for redemption.
-
-To gain Kelksiomides's favor, you must travel to the hills of Pol-Ptirmeios, where the hero-god was born. There you must swear to never bear a grudge against another, even if you have been grievously wronged. You must then succeed at a Wisdom check, and if you do, Kelksiomides will answer your call.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "spirit-bonus"
-print = "When you channel Kelksiomides, your spirit bonus applies on Wisdom checks, Wisdom-based skill checks, and saving throws against spells with the evil descriptor."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "favored-locations"
-print = "Farms, gardens, orchards, and wooded areas."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Kelksiomides, you may not deal lethal damage."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "student-of-the-earth-lesser-su"
-print = "This power functions as the archmage arcana spirit power, except that you add spells from the druid spell list instead of the sorcerer/wizard spell list. When you cast these spells, they count as divine."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "divine-overseer-greater-su"
-print = "You can allow Kelksiomides to gain 1 point of influence over you as a swift action to enable you to channel positive energy as a cleric of your level and automatically restore or deal the maximum amount your channel permits (for example, 6 points if you roll 1d6 when you channel). You can use this channel energy ability a number of times per day equal to your Charisma modifier (minimum 1)."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "psomeira-champion"
-print = '''
-Psomeira was a prodigy captain in the Liachoran guard. It was her spear that forced the beast Ousmariku back into the sea, though not before it laid the city to ruin. Psomeira went missing following the battle and was presumed dead, but she returned a decade later in Aelyosos, and quickly stepped up to train the city for the battle against Ousmariku which she feels is inevitable.
-
-To gain Psomeira's favor, you first must travel to the ruins of Liachora. On the beach where Psomeira fought the sea monster Ousmariku, you must swear an oath to defend civilization from senseless violence wherever you find it. You must then succeed at a Strength check, and if you do, Psomeira will answer your call.'''
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "seance-boon"
-print = "You gain a +2 morale bonus on attack rolls against creatures that are at least one size category larger than you."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "taboo"
-print = "If you accept a taboo while channeling Psomeira, you must attack any hostile Huge or larger creature on sight."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "divine-vengeance-intermediate-su"
-print = "As a divine warrior, you can cast each of the following spells once per day: _align weapon_ (lawful), _magic weapon_, and _shield of faith_. Use your medium level in place of a cleric level. These spells do not count toward your regular allotment of spells per day, but you must have a Charisma score of at least 10 + the spell's level to cast them."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "spiritual-force-greater-su"
-print = "Add _divine power_, _greater magic weapon_, and _magic vestment_ to the list of spells you can cast once per day, following the same rules as the divine vengeance spirit power."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "iblydan-witch-hexes"
-print = "The myths of ancient Iblydos tell of powerful (and often vengeful) witches, fierce women and men who used their magic to shape the world around them to their will. Some used their dire powers out of desperation, seeking freedom from those who would control them. Others warped the minds and bodies of their foes for their own amusement. Regardless of their intentions, the legacy of the Iblydan witches lives on, and a witch from Iblydos can use her connection to the unknown to learn the secrets of her forebears."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "hexes"
-print = "The following hexes are available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "combat-hypnosis"
-print = "The witch can lull her enemies into a trance, even in the chaos of combat. This hex functions as _hypnotism_, except it can affect only one creature at a time, and the target creature does not receive the usual +2 bonus on its saving throw while in combat. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "dark-apothecary"
-print = "The witches of ancient Iblydos were masters of herbalism, crafting potent drugs and poisons. The witch receives a +4 insight bonus on checks to craft and apply poison."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "minor-prophecy"
-print = "The witch can call on her prophetic ancestors to cast _augury_ once per day. She can spend a full hour casting the spell to negate the need for material components, but this reduces the accuracy of the spell by 5%."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "swine"
-print = "The witch can partially transform an enemy into a pig. The effects of the transformation are mostly cosmetic and do not change the creature's size category or overall shape, but the affected creature takes a -2 penalty on Will saving throws for a number of rounds equal to the witch's Intelligence modifier (Will negates). At 8th level, the affected creature's hands (or paws) turn into hooves, preventing it from using claw attacks or taking any action that would require the creature to use its fingers."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "major-hexes"
-print = "The following major hexes are available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "beast-s-gift"
-print = "The witch can use her magic to grant her allies ferocious animal abilities. The witch can partially transform a willing ally, granting him natural attacks for a number of minutes equal to the witch's level. Choose one: the creature gains one bite attack that deals 1d8 points of damage and one secondary attack of the witch's choice that deals 1d6 points of damage, or the creature gains two claw attacks that deal 1d4 points of damage each. These attacks follow the standard rules for natural attacks."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "drugged"
-print = "The witch can combine her magic with her poisons to weaken her enemies' minds. When the witch creates a poison, she can require the target of the poison to attempt a Will save rather than a Fortitude save. The witch must use this hex when she crafts the poison, and once used, the hex can't be undone without remaking the poison."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "false-hospitality"
-print = "The witches of Iblydos are known for greeting travelers with warmth only to reveal their powers once their enemies have lowered their defenses. A witch can use this hex to gain the benefits of _glibness_ with a caster level equal to the witch's level. This hex can be used once per day."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "prophecy"
-print = "The witch can call on her prophetic ancestors and cast _divination_ once per day. She can spend a full hour casting the spell in place of providing the usual material components."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "grand-hex"
-print = "The following grand hex is available to witches native to or familiar with Iblydos."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "animal-servant"
-print = "The witch can use this hex to turn a humanoid enemy into an animal and rob it of its free will. The transformation works as _beast shape II_ and is negated by a successful Will save. The transformed creature retains its Intelligence score and known languages, if any, but the witch controls its mind. This effect functions as _dominate monster_, except the creature does not receive further saving throws to resist the hex. The effect can be removed only with _wish_ or similar magic, although slaying the witch also ends the effect. Whether or not the save is successful, a creature cannot be the target of this hex again for 1 day."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "medusa-bloodrager-bloodline"
-print = "No magical creature is more iconic in Iblydan lore than the medusa. Perhaps your lineage traces back to a medusa, or an ancestor survived a medusa's petrifying gaze and was forever changed by the experience. However the medusa's influence entered your bloodline, when you bloodrage, you gain fearsome and ancient powers."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "bonus-feats"
-print = "Alertness, Blind-Fight, Greater Fortitude, Improved Initiative, Improved Unarmed Strike, Intimidating Prowess, Toughness."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "bonus-spells"
-print = "_Cause fear_ (7th), _resist energy_ (10th), _hold person_ (13th), _stoneskin_ (16th)."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "bloodline-powers"
-print = "The cold fury of your cursed rage can freeze others in their tracks."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "gaze"
-print = "At 1st level, you can harness the power of the medusa through your gaze. As a standard action, choose a creature within your line of sight who is within 30 feet of you. The creature must succeed at a Fortitude saving throw or have its speed halved for a number of rounds equal to your Constitution modifier (minimum 1 round). The DC of this save is equal to 10 + half your bloodrager level + your Constitution modifier."
-
-[[entry]]
-id = "ref/spirit/psomeira"
-anchor = "gift-of-the-ancients"
-print = "At 4th level, you gain a +2 resistance bonus on saving throws against gaze attacks and"
-
-[[entry]]
 id = "ref/trick/psychic-impression"
 anchor = "psychic-impression"
 print = "Objects retain psychic impressions of those who come in contact with them, and a powerful mind can read these impressions. The mesmerist can trigger this trick when the subject touches an object that another creature with an Intelligence score of 3 or more has touched in the last 10 minutes. The mesmerist receives a psychic impression of the emotional state of the last such creature to touch the object. This impression contains no images or languages and can't show the mesmerist who the creature was if the mesmerist doesn't already know."
@@ -2427,3 +1013,174 @@ print = "At 15th level, creatures with the animal or magical beast type and a no
 id = "ref/sorcbloodline/unicorn"
 anchor = "blessing"
 print = "At 20th level, you gain immunity to poison, to charm effects, and to spells and weapons with the evil descriptor. You can also cast _[magic circle against evil](ref/spell/magic-circle-against-evil)_ at will with a caster level equal to your sorcerer level."
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "opening"
+print = "The Would-Be King is an Ulfen folk hero famous for slaying nearly a dozen [linnorms](ref/family/linnorm) but refusing to rule any nation until she had slain [Fafnheir](ref/monster/fafnheir), the father of all linnorms. The Linnorm Kings at the time were fearful of losing their positions and sent their own warriors to kill her. Ardril barely escaped with her life, and she fled her home for Valenhall."
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "base-legend"
+print = "[Champion](ref/spirit/champion)."
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "gaining-favor"
+print = "To gain Ardril's favor, you must defeat an enemy with the dragon type and at least 7 Hit Dice without any aid from allies. After defeating the enemy, you must attempt a Wisdom check as you are bombarded with the memory of a linnorm's curse. If you succeed, Ardril answers your call."
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "taboo"
+print = "If you accept a taboo while channeling Ardril, you must never seek out or accept any position of power or leadership."
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "lesser-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "challenge"
+print = "You gain the challenge ability as a [cavalier](ref/class/cavalier) of your level. When you challenge a foe, your attacks ignore any [damage reduction](ref/rule/damage-reduction) your target has. In addition, you gain a +2 bonus on saving throws until the challenge ends."
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "supreme-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/ardril-the-would-be-king"
+anchor = "death-curse"
+print = "When you channel Ardril, you can select any two linnorm death curse rage powers. You can select different rage powers each time you channel Ardril. Treat your medium level as your barbarian level for the purpose of meeting prerequisites. You gain the benefit of these rage powers against challenged foes even if you are not raging. For each additional point of damage that would be dealt by a rage power, you deal 1d6 points of damage instead."
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "opening"
+print = "The Ulfen regard the Father of Legends as the greatest [skald](ref/class/skald) of all time. During his life, there was no greater honor than to be immortalized by his song, and several of the most famous Ulfen epics were first sung by him."
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "base-legend"
+print = "[Marshal](ref/spirit/marshal)."
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "gaining-favor"
+print = "To gain the Father of Legends' favor, you must first compose a song or poem about a heroic event that you witnessed but did not take part in. Then you must perform the piece in front of a crowd of at least 100 people. If you succeed at a Charisma check during the performance, the Father of Legends will answer your call."
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "taboo"
+print = "If you accept a taboo while channeling the Father of Legends, you cannot take any actions that would deny an ally an opportunity for glory. This includes killing an enemy that an ally was attempting to defeat or forcibly removing an ally from combat, even when her life is in danger."
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "intermediate-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "song-of-valor"
+print = "As a standard action, you can begin a performance that fills allies with power and confidence. Any ally that participated in your seance who can hear your performance receives a morale bonus to Strength and Constitution equal to your spirit bonus. You can maintain this performance for a number of rounds equal to your Charisma modifier plus your spirit bonus. These rounds need not be consecutive. Maintaining your performance is a free action."
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "supreme-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/father-of-legends"
+anchor = "saga-of-future-kings"
+print = "Each ally who benefits from your song of valor gains DR/— equal to your spirit bonus. In addition, when an ally affected by your song would be reduced to fewer than 0 hit points, she can attempt a Fortitude saving throw (DC = 10 + half the damage received). If the ally succeeds, she instead is reduced to 0 hit points."
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "opening"
+print = "Kelksiomides spent his early years working in his family's vineyard. He was selected by his village to be blessed by the [cyclopes](ref/monster/cyclops) of the isle, who told the young vintner that tragedy would precede his mythic ascension. Sure enough, Kelksiomides returned home to find his whole village slaughtered. The culprits were captured, but Kelksiomides forgave them, an act that was rewarded by the gods. Kelksiomides stands for hope in the face of despair, for new growth, and for redemption."
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "base-legend"
+print = '''
+[Hierophant](ref/spirit/hierophant).
+
+To gain Kelksiomides's favor, you must travel to the hills of Pol-Ptirmeios, where the hero-god was born. There you must swear to never bear a grudge against another, even if you have been grievously wronged. You must then succeed at a Wisdom check, and if you do, Kelksiomides will answer your call.'''
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "spirit-bonus"
+print = "When you channel Kelksiomides, your spirit bonus applies on Wisdom checks, Wisdom-based skill checks, and saving throws against spells with the evil descriptor."
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "favored-locations"
+print = "Farms, gardens, orchards, and wooded areas."
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "taboo"
+print = "If you accept a taboo while channeling Kelksiomides, you may not deal lethal damage."
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "lesser-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "student-of-the-earth"
+print = "This power functions as the archmage arcana spirit power, except that you add spells from the druid spell list instead of the sorcerer/wizard spell list. When you cast these spells, they count as divine."
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "greater-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/kelksiomides"
+anchor = "divine-overseer"
+print = "You can allow Kelksiomides to gain 1 point of influence over you as a swift action to enable you to [channel positive energy](ref/ability/channel-energy) as a cleric of your level and automatically restore or deal the maximum amount your channel permits (for example, 6 points if you roll 1d6 when you channel). You can use this channel energy ability a number of times per day equal to your Charisma modifier (minimum 1)."
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "opening"
+print = "Psomeira was a prodigy captain in the Liachoran guard. It was her spear that forced the beast Ousmariku back into the sea, though not before it laid the city to ruin. Psomeira went missing following the battle and was presumed dead, but she returned a decade later in Aelyosos, and quickly stepped up to train the city for the battle against Ousmariku which she feels is inevitable."
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "base-legend"
+print = '''
+[Champion](ref/spirit/champion).
+
+To gain Psomeira's favor, you first must travel to the ruins of Liachora. On the beach where Psomeira fought the sea monster Ousmariku, you must swear an oath to defend civilization from senseless violence wherever you find it. You must then succeed at a Strength check, and if you do, Psomeira will answer your call.'''
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "seance-boon"
+print = "You gain a +2 morale bonus on attack rolls against creatures that are at least one size category larger than you."
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "taboo"
+print = "If you accept a taboo while channeling Psomeira, you must attack any hostile Huge or larger creature on sight."
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "intermediate-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "divine-vengeance"
+print = "As a divine warrior, you can cast each of the following spells once per day: _[align weapon](ref/spell/align-weapon)_ (lawful), _[magic weapon](ref/spell/magic-weapon)_, and _[shield of faith](ref/spell/shield-of-faith)_. Use your medium level in place of a cleric level. These spells do not count toward your regular allotment of spells per day, but you must have a Charisma score of at least 10 + the spell's level to cast them."
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "greater-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/psomeira"
+anchor = "spiritual-force"
+print = "Add _[divine power](ref/spell/divine-power)_, _[greater magic weapon](ref/spell/magic-weapon-greater)_, and _[magic vestment](ref/spell/magic-vestment)_ to the list of spells you can cast once per day, following the same rules as the divine vengeance spirit power."

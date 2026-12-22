@@ -1638,99 +1638,6 @@ Once per day you can teleport a single creature within 30 feet into the void of 
 '''
 
 [[resolution]]
-id = "ref/spirit/father-of-legends"
-name = "Saga of Future Kings (Su)"
-occurrence = 1
-span_sha256 = "1bc407018fa3141183fafa41e21e76a52adbdb0050ccd3ac30ddc1d59c3b98f0"
-print = "Heroes of Golarion p. 5"
-replacement = '''
-**Saga of Future Kings (Su)**
-
-**Passive:** Each ally who benefits from your _song of valor_ gains DR/- equal to your _spirit bonus._
-
-In addition, when an ally affected by your song would be reduced to fewer than 0 hit points, she can attempt a Fortitude saving throw (DC = 10 + half the damage received). If the ally succeeds, she instead is reduced to 0 hit points.
-'''
-
-[[resolution]]
-id = "ref/spirit/guardian"
-name = "Absorb Blow (Su)"
-occurrence = 1
-span_sha256 = "59d1dcf945d42219e989d76f637ac92997a72b8c013578fafa0184d859a76264"
-print = "Occult Adventures p. 35"
-replacement = '''
-**Absorb Blow (Su)**
-
-**Passive:** You gain DR/- and resistance to acid, cold, electricity, fire, and sonic equal to [half](ref/misc/fractions-and-rounding) of your medium level.
-
-Add [paladin's sacrifice](ref/spell/paladins-sacrifice) to your medium spells known as a 2nd-level spell.
-'''
-
-[[resolution]]
-id = "ref/spirit/hierophant"
-name = "Overflowing Grace (Su)"
-occurrence = 1
-span_sha256 = "62b3693907be3c415cbeeceb8c6fddeac62c19979716600136b29d33b62fe4c5"
-print = "Occult Adventures p. 35"
-replacement = '''
-**Overflowing Grace (Su)**
-
-**Ability:** When you heal a creature to full hit points or a creature already at full hit points
-with your positive or negative energy, that creature gains a +1 sacred bonus on attack rolls, skill
-checks, ability checks, and saving throws for 1 round. The bonus is sacred if you use positive
-energy and profane if you use negative energy.
-
-If you destroy or kill one or more creatures with positive or negative energy, you gain a +1 bonus of the same type on attack rolls, skill checks, ability checks, and saving throws for 1 round.
-'''
-
-[[resolution]]
-id = "ref/spirit/nex"
-name = "Personal Spire (Su)"
-occurrence = 1
-span_sha256 = "75672adeeb923030c959b4d62ed433f7f4f530a90f0f33c0a621101227827e2f"
-print = "Occult Origins p. 11"
-replacement = '''
-**Personal Spire (Su)**
-
-**Ability:** Nex's legendary spirit grants you access to a personal demiplane that you create (as per one created by [greater create demiplane](ref/spell/create-demiplane-greater)). As long as you channel Nex each day, your demiplane remains, but if you ever channel a spirit from a different legend, the demiplane disappears, dumping its inhabitants onto the Astral Plane.
-
-You can use _project servitor_ to summon a shadowy projection of any creature currently within your demiplane, as long as its CR matches the summon spell (CR 1/2 or lower for [summon monster I](ref/spell/summon-monster-1), CR 1 for [summon monster II](ref/spell/summon-monster-2), CR 2 for [summon monster III](ref/spell/summon-monster-3), CR 3 or 4 for [summon monster IV](ref/spell/summon-monster-4), CR 5 or 6 for [summon monster V](ref/spell/summon-monster-5), CR 7 or 8 for [summon monster VI](ref/spell/summon-monster-6), or CR 9 or 10 for [summon monster VII](ref/spell/summon-monster-7)).
-
-You can allow Nex to gain 1 point of influence over you and expend a 6th-level spell slot to use _project servitor_ as per [summon monster VIII](ref/spell/summon-monster-8) (80% real and can mimic trapped creatures of CR 11 or 12) or [summon monster IX](ref/spell/summon-monster-9) (90% real and can mimic trapped creatures of CR 13 or 14).
-'''
-
-[[resolution]]
-id = "ref/spirit/sulesh-the-great"
-name = "Master Summoner (Su)"
-occurrence = 1
-span_sha256 = "917ceba85b9f09ae0dc341243bd2fe7694bed2170f32fbdd270e0aa852f3eb9a"
-print = "Occult Realms p. 11"
-replacement = '''
-**Master Summoner (Su)**
-
-**Ability:** You can cast any _[summon monster](ref/spell/summon-monster)_ spell as a **standard action** instead of a full-round action.
-
-Additionally, you can allow Sulesh to gain 1 point of influence over you and expend one of your highest-level spell slots to summon a monster that can be summoned with a _[summon monster](ref/spell/summon-monster)_ spell 1 level higher than the highest one you can cast.
-
-**Usage:** 1 time/day per 2 medium levels
-
-**Replaces:** Arcane surge
-'''
-
-[[resolution]]
-id = "ref/spirit/trickster"
-name = "Legendary Trickster (Su)"
-occurrence = 1
-span_sha256 = "98b71ab02df1139921ddf637c0550c40421ec468b4c241979e1d08751bafa2f0"
-print = "Occult Adventures p. 37"
-replacement = '''
-**Legendary Trickster (Su)**
-
-**Ability:** Once per day, instead of rolling for a skill check, you can choose your d20 result.
-
-Additionally, you gain the ability to change form at will as if using [greater polymorph](ref/spell/polymorph-greater), except that you can mimic the form of a specific individual.
-'''
-
-[[resolution]]
 id = "ref/talent/combat-swipe-unchained-rogue"
 name = "Combat Swipe (Unchained Rogue)"
 occurrence = 1
@@ -1953,25 +1860,5 @@ replacement = '''
 within 10 feet of an area of [dim light](ref/rule/vision-and-light), a shadowdancer can hide herself
 from view in the open without anything to actually hide behind. She cannot, however, hide in her own
 shadow.
-'''
-
-[[resolution]]
-id = "ref/spirit/ardril-the-would-be-king"
-name = "Challenge (Ex)"
-occurrence = 1
-span_sha256 = "0cd5c077f6c5c42d3590de7cc44f1c6339ce0536b3b9911011acae325237b804"
-print = "Heroes of Golarion p. 5"
-replacement = '''
-**Challenge (Ex)**
-
-**Swift:** You challenge a foe to combat, choosing one target within sight to challenge. Your melee
-attacks deal extra damage whenever the attacks are made against the target of your challenge. This
-extra damage is equal to your level. Challenging a foe requires much of your concentration. You take
-a -2 penalty to your Armor Class, except against attacks made by the target of your challenge.
-
-**Usage:** 1 time/day + 1 per 3 cavalier levels beyond 1st
-
-**Special:** The challenge remains in effect until the target is dead or unconscious or until the
-combat ends.
 '''
 

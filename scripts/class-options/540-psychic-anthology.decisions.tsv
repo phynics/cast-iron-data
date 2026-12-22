@@ -95,3 +95,11 @@ ref/implement/trappings-of-the-warrior	focus-powers	print	The import has only th
 ref/implement/trappings-of-the-warrior	counterstrike	print	Print's wording and order.
 ref/implement/trappings-of-the-warrior	shield-ally	print	Print's wording and order.
 ref/implement/trappings-of-the-warrior	warrior-s-resilience	print	Print's wording and order.
+ref/spirit/psychopomp	opening	print	Printed text matches the import.
+ref/spirit/psychopomp	alignment	print	Printed text matches the import.
+ref/spirit/psychopomp	spirits	print	Print's wording and order.
+ref/spirit/psychopomp	taboos	print	Printed text matches the import.
+ref/spirit/psychopomp	intermediate-spirit-power	print	Printed text matches the import.
+ref/spirit/psychopomp	spirit-touch	print	The action type and the number of rounds (your medium level) are the same in both; the saving throw is the same in both.
+ref/spirit/psychopomp	gift	print	Printed text matches the import.
+ref/spirit/psychopomp	spiritsense	print	Print gives the psychopomp's own spiritsense ability as the comparison; the import compares it with blindsight and adds a limit on objects. The page has no blindsight rule and no sentence about objects for this power, so the import's rule goes away. Link left out: The import names blindsight as the comparison; print names the psychopomp's spiritsense ability, which has no word for blindsight.

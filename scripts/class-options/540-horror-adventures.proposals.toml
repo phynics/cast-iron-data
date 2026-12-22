@@ -240,3 +240,53 @@ print = "You automatically [stabilize](ref/misc/stable) when at negative hit poi
 id = "ref/spirit/terminator"
 anchor = "emotionless-killer"
 print = "You are immune to emotion (UM) effects, including fear, but you can't benefit from morale bonuses or bardic performances."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "opening"
+print = "The Warmonger is a spirit of unbridled strife, inspiring others to throw their lives away in pursuit of hatred and vengeance."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "base-legend"
+print = "[Marshal](ref/spirit/marshal)."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "gaining-favor"
+print = "To gain the Warmonger's favor, you must intentionally incite a war or blood feud between two groups (which could be nations but don't have to be) that results in at least 36 deaths. You must then swear an oath to never allow quarter or truce or to compromise with those who will not meet your demands, and succeed at a Charisma check."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "favored-locations"
+print = "Barracks, battlefields, fortresses, throne rooms."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "lesser-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "no-mercy"
+print = "You can use spirit surge on your own attack rolls or those of allies within 30 feet who participated in your seance, as long as you have line of sight and line of effect. You can also use your spirit surge when an enemy takes an action that would provoke an attack of opportunity from you or such an ally who threatens that enemy. If you do so, you or an ally of your choice who threatens that enemy can make an attack of opportunity and add your spirit surge, and that attack of opportunity does not count against your normal limit for the round or your ally's. When you use a spirit surge on an attack roll and the attack hits, the spirit surge benefit also applies to the damage roll."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "intermediate-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "warmonger-s-way"
+print = "Add the following spells of spell levels you can currently cast to your list of spells known of those levels: 1st—_command, murderous command_; 2nd—_rage, tactical acumen_; 3rd—_confusion, fear_; 4th—_battlemind link_, _song of discord_. You can also use your spirit surge on [concentration](ref/rule/concentration) and caster level checks when you cast these spells."
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "greater-spirit-power"
+print = ""
+
+[[entry]]
+id = "ref/spirit/warmonger"
+anchor = "inspiring-call"
+print = "You gain the marshal's intermediate spirit power of the same name, but you can activate it as a move action. This improves to a swift action if you have the legendary marshal legendary spirit power."

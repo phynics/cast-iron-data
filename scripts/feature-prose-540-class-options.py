@@ -5166,7 +5166,10 @@ def old_heading_levels(body: str) -> dict[str, int]:
     return out
 
 
-SECTION_ALIASES = {"deity": "deities"}      # print's "Deity: Erastil." for a domain with one god is the import's `### Deities`
+SECTION_ALIASES = {
+    "deity": "deities",                                         # print's "Deity: Erastil." for a domain with one god is the import's `### Deities`
+    "intermediate-spirit-power": "lesser-spirit-power",         # Psomeira: print has an intermediate power where the import has a lesser one (owner, 2026-12-22)
+}
 
 
 def convert_multi(eid: str, rows: list[dict], props: dict, old_keys: frozenset | set = frozenset(), old_levels: dict | None = None,
@@ -5202,7 +5205,7 @@ def convert_multi(eid: str, rows: list[dict], props: dict, old_keys: frozenset |
                 level = old_levels[alias]
                 head += f" {{#sec-{alias}}}"             # print's label ("Deity") is not the import's heading ("Deities"): the key stays
             if level:
-                parts += ["#" * level + " " + head, text]
+                parts += ["#" * level + " " + head] + ([text] if text else [])      # a spirit's tier heading has no text of its own
             elif entry_book == "ultimate-magic" and eid.startswith("ref/druiddomain/") and r["anchor"] == "domain-spells":
                 parts += [f"**{head}:**", text]
             else:
@@ -5211,6 +5214,8 @@ def convert_multi(eid: str, rows: list[dict], props: dict, old_keys: frozenset |
             continue
         key = "sec-" + r["anchor"] if ("sec-" + r["anchor"]) in old_keys and r["anchor"] not in old_keys else r["anchor"]
         depth = "###" if entry_book == "ultimate-magic" and eid.startswith("ref/druiddomain/") else "##"
+        if eid.startswith("ref/spirit/"):
+            depth = "####"                                      # a spirit's power stands under its `### Lesser Spirit Power` heading, whose key must not move
         parts += [f"{depth} {head} {{#{key}}}", text]
         if r["shape"] == "multi":
             features.append((key, int(r["level"]) if r["level"] else None))
