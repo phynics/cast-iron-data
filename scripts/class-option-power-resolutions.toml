@@ -713,24 +713,6 @@ In addition, whenever the ninja is poisoned, the time between saving throws (the
 '''
 
 [[resolution]]
-id = "ref/oath/the-whispering-way"
-name = "Ghost Touch Aura (Su)"
-occurrence = 1
-span_sha256 = "4232d25993a3c3081affa2c83fbd3472a9877a2311e3134f00bce3270468aa98"
-print = "Ultimate Magic p. 61"
-replacement = '''
-**Ghost Touch Aura (Su)**
-
-**Gained:** At 3rd Level
-
-**Ability:** The paladin's armor is treated as if it had the [ghost touch](ref/magic-enh/ghost-touch-armor) armor property. This does not affect the cost or effect of any other abilities of the armor.
-
-**At 9th level,** this ability also applies to the paladin's shield.
-
-**Replaces:** 3rd-level and 9th-level mercies
-'''
-
-[[resolution]]
 id = "ref/oraclecurse/tongues"
 name = "Tongues"
 occurrence = 1

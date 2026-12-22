@@ -113,3 +113,57 @@ print = "Reclaim a Sky Citadel in the name of honorable dwarven ideals. Defend S
 id = "ref/oath/the-skyseeker"
 anchor = "oath-spells"
 print = "1st—_enlarge person_; 2nd—_find traps_; 3rd—_spiritual ally_; 4th—_blessing of fervor_."
+
+[[entry]]
+id = "ref/oath/the-mendevian-crusade"
+anchor = "opening"
+print = "The Worldwound threatens all of Golarion with the uttermost depths of depravity, and so paladins across the world stand firm against it. This oath is identical to the [oath against fiends](ref/oath/fiends) except as noted here."
+
+[[entry]]
+id = "ref/oath/the-mendevian-crusade"
+anchor = "deities"
+print = "[Angradd](ref/faith/angradd), [Arqueros](ref/faith/arqueros), [Iomedae](ref/faith/iomedae), [Kols](ref/faith/kols), [Ragathiel](ref/faith/ragathiel), [Sarenrae](ref/faith/sarenrae), [Torag](ref/faith/torag), [Vildeis](ref/faith/vildeis)."
+
+[[entry]]
+id = "ref/oath/the-mendevian-crusade"
+anchor = "divine-bond"
+print = '''
+At 5th level, the paladin adds _evil outsider [bane](ref/magic-enh/bane)_ to the list of weapon special abilities that can be added to her weapon and removes _flaming_ from the list.
+
+This ability alters divine bond.'''
+
+[[entry]]
+id = "ref/oath/the-mendevian-crusade"
+anchor = "mercy"
+print = '''
+At 12th level, the paladin can choose the following mercy.
+
+_Possessed:_ If the subject is affected by _[dominate person](ref/spell/dominate-person)_, possessed, or otherwise magically controlled by an evil outsider, this mercy grants the victim a new saving throw against the effect to end the effect at once.'''
+
+[[entry]]
+id = "ref/oath/the-mendevian-crusade"
+anchor = "code-of-conduct"
+print = "Oppose demonic influence in all its forms and seek a way to close the Worldwound."
+
+[[entry]]
+id = "ref/oath/the-whispering-way"
+anchor = "opening"
+print = "The [Whispering Way](ref/rule/f-gravepath) is an enemy to all life in the world, and as a result many paladins feel called to contain its evil. This oath is identical to the [oath against undeath](ref/oath/undeath) except as noted here."
+
+[[entry]]
+id = "ref/oath/the-whispering-way"
+anchor = "deities"
+print = "[Angradd](ref/faith/angradd), [Arqueros](ref/faith/arqueros), [Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae), [Torag](ref/faith/torag), [Vildeis](ref/faith/vildeis)."
+
+[[entry]]
+id = "ref/oath/the-whispering-way"
+anchor = "aura-against-necromancy"
+print = '''
+At 8th level, the paladin gains a +4 morale bonus on saves against necromancy spells and [spell-like abilities](ref/umr/spell-like-abilities). Each ally within 10 feet of her gains a +2 morale bonus on these saves. This ability functions only while the paladin is conscious, not if she is unconscious or dead.
+
+This ability replaces aura of resolve instead of aura of life.'''
+
+[[entry]]
+id = "ref/oath/the-whispering-way"
+anchor = "code-of-conduct"
+print = "Destroy agents of the Whispering Way and stop the spread of their philosophy."
