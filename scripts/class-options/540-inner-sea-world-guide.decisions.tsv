@@ -1,3 +1,19 @@
 entry	anchor	decision	note
 ref/hkdiscipline/pentamic-faith	pentamic-faith	print	The Inner Sea World Guide pp. 278–279 restricts Pentamic Faith to the Order of the Godclaw and excepts it from the 9th-level choice.
 ref/hkdiscipline/summon-devil	summon-devil	print	The Inner Sea World Guide p. 279 lists the Order of the Gate. Pathfinder #98: Turn of the Torrent p. 67 restricts the Order of the Torrent’s third discipline at 9th level.
+ref/domain/scalykind	deities	print	The print line that names the deities has no full stop before the next line, the other paragraphs of the entry have one.
+ref/domain/scalykind	granted-powers	print	Printed text matches the import.
+ref/domain/scalykind	venomous-stare	print	Print: 30-foot range, DC = 10 + 1/2 your cleric level + Wisdom modifier, 1d6 plus 1 point for every two cleric levels, 3 + your Wisdom modifier times per day. Import: 30-foot range, the same DC, 1d6 plus half of cleric level, 3 + Wisdom modifier times/day. One point per two levels is half the level. Same numbers.
+ref/domain/scalykind	serpent-companion	print	Print: At 4th level, cleric level –2. Import: At 4th Level, cleric level - 2. Same numbers.
+ref/domain/scalykind	domain-spells	print	Print: magic fang, animal trance, greater magic fang, poison, animal growth*, eyebite, creeping doom, animal shapes*, shapechange; the import lists the same nine in the same order, with (reptiles only) on animal growth and animal shapes, which print gives as *Only reptiles.
+ref/domain/scalykind	dragon-subdomain	print	Print's wording and order.
+ref/domain/scalykind	saurian-subdomain	print	Print's wording and order.
+ref/domain/scalykind	venom-subdomain	print	Print's wording and order.
+ref/domain/void	deities	print	The print line that names the deities has no full stop before the next line, the other paragraphs of the entry have one.
+ref/domain/void	granted-powers	print	Printed text matches the import.
+ref/domain/void	guarded-mind	print	Print: +2 insight bonus on saving throws against all mind-affecting effects. Import: a passive +2 insight bonus on the same saves. Same numbers.
+ref/domain/void	part-the-veil	print	Print: swift action, 8th level, confused for a number of rounds equal to the spell level, 1/2 your class level times per day. Import: Swift, 8th level, the same confusion, 1 time/day per 2 cleric levels. One use per two levels is one-half the level; for a cleric, class level is the cleric level. Print: the victim can attempt a new save each round to end the effect. Import: the victim must succeed at a new save each round to end it. In both, a successful save ends the confusion and the save does not apply to the spell itself.
+ref/domain/void	domain-spells	print	Print lists feather fall, levitate, fly, lesser planar binding, overland flight, planar binding, reverse gravity, greater planar binding, interplanetary teleport at 1st to 9th level. The import lists the same nine in the same order.
+ref/domain/void	dark-tapestry-subdomain	print	Print's wording and order.
+ref/domain/void	isolation-subdomain	print	Print's wording and order.
+ref/domain/void	stars-subdomain	print	Print's wording and order.

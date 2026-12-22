@@ -330,3 +330,15 @@ ref/mystery/heavens	moonlight-bridge	print	Charisma modifier and Charisma bonus 
 ref/mystery/heavens	spray-of-shooting-stars	print	Compared at levels 1, 5, 10, 15 and 20: the import gives 1, 2, 3, 4 and 5 balls per day; print gives 1, 2, 3, 4 and 5.
 ref/mystery/heavens	star-chart	print	Print's wording and order.
 ref/mystery/heavens	sec-final-revelation	print	Print gives the same level in other words.
+ref/sorcbloodline/starsoul	opening	print	Printed text matches the import.
+ref/sorcbloodline/starsoul	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/starsoul	bonus-spells	print	Print and import give the same spells at the same levels. The import has the fire damage note in brackets after the spell name at 9th level; print has it in the same bracket, with the level first.
+ref/sorcbloodline/starsoul	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/starsoul	bloodline-arcana	print	Printed text matches the import.
+ref/sorcbloodline/starsoul	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/starsoul	minute-meteors	print	Print: as a standard action; 1d4 points plus 1 point per 2 sorcerer levels; the save DC 10 + 1/2 your sorcerer level + your Charisma modifier; 3 + your Charisma modifier times per day. Import: Standard; 1d4 plus half your sorcerer level; DC 10 + half sorcerer level + Charisma modifier; 3 + Charisma modifier times/day. Same numbers.
+ref/sorcbloodline/starsoul	voidwalker	print	Print: At 3rd level; at 9th level. Import: Gained At 3rd Level; At 9th level. Same numbers and levels.
+ref/sorcbloodline/starsoul	aurora-borealis	print	Print: the same 10 feet, 2 HD per sorcerer level, DC 10 + 1/2 your sorcerer level + your Charisma modifier, and rounds per day equal to your sorcerer level. Import: the same values. Same numbers.
+ref/sorcbloodline/starsoul	breaching-the-gulf	print	Print: at 15th level, caster level +3 when casting spells of the teleportation subschool; once per day, 30 feet; the same DC; 6d6 points of cold damage per round. Import: Passive, caster level +3, once per day, 30 feet, the same DC, 6d6 cold damage per round. Same numbers.
+ref/sorcbloodline/starsoul	starborn	print	Print: At 20th level; immunity to cold and blindness; fast healing 1 when outdoors at night. Import: Gained At 20th Level; the same. Same numbers.
+ref/sorcbloodline/starsoul	void-touched-wildblooded-mutation	print	Print's wording and order.

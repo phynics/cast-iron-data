@@ -77,7 +77,6 @@ ref/sorcbloodline/destined	fated	print	ruling 8: the comparer's hand review read
 ref/sorcbloodline/destined	it-was-meant-to-be	print	ruling 3: the corpus's row "Once per day" is print's "At 9th level, you can use this ability once per day. At 17th level, you can use this ability twice per day"; same values, print's words (Core Rulebook p. 74)
 ref/sorcbloodline/infernal	hellfire	print	ruling 3: the corpus's row "Once per day" is print's "At 9th level, you can use this ability once per day. At 17th level, ... twice per day. At 20th level, ... three times per day"; same values, print's words (Core Rulebook p. 76)
 ref/sorcbloodline/undead	grasp-of-the-dead	print	ruling 3: the corpus's row "Once per day" is print's "At 9th level, you can use this ability once per day. At 17th level, ... twice per day. At 20th level, ... three times per day"; same values, print's words (Core Rulebook p. 77)
-ref/arcaneschool/transmutation	anointings	hold	Arcane Anthology p. 22-23 prints Anointings as a section with no power head ("Transmuter wizards can gain anointings in place of wizard bonus feats"); the variant finder works by powers, so the section has no row and the import's heading `anointings` would lose its key (a key never moves); needs a section type for a variant with no power
 ref/domain/artifice	trap-subdomain	print	Visually bounded the Trap Subdomain on Kobolds of Golarion p. 13, excluding adjacent subdomains; preserved improve trap and the Kobold Faith requirement.
 ref/domain/artifice	domain-spells	print	Core Rulebook sixth printing and errata v4.1/v5.0 agree on statue for the eighth-level domain spell.
 ref/domain/chaos	entropy-subdomain	print	Visually bounded the Entropy Subdomain on Blood of Fiends p. 15, excluding Fear, Tyranny and adjacent inset text.
@@ -90,15 +89,12 @@ ref/domain/evil	fear-subdomain	print	Blood of Fiends p. 15 boxed Fear text, comp
 ref/domain/good	redemption-subdomain	print	Champions of Purity p. 21 domain verified from left-column start through its spell rows at the top right before Revelation. Existing section key retained.
 ref/domain/healing	variant-domain-powers	print	Haunted Heroes Handbook p. 8 shared introduction and complete Irori section verified; both existing heading keys retained.
 ref/domain/knowledge	aeon-subdomain	print	Champions of Balance Aeon block verified against the scan; corrected broken OCR title and retained existing heading key.
-ref/domain/law	loyalty-subdomain	print	ruling 66: hand conversion follows Inner Sea Gods p. 226, the later printing (fear effects; 1st-level remove fear). Blood of Angels p. 27 is an earlier version (no fear; effect may end early; 1st-level command). The reader treats the printed run-in Touch of Loyalty as a paragraph, so retain the existing loyalty-subdomain key, deity attribution, and printed replacement sentence as prose without a trade record.
 ref/domain/luck	imagination-subdomain	print	Champions of Purity p. 21 verified from the owner render. Preserved the complete Haze of Daydreams power and the APG second-print Fate list after its p. 90 erratum. Bes is separately attested in Pathfinder #80 p. 66.
 ref/domain/magic	rites-subdomain	print	Divine Anthology p. 26 confirms the complete Rites Subdomain example, component-cost rule, Enduring Ritual scaling, and marked spells. Its existing heading key is retained.
 ref/domain/nobility	aristocracy-subdomain	print	Champions of Balance p. 16 confirms Aristocracy, both uses of Noble Visage, and both spell source marks. Its existing heading key is retained.
-ref/domain/protection	solitude-subdomain	hold	the Solitude Subdomain is printed in Champions of Balance p. 18, a scan with an OCR text layer (the title reads "Soutude Susoomaln"); needs the image-by-image read of the layout pass
 ref/domain/repose	psychopomp-subdomain	print	Champions of Balance p. 17 confirms the full dual-domain Psychopomp rule and cross-column marked spell list. The web Souls adjustment and Haunted Heroes p. 9 Pharasma power have separate source records and existing heading keys.
 ref/domain/strength	fist-subdomain	print	Champions of Balance printed p. 17 confirms the Fist heading, the Plant power cross-reference, and the UM spell mark. The old heading key is retained.
 ref/domain/sun	revelation-subdomain	print	Champions of Purity printed p. 21 confirms the complete Revelation variant, including its APG spell mark. The old heading key is retained.
-ref/domain/trickery	ambush-subdomain	hold	the Ambush Subdomain (power Chameleon Aspect) is printed in Kobolds of Golarion p. 14, a scan with an OCR text layer whose New Subdomains box holds its subdomains as bold heads, not titles; needs the image-by-image read of the layout pass
 ref/domain/water	flowing-subdomain	print	Champions of Balance printed p. 17 confirms Flowing, the icicle replacement, and the APG spell mark. The old heading key is retained.
 ref/sorcbloodline/draconic	expanded-bloodlines	print	Legacy of Dragons pp. 4–5 verified through Primal; the Expanded Bloodlines heading key and the four group heading keys remain.
 ref/sorcbloodline/elemental	lifewater-wildblooded-mutation	print	Blood of the Elements p. 15 verified; p. 14 Mutated Bloodlines introduction belongs to the shared parent article. The variant keeps its existing key.
@@ -139,3 +135,46 @@ ref/sorcbloodline/draconic	dragon-resistances	print	Visually verified Core Ruleb
 ref/sorcbloodline/draconic	breath-weapon	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
 ref/sorcbloodline/draconic	wings	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
 ref/sorcbloodline/draconic	power-of-wyrms	print	Visually verified Core Rulebook (sixth printing), printed p. 75.
+ref/arcaneschool/transmutation	opening	print	Printed text matches the import.
+ref/arcaneschool/transmutation	physical-enhancement	print	Print gives the +1 bonus at once, with no level; the bonus starts at 1st level as in the import. Print: +1, increasing by +1 for every five wizard levels, maximum +5 at 20th; two ability scores at 20th. Import: 1 + one-fifth of your wizard level; the same two scores at 20th. At 5th, 10th, 15th and 20th both give +2, +3, +4, +5. Same numbers.
+ref/arcaneschool/transmutation	telekinetic-fist	print	Print gives the fist with no level in its first sentence; the import has 1st level. Print gives the same 1st-level power, so the level is not contradicted. Print: 1d4 plus 1 for every two wizard levels, 3 + your Intelligence modifier times per day, as a standard action. Import: 1d4 plus half of your wizard level, 3 + Intelligence modifier times/day, Standard. Same numbers.
+ref/arcaneschool/transmutation	change-shape	print	The import says standard action; print gives no action for the power. The print text stays, as printed. Print: at 8th level, rounds per day equal to your wizard level; at 12th, beast shape III or elemental body II. Import: the same rounds per day, and the same spells at 12th. Same numbers.
+ref/arcaneschool/transmutation	enhancement-school	print	Print's wording and order.
+ref/arcaneschool/transmutation	shapechange-school	print	Print's wording and order.
+ref/arcaneschool/transmutation	anointings	print	Print's wording and order.
+ref/domain/law	deities	print	Print's wording and order.
+ref/domain/law	granted-powers	print	Printed text matches the import.
+ref/domain/law	touch-of-law	print	Print: 1 round, natural d20 as 11, 3 + your Wisdom modifier times per day. Import: 1 round, 11, 3 + Wisdom modifier times/day. Same numbers.
+ref/domain/law	staff-of-order	print	Print: 1/2 your cleric level rounds, once per day at 8th level and an additional time per day for every four levels beyond 8th. Import: 1/2 cleric level rounds, 1 time/day + 1 per 4 cleric levels beyond 8th. Same at 8th, 12th, 16th.
+ref/domain/law	domain-spells	print	Print lists 1st to 9th level: protection from chaos, align weapon (law only), magic circle against chaos, order's wrath, dispel chaos, hold monster, dictum, shield of law, summon monster IX (law spell only). The import lists the same nine spells in the same order, one per level.
+ref/domain/law	archon-subdomain	print	Print's wording and order.
+ref/domain/law	devil-subdomain	print	Print's wording and order.
+ref/domain/law	inevitable-subdomain	print	Print's wording and order.
+ref/domain/law	judgment-subdomain	print	Print's wording and order.
+ref/domain/law	kyton-subdomain	print	Print's wording and order.
+ref/domain/law	legislation-subdomain	print	Print's wording and order.
+ref/domain/law	loyalty-subdomain	print	This section already has the printed text, reviewed earlier.
+ref/domain/law	slavery-subdomain	print	Print's wording and order.
+ref/domain/law	sovereignty-subdomain	print	Print's wording and order.
+ref/domain/law	tyranny-subdomain	print	Print's wording and order.
+ref/domain/protection	deities	print	Print's wording and order.
+ref/domain/protection	granted-powers	print	Print's wording and order.
+ref/domain/protection	resistant-touch	print	Print: 1 minute; 3 + your Wisdom modifier times per day. Import: 1 minute; 3 + Wisdom modifier times/day. Same numbers.
+ref/domain/protection	aura-of-protection	print	The import says standard action; print gives no action for the power. The print text stays, as printed. Print: +1 deflection at 8th level, then +1 for every four cleric levels beyond 8th (+2 at 12th, +3 at 16th, +4 at 20th); resistance 5, 10 at 14th. Import: same steps at 8, 12, 14, 16, 20. Same numbers.
+ref/domain/protection	domain-spells	print	Print's wording and order.
+ref/domain/protection	defense-subdomain	print	Print's wording and order.
+ref/domain/protection	fortifications-subdomain	print	Print's wording and order.
+ref/domain/protection	purity-subdomain	print	Print's wording and order.
+ref/domain/protection	solitude-subdomain	print	Print's wording and order.
+ref/domain/trickery	deities	print	Print's wording and order.
+ref/domain/trickery	granted-powers	print	Print's wording and order.
+ref/domain/trickery	copycat	print	Print: as a move action, a number of rounds equal to your cleric level, 3 + your Wisdom modifier times per day. Import: Move, rounds equal to your cleric level, 3 + Wisdom modifier times/day. Same numbers and action.
+ref/domain/trickery	master-s-illusion	print	The import says standard action; print gives no action for the power. The print text stays, as printed. Print: 30 feet, 1 round per cleric level, DC = 10 + 1/2 your cleric level + your Wisdom modifier, functions like veil. Import: 30 feet, 1 round per cleric level, DC 10 + 1/2 your cleric level + your Wisdom modifier, veil. Same numbers.
+ref/domain/trickery	domain-spells	print	Print's wording and order.
+ref/domain/trickery	ambush-subdomain	print	Print's wording and order.
+ref/domain/trickery	deception-subdomain	print	Print's wording and order.
+ref/domain/trickery	espionage-subdomain	print	Print's wording and order.
+ref/domain/trickery	greed-subdomain	print	Print's wording and order.
+ref/domain/trickery	innuendo-subdomain	print	Print's wording and order.
+ref/domain/trickery	thievery-subdomain	print	Print's wording and order.
+ref/domain/trickery	variant-domain-powers	print	Print's wording and order.

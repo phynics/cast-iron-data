@@ -11,3 +11,15 @@ ref/inquisition/true-death	deities	print	Deity assignments matched to the inquis
 ref/inquisition/true-death	granted-powers	print	Bounded by the printed True Death Inquisition and its own powers.
 ref/inquisition/true-death	back-to-the-grave	print	Use the printed heading Back to the Grave (Su) in place of Back to the Graves (Su).
 ref/inquisition/true-death	hallowed-rite	print	Printed power, action, level and limits matched to the imported span.
+ref/sorcbloodline/martyred	opening	print	Printed text matches the import.
+ref/sorcbloodline/martyred	class-skill	print	Printed text matches the import.
+ref/sorcbloodline/martyred	bonus-spells	print	Print and the import give the same spells at the same levels, except 11th. Print gives a bonus spell at every odd level from 3rd to 19th except 11th; the import has death ward there, and it stays.
+ref/sorcbloodline/martyred	bonus-feats	print	Printed text matches the import.
+ref/sorcbloodline/martyred	bloodline-arcana	print	Print: effective caster level increases by 1 during your next turn; not more than once per round. Import: the same. Same numbers.
+ref/sorcbloodline/martyred	bloodline-powers	print	Printed text matches the import.
+ref/sorcbloodline/martyred	sacrificial-boon	print	Print: as an immediate action, 1 hit point, +1 sacred bonus, 3 + your Charisma modifier times per day. Import: Immediate, the same bonus, 3 + Charisma modifier times/day. Same numbers.
+ref/sorcbloodline/martyred	rallying-cry	print	Print: +1, increasing by +1 at 7th and every four levels thereafter, to a maximum of +5 at 19th. Import: +2 at 7th, +3 at 11th, +4 at 15th, +5 at 19th. Same numbers.
+ref/sorcbloodline/martyred	gift-of-blood	print	Print: at 9th level, as a standard action, once per day; at 17th level, twice per day. Import: Standard, once per day; at 17th, twice per day. Same numbers.
+ref/sorcbloodline/martyred	sacrificial-exchange	print	Print: as a swift action once per day; 2 points of temporary ability damage; a temporary +2 inherent bonus; 1 hour per sorcerer level; twice per day at 20th level. Import: Swift, once per day; the same damage, bonus and duration; twice at 20th. Same numbers.
+ref/sorcbloodline/martyred	eternal-martyr	print	Print: At 20th level; the same effects. Import: At 20th Level; Passive; the same effects. Same numbers.
+ref/sorcbloodline/martyred	retribution-wildblooded-mutation	print	Print's wording and order.

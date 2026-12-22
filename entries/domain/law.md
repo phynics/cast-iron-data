@@ -41,209 +41,146 @@ page = "226"
 [fields]
 kind = "class_option"
 group = "cleric-domain"
+features = [
+  { anchor = "touch-of-law" },
+  { anchor = "staff-of-order", level = 8 },
+]
 +++
+
+### Deities
+
+Abadar, Asmodeus, Erastil, Iomedae, Irori, Torag, Zon-Kuthon.
 
 **Granted Powers:** You follow a strict and ordered code of laws, and in so doing, achieve
 enlightenment.
 
-**Touch of Law (Sp)**
+## Touch of Law (Sp) {#touch-of-law}
 
-**Standard:** You can touch a willing creature, infusing it with the power of divine order and
-allowing it to treat all attack rolls, skill checks, ability checks, and saving throws for 1 round
-as if the natural d20 roll resulted in an 11.
+You can touch a willing creature as a standard action, infusing it with the power of divine order
+and allowing it to treat all attack rolls, skill checks, ability checks, and saving throws for 1
+round as if the natural d20 roll resulted in an 11. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-**Usage:** 3 + Wisdom modifier times/day
+## Staff of Order (Su) {#staff-of-order}
 
-**Staff of Order (Su)**
+At 8th level, you can give a weapon touched the [axiomatic](ref/magic-enh/axiomatic) special weapon
+quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day
+at 8th level, and an additional time per day for every four levels beyond 8th.
 
-**Gained:** At 8th Level
+**Domain Spells:** 1st—_protection from chaos_, 2nd—_align weapon_ (law only), 3rd—_magic circle
+against chaos_, 4th—_order's wrath_, 5th—_dispel chaos_, 6th—_hold monster_, 7th—_dictum_,
+8th—_shield of law_, 9th—_summon monster IX_ (law spell only).
 
-**Standard:** You can give a weapon touched the [axiomatic](ref/magic-enh/axiomatic) special weapon
-quality for a number of rounds equal to 1/2 your cleric level.
+## Archon Subdomain {#sec-archon-subdomain}
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+**Associated Domains:** Good, Law.
 
-**Domain Spells**
+**Replacement Power:** The following granted power replaces the holy lance power of the Good domain
+or the staff of order power of the Law domain. [Archons](ref/family/archon) are a race of lawful
+good outsiders (_Bestiary_, 18).
 
-1. protection from chaos
-1. align weapon (law only)
-1. magic circle against chaos
-1. order's wrath
-1. dispel chaos
-1. hold monster
-1. dictum
-1. shield of law
-1. summon monster IX (law spell only)
+**Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action.
+Enemies in this aura take a –2 penalty to AC and on attacks and saves as long as they remain inside
+the aura. You can use this ability for a number of rounds per day equal to your cleric level. These
+rounds do not need to be consecutive.
 
-### Archon Subdomain
+**Replacement Domain Spells:** 1st—_divine favor_, 3rd—_prayer_, 6th—_planar ally_ (archon only).
 
-**Sources:** Advanced Player's Guide pg 86
+## Devil Subdomain {#sec-devil-subdomain}
 
-**Associated Domains:** Good, Law
+**Associated Domains:** Evil, Law.
 
-**Associated Deities:** Aesocar, Andoletta, Angradd, Apsu, Arqueros, Damerrich, Easivra, Eldas,
-Erastil, Falayna, Folgrit, Ghenshau, Grundinnar, Iomedae, Kelinahat, Kroina, Lymnieris, Mazludeh,
-Myr, Neshen, Olheon, Osiris, Ragathiel, Shizuru, Smiad, Svarozic, Tanagaar, Torag, Tsukiyo, Vildeis,
-Wadjet, Winlas, Zohls
+**Replacement Power:** The following granted power replaces the touch of evil power of the Evil
+domain or the touch of law power of the Law domain. [Devils](ref/family/devil) are a race of lawful
+evil outsiders (see _Pathfinder RPG Bestiary_, page 71).
 
-[Archons](ref/family/archon) are a race of lawful good outsiders.
+**Hell's Corruption (Su):** You can cause a creature to become more susceptible to corruption as a
+melee touch attack. Creatures touched take a –2 penalty on all saving throws and must roll all
+opposed skill checks twice, taking the worse result. This effect lasts for a number of rounds equal
+to 1/2 your cleric level (minimum 1). You can use this ability for a number of times per day equal
+to 3 + your Wisdom modifier.
 
-**Aura of Menace (Su)**
+**Replacement Domain Spells:** 1st—_command_, 3rd—_suggestion_, 6th—_planar binding_ (devils only).
 
-**Gained:** At 8th Level
+## Inevitable Subdomain {#sec-inevitable-subdomain}
 
-**Standard:** You can emit a 30-foot aura of menace. Enemies in this aura take a -2 penalty to AC
-and on attacks and saves as long as they remain inside the aura.
+**Associated Domain:** Law.
 
-**Usage:** 1 round/day per cleric level; these rounds need not be consecutive
+**Replacement Power:** The following granted power replaces the touch of law power of the Law
+domain. [Inevitables](ref/family/inevitable) are a race of lawful neutral outsiders (see _Pathfinder
+RPG Bestiary 2_).
 
-**Replaces:** The staff of order power of the Law domain
+**Command (Su):** As a standard action, you can give a creature an emotionless yet undeniable order,
+as per the spell _[command](ref/spell/command)_. A Will save negates this effect. You cannot target
+a creature more than once per day with this ability. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells**
+**Replacement Domain Spells:** 3rd—_command undead_, 5th—_command_ (greater), 6th—_planar binding_
+(inevitables only).
 
-**1st:** divine favor
+## Judgment Subdomain {#sec-judgment-subdomain}
 
-**3rd:** prayer
+The balance of law is paramount to you, and you ensure that transgressions are punished
+appropriately.
 
-**6th:** planar ally (archon only)
+**Associated Domain:** Law.
 
-### Devil Subdomain
+**Replacement Power:** The following granted power replaces the touch of law ability of the Law
+domain.
 
-**Associated Domains:** Evil, Law
+**Chastisement (Su):** As a standard action, you can cast a strengthened spell against a creature
+that damaged you since your last turn. This spell must target the creature that damaged you, and is
+cast at +1 caster level. Area of effect spells cannot be used in conjunction with this ability, but
+other spells that target multiple creatures may be. You can use this ability a number of times per
+day equal to 3 + your Wisdom modifier.
 
-**Associated Deities:** Achaekek, Alichino, Alocer, Ardad Lili, Asmodeus, Baalzebul, Barbariccia,
-Barbatos, Belial, Bifrons, Cagnazzo, Calcabrina, Circiatto, Crocell, Deumus, Dispater, Doloras,
-Draghignazzo, Eaqueo, Eiseth, Eligos, Farfarello, Furcas, Gaap, General Susumu, Geryon, Graffiacane,
-Haborym, Hadregash, Iaozrael, Jiraviddain, Kalma, Libicocco, Lissala, Lorcan, Lorthact, Losarkur,
-Mahathallah, Malacoda, Malthus, Mammon, Mephistopheles, Minderhal, Moloch, Nergal, Ose, Pirias,
-Quindiovatos, Rasvocel, Rubicante, Ruzel, Sabnach, Scarmiglione, Sicva, Titivilus, Uruskreil,
-Vapula, Vois, Wylgart, Xhasnaphar, Yaezhing, Yan-gant-y-tan, Zaebos, Zepar, Zon-Kuthon
+**Replacement Domain Spells:** 2nd—_castigate_, 4th—_rebuke_, 5th—_mark of justice_.
 
-[Devils](ref/family/devil) are a race of lawful evil outsiders.
+## Kyton Subdomain {#sec-kyton-subdomain}
 
-**Hell's Corruption (Su)**
+**Associated Domains:** Evil, Law.
 
-**Ability:** You can cause a creature to become more susceptible to corruption as a melee touch
-attack. Creatures touched take a -2 penalty on all saving throws and must roll all opposed skill
-checks twice, taking the worse result. This effect lasts for a number of rounds equal to 1/2 your
-cleric level (minimum 1).
+**Associated Deities:** Zon-Kuthon.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Replacement Power:** The following granted power replaces the scythe of evil ability of the Evil
+domain or the staff of order ability of the Law domain.
 
-**Replaces:** The touch of law power of the Law domain
+**Pain Is Power (Su):** At 8th level, after taking damage from any source, you may attempt a DC 25
+[concentration](ref/rule/concentration) check as an immediate action. If you succeed, you gain the
+benefits of a _[blessing of fervor](ref/spell/blessing-of-fervor)_ spell for a number of rounds
+equal to 1/2 your cleric level. If you fail, this ability is expended with no effect. You can use
+this ability once at 8th level, plus an additional time for every 4 levels you are beyond 8th.
 
-**Replacement Domain Spells**
+**Replacement Domain Spells:** 1st—_delay pain_, 2nd—_instrument of agony_, 3rd—_agonize_,
+5th—_symbol of pain_.
 
-**1st:** command
-
-**3rd:** suggestion
-
-**6th:** planar binding (devils only)
-
-### Inevitable Subdomain
-
-**Associated Deities:** Abadar, Alseta, Amaznen, Anubis, Dranngvit, Horus, Irori, Kols, Maat,
-Magrim, Ra, Thoth
-
-[Inevitables](ref/family/inevitable) are a race of lawful neutral outsiders.
-
-**Command (Su)**
-
-**Standard:** You can give a creature an emotionless yet undeniable order, as per the spell
-[command](ref/spell/command). A Will save negates this effect. You cannot target a creature more
-than once per day with this ability.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of law power of the Law domain
-
-**Replacement Domain Spells**
-
-**3rd:** command undead
-
-**5th:** greater command
-
-**6th:** planar binding (inevitables only)
-
-### Judgment Subdomain
-
-**Associated Deities:** Damerrich, Maat, Neshen, Ragathiel, Zohls
-
-**Chastisement (Su)**
-
-**Standard:** You can cast a strengthened spell against a creature that damaged you since your last
-turn. This spell must target the creature that damaged you, and is cast at +1 caster level. Area of
-effect spells cannot be used in conjunction with this ability, but other spells that target multiple
-creatures may be.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of law ability of the Law domain
-
-**Replacement Domain Spells**
-
-**2nd:** castigate
-
-**4th:** rebuke
-
-**5th:** mark of justice
-
-### Kyton Subdomain
-
-**Associated Domains:** Evil, Law
-
-**Associated Deities:** Zon-Kuthon
-
-**Pain Is Power (Su)**
-
-**Gained:** At 8th Level
-
-**Immediate:** After taking damage from any source, you may attempt a DC 25
-[concentration](ref/rule/concentration) check. If you succeed, you gain the benefits of a
-[blessing of fervor](ref/spell/blessing-of-fervor) spell for a number of rounds equal to 1/2 your
-cleric level. If you fail, this ability is expended with no effect.
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Replaces:** The staff of order ability of the Law domain
-
-**Replacement Domain Spells**
-
-**1st:** delay pain
-
-**2nd:** instrument of agony
-
-**3rd:** agonize
-
-**5th:** symbol of pain
-
-### Legislation Subdomain
-
-**Associated Domains:** Law, Rune
-
-**Associated Deities:** Abadar, Asmodeus, Dispater, Lissala, Winlas
-
-**Prohibition (Su)**
-
-**Standard:** You can command a creature within 30 feet to refrain from committing a particular
-action (including any referenced in the spell _[forbid action](ref/spell/forbid-action)_). If the
-creature performs the named action before the beginning of your next turn, it takes an amount of
-damage equal to 1d6 + [half](ref/misc/fractions-and-rounding) of your cleric level and the effect
-ends. This is a language-dependent effect.
-
-**Usage:** 3 + Wisdom modifier times/day
-
-**Replaces:** The touch of law power of the Law domain
-
-**Replacement Domain Spells**
-
-**1st:** forbid action
-
-**5th:** greater forbid action
-
-**9th:** mass hold monster
-
-### Loyalty Subdomain {#loyalty-subdomain}
+## Legislation Subdomain {#sec-legislation-subdomain}
+
+**Associated Domains:** Law, Rune.
+
+**Associated Deities:** Abadar, Asmodeus, Dispater, Lissala, Winlas.
+
+**Replacement Power:** The following granted power replaces the touch of law power of the Law domain
+or the blast rune power of the Rune domain.
+
+**Prohibition (Su):** As a standard action, you can command a creature within 30 feet to refrain
+from committing a particular action (including any referenced in the spell
+_[forbid action](ref/spell/forbid-action)_). If the creature performs the named action before the
+beginning of your next turn, it takes 1d6 points of damage + 1 point
+[for every 2 cleric levels](ref/misc/fractions-and-rounding) you possess and the effect ends. This
+is a language-dependent effect. You can use this ability a number of times per day equal to 3 + your
+Wisdom modifier. If you have the spell rune domain power, you can attach a spell effect to the
+prohibition as if it were the spell rune domain ability; the spell takes effect if the creature
+performs the named action. This spell must be of at least 1 level lower than the highest-level
+cleric spell you can cast, and it must target one or more creatures. Regardless of the number of
+targets the spell can normally affect, it affects only the creature that triggers the rune.
+Attaching a spell in this way extends the duration of the prohibition by a number of rounds equal to
+the spell's level, or until it is discharged.
+
+**Replacement Domain Spells:** 1st—_forbid action_, 5th—_greater forbid action_, 9th—_mass hold
+monster_.
+
+## Loyalty Subdomain {#loyalty-subdomain}
 
 Nothing can dissuade you and your allies from fulfilling your sworn duty.
 
@@ -263,105 +200,57 @@ of times per day equal to 3 + your Wisdom modifier.
 **Replacement Domain Spells:** 1st—_[remove fear](ref/spell/remove-fear)_,
 5th—_[greater command](ref/spell/command-greater)_.
 
-### Slavery Subdomain
+## Slavery Subdomain {#sec-slavery-subdomain}
 
-**Associated Deities:** Circiatto, Furcas, Gavidya, Hadregash, Inkariax, Jacarkas, Kalma, Lanishra,
-Losarkur, Vevelor, Zursvaater
+You believe the natural order of the world is for the strong to subjugate the weak, so you work to
+spread slavery.
 
-**Master's Yoke (Su)**
+**Associated Domain:** Law.
 
-**Gained:** At 8th Level
+**Replacement Power:** The following granted power replaces the staff of order power of the Law
+domain.
 
-**Standard:** You can attempt to assert your dominance over any visible creature within 30 feet by
-declaring the target your property. The target can resist this effect with a successful Will save
-(DC = 10 + half your class level + your Wisdom modifier). If the target fails the save, it is
-affected as if by [dominate monster](ref/spell/dominate-monster) for a number of rounds equal to
-half your class level. The target can choose to ignore any order you give and instead take 2 points
-of Constitution damage and become [staggered](ref/misc/staggered) for 1 round. This is a
-language-based, mind-affecting effect.
+**Master's Yoke (Su):** At 8th level, you can attempt to assert your dominance over any visible
+creature within 30 feet by declaring the target your property. The target can resist this effect
+with a successful Will save (DC = 10 + half your class level + your Wisdom modifier). If the target
+fails the save, it is affected as if by _[dominate monster](ref/spell/dominate-monster)_ for a
+number of rounds equal to half your class level. The target can choose to ignore any order you give
+and instead take 2 points of Constitution damage and become [staggered](ref/misc/staggered) for 1
+round. You can use this ability once per day at 8th level, and an additional time per day for every
+4 levels beyond 8th. This is a language-based mind-affecting effect.
 
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
+**Replacement Domain Spells:** 1st—_charm person_, 5th—_dominate person_, 8th—_binding_.
 
-**Replaces:** The staff of order power of the Law domain
+## Sovereignty Subdomain {#sec-sovereignty-subdomain}
 
-**Replacement Domain Spells**
+**Associated Domain:** Law.
 
-**1st:** charm person
+**Associated Deities:** Asmodeus, Dispater, Iomedae, Lissala, Zon-Kuthon.
 
-**5th:** dominate person
+**Replacement Power:** The following granted power replaces the staff of order power of the Law
+domain.
 
-**8th:** binding
+**Demand Subjugation (Sp):** At 8th level, you can force a defeated creature to accept a binding
+pact as a condition of its surrender, as if you are using _lesser geas_, except the creature must
+have a number of Hit Dice equal to or less than your cleric level. At 16th level, this ability
+functions as per _[geas/quest](ref/spell/geas-quest)_. You can use this ability a number of times
+per day equal to 3 + your Wisdom modifier.
 
-### Sovereignty Subdomain
+**Replacement Domain Spells:** 2nd—_castigate_, 5th—_mass castigate_, 9th—_overwhelming presence_.
 
-**Associated Deities:** Asmodeus, Dispater, Iomedae, Lissala, Zon-Kuthon
+## Tyranny Subdomain {#sec-tyranny-subdomain}
 
-**Demand Subjugation (Sp)**
+Nothing—not even the suffering of others—stands between you and the power you seek.
 
-**Gained:** At 8th Level
+**Associated Domain:** Law.
 
-**Ability:** You can force a defeated creature to accept a binding pact as a condition of its
-surrender, as if you are using lesser geas, except the creature must have a number of Hit Dice equal
-to or less than your cleric level.
+**Replacement Power:** The following granted power replaces the staff of order power of the Law
+domain.
 
-**Usage:** 3 + Wisdom modifier times/day
+**Tyrannical Strike (Su):** At 8th level, as an immediate action upon successfully landing a melee
+attack on an opponent, you can choose to forgo the damage (but not any other effects of the attack)
+to instead affect the creature you hit as per a _greater command_ spell, with a caster level equal
+to your class level. You can use this ability once per day at 8th level, and an additional time per
+day for every 4 levels beyond 8th.
 
-**At 16th level,** the ability functions as per [geas/quest](ref/spell/geas-quest).
-
-**Replaces:** The staff of order power of the Law domain
-
-**Replacement Domain Spells**
-
-**2nd:** castigate
-
-**5th:** mass castigate
-
-**9th:** overwhelming presence
-
-### Tyranny Subdomain
-
-**Sources:** Book of the Damned pg 182, Blood of Fiends pg 15, Inner Sea Gods pg 227
-
-**Associated Deities:** Aksha, Aroggus, Bohga, Bundha, Caera, Dispater, Dradjit, Eligos, Hudima,
-Inma, Jyotah, Kaikyton, Kunkarna, Lanishra, Malacoda, Mursha, Otikaya, Prihasta, Ravana, Sicva,
-Surpa, Uruskreil, Vibhishah, Wylgart, Zabha, Zursvaater
-
-**Tyrannical Strike (Su)**
-
-**Gained:** At 8th Level
-
-**Immediate:** Upon successfully landing a melee attack on an opponent, you can choose to forgo the
-damage (but not any other effects of the attack) to instead affect the creature you hit as per a
-greater command spell, with a caster level equal to your class level.
-
-**Usage:** 1 time/day + 1 per 4 cleric levels beyond 8th
-
-**Replaces:** The staff of order power of the Law domain
-
-**Replacement Domain Spells**
-
-**1st:** command
-
-**3rd:** bestow curse
-
-**7th:** symbol of persuasion
-
-### Deities
-
-**These Deities Grant This Domain:** Abadar, Achaekek, Aesocar, Aksha, Akuma, Alichino, Alocer,
-Alseta, Amaznen, Andak, Andoletta, Angradd, Anubis, Apsu, Ardad Lili, Aroden, Aroggus, Arqueros,
-Asmodeus, Baalzebul, Barbariccia, Barbatos, Barravoclair, Belial, Bifrons, Bohga, Bundha, Caera,
-Cagnazzo, Calcabrina, Chugarra, Chupurvagasti, Circiatto, Crocell, Damerrich, Deumus, Dhalavei,
-Dispater, Doloras, Dradjit, Draghignazzo, Dranngvit, Eaqueo, Easivra, Eiseth, Eldas, Eligos,
-Erastil, Erecura, Falayna, Farfarello, Fharaas, Folgrit, Furcas, Gaap, Gavidya, General Susumu,
-Geryon, Ghenshau, Graffiacane, Gruhastha, Grundinnar, Haborym, Hadregash, Horus, Hudima, Hydim,
-Iaozrael, Imbrex, Inkariax, Inma, Iomedae, Ioramvol, Irori, Jerishall, Jiraviddain, Jyotah,
-Kaikyton, Kalma, Kelinahat, Kerkamoth, Kols, Kroina, Kunkarna, Libicocco, Lissala, Lissala
-(pre-Earthfall), Lorcan, Lorthact, Losarkur, Lymnieris, Maat, Maeha, Magdh, Magrim, Mahathallah,
-Malacoda, Malthus, Mammon, Matravash, Mephistopheles, Minderhal, Moloch, Morrobahn, Mursha, Myr,
-Nergal, Neshen, Olheon, Onamahli, Ose, Osiris, Otikaya, Otolmens, Pirias, Prihasta, Psomeira,
-Quindiovatos, Ra, Raetorgash, Ragathiel, Rahu, Rasvocel, Ravana, Rubicante, Ruzel, Rytara, Sabnach,
-Scarmiglione, Shizuru, Sicva, Smiad, Sugroz, Surpa, Svarozic, Tanagaar, Taraksun, Thoth, Titivilus,
-Torag, Tsukiyo, Uruskreil, Uzumae, Valmallos, Vapula, Vevelor, Vibhishah, Vildeis, Vois, Wadjet,
-Winlas, Wylgart, Xhasnaphar, Yaezhing, Yan-gant-y-tan, Zabha, Zaebos, Zepar, Zohls, Zon-Kuthon,
-Zurapadyn, Zursvaater
+**Replacement Domain Spells:** 1st—_command_, 3rd—_bestow curse_, 7th—_symbol of persuasion_.

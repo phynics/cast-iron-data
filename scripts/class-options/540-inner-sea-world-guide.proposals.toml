@@ -49,3 +49,141 @@ print = "[Order of the Scourge](ref/hkorder/order-of-the-scourge). The Hellknigh
 id = "ref/hkdiscipline/wrack"
 anchor = "wrack"
 print = "Any order. The Hellknight may make a touch attack as a standard action to cause a creature to suffer incredible pain. The creature touched takes 1d6 points of damage + the Hellknight's Charisma modifier, and must make a Will save to avoid being [staggered](ref/misc/staggered) for 1d4 rounds."
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "deities"
+print = "Apsu, Dahak, Ragadahn, Ydersius."
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "granted-powers"
+print = "You are a true lord of reptiles, and your gaze can drive weak creatures into unconsciousness."
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "venomous-stare"
+print = "As a standard action, you can activate a [gaze](ref/umr/gaze) attack with a 30-foot range. This is an active gaze attack that can target a single creature within range. The target must make a Will save (DC = 10 + 1/2 your cleric level + your Wisdom modifier). Those that fail take 1d6 points of nonlethal damage + 1 point [for every two cleric levels](ref/misc/fractions-and-rounding) you possess and are [fascinated](ref/misc/fascinated) until the beginning of your next turn. You can use this ability a number of times per day equal to 3 + your Wisdom modifier. This is a mind-affecting effect."
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "serpent-companion"
+print = "At 4th level, you gain the service of an [animal companion](ref/sidekick/animal-companion). Your effective druid level for this animal companion is equal to your cleric level –2. You may choose either a [viper](ref/companion/snake-viper) or a [constrictor snake](ref/companion/snake-constrictor) as your companion."
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "domain-spells"
+print = "1st—_magic fang_, 2nd—_animal trance_, 3rd—_greater magic fang_, 4th—_poison_, 5th—_animal growth_\\*, 6th—_eyebite_, 7th—_creeping doom_ (takes the form of Diminutive-sized reptiles), 8th—_animal shapes_\\*, 9th—_shapechange_.\n\n\\*Only reptiles."
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "dragon-subdomain"
+print = '''
+You have an innate connection to dragons and their kin.
+
+**Associated Domain:** Scalykind (see page 181).
+
+**Replacement Power:** The following granted power replaces the serpent companion ability of the Scalykind domain.
+
+**Dragonbreath (Su):** At 4th level, you can use a breath weapon once per day as a standard action. When you gain this ability, choose what kind of damage your breath weapon deals: acid, cold, electricity, or fire. Once you make this choice, you can't change it later. Your breath weapon fills a 15-foot cone and deals 3d6 points of damage; this damage increases by 1d6 points [at every even-numbered level](ref/misc/fractions-and-rounding) you gain beyond 4th level. A creature hit by your dragonbreath attack can attempt a Reflex save (DC = 10 + half your class level + your Wisdom modifier) to take half damage. At 9th level, you can use this ability two times per day, and at 14th level, you can use it three times per day.
+
+**Replacement Domain Spells:** 3rd—_draconic reservoir_, 4th—_dragon's breath_, 6th—_form of the dragon I_.'''
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "saurian-subdomain"
+print = '''
+Few creatures demand respect like the mighty dinosaur.
+
+**Associated Domain:** Scalykind (see below).
+
+**Replacement Power:** The following granted power replaces the serpent companion ability of the Scalykind domain.
+
+**Dinosaur Companion (Ex):** At 4th level, you gain the service of a loyal animal companion. Your effective druid level for the purpose of this animal companion is equal to your class level – 2. You must choose a dinosaur as your companion.
+
+**Replacement Domain Spells:** 4th—_summon nature's ally IV_ ([deinonychus](ref/monster/dinosaur-deinonychus) or [pteranodon](ref/monster/dinosaur-pteranodon) only), 5th—_beast shape III_, 7th—_summon nature's ally VII_ ([brachiosaurus](ref/monster/dinosaur-brachiosaurus) or [tyrannosaurus](ref/monster/dinosaur-tyrannosaurus) only).'''
+
+[[entry]]
+id = "ref/domain/scalykind"
+anchor = "venom-subdomain"
+print = '''
+Poison may not course through your veins, but it's ever on your mind and plays a vital part in your faith and your daily worship. You understand the power of toxin, and while it burns you as surely as any other, you see the true potential in its painful caress and seek to introduce others to the visions and revelations that poison can bring.
+
+**Associated Domain:** Scalykind (see page 181).
+
+**Replacement Power:** The following granted power replaces the venomous stare power of the Scalykind domain.
+
+**Venomous Saliva (Su):** Just as certain serpents can spray poison from their fangs, as a swift action, you can spit a gout of life-stealing venom onto a weapon you are wielding. The poison lasts for 1 minute or until you make an attack with that weapon that injures a foe.
+
+**Life-Stealing Venom:** Injury; save Fort DC 10 + half your class level + your Wisdom modifier; frequency 1/round for 3 rounds; effect 1 Con damage; cure 1 save.
+
+You can use the venomous saliva ability a number of times per day equal to 3 + your Wisdom modifier.
+
+**Replacement Domain Spells:** 2nd—_pernicious poison_, 6th—_cloudkill_.'''
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "deities"
+print = "Great Old Ones, Groetus."
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "granted-powers"
+print = "You can call upon the cold darkness between the stars to gain flight, travel to other worlds, or summon monsters from beyond to do your bidding."
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "guarded-mind"
+print = "You gain a +2 insight bonus on saving throws against all mind-affecting effects."
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "part-the-veil"
+print = "At 8th level, you can lace spells you cast with the raw madness that waits in the outer darkness. Activating this ability is a swift action that you must use as you cast a spell that targets a single creature and that allows a Will saving throw to negate or reduce the spell's primary effect. If the target fails to resist the spell, the target is also [confused](ref/misc/confused) for a number of rounds equal to the spell's level as visions of the void cause temporary insanity. The victim can attempt a new saving throw each round to end the effect—these additional saving throws apply only to the additional confusion effect and not to the original spell effect. Part the veil is a mind-affecting effect. You can use this ability a number of times per day equal to 1/2 your class level."
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "domain-spells"
+print = "1st—_feather fall_, 2nd—_levitate_, 3rd—_fly_, 4th—_lesser planar binding_, 5th—_overland flight_, 6th—_planar binding_, 7th—_reverse gravity_, 8th—_greater planar binding_, 9th—_interplanetary teleport_."
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "dark-tapestry-subdomain"
+print = '''
+**Associated Domain:** Void.
+
+**Associated Deities:** Azathoth, Cthulhu, Hastur, Shub-Niggurath, Yog-Sothoth.
+
+**Replacement Power:** The following granted power replaces the guarded mind power of the Void domain.
+
+**It Came from Beyond (Su):** Once per day, when you cast a summoning spell, any one creature you summon is more powerful than normal. The creature gains the [advanced creature](ref/template/advanced) simple template. If you summon more than one creature with a spell, only one of the summoned creatures gains the advanced creature simple template. A summoned creature that gains the advanced creature simple template in this manner appears unnaturally deformed or hideous, bringing with it a whiff of the emptiness of the void. This ability works only on spells you cast as a cleric—it does not work on spellcasting abilities gained from any other spellcasting classes you might have.
+
+**Replacement Domain Spells:** 2nd—_summon monster II_, 5th—_summon monster V_, 7th—_insanity_.'''
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "isolation-subdomain"
+print = '''
+You find strength and inspiration in the solitude found in the remote corners of the universe, where many others would find only despair. From emptiness, you draw power and faith.
+
+**Associated Domain:** Void (see page 182).
+
+**Replacement Power:** The following granted power replaces the part the veil power of the Void domain.
+
+**Aura of Isolation (Su):** As a standard action, you can create a 20-foot aura that causes enemies within to be overcome with feelings of isolation and loss. Your enemies treat the aura as [difficult terrain](ref/rule/terrain-and-obstacles), as they become sluggish within its area of effect. Furthermore, while within the aura, your enemies can't [flank](ref/rule/flanking) with one another, nor can they use or benefit from the [aid another](ref/rule/aid-another-2) action. The aura lasts for a number of rounds equal to 3 + your Wisdom modifier, but the rounds need not be consecutive. This is a mind-affecting emotion effect.
+
+**Replacement Domain Spells:** 4th—_crushing despair_, 6th—_wall of force_, 8th—_prismatic wall_.'''
+
+[[entry]]
+id = "ref/domain/void"
+anchor = "stars-subdomain"
+print = '''
+**Associated Domain:** Void.
+
+**Associated Deities:** Azathoth, Cthulhu, Hastur, Shub-Niggurath, Yog-Sothoth.
+
+**Replacement Power:** The following granted power replaces the part the veil power of the Void domain.
+
+**The Stars are Right (Su):** If you prepare cleric spells while the stars are visible to you, you can spontaneously cast any of your Stars subdomain spells by swapping out a spell of an equal spell level. Casting a Stars subdomain spell while the stars are visible to you restores an amount of hit point damage equal to the spell's level to you; this effect happens as you cast the spell.
+
+**Replacement Domain Spells:** 2nd—_hypnotic pattern_, 7th—_sunbeam_, 9th—_meteor swarm_.'''

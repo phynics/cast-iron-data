@@ -19,98 +19,77 @@ page = "23"
 [fields]
 kind = "class_option"
 group = "arcane-school"
+features = [
+  { anchor = "physical-enhancement" },
+  { anchor = "telekinetic-fist" },
+  { anchor = "change-shape", level = 8 },
+]
 +++
 
 Transmuters use magic to change the world around them.
 
-**Physical Enhancement (Su)**
+## Physical Enhancement (Su) {#physical-enhancement}
 
-**Gained:** At 1st Level
+You gain a +1 enhancement bonus to one physical ability score (Strength, Dexterity, or
+Constitution). This bonus increases by +1
+[for every five wizard levels](ref/misc/fractions-and-rounding) you possess to a maximum of +5 at
+20th level. You can change this bonus to a new ability score when you prepare spells. At 20th level,
+this bonus applies to two physical ability scores of your choice.
 
-**Passive:** You gain an enhancement bonus to one physical ability score (Strength, Dexterity, or
-Constitution). This enhancement bonus is equal to 1 + [one-fifth](ref/misc/fractions-and-rounding)
-of your wizard level. You can change this bonus to a new ability score when you prepare spells.
+## Telekinetic Fist (Sp) {#telekinetic-fist}
 
-**At 20th level,** this bonus now applies to two physical ability scores of your choice.
+As a standard action you can strike with a telekinetic fist, targeting any foe within 30 feet as a
+ranged touch attack. The telekinetic fist deals 1d4 points of bludgeoning damage + 1
+[for every two wizard levels](ref/misc/fractions-and-rounding) you possess. You can use this ability
+a number of times per day equal to 3 + your Intelligence modifier.
 
-**Telekinetic Fist (Sp)**
+## Change Shape (Sp) {#change-shape}
 
-**Gained:** At 1st Level
+At 8th level, you can change your shape for a number of rounds per day equal to your wizard level.
+These rounds do not need to be consecutive. This ability otherwise functions like
+_[beast shape II](ref/spell/beast-shape-2)_ or _[elemental body I](ref/spell/elemental-body-1)_. At
+12th level, this ability functions like _[beast shape III](ref/spell/beast-shape-3)_ or
+_[elemental body II](ref/spell/elemental-body-2)_.
 
-**Standard:** You can strike with a telekinetic fist, targeting any foe within 30 feet as a ranged
-touch attack. The telekinetic fist deals an amount of bludgeoning damage equal to 1d4 +
-[half](ref/misc/fractions-and-rounding) of your wizard level.
-
-**Usage:** 3 + Intelligence modifier times/day
-
-**Change Shape (Sp)**
-
-**Gained:** At 8th Level
-
-**Standard:** You can change your shape, functioning like [beast shape II](ref/spell/beast-shape-2)
-or [elemental body I](ref/spell/elemental-body-1).
-
-**Usage:** A number of rounds per day equal to your wizard level. These rounds do not need to be
-consecutive.
-
-**At 12th level,** this ability functions like [beast shape III](ref/spell/beast-shape-3) or
-[elemental body II](ref/spell/elemental-body-2).
-
-### Enhancement School
+## Enhancement School {#sec-enhancement-school}
 
 **Associated School:** Transmutation.
 
-**Replacement Powers:** The following school powers replace the _telekinetic fist_ and
-_[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape)_ powers of the
+**Replacement Powers:** The following school powers replace the telekinetic fist and
+[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape) powers of the
 transmutation school.
 
-**Augment (Sp)**
+**Augment (Sp):** As a standard action, you can touch a creature and grant it either a +2
+enhancement bonus to a single ability score of your choice or a +1 bonus to natural armor that
+stacks with any natural armor the creature might possess. At 10th level, the enhancement bonus to
+one ability score increases to +4. The natural armor bonus increases by +1
+[for every five wizard levels](ref/misc/fractions-and-rounding) you possess, to a maximum of +5 at
+20th level. This augmentation lasts a number of rounds equal to 1/2 your wizard level (minimum 1
+round). You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
 
-**Gained:** At 1st Level
+**Perfection of Self (Su):** At 8th level, as a swift action you can grant yourself an enhancement
+bonus to a single ability score equal to 1/2 your wizard level (maximum +10) for one round. You may
+use this ability for a number of times per day equal to your wizard level.
 
-**Standard:** You can touch a creature and grant it either a +2 enhancement bonus to a single
-ability score of your choice or a bonus to natural armor that stacks with any natural armor the
-creature might possess; this natural armor bonus is equal to 1 +
-[one-fifth](ref/misc/fractions-and-rounding) of your wizard level. This augmentation lasts a number
-of rounds equal to 1/2 your wizard level (minimum 1 round).
-
-**Usage:** 3 + Intelligence modifier times/day
-
-**At 10th level,** the enhancement bonus to one ability score increases to +4.
-
-**Perfection of Self (Su)**
-
-**Gained:** At 8th Level
-
-**Swift:** You can grant yourself an enhancement bonus to a single ability score equal to 1/2 your
-wizard level (maximum +10) for one round.
-
-**Usage:** 1 time/day per wizard level
-
-### Shapechange School
+## Shapechange School {#sec-shapechange-school}
 
 **Associated School:** Transmutation.
 
-**Replacement Powers:** The following school power replaces the _telekinetic fist_ power of the
+**Replacement Power:** The following school power replaces the telekinetic fist power of the
 transmutation school.
 
-**Battleshaping (Su)**
+**Battleshaping (Su):** As a swift action, you grow a single
+[natural weapon](ref/umr/natural-attacks). The natural weapon lasts for 1 round and has a +1
+enhancement bonus on attack and damage rolls
+[for every four wizard levels](ref/misc/fractions-and-rounding) you possess. You can grow a claw, a
+bite, or a gore attack. These attacks deal the normal damage for a creature of your size (see page
+302 of the _Pathfinder RPG Bestiary_). At 11th level, you can shape two natural weapons. You may not
+grow additional limbs or a tail with this ability. You can use this ability a number of times per
+day equal to 3 + your Intelligence modifier.
 
-**Gained:** At 1st Level
+## Anointings {#sec-anointings}
 
-**Swift:** You grow a single [natural weapon](ref/umr/natural-attacks). The natural weapon lasts for
-1 round. You can grow a claw, a bite, or a gore attack. These attacks deal the normal damage for a
-creature of your size. You may not grow additional limbs or a tail with this ability.
-
-**Usage:** 3 + Intelligence modifier times/day
-
-**At 4th level,** your natural weapon gains an enhancement bonus on attack and damage rolls equal to
-[one-fourth](ref/misc/fractions-and-rounding) of your wizard level.
-
-**At 11th level,** you can shape two natural weapons.
-
-### Anointings
-
-Transmuter wizards can gain [anointings](ref/ability/annointings) in place of wizard bonus feats. In
-each of these cases, the character treats levels in the class used to select the
+Transmuter wizards can gain [anointings](ref/ability/annointings) in place of wizard bonus feats.
+Witches with transformation patrons can gain a single anointing in place of a major hex. In each of
+these cases, the character treats levels in the class used to select the
 [anointing](ref/ability/annointings) as his alchemist level for all relevant anointing calculations.
