@@ -3,7 +3,7 @@ id = "ref/race/duergar"
 kind = "race"
 title = "Duergar"
 aon = "RacesDisplay.aspx?ItemName=Duergar"
-source_ids = ["inner-sea-races", "bestiary", "advanced-race-guide"]
+source_ids = ["inner-sea-races", "bestiary", "advanced-race-guide", "darklands-revisited"]
 race_group = "uncommon_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "duergar", path = "json/races.json" },
@@ -17,6 +17,9 @@ page = "117"
 [[sources]]
 publication = "advanced-race-guide"
 page = "186"
+[[sources]]
+publication = "darklands-revisited"
+page = "13"
 
 [fields]
 kind = "none"
@@ -62,3 +65,34 @@ Intelligence scores can choose from the following bonus languages: Aklo, Draconi
 Orc, and Terran.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all duergar who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Cleric {#cleric}
+
+**Sources:** Advanced Race Guide pg 186\
+Add a +1/2 bonus on checks made to craft magic items.
+
+### Fighter {#fighter}
+
+**Sources:** Advanced Race Guide pg 186\
+Add +1 to the fighter's CMD when resisting a bull rush or trip attempt.
+
+### Inquisitor {#inquisitor}
+
+**Sources:** Advanced Race Guide pg 186\
+Add +1/6 to the number of times per day the inquisitor can use the judgment class feature.
+
+### Kineticist {#kineticist}
+
+**Sources:** Darklands Revisited pg 13\
+Add 1/5 of an Extra Wild Talent feat that must be spent on an earth element wild talent.
+
+### Psychic {#psychic}
+
+**Sources:** Darklands Revisited pg 13\
+The psychic treats her Wisdom bonus as 1/3 point higher for the purpose of determining the number of
+uses or rounds per day of her discipline powers.

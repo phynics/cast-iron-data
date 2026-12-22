@@ -3,7 +3,7 @@ id = "ref/race/human"
 kind = "race"
 title = "Human"
 aon = "RacesDisplay.aspx?ItemName=Human"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "human", path = "json/races2.json" },
@@ -17,20 +17,21 @@ page = "238"
 [[sources]]
 publication = "advanced-race-guide"
 page = "70"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
 page = "71"
-[[expanded_in]]
+[[sources]]
 publication = "occult-adventures"
 page = "85"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "41"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -158,6 +159,12 @@ otherwise stated, the bonus applies each time you select the class reward.
 Add one extract formula from the alchemist formula list to the character's formula book. This
 formula must be at least one level below the highest formula level the alchemist can create.
 
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 71\
+Add one spell from the arcanist spell list to the arcanist's spellbook. The spell must be at least 1
+spell level below the highest level the arcanist can cast.
+
 ### Barbarian {#barbarian}
 
 Add a +1/2 bonus to trap sense or +1/3 to the bonus from the superstitious rage power.
@@ -166,6 +173,16 @@ Add a +1/2 bonus to trap sense or +1/3 to the bonus from the superstitious rage 
 
 Add one spell known from the bard spell list. This spell must be at least one level below the
 highest spell level the bard can cast.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 71\
+Increase the bloodrager's total number of bloodrage rounds per day by 1.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain a +1 bonus to the brawler's CMD when resisting two combat maneuvers of the brawler's choice.
 
 ### Cavalier {#cavalier}
 
@@ -188,18 +205,58 @@ Add +1 to the fighter's CMD when resisting two combat maneuvers of the character
 
 Add +1/4 point to the gunslinger's grit points.
 
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 71\
+Add 1 skill rank to the hunter's animal companion. If the hunter replaces his animal companion, the
+new animal companion gains these bonus skill ranks.
+
 ### Inquisitor {#inquisitor}
 
 Add one spell known from the inquisitor spell list. This spell must be at least one level below the
 highest spell level the inquisitor can cast.
 
+**Sources:** Horror Adventures pg 41\
+Add a +1/2 bonus on Perception checks to see through magical disguises or pinpoint invisible
+creatures.
+
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 71\
+Add one extract formula from the investigator's formula list to his formula book. This formula must
+be at least 1 formula level below the highest level the investigator can create.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 85\
+Gain 1/6 of an Extra Wild Talent feat.
+
 ### Magus {#magus}
 
 Add +1/4 point to the magus' arcane pool.
 
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 85\
+When gaining a taboo, the medium can use spirit surge without incurring influence an additional 1/4
+time per day.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 85\
+Increase the mesmerist's towering ego bonus by 1/3 point (to a maximum increase of +2).
+
 ### Monk {#monk}
 
 Add +1/4 point to the monk's _ki_ pool.
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 85\
+Gain 1/6 of a new focus power.
+
+**Sources:** Horror Adventures pg 41\
+Add a +1/3 bonus on any skill check attempted as a part of an occult ritual (Occult Adventures 208).
 
 ### Oracle {#oracle}
 
@@ -210,6 +267,16 @@ highest spell level the oracle can cast.
 
 Add +1 to the paladin's energy resistance to one kind of energy (maximum +10).
 
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 85\
+Add one spell known from the psychic spell list. This spell must be at least 1 level lower than the
+highest spell level the psychic can cast.
+
+**Sources:** Horror Adventures pg 41\
+Add a +1/4 bonus to AC when flat-footed, to a maximum of what the psychic's AC would be if not
+flat-footed.
+
 ### Ranger {#ranger}
 
 Add +1 hit point or +1 skill rank to the ranger's animal companion. If the ranger ever replaces his
@@ -219,14 +286,57 @@ companion, the new companion gains these bonus hit points or skill ranks.
 
 The rogue gains +1/6 of a new rogue talent.
 
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 71\
+Add one spell from the cleric spell list that isn't on the shaman spell list to the list of spells
+the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can
+cast.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Add 1/3 to the number of minutes the shifter can assume her minor form each day.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 71\
+Add one spell from the skald's spell list to the skald's known spells. This spell must be at least 1
+spell level below the highest level the skald can cast.
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain 1/6 of a new slayer talent.
+
 ### Sorcerer {#sorcerer}
 
 Add one spell known from the sorcerer spell list. This spell must be at least one level below the
 highest spell level the sorcerer can cast.
 
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1 skill rank or 1 hit point to the spiritualist's phantom.
+
 ### Summoner {#summoner}
 
 Add +1 hit point or +1 skill rank to the summoner's eidolon.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 71\
+Increase the total number of points in the swashbuckler's panache pool by 1/4.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Gain +1/2 on the Disguise bonus provided by seamless guise.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain 1/6 of a new bonus combat feat.
 
 ### Witch {#witch}
 

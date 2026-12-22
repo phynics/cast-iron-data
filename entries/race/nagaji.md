@@ -3,7 +3,7 @@ id = "ref/race/nagaji"
 kind = "race"
 title = "Nagaji"
 aon = "RacesDisplay.aspx?ItemName=Nagaji"
-source_ids = ["inner-sea-races", "bestiary-4", "dragon-empires-primer", "dragon-empires-gazetteer", "advanced-race-guide"]
+source_ids = ["inner-sea-races", "bestiary-4", "dragon-empires-primer", "dragon-empires-gazetteer", "advanced-race-guide", "blood-of-the-beast"]
 race_group = "uncommon_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nagaji", path = "json/races2.json" },
@@ -23,6 +23,9 @@ page = "10"
 [[sources]]
 publication = "advanced-race-guide"
 page = "196"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "16"
 
 [fields]
 kind = "none"
@@ -62,3 +65,76 @@ can choose from the following bonus languages: any human language, Abyssal, Aklo
 Draconic, Giant, Infernal, and Sylvan.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all nagaji who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Advanced Race Guide pg 196\
+Add +1 on Craft (alchemy) checks to craft poison and +1/3 on the DCs of poisons the alchemist
+creates.
+
+### Cavalier {#cavalier}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1 foot to the base speed of the cavalier's mount. This has no effect in combat unless the
+cavalier has selected this reward five times (or another increment of five). If the cavalier ever
+replaces this mount, the new mount gains this bonus to its speed.
+
+### Fighter {#fighter}
+
+**Sources:** Advanced Race Guide pg 196\
+Add +1 to the fighter's CMD when resisting a grapple or trip attempt.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1/5 to the Hit-Die limit and the total number of Hit Die affected with each enchantment or
+illusion spell the mesmerist casts. This bonus stacks with the mesmerist's mental potency class
+feature and is applicable under the same conditions as that ability.
+
+### Monk {#monk}
+
+**Sources:** Advanced Race Guide pg 196\
+Add +1/4 point to the monk's ki pool.
+
+### Oracle {#oracle}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1/6 to the oracle's level for the purpose of determining the effects of one revelation.
+
+### Paladin {#paladin}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1/2 minute to the duration of the paladin's divine bond with her weapon.
+
+### Ranger {#ranger}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1 skill rank to the ranger's constrictor snake or viper snake animal companion.
+
+### Slayer {#slayer}
+
+**Sources:** Blood of the Beast pg 16\
+Gain 1/6 of a new slayer talent.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1/2 to the sorcerer's caster level when determining the duration of transmutation spells she
+casts that target the sorcerer or spells she casts with the poison descriptor.
+
+### Summoner {#summoner}
+
+**Sources:** Advanced Race Guide pg 196\
+Add +1 hit point to the summoner's eidolon.
+
+### Warpriest {#warpriest}
+
+**Sources:** Blood of the Beast pg 16\
+Add 1/2 to the number of times per day the warpriest can use blessings, although he can use these
+additional blessings only for Charm, Magic, Nobility, Rune, or Scalykind (Pathfinder Player
+Companion: Advanced Class Origins 25) blessings.

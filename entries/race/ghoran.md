@@ -150,3 +150,64 @@ skills as class skills.
 can choose any languages they want (except secret languages, such as Druidic).
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all ghorans who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Druid {#druid}
+
+**Sources:** Ultimate Wilderness pg 16\
+When casting spells that target plants or plant creatures, add 1/3 to the effective caster level,
+but only for the purpose of determining duration.
+
+### Hunter {#hunter}
+
+**Sources:** Ultimate Wilderness pg 16\
+Add 1 skill rank to the hunter's plant companion. If the hunter replaces her plant companion, the
+new plant companion gains these bonus skill ranks.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Ultimate Wilderness pg 17\
+Choose one mind-affecting mesmerist trick that the mesmerist knows. The mesmerist can affect
+intelligent plant creatures with that trick or spell as if they weren't immune to mind-affecting
+effects.
+
+### Ranger {#ranger}
+
+**Sources:** Ultimate Wilderness pg 17\
+Add a +1/4 bonus on initiative checks and Survival checks when the ranger is in a favored terrain.
+
+### Rogue {#rogue}
+
+**Sources:** Ultimate Wilderness pg 17\
+Choose one type of ranger favored enemy (or one subtype in case of either humanoid or outsider). The
+rogue adds 1/2 to her sneak attack damage when using sneak attack against creatures of the chosen
+type (maximum +3).
+
+### Shaman {#shaman}
+
+**Sources:** Ultimate Wilderness pg 17\
+Add one spell from the druid spell list that isn't on the shaman spell list to the list of spells
+she knows. This spell must be at least 1 level lower than the highest-level spell the shaman can
+cast.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 17\
+Add 1/5 to the shifter's natural armor bonus when using wild shape to assume a major form.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Ultimate Wilderness pg 17\
+When casting sorcerer/wizard spells that are also on the druid spell list, add 1/3 to the effective
+class level, but only for the purpose of determining durations.
+
+### Witch {#witch}
+
+**Sources:** Ultimate Wilderness pg 17\
+Add 1/4 to the witch's caster level when attempting dispel checks using
+_[dispel magic](ref/spell/dispel-magic)_, _[break enchantment](ref/spell/break-enchantment)_, and
+similar effects.

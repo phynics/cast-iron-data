@@ -3,7 +3,7 @@ id = "ref/race/aphorite"
 kind = "race"
 title = "Aphorite"
 aon = "RacesDisplay.aspx?ItemName=Aphorite"
-source_ids = ["planar-adventures"]
+source_ids = ["planar-adventures", "plane-hoppers-handbook"]
 race_group = "other_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aphorite", path = "json/races.json" },
@@ -11,6 +11,9 @@ provenance = [
 [[sources]]
 publication = "planar-adventures"
 page = "224"
+[[sources]]
+publication = "plane-hoppers-handbook"
+page = "15"
 
 [fields]
 kind = "none"
@@ -123,3 +126,72 @@ high Intelligence scores can choose from the following bonus languages: Abyssal,
 Celestial, Ignan, Infernal, and Terran.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all aphorites who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add 1 foot to the range increment of the alchemist's thrown splash weapons (including the
+alchemist's bombs). This option has no effect unless the alchemist has selected it 5 times (or
+another increment of 5).
+
+### Cleric {#cleric}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add a +1/2 bonus on Knowledge (planes) checks relating to Axis and creatures with the lawful
+subtype.
+
+### Fighter {#fighter}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add 1 to the fighter's CMD when resisting disarm or trip attempts.
+
+### Inquisitor {#inquisitor}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add 1/4 to the number of times per day the inquisitor can change her most recent teamwork feat.
+
+### Investigator {#investigator}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Gain a +1/4 bonus on damage rolls for critical hits made while using studied combat.
+
+### Magus {#magus}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add one spell from the magus spell list to the magus's spellbook. This spell must be at least 1
+level below the highest spell level he can cast.
+
+### Ranger {#ranger}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add 1 foot to the range of the ranger's hunter's bond ability when granting a bonus to allies. This
+option has no effect unless the ranger has selected it 5 times (or another increment of 5).
+
+### Rogue {#rogue}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add a +1 bonus on Disable Device and Use Magic Device checks related to glyphs, scrolls, symbols,
+and other magical writings.
+
+### Warpriest {#warpriest}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add 1/2 to the number of times per day the warpriest can use blessings, but he can use these
+additional blessings on only those from the Artifice, Community, Knowledge, Law, Magic, or Rune
+domains.
+
+### Witch {#witch}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+The witch gains 1/6 of a new witch hex.
+
+### Wizard {#wizard}
+
+**Sources:** Plane-Hopper's Handbook pg 15\
+Add 1/3 to the wizard's caster level when casting spells with the lawful descriptor or spells that
+create magical glyphs, runes, or symbols.

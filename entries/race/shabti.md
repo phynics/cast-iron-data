@@ -3,7 +3,7 @@ id = "ref/race/shabti"
 kind = "race"
 title = "Shabti"
 aon = "RacesDisplay.aspx?ItemName=Shabti"
-source_ids = ["bestiary-5", "pathfinder-84-pyramid-of-the-sky-pharaoh"]
+source_ids = ["bestiary-5", "pathfinder-84-pyramid-of-the-sky-pharaoh", "plane-hoppers-handbook"]
 race_group = "other_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shabti", path = "json/races4.json" },
@@ -14,6 +14,9 @@ page = "227"
 [[sources]]
 publication = "pathfinder-84-pyramid-of-the-sky-pharaoh"
 page = "90"
+[[sources]]
+publication = "plane-hoppers-handbook"
+page = "23"
 
 [fields]
 kind = "none"
@@ -73,3 +76,65 @@ level.
 any languages they want (except secret languages, such as Druidic).
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all shabti who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Bard {#bard}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/2 to the bard's bardic knowledge bonus.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/4 to the bloodrager's effective class level when determining the power of her bloodrager
+bloodline powers.
+
+### Investigator {#investigator}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/6 rounds to the duration of the investigator's studied combat.
+
+### Medium {#medium}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/5 to the bonus allies gain from shared seance. This doesn't increase the medium's seance boon.
+
+### Oracle {#oracle}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add one spell from the psychic spell list that isn't on the cleric spell list to the list of spells
+the oracle knows. This spell must be at least 1 level below the highest spell level the oracle can
+cast.
+
+### Paladin {#paladin}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/2 to the paladin's level when determining the effect of smite evil against incorporeal and
+ethereal creatures.
+
+### Ranger {#ranger}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/4 to a single existing favored terrain bonus (maximum bonus +1 per favored terrain).
+
+### Shaman {#shaman}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add one spell from the psychic spell list that isn't on the shaman spell list to the list of spells
+the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can
+cast.
+
+### Skald {#skald}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1/2 to the skald's bardic knowledge bonus.
+
+### Spiritualist {#spiritualist}
+
+**Sources:** Plane-Hopper's Handbook pg 23\
+Add 1 foot to the limit of etheric tether. This includes how far the spiritualist's phantom can be
+before needing to concentrate and before the tether is broken.

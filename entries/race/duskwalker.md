@@ -3,7 +3,7 @@ id = "ref/race/duskwalker"
 kind = "race"
 title = "Duskwalker"
 aon = "RacesDisplay.aspx?ItemName=Duskwalker"
-source_ids = ["planar-adventures"]
+source_ids = ["planar-adventures", "plane-hoppers-handbook"]
 race_group = "other_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "duskwalker", path = "json/races.json" },
@@ -11,6 +11,9 @@ provenance = [
 [[sources]]
 publication = "planar-adventures"
 page = "230"
+[[sources]]
+publication = "plane-hoppers-handbook"
+page = "17"
 
 [fields]
 kind = "none"
@@ -130,3 +133,94 @@ or Infernal. Duskwalkers with high Intelligence scores can choose from the follo
 languages: Abyssal, Celestial, Draconic, Dwarven, Elven, Halfling, Infernal, and Protean.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all duskwalkers who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Antipaladin {#antipaladin}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/2 points of damage to the antipaladin's touch of corruption ability (whether using it to heal
+or harm).
+
+### Arcanist {#arcanist}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/4 to the arcanist's caster level when casting spells of the necromancy school.
+
+### Bard {#bard}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/2 to the bard's bardic Knowledge bonus.
+
+### Cleric {#cleric}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/2 point of damage when using positive energy against undead.
+
+### Fighter {#fighter}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 2 to the fighter's Constitution score for the purpose of determining death from negative hit
+points.
+
+### Investigator {#investigator}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add a +1/3 bonus on inspiration rolls applied to Heal, Knowledge and Linguistics checks.
+
+### Kineticist {#kineticist}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Increase the capacity of the kineticist's internal buffer by 1/6 point.
+
+### Monk {#monk}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/4 point to the monk's ki pool.
+
+### Paladin {#paladin}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/2 point to hit points restored by the paladin's lay on hands ability (whether using it to heal
+or harm).
+
+### Ranger {#ranger}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/5 to the ranger's favored enemy bonus against undead. The ranger must have favored enemy
+(undead) to select this option.
+
+### Rogue {#rogue}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+The rogue gains 1/6 of a new rogue talent.
+
+### Skald {#skald}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/2 to the skald's bardic Knowledge bonus.
+
+### Spiritualist {#spiritualist}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1 foot to the spiritualist's phantom's base speed. In combat, this option has no effect unless
+the spiritualist has selected it 5 times (or another increment of 5).
+
+### Vigilante {#vigilante}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/4 to the penalty inflicted by startling appearance, and a +1/2 bonus on the Intimidate check
+for frightening appearance.
+
+### Witch {#witch}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/4 to the witch's caster level when casting spells of the necromancy school.
+
+### Wizard {#wizard}
+
+**Sources:** Plane-Hopper's Handbook pg 17\
+Add 1/4 to the wizard's caster level when casting spells of the necromancy school.

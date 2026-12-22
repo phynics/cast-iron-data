@@ -3,7 +3,7 @@ id = "ref/race/fetchling"
 kind = "race"
 title = "Fetchling"
 aon = "RacesDisplay.aspx?ItemName=Fetchling"
-source_ids = ["inner-sea-races", "bestiary-2", "advanced-race-guide"]
+source_ids = ["inner-sea-races", "bestiary-2", "advanced-race-guide", "blood-of-shadows"]
 race_group = "featured_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fetchling", path = "json/races3.json" },
@@ -17,6 +17,9 @@ page = "123"
 [[sources]]
 publication = "advanced-race-guide"
 page = "108"
+[[sources]]
+publication = "blood-of-shadows"
+page = "7"
 
 [fields]
 kind = "none"
@@ -125,10 +128,84 @@ race options
 The following options are available to all fetchlings who have the listed favored class, and unless
 otherwise stated, the bonus applies each time you select the favored class reward.
 
+### Alchemist {#alchemist}
+
+**Sources:** Blood of Shadows pg 7\
+Add +1 to Craft (alchemy) checks to craft poison and +1/4 to the DCs of poisons the alchemist
+creates.
+
+### Arcanist {#arcanist}
+
+**Sources:** Blood of Shadows pg 7\
+When the arcanist casts an illusion (shadow) spell that deals a percentage of its damage or effect
+against nonbelievers, increase this amount by 2% (to a maximum of 100%).
+
+### Barbarian {#barbarian}
+
+**Sources:** Blood of Shadows pg 7\
+Add +1 to either cold or electricity resistance while raging (maximum resistance 15 for either
+type).
+
+### Bard {#bard}
+
+**Sources:** Blood of Shadows pg 7\
+Add a +1 bonus on Disguise checks when using _[disguise self](ref/spell/disguise-self)_.
+
+### Cleric {#cleric}
+
+**Sources:** Blood of Shadows pg 7\
+Add 1/2 point to negative energy damage dealt by channeling energy and _inflict wounds_ spells.
+
+### Druid {#druid}
+
+**Sources:** Blood of Shadows pg 7\
+The druid's animal companion gains resistance 1 against either cold or electricity. Each time the
+druid selects this reward, he increases his animal companion's resistance to one of those energy
+types by 1 (maximum 10 for any one energy type). If the druid ever replaces his animal companion,
+the new animal companion gains these resistances.
+
+### Fighter {#fighter}
+
+**Sources:** Blood of Shadows pg 7\
+Choose a slashing melee weapon. Add +1/2 to critical hit confirmation rolls made while using that
+weapon (maximum bonus of +4). This bonus does not stack with Critical Focus.
+
+### Gunslinger {#gunslinger}
+
+**Sources:** Blood of Shadows pg 7\
+Add 1/4 point to the gunslinger's grit.
+
+### Hunter {#hunter}
+
+**Sources:** Blood of Shadows pg 7\
+The hunter's animal companion gains DR 1/magic. Each additional time the hunter selects this
+benefit, the DR increases by +1/2 (maximum DR 10/magic). If the hunter ever replaces his animal
+companion, the new animal companion gains this DR.
+
+### Inquisitor {#inquisitor}
+
+**Sources:** Blood of Shadows pg 7\
+Add a +1 bonus on Knowledge (planes) checks made to identify creatures.
+
+### Magus {#magus}
+
+**Sources:** Blood of Shadows pg 7\
+Add 1/4 point to the magus's arcane pool.
+
+### Monk {#monk}
+
+**Sources:** Blood of Shadows pg 7\
+Add a +1/2 bonus on Escape Artist and Stealth checks attempted while in dim light or darkness.
+
 ### Oracle {#oracle}
 
 Treat the oracle's level as +1/3 higher for the purposes of determining which of its racial
 [spell-like abilities](ref/umr/spell-like-abilities) it can use.
+
+### Paladin {#paladin}
+
+**Sources:** Blood of Shadows pg 7\
+Add +1/4 to the morale bonus the paladin grants on allies' saving throws against fear effects.
 
 ### Ranger {#ranger}
 
@@ -137,6 +214,11 @@ Add a +1/2 bonus on Perception and Survival checks made on the Plane of Shadow.
 ### Rogue {#rogue}
 
 Add a +1/2 bonus on Stealth and Sleight of Hand checks made while in dim light or darkness.
+
+### Slayer {#slayer}
+
+**Sources:** Blood of Shadows pg 7\
+Add a +1/4 dodge bonus to Armor Class against the slayer's studied target.
 
 ### Sorcerer {#sorcerer}
 

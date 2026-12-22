@@ -3,7 +3,7 @@ id = "ref/race/strix"
 kind = "race"
 title = "Strix"
 aon = "RacesDisplay.aspx?ItemName=Strix"
-source_ids = ["inner-sea-races", "advanced-race-guide", "inner-sea-world-guide", "pathfinder-25-the-bastards-of-erebus"]
+source_ids = ["inner-sea-races", "advanced-race-guide", "inner-sea-world-guide", "pathfinder-25-the-bastards-of-erebus", "pathfinder-101-the-kintargo-contract"]
 race_group = "uncommon_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "strix", path = "json/races4.json" },
@@ -20,7 +20,7 @@ page = "313"
 [[sources]]
 publication = "pathfinder-25-the-bastards-of-erebus"
 page = "83"
-[[expanded_in]]
+[[sources]]
 publication = "pathfinder-101-the-kintargo-contract"
 page = "73"
 
@@ -61,3 +61,76 @@ darkness.
 the following bonus languages: Auran, Azlanti, Common, Draconic, Giant, Gnome, Goblin, and Infernal.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all strix who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Barbarian {#barbarian}
+
+**Sources:** Advanced Race Guide pg 200\
+Add +1 to the barbarian's total number of rage rounds per day.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Increase the bloodrager's total number of bloodrage rounds per day by 1.
+
+### Brawler {#brawler}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Add 1/4 to the brawler's effective class level to determine her unarmed strike damage.
+
+### Druid {#druid}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Add a +1/2 bonus to Knowledge (nature) checks related to weather and flying animals.
+
+### Fighter {#fighter}
+
+**Sources:** Advanced Race Guide pg 200\
+Add +1/4 to the attack roll bonus from the strix's hatred racial trait.
+
+### Hunter {#hunter}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Add 1 hit point to the hunter's animal companion. If the hunter replaces her animal companion, the
+new animal companion gains these bonus hit points.
+
+### Monk {#monk}
+
+**Sources:** Advanced Race Guide pg 200\
+Add +1/4 point to the monk's ki pool.
+
+### Oracle {#oracle}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Add one spell known from the oracle spell list. This spell must be at least 1 level below the
+highest spell level the oracle can cast.
+
+### Ranger {#ranger}
+
+**Sources:** Advanced Race Guide pg 200\
+Add +1/2 round to the duration of the bonus granted to the companions of the ranger using his
+hunter's bond ability.
+
+### Shaman {#shaman}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Add 1/2 to the shaman's effective class level for the purpose of determining her spirit animal's
+natural armor adjustment, Intelligence, and special abilities.
+
+### Slayer {#slayer}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Increase the studied target bonus on Perception and Survival checks by 1/4. When the slayer gains
+the stalker class feature, the slayer also gains this increase to the studied target bonus on
+Stealth checks.
+
+### Witch {#witch}
+
+**Sources:** Pathfinder \#101: The Kintargo Contract pg 73\
+Add one spell from the witch spell list to the witch's familiar. This spell must be at least 1 level
+below the highest spell level the witch can cast. If the witch ever replaces this familiar, the new
+familiar knows these bonus spells.

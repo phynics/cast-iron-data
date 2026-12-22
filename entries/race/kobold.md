@@ -82,6 +82,11 @@ otherwise stated, the bonus applies each time you select the favored class rewar
 
 Add +1/2 to the number of bombs per day the alchemist can create.
 
+### Barbarian {#barbarian}
+
+**Sources:** Kobolds of Golarion pg 15\
+While you are raging, your racial natural attacks deal +1/4 point of damage.
+
 ### Bard {#bard}
 
 Treat the bard's level as +1/2 level higher for the purpose of determining the effect of the
@@ -110,6 +115,11 @@ an opponent that is denied its Dexterity bonus to AC.
 
 Add +1/4 to the dodge bonus to AC granted by the nimble class feature (maximum +4).
 
+### Inquisitor {#inquisitor}
+
+**Sources:** Kobolds of Golarion pg 15\
+Add 1/2 to Survival checks made to track creatures in total darkness.
+
 ### Magus {#magus}
 
 Add a +1/2 bonus on concentration checks made to cast defensively.
@@ -121,6 +131,11 @@ Add +1/3 to the monk's AC bonus class ability.
 ### Oracle {#oracle}
 
 Add +1/4 to the armor or natural armor bonus granted by oracle spells she casts on herself.
+
+### Paladin {#paladin}
+
+**Sources:** Kobolds of Golarion pg 15\
+Add 1/4 to the deflection bonus granted by your smite evil ability.
 
 ### Ranger {#ranger}
 
@@ -143,3 +158,9 @@ Add +1/4 to the summoner's shield ally bonus (maximum +2).
 ### Witch {#witch}
 
 Add +5 feet to the distance at which her familiar grants the Alertness feat (maximum +20 feet).
+
+### Wizard {#wizard}
+
+**Sources:** Kobolds of Golarion pg 15\
+Add 1/2 to your familiar's Will saves against enchantment effects, or increase the hit points of
+your bonded item by 1.

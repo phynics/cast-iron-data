@@ -3,7 +3,7 @@ id = "ref/race/tengu"
 kind = "race"
 title = "Tengu"
 aon = "RacesDisplay.aspx?ItemName=Tengu"
-source_ids = ["inner-sea-races", "dragon-empires-primer", "dragon-empires-gazetteer", "advanced-race-guide", "bestiary"]
+source_ids = ["inner-sea-races", "dragon-empires-primer", "dragon-empires-gazetteer", "advanced-race-guide", "bestiary", "blood-of-the-beast"]
 race_group = "featured_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tengu", path = "json/races4.json" },
@@ -23,6 +23,9 @@ page = "162"
 [[sources]]
 publication = "bestiary"
 page = "263"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "24"
 
 [fields]
 kind = "none"
@@ -82,9 +85,48 @@ otherwise stated, the bonus applies each time you select the class reward.
 
 Add +1/3 to the bonus from the superstitious rage power.
 
+### Bard {#bard}
+
+**Sources:** Blood of the Beast pg 24\
+Gain a +1/3 bonus on Perform checks attempted as part of countersong and distraction bardic
+performances.
+
+### Brawler {#brawler}
+
+**Sources:** Blood of the Beast pg 24\
+Gain a +1/2 insight bonus on attack rolls made with the beak as a secondary natural attack (to a
+maximum of +3); the brawler must have a beak natural attack to select this option.
+
+### Cleric {#cleric}
+
+**Sources:** Blood of the Beast pg 24\
+Gain a +1/2 bonus on Diplomacy checks to gather information and on Knowledge (local and religion)
+checks to know local religious practices and superstitions.
+
 ### Fighter {#fighter}
 
 Add +1 to the fighter's CMD when resisting a grapple or trip attempt.
+
+### Hunter {#hunter}
+
+**Sources:** Blood of the Beast pg 24\
+Add 1 skill rank to the hunter's animal companion. If the hunter ever replaces her animal companion,
+the new companion gains these bonus skill ranks.
+
+### Kineticist {#kineticist}
+
+**Sources:** Blood of the Beast pg 24\
+Gain 1/6 of an Extra Wild Talent feat.
+
+### Medium {#medium}
+
+**Sources:** Blood of the Beast pg 24\
+Add 1/4 to the bonus on checks when the medium uses the spirit surge ability.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Blood of the Beast pg 24\
+Add 1/4 to the AC bonus provided by the meek facade mesmerist trick.
 
 ### Monk {#monk}
 
@@ -101,11 +143,28 @@ Choose a weapon from those listed under the tengu's swordtrained ability. Add a 
 critical hit confirmation rolls with that weapon (maximum bonus +4). This bonus does not stack with
 Critical Focus.
 
+### Slayer {#slayer}
+
+**Sources:** Blood of the Beast pg 24\
+Gain a +1/4 bonus on Disguise, Knowledge (local), and Perception checks.
+
 ### Sorcerer {#sorcerer}
 
 Select one bloodline power at 1st level that is normally usable a number of times per day equal to
 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that
 bloodline power.
+
+### Spiritualist {#spiritualist}
+
+**Sources:** Blood of the Beast pg 24\
+The spiritualist's phantom gains 1/6 of a bonus feat. The phantom must meet all prerequisites of the
+selected feat.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Blood of the Beast pg 24\
+Add 1/2 to the swashbuckler's Acrobatics, Climb, Escape Artist, Fly, Ride, and Swim checks when
+using the derring-do deed.
 
 ### Witch {#witch}
 

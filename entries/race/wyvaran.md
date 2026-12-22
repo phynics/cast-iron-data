@@ -3,7 +3,7 @@ id = "ref/race/wyvaran"
 kind = "race"
 title = "Wyvaran"
 aon = "RacesDisplay.aspx?ItemName=Wyvaran"
-source_ids = ["inner-sea-races", "bestiary-4"]
+source_ids = ["inner-sea-races", "bestiary-4", "legacy-of-dragons"]
 race_group = "other_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wyvaran", path = "json/races4.json" },
@@ -14,6 +14,9 @@ page = "253"
 [[sources]]
 publication = "bestiary-4"
 page = "281"
+[[sources]]
+publication = "legacy-of-dragons"
+page = "18"
 
 [fields]
 kind = "none"
@@ -59,3 +62,40 @@ modifier.
 scores can choose from the following bonus languages: Dwarven, Elven, Gnome, Goblin, and Orc.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all wyvarans who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Legacy of Dragons pg 18\
+Add 1 to the bloodrager's total rounds of bloodrage each day.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Legacy of Dragons pg 18\
+Add 1/4 to the mesmerist's level for the purpose of determining the effect of mesmerist tricks.
+
+### Oracle {#oracle}
+
+**Sources:** Legacy of Dragons pg 18\
+Add 1/4 to the oracle's level for the purpose of determining the effects of an oracle curse.
+
+### Paladin {#paladin}
+
+**Sources:** Legacy of Dragons pg 18\
+Add 1/2 to the paladin's level when determining the effect of smite evil against evil-aligned
+dragons.
+
+### Rogue {#rogue}
+
+**Sources:** Legacy of Dragons pg 18\
+Add a +1/2 bonus to Stealth and Sleight of Hand checks to steal or hide objects.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Legacy of Dragons pg 18\
+Add a +1/2 bonus to the damage of spells or spell-like abilities that deal damage of the same energy
+type as the sorcerer's draconic bloodline breath weapon.

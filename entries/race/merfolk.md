@@ -87,3 +87,60 @@ speed is 50 feet. They are amphibious, but prefer not to spend long periods out 
 can choose from the following bonus languages: Aboleth, Aklo, Draconic, Elven, Sahuagin, and Sylvan.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all merfolk who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Bard {#bard}
+
+**Sources:** Blood of the Sea pg 13\
+The bard learns 1/6 of a new bardic masterpiece. (The bard selects the masterpiece once he has made
+this selection six times and must meet its prerequisites when it is selected.)
+
+### Druid {#druid}
+
+**Sources:** Advanced Race Guide pg 194\
+Add +1 hit point to the druid's animal companion. If the merfolk ever replaces her animal companion,
+the new animal companion gains these bonus hit points.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Blood of the Sea pg 13\
+The mesmerist learns 1/4 of a new trick.
+
+### Monk {#monk}
+
+**Sources:** Blood of the Sea pg 13\
+Add a +1/4 bonus on combat maneuver checks to grapple or trip.
+
+### Oracle {#oracle}
+
+**Sources:** Blood of the Sea pg 13\
+Add one spell known from the oracle spell list. This spell must be at least 1 level below the
+highest level spell the oracle can cast.
+
+### Ranger {#ranger}
+
+**Sources:** Advanced Race Guide pg 194\
+Add +1 hit point to the ranger's animal companion. If the ranger ever replaces his animal companion,
+the new animal companion gains these bonus hit points.
+
+### Skald {#skald}
+
+**Sources:** Blood of the Sea pg 13\
+Add one spell from the skald's spell list to the skald's known spells. This spell must be at least 1
+spell level below the highest level of spell the skald can cast.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Advanced Race Guide pg 194\
+Add +1/2 to the sorcerer's caster level when determining the range of any spells with the water
+descriptor.
+
+### Witch {#witch}
+
+**Sources:** Blood of the Sea pg 13\
+Add 1 to the witch's caster level for one of her patron spells (to a maximum of +3 caster level to
+any one spell).

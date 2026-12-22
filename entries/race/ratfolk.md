@@ -3,7 +3,7 @@ id = "ref/race/ratfolk"
 kind = "race"
 title = "Ratfolk"
 aon = "RacesDisplay.aspx?ItemName=Ratfolk"
-source_ids = ["inner-sea-races", "advanced-race-guide", "bestiary-3"]
+source_ids = ["inner-sea-races", "advanced-race-guide", "bestiary-3", "blood-of-the-beast"]
 race_group = "featured_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ratfolk", path = "json/races3.json" },
@@ -17,6 +17,9 @@ page = "150"
 [[sources]]
 publication = "bestiary-3"
 page = "231"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "20"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -112,3 +115,116 @@ from the following bonus languages: Aklo, Draconic, Dwarven, Gnoll, Gnome, Gobli
 and Undercommon.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all ratfolk who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Advanced Race Guide pg 151\
+The alchemist gains +1/6 of a new discovery.
+
+### Arcanist {#arcanist}
+
+**Sources:** Blood of the Beast pg 20\
+Add 1/3 to the number of times per day the arcanist can use the consume magic items exploit.
+
+### Barbarian {#barbarian}
+
+**Sources:** Advanced Race Guide pg 151\
+When raging, add +1/4 to the barbarian's swarming trait's flanking bonus on attack rolls.
+
+### Bard {#bard}
+
+**Sources:** Blood of the Beast pg 20\
+Increase the bonus provided by the bard's inspire competence performance by 1/6, and add 1/6 to the
+number of allies the bard can affect with his inspire greatness performance.
+
+### Druid {#druid}
+
+**Sources:** Advanced Race Guide pg 151\
+Add a +1 bonus on wild empathy checks made to influence animals and magical beasts that live
+underground.
+
+### Fighter {#fighter}
+
+**Sources:** Advanced Race Guide pg 151\
+Add +1 to the fighter's CMD when resisting a bull rush or grapple attempt.
+
+### Gunslinger {#gunslinger}
+
+**Sources:** Advanced Race Guide pg 151\
+Add a +1/2 bonus on initiative checks when the gunslinger has at least 1 grit point.
+
+### Hunter {#hunter}
+
+**Sources:** Blood of the Beast pg 20\
+Add 1 skill rank to the hunter's badger, dire rat, or riding rat (Pathfinder RPG Monster Codex 177)
+animal companion.
+
+### Inquisitor {#inquisitor}
+
+**Sources:** Blood of the Beast pg 20\
+Add 1/2 to Sense Motive checks and Knowledge (dungeoneering) checks to identify creatures.
+
+### Investigator {#investigator}
+
+**Sources:** Blood of the Beast pg 20\
+Add 1 to the bonus provided to a single skill (maximum +2) by inspiration. This skill must be one to
+which the investigator can already apply inspiration. The investigator can select a different skill
+at each level.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Blood of the Beast pg 20\
+Gain a +1 bonus on concentration checks to maintain the mesmerist's hypnotic stare.
+
+### Monk {#monk}
+
+**Sources:** Advanced Race Guide pg 151\
+Add +1 feet to the speed the monk can move while making a Stealth check without taking a penalty.
+This has no effect unless the monk has selected this reward five times (or another increment of
+five). This does not allow the monk to use Stealth while running or charging.
+
+### Occultist {#occultist}
+
+**Sources:** Blood of the Beast pg 20\
+Gain 1/6 of a new focus power.
+
+### Psychic {#psychic}
+
+**Sources:** Blood of the Beast pg 20\
+Gain 1/6 of a new phrenic amplification.
+
+### Ranger {#ranger}
+
+**Sources:** Advanced Race Guide pg 151\
+Add +1 to an animal companion's CMD when adjacent to the ranger. If the ranger ever replaces his
+animal companion, the new animal companion gains this bonus.
+
+### Rogue {#rogue}
+
+**Sources:** Advanced Race Guide pg 151\
+Add a +1/2 bonus on Escape Artist checks.
+
+### Spiritualist {#spiritualist}
+
+**Sources:** Blood of the Beast pg 20\
+Add 1/2 hit point and 1/2 skill point to the spiritualist's phantom.
+
+### Summoner {#summoner}
+
+**Sources:** Advanced Race Guide pg 151\
+Add a +1 bonus on saving throws against poison made by the summoner's eidolon.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Blood of the Beast pg 20\
+Add 1/4 to the AC bonus provided by cover or improved cover.
+
+### Witch {#witch}
+
+**Sources:** Advanced Race Guide pg 151\
+Add +5 feet to the range of one hex with a range other than "touch."

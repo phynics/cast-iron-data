@@ -3,7 +3,7 @@ id = "ref/race/catfolk"
 kind = "race"
 title = "Catfolk"
 aon = "RacesDisplay.aspx?ItemName=Catfolk"
-source_ids = ["inner-sea-races", "bestiary-3", "advanced-race-guide"]
+source_ids = ["inner-sea-races", "bestiary-3", "advanced-race-guide", "blood-of-the-beast"]
 race_group = "featured_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "catfolk", path = "json/races.json" },
@@ -17,6 +17,9 @@ page = "47"
 [[sources]]
 publication = "advanced-race-guide"
 page = "90"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "4"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -122,3 +125,101 @@ can choose from the following bonus languages: Elven, Gnoll, Gnome, Goblin, Half
 Sylvan.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all catfolk who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Blood of the Beast pg 4\
+Gain 1/6 of a bonus discovery.
+
+### Bard {#bard}
+
+**Sources:** Advanced Race Guide pg 92\
+Add +1/2 to the bard's bardic knowledge bonus.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1 foot to the bloodrager's base speed. In combat, this has an effect only for every five
+increases in base speed. This bonus stacks with the bloodrager's fast movement class feature, and
+applies under the same conditions as that feature.
+
+### Cavalier {#cavalier}
+
+**Sources:** Advanced Race Guide pg 92\
+Add +1/4 to the cavalier's banner bonus.
+
+### Druid {#druid}
+
+**Sources:** Advanced Race Guide pg 92\
+Add +1 hit points to the druid's animal companion. If the druid ever replaces her animal companion,
+the new animal companion gains these bonus hit points.
+
+### Hunter {#hunter}
+
+**Sources:** Blood of the Beast pg 4\
+Gain 1/6 of a bonus teamwork feat.
+
+### Inquisitor {#inquisitor}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1/2 to the inquisitor's track bonus.
+
+### Investigator {#investigator}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1 to the bonus provided to a single skill (maximum +2) by inspiration. This skill must be one
+the investigator can already apply inspiration to. The investigator can select a different skill
+each level.
+
+### Medium {#medium}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1/3 to the result of any spirit surge die that the medium rolls.
+
+### Monk {#monk}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1/2 to the monk's damage rolls with claw attacks and claw blades. A monk who selects this bonus
+at 1st level also treats claw blades as a monk weapon. If he is an unchained monk, he can use his
+style strikes with unarmed strike or claw blade attacks.
+
+### Oracle {#oracle}
+
+**Sources:** Advanced Race Guide pg 92\
+Add one spell known from the oracle spell list. This spell must be at least one level below the
+highest spell level the oracle can cast.
+
+### Ranger {#ranger}
+
+**Sources:** Advanced Race Guide pg 92\
+Choose a weapon from the following list: claws, kukri, longbow, longsword, short spear, or shortbow.
+Add +1/2 on critical hit confirmation rolls made while using that weapon (maximum bonus of +4). This
+bonus does not stack with Critical Focus.
+
+### Rogue {#rogue}
+
+**Sources:** Advanced Race Guide pg 92\
+Add a +1/2 bonus on Bluff checks to feint and Sleight of Hands checks to pickpocket.
+
+### Shaman {#shaman}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1/6 to the shaman's class level for the purpose of determining the effects of one hex.
+
+### Slayer {#slayer}
+
+**Sources:** Blood of the Beast pg 4\
+Add 1/3 to the result of any sneak attack damage that the slayer deals after all sneak attack damage
+dice have been totaled.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Advanced Race Guide pg 92\
+Select one bloodline power at 1st level that is normally usable a number of times equal to 3 + the
+sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that bloodline
+power.

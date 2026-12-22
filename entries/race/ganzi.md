@@ -193,3 +193,58 @@ Protean. Ganzis with high Intelligence scores can choose from the following bonu
 Abyssal, Aklo, Aquan, Auran, Celestial, Ignan, Protean, Sylvan, and or Terran.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all ganzis who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Arcanist {#arcanist}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Add 1/2 to the arcanist's effective caster level when casting spells with the chaotic descriptor.
+
+### Bard {#bard}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Add 1/2 to the bard's bardic knowledge bonus.
+
+### Druid {#druid}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+The druid gains a +1 bonus on Knowledge (nature) or Knowledge (planes) checks related to extraplanar
+flora and fauna.
+
+### Hunter {#hunter}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+The hunter's animal companion is specially trained for extraplanar expeditions and gains a +1 bonus
+on Stealth and Acrobatics checks while on a plane other than the Material Plane.
+
+### Investigator {#investigator}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Increase the total number of points in the investigator's inspiration pool by 1/3.
+
+### Oracle {#oracle}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Add one spell known of the enchantment school from the cleric or wizard spell list. This spell must
+be at least 1 level below the highest spell level the oracle can cast.
+
+### Rogue {#rogue}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Add a +1/2 bonus on Stealth checks while on a plane other than the Material Plane.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Choose a bloodline power from the abyssal or protean bloodlines that the sorcerer can use. The
+sorcerer treats her class level as though it were 1/2 higher (to a maximum of +4) when determining
+the effects of that power.
+
+### Wizard {#wizard}
+
+**Sources:** Plane-Hopper's Handbook pg 19\
+Add 1/3 to the wizard's effective caster level when casting a spell with the chaotic descriptor.

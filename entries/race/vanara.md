@@ -3,7 +3,7 @@ id = "ref/race/vanara"
 kind = "race"
 title = "Vanara"
 aon = "RacesDisplay.aspx?ItemName=Vanara"
-source_ids = ["inner-sea-races", "bestiary-3", "advanced-race-guide"]
+source_ids = ["inner-sea-races", "bestiary-3", "advanced-race-guide", "blood-of-the-beast"]
 race_group = "uncommon_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vanara", path = "json/races4.json" },
@@ -17,6 +17,9 @@ page = "280"
 [[sources]]
 publication = "advanced-race-guide"
 page = "206"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "28"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -68,6 +71,27 @@ otherwise stated, the bonus applies each time you select the favored class rewar
 
 Add +1/2 to the alchemist's bomb damage.
 
+### Arcanist {#arcanist}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1/4 to the arcanist's effective class level when determining the effects of any two arcanist
+exploits that the arcanist has.
+
+### Bard {#bard}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1/2 to the bard's bardic Knowledge bonus.
+
+### Brawler {#brawler}
+
+**Sources:** Blood of the Beast pg 28\
+Gain 1/5 of a new Fleet feat.
+
+### Cavalier {#cavalier}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1/2 to the cavalier's level when determining the duration of the tactician ability.
+
 ### Druid {#druid}
 
 Add a +1/2 bonus on wild empathy checks and a +1/2 bonus on Handle Animal skill checks.
@@ -76,9 +100,32 @@ Add a +1/2 bonus on wild empathy checks and a +1/2 bonus on Handle Animal skill 
 
 Add +1 to the fighter's CMD when resisting a reposition or trip attempt.
 
+### Hunter {#hunter}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1 minute to the number of minutes per day that the hunter can use animal focus.
+
+### Kineticist {#kineticist}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1/3 to the total number of points of burn that the kineticist can accept before she can't choose
+to accept additional points of burn.
+
 ### Monk {#monk}
 
 Add a +1 bonus on Acrobatics checks made to jump.
+
+### Occultist {#occultist}
+
+**Sources:** Blood of the Beast pg 28\
+Gain 1/6 of a new focus power.
+
+### Psychic {#psychic}
+
+**Sources:** Blood of the Beast pg 28\
+When casting psychic divination spells, the psychic adds 1/2 to the effective caster level of the
+spell, but only to determine the spell's range and its d% chance to provide correct or meaningful
+information (such as with _[augury](ref/spell/augury)_ or _[divination](ref/spell/divination)_).
 
 ### Ranger {#ranger}
 
@@ -87,3 +134,26 @@ Add +1/4 dodge bonus to Armor Class against the ranger's favored enemies.
 ### Rogue {#rogue}
 
 The rogue gains 1/6 of a new rogue talent.
+
+### Shaman {#shaman}
+
+**Sources:** Blood of the Beast pg 28\
+Add one spell from the cleric spell list that isn't on the shaman spell list to the list of spells
+the shaman knows. This spell must be at least 1 level below the highest level the shaman can cast.
+
+### Summoner {#summoner}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1/4 to the eidolon's evolution pool.
+
+### Witch {#witch}
+
+**Sources:** Blood of the Beast pg 28\
+Add 1/4 to the witch's caster level when determining the effects of spells granted to her by her
+patron (to a maximum of +2).
+
+### Wizard {#wizard}
+
+**Sources:** Blood of the Beast pg 28\
+Gain 1/6 of a bonus feat. This feat must be an item creation feat, a metamagic feat, or Spell
+Mastery.

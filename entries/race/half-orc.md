@@ -3,7 +3,7 @@ id = "ref/race/half-orc"
 kind = "race"
 title = "Half-Orc"
 aon = "RacesDisplay.aspx?ItemName=Half-Orc"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "half_orc", path = "json/races2.json" },
@@ -17,20 +17,21 @@ page = "237"
 [[sources]]
 publication = "advanced-race-guide"
 page = "50"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
 page = "71"
-[[expanded_in]]
+[[sources]]
 publication = "occult-adventures"
 page = "85"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "40"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -173,6 +174,15 @@ otherwise stated, the bonus applies each time you select the class reward.
 
 Add +1/2 to the alchemist's bomb damage.
 
+**Sources:** Horror Adventures pg 40\
+Gain a +1/2 bonus on Strength checks to break objects and on sunder combat maneuver checks when
+under the effects of a mutagen that increases the alchemist's Strength or Constitution score.
+
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain a +1 bonus on concentration checks made due to taking damage while casting arcanist spells.
+
 ### Barbarian {#barbarian}
 
 Add +1 to the barbarian's total number of rage rounds per day.
@@ -180,6 +190,20 @@ Add +1 to the barbarian's total number of rage rounds per day.
 ### Bard {#bard}
 
 Add +1 to the bard's total number of bardic performance rounds per day.
+
+**Sources:** Horror Adventures pg 40\
+Gain a +1/2 bonus on Bluff checks to pass secret messages, Sense Motive checks to discern secret
+messages, and Linguistic checks to decipher unusual handwriting.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 71\
+Increase the bloodrager's total number of bloodrage rounds per day by 1.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 71\
+Add 1/4 to the brawler's effective level to determine her unarmed strike damage.
 
 ### Cavalier {#cavalier}
 
@@ -200,22 +224,58 @@ Add +1/3 to the druid's natural armor bonus when using wild shape.
 
 Add a +2 bonus on rolls to stabilize when dying.
 
+**Sources:** Horror Adventures pg 40\
+The fighter gains 1/2 point of DR/— against nonlethal damage (maximum DR 10/—).
+
 ### Gunslinger {#gunslinger}
 
 Add a +1/3 bonus on attack rolls when using the pistol whip deed.
+
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 71\
+Add 1 hit point to the hunter's animal companion. If the hunter replaces his animal companion, the
+new animal companion gains these bonus hit points.
 
 ### Inquisitor {#inquisitor}
 
 Add a +1/2 bonus on Intimidate checks and Knowledge checks to identify creatures.
 
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain a +1/3 bonus on critical hit confirmation rolls made while using studied combat (maximum bonus
+of +5). This bonus does not stack with those gained through Critical Focus and similar effects.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1/3 point of fire damage to fire-element blasts that deal fire damage.
+
 ### Magus {#magus}
 
 Add +1/2 point of fire damage to spells that deal fire damage cast by the magus.
+
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 85\
+When gaining a taboo, the medium can use spirit surge without incurring influence an additional 1/4
+time per day.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 85\
+Increase the mesmerist's bonus damage from painful stare by 1/2 point.
 
 ### Monk {#monk}
 
 Add +1 to the monk's CMD when resisting a grapple and +1/2 to the number of stunning attacks he can
 attempt per day.
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 85\
+Deal an additional 1/2 point of damage with focus powers.
 
 ### Oracle {#oracle}
 
@@ -227,6 +287,12 @@ highest spell level the oracle can cast.
 Add +1/3 on critical hit confirmation rolls made while using smite evil (maximum bonus of +5). This
 bonus does not stack with Critical Focus.
 
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 85\
+Gain a +1 bonus on concentration checks required because of taking damage while casting spells from
+the psychic class.
+
 ### Ranger {#ranger}
 
 Add +1 hit point to the ranger's animal companion. If the ranger ever replaces his animal companion,
@@ -237,13 +303,59 @@ the new animal companion gains these bonus hit points.
 Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5).
 This bonus does not stack with Critical Focus.
 
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 71\
+Add one spell from the cleric spell list that isn't on the shaman spell list to the list of spells
+the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can
+cast.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Add a +1/3 bonus on critical hit confirmation rolls when using shifter claws (maximum bonus of +5).
+This bonus does not stack with Critical Focus.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 71\
+Increase the skald's total number of raging song rounds per day by 1.
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain a +1/3 bonus on critical hit confirmation rolls made while using sneak attack (maximum bonus of
++5). This bonus doesn't stack with those gained through Critical Focus and similar effects.
+
 ### Sorcerer {#sorcerer}
 
 Add +1/2 point of fire damage to spells that deal fire damage cast by the sorcerer.
 
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1 hit point to the spiritualist's phantom.
+
 ### Summoner {#summoner}
 
 Add +1 hit point to the summoner's eidolon.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain a +1/3 bonus on all critical hit confirmation rolls made while using the precise strike deed
+(maximum bonus of +5). This bonus doesn't stack with those gained through Critical Focus and similar
+effects.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Add 1/2 to the DC increase from unshakable.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 71\
+Gain a +2 bonus on rolls to stabilize when dying.
 
 ### Witch {#witch}
 

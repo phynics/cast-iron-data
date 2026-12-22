@@ -71,3 +71,27 @@ Intelligence scores can choose from the following bonus languages: Aklo, Common,
 Elven, Giant, Goblin, Orc, and Terran.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all svirfneblin who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Advanced Race Guide pg 204\
+Add one extract formula from the alchemist's list to the alchemist's formula book. This formula must
+be at least one level below the highest formula level the alchemist can create.
+
+### Oracle {#oracle}
+
+**Sources:** Advanced Race Guide pg 204\
+Add one spell known from the oracle spell list. This spell must be at least one level below the
+highest spell level the oracle can cast.
+
+### Ranger {#ranger}
+
+**Sources:** Advanced Race Guide pg 204\
+Add DR 1/magic to the ranger's animal companion. Each additional time the ranger selects this
+benefit, the DR/magic increases +1/2 (maximum DR 10/magic). If the ranger ever replaces his animal
+companion, the new companion gains this DR.

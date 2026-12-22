@@ -3,7 +3,7 @@ id = "ref/race/wyrwood"
 kind = "race"
 title = "Wyrwood"
 aon = "RacesDisplay.aspx?ItemName=Wyrwood"
-source_ids = ["inner-sea-races", "bestiary-4"]
+source_ids = ["inner-sea-races", "bestiary-4", "heroes-of-golarion"]
 race_group = "other_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wyrwood", path = "json/races4.json" },
@@ -14,6 +14,9 @@ page = "253"
 [[sources]]
 publication = "bestiary-4"
 page = "280"
+[[sources]]
+publication = "heroes-of-golarion"
+page = "6"
 
 [fields]
 kind = "none"
@@ -61,3 +64,61 @@ bonus on Stealth checks.
 choose from the following bonus languages: Draconic, Dwarven, Elven, Gnome, Goblin, and Orc.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all wyrwoods who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Heroes of Golarion pg 6\
+Reduce the mental ability score penalty of the alchemist's mutagens by 1/5 (minimum 0).
+
+### Arcanist {#arcanist}
+
+**Sources:** Heroes of Golarion pg 6\
+Add 1/4 to the arcanist's level for the spell resistance exploit.
+
+### Cleric {#cleric}
+
+**Sources:** Heroes of Golarion pg 6\
+Add 1/4 to the cleric's caster level when casting spells or using abilities from the Law domain or
+one of its subdomains, or when casting spells with the lawful descriptor.
+
+### Magus {#magus}
+
+**Sources:** Heroes of Golarion pg 6\
+Add 2 rounds to the duration of the magus' arcane pool enhancements.
+
+### Oracle {#oracle}
+
+**Sources:** Heroes of Golarion pg 6\
+Add one spell known from the wizard's evocation school spell list. This spell must be at least 1
+level below the highest-level spell the oracle can cast. That spell is treated as 1 level higher
+unless it is also on the oracle spell list.
+
+### Paladin {#paladin}
+
+**Sources:** Heroes of Golarion pg 6\
+The paladin gains 1/4 of a bonus spell per day of the highest-level spell that the paladin can cast.
+
+### Psychic {#psychic}
+
+**Sources:** Heroes of Golarion pg 6\
+The psychic gains 1/6 of a phrenic amplification.
+
+### Rogue {#rogue}
+
+**Sources:** Heroes of Golarion pg 6\
+The rogue gains 1/6 of a rogue talent.
+
+### Slayer {#slayer}
+
+**Sources:** Heroes of Golarion pg 6\
+The slayer gains 1/6 of a slayer talent.
+
+### Wizard {#wizard}
+
+**Sources:** Heroes of Golarion pg 6\
+The wizard gains 1/6 of a bonus item creation, metamagic, or spell mastery feat.

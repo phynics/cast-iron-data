@@ -3,7 +3,7 @@ id = "ref/race/kitsune"
 kind = "race"
 title = "Kitsune"
 aon = "RacesDisplay.aspx?ItemName=Kitsune"
-source_ids = ["inner-sea-races", "bestiary-4", "advanced-race-guide", "dragon-empires-gazetteer", "dragon-empires-primer"]
+source_ids = ["inner-sea-races", "bestiary-4", "advanced-race-guide", "dragon-empires-gazetteer", "dragon-empires-primer", "blood-of-the-beast"]
 race_group = "uncommon_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kitsune", path = "json/races2.json" },
@@ -23,6 +23,9 @@ page = "11"
 [[sources]]
 publication = "dragon-empires-primer"
 page = "4"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "12"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -74,3 +77,85 @@ can choose from the following bonus languages: any human language, Aklo, Celesti
 and Tengu.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all kitsune who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### All {#all}
+
+**Sources:** Blood of the Beast pg 12\
+Gain 1/6 of a new Magical Tail feat. Any kitsune character can choose this bonus upon gaining a
+level in her favored class.
+
+### Arcanist {#arcanist}
+
+**Sources:** Blood of the Beast pg 12\
+When casting arcanist enchantment spells, add 1/3 to the effective caster level, but only for the
+purpose of determining duration.
+
+### Bard {#bard}
+
+**Sources:** Advanced Race Guide pg 192\
+Add a +1/2 bonus on Bluff checks to lie and a +1/2 bonus on Diplomacy checks to gather information.
+
+### Brawler {#brawler}
+
+**Sources:** Blood of the Beast pg 12\
+Increase the number of times per day the brawler can use martial flexibility by 1/4.
+
+### Cavalier {#cavalier}
+
+**Sources:** Blood of the Beast pg 12\
+Add 1/4 to the cavalier's banner bonus.
+
+### Druid {#druid}
+
+**Sources:** Advanced Race Guide pg 192\
+Add a +1/2 bonus on Diplomacy and Intimidate checks to change a creature's attitude.
+
+### Fighter {#fighter}
+
+**Sources:** Blood of the Beast pg 12\
+Add 1/3 to damage rolls the fighter makes with weapon attacks against an opponent that he is
+flanking or that is denied its Dexterity bonus to AC.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Blood of the Beast pg 12\
+Increase the number of mesmerist tricks the mesmerist can use per day by 1/3.
+
+### Oracle {#oracle}
+
+**Sources:** Advanced Race Guide pg 192\
+Reduce the penalty for not being proficient for one weapon by 1. When the nonproficiency penalty for
+a weapon becomes 0 because of this ability, the oracle is treated as having the appropriate Martial
+or Exotic Weapon Proficiency feat for that weapon.
+
+### Rogue {#rogue}
+
+**Sources:** Advanced Race Guide pg 192\
+The rogue gains 1/6 of a new rogue talent.
+
+### Shaman {#shaman}
+
+**Sources:** Blood of the Beast pg 12\
+Add one enchantment spell from the sorcerer/wizard spell list that isn't on the shaman spell list to
+the list of spells the shaman knows. This spell must be at least 1 level below the highest spell
+level the shaman can cast.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Advanced Race Guide pg 192\
+Add +1/4 to the DC of enchantment spells.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Blood of the Beast pg 12\
+Increase the total number of points in the swashbuckler's panache pool by 1/4.
+
+### Vigilante {#vigilante}
+
+**Sources:** Blood of the Beast pg 12\
+Add 1/2 to the Disguise bonus provided by seamless guise.
