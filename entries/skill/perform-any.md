@@ -72,7 +72,7 @@ unimpressed in the past is likely to be prejudiced against future performances. 
 ### Special
 
 A bard must have ranks in specific Perform categories to use some of his Bardic Performance
-abilities.
+abilities. Consult the Bardic Performance section of the bard class description for more details.
 
 ### Unchained Rogue Skill Unlocks
 

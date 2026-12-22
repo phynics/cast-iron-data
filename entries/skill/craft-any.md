@@ -70,7 +70,7 @@ on the check.
 To determine how much time and money it takes to make an item, follow these steps.
 
 1. Find the item's price in silver pieces (1 gp = 10 sp).
-1. Find the item's DC from the table below.
+1. Find the item's DC from Table 4-4.
 1. Pay 1/3 of the item's price for the raw material cost.
 1. Make an appropriate Craft check representing one week's worth of work. If the check succeeds,
   multiply your check result by the DC. If the result × the DC equals the price of the item in sp,
@@ -108,7 +108,7 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 
 ### Table 4-4: Craft Skills
 
-|Item Craft|Skill|Craft DC|
+|Item|Craft Skill|Craft DC|
 | --- | --- | --- |
 |Acid|Alchemy|15|
 |Alchemist's fire, smokestick, or tindertwig|Alchemy|20|
@@ -118,7 +118,7 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 |Longbow, shortbow, or arrows|Bows|12|
 |Composite longbow or composite shortbow|Bows|15|
 |Composite longbow or composite shortbow with high strength rating|Bows|15 + (2 × rating)|
-|Mechanical trap|Traps|Varies|
+|Mechanical trap|Traps|Varies\*|
 |Crossbow, or bolts|Weapons|15|
 |Simple melee or thrown weapon|Weapons|12|
 |Martial melee or thrown weapon|Weapons|15|
@@ -136,11 +136,11 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 |Ranged siege engine, heavy|Siege Engine|20|
 |Ranged siege engine, medium|Siege Engine|25|
 
-[Traps](ref/rule/traps) have their own rules for construction.
+\* [Traps](ref/rule/traps) have their own rules for construction (see Traps).
 
 ### Action
 
-Does not apply. Craft checks are made by the day or week.
+Does not apply. Craft checks are made by the day or week (see above).
 
 ### Try Again
 

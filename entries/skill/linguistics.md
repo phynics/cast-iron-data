@@ -31,6 +31,10 @@ Optional Unchained Skill: No
 Optional Background Skill: Yes
 :::
 
+_You are skilled at working with language, in both its spoken and written forms. You can speak
+multiple languages, and can decipher nearly any tongue given enough time. Your skill in writing
+allows you to create and detect forgeries as well._
+
 ### Check
 
 You can decipher writing in an unfamiliar language or a message written in an incomplete or archaic
@@ -45,7 +49,7 @@ you can't tell whether the conclusion you draw is true or false.
 
 ### Action
 
-Deciphering a page of ordinary text takes 1 minute (10 consecutive rounds).
+Varies. Deciphering a page of ordinary text takes 1 minute (10 consecutive rounds).
 
 ### Try Again
 
@@ -64,7 +68,7 @@ before, and you gain a +8 bonus on your check. To forge a signature, you need an
 person to copy, and you gain a +4 bonus on the check. To forge a longer document written in the hand
 of some particular person, a large sample of that person's handwriting is needed.
 
-|Condition|Detection Check Modifier|
+|Condition|Linguistics Check Modifier|
 | --- | --- |
 |Type of document unknown to reader|-2|
 |Type of document somewhat known to reader|+0|
@@ -97,8 +101,30 @@ You must be trained to use this skill, but you can also always attempt to detect
 
 #### Learn a Language
 
-Whenever you put a rank into this skill, you learn to speak and read a new language. Known languages
-are listed.
+Whenever you put a rank into this skill, you learn to speak and read a new language. Common
+languages (and their typical speakers) include the following.
+
+- Abyssal (demons and other chaotic evil outsiders)
+- Aklo (derros, inhuman or otherworldly monsters, evil fey)
+- Aquan (aquatic creatures, water-based creatures)
+- Auran (flying creatures, air-based creatures)
+- Celestial (angels and other good outsiders)
+- Common (humans and the core races from Races)
+- Draconic (dragons, reptilian humanoids)
+- Druidic (druids only)
+- Dwarven (dwarves)
+- Elven (elves, half-elves)
+- Giant (cyclopses, ettins, giants, ogres, trolls)
+- Gnome (gnomes)
+- Goblin (bugbears, goblins, hobgoblins)
+- Gnoll (gnolls)
+- Halfling (halflings)
+- Ignan (fire-based creatures)
+- Infernal (devils and other lawful evil outsiders)
+- Orc (orcs, half-orcs)
+- Sylvan (centaurs, fey creatures, plant creatures, unicorns)
+- Terran (earth-based creatures)
+- Undercommon (drow, duergar, morlocks, svirfneblin)
 
 ### Occult Skill Unlocks
 
