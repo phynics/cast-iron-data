@@ -116,3 +116,43 @@ print = "When the spiritualist reaches 12th level, the phantom gains the ability
 id = "ref/emotionalfocus/whimsey"
 anchor = "invoke-laughter"
 print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can cause nearby creatures to fall into fits of uncontrollable laughter. Each creature in a 30-foot-radius [burst](ref/misc/burst) centered on the phantom must succeed at a Will save (DC = 10 + half the phantom's Hit Dice + the phantom's Charisma modifier) or begin laughing uncontrollably, as the spell _[hideous laughter](ref/spell/hideous-laughter)_. The phantom can use this ability in either ectoplasmic or incorporeal form."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "opening"
+print = "[Samurai](ref/class/samurai) of the order of the songbird are artists, scholars, and poets. They treat battle as a beautiful art form; many of these samurai seek pacifistic means of defeating their foes. Even samurai of this order who kill their opponents do so with respect, considering such a fight to be an act of poetic tragedy. These samurai are most common in lands where beauty is treasured, such as Hwanggot, Jinin, and Tianjing."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "edicts"
+print = "The samurai must never destroy art unless doing so is part of an artful act or performance of her own. She must respect the skill of her opponents and never desecrate or purposefully humiliate a foe. If she takes a sapient life, she must create a piece of art, performance, or poem in honor of the fallen creature or creatures in order to memorialize what she has taken from the world."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "challenge"
+print = "An order of the songbird samurai gains a +1 dodge bonus to AC and a +1 sacred bonus on saves against the attacks and abilities of the target of her challenge. This bonus increases by 1 for every 4 class levels the samurai has. The samurai must be wearing light or no armor, not using a shield, and carrying no more than a light load to gain this benefit."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "skills"
+print = "An order of the songbird samurai adds [Knowledge (religion)](ref/skill/knowledge-religion) (Int) and [Perform](ref/skill/perform-any) (Cha) to her list of class skills. The samurai adds half her level to [Craft](ref/skill/craft-any) checks and [Profession](ref/skill/profession-any) (gardener) checks."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "order-abilities"
+print = "A samurai belonging to the order of the songbird gains the following abilities."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "versatile-performance"
+print = "At 2nd level, the order of the songbird samurai gains the benefits of the [bard's](ref/class/bard) versatile performance ability with one Perform skill."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "poetic-inspiration"
+print = "At 8th level, an order of the songbird samurai can speak a few words as a swift action, inspiring allies to great deeds. Allies within 30 feet who can hear the samurai gain a competence bonus equal to her Charisma modifier on attack and weapon damage rolls for 1 round. This ability can be used once per combat."
+
+[[entry]]
+id = "ref/order/order-of-the-songbird"
+anchor = "beautiful-strike"
+print = "At 15th level, once per day when the order of the songbird samurai confirms a critical hit against the target of her challenge, she can declare it a beautiful strike without spending an action. The damage dealt by the attack becomes nonlethal damage, and the target must succeed at a Will save (DC = 10 + half the samurai's class level + her Charisma modifier) or be charmed as per _[charm monster](ref/spell/charm-monster)_ (caster level equals the samurai's class level)."

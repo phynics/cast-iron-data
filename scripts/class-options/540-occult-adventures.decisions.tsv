@@ -65,7 +65,6 @@ ref/discipline/self-perfection	bodily-purge	print	Printed p. 69 left column: pre
 ref/discipline/self-perfection	pure-body	print	Printed p. 69: verified within Self Perfection.
 ref/implement/abjuration	warding-talisman	hold	multi-power: separate reviewed batch
 ref/implement/conjuration	casting-focus	hold	multi-power: separate reviewed batch
-ref/implement/divination	third-eye	hold	multi-power: separate reviewed batch
 ref/implement/enchantment	glorious-presence	hold	multi-power: separate reviewed batch
 ref/implement/evocation	intense-focus	hold	multi-power: separate reviewed batch
 ref/implement/illusion	distortion	hold	multi-power: separate reviewed batch
@@ -302,3 +301,16 @@ ref/spirit/trickster	greater-spirit-power	print	Printed text matches the import.
 ref/spirit/trickster	transfer-magic	print	The number is the same: one point of influence, with no level or duration that changes it.
 ref/spirit/trickster	supreme-spirit-power	print	Printed text matches the import.
 ref/spirit/trickster	legendary-trickster	print	Printed text matches the import.
+ref/implement/divination	opening	print	Printed text matches the import.
+ref/implement/divination	implements	print	Printed text matches the import.
+ref/implement/divination	resonant-power	print	Print's wording and order.
+ref/implement/divination	third-eye	print	Print gives the same levels and points of mental focus as the import (3rd level with 3 points, 5th with 6, 7th with 9, 13th with 12, 19th with 15); the print words are "If the occultist is ... level or higher", and the effects are the same.
+ref/implement/divination	base-focus-power	print	Print's wording and order.
+ref/implement/divination	sudden-insight	print	Print's wording and order.
+ref/implement/divination	focus-powers	print	Print's wording and order.
+ref/implement/divination	danger-sight	print	Print's wording and order.
+ref/implement/divination	future-gaze	print	Print's wording and order.
+ref/implement/divination	mind-eye	print	Print's wording and order.
+ref/implement/divination	object-seer	print	Print's wording and order.
+ref/implement/divination	powerful-connection	print	Printed text matches the import.
+ref/implement/divination	watchful-eye	print	Print places the sentence on the larger square last; the import places it before the Special sentence. The rule is the same: 1 more point gives 5 feet more on the side of the square.

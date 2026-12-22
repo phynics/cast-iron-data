@@ -13,8 +13,13 @@ page = "24"
 [fields]
 kind = "class_option"
 group = "druid-domain"
+features = [
+  { anchor = "subsistence" },
+  { anchor = "wasteland-stride", level = 2 },
+  { anchor = "badlands-spirit", level = 8 },
+]
 trades = [
-  { replaces = "Woodland stride", feature = "woodland-stride" },
+  { replaces = "Woodland stride", feature = "woodland-stride", by = ["wasteland-stride"] },
 ]
 +++
 
@@ -23,47 +28,28 @@ trades = [
 **Granted Powers:** Your spirit knows both the harshness of the drying wind and the raw beauty of
 painted canyons.
 
-**Subsistence (Ex)**
+## Subsistence (Ex) {#subsistence}
 
-**Flavor:** You can survive on very little food or water while helping others survive in harsh
-climates.
+You can survive on very little food or water while helping others survive in harsh climates. When
+determining how long you can withstand starvation and thirst, including checks to avoid nonlethal
+damage, treat your Constitution score as though it were 10 points higher. Additionally, you gain a
+bonus equal to one half your druid level (minimum 1) on [Survival](ref/skill/survival) checks in dry
+hills or desert terrain.
 
-**Passive:** When determining how long you can withstand starvation and thirst, including checks to
-avoid nonlethal damage, treat your Constitution score as though it were 10 points higher.
-Additionally, you gain a bonus equal to one half your druid level (minimum 1) on
-[Survival](ref/skill/survival) checks in dry hills or desert terrain.
+## Wasteland Stride (Ex) {#wasteland-stride}
 
-**Wasteland Stride (Ex)**
+At 2nd level, you may move through light or dense rubble, as well as up or down steep slopes, at
+your normal speed without suffering any impairment. Areas that have been magically manipulated to
+impede motion still affect you, however. This replaces woodland stride.
 
-**Gained:** At 2nd Level
+## Badlands Spirit (Su) {#badlands-spirit}
 
-**Ability:** You may move through light or dense rubble, as well as up or down steep slopes, at your
-normal speed without suffering any impairment. Areas that have been magically manipulated to impede
-motion still affect you, however.
+At 8th level, whenever you use wild shape to take on the form of an earth elemental, you also gain
+the following [spell-like abilities](ref/umr/spell-like-abilities), depending on your druid class
+level: _[geyser](ref/spell/geyser)_ (8th); _[sirocco](ref/spell/sirocco)_ (12th),
+_[scouring winds](ref/spell/scouring-winds)_ (15th). Each
+[spell-like ability](ref/umr/spell-like-abilities) is usable once per day.
 
-**Replaces:** Woodland stride
-
-**Badlands Spirit (Su)**
-
-**Gained:** At 8th Level
-
-**Ability:** Whenever you use _wild shape_ to take on the form of an earth elemental, you also gain
-[geyser](ref/spell/geyser) as a [spell-like ability](ref/umr/spell-like-abilities).
-
-**At 12th level,** you also gain [sirocco](ref/spell/sirocco).
-
-**At 15th level,** you also gain [scouring winds](ref/spell/scouring-winds).
-
-**Special:** Each [spell-like ability](ref/umr/spell-like-abilities) is usable once per day.
-
-**Domain Spells**
-
-1. cloak of shade
-1. feast of ashes
-1. cloak of winds
-1. spike stones
-1. wind blades
-1. find the path
-1. fire storm
-1. earthquake
-1. storm of vengeance
+**Domain Spells:** 1st—_cloak of shade_, 2nd—_feast of ashes_, 3rd—_cloak of winds_, 4th—_spike
+stones_, 5th—_wind blades_, 6th—_find the path_, 7th—_fire storm_, 8th—_earthquake_, 9th—_storm of
+vengeance_.
