@@ -82,3 +82,48 @@ scores can choose from the following bonus languages: Aklo, Draconic, Elven, Gia
 and Halfling.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all locathahs who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Cavalier {#cavalier}
+
+**Sources:** Blood of the Sea pg 11\
+Add 1 hit point to the cavalier's mount. If the cavalier ever replaces his mount, the new mount
+gains these bonus hit points.
+
+### Druid {#druid}
+
+**Sources:** Blood of the Sea pg 11\
+Add 1 skill rank to the druid's animal companion. If the druid ever replaces her animal companion,
+the new animal companion gains these bonus skill ranks.
+
+### Investigator {#investigator}
+
+**Sources:** Blood of the Sea pg 11\
+Add a +1/2 bonus on Bluff checks to feint and a +1/2 bonus on Diplomacy checks to gather
+information.
+
+### Monk {#monk}
+
+**Sources:** Blood of the Sea pg 11\
+Add 1/4 point to the monk's ki pool.
+
+### Ranger {#ranger}
+
+**Sources:** Blood of the Sea pg 11\
+Add 1 skill rank to the ranger's animal companion. If the ranger ever replaces his animal companion,
+the new animal companion gains these bonus skill ranks.
+
+### Rogue {#rogue}
+
+**Sources:** Blood of the Sea pg 11\
+Choose a piercing melee weapon. Add a +1/2 bonus on critical hit confirmation rolls with that weapon
+(maximum bonus +4). This bonus does not stack with Critical Focus.
+
+### Slayer {#slayer}
+
+**Sources:** Blood of the Sea pg 11\
+Gain 1/6 of a new slayer talent.

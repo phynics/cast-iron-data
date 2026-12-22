@@ -3,7 +3,7 @@ id = "ref/race/gnome"
 kind = "race"
 title = "Gnome"
 aon = "RacesDisplay.aspx?ItemName=Gnome"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gnome", path = "json/races3.json" },
@@ -17,20 +17,21 @@ page = "237"
 [[sources]]
 publication = "advanced-race-guide"
 page = "30"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
 page = "70"
-[[expanded_in]]
+[[sources]]
 publication = "occult-adventures"
-page = "84"
+page = "84-85"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "39"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -181,6 +182,11 @@ otherwise stated, the bonus applies each time you select the class reward.
 
 Add +1/2 to the number of bombs per day the alchemist can create.
 
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1/6 to the number of points the arcanist gains in her arcane reservoir each day.
+
 ### Barbarian {#barbarian}
 
 Add a +1/2 bonus to the barbarian's trap sense.
@@ -188,6 +194,17 @@ Add a +1/2 bonus to the barbarian's trap sense.
 ### Bard {#bard}
 
 Add +1 to the bard's total number of bardic performance rounds per day.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1/4 to the bloodrager's effective class level when determining the power of her bloodrager
+bloodline powers.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the number of times per day the brawler can use martial flexibility by 1/4.
 
 ### Cavalier {#cavalier}
 
@@ -206,6 +223,10 @@ The druid gains energy resistance 1 against acid, cold, electricity, or fire. Ea
 selects this reward, increase her resistance to one of these energy types by +1 (maximum 10 for any
 one type).
 
+**Sources:** Horror Adventures pg 39\
+The druid's animal companion gains 1/4 point of DR/cold iron (maximum DR 5/cold iron). If the druid
+replaces her companion, the new companion gains this DR.
+
 ### Fighter {#fighter}
 
 Add +1 to the fighter's CMD when resisting a dirty trick or steal attempt.
@@ -215,9 +236,31 @@ Add +1 to the fighter's CMD when resisting a dirty trick or steal attempt.
 The gunslinger reduces the amount of time needed to restore a broken firearm using the Gunsmithing
 feat by 5 minutes (maximum reduction of 50 minutes).
 
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 70\
+Add DR 1/magic to the hunter's animal companion. Each time the hunter gains another level, the DR
+increases by 1/2 (maximum DR 10/magic). If the hunter replaces her animal companion, the new
+companion gains this damage reduction.
+
 ### Inquisitor {#inquisitor}
 
 Add a +1 bonus on concentration checks when casting inquisitor spells.
+
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 70\
+Add one extract formula from the investigator's list to his formula book. This formula must be at
+least 1 formula level below the highest level the investigator can create.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 84\
+Gain a +1/2 bonus on Bluff, Diplomacy, Intimidate, and Sense Motive skill checks against creatures
+with the elemental subtype matching the kineticist's primary element.
+
+**Sources:** Horror Adventures pg 39\
+Add a +1/6 bonus on combat maneuver checks attempted as part of a substance infusion.
 
 ### Magus {#magus}
 
@@ -226,10 +269,34 @@ may add to his weapon using his arcane pool: _defending, ghost touch, merciful, 
 vicious_; _allying, conductive, corrosive, corrosive burst, menacing_. Once an ability has been
 selected with this reward, it cannot be changed.
 
+**Sources:** Horror Adventures pg 39\
+Add 1/2 of an illusion spell from the sorcerer/wizard spell list that isn't on the magus spell list
+to the magus's spellbook. The magus treats this spell as if it were on the magus spell list at the
+same level as on the sorcerer/wizard list. This spell must be at least 1 level below the highest
+spell level the magus can cast.
+
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 85\
+Gain a +1/2 bonus on Bluff, Diplomacy, Intimidate, and Sense Motive skill checks against spirits,
+undead, phantoms, and creatures native to the Astral Plane.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 85\
+Increase the number of mesmerist tricks the mesmerist can use per day by 1/3.
+
 ### Monk {#monk}
 
 Add +1 to the monk's Acrobatics check bonus gained by spending a point from his _ki_ pool. A monk
 must be at least 5th level to select this benefit.
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 85\
+Increase the duration of the occultist's minor figment by 1 minute, and increase the total
+concealment miss chance from the occultist's distortion resonant power by 2%. This doesn't increase
+the maximum miss chance.
 
 ### Oracle {#oracle}
 
@@ -239,6 +306,11 @@ ability.
 ### Paladin {#paladin}
 
 Add +1/2 hit point to the paladin's lay on hands ability (whether using it to heal or harm).
+
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 85\
+Increase the total number of points in the psychic's phrenic pool by 1/3 point.
 
 ### Ranger {#ranger}
 
@@ -251,15 +323,64 @@ animal companion, the new companion gains this DR.
 The rogue gains a +1/2 bonus on Disable Device and Use Magic Device checks related to glyphs,
 symbols, scrolls, and other magical writings.
 
+**Sources:** Horror Adventures pg 39\
+Add 1/4 to the Perception and Disable Device DCs of traps the rogue creates.
+
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 70\
+The shaman gains 1/6 of a new shaman hex.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Gain energy resistance 1 against acid, cold, electricity, or fire. Each time the shifter selects
+this reward, increase that energy resistance by 1, to a maximum of energy resistance 10. Once the
+gnome reaches energy resistance 10, she can select a new type of energy to build her resistance to
+the next time she selects this favored class option.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 70\
+Add a +1 bonus on concentration checks when casting skald spells.
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 70\
+The slayer gains 1/6 of a new slayer talent.
+
 ### Sorcerer {#sorcerer}
 
 Select one bloodline power at 1st level that is normally usable a number of times per day equal to
 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that
 bloodline power.
 
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1/6 to the shield bonus granted to the spiritualist while under the effects of either spiritual
+interference or greater spiritual interference.
+
 ### Summoner {#summoner}
 
 Add +1 hit point to the summoner's eidolon.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the number of times per day the swashbuckler can use charmed life by 1/4.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Gain +1/2 on Bluff checks when attempting to tell a lie that would be true from the point of view of
+the vigilante's current identity.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1/2 to the result of the warpriest's channeled energy when healing creatures of the animal, fey,
+and plant types.
 
 ### Witch {#witch}
 

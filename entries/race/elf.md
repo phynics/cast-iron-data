@@ -3,7 +3,7 @@ id = "ref/race/elf"
 kind = "race"
 title = "Elf"
 aon = "RacesDisplay.aspx?ItemName=Elf"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elf", path = "json/races.json" },
@@ -17,20 +17,21 @@ page = "236"
 [[sources]]
 publication = "advanced-race-guide"
 page = "20"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
-page = "69"
-[[expanded_in]]
+page = "69-70"
+[[sources]]
 publication = "occult-adventures"
 page = "84"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "39"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -164,6 +165,11 @@ otherwise stated, the bonus applies each time you select the class reward.
 Add one extract formula from the alchemist's list to his formula book. This formula must be at least
 one level lower than the highest-level formula the alchemist can create.
 
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 69\
+Increase total number of points in the arcanist's arcane reservoir by 1.
+
 ### Barbarian {#barbarian}
 
 Add +1 to the barbarian's base speed. In combat this option has no effect unless the barbarian has
@@ -173,6 +179,19 @@ movement feature and applies under the same conditions as that feature.
 ### Bard {#bard}
 
 Add +1 to the bard's CMD when resisting a disarm or sunder attempt.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 1 foot to the bloodrager's base speed. In combat, this only has an effect for every five
+increases in base speed. This bonus stacks with the bloodrager's fast movement class feature, and
+applies under the same conditions and that feature.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 1 foot to the brawler's base speed. In combat, this has an effect only for every five increases
+in the brawler's base speed.
 
 ### Cavalier {#cavalier}
 
@@ -198,20 +217,57 @@ Add +1 to the fighter's CMD when resisting a disarm or sunder attempt.
 Add +1/3 on critical hit confirmation rolls made with firearms (maximum bonus of +5). This bonus
 does not stack with Critical Focus.
 
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 69\
+Choose a weapon from the following list: longbow, longsword, rapier, short sword, shortbow, or any
+weapon with "elven" in its name. Gain a +1/2 bonus on critical hit confirmation rolls made while
+using that type of weapon (maximum bonus +4). This bonus does not stack with those gained through
+Critical Focus and similar effects.
+
 ### Inquisitor {#inquisitor}
 
 Add one spell known from the inquisitor's spell list. This spell must be at least one level below
 the highest-level spell the inquisitor can cast.
 
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 69\
+Increase the total number of points in the investigator's inspiration pool by 1/3.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 84\
+Gain a +1/4 bonus on damage rolls that apply the kineticist's elemental overflow bonus.
+
 ### Magus {#magus}
 
 The magus gains 1/6 of a new magus arcana.
+
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 84\
+Gain a +1/3 bonus on all skill checks using occult skill unlocks.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 84\
+Gain a +1/2 bonus on Acrobatics checks to move through a threatened area and a +1/2 bonus on Bluff
+checks to feint.
+
+**Sources:** Horror Adventures pg 39\
+Add a +1/4 bonus on grapple and trip combat maneuver checks.
 
 ### Monk {#monk}
 
 Add +1 to the monk's base speed. In combat this option has no effect unless the monk has selected it
 five times (or another increment of five). This bonus stacks with the monk's fast movement class
 feature and applies under the same conditions as that feature.
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 84\
+Increase the occultist's total number of points of mental focus by 1/2 point.
 
 ### Oracle {#oracle}
 
@@ -220,6 +276,11 @@ Add +1/6 to the oracle's level for the purpose of determining the effects of one
 ### Paladin {#paladin}
 
 Add +1/2 hit point to the paladin's lay on hands ability (whether using it to heal or harm).
+
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 84\
+Increase the total number of points in the psychic's phrenic pool by 1/3 point.
 
 ### Ranger {#ranger}
 
@@ -234,22 +295,80 @@ the minor magic or major magic talent. The number of times this bonus is selecte
 magic talent cannot exceed the number of times it is selected for the minor magic talent. The rogue
 must possess the associated rogue talent to select these options.
 
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 5 feet to the range of a chosen shaman hex. Multiple bonuses from this ability can apply to the
+same hex, to a maximum of an additional 30 feet for any single hex.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Add 1 to the shifter's base speed. This has no in-game effect unless the shifter has selected this
+reward five times (or any multiple of five) to enhance her speed by 5 feet. For example, a 4th-level
+elven shifter who has selected this option four times has a base speed of 34 feet, but is treated as
+if she still had a base speed of 30 feet. When she reaches 5th level and takes this favored class
+option again, her base speed becomes 35 feet. This bonus applies only when the shifter is wearing no
+armor.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the bonus granted by the well-versed class feature by 1/4 (maximum +8).
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the studied target bonus on Perception and Survival checks by 1/4. When the slayer gains
+the stalker class feature, he also gains this increase to the studied target bonus on Stealth
+checks.
+
 ### Sorcerer {#sorcerer}
 
 Select one bloodline power at 1st level that is normally usable a number of times per day equal to
 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that
 bloodline power.
 
+**Sources:** Horror Adventures pg 39\
+Choose a terrain type from the ranger's favored terrain list. When casting sorcerer spells in the
+chosen terrain, add 1/3 to the effective caster level of the spell, for the purpose of determining
+the spells' duration.
+
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 84\
+Add 1/6 to the shield bonus granted by the 3rd-level ectoplasmic bonded manifestation ability.
+
 ### Summoner {#summoner}
 
 The amount of time the summoner must spend to summon his eidolon is reduced by 1 round, to a minimum
 of 1 round.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the total number of points in the swashbuckler's panache pool by 1/4.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Gain +1/3 on all Acrobatics, Climb, and Stealth checks in forested areas.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1/2 to the number of times per day the warpriest can use blessings, but he can use these
+additional blessings on only those from the Air, Animal, Charm, Magic, Plant, or Sun domains.
 
 ### Witch {#witch}
 
 Add one spell from the witch spell list to the witch's familiar. This spell must be at least one
 level lower than the highest-level spell she can cast. If the witch ever replaces her familiar, the
 new familiar knows these bonus spells.
+
+**Sources:** Horror Adventures pg 39\
+Add a +1/2 bonus on Spellcraft checks to identify cursed items and on Sense Motive checks to notice
+enchantment or possession.
 
 ### Wizard {#wizard}
 

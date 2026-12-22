@@ -3,7 +3,7 @@ id = "ref/race/dwarf"
 kind = "race"
 title = "Dwarf"
 aon = "RacesDisplay.aspx?ItemName=Dwarf"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dwarf", path = "json/races.json" },
@@ -17,20 +17,21 @@ page = "236"
 [[sources]]
 publication = "advanced-race-guide"
 page = "10"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
 page = "69"
-[[expanded_in]]
+[[sources]]
 publication = "occult-adventures"
 page = "84"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "38"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -145,6 +146,12 @@ favored class reward.
 
 Add +1/4 to the alchemist's natural armor bonus when using his mutagen.
 
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 1/4 to the arcanist's effective class level when determining the effects of the arcane barrier
+and arcane weapon arcanist exploits.
+
 ### Barbarian {#barbarian}
 
 Add +1 to the barbarian's total number of rage rounds per day.
@@ -154,6 +161,17 @@ Add +1 to the barbarian's total number of rage rounds per day.
 Reduce arcane spell failure chance for casting bard spells when wearing medium armor by +1%. Once
 the total reaches 10%, the bard also receives Medium Armor Proficiency, if he does not already
 possess it.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 69\
+Increase the bloodrager's total number of bloodrage rounds per day by 1.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 69\
+Reduce the hardness of any object made from clay, stone, or metal by 1 whenever the object is struck
+by the brawler's unarmed strike (minimum 0).
 
 ### Cavalier {#cavalier}
 
@@ -180,10 +198,27 @@ Add +1 to the fighter's CMD when resisting a bull rush or trip.
 Reduce the misfire chance for one type of firearm by 1/4. You cannot reduce the misfire chance of a
 firearm below 1.
 
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 69\
+Gain a +1/2 bonus on wild empathy checks the hunter makes to influence animals and magical beasts
+that live underground.
+
 ### Inquisitor {#inquisitor}
 
 Add +1/2 to the inquisitor's level for the purpose of determining the effects of one type of
 judgment.
+
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 69\
+Gain a +1/4 bonus on Perception checks when underground and +1/2 bonus to the investigator's trap
+sense ability regarding stone traps.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 84\
+Add 1/3 point of damage to earth element blasts that deal damage.
 
 ### Magus {#magus}
 
@@ -191,10 +226,26 @@ Select one known magus arcana usable only once per day. The magus adds +1/6 to t
 it can be used per day. Once that magus arcana is usable twice per day, the magus must select a
 different magus arcana.
 
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 84\
+Gain a +1/2 bonus on saving throws against possession and a +1/2 bonus on saving throws to end haunt
+channeler, location channel, and spacious soul.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 84\
+Increase painful stare's damage by 1/4 point.
+
 ### Monk {#monk}
 
 Reduce the [Hardness](ref/umr/hardness) of any object made of clay, stone, or metal by 1 whenever
 the object is struck by the monk's unarmed strike (minimum of 0).
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 84\
+Gain a +1/3 bonus on Appraise and Use Magic Device checks involving stone and metal objects.
 
 ### Oracle {#oracle}
 
@@ -206,6 +257,18 @@ Martial or Exotic Weapon Proficiency feat with that weapon.
 
 Add a +1 bonus on concentration checks when casting paladin spells.
 
+**Sources:** Horror Adventures pg 38\
+Choose a creature type (and subtype, if necessary) from the ranger's favored enemies list. Add a
++1/2 bonus on Knowledge checks to identify creatures of that type. You can choose the same creature
+type up to six times; if you choose the same creature type six times, add 1 point of damage when
+smiting creatures of that type.
+
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 84\
+When casting psychic abjuration spells, add 1/2 level to the effective caster level of the spell,
+but only to determine the spell's duration.
+
 ### Ranger {#ranger}
 
 Add a +1/2 bonus on wild empathy checks to influence animals and magical beasts that live
@@ -216,13 +279,66 @@ underground.
 Add a +1/2 bonus on Disable Device checks regarding stone traps and a +1/2 bonus to trap sense
 regarding stone traps.
 
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 1/4 to the natural armor bonus of the shaman's spirit animal.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Add a +1/2 bonus on wild empathy checks to influence animals and magical beasts that are normally
+encountered in underground environments.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 69\
+Reduce the arcane spell failure chance for casting skald spells when wearing heavy armor by 1%. Once
+the total reduction reaches 10%, the skald also receives Heavy Armor Proficiency (if the skald does
+not already possess it).
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 69\
+Gain a +1/3 bonus on Knowledge (dungeoneering) checks and on Survival checks when underground. If
+the slayer has a +1 bonus on Knowledge (dungeoneering) checks from this ability, he is also
+considered trained in that skill.
+
 ### Sorcerer {#sorcerer}
 
 Add +1/2 to acid and earth spell or [spell-like ability](ref/umr/spell-like-abilities) damage.
 
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 84\
+Add 1/6 to the shield bonus granted by the 3rd-level ectoplasmic bonded manifestation ability.
+
+**Sources:** Horror Adventures pg 38\
+Add a +1/4 bonus on weapon damage rolls with the slam attacks from ectoplasmic bonded manifestation.
+
 ### Summoner {#summoner}
 
 Add a +1/4 natural armor bonus to the AC of the summoner's eidolon.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 1/4 to the swashbuckler's effective class level to determine the extra damage she deals because
+of the precise strike deed when wielding a light pick or a heavy pick. If the swashbuckler has the
+Slashing Grace feat or another similar effect, she can treat the battleaxe or handaxe as a
+one-handed piercing melee weapon, and she gains this benefit when wielding the appropriate weapon
+for the feat as well.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Increase the bonus from social grace on Craft skills by +1/2.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 69\
+Add 1/3 to the number of times per day the warpriest can use blessings, but he can only use these
+additional uses on blessings that affect weapons or armor.
 
 ### Witch {#witch}
 
@@ -234,6 +350,9 @@ Select one item creation feat known by the wizard. Whenever he crafts an item us
 amount of progress he makes in an 8-hour period increases by 200 gp (50 gp if crafting while
 adventuring). This does not reduce the cost of the item; it just increases the rate at which the
 item is crafted.
+
+**Sources:** Horror Adventures pg 38\
+Add 1/3 to the effective caster level of wizard abjuration spells, but only to determine duration.
 
 ## Racial Subtypes {#racial-subtypes}
 

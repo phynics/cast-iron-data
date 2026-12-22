@@ -98,9 +98,31 @@ race options
 The following options are available to all gillmen who have the listed favored class, and unless
 otherwise stated, the bonus applies each time you select the favored class reward.
 
+### Bard {#bard}
+
+**Sources:** Blood of the Sea pg 9\
+Add 1/2 to the bard's Bluff checks to fool someone and gain a +1/2 bonus on the bard's Sense Motive
+checks to sense enchantments.
+
 ### Fighter {#fighter}
 
 Add +1 to the fighter's CMD when resisting two combat maneuvers of the character's choice.
+
+### Investigator {#investigator}
+
+**Sources:** Blood of the Sea pg 9\
+Increase the total number of points in the investigator's inspiration pool by 1/3.
+
+### Medium {#medium}
+
+**Sources:** Blood of the Sea pg 9\
+Increase the medium's spirit bonus by 1/6.
+
+### Monk {#monk}
+
+**Sources:** Blood of the Sea pg 9\
+Add 1 foot to the monk's swim speed. In combat, this option has no effect unless the monk has
+selected it five times (or another increment of five).
 
 ### Rogue {#rogue}
 

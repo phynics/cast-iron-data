@@ -3,7 +3,7 @@ id = "ref/race/gathlain"
 kind = "race"
 title = "Gathlain"
 aon = "RacesDisplay.aspx?ItemName=Gathlain"
-source_ids = ["ultimate-wilderness", "inner-sea-races", "bestiary-4"]
+source_ids = ["ultimate-wilderness", "inner-sea-races", "bestiary-4", "legacy-of-the-first-world"]
 race_group = "other_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gathlain", path = "json/races3.json" },
@@ -17,6 +17,9 @@ page = "243"
 [[sources]]
 publication = "bestiary-4"
 page = "122"
+[[sources]]
+publication = "legacy-of-the-first-world"
+page = "8-9"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -93,3 +96,120 @@ bonus on Stealth checks.
 scores can choose from the following bonus languages: Draconic, Elven, Goblin, Halfling, and Orc.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all gathlains who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Legacy of the First World pg 8\
+Add 10 minutes to the duration of the alchemist's mutagens.
+
+### Barbarian {#barbarian}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add 1/4 to the barbarian's damage reduction. If the barbarian would not otherwise have damage
+reduction, this damage reduction can be bypassed by cold iron.
+
+### Bard {#bard}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add one spell from the druid spell list to the bard's spell list and known spells. This spell must
+be at least 1 level lower than the highest-level spell the bard can cast.
+
+**Sources:** Legacy of the First World pg 8\
+Add a +1/2 bonus on the bard's Perform (comedy) checks.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add 1 additional round of bloodrage per day.
+
+### Cavalier {#cavalier}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add a +1/2 bonus to the cavalier's Knowledge (nature) and Knowledge (nobility) checks relating to
+fey courts and fey courtiers.
+
+### Druid {#druid}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add a +1/2 bonus to wild empathy checks.
+
+### Hunter {#hunter}
+
+**Sources:** Ultimate Wilderness pg 10\
+The hunter's animal companion gains DR 1/cold iron. Each time the hunter gains another level, this
+DR increases by 1/3 (maximum DR 5/cold iron). If the hunter replaces this animal companion, the new
+companion gains this damage reduction.
+
+### Investigator {#investigator}
+
+**Sources:** Legacy of the First World pg 9\
+Add a +1/3 bonus on inspiration rolls applied to Bluff and Knowledge checks.
+
+### Kineticist {#kineticist}
+
+**Sources:** Legacy of the First World pg 9\
+Increase the amount of burn cost reduction when using the kineticist's gather power ability by 1/6
+point (the minimum burn cost of 0 still applies).
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Legacy of the First World pg 9\
+Increase the number of mesmerist tricks the mesmerist can use per day by one-third.
+
+### Oracle {#oracle}
+
+**Sources:** Legacy of the First World pg 9\
+Add one spell known that is an enchantment spell from the sorcerer/wizard spell list. This spell
+must be at least one level below the highest spell level the oracle can cast. That spell is treated
+as one level higher unless it is also on the oracle spell list.
+
+### Ranger {#ranger}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add 1/4 to the damage dealt by the ranger's animal companion's natural attacks.
+
+### Rogue {#rogue}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add a +1/2 bonus to Bluff checks to pass secret messages or create a distraction to hide and on
+Sleight of Hands checks to pickpocket.
+
+**Sources:** Legacy of the First World pg 9\
+Add a +1/2 bonus on Stealth checks while in forests and swamps.
+
+### Shaman {#shaman}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add one spell from the druid spell list to the shaman's spell list. This spell must be at least 1
+level lower than the highest-level spell the shaman can cast.
+
+### Skald {#skald}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add a +1/2 bonus to Acrobatics checks to avoid attacks of opportunity and to Perform checks while
+performing a raging song.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Legacy of the First World pg 9\
+Choose a bloodline power from the fey or verdant bloodlines that the sorcerer can use. The sorcerer
+treats her class level as though it were 1/2 higher (to a maximum of +4) when determining the
+effects of that power.
+
+### Summoner {#summoner}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add 1/4 evolution point to the eidolon's evolution pool. These bonus evolution points must be spent
+on evolutions that grant spell-like abilities or protect the eidolon from spells.
+
+### Witch {#witch}
+
+**Sources:** Ultimate Wilderness pg 10\
+Add one spell from the druid spell list to the witch's familiar. This spell must be at least one
+level below the highest spell level the witch can cast. If the familiar is ever replaced, the new
+familiar knows these bonus spells.

@@ -3,7 +3,7 @@ id = "ref/race/half-elf"
 kind = "race"
 title = "Half-Elf"
 aon = "RacesDisplay.aspx?ItemName=Half-Elf"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "half_elf", path = "json/races3.json" },
@@ -17,20 +17,21 @@ page = "237"
 [[sources]]
 publication = "advanced-race-guide"
 page = "40"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
 page = "70"
-[[expanded_in]]
+[[sources]]
 publication = "occult-adventures"
 page = "85"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "40"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -167,6 +168,12 @@ alchemist's bombs). This option has no effect unless the alchemist has selected 
 another increment of 5); a range increment of 24 feet is effectively the same as a range increment
 of 20 feet, for example.
 
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 70\
+When casting arcanist enchantment spells, add 1/3 to the effective caster level, but only for the
+purpose of determining duration.
+
 ### Barbarian {#barbarian}
 
 Add +1/4 to the bonus on Reflex saves and dodge bonus to AC against attacks made by traps granted by
@@ -175,6 +182,16 @@ trap sense.
 ### Bard {#bard}
 
 Add +1 to the bard's total number of bardic performance rounds per day.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the bonus gained from blood sanctuary by 1/4.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1 to the brawler's CMD when she's resisting a trip or overrun combat maneuver.
 
 ### Cavalier {#cavalier}
 
@@ -186,6 +203,9 @@ bonus.
 ### Cleric {#cleric}
 
 Add +1/3 to the amount of damage dealt or damage healed when the cleric uses channel energy.
+
+**Sources:** Horror Adventures pg 40\
+Add a +1/4 bonus on caster level checks to remove afflictions (curses, diseases, poisons, etc.).
 
 ### Druid {#druid}
 
@@ -203,22 +223,59 @@ Add +1 to the fighter's CMD when resisting a disarm or overrun combat maneuver.
 
 Add +1/4 to the number of grit points in the gunslinger's grit pool.
 
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1 foot to the hunter's companion's base speed. In combat, this has an effect only for every five
+increases in base speed.
+
 ### Inquisitor {#inquisitor}
 
 Add +1/4 to the number of times per day the inquisitor can change her most recent teamwork feat.
+
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 70\
+Gain a +1/4 bonus on all inspiration rolls.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 85\
+Gain a +1/4 bonus on damage rolls that apply the kineticist's elemental overflow bonus.
 
 ### Magus {#magus}
 
 Add +1/4 to the magus's arcane pool.
 
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 85\
+Gain a +1/3 bonus on all skill checks using occult skill unlocks.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 85\
+When casting mesmerist enchantment spells, add 1/2 to the effective caster level of the spell, but
+only to determine the spell's duration.
+
 ### Monk {#monk}
 
 Add +1/2 on Escape Artist checks and on Acrobatics checks to cross narrow surfaces.
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 85\
+Gain a +1/2 bonus on Spellcraft checks to identify the properties of magic items and a +1/2 bonus on
+Use Magic Device checks to emulate a race.
 
 ### Oracle {#oracle}
 
 Add one spell known from the oracle spell list. This spell must be at least one level below the
 highest spell level the oracle can cast.
+
+**Sources:** Horror Adventures pg 40\
+Select one revelation normally usable a number of times per day equal to 3 + the oracle's Charisma
+modifier. Add 1/2 to the number of uses per day of that revelation.
 
 ### Paladin {#paladin}
 
@@ -226,14 +283,45 @@ Add +1 foot to the size of all the paladin's aura class features. This option ha
 the paladin has selected it 5 times (or another increment of 5); an aura of 14 feet is effectively
 the same as a 10-foot aura, for example.
 
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 85\
+Gain 1/6 of a new phrenic amplification.
+
 ### Ranger {#ranger}
 
 Add +1 skill rank to the ranger's animal companion. If the ranger ever replaces his companion, the
 new companion gains these bonus skill ranks.
 
+**Sources:** Horror Adventures pg 40\
+The duration of the ranger's companion bond increases by 1 round.
+
 ### Rogue {#rogue}
 
 Add a +1/2 bonus on Bluff checks to feint and Diplomacy checks to gather information.
+
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 70\
+Add one spell from the cleric spell list that isn't on the shaman spell list to the list of spells
+the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can
+cast.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Add a +1/2 bonus on Survival checks to get along in the wild, to avoid getting lost, and to avoid
+all natural hazards.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the skald's total number of raging song rounds per day by 1.
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 70\
+Gain a +1/2 bonus on Bluff checks to feint and Diplomacy checks to gain information.
 
 ### Sorcerer {#sorcerer}
 
@@ -241,9 +329,29 @@ Select one bloodline power at 1st level that is normally usable a number of time
 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that
 bloodline power.
 
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1 skill rank to the spiritualist's phantom.
+
 ### Summoner {#summoner}
 
 Add +1/4 to the eidolon's evolution pool.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the number of times per day the swashbuckler can use charmed life by 1/4.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Gain +1/2 on the Disguise bonus from seamless guise.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 70\
+Gain a +1/3 bonus on the damage dealt or healed with the warpriest's channel energy ability.
 
 ### Witch {#witch}
 

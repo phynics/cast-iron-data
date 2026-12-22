@@ -3,7 +3,7 @@ id = "ref/race/halfling"
 kind = "race"
 title = "Halfling"
 aon = "RacesDisplay.aspx?ItemName=Halfling"
-source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "halflings-of-golarion"]
+source_ids = ["core-rulebook", "inner-sea-races", "advanced-race-guide", "halflings-of-golarion", "advanced-class-guide", "occult-adventures", "ultimate-intrigue", "horror-adventures", "ultimate-wilderness"]
 race_group = "core_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "halfling", path = "json/races2.json" },
@@ -20,20 +20,21 @@ page = "60"
 [[sources]]
 publication = "halflings-of-golarion"
 page = "inside cover"
-[[expanded_in]]
-publication = "ultimate-intrigue"
-page = "17"
-via = "ref/class/vigilante"
-[[expanded_in]]
-publication = "ultimate-wilderness"
-page = "31"
-via = "ref/class/shifter"
-[[expanded_in]]
+[[sources]]
 publication = "advanced-class-guide"
 page = "70"
-[[expanded_in]]
+[[sources]]
 publication = "occult-adventures"
 page = "85"
+[[sources]]
+publication = "ultimate-intrigue"
+page = "17"
+[[sources]]
+publication = "horror-adventures"
+page = "41"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "31"
 
 [fields]
 kind = "none"
@@ -166,19 +167,43 @@ unless otherwise stated, the bonus applies each time you select the class reward
 Add one extract formula from the alchemist's list to the alchemist's formula book. This formula must
 be at least one level below the highest formula level the alchemist can create.
 
+### Arcanist {#arcanist}
+
+**Sources:** Advanced Class Guide pg 70\
+Gain 1/6 of a new arcanist exploit.
+
 ### Barbarian {#barbarian}
 
 Add a +1/2 bonus to trap sense or +1/3 to the bonus from the surprise accuracy rage power.
+
+**Sources:** Horror Adventures pg 41\
+Add 1 foot to the range increment of thrown weapons the barbarian wields. This option has no effect
+unless the barbarian has selected it 5 times (or another increment of 5).
 
 ### Bard {#bard}
 
 Add +1/2 on Bluff checks to pass secret messages, +1/2 on Diplomacy checks to gather information,
 and +1/2 on Disguise checks to appear as an elven, half-elven, or human child.
 
+### Bloodrager {#bloodrager}
+
+**Sources:** Advanced Class Guide pg 70\
+Gain a +1/4 dodge bonus to AC while bloodraging against creatures at least one size category larger
+than the bloodrager.
+
+### Brawler {#brawler}
+
+**Sources:** Advanced Class Guide pg 70\
+Gain a +1 bonus to the brawler's CMD when resisting a grapple or overrun combat maneuver.
+
 ### Cavalier {#cavalier}
 
 Add +1/2 to the cavalier's effective class level for the purposes of determining the damage he deals
 when making an attack of opportunity against a challenged foe.
+
+**Sources:** Horror Adventures pg 41\
+The cavalier's mount gains a +1/2 bonus on saving throws against fear effects. If the cavalier ever
+replaces his mount, the new mount gains this bonus.
 
 ### Cleric {#cleric}
 
@@ -199,18 +224,55 @@ Add +1 to the fighter's CMD when resisting a trip or grapple attempt.
 Add +1/4 to the dodge bonus to AC granted by the nimble class feature (maximum +2) or +1/4 to the AC
 bonus gained when using the gunslinger's dodge deed.
 
+### Hunter {#hunter}
+
+**Sources:** Advanced Class Guide pg 70\
+The hunter's animal companion gains a +1/4 luck bonus on saving throws. If the hunter replaces her
+animal companion, the new animal companion gains this bonus.
+
 ### Inquisitor {#inquisitor}
 
 Add +1/4 to the number of times per day that an inquisitor can change her most recent teamwork feat.
+
+### Investigator {#investigator}
+
+**Sources:** Advanced Class Guide pg 70\
+Add one extract formula from the investigator's list to his formula book. This formula must be at
+least 1 formula level below the highest level the investigator can create.
+
+### Kineticist {#kineticist}
+
+**Sources:** Occult Adventures pg 85\
+Increase the capacity of the kineticist's internal buffer by 1/6 point.
 
 ### Magus {#magus}
 
 The magus gains 1/6 of a new magus arcana.
 
+### Medium {#medium}
+
+**Sources:** Occult Adventures pg 85\
+Increase the bonus the medium gains from its seance boon by 1/3 point. This doesn't increase the
+bonus allies gain from shared seance.
+
+### Mesmerist {#mesmerist}
+
+**Sources:** Occult Adventures pg 85\
+Increase the number of mesmerist tricks the mesmerist can use per day by 1/3.
+
 ### Monk {#monk}
 
 Add +1 to the monk's CMD when resisting a grapple and +1/2 to the number of stunning attacks he can
 attempt per day.
+
+**Sources:** Horror Adventures pg 41\
+Gain a +1/4 bonus to CMD against trip and on damage rolls against prone targets that add the monk's
+Strength modifier.
+
+### Occultist {#occultist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1/2 point of mental focus per day.
 
 ### Oracle {#oracle}
 
@@ -220,6 +282,12 @@ ability.
 ### Paladin {#paladin}
 
 Add +1/2 hit point to the paladin's lay on hands ability (whether using it to heal or harm).
+
+### Psychic {#psychic}
+
+**Sources:** Occult Adventures pg 85\
+The psychic treats her Charisma bonus as 1/3 point higher for the purpose of determining the number
+of uses or rounds per day of her discipline powers.
 
 ### Ranger {#ranger}
 
@@ -231,15 +299,59 @@ Choose a weapon from the following list: sling, dagger, or any weapon with "half
 Add a +1/2 bonus on critical hit confirmation rolls with that weapon (maximum bonus +4). This bonus
 does not stack with Critical Focus.
 
+### Shaman {#shaman}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1/2 to the shaman's effective class level for the purpose of determining her spirit animal's
+natural armor adjustment, Intelligence, and special abilities.
+
+### Shifter {#shifter}
+
+**Sources:** Ultimate Wilderness pg 31\
+Increase the AC bonus from defensive instinct by 1/4 against creatures of size Large or larger.
+
+### Skald {#skald}
+
+**Sources:** Advanced Class Guide pg 70\
+Choose a weapon from the following list: dagger, sling, or any weapon with the word "halfling" in
+its name. Add a +1/2 bonus on critical hit confirmation rolls with that weapon (maximum bonus +4).
+This bonus doesn't stack with those gained through Critical Focus and similar effects.
+
+### Slayer {#slayer}
+
+**Sources:** Advanced Class Guide pg 70\
+Add a +1/4 dodge bonus to Armor Class against the slayer's studied target.
+
 ### Sorcerer {#sorcerer}
 
 Select one bloodline power at 1st level that is normally usable a number of times per day equal to
 3 + the sorcerer's Charisma modifier. The sorcerer adds +1/2 to the number of uses per day of that
 bloodline power.
 
+### Spiritualist {#spiritualist}
+
+**Sources:** Occult Adventures pg 85\
+Add 1/4 to the number of rounds that the spiritualist's incorporeal phantom can be out of sight and
+line of effect before being sent back to the Ethereal Plane.
+
 ### Summoner {#summoner}
 
 Add +1 skill rank to the summoner's eidolon.
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Advanced Class Guide pg 70\
+Increase the number of times the swashbuckler can use charmed life by 1/4.
+
+### Vigilante {#vigilante}
+
+**Sources:** Ultimate Intrigue pg 17\
+Gain 1/6 of a new social talent.
+
+### Warpriest {#warpriest}
+
+**Sources:** Advanced Class Guide pg 70\
+Add 1/4 to the warpriest's effective level when determining the damage of his sacred weapon.
 
 ### Witch {#witch}
 

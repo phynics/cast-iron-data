@@ -143,3 +143,55 @@ scores can choose from the following bonus languages: Aquan, Auran, Aklo, Elven,
 Terran, and or Undercommon.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all vine leshys who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Ultimate Wilderness pg 21\
+Add 1/4 to the alchemist's natural armor bonus when using his mutagen.
+
+### Bard {#bard}
+
+**Sources:** Ultimate Wilderness pg 21\
+Add a +1/3 bonus to Perform (oratory) checks, including checks using versatile performance, as long
+as the bard first spends at least 10 minutes telling a story.
+
+### Druid {#druid}
+
+**Sources:** Ultimate Wilderness pg 21\
+Add a +1/2 bonus to the druid's wild empathy or plant empathy checks.
+
+### Kineticist {#kineticist}
+
+**Sources:** Ultimate Wilderness pg 21\
+Gain 1/5 of the Extra Wild Talent feat. This feat must be spent on a wood-element talent.
+
+### Oracle {#oracle}
+
+**Sources:** Ultimate Wilderness pg 21\
+An oracle with the nature or wood mystery adds one spell from the druid's spell list that isn't on
+the cleric spell list to the oracle's spell list; she still must select this spell as one of her
+spells known in order to cast it. This spell must be at least 1 level lower than the highest spell
+level the oracle can cast.
+
+### Ranger {#ranger}
+
+**Sources:** Ultimate Wilderness pg 22\
+Add a +1/2 bonus to Knowledge (nature) checks in the ranger's favored terrain.
+
+### Rogue {#rogue}
+
+**Sources:** Ultimate Wilderness pg 22\
+Add a +1/2 bonus to Climb checks and on Stealth checks in forests.
+
+### Shaman {#shaman}
+
+**Sources:** Ultimate Wilderness pg 22\
+Shamans with the nature or wood spirit add one spell from the druid's spell list that isn't on the
+shaman spell list to the shaman's spell list; she still must select this spell as one of her spells
+known in order to cast it. This spell must be at least 1 level lower than the highest spell level
+the shaman can cast.

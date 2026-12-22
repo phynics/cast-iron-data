@@ -3,7 +3,7 @@ id = "ref/race/grippli"
 kind = "race"
 title = "Grippli"
 aon = "RacesDisplay.aspx?ItemName=Grippli"
-source_ids = ["inner-sea-races", "advanced-race-guide", "bestiary-2"]
+source_ids = ["inner-sea-races", "advanced-race-guide", "bestiary-2", "blood-of-the-beast"]
 race_group = "uncommon_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grippli", path = "json/races3.json" },
@@ -17,6 +17,9 @@ page = "190"
 [[sources]]
 publication = "bestiary-2"
 page = "149"
+[[sources]]
+publication = "blood-of-the-beast"
+page = "8"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -68,6 +71,16 @@ otherwise stated, the bonus applies each time you select the favored class rewar
 
 Add +1/4 to the number of toxic skin uses per day.
 
+### Barbarian {#barbarian}
+
+**Sources:** Blood of the Beast pg 8\
+Add 1/5 to the armor bonus granted by hide armor or bone armor the barbarian wears (maximum +3).
+
+### Bard {#bard}
+
+**Sources:** Blood of the Beast pg 8\
+Add 5 feet to the range of one bardic performance.
+
 ### Druid {#druid}
 
 Add a +1/2 bonus on concentration checks. This bonus doubles in a forest or swamp terrain.
@@ -75,6 +88,18 @@ Add a +1/2 bonus on concentration checks. This bonus doubles in a forest or swam
 ### Gunslinger {#gunslinger}
 
 Add a +1/4 bonus on attack rolls when making a utility shot or a dead shot.
+
+### Medium {#medium}
+
+**Sources:** Blood of the Beast pg 8\
+Add 1/4 to any checks modified by the medium's spirit surge ability.
+
+### Oracle {#oracle}
+
+**Sources:** Blood of the Beast pg 8\
+Add one spell known with the poison or water descriptor from the druid's spell list. This spell must
+be at least 1 level below the highest spell level the oracle can cast. The spell is treated as 1
+spell level higher, unless it is also on the oracle spell list.
 
 ### Rogue {#rogue}
 
@@ -84,3 +109,31 @@ Add a +1/2 bonus on Perception checks while in a forest or swamp.
 
 Add a +1 racial bonus on Swim skill checks. When this bonus reaches +8, the ranger gains a swim
 speed of 15 feet (this does not grant the ranger another +8 racial bonus on Swim checks).
+
+### Shaman {#shaman}
+
+**Sources:** Blood of the Beast pg 8\
+Add one spell from the druid spell list that isn't on the shaman spell list to the list of spells
+the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can
+cast.
+
+### Skald {#skald}
+
+**Sources:** Blood of the Beast pg 8\
+Increase the skald's total number of raging song rounds per day by 1.
+
+### Slayer {#slayer}
+
+**Sources:** Blood of the Beast pg 8\
+Add 1/3 to the damage the slayer deals with bone weapons (maximum +4).
+
+### Swashbuckler {#swashbuckler}
+
+**Sources:** Blood of the Beast pg 8\
+Add 1/2 to the swashbuckler's Acrobatics, Climb, Escape Artist, Fly, Ride, and Swim checks when
+using the derring-do deed.
+
+### Witch {#witch}
+
+**Sources:** Blood of the Beast pg 8\
+Add 1/3 to the saving throw DC to resist the poison of the witch's familiar.

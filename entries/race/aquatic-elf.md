@@ -108,3 +108,66 @@ Intelligence scores can choose from the following bonus languages: Celestial, Dr
 Gnome, Goblin, Orc, and Sylvan.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all aquatic elves who have the listed favored class, and
+unless otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Arcanist {#arcanist}
+
+**Sources:** Blood of the Sea pg 5\
+Add 1/4 to the arcanist's caster level when casting spells with the water descriptor.
+
+### Cavalier {#cavalier}
+
+**Sources:** Blood of the Sea pg 5\
+Add 1 skill rank to the cavalier's mount. If the cavalier ever replaces his mount, the new mount
+gains these bonus skill ranks.
+
+### Druid {#druid}
+
+**Sources:** Blood of the Sea pg 5\
+Add 1 hit point to the druid's animal companion. If the druid ever replaces her animal companion,
+the new animal companion gains these bonus hit points. For a druid whose nature bond gives her a
+cleric domain, select one cleric domain power at 1st level that is normally usable a number of times
+per day equal to 3 + the druid's Wisdom modifier. The druid adds 1/2 to the number of uses per day
+of that domain power.
+
+### Fighter {#fighter}
+
+**Sources:** Blood of the Sea pg 5\
+Choose a weapon from the following list: rapier, short sword, trident, or any weapon with "elven" in
+its name. Gain a +1/2 bonus on critical hit confirmation rolls made while using that type of weapon
+(maximum bonus +4). This bonus does not stack with those gained through Critical Focus and similar
+effects.
+
+### Magus {#magus}
+
+**Sources:** Blood of the Sea pg 5\
+Add one spell from the cleric, druid, or wizard spell list with the water descriptor to the magus's
+spellbook. This spell must be at least 1 level below the highest spell level he can cast. This spell
+is treated as 1 level higher unless it also appears on the magus spell list.
+
+### Ranger {#ranger}
+
+**Sources:** Blood of the Sea pg 5\
+Choose a weapon from the following list: longbow, shortbow, or any weapon with "elven" in its name.
+Reduce the penalty on ranged attack rolls underwater made with this weapon by 1.
+
+### Summoner {#summoner}
+
+**Sources:** Blood of the Sea pg 5\
+As long as the summoner's eidolon has a swim speed, add 5 feet to its swim speed (max +20 feet).
+
+### Witch {#witch}
+
+**Sources:** Blood of the Sea pg 5\
+When casting a witch spell underwater, add 1/3 to the effective caster level of the spell for the
+purpose of determining the spell's duration.
+
+### Wizard {#wizard}
+
+**Sources:** Blood of the Sea pg 5\
+Add 1 to the wizard's caster level check when attempting to cast a spell with the fire descriptor
+underwater.

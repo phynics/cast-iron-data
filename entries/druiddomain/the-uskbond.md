@@ -19,6 +19,12 @@ features = [
 ]
 +++
 
+The Shades of the Uskwood have developed another method of pledging themselves to the Midnight
+Lord—the Uskbond. Any neutral evil druid who worships Zon-Kuthon can take the Uskbond, but not all
+such druids do, for taking this oath replaces all other options granted by nature bond, preventing
+the druid from gaining an animal companion or selecting a domain. The choice to take the Uskbond
+must be made when a druid gains her first level, and the choice, once made, cannot be changed.
+
 ## The Uskbond Domain
 
 The Uskbond functions as a unique domain with the granted powers and domain spells below. A druid

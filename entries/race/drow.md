@@ -3,7 +3,7 @@ id = "ref/race/drow"
 kind = "race"
 title = "Drow"
 aon = "RacesDisplay.aspx?ItemName=Drow"
-source_ids = ["inner-sea-races", "bestiary", "advanced-race-guide"]
+source_ids = ["inner-sea-races", "bestiary", "advanced-race-guide", "blood-of-shadows"]
 race_group = "featured_race"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "drow", path = "json/races.json" },
@@ -17,6 +17,9 @@ page = "114"
 [[sources]]
 publication = "advanced-race-guide"
 page = "102"
+[[sources]]
+publication = "blood-of-shadows"
+page = "15"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"
@@ -118,3 +121,96 @@ can choose from the following bonus languages: Abyssal, Aklo, Aquan, Common, Dra
 Goblin, and Sakvroth.
 
 race options
+
+## Favored Class Options {#favored-class-options}
+
+The following options are available to all drow who have the listed favored class, and unless
+otherwise stated, the bonus applies each time you select the favored class reward.
+
+### Alchemist {#alchemist}
+
+**Sources:** Advanced Race Guide pg 103\
+Add +10 minutes to the duration of the alchemist's mutagens.
+
+### Antipaladin {#antipaladin}
+
+**Sources:** Advanced Race Guide pg 103\
+The antipaladin adds +1/4 to the number of cruelties he can inflict.
+
+### Bard {#bard}
+
+**Sources:** Blood of Shadows pg 15\
+Add +1/2 to Bluff and Disguise checks to appear as an elf or half-elf.
+
+### Bloodrager {#bloodrager}
+
+**Sources:** Blood of Shadows pg 15\
+Add a +1/2 bonus to concentration checks to cast or maintain spells when taking damage.
+
+### Cleric {#cleric}
+
+**Sources:** Advanced Race Guide pg 103\
+Select one domain power granted at 1st level that is normally usable a number of times per day equal
+to 3 + the cleric's Wisdom modifier. The cleric adds +1/2 to the number of uses per day of that
+domain power.
+
+### Druid {#druid}
+
+**Sources:** Blood of Shadows pg 15\
+Add a +1 bonus to wild empathy checks to influence animals and magical beasts that live underground.
+
+### Fighter {#fighter}
+
+**Sources:** Advanced Race Guide pg 104\
+Choose the disarm or reposition combat maneuver. Add +1/3 to the fighter's CMB when attempting this
+maneuver (maximum bonus of +4).
+
+### Inquisitor {#inquisitor}
+
+**Sources:** Blood of Shadows pg 15\
+Gain 1/4 of a teamwork feat.
+
+### Paladin {#paladin}
+
+**Sources:** Blood of Shadows pg 15\
+Add a +1/2 sacred bonus to saving throws against spells of the shadow subschool or that have the
+darkness or shadow descriptor.
+
+### Psychic {#psychic}
+
+**Sources:** Blood of Shadows pg 15\
+Gain 1/6 of a phrenic amplification (or a major amplification if the psychic is at least 11th
+level).
+
+### Ranger {#ranger}
+
+**Sources:** Blood of Shadows pg 15\
+Add +1/3 to initiative checks in one of the ranger's favored terrains.
+
+### Rogue {#rogue}
+
+**Sources:** Advanced Race Guide pg 104\
+Add a +1/2 bonus on Bluff checks to feint and pass secret messages.
+
+### Sorcerer {#sorcerer}
+
+**Sources:** Advanced Race Guide pg 104\
+Add one spell known from the sorcerer spell list. This spell must have the curse, evil, or pain
+descriptor, and be at least one level below the highest spell level the sorcerer can cast.
+
+### Summoner {#summoner}
+
+**Sources:** Blood of Shadows pg 15\
+Add 1 hit point or 1 skill rank to the summoner's eidolon.
+
+### Warpriest {#warpriest}
+
+**Sources:** Blood of Shadows pg 15\
+Add 1/2 point to the amount of damage dealt or healed by the warpriest's fervor ability.
+
+### Wizard {#wizard}
+
+**Sources:** Advanced Race Guide pg 104\
+Select one arcane school power at 1st level that is normally usable a number of times per day equal
+to 3 + the wizard's Intelligence modifier. The wizard adds +1/2 to the number of uses per day of
+that arcane school power.
