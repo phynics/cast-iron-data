@@ -18,4 +18,4 @@ ability_type = "Ex"
 
 The rogue can move at full speed through [difficult terrain](ref/rule/terrain-and-obstacles) and can
 take 5-foot steps into difficult terrain. A rogue must have the
-[ledge walker](ref/talent/ledge-walker) rogue talent before choosing light walker.
+[ledge walker](ref/talent/ledge-walker-unchained-rogue) rogue talent before choosing light walker.
