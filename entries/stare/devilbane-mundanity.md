@@ -15,8 +15,6 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Devilbane Mundanity**
-
-**Info:** The _hypnotic stare_ penalty also applies to the target's
+The _hypnotic stare_ penalty also applies to the target's
 [spell resistance](ref/rule/spell-resistance). This ability doesn't stack with the
 [sapped magic](ref/stare/sapped-magic) bold stare improvement.

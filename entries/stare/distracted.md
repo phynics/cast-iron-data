@@ -15,7 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Distracted**
-
-**Info:** The _hypnotic stare_ penalty also applies to [concentration](ref/rule/concentration)
-checks.
+The _hypnotic stare_ penalty also applies to [concentration](ref/rule/concentration) checks.

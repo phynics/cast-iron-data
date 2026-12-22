@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Fate**
-
-**Info:** The Fate patron grants the following spells at the listed witch levels.
-
-**Spells:** Doom (2nd)
-
-**Spells:** Anticipate peril (4th)
-
-**Spells:** Helping hand (6th)
-
-**Spells:** Blessing of fervor (8th)
-
-**Spells:** Greater forbid action (10th)
-
-**Spells:** Contingency (12th)
-
-**Spells:** Jolting portent (14th)
-
-**Spells:** Maze (16th)
-
-**Spells:** Wish (18th)
+2nd—_[doom](ref/spell/doom)_, 4th—_[anticipate peril](ref/spell/anticipate-peril)_,
+6th—_[helping hand](ref/spell/helping-hand)_,
+8th—_[blessing of fervor](ref/spell/blessing-of-fervor)_,
+10th—_[greater forbid action](ref/spell/forbid-action-greater)_,
+12th—_[contingency](ref/spell/contingency)_, 14th—_[jolting portent](ref/spell/jolting-portent)_,
+16th—_[maze](ref/spell/maze)_, 18th—_[wish](ref/spell/wish)_.

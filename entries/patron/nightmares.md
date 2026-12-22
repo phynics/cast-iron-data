@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Nightmares**
-
-**Info:** The Nightmares patron grants the following spells at the listed witch levels.
-
-**Spells:** Sleep (2nd)
-
-**Spells:** Detect thoughts (4th)
-
-**Spells:** Oneiric horror (6th)
-
-**Spells:** Phantasmal killer (8th)
-
-**Spells:** Nightmare (10th)
-
-**Spells:** Dream travel (12th)
-
-**Spells:** Symbol of weakness (14th)
-
-**Spells:** Demand (16th)
-
-**Spells:** Polar midnight (18th)
+2nd—_[sleep](ref/spell/sleep)_, 4th—_[detect thoughts](ref/spell/detect-thoughts)_,
+6th—_[oneiric horror](ref/spell/oneiric-horror)_,
+8th—_[phantasmal killer](ref/spell/phantasmal-killer)_, 10th—_[nightmare](ref/spell/nightmare)_,
+12th—_[dream travel](ref/spell/dream-travel)_,
+14th—_[symbol of weakness](ref/spell/symbol-of-weakness)_, 16th—_[demand](ref/spell/demand)_,
+18th—_[polar midnight](ref/spell/polar-midnight)_.

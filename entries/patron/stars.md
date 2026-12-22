@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Stars**
-
-**Info:** The Stars patron grants the following spells at the listed witch levels.
-
-**Spells:** Faerie fire (2nd)
-
-**Spells:** Dust of twilight (4th)
-
-**Spells:** Guiding star (6th)
-
-**Spells:** Wandering star motes (8th)
-
-**Spells:** Dream (10th)
-
-**Spells:** Cloak of dreams (12th)
-
-**Spells:** Circle of clarity (14th)
-
-**Spells:** Euphoric tranquility (16th)
-
-**Spells:** Astral projection (18th)
+2nd—_[faerie fire](ref/spell/faerie-fire)_, 4th—_[dust of twilight](ref/spell/dust-of-twilight)_,
+6th—_[guiding star](ref/spell/guiding-star)_,
+8th—_[wandering star motes](ref/spell/wandering-star-motes)_, 10th—_[dream](ref/spell/dream)_,
+12th—_[cloak of dreams](ref/spell/cloak-of-dreams)_,
+14th—_[circle of clarity](ref/spell/circle-of-clarity)_,
+16th—_[euphoric tranquility](ref/spell/euphoric-tranquility)_,
+18th—_[astral projection](ref/spell/astral-projection)_.

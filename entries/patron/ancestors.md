@@ -15,24 +15,7 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Ancestors**
-
-**Info:** The Ancestors patron grants the following spells at the listed witch levels.
-
-**Spells:** Bless (2nd)
-
-**Spells:** Aid (4th)
-
-**Spells:** Prayer (6th)
-
-**Spells:** Blessing of fervor (8th)
-
-**Spells:** Commune (10th)
-
-**Spells:** Greater heroism (12th)
-
-**Spells:** Refuge (14th)
-
-**Spells:** Euphoric tranquility (16th)
-
-**Spells:** Weird (18th)
+2nd—_[bless](ref/spell/bless)_, 4th—_[aid](ref/spell/aid)_, 6th—_[prayer](ref/spell/prayer)_,
+8th—_[blessing of fervor](ref/spell/blessing-of-fervor)_, 10th—_[commune](ref/spell/commune)_,
+12th—_[greater heroism](ref/spell/heroism-greater)_, 14th—_[refuge](ref/spell/refuge)_,
+16th—_[euphoric tranquility](ref/spell/euphoric-tranquility)_, 18th—_[weird](ref/spell/weird)_.

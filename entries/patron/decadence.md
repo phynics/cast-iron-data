@@ -15,24 +15,11 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Decadence**
-
-**Info:** The Decadence patron grants the following spells at the listed witch levels.
-
-**Spells:** Negative reaction (2nd)
-
-**Spells:** Demand offering (4th)
-
-**Spells:** Sepia snake sigil (6th)
-
-**Spells:** Charm monster (8th)
-
-**Spells:** Dream (10th)
-
-**Spells:** Envious urge (12th)
-
-**Spells:** Waves of ecstasy (14th)
-
-**Spells:** Euphoric tranquility (16th)
-
-**Spells:** Symbol of strife (18th)
+2nd—_[negative reaction](ref/spell/negative-reaction)_,
+4th—_[demand offering](ref/spell/demand-offering)_,
+6th—_[sepia snake sigil](ref/spell/sepia-snake-sigil)_,
+8th—_[charm monster](ref/spell/charm-monster)_, 10th—_[dream](ref/spell/dream)_,
+12th—_[envious urge](ref/spell/envious-urge)_,
+14th—_[waves of ecstasy](ref/spell/waves-of-ecstasy)_,
+16th—_[euphoric tranquility](ref/spell/euphoric-tranquility)_,
+18th—_[symbol of strife](ref/spell/symbol-of-strife)_.

@@ -15,24 +15,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Woodlands**
-
-**Info:** The Woodlands patron grants the following spells at the listed witch levels.
-
-**Spells:** Entangle (2nd)
-
-**Spells:** Accelerate poison (4th)
-
-**Spells:** Lily pad stride (6th)
-
-**Spells:** Grove of respite (8th)
-
-**Spells:** Tree stride (10th)
-
-**Spells:** Repel wood (12th)
-
-**Spells:** Animate plants (14th)
-
-**Spells:** Control plants (16th)
-
-**Spells:** Shambler (18th)
+2nd—_[entangle](ref/spell/entangle)_, 4th—_[accelerate poison](ref/spell/accelerate-poison)_,
+6th—_[lily pad stride](ref/spell/lily-pad-stride)_,
+8th—_[grove of respite](ref/spell/grove-of-respite)_, 10th—_[tree stride](ref/spell/tree-stride)_,
+12th—_[repel wood](ref/spell/repel-wood)_, 14th—_[animate plants](ref/spell/animate-plants)_,
+16th—_[control plants](ref/spell/control-plants)_, 18th—_[shambler](ref/spell/shambler)_.

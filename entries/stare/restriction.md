@@ -15,8 +15,5 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Restriction**
-
-**Info:** The target of the _hypnotic stare_ treats all areas of
-[dim light](ref/rule/vision-and-light) or darker as
-[difficult terrain](ref/rule/terrain-and-obstacles).
+The target of the _hypnotic stare_ treats all areas of [dim light](ref/rule/vision-and-light) or
+darker as [difficult terrain](ref/rule/terrain-and-obstacles).

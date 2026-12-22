@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Water**
-
-**Info:** The Water patron grants the following spells at the listed witch levels.
-
-**Spells:** Bless water (or [curse water](ref/spell/curse-water)) (2nd)
-
-**Spells:** Slipstream (4th)
-
-**Spells:** Water breathing (6th)
-
-**Spells:** Control water (8th)
-
-**Spells:** Geyser (10th)
-
-**Spells:** Elemental body III (water only) (12th)
-
-**Spells:** Elemental body IV (water only) (14th)
-
-**Spells:** Seamantle (16th)
-
-**Spells:** Tsunami (18th)
+2nd—_[bless water](ref/spell/bless-water)_/_[curse water](ref/spell/curse-water)_,
+4th—_[slipstream](ref/spell/slipstream)_, 6th—_[water breathing](ref/spell/water-breathing)_,
+8th—_[control water](ref/spell/control-water)_, 10th—_[geyser](ref/spell/geyser)_,
+12th—_[elemental body III](ref/spell/elemental-body-3)_ (water only),
+14th—_[elemental body IV](ref/spell/elemental-body-4)_ (water only),
+16th—_[seamantle](ref/spell/seamantle)_, 18th—_[tsunami](ref/spell/tsunami)_.

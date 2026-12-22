@@ -25,51 +25,28 @@ kind = "none"
 
 ## Cleric (Core Rulebook page 40)
 
-At 1st level, regardless of alignment, any [cleric](ref/class/cleric) can release a wave of energy
-by channeling the power of her faith through her holy (or unholy) symbol. This energy can be used to
+**Channel Energy (Su):** Regardless of alignment, any cleric can release a wave of energy by
+channeling the power of her faith through her holy (or unholy) symbol. This energy can be used to
 cause or heal damage, depending on the type of energy channeled and the creatures targeted.
 
-**Channel Energy (Su)**
+A good cleric (or one who worships a good deity) channels positive energy and can choose to deal
+damage to undead creatures or to heal living creatures. An evil cleric (or one who worships an evil
+deity) channels negative energy and can choose to deal damage to living creatures or to heal undead
+creatures. A neutral cleric who worships a neutral deity (or one who is not devoted to a particular
+deity) must choose whether she channels positive or negative energy. Once this choice is made, it
+cannot be reversed. This decision also determines whether the cleric casts spontaneous cure or
+inflict spells (see spontaneous casting).
 
-**Choice:** A good cleric (or one who worships a good deity) channels **positive energy** and can
-choose to deal damage to undead creatures or to heal living creatures. An evil cleric (or one who
-worships an evil deity) channels **negative energy** and can choose to deal damage to living
-creatures or to heal undead creatures. A neutral cleric who worships a neutral deity (or one who is
-not devoted to a particular deity) must choose whether she channels positive or negative energy.
-Once this choice is made, it cannot be reversed. _This decision also determines whether the cleric
-casts spontaneous_ cure _or_ inflict _spells._
-
-**Provokes attack of opportunity:** No
-
-**Special:** Creatures healed by channeled energy cannot exceed their maximum hit point total - all
-excess healing is lost.
-
-**Standard:** You must present your holy symbol to channel energy. This causes a
-[burst](ref/misc/burst) that affects all creatures of one type (either undead or living) in a
-30-foot radius centered on you. This deals or heals (see below) 1d6 damage. You can choose whether
-or not to include yourself in this effect. Creatures that take damage from channeled energy receive
-a Will save to halve the damage, with a DC equal to 10 + [half](ref/misc/fractions-and-rounding)
-your cleric level + your Charisma modifier.
-
-**Usage:** 3 + Charisma modifier times per day
-
-At 3rd level: The damage is 2d6.
-
-At 5th level: The damage is 3d6.
-
-At 7th level: The damage is 4d6.
-
-At 9th level: The damage is 5d6.
-
-At 11th level: The damage is 6d6.
-
-At 13th level: The damage is 7d6.
-
-At 15th level: The damage is 8d6.
-
-At 17th level: The damage is 9d6.
-
-At 19th level: The damage is 10d6.
+Channeling energy causes a [burst](ref/misc/burst) that affects all creatures of one type (either
+undead or living) in a 30-foot radius centered on the cleric. The amount of damage dealt or healed
+is equal to 1d6 points of damage plus 1d6 points of damage for every two cleric levels beyond 1st
+(2d6 at 3rd, 3d6 at 5th, and so on). Creatures that take damage from channeled energy receive a Will
+save to halve the damage. The DC of this save is equal to 10 + 1/2 the cleric's level + the cleric's
+Charisma modifier. Creatures healed by channeled energy cannot exceed their maximum hit point
+total—all excess healing is lost. A cleric may channel energy a number of times per day equal to 3 +
+her Charisma modifier. This is a standard action that does not provoke an attack of opportunity. A
+cleric can choose whether or not to include herself in this effect. A cleric must be able to present
+her holy symbol to use this ability.
 
 ## Paladin (Core Rulebook page 62)
 

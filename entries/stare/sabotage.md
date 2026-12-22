@@ -15,6 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Sabotage**
-
-**Info:** The _hypnotic stare_ penalty also applies to Diplomacy and Intimidate checks.
+The _hypnotic stare_ penalty also applies to Diplomacy and Intimidate checks.

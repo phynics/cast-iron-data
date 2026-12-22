@@ -15,8 +15,6 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Sapped Magic**
-
-**Info:** The _hypnotic stare_ penalty also applies to the DCs of spells and
+The _hypnotic stare_ penalty also applies to the DCs of spells and
 [spell-like abilities](ref/umr/spell-like-abilities) used by the target, and to the target's
 [spell resistance](ref/rule/spell-resistance) (if any).

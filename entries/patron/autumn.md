@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Autumn**
-
-**Info:** The Autumn patron grants the following spells at the listed witch levels.
-
-**Spells:** Ray of enfeeblement (2nd)
-
-**Spells:** Create pit (4th)
-
-**Spells:** Gentle repose (6th)
-
-**Spells:** Vitriolic mist (8th)
-
-**Spells:** Major creation (10th)
-
-**Spells:** Acid fog (12th)
-
-**Spells:** Caustic eruption (14th)
-
-**Spells:** Horrid wilting (16th)
-
-**Spells:** Wail of the banshee (18th)
+2nd—_[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_,
+4th—_[create pit](ref/spell/create-pit)_, 6th—_[gentle repose](ref/spell/gentle-repose)_,
+8th—_[vitriolic mist](ref/spell/vitriolic-mist)_, 10th—_[major creation](ref/spell/major-creation)_,
+12th—_[acid fog](ref/spell/acid-fog)_, 14th—_[caustic eruption](ref/spell/caustic-eruption)_,
+16th—_[horrid wilting](ref/spell/horrid-wilting)_,
+18th—_[wail of the banshee](ref/spell/wail-of-the-banshee)_.

@@ -15,24 +15,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Jynx**
-
-**Info:** The Jynx patron grants the following spells at the listed witch levels.
-
-**Spells:** Ill omen (2nd)
-
-**Spells:** Shatter (4th)
-
-**Spells:** Bestow curse (6th)
-
-**Spells:** Retribution (8th)
-
-**Spells:** Mark of justice (10th)
-
-**Spells:** Eyebite (12th)
-
-**Spells:** Spell turning (14th)
-
-**Spells:** Antipathy (16th)
-
-**Spells:** Energy drain (18th)
+2nd—_[ill omen](ref/spell/ill-omen)_, 4th—_[shatter](ref/spell/shatter)_,
+6th—_[bestow curse](ref/spell/bestow-curse)_, 8th—_[retribution](ref/spell/retribution)_,
+10th—_[mark of justice](ref/spell/mark-of-justice)_, 12th—_[eyebite](ref/spell/eyebite)_,
+14th—_[spell turning](ref/spell/spell-turning)_, 16th—_[antipathy](ref/spell/antipathy)_,
+18th—_[energy drain](ref/spell/energy-drain)_.

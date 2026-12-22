@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Conspiracies**
-
-**Info:** The Conspiracies patron grants the following spells at the listed witch levels.
-
-**Spells:** Lock gaze (2nd)
-
-**Spells:** Disguise other (4th)
-
-**Spells:** Tongues (6th)
-
-**Spells:** Hypercognition (8th)
-
-**Spells:** Dominate person (10th)
-
-**Spells:** Symbol of persuasion (12th)
-
-**Spells:** Vision (14th)
-
-**Spells:** Frightful aspect (16th)
-
-**Spells:** Overwhelming presence (18th)
+2nd—_[lock gaze](ref/spell/lock-gaze)_, 4th—_[disguise other](ref/spell/disguise-other)_,
+6th—_[tongues](ref/spell/tongues)_, 8th—_[hypercognition](ref/spell/hypercognition)_,
+10th—_[dominate person](ref/spell/dominate-person)_,
+12th—_[symbol of persuasion](ref/spell/symbol-of-persuasion)_, 14th—_[vision](ref/spell/vision)_,
+16th—_[frightful aspect](ref/spell/frightful-aspect)_,
+18th—_[overwhelming presence](ref/spell/overwhelming-presence)_.

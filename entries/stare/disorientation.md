@@ -15,6 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Disorientation**
-
-**Info:** The _hypnotic stare_ penalty also applies on attack rolls.
+The _hypnotic stare_ penalty also applies on attack rolls.

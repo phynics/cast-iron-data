@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Healing**
-
-**Info:** The Healing patron grants the following spells at the listed witch levels.
-
-**Spells:** Remove fear (2nd)
-
-**Spells:** Lesser restoration (4th)
-
-**Spells:** Remove disease (6th)
-
-**Spells:** Restoration (8th)
-
-**Spells:** Cleanse (10th)
-
-**Spells:** Pillar of life (12th)
-
-**Spells:** Greater restoration (14th)
-
-**Spells:** Mass cure critical wounds (16th)
-
-**Spells:** True resurrection (18th)
+2nd—_[remove fear](ref/spell/remove-fear)_,
+4th—_[lesser restoration](ref/spell/restoration-lesser)_,
+6th—_[remove disease](ref/spell/remove-disease)_, 8th—_[restoration](ref/spell/restoration)_,
+10th—_[cleanse](ref/spell/cleanse)_, 12th—_[pillar of life](ref/spell/pillar-of-life)_,
+14th—_[greater restoration](ref/spell/restoration-greater)_,
+16th—_[mass cure critical wounds](ref/spell/cure-critical-wounds-mass)_,
+18th—_[true resurrection](ref/spell/true-resurrection)_.

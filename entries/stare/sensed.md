@@ -15,6 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Sensed**
-
-**Info:** The _hypnotic stare_ penalty also applies to Stealth checks.
+The _hypnotic stare_ penalty also applies to Stealth checks.

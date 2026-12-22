@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Entropy**
-
-**Info:** The Entropy patron grants the following spells at the listed witch levels.
-
-**Spells:** Lesser confusion (2nd)
-
-**Spells:** Plague carrier (4th)
-
-**Spells:** Babble (6th)
-
-**Spells:** Wandering star motes (8th)
-
-**Spells:** Feeblemind (10th)
-
-**Spells:** Antimagic field (12th)
-
-**Spells:** Insanity (14th)
-
-**Spells:** Symbol of insanity (16th)
-
-**Spells:** Interplanetary teleport (18th)
+2nd—_[lesser confusion](ref/spell/confusion-lesser)_,
+4th—_[plague carrier](ref/spell/plague-carrier)_, 6th—_[babble](ref/spell/babble)_,
+8th—_[wandering star motes](ref/spell/wandering-star-motes)_,
+10th—_[feeblemind](ref/spell/feeblemind)_, 12th—_[antimagic field](ref/spell/antimagic-field)_,
+14th—_[insanity](ref/spell/insanity)_, 16th—_[symbol of insanity](ref/spell/symbol-of-insanity)_,
+18th—_[interplanetary teleport](ref/spell/interplanetary-teleport)_.

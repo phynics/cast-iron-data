@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Recovery**
-
-**Info:** The Recovery patron grants the following spells at the listed witch levels.
-
-**Spells:** Liberating command (2nd)
-
-**Spells:** Remove paralysis (4th)
-
-**Spells:** Sacred bond (6th)
-
-**Spells:** Freedom of movement (8th)
-
-**Spells:** Cleanse (10th)
-
-**Spells:** Heroes' feast (12th)
-
-**Spells:** Joyful rapture (14th)
-
-**Spells:** Protection from spells (16th)
-
-**Spells:** Mass heal (18th)
+2nd—_[liberating command](ref/spell/liberating-command)_,
+4th—_[remove paralysis](ref/spell/remove-paralysis)_, 6th—_[sacred bond](ref/spell/sacred-bond)_,
+8th—_[freedom of movement](ref/spell/freedom-of-movement)_, 10th—_[cleanse](ref/spell/cleanse)_,
+12th—_[heroes' feast](ref/spell/heroes-feast)_, 14th—_[joyful rapture](ref/spell/joyful-rapture)_,
+16th—_[protection from spells](ref/spell/protection-from-spells)_,
+18th—_[mass heal](ref/spell/heal-mass)_.

@@ -15,7 +15,5 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Devilbane Dismissal**
-
-**Info:** The _hypnotic stare_ reduces the duration of any conjuration (summoning) spells the target
-casts, or that are currently affecting the target, by half.
+The _hypnotic stare_ reduces the duration of any conjuration (summoning) spells the target casts, or
+that are currently affecting the target, by half.

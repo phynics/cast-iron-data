@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Death**
-
-**Info:** The Death patron grants the following spells at the listed witch levels.
-
-**Spells:** Deathwatch (2nd)
-
-**Spells:** Blessing of courage and life (4th)
-
-**Spells:** Speak with dead (6th)
-
-**Spells:** Rest eternal (8th)
-
-**Spells:** Suffocation (10th)
-
-**Spells:** Circle of death (12th)
-
-**Spells:** Finger of death (14th)
-
-**Spells:** Symbol of death (16th)
-
-**Spells:** Power word kill (18th)
+2nd—_[deathwatch](ref/spell/deathwatch)_,
+4th—_[blessing of courage and life](ref/spell/blessing-of-courage-and-life)_,
+6th—_[speak with dead](ref/spell/speak-with-dead)_, 8th—_[rest eternal](ref/spell/rest-eternal)_,
+10th—_[suffocation](ref/spell/suffocation)_, 12th—_[circle of death](ref/spell/circle-of-death)_,
+14th—_[finger of death](ref/spell/finger-of-death)_,
+16th—_[symbol of death](ref/spell/symbol-of-death)_,
+18th—_[power word kill](ref/spell/power-word-kill)_.

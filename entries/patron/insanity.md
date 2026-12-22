@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Insanity**
-
-**Info:** The Insanity patron grants the following spells at the listed witch levels.
-
-**Spells:** Memory lapse (2nd)
-
-**Spells:** Hideous laughter (4th)
-
-**Spells:** Distracting cacophony (6th)
-
-**Spells:** Confusion (8th)
-
-**Spells:** Mind fog (10th)
-
-**Spells:** Envious urge (12th)
-
-**Spells:** Insanity (14th)
-
-**Spells:** Symbol of insanity (16th)
-
-**Spells:** Overwhelming presence (18th)
+2nd—_[memory lapse](ref/spell/memory-lapse)_, 4th—_[hideous laughter](ref/spell/hideous-laughter)_,
+6th—_[distracting cacophony](ref/spell/distracting-cacophony)_,
+8th—_[confusion](ref/spell/confusion)_, 10th—_[mind fog](ref/spell/mind-fog)_,
+12th—_[envious urge](ref/spell/envious-urge)_, 14th—_[insanity](ref/spell/insanity)_,
+16th—_[symbol of insanity](ref/spell/symbol-of-insanity)_,
+18th—_[overwhelming presence](ref/spell/overwhelming-presence)_.

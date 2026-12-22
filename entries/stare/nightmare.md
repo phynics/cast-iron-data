@@ -15,7 +15,5 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Nightmare**
-
-**Info:** The target of the _hypnotic stare_ rolls twice on all Will saves versus fear, taking the
-lower result.
+The target of the _hypnotic stare_ rolls twice on all Will saves versus fear, taking the lower
+result.

@@ -39,7 +39,7 @@ if able. The normal creature type restrictions governing the attack trick still 
 
 The animal attacks apparent enemies. You may point to a particular creature that you wish the animal
 to attack, and it will comply if able. Normally, an animal will attack only humanoids, monstrous
-humanoids, giants, or other animals.
+humanoids, or other animals.
 
 **Special:** Teaching an animal to attack all creatures (including such unnatural creatures as
 undead and aberrations) counts as two tricks.

@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Deception**
-
-**Info:** The Deception patron grants the following spells at the listed witch levels.
-
-**Spells:** Ventriloquism (2nd)
-
-**Spells:** Invisibility (4th)
-
-**Spells:** Blink (6th)
-
-**Spells:** Confusion (8th)
-
-**Spells:** Passwall (10th)
-
-**Spells:** Programmed image (12th)
-
-**Spells:** Mass invisibility (14th)
-
-**Spells:** Scintillating pattern (16th)
-
-**Spells:** Time stop (18th)
+2nd—_[ventriloquism](ref/spell/ventriloquism)_, 4th—_[invisibility](ref/spell/invisibility)_,
+6th—_[blink](ref/spell/blink)_, 8th—_[confusion](ref/spell/confusion)_,
+10th—_[passwall](ref/spell/passwall)_, 12th—_[programmed image](ref/spell/programmed-image)_,
+14th—_[mass invisibility](ref/spell/invisibility-mass)_,
+16th—_[scintillating pattern](ref/spell/scintillating-pattern)_,
+18th—_[time stop](ref/spell/time-stop)_.

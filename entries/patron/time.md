@@ -15,24 +15,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Time**
-
-**Info:** The Time patron grants the following spells at the listed witch levels.
-
-**Spells:** Ventriloquism (2nd)
-
-**Spells:** Silence (4th)
-
-**Spells:** Haste (6th)
-
-**Spells:** Threefold aspect (8th)
-
-**Spells:** Teleport (10th)
-
-**Spells:** Disintegrate (12th)
-
-**Spells:** Expend (14th)
-
-**Spells:** Temporal stasis (16th)
-
-**Spells:** Time stop (18th)
+2nd—_[ventriloquism](ref/spell/ventriloquism)_, 4th—_[silence](ref/spell/silence)_,
+6th—_[haste](ref/spell/haste)_, 8th—_[threefold aspect](ref/spell/threefold-aspect)_,
+10th—_[teleport](ref/spell/teleport)_, 12th—_[disintegrate](ref/spell/disintegrate)_,
+14th—_[expend](ref/spell/expend)_, 16th—_[temporal stasis](ref/spell/temporal-stasis)_,
+18th—_[time stop](ref/spell/time-stop)_.

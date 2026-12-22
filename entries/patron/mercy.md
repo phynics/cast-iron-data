@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Mercy**
-
-**Info:** The Mercy patron grants the following spells at the listed witch levels.
-
-**Spells:** Cure light wounds (2nd)
-
-**Spells:** Eagle's splendor (4th)
-
-**Spells:** Remove curse (6th)
-
-**Spells:** Restoration (8th)
-
-**Spells:** Cleanse (10th)
-
-**Spells:** Heroes' feast (12th)
-
-**Spells:** Foe to friend (14th)
-
-**Spells:** Euphoric tranquility (16th)
-
-**Spells:** True resurrection (18th)
+2nd—_[cure light wounds](ref/spell/cure-light-wounds)_,
+4th—_[eagle's splendor](ref/spell/eagles-splendor)_, 6th—_[remove curse](ref/spell/remove-curse)_,
+8th—_[restoration](ref/spell/restoration)_, 10th—_[cleanse](ref/spell/cleanse)_,
+12th—_[heroes' feast](ref/spell/heroes-feast)_, 14th—_[foe to friend](ref/spell/foe-to-friend)_,
+16th—_[euphoric tranquility](ref/spell/euphoric-tranquility)_,
+18th—_[true resurrection](ref/spell/true-resurrection)_.

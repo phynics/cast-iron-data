@@ -15,24 +15,8 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Storms**
-
-**Info:** The Storms patron grants the following spells at the listed witch levels.
-
-**Spells:** Obscuring mist (2nd)
-
-**Spells:** Fog cloud (4th)
-
-**Spells:** Call lightning (6th)
-
-**Spells:** Ice storm (8th)
-
-**Spells:** Call lightning storm (10th)
-
-**Spells:** Wind walk (12th)
-
-**Spells:** Control weather (14th)
-
-**Spells:** Whirlwind (16th)
-
-**Spells:** Storm of vengeance (18th)
+2nd—_[obscuring mist](ref/spell/obscuring-mist)_, 4th—_[fog cloud](ref/spell/fog-cloud)_,
+6th—_[call lightning](ref/spell/call-lightning)_, 8th—_[ice storm](ref/spell/ice-storm)_,
+10th—_[call lightning storm](ref/spell/call-lightning-storm)_,
+12th—_[wind walk](ref/spell/wind-walk)_, 14th—_[control weather](ref/spell/control-weather)_,
+16th—_[whirlwind](ref/spell/whirlwind)_, 18th—_[storm of vengeance](ref/spell/storm-of-vengeance)_.

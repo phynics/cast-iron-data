@@ -15,7 +15,5 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
-**Survivalist**
-
-**Info:** A rogue with this talent adds [Heal](ref/skill/heal) and [Survival](ref/skill/survival) to
-her list of class skills.
+A rogue with this talent adds [Heal](ref/skill/heal) and [Survival](ref/skill/survival) to her list
+of class skills.

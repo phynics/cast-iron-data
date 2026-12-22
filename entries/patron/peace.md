@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Peace**
-
-**Info:** The Peace patron grants the following spells at the listed witch levels.
-
-**Spells:** Sanctuary (2nd)
-
-**Spells:** Calm emotions (4th)
-
-**Spells:** Wind wall (6th)
-
-**Spells:** Dismissal (8th)
-
-**Spells:** Serenity (10th)
-
-**Spells:** Word of recall (12th)
-
-**Spells:** Forcecage (14th)
-
-**Spells:** Euphoric tranquility (16th)
-
-**Spells:** Antipathy (18th)
+2nd—_[sanctuary](ref/spell/sanctuary)_, 4th—_[calm emotions](ref/spell/calm-emotions)_,
+6th—_[wind wall](ref/spell/wind-wall)_, 8th—_[dismissal](ref/spell/dismissal)_,
+10th—_[serenity](ref/spell/serenity)_, 12th—_[word of recall](ref/spell/word-of-recall)_,
+14th—_[forcecage](ref/spell/forcecage)_,
+16th—_[euphoric tranquility](ref/spell/euphoric-tranquility)_,
+18th—_[antipathy](ref/spell/antipathy)_.

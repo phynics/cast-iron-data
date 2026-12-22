@@ -15,7 +15,5 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Oscillation**
-
-**Info:** The target of the _hypnotic stare_ treats all enemies beyond 30 feet (except the
-mesmerist) as having [concealment](ref/rule/concealment) (20% miss chance).
+The target of the _hypnotic stare_ treats all enemies beyond 30 feet (except the mesmerist) as
+having [concealment](ref/rule/concealment) (20% miss chance).

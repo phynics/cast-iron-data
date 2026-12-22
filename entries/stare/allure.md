@@ -15,6 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Allure**
-
-**Info:** The _hypnotic stare_ penalty also applies on initiative checks and Perception checks.
+The _hypnotic stare_ penalty also applies on initiative checks and Perception checks.

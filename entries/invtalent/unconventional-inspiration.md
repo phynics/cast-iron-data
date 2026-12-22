@@ -13,9 +13,8 @@ page = "33"
 [fields]
 kind = "class_option"
 group = "investigator-talent"
+ability_type = "Ex"
 +++
 
-**Unconventional Inspiration (Ex)**
-
-**Choice:** An investigator with this talent can pick any one skill. He can add his _inspiration_
-die to checks attempted with that skill without expending a use of _inspiration._
+An investigator with this talent can pick any one skill. He can add his inspiration die to checks
+attempted with that skill without expending a use of inspiration.

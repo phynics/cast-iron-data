@@ -15,24 +15,10 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Animals**
-
-**Info:** The Animals patron grants the following spells at the listed witch levels.
-
-**Spells:** Charm animal (2nd)
-
-**Spells:** Speak with animals (4th)
-
-**Spells:** Dominate animal (6th)
-
-**Spells:** Summon nature's ally IV (8th)
-
-**Spells:** Animal growth (10th)
-
-**Spells:** Antilife shell (12th)
-
-**Spells:** Beast shape IV (14th)
-
-**Spells:** Animal shapes (16th)
-
-**Spells:** Summon nature's ally IX (18th)
+2nd—_[charm animal](ref/spell/charm-animal)_,
+4th—_[speak with animals](ref/spell/speak-with-animals)_,
+6th—_[dominate animal](ref/spell/dominate-animal)_,
+8th—_[summon nature's ally IV](ref/spell/summon-natures-ally-4)_,
+10th—_[animal growth](ref/spell/animal-growth)_, 12th—_[antilife shell](ref/spell/antilife-shell)_,
+14th—_[beast shape IV](ref/spell/beast-shape-4)_, 16th—_[animal shapes](ref/spell/animal-shapes)_,
+18th—_[summon nature's ally IX](ref/spell/summon-natures-ally-9)_.

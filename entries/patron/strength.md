@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Strength**
-
-**Info:** The Strength patron grants the following spells at the listed witch levels.
-
-**Spells:** Divine favor (2nd)
-
-**Spells:** Bull's strength (4th)
-
-**Spells:** Greater magic weapon (6th)
-
-**Spells:** Divine power (8th)
-
-**Spells:** Righteous might (10th)
-
-**Spells:** Mass bull's strength (12th)
-
-**Spells:** Giant form I (14th)
-
-**Spells:** Giant form II (16th)
-
-**Spells:** Shapechange (18th)
+2nd—_[divine favor](ref/spell/divine-favor)_, 4th—_[bull's strength](ref/spell/bulls-strength)_,
+6th—_[greater magic weapon](ref/spell/magic-weapon-greater)_,
+8th—_[divine power](ref/spell/divine-power)_, 10th—_[righteous might](ref/spell/righteous-might)_,
+12th—_[mass bull's strength](ref/spell/bulls-strength-mass)_,
+14th—_[giant form I](ref/spell/giant-form-1)_, 16th—_[giant form II](ref/spell/giant-form-2)_,
+18th—_[shapechange](ref/spell/shapechange)_.

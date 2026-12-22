@@ -15,24 +15,9 @@ kind = "class_option"
 group = "witch-patron"
 +++
 
-**Trickery**
-
-**Info:** The Trickery patron grants the following spells at the listed witch levels.
-
-**Spells:** Animate rope (2nd)
-
-**Spells:** Mirror image (4th)
-
-**Spells:** Major image (6th)
-
-**Spells:** Hallucinatory terrain (8th)
-
-**Spells:** Mirage arcana (10th)
-
-**Spells:** Mislead (12th)
-
-**Spells:** Reverse gravity (14th)
-
-**Spells:** Screen (16th)
-
-**Spells:** Time stop (18th)
+2nd—_[animate rope](ref/spell/animate-rope)_, 4th—_[mirror image](ref/spell/mirror-image)_,
+6th—_[major image](ref/spell/major-image)_,
+8th—_[hallucinatory terrain](ref/spell/hallucinatory-terrain)_,
+10th—_[mirage arcana](ref/spell/mirage-arcana)_, 12th—_[mislead](ref/spell/mislead)_,
+14th—_[reverse gravity](ref/spell/reverse-gravity)_, 16th—_[screen](ref/spell/screen)_,
+18th—_[time stop](ref/spell/time-stop)_.

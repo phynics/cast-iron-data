@@ -15,8 +15,6 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Devilbane Binding**
-
-**Info:** The _hypnotic stare_ penalty also applies to all Charisma checks to escape
+The _hypnotic stare_ penalty also applies to all Charisma checks to escape
 [planar binding](ref/spell/planar-binding) spells, and applies to the target's
 [spell resistance](ref/rule/spell-resistance) against a planar binding spell.

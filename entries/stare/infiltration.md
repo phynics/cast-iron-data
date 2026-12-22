@@ -15,6 +15,4 @@ kind = "class_option"
 group = "mesmerist-stare"
 +++
 
-**Infiltration**
-
-**Info:** The _hypnotic stare_ penalty also applies to the target's Perception checks and CMD.
+The _hypnotic stare_ penalty also applies to the target's Perception checks and CMD.
