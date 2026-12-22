@@ -64,10 +64,6 @@ ref/discipline/self-perfection	physical-push	print	Printed pp. 68–69: starts i
 ref/discipline/self-perfection	bodily-purge	print	Printed p. 69 left column: preserve the 5th-level gate, 3d8 pool, progression, examples, and distinct restoration costs.
 ref/discipline/self-perfection	pure-body	print	Printed p. 69: verified within Self Perfection.
 ref/discipline/tranquility	mental-placidity	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/anger	strength-focus	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/dedication	iron-will	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/despair	power-from-despair	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/fear	stealthy	hold	multi-power: separate reviewed batch
 ref/emotionalfocus/hatred	weapon-finesse	hold	multi-power: separate reviewed batch
 ref/emotionalfocus/jealousy	deceitful	hold	multi-power: separate reviewed batch
 ref/emotionalfocus/zeal	tracking	hold	multi-power: separate reviewed batch
@@ -169,3 +165,35 @@ ref/sorcbloodline/psychic	mental-resistance	print	Print's wording and order.
 ref/sorcbloodline/psychic	undercasting-prodigy	print	Print's wording and order.
 ref/sorcbloodline/psychic	thoughtsense	print	Print's wording and order.
 ref/sorcbloodline/psychic	true-thought-form	print	Print's wording and order.
+ref/emotionalfocus/anger	opening	print	Printed text matches the import.
+ref/emotionalfocus/anger	skills	print	Print's wording and order.
+ref/emotionalfocus/anger	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/anger	strength-focus	print	Printed text matches the import.
+ref/emotionalfocus/anger	powerful-strike	print	Print's wording and order.
+ref/emotionalfocus/anger	aura-of-fury	print	Print's wording and order.
+ref/emotionalfocus/anger	ferocious-mien	print	Print adds the page of the Bestiary where frightful presence is described. The rule is the same: range 30 feet and duration 5d6 rounds in both.
+ref/emotionalfocus/anger	furious-wail	print	Print's wording and order.
+ref/emotionalfocus/dedication	opening	print	Printed text matches the import.
+ref/emotionalfocus/dedication	skill	print	Print's wording and order.
+ref/emotionalfocus/dedication	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/dedication	iron-will	print	Printed text matches the import.
+ref/emotionalfocus/dedication	dutiful-strike	print	Print's wording and order.
+ref/emotionalfocus/dedication	defending-aura	print	Print's wording and order.
+ref/emotionalfocus/dedication	devoted-servant	print	Print's wording and order.
+ref/emotionalfocus/dedication	steadfast-devotion	print	Print refers to the page where possession is described. The rule is the same; the page reference is print's own text.
+ref/emotionalfocus/despair	opening	print	Printed text matches the import.
+ref/emotionalfocus/despair	skills	print	Print's wording and order.
+ref/emotionalfocus/despair	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/despair	power-from-despair	print	Printed text matches the import.
+ref/emotionalfocus/despair	miserable-strike	print	Print's wording and order.
+ref/emotionalfocus/despair	aura-of-despair	print	Print's wording and order.
+ref/emotionalfocus/despair	despairing-shout	print	Print's wording and order.
+ref/emotionalfocus/despair	inescapable-despair	print	Print's wording and order.
+ref/emotionalfocus/fear	opening	print	Printed text matches the import.
+ref/emotionalfocus/fear	skills	print	Print's wording and order.
+ref/emotionalfocus/fear	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/fear	stealthy	print	Printed text matches the import.
+ref/emotionalfocus/fear	horrifying-strike	print	Printed text matches the import.
+ref/emotionalfocus/fear	increase-fear	print	Print's wording and order.
+ref/emotionalfocus/fear	frightful-attack	print	Print's wording and order.
+ref/emotionalfocus/fear	shelter-allies	print	Print's wording and order.

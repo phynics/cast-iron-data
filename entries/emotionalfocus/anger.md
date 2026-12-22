@@ -13,6 +13,13 @@ page = "80"
 [fields]
 kind = "class_option"
 group = "emotional-focus"
+features = [
+  { anchor = "strength-focus" },
+  { anchor = "powerful-strike" },
+  { anchor = "aura-of-fury", level = 7 },
+  { anchor = "ferocious-mien", level = 12 },
+  { anchor = "furious-wail", level = 17 },
+]
 +++
 
 Phantoms with this emotional focus are filled with seething anger from events in their past lives.
@@ -21,60 +28,46 @@ creatures that always seem ready to strike down those who come too near. Many ti
 exude a bright red aura, especially when they are engaged in combat, or they seem to breathe a red
 mist in shallow pants from behind clenched, phantasmal teeth.
 
-**Skills**
+**Skills:** The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and
+[Survival](ref/skill/survival) equal to its number of Hit Dice. While confined in the spiritualist's
+consciousness, the phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of
+these skills.
 
-**Details:** The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and
-[Survival](ref/skill/survival) equal to its Hit Dice. While confined in its spiritualist's
-consciensness, it grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of those
-skills.
+**Good Saves:** Fortitude and Will.
 
-**Good Saves**
+## Strength Focus {#strength-focus}
 
-**Details:** Fortitude and Will
+The phantom gains a +2 bonus to Strength and a –2 penalty to Dexterity. Instead of the phantom
+gaining a bonus to Dexterity as the spiritualist gains levels, an anger-focused phantom gains a
+bonus to Strength instead.
 
-**Strength Focus**
+## Powerful Strike (Ex) {#powerful-strike}
 
-**Passive:** The phantom gains a +2 bonus to Strength and a -2 penalty to Dexterity. Instead of the
-phantom gaining a bonus to Dexterity as the spiritualist gains levels, an anger-focused phantom
-gains a bonus to Strength instead.
+A phantom with this focus deals more damage with its slam attacks. It deals slam damage as a
+creature [one size category](ref/misc/damage-die-adjustments) larger than its current size. The
+phantom also gains [Power Attack](ref/feat/power-attack) as a bonus feat.
 
-**Powerful Strike (Ex)**
+## Aura of Fury (Su) {#aura-of-fury}
 
-**Flavor:** A phantom with this focus deals more damage with its slam attacks.
+When the spiritualist reaches 7th level, as a swift action, the phantom can emit a 20-foot-radius
+aura of fury. Creatures within the aura gain a +2 bonus on melee attack rolls but take a –2 penalty
+to AC. Ending the aura is a free action. The phantom can use this ability in either ectoplasmic or
+incorporeal form.
 
-**Ability:** The phantom deals slam damage as a creature
-[one size category](ref/misc/damage-die-adjustments) larger than its current size. The phantom also
-gains [Power Attack](ref/feat/power-attack) as a bonus feat.
+## Ferocious Mien (Su) {#ferocious-mien}
 
-**Aura of Fury (Su)**
+When the spiritualist reaches 12th level, once per day as a swift action, a phantom in ectoplasmic
+form can grow more ferocious and frightening. It becomes one size category larger than its current
+size, as affected by an _[enlarge person](ref/spell/enlarge-person)_ spell, and grows fiercer in
+combat, as if affected by a _[rage](ref/spell/rage)_ spell. This effect lasts for 1 round per class
+level of the spiritualist. When the spiritualist reaches 18th level, a phantom using ferocious mien
+also gains the [frightful presence](ref/umr/frightful-presence) extraordinary ability (_Bestiary_
+300; range 30 feet, duration 5d6 rounds).
 
-**Gained:** At 7th Level
+## Furious Wail (Su) {#furious-wail}
 
-**Swift:** The phantom can emit a 20-foot-radius aura of fury. Creatures within the aura gain a +2
-bonus on melee attack rolls but take a -2 penalty to AC. Ending the aura is a **free action**.
-
-**Special:** The phantom can use this ability in either ectoplasmic or incorporeal form.
-
-**Ferocious Mien (Su)**
-
-**Gained:** At 12th Level
-
-**Swift:** Once per day, a phantom in ectoplasmic form can grow more ferocious and frightening. It
-becomes one size category larger than its current size, as affected by an
-[enlarge person](ref/spell/enlarge-person) spell, and grows fiercer in combat, as if affected by a
-[rage](ref/spell/rage) spell. This effect lasts for 1 round per class level of the spiritualist.
-
-**At 18th level,** a phantom using _ferocious mien_ also gains the
-[frightful presence](ref/umr/frightful-presence) extraordinary ability (range 30 feet, duration 5d6
-rounds).
-
-**Furious Wail (Su)**
-
-**Gained:** At 17th Level
-
-**Standard:** Once per day, the phantom can emit a single angry wail that acts as
-[wail of the banshee](ref/spell/wail-of-the-banshee). The phantom uses its Hit Dice as its caster
-level for the effect, and the DC of the effect is 10 + 1/2 the phantom's Hit Dice + the phantom's
-Charisma modifier.
-
-**Special:** The phantom can use this ability in either ectoplasmic or incorporeal form.
+When the spiritualist reaches 17th level, once per day as a standard action, the phantom can emit a
+single angry wail that acts as _[wail of the banshee](ref/spell/wail-of-the-banshee)_. The phantom
+uses its Hit Dice as its caster level for the effect, and the DC of the effect is 10 + 1/2 the
+phantom's Hit Dice + the phantom's Charisma modifier. The phantom can use this ability in either
+ectoplasmic or incorporeal form.

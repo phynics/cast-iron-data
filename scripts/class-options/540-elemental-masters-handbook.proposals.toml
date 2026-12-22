@@ -49,119 +49,6 @@ anchor = "elemental-destabilizers"
 print = "The alchemist is able to concoct reactive chemical compounds that affect elementals like poisons. The alchemist can craft poisons that affect only outsiders with the elemental subtype, bypassing their inherent immunity. Magical effects that negate poisons still apply. If a creature fails its saving throw, the poison acts as normal, but it may have no effect on the creature depending on the effect of the poison (such as dealing fire damage to a [fire elemental](ref/monster/fire-elemental)). An alchemist must be at least 8th level before selecting this discovery."
 
 [[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "opening"
-print = "A phantom with this emotional focus died desperate and panicking—a victim of drowning, suffocation, or some other inexorable and traumatic death. The phantom relives its horrific demise over and over, futilely clawing at its foes to save itself and dragging them down with it. Desperation phantoms often hold power over water, though a phantom that died in a cave-in might display powers that are reminiscent of pressing rock instead. Desperation phantoms eschew coherent forms, usually appearing as a cloud of grasping hands and screaming faces. A blue-gray aura tends to surround these phantoms when they manifest."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "skills"
-print = "The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and [Escape Artist](ref/skill/escape-artist) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, such a phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "good-saves"
-print = "Reflex and Will."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "combat-reflexes"
-print = "The phantom gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. Furthermore, when the phantom is within its master's consciousness, it grants the benefits of Combat Reflexes to its master (if its master doesn't have that feat)."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "frantic-grip"
-print = "The phantom can add its Dexterity modifier instead of its Strength modifier to its combat maneuver bonus when attempting to [grapple](ref/rule/grapple). When the phantom is below half its total hit points, it gains a +4 bonus on grapple attempts and to its CMD against grapple combat maneuvers."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "aura-of-desperation"
-print = "When the spiritualist reaches 7th level, the phantom can emit a 10-foot-radius aura that fills its foes with the sensation of drowning, suffocation, or another terrible impending death. It can activate this aura as a swift action. Enemies attempting to cast a spell with a verbal component within the aura must succeed at a [concentration](ref/rule/concentration) check (DC = 10 + half the phantom's Hit Dice + the level of the spell being cast) or lose the spell. This is a mind-affecting effect. Deactivating the aura is a free action."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "clutch-of-terror"
-print = "When the spiritualist reaches 12th level, the phantom can summon a mass of hands to grapple an enemy within 60 feet as a standard action. The hands immediately attempt a grapple combat maneuver against the target using the phantom's statistics (including the phantom's CMB), except the hands are collectively considered to be the same size as the target. On following rounds, the hands attempt to maintain the grapple (the hands cannot pin the target, however). Each round that the hands successfully grapple a target, the hands also deal the phantom's normal slam damage to the target. The hands immediately disappear and the effect ends if the hands fail to grapple their target, if the target escapes the grapple or dies, or if the phantom ceases to be manifested. The effect also ends if the phantom uses this ability against a different target. The phantom can use this ability three times per day."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "burst-of-desperation"
-print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can affect itself and the spiritualist with the effects of _[haste](ref/spell/haste)_. The caster level of this effect is equal to the spiritualist's caster level. The phantom or the spiritualist can dismiss this effect as a free action. The duration of this ability must be used all at once, and any of the effect's remaining rounds per day are lost after this ability is dismissed."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "spells-of-water"
-print = "The following new spells are intended for masters of water. The sorcerer/wizard spells below also belong to the water elemental school, which is described on page 143 of the _Pathfinder RPG Advanced Player's Guide_; elementalist wizard spell lists are on pages 194–196 of the _Advanced Player's Guide._ EXPEL BLOOD School conjuration \\[evil, water\\]; Level sorcerer/wizard 7, summoner 6, witch 7 Casting Time 1 round Components V, S, M (a drop of blood from each of three different creatures) Range close (25 ft. + 5 ft./2 levels) Target one Small or larger living creature Duration instantaneous and 1 round/level; see text Saving Throw Fortitude negates; Spell Resistance yes You animate a portion of the target's blood, causing it to force itself out of the victim's body and form a corrupted water elemental. The target takes 2d4 points of Constitution damage unless it succeeds at a Fortitude saving throw. Additionally, if the target fails the saving throw, blood (or an analogous internal fluid, such as ichor) pours from the target's body and pools in an empty adjacent square of your choice. The fluids immediately form into a fiendish water elemental (_Pathfinder RPG Bestiary_ 294, 126) of the same size as the target (but not larger than a Large fiendish water elemental). This fiendish water elemental does not have the vortex ability, but it has the blood drain special attack (_Pathfinder RPG Bestiary 2_ 294), which deals 1d3 points of Constitution damage at the end of the water elemental's turn if it grapples a foe. The elemental gains Improved Grapple as a bonus feat. You have no control over the fiendish water elemental once it is summoned, though the water elemental does not attack you under any circumstances.\n\nThis spell does not affect creatures that are Small or smaller or those that don't have blood or some analogous internal fluid. RISING WATER School conjuration \\[water\\]; Level bloodrager 3, druid 4, magus 4, occultist 4, psychic 4, ranger 3, shaman 4, sorcerer/wizard 4, summoner 4 Casting Time 1 standard action Components V, S, M (a lily pad) Range medium (100 ft. + 10 ft./level) Area cylinder (20-ft. radius, 10 ft. high) Duration 1 round/level (D) Saving Throw none; Spell Resistance no You conjure a cylinder of calm water on an area of solid ground or on top of a body of water. The water forms quickly but displaces only air; it doesn't push away objects or creatures, though anything in the area when the spell is cast is submerged. Unconscious air-breathing creatures caught in the area immediately begin to drown, but other air-breathing creatures can hold their breath while in the cylinder. Movement through the cylinder at normal speed requires a successful DC 10 Swim check (otherwise, creatures move at one-quarter speed). If conjured in an area with insufficient room for the entire cylinder, the cylinder attains its maximum possible size. It retains its shape in defiance of gravity for the spell's duration, and any creature can enter or exit the cylinder's sides as easily as stepping into or out of a pool of ordinary water.\n\nThe water disappears at the end of the spell's duration, so creatures swimming in the water immediately fall to the ground. SPEAK WITH WAVES School divination \\[water\\]; Level druid 6, shaman 7 Casting Time 10 minutes Components V, S, DF Range personal Target you Duration 1 minute/level This spell functions as _stone tell_ but allows conversations only with a body of standing or flowing fresh water at least as large as you are. Flowing water can generally speak about events happening upstream but not events happening downstream. SPINDRIFT SPRITZ School conjuration (healing) \\[water\\]; Level cleric 2, druid 2, inquisitor 2, paladin 1, ranger 1, shaman 2, spiritualist 2 Casting Time 1 immediate action Components V, S Range close (25 ft. + 5 ft./2 levels) Target one creature Duration instantaneous Saving Throw Will negates (harmless); Spell Resistance yes (harmless) You can cast this spell only as a response to a target attempting a saving throw against an effect that would cause the fatigued, shaken, sickened, or staggered conditions. The target can roll its saving throw twice and take the higher result. SPINDRIFT SPRITZ, MASS School conjuration (healing) \\[water\\]; Level cleric 4, druid 4, inquisitor 4, paladin 3, ranger 3, shaman 4, spiritualist 4 Range close (25 ft. + 5 ft./2 levels) Targets one creature/level, no two of which can be more than 20 ft. apart This spell functions as _spindrift spritz_, except as noted above. WATERPROOF School abjuration \\[water\\]; Level alchemist 1, bard 1, bloodrager 1, cleric 1, druid 1, magus 1, ranger 1, shaman 1, sorcerer/wizard 1, witch 1 Casting Time 1 standard action Components V, S Range touch Target one touched creature, or one touched object of up to 10 lbs/level Duration 24 hours Saving Throw Will negates (harmless); Spell Resistance yes (harmless) This spell renders a touched object waterproof for the duration of the spell. The object must be no larger than 10 pounds per caster level. The spell protects the object from any mundane liquids (such as alcohol or oil) but not from magically created liquids.\n\nIf this spell is cast on a creature, all of that creature's equipment is rendered waterproof as long as it is carried by the target creature. If the creature drops or discards an item, the item is no longer protected by this spell, even if the targeted creature picks it up later.\n\nMundane combustibles under the effects of this spell still need exposure to air in order to ignite."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "lands-of-water"
-print = "Certain regions of Golarion have a strong connection with water, requiring those who live there to connect with or combat the element. The following are examples of regions closely connected to the element of water, and each presents a new feat intended for characters hailing from or traveling through that region."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "arcadian-ocean"
-print = "The wide Arcadian Ocean is bordered by the continents of Arcadia to the west and Avistan and Garund to the east. Between these distant coasts is the shattered continent of Azlant, which draws explorers and treasure hunters from all over the world. Hurricanes are fierce on the Arcadian Ocean; as a result, spellcasters who can control water and the tides are in high demand. The unending Eye of Abendego remains the fiercest hurricane on the Arcadian Ocean, having proven wholly resistant to magical attempts to tame it."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benthic-spell-metamagic"
-print = "Explorers in the depths of the Arcadian Ocean have learned that deadly pressure can be just as lethal as any flame."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = '''
-You can modify a spell that deals acid, cold, electricity, or fire damage to deal damage through high-pressure water instead. The spell gains the water descriptor, and you can either replace the spell's normal damage with bludgeoning damage or split the spell's damage so that half is bludgeoning and half is of its normal type. Creatures with damage reduction apply their damage reduction to bludgeoning damage from a benthic spell, but the spell counts as bludgeoning and magic for the purposes of bypassing damage reduction.
-
-A benthic spell uses up a spell slot one level higher than the spell's actual level.'''
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "outsea"
-print = "Outsea is a saltwater expanse in a freshwater river of the River Kingdoms, maintained by cunning engineering, an intricate series of locks and gates, and magical spells. Its underwater inhabitants are the descendants of two great aquatic armies once forced to parlay with each other to survive. Merfolk, nagas, sahuagin, tritons, and other aquatic races live in peace alongside one another in Outsea, having shed their racial animosities over centuries of working together to preserve their unusual home."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "brackish-spell-metamagic"
-print = "You can conjure a seawater orb to protect yourself."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = "This feat can be applied only to spells with the water descriptor. You can modify the spell to surround you with a thin sheath of brackish salt water in addition to the spell's normal effect. You gain DR/piercing equal to the spell's level for 1 round after you finish casting the spell. After this round, the water collapses into a briny puddle and the effect ends. A brackish spell does not use up a higher-level spell slot than the spell's actual level."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "the-shackles"
-print = "The Shackles consists of a stretch of land and nearby islands in western Garund. Though little is known of the early history of this region, the Shackles is now a haven for pirates. Originally drawn to the area to prey upon trade between Sargava and Cheliax, the corsairs now raid merchant ships, using their familiarity with the islands and the strange local currents to escape pursuit."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "bilge-rat"
-print = "Keeping a sailing vessel afloat means moving constantly between bright sunlight and darkened holds. You wear an eye patch, out of convenience rather than necessity, to make one of your eyes used to the dark and the other to the light."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = "If you are wearing an eye patch when you are dazzled or blinded as a result of eye damage or a visual stimulus (such as from fireworks or a _glitterdust_ spell), you can remove or switch your eye patch as a move action to favor the eye you had kept covered. Switching your eye patch allows you to ignore the dazzled condition or to reduce the blinded condition to dazzled until the effect ends, at which time you regain the ability to use this feat."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "the-sodden-lands"
-print = "The nations of Lirgen and Yamasa were destroyed by the Eye of Abendego, the massive hurricane that appeared upon Aroden's death more than a century ago. The resulting Sodden Lands are now dominated by boggards, lizardfolk, and other monsters, but ruins of the ancient civilizations that once lived in the region have not been completely erased. Scavengers and treasure hunters remain in the region, eking out a living in the scarred and brutal land in the shadow of the hurricane."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "storm-breaker"
-print = "After the Eye of Abendego, no other storm, magic or mundane, can faze you."
-
-[[entry]]
-id = "ref/emotionalfocus/desperation"
-anchor = "benefit"
-print = "You are treated as two sizes larger than your actual size when calculating whether you can be moved by wind or currents, including the vortex and whirlwind special abilities of monsters. If you have at least 11 Hit Dice, you cannot be moved by nonmagical wind unless you so choose."
-
-[[entry]]
 id = "ref/invtalent/castling"
 anchor = "castling"
 print = "The investigator treats soft [cover](ref/rule/cover) granted by creatures of her size or larger as though it were cover instead. Cover the investigator gains from this talent does not allow her to attempt Stealth checks."
@@ -472,3 +359,43 @@ print = "At 15th level, your body becomes as hot as a salamander's. You deal 1d6
 id = "ref/sorcbloodline/salamander"
 anchor = "reforged-flesh"
 print = "At 20th level, you become immune to fire damage and gain DR 10/adamantine and magic."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "opening"
+print = "A phantom with this emotional focus died desperate and panicking—a victim of drowning, suffocation, or some other inexorable and traumatic death. The phantom relives its horrific demise over and over, futilely clawing at its foes to save itself and dragging them down with it. Desperation phantoms often hold power over water, though a phantom that died in a cave-in might display powers that are reminiscent of pressing rock instead. Desperation phantoms eschew coherent forms, usually appearing as a cloud of grasping hands and screaming faces. A blue-gray aura tends to surround these phantoms when they manifest."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "skills"
+print = "The phantom gains a number of ranks in [Acrobatics](ref/skill/acrobatics) and [Escape Artist](ref/skill/escape-artist) equal to its number of Hit Dice. While confined in the spiritualist's consciousness, such a phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of these skills."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "good-saves"
+print = "Reflex and Will."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "combat-reflexes"
+print = "The phantom gains [Combat Reflexes](ref/feat/combat-reflexes) as a bonus feat. Furthermore, when the phantom is within its master's consciousness, it grants the benefits of Combat Reflexes to its master (if its master doesn't have that feat)."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "frantic-grip"
+print = "The phantom can add its Dexterity modifier instead of its Strength modifier to its combat maneuver bonus when attempting to [grapple](ref/rule/grapple). When the phantom is below half its total hit points, it gains a +4 bonus on grapple attempts and to its CMD against grapple combat maneuvers."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "aura-of-desperation"
+print = "When the spiritualist reaches 7th level, the phantom can emit a 10-foot-radius aura that fills its foes with the sensation of drowning, suffocation, or another terrible impending death. It can activate this aura as a swift action. Enemies attempting to cast a spell with a verbal component within the aura must succeed at a [concentration](ref/rule/concentration) check (DC = 10 + half the phantom's Hit Dice + the level of the spell being cast) or lose the spell. This is a mind-affecting effect. Deactivating the aura is a free action."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "clutch-of-terror"
+print = "When the spiritualist reaches 12th level, the phantom can summon a mass of hands to grapple an enemy within 60 feet as a standard action. The hands immediately attempt a grapple combat maneuver against the target using the phantom's statistics (including the phantom's CMB), except the hands are collectively considered to be the same size as the target. On following rounds, the hands attempt to maintain the grapple (the hands cannot pin the target, however). Each round that the hands successfully grapple a target, the hands also deal the phantom's normal slam damage to the target. The hands immediately disappear and the effect ends if the hands fail to grapple their target, if the target escapes the grapple or dies, or if the phantom ceases to be manifested. The effect also ends if the phantom uses this ability against a different target. The phantom can use this ability three times per day."
+
+[[entry]]
+id = "ref/emotionalfocus/desperation"
+anchor = "burst-of-desperation"
+print = "When the spiritualist reaches 17th level, once per day as a standard action, the phantom can affect itself and the spiritualist with the effects of _[haste](ref/spell/haste)_. The caster level of this effect is equal to the spiritualist's caster level. The phantom or the spiritualist can dismiss this effect as a free action. The duration of this ability must be used all at once, and any of the effect's remaining rounds per day are lost after this ability is dismissed."

@@ -13,6 +13,13 @@ page = "82"
 [fields]
 kind = "class_option"
 group = "emotional-focus"
+features = [
+  { anchor = "stealthy" },
+  { anchor = "horrifying-strike" },
+  { anchor = "increase-fear", level = 7 },
+  { anchor = "frightful-attack", level = 12 },
+  { anchor = "shelter-allies", level = 17 },
+]
 +++
 
 A phantom with this emotional focus suffered from overwhelming fear in life. As a phantom, it is
@@ -22,58 +29,47 @@ bindings. Their features may be distorted into gaunt and haunting forms, making 
 ghosts or spectres. A miasma of livid gray swirling motes often surrounds their forms as they stalk
 their surroundings, seeking to bestow their terror on others.
 
-**Skills**
+**Skills:** The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and
+[Stealth](ref/skill/stealth) equal to its number of Hit Dice. While confined in the spiritualist's
+consciousness, such a phantom grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of
+these skills.
 
-**Details:** The phantom gains a number of ranks in [Intimidate](ref/skill/intimidate) and
-[Stealth](ref/skill/stealth) equal to its Hit Dice. While confined in its spiritualist's
-consciensness, it grants the spiritualist [Skill Focus](ref/feat/skill-focus) in each of those
-skills.
+**Good Saves:** Reflex and Will.
 
-**Good Saves**
+## Stealthy {#stealthy}
 
-**Details:** Reflex and Will
+The phantom gains [Stealthy](ref/feat/stealthy) as a bonus feat.
 
-**Stealthy**
+## Horrifying Strike (Ex) {#horrifying-strike}
 
-**Ability:** The phantom gains [Stealthy](ref/feat/stealthy) as a bonus feat.
-
-**Horrifying Strike (Ex)**
-
-**Ability:** If the phantom hits a creature with a slam attack, that creature must succeed at a Will
-saving throw (DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or be
+If the phantom hits a creature with a slam attack, that creature must succeed at a Will saving throw
+(DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier) or be
 [shaken](ref/misc/shaken) for 1d4 rounds. Multiple attacks against the same creature do not cause
 the creature to become frightened. This is a mind-affecting fear effect.
 
-**Increase Fear (Su)**
+## Increase Fear (Su) {#increase-fear}
 
-**Gained:** At 7th Level
+When the spiritualist reaches 7th level, as a swift action, the phantom can emit a 20-foot-radius
+aura that amplifies the fear conditions of enemies within it if they fail their Will saving throws
+(DC = 10 + 1/2 the phantom's Hit Dice + the phantom's Charisma modifier). A shaken enemy in the aura
+becomes [frightened](ref/misc/frightened), a frightened creature becomes
+[panicked](ref/misc/panicked), and a panicked creature [cowers](ref/misc/cowering). This effect
+lasts either as long as the enemy stays within the aura and is under the condition of the initial
+fear effect, or for a number of rounds after it leaves the aura equal to 1/2 the phantom's Hit Dice,
+or until the end of the original fear effect's duration, whichever comes first. A creature that
+succeeds at the saving throw is immune to this effect from the same phantom for 24 hours. This is a
+mind-affecting fear effect. The phantom can use this ability in either ectoplasmic or incorporeal
+form.
 
-**Swift:** The phantom can emit a 20-foot-radius aura that amplifies the fear conditions of enemies
-within it if they fail their Will saving throws (DC = 10 + 1/2 the phantom's Hit Dice + the
-phantom's Charisma modifier). A shaken enemy in the aura becomes [frightened](ref/misc/frightened),
-a frightened creature becomes [panicked](ref/misc/panicked), and a panicked creature
-[cowers](ref/misc/cowering). This effect lasts either as long as the enemy stays within the aura and
-is under the condition of the initial fear effect, or for a number of rounds after it leaves the
-aura equal to 1/2 the phantom's Hit Dice, or until the end of the original fear effect's duration,
-whichever comes first. A creature that succeeds at the saving throw is immune to this effect from
-the same phantom for 24 hours.
+## Frightful Attack (Su) {#frightful-attack}
 
-**Special:** This is a mind-affecting fear effect. The phantom can use this ability in either
-ectoplasmic or incorporeal form.
+When the spiritualist reaches 12th level, if the phantom hits with a slam attack, it can frighten
+those it hits instead of causing them to be shaken (the phantom chooses when it makes the attack).
+This is a mind-affecting fear effect.
 
-**Frightful Attack (Su)**
+## Shelter Allies (Su) {#shelter-allies}
 
-**Gained:** At 12th Level
-
-**Ability:** If the phantom hits with a slam attack, it can frighten those it hits instead of
-causing them to be shaken (the phantom chooses when it makes the attack). This is a mind-affecting
-fear effect.
-
-**Shelter Allies (Su)**
-
-**Gained:** At 17th Level
-
-**Ability:** The phantom protects its allies from terror. Allies within the phantom's _increase
-fear_ aura are immune to fear as long as they are within the aura. This ability also grants the
-phantom's spiritualist master immunity to fear as long as the phantom is not banished to the
-Ethereal Plane.
+When the spiritualist reaches 17th level, the phantom protects its allies from terror. Allies within
+the phantom's increase fear aura are immune to fear as long as they are within the aura. This
+ability also grants the phantom's spiritualist master immunity to fear as long as the phantom is not
+banished to the Ethereal Plane.
