@@ -63,10 +63,6 @@ ref/discipline/self-perfection	ac-bonus	print	Printed p. 68: verified within Sel
 ref/discipline/self-perfection	physical-push	print	Printed pp. 68–69: starts in the right column, finishes at the top of the next left column. Preserve Wisdom bonus to the check and Wisdom modifier uses per day.
 ref/discipline/self-perfection	bodily-purge	print	Printed p. 69 left column: preserve the 5th-level gate, 3d8 pool, progression, examples, and distinct restoration costs.
 ref/discipline/self-perfection	pure-body	print	Printed p. 69: verified within Self Perfection.
-ref/discipline/tranquility	mental-placidity	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/hatred	weapon-finesse	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/jealousy	deceitful	hold	multi-power: separate reviewed batch
-ref/emotionalfocus/zeal	tracking	hold	multi-power: separate reviewed batch
 ref/implement/abjuration	warding-talisman	hold	multi-power: separate reviewed batch
 ref/implement/conjuration	casting-focus	hold	multi-power: separate reviewed batch
 ref/implement/divination	third-eye	hold	multi-power: separate reviewed batch
@@ -197,3 +193,34 @@ ref/emotionalfocus/fear	horrifying-strike	print	Printed text matches the import.
 ref/emotionalfocus/fear	increase-fear	print	Print's wording and order.
 ref/emotionalfocus/fear	frightful-attack	print	Print's wording and order.
 ref/emotionalfocus/fear	shelter-allies	print	Print's wording and order.
+ref/discipline/tranquility	opening	print	Printed text matches the import.
+ref/discipline/tranquility	phrenic-pool-ability	print	Printed text matches the import.
+ref/discipline/tranquility	bonus-spells	print	Print's wording and order.
+ref/discipline/tranquility	discipline-powers	print	Printed text matches the import.
+ref/discipline/tranquility	mental-placidity	print	Print's wording and order.
+ref/discipline/tranquility	calming-presence	print	Print's wording and order.
+ref/discipline/tranquility	purge-disquiet	print	Print's wording and order.
+ref/emotionalfocus/hatred	opening	print	Printed text matches the import.
+ref/emotionalfocus/hatred	skills	print	Print's wording and order.
+ref/emotionalfocus/hatred	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/hatred	weapon-finesse	print	Printed text matches the import.
+ref/emotionalfocus/hatred	hated-target	print	Print gives the 7th level in a later sentence of the power, not in its first sentence; the level is the same as the import gives. The import says Move: where print says take a move action; the swift action at 7th level is the same. Numbers: +2 and –2 attack, damage 1/2 HD with minimum 1, 1 minute out of sight, the 7th level, all as in print.
+ref/emotionalfocus/hatred	hateful-aura	print	Print's wording and order.
+ref/emotionalfocus/hatred	sneak-attack	print	Print calls the designated creature a hated enemy; the import calls it a hated target. It is the same creature. Numbers: +3d6 at 12th level, +5d6 at 18th level, the same in both.
+ref/emotionalfocus/hatred	shared-hatred	print	The designated creature is the hated target of the hated target ability, which print also calls the hated enemy. Numbers: 17th level, +2 attack, +4 damage, the same in both.
+ref/emotionalfocus/jealousy	opening	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	skills	print	Print's wording and order.
+ref/emotionalfocus/jealousy	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	deceitful	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	jealous-combatant	print	Printed text matches the import.
+ref/emotionalfocus/jealousy	resentful-aura	print	Print's wording and order.
+ref/emotionalfocus/jealousy	retribution	print	Print's wording and order.
+ref/emotionalfocus/jealousy	mine-to-take	print	Print's wording and order.
+ref/emotionalfocus/zeal	opening	print	Printed text matches the import.
+ref/emotionalfocus/zeal	skills	print	Print's wording and order.
+ref/emotionalfocus/zeal	good-saves	print	Printed text matches the import.
+ref/emotionalfocus/zeal	tracking	print	Printed text matches the import.
+ref/emotionalfocus/zeal	ruthless-combatant	print	Print gives the 11th level in a later sentence of the power, not in its first sentence; the level is the same as the import gives. Compared the numbers: the import and print both give the threat on a roll of 19–20 with slam attacks, and the ×3 critical modifier at 11th level. Only the dash of the roll differs in form.
+ref/emotionalfocus/zeal	determination-aura	print	Print's wording and order.
+ref/emotionalfocus/zeal	steadfast-servant	print	Print's wording and order.
+ref/emotionalfocus/zeal	zeal-s-resolve	print	Print's wording and order.

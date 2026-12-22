@@ -16,46 +16,6 @@ anchor = "tabris-s-step"
 print = "As a swift action, a magus can spend 1 point from his arcane pool and gain the effects of a _[water walk](ref/spell/water-walk)_ spell for 10 minutes per magus level. If he expends 2 points from his arcane pool, he can affect a total number of touched creatures equal to his magus level. The magus must be at least 6th level to select this arcana."
 
 [[entry]]
-id = "ref/discipline/superiority"
-anchor = "opening"
-print = "You know that you are far better than average creatures of your kind. The more you leverage your psychic talents to prove yourself superior, the more powerful you become."
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "phrenic-pool-ability"
-print = "Charisma."
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "bonus-spells"
-print = "_Moment of greatness_ (1st), _deflect blame (Pathfinder RPG Ultimate Intrigue_ 210; 4th), _unflappable mien_ (see below; 6th), _majestic image (Pathfinder RPG Ultimate Intrigue_ 219; 8th), _mage's private sanctum_ (10th), _transformation_ (12th), _project image_ (14th), _clone_ (self only) (16th), _overwhelming presence_ (18th)."
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "discipline-powers"
-print = "Your unflappable sense of self-worth grants you powers that your rivals can't hope to countermand."
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "self-assurance"
-print = "Overwhelming confidence in your success brings you closer to your goals, and you know that your superiority has destined you for greatness. As an immediate action, you can gain a morale bonus equal to half your psychic level (minimum 1) on a single ability check, attack roll, saving throw, or skill check. You must declare that you are using this ability before attempting the roll in question. If you succeed at the check, you regain 1 point in your phrenic pool. You can use this ability a number of times per day equal to your Charisma modifier."
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "at-arm-s-length"
-print = "At 5th level, you gain [Reach Spell](ref/feat/reach-spell) as a bonus feat. Additionally, when using this feat, you can spend 1 point from your phrenic pool for each increase in the spell's range category. If you do, the spell does not use up a higher-level spell slot than normal. (For example, a spell with a range of touch increased to long range via this feat would normally use up a spell slot 3 levels higher, but if you spend 3 points from your phrenic pool, the spell does not use up a higher spell slot.)"
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "magical-hoarder"
-print = "At 13th level, whenever a creature within 30 feet of you casts a spell intended to benefit its targets, you can spend 1 point from your phrenic pool as an immediate action to include yourself as a target of that spell. If the creature is not your ally, you must be able to clearly see the spell's effects and you must succeed at a [Spellcraft](ref/skill/spellcraft) check (DC = 15 + the spell's level) to identify the spell before using this ability. If you are not within the normal range of the spell, then you must spend 1 additional point from your phrenic pool to use this ability. If the spell has a range of personal, then you must instead spend 2 additional phrenic points from your pool to use this ability. This ability does not affect spells with an instantaneous or permanent duration."
-
-[[entry]]
-id = "ref/discipline/superiority"
-anchor = "kalistocrat-spells"
-print = "The Prophets of Kalistrade often use the following spells. FASTIDIOUSNESS School abjuration; Level bard 1, cleric 1, mesmerist 1, occultist 1, paladin 1, psychic 1, sorcerer/wizard 1 Casting Time 1 standard action Components V, S Range personal Target you Duration 24 hours While protected by _fastidiousness_, your person and your equipment stay clean and dry. Dust and moisture slough off immediately; even when you are completely soiled, your appearance reverts to a pristine state over the course of 1 minute. While this spell offers no protection against most attacks, staying constantly sanitary grants you a +2 circumstance bonus on Fortitude saving throws against inhaled and ingested diseases.\n\nMembers of the Prophet of Kalistrade prestige class (_Paths of Prestige_ 42) can cast this spell, even though it is not a divination or enchantment. HALLUCINATORY DECOR School illusion (glamer); Level bard 3, mesmerist 3, psychic 3, sorcerer/wizard 3, witch 3 Casting Time 1 minute Components V, S Range medium (100 ft. + 10 ft./level) Area one 10-ft. cube/level (S) Duration 1 hour/level (D) Saving Throw Will disbelief (if interacted with); Spell Resistance no You transform the decor of a courtyard, structure, or other edifice to meet your highest standards and personal tastes. Objects and architectural elements remain in the same configuration—a chair remains a chair—but can look, sound, and smell like a different physical material and artistic style. You cannot change the appearance of natural terrain, but landscaped areas such as a garden or orchard can be affected. This spell functions in all other ways as _hallucinatory terrain._\n\nMembers of the Prophet of Kalistrade prestige class (_Paths of Prestige_ 42) can cast this spell, even though it is not a divination or enchantment. UNFLAPPABLE MIEN School evocation \\[force\\]; Level bard 3, mesmerist 3, occultist 3, psychic 3, sorcerer/wizard 3 Casting Time 1 standard action Components V, S, F (a diamond clasp, brooch, or pin worth at least 100 gp) Range personal Target you Duration 10 minutes/level or until discharged; see text When a creature attempts to touch you with an attack (such as a touch attack, an unarmed strike, an attack with a natural weapon, or a grapple), it feels a field of force blocking its way. It can choose to abandon the attempt, losing its action, or to push through the ward. If it pushes through, you can trigger a wave of force against that creature. This discharges the spell, deals 1d4 points of force damage per caster level (maximum 10d4), and pushes the creature back 5 feet. If the creature cannot be pushed back 5 feet (if a solid surface is directly behind it, for example), it takes 2d4 additional points of force damage. A successful Fortitude saving throw halves the total amount of force damage the creature takes.\n\nMembers of the Prophet of Kalistrade prestige class (_Paths of Prestige_ 42) can cast this spell, even though it is not a divination or enchantment."
-
-[[entry]]
 id = "ref/exploit/armored-mask"
 anchor = "armored-mask"
 print = "By expending 1 point from her arcane reservoir as a standard action, the arcanist grants herself an effective illusion of armor. She gains the benefits of _[mage armor](ref/spell/mage-armor)_ with a caster level that's equal to her arcanist level and appears to be wearing light or medium armor of whatever design she chooses when activating this ability. At any time while this effect is active, she can expend 1 additional point from her arcane reservoir as an immediate action to also gain the benefits of _[shield of faith](ref/spell/shield-of-faith)_ with a caster level equal to her arcanist level."
@@ -190,3 +150,38 @@ print = "At 8th level, the cavalier can inspire the people around him as a swift
 id = "ref/order/order-of-the-monument"
 anchor = "bastion-of-the-monument"
 print = "At 15th level, the cavalier defends his homeland with unmatched ferocity. As a swift action, the cavalier can declare an opponent an enemy of his settlement. This grants the cavalier and his allies a +4 bonus on attack rolls, damage rolls, and ability and skill checks against the opponent, as well as on saving throws to resist effects originating from that opponent. The cavalier can end this ability as a swift action. He can use this ability for a number of rounds per day equal to half his cavalier level. This duration need not be continuous but must be used in 1-round increments."
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "opening"
+print = "You know that you are far better than average creatures of your kind. The more you leverage your psychic talents to prove yourself superior, the more powerful you become."
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "phrenic-pool-ability"
+print = "Charisma."
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "bonus-spells"
+print = "_[Moment of greatness](ref/spell/moment-of-greatness)_ (1st), _[deflect blame](ref/spell/deflect-blame)_ (4th), _[unflappable mien](ref/spell/unflappable-mien)_ (see below; 6th), _[majestic image](ref/spell/majestic-image)_ (8th), _[mage's private sanctum](ref/spell/mages-private-sanctum)_ (10th), _[transformation](ref/spell/transformation)_ (12th), _[project image](ref/spell/project-image)_ (14th), _[clone](ref/spell/clone)_ (self only) (16th), _[overwhelming presence](ref/spell/overwhelming-presence)_ (18th)."
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "discipline-powers"
+print = "Your unflappable sense of self-worth grants you powers that your rivals can't hope to countermand."
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "self-assurance"
+print = "Overwhelming confidence in your success brings you closer to your goals, and you know that your superiority has destined you for greatness. As an immediate action, you can gain a morale bonus equal to half your psychic level (minimum 1) on a single ability check, attack roll, saving throw, or skill check. You must declare that you are using this ability before attempting the roll in question. If you succeed at the check, you regain 1 point in your phrenic pool. You can use this ability a number of times per day equal to your Charisma modifier."
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "at-arm-s-length"
+print = "At 5th level, you gain [Reach Spell](ref/feat/reach-spell) as a bonus feat. Additionally, when using this feat, you can spend 1 point from your phrenic pool for each increase in the spell's range category. If you do, the spell does not use up a higher-level spell slot than normal. (For example, a spell with a range of touch increased to long range via this feat would normally use up a spell slot 3 levels higher, but if you spend 3 points from your phrenic pool, the spell does not use up a higher spell slot.)"
+
+[[entry]]
+id = "ref/discipline/superiority"
+anchor = "magical-hoarder"
+print = "At 13th level, whenever a creature within 30 feet of you casts a spell intended to benefit its targets, you can spend 1 point from your phrenic pool as an immediate action to include yourself as a target of that spell. If the creature is not your ally, you must be able to clearly see the spell's effects and you must succeed at a [Spellcraft](ref/skill/spellcraft) check (DC = 15 + the spell's level) to identify the spell before using this ability. If you are not within the normal range of the spell, then you must spend 1 additional point from your phrenic pool to use this ability. If the spell has a range of personal, then you must instead spend 2 additional phrenic points from your pool to use this ability. This ability does not affect spells with an instantaneous or permanent duration."

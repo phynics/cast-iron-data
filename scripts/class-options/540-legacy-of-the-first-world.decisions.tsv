@@ -1,8 +1,4 @@
 entry	anchor	decision	note
-ref/discipline/sorrow	numb-to-the-pain	hold	deferred to #419 multi-power scope
-ref/discipline/sorrow	despair	hold	deferred to #419 multi-power scope
-ref/discipline/sorrow	wave-of-gloom	hold	deferred to #419 multi-power scope
-ref/discipline/sorrow	fortress-of-sorrow	hold	deferred to #419 multi-power scope
 ref/discovery/grand-fey-mutagen	grand-fey-mutagen	print	Print p. 7 directly confirms the feature requires at least 16th level and the greater fey mutagen discovery; use the complete printed feature.
 ref/ragepower/master-of-the-deep	master-of-the-deep	print	Print p. 29 directly confirms the standard-action text and the 8th-level prerequisite; use the complete printed feature.
 ref/unchevolution/extra-feat	extra-feat	print	Print p. 19 confirms the 2-point heading, cost, option text, twinned-summoner eligibility and aspect restriction; use the complete printed evolution.
@@ -42,3 +38,11 @@ ref/sorcbloodline/shapechanger	mutable-flesh	print	Print's wording and order.
 ref/sorcbloodline/shapechanger	vortex-of-flesh	print	Print's wording and order.
 ref/sorcbloodline/shapechanger	superior-transformation	print	Print's wording and order.
 ref/sorcbloodline/shapechanger	amorphous-anatomy	print	Print's wording and order.
+ref/discipline/sorrow	opening	print	Printed text matches the import.
+ref/discipline/sorrow	phrenic-pool-ability	print	Printed text matches the import.
+ref/discipline/sorrow	bonus-spells	print	Print's wording and order.
+ref/discipline/sorrow	discipline-powers	print	Printed text matches the import.
+ref/discipline/sorrow	numb-to-the-pain	print	Printed text matches the import.
+ref/discipline/sorrow	despair	print	Below 19th level the two rules differ at 6th, 12th and 18th level. Compared at psychic levels 1, 6, 12, 18 and 19: the import gives –1, –2, –3, –4, –4; print gives –1, –1, –2, –3, –4. The maximum agrees. Link left out: The import links one-sixth; print has no fraction there, it gives 1 for every 6 psychic levels, so no word of print carries the link.
+ref/discipline/sorrow	wave-of-gloom	print	Print's wording and order.
+ref/discipline/sorrow	fortress-of-sorrow	print	Print's wording and order.

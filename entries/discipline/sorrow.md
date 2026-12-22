@@ -13,100 +13,62 @@ page = "22"
 [fields]
 kind = "class_option"
 group = "psychic-discipline"
+features = [
+  { anchor = "numb-to-the-pain" },
+  { anchor = "despair" },
+  { anchor = "wave-of-gloom", level = 5 },
+  { anchor = "fortress-of-sorrow", level = 13 },
+]
 +++
 
 You draw strength from deep feelings of abandonment, loneliness, and sadness, turning these emotions
 into a powerful weapon or a barrier that protects you.
 
-**Phrenic Pool Ability**
-
-**Details:** Charisma
+**Phrenic Pool Ability:** Charisma.
 
 ### Bonus Spells
 
-**1st Level**
+_[Sanctuary](ref/spell/sanctuary)_ (1st), _[silence](ref/spell/silence)_ (4th),
+_[nondetection](ref/spell/nondetection)_ (6th), _[crushing despair](ref/spell/crushing-despair)_
+(8th), _[mind fog](ref/spell/mind-fog)_ (10th), _[eyebite](ref/spell/eyebite)_ (12th),
+_[sequester](ref/spell/sequester)_ (14th), _[maze](ref/spell/maze)_ (16th),
+_[imprisonment](ref/spell/imprisonment)_ (18th).
 
-**Details:** [Sanctuary](ref/spell/sanctuary)
+**Discipline Powers:** Through your powers, you can use overwhelming sorrow to protect yourself and
+weaken others.
 
-**4th Level**
+## Numb to the Pain (Ex) {#numb-to-the-pain}
 
-**Details:** [Silence](ref/spell/silence)
+You gain a morale bonus equal to your Charisma bonus on saving throws against mind-affecting spells
+and effects. This bonus cannot exceed your psychic level.
 
-**6th Level**
+## Despair (Su) {#despair}
 
-**Details:** [Nondetection](ref/spell/nondetection)
+When a creature within 30 feet rolls for an attack, a save against a fear effect, or a skill check,
+you can flood its mind with a feeling of hopelessness as an immediate action before the roll is
+made. The target takes a –1 penalty on the roll. The penalty increases by 1 for every 6 psychic
+levels you have beyond 1st, to a maximum of –4 at 19th level. If the target fails its attack roll,
+save, or skill check, you regain 1 point in your phrenic pool. You can use this ability a number of
+times per day equal to 3 + your Charisma modifier. This is a mind-affecting emotion effect.
 
-**8th Level**
+## Wave of Gloom (Su) {#wave-of-gloom}
 
-**Details:** [Crushing despair](ref/spell/crushing-despair)
+At 5th level, by expending 1 use of your despair ability as a standard action, you can project a
+strong feeling of dejection. All creatures within 30 feet of you must succeed at a Will save or take
+a penalty on attack rolls, saves against fear effects, and skill checks for 1d4 minutes. The penalty
+is equal to (but doesn't stack with) the penalty provided by your despair ability. The DC of the
+saving throw equals 10 + half your psychic level + your Charisma modifier. You're immune to your own
+wave of gloom. This is a mind-affecting emotion effect.
 
-**10th Level**
+## Fortress of Sorrow (Sp) {#fortress-of-sorrow}
 
-**Details:** [Mind fog](ref/spell/mind-fog)
-
-**12th Level**
-
-**Details:** [Eyebite](ref/spell/eyebite)
-
-**14th Level**
-
-**Details:** [Sequester](ref/spell/sequester)
-
-**16th Level**
-
-**Details:** [Maze](ref/spell/maze)
-
-**18th Level**
-
-**Details:** [Imprisonment](ref/spell/imprisonment)
-
-**Discipline Powers**
-
-**Description:** Through your powers, you can use overwhelming sorrow to protect yourself and weaken
-others.
-
-**Numb to the Pain (Ex)**
-
-**Passive:** You gain a morale bonus equal to your Charisma bonus on saving throws against
-mind-affecting spells and effects. This bonus cannot exceed your psychic level.
-
-**Despair (Su)**
-
-**Immediate:** When a creature within 30 feet rolls for an attack, a save against a fear effect, or
-a skill check, you can flood its mind with a feeling of hopelessness before the roll is made. The
-target takes a penalty on the roll equal to 1 + [one-sixth](ref/misc/fractions-and-rounding) of your
-psychic level. If the target fails its attack roll, save, or skill check, you regain 1 point in your
-phrenic pool.
-
-**Usage:** 3 + Charisma modifier times/day
-
-**Special:** This is a mind-affecting emotion effect.
-
-**Wave of Gloom (Su)**
-
-**Gained:** At 5th Level
-
-**Ability:** By expending 1 use of your _despair_ ability as a **standard action**, you can project
-a strong feeling of dejection. All creatures within 30 feet of you must succeed at a Will save or
-take a penalty on attack rolls, saves against fear effects, and skill checks for 1d4 minutes. The
-penalty is equal to (but doesn't stack with) the penalty provided by your _despair_ ability. The DC
-of the saving throw equals 10 + half your psychic level + your Charisma modifier.
-
-**Special:** You're immune to your own _wave of gloom._ This is a mind-affecting emotion effect.
-
-**Fortress of Sorrow (Sp)**
-
-**Gained:** At 13th Level
-
-**Ability:** You can mentally construct an extraplanar retreat on the
+At 13th level, you can mentally construct an extraplanar retreat on the
 [Astral Plane](ref/rule/astral-plane). This ability functions as
-[lesser create demiplane](ref/spell/create-demiplane-lesser) with a caster level equal to your
-psychic level, with the following adjustments: you need no focus to create the _fortress of sorrow;_
+_[lesser create demiplane](ref/spell/create-demiplane-lesser)_ with a caster level equal to your
+psychic level, with the following adjustments: you need no focus to create the fortress of sorrow;
 the demiplane is permanent until dismissed by you; you cannot create more than one demiplane with
 this ability or add to the plane's area by casting the spell again; the light level on the demiplane
 is dim, though light sources affect it normally; and you cannot bring other creatures to your
-demiplane.
-
-**Usage:** Once per day, you can enter your demiplane (as [plane shift](ref/spell/plane-shift)), and
-once per day, you can return in a similar manner, arriving at the same spot you left from (or the
-nearest available space).
+demiplane. Once per day, you can enter your demiplane (as _[plane shift](ref/spell/plane-shift)_),
+and once per day, you can return in a similar manner, arriving at the same spot you left from (or
+the nearest available space).

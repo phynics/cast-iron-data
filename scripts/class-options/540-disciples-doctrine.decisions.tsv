@@ -21,3 +21,10 @@ ref/order/order-of-the-monument	order-abilities	print	Printed text matches the i
 ref/order/order-of-the-monument	sworn-defender	print	Print's wording and order.
 ref/order/order-of-the-monument	protector-of-the-people	print	The import has 1/day plus 1 per 4 levels beyond 8th; print gives one more at 12th level and every 4 levels after, which is the same at each level.
 ref/order/order-of-the-monument	bastion-of-the-monument	print	The import has 1 round per day per 2 cavalier levels; print has half the cavalier level, the same number at each level.
+ref/discipline/superiority	opening	print	Printed text matches the import.
+ref/discipline/superiority	phrenic-pool-ability	print	Printed text matches the import.
+ref/discipline/superiority	bonus-spells	print	Print's wording and order.
+ref/discipline/superiority	discipline-powers	print	Printed text matches the import.
+ref/discipline/superiority	self-assurance	print	Print's wording and order.
+ref/discipline/superiority	at-arm-s-length	print	Print's wording and order.
+ref/discipline/superiority	magical-hoarder	print	Print's wording and order.

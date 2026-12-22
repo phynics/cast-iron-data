@@ -192,113 +192,6 @@ gunslinger must declare the utility shot she is using before firing the shot.
 '''
 
 [[resolution]]
-id = "ref/discipline/sorrow"
-name = "Fortress of Sorrow (Sp)"
-occurrence = 1
-span_sha256 = "0887e9de4ea05bfa3fe36a7d02302c384a24f00c2085a3eeff00b34b5a655888"
-print = "Legacy of the First World p. 22"
-replacement = '''
-**Fortress of Sorrow (Sp)**
-
-**Gained:** At 13th Level
-
-**Ability:** You can mentally construct an extraplanar retreat on the [Astral Plane](ref/rule/astral-plane). This ability functions as [lesser create demiplane](ref/spell/create-demiplane-lesser) with a caster level equal to your psychic level, with the following adjustments: you need no focus to create the _fortress of sorrow;_ the demiplane is permanent until dismissed by you; you cannot create more than one demiplane with this ability or add to the plane's area by casting the spell again; the light level on the demiplane is dim, though light sources affect it normally; and you cannot bring other creatures to your demiplane.
-
-**Usage:** Once per day, you can enter your demiplane (as [plane shift](ref/spell/plane-shift)), and
-once per day, you can return in a similar manner, arriving at the same spot you left from (or the
-nearest available space).
-'''
-
-[[resolution]]
-id = "ref/discipline/sorrow"
-name = "Wave of Gloom (Su)"
-occurrence = 1
-span_sha256 = "006705d3a697826c4c905cbcf1551c4dbe068a2a0d242599a40b6115d6aa0885"
-print = "Legacy of the First World p. 22"
-replacement = '''
-**Wave of Gloom (Su)**
-
-**Gained:** At 5th Level
-
-**Ability:** By expending 1 use of your _despair_ ability as a **standard action**, you can project a strong feeling of dejection. All creatures within 30 feet of you must succeed at a Will save or take a penalty on attack rolls, saves against fear effects, and skill checks for 1d4 minutes. The penalty is equal to (but doesn't stack with) the penalty provided by your _despair_ ability. The DC of the saving throw equals 10 + half your psychic level + your Charisma modifier.
-
-**Special:** You're immune to your own _wave of gloom._ This is a mind-affecting emotion effect.
-'''
-
-[[resolution]]
-id = "ref/discipline/superiority"
-name = "At Arm's Length (Ex)"
-occurrence = 1
-span_sha256 = "b660bcc4a51748d1db43e09484ffbab5b30c7bf3657e4689839f86da1b48c91d"
-print = "Disciple's Doctrine p. 19"
-replacement = '''
-**At Arm's Length (Ex)**
-
-**Gained:** At 5th Level
-
-**Ability:** You gain [Reach Spell](ref/feat/reach-spell) as a bonus feat. Additionally, when using this feat, you can spend 1 point from your phrenic pool for each increase in the spell's range category. If you do, the spell does not use up a higher-level spell slot than normal. (For example, a spell with a range of touch increased to long range via this feat would normally use up a spell slot 3 levels higher, but if you spend 3 points from your phrenic pool, the spell does not use up a higher spell slot.)
-'''
-
-[[resolution]]
-id = "ref/discipline/superiority"
-name = "Magical Hoarder (Su)"
-occurrence = 1
-span_sha256 = "ce27ef59b53c4693796bc100a8e93e2f4f1c061e6eb9c4a5a72613d9c3c296b7"
-print = "Disciple's Doctrine p. 19"
-replacement = '''
-**Magical Hoarder (Su)**
-
-**Gained:** At 13th Level
-
-**Ability:** Whenever a creature within 30 feet of you casts a spell intended to benefit its targets, you can spend 1 point from your phrenic pool as an **immediate action** to include yourself as a target of that spell. If the creature is not your ally, you must be able to clearly see the spell's effects and you must succeed at a [Spellcraft](ref/skill/spellcraft) check (DC = 15 + the spell's level) to identify the spell before using this ability.
-
-If you are not within the normal range of the spell, then you must spend 1 additional point from
-your phrenic pool to use this ability. If the spell has a range of personal, then you must instead
-spend 2 additional phrenic points from your pool to use this ability. This ability does not affect
-spells with an instantaneous or permanent duration.
-'''
-
-[[resolution]]
-id = "ref/discipline/tranquility"
-name = "Calming Presence (Su)"
-occurrence = 1
-span_sha256 = "a1338321d73ac04b3257939f13da0e8cbb73b402b8beb70c4ecbd4b6365aedfe"
-print = "Occult Adventures p. 69"
-replacement = '''
-**Calming Presence (Su)**
-
-**Gained:** At 5th Level
-
-**Flavor:** You become a calming force.
-
-**Ability:** You can use [calm emotions](ref/spell/calm-emotions) as a [spell-like ability](ref/umr/spell-like-abilities).
-
-**Usage:** Wisdom modifier times/day
-'''
-
-[[resolution]]
-id = "ref/discipline/tranquility"
-name = "Purge Disquiet (Su)"
-occurrence = 1
-span_sha256 = "81f438dc71d8970df541bc3c325abe4dd0d940a971e59fbdc3d9c4cfdedb11de"
-print = "Occult Adventures p. 69"
-replacement = '''
-**Purge Disquiet (Su)**
-
-**Gained:** At 13th Level
-
-**Flavor:** You can banish mental distress.
-
-**Ability:** You become immune to fear spells and effects and to the [confused](ref/misc/confused) condition.
-
-As a **standard action**, you can choose a willing creature that is either within 30 feet or in
-telepathic contact with you. For 1 round per psychic level you possess, you suppress any fear effect
-or confused, cowering, frightened, panicked, or shaken condition affecting that creature. You can
-suppress only one effect at a time with this ability, and choosing a new target ends the suppression
-for the character you previously chose.
-'''
-
-[[resolution]]
 id = "ref/discovery/parasitic-twin"
 name = "Parasitic Twin"
 occurrence = 1
@@ -419,22 +312,6 @@ replacement = '''
 **Immediate:** Once per day when you succeed at a saving throw against such an effect, you can gain a surge of self-confidence that grants you a number of [temporary hit points](ref/rule/temporary-hit-points) equal to your cleric level and a +2 morale bonus on attack rolls, skill checks, and saving throws; both effects last for 1 minute.
 
 **Replaces:** The liberation power of the Liberation domain
-'''
-
-[[resolution]]
-id = "ref/emotionalfocus/hatred"
-name = "Sneak Attack (Su)"
-occurrence = 1
-span_sha256 = "f6382c1210d1d74d1f39b4a1679d5bd7a975aa457f411831673f17371086db1a"
-print = "Occult Adventures p. 83"
-replacement = '''
-**Sneak Attack (Su)**
-
-**Gained:** At 12th Level
-
-**Ability:** The phantom gains [sneak attack](ref/ability/sneak-attack) +3d6, but only against its _hated target._
-
-**At 18th level,** the sneak attack damage increases to +5d6.
 '''
 
 [[resolution]]
