@@ -33,7 +33,6 @@ trades = [
   { replaces = "Poison resistance +6", feature = "poison-resistance", levels = [8], by = ["greater-tinkering"] },
   { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["clockwork-upgrade"] },
   { replaces = "Persistent mutagen", feature = "persistent-mutagen", by = ["clockwork-mimicries"] },
-  { alters = "Discoveries", feature = "discovery", by = ["clockwork-bond"] },
 ]
 +++
 

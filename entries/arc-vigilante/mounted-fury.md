@@ -28,7 +28,6 @@ trades = [
   { replaces = "Vigilante talent gained at 6th level", feature = "vigilante-talent", levels = [6], by = ["furious-charge"] },
   { replaces = "Vigilante talent gained at 12th level", feature = "vigilante-talent", levels = [12], by = ["mighty-charge"] },
   { alters = "Dual identity", feature = "dual-identity", by = ["thorough-change"] },
-  { alters = "Social talents", feature = "social-talent", by = ["thorough-change"] },
   { alters = "Vengeance strike", feature = "vengeance-strike", by = ["vengeance-strike"] },
   { alters = "Class skills" },
 ]

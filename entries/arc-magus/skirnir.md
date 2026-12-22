@@ -35,6 +35,7 @@ trades = [
   { replaces = "greater spell combat", feature = "greater-spell-combat", by = ["shielded-spell-combat"] },
   { replaces = "greater spell access", feature = "greater-spell-access", by = ["shielded-spell-combat"] },
   { replaces = "Counterstrike", feature = "counterstrike", by = ["greater-spellshield"] },
+  { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
   { alters = "Spellstrike", feature = "spellstrike", by = ["spellstrike"] },
   { alters = "Spell combat", feature = "spell-combat", by = ["sorcerous-shield", "shielded-spell-combat"] },
 ]
