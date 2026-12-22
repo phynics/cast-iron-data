@@ -15,34 +15,52 @@ kind = "creature"
 cr = "9"
 +++
 
-**Challenge rating:** 9
-
-**XP** 6,400\
 Human [paladin](ref/class/paladin) of [Iomedae](ref/faith/iomedae) 10\
-LG Medium humanoid (human)\
-**Init** -1; **Senses** Perception +10\
-Aura courage (10 ft.), resolve (10 ft.)
+LG Medium humanoid (human)
+
+::: statblock
+Challenge rating: 9
+XP: 6,400
+Init: -1
+Senses: Perception +10
+Aura: courage (10 ft.), resolve (10 ft.)
+:::
 
 ### Defense
 
-**AC** 22, touch 10, flat-footed 22 (+11 armor, +1 deflection, -1 Dex, +1 natural)\
-**hp** 84 (10d10+25)\
-**Fort** +11, **Ref** +4, **Will** +9\
-**Immune** charm, disease, fear, poison
+::: statblock
+AC: 22, touch 10, flat-footed 22 (+11 armor, +1 deflection, -1 Dex, +1 natural)
+hp: 84 (10d10+25)
+Fort: +11
+Ref: +4
+Will: +9
+Immune: charm, disease, fear, poison
+:::
 
 ### Offense
 
-**Speed** 20 ft.\
-**Melee** +1 ranseur +17/+12 (2d4+8/×3) or mwk longsword +16/+11 (1d8+7/19-20)\
-**Space** 5 ft., **Reach** 5 ft. (10 ft. with ranseur)\
-**Special Attacks** channel positive energy (DC 17, 5d6), smite evil 4/day (+2 attack and AC, +10
-damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 10th; concentration +12)\
-_At will_-[detect evil](ref/spell/detect-evil)\
-**Paladin Spells Prepared** (CL 7th; concentration +9)\
-_2nd_-[bull's strength](ref/spell/bulls-strength), [delay poison](ref/spell/delay-poison)\
-_1st_-[bless](ref/spell/bless), [lesser restoration](ref/spell/restoration-lesser),
-[protection from evil](ref/spell/protection-from-evil)
+::: statblock
+Speed: 20 ft.
+Melee: +1 ranseur +17/+12 (2d4+8/×3) or mwk longsword +16/+11 (1d8+7/19-20)
+Space: 5 ft.
+Reach: 5 ft. (10 ft. with ranseur)
+Special Attacks: channel positive energy (DC 17, 5d6), smite evil 4/day (+2 attack and AC, +10 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 10th
+Concentration: +12
+At will: [detect evil](ref/spell/detect-evil)
+:::
+
+::: statblock
+title = "Paladin Spells Prepared"
+Caster level: 7th
+Concentration: +9
+2nd: [bull's strength](ref/spell/bulls-strength), [delay poison](ref/spell/delay-poison)
+1st: [bless](ref/spell/bless), [lesser restoration](ref/spell/restoration-lesser), [protection from evil](ref/spell/protection-from-evil)
+:::
 
 ### Tactics
 
@@ -55,17 +73,21 @@ fear; **Melee** +1 ranseur +15/+10 (2d4+5/×3) or mwk longsword +14/+9 (1d8+4/19
 
 ### Statistics
 
-**Str** 20, **Dex** 8, **Con** 14, **Int** 14, **Wis** 10, **Cha** 14\
-**Base Atk** +10; **CMB** +15 (+19 disarm); **CMD** 25 (27 vs. disarm)\
-**Feats** [Cleave](ref/feat/cleave), [Combat Expertise](ref/feat/combat-expertise),
-[Greater Disarm](ref/feat/greater-disarm), [Improved Disarm](ref/feat/improved-disarm),
-[Power Attack](ref/feat/power-attack), [Weapon Focus](ref/feat/weapon-focus) (ranseur)\
-**Skills** Diplomacy +10, Intimidate +7, Knowledge (history, local) +7, Knowledge (nobility,
-religion) +10, Perception +10, Sense Motive +13, Spellcraft +10\
-**Languages** Common, Dwarven, Elven\
-**SQ** aura, code of conduct, divine bond (weapon +2, 2/day),
-[lay on hands](ref/ability/lay-on-hands) (5d6, 7/day), mercies ([cursed](ref/mercy/cursed),
-[nauseated](ref/mercy/nauseated), [shaken](ref/mercy/shaken))
+::: statblock
+Str: 20
+Dex: 8
+Con: 14
+Int: 14
+Wis: 10
+Cha: 14
+Base Atk: +10
+CMB: +15 (+19 disarm)
+CMD: 25 (27 vs. disarm)
+Feats: [Cleave](ref/feat/cleave), [Combat Expertise](ref/feat/combat-expertise), [Greater Disarm](ref/feat/greater-disarm), [Improved Disarm](ref/feat/improved-disarm), [Power Attack](ref/feat/power-attack), [Weapon Focus](ref/feat/weapon-focus) (ranseur)
+Skills: Diplomacy +10, Intimidate +7, Knowledge (history, local) +7, Knowledge (nobility, religion) +10, Perception +10, Sense Motive +13, Spellcraft +10
+Languages: Common, Dwarven, Elven
+SQ: aura, code of conduct, divine bond (weapon +2, 2/day), [lay on hands](ref/ability/lay-on-hands) (5d6, 7/day), mercies ([cursed](ref/mercy/cursed), [nauseated](ref/mercy/nauseated), [shaken](ref/mercy/shaken))
+:::
 
 ### Description
 

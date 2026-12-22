@@ -29,6 +29,8 @@ special_qualities = "daemonic pact, expert trainer +3, mount (skaveling), order 
 abilities = ["24", "16", "17", "12", "15", "16"]
 +++
 
+## Skaveling Rider (Urdefhan) {#stat-skaveling-rider-urdefhan}
+
 _Additional straps and hooks concealed beneath this muscular horror's cloak secure it to the saddle
 of the rotting, flapping undead monstrosity he rides._
 
@@ -112,28 +114,50 @@ enemy movements, track intruders in urdefhan lands, and support or lead urdefhan
 The casual urdefhan view of death and destruction doesn't extend to these riders' skavelings, and an
 urdefhan will shake the foundations of Golarion to murder the creature who destroys its mount.
 
-### Skaveling Mount
+## Skaveling Mount {#stat-skaveling-mount}
 
-CE Large [undead](ref/type/undead)\
-**Init** +9; **Senses** [darkvision](ref/rule/darkvision) 60 ft.; Perception +7
+CE Large [undead](ref/type/undead)
 
-_Defense_\
-**AC** 23, touch 15, flat-footed 17 (+2 armor, +5 Dex, +1 dodge, +6 natural, -1 size)\
-**hp** 39 (6d8+12)\
-**Fort** +4, **Reflex** +7, **Will** +7\
-**Immune** [undead traits](ref/umr/undead-traits)
+::: statblock
+Challenge rating: -
+Init: +9
+Senses: [darkvision](ref/rule/darkvision) 60 ft.; Perception +7
+:::
 
-_Offense_\
-**Speed** 20 ft., fly 40 ft. (good)\
-**Melee** bite +10 (2d8+7)\
-**Space** 10 ft.; **Reach** 10 ft.\
-**Special Attacks** screech (DC 15)
+### Defense
 
-_Statistics_\
-**Str** 25, **Dex** 21, **Con** -, **Int** 2, **Wis** 15, **Cha** 14\
-**Base Atk** +4; **CMB** +12; **CMD** 28\
-**Feats** [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative),
-[Mobility](ref/feat/mobility)\
-**Skills** Fly +12\~Perception +7\~Stealth +6\
-**Gear** [leather](ref/eq-armor/leather) [barding](ref/eq-armor/barding),
-[military saddle](ref/eq-misc/military-saddle)
+::: statblock
+AC: 23, touch 15, flat-footed 17 (+2 armor, +5 Dex, +1 dodge, +6 natural, -1 size)
+hp: 39 (6d8+12)
+Fort: +4
+Reflex: +7
+Will: +7
+Immune: [undead traits](ref/umr/undead-traits)
+:::
+
+### Offense
+
+::: statblock
+Speed: 20 ft., fly 40 ft. (good)
+Melee: bite +10 (2d8+7)
+Space: 10 ft.
+Reach: 10 ft.
+Special Attacks: screech (DC 15)
+:::
+
+### Statistics
+
+::: statblock
+Str: 25
+Dex: 21
+Con: -
+Int: 2
+Wis: 15
+Cha: 14
+Base Atk: +4
+CMB: +12
+CMD: 28
+Feats: [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative), [Mobility](ref/feat/mobility)
+Skills: Fly +12\~Perception +7\~Stealth +6
+Gear: [leather](ref/eq-armor/leather) [barding](ref/eq-armor/barding), [military saddle](ref/eq-misc/military-saddle)
+:::

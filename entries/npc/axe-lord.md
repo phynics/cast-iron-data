@@ -15,40 +15,55 @@ kind = "creature"
 cr = "16"
 +++
 
-**Challenge rating:** 16
-
-**XP** 76,800\
 Dwarf [paladin](ref/class/paladin) of [Torag](ref/faith/torag) 17\
-LG Medium humanoid (dwarf)\
-**Init** +3; **Senses** Perception +12\
-Aura courage (10 ft.), faith (10 ft.), justice (10 ft.), resolve (10 ft.), righteousness (10 ft.)
+LG Medium humanoid (dwarf)
+
+::: statblock
+Challenge rating: 16
+XP: 76,800
+Init: +3
+Senses: Perception +12
+Aura: courage (10 ft.), faith (10 ft.), justice (10 ft.), resolve (10 ft.), righteousness (10 ft.)
+:::
 
 ### Defense
 
-**AC** 26, touch 11, flat-footed 26 (+10 armor, +2 deflection, -1 Dex, +1 natural, +4 shield)\
-**hp** 183 (17d10+85)\
-**Fort** +16, **Ref** +7, **Will** +15; +2 vs. poison, spells, and
-[spell-like abilities](ref/umr/spell-like-abilities)\
-**Defensive Abilities** defensive training (+4 dodge bonus to AC vs. giants); **DR** 5/evil;
-**Immune** charm, compulsion, disease, fear, poison
+::: statblock
+AC: 26, touch 11, flat-footed 26 (+10 armor, +2 deflection, -1 Dex, +1 natural, +4 shield)
+hp: 183 (17d10+85)
+Fort: +16
+Ref: +7
+Will: +15; +2 vs. poison, spells, and [spell-like abilities](ref/umr/spell-like-abilities)
+Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants)
+DR: 5/evil
+Immune: charm, compulsion, disease, fear, poison
+:::
 
 ### Offense
 
-**Speed** 20 ft.\
-**Melee** +3 shock dwarven waraxe +27/+22/+17/+12 (1d10+9/19-20/×3 plus 1d6 electricity)\
-**Ranged** +1 throwing axe +17/+12/+7/+2 (1d6+7)\
-**Special Attacks** +1 on attack rolls against goblinoid and orc humanoids, channel positive energy
-(DC 20, 9d6), smite evil 6/day (+2 attack and AC, +17 damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 17th; concentration +19)\
-_At will_-[detect evil](ref/spell/detect-evil)\
-**Paladin Spells Prepared** (CL 14th; concentration +16)\
-_4th_-[holy sword](ref/spell/holy-sword)\
-_3rd_-[greater magic weapon](ref/spell/magic-weapon-greater), [prayer](ref/spell/prayer)\
-_2nd_-[delay poison](ref/spell/delay-poison), [eagle's splendor](ref/spell/eagles-splendor) (2),
-[shield other](ref/spell/shield-other)\
-_1st_-[bless](ref/spell/bless), [divine favor](ref/spell/divine-favor) (2),
-[lesser restoration](ref/spell/restoration-lesser),
-[protection from evil](ref/spell/protection-from-evil)
+::: statblock
+Speed: 20 ft.
+Melee: +3 shock dwarven waraxe +27/+22/+17/+12 (1d10+9/19-20/×3 plus 1d6 electricity)
+Ranged: +1 throwing axe +17/+12/+7/+2 (1d6+7)
+Special Attacks: +1 on attack rolls against goblinoid and orc humanoids, channel positive energy (DC 20, 9d6), smite evil 6/day (+2 attack and AC, +17 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 17th
+Concentration: +19
+At will: [detect evil](ref/spell/detect-evil)
+:::
+
+::: statblock
+title = "Paladin Spells Prepared"
+Caster level: 14th
+Concentration: +16
+4th: [holy sword](ref/spell/holy-sword)
+3rd: [greater magic weapon](ref/spell/magic-weapon-greater), [prayer](ref/spell/prayer)
+2nd: [delay poison](ref/spell/delay-poison), [eagle's splendor](ref/spell/eagles-splendor) (2), [shield other](ref/spell/shield-other)
+1st: [bless](ref/spell/bless), [divine favor](ref/spell/divine-favor) (2), [lesser restoration](ref/spell/restoration-lesser), [protection from evil](ref/spell/protection-from-evil)
+:::
 
 ### Tactics
 
@@ -61,32 +76,22 @@ together.\
 
 ### Statistics
 
-**Str** 22, **Dex** 8, **Con** 16, **Int** 10, **Wis** 14, **Cha** 14\
-**Base Atk** +17; **CMB** +23; **CMD** 34 (38 vs. bull rush or trip)\
-**Feats** [Cleave](ref/feat/cleave), [Extra Lay on Hands](ref/feat/extra-lay-on-hands),
-[Improved Critical](ref/feat/improved-critical) (dwarven waraxe),
-[Improved Initiative](ref/feat/improved-initiative),
-[Improved Vital Strike](ref/feat/improved-vital-strike), [Power Attack](ref/feat/power-attack),
-[Toughness](ref/feat/toughness), [Vital Strike](ref/feat/vital-strike),
-[Weapon Focus](ref/feat/weapon-focus) (dwarven waraxe)\
-**Skills** Climb +4, Diplomacy +7, Heal +7, Intimidate +10, Knowledge (local) +2, Knowledge
-(religion) +5, Perception +12 (+14 to notice unusual stonework), Swim +4\
-**Languages** Common, Dwarven\
-**SQ** aura, code of conduct, divine bond (weapon +5, 4/day),
-[lay on hands](ref/ability/lay-on-hands) (8d6, 12/day), mercies ([dazed](ref/mercy/dazed),
-[deafened](ref/mercy/deafened), [nauseated](ref/mercy/nauseated), [paralyzed](ref/mercy/paralyzed),
-[shaken](ref/mercy/shaken))\
-**Gear** +3 [banded mail](ref/eq-armor/banded-mail), +2
-[heavy steel shield](ref/eq-armor/heavy-steel-shield), +1 [shock](ref/magic-enh/shock)
-[dwarven waraxe](ref/eq-weapon/dwarven-waraxe), +1 [throwing axe](ref/eq-weapon/throwing-axe),
-[amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1),
-[belt of giant strength +4](ref/magic-wondrous/belt-of-giant-strength-4),
-[boots of speed](ref/magic-wondrous/boots-of-speed),
-[cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1),
-[headband of alluring charisma +2](ref/magic-wondrous/headband-of-alluring-charisma-2),
-[ring of protection +2](ref/magic-ring/ring-of-protection-2),
-[silver holy symbol](ref/eq-misc/holy-symbol-silver), platinum rings for shield other (2, worth 50
-gp each), 1,667 gp
+::: statblock
+Str: 22
+Dex: 8
+Con: 16
+Int: 10
+Wis: 14
+Cha: 14
+Base Atk: +17
+CMB: +23
+CMD: 34 (38 vs. bull rush or trip)
+Feats: [Cleave](ref/feat/cleave), [Extra Lay on Hands](ref/feat/extra-lay-on-hands), [Improved Critical](ref/feat/improved-critical) (dwarven waraxe), [Improved Initiative](ref/feat/improved-initiative), [Improved Vital Strike](ref/feat/improved-vital-strike), [Power Attack](ref/feat/power-attack), [Toughness](ref/feat/toughness), [Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (dwarven waraxe)
+Skills: Climb +4, Diplomacy +7, Heal +7, Intimidate +10, Knowledge (local) +2, Knowledge (religion) +5, Perception +12 (+14 to notice unusual stonework), Swim +4
+Languages: Common, Dwarven
+SQ: aura, code of conduct, divine bond (weapon +5, 4/day), [lay on hands](ref/ability/lay-on-hands) (8d6, 12/day), mercies ([dazed](ref/mercy/dazed), [deafened](ref/mercy/deafened), [nauseated](ref/mercy/nauseated), [paralyzed](ref/mercy/paralyzed), [shaken](ref/mercy/shaken))
+Gear: +3 [banded mail](ref/eq-armor/banded-mail), +2 [heavy steel shield](ref/eq-armor/heavy-steel-shield), +1 [shock](ref/magic-enh/shock) [dwarven waraxe](ref/eq-weapon/dwarven-waraxe), +1 [throwing axe](ref/eq-weapon/throwing-axe), [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1), [belt of giant strength +4](ref/magic-wondrous/belt-of-giant-strength-4), [boots of speed](ref/magic-wondrous/boots-of-speed), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [headband of alluring charisma +2](ref/magic-wondrous/headband-of-alluring-charisma-2), [ring of protection +2](ref/magic-ring/ring-of-protection-2), [silver holy symbol](ref/eq-misc/holy-symbol-silver), platinum rings for shield other (2, worth 50 gp each), 1,667 gp
+:::
 
 ### Description
 

@@ -17,6 +17,10 @@ price = "18,000 gp"
 slot = "eyes"
 +++
 
-**Price** 18,000 gp; **Slot** eyes\
+::: statblock
+Price: 18,000 gp
+Slot: eyes
+:::
+
 These small, glowing blue fungi form a protective film over the subject's eyes, preventing her from
 seeing with normal vision but granting her [blindsight](ref/umr/blindsight) to a range of 30 feet.

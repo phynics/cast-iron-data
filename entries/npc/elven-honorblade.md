@@ -15,35 +15,53 @@ kind = "creature"
 cr = "10"
 +++
 
-**Challenge rating:** 10
-
-**XP** 9,600\
 Elf [paladin](ref/class/paladin) 11\
-LG Medium humanoid (elf)\
-**Init** +3; **Senses** [low-light vision](ref/rule/low-light-vision); Perception +11\
-Aura courage (10 ft.), justice (10 ft.), resolve (10 ft.)
+LG Medium humanoid (elf)
+
+::: statblock
+Challenge rating: 10
+XP: 9,600
+Init: +3
+Senses: [low-light vision](ref/rule/low-light-vision); Perception +11
+Aura: courage (10 ft.), justice (10 ft.), resolve (10 ft.)
+:::
 
 ### Defense
 
-**AC** 22, touch 15, flat-footed 18 (+6 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural)\
-**hp** 76 (11d10+11)\
-**Fort** +10, **Ref** +9, **Will** +9; +2 vs. enchantments\
-**Immune** charm, disease, fear, poison, sleep; **Resist** fire 20
+::: statblock
+AC: 22, touch 15, flat-footed 18 (+6 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural)
+hp: 76 (11d10+11)
+Fort: +10
+Ref: +9
+Will: +9; +2 vs. enchantments
+Immune: charm, disease, fear, poison, sleep
+Resist: fire 20
+:::
 
 ### Offense
 
-**Speed** 30 ft.\
-**Melee** +1 elven curve blade +15/+10/+5 (1d10+5/15-20)\
-**Ranged** mwk longbow +15/+10/+5 (1d8/×3)\
-**Special Attacks** channel positive energy (DC 17, 6d6), smite evil 4/day (+2 attack and AC, +11
-damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 11th; concentration +13)\
-_At will_-[detect evil](ref/spell/detect-evil)\
-**Paladin Spells Prepared** (CL 8th; concentration +10)\
-_3rd_-[prayer](ref/spell/prayer)\
-_2nd_-[delay poison](ref/spell/delay-poison), [resist energy](ref/spell/resist-energy)\
-_1st_-[bless](ref/spell/bless), [divine favor](ref/spell/divine-favor),
-[lesser restoration](ref/spell/restoration-lesser)
+::: statblock
+Speed: 30 ft.
+Melee: +1 elven curve blade +15/+10/+5 (1d10+5/15-20)
+Ranged: mwk longbow +15/+10/+5 (1d8/×3)
+Special Attacks: channel positive energy (DC 17, 6d6), smite evil 4/day (+2 attack and AC, +11 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 11th
+Concentration: +13
+At will: [detect evil](ref/spell/detect-evil)
+:::
+
+::: statblock
+title = "Paladin Spells Prepared"
+Caster level: 8th
+Concentration: +10
+3rd: [prayer](ref/spell/prayer)
+2nd: [delay poison](ref/spell/delay-poison), [resist energy](ref/spell/resist-energy)
+1st: [bless](ref/spell/bless), [divine favor](ref/spell/divine-favor), [lesser restoration](ref/spell/restoration-lesser)
+:::
 
 ### Tactics
 
@@ -56,23 +74,22 @@ fear, sleep; **Resist** none.
 
 ### Statistics
 
-**Str** 17, **Dex** 16, **Con** 10, **Int** 13, **Wis** 8, **Cha** 14\
-**Base Atk** +11; **CMB** +14; **CMD** 29\
-**Feats** [Combat Expertise](ref/feat/combat-expertise), [Dodge](ref/feat/dodge),
-[Improved Critical](ref/feat/improved-critical) (elven curve blade), [Mobility](ref/feat/mobility),
-[Spring Attack](ref/feat/spring-attack), [Whirlwind Attack](ref/feat/whirlwind-attack)\
-**Skills** Diplomacy +10, Heal +3, Knowledge (nature) +3, Perception +11, Stealth +12, Survival +4\
-**Languages** Common, Elven, Sylvan\
-**SQ** aura, code of conduct, divine bond (weapon +3, 2/day), elven magic,
-[lay on hands](ref/ability/lay-on-hands) (5d6, 7/day), mercies ([poisoned](ref/mercy/poisoned),
-[sickened](ref/mercy/sickened), [staggered](ref/mercy/staggered)), weapon familiarity\
-**Gear** +2 [chain shirt](ref/eq-armor/chain-shirt), +1
-[elven curve blade](ref/eq-weapon/elven-curve-blade), masterwork [longbow](ref/eq-weapon/longbow)
-with 20 arrows, [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1),
-[belt of giant strength +2](ref/magic-wondrous/belt-of-giant-strength-2),
-[cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1),
-[ring of protection +1](ref/magic-ring/ring-of-protection-1),
-[silver holy symbol](ref/eq-misc/holy-symbol-silver), 319 gp
+::: statblock
+Str: 17
+Dex: 16
+Con: 10
+Int: 13
+Wis: 8
+Cha: 14
+Base Atk: +11
+CMB: +14
+CMD: 29
+Feats: [Combat Expertise](ref/feat/combat-expertise), [Dodge](ref/feat/dodge), [Improved Critical](ref/feat/improved-critical) (elven curve blade), [Mobility](ref/feat/mobility), [Spring Attack](ref/feat/spring-attack), [Whirlwind Attack](ref/feat/whirlwind-attack)
+Skills: Diplomacy +10, Heal +3, Knowledge (nature) +3, Perception +11, Stealth +12, Survival +4
+Languages: Common, Elven, Sylvan
+SQ: aura, code of conduct, divine bond (weapon +3, 2/day), elven magic, [lay on hands](ref/ability/lay-on-hands) (5d6, 7/day), mercies ([poisoned](ref/mercy/poisoned), [sickened](ref/mercy/sickened), [staggered](ref/mercy/staggered)), weapon familiarity
+Gear: +2 [chain shirt](ref/eq-armor/chain-shirt), +1 [elven curve blade](ref/eq-weapon/elven-curve-blade), masterwork [longbow](ref/eq-weapon/longbow) with 20 arrows, [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1), [belt of giant strength +2](ref/magic-wondrous/belt-of-giant-strength-2), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [ring of protection +1](ref/magic-ring/ring-of-protection-1), [silver holy symbol](ref/eq-misc/holy-symbol-silver), 319 gp
+:::
 
 ### Description
 

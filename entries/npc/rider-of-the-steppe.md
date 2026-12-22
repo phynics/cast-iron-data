@@ -15,35 +15,52 @@ kind = "creature"
 cr = "13"
 +++
 
-**Challenge rating:** 13
-
-**XP** 25,600\
 Half-elf [paladin](ref/class/paladin) 14\
-LG Medium humanoid (elf, human)\
-**Init** +6; **Senses** [low-light vision](ref/rule/low-light-vision); Perception +9\
-Aura courage (10 ft.), faith (10 ft.), justice (10 ft.), resolve (10 ft.)
+LG Medium humanoid (elf, human)
+
+::: statblock
+Challenge rating: 13
+XP: 25,600
+Init: +6
+Senses: [low-light vision](ref/rule/low-light-vision); Perception +9
+Aura: courage (10 ft.), faith (10 ft.), justice (10 ft.), resolve (10 ft.)
+:::
 
 ### Defense
 
-**AC** 23, touch 14, flat-footed 20 (+8 armor, +1 deflection, +3 Dex, +1 natural)\
-**hp** 95 (14d10+14)\
-**Fort** +13, **Ref** +13, **Will** +11; +2 vs. enchantments\
-**Immune** charm, disease, fear, sleep
+::: statblock
+AC: 23, touch 14, flat-footed 20 (+8 armor, +1 deflection, +3 Dex, +1 natural)
+hp: 95 (14d10+14)
+Fort: +13
+Ref: +13
+Will: +11; +2 vs. enchantments
+Immune: charm, disease, fear, sleep
+:::
 
 ### Offense
 
-**Speed** 30 ft.\
-**Melee** +1 longsword +17/+12/+7 (1d8+3/19-20)\
-**Ranged** +2 composite longbow +22/+17/+12 (1d8+4/×3)\
-**Special Attacks** channel positive energy (DC 18, 7d6), smite evil 5/day (+1 attack and AC, +14
-damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 14th; concentration +15)\
-_At will_-[detect evil](ref/spell/detect-evil)\
-**Paladin Spells Prepared** (CL 11th; concentration +12)\
-_3rd_-[heal mount](ref/spell/heal-mount)\
-_2nd_-[eagle's splendor](ref/spell/eagles-splendor), [resist energy](ref/spell/resist-energy)\
-_1st_-[create water](ref/spell/create-water), [divine favor](ref/spell/divine-favor) (2),
-[endure elements](ref/spell/endure-elements)
+::: statblock
+Speed: 30 ft.
+Melee: +1 longsword +17/+12/+7 (1d8+3/19-20)
+Ranged: +2 composite longbow +22/+17/+12 (1d8+4/×3)
+Special Attacks: channel positive energy (DC 18, 7d6), smite evil 5/day (+1 attack and AC, +14 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 14th
+Concentration: +15
+At will: [detect evil](ref/spell/detect-evil)
+:::
+
+::: statblock
+title = "Paladin Spells Prepared"
+Caster level: 11th
+Concentration: +12
+3rd: [heal mount](ref/spell/heal-mount)
+2nd: [eagle's splendor](ref/spell/eagles-splendor), [resist energy](ref/spell/resist-energy)
+1st: [create water](ref/spell/create-water), [divine favor](ref/spell/divine-favor) (2), [endure elements](ref/spell/endure-elements)
+:::
 
 ### Tactics
 
@@ -51,27 +68,23 @@ _1st_-[create water](ref/spell/create-water), [divine favor](ref/spell/divine-fa
 
 ### Statistics
 
-**Str** 14, **Dex** 22, **Con** 12, **Int** 10, **Wis** 8, **Cha** 13\
-**Base Atk** +14; **CMB** +16; **CMD** 33\
-**Feats** [Improved Precise Shot](ref/feat/improved-precise-shot), [Manyshot](ref/feat/manyshot),
-[Mounted Archery](ref/feat/mounted-archery), [Mounted Combat](ref/feat/mounted-combat),
-[Point-Blank Shot](ref/feat/point-blank-shot), [Precise Shot](ref/feat/precise-shot),
-[Rapid Shot](ref/feat/rapid-shot), [Skill Focus](ref/feat/skill-focus) (Perception)\
-**Skills** Heal +5, Intimidate +6, Knowledge (geography, local) +5, Perception +9, Ride +10, Stealth
-+13, Survival +4\
-**Languages** Common, Elven, Goblin\
-**SQ** aura, code of conduct, divine bond (mount), elf blood,
-[lay on hands](ref/ability/lay-on-hands) (7d6, 8/day), mercies ([blinded](ref/mercy/blinded),
-[cursed](ref/mercy/cursed), [diseased](ref/mercy/diseased), [fatigued](ref/mercy/fatigued)),\
-**Combat Gear** +1 evil outsider-[bane](ref/magic-enh/bane) arrows (5), +1 magical beast-bane arrows
-(5), potion of [haste](ref/spell/haste), potion of [invisibility](ref/spell/invisibility); **Other
-Gear** +2 [mithral](ref/eq-material/mithral) [breastplate](ref/eq-armor/breastplate), +2
-[composite longbow](ref/eq-weapon/composite-longbow) (+2 Str) with 30 arrows, +1
-[longsword](ref/eq-weapon/longsword),
-[amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1),
-[belt of incredible dexterity +2](ref/magic-wondrous/belt-of-incredible-dexterity-2),
-[cloak of resistance +2](ref/magic-wondrous/cloak-of-resistance-2),
-[ring of protection +1](ref/magic-ring/ring-of-protection-1), 823 gp
+::: statblock
+Str: 14
+Dex: 22
+Con: 12
+Int: 10
+Wis: 8
+Cha: 13
+Base Atk: +14
+CMB: +16
+CMD: 33
+Feats: [Improved Precise Shot](ref/feat/improved-precise-shot), [Manyshot](ref/feat/manyshot), [Mounted Archery](ref/feat/mounted-archery), [Mounted Combat](ref/feat/mounted-combat), [Point-Blank Shot](ref/feat/point-blank-shot), [Precise Shot](ref/feat/precise-shot), [Rapid Shot](ref/feat/rapid-shot), [Skill Focus](ref/feat/skill-focus) (Perception)
+Skills: Heal +5, Intimidate +6, Knowledge (geography, local) +5, Perception +9, Ride +10, Stealth +13, Survival +4
+Languages: Common, Elven, Goblin
+SQ: aura, code of conduct, divine bond (mount), elf blood, [lay on hands](ref/ability/lay-on-hands) (7d6, 8/day), mercies ([blinded](ref/mercy/blinded), [cursed](ref/mercy/cursed), [diseased](ref/mercy/diseased), [fatigued](ref/mercy/fatigued)),
+Combat Gear: +1 evil outsider-[bane](ref/magic-enh/bane) arrows (5), +1 magical beast-bane arrows (5), potion of [haste](ref/spell/haste), potion of [invisibility](ref/spell/invisibility)
+Other Gear: +2 [mithral](ref/eq-material/mithral) [breastplate](ref/eq-armor/breastplate), +2 [composite longbow](ref/eq-weapon/composite-longbow) (+2 Str) with 30 arrows, +1 [longsword](ref/eq-weapon/longsword), [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1), [belt of incredible dexterity +2](ref/magic-wondrous/belt-of-incredible-dexterity-2), [cloak of resistance +2](ref/magic-wondrous/cloak-of-resistance-2), [ring of protection +1](ref/magic-ring/ring-of-protection-1), 823 gp
+:::
 
 ### Description
 

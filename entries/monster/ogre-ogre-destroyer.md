@@ -30,6 +30,8 @@ special_qualities = "cruelties (fatigued, staggered), fiendish boon (fiendish rh
 abilities = ["25", "10", "19", "6", "8", "14"]
 +++
 
+## Ogre Destroyer {#stat-ogre-destroyer}
+
 **Ogre [antipaladin](ref/class/antipaladin) 7**
 
 ::: statblock
@@ -99,27 +101,51 @@ and hateful urges. He indulges every whim, revels in the powers granted by his d
 lives utterly free of all civilized restraint. He represents what people think of when they hear the
 word "antipaladin."
 
-### Fiendish Rhinoceros Companion
+## Fiendish Rhinoceros Companion {#stat-fiendish-rhinoceros-companion}
 
-N Large [animal](ref/type/animal)\
-**Init** +0; **Senses** [darkvision](ref/rule/darkvision) 60 ft., [scent](ref/umr/scent); Perception
-+12
+N Large [animal](ref/type/animal)
 
-_Defense_\
-**AC** 16, touch 9, flat-footed 16 (+7 natural, -1 size) **hp** 42 (5d8+20)\
-**Fort** +10, **Reflex** +4, **Will** +2\
-**DR** 5/good; **Resist** cold 10, fire 10; **SR** 10
+::: statblock
+Challenge rating: -
+Init: +0
+Senses: [darkvision](ref/rule/darkvision) 60 ft., [scent](ref/umr/scent); Perception +12
+:::
 
-_Offense_\
-**Speed** 40 ft.\
-**Melee** gore +8 (2d6+9)\
-**Space** 10 ft.; **Reach** 5 ft.\
-**Special Attacks** [powerful charge](ref/umr/powerful-charge) (gore, 4d6+12), smite good 1/day as a
-swift action (+0 attack, +5 damage)
+### Defense
 
-_Statistics_\
-**Str** 22, **Dex** 10, **Con** 19, **Int** 2, **Wis** 13, **Cha** 5\
-**Base Atk** +3; **CMB** +10; **CMD** 20 (24 vs. trip)\
-**Feats** [Endurance](ref/feat/endurance), [Great Fortitude](ref/feat/great-fortitude),
-[Skill Focus](ref/feat/skill-focus) (Perception)\
-**Skills** Perception +12
+::: statblock
+AC: 16, touch 9, flat-footed 16 (+7 natural, -1 size)
+hp: 42 (5d8+20)
+Fort: +10
+Reflex: +4
+Will: +2
+DR: 5/good
+Resist: cold 10, fire 10
+SR: 10
+:::
+
+### Offense
+
+::: statblock
+Speed: 40 ft.
+Melee: gore +8 (2d6+9)
+Space: 10 ft.
+Reach: 5 ft.
+Special Attacks: [powerful charge](ref/umr/powerful-charge) (gore, 4d6+12), smite good 1/day as a swift action (+0 attack, +5 damage)
+:::
+
+### Statistics
+
+::: statblock
+Str: 22
+Dex: 10
+Con: 19
+Int: 2
+Wis: 13
+Cha: 5
+Base Atk: +3
+CMB: +10
+CMD: 20 (24 vs. trip)
+Feats: [Endurance](ref/feat/endurance), [Great Fortitude](ref/feat/great-fortitude), [Skill Focus](ref/feat/skill-focus) (Perception)
+Skills: Perception +12
+:::

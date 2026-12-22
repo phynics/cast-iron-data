@@ -35,5 +35,7 @@ intelligent to him while he is wearing it.
 
 ### Construction
 
-**Requirements**
-[headband of vast intelligence +4](ref/magic-wondrous/headband-of-vast-intelligence-4); **Cost** -
+::: statblock
+Requirements: [headband of vast intelligence +4](ref/magic-wondrous/headband-of-vast-intelligence-4)
+Cost: -
+:::

@@ -22,8 +22,6 @@ entries/eq-misc/snake-oil.md	item	variant-paragraphs	Type
 entries/eq-misc/winterbite.md	item	block-ended-at-sentences	Preparation
 entries/eq-weaponenh/brutally-weighted.md	item	print-fix	price: `+1,500 gp`; the field also held the weight (Adventurer's Armory 2 p. 10)
 entries/magic-armor/planar-invasion-shield.md	item	print-fix	Construction: the intended item `absorbing shield` as a link, without the emphasis that held the `;` (Ultimate Equipment p. 349)
-entries/magic-graft/fungal-eyes.md	item	unlabelled-line	These small, glowing blue fungi form a p
-entries/magic-graft/reaching-vines.md	item	unlabelled-line	Cytillesh spores seeded beneath the subj
 entries/magic-ioun/agate-ellipsoid.md	item	variant-paragraphs	Price; Price
 entries/magic-ioun/amber-spindle.md	item	print-fix	rows: the stone prints on p. 44, its cracked variant on p. 46 and its flawed variant on p. 47 (the row said 44) (Seekers of Secrets pp. 44, 46, 47)
 entries/magic-ioun/amber-spindle.md	item	variant-paragraphs	Price; Price
@@ -145,36 +143,10 @@ entries/monster/shadow.md	creature	print-fix	rows: the Shadow on p. 46 (the cont
 entries/monster/stygira.md	creature	print-fix	Senses: print gives `blindsight 30 ft. (120 ft. with gem eye), scent, true seeing with gem eye`; the import wrote `green eyes`; the `blindsightParens` row folds into the `blindsight` row and the Senses row (Pathfinder #33 p. 88)
 entries/monster/triaxian.md	creature	print-fix	Subtype: print sets `N Medium humanoid (Triaxian)`; the `othersubs` row becomes `Subtype: Triaxian` and `subtypes` (Pathfinder #70 p. 86)
 entries/monster/wight.md	creature	print-fix	rows: the Wight on p. 58, Accursed Treasure on p. 61 and its Variants on p. 62 (Undead Revisited pp. 58, 61-62)
-entries/npc/axe-lord.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
 entries/npc/celestial-theurge.md	npc	spell-header	**Sorcerer Spells Known** (CL 6th; concentration +7; 25% spe
-entries/npc/crusader-holy-warrior.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/crusader-saint.md	npc	unlabelled-line	Aura courage (10 ft.), justice (10 ft.),
 entries/npc/death-master.md	npc	spell-header	**Evoker Spells Prepared** (CL 12th; concentration +15; 15% 
-entries/npc/demon-hunter.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
-entries/npc/desert-protector.md	npc	unlabelled-line	Aura courage (10 ft.), resolve (10 ft.)
-entries/npc/dog-rider-knight.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/dragon-smiter.md	npc	unlabelled-line	Aura courage (10 ft.), justice (10 ft.),
-entries/npc/elven-honorblade.md	npc	unlabelled-line	Aura courage (10 ft.), justice (10 ft.),
-entries/npc/forge-rider.md	npc	unlabelled-line	Aura courage (10 ft.), justice (10 ft.),
-entries/npc/furious-crusader.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
-entries/npc/geb-blood-lord.md	npc	unlabelled-line	Aura fear aura (60 ft., DC 21)
-entries/npc/giant-hunter.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
-entries/npc/hammer-of-justice.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/haughty-avenger.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/holy-archer.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/knight-of-ozem.md	npc	unlabelled-line	Aura courage (10 ft.)
 entries/npc/mammoth-rider.md	npc	print-fix	Mammoth Steed Senses: `Perception +15` is part of the value (print does not set it as a label), so it is no `Perception` row (Inner Sea NPC Codex p. 36)
-entries/npc/mithral-master.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
-entries/npc/mounted-paragon.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
-entries/npc/noble-knight.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/pious-guard.md	npc	unlabelled-line	Aura courage (10 ft.), resolve (10 ft.)
-entries/npc/rider-of-the-steppe.md	npc	unlabelled-line	Aura courage (10 ft.), faith (10 ft.), j
-entries/npc/saintly-knight.md	npc	unlabelled-line	Aura courage (10 ft.), resolve (10 ft.)
 entries/npc/savage-plant-sage.md	npc	spell-header	**Druid Spells Prepared** (CL 4th; conc. +5)
-entries/npc/signifer-of-the-nail.md	npc	unlabelled-line	Aura aura of law
-entries/npc/skirmishing-crusader.md	npc	unlabelled-line	Aura courage (10 ft.)
-entries/npc/water-merchant.md	npc	unlabelled-line	D Domain spell; **Domain** Water
-entries/npc/wayward-crusader.md	npc	unlabelled-line	Aura courage (10 ft.)
 entries/npc/winter-witch-baroness.md	npc	print-fix	Spell-Like Abilities concentration: `+7`; the import left `+7))` (Irrisen, Land of Eternal Winter p. 62)
 entries/npc/winter-witch-cold-sister.md	npc	print-fix	Spell-Like Abilities concentration: `+7`; the import left `+7s` (Irrisen, Land of Eternal Winter p. 62)
 entries/tech-misc/grip-of-death.md	item	variant-paragraphs	Aura

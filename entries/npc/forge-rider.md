@@ -15,32 +15,44 @@ kind = "creature"
 cr = "11"
 +++
 
-**Challenge rating:** 11
-
-**XP** 12,800\
 Dwarf [paladin](ref/class/paladin) of [Torag](ref/faith/torag) 12\
-LG Medium humanoid (dwarf)\
-**Init** +0; **Senses** Perception +7\
-Aura courage (10 ft.), justice (10 ft.), resolve (10 ft.)
+LG Medium humanoid (dwarf)
+
+::: statblock
+Challenge rating: 11
+XP: 12,800
+Init: +0
+Senses: Perception +7
+Aura: courage (10 ft.), justice (10 ft.), resolve (10 ft.)
+:::
 
 ### Defense
 
-**AC** 22, touch 11, flat-footed 22 (+11 armor, +1 deflection)\
-**hp** 142 (12d10+72)\
-**Fort** +13, **Ref** +5, **Will** +11; +2 vs. poison, spells, and
-[spell-like abilities](ref/umr/spell-like-abilities)\
-**Defensive Abilities** defensive training (+4 dodge bonus to AC vs. giants); **Immune** charm,
-disease, fear
+::: statblock
+AC: 22, touch 11, flat-footed 22 (+11 armor, +1 deflection)
+hp: 142 (12d10+72)
+Fort: +13
+Ref: +5
+Will: +11; +2 vs. poison, spells, and [spell-like abilities](ref/umr/spell-like-abilities)
+Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants)
+Immune: charm, disease, fear
+:::
 
 ### Offense
 
-**Speed** 20 ft.\
-**Melee** +1/+1 dwarven urgrosh +18/+13/+8 (1d8+7/1d6+7/×3)\
-**Ranged** mwk light crossbow +13 (1d8/19-20)\
-**Special Attacks** +1 on attack rolls against goblinoid and orc humanoids, channel positive energy
-(DC 16, 6d6), smite evil 4/day (+0 attack and AC, +12 damage)\
-**[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 12th; concentration +12)\
-_At will_-[detect evil](ref/spell/detect-evil)
+::: statblock
+Speed: 20 ft.
+Melee: +1/+1 dwarven urgrosh +18/+13/+8 (1d8+7/1d6+7/×3)
+Ranged: mwk light crossbow +13 (1d8/19-20)
+Special Attacks: +1 on attack rolls against goblinoid and orc humanoids, channel positive energy (DC 16, 6d6), smite evil 4/day (+0 attack and AC, +12 damage)
+:::
+
+::: statblock
+title = "Spell-Like Abilities"
+Caster level: 12th
+Concentration: +12
+At will: [detect evil](ref/spell/detect-evil)
+:::
 
 ### Tactics
 
@@ -50,26 +62,23 @@ prefers fighting on horseback, but if dismounted, he finishes the battle on foot
 
 ### Statistics
 
-**Str** 18, **Dex** 10, **Con** 18, **Int** 8, **Wis** 15, **Cha** 10\
-**Base Atk** +12; **CMB** +16; **CMD** 27 (31 vs. bull rush or trip)\
-**Feats** [Improved Vital Strike](ref/feat/improved-vital-strike),
-[Mounted Combat](ref/feat/mounted-combat), [Power Attack](ref/feat/power-attack),
-[Toughness](ref/feat/toughness), [Vital Strike](ref/feat/vital-strike),
-[Weapon Focus](ref/feat/weapon-focus) (dwarven urgrosh)\
-**Skills** Intimidate +2, Perception +7 (+9 to notice unusual stonework), Ride +3\
-**Languages** Common, Dwarven\
-**SQ** aura, code of conduct, divine bond (mount), [lay on hands](ref/ability/lay-on-hands) (6d6,
-6/day), mercies ([dazed](ref/mercy/dazed), [fatigued](ref/mercy/fatigued),
-[poisoned](ref/mercy/poisoned), [stunned](ref/mercy/stunned))\
-**Combat Gear** potion of [displacement](ref/spell/displacement), potions of
-[haste](ref/spell/haste) (2); **Other Gear** +2 [full plate](ref/eq-armor/full-plate), +1/+1
-[dwarven urgrosh](ref/eq-weapon/dwarven-urgrosh), masterwork
-[light crossbow](ref/eq-weapon/light-crossbow) with 10 bolts,
-[belt of giant strength +2](ref/magic-wondrous/belt-of-giant-strength-2),
-[cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1),
-[ring of protection +1](ref/magic-ring/ring-of-protection-1),
-[silver holy symbol](ref/eq-misc/holy-symbol-silver), [chainmail](ref/eq-armor/chainmail)
-[barding](ref/eq-armor/barding), [military saddle](ref/eq-misc/military-saddle), 379 gp
+::: statblock
+Str: 18
+Dex: 10
+Con: 18
+Int: 8
+Wis: 15
+Cha: 10
+Base Atk: +12
+CMB: +16
+CMD: 27 (31 vs. bull rush or trip)
+Feats: [Improved Vital Strike](ref/feat/improved-vital-strike), [Mounted Combat](ref/feat/mounted-combat), [Power Attack](ref/feat/power-attack), [Toughness](ref/feat/toughness), [Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (dwarven urgrosh)
+Skills: Intimidate +2, Perception +7 (+9 to notice unusual stonework), Ride +3
+Languages: Common, Dwarven
+SQ: aura, code of conduct, divine bond (mount), [lay on hands](ref/ability/lay-on-hands) (6d6, 6/day), mercies ([dazed](ref/mercy/dazed), [fatigued](ref/mercy/fatigued), [poisoned](ref/mercy/poisoned), [stunned](ref/mercy/stunned))
+Combat Gear: potion of [displacement](ref/spell/displacement), potions of [haste](ref/spell/haste) (2)
+Other Gear: +2 [full plate](ref/eq-armor/full-plate), +1/+1 [dwarven urgrosh](ref/eq-weapon/dwarven-urgrosh), masterwork [light crossbow](ref/eq-weapon/light-crossbow) with 10 bolts, [belt of giant strength +2](ref/magic-wondrous/belt-of-giant-strength-2), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [ring of protection +1](ref/magic-ring/ring-of-protection-1), [silver holy symbol](ref/eq-misc/holy-symbol-silver), [chainmail](ref/eq-armor/chainmail) [barding](ref/eq-armor/barding), [military saddle](ref/eq-misc/military-saddle), 379 gp
+:::
 
 ### Description
 
