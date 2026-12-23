@@ -783,9 +783,9 @@ ranged attacks.
 Some magic weapons have special abilities. Special abilities count as additional bonuses for
 determining the market value of the item, but do not modify attack or damage bonuses (except where
 specifically noted). A single weapon cannot have a modified bonus (enhancement bonus plus special
-ability bonus equivalents, including those from character abilities and spells) higher than +10. A
-weapon with a special ability must also have at least a +1 enhancement bonus. Weapons cannot possess
-the same special ability more than once.
+ability bonus equivalents, including from character abilities and spells) higher than +10. A weapon
+with a special ability must also have at least a +1 enhancement bonus. Weapons cannot possess the
+same special ability more than once.
 
 Weapons or ammunition can be made of an unusual material. Roll d%: 01–95 indicates that the item is
 of a standard sort, and 96–100 indicates that it is made of a special material (see Equipment).

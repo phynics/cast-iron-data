@@ -143,8 +143,6 @@ levels a dhampir takes are removed without the need for an additional saving thr
 **Languages:** Dhampirs begin play speaking Common. Dhampirs with high Intelligence scores can
 choose any languages they want (except secret languages, such as Druidic).
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all dhampirs who have the listed favored class, and unless

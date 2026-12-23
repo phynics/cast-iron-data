@@ -31,13 +31,13 @@ given in the creature's descriptive text).
 Creatures with grab receive a +4 bonus on combat maneuver checks made to start and maintain a
 grapple.
 
-Unless otherwise noted, grab works only against opponents no larger than the same size category as
-the creature. If the creature can use grab on sizes other than the default, this is noted in the
-creature's Special Attacks line.
+Unless otherwise noted, grab can only be used against targets of a size equal to or smaller than the
+creature with this ability. If the creature can use grab on creatures of other sizes, it is noted in
+the creature's Special Attacks line.
 
 ## Format {#format}
 
-grab; _Location_: individual attacks.
+grab; _Location_: individual attacks and special attacks.
 
 ## Format {#format-2}
 

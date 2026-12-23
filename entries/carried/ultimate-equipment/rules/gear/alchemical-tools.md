@@ -88,7 +88,7 @@ body = [
     { text = "Casting plaster" },
     { text = "5 sp" },
     { text = "5 lbs." },
-    { text = "—" },
+    { text = "25" },
   ],
   [
     { text = "Chill cream" },

@@ -9197,10 +9197,6 @@ title = "Arrowmaster's Bracers"
 entry = "ref/magic-wondrous/arrowmasters-bracers"
 
 [[books.chapters.children.children.children]]
-title = "Bonebreaker Gauntlets"
-entry = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-
-[[books.chapters.children.children.children]]
 title = "Bracelet of Bargaining"
 entry = "ref/magic-wondrous/bracelet-of-bargaining"
 
@@ -9307,10 +9303,6 @@ entry = "ref/magic-wondrous/dimensional-shackles"
 [[books.chapters.children.children.children]]
 title = "Duelist's Vambraces"
 entry = "ref/magic-wondrous/duelists-vambraces"
-
-[[books.chapters.children.children.children]]
-title = "High Elven Bracers"
-entry = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
 
 [[books.chapters.children.children.children]]
 title = "Inquisitor's Bastion Vambraces"

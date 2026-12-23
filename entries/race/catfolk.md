@@ -124,8 +124,6 @@ withdraw actions.
 can choose from the following bonus languages: Elven, Gnoll, Gnome, Goblin, Halfling, Orc, and
 Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all catfolk who have the listed favored class, and unless

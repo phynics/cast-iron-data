@@ -18,12 +18,12 @@ kind = "none"
 
 |d%|+1 Armor Special Ability|Base Price^[1](ref/rule/tea-armor-special-abilities#footnote-p)^|
 | --- | --- | --- |
-|01-06|[Benevolent](ref/magic-enh/benevolent-armor)|+2,000 gp|
+|01-06|[Benevolent](ref/magic-enh/benevolent-armor)|+1 bonus|
 |07-12|[Poison-resistant](ref/magic-enh/poison-resistant)|+2,250 gp|
 |13-18|[Balanced](ref/magic-enh/balanced)|+1 bonus|
 |19-24|[Bitter](ref/magic-enh/bitter)|+1 bonus|
 |25-30|[Bolstering](ref/magic-enh/bolstering)|+1 bonus|
-|31-36|[Brawling](ref/magic-enh/brawling)|+1 bonus|
+|31-36|[Brawling](ref/magic-enh/brawling)|+3 bonus|
 |37-42|[Champion](ref/magic-enh/champion)|+1 bonus|
 |43-48|[Dastard](ref/magic-enh/dastard)|+1 bonus|
 |49-54|[Deathless](ref/magic-enh/deathless)|+1 bonus|

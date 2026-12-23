@@ -94,7 +94,7 @@ armor.
 range of 60 feet. If she already has darkvision, the range increases by 30 feet.
 
 **Uncanny Dodge (Ex):** At 2nd level, a shadowdancer cannot be caught flat-footed, even if the
-attacker is invisible. He still loses her Dexterity bonus to AC if immobilized. An shadowdancer with
+attacker is invisible. He still loses her Dexterity bonus to AC if immobilized. A shadowdancer with
 this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint
 action against him.
 

@@ -93,8 +93,6 @@ with the Fire domain use their domain powers and spells at +1 caster level.
 choose from the following bonus languages: Aquan, Auran, Dwarven, Elven, Gnome, Halfling, and
 Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all ifrits who have the listed favored class, and unless

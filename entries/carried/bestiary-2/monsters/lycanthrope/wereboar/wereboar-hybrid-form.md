@@ -21,7 +21,7 @@ hp = "30 (2d12+17)"
 fortitude = "+8"
 reflex = "+1"
 will = "+4"
-melee = "dagger +8 (1d4+6/19-20), bite +3 (1d4+3/curse of lycanthropy), gore +3 (1d8+3)"
+melee = "dagger +8 (1d4+6/19-20), bite +3 (1d4+3 plus curse of lycanthropy), gore +3 (1d8+3)"
 ranged = "dagger +3 (1d4+3/19-20)"
 special_attacks = "rage (8 rounds/day), rage powers (animal fury)"
 special_qualities = "lycanthropic empathy (boars and dire boars), fast movement, change shape (human, hybrid, and boar; polymorph)"
@@ -45,7 +45,7 @@ Will: +4
 Defensive Abilities: ferocity, uncanny dodge
 DR: 10/silver
 Speed: 40 ft.
-Melee: dagger +8 (1d4+6/19-20), bite +3 (1d4+3/curse of lycanthropy), gore +3 (1d8+3)
+Melee: dagger +8 (1d4+6/19-20), bite +3 (1d4+3 plus curse of lycanthropy), gore +3 (1d8+3)
 Ranged: dagger +3 (1d4+3/19-20)
 Special Attacks: rage (8 rounds/day), rage powers (animal fury)
 Ability Scores: Str 23, Dex 13, Con 23, Int 10, Wis 14, Cha 8

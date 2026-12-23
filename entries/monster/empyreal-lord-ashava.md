@@ -191,7 +191,7 @@ way along the River of Souls to their appointed rewards in the afterlife, but As
 her followers) aid wandering spirits who have strayed from that path and need help returning to it.
 Ashavic dancers are followers of Ashava who specialize in this task, using the power of dance and
 moonlight to create magical effects that can exorcise possessing spirits and even unravel the
-necromantic energies that empower the undead..
+necromantic energies that empower the undead.
 
 Ashava's holy symbol is a silhouette of a dancing woman against a full moon. Her favored weapon is
 the [bladed scarf](ref/eq-weapon/bladed-scarf) and her sacred animal is the wolf. She grants access

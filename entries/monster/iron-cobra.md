@@ -129,7 +129,7 @@ when creating the serpentine constructs.
 
 An iron cobra's body is built from 100 pounds of magically treated materials (typically iron).
 
-**CL** 7th; **Price** 4,000 gp (iron); 20,000 gp (adamantine), 8,00 gp (cold iron), 5,000
+**CL** 7th; **Price** 4,000 gp (iron); 20,000 gp (adamantine), 8,000 gp (cold iron), 5,000
 (darkwood), or 10,000 gp (mithral)\
 **Requirements** [Craft Construct](ref/feat/craft-construct),
 [animate objects](ref/spell/animate-objects), [discern location](ref/spell/discern-location),

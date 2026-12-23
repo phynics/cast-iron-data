@@ -35,7 +35,7 @@ effects = [
 ]
 duration = "10 minutes/level (D)"
 saving_throw = "yes (harmless)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -47,7 +47,7 @@ Components: V, S
 Range: touch
 Duration: 10 minutes/level (D)
 Saving throw: yes (harmless)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: corporeal undead creature touched
 Subschool: polymorph
 :::

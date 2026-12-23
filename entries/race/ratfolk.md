@@ -114,8 +114,6 @@ checks.
 from the following bonus languages: Aklo, Draconic, Dwarven, Gnoll, Gnome, Goblin, Halfling, Orc,
 and Undercommon.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all ratfolk who have the listed favored class, and unless

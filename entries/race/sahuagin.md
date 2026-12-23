@@ -64,5 +64,3 @@ feet. This communication is limited to simple concepts, such as "attack," "come,
 **Languages:** Sahuagin begin play speaking Aquan and Common. Sahuagin with high Intelligence scores
 can choose from the following bonus languages: Aboleth, Abyssal, Aklo, Draconic, Giant, Goblin, and
 Infernal.
-
-race options

@@ -15,7 +15,7 @@ kind = "item"
 category = "Wondrous Items"
 price = "3,500 gp"
 weight = "1 lb."
-slot = "none"
+slot = "eyes"
 aura = "moderate divination"
 caster_level = "9th"
 +++
@@ -23,7 +23,7 @@ caster_level = "9th"
 ::: statblock
 Aura: moderate divination
 CL: 9th
-Slot: none
+Slot: eyes
 Price: 3,500 gp
 Weight: 1 lb.
 :::

@@ -50,7 +50,7 @@ white teeth.
 
 **Special Qualities**
 
-**Details:** [scent](ref/umr/scent)
+**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
 
 ### 7th-Level Advancement
 

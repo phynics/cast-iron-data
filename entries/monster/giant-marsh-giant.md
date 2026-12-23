@@ -117,5 +117,5 @@ swim speed of 40 feet, the amphibious special quality, and the following additio
 abilities:
 
 _Constant_—[speak with animals](ref/spell/speak-with-animals)\
-_3/day_—[contagion](ref/spell/contagion) (DC 15), [confusion](ref/spell/confusion) (DC 14), quench
+_3/day_—[contagion](ref/spell/contagion) (DC 15), [confusion](ref/spell/confusion) (DC 15), quench
 (DC 14).

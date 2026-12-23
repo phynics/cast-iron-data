@@ -11,10 +11,10 @@ provenance = [
 [fields]
 kind = "item"
 category = "Weapons"
-price = "varies"
+price = "3 gp/9 gp"
 weight = "Special"
 attributes = [
-  { label = "Weapon: Price", value = "9 gp" },
+  { label = "Weapon: Price", value = "3 gp/9 gp" },
   { label = "Weapon: Dmg (S)", value = "1d2" },
   { label = "Weapon: Proficiency", value = "Martial Weapons" },
   { label = "Weapon: Weapon Class", value = "Light Melee Weapons" },
@@ -27,9 +27,9 @@ attributes = [
 +++
 
 ::: statblock
-Price: varies
+Price: 3 gp/9 gp
 Weight: Special
-Weapon\: Price: 9 gp
+Weapon\: Price: 3 gp/9 gp
 Weapon\: Dmg (S): 1d2
 Weapon\: Proficiency: Martial Weapons
 Weapon\: Weapon Class: Light Melee Weapons

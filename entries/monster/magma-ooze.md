@@ -23,7 +23,7 @@ hp = "85~9d8+45"
 fortitude = "+8"
 reflex = "-2"
 will = "-2"
-melee = "slam +14 (2d6+13 plus 2d6 fire, grab, and burn)"
+melee = "slam +14 (2d6+13 plus burn and grab)"
 special_qualities = "lava body"
 abilities = ["28", "1", "21", "-", "1", "1"]
 +++
@@ -64,7 +64,7 @@ Weaknesses: vulnerability to cold, vulnerability to water
 Speed: 10 ft., climb 10 ft.
 Burn: 2d6, DC 19
 Constrict: 2d6+13 plus burn
-Melee: slam +14 (2d6+13 plus 2d6 fire, [grab](ref/umr/grab), and burn)
+Melee: slam +14 (2d6+13 plus burn and [grab](ref/umr/grab))
 Reach: 5
 Space: 10
 :::

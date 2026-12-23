@@ -132,8 +132,6 @@ melee combat, and as such most dwarves tend toward classes such as fighters and 
 - [Weapon Familiarity](ref/racial-trait/dwarf/weapon-familiarity)
 - [Languages](ref/racial-trait/dwarf/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored

@@ -33,7 +33,7 @@ solely for their own gain, or worse, against the elves whose very traditions the
 hand-to-hand combat. With their capacity to unleash hails of arrows on the enemy, they represent the
 pinnacle of ranged combat.
 
-**Alignment:** Arcane archers can be of any alignment. Elf or half-elf arcane arches tend to be
+**Alignment:** Arcane archers can be of any alignment. Elf or half-elf arcane archers tend to be
 free-spirited and are rarely lawful. Similarly, it is uncommon for elven arcane archers to be evil,
 and overall the path of the arcane archer is more often pursued by good or neutral characters.
 

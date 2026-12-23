@@ -26,7 +26,7 @@ master and familiar are within 1 mile of each other.
 Levels of different classes that are entitled to familiars stack for the purpose of determining any
 familiar abilities that depend on the master's level.
 
-If a familiar is dismissed, lost or dies, it can be replaced 1 week later through a specialized
+If a familiar is dismissed, lost, or dies, it can be replaced 1 week later through a specialized
 ritual that costs 200 gp per wizard level. The ritual takes 8 hours to complete.
 
 ### Familiar Basics

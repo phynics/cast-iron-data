@@ -48,7 +48,8 @@ The oracle must have the appropriate mystery to use the ring, and must meet the 
 (if any) of the revelation itself; for example, a _ring of revelation_ (combat healer) is only
 usable by an oracle of at least 7th level with the battle mystery. If the oracle already has that
 revelation and the revelation gives an ability with a limited number of uses per day, the oracle can
-use that ability one additional time per day. The ring has no effect if worn by a non-oracle.
+use that ability one additional time per day. The ring has no effect if worn by a non-oracle, and
+Use Magic Device doesn't allow a character to gain a revelation from this ring.
 :::
 
 ::: paragraph statline

@@ -5327,8 +5327,8 @@ basis = "direct"
 
 [[entries]]
 old = "advanced-race-guide/races/drow/new-racial-rules/drow-feats/spider-step"
-target = "ref/carried/advanced-race-guide/races/drow/new-racial-rules/drow-feats/spider-step"
-basis = "carried"
+target = "ref/feat/spider-climber"
+basis = "shared"
 
 [[entries]]
 old = "advanced-race-guide/races/drow/new-racial-rules/drow-feats/spider-summoner"
@@ -31486,6 +31486,11 @@ target = "ref/race/dhampir"
 basis = "shared"
 
 [[entries]]
+old = "ref/carried/advanced-race-guide/races/drow/new-racial-rules/drow-feats/spider-step"
+target = "ref/feat/spider-climber"
+basis = "shared"
+
+[[entries]]
 old = "ref/carried/advanced-race-guide/races/dwarves"
 target = "ref/race/dwarf"
 basis = "shared"
@@ -32603,6 +32608,16 @@ basis = "shared"
 [[entries]]
 old = "ref/carried/ultimate-equipment/rules/magic-arms-and-armor/specific-magic-armor-and-shields/specific-magic-armor/adamatine-breastplate"
 target = "ref/eq-armor/adamantine-breastplate"
+basis = "shared"
+
+[[entries]]
+old = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
+target = "ref/magic-wondrous/bonebreaker-bracers"
+basis = "shared"
+
+[[entries]]
+old = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
+target = "ref/magic-wondrous/high-elven-bracers"
 basis = "shared"
 
 [[entries]]
@@ -49362,8 +49377,8 @@ basis = "direct"
 
 [[entries]]
 old = "ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-basis = "carried"
+target = "ref/magic-wondrous/bonebreaker-bracers"
+basis = "shared"
 
 [[entries]]
 old = "ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bracelet-of-bargaining"
@@ -49452,8 +49467,8 @@ basis = "direct"
 
 [[entries]]
 old = "ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
-basis = "carried"
+target = "ref/magic-wondrous/high-elven-bracers"
+basis = "shared"
 
 [[entries]]
 old = "ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/inquisitors-bastion-vambraces"

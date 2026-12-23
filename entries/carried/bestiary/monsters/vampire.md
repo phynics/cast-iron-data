@@ -38,7 +38,7 @@ Race: human
 Sex: female
 Class Levels: sorcerer 8
 Init: +8
-Senses: [darkvision](ref/rule/darkvision) 60 ft.; Perception +13
+Senses: [darkvision](ref/rule/darkvision) 60 ft.; Perception +21
 AC: 23, touch 17, flat-footed 18 (+2 deflection, +4 Dex, +1 dodge, +6 natural)
 hp: 102 (8d6+72); [fast healing](ref/umr/fast-healing) 5
 Fort: +13

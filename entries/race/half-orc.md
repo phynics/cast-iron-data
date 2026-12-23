@@ -163,8 +163,6 @@ money required to become a wizard.
 - [Weapon Familiarity](ref/racial-trait/half-orc/weapon-familiarity)
 - [Languages](ref/racial-trait/half-orc/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all half-orcs who have the listed favored class, and unless

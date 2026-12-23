@@ -149,8 +149,6 @@ skills as class skills.
 **Languages:** Ghorans begin play speaking Common and Sylvan. Ghorans with high Intelligence scores
 can choose any languages they want (except secret languages, such as Druidic).
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all ghorans who have the listed favored class, and unless

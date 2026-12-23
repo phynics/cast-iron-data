@@ -153,8 +153,6 @@ Yalandlara.
 - [Weapon Familiarity](ref/racial-trait/elf/weapon-familiarity)
 - [Languages](ref/racial-trait/elf/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all elves who have the listed favored class, and unless

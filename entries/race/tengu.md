@@ -74,8 +74,6 @@ rapiers, scimitars, short swords, and two-bladed swords).
 **Languages:** Tengus begin play speaking Common and Tengu. Tengus with high Intelligence scores can
 choose any languages they want (except secret languages, such as Druidic).
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all tengus who have the listed favored class, and unless

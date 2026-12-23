@@ -54,7 +54,7 @@ Base Atk: +3
 CMB: +10 (+14 grapple)
 CMD: 23 (27 vs. trip)
 Feats: Improved Initiative, Iron WillB, Run, Skill Focus (Perception)
-Skills: Acrobatics +11 (+15 when jumping), Perception +8, Stealth +6 (+14 in undergrowth)
+Skills: Acrobatics +11 (+15 when jumping), Perception +9, Stealth +8 (+16 in undergrowth)
 Racial Modifiers: +4 Acrobatics, +4 Perception, +4 Stealth (+8 in undergrowth)
 Languages: Celestial, Common
 SQ: freeze

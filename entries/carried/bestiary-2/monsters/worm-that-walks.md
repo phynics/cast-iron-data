@@ -238,7 +238,7 @@ grappling in order to maintain the embrace. If the worm that walks moves more th
 swarm or dismisses the swarm (a free action), the swarm dies. Any area attack that damages the swarm
 or any severe or stronger wind effect that affects the swarm's target kills it.
 
-_Tenacious (Ex)_ A worm that walks gains a +8 racial bonus on CMB checks made to grapple and a +4
+_Tenacious (Ex)_ A worm that walks gains a +4 racial bonus on CMB checks made to grapple and a +4
 racial bonus to its CMD.
 
 #### Abilities {#abilities}

@@ -76,7 +76,7 @@ to simulate the contents of a full deck using either ordinary playing cards or t
 |Eight of clubs|Ace of staves|Orc|
 |Two of clubs|Five of cups|Kobold|
 |Joker|Two of pentacles|Illusion of deck's owner|
-|Joker (with trademark)|Two of staves|Illusion of deck's owner (sex reversed)|
+|Joker (trademark)|Two of staves|Illusion of deck's owner (sex reversed)|
 
 A randomly generated deck is usually complete (11-100 on d%), but may be discovered with 1d20 of its
 cards missing (01-10). If cards are missing, reduce the price by a corresponding amount.

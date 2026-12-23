@@ -18,6 +18,7 @@ kind = "none"
 
 ::: statblock
 Type: Disease
+Save: DC 25
 Onset: immediate
 Frequency: 1/day
 Effect: Strength damage 1d4
