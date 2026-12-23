@@ -66,35 +66,35 @@ Boon: Raiders can assist the PCs in ascending high mountain peaks, cliffs, or pa
 :::
 
 ::: paragraph statline
-**AC **17, touch 13, flat-footed 14
+**AC** 17, touch 13, flat-footed 14
 :::
 
 ::: paragraph statline
-**hp **55
+**hp** 55
 :::
 
 ::: paragraph statline
-**Fort **+7
+**Fort** +7
 :::
 
 ::: paragraph statline
-**Will **+3
+**Will** +3
 :::
 
 ::: paragraph statline
-**Melee **mwk spear +10/+5 (1d8+4/×3) or kukri +9/+4 (1d4+3/18–20)
+**Melee** mwk spear +10/+5 (1d8+4/×3) or kukri +9/+4 (1d4+3/18–20)
 :::
 
 ::: paragraph statline
-**Str **17
+**Str** 17
 :::
 
 ::: paragraph statline
-**Con **14
+**Con** 14
 :::
 
 ::: paragraph statline
-**CMB **+9; Climb +9, Swim +7
+**CMB** +9; Climb +9, Swim +7
 :::
 
 Raiders are the children of the raging storm, wild warriors from the wrinkled hills and jagged

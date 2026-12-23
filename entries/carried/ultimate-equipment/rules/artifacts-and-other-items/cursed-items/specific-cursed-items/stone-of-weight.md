@@ -18,11 +18,11 @@ caster_level = "5th"
 +++
 
 ::: statblock
+title = "Stone of Weight (Loadstone)"
 Slot: none
 Aura: faint transmutation
 CL: 5th
 Weight: 1 lb.
-Abbrev: Loadstone
 :::
 
 ::: paragraph statline
@@ -35,10 +35,5 @@ upon a _loadstone, _the item may be discarded normally and no longer haunts the 
 ## Intended Magic Item {#intended-magic-item}
 
 ::: paragraph statline
-**descriptor **ioun stone , stone of alarm , stone of controlling earth elementals, stone of good
-luck
-:::
-
-::: paragraph statline
-**descriptor**
+ioun stone , stone of alarm , stone of controlling earth elementals, stone of good luck
 :::

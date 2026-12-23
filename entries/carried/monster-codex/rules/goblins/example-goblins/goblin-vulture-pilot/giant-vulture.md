@@ -58,7 +58,7 @@ Gear: flying straps\*
 :::
 
 ::: paragraph statline
-**AC **17, touch 13, flat-footed 14.
+**AC** 17, touch 13, flat-footed 14.
 :::
 
 Strapped to her giant vulture companion, the goblin vulture pilot is a peerless scout and saboteur.

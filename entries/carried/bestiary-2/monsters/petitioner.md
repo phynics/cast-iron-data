@@ -88,7 +88,7 @@ and into its third “life” as an outsider, although such events are rare inde
 ### Petitioner {#petitioner}
 
 ::: statblock
-Abbrev: CR 1
+CR: 1
 :::
 
 “Petitioner” is an acquired template that can be added to any creature whose soul migrates to one of

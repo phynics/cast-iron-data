@@ -52,7 +52,7 @@ Spells known: (CL 7th; concentration +12)\
 2nd (7/day)—_[acid arrow](ref/spell/acid-arrow)_, _invisibility_^M^, _[minor image](ref/spell/minor-image)_ (DC 17), _[mirror image](ref/spell/mirror-image)_\
 1st (8/day)—_[charm person](ref/spell/charm-person)_ (DC 16), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_^M^, _[shield](ref/spell/shield)_, _[silent image](ref/spell/silent-image)_^M^ (DC 16)\
 0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_\
-**M **Mythic spell
+**M** Mythic spell
 Ability Scores: Str 16, Dex 20, Con 22, Int 13, Wis 13, Cha 21
 Base Atk: +10
 CMB: +13

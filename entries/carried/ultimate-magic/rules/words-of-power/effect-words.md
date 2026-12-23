@@ -63,22 +63,18 @@ meta word section for more details.
 
 These words create caustic acid that scorches and burns all that it comes in contact with.
 
-### Acid Burn {#acid-burn}
+### Acid Burn (Acid) {#acid-burn}
 
-::: statblock
-Abbrev: Acid
+::: paragraph statline
+**School** conjuration (creation) \[acid\]
 :::
 
 ::: paragraph statline
-**School **conjuration (creation) \[acid\]
+**Level** druid 0, inquisitor 0, magus 0, sorcerer/wizard 0, summoner 0
 :::
 
 ::: paragraph statline
-**Level **druid 0, inquisitor 0, magus 0, sorcerer/wizard 0, summoner 0
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -92,22 +88,18 @@ Abbrev: Acid
 A wordspell with this effect word deals 1d3 points of acid damage. If the wordspell has only a
 single target, it requires a melee or ranged touch attack to hit and does not allow a saving throw.
 
-### Corrosive Bolt {#corrosive-bolt}
+### Corrosive Bolt (Acid) {#corrosive-bolt}
 
-::: statblock
-Abbrev: Acid
+::: paragraph statline
+**School** conjuration (creation) \[acid\]
 :::
 
 ::: paragraph statline
-**School **conjuration (creation) \[acid\]
+**Level** magus 2, sorcerer/wizard 2
 :::
 
 ::: paragraph statline
-**Level **magus 2, sorcerer/wizard 2
-:::
-
-::: paragraph statline
-**Duration **2 rounds
+**Duration** 2 rounds
 :::
 
 ::: paragraph statline
@@ -126,22 +118,18 @@ A wordspell with this effect word deals 1d4 points of acid damage per level of t
 (maximum 5d4). On the following round, the target takes this damage again. Hitting a target with a
 wordspell with this effect word requires a ranged touch attack.
 
-### Acid Wave {#acid-wave}
+### Acid Wave (Acid) {#acid-wave}
 
-::: statblock
-Abbrev: Acid
+::: paragraph statline
+**School** conjuration (creation) \[acid\]
 :::
 
 ::: paragraph statline
-**School **conjuration (creation) \[acid\]
+**Level** magus 4, sorcerer/wizard 4
 :::
 
 ::: paragraph statline
-**Level **magus 4, sorcerer/wizard 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level (see text)
+**Duration** 1 round/level (see text)
 :::
 
 ::: paragraph statline
@@ -156,22 +144,18 @@ A wordspell with this effect word deals 1d6 points of acid damage per caster lev
 Targets damaged by this effect word are sickened for 1 round per caster level, or 1 round if the
 saving throw against the wordspell with this effect word was successful.
 
-### Caustic Cloud {#caustic-cloud}
+### Caustic Cloud (Acid) {#caustic-cloud}
 
-::: statblock
-Abbrev: Acid
+::: paragraph statline
+**School** conjuration (creation) \[acid\]
 :::
 
 ::: paragraph statline
-**School **conjuration (creation) \[acid\]
+**Level** sorcerer/wizard 7, witch 6
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 7, witch 6
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -200,22 +184,18 @@ cloud immediately.
 Words from this family deal specifically with alignment, detecting, damaging, or protecting
 creatures based on their moral compass.
 
-### Alignment Shield {#alignment-shield}
+### Alignment Shield (Alignment) {#alignment-shield}
 
-::: statblock
-Abbrev: Alignment
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** cleric 1, inquisitor 1, paladin 1, sorcerer/wizard 1
 :::
 
 ::: paragraph statline
-**Level **cleric 1, inquisitor 1, paladin 1, sorcerer/wizard 1
-:::
-
-::: paragraph statline
-**Duration **1 minute/level (D)
+**Duration** 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -238,22 +218,18 @@ with this effect word can choose to end this effect as an immediate action to re
 throw made against a spell or effect from the chosen alignment, but must take the second result,
 even if it is worse.
 
-### Alignment Assault {#alignment-assault}
+### Alignment Assault (Alignment) {#alignment-assault}
 
-::: statblock
-Abbrev: Alignment
+::: paragraph statline
+**School** evocation
 :::
 
 ::: paragraph statline
-**School **evocation
+**Level** cleric 5, inquisitor 5, paladin 4
 :::
 
 ::: paragraph statline
-**Level **cleric 5, inquisitor 5, paladin 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous, see text
+**Duration** instantaneous, see text
 :::
 
 ::: paragraph statline
@@ -274,22 +250,18 @@ chaotic, or lawful. All creatures of that alignment take 1d8 points of damage pe
 15d6). In addition, creatures of the affected alignment are staggered for 1 round per caster level
 if they fail their saving throws.
 
-### Alignment Aura {#alignment-aura}
+### Alignment Aura (Alignment) {#alignment-aura}
 
-::: statblock
-Abbrev: Alignment
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** cleric 8
 :::
 
 ::: paragraph statline
-**Level **cleric 8
-:::
-
-::: paragraph statline
-**Duration **1 round/level (D)
+**Duration** 1 round/level (D)
 :::
 
 ::: paragraph statline
@@ -313,22 +285,18 @@ creature, taking 2d6 points of damage for each successful hit with a melee weapo
 
 Words from this family speak directly to wild creatures, soothing and controlling them.
 
-### Nature's Calm {#natures-calm}
+### Nature's Calm (Animal) {#natures-calm}
 
-::: statblock
-Abbrev: Animal
+::: paragraph statline
+**School** enchantment (charm) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (charm) \[mind-affecting\]
+**Level** druid 1, ranger 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **druid 1, ranger 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -349,22 +317,18 @@ Creatures affected by this effect word do not flee, but they are not helpless. T
 affects creatures of the animal or magical beast type, although magical beasts receive a +4 bonus on
 the saving throw.
 
-### Wild Lure {#wild-lure}
+### Wild Lure (Animal) {#wild-lure}
 
-::: statblock
-Abbrev: Animal
+::: paragraph statline
+**School** enchantment (charm) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (charm) \[mind-affecting\]
+**Level** druid 2, ranger 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **druid 2, ranger 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -385,22 +349,18 @@ target of a wordspell with this effect word is attacked by the wordcaster or her
 wordspell's duration ends immediately. A wordspell with this effect word only affects creatures of
 the animal or magical beast type, although magical beasts receive a +4 bonus on the saving throw.
 
-### Nature's Command {#natures-command}
+### Nature's Command (Animal) {#natures-command}
 
-::: statblock
-Abbrev: Animal
+::: paragraph statline
+**School** enchantment (compulsion) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[mind-affecting\]
+**Level** druid 4, ranger 4, summoner 5, witch 4
 :::
 
 ::: paragraph statline
-**Level **druid 4, ranger 4, summoner 5, witch 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -425,22 +385,18 @@ magical beasts receive a +4 bonus on the saving throw.
 
 These words create translucent armor made of solid magic, protecting without weight or obstruction.
 
-### Force Block {#force-block}
+### Force Block (Armor) {#force-block}
 
-::: statblock
-Abbrev: Armor
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** cleric 0, magus 0, sorcerer/wizard 0, summoner 0
 :::
 
 ::: paragraph statline
-**Level **cleric 0, magus 0, sorcerer/wizard 0, summoner 0
-:::
-
-::: paragraph statline
-**Duration **1 round
+**Duration** 1 round
 :::
 
 ::: paragraph statline
@@ -467,22 +423,18 @@ word (unless that word can also be cast as an immediate action). This boost incr
 word's level by 1.
 :::
 
-### Force Shield {#force-shield}
+### Force Shield (Armor) {#force-shield}
 
-::: statblock
-Abbrev: Armor
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** alchemist 1, magus 1, sorcerer/wizard 1, summoner 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **alchemist 1, magus 1, sorcerer/wizard 1, summoner 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -500,22 +452,18 @@ Abbrev: Armor
 The target of a wordspell with this effect word receives a +4 armor bonus to its AC. This armor is
 made of force and provides protection against the attacks of incorporeal creatures.
 
-### Force Armor {#force-armor}
+### Force Armor (Armor) {#force-armor}
 
-::: statblock
-Abbrev: Armor
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** cleric 3, magus 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **cleric 3, magus 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -536,22 +484,18 @@ attacks of incorporeal creatures. If the target has a greater armor bonus from a
 wordspell with this effect word instead increases that armor bonus by +1 and allows it to provide
 protection against the attacks of incorporeal creatures.
 
-### Force Ward {#force-ward}
+### Force Ward (Armor) {#force-ward}
 
-::: statblock
-Abbrev: Armor
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** magus 6, sorcerer/wizard 6
 :::
 
 ::: paragraph statline
-**Level **magus 6, sorcerer/wizard 6
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -574,22 +518,18 @@ wordspell with this effect word increases that armor bonus by +2.
 
 Words from this family cause objects to become stationary and creatures to become paralyzed.
 
-### Lock Ward {#lock-ward}
+### Lock Ward (Binding) {#lock-ward}
 
-::: statblock
-Abbrev: Binding
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** sorcerer/wizard 1
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 1
-:::
-
-::: paragraph statline
-**Duration **permanent
+**Duration** permanent
 :::
 
 ::: paragraph statline
@@ -611,22 +551,18 @@ unlock or otherwise open the object. That creature becomes the target of the oth
 if those effect words had the _selected_ target word. Only consider the other effect words when
 determining the duration of this secondary effect.
 
-### Paralyze Humanoid {#paralyze-humanoid}
+### Paralyze Humanoid (Binding) {#paralyze-humanoid}
 
-::: statblock
-Abbrev: Binding
+::: paragraph statline
+**School** enchantment (compulsion) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[mind-affecting\]
+**Level** bard 2, cleric 2, inquisitor 2, sorcerer/wizard 3, witch 2
 :::
 
 ::: paragraph statline
-**Level **bard 2, cleric 2, inquisitor 2, sorcerer/wizard 3, witch 2
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -647,22 +583,18 @@ attempt a new saving throw to end the effect. Flying creatures that rely on wing
 swimmers cannot swim and may drown. Wordspells with this effect word only affect creatures of the
 humanoid type.
 
-### Paralyze Creature {#paralyze-creature}
+### Paralyze Creature (Binding) {#paralyze-creature}
 
-::: statblock
-Abbrev: Binding
+::: paragraph statline
+**School** enchantment (compulsion) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[mind-affecting\]
+**Level** bard 4, druid 4, inquisitor 4, sorcerer/wizard 5, summoner 5, witch 5
 :::
 
 ::: paragraph statline
-**Level **bard 4, druid 4, inquisitor 4, sorcerer/wizard 5, summoner 5, witch 5
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -680,22 +612,18 @@ Abbrev: Binding
 This effect word functions as the _paralyze humanoid_ word except that it can affect creatures of
 any type.
 
-### Permanent Paralysis {#permanent-paralysis}
+### Permanent Paralysis (Binding) {#permanent-paralysis}
 
-::: statblock
-Abbrev: Binding
+::: paragraph statline
+**School** enchantment (compulsion) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[mind-affecting\]
+**Level** sorcerer/wizard 8, summoner 6, witch 8
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 8, summoner 6, witch 8
-:::
-
-::: paragraph statline
-**Duration **permanent
+**Duration** permanent
 :::
 
 ::: paragraph statline
@@ -722,22 +650,18 @@ _[wish](ref/spell/wish)_.
 
 Body words enhance the form of their targets, making them stronger, more agile, and more resilient.
 
-### Fortify {#fortify}
+### Fortify (Body) {#fortify}
 
-::: statblock
-Abbrev: Body
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** alchemist 1, cleric 1, inquisitor 1, paladin 1, ranger 1, sorcerer/wizard 1, summoner 1
 :::
 
 ::: paragraph statline
-**Level **alchemist 1, cleric 1, inquisitor 1, paladin 1, ranger 1, sorcerer/wizard 1, summoner 1
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -755,23 +679,19 @@ Abbrev: Body
 The target of a wordspell with this effect word receives a +1 resistance bonus on saving throws. In
 addition, the target receives a number of temporary hit points equal to its Hit Dice.
 
-### Energy Resistance {#energy-resistance}
+### Energy Resistance (Body) {#energy-resistance}
 
-::: statblock
-Abbrev: Body
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
-:::
-
-::: paragraph statline
-**Level **alchemist 2, cleric 2, druid 2, inquisitor 2, paladin 2, ranger 1, sorcerer/wizard 2,
+**Level** alchemist 2, cleric 2, druid 2, inquisitor 2, paladin 2, ranger 1, sorcerer/wizard 2,
 summoner 2
 :::
 
 ::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -796,23 +716,19 @@ the energy damage.
 The target gains resistance 20 to one energy type.
 :::
 
-### Enhance Form {#enhance-form}
+### Enhance Form (Body) {#enhance-form}
 
-::: statblock
-Abbrev: Body
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
-:::
-
-::: paragraph statline
-**Level **alchemist 2, bard 2, cleric 2, druid 2, magus 2, paladin 2, ranger 2, sorcerer/wizard 2,
+**Level** alchemist 2, bard 2, cleric 2, druid 2, magus 2, paladin 2, ranger 2, sorcerer/wizard 2,
 summoner 2
 :::
 
 ::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -832,22 +748,18 @@ Dexterity, or Constitution (caster's choice). The target can end a wordspell wit
 prematurely as a swift action, gaining a +8 enhancement bonus to the ability score until the end of
 the target's turn.
 
-### Perfect Form {#perfect-form}
+### Perfect Form (Body) {#perfect-form}
 
-::: statblock
-Abbrev: Body
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 4, bard 4, cleric 4, druid 4, magus 4, sorcerer/wizard 4, summoner 4
 :::
 
 ::: paragraph statline
-**Level **alchemist 4, bard 4, cleric 4, druid 4, magus 4, sorcerer/wizard 4, summoner 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -865,22 +777,18 @@ Abbrev: Body
 The target of a wordspell with this effect word receives a +4 enhancement to Strength, Dexterity,
 and Constitution.
 
-### Energy Immunity {#energy-immunity}
+### Energy Immunity (Body) {#energy-immunity}
 
-::: statblock
-Abbrev: Body
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** alchemist 6, cleric 6, druid 6, inquisitor 6, sorcerer/wizard 6, summoner 6
 :::
 
 ::: paragraph statline
-**Level **alchemist 6, cleric 6, druid 6, inquisitor 6, sorcerer/wizard 6, summoner 6
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -903,22 +811,18 @@ the energy damage.
 
 Words from this family change the target's form, granting special attacks and powers.
 
-### Altered Form {#altered-form}
+### Altered Form (Change) {#altered-form}
 
-::: statblock
-Abbrev: Change
+::: paragraph statline
+**School** transmutation (polymorph)
 :::
 
 ::: paragraph statline
-**School **transmutation (polymorph)
+**Level** alchemist 3, druid 3, magus 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **alchemist 3, druid 3, magus 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -952,22 +856,18 @@ This wordspell can use the _selected_ target word. Boosting this effect word inc
 by 1.
 :::
 
-### Bestial Form {#bestial-form}
+### Bestial Form (Change) {#bestial-form}
 
-::: statblock
-Abbrev: Change
+::: paragraph statline
+**School** transmutation (polymorph)
 :::
 
 ::: paragraph statline
-**School **transmutation (polymorph)
+**Level** alchemist 4, druid 4, magus 4, sorcerer/wizard 4
 :::
 
 ::: paragraph statline
-**Level **alchemist 4, druid 4, magus 4, sorcerer/wizard 4
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -1001,22 +901,18 @@ This wordspell can use the _selected_ target word. Boosting this effect word inc
 by 1.
 :::
 
-### Monstrous Form {#monstrous-form}
+### Monstrous Form (Change) {#monstrous-form}
 
-::: statblock
-Abbrev: Change
+::: paragraph statline
+**School** transmutation (polymorph)
 :::
 
 ::: paragraph statline
-**School **transmutation (polymorph)
+**Level** alchemist 5, druid 5, magus 5, sorcerer/wizard 5
 :::
 
 ::: paragraph statline
-**Level **alchemist 5, druid 5, magus 5, sorcerer/wizard 5
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -1056,22 +952,18 @@ by 1.
 Spells using these words drain the warmth from the surrounding environment, leaving everything
 frozen and rimed with frost.
 
-### Cold Snap {#cold-snap}
+### Cold Snap (Cold) {#cold-snap}
 
-::: statblock
-Abbrev: Cold
+::: paragraph statline
+**School** evocation \[cold\]
 :::
 
 ::: paragraph statline
-**School **evocation \[cold\]
+**Level** druid 0, magus 0, sorcerer/wizard 0
 :::
 
 ::: paragraph statline
-**Level **druid 0, magus 0, sorcerer/wizard 0
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -1086,22 +978,18 @@ A wordspell with this effect word deals 1d3 points of cold damage. If the wordsp
 word has only a single target, it requires a melee or ranged touch attack to hit and does not allow
 a saving throw.
 
-### Frost Fingers {#frost-fingers}
+### Frost Fingers (Cold) {#frost-fingers}
 
-::: statblock
-Abbrev: Cold
+::: paragraph statline
+**School** evocation \[cold\]
 :::
 
 ::: paragraph statline
-**School **evocation \[cold\]
+**Level** druid 2, magus 2, sorcerer/wizard 2
 :::
 
 ::: paragraph statline
-**Level **druid 2, magus 2, sorcerer/wizard 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -1115,22 +1003,18 @@ Abbrev: Cold
 A wordspell with this effect word deals 1d6 points of cold damage per caster level (maximum 5d6). A
 target that fails its saving throw is also staggered for 1 round.
 
-### Ice Blast {#ice-blast}
+### Ice Blast (Cold) {#ice-blast}
 
-::: statblock
-Abbrev: Cold
+::: paragraph statline
+**School** evocation \[cold\]
 :::
 
 ::: paragraph statline
-**School **evocation \[cold\]
+**Level** druid 4, magus 4, sorcerer/wizard 4, witch 4
 :::
 
 ::: paragraph statline
-**Level **druid 4, magus 4, sorcerer/wizard 4, witch 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -1144,22 +1028,18 @@ Abbrev: Cold
 This effect deals 1d6 points of cold damage per caster level (maximum 10d6). A target that fails its
 saving throw is entangled by the ice for 1d4 rounds.
 
-### Winter's Wrath {#winters-wrath}
+### Winter's Wrath (Cold) {#winters-wrath}
 
-::: statblock
-Abbrev: Cold
+::: paragraph statline
+**School** evocation \[cold\]
 :::
 
 ::: paragraph statline
-**School **evocation \[cold\]
+**Level** druid 8, sorcerer/wizard 8
 :::
 
 ::: paragraph statline
-**Level **druid 8, sorcerer/wizard 8
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -1186,22 +1066,18 @@ higher than the wordspell with this effect word.
 
 These words demand action from those that hear them, with near-irresistible force.
 
-### Friendship {#friendship}
+### Friendship (Command) {#friendship}
 
-::: statblock
-Abbrev: Command
+::: paragraph statline
+**School** enchantment (charm) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (charm) \[mind-affecting\]
+**Level** bard 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **bard 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -1223,22 +1099,18 @@ of the wordspell may continue). A wordspell with this effect word only affects c
 humanoid type; targets receive a +4 bonus on the saving throw if a wordspell with the effect word
 has its target boosted to affect more than one creature.
 
-### Simple Order {#simple-order}
+### Simple Order (Command) {#simple-order}
 
-::: statblock
-Abbrev: Command
+::: paragraph statline
+**School** enchantment (compulsion) \[language-dependent, mind affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[language-dependent, mind affecting\]
+**Level** bard 1, cleric 1, inquisitor 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **bard 1, cleric 1, inquisitor 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 round
+**Duration** 1 round
 :::
 
 ::: paragraph statline
@@ -1298,22 +1170,18 @@ flat-footed or helpless.
 This wordspell can use any target word. Boosting this effect word increases its level by 3.
 :::
 
-### Complex Order {#complex-order}
+### Complex Order (Command) {#complex-order}
 
-::: statblock
-Abbrev: Command
+::: paragraph statline
+**School** enchantment (compulsion) \[language-dependent, mind affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[language-dependent, mind affecting\]
+**Level** bard 3, sorcerer/wizard 3, witch 4
 :::
 
 ::: paragraph statline
-**Level **bard 3, sorcerer/wizard 3, witch 4
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -1335,22 +1203,18 @@ dangerous or harmful to the target. The instructions do not have to take the ent
 once completed, a wordspell with this effect word ends. If the instructions are not completed by the
 time the duration expires, the target is under no compulsion to finish enacting them.
 
-### Crush Will {#crush-will}
+### Crush Will (Command) {#crush-will}
 
-::: statblock
-Abbrev: Command
+::: paragraph statline
+**School** enchantment (compulsion) \[language-dependent, mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[language-dependent, mind-affecting\]
+**Level** bard 4, sorcerer/wizard 5, witch 5
 :::
 
 ::: paragraph statline
-**Level **bard 4, sorcerer/wizard 5, witch 5
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -1375,22 +1239,18 @@ the effect word has its target boosted to affect more than one creature.
 
 Words from this family hide creatures and objects from observation and detection.
 
-### Fade {#fade}
+### Fade (Concealing) {#fade}
 
-::: statblock
-Abbrev: Concealing
+::: paragraph statline
+**School** illusion (glamer)
 :::
 
 ::: paragraph statline
-**School **illusion (glamer)
+**Level** alchemist 1, bard 1, inquisitor 1, magus 1, sorcerer/wizard 1, summoner 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **alchemist 1, bard 1, inquisitor 1, magus 1, sorcerer/wizard 1, summoner 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 round
+**Duration** 1 round
 :::
 
 ::: paragraph statline
@@ -1414,22 +1274,18 @@ caster's next turn. If the target attacks or otherwise takes an offensive action
 The target does not become visible if it attacks or takes an offensive action.
 :::
 
-### Disappear {#disappear}
+### Disappear (Concealing) {#disappear}
 
-::: statblock
-Abbrev: Concealing
+::: paragraph statline
+**School** illusion (glamer)
 :::
 
 ::: paragraph statline
-**School **illusion (glamer)
+**Level** alchemist 2, bard 2, inquisitor 2, magus 2, sorcerer/wizard 2, summoner 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **alchemist 2, bard 2, inquisitor 2, magus 2, sorcerer/wizard 2, summoner 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -1453,22 +1309,18 @@ The target does not become visible if it attacks or takes an offensive action. B
 word increases its level by 2.
 :::
 
-### Unseen Shell {#unseen-shell}
+### Unseen Shell (Concealing) {#unseen-shell}
 
-::: statblock
-Abbrev: Concealing
+::: paragraph statline
+**School** illusion (glamer)
 :::
 
 ::: paragraph statline
-**School **illusion (glamer)
+**Level** bard 4, sorcerer/wizard 4, witch 4
 :::
 
 ::: paragraph statline
-**Level **bard 4, sorcerer/wizard 4, witch 4
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -1499,22 +1351,18 @@ word increases its level by 2.
 
 Words from this family destroy life and create undead abominations.
 
-### Undeath {#undeath}
+### Undeath (Death) {#undeath}
 
-::: statblock
-Abbrev: Death
+::: paragraph statline
+**School** necromancy \[evil\]
 :::
 
 ::: paragraph statline
-**School **necromancy \[evil\]
+**Level** cleric 2, sorcerer/wizard 3
 :::
 
 ::: paragraph statline
-**Level **cleric 2, sorcerer/wizard 3
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -1537,22 +1385,18 @@ effect word. The caster can control no more than 4 HD per caster level of undead
 additional undead are created, the caster chooses which undead to lose control of to get back under
 the limit.
 
-### Grave Bane {#grave-bane}
+### Grave Bane (Death) {#grave-bane}
 
-::: statblock
-Abbrev: Death
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** cleric 4, druid 5, inquisitor 5, paladin 4
 :::
 
 ::: paragraph statline
-**Level **cleric 4, druid 5, inquisitor 5, paladin 4
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -1572,22 +1416,18 @@ death spells and magic death effects. The subject cannot gain any negative level
 wordspell with this effect word persists, but any existing before this wordspell is cast remain. The
 subject automatically stabilizes if brought below 0 hit points and is not slain.
 
-### Life Leech {#life-leech}
+### Life Leech (Death) {#life-leech}
 
-::: statblock
-Abbrev: Death
+::: paragraph statline
+**School** necromancy \[evil\]
 :::
 
 ::: paragraph statline
-**School **necromancy \[evil\]
+**Level** magus 4, sorcerer/wizard 4, witch 4
 :::
 
 ::: paragraph statline
-**Level **magus 4, sorcerer/wizard 4, witch 4
-:::
-
-::: paragraph statline
-**Duration **1 hour/level
+**Duration** 1 hour/level
 :::
 
 ::: paragraph statline
@@ -1611,22 +1451,18 @@ consecrated ground.
 The negative levels from a wordspell with this effect word are permanent. Boosting this effect word
 increases its level by 5.
 
-### Slay {#slay}
+### Slay (Death) {#slay}
 
-::: statblock
-Abbrev: Death
+::: paragraph statline
+**School** necromancy \[death, evil\]
 :::
 
 ::: paragraph statline
-**School **necromancy \[death, evil\]
+**Level** cleric 6, druid 7, sorcerer/wizard 6, witch 6
 :::
 
 ::: paragraph statline
-**Level **cleric 6, druid 7, sorcerer/wizard 6, witch 6
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -1650,22 +1486,18 @@ creatures.
 
 These words cause catastrophe when they are uttered, breaking and destroying all they encounter.
 
-### Damage {#damage}
+### Damage (Destruction) {#damage}
 
-::: statblock
-Abbrev: Destruction
+::: paragraph statline
+**School** evocation
 :::
 
 ::: paragraph statline
-**School **evocation
+**Level** bard 3, cleric 3, sorcerer/wizard 2
 :::
 
 ::: paragraph statline
-**Level **bard 3, cleric 3, sorcerer/wizard 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -1686,22 +1518,18 @@ bonus on the saving throw to resist this effect + their normal bonus. Items in a
 possession use the save of the creature or the item, whichever is better. Artifacts are not affected
 by this word.
 
-### Rumble {#rumble}
+### Rumble (Destruction) {#rumble}
 
-::: statblock
-Abbrev: Destruction
+::: paragraph statline
+**School** evocation \[earth\]
 :::
 
 ::: paragraph statline
-**School **evocation \[earth\]
+**Level** cleric 8, druid 8
 :::
 
 ::: paragraph statline
-**Level **cleric 8, druid 8
-:::
-
-::: paragraph statline
-**Duration **1 round
+**Duration** 1 round
 :::
 
 ::: paragraph statline
@@ -1724,22 +1552,18 @@ creatures underneath. Structures take 100 points of damage from this effect, typ
 cause wooden and masonry buildings to collapse, but not stone or reinforced masonry buildings. See
 page 429 of the _Core Rulebook_ for more information on landslides and collapses.
 
-### Catastrophe {#catastrophe}
+### Catastrophe (Destruction) {#catastrophe}
 
-::: statblock
-Abbrev: Destruction
+::: paragraph statline
+**School** evocation \[air\]
 :::
 
 ::: paragraph statline
-**School **evocation \[air\]
+**Level** cleric 9, druid 9, witch 9
 :::
 
 ::: paragraph statline
-**Level **cleric 9, druid 9, witch 9
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -1771,22 +1595,18 @@ uncover hidden things. Detection words are special in that they can be combined 
 from the Detection group in the same wordspell. Detection words cannot be combined with any other
 group's effect words within the same wordspell.
 
-### Sense Magic {#sense-magic}
+### Sense Magic (Detection) {#sense-magic}
 
-::: statblock
-Abbrev: Detection
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** bard 0, cleric 0, druid 0, inquisitor 0, magus 0, sorcerer/wizard 0, summoner 0, witch 0
 :::
 
 ::: paragraph statline
-**Level **bard 0, cleric 0, druid 0, inquisitor 0, magus 0, sorcerer/wizard 0, summoner 0, witch 0
-:::
-
-::: paragraph statline
-**Duration **concentration, up to 1 minute/level (D)
+**Duration** concentration, up to 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -1810,22 +1630,18 @@ _[detect magic](ref/spell/detect-magic)_ (see Spellcraft). If the aura emanates 
 level or higher, or is a nonspell effect with a caster level of 12th or higher, the caster knows
 that the aura is strong, even if the Knowledge check to identify the school is unsuccessful.
 
-### Sense Alignment {#sense-alignment}
+### Sense Alignment (Detection) {#sense-alignment}
 
-::: statblock
-Abbrev: Detection
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** cleric 1, inquisitor 1, paladin 1
 :::
 
 ::: paragraph statline
-**Level **cleric 1, inquisitor 1, paladin 1
-:::
-
-::: paragraph statline
-**Duration **concentration, up to 1 minute/level (D)
+**Duration** concentration, up to 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -1859,22 +1675,18 @@ The caster can detect all four alignments (although this does not allow him to d
 objects or creatures). Boosting this effect word increases its level by 2.
 :::
 
-### Sense Thoughts {#sense-thoughts}
+### Sense Thoughts (Detection) {#sense-thoughts}
 
-::: statblock
-Abbrev: Detection
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** alchemist 2, bard 2, inquisitor 2, sorcerer/wizard 2, summoner 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **alchemist 2, bard 2, inquisitor 2, sorcerer/wizard 2, summoner 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **concentration, up to 1 minute/level (D)
+**Duration** concentration, up to 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -1898,22 +1710,18 @@ target can instead read the surface thoughts of the caster for the duration of t
 with this effect word, while the wordcaster receives no insight. Each round, the caster can focus on
 a new creature if he desires.
 
-### Sense Hidden {#sense-hidden}
+### Sense Hidden (Detection) {#sense-hidden}
 
-::: statblock
-Abbrev: Detection
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** alchemist 2, bard 2, cleric 2, inquisitor 2, sorcerer/wizard 2, summoner 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **alchemist 2, bard 2, cleric 2, inquisitor 2, sorcerer/wizard 2, summoner 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **concentration, up to 1 minute/level (D)
+**Duration** concentration, up to 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -1944,23 +1752,19 @@ increases its level by 4.
 
 Dispelling words have the power to unmake magic or suppress its effects.
 
-### Suppress {#suppress}
+### Suppress (Dispelling) {#suppress}
 
-::: statblock
-Abbrev: Dispelling
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
-:::
-
-::: paragraph statline
-**Level **bard 2, cleric 2, druid 2, inquisitor 2, magus 2, paladin 2, sorcerer/wizard 2, summoner
+**Level** bard 2, cleric 2, druid 2, inquisitor 2, magus 2, paladin 2, sorcerer/wizard 2, summoner
 2, witch 2
 :::
 
 ::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -1989,22 +1793,18 @@ this effect word, and the caster must overcome the target's
 [spell resistance](ref/rule/spell-resistance). Boosting this effect word increases its level by 1.
 :::
 
-### Resist Arcana {#resist-arcana}
+### Resist Arcana (Dispelling) {#resist-arcana}
 
-::: statblock
-Abbrev: Dispelling
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** alchemist 5, cleric 5, inquisitor 5, sorcerer/wizard 6, summoner 6
 :::
 
 ::: paragraph statline
-**Level **alchemist 5, cleric 5, inquisitor 5, sorcerer/wizard 6, summoner 6
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -2022,22 +1822,18 @@ Abbrev: Dispelling
 The target of a wordspell with this effect word gains [spell resistance](ref/rule/spell-resistance)
 equal to 12 + the caster's level.
 
-### Unmake {#unmake}
+### Unmake (Dispelling) {#unmake}
 
-::: statblock
-Abbrev: Dispelling
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** bard 5, cleric 5, druid 5, inquisitor 6, magus 6, sorcerer/wizard 5, summoner 6, witch 5
 :::
 
 ::: paragraph statline
-**Level **bard 5, cleric 5, druid 5, inquisitor 6, magus 6, sorcerer/wizard 5, summoner 6, witch 5
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2058,22 +1854,18 @@ of this check is compared to the caster level + 11 of every spell affecting the 
 successful, that spell effect immediately ends. The target can make a Will saving throw. If
 successful, this wordspell only attempts to unmake the highest-level spell affecting the target.
 
-### Negation {#negation}
+### Negation (Dispelling) {#negation}
 
-::: statblock
-Abbrev: Dispelling
+::: paragraph statline
+**School** abjuration
 :::
 
 ::: paragraph statline
-**School **abjuration
+**Level** cleric 8, sorcerer/wizard 6
 :::
 
 ::: paragraph statline
-**Level **cleric 8, sorcerer/wizard 6
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -2099,22 +1891,18 @@ while in the area, so a sword still cuts, even if it loses its magical propertie
 
 Words from this family uncover answers and scry across vast distances.
 
-### Beacon {#beacon}
+### Beacon (Divination) {#beacon}
 
-::: statblock
-Abbrev: Divination
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** bard 0, druid 0, ranger 1
 :::
 
 ::: paragraph statline
-**Level **bard 0, druid 0, ranger 1
-:::
-
-::: paragraph statline
-**Duration **1 hour/level
+**Duration** 1 hour/level
 :::
 
 ::: paragraph statline
@@ -2136,22 +1924,18 @@ ends. This effect does not instruct the caster on how to reach the point, but ra
 indicates the direction to the point, even if that direction leads through solid objects and other
 hazards.
 
-### Far Sight {#far-sight}
+### Far Sight (Divination) {#far-sight}
 
-::: statblock
-Abbrev: Divination
+::: paragraph statline
+**School** divination (scrying)
 :::
 
 ::: paragraph statline
-**School **divination (scrying)
+**Level** bard 3, cleric 3, druid 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **bard 3, cleric 3, druid 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -2180,22 +1964,18 @@ range. The caster can place it to within 10 feet of a creature that is known to 
 target gets a Will save to negate the effect in this case and the caster must overcome the target's
 [spell resistance](ref/rule/spell-resistance). Boosting this effect word increases its level by 2.
 
-### Locate {#locate}
+### Locate (Divination) {#locate}
 
-::: statblock
-Abbrev: Divination
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** bard 6, cleric 6, druid 6, inquisitor 6, witch 6
 :::
 
 ::: paragraph statline
-**Level **bard 6, cleric 6, druid 6, inquisitor 6, witch 6
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -2221,22 +2001,18 @@ irrespective of danger.
 Spells using electricity words crackle with life and leap from target to target in arcs of burning
 light.
 
-### Spark {#spark}
+### Spark (Electricity) {#spark}
 
-::: statblock
-Abbrev: Electricity
+::: paragraph statline
+**School** evocation \[electricity\]
 :::
 
 ::: paragraph statline
-**School **evocation \[electricity\]
+**Level** druid 0, magus 0, sorcerer/wizard 0, witch 0
 :::
 
 ::: paragraph statline
-**Level **druid 0, magus 0, sorcerer/wizard 0, witch 0
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2250,22 +2026,18 @@ Abbrev: Electricity
 This effect word deals 1d4 points of electricity damage. If the wordspell with this effect word has
 only a single target, it requires a melee or ranged touch attack and does not allow a saving throw.
 
-### Shock Arc {#shock-arc}
+### Shock Arc (Electricity) {#shock-arc}
 
-::: statblock
-Abbrev: Electricity
+::: paragraph statline
+**School** evocation \[electricity\]
 :::
 
 ::: paragraph statline
-**School **evocation \[electricity\]
+**Level** magus 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **magus 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2278,22 +2050,18 @@ Abbrev: Electricity
 
 This effect word deals 1d4 points of electricity damage per caster level (maximum 5d4).
 
-### Lightning Blast {#lightning-blast}
+### Lightning Blast (Electricity) {#lightning-blast}
 
-::: statblock
-Abbrev: Electricity
+::: paragraph statline
+**School** evocation \[electricity\]
 :::
 
 ::: paragraph statline
-**School **evocation \[electricity\]
+**Level** druid 3, magus 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **druid 3, magus 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2306,22 +2074,18 @@ Abbrev: Electricity
 
 This effect word deals 1d6 points of electricity damage per caster level (maximum 10d6).
 
-### Ball Lightning {#ball-lightning}
+### Ball Lightning (Electricity) {#ball-lightning}
 
-::: statblock
-Abbrev: Electricity
+::: paragraph statline
+**School** evocation \[electricity\]
 :::
 
 ::: paragraph statline
-**School **evocation \[electricity\]
+**Level** druid 5, magus 5, sorcerer/wizard 5, witch 6
 :::
 
 ::: paragraph statline
-**Level **druid 5, magus 5, sorcerer/wizard 5, witch 6
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2339,22 +2103,18 @@ Abbrev: Electricity
 This effect word deals 1d8 points of electricity damage per caster level (maximum 15d8 to one
 target + 1/2 that damage to any other targets included in the effect).
 
-### Thunder Strike {#thunder-strike}
+### Thunder Strike (Electricity) {#thunder-strike}
 
-::: statblock
-Abbrev: Electricity
+::: paragraph statline
+**School** evocation \[electricity\]
 :::
 
 ::: paragraph statline
-**School **evocation \[electricity\]
+**Level** druid 8, sorcerer/wizard 8, witch 9
 :::
 
 ::: paragraph statline
-**Level **druid 8, sorcerer/wizard 8, witch 9
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2373,22 +2133,18 @@ caster level.
 
 These words conjure a primal terror in all that hear them.
 
-### Spook {#spook}
+### Spook (Fear) {#spook}
 
-::: statblock
-Abbrev: Fear
+::: paragraph statline
+**School** necromancy \[fear, mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **necromancy \[fear, mind-affecting\]
+**Level** bard 1, cleric 1, inquisitor 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **bard 1, cleric 1, inquisitor 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1d4 rounds
+**Duration** 1d4 rounds
 :::
 
 ::: paragraph statline
@@ -2406,22 +2162,18 @@ Abbrev: Fear
 This effect word causes the target to become frightened for the duration. This word has no effect on
 targets with 5 or more Hit Dice.
 
-### Terror {#terror}
+### Terror (Fear) {#terror}
 
-::: statblock
-Abbrev: Fear
+::: paragraph statline
+**School** necromancy \[fear, mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **necromancy \[fear, mind-affecting\]
+**Level** bard 3, inquisitor 4, sorcerer/wizard 4, witch 4
 :::
 
 ::: paragraph statline
-**Level **bard 3, inquisitor 4, sorcerer/wizard 4, witch 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -2435,22 +2187,18 @@ Abbrev: Fear
 This effect word causes the targets to become frightened for the duration. A target that succeeds at
 its saving throw is shaken for 1 round.
 
-### Horror {#horror}
+### Horror (Fear) {#horror}
 
-::: statblock
-Abbrev: Fear
+::: paragraph statline
+**School** necromancy \[fear, mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **necromancy \[fear, mind-affecting\]
+**Level** sorcerer/wizard 7, witch 7
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 7, witch 7
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2472,22 +2220,18 @@ succeeds, the target instead takes 3d6 points of damage + 1 per caster level.
 
 Spells using fire words burn with a hungry flame that consumes all it encounters.
 
-### Flame Jet {#flame-jet}
+### Flame Jet (Fire) {#flame-jet}
 
-::: statblock
-Abbrev: Fire
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** druid 0, magus 0, sorcerer/wizard 0
 :::
 
 ::: paragraph statline
-**Level **druid 0, magus 0, sorcerer/wizard 0
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2501,22 +2245,18 @@ Abbrev: Fire
 This effect word deals 1d4 points of fire damage. If the wordspell with this effect has only a
 single target, it requires a melee or ranged touch attack to hit and does not allow a saving throw.
 
-### Burning Flash {#burning-flash}
+### Burning Flash (Fire) {#burning-flash}
 
-::: statblock
-Abbrev: Fire
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** druid 2, inquisitor 2, magus 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **druid 2, inquisitor 2, magus 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2538,22 +2278,18 @@ This spell does 1d6 points of fire damage per caster level, maximum 5d6. Boostin
 increases its level by 1.
 :::
 
-### Fire Blast {#fire-blast}
+### Fire Blast (Fire) {#fire-blast}
 
-::: statblock
-Abbrev: Fire
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** magus 3, sorcerer/wizard 3
 :::
 
 ::: paragraph statline
-**Level **magus 3, sorcerer/wizard 3
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2566,22 +2302,18 @@ Abbrev: Fire
 
 This effect word deals 1d6 points of fire damage per caster level (maximum 10d6).
 
-### Cinder Storm {#cinder-storm}
+### Cinder Storm (Fire) {#cinder-storm}
 
-::: statblock
-Abbrev: Fire
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** cleric 5, druid 5, inquisitor 5, magus 5, sorcerer/wizard 5, summoner 5
 :::
 
 ::: paragraph statline
-**Level **cleric 5, druid 5, inquisitor 5, magus 5, sorcerer/wizard 5, summoner 5
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2594,22 +2326,18 @@ Abbrev: Fire
 
 This effect word deals 1d6 points of fire damage per caster level (maximum 15d6).
 
-### Inferno {#inferno}
+### Inferno (Fire) {#inferno}
 
-::: statblock
-Abbrev: Fire
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** druid 8, sorcerer/wizard 8
 :::
 
 ::: paragraph statline
-**Level **druid 8, sorcerer/wizard 8
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2622,22 +2350,18 @@ Abbrev: Fire
 
 This effect word deals 1d8 points of fire damage per caster level (maximum 20d8).
 
-### True Fire {#true-fire}
+### True Fire (Fire) {#true-fire}
 
-::: statblock
-Abbrev: Fire
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** druid 9, sorcerer/wizard 9
 :::
 
 ::: paragraph statline
-**Level **druid 9, sorcerer/wizard 9
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2659,22 +2383,18 @@ This effect word deals 1d6 points of fire damage per caster level (maximum 20d6)
 These words allow those who know them to soar through the heavens—slowing falls with weaker
 wordspells, but gaining true flight with the greatest one.
 
-### Glide {#glide}
+### Glide (Flight) {#glide}
 
-::: statblock
-Abbrev: Flight
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 1, bard 1, magus 1, sorcerer/wizard 1, summoner 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **alchemist 1, bard 1, magus 1, sorcerer/wizard 1, summoner 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -2695,22 +2415,18 @@ Regardless of the circumstances, the target can never gain elevation with this e
 wordspell with this effect word immediately ends the next time the target lands on a solid surface.
 If the spell ends while the subject is still gliding, the subject falls as normal.
 
-### Float {#float}
+### Float (Flight) {#float}
 
-::: statblock
-Abbrev: Flight
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 2, bard 2, magus 2, sorcerer/wizard 2, summoner 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **alchemist 2, bard 2, magus 2, sorcerer/wizard 2, summoner 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **1 minute/level (D)
+**Duration** 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -2730,22 +2446,18 @@ The target of a wordspell with this effect word can float in the air, rising or 
 might allow the target to move horizontally as well. The caster has no control over this movement,
 but can end a wordspell with this effect word prematurely as an immediate action.
 
-### Soar {#soar}
+### Soar (Flight) {#soar}
 
-::: statblock
-Abbrev: Flight
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 3, cleric 4, magus 3, sorcerer/wizard 3, summoner 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **alchemist 3, cleric 4, magus 3, sorcerer/wizard 3, summoner 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -2768,22 +2480,18 @@ an insight bonus on Fly skill checks equal to 1/2 the caster's level.
 
 These words use raw magic to create pure force.
 
-### Force Bolt {#force-bolt}
+### Force Bolt (Force) {#force-bolt}
 
-::: statblock
-Abbrev: Force
+::: paragraph statline
+**School** evocation \[force\]
 :::
 
 ::: paragraph statline
-**School **evocation \[force\]
+**Level** magus 2, sorcerer/wizard 2
 :::
 
 ::: paragraph statline
-**Level **magus 2, sorcerer/wizard 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2802,22 +2510,18 @@ This effect word deals 1d4 points of force damage per caster level (maximum 5d4)
 treated like a _[magic missile](ref/spell/magic-missile)_ for the purposes of spells that negate or
 absorb force effects.
 
-### Force Blast {#force-blast}
+### Force Blast (Force) {#force-blast}
 
-::: statblock
-Abbrev: Force
+::: paragraph statline
+**School** evocation \[force\]
 :::
 
 ::: paragraph statline
-**School **evocation \[force\]
+**Level** magus 5, sorcerer/wizard 5
 :::
 
 ::: paragraph statline
-**Level **magus 5, sorcerer/wizard 5
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2834,22 +2538,18 @@ This effect word deals 1d6 points of force damage per caster level (maximum 10d6
 
 Words from the gravity family use an unseen force to manipulate objects and creatures.
 
-### Lift {#lift}
+### Lift (Gravity) {#lift}
 
-::: statblock
-Abbrev: Gravity
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** bard 0, magus 0, sorcerer/wizard 0, summoner 0
 :::
 
 ::: paragraph statline
-**Level **bard 0, magus 0, sorcerer/wizard 0, summoner 0
-:::
-
-::: paragraph statline
-**Duration **concentration
+**Duration** concentration
 :::
 
 ::: paragraph statline
@@ -2868,22 +2568,18 @@ This effect word grants the caster the ability to lift and move nonmagical objec
 pounds at a distance of up to 25 feet + 5 feet per two levels of the caster. Objects moved by this
 effect can be moved up to 15 feet per round and cannot be used to make attacks.
 
-### Unfetter {#unfetter}
+### Unfetter (Gravity) {#unfetter}
 
-::: statblock
-Abbrev: Gravity
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** druid 7, sorcerer/wizard 6
 :::
 
 ::: paragraph statline
-**Level **druid 7, sorcerer/wizard 6
-:::
-
-::: paragraph statline
-**Duration **1 round/level (D)
+**Duration** 1 round/level (D)
 :::
 
 ::: paragraph statline
@@ -2906,22 +2602,18 @@ with gravity normally, but the disorientation caused by unfetter means the targe
 on such attacks. When a wordspell with this effect word ends, the targets fall to the ground unless
 they have some means of staying aloft.
 
-### Repulse {#repulse}
+### Repulse (Gravity) {#repulse}
 
-::: statblock
-Abbrev: Gravity
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** cleric 9, druid 9, sorcerer/wizard 8, summoner 6, witch 8
 :::
 
 ::: paragraph statline
-**Level **cleric 9, druid 9, sorcerer/wizard 8, summoner 6, witch 8
-:::
-
-::: paragraph statline
-**Duration **1 round/level (D)
+**Duration** 1 round/level (D)
 :::
 
 ::: paragraph statline
@@ -2957,22 +2649,18 @@ wordspell.
 
 Healing words knit the flesh and soothe the body, repairing even the most grievous harm.
 
-### Soothing Touch {#soothing-touch}
+### Soothing Touch (Healing) {#soothing-touch}
 
-::: statblock
-Abbrev: Healing
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** cleric 0, druid 0, inquisitor 0, paladin 1, witch 0
 :::
 
 ::: paragraph statline
-**Level **cleric 0, druid 0, inquisitor 0, paladin 1, witch 0
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -2996,22 +2684,18 @@ The target of a wordspell with this effect word is cured of the shaken, sickened
 condition (caster's choice). Boosting this effect word increases its level by 1.
 :::
 
-### Lesser Cure {#lesser-cure}
+### Lesser Cure (Healing) {#lesser-cure}
 
-::: statblock
-Abbrev: Healing
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** alchemist 1, bard 1, cleric 1, druid 1, inquisitor 1, paladin 1, ranger 2, witch 1
 :::
 
 ::: paragraph statline
-**Level **alchemist 1, bard 1, cleric 1, druid 1, inquisitor 1, paladin 1, ranger 2, witch 1
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3036,22 +2720,18 @@ save for half damage and [spell resistance](ref/rule/spell-resistance) as normal
 The target is cured of 1d8 points of damage + 1 point per caster level (maximum +5).
 :::
 
-### Moderate Cure {#moderate-cure}
+### Moderate Cure (Healing) {#moderate-cure}
 
-::: statblock
-Abbrev: Healing
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** alchemist 2, bard 2, cleric 2, druid 3, inquisitor 2, paladin 3, ranger 3, witch 2
 :::
 
 ::: paragraph statline
-**Level **alchemist 2, bard 2, cleric 2, druid 3, inquisitor 2, paladin 3, ranger 3, witch 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3076,22 +2756,18 @@ half damage and [spell resistance](ref/rule/spell-resistance) as normal.
 The target is cured of 2d8 points of damage + 1 point per caster level (maximum +10).
 :::
 
-### Greater Cure {#greater-cure}
+### Greater Cure (Healing) {#greater-cure}
 
-::: statblock
-Abbrev: Healing
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** alchemist 3, bard 3, cleric 3, druid 4, inquisitor 3, paladin 4, ranger 4, witch 4
 :::
 
 ::: paragraph statline
-**Level **alchemist 3, bard 3, cleric 3, druid 4, inquisitor 3, paladin 4, ranger 4, witch 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3116,22 +2792,18 @@ half damage and [spell resistance](ref/rule/spell-resistance) as normal.
 The target is cured of 3d8 points of damage + 1 point per caster level (maximum +15).
 :::
 
-### Elder Cure {#elder-cure}
+### Elder Cure (Healing) {#elder-cure}
 
-::: statblock
-Abbrev: Healing
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** alchemist 4, bard 4, cleric 4, druid 5, inquisitor 4, witch 5
 :::
 
 ::: paragraph statline
-**Level **alchemist 4, bard 4, cleric 4, druid 5, inquisitor 4, witch 5
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3160,22 +2832,18 @@ The target is cured of 4d8 points of damage + 1 point per caster level (maximum 
 
 Illumination words can either create light or siphon it away, instead creating darkness.
 
-### Radiance {#radiance}
+### Radiance (Illumination) {#radiance}
 
-::: statblock
-Abbrev: Illumination
+::: paragraph statline
+**School** evocation
 :::
 
 ::: paragraph statline
-**School **evocation
+**Level** bard 1, cleric 1, druid 1, inquisitor 1, magus 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **bard 1, cleric 1, druid 1, inquisitor 1, magus 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -3194,22 +2862,18 @@ The area of a wordspell with this effect word radiates light like a torch for th
 normal light in the wordspell's area and increasing the light level for an additional 20 feet by one
 step, up to normal light.
 
-### Gloom {#gloom}
+### Gloom (Illumination) {#gloom}
 
-::: statblock
-Abbrev: Illumination
+::: paragraph statline
+**School** evocation
 :::
 
 ::: paragraph statline
-**School **evocation
+**Level** bard 2, cleric 2, magus 2, sorcerer/wizard 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **bard 2, cleric 2, magus 2, sorcerer/wizard 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -3229,22 +2893,18 @@ negating all natural light sources and all magical light sources of a level lowe
 wordspell. It reduces the natural light level by one step. A wordspell with this effect word has no
 effect on an area that is already dark.
 
-### Sunshine {#sunshine}
+### Sunshine (Illumination) {#sunshine}
 
-::: statblock
-Abbrev: Illumination
+::: paragraph statline
+**School** evocation
 :::
 
 ::: paragraph statline
-**School **evocation
+**Level** bard 3, cleric 3, druid 3, paladin 3, sorcerer/wizard 3
 :::
 
 ::: paragraph statline
-**Level **bard 3, cleric 3, druid 3, paladin 3, sorcerer/wizard 3
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -3269,22 +2929,18 @@ or destroy creatures vulnerable to real sunlight.
 
 These words deceive the senses, leaving those that witness them unsure of the world around them.
 
-### Echo {#echo}
+### Echo (Illusion) {#echo}
 
-::: statblock
-Abbrev: Illusion
+::: paragraph statline
+**School** illusion (figment)
 :::
 
 ::: paragraph statline
-**School **illusion (figment)
+**Level** bard 0, sorcerer/wizard 0
 :::
 
 ::: paragraph statline
-**Level **bard 0, sorcerer/wizard 0
-:::
-
-::: paragraph statline
-**Duration **1 round/level (D)
+**Duration** 1 round/level (D)
 :::
 
 ::: paragraph statline
@@ -3307,22 +2963,18 @@ if the caster desires). This means that the sound starts out as loud as a creatu
 the caster desires, except it cannot replicate speech or language. Once cast, the type of sound
 within the emanation cannot be changed.
 
-### Glimmering {#glimmering}
+### Glimmering (Illusion) {#glimmering}
 
-::: statblock
-Abbrev: Illusion
+::: paragraph statline
+**School** illusion (figment)
 :::
 
 ::: paragraph statline
-**School **illusion (figment)
+**Level** bard 2, sorcerer/wizard 3
 :::
 
 ::: paragraph statline
-**Level **bard 2, sorcerer/wizard 3
-:::
-
-::: paragraph statline
-**Duration **1 round/level (D)
+**Duration** 1 round/level (D)
 :::
 
 ::: paragraph statline
@@ -3347,23 +2999,19 @@ initial area.
 
 Words from this family deal with language and help with communication.
 
-### Decipher {#decipher}
+### Decipher (Language) {#decipher}
 
-::: statblock
-Abbrev: Language
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
-:::
-
-::: paragraph statline
-**Level **alchemist 1, bard 0, cleric 0, druid 0, inquisitor 0, magus 0, paladin 1, ranger 1,
+**Level** alchemist 1, bard 0, cleric 0, druid 0, inquisitor 0, magus 0, paladin 1, ranger 1,
 sorcerer/wizard 0, summoner 0, witch 0
 :::
 
 ::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -3393,22 +3041,18 @@ This effect word can use the _selected_ target word. Boosting this effect word i
 by 1.
 :::
 
-### Translate {#translate}
+### Translate (Language) {#translate}
 
-::: statblock
-Abbrev: Language
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** alchemist 3, bard 2, cleric 4, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **alchemist 3, bard 2, cleric 4, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **10 minutes/level
+**Duration** 10 minutes/level
 :::
 
 ::: paragraph statline
@@ -3427,22 +3071,18 @@ The target of a wordspell with this effect word can read, write, speak, and unde
 particular language, chosen by the caster. The language can be any that the caster is aware of, even
 racial languages.
 
-### Far Casting {#far-casting}
+### Far Casting (Language) {#far-casting}
 
-::: statblock
-Abbrev: Language
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** bard 5, cleric 5, sorcerer/wizard 5, witch 5
 :::
 
 ::: paragraph statline
-**Level **bard 5, cleric 5, sorcerer/wizard 5, witch 5
-:::
-
-::: paragraph statline
-**Duration **concentration
+**Duration** concentration
 :::
 
 ::: paragraph statline
@@ -3473,22 +3113,18 @@ This word can use the _selected_ target word. Boosting this effect word increase
 
 Spells using these words can restore life to the dead and heal the most serious of afflictions.
 
-### Purify {#purify}
+### Purify (Life) {#purify}
 
-::: statblock
-Abbrev: Life
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** alchemist 4, bard 4, cleric 4, druid 4, inquisitor 4, paladin 4, ranger 4
 :::
 
 ::: paragraph statline
-**Level **alchemist 4, bard 4, cleric 4, druid 4, inquisitor 4, paladin 4, ranger 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3513,22 +3149,18 @@ cannot remove that affliction.
 Alternatively, a wordspell with this effect word can be used to remove 1d4 temporary negative levels
 possessed by the target, or 1 permanent negative level.
 
-### Revive {#revive}
+### Revive (Life) {#revive}
 
-::: statblock
-Abbrev: Life
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** cleric 5, druid 5, witch 5
 :::
 
 ::: paragraph statline
-**Level **cleric 5, druid 5, witch 5
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3560,22 +3192,18 @@ creatures are unaffected by a wordspell with this effect word, as are the dead b
 that were undead. Constructs and outsiders cannot be restored to life by this effect word. Targets
 that died as a result of old age cannot be restored to life by this effect word.
 
-### Life Touch {#life-touch}
+### Life Touch (Life) {#life-touch}
 
-::: statblock
-Abbrev: Life
+::: paragraph statline
+**School** conjuration (healing)
 :::
 
 ::: paragraph statline
-**School **conjuration (healing)
+**Level** cleric 8, witch 8
 :::
 
 ::: paragraph statline
-**Level **cleric 8, witch 8
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3602,22 +3230,18 @@ prepared spells and slots it had when it died.
 
 The mere sound of these words causes agony in those unfortunate enough to hear them.
 
-### Cramp {#cramp}
+### Cramp (Pain) {#cramp}
 
-::: statblock
-Abbrev: Pain
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** bard 0, cleric 0, inquisitor 0, sorcerer/wizard 0, witch 0
 :::
 
 ::: paragraph statline
-**Level **bard 0, cleric 0, inquisitor 0, sorcerer/wizard 0, witch 0
-:::
-
-::: paragraph statline
-**Duration **1 round
+**Duration** 1 round
 :::
 
 ::: paragraph statline
@@ -3631,22 +3255,18 @@ Abbrev: Pain
 The targets of a wordspell with this effect word have their base speed reduced by half (minimum 10
 feet).
 
-### Wrack {#wrack}
+### Wrack (Pain) {#wrack}
 
-::: statblock
-Abbrev: Pain
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** bard 1, cleric 1, inquisitor 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **bard 1, cleric 1, inquisitor 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -3659,22 +3279,18 @@ Abbrev: Pain
 
 The targets of a wordspell with this effect word are sickened.
 
-### Torture {#torture}
+### Torture (Pain) {#torture}
 
-::: statblock
-Abbrev: Pain
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** bard 3, inquisitor 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **bard 3, inquisitor 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -3693,22 +3309,18 @@ of their turn to end this effect.
 Perhaps the most primal effect words, power words draw upon raw magic, using it to cripple and even
 kill the wordcaster's foes.
 
-### Blind {#blind}
+### Blind (Power) {#blind}
 
-::: statblock
-Abbrev: Power
+::: paragraph statline
+**School** enchantment (compulsion) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[mind-affecting\]
+**Level** sorcerer/wizard 7
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 7
-:::
-
-::: paragraph statline
-**Duration **varies, see text
+**Duration** varies, see text
 :::
 
 ::: paragraph statline
@@ -3728,10 +3340,6 @@ the wordspell. This effect word's duration depends on the target's current hit p
 creature that currently has 201 hit points or more is unaffected.
 
 #### Table: Blind {#table-blind}
-
-::: statblock
-Abbrev: Power
-:::
 
 ::: table
 caption = "Table: Blind (Power)"
@@ -3757,22 +3365,18 @@ body = [
 ]
 :::
 
-### Stun {#stun}
+### Stun (Power) {#stun}
 
-::: statblock
-Abbrev: Power
+::: paragraph statline
+**School** enchantment (compulsion) \[mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[mind-affecting\]
+**Level** sorcerer/wizard 8
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 8
-:::
-
-::: paragraph statline
-**Duration **varies, see text
+**Duration** varies, see text
 :::
 
 ::: paragraph statline
@@ -3792,10 +3396,6 @@ the wordspell with this effect word. This effect word's duration depends on the 
 point total. Any creature that currently has 151 hit points or more is unaffected.
 
 #### Table: Stun {#table-stun}
-
-::: statblock
-Abbrev: Power
-:::
 
 ::: table
 caption = "Table: Stun (Power)"
@@ -3821,22 +3421,18 @@ body = [
 ]
 :::
 
-### Kill {#kill}
+### Kill (Power) {#kill}
 
-::: statblock
-Abbrev: Power
+::: paragraph statline
+**School** enchantment (compulsion) \[death, mind-affecting\]
 :::
 
 ::: paragraph statline
-**School **enchantment (compulsion) \[death, mind-affecting\]
+**Level** sorcerer/wizard 9
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 9
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3858,22 +3454,18 @@ this effect word. Any creature that currently has 101 hit points or more is unaf
 
 Sonic words utilize sound to deafen and damage those that hear them.
 
-### Discordant Note {#discordant-note}
+### Discordant Note (Sonic) {#discordant-note}
 
-::: statblock
-Abbrev: Sonic
+::: paragraph statline
+**School** evocation \[sonic\]
 :::
 
 ::: paragraph statline
-**School **evocation \[sonic\]
+**Level** bard 2, cleric 2, magus 2
 :::
 
 ::: paragraph statline
-**Level **bard 2, cleric 2, magus 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3888,22 +3480,18 @@ This effect word deals 1d4 points of sonic damage per caster level (maximum 5d4)
 targets to become staggered for 1 round. A successful Fortitude save halves the damage and negates
 the staggered condition.
 
-### Sound Blast {#sound-blast}
+### Sound Blast (Sonic) {#sound-blast}
 
-::: statblock
-Abbrev: Sonic
+::: paragraph statline
+**School** evocation \[sonic\]
 :::
 
 ::: paragraph statline
-**School **evocation \[sonic\]
+**Level** bard 4, magus 4, sorcerer/wizard 4
 :::
 
 ::: paragraph statline
-**Level **bard 4, magus 4, sorcerer/wizard 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -3916,22 +3504,18 @@ Abbrev: Sonic
 
 This effect word deals 1d6 points of sonic damage per caster level (maximum 10d6).
 
-### Destructive Vibration {#destructive-vibration}
+### Destructive Vibration (Sonic) {#destructive-vibration}
 
-::: statblock
-Abbrev: Sonic
+::: paragraph statline
+**School** evocation \[sonic\]
 :::
 
 ::: paragraph statline
-**School **evocation \[sonic\]
+**Level** bard 6, sorcerer/wizard 7
 :::
 
 ::: paragraph statline
-**Level **bard 6, sorcerer/wizard 7
-:::
-
-::: paragraph statline
-**Duration **instantaneous, 1 round/level, see text
+**Duration** instantaneous, 1 round/level, see text
 :::
 
 ::: paragraph statline
@@ -3954,22 +3538,18 @@ negates the deafened condition.
 
 These words summon creatures from other planes of existence to do the caster's bidding.
 
-### Servitor I {#servitor-i}
+### Servitor I (Summoning) {#servitor-i}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** bard 1, cleric 1, druid 1, ranger 1, sorcerer/wizard 1, summoner 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **bard 1, cleric 1, druid 1, ranger 1, sorcerer/wizard 1, summoner 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4007,22 +3587,18 @@ If you combine this word with any other effect words, the summoned creature is t
 these words. If the target word is boosted, a wordspell with this effect word summons 1d4+1 of the
 chosen creatures.
 
-### Servitor II {#servitor-ii}
+### Servitor II (Summoning) {#servitor-ii}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** bard 2, cleric 2, druid 2, ranger 2, sorcerer/wizard 2, summoner 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **bard 2, cleric 2, druid 2, ranger 2, sorcerer/wizard 2, summoner 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4042,22 +3618,18 @@ monster table from the 2nd-level list. If a wordspell with this effect word is c
 druid, it instead summons a creature from the summon nature's ally table from the 2nd-level list. If
 the target word is boosted, a wordspell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor III {#servitor-iii}
+### Servitor III (Summoning) {#servitor-iii}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** bard 3, cleric 3, druid 3, ranger 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **bard 3, cleric 3, druid 3, ranger 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4077,22 +3649,18 @@ monster table from the 3rd-level list. If a wordspell with this effect word is c
 druid, it instead summons a creature from the summon nature's ally table from the 3rd-level list. If
 the target word is boosted, a spell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor IV {#servitor-iv}
+### Servitor IV (Summoning) {#servitor-iv}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** bard 4, cleric 4, druid 4, ranger 4, sorcerer/wizard 4, summoner 3, witch 4
 :::
 
 ::: paragraph statline
-**Level **bard 4, cleric 4, druid 4, ranger 4, sorcerer/wizard 4, summoner 3, witch 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4112,22 +3680,18 @@ monster table from the 4th-level list. If a wordspell with this effect word is c
 druid, it instead summons a creature from the summon nature's ally table from the 4th-level list. If
 the target word is boosted, a wordspell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor V {#servitor-v}
+### Servitor V (Summoning) {#servitor-v}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** bard 5, cleric 5, druid 5, sorcerer/wizard 5, witch 5
 :::
 
 ::: paragraph statline
-**Level **bard 5, cleric 5, druid 5, sorcerer/wizard 5, witch 5
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4147,22 +3711,18 @@ monster table from the 5th-level list. If a wordspell with this effect word is c
 instead summons a creature from the summon nature's ally table from the 5th-level list. If the
 target word is boosted, a wordspell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor VI {#servitor-vi}
+### Servitor VI (Summoning) {#servitor-vi}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** bard 6, cleric 6, druid 6, sorcerer/wizard 6, summoner 4, witch 6
 :::
 
 ::: paragraph statline
-**Level **bard 6, cleric 6, druid 6, sorcerer/wizard 6, summoner 4, witch 6
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4182,22 +3742,18 @@ monster table from the 6th-level list. If a wordspell with this effect word is c
 instead summons a creature from the summon nature's ally table from the 6th-level list. If the
 target word is boosted, a wordspell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor VII {#servitor-vii}
+### Servitor VII (Summoning) {#servitor-vii}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** cleric 7, druid 7, sorcerer/wizard 7, summoner 5, witch 7
 :::
 
 ::: paragraph statline
-**Level **cleric 7, druid 7, sorcerer/wizard 7, summoner 5, witch 7
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4217,22 +3773,18 @@ monster table from the 7th-level list. If a wordspell with this effect word is c
 instead summons a creature from the summon nature's ally table from the 7th-level list. If the
 target word is boosted, a wordspell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor VIII {#servitor-viii}
+### Servitor VIII (Summoning) {#servitor-viii}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** cleric 8, druid 8, sorcerer/wizard 8, witch 8
 :::
 
 ::: paragraph statline
-**Level **cleric 8, druid 8, sorcerer/wizard 8, witch 8
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4252,22 +3804,18 @@ monster table from the 8th-level list. If a wordspell with this effect spell is 
 instead summons a creature from the summon nature's ally table from the 8th-level list. If the
 target word is boosted, a wordspell with this effect word summons 1d4+1 of the chosen creatures.
 
-### Servitor IX {#servitor-ix}
+### Servitor IX (Summoning) {#servitor-ix}
 
-::: statblock
-Abbrev: Summoning
+::: paragraph statline
+**School** conjuration (summoning)
 :::
 
 ::: paragraph statline
-**School **conjuration (summoning)
+**Level** cleric 9, druid 9, sorcerer/wizard 9, summoner 6, witch 9
 :::
 
 ::: paragraph statline
-**Level **cleric 9, druid 9, sorcerer/wizard 9, summoner 6, witch 9
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4291,22 +3839,18 @@ target word is boosted, a wordspell with this effect word summons 1d4+1 of the c
 
 Teleportation words transport the targets to other places, or even other planes of existence.
 
-### Dimensional Hop {#dimensional-hop}
+### Dimensional Hop (Teleportation) {#dimensional-hop}
 
-::: statblock
-Abbrev: Teleportation
+::: paragraph statline
+**School** conjuration (teleportation)
 :::
 
 ::: paragraph statline
-**School **conjuration (teleportation)
+**Level** bard 3, magus 3, sorcerer/wizard 3, summoner 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **bard 3, magus 3, sorcerer/wizard 3, summoner 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -4324,22 +3868,18 @@ Abbrev: Teleportation
 A wordspell with this effect word teleports willing targets to another location within line of sight
 of the wordcaster and within range of the wordspell.
 
-### Dimensional Jump {#dimensional-jump}
+### Dimensional Jump (Teleportation) {#dimensional-jump}
 
-::: statblock
-Abbrev: Teleportation
+::: paragraph statline
+**School** conjuration (teleportation)
 :::
 
 ::: paragraph statline
-**School **conjuration (teleportation)
+**Level** magus 5, sorcerer/wizard 5, summoner 5, witch 5
 :::
 
 ::: paragraph statline
-**Level **magus 5, sorcerer/wizard 5, summoner 5, witch 5
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -4358,22 +3898,18 @@ A wordspell with this effect word teleports willing targets to another location 
 existence. The wordcaster must be one of the targets of a wordspell with this effect word and the
 destination must be a place he has visited in the past.
 
-### Dimensional Shift {#dimensional-shift}
+### Dimensional Shift (Teleportation) {#dimensional-shift}
 
-::: statblock
-Abbrev: Teleportation
+::: paragraph statline
+**School** conjuration (teleportation)
 :::
 
 ::: paragraph statline
-**School **conjuration (teleportation)
+**Level** cleric 5, sorcerer/wizard 7, witch 7
 :::
 
 ::: paragraph statline
-**Level **cleric 5, sorcerer/wizard 7, witch 7
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -4393,22 +3929,18 @@ caster must be one of the targets of a wordspell with this effect word. The word
 precisely control the destination, except for specifying the plane and having the targets arrive
 within 5–500 miles of the intended location.
 
-### Dimensional Gate {#dimensional-gate}
+### Dimensional Gate (Teleportation) {#dimensional-gate}
 
-::: statblock
-Abbrev: Teleportation
+::: paragraph statline
+**School** conjuration (teleportation)
 :::
 
 ::: paragraph statline
-**School **conjuration (teleportation)
+**Level** cleric 8, sorcerer/wizard 9
 :::
 
 ::: paragraph statline
-**Level **cleric 8, sorcerer/wizard 9
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4433,22 +3965,18 @@ plane and the target will arrive within 5–500 miles of the intended location.
 
 Spells containing time words alter the flow of time, speeding it up or slowing it down.
 
-### Fleet {#fleet}
+### Fleet (Time) {#fleet}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** druid 1, ranger 1
 :::
 
 ::: paragraph statline
-**Level **druid 1, ranger 1
-:::
-
-::: paragraph statline
-**Duration **1 hour/level
+**Duration** 1 hour/level
 :::
 
 ::: paragraph statline
@@ -4466,22 +3994,18 @@ Abbrev: Time
 The target of a wordspell with this effect word has its base land speed increased by 10 feet for the
 duration of this effect word.
 
-### Dash {#dash}
+### Dash (Time) {#dash}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 1, bard 1, inquisitor 1, magus 1, sorcerer/wizard 1, summoner 1
 :::
 
 ::: paragraph statline
-**Level **alchemist 1, bard 1, inquisitor 1, magus 1, sorcerer/wizard 1, summoner 1
-:::
-
-::: paragraph statline
-**Duration **1 minute/level
+**Duration** 1 minute/level
 :::
 
 ::: paragraph statline
@@ -4499,22 +4023,18 @@ Abbrev: Time
 The target of a wordspell with this effect word has its base land speed increased by 30 feet for the
 duration of this effect word.
 
-### Accelerate {#accelerate}
+### Accelerate (Time) {#accelerate}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 2, bard 2, magus 2, sorcerer/wizard 2, summoner 2
 :::
 
 ::: paragraph statline
-**Level **alchemist 2, bard 2, magus 2, sorcerer/wizard 2, summoner 2
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4539,22 +4059,18 @@ If the target takes a full-attack action, it can, instead of taking an extra mov
 additional attack at its highest attack bonus.
 :::
 
-### Decelerate {#decelerate}
+### Decelerate (Time) {#decelerate}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** bard 2, magus 2, sorcerer/wizard 2, summoner 2
 :::
 
 ::: paragraph statline
-**Level **bard 2, magus 2, sorcerer/wizard 2, summoner 2
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4580,22 +4096,18 @@ The target of a wordspell with this effect word does not receive any additional 
 the effect. If the target fails the first saving throw, it is staggered for the entire duration.
 :::
 
-### Predict {#predict}
+### Predict (Time) {#predict}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** divination
 :::
 
 ::: paragraph statline
-**School **divination
+**Level** cleric 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **cleric 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -4618,22 +4130,18 @@ information the target receives is “weal” for a good outcome, “woe” for 
 outcomes that are both good and bad, or that are or neutral in regard to the caster. Additional
 castings concerning the same course of action always reveal the same results.
 
-### Borrow Future {#borrow-future}
+### Borrow Future (Time) {#borrow-future}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** alchemist 4, bard 4, magus 4, sorcerer/wizard 4, summoner 4
 :::
 
 ::: paragraph statline
-**Level **alchemist 4, bard 4, magus 4, sorcerer/wizard 4, summoner 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -4661,22 +4169,18 @@ Instead of losing its next turn, the target of a wordspell with this effect word
 next turn.
 :::
 
-### Control Time {#control-time}
+### Control Time (Time) {#control-time}
 
-::: statblock
-Abbrev: Time
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** sorcerer/wizard 9
 :::
 
 ::: paragraph statline
-**Level **sorcerer/wizard 9
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -4701,22 +4205,18 @@ casting as normal.
 
 Wall words create large barriers that impede and harm those who pass through them.
 
-### Wind Wall {#wind-wall}
+### Wind Wall (Wall) {#wind-wall}
 
-::: statblock
-Abbrev: Wall
+::: paragraph statline
+**School** evocation \[air\]
 :::
 
 ::: paragraph statline
-**School **evocation \[air\]
+**Level** cleric 3, druid 3, magus 3, ranger 3, sorcerer/wizard 3, summoner 3
 :::
 
 ::: paragraph statline
-**Level **cleric 3, druid 3, magus 3, ranger 3, sorcerer/wizard 3, summoner 3
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4738,22 +4238,18 @@ difficult terrain and must make a DC 10 Strength check. Failure indicates that t
 pass through the wall this round, but may try again in future rounds. Gases, gaseous breath weapons,
 and creatures in _[gaseous form](ref/spell/gaseous-form)_ cannot pass through the wall.
 
-### Fire Wall {#fire-wall}
+### Fire Wall (Wall) {#fire-wall}
 
-::: statblock
-Abbrev: Wall
+::: paragraph statline
+**School** evocation \[fire\]
 :::
 
 ::: paragraph statline
-**School **evocation \[fire\]
+**Level** druid 4, magus 4, sorcerer/wizard 4, summoner 4
 :::
 
 ::: paragraph statline
-**Level **druid 4, magus 4, sorcerer/wizard 4, summoner 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4773,22 +4269,18 @@ it forms or that attempt to pass through the wall take 2d6 points of fire damage
 damage per level of the wordcaster (maximum +20). A Reflex save halves this damage. The wall blocks
 line of sight.
 
-### Ice Wall {#ice-wall}
+### Ice Wall (Wall) {#ice-wall}
 
-::: statblock
-Abbrev: Wall
+::: paragraph statline
+**School** evocation \[cold\]
 :::
 
 ::: paragraph statline
-**School **evocation \[cold\]
+**Level** druid 4, magus 4, sorcerer/wizard 4, summoner 4
 :::
 
 ::: paragraph statline
-**Level **druid 4, magus 4, sorcerer/wizard 4, summoner 4
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4807,22 +4299,18 @@ This effect word creates a vertical wall of solid ice. The wall must be a smooth
 surface when formed. The wall is 1 inch thick per caster level and has 3 hit points per inch of
 thickness. The wall blocks line of sight.
 
-### Stone Wall {#stone-wall}
+### Stone Wall (Wall) {#stone-wall}
 
-::: statblock
-Abbrev: Wall
+::: paragraph statline
+**School** conjuration (creation)
 :::
 
 ::: paragraph statline
-**School **conjuration (creation)
+**Level** cleric 5, druid 6, magus 5, sorcerer/wizard 5, summoner 5
 :::
 
 ::: paragraph statline
-**Level **cleric 5, druid 6, magus 5, sorcerer/wizard 5, summoner 5
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4841,22 +4329,18 @@ This effect word creates a vertical wall of solid stone. The wall must be a smoo
 surface when formed. The wall is 1 inch thick per caster level, has [hardness](ref/umr/hardness) 8,
 and has 15 hit points per inch of thickness. The wall blocks line of sight.
 
-### Blade Wall {#blade-wall}
+### Blade Wall (Wall) {#blade-wall}
 
-::: statblock
-Abbrev: Wall
+::: paragraph statline
+**School** conjuration (creation)
 :::
 
 ::: paragraph statline
-**School **conjuration (creation)
+**Level** cleric 6, summoner 5
 :::
 
 ::: paragraph statline
-**Level **cleric 6, summoner 5
-:::
-
-::: paragraph statline
-**Duration **1 round/level
+**Duration** 1 round/level
 :::
 
 ::: paragraph statline
@@ -4882,22 +4366,18 @@ does not block line of sight.
 
 Words from the weather family control the forces of nature, summoning wind, rain, and snow.
 
-### Fog Bank {#fog-bank}
+### Fog Bank (Weather) {#fog-bank}
 
-::: statblock
-Abbrev: Weather
+::: paragraph statline
+**School** conjuration (creation)
 :::
 
 ::: paragraph statline
-**School **conjuration (creation)
+**Level** cleric 1, druid 1, sorcerer/wizard 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **cleric 1, druid 1, sorcerer/wizard 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **1 minute/level (D)
+**Duration** 1 minute/level (D)
 :::
 
 ::: paragraph statline
@@ -4922,22 +4402,18 @@ affected area. The fog is stationary.
 If a wordspell with this effect word uses the _burst_ target word, it can be directed to move up to
 10 feet each round by the caster as a swift action.
 
-### Wind Blast {#wind-blast}
+### Wind Blast (Weather) {#wind-blast}
 
-::: statblock
-Abbrev: Weather
+::: paragraph statline
+**School** evocation \[air\]
 :::
 
 ::: paragraph statline
-**School **evocation \[air\]
+**Level** druid 2, sorcerer/wizard 3
 :::
 
 ::: paragraph statline
-**Level **druid 2, sorcerer/wizard 3
-:::
-
-::: paragraph statline
-**Duration **1 round
+**Duration** 1 round
 :::
 
 ::: paragraph statline
@@ -4961,22 +4437,18 @@ not move through the line of air). The DC increases to 30 if the creature attemp
 the source of the wind. Flying creatures take a –4 penalty on saves and Strength checks made against
 this effect.
 
-### Blizzard {#blizzard}
+### Blizzard (Weather) {#blizzard}
 
-::: statblock
-Abbrev: Weather
+::: paragraph statline
+**School** conjuration (creation)
 :::
 
 ::: paragraph statline
-**School **conjuration (creation)
+**Level** druid 3, magus 3, sorcerer/wizard 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **druid 3, magus 3, sorcerer/wizard 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **1 round/level (D)
+**Duration** 1 round/level (D)
 :::
 
 ::: paragraph statline
@@ -5001,22 +4473,18 @@ of Acrobatics and Climb skill checks.
 Each creature in the area of effect takes 2d6 points of cold damage each round at the end of its
 turn. Boosting this effect word increases its level by 1.
 
-### Storm Master {#storm-master}
+### Storm Master (Weather) {#storm-master}
 
-::: statblock
-Abbrev: Weather
+::: paragraph statline
+**School** transmutation
 :::
 
 ::: paragraph statline
-**School **transmutation
+**Level** cleric 7, druid 7, sorcerer/wizard 7, witch 7
 :::
 
 ::: paragraph statline
-**Level **cleric 7, druid 7, sorcerer/wizard 7, witch 7
-:::
-
-::: paragraph statline
-**Duration **1 hour/level (D)
+**Duration** 1 hour/level (D)
 :::
 
 ::: paragraph statline
@@ -5049,22 +4517,18 @@ Each change in the weather takes only 5 minutes.
 
 Wounding words afflict the target with cuts and bruises, causing pain and tearing at its flesh.
 
-### Bleeding Wounds {#bleeding-wounds}
+### Bleeding Wounds (Wounding) {#bleeding-wounds}
 
-::: statblock
-Abbrev: Wounding
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** cleric 0, inquisitor 0, sorcerer/wizard 0, witch 0
 :::
 
 ::: paragraph statline
-**Level **cleric 0, inquisitor 0, sorcerer/wizard 0, witch 0
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -5089,22 +4553,18 @@ The target of a wordspell with this effect takes 1d3 hit points of bleed damage.
 effect word increases its level by 1.
 :::
 
-### Lesser Wound {#lesser-wound}
+### Lesser Wound (Wounding) {#lesser-wound}
 
-::: statblock
-Abbrev: Wounding
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** cleric 1, inquisitor 1, witch 1
 :::
 
 ::: paragraph statline
-**Level **cleric 1, inquisitor 1, witch 1
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -5130,22 +4590,18 @@ The target of a wordspell with this effect takes 1d8 points of damage + 1 point 
 (maximum +5).
 :::
 
-### Moderate Wound {#moderate-wound}
+### Moderate Wound (Wounding) {#moderate-wound}
 
-::: statblock
-Abbrev: Wounding
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** cleric 2, inquisitor 2, witch 2
 :::
 
 ::: paragraph statline
-**Level **cleric 2, inquisitor 2, witch 2
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -5170,22 +4626,18 @@ or [spell resistance](ref/rule/spell-resistance).
 The target takes 2d8 points of damage + 1 point per caster level (maximum +10).
 :::
 
-### Greater Wound {#greater-wound}
+### Greater Wound (Wounding) {#greater-wound}
 
-::: statblock
-Abbrev: Wounding
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** cleric 3, inquisitor 3, witch 3
 :::
 
 ::: paragraph statline
-**Level **cleric 3, inquisitor 3, witch 3
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline
@@ -5210,22 +4662,18 @@ level (maximum +15). Undead are instead cured by this effect and do not receive 
 The target takes 3d8 points of damage + 1 point per caster level (maximum +15).
 :::
 
-### Elder Wound {#elder-wound}
+### Elder Wound (Wounding) {#elder-wound}
 
-::: statblock
-Abbrev: Wounding
+::: paragraph statline
+**School** necromancy
 :::
 
 ::: paragraph statline
-**School **necromancy
+**Level** cleric 4, inquisitor 4, witch 4
 :::
 
 ::: paragraph statline
-**Level **cleric 4, inquisitor 4, witch 4
-:::
-
-::: paragraph statline
-**Duration **instantaneous
+**Duration** instantaneous
 :::
 
 ::: paragraph statline

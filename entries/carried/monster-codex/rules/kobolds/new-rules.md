@@ -20,11 +20,7 @@ displaying the height of kobold defensive tactics and technology.
 
 The following archetypes are available to kobolds.
 
-### Alchemical Trapper {#alchemical-trapper}
-
-::: statblock
-Abbrev: Alchemist
-:::
+### Alchemical Trapper (Alchemist) {#alchemical-trapper}
 
 Because kobolds rely on traps to soften up enemies, kobold alchemists learn to turn bombs into
 traps. When such alchemists are preparing defenses against larger creatures that might enter their
@@ -56,11 +52,7 @@ Ability Type: Extraordinary
 At 4th level, an alchemical trapper can find and disable traps, as the rogue class feature of the
 same name. This ability replaces the discovery at 4th level.
 
-### Dragon Yapper {#dragon-yapper}
-
-::: statblock
-Abbrev: Bard
-:::
+### Dragon Yapper (Bard) {#dragon-yapper}
 
 Kobolds' yammering songs distract opponents in combat, hindering their ability to attack.
 
@@ -248,11 +240,7 @@ Paragon feat. If you have this feat and Draconic Paragon, you can use the
 [spell-like ability](ref/umr/spell-like-abilities) marked with a dagger (†) twice per day.
 :::
 
-### Slurk Rider {#slurk-rider}
-
-::: statblock
-Abbrev: Combat
-:::
+### Slurk Rider (Combat) {#slurk-rider}
 
 You are skilled at riding slurks into battle.
 

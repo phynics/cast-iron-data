@@ -97,7 +97,7 @@ stops at nothing to return the item to its original resting place (and thus rega
 ### Ghost {#ghost}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Ghost” is an acquired template that can be added to any living creature that has a Charisma score

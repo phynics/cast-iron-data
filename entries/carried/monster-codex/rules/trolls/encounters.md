@@ -19,7 +19,7 @@ livestock or people.
 ## Troll Shrine {#troll-shrine}
 
 ::: statblock
-Abbrev: CR 8
+CR: 8
 :::
 
 A typical troll shrine consists of a pyramid of bones topped by a metal symbol of the trolls'
@@ -28,39 +28,35 @@ demon-god.
 ### Troll Acolyte {#troll-acolyte}
 
 ::: paragraph statline
-**CR **CR 6
+**CR** 6
 :::
 
 ::: paragraph statline
-**XP **2,400
+**XP** 2,400
 :::
 
 ::: paragraph statline
-**hp **92
+**hp** 92
 :::
 
-### Trolls {#trolls}
+### Trolls (2) {#trolls}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**CR **CR 5
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **63 each
+**hp** 63 each
 :::
 
 ## Troll Matron's Lair {#troll-matrons-lair}
 
 ::: statblock
-Abbrev: CR 11
+CR: 11
 :::
 
 A troll elder matron has established a lair with several female followers hoping to be trained in
@@ -69,146 +65,122 @@ witchcraft.
 ### Troll Elder Matron {#troll-elder-matron}
 
 ::: paragraph statline
-**CR **CR 10
+**CR** 10
 :::
 
 ::: paragraph statline
-**XP **9,600
+**XP** 9,600
 :::
 
 ::: paragraph statline
-**hp **200
+**hp** 200
 :::
 
-### Trolls {#trolls-2}
+### Trolls (3) {#trolls-2}
 
-::: statblock
-Abbrev: 3
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**CR **CR 5
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **63 each
+**hp** 63 each
 :::
 
 ## Troll Fury Hunting Party {#troll-fury-hunting-party}
 
 ::: statblock
-Abbrev: CR 12
+CR: 12
 :::
 
 These troll furies have banded together to deal with a major threat to the region's troll
 population.
 
-### Troll Furies {#troll-furies}
+### Troll Furies (3) {#troll-furies}
 
-::: statblock
-Abbrev: 3
+::: paragraph statline
+**CR** 8
 :::
 
 ::: paragraph statline
-**CR **CR 8
+**XP** 4,800 each
 :::
 
 ::: paragraph statline
-**XP **4,800 each
+**hp** 156 each
+:::
+
+### Troll Wardens (2) {#troll-wardens}
+
+::: paragraph statline
+**CR** 6
 :::
 
 ::: paragraph statline
-**hp **156 each
-:::
-
-### Troll Wardens {#troll-wardens}
-
-::: statblock
-Abbrev: 2
+**XP** 2,400 each
 :::
 
 ::: paragraph statline
-**CR **CR 6
-:::
-
-::: paragraph statline
-**XP **2,400 each
-:::
-
-::: paragraph statline
-**hp **102 each
+**hp** 102 each
 :::
 
 ## Troll Raiders {#troll-raiders}
 
 ::: statblock
-Abbrev: CR 13
+CR: 13
 :::
 
 Troll raiding parties come in many sizes and compositions, but are always vicious.
 
-### Troll Brutes {#troll-brutes}
+### Troll Brutes (2) {#troll-brutes}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 7
 :::
 
 ::: paragraph statline
-**CR **CR 7
+**XP** 3,200 each
 :::
 
 ::: paragraph statline
-**XP **3,200 each
+**hp** 125 each
+:::
+
+### Troll Rippers (3) {#troll-rippers}
+
+::: paragraph statline
+**CR** 8
 :::
 
 ::: paragraph statline
-**hp **125 each
-:::
-
-### Troll Rippers {#troll-rippers}
-
-::: statblock
-Abbrev: 3
+**XP** 4,800 each
 :::
 
 ::: paragraph statline
-**CR **CR 8
+**hp** 118 each
+:::
+
+### Trolls (3) {#trolls-3}
+
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**XP **4,800 each
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**hp **118 each
-:::
-
-### Trolls {#trolls-3}
-
-::: statblock
-Abbrev: 3
-:::
-
-::: paragraph statline
-**CR **CR 5
-:::
-
-::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **63 each
+**hp** 63 each
 :::
 
 ## Throne Room {#throne-room}
 
 ::: statblock
-Abbrev: CR 16
+CR: 16
 :::
 
 Too important for all but the biggest raids, the troll monarch lives in his secluded lair,
@@ -217,45 +189,41 @@ surrounded by his inner circle of bodyguards and advisors.
 ### Troll Elder Matron {#troll-elder-matron-2}
 
 ::: paragraph statline
-**CR **CR 10
+**CR** 10
 :::
 
 ::: paragraph statline
-**XP **9,600
+**XP** 9,600
 :::
 
 ::: paragraph statline
-**hp **200
+**hp** 200
 :::
 
 ### Troll Monarch {#troll-monarch}
 
 ::: paragraph statline
-**CR **CR 15
+**CR** 15
 :::
 
 ::: paragraph statline
-**XP **51,200
+**XP** 51,200
 :::
 
 ::: paragraph statline
-**hp **220
+**hp** 220
 :::
 
-### Troll Renders {#troll-renders}
+### Troll Renders (2) {#troll-renders}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 10
 :::
 
 ::: paragraph statline
-**CR **CR 10
+**XP** 9,600 each
 :::
 
 ::: paragraph statline
-**XP **9,600 each
-:::
-
-::: paragraph statline
-**descriptor **hp 147 each
+**hp** 147 each
 :::

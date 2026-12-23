@@ -78,7 +78,7 @@ also create one.
 ### Half-Celestial {#half-celestial}
 
 ::: statblock
-Abbrev: CR varies
+CR: varies
 :::
 
 “Half-celestial” is an inherited or acquired template that can be added to any living, corporeal

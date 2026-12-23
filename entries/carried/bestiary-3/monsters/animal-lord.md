@@ -92,7 +92,7 @@ created animal lord. The longer an animal lord exists, the higher its level shou
 ### Animal Lord {#animal-lord}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Animal Lord” is an inherited template that can be added to any humanoid of 10 Hit Dice or more,

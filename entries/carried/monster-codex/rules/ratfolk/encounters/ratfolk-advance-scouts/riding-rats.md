@@ -25,6 +25,7 @@ abilities = ["14", "15", "17", "2", "13", "4"]
 +++
 
 ::: statblock
+title = "Riding Rats (3)"
 CR: —
 XP: —
 Alignment: neutral
@@ -46,5 +47,4 @@ CMD: 15 (19 vs. trip)
 Feats: Toughness
 Skills: Climb +10, Perception +5, Stealth +6, Swim +10
 SQ: tricks (attack \[all creatures\], defend, fetch, heel, track, work)
-Abbreviation: 3
 :::

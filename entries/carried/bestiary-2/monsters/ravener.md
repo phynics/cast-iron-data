@@ -97,7 +97,7 @@ The ravener presented here is built from a red dragon wyrm.
 ### Ravener {#ravener}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Ravener” is an acquired template that can be added to any evil true dragon of an age category of

@@ -23,6 +23,7 @@ attributes = [
 +++
 
 ::: statblock
+title = "Stone of Good Luck (Luckstone)"
 Slot: none
 Aura: faint evocation
 CL: 5th
@@ -30,7 +31,6 @@ Price: 20,000 gp
 Weight: —
 Construction\: Cost: 10,000 gp
 Construction\: Requirements: Craft Wondrous Item, divine favor
-Abbrev: Luckstone
 :::
 
 ## Description {#description}

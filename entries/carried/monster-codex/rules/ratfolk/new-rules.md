@@ -110,11 +110,7 @@ door. If you are stripped of your equipment or possessions, you lose the benefit
 you have at least a day to resupply and acquire new items.
 :::
 
-### Shared Stash {#shared-stash}
-
-::: statblock
-Abbrev: Teamwork
-:::
+### Shared Stash (Teamwork) {#shared-stash}
 
 You are adept at borrowing from your allies even in the middle of combat.
 

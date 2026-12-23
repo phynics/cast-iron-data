@@ -19,179 +19,147 @@ have a run-in with fire giants, or common military groupings when fire giants ar
 ## Scouting Party {#scouting-party}
 
 ::: statblock
-Abbrev: CR 15
+CR: 15
 :::
 
 Before launching a full-scale assault, fire giants often determine the best means of attack by
 sending out a small group to perform reconnaissance.
 
-### Fire Giant Glaives {#fire-giant-glaives}
+### Fire Giant Glaives (2) {#fire-giant-glaives}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 12
 :::
 
 ::: paragraph statline
-**CR **CR 12
+**XP** 19,200 each
 :::
 
 ::: paragraph statline
-**XP **19,200 each
+**hp** 197 each
+:::
+
+### Fire Giants (2) {#fire-giants}
+
+::: paragraph statline
+**CR** 10
 :::
 
 ::: paragraph statline
-**hp **197 each
-:::
-
-### Fire Giants {#fire-giants}
-
-::: statblock
-Abbrev: 2
+**XP** 9,600 each
 :::
 
 ::: paragraph statline
-**CR **CR 10
-:::
-
-::: paragraph statline
-**XP **9,600 each
-:::
-
-::: paragraph statline
-**hp **142 each
+**hp** 142 each
 :::
 
 ## Artillery {#artillery}
 
 ::: statblock
-Abbrev: CR 17
+CR: 17
 :::
 
 Rarely seen but surely felt, fire giant artillery squads hang back on the battlefield, throwing
 flaming boulders and launching assaults from afar. But these warriors are just as effective in
 closer combat as well.
 
-### Fire Giant Strongarms {#fire-giant-strongarms}
+### Fire Giant Strongarms (3) {#fire-giant-strongarms}
 
-::: statblock
-Abbrev: 3
+::: paragraph statline
+**CR** 13
 :::
 
 ::: paragraph statline
-**CR **CR 13
+**XP** 25,600 each
 :::
 
 ::: paragraph statline
-**XP **25,600 each
+**hp** 158 each
+:::
+
+### Fire Giants (3) {#fire-giants-2}
+
+::: paragraph statline
+**CR** 10
 :::
 
 ::: paragraph statline
-**hp **158 each
-:::
-
-### Fire Giants {#fire-giants-2}
-
-::: statblock
-Abbrev: 3
+**XP** 9,600 each
 :::
 
 ::: paragraph statline
-**CR **CR 10
-:::
-
-::: paragraph statline
-**XP **9,600 each
-:::
-
-::: paragraph statline
-**hp **142 each
+**hp** 142 each
 :::
 
 ## Raiding Party {#raiding-party}
 
 ::: statblock
-Abbrev: CR 19
+CR: 19
 :::
 
 Settlements that find themselves in the path of fire giants' territorial expansion have much to fear
 from the prospect of a fire giant raiding party.
 
-### Fire Giant Strongarms {#fire-giant-strongarms-2}
+### Fire Giant Strongarms (4) {#fire-giant-strongarms-2}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 13
 :::
 
 ::: paragraph statline
-**CR **CR 13
+**XP** 25,600 each
 :::
 
 ::: paragraph statline
-**XP **25,600 each
+**hp** 158 each
+:::
+
+### Fire Giants (8) {#fire-giants-3}
+
+::: paragraph statline
+**CR** 10
 :::
 
 ::: paragraph statline
-**hp **158 each
-:::
-
-### Fire Giants {#fire-giants-3}
-
-::: statblock
-Abbrev: 8
+**XP** 9,600 each
 :::
 
 ::: paragraph statline
-**CR **CR 10
+**hp** 142 each
+:::
+
+### Hell Hounds (12) {#hell-hounds}
+
+::: paragraph statline
+**CR** 3
 :::
 
 ::: paragraph statline
-**XP **9,600 each
+**XP** 800 each
 :::
 
 ::: paragraph statline
-**hp **142 each
+**hp** 30 each
 :::
 
-### Hell Hounds {#hell-hounds}
+### Steam Hogs (5) {#steam-hogs}
 
-::: statblock
-Abbrev: 12
+::: paragraph statline
+**CR** 7
 :::
 
 ::: paragraph statline
-**CR **CR 3
+**XP** 3,200 each
 :::
 
 ::: paragraph statline
-**XP **800 each
-:::
-
-::: paragraph statline
-**hp **30 each
-:::
-
-### Steam Hogs {#steam-hogs}
-
-::: statblock
-Abbrev: 5
-:::
-
-::: paragraph statline
-**CR **CR 7
-:::
-
-::: paragraph statline
-**XP **3,200 each
-:::
-
-::: paragraph statline
-**hp **94 each
+**hp** 94 each
 :::
 
 ## Royal Accompaniment {#royal-accompaniment}
 
 ::: statblock
-Abbrev: CR 23
+CR: 23
 :::
 
 Some fire giant nobles deem it necessary to descend from their thrones to dally among the common
@@ -202,45 +170,41 @@ traveling, these lieutenants serve as royal guards in fire giant throne rooms.
 ### Fire Giant King {#fire-giant-king}
 
 ::: paragraph statline
-**CR **CR 20
+**CR** 20
 :::
 
 ::: paragraph statline
-**XP **307,200
+**XP** 307,200
 :::
 
 ::: paragraph statline
-**hp **382
+**hp** 382
 :::
 
-### Fire Giant Lieutenants {#fire-giant-lieutenants}
+### Fire Giant Lieutenants (4) {#fire-giant-lieutenants}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 16
 :::
 
 ::: paragraph statline
-**CR **CR 16
+**XP** 76,800 each
 :::
 
 ::: paragraph statline
-**XP **76,800 each
-:::
-
-::: paragraph statline
-**hp **253 each
+**hp** 253 each
 :::
 
 ### Fire Giant Queen {#fire-giant-queen}
 
 ::: paragraph statline
-**CR **CR 19
+**CR** 19
 :::
 
 ::: paragraph statline
-**XP **204,800
+**XP** 204,800
 :::
 
 ::: paragraph statline
-**hp **326
+**hp** 326
 :::

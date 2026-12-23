@@ -83,7 +83,7 @@ a monstrous second skin over the husk of desiccated flesh and scarred bone locke
 ### Graveknight {#graveknight}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Graveknight” is an acquired template that can be added to any living creature with 5 or more Hit

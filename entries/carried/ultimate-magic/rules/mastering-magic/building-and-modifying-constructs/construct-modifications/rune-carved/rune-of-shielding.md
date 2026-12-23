@@ -29,9 +29,9 @@ Armor Class for 3 minutes. This is a force effect and applies against incorporea
 ## Modification {#modification}
 
 ::: paragraph statline
-**Requirements **shield
+**Requirements** shield
 :::
 
 ::: paragraph statline
-**Cost **1,200 gp
+**Cost** 1,200 gp
 :::

@@ -84,7 +84,7 @@ thing rises in its grotesque form and seeks living creatures to feed upon.
 ### Jiang-Shi {#jiang-shi}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Jiang-shi” is an acquired template that can be added to any living creature with 5 or more Hit Dice

@@ -19,7 +19,7 @@ challenging foes.
 ## Scouting Party {#scouting-party}
 
 ::: statblock
-Abbrev: CR 5
+CR: 5
 :::
 
 This small band of low-ranking soldiers travels ahead of a larger force looking for any resources
@@ -28,39 +28,35 @@ that the army can use, weaknesses in the enemy's defenses, and advantageous terr
 ### Hobgoblin Lieutenant {#hobgoblin-lieutenant}
 
 ::: paragraph statline
-**CR **CR 4
+**CR** 4
 :::
 
 ::: paragraph statline
-**XP **1,200
+**XP** 1,200
 :::
 
 ::: paragraph statline
-**hp **47
+**hp** 47
 :::
 
-### Hobgoblins {#hobgoblins}
+### Hobgoblins (2) {#hobgoblins}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 1/2
 :::
 
 ::: paragraph statline
-**CR **CR 1/2
+**XP** 200 each
 :::
 
 ::: paragraph statline
-**XP **200 each
-:::
-
-::: paragraph statline
-**hp **17 each
+**hp** 17 each
 :::
 
 ## Army Company {#army-company}
 
 ::: statblock
-Abbrev: CR 6
+CR: 6
 :::
 
 This military unit is the building block of a hobgoblin army. Several companies make up a battalion,
@@ -69,53 +65,49 @@ several battalions make a legion, and several legions form a corps.
 ### Hobgoblin Battlefield Zealot {#hobgoblin-battlefield-zealot}
 
 ::: paragraph statline
-**CR **CR 2
+**CR** 2
 :::
 
 ::: paragraph statline
-**XP **600
+**XP** 600
 :::
 
 ::: paragraph statline
-**hp **25
+**hp** 25
 :::
 
 ### Hobgoblin Sergeant {#hobgoblin-sergeant}
 
 ::: paragraph statline
-**CR **CR 2
+**CR** 2
 :::
 
 ::: paragraph statline
-**XP **600
+**XP** 600
 :::
 
 ::: paragraph statline
-**hp **33
+**hp** 33
 :::
 
-### Hobgoblins {#hobgoblins-2}
+### Hobgoblins (6) {#hobgoblins-2}
 
-::: statblock
-Abbrev: 6
+::: paragraph statline
+**CR** 1/2
 :::
 
 ::: paragraph statline
-**CR **CR 1/2
+**XP** 200 each
 :::
 
 ::: paragraph statline
-**XP **200 each
-:::
-
-::: paragraph statline
-**hp **17 each
+**hp** 17 each
 :::
 
 ## Diplomatic Envoy {#diplomatic-envoy}
 
 ::: statblock
-Abbrev: CR 10
+CR: 10
 :::
 
 While diplomacy is rarely attributed to hobgoblins, they nevertheless send forth small units to
@@ -124,53 +116,49 @@ parley with enemies before battle—or to instigate wars.
 ### Hobgoblin Battle Priest {#hobgoblin-battle-priest}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **71
+**hp** 71
 :::
 
 ### Hobgoblin Forerunner {#hobgoblin-forerunner}
 
 ::: paragraph statline
-**CR **CR 6
+**CR** 6
 :::
 
 ::: paragraph statline
-**XP **2,400
+**XP** 2,400
 :::
 
 ::: paragraph statline
-**hp **71
+**hp** 71
 :::
 
-### Hobgoblin Sergeants {#hobgoblin-sergeants}
+### Hobgoblin Sergeants (4) {#hobgoblin-sergeants}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 2
 :::
 
 ::: paragraph statline
-**CR **CR 2
+**XP** 600 each
 :::
 
 ::: paragraph statline
-**XP **600 each
-:::
-
-::: paragraph statline
-**hp **33 each
+**hp** 33 each
 :::
 
 ## Elite Strike Force {#elite-strike-force}
 
 ::: statblock
-Abbrev: CR 11
+CR: 11
 :::
 
 Typically sent on the most sensitive missions, elite forces of hobgoblin soldiers can
@@ -181,49 +169,41 @@ makes them as important as entire battalions of foot soldiers.
 ### Hobgoblin Bombardier {#hobgoblin-bombardier}
 
 ::: paragraph statline
-**CR **CR 7
+**CR** 7
 :::
 
 ::: paragraph statline
-**XP **3,200
+**XP** 3,200
 :::
 
 ::: paragraph statline
-**hp **71
+**hp** 71
 :::
 
-### Hobgoblin Forerunners {#hobgoblin-forerunners}
+### Hobgoblin Forerunners (2) {#hobgoblin-forerunners}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 6
 :::
 
 ::: paragraph statline
-**CR **CR 6
+**XP** 2,400 each
 :::
 
 ::: paragraph statline
-**XP **2,400 each
+**hp** 71 each
+:::
+
+### Hobgoblin Lieutenants (4) {#hobgoblin-lieutenants}
+
+::: paragraph statline
+**CR** 4
 :::
 
 ::: paragraph statline
-**hp **71 each
-:::
-
-### Hobgoblin Lieutenants {#hobgoblin-lieutenants}
-
-::: statblock
-Abbrev: 4
+**XP** 1,200 each
 :::
 
 ::: paragraph statline
-**CR **CR 4
-:::
-
-::: paragraph statline
-**XP **1,200 each
-:::
-
-::: paragraph statline
-**hp **47 each
+**hp** 47 each
 :::

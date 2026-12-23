@@ -22,14 +22,14 @@ Price: 7,500 gp (13,500 for an intelligent servant)
 ## CONSTRUCTION {#construction}
 
 ::: paragraph statline
-**Requirements **Craft Construct, geas/quest and make whole, creator must be at least caster level
+**Requirements** Craft Construct, geas/quest and make whole, creator must be at least caster level
 12th
 :::
 
 ::: paragraph statline
-**Skill **Craft (clockwork) DC 20
+**Skill** Craft (clockwork) DC 20
 :::
 
 ::: paragraph statline
-**Cost **4,000 gp (7,000 for an intelligent clockwork servant)
+**Cost** 4,000 gp (7,000 for an intelligent clockwork servant)
 :::

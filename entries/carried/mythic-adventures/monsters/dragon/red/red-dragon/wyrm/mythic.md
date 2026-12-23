@@ -62,7 +62,7 @@ Sorcerer spells known: (CL 17th; concentration +24)\
 3rd (8/day)—_[dispel magic](ref/spell/dispel-magic)_^M^, _[displacement](ref/spell/displacement)_, _[haste](ref/spell/haste)_^M^, _[tongues](ref/spell/tongues)_\
 2nd (8/day)—_[alter self](ref/spell/alter-self)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[misdirection](ref/spell/misdirection)_, _[resist energy](ref/spell/resist-energy)_^M^, _[see invisibility](ref/spell/see-invisibility)_\
 1st (8/day)—_[alarm](ref/spell/alarm)_, _[grease](ref/spell/grease)_, _[magic missile](ref/spell/magic-missile)_^M^, _[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_^M^\
-**M **Mythic spell
+**M** Mythic spell
 Ability Scores: Str 45, Dex 6, Con 29, Int 20, Wis 21, Cha 24
 Base Atk: +27
 CMB: +48 (+52 grapple)

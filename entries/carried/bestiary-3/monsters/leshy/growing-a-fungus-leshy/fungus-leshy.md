@@ -22,13 +22,13 @@ Price: 2,500 gp
 ## Ritual {#ritual}
 
 ::: paragraph statline
-**Requirements **Knowledge (nature) 5 ranks, obscuring mist, plant growth, summon nature's ally II
+**Requirements** Knowledge (nature) 5 ranks, obscuring mist, plant growth, summon nature's ally II
 :::
 
 ::: paragraph statline
-**Skill **Knowledge (dungeoneering or nature) DC 14
+**Skill** Knowledge (dungeoneering or nature) DC 14
 :::
 
 ::: paragraph statline
-**Cost **1,250 gp
+**Cost** 1,250 gp
 :::

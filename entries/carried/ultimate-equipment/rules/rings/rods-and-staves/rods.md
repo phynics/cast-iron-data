@@ -568,10 +568,6 @@ spells of 3rd level or lower, while greater rods can be used with spells of 9th 
 
 #### Metamagic Rods (+1 Spell Level) {#metamagic-rods-1-spell-level}
 
-::: statblock
-Abbrev: +1 Spell Level
-:::
-
 ::: table
 caption = "Metamagic Rods (+1 Spell Level)"
 head = [
@@ -650,10 +646,6 @@ body = [
 
 #### Metamagic Rods (+2 Spell Level) {#metamagic-rods-2-spell-level}
 
-::: statblock
-Abbrev: +2 Spell Level
-:::
-
 ::: table
 caption = "Metamagic Rods (+2 Spell Level)"
 head = [
@@ -699,10 +691,6 @@ body = [
 :::
 
 #### Metamagic Rods (+3 Spell Level) {#metamagic-rods-3-spell-level}
-
-::: statblock
-Abbrev: +3 Spell Level
-:::
 
 ::: table
 caption = "Metamagic Rods (+3 Spell Level)"

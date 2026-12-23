@@ -21,11 +21,7 @@ incredible size.
 
 Frost giants have access to the following feats.
 
-### Ancestral Enmity {#ancestral-enmity}
-
-::: statblock
-Abbrev: Combat
-:::
+### Ancestral Enmity (Combat) {#ancestral-enmity}
 
 You can counter the special defensive training the stouter races have against your kind.
 
@@ -47,11 +43,7 @@ You gain a +2 bonus on melee attack rolls against dwarves and gnomes.
 You may select this feat twice. Its effects stack.
 :::
 
-### Awesome Charge {#awesome-charge}
-
-::: statblock
-Abbrev: Combat
-:::
+### Awesome Charge (Combat) {#awesome-charge}
 
 When you charge, you can send your opponent flying.
 
@@ -102,11 +94,7 @@ Any items you throw with your rock throwing ability are chilled by your touch, d
 1d6 points of cold damage.
 :::
 
-### Cleaving Sweep {#cleaving-sweep}
-
-::: statblock
-Abbrev: Combat
-:::
+### Cleaving Sweep (Combat) {#cleaving-sweep}
 
 You can sweep multiple foes to the ground with a single blow of your axe.
 

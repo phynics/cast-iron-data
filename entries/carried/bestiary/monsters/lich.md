@@ -114,7 +114,7 @@ Other forms of phylacteries can exist, such as rings, amulets, or similar items.
 ### Lich {#lich}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Lich” is an acquired template that can be added to any living creature (referred to hereafter as

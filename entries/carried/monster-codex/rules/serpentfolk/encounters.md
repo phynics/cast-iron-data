@@ -24,7 +24,7 @@ other societies, taking what they covet and tearing down what they despise.
 ## Hunting Party {#hunting-party}
 
 ::: statblock
-Abbrev: CR 8
+CR: 8
 :::
 
 A serpentfolk hunting party ranges far from its lair in a continual effort to explore, conquer, and
@@ -35,49 +35,49 @@ telepathic orders to direct them in battle.
 ### Advanced Serpentfolk {#advanced-serpentfolk}
 
 ::: paragraph statline
-**CR **CR 4
+**CR** 4
 :::
 
 ::: paragraph statline
-**XP **1,200
+**XP** 1,200
 :::
 
 ::: paragraph statline
-**hp **42
+**hp** 42
 :::
 
 ### Degenerate Serpentfolk {#degenerate-serpentfolk}
 
 ::: paragraph statline
-**CR **CR 4
+**CR** 4
 :::
 
 ::: paragraph statline
-**XP **1,200
+**XP** 1,200
 :::
 
 ::: paragraph statline
-**hp **47
+**hp** 47
 :::
 
 ### Serpentfolk Hunter {#serpentfolk-hunter}
 
 ::: paragraph statline
-**CR **CR 6
+**CR** 6
 :::
 
 ::: paragraph statline
-**XP **2,400
+**XP** 2,400
 :::
 
 ::: paragraph statline
-**hp **66
+**hp** 66
 :::
 
 ## Spy Ring {#spy-ring}
 
 ::: statblock
-Abbrev: CR 9
+CR: 9
 :::
 
 A cabal of serpentfolk spies usually comprises no more than five members operating under the
@@ -86,46 +86,38 @@ _[disguise self](ref/spell/disguise-self)_ or the reskinning ritual (see the sid
 hide their presence. Together, they work to sabotage the plans of their enemies and to steal any
 magical lore that could enhance the might of the serpentfolk empire.
 
-### Advanced Serpentfolk {#advanced-serpentfolk-2}
+### Advanced Serpentfolk (3) {#advanced-serpentfolk-2}
 
-::: statblock
-Abbrev: 3
+::: paragraph statline
+**CR** 4
 :::
 
 ::: paragraph statline
-**CR **CR 4
+**XP** 1,200 each
 :::
 
 ::: paragraph statline
-**XP **1,200 each
+**hp** 42 each
+:::
+
+### Serpentfolk Spies (2) {#serpentfolk-spies}
+
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**hp **42 each
-:::
-
-### Serpentfolk Spies {#serpentfolk-spies}
-
-::: statblock
-Abbrev: 2
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**CR **CR 5
-:::
-
-::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **56 each
+**hp** 56 each
 :::
 
 ## Pilgrimage {#pilgrimage}
 
 ::: statblock
-Abbrev: CR 12
+CR: 12
 :::
 
 Religion motivates many serpentfolk as they follow the strange dreams and visions provided by their
@@ -137,31 +129,27 @@ handful of priests and degenerate serpentfolk to act as bodyguards and enforcers
 ### Serpentfolk Bone Prophet {#serpentfolk-bone-prophet}
 
 ::: paragraph statline
-**CR **CR 11
+**CR** 11
 :::
 
 ::: paragraph statline
-**XP **12,800
+**XP** 12,800
 :::
 
 ::: paragraph statline
-**hp **137
+**hp** 137
 :::
 
-### Serpentfolk Hunters {#serpentfolk-hunters}
+### Serpentfolk Hunters (3) {#serpentfolk-hunters}
 
-::: statblock
-Abbrev: 3
+::: paragraph statline
+**CR** 6
 :::
 
 ::: paragraph statline
-**CR **CR 6
+**XP** 2,400 each
 :::
 
 ::: paragraph statline
-**XP **2,400 each
-:::
-
-::: paragraph statline
-**hp **66 each
+**hp** 66 each
 :::

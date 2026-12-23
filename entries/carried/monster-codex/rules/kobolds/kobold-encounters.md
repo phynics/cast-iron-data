@@ -19,7 +19,7 @@ and many tricks up their sleeves. The following are some examples of kobold enco
 ## Miners {#miners}
 
 ::: statblock
-Abbrev: CR 2
+CR: 2
 :::
 
 When a group of kobolds digs its way into a dwarven cavern or a gnomish village or a human dungeon,
@@ -30,99 +30,87 @@ the tribe.
 ### Kobold Sniper {#kobold-sniper}
 
 ::: paragraph statline
-**CR **CR 1/2
+**CR** 1/2
 :::
 
 ::: paragraph statline
-**XP **200
+**XP** 200
 :::
 
 ::: paragraph statline
-**hp **12
+**hp** 12
 :::
 
-### Kobolds {#kobolds}
+### Kobolds (4) {#kobolds}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 1/4
 :::
 
 ::: paragraph statline
-**CR **CR 1/4
+**XP** 100 each
 :::
 
 ::: paragraph statline
-**XP **100 each
-:::
-
-::: paragraph statline
-**hp **5 each
+**hp** 5 each
 :::
 
 ## Scouting Party {#scouting-party}
 
 ::: statblock
-Abbrev: CR 5
+CR: 5
 :::
 
 When kobolds discover a new tunnel (or dig into a castle dungeon), they send in a scouting party to
 test its stability. A pair of bombers set bombs, while a spellcaster or cultist compels the
 lower-ranked kobolds to set them off.
 
-### Kobold Bombers {#kobold-bombers}
+### Kobold Bombers (2) {#kobold-bombers}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 1
 :::
 
 ::: paragraph statline
-**CR **CR 1
+**XP** 400 each
 :::
 
 ::: paragraph statline
-**XP **400 each
-:::
-
-::: paragraph statline
-**hp **12 each
+**hp** 12 each
 :::
 
 ### Kobold Scalecaster {#kobold-scalecaster}
 
 ::: paragraph statline
-**CR **CR 1/2
+**CR** 1/2
 :::
 
 ::: paragraph statline
-**XP **200
+**XP** 200
 :::
 
 ::: paragraph statline
-**hp **7
+**hp** 7
 :::
 
-### Kobolds {#kobolds-2}
+### Kobolds (6) {#kobolds-2}
 
-::: statblock
-Abbrev: 6
+::: paragraph statline
+**CR** 1/4
 :::
 
 ::: paragraph statline
-**CR **CR 1/4
+**XP** 100 each
 :::
 
 ::: paragraph statline
-**XP **100 each
-:::
-
-::: paragraph statline
-**hp **5 each
+**hp** 5 each
 :::
 
 ## Kobold Defenders {#kobold-defenders}
 
 ::: statblock
-Abbrev: CR 11
+CR: 11
 :::
 
 Kobolds prefer to let their slaves and traps do the fighting. If enemies do break through into the
@@ -132,91 +120,83 @@ kobolds, and other kobolds find themselves fighting more fiercely in his presenc
 ### Kobold Battle Master {#kobold-battle-master}
 
 ::: paragraph statline
-**CR **CR
+**CR** 6
 :::
 
 ::: paragraph statline
-**XP **2,400
+**XP** 2,400
 :::
 
 ::: paragraph statline
-**hp **57
+**hp** 57
 :::
 
-### Kobold Blades {#kobold-blades}
+### Kobold Blades (2) {#kobold-blades}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 3
 :::
 
 ::: paragraph statline
-**CR **CR 3
+**XP** 800 each
 :::
 
 ::: paragraph statline
-**XP **800 each
-:::
-
-::: paragraph statline
-**hp **30 each
+**hp** 30 each
 :::
 
 ### Kobold Chieftain {#kobold-chieftain}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **72
+**hp** 72
 :::
 
 ### Kobold Guilecaster {#kobold-guilecaster}
 
 ::: paragraph statline
-**CR **CR 5
+**CR** 5
 :::
 
 ::: paragraph statline
-**XP **1,600
+**XP** 1,600
 :::
 
 ::: paragraph statline
-**hp **35
+**hp** 35
 :::
 
 ### Kobold Devilspeaker {#kobold-devilspeaker}
 
 ::: paragraph statline
-**CR **CR 7
+**CR** 7
 :::
 
 ::: paragraph statline
-**XP **3,200
+**XP** 3,200
 :::
 
 ::: paragraph statline
-**hp **47
+**hp** 47
 :::
 
-### Kobold Snipers {#kobold-snipers}
+### Kobold Snipers (4) {#kobold-snipers}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 1/2
 :::
 
 ::: paragraph statline
-**CR **CR 1/2
+**XP** 200 each
 :::
 
 ::: paragraph statline
-**XP **200 each
-:::
-
-::: paragraph statline
-**hp **12 each
+**hp** 12 each
 :::

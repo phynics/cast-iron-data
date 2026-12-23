@@ -49,7 +49,7 @@ Cleric spells prepared: (CL 3rd; concentration +5)\
 2nd-_[cure moderate wounds](ref/spell/cure-moderate-wounds)_D, _[death knell](ref/spell/death-knell) _(DC 14), _[hold person](ref/spell/hold-person) _(DC 14)\
 1st-_[bane](ref/spell/bane) _(DC13), _[cause fear](ref/spell/cause-fear) _(DC 13), _[cure light wounds](ref/spell/cure-light-wounds)_D, _[doom](ref/spell/doom)_ (DC 13)\
 0 (at will)—_bleed _(DC 12), _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _resistance_\
-**D** domain spell; **Domains **Evil, Healing
+**D** domain spell; **Domains** Evil, Healing
 Ability Scores: Str 10, Dex 13, Con 12, Int 8, Wis 15, Cha 16
 Base Atk: +2
 CMB: +2

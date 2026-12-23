@@ -21,6 +21,7 @@ attributes = [
 +++
 
 ::: statblock
+title = "Figurine of Wondrous Power (Slate Spider)"
 Slot: none
 Price: 10,000 gp
 Weight: 1 lb.
@@ -28,7 +29,6 @@ Aura: moderate transmutation
 CL: 11th
 Construction\: Cost: 5,000 gp
 Construction\: Requirements: Craft Wondrous Items, animate object
-Abbrev: Slate Spider
 :::
 
 ## Description {#description}

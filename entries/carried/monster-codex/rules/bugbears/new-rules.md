@@ -21,11 +21,7 @@ favored by bugbears and wikkawaks.
 Only the most vicious and bloodthirsty bugbears take on the mantle of the antipaladin; those who do
 so usually focus their vile power on causing as much fear as possible.
 
-### Fearmonger {#fearmonger}
-
-::: statblock
-Abbrev: Antipaladin
-:::
+### Fearmonger (Antipaladin) {#fearmonger}
 
 The fearmonger wants to do more than cause pain, misery, and confusion. He wishes to spread fear
 among his foes and infect entire populations with it. The fearmonger archetype is available only to
@@ -68,11 +64,7 @@ This class feature alters cruelty.
 
 The following feats are common among bugbears.
 
-### Bushwhack {#bushwhack}
-
-::: statblock
-Abbrev: Combat
-:::
+### Bushwhack (Combat) {#bushwhack}
 
 You can subdue an unsuspecting foe quickly.
 
@@ -90,11 +82,7 @@ attempt a second grapple combat maneuver check to pin the creature as a free act
 Chokehold feat, you can instead use this second combat maneuver check to initiate a chokehold.
 :::
 
-### Hurtful {#hurtful}
-
-::: statblock
-Abbrev: Combat
-:::
+### Hurtful (Combat) {#hurtful}
 
 You know how to add injury to insult.
 
@@ -112,11 +100,7 @@ can make a single melee attack against that creature as a swift action. If your 
 damage the target, its shaken condition from being demoralized immediately ends.
 :::
 
-### Pile On {#pile-on}
-
-::: statblock
-Abbrev: Combat
-:::
+### Pile On (Combat) {#pile-on}
 
 You can keep a foe shuddering in fear.
 
@@ -133,11 +117,7 @@ Once per round when you damage a creature that is shaken, frightened, or panicke
 deal half your normal damage in order to extend the duration of its fear condition by 1 round.
 :::
 
-### Shocking Bellow {#shocking-bellow}
-
-::: statblock
-Abbrev: Combat
-:::
+### Shocking Bellow (Combat) {#shocking-bellow}
 
 You can demoralize a foe with a sudden ferocious scream.
 
@@ -154,11 +134,7 @@ If you act in the surprise round of a combat, as a free action you can attempt a
 check to demoralize a creature within 30 feet that can clearly see or hear you.
 :::
 
-### Staggering Blow {#staggering-blow}
-
-::: statblock
-Abbrev: Combat
-:::
+### Staggering Blow (Combat) {#staggering-blow}
 
 You know just where to strike to temporarily stagger a foe.
 
@@ -200,11 +176,7 @@ requiring speech. Additionally, the DC of an Escape Artist check to slip free of
 using equals 15 or your CMD, whichever is higher.
 :::
 
-### Visceral Threat {#visceral-threat}
-
-::: statblock
-Abbrev: Combat
-:::
+### Visceral Threat (Combat) {#visceral-threat}
 
 Your ability to threaten foes is great enough to make them hesitate.
 

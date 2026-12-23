@@ -57,15 +57,15 @@ title = "Ghoul Commander"
 ### Fiendish Dire Boar Servant {#fiendish-dire-boar-servant}
 
 ::: paragraph statline
-**CR **CR —
+**CR** —
 :::
 
 ::: paragraph statline
-**XP **—
+**XP** —
 :::
 
 ::: paragraph statline
-**hp **42
+**hp** 42
 :::
 
 When ghouls marshal themselves into organized groups, it is ghoul commanders who shoulder the

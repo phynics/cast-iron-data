@@ -40,15 +40,15 @@ title = "Fire Giant Lieutenant"
 ### Giant Dire Boar Mount {#giant-dire-boar-mount}
 
 ::: paragraph statline
-**CR **CR —
+**CR** —
 :::
 
 ::: paragraph statline
-**descriptor **Giant dire boar
+Giant dire boar
 :::
 
 ::: paragraph statline
-**hp **52
+**hp** 52
 :::
 
 Kings and queens direct the movements and strategies of entire armies, but fire giant lieutenants

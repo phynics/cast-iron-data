@@ -60,7 +60,7 @@ Cleric spells prepared: (CL 13th; concentration +21)\
 2nd-_[align weapon](ref/spell/align-weapon)_^D^ (evil only), _[calm emotions](ref/spell/calm-emotions)_ (DC 20), _[darkness](ref/spell/darkness)_, _[desecrate](ref/spell/desecrate)_, _[hold person](ref/spell/hold-person)_ (DC 20), _[resist energy](ref/spell/resist-energy)_, _[spiritual weapon](ref/spell/spiritual-weapon)_^M^\
 1st-_[bane](ref/spell/bane)_ (DC 19), _[cause fear](ref/spell/cause-fear)_ (DC 21), _[deathwatch](ref/spell/deathwatch)_, _[entropic shield](ref/spell/entropic-shield)_, _[identify](ref/spell/identify)_^D^, _[obscuring mist](ref/spell/obscuring-mist)_ (2)\
 0 (at will)—_bleed_ (DC 20), _[detect magic](ref/spell/detect-magic)_, _[purify food and drink](ref/spell/purify-food-and-drink)_, _[read magic](ref/spell/read-magic)_\
-**D** Domain spell; **Domains** Evil, Magic; **M **Mythic spell
+**D** Domain spell; **Domains** Evil, Magic; **M** Mythic spell
 Ability Scores: Str 8, Dex 14, Con -, Int 15, Wis 26, Cha 20
 Base Atk: +9
 CMB: +8

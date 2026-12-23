@@ -85,7 +85,7 @@ did in life, often becoming more attractive, though some have a hardened, feral 
 ### Vampire {#vampire}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Vampire” is an acquired template that can be added to any living creature with 5 or more Hit Dice

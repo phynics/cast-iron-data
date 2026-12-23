@@ -19,7 +19,7 @@ campaign.
 ## Second-Story Killers {#second-story-killers}
 
 ::: statblock
-Abbrev: CR 5
+CR: 5
 :::
 
 These stealthy serial killers might live near the edge of a village or large city and terrorize the
@@ -29,39 +29,35 @@ another village and start the carnage anew.
 ### Ghoul Creeper {#ghoul-creeper}
 
 ::: paragraph statline
-**CR **CR 3
+**CR** 3
 :::
 
 ::: paragraph statline
-**XP **800
+**XP** 800
 :::
 
 ::: paragraph statline
-**hp **37
+**hp** 37
 :::
 
-### Ghouls {#ghouls}
+### Ghouls (2) {#ghouls}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 1
 :::
 
 ::: paragraph statline
-**CR **CR 1
+**XP** 400 each
 :::
 
 ::: paragraph statline
-**XP **400 each
-:::
-
-::: paragraph statline
-**hp **13 each
+**hp** 13 each
 :::
 
 ## Ghoul Hunting Party {#ghoul-hunting-party}
 
 ::: statblock
-Abbrev: CR 10
+CR: 10
 :::
 
 This hunting party could be searching for someone in particular, or might just be out trying to fill
@@ -71,67 +67,63 @@ village.
 ### Corpse Cat {#corpse-cat}
 
 ::: paragraph statline
-**CR **CR —
+**CR** —
 :::
 
 ::: paragraph statline
-**XP **—
+**XP** —
 :::
 
 ::: paragraph statline
-**hp **16
+**hp** 16
 :::
 
 ### Ghoul Commander {#ghoul-commander}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **99
+**hp** 99
 :::
 
 ### Ghoul Huntsmaster {#ghoul-huntsmaster}
 
 ::: paragraph statline
-**CR **CR 7
+**CR** 7
 :::
 
 ::: paragraph statline
-**XP **3,200
+**XP** 3,200
 :::
 
 ::: paragraph statline
-**hp **80
+**hp** 80
 :::
 
-### Ghouls {#ghouls-2}
+### Ghouls (4) {#ghouls-2}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 1
 :::
 
 ::: paragraph statline
-**CR **CR 1
+**XP** 400 each
 :::
 
 ::: paragraph statline
-**XP **400 each
-:::
-
-::: paragraph statline
-**hp **13 each
+**hp** 13 each
 :::
 
 ## The Guild {#the-guild}
 
 ::: statblock
-Abbrev: CR 10
+CR: 10
 :::
 
 A thieves' guild has a dark secret at its heart. The cost for crossing this guild is high, and
@@ -139,42 +131,38 @@ apprentices who wash out are never seen again. This encounter works best as part
 encounters, and could be paired with the Second-Story Killers encounter or a selection of rogue stat
 blocks from _Pathfinder RPG NPC Codex_ .
 
-### Ghoul Stalkers {#ghoul-stalkers}
+### Ghoul Stalkers (2) {#ghoul-stalkers}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 6
 :::
 
 ::: paragraph statline
-**CR **CR 6
+**XP** 2,400 each
 :::
 
 ::: paragraph statline
-**XP **2,400 each
-:::
-
-::: paragraph statline
-**hp **74 each
+**hp** 74 each
 :::
 
 ### Masked Murderer {#masked-murderer}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **113
+**hp** 113
 :::
 
 ## Grave Trouble {#grave-trouble}
 
 ::: statblock
-Abbrev: CR 12
+CR: 12
 :::
 
 This pair of ghoul spellcasters and their bodyguards are much more than casual thugs. They are
@@ -185,45 +173,41 @@ above.
 ### Ancient GraveDigger {#ancient-gravedigger}
 
 ::: paragraph statline
-**CR **CR 10
+**CR** 10
 :::
 
 ::: paragraph statline
-**XP **9,600
+**XP** 9,600
 :::
 
 ::: paragraph statline
-**hp **112
+**hp** 112
 :::
 
-### Carrion Golems {#carrion-golems}
+### Carrion Golems (4) {#carrion-golems}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 4
 :::
 
 ::: paragraph statline
-**CR **CR 4
+**XP** 1,200 each
 :::
 
 ::: paragraph statline
-**XP **1,200 each
-:::
-
-::: paragraph statline
-**hp **42 each
+**hp** 42 each
 :::
 
 ### Masked Murderer {#masked-murderer-2}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **113
+**hp** 113
 :::

@@ -14,7 +14,7 @@ category = "Other Magic Items"
 price = "Varies"
 attributes = [
   { label = "Construction Requirements: Lesser", value = "150 gp" },
-  { label = "Construction Requirements: descriptor", value = "Cost Varies" },
+  { label = "Construction Requirements", value = "Cost Varies" },
   { label = "Construction Requirements: Greater", value = "1,250 gp Craft Wondrous Item, Mythic Crafter, Augment Summoning, heroism" },
   { label = "Construction Requirements: Normal", value = "500 gp" },
 ]
@@ -23,7 +23,7 @@ attributes = [
 ::: statblock
 Price: Varies
 Construction Requirements\: Lesser: 150 gp
-Construction Requirements\: descriptor: Cost Varies
+Construction Requirements: Cost Varies
 Construction Requirements\: Greater: 1,250 gp Craft Wondrous Item, Mythic Crafter, Augment Summoning, heroism
 Construction Requirements\: Normal: 500 gp
 :::

@@ -3549,11 +3549,7 @@ The Deflect Arrows feat and the Snatch Arrows feat can be used to deflect bullet
 shot from a scatter weapon.
 :::
 
-### Scatter {#scatter}
-
-::: statblock
-Abbrev: Weapon Quality
-:::
+### Scatter (Weapon Quality) {#scatter}
 
 ::: paragraph statline
 A weapon with the scatter weapon quality can shoot two different types of ammunition. It can fire

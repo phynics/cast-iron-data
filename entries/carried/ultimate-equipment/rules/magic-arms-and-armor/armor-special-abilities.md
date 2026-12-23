@@ -861,19 +861,19 @@ the special abilities detailed below. Armor or a shield with a special ability m
 ### Adhesive {#adhesive}
 
 ::: paragraph statline
-**Price **+7,000 gp
+**Price** +7,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -889,11 +889,7 @@ ability.
 #### Construction Requirements {#construction-requirements}
 
 ::: paragraph statline
-**descriptor **Cost +3,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +3,500 gp
 :::
 
 ::: paragraph statline
@@ -904,19 +900,19 @@ _[spider climb](ref/spell/spider-climb)_
 ### Animated {#animated}
 
 ::: paragraph statline
-**Price **+2 Bonus
+**Price** +2 Bonus
 :::
 
 ::: paragraph statline
-**Aura **strong transmutation
+**Aura** strong transmutation
 :::
 
 ::: paragraph statline
-**CL **12th
+**CL** 12th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -937,11 +933,7 @@ least 4 rounds. This special ability cannot be added to a tower shield.
 #### Construction Requirements {#construction-requirements-2}
 
 ::: paragraph statline
-**descriptor **Cost +2 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +2 bonus
 :::
 
 ::: paragraph statline
@@ -951,19 +943,19 @@ Craft Magic Arms and Armor, _[animate objects](ref/spell/animate-objects)_
 ### Arrow Catching {#arrow-catching}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate abjuration
+**Aura** moderate abjuration
 :::
 
 ::: paragraph statline
-**CL **8th
+**CL** 8th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -981,11 +973,7 @@ activate or deactivate this ability with a command word.
 #### Construction Requirements {#construction-requirements-3}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -995,19 +983,19 @@ Craft Magic Arms and Armor, _[entropic shield](ref/spell/entropic-shield)_
 ### Arrow Deflection {#arrow-deflection}
 
 ::: paragraph statline
-**Price **+2 bonus
+**Price** +2 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint abjuration
+**Aura** faint abjuration
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1022,11 +1010,7 @@ hurled by giants or _acid arrows_, can't be deflected.
 #### Construction Requirements {#construction-requirements-4}
 
 ::: paragraph statline
-**descriptor **Cost +2 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +2 bonus
 :::
 
 ::: paragraph statline
@@ -1036,19 +1020,19 @@ Craft Magic Arms and Armor, _[shield](ref/spell/shield)_
 ### Balanced {#balanced}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1062,11 +1046,7 @@ armors, but not heavy armors or shields.
 #### Construction Requirements {#construction-requirements-5}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1076,19 +1056,19 @@ Craft Magic Arms and Armor, _[cat's grace](ref/spell/cats-grace)_
 ### Bashing {#bashing}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **8th
+**CL** 8th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1101,11 +1081,7 @@ weapon when used to bash. Only light and heavy shields can have this ability.
 #### Construction Requirements {#construction-requirements-6}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1115,19 +1091,19 @@ Craft Magic Arms and Armor, _[bull's strength](ref/spell/bulls-strength)_
 ### Benevolent {#benevolent}
 
 ::: paragraph statline
-**Price **+2,000 gp
+**Price** +2,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint enchantment
+**Aura** faint enchantment
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1141,11 +1117,7 @@ adds the _benevolent_ armor's enhancement bonus to the ally's AC.
 #### Construction Requirements {#construction-requirements-7}
 
 ::: paragraph statline
-**descriptor **Cost +1,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1,000 gp
 :::
 
 ::: paragraph statline
@@ -1155,19 +1127,19 @@ Craft Magic Arms and Armor, _[aid](ref/spell/aid)_
 ### Bitter {#bitter}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1187,11 +1159,7 @@ effect.
 #### Construction Requirements {#construction-requirements-8}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1201,19 +1169,19 @@ Craft Magic Arms and Armor, _[stinking cloud](ref/spell/stinking-cloud)_
 ### Blinding {#blinding}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate evocation
+**Aura** moderate evocation
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1225,11 +1193,7 @@ be blinded for 1d4 rounds.
 #### Construction Requirements {#construction-requirements-9}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1239,19 +1203,19 @@ Craft Magic Arms and Armor, _[searing light](ref/spell/searing-light)_
 ### Bolstering {#bolstering}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint enchantment
+**Aura** faint enchantment
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1264,11 +1228,7 @@ shields, and tower shields, but not light armor or bucklers.
 #### Construction Requirements {#construction-requirements-10}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1278,19 +1238,19 @@ Craft Magic Arms and Armor, _[heroism](ref/spell/heroism)_
 ### Brawling {#brawling}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1305,11 +1265,7 @@ can be applied only to light armor.
 #### Construction Requirements {#construction-requirements-11}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1319,19 +1275,19 @@ Craft Magic Arms and Armor, _[bull's strength](ref/spell/bulls-strength)_
 ### Champion {#champion}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint abjuration
+**Aura** faint abjuration
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1344,11 +1300,7 @@ against attacks from the chosen opponent.
 #### Construction Requirements {#construction-requirements-12}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1358,19 +1310,19 @@ Craft Magic Arms and Armor, _[protection from evil](ref/spell/protection-from-ev
 ### Clangorous {#clangorous}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate evocation
+**Aura** moderate evocation
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1384,11 +1336,7 @@ either effect, but must include the attacker in the area. Neither ability affect
 #### Construction Requirements {#construction-requirements-13}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1398,19 +1346,19 @@ Craft Magic Arms and Armor, _deafness_, _[sound burst](ref/spell/sound-burst)_
 ### Creeping {#creeping}
 
 ::: paragraph statline
-**Price **+5,000 gp
+**Price** +5,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate illusion and transmutation
+**Aura** moderate illusion and transmutation
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1422,11 +1370,7 @@ word to grant himself a bonus on Stealth checks equal to the armor's enhancement
 #### Construction Requirements {#construction-requirements-14}
 
 ::: paragraph statline
-**descriptor **Cost +2,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +2,500 gp
 :::
 
 ::: paragraph statline
@@ -1436,19 +1380,19 @@ Craft Magic Arms and Armor, _[cat's grace](ref/spell/cats-grace)_, _invisibility
 ### Dastard {#dastard}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint abjuration
+**Aura** faint abjuration
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1461,11 +1405,7 @@ against attacks from the chosen opponent.
 #### Construction Requirements {#construction-requirements-15}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1475,19 +1415,19 @@ Craft Magic Arms and Armor, _[protection from good](ref/spell/protection-from-go
 ### Deathless {#deathless}
 
 ::: paragraph statline
-**Price **+1 Bonus
+**Price** +1 Bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate abjuration
+**Aura** moderate abjuration
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1502,11 +1442,7 @@ _[deathless](ref/spell/deathless)_ ability can be applied to armor of any sort, 
 #### Construction Requirements {#construction-requirements-16}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1516,19 +1452,19 @@ Craft Magic Arms and Armor, _[death ward](ref/spell/death-ward)_
 ### Defiant {#defiant}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate conjuration
+**Aura** moderate conjuration
 :::
 
 ::: paragraph statline
-**CL **8th
+**CL** 8th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1544,11 +1480,7 @@ designated foe, use the table for the _[bane](ref/spell/bane)_ weapon special ab
 #### Construction Requirements {#construction-requirements-17}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1558,19 +1490,19 @@ Craft Magic Arms and Armor, _[summon monster I](ref/spell/summon-monster-1)_
 ### Delving {#delving}
 
 ::: paragraph statline
-**Price **+10,000 gp
+**Price** +10,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1584,11 +1516,7 @@ all saving throws against landslides, avalanches, tunnel collapses, and similar 
 #### Construction Requirements {#construction-requirements-18}
 
 ::: paragraph statline
-**descriptor **Cost +5,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +5,000 gp
 :::
 
 ::: paragraph statline
@@ -1598,19 +1526,19 @@ Craft Magic Arms and Armor, _[soften earth and stone](ref/spell/soften-earth-and
 ### Determination {#determination}
 
 ::: paragraph statline
-**Price **+30,000 gp
+**Price** +30,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate conjuration
+**Aura** moderate conjuration
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1622,11 +1550,7 @@ the item automatically provides a _[breath of life](ref/spell/breath-of-life)_ s
 #### Construction Requirements {#construction-requirements-19}
 
 ::: paragraph statline
-**descriptor **Cost +15,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +15,000 gp
 :::
 
 ::: paragraph statline
@@ -1636,19 +1560,19 @@ Craft Magic Arms and Armor, _[breath of life](ref/spell/breath-of-life)_
 ### Energy Resistance {#energy-resistance}
 
 ::: paragraph statline
-**Price **+18,000 gp
+**Price** +18,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint abjuration
+**Aura** faint abjuration
 :::
 
 ::: paragraph statline
-**CL **3rd
+**CL** 3rd
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1661,11 +1585,7 @@ normally take (similar to the _[resist energy](ref/spell/resist-energy)_ spell).
 #### Construction Requirements {#construction-requirements-20}
 
 ::: paragraph statline
-**descriptor **Cost +9,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +9,000 gp
 :::
 
 ::: paragraph statline
@@ -1675,19 +1595,19 @@ Craft Magic Arms and Armor, _[resist energy](ref/spell/resist-energy)_
 ### Energy Resistance, Greater {#energy-resistance-greater}
 
 ::: paragraph statline
-**Price **+66,000 gp
+**Price** +66,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate abjuration
+**Aura** moderate abjuration
 :::
 
 ::: paragraph statline
-**CL **11th
+**CL** 11th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1697,11 +1617,7 @@ As _energy resistance_, except it absorbs the first 30 points of energy damage p
 #### Construction Requirements {#construction-requirements-21}
 
 ::: paragraph statline
-**descriptor **Cost +33,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +33,000 gp
 :::
 
 ::: paragraph statline
@@ -1711,19 +1627,19 @@ Craft Magic Arms and Armor, _[resist energy](ref/spell/resist-energy)_
 ### Energy Resistance, improved {#energy-resistance-improved}
 
 ::: paragraph statline
-**Price **+42,000 gp
+**Price** +42,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate abjuration
+**Aura** moderate abjuration
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1733,11 +1649,7 @@ As _energy resistance_, except it absorbs the first 20 points of energy damage p
 #### Construction Requirements {#construction-requirements-22}
 
 ::: paragraph statline
-**descriptor **Cost +21,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +21,000 gp
 :::
 
 ::: paragraph statline
@@ -1747,19 +1659,19 @@ Craft Magic Arms and Armor, _[resist energy](ref/spell/resist-energy)_
 ### Etherealness {#etherealness}
 
 ::: paragraph statline
-**Price **+49,000 gp
+**Price** +49,000 gp
 :::
 
 ::: paragraph statline
-**Aura **strong transmutation
+**Aura** strong transmutation
 :::
 
 ::: paragraph statline
-**CL **13th
+**CL** 13th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1771,11 +1683,7 @@ for as long as desired, but once he returns to normal, he cannot become ethereal
 #### Construction Requirements {#construction-requirements-23}
 
 ::: paragraph statline
-**descriptor **Cost +24,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +24,500 gp
 :::
 
 ::: paragraph statline
@@ -1785,19 +1693,19 @@ Craft Magic Arms and Armor, _[ethereal jaunt](ref/spell/ethereal-jaunt)_
 ### Expeditious {#expeditious}
 
 ::: paragraph statline
-**Price **+4,000 gp
+**Price** +4,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1809,11 +1717,7 @@ applied to any kind of armor, but not shields.
 #### Construction Requirements {#construction-requirements-24}
 
 ::: paragraph statline
-**descriptor **Cost 2,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost 2,000 gp
 :::
 
 ::: paragraph statline
@@ -1823,19 +1727,19 @@ Craft Magic Arms and Armor, _[expeditious retreat](ref/spell/expeditious-retreat
 ### Fortification {#fortification}
 
 ::: paragraph statline
-**Price **varies
+**Price** varies
 :::
 
 ::: paragraph statline
-**Aura **strong abjuration
+**Aura** strong abjuration
 :::
 
 ::: paragraph statline
-**CL **13th
+**CL** 13th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1843,11 +1747,11 @@ Craft Magic Arms and Armor, _[expeditious retreat](ref/spell/expeditious-retreat
 :::
 
 ::: paragraph statline
-**Moderate **+3 bonus
+**Moderate** +3 bonus
 :::
 
 ::: paragraph statline
-**Heavy **+5 bonus
+**Heavy** +5 bonus
 :::
 
 ::: paragraph statline
@@ -1864,11 +1768,11 @@ _light fortification_, 50% for _moderate fortification_, and 75% for _heavy fort
 :::
 
 ::: paragraph statline
-**Moderate **+3 bonus
+**Moderate** +3 bonus
 :::
 
 ::: paragraph statline
-**Heavy **+5 bonus
+**Heavy** +5 bonus
 :::
 
 ::: paragraph statline
@@ -1879,19 +1783,19 @@ _[miracle](ref/spell/miracle)_
 ### Ghost Touch {#ghost-touch}
 
 ::: paragraph statline
-**Price **+3 bonus
+**Price** +3 bonus
 :::
 
 ::: paragraph statline
-**Aura **strong transmutation
+**Aura** strong transmutation
 :::
 
 ::: paragraph statline
-**CL **15th
+**CL** 15th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1905,11 +1809,7 @@ through solid objects.
 #### Construction Requirements {#construction-requirements-26}
 
 ::: paragraph statline
-**descriptor **Cost +3 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +3 bonus
 :::
 
 ::: paragraph statline
@@ -1919,19 +1819,19 @@ Craft Magic Arms and Armor, _[etherealness](ref/spell/etherealness)_
 ### Glamered {#glamered}
 
 ::: paragraph statline
-**Price **+2,700 gp
+**Price** +2,700 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate illusion
+**Aura** moderate illusion
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1944,11 +1844,7 @@ armor when it is disguised.
 #### Construction Requirements {#construction-requirements-27}
 
 ::: paragraph statline
-**descriptor **Cost +1,350 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1,350 gp
 :::
 
 ::: paragraph statline
@@ -1958,19 +1854,19 @@ Craft Magic Arms and Armor, _[disguise self](ref/spell/disguise-self)_
 ### Grinding {#grinding}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -1984,11 +1880,7 @@ ability counts as armor spikes for the purpose of making attacks on the wearer's
 #### Construction Requirements {#construction-requirements-28}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1998,19 +1890,19 @@ Craft Magic Arms and Armor, _[keen edge](ref/spell/keen-edge)_
 ### Harmonizing {#harmonizing}
 
 ::: paragraph statline
-**Price **+15,000 gp
+**Price** +15,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate illusion
+**Aura** moderate illusion
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2036,11 +1928,7 @@ The _harmonizing_ ability can be applied to any armor, but not shields.
 #### Construction Requirements {#construction-requirements-29}
 
 ::: paragraph statline
-**descriptor **Cost +7,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +7,500 gp
 :::
 
 ::: paragraph statline
@@ -2050,19 +1938,19 @@ Craft Magic Arms and Armor, _[major image](ref/spell/major-image)_ or bardic per
 ### Hosteling {#hosteling}
 
 ::: paragraph statline
-**Price **+7,500 gp
+**Price** +7,500 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate conjuration
+**Aura** moderate conjuration
 :::
 
 ::: paragraph statline
-**CL **9th
+**CL** 9th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2097,11 +1985,7 @@ outsiders, oozes, or other exotic companion creatures.
 #### Construction Requirements {#construction-requirements-30}
 
 ::: paragraph statline
-**descriptor **Cost 3,750 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost 3,750 gp
 :::
 
 ::: paragraph statline
@@ -2111,19 +1995,19 @@ Craft Magic Arms and Armor, _[secret chest](ref/spell/secret-chest)_
 ### Impervious {#impervious}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2137,11 +2021,7 @@ bonus.
 #### Construction Requirements {#construction-requirements-31}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -2151,19 +2031,19 @@ Craft Magic Arms and Armor, _[fabricate](ref/spell/fabricate)_, _[make whole](re
 ### Invulnerability {#invulnerability}
 
 ::: paragraph statline
-**Price **+3 bonus
+**Price** +3 bonus
 :::
 
 ::: paragraph statline
-**Aura **strong varies
+**Aura** strong varies
 :::
 
 ::: paragraph statline
-**CL **18th
+**CL** 18th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2175,11 +2055,7 @@ _[miracle](ref/spell/miracle)_ is used).
 #### Construction Requirements {#construction-requirements-32}
 
 ::: paragraph statline
-**descriptor **Cost +3 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +3 bonus
 :::
 
 ::: paragraph statline
@@ -2190,19 +2066,19 @@ _[miracle](ref/spell/miracle)_
 ### Jousting {#jousting}
 
 ::: paragraph statline
-**Price **+3,750 gp
+**Price** +3,750 gp
 :::
 
 ::: paragraph statline
-**Aura **faint transmutation
+**Aura** faint transmutation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2213,11 +2089,7 @@ This suit of armor helps its wearer remain mounted and in control of his mount. 
 #### Construction Requirements {#construction-requirements-33}
 
 ::: paragraph statline
-**descriptor **Cost +1,875 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1,875 gp
 :::
 
 ::: paragraph statline
@@ -2227,19 +2099,19 @@ Craft Magic Arms and Armor, creator must have 5 ranks in Ride
 ### Martyring {#martyring}
 
 ::: paragraph statline
-**Price **+18,000 gp
+**Price** +18,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate conjuration
+**Aura** moderate conjuration
 :::
 
 ::: paragraph statline
-**CL **9th
+**CL** 9th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2254,11 +2126,7 @@ negates a critical hit (such as the _[fortification](ref/umr/fortification)_ spe
 #### Construction Requirements {#construction-requirements-34}
 
 ::: paragraph statline
-**descriptor **Cost +9,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +9,000 gp
 :::
 
 ::: paragraph statline
@@ -2268,19 +2136,19 @@ Craft Magic Arms and Armor, _[mass cure light wounds](ref/spell/cure-light-wound
 ### Merging {#merging}
 
 ::: paragraph statline
-**Price **+2 bonus
+**Price** +2 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2298,11 +2166,7 @@ bash. Only light and heavy shields can be _merging_ shields.
 #### Construction Requirements {#construction-requirements-35}
 
 ::: paragraph statline
-**descriptor **Cost +2 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +2 bonus
 :::
 
 ::: paragraph statline
@@ -2313,19 +2177,19 @@ Guide_)
 ### Mirrored {#mirrored}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate abjuration
+**Aura** moderate abjuration
 :::
 
 ::: paragraph statline
-**CL **8th
+**CL** 8th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2341,11 +2205,7 @@ touch AC against rays. it. This special ability may only be added to metallic ar
 #### Construction Requirements {#construction-requirements-36}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -2355,19 +2215,19 @@ Craft Magic Arms and Armor, _[spell turning](ref/spell/spell-turning)_
 ### Poison-Resistant {#poison-resistant}
 
 ::: paragraph statline
-**Price **+2,250 gp
+**Price** +2,250 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate conjuration
+**Aura** moderate conjuration
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2378,11 +2238,7 @@ saving throws against poison.
 #### Construction Requirements {#construction-requirements-37}
 
 ::: paragraph statline
-**descriptor **Cost +1,125 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1,125 gp
 :::
 
 ::: paragraph statline
@@ -2392,19 +2248,19 @@ Craft Magic Arms and Armor, _[neutralize poison](ref/spell/neutralize-poison)_
 ### Putrid {#putrid}
 
 ::: paragraph statline
-**Price **+10,000 gp
+**Price** +10,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint conjuration
+**Aura** faint conjuration
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 #### Putrid {#putrid-2}
@@ -2423,11 +2279,7 @@ decreases to 3 rounds in moderate wind or 1 round in strong wind.
 #### Construction Requirements {#construction-requirements-38}
 
 ::: paragraph statline
-**descriptor **Cost +5,000 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +5,000 gp
 :::
 
 ::: paragraph statline
@@ -2437,19 +2289,19 @@ Craft Magic Arms and Armor, _[stinking cloud](ref/spell/stinking-cloud)_
 ### Radiant {#radiant}
 
 ::: paragraph statline
-**Price **+7,500 gp
+**Price** +7,500 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate evocation
+**Aura** moderate evocation
 :::
 
 ::: paragraph statline
-**CL **6th
+**CL** 6th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2463,11 +2315,7 @@ commanded to dim.
 #### Construction Requirements {#construction-requirements-39}
 
 ::: paragraph statline
-**descriptor **Cost +3,750 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +3,750 gp
 :::
 
 ::: paragraph statline
@@ -2477,19 +2325,19 @@ Craft Magic Arms and Armor, _[daylight](ref/spell/daylight)_
 ### Rallying {#rallying}
 
 ::: paragraph statline
-**Price **+5,000 gp
+**Price** +5,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint abjuration
+**Aura** faint abjuration
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2503,11 +2351,7 @@ countersong, or a cavalier's banner ability), the morale bonus increases to +6.
 #### Construction Requirements {#construction-requirements-40}
 
 ::: paragraph statline
-**descriptor **Cost +2,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +2,500 gp
 :::
 
 ::: paragraph statline
@@ -2517,19 +2361,19 @@ Craft Magic Arms and Armor, _[remove fear](ref/spell/remove-fear)_
 ### Ramming {#ramming}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **faint evocation
+**Aura** faint evocation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2545,11 +2389,7 @@ ability.
 #### Construction Requirements {#construction-requirements-41}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -2559,19 +2399,19 @@ Craft Magic Arms and Armor, _[force punch](ref/spell/force-punch)_
 ### Reflecting {#reflecting}
 
 ::: paragraph statline
-**Price **+5 bonus
+**Price** +5 bonus
 :::
 
 ::: paragraph statline
-**Aura **strong abjuration
+**Aura** strong abjuration
 :::
 
 ::: paragraph statline
-**CL **14th
+**CL** 14th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2583,11 +2423,7 @@ _[spell turning](ref/spell/spell-turning)_ spell.
 #### Construction Requirements {#construction-requirements-42}
 
 ::: paragraph statline
-**descriptor **Cost +5 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +5 bonus
 :::
 
 ::: paragraph statline
@@ -2597,19 +2433,19 @@ Craft Magic Arms and Armor, _[spell turning](ref/spell/spell-turning)_
 ### Righteous {#righteous}
 
 ::: paragraph statline
-**Price **+27,000 gp
+**Price** +27,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2626,11 +2462,7 @@ by _[restoration](ref/spell/restoration)_ spells) while the armor is worn.
 #### Construction Requirements {#construction-requirements-43}
 
 ::: paragraph statline
-**descriptor **Cost +13,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +13,500 gp
 :::
 
 ::: paragraph statline
@@ -2640,19 +2472,19 @@ Craft Magic Arms and Armor, _[righteous might](ref/spell/righteous-might)_
 ### Shadow {#shadow}
 
 ::: paragraph statline
-**Price **+3,750 gp
+**Price** +3,750 gp
 :::
 
 ::: paragraph statline
-**Aura **faint illusion
+**Aura** faint illusion
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2664,11 +2496,7 @@ normally.
 #### Construction Requirements {#construction-requirements-44}
 
 ::: paragraph statline
-**descriptor **Cost +1,875 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1,875 gp
 :::
 
 ::: paragraph statline
@@ -2678,19 +2506,19 @@ Craft Magic Arms and Armor, _invisibility_, _[silence](ref/spell/silence)_
 ### Shadow, Greater {#shadow-greater}
 
 ::: paragraph statline
-**Price **+33,750 gp
+**Price** +33,750 gp
 :::
 
 ::: paragraph statline
-**Aura **strong illusion
+**Aura** strong illusion
 :::
 
 ::: paragraph statline
-**CL **15th
+**CL** 15th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2700,11 +2528,7 @@ As _shadow_, except it grants a +15 competence bonus on Stealth checks.
 #### Construction Requirements {#construction-requirements-45}
 
 ::: paragraph statline
-**descriptor **Cost +16,875 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +16,875 gp
 :::
 
 ::: paragraph statline
@@ -2714,19 +2538,19 @@ Craft Magic Arms and Armor, _invisibility_, _[silence](ref/spell/silence)_
 ### Improved Shadow {#improved-shadow}
 
 ::: paragraph statline
-**Price **+15,000 gp
+**Price** +15,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate illusion
+**Aura** moderate illusion
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2736,11 +2560,7 @@ As _shadow_, except it grants a +10 competence bonus on Stealth checks.
 #### Construction Requirements {#construction-requirements-46}
 
 ::: paragraph statline
-**descriptor **Cost +7,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +7,500 gp
 :::
 
 ::: paragraph statline
@@ -2750,19 +2570,19 @@ Craft Magic Arms and Armor, _invisibility_, _[silence](ref/spell/silence)_
 ### Slick {#slick}
 
 ::: paragraph statline
-**Price **+3,750 gp
+**Price** +3,750 gp
 :::
 
 ::: paragraph statline
-**Aura **faint conjuration
+**Aura** faint conjuration
 :::
 
 ::: paragraph statline
-**CL **4th
+**CL** 4th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 #### Slick {#slick-2}
@@ -2775,11 +2595,7 @@ wearer's Escape Artist checks. The armor's armor check penalty still applies nor
 #### Construction Requirements {#construction-requirements-47}
 
 ::: paragraph statline
-**descriptor **Cost +1,875 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1,875 gp
 :::
 
 ::: paragraph statline
@@ -2789,19 +2605,19 @@ Craft Magic Arms and Armor, _[grease](ref/spell/grease)_
 ### Slick, greater {#slick-greater}
 
 ::: paragraph statline
-**Price **+33,750 gp
+**Price** +33,750 gp
 :::
 
 ::: paragraph statline
-**Aura **strong conjuration
+**Aura** strong conjuration
 :::
 
 ::: paragraph statline
-**CL **15th
+**CL** 15th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2811,11 +2627,7 @@ As _slick_, except it grants a +15 competence bonus on Escape Artist checks.
 #### Construction Requirements {#construction-requirements-48}
 
 ::: paragraph statline
-**descriptor **Cost +16,875 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +16,875 gp
 :::
 
 ::: paragraph statline
@@ -2825,19 +2637,19 @@ Craft Magic Arms and Armor, _[grease](ref/spell/grease)_
 ### Improved Slick {#improved-slick}
 
 ::: paragraph statline
-**Price **+15,000 gp
+**Price** +15,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate conjuration
+**Aura** moderate conjuration
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2847,11 +2659,7 @@ As _slick_, except it grants a +10 competence bonus on Escape Artist checks.
 #### Construction Requirements {#construction-requirements-49}
 
 ::: paragraph statline
-**descriptor **Cost +7,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +7,500 gp
 :::
 
 ::: paragraph statline
@@ -2861,19 +2669,19 @@ Craft Magic Arms and Armor, _[grease](ref/spell/grease)_
 ### Spell Resistance {#spell-resistance}
 
 ::: paragraph statline
-**Price **varies
+**Price** varies
 :::
 
 ::: paragraph statline
-**Aura **strong abjuration
+**Aura** strong abjuration
 :::
 
 ::: paragraph statline
-**CL **15th
+**CL** 15th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2900,7 +2708,7 @@ This special ability grants the armor or shield's wearer
 #### Construction Requirements {#construction-requirements-50}
 
 ::: paragraph statline
-**Cost **varies
+**Cost** varies
 :::
 
 ::: paragraph statline
@@ -2926,19 +2734,19 @@ Craft Magic Arms and Armor, _[spell resistance](ref/spell/spell-resistance)_
 ### Spell Storing {#spell-storing}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **strong evocation
+**Aura** strong evocation
 :::
 
 ::: paragraph statline
-**CL **12th
+**CL** 12th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2954,11 +2762,7 @@ _armor emits a strong aura of the evocation school, plus the aura of the stored 
 #### Construction Requirements {#construction-requirements-51}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -2968,19 +2772,19 @@ Craft Magic Arms and Armor, creator must be a caster of at least 12th level
 ### Stanching {#stanching}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -2994,11 +2798,7 @@ the armor's enhancement bonus to Constitution checks to become stable.
 #### Construction Requirements {#construction-requirements-52}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -3010,19 +2810,19 @@ _[lesser restoration](ref/spell/restoration-lesser)_
 ### Titanic {#titanic}
 
 ::: paragraph statline
-**Price **+3 bonus
+**Price** +3 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **7th
+**CL** 7th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3040,11 +2840,7 @@ titanic armor is increased by an amount equal to its enhancement bonus.
 #### Construction Requirements {#construction-requirements-53}
 
 ::: paragraph statline
-**descriptor **Cost +3 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +3 bonus
 :::
 
 ::: paragraph statline
@@ -3054,19 +2850,19 @@ Craft Magic Arms and Armor, _[enlarge person](ref/spell/enlarge-person)_
 ### Unbound {#unbound}
 
 ::: paragraph statline
-**Price **+27,000 gp
+**Price** +27,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3082,11 +2878,7 @@ is worn and disappears when it is removed. This negative level cannot be overcom
 #### Construction Requirements {#construction-requirements-54}
 
 ::: paragraph statline
-**descriptor **Cost +13,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +13,500 gp
 :::
 
 ::: paragraph statline
@@ -3096,19 +2888,19 @@ Craft Magic Arms and Armor, _[righteous might](ref/spell/righteous-might)_, crea
 ### Undead Controlling {#undead-controlling}
 
 ::: paragraph statline
-**Price **+49,000 gp
+**Price** +49,000 gp
 :::
 
 ::: paragraph statline
-**Aura **strong necromancy
+**Aura** strong necromancy
 :::
 
 ::: paragraph statline
-**CL **13th
+**CL** 13th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 #### Undead controlling {#undead-controlling-2}
@@ -3124,11 +2916,7 @@ this feature is entirely decorative and has no other effect on the armor.
 #### Construction Requirements {#construction-requirements-55}
 
 ::: paragraph statline
-**descriptor **Cost +24,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +24,500 gp
 :::
 
 ::: paragraph statline
@@ -3138,19 +2926,19 @@ Craft Magic Arms and Armor, _[control undead](ref/spell/control-undead)_
 ### Unrighteous {#unrighteous}
 
 ::: paragraph statline
-**Price **+27,000 gp
+**Price** +27,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3166,11 +2954,7 @@ by _[restoration](ref/spell/restoration)_ spells) while the armor is worn.
 #### Construction Requirements {#construction-requirements-56}
 
 ::: paragraph statline
-**descriptor **Cost +13,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +13,500 gp
 :::
 
 ::: paragraph statline
@@ -3180,19 +2964,19 @@ Craft Magic Arms and Armor, _[righteous might](ref/spell/righteous-might)_
 ### Vigilant {#vigilant}
 
 ::: paragraph statline
-**Price **+27,000 gp
+**Price** +27,000 gp
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **10th
+**CL** 10th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3208,11 +2992,7 @@ by _[restoration](ref/spell/restoration)_ spells) while the armor is worn.
 #### Construction Requirements {#construction-requirements-57}
 
 ::: paragraph statline
-**descriptor **Cost +13,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +13,500 gp
 :::
 
 ::: paragraph statline
@@ -3222,19 +3002,19 @@ Craft Magic Arms and Armor, _[righteous might](ref/spell/righteous-might)_, crea
 ### Warding {#warding}
 
 ::: paragraph statline
-**Price **+1 bonus
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
-**Aura **strong abjuration
+**Aura** strong abjuration
 :::
 
 ::: paragraph statline
-**CL **12th
+**CL** 12th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3248,11 +3028,7 @@ these attacks.
 #### Construction Requirements {#construction-requirements-58}
 
 ::: paragraph statline
-**descriptor **Cost +1 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -3262,19 +3038,19 @@ Craft Magic Arms and Armor, _[atonement](ref/spell/atonement)_
 ### Wild {#wild}
 
 ::: paragraph statline
-**Price **+3 bonus
+**Price** +3 bonus
 :::
 
 ::: paragraph statline
-**Aura **moderate transmutation
+**Aura** moderate transmutation
 :::
 
 ::: paragraph statline
-**CL **9th
+**CL** 9th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3287,11 +3063,7 @@ covered in leaf patterns. While the wearer is in a wild shape, the armor cannot 
 #### Construction Requirements {#construction-requirements-59}
 
 ::: paragraph statline
-**descriptor **Cost +3 bonus
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +3 bonus
 :::
 
 ::: paragraph statline
@@ -3301,19 +3073,19 @@ Craft Magic Arms and Armor, _[baleful polymorph](ref/spell/baleful-polymorph)_
 ### Wyrmsbreath {#wyrmsbreath}
 
 ::: paragraph statline
-**Price **5,000 gp
+**Price** 5,000 gp
 :::
 
 ::: paragraph statline
-**Aura **faint evocation
+**Aura** faint evocation
 :::
 
 ::: paragraph statline
-**CL **5th
+**CL** 5th
 :::
 
 ::: paragraph statline
-**Weight **—
+**Weight** —
 :::
 
 ::: paragraph statline
@@ -3330,11 +3102,7 @@ than one wyrmsbreath ability.
 #### Construction Requirements {#construction-requirements-60}
 
 ::: paragraph statline
-**descriptor **Cost +2,500 gp
-:::
-
-::: paragraph statline
-**descriptor**
+Cost +2,500 gp
 :::
 
 ::: paragraph statline

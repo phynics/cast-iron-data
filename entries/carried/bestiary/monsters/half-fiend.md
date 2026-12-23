@@ -74,7 +74,7 @@ Half-fiends are creatures heavily tainted with demonic, infernal, or other evil 
 ### Half-Fiend {#half-fiend}
 
 ::: statblock
-Abbrev: CR varies
+CR: varies
 :::
 
 “Half-fiend” is an inherited or acquired template that can be added to a living, corporeal creature

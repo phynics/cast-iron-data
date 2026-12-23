@@ -15,11 +15,7 @@ kind = "none"
 
 The following archetype is available to goblins.
 
-## Winged Marauder {#winged-marauder}
-
-::: statblock
-Abbrev: Alchemist
-:::
+## Winged Marauder (Alchemist) {#winged-marauder}
 
 Goblin alchemists have created a mixture of pheromones that they use to manipulate and entice giant
 vultures or dire bats to do their bidding. These goblins strap harnesses to the chests of these

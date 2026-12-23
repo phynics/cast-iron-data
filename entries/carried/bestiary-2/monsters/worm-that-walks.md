@@ -98,7 +98,7 @@ walks retains all the base creature's statistics and abilities except as noted h
 ### Worm That Walks {#worm-that-walks}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Worm that walks” is a template that can be added to any evil spellcasting creature. A worm that

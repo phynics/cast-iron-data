@@ -22,13 +22,13 @@ Price: 1,000 gp
 ## Ritual {#ritual}
 
 ::: paragraph statline
-**Requirements **Knowledge (nature) 5 ranks, magic stone, plant growth, summon nature's ally I
+**Requirements** Knowledge (nature) 5 ranks, magic stone, plant growth, summon nature's ally I
 :::
 
 ::: paragraph statline
-**Skill **Knowledge (nature) DC 12
+**Skill** Knowledge (nature) DC 12
 :::
 
 ::: paragraph statline
-**Cost **500 gp
+**Cost** 500 gp
 :::

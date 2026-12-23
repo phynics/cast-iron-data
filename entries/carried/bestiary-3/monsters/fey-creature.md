@@ -115,7 +115,7 @@ as at least near-equals, if not full partners.
 ### Fey Creature {#fey-creature}
 
 ::: statblock
-Abbrev: CR +1 or +2
+CR: +1 or +2
 :::
 
 “Fey Creature” is an inherited or acquired template that can be added to any living, corporeal

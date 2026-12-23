@@ -24,7 +24,7 @@ different environments and climates.
 ### Enlightened Troglodytes {#enlightened-troglodytes}
 
 ::: statblock
-Abbrev: CR 2
+CR: 2
 :::
 
 These troglodytes dwell far deeper underground than most of their kind. Less bestial than other
@@ -38,7 +38,7 @@ Animal +6, Stealth +5 (+9 in rocky areas), and Perception +3.
 ### Kaergath {#kaergath}
 
 ::: statblock
-Abbrev: CR 1/2
+CR: 1/2
 :::
 
 Squat, warty, and diminutive, these troglodytes average just under 4 feet tall and weigh 180 pounds.
@@ -55,7 +55,7 @@ claw attacks.
 ### Troglodyte Paragons {#troglodyte-paragons}
 
 ::: statblock
-Abbrev: CR 5
+CR: 5
 :::
 
 Although most of the ancient xulgath race perished with the collapse of its great empire long ago, a

@@ -18,51 +18,43 @@ The following entries show common types of orc raiding parties and warbands.
 ## Squad {#squad}
 
 ::: statblock
-Abbrev: CR 6
+CR: 6
 :::
 
 Led by two orc sergeants, a squad of orcs goes on raids against villages, caravans, or outposts.
 
-### Orc Sergeants {#orc-sergeants}
+### Orc Sergeants (2) {#orc-sergeants}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 2
 :::
 
 ::: paragraph statline
-**CR **CR 2
+**XP** 600 each
 :::
 
 ::: paragraph statline
-**XP **600 each
+**hp** 30 each
+:::
+
+### Orcs (9) {#orcs}
+
+::: paragraph statline
+**CR** 1/3
 :::
 
 ::: paragraph statline
-**hp **30 each
-:::
-
-### Orcs {#orcs}
-
-::: statblock
-Abbrev: 9
+**XP** 135 each
 :::
 
 ::: paragraph statline
-**CR **CR 1/3
-:::
-
-::: paragraph statline
-**XP **135 each
-:::
-
-::: paragraph statline
-**hp **6 each
+**hp** 6 each
 :::
 
 ## Demolition Crew {#demolition-crew}
 
 ::: statblock
-Abbrev: CR 8
+CR: 8
 :::
 
 Gorthek riders charge foes and smash down structures—delighting in watching their opponents run
@@ -73,28 +65,24 @@ target = "ref/carried/monster-codex/rules/orcs/orc-encounters/demolition-crew/go
 title = "Gorthek Mounts"
 :::
 
-### Gorthek Riders {#gorthek-riders}
+### Gorthek Riders (2) {#gorthek-riders}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 6
 :::
 
 ::: paragraph statline
-**CR **CR 6
+**XP** 2,400 each
 :::
 
 ::: paragraph statline
-**XP **2,400 each
-:::
-
-::: paragraph statline
-**hp **64 each
+**hp** 64 each
 :::
 
 ## Warband {#warband}
 
 ::: statblock
-Abbrev: CR 9
+CR: 9
 :::
 
 An orc warband lives for bloodshed and larceny. Its leaders find it difficult to hold their warriors
@@ -103,77 +91,69 @@ back while waiting for an opportune time to charge into the battle.
 ### Orc Lieutenant {#orc-lieutenant}
 
 ::: paragraph statline
-**CR **CR 4
+**CR** 4
 :::
 
 ::: paragraph statline
-**XP **1,200
+**XP** 1,200
 :::
 
 ::: paragraph statline
-**hp **42
+**hp** 42
 :::
 
-### Orc Sergeants {#orc-sergeants-2}
+### Orc Sergeants (2) {#orc-sergeants-2}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 2
 :::
 
 ::: paragraph statline
-**CR **CR 2
+**XP** 600 each
 :::
 
 ::: paragraph statline
-**XP **600 each
-:::
-
-::: paragraph statline
-**hp **30 each
+**hp** 30 each
 :::
 
 ### Orc Mystic {#orc-mystic}
 
 ::: paragraph statline
-**CR **CR 2
+**CR** 2
 :::
 
 ::: paragraph statline
-**XP **600
+**XP** 600
 :::
 
 ::: paragraph statline
-**hp **20
+**hp** 20
 :::
 
 ### Orc War Drummer {#orc-war-drummer}
 
 ::: paragraph statline
-**CR **CR 3
+**CR** 3
 :::
 
 ::: paragraph statline
-**XP **800
+**XP** 800
 :::
 
 ::: paragraph statline
-**hp **25
+**hp** 25
 :::
 
-### Orcs {#orcs-2}
+### Orcs (20) {#orcs-2}
 
-::: statblock
-Abbrev: 20
+::: paragraph statline
+**CR** 1/3
 :::
 
 ::: paragraph statline
-**CR **CR 1/3
+**XP** 135 each
 :::
 
 ::: paragraph statline
-**XP **135 each
-:::
-
-::: paragraph statline
-**hp **6 each
+**hp** 6 each
 :::
