@@ -81,8 +81,8 @@ Base attack bonus: +2
 Combat maneuver bonus: -2
 Combat maneuver defense: 5 (9 vs. trip)
 Feats: Iron Will
-Skills: Stealth +10 (+14 in grass or brush), Survival +2
-Racial Modifiers: -4 Acrobatics when jumping, +4 Stealth in grass or brush
+Skills: Acrobatics -2 (-6 when jumping), Stealth +10 (+14 in grass or brush), Survival +2
+Racial Modifiers: +4 Stealth in grass or brush
 Languages: empath 30 ft.
 :::
 

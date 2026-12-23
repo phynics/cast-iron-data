@@ -82,7 +82,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -3
 Combat maneuver defense: 8
 Feats: Weapon Finesse
-Skills: Fly -1, Stealth +5 (+9 in forests and jungles), Survival +1 (+5 in forests and jungles)
+Skills: Climb +6, Fly -1, Stealth +5 (+9 in forests and jungles), Survival +1 (+5 in forests and jungles)
 Racial Modifiers: +4 Stealth and Survival in forests and jungles
 Languages: Druidic, Sylvan; _plantspeech_ (trees)
 Special qualities: [change shape](ref/umr/change-shape) (Small tree; [tree shape](ref/spell/tree-shape)), verdant burst
