@@ -98,7 +98,7 @@ Special qualities: death throes, vorpal strike, whip mastery
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or warband (1 balor and 2-5 [glabrezus](ref/monster/demon-glabrezu))
-Treasure: Standard (+1 unholy longsword, +1 flaming -whip); other treasure
+Treasure: Standard (+1 unholy longsword, +1 flaming whip, other treasure)
 :::
 
 ### Special Abilities

@@ -94,8 +94,8 @@ Combat maneuver defense: 18
 Feats: Combat Casting, Extra Channel, Improved Channel
 Skills: Spellcraft +8
 Languages: Gnoll
-Combat gear: potion of cure light wounds Dcure light wounds/50 charges, 2 alchemist's fire
-Other gear: mwk scale mail, 2 javelins, mwk falchion, Iamu1, 33 gp
+Combat gear: potion of cure light wounds, wand of cure light wounds (50 charges), alchemist's fire (2)
+Other gear: mwk scale mail, javelins (2), mwk falchion, amulet of natural armor +1, 33 gp
 :::
 
 ### Ecology

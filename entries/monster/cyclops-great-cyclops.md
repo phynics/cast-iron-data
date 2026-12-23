@@ -90,7 +90,7 @@ Special qualities: flash of brutality
 ::: statblock
 Environment: any temperate or tropical
 Organization: solitary, colony (2-5), or tribe (6-14)
-Treasure: Standard (mwk greatclub, Ah); other treasure
+Treasure: Standard (masterwork greatclub, hide armor, other treasure)
 :::
 
 ### Special Abilities

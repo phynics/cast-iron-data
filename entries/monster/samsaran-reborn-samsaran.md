@@ -92,7 +92,7 @@ Special qualities: implements, psychic learning
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or clan (3-12)
-Treasure: NPC gear (studded leather armor, -nine-ring broadsword); ring, rod, other treasure
+Treasure: NPC gear (studded leather, nine-ring broadsword, ring, rod, other treasure)
 :::
 
 ### Special Abilities

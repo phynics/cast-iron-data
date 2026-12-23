@@ -96,7 +96,7 @@ Languages: Common, Giant
 ::: statblock
 Environment: temperate or tropical hills
 Organization: solitary, gang (2-4), or tribe (5-12)
-Treasure: Standard (2 +1 lss plus other treasure)
+Treasure: Standard (2 +1 longswords plus other treasure)
 :::
 
 ### Special Abilities

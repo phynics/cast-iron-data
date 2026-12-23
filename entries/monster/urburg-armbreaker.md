@@ -92,7 +92,7 @@ Skills: Climb +17, Intimidate +11 (+14 against non-tribal humanoids), Perception
 Languages: Giant
 Special qualities: terrifying visage
 Combat gear: 2 potion of cure serious wounds
-Other gear: +3 M-dragonhide breastplate, +2 greatclub, Iamu1, Ibogs2, Iclk1, I-salve of slipperiness
+Other gear: +3 dragonhide breastplate, +2 greatclub, amulet of natural armor +1, belt of giant strength +2, cloak of resistance +1, salve of slipperiness
 :::
 
 ### Description

@@ -57,7 +57,7 @@ dragon's base attack bonus and base save bonuses. Dragons have skill ranks equal
 Intelligence modifier per Hit Die. A dragon's increases to ability scores for gaining Hit Dice are
 included in the total ability score increases (see the Dragon Ability Scores table below).
 
-|Age Category|Str|Dex|Con|Int|Wis|Chr|
+|Age Category|Str|Dex|Con|Int|Wis|Cha|
 | --- | --- | --- | --- | --- | --- | --- |
 |1 Wyrmling|Base|Base|Base|Base|Base|Base|
 |2 Very young|Base + 4|Base - 2|Base + 2|Base + 2|Base + 2|Base + 2|

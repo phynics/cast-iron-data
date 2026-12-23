@@ -84,7 +84,7 @@ Skills: Intimidate +16
 Languages: Gnoll
 Special qualities: armor training 1
 Combat gear: 2 potion of cure light wounds, potion of cure moderate wounds, 3 alchemist's fire, 2 thunderstones
-Other gear: mwk Asplint mail, mwk light steel shield, +1 -scorpion whip, mwk javelin, Iclk1, 15 gp
+Other gear: mwk splint mail, mwk light steel shield, +1scorpion whip, mwk javelin, cloak of resistance +1, 15 gp
 :::
 
 ### Ecology

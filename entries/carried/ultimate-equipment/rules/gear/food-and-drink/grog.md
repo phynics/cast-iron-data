@@ -12,7 +12,7 @@ provenance = [
 [fields]
 kind = "item"
 category = "Food, Drink, and Lodging"
-price = "2 cP"
+price = "2 cp"
 weight = "1/2 lb."
 attributes = [
   { label = "Gear Type", value = "Item" },
@@ -21,7 +21,7 @@ attributes = [
 +++
 
 ::: statblock
-Price: 2 cP
+Price: 2 cp
 Weight: 1/2 lb.
 Gear Type: Item
 Price: 2 cp

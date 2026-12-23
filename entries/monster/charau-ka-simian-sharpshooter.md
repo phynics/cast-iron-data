@@ -81,7 +81,7 @@ Racial Modifiers: +4 Stealth
 Languages: Abyssal, Polyglot
 Special qualities: deeds (deadeye, gunslinger initiative, gunslinger's dodge, pistol-whip, quick clear, utility shot), gunsmith
 Combat gear: oil of jury-rig oil of magic weapon, 2 potion of cure moderate wounds, potion of invisibility, potion of protection from good, 2 [tracer bullets](ref/magic-weapon/tracer-bullet), 10 [entangling shot alchemical cartridges](ref/eq-weapon/alchemical-cartridge-entangling-shot), 10 [salt shot alchemical cartridges](ref/eq-weapon/alchemical-cartridge-salt-shot), 2 tanglefoot bags
-Other gear: mwk chain shirt, mwk club, m20, Iamu1, [powder horn](ref/eq-misc/powder-horn) with 20 doses of black powder
+Other gear: mwk chain shirt, mwk club, musket with 20 bullets, amulet of natural armor +1, [powder horn](ref/eq-misc/powder-horn) with 20 doses of black powder
 :::
 
 ###### B {#footnote-b}

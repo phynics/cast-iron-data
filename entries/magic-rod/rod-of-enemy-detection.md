@@ -42,5 +42,5 @@ each use lasting up to 10 minutes. Activating the rod is a standard action.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [true seeing](ref/spell/true-seeing)
-Cost: 23,500 gp
+Cost: 11,750 gp
 :::

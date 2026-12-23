@@ -91,7 +91,7 @@ Skills: Acrobatics +11, Climb +8
 Languages: Aboleth, Common
 Special qualities: [amphibious](ref/umr/amphibious), familiar (parrot), jack-of-all-trades (use any skill), lore master 1/day, sea legs, world traveler
 Combat gear: 2 potion of cure moderate wounds, 2 potion of endure elements, potion of shield of faith
-Other gear: +2 studded leather armor, mwk quarterstaff, mwk light crossbow with 20 bolts, Iclk2, ring of prot1, I-seer's tea/3 doses
+Other gear: +2 studded leather, mwk quarterstaff, mwk light crossbow with 20 bolts, cloak of resistance +2, ring of protection +1, seer's tea (3 doses)
 :::
 
 ### Ecology

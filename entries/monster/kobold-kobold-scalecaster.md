@@ -89,7 +89,7 @@ Feats: Eschew Materials, Improved Initiative
 Skills: Craft (trapmaking) +2, Stealth +11, Use Magic Device +6
 Languages: Draconic
 Special qualities: bloodline arcana (fire spells deal +1 damage per die), crafty
-Combat gear: scroll of mage armor, scroll of vanish, caltrops, I-silversheen
+Combat gear: scroll of mage armor, scroll of vanish, caltrops, silversheen
 Other gear: light crossbow, 54 gp
 :::
 

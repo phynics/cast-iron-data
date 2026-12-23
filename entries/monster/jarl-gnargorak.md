@@ -99,8 +99,8 @@ Skills: Intimidate +33, Knowledge (geography, nature) +13, Perception +33
 Racial Modifiers: +4 Stealth in snow
 Languages: Common, Giant, Hallit
 Special qualities: additional order, amazing initiative, camouflage, evasion, exceptional wealth, [favored terrain](ref/ability/favored-terrain) (cold +4, mountain +2), hunter's bond (companions), pierce the darkness, quarry, recuperation, swift tracker, track +6, [wild empathy](ref/ability/wild-empathy) +16, [woodland stride](ref/ability/woodland-stride)
-Combat gear: I-boots of speed, 10 +1 BE arrows, 4 potion of cure serious wounds, 10 +1 BANE-demon arrows, 10 +1 BANE-dragon arrows, 10 +1 flaming burst arrows, 20 +1 BANE-human arrows, I-efficient quiver, I-glove of storing, I-greater horn of blasting, scroll of TFstaff of journeys/50 charges
-Other gear: +4 improved shadow MM breastplate, +5 SK cl30+14, Winter's Heart (see below), Iamu5, Ibopp6, Iclk5, I-greater bracers of archery, ring of greater ring of fire resistance, Ihbmp4wc, I-portable hole, ring of prot5, I-stormlord's helm, scp, platinum and sapphire necklace (worth 12,500 gp), platinum [symbol](ref/eq-misc/holy-symbol-platinum) of Thremyr (worth 500 gp), sapphires (10, worth 5,000 gp each)
+Combat gear: boots of speed, +1 brilliant energy arrows (10), potions of cure serious wounds (4), +1 demon bane arrows (10), +1 dragon bane arrows (10), +1 flaming burst arrows (10), +1 human bane arrows (20), efficient quiver, glove of storing, greater horn of blasting, staff of journeys (50 charges)
+Other gear: +4 improved shadow mithral breastplate, +5 seeking composite longbow (+14 Str) with 30 arrows, Winter's Heart (see below), amulet of natural armor +5, belt of physical perfection +6, cloak of resistance +5, greater bracers of archery, greater ring of fire resistance, headband of mental prowess +4 (Wis, Cha), portable hole, ring of protection +5, stormlord's helm, spell component pouch, platinum and sapphire necklace (worth 12,500 gp), platinum [symbol](ref/eq-misc/holy-symbol-platinum) of Thremyr (worth 500 gp), sapphires (10, worth 5,000 gp each)
 :::
 
 ### Special Abilities

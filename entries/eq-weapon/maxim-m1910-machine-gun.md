@@ -18,7 +18,7 @@ weight = "140 lbs."
 
 ## Maxim M1910 Machine Gun
 
-This heavy machine gun uses 7.6254mmR ammunition in 250-round belts. Although a single person can
+This heavy machine gun uses 7.62×54mmR ammunition in 250-round belts. Although a single person can
 fire a Maxim, it typically has a two-person crew: the gunner, and a loader who assists with feeding
 the ammunition belt into the weapon. As a full-round action, the loader can use a special aid
 another action to grant the gunner a +2 bonus on his next attack roll. Because of its size and heavy

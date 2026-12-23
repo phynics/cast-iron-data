@@ -81,7 +81,7 @@ Skills: Intimidate +12, Perception +3
 Languages: Common, Orc
 Special qualities: armor training 2, weapon familiarity
 Combat gear: +1 F W-arrow, 2 potion of cure moderate wounds, potion of heroism
-Other gear: +2 full plate, +1/+1 -orc double axe, mwk csb20+4, 88 gp
+Other gear: +2 full plate, +1/+1 orc double axe, mwk composite shortbow (+4 Str) with 20 arrows, 88 gp
 :::
 
 ### Ecology

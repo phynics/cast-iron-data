@@ -119,7 +119,7 @@ Feats: Combat Reflexes, Critical Focus, Dodge, Improved Critical (bite), Mobilit
 Skills: Acrobatics +35, Bluff +25, Fly +35, Use Magic Device +29
 Languages: Aboleth, Abyssal, Aklo, Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious), aura, [change shape](ref/umr/change-shape) (1 humanoid form; [alter self](ref/spell/alter-self)), [undersized weapons](ref/umr/undersized-weapons)
-Gear: Ifist3, Ibopp4, ring of prot5
+Gear: amulet of mighty fists +3, belt of physical perfection +4, ring of protection +5
 :::
 
 ### Description

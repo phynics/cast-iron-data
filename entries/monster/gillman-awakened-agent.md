@@ -99,8 +99,8 @@ Feats: Alertness, Combat Casting, Eschew Materials, Greater Spell Focus (divinat
 Skills: Bluff +18, Intimidate +16, Knowledge (arcana) +15, Perception +9, Sense Motive +1, Spellcraft +15, Swim +7, Use Magic Device +17
 Languages: Aboleth, Aklo, Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious), bloodline arcana (+50% duration on polymorphs)
-Combat gear: potion of bull's strength, potion of eagle's splendor, potion of invisibility, potion of nondetection, scroll of mind fog, scroll of teleport, Dmage armor/12 charges, Dmagic missile/CL 9th, 22 charges, 3 potion of Xgreenblood oil
-Other gear: MM dagger, Iamu1, Iclk2, Ihbac2, ring of prot1, silver mirror (1,000 gp)
+Combat gear: potion of bull's strength, potion of eagle's splendor, potion of invisibility, potion of nondetection, scroll of mind fog, scroll of teleport, wand of mage armor (12 charges), wand of magic missile (CL 9th, 22 charges), greenblood oil (3 doses)
+Other gear: mithral dagger, amulet of natural armor +1, cloak of resistance +2, headband of alluring charisma +2, ring of protection +1, silver mirror (1,000 gp)
 :::
 
 ### Ecology

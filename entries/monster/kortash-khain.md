@@ -130,8 +130,8 @@ Feats: Accursed Critical, Craft Wondrous Item, Demonic Obedience, Empower Spell,
 Skills: Intimidate +32, Knowledge (arcana, planes, religion) +28, Spellcraft +28, Use Magic Device +24
 Languages: Common
 Special qualities: amazing initiative, aura, bloodline arcana (+1 caster level with necromancy spells), combined spells (5th), exceptional wealth, ghoulish apotheosis (+4 Charisma), mythic spellcasting, recuperation
-Combat gear: I-crown of conquest, rod of extend metamagic rod, I-greater strand of prayer beads, ring of st, scroll of tongues, scroll of TFstaff of necromancy, scroll of OP
-Other gear: +4 MM buckler, Iamu5, Iboid6, Iclk5, I-darkskull/invisibility purge, I-deathwatch eyes, Ihbmp6wc, ring of prot5, eye ointment (worth 250 gp), gold and platinum [holy symbol](ref/eq-misc/holy-symbol) (worth 1,000 gp)
+Combat gear: crown of conquest, extend metamagic rod, greater strand of prayer beads, ring of spell turning, scroll of tongues, staff of necromancy, staff of power
+Other gear: +4 mithral buckler, amulet of natural armor +5, belt of incredible dexterity +6, cloak of resistance +5, darkskull (invisibility purge), deathwatch eyes, headband of mental prowess +6 (Wis, Cha), ring of protection +5, eye ointment (worth 250 gp), gold and platinum [holy symbol](ref/eq-misc/holy-symbol) (worth 1,000 gp)
 :::
 
 ### Special Abilities

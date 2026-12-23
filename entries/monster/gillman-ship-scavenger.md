@@ -89,7 +89,7 @@ Skills: Climb +8
 Languages: Aboleth, Common
 Special qualities: [amphibious](ref/umr/amphibious), [favored terrain](ref/ability/favored-terrain) (water +2), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +6
 Combat gear: potion of barkskin, potion of bull's strength, 2 potion of cure light wounds
-Other gear: +1 wooden, +1 shortspear, mwk short sword, 5 shortspears, block and tackle, crowbar, mwk backpack, 4 sks, [silk rope](ref/eq-misc/silk-rope-50-ft) (100 feet), whetstone
+Other gear: +1 wooden armor, +1 shortspear, mwk short sword, shortspears (5), block and tackle, crowbar, mwk backpack, sacks (4), [silk rope](ref/eq-misc/silk-rope-50-ft) (100 feet), whetstone
 :::
 
 ### Ecology

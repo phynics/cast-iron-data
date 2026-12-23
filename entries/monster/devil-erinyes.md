@@ -96,7 +96,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary or trio
-Treasure: Triple (+1 longsword, +1 flaming cl+5); rope
+Treasure: Triple (+1 longsword, +1 flaming composite longbow \[+5 Str bonus\], rope)
 :::
 
 ### Special Abilities

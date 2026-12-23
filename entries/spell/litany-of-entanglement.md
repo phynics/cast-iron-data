@@ -15,7 +15,7 @@ page = "234"
 kind = "spell"
 school = "conjuration"
 subschools = ["calling"]
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Antipaladin", level = 2 },
   { class = "Inquisitor", level = 3 },
@@ -45,7 +45,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
 Subschool: calling
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 Your litany conjures chains of energy that lash upward from the ground and hamper the target's

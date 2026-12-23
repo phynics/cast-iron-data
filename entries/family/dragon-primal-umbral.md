@@ -16,7 +16,7 @@ kind = "none"
 
 **Family:** [Primal Dragon](ref/family/dragon-primal)
 
-|Age Category|Special Abilities|Caster Level|
+|Age Category|Special Abilities|Caster Level\*|
 | --- | --- | --- |
 |Wyrmling|Umbral scion, immune to cold|-|
 |Very young|Darkness|-|
@@ -31,9 +31,9 @@ kind = "none"
 |Wyrm|DR 20/magic|17th|
 |Great wyrm|Energy drain, shades|19th|
 
-### Special Abilities
+\* An umbral dragon can cast cleric spells as arcane spells.
 
-**Arcane** An umbral dragon can cast cleric spells as arcane spells.
+### Special Abilities
 
 **Breath Weapon (Su)** Although it deals negative energy damage, an umbral dragon's breath weapon
 does not heal undead creatures.

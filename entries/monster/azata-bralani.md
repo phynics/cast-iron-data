@@ -95,7 +95,7 @@ Special qualities: wind form
 ::: statblock
 Environment: any ([Elysium](ref/rule/elysium))
 Organization: solitary, pair, or squad (3-6)
-Treasure: Double (+1 scimitar, +1 cl+5)
+Treasure: Double (+1 scimitar, +1 composite longbow \[+5 Str\])
 :::
 
 ### Special Abilities

@@ -89,8 +89,8 @@ Feats: Hurtful, Intimidating Prowess, Power Attack, Skill Focus (Perception)
 Skills: Intimidate +17, Perception +9
 Languages: Common, Goblin
 Special qualities: fast movement, stalker
-Combat gear: I-elixir of oppression
-Other gear: breastplate, 6 javelins, mwk falchion, Iclk1, 219 gp
+Combat gear: elixir of oppression
+Other gear: breastplate, javelins (6), mwk falchion, cloak of resistance +1, 219 gp
 :::
 
 ### Ecology

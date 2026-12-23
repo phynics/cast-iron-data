@@ -91,8 +91,8 @@ Skills: Acrobatics +15, Bluff +13, Diplomacy +13, Disable Device +11, Disguise +
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [trapfinding](ref/ability/trapfinding) +1
-Combat gear: 3 potion of Xblack adder venom
-Other gear: +1 short sword, mwk dagger, mwk hand10, thieves' tools, 77 gp
+Combat gear: black adder venom (3 doses)
+Other gear: +1 short sword, mwk dagger, mwk hand crossbow with 10 bolts, thieves' tools, 77 gp
 :::
 
 ### Ecology

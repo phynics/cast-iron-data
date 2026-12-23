@@ -95,8 +95,8 @@ Skills: Bluff +16, Escape Artist +11, Knowledge (nature) +9, Perception +20, Per
 Racial Modifiers: +8 Perception, +4 Sleight of Hand
 Languages: Aklo, Common, Elven, Halfling, Shadowtongue, Sylvan
 Special qualities: bloodline arcana, leprechaun magic, nighteye
-Combat gear: Dmemory lapse/30 charges, 5 thunderstones
-Other gear: club, Iamu1, I-bag of tricks (gray)
+Combat gear: wand of memory lapse (30 charges), thunderstones (5)
+Other gear: club, amulet of natural armor +1, gray bag of tricks
 :::
 
 ### Description

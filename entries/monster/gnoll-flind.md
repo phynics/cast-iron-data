@@ -82,7 +82,7 @@ Special qualities: weapon familiarity
 ::: statblock
 Environment: warm plains or deserts
 Organization: solitary, pair, hunting party (1 flind, 1-4 [gnolls](ref/monster/gnoll) and 1-2 [hyenas](ref/monster/hyena)), band (10-100 gnolls \[30% flinds and 50% noncombatant children\], 1 sergeant of 3rd level per 20 adults, 1 leader of 4th-6th level, and 5-8 hyenas), or tribe (20-200 gnolls \[30% flinds and 50% noncombatant children\] plus 1 sergeant of 3rd level per 20 gnolls, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 7-12 hyenas, and 4-7 [hyaenodons](ref/monster/hyena-dire-hyena-hyaenodon))
-Treasure: Standard (studded leather armor, cl20+4, -flindbar); other treasure
+Treasure: Standard (studded leather, composite longbow \[Str +4\] with 20 arrows, flindbar, other treasure)
 :::
 
 ### Special Abilities

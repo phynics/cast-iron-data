@@ -83,7 +83,7 @@ Skills: Acrobatics +2 (+18 when jumping), Climb +6
 Languages: Boggard
 Special qualities: armor training 1, [hold breath](ref/umr/hold-breath), swamp stride
 Combat gear: potion of bull's strength, potion of cure serious wounds
-Other gear: +1 black [dragonhide](ref/eq-material/dragonhide) [scale mail](ref/eq-armor/scale-mail), mwk heavy wooden shield, +1 -terbutje, 2 mwk javelins, 282 gp
+Other gear: +1 black [dragonhide](ref/eq-material/dragonhide) [scale mail](ref/eq-armor/scale-mail), mwk heavy wooden shield, +1 terbutje, mwk javelins (2), 282 gp
 :::
 
 ### Ecology

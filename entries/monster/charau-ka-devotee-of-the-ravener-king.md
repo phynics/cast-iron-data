@@ -103,7 +103,7 @@ Skills: Climb +11, Knowledge (religion) +4, Perception +4, Spellcraft +6, Stealt
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Polyglot
 Combat gear: scroll of cure moderate wounds, 2 scroll of invisibility
-Other gear: +1 Ah, +1 spear, ring of prot1, ivory [holy symbol](ref/eq-misc/wooden-holy-symbol) worth 30 gp, mwk manacles
+Other gear: +1 hide armor, +1 spear, ring of protection +1, ivory [holy symbol](ref/eq-misc/wooden-holy-symbol) worth 30 gp, mwk manacles
 :::
 
 ###### B {#footnote-b}

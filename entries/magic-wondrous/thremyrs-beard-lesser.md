@@ -13,7 +13,7 @@ page = "33"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "32,250 gp (Lesser), 42,250 gp (Greater)"
+price = "35,250 gp (Lesser), 42,250 gp (Greater)"
 weight = "2 lbs."
 slot = "head"
 aura = "strong evocation"
@@ -26,7 +26,7 @@ caster_level = "13th"
 Aura: strong evocation
 CL: 13th
 Slot: head
-Price: 32,250 gp (Lesser), 42,250 gp (Greater)
+Price: 35,250 gp (Lesser), 42,250 gp (Greater)
 Weight: 2 lbs.
 :::
 

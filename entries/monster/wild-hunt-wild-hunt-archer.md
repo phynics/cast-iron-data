@@ -100,7 +100,7 @@ Special qualities: living bow, planar acclimation, wild hunt link
 ::: statblock
 Environment: any land
 Organization: solitary, squad (2-6), ride (1-4 wild hunt archers mounted on [wild hunt horses](ref/monster/wild-hunt-wild-hunt-horse)), or wild hunt
-Treasure: Standard (mwk cl); other treasure
+Treasure: Standard (mwk composite longbow, other treasure)
 :::
 
 ### Special Abilities

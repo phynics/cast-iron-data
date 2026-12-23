@@ -85,7 +85,7 @@ Skills: Climb +18, Intimidate +24, Perception +15
 Languages: Common, Cyclops, Giant
 Special qualities: armor training 2, flash of insight
 Combat gear: 2 potion of cure serious wounds, 2 potion of bull's strength
-Other gear: [mammoth hide](ref/magic-armor/mammoth-hide) (+2 [hide](ref/eq-armor/hide), as rhino hide), +1 heavy crossbow with 10 bolts, +1 defending greatclub, Iamu2, Ibopm2dc, I-boots of striding and springing, 2 [feather tokens](ref/magic-wondrous/feather-token) (tree, whip), ring of prot1
+Other gear: [mammoth hide](ref/magic-armor/mammoth-hide) (+2 hide, as rhino hide), +1 heavy crossbow with 10 bolts, +1 defending greatclub, amulet of natural armor +2, belt of physical might +2 (Dex, Con), boots of springing and striding, [feather tokens](ref/magic-wondrous/feather-token) (tree, whip), ring of protection +1
 :::
 
 ### Description

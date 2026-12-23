@@ -18,7 +18,7 @@ page = "210"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 4 },
   { class = "Bard", level = 3 },
@@ -55,7 +55,7 @@ Saving throw: Will negates (see text)
 Spell resistance: yes; see text
 Targets: one creature/level
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 ### Demanding Message

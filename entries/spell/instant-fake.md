@@ -28,10 +28,10 @@ levels = [
   { class = "Wizard", level = 4 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (a piece of costume jewlery)"
+components = "V, S, M (a piece of costume jewelry)"
 range = "1 object touched"
 effects = [
-  { label = "Target", value = "one object weighting no more than 1 lb./level" },
+  { label = "Target", value = "one object weighing no more than 1 lb./level" },
 ]
 duration = "1 minute/level"
 saving_throw = "Will disbelief (if interacted with)"
@@ -44,12 +44,12 @@ School: illusion
 Level: 3: Bard, Hunter, Inquisitor, Mesmerist, Occultist, Ranger\
 4: Arcanist, Magus, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: V, S, M (a piece of costume jewlery)
+Components: V, S, M (a piece of costume jewelry)
 Range: 1 object touched
 Duration: 1 minute/level
 Saving throw: Will disbelief (if interacted with)
 Spell resistance: no
-Target: one object weighting no more than 1 lb./level
+Target: one object weighing no more than 1 lb./level
 Subschool: figment
 :::
 

@@ -91,7 +91,7 @@ Combat maneuver defense: 27
 Feats: Hurtful, Intimidating Prowess, Pile On, Power Attack
 Skills: Intimidate +23, Perception +14
 Special qualities: fast movement, stalker
-Gear: +1 breastplate, +1 falchion, 2 mwk javelins, I-cloak of fangs, 373 gp
+Gear: +1 breastplate, +1 falchion, mwk javelins (2), cloak of fangs, 373 gp
 :::
 
 ### Ecology

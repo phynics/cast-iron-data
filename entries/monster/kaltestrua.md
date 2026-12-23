@@ -115,7 +115,7 @@ Feats: Combat Expertise, Critical Focus, Eschew Materials, Greater Disarm, Great
 Skills: Acrobatics +32, Bluff +36, Diplomacy +36, Sense Motive +31, Stealth +28
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: bloodline arcana (corporeal undead affected by humanoid-affecting spells)
-Gear: +4 ghost touch unholy heavy flail, 4 +3 ghost touch lfxs, ring of eva
+Gear: +4 ghost touch unholy heavy flail, +3 ghost touch flails (4), ring of evasion
 :::
 
 ### Description

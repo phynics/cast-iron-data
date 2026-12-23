@@ -82,7 +82,7 @@ Languages: Common
 ::: statblock
 Environment: temperate marshes and underground
 Organization: solitary
-Treasure: Double (dagger, mwk lb20); other treasure
+Treasure: Double (dagger, masterwork longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

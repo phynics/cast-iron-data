@@ -86,7 +86,7 @@ Skills: Diplomacy +18, Intimidate +18, Knowledge (history) +17, Ride +9, Stealth
 Languages: Common, Goblin, Infernal
 Special qualities: mount (horse), mounted archer, order of the warrior (honor in all things 3/day, way of the samurai), weapon expertise (katana)
 Combat gear: 8 +1 flaming burst arrows, potion of cure serious wounds
-Other gear: +2 Airon lamellar, +1 heavy steel shield, +1 shock katana, mwk csb10+3, mwk -naginata, Iamu1, Iclk2, ring of prot1, 201 gp
+Other gear: +2 iron lamellar, +1 heavy steel shield, +1 shock katana, mwk composite shortbow (+3 Str) with 10 arrows, mwk naginata, amulet of natural armor +1, cloak of resistance +2, ring of protection +1, 201 gp
 :::
 
 ### Ecology

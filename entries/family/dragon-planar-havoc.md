@@ -26,7 +26,7 @@ as they develop whimsical wonderlands of revelry and relaxation.
 |Young|Lashing tail|1st|
 |Juvenile|Frightful presence, planar infusion|3rd|
 |Young adult|DR 5/lawful, [spell resistance](ref/rule/spell-resistance)|5th|
-|Adult|Delerium breath|7th|
+|Adult|Delirium breath|7th|
 |Mature adult|DR 10/lawful|9th|
 |Old|Deadly tail|11th|
 |Very old|DR 15/lawful|13th|
@@ -39,7 +39,7 @@ as they develop whimsical wonderlands of revelry and relaxation.
 
 **Deadly Tail (Ex)** The dragon's tail slap critical multiplier becomes ×3.
 
-**Delerium Breath (Su)** A creature that fails its save against the dragon's breath weapon becomes
+**Delirium Breath (Su)** A creature that fails its save against the dragon's breath weapon becomes
 [confused](ref/misc/confused) for 1 round.
 
 **Lashing Tail (Ex)** A havoc dragon's tail slap attack has reach equal to its bite attack and gains

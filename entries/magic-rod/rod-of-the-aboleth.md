@@ -46,5 +46,5 @@ takes on a slimy sheen that doesn't affect the wielder's grip. This rod has the 
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [aboleth's lung](ref/spell/aboleths-lung), [acid arrow](ref/spell/acid-arrow), [touch of the sea](ref/spell/touch-of-the-sea)
-Cost: 29,000 gp
+Cost: 14,500 gp
 :::

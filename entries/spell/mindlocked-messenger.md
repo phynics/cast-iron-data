@@ -15,7 +15,7 @@ page = "187"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 3 },
   { class = "Bard", level = 2 },
@@ -52,7 +52,7 @@ Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Target: one willing living creature
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 You speak a short message (up to 10 words per caster level), implanting both it and the identity of

@@ -87,7 +87,7 @@ Special qualities: cat's luck, sprinter, track +1, [wild empathy](ref/ability/wi
 ::: statblock
 Environment: any temperate or warm forest or plains, or urban
 Organization: solitary, pair, pride (3-12 plus 1 leader of 3rd level and 1-4 [cheetahs](ref/monster/cat-cheetah) or [leopards](ref/monster/cat-leopard)), or tribe (13-60 plus 50% noncombatants and 1 subchief of 3rd level per 10 adults, and 1 chief of 6th level plus 6-12 cheetahs or leopards)
-Treasure: NPC gear (studded leather armor, lb20, longsword); other treasure
+Treasure: NPC gear (studded leather armor, longbow with 20 arrows, longsword, other treasure)
 :::
 
 ### Special Abilities

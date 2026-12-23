@@ -97,7 +97,7 @@ Special qualities: versatile performance (act, comedy, dance, oratory, wind inst
 ::: statblock
 Environment: temperate forests
 Organization: solitary, troupe (1 plus 3-9 [advanced](ref/template/advanced) [dire tigers](ref/monster/tiger-dire-tiger-smilodon), [centaurs](ref/monster/centaur), [ichthyocentaurs](ref/monster/ichthyocentaur), [leanan sidhe](ref/monster/leanan-sidhe-mythic), [maenads](ref/monster/maenad), [satyrs](ref/monster/satyr), or NPCs of at least 11th level), or court (1-3 plus 1-3 [muses](ref/monster/muse), 4-12 centaurs or satyrs, and 3-9 leanan sidhe, maenads, or [storm giants](ref/monster/giant-storm-giant))
-Treasure: Standard (cl, 40 MM arrows, MM morningstar); [masterwork panpipes](ref/eq-misc/musical-instrument-masterwork), other treasure
+Treasure: Standard (composite longbow with 40 mithral arrows, mithral morningstar, [mwk pipes](ref/eq-misc/musical-instrument-masterwork), other treasure)
 :::
 
 ### Special Abilities

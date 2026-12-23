@@ -110,8 +110,8 @@ Feats: _Cruel Opportunist_, Dazzling Display, Hurtful, Intimidating Prowess, Pil
 Skills: Intimidate +26, Perception +11, Stealth +15
 Languages: Abyssal, Common, Goblin
 Special qualities: cruelties (dazed, frightened, panicked), feed on fear (6 hp), fiendish boon (weapon +3, 2/day), stalker
-Combat gear: I-elixir of oppression, potion of cure moderate wounds
-Other gear: +2 full plate, +2 falchion, 2 mwk javelins, Iamu1, I-boots of striding and springing, Iclk1, ring of prot1, 973 gp
+Combat gear: elixir of oppression, potion of cure moderate wounds
+Other gear: +2 full plate, +2 falchion, mwk javelins (2), amulet of natural armor +1, boots of striding and springing, cloak of resistance +1, ring of protection +1, 973 gp
 :::
 
 ### Ecology

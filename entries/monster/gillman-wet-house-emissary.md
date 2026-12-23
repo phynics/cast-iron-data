@@ -90,7 +90,7 @@ Skills: Bluff +16, Diplomacy +16, Disable Device +13, Disguise +11, Sense Motive
 Languages: Aboleth, Aklo, Aquan, Common, Draconic
 Special qualities: a quiet word, alchemy (alchemy crafting +7), [amphibious](ref/umr/amphibious), inspiration (6/day), investigator talents ([charmer](ref/talent/charmer), [coax information](ref/talent/coax-information), [empathy](ref/invtalent/empathy), [underworld inspiration](ref/invtalent/underworld-inspiration)), keen recollection, mastermind defense, poison lore, servitor
 Combat gear: 2 potion of cure moderate wounds, potion of invisibility, potion of shield of faith
-Other gear: +1 leather armor, +1 -sword cane, mwk light crossbow, Iclk1, disguise kit, formula book/contains all prepared extracts, plus an additional three 1st-level and two 2nd-level extracts of the GM's choice, mtt
+Other gear: +1 leather armor, +1 sword cane, mwk light crossbow, cloak of resistance +1, disguise kit, formula book (contains all prepared extracts, plus an additional three 1st-level and two 2nd-level extracts of the GM's choice), mwk thieves' tools
 :::
 
 ### Ecology

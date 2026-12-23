@@ -98,8 +98,8 @@ Feats: Alertness, Brew Potion, Combat Casting, Combat Reflexes, Dodge, Improved 
 Skills: Bluff +13, Craft (alchemy) +17, Disable Device +15, Heal +2, Knowledge (arcana) +12, Perception +11, Sense Motive +12, Sleight of Hand +15, Spellcraft +21, Stealth +16, Use Magic Device +11
 Languages: Abyssal, Aklo, Common, Dwarven, Goblin, Undercommon
 Special qualities: alchemy (alchemy crafting +11, identify potions), cruel anatomist, mutagen (+4/-2, +2 natural, 110 minutes), discoveries ([infusion](ref/discovery/infusion), [monstrous graft](ref/discovery/monstrous-graft) \[arm\], monstrous graft \[leg ×2\], [sleeper agent](ref/discovery/sleeper-agent)), madness, [poison use](ref/ability/poison-use), swift alchemy, swift poisoning, torturer's eye, torturous transformation
-Combat gear: 3 potion of cure moderate wounds, 2 potion of haste, 4 potion of Xblue whinnis, 10 potion of Xmsv
-Other gear: +2 chain shirt, -aklys, mwk repeating light crossbow with 20 bolts, Iamu1, I-goggles of minute seeing, Ihbvi2, ring of prot1, 3 at, formula book/contains all prepared extracts, plus an additional four 1st-level, four 2nd-level, three 3rd-level, and two 4th-level extracts of the GM's choice, hk, surgeon's tools, veterinarian's kit, granite and diamond dust (750 gp), powdered platinum (300 gp)
+Combat gear: potions of cure moderate wounds (3), potions of haste (2), blue whinnis (4 doses), medium spider venom (10 doses)
+Other gear: +2 chain shirt, aklys, mwk repeating light crossbow with 20 bolts, amulet of natural armor +1, goggles of minute seeing, headband of vast intelligence +2, ring of protection +1, antitoxin (3), formula book (contains all prepared extracts, plus an additional four 1st-level, four 2nd-level, three 3rd-level, and two 4th-level extracts of the GM's choice), healer's kit, surgeon's tools, veterinarian's kit, granite and diamond dust (750 gp), powdered platinum (300 gp)
 :::
 
 ### Ecology

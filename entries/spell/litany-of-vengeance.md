@@ -14,7 +14,7 @@ page = "235"
 [fields]
 kind = "spell"
 school = "transmutation"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Antipaladin", level = 4 },
   { class = "Inquisitor", level = 5 },
@@ -43,7 +43,7 @@ Duration: 1 round
 Saving throw: none
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 This litany causes your enemy to feel the pain of blows more sharply. Anyone who hits the target

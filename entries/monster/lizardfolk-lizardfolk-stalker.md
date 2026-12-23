@@ -84,7 +84,7 @@ Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: [hold breath](ref/umr/hold-breath), track +1, [wild empathy](ref/ability/wild-empathy) +1
 Combat gear: potion of barkskin, 2 potion of cure moderate wounds, 2 [antitoxins](ref/eq-misc/antitoxin), smokestick, tanglefoot bag
-Other gear: mwk leather armor, mwk lb20, fishing net, 29 gp
+Other gear: mwk leather armor, mwk longbow with 20 arrows, fishing net, 29 gp
 :::
 
 ### Ecology

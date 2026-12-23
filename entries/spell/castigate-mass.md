@@ -18,7 +18,7 @@ page = "210"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["emotion", "fear", "language-dependant", "mind-affecting"]
+descriptors = ["emotion", "fear", "language-dependent", "mind-affecting"]
 levels = [
   { class = "Inquisitor", level = 5 },
   { class = "Mesmerist", level = 5 },
@@ -46,7 +46,7 @@ Duration: 1 round/level or 1 round; see text
 Saving throw: Will partial
 Spell resistance: yes
 Subschool: compulsion
-Descriptors: emotion, fear, language-dependant, mind-affecting
+Descriptors: emotion, fear, language-dependent, mind-affecting
 :::
 
 ### Mass Castigate

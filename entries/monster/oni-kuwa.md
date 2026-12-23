@@ -92,7 +92,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any human; [alter self]
 ::: statblock
 Environment: any
 Organization: solitary or gang (1 plus 3-10 humans of 1st-3rd level)
-Treasure: Standard (mwk half-plate, mwk greatclub, mwk cl20+4); other treasure
+Treasure: Standard (masterwork half-plate, masterwork greatclub, masterwork composite longbow \[+4 Str\] with 20 arrows, other treasure)
 :::
 
 ### Description

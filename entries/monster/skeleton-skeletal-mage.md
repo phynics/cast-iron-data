@@ -104,7 +104,7 @@ Bonus feat.
 ::: statblock
 Environment: any
 Organization: solitary or pair
-Treasure: NPC gear (mwk dagger, Iclk1); [spell component pouch](ref/eq-misc/spell-component-pouch), [spellbook](ref/eq-misc/spellbook), skull, 348 gp
+Treasure: NPC gear (masterwork dagger, cloak of resistance +1, skull, [spell component pouch](ref/eq-misc/spell-component-pouch), [spellbook](ref/eq-misc/spellbook), 348 gp)
 :::
 
 ### Description

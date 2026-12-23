@@ -79,8 +79,8 @@ Feats: Spell Focus (enchantment), Toughness
 Skills: Bluff +9, Intimidate +9, Knowledge (arcana) +10, Perception +6, Perform (percussion) +11, Sense Motive +6, Spellcraft +8
 Languages: Common, Goblin, Orc
 Special qualities: bardic knowledge +2, versatile performance (percussion), weapon familiarity
-Combat gear: scroll of cat's grace, scroll of glitterdust, Dcure light wounds/20 charges
-Other gear: mwk chain shirt, 6 javelins, mwk scimitar, Iclk1, masterwork drums, 129 gp
+Combat gear: scroll of cat's grace, scroll of glitterdust, wand of cure light wounds (20 charges)
+Other gear: mwk chain shirt, javelins (6), mwk scimitar, cloak of resistance +1, masterwork drums, 129 gp
 :::
 
 ### Ecology

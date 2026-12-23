@@ -14,7 +14,7 @@ page = "235"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["good", "language-dependant"]
+descriptors = ["good", "language-dependent"]
 levels = [
   { class = "Inquisitor", level = 3 },
   { class = "Paladin", level = 2 },
@@ -42,7 +42,7 @@ Duration: 1 round
 Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
-Descriptors: good, language-dependant
+Descriptors: good, language-dependent
 :::
 
 Calling down a litany of anathema, you make an evil more susceptible to the attacks of good

@@ -83,8 +83,8 @@ Feats: Improved Initiative, Night Stalker, Power Attack, Skill Focus (Stealth)
 Skills: Acrobatics +11, Climb +17, Disable Device +2, Perception +10, Stealth +10 (+14 in dim light or darkness)
 Languages: Giant
 Special qualities: rogue talents ([fast stealth](ref/talent/fast-stealth)), [trapfinding](ref/ability/trapfinding) +1
-Combat gear: potion of cure moderate wounds, I-elixir of hiding, I-wasp nest of swarming
-Other gear: +1 studded leather armor, 3 javelins, mwk greatclub, I-feather token (tree), 16 gp
+Combat gear: potion of cure moderate wounds, potion of elixir of hiding, wasp nest of swarming
+Other gear: +1 studded leather, javelins (3), mwk greatclub, feather token (tree), 16 gp
 :::
 
 ### Ecology

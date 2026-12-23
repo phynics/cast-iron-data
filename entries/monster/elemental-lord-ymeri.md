@@ -101,7 +101,7 @@ Faith: Ymeri
 ::: statblock
 Environment: any ([Plane of Fire](ref/rule/plane-of-fire))
 Organization: solitary (unique)
-Treasure: Triple (4 L +4 BANE-earth-outsider flaming burst longswords); other treasure
+Treasure: Triple (4 Large +4 earth-outsider-bane flaming burst longswords, other treasure)
 :::
 
 ### Special Abilities

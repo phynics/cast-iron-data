@@ -87,7 +87,7 @@ Special qualities: pattern reading
 ::: statblock
 Environment: any (First World)
 Organization: solitary, pair, or convocation (3-6)
-Treasure: Standard (lb20, rapier); other treasure
+Treasure: Standard (longbow with 20 arrows, rapier, other treasure)
 :::
 
 ### Special Abilities

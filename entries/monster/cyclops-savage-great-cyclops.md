@@ -97,7 +97,7 @@ Special qualities: fast movement, flash of brutality
 ::: statblock
 Environment: any temperate or tropical
 Organization: solitary
-Treasure: Standard (mwk greatclub, Ah); other treasure
+Treasure: Standard (masterwork greatclub, hide armor, other treasure)
 :::
 
 ### Special Abilities

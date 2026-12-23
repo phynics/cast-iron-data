@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-99-dance-of-the-damned"
-page = "86"
+page = "87"
 
 [fields]
 kind = "none"
@@ -17,7 +17,7 @@ kind = "none"
 
 **Type:** Ingested or injury
 
-**Addiction:** special (special (see below))
+**Addiction:** special (see below)
 
 **Fortitude DC:** 15
 

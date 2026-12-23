@@ -111,7 +111,7 @@ Skills: Intimidate +6, Spellcraft +12, Stealth +9
 Languages: Common, Goblin
 Special qualities: bloodline arcana (change energy damage spells to fire), stalker
 Combat gear: potion of cure moderate wounds
-Other gear: +1 quarterstaff, mwk dagger, mwk sb20, Iamu2, Iclk1, Ihbac2, 117 gp
+Other gear: +1 quarterstaff, mwk dagger, mwk shortbow with 20 arrows, amulet of natural armor +2, cloak of resistance +1, headband of alluring charisma +2, 117 gp
 :::
 
 ### Ecology

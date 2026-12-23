@@ -113,7 +113,7 @@ Skills: Diplomacy +7, Intimidate +10, Knowledge (dungeoneering) +2, Perception +
 Languages: Draconic, Druidic
 Special qualities: fast movement, lightfoot, nature bond (Fire domain), nature sense, tunnelrunner, [wild empathy](ref/ability/wild-empathy) +7 (influence oozes, not magical beasts)
 Combat gear: 2 potion of cure moderate wounds, scroll of meld into stone
-Other gear: mwk chain shirt, +1 greataxe, 5 javelins, Iboid2, bag of gemstones
+Other gear: mwk chain shirt, +1 greataxe, javelins (5), belt of incredible dexterity +2, bag of gemstones
 :::
 
 ### Ecology

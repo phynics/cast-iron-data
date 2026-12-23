@@ -111,8 +111,8 @@ Combat maneuver defense: 17
 Feats: Combat Casting, Improved Channel, Weapon Focus (spiked gauntlet)
 Skills: Heal +7, Knowledge (planes) +4, Sense Motive +7, Spellcraft +5, Stealth +1 (+5 in rocky areas)
 Languages: Draconic
-Combat gear: 2 potion of cure moderate wounds, scroll of spiritual weapon, Dcure light wounds/20 charges, thunderstone
-Other gear: mwk Ah, 6 javelins, mwk MO -spiked gauntlet, wooden holy symbol, 96 gp
+Combat gear: potions of cure moderate wounds (2), scroll of spiritual weapon, wand of cure light wounds (20 charges), thunderstone
+Other gear: mwk hide armor, javelins (6), mwk obsidian spiked gauntlet, wooden holy symbol, 96 gp
 :::
 
 ### Ecology

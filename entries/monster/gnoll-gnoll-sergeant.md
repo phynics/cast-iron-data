@@ -79,7 +79,7 @@ Skills: Climb +11, Knowledge (nature) +4, Perception +9
 Languages: Gnoll
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), track +1, [wild empathy](ref/ability/wild-empathy) +1
 Combat gear: potion of cure moderate wounds, tanglefoot bag
-Other gear: mwk chain shirt, mwk cl20+4, spear, Iclk1
+Other gear: mwk chain shirt, mwk composite longbow (+4 Str) with 20 arrows, spear, cloak of resistance +1
 :::
 
 ### Ecology

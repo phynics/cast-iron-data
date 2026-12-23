@@ -101,7 +101,7 @@ Special qualities: planar empowerment
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or gang (3-7)
-Treasure: Standard (MA full plate, MA warhammer); other treasure
+Treasure: Standard (adamantine full plate, adamantine warhammer, other treasure)
 :::
 
 ### Special Abilities

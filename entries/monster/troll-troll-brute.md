@@ -89,7 +89,7 @@ Skills: Intimidate +13, Perception +11
 Languages: Giant
 Special qualities: fast movement
 Combat gear: potion of bull's strength
-Other gear: chain shirt, Iamu1, Iclk1, ring of prot1, barbed troll claws, 130 gp
+Other gear: chain shirt, amulet of natural armor +1, cloak of resistance +1, ring of protection +1, barbed troll claws, 130 gp
 :::
 
 ### Ecology

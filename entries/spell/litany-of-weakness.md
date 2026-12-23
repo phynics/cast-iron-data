@@ -14,7 +14,7 @@ page = "236"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Antipaladin", level = 1 },
   { class = "Inquisitor", level = 1 },
@@ -41,7 +41,7 @@ Duration: 1 round
 Saving throw: none
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 Your litany proclaims your target weak, sapping its strength. The target is fatigued for 1 round.

@@ -21,7 +21,7 @@ page = "14"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 3 },
   { class = "Bard", level = 2 },
@@ -58,7 +58,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one living creature
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 You influence the actions of the target creature by suggesting a course of activity (limited to a

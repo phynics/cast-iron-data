@@ -96,7 +96,7 @@ Racial Modifiers: +8 Acrobatics, +8 Perception, +10 Stealth
 Languages: Common, Vishkanya
 Special qualities: armor training 2, [poison use](ref/ability/poison-use), toxic (4/day)
 Combat gear: oil of keen edge, potion of bull's strength, potion of fly, potion of haste, potion of inflict moderate wounds, potion of invisibility
-Other gear: Ao-yoroi, mwk katana, 20 shuriken, I-brooch of shielding/50 points, I-scabbard of vigor, 46 gp
+Other gear: o-yoroi, mwk katana, shuriken (20), brooch of shielding (50 points), scabbard of vigor, 46 gp
 :::
 
 ###### B {#footnote-b}

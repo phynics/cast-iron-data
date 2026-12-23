@@ -15,7 +15,7 @@ page = "234"
 kind = "spell"
 school = "enchantment"
 subschools = ["charm"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Antipaladin", level = 2 },
   { class = "Inquisitor", level = 3 },
@@ -45,7 +45,7 @@ Saving throw: none
 Spell resistance: yes
 Target: one creature
 Subschool: charm
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 Your litany is a fascinating diatribe of grace, causing your target to do nothing but listen. The

@@ -84,7 +84,7 @@ Skills: Climb +10, Perception +10
 ::: statblock
 Environment: warm mountains
 Organization: solitary, cavalry (2-4 plus 2-4 [fire giants](ref/monster/giant-fire-fire-giant)), or stampede (5-8 plus 3-8 fire giants)
-Treasure: Standard (H MA scale mail barding); other treasure
+Treasure: Standard (Huge adamantine scale mail barding, other treasure)
 :::
 
 ### Special Abilities

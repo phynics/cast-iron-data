@@ -20,7 +20,7 @@ kind = "none"
 Type: poison
 Contracted: injury
 Save: Fortitude DC 29
-Frequency: 1/minute for 6 minute
+Frequency: 1/minute for 6 minutes
 Effect: confused for 1 minute
 Cure: 2 consecutive saves
 :::

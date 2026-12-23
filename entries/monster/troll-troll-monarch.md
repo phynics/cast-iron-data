@@ -90,7 +90,7 @@ Skills: Intimidate +18, Perception +9
 Languages: Giant
 Special qualities: armor training 2
 Combat gear: potion of bear's endurance, potion of cure serious wounds, potion of haste, potion of invisibility
-Other gear: +1 full plate, I-bag of holding/type I, Ibogs2, I-cloak of the troll king, MWgr, Ihbac2, ring of minor ring of energy resistance/fire, ring of prot1, 750 gp
+Other gear: +1 full plate, bag of holding (type I), belt of giant strength +2, cloak of the troll king, gauntlets of rending, headband of alluring charisma +2, ring of minor energy resistance (fire), ring of protection +1, 750 gp
 :::
 
 ### Ecology

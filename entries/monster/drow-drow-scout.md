@@ -89,8 +89,8 @@ Feats: Weapon Focus (shortbow)
 Skills: Acrobatics +8, Climb +6
 Languages: Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), [trapfinding](ref/ability/trapfinding) +1
-Combat gear: potion of cure light wounds, 2 potion of Xdrow, tanglefoot bag
-Other gear: mwk studded leather armor, mwk sb20, short sword, 14 gp
+Combat gear: potion of cure light wounds, drow poison (2), tanglefoot bag
+Other gear: mwk studded leather, mwk shortbow and 20 arrows, short sword, 14 gp
 :::
 
 ### Ecology

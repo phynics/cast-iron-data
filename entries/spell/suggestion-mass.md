@@ -18,7 +18,7 @@ page = "350"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 6 },
   { class = "Bard", level = 5 },
@@ -54,7 +54,7 @@ Duration: 1 hour/level or until completed
 Saving throw: Will negates
 Spell resistance: yes
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 ### Mass Suggestion

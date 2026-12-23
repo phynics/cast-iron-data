@@ -14,7 +14,7 @@ page = "346"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Cleric", level = 3 },
   { class = "Inquisitor", level = 3 },
@@ -49,7 +49,7 @@ Duration: 1 minute/level
 Saving throw: Will negates; see text
 Spell resistance: no
 Target: one dead creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You grant the semblance of life to a corpse, allowing it to answer questions. You may ask one

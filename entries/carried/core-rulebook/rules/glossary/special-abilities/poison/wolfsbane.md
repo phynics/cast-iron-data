@@ -20,7 +20,7 @@ kind = "none"
 Type: poison
 Contracted: ingested
 Save: Fortitude DC 16
-Onset: 10 minute
+Onset: 10 minutes
 Frequency: 1/minute for 6 minutes
 Effect: 1d3 Con damage
 Cure: 1 save

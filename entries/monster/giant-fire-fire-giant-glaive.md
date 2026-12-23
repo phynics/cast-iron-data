@@ -84,7 +84,7 @@ Feats: Cleave, Great Cleave, Greater Overrun, Improved Initiative, Improved Over
 Skills: Climb +22, Craft (armor) +9
 Languages: Common, Giant
 Combat gear: 3 potion of cure serious wounds, 3 [tangleburn bags](ref/eq-weapon/tangleburn-bag)
-Other gear: +1 MM scale mail, +2 glaive, 82 gp
+Other gear: +1 mithral scale mail, +2 glaive, 82 gp
 :::
 
 ### Ecology

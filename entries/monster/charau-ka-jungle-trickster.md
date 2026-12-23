@@ -88,8 +88,8 @@ Skills: Acrobatics +11, Appraise +5, Climb +14, Intimidate +8, Knowledge (geogra
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Common, Kelish, Polyglot, Vanaran
 Special qualities: bardic knowledge +3, lore master 1/day, versatile performance (oratory, act)
-Combat gear: potion of mirror image, Dalter self/21 charges, 2 potion of Xoil of taggit
-Other gear: +1 studded leather armor, mwk heavy wooden shield, +1 whip, Iamu1, disguise kit
+Combat gear: potion of mirror image, wand of alter self (21 charges), oil of taggit (2 doses)
+Other gear: +1 studded leather, mwk heavy wooden shield, +1 whip, amulet of natural armor +1, disguise kit
 :::
 
 ###### B {#footnote-b}

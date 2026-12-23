@@ -19,12 +19,12 @@ category = "Wondrous Items"
 price = "20,000 gp (normal), 70,000 gp (greater)"
 weight = "1 lb."
 slot = "none"
-aura = "moderate (normal) or string (greater) evocation"
+aura = "moderate (normal) or strong (greater) evocation"
 caster_level = "7th (normal), 16th (greater)"
 +++
 
 ::: statblock
-Aura: moderate (normal) or string (greater) evocation
+Aura: moderate (normal) or strong (greater) evocation
 CL: 7th (normal), 16th (greater)
 Slot: none
 Price: 20,000 gp (normal), 70,000 gp (greater)

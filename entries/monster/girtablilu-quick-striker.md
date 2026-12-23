@@ -91,8 +91,8 @@ Skills: Acrobatics +22 (+30 when jumping), Bluff +9, Climb +20, Knowledge (geogr
 Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Girtablilu, Gnoll, Kelish
 Special qualities: rogue talents ([assault leader](ref/talent/assault-leader), [lasting poison](ref/talent/lasting-poison), [survivalist](ref/talent/survivalist), [swift poison](ref/talent/swift-poison)), scorpion empathy +18, [trapfinding](ref/ability/trapfinding) +4, [undersized weapons](ref/umr/undersized-weapons)
-Combat gear: 2 potion of cure serious wounds, potion of haste, 3 potion of invisibility, 2 alchemist's fire, 3 at, 5 sss, 3 thunderstones
-Other gear: studded leather armor, +1 spear, +1 csb30, Iamu2, Iboid2, 2 [elixirs of hiding](ref/magic-wondrous/elixir-of-hiding), portable alchemist's lab, 10 tts
+Combat gear: potions of cure serious wounds (2), potion of haste, potions of invisibility (3), alchemist's fire (2), antitoxin (3), smokesticks (5), thunderstones (3)
+Other gear: studded leather, +1 spear, +1 composite shortbow with 30 arrows, amulet of natural armor +2, belt of incredible dexterity +2, [elixirs of hiding](ref/magic-wondrous/elixir-of-hiding) (2), portable alchemist's lab, tindertwigs (10)
 :::
 
 ### Ecology

@@ -26,7 +26,7 @@ levels = [
   { class = "Wizard", level = 4 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (a handfull of dandelion seeds)"
+components = "V, S, M (a handful of dandelion seeds)"
 range = "touch"
 effects = [
   { label = "Target", value = "living creature touched" },
@@ -41,7 +41,7 @@ title = "Spell statistics"
 School: transmutation
 Level: 4: Alchemist, Arcanist, Investigator, Psychic, Shaman, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S, M (a handfull of dandelion seeds)
+Components: V, S, M (a handful of dandelion seeds)
 Range: touch
 Duration: 1 minute/level (D)
 Saving throw: Will negates (harmless)

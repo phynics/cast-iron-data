@@ -16,8 +16,9 @@ page = "210"
 
 [fields]
 kind = "spell"
-school = "transmutation"
-descriptors = ["language-dependant"]
+school = "enchantment"
+subschools = ["compulsion"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 7 },
   { class = "Bard", level = 6 },
@@ -42,7 +43,7 @@ spell_resistance = "yes; see text"
 
 ::: statblock
 title = "Spell statistics"
-School: transmutation
+School: enchantment
 Level: 6: Bard, Mesmerist, Occultist, Psychic, Skald\
 7: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
@@ -52,7 +53,8 @@ Targets: one creature/level
 Duration: 10 minutes/level, then 1 hour/level or until completed (D); see text
 Saving throw: Will negates (see text)
 Spell resistance: yes; see text
-Descriptors: language-dependant
+Subschool: compulsion
+Descriptors: language-dependent, mind-affecting
 :::
 
 ### Mass Demanding Message

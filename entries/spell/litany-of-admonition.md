@@ -14,7 +14,7 @@ page = "13"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Antipaladin", level = 3 },
   { class = "Inquisitor", level = 4 },
@@ -43,7 +43,7 @@ Duration: 1 round
 Saving throw: Fortitude negates
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You point out your target's faults and failures, staggering the target for 1 round. While subject to

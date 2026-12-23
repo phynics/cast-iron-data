@@ -90,7 +90,7 @@ Languages: Common, Sylvan
 ::: statblock
 Environment: temperate forests
 Organization: solitary, pair, or band (3-8)
-Treasure: Standard (dagger, sb20); [masterwork panpipes](ref/eq-misc/musical-instrument-masterwork), other treasure
+Treasure: Standard (dagger, shortbow with 20 arrows, [masterwork panpipes](ref/eq-misc/musical-instrument-masterwork), other treasure)
 :::
 
 ### Special Abilities

@@ -99,7 +99,7 @@ Feats: Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Greater 
 Skills: Acrobatics +32 (+36 when jumping), Bluff +37, Craft (weaponsmith) +38, Diplomacy +37, Sense Motive +35, Stealth +28, Use Magic Device +37
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: armor training 1, death throes, vorpal strike, whip mastery
-Gear: +5 MA AS HF breastplate, +3 BANE-good-outsider flaming burst unholy longsword, +4 BANE-good-outsider flaming burst unholy whip, +5 BANE-good-outsider flaming burst unholy cl, 20 MWgslay-good-outsider, 10 MWgslay-human, 30 MC arrows, I-efficient quiver, ring of fom, ring of st
+Gear: +5 adamantine spiked heavy fortification breastplate, +3 good outsider-bane flaming burst unholy longsword, +4 good outsider-bane flaming burst unholy whip, +5 good outsider-bane flaming burst unholy composite longbow (20 greater good outsider slaying arrows, 10 greater human slaying arrows, and 30 cold iron arrows), efficient quiver, ring of freedom of movement, ring of spell turning
 :::
 
 ### Special Abilities

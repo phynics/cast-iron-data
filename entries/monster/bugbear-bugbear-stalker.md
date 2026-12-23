@@ -87,7 +87,7 @@ Skills: Intimidate +11, Perception +11
 Languages: Common, Goblin, Sylvan
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), stalker, track +1, [wild empathy](ref/ability/wild-empathy) +1
 Combat gear: 4 potion of cure light wounds
-Other gear: chain shirt, +1 cl20+3, mwk scimitar, 284 gp
+Other gear: chain shirt, +1 composite longbow (+3 Str) with 20 arrows, mwk scimitar, 284 gp
 :::
 
 ### Ecology

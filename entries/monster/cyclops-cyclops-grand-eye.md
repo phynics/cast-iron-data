@@ -93,8 +93,8 @@ Skills: Diplomacy +10, Heal +7, Knowledge (arcana) +13, Knowledge (history) +21,
 Racial Modifiers: +8 Perception
 Languages: Aklo, Celestial, Common, Cyclops, Draconic, Dwarven, Giant, Orc, Terran
 Special qualities: flash of insight, oracle's curse ([hunger](ref/oraclecurse/hunger)), revelations (assume fate \[3/day\], brutal trance \[8 rounds\], doomsaying \[3/day\], wisdom of the ancestors \[commune, 1/day\])
-Combat gear: 2 potion of cure moderate wounds, 2 potion of invisibility, potion of protection from chaos, 2 scroll of dispel magic, scroll of locate object, 2 scroll of remove curse, 2 scroll of tongues, Dcure light wounds/15 charges, Dinflict serious wounds/8 charges, Dlesser restoration/9 charges, 2 -holy water
-Other gear: +2 Ah, +1 quarterstaff, heavy crossbow with 20 bolts, Ihbac2, 2 at
+Combat gear: potions of cure moderate wounds (2), potion of invisibility (2), potion of protection from chaos, scrolls of dispel magic (2), scroll of locate object, scrolls of remove curse (2), scrolls of tongues (2), wand of cure light wounds (15 charges), wand of inflict serious wounds (8 charges), wand of lesser restoration (9 charges), holy water (2)
+Other gear: +2 hide armor, +1 quarterstaff, heavy crossbow with 20 bolts, headband of alluring charisma +2, antitoxin (2)
 :::
 
 ### Ecology

@@ -100,7 +100,7 @@ Skills: Intimidate +12, Knowledge (religion) +14, Perception +12, Sense Motive +
 Languages: Aquan, Common, Elven, Infernal; speak with sharks
 Special qualities: agile feet (8/day)
 Combat gear: scroll of cure critical wounds
-Other gear: +1 breastplate, +1 spear, mwk uhc20, Ihbw2, gold unholy symbol/worth 250 gp, 796 gp
+Other gear: +1 breastplate, +1 spear, mwk underwater heavy crossbow with 20 bolts, headband of inspired wisdom +2, gold unholy symbol (worth 250 gp), 796 gp
 :::
 
 ### Ecology

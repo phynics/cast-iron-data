@@ -80,7 +80,7 @@ Skills: Climb +7, Stealth +7
 Languages: Common, Giant, Goblin
 Special qualities: armor training 1
 Combat gear: potion of bull's strength, 2 alchemist's fire, caltrops, smokestick
-Other gear: mwk chain shirt, mwk light wooden shield, lfx, mwk lb20, mwk longsword, 187 gp
+Other gear: mwk chain shirt, mwk light wooden shield, flail, mwk longbow with 20 arrows, mwk longsword, 187 gp
 :::
 
 ### Ecology

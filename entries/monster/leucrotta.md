@@ -98,7 +98,7 @@ be in line of sight and within 60 feet. When the leucrotta calls out, the target
 Will save or fall under the effects of a suggestion to approach the sound of the leucrotta's voice.
 This effect functions identically to a mass suggestion spell with a caster level equal to the
 leucrotta's Hit Dice. A creature that saves cannot be affected again by the same leucrotta's lure
-for 24 hours. The lure is a language-dependant effect, and if the leucrotta uses the victim's name
+for 24 hours. The lure is a language-dependent effect, and if the leucrotta uses the victim's name
 during the lure, the victim takes a -4 penalty on its saving throw. This is a sonic mind-affecting
 charm effect. The save DC is Charisma-based.
 

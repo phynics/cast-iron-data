@@ -81,7 +81,7 @@ Feats: Improved Initiative, Point-Blank Shot
 Skills: Acrobatics +8, Climb +7, Disable Device +2, Escape Artist +8, Knowledge (dungeoneering) +3, Perception +8, Stealth +12 (+16 in rocky areas)
 Languages: Draconic
 Special qualities: rogue talents ([fast stealth](ref/talent/fast-stealth)), [trapfinding](ref/ability/trapfinding) +1
-Combat gear: potion of cure moderate wounds, 2 sss
+Combat gear: potion of cure moderate wounds, smokesticks (2)
 Other gear: 4 javelins, mwk club, [sack](ref/eq-misc/sack) of uncut gems (worth 120 gp in total), 16 gp
 :::
 

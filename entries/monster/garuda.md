@@ -99,7 +99,7 @@ Languages: Common, Garuda
 ::: statblock
 Environment: tropical hills and mountains
 Organization: solitary, pair, or aerie (3-6)
-Treasure: Double (+1 shock cl+3); other treasure
+Treasure: Double (+1 shock composite longbow \[+3 Str\], other treasure)
 :::
 
 ### Special Abilities

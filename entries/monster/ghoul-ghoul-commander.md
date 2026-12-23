@@ -105,7 +105,7 @@ Skills: Bluff +11, Intimidate +16, Perception +15, Ride +12
 Languages: Common, Undercommon
 Special qualities: cruelties (fatigued, staggered), fiendish boon (fiendish dire boar servant), touch of corruption 7/day (3d6)
 Combat gear: scroll of inflict serious wounds
-Other gear: mwk breastplate, mwk csb20, mwk greataxe, Ibogs2, 79 gp
+Other gear: mwk breastplate, mwk composite shortbow with 20 arrows, mwk greataxe, belt of giant strength +2, 79 gp
 :::
 
 ### Ecology

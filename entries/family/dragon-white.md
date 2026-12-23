@@ -21,15 +21,15 @@ kind = "none"
 |Wyrmling|Ice walking, cold subtype|-|
 |Very young|Snow vision|-|
 |Young|Ice shape|-|
-|Juvenile|Fog cloud|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance), gust of wind|3rd|
-|Adult|Cold aura, frightful presence|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Freezing fog|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Blizzard, wall of ice|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|Ice tomb, control weather|17th|
+|Juvenile|Fog cloud|-|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance), gust of wind|-|
+|Adult|Cold aura, frightful presence|1st|
+|Mature adult|DR 10/magic|3rd|
+|Old|Freezing fog|5th|
+|Very old|DR 15/magic|7th|
+|Ancient|Blizzard, wall of ice|9th|
+|Wyrm|DR 20/magic|11th|
+|Great wyrm|Ice tomb, control weather|13th|
 
 **Family:** [True Dragon](ref/family/dragon-true)
 

@@ -91,7 +91,7 @@ Skills: Climb +12, Perception +13
 Languages: Giant
 Special qualities: fast movement
 Combat gear: 4 potion of cure light wounds, potion of cure moderate wounds
-Other gear: chain shirt, +1 greataxe, 3 javelins, Iclk1, ring of prot1, 77 gp
+Other gear: chain shirt, +1 greataxe, javelins (3), cloak of resistance +1, ring of protection +1, 77 gp
 :::
 
 ### Ecology

@@ -103,7 +103,7 @@ Special qualities: interrogate
 ::: statblock
 Environment: any urban ([Axis](ref/rule/utopia))
 Organization: solitary, patrol (2-4), squad (5-8), precinct (9-16), or academy (21-40)
-Treasure: Double (L mwk breastplate, L +1 axiomatic glaive, L +1 M greatclub); other treasure
+Treasure: Double (Large mwk breastplate, Large +1 axiomatic glaive, Large +1 merciful greatclub, other treasure)
 :::
 
 ### Special Abilities

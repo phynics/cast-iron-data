@@ -91,7 +91,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any ([Elysium](ref/rule/elysium))
 Organization: solitary
-Treasure: Triple (+1 MM rapier); other treasure
+Treasure: Triple (+1 mithral rapier, other treasure)
 :::
 
 ### Special Abilities

@@ -105,7 +105,7 @@ Feats: Channel Smite, Improved Iron Will, Iron Will, Weapon Focus (claw)
 Skills: Intimidate +4, Perception +7
 Languages: Giant
 Combat gear: potion of bull's strength, potion of invisibility
-Other gear: Iamu1, ring of prot1, 50 gp
+Other gear: amulet of natural armor +1, ring of protection +1, 50 gp
 :::
 
 ### Ecology

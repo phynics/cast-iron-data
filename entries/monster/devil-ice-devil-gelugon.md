@@ -94,7 +94,7 @@ Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy)
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, team (2-3), council (4-10), or contingent (1-3 ice devils, 2-6 [horned devils](ref/monster/devil-horned-devil-cornugon), and 1-4 [bone devils](ref/monster/devil-bone-devil-osyluth))
-Treasure: Standard (+1 FF spear); other treasure
+Treasure: Standard (+1 frost spear, other treasure)
 :::
 
 ### Special Abilities

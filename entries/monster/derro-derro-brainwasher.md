@@ -99,8 +99,8 @@ Feats: Combat Casting, Dodge, Extra Performance
 Skills: Acrobatics +8 (+4 when jumping), Bluff +12, Disguise +10, Perform (oratory) +13, Stealth +12, Use Magic Device +11
 Languages: Aklo, Common, Undercommon
 Special qualities: bardic knowledge +1, madness, [poison use](ref/ability/poison-use), versatile performance (oratory)
-Combat gear: Dcharm person/15 charges, Dhold person/8 charges, Dmodify memory/12 charges, 5 potion of Xmsv, 5 potion of Xstriped toadstool
-Other gear: mwk chain shirt, -aklys, repeating light crossbow, 20 mwk bolts
+Combat gear: wand of charm person (15 charges), wand of hold person (8 charges), wand of modify memory (12 charges), medium spider venom (5 doses), striped toadstool (5 doses)
+Other gear: mwk chain shirt, aklys, repeating light crossbow with 20 mwk bolts
 :::
 
 ### Ecology

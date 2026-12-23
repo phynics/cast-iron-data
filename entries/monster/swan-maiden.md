@@ -95,7 +95,7 @@ Special qualities: [change shape](ref/umr/change-shape) (trumpeter swan; [beast 
 ::: statblock
 Environment: temperate lakes or swamps
 Organization: solitary, pair, or flock (3-10)
-Treasure: Standard (chain shirt, mwk longsword, lb20); other treasure
+Treasure: Standard (chain shirt, mwk longsword, longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

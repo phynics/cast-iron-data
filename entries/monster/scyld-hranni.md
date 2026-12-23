@@ -114,7 +114,7 @@ Skills: Acrobatics +22 (+26 when jumping), Climb +36
 Languages: Auran, Common, Draconic, Giant
 Special qualities: militant, water breathing
 Combat gear: potion of cure serious wounds, potion of haste, scroll of commune, scroll of invisibility purge
-Other gear: +2 MM MF chainmail, +3 AS bashing heavy wooden shield, +1 SK cl40, +3 shocking burst trident, Ibogs2, I-boots of striding and springing, Ihbw4, I-minor cloak of displacement, [wooden holy symbol](ref/eq-misc/wooden-holy-symbol) of Aegirran
+Other gear: +2 mithral moderate fortification chainmail, +3 spiked bashing heavy wooden shield, +1 seeking composite longbow with 40 arrows, +3 shocking burst trident, belt of giant strength +2, boots of striding and springing, headband of inspired wisdom +4, minor cloak of displacement, [wooden holy symbol](ref/eq-misc/wooden-holy-symbol) of Aegirran
 :::
 
 ### Description

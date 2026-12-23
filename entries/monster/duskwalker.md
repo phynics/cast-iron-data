@@ -90,7 +90,7 @@ Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +0
 ::: statblock
 Environment: any
 Organization: solitary, pair, or team (3-6)
-Treasure: NPC gear (cl20, leather armor, dagger); other treasure
+Treasure: NPC gear (composite longbow with 20 arrows, leather armor, dagger, other treasure)
 :::
 
 ### Special Abilities

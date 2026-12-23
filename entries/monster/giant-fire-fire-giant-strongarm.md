@@ -85,7 +85,7 @@ Skills: Climb +22, Craft (weapons) +9, Intimidate +21, Perception +24
 Languages: Common, Giant
 Special qualities: armor training 1
 Combat gear: 2 potion of cure serious wounds, 3 [fuse grenades](ref/eq-weapon/fuse-grenade)
-Other gear: +1 arrow catching half-plate, +1 arrow catching heavy steel shield, +1 flaming warhammer, ring of prot1, 98 gp
+Other gear: +1 steaming half-plate, +1 arrow catching heavy steel shield, +1 flaming warhammer, ring of protection +1, 98 gp
 :::
 
 ### Ecology

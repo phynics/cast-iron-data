@@ -107,8 +107,8 @@ Feats: Arcane Strike, Awesome Blow, Combat Expertise, Craft Construct, Craft Mag
 Skills: Bluff +42, Diplomacy +42, Sense Motive +38, Spellcraft +45, Use Magic Device +39
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane bond (ring of wizardry IV)
-Combat gear: scroll of OP
-Other gear: Iboa8, Ihbmp6ic/Knowledge \[dungeoneering, local, nature\], ring of ring of wizardry type IV, lesser rod of [quicken](ref/magic-rod/quicken) metamagic
+Combat gear: [staff of power](ref/magic-staff/staff-of-power)
+Other gear: bracers of armor +8, headband of mental prowess +6 (Int, Cha; Knowledge \[dungeoneering, local, nature\]), ring of wizardry IV, lesser rod of [quicken](ref/magic-rod/quicken) metamagic
 :::
 
 ### Description

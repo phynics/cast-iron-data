@@ -16,12 +16,12 @@ category = "Artifacts"
 price = "-"
 weight = "2,000 lbs."
 slot = "none"
-aura = "stong abjuration"
+aura = "strong abjuration"
 caster_level = "18th"
 +++
 
 ::: statblock
-Aura: stong abjuration
+Aura: strong abjuration
 CL: 18th
 Slot: none
 Price: -

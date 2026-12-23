@@ -80,8 +80,8 @@ Feats: Fling, Flyby Attack, Point-Blank Shot, Powerful Wings, Rapid Shot, Skill 
 Skills: Acrobatics +11 (+7 when jumping), Climb +5, Intimidate +6, Knowledge (geography) +5, Perception +12 (+14 in dim light or darkness)
 Languages: Strix
 Special qualities: nocturnal, slayer talents ([combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth), [ranger combat style](ref/slayertalent/ranger-combat-style) \[archery\], [sniper's eye](ref/talent/snipers-eye), [weapon training](ref/talent/weapon-training)), stalker, suspicious, track +5
-Combat gear: 8 +1 BANE-human arrows, potion of barkskin, potion of invisibility
-Other gear: +2 MN breastplate, +1 longspear, mwk cl40+2, Iboid2
+Combat gear: +1 human-bane arrows (8), potion of barkskin, potion of invisibility
+Other gear: +2 bone breastplate, +1 longspear, mwk composite longbow (+2 Str) with 40 arrows, belt of incredible dexterity +2
 :::
 
 ### Ecology

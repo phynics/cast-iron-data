@@ -109,7 +109,7 @@ Feats: Blinding Critical, Combat Reflexes, Craft Magic Arms and Armor, Critical 
 Skills: Acrobatics +28 (+24 when jumping), Bluff +34, Fly +26, Knowledge (arcana) +31, Perception +41, Sense Motive +33, Spellcraft +25, Stealth +24
 Languages: Abyssal, Celestial, Common, Draconic, Varisian; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: oracle's curse ([haunted](ref/oraclecurse/haunted)), revelations (balefire \[2/day\], dread resilience, planar haze \[3/day\], rift weapon \[4/day\], unearthly terrain \[10/day\]), third eye
-Gear: +4 chainmail, +4 unholy longsword, I-crystal ball (telepathy), I-strand of prayer beads
+Gear: +4 chainmail, +4 unholy longsword, crystal ball with telepathy, strand of prayer beads
 :::
 
 ### Special Abilities

@@ -107,8 +107,8 @@ Feats: Brew Potion, Extra Bombs, Throw Anything
 Skills: Craft (alchemy) +7, Disable Device +8, Heal +4, Knowledge (arcana) +7, Perception +6
 Languages: Aklo, Common, Draconic, Dwarven, Undercommon
 Special qualities: alchemy (alchemy crafting +2, identify potions), discovery ([acid bomb](ref/discovery/acid-bomb)), ironskinned, mutagen (+4/-2, +2 natural, 20 minutes), [poison use](ref/ability/poison-use), slow and steady, stability
-Combat gear: 2 potion of cure light wounds, 2 potion of detect secret doors, 2 potion of expeditious retreat, 2 potion of negate aroma, 6 acid, 6 alchemist's fire, 6 sss, 6 tanglefoot bags, 6 thunderstones
-Other gear: leather armor, light crossbow with 10 bolts, light mace, I-dust of tracelessness, 6 Qtts, formula book, 2 gp
+Combat gear: potions of cure light wounds (2), potions of detect secret doors (2), potions of expeditious retreat (2), potions of negate aroma (2), acid (6), alchemist's fire (6), smokesticks (6), tanglefoot bags (6), thunderstones (6)
+Other gear: leather armor, light crossbow with 10 bolts, light mace, dust of tracelessness, tindertwigs (6), formula book, 2 gp
 :::
 
 ### Ecology

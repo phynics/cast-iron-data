@@ -98,8 +98,8 @@ Feats: Combat Casting, Craft Wondrous Item, Elemental Focus (fire), Greater Elem
 Skills: Bluff +7, Intimidate +14, Knowledge (arcana) +14, Perception +16, Swim +9
 Languages: Abyssal, Giant, Goblin, Orc
 Special qualities: witch's familiar (bat)
-Combat gear: I-dust of disappearance
-Other gear: Iboa2, Iclk1, Ihbvi4, 500 gp
+Combat gear: dust of disappearance
+Other gear: bracers of armor +2, cloak of resistance +1, headband of vast intelligence +4, 500 gp
 :::
 
 ### Ecology

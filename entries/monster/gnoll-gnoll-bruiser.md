@@ -82,7 +82,7 @@ Skills: Acrobatics +9, Perception +5
 Languages: Gnoll
 Special qualities: [trapfinding](ref/ability/trapfinding) +1
 Combat gear: 2 potion of cure light wounds, 2 alchemist's fire, 2 tanglefoot bags
-Other gear: greatclub, 5 javelins, I-daredevil boots
+Other gear: greatclub, javelins (5), daredevil boots
 :::
 
 ### Ecology

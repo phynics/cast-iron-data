@@ -103,7 +103,7 @@ Faith: Sifkesh
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary (unique)
-Treasure: Triple (+5 unholy speed -war razor); other treasure
+Treasure: Triple (+5 unholy speed war razor, other treasure)
 :::
 
 ### Special Abilities

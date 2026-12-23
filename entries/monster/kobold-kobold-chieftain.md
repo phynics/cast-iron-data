@@ -82,7 +82,7 @@ Feats: Combat Expertise, Diehard, Endurance, Greater Feint, Improved Feint, Toug
 Skills: Bluff +11, Craft (trapmaking) +3, Sense Motive +6, Sleight of Hand +7, Stealth +17, Use Magic Device +5
 Languages: Common, Dark Folk, Draconic, Dwarven, Undercommon
 Special qualities: armor training 1, crafty, [poison use](ref/ability/poison-use), rogue talents ([finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +1
-Gear: +1 breastplate, +1 heavy wooden shield, +1 rapier, Ibomc2, 1,223 gp
+Gear: +1 breastplate, +1 heavy wooden shield, +1 rapier, belt of mighty constitution +2, 1,223 gp
 :::
 
 ### Ecology

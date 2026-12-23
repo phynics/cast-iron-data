@@ -116,8 +116,8 @@ Feats: Channel Smite, Cleave, Combat Reflexes, Extra Channel, Improved Channel, 
 Skills: Knowledge (religion) +19, Perception +24, Spellcraft +19, Stealth +16 (+24 in swamps), Swim +30
 Racial Modifiers: +8 Stealth in swamps
 Languages: Boggard, Common, Giant
-Combat gear: I-necklace of fireballs/type II, 2 potion of cure serious wounds
-Other gear: +1 trident, Iamu1, Iboa3, Iboid2, Iclk1, Ihbw2, ring of prot2, [wooden unholy symbol](ref/eq-misc/wooden-holy-symbol) of Dagon
+Combat gear: necklace of fireballs (type II), potions of cure serious wounds (2)
+Other gear: +1 trident, amulet of natural armor +1, bracers of armor +3, belt of incredible dexterity +2, cloak of resistance +1, headband of inspired wisdom +2, ring of protection +2, [wooden unholy symbol](ref/eq-misc/wooden-holy-symbol) of Dagon
 :::
 
 ### Description

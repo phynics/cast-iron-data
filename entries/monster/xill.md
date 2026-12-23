@@ -87,7 +87,7 @@ Special qualities: multiweapon mastery, planewalk
 ::: statblock
 Environment: any ([Ethereal Plane](ref/rule/ethereal-plane))
 Organization: solitary, pair, or gang (3-6)
-Treasure: Standard (heavy steel shield, 2 short swords, 2 lbs40); other treasure
+Treasure: Standard (heavy steel shield, 2 short swords, 2 longbows with 40 arrows, other treasure)
 :::
 
 ### Special Abilities

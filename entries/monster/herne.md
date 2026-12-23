@@ -95,7 +95,7 @@ Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), m
 ::: statblock
 Environment: temperate forests
 Organization: solitary, pair, or band (3-6)
-Treasure: Standard (sickle, mwk cl20+4, wooden); other treasure
+Treasure: Standard (sickle, masterwork composite longbow \[Str +4\] with 20 arrows, wooden armor, other treasure)
 :::
 
 ### Special Abilities

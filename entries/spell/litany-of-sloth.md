@@ -15,7 +15,7 @@ page = "235"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Antipaladin", level = 1 },
   { class = "Inquisitor", level = 1 },
@@ -44,7 +44,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 With a litany against the wages of sloth, you slow the target's defenses. The target cannot make

@@ -14,7 +14,7 @@ page = "25"
 [fields]
 kind = "spell"
 school = "transmutation"
-descriptors = ["language-dependant", "poison"]
+descriptors = ["language-dependent", "poison"]
 levels = [
   { class = "Antipaladin", level = 3 },
   { class = "Bard", level = 3 },
@@ -45,7 +45,7 @@ Duration: permanent or until triggered
 Saving throw: yes
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant, poison
+Descriptors: language-dependent, poison
 :::
 
 You guard your words and person with poisonous power. You can impart a short amount of information -

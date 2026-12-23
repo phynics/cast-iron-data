@@ -97,7 +97,7 @@ Skills: Acrobatics +15 (+11 when jumping), Climb +9, Disable Device +12, Escape 
 Languages: Common, Dwarven, Undercommon
 Special qualities: hide in plain sight, ironskinned, rogue talents ([combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth), [finesse rogue](ref/talent/finesse-rogue), [stand up](ref/talent/stand-up)), shadow jump (40 ft./day), slow and steady, stability, summon shadow, [trapfinding](ref/ability/trapfinding) +3
 Combat gear: 2 potion of cure moderate wounds, 2 tanglefoot bags
-Other gear: +1 chain shirt, +1 -light slaver's crossbow, 10 -bolas bolts, +1 short sword, Iamu1, Iclk1, ring of prot1, 2 mwk manacles, mtt, 720 gp
+Other gear: +1 chain shirt, +1 light slaver's crossbow with 10 bolas bolts, +1 short sword, amulet of natural armor +1, cloak of resistance +1, ring of protection +1, mwk manacles (2), mwk thieves' tools, 720 gp
 :::
 
 ### Ecology

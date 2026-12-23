@@ -88,7 +88,7 @@ Skills: Acrobatics +16, Bluff +13, Climb +14, Disable Device +16, Intimidate +17
 Languages: Common, Goblin, Orc
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +4, [fast stealth](ref/talent/fast-stealth), [surprise attack](ref/talent/surprise-attack)), stalker, [trapfinding](ref/ability/trapfinding) +3
 Combat gear: 4 alchemist's fire
-Other gear: mwk chain shirt, +1 short sword, 4 javelins, I-cloak of elvenkind, ring of prot1, 656 gp
+Other gear: mwk chain shirt, +1 short sword, javelins (4), cloak of elvenkind, ring of protection +1, 656 gp
 :::
 
 ### Ecology

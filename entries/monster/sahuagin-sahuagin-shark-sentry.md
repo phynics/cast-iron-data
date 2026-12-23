@@ -98,8 +98,8 @@ Feats: Aquatic Advantage, Combat Reflexes, Endurance, Improved Natural Attack (c
 Skills: Climb +9
 Languages: Aquan, Common; speak with sharks
 Special qualities: [favored terrain](ref/ability/favored-terrain) (water +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +5
-Combat gear: potion of cure moderate wounds, potion of greater magic fang, 2 scroll of barkskin, 4 +1 BANE-elf bolts
-Other gear: +1 studded leather armor, mwk uhc20, Iclk1, bronze-and-agate pendant worth 50 gp, 9 gp
+Combat gear: potion of cure moderate wounds, potion of greater magic fang, scrolls of barkskin (2), +1 elf-bane bolts (4)
+Other gear: +1 studded leather, mwk underwater heavy crossbow with 20 bolts, cloak of resistance +1, bronze-and-agate pendant worth 50 gp, 9 gp
 :::
 
 ### Ecology

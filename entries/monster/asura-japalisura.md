@@ -104,7 +104,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or foreboding (3-5)
-Treasure: Standard (2 +1 csbs+3, 2 mwk handaxes); other treasure
+Treasure: Standard (2 +1 composite shortbows \[+3 Str\], 2 mwk handaxes, other treasure)
 :::
 
 ### Special Abilities

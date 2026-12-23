@@ -88,7 +88,7 @@ Skills: Climb +6, Survival +8
 Languages: Common, Dwarven, Undercommon
 Special qualities: armor training 2, slow and steady, stability
 Combat gear: 2 potion of cure serious wounds, 3 thunderstones
-Other gear: +1 full plate, +2 -dwarven waraxe, mwk heavy crossbow with 10 bolts, Iamu1, Iclk1, ring of prot1, 129 gp
+Other gear: +1 full plate, +2 dwarven waraxe, mwk heavy crossbow with 10 bolts, amulet of natural armor +1, cloak of resistance +1, ring of protection +1, 129 gp
 :::
 
 ### Ecology

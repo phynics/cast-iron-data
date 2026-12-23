@@ -95,7 +95,7 @@ Racial Modifiers: +4 Stealth in snow
 Languages: Common, Giant
 Special qualities: fast movement
 Combat gear: 2 potion of cure serious wounds, potion of displacement, potion of protection from arrows, potion of protection from energy (fire), 5 alchemist's fire
-Other gear: +1 chain shirt, +1 greataxe, Iamu1, Ibogs2, Iclk1, ring of prot1, 380 gp
+Other gear: +1 chain shirt, +1 greataxe, amulet of natural armor +1, belt of giant strength +2, cloak of resistance +1, ring of protection +1, 380 gp
 :::
 
 ### Ecology

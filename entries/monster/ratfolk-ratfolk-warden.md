@@ -87,7 +87,7 @@ Skills: Climb +8, Use Magic Device +1
 Languages: Common
 Special qualities: armor training 1
 Combat gear: potion of cure moderate wounds, acid
-Other gear: +1 breastplate, mwk light steel shield, lfx, short sword, Iclk1, 148 gp
+Other gear: +1 breastplate, mwk light steel shield, light crossbow with 20 mwk bolts, mwk cold iron flail, short sword, cloak of resistance +1, 148 gp
 :::
 
 ### Ecology

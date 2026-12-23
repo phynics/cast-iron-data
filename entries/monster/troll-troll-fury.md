@@ -96,8 +96,8 @@ Feats: Combat Casting, Greater Spell Focus (evocation), Improved Initiative, Iro
 Skills: Intimidate +5, Knowledge (nature) +6, Perception +24
 Languages: Druidic, Giant
 Special qualities: inspire fervor +2, nature bond (Fire domain), nature sense, trackless step, [woodland stride](ref/ability/woodland-stride)
-Combat gear: I-pearl of power/1st, scroll of fog cloud, scroll of protection from energy (fire)
-Other gear: +1 Ah, Iclk1, Ihbw2, 110 gp
+Combat gear: pearl of power (1st), scroll of fog cloud, scroll of protection from energy (fire)
+Other gear: +1 hide armor, cloak of resistance +1, headband of inspired wisdom +2, 110 gp
 :::
 
 ### Ecology

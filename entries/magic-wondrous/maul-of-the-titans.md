@@ -40,5 +40,5 @@ attack rolls.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clenched fist](ref/spell/clenched-fist)
-Cost: 12,305 gp
+Cost: 12,805 gp
 :::

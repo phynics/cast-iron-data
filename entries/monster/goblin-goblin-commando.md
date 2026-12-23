@@ -78,7 +78,7 @@ Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Goblin
 Special qualities: armor training 1
 Combat gear: 2 +1 flaming arrows, potion of cure moderate wounds
-Other gear: chainmail, mwk csb20, mwk horsechopper, 80 gp
+Other gear: chainmail, mwk composite shortbow with 20 arrows, mwk horsechopper, 80 gp
 :::
 
 ### Ecology

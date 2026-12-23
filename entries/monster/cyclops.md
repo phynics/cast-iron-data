@@ -87,7 +87,7 @@ Special qualities: flash of insight
 ::: statblock
 Environment: any temperate or tropical
 Organization: solitary or conclave (2-6) or tribe (7-18)
-Treasure: Standard (Ah, L greataxe, L heavy crossbow); other treasure
+Treasure: Standard (hide armor, Large greataxe, Large heavy crossbow, other treasure)
 :::
 
 ### Special Abilities

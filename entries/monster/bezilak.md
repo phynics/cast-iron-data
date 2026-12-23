@@ -99,7 +99,7 @@ Skills: Bluff +30, Climb +19, Diplomacy +34, Disguise +30, Sense Motive +26, Spe
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +4, [combat trick](ref/talent/combat-trick), [honeyed words](ref/talent/honeyed-words), [surprise attack](ref/talent/surprise-attack)), [trapfinding](ref/ability/trapfinding) +4
 Combat gear: rod of rod of withering
-Other gear: ring of ring of chameleon power, ring of fom
+Other gear: ring of chameleon power, ring of freedom of movement
 :::
 
 ### Description

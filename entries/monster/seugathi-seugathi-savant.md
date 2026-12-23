@@ -97,7 +97,7 @@ Special qualities: item use
 ::: statblock
 Environment: any underground
 Organization: solitary
-Treasure: Double (+1 short sword, Dsearing light/CL 10th, 1d20+10 charges); other treasure
+Treasure: Double (+1 short sword, wand of searing light \[CL 10th, 1d20+10 charges\], other treasure)
 :::
 
 ### Special Abilities

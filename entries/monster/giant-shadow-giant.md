@@ -93,7 +93,7 @@ Special qualities: militant
 ::: statblock
 Environment: any (Plane of Shadow)
 Organization: solitary, gang (2-5), family (6-13 plus 35% noncombatants, 1 cleric or witch shaman of 5th-8th level, and 1 fighter or barbarian chief of 7th-10th level), or company (14-33 plus 1 fighter or barbarian chief of 7th-10th level)
-Treasure: Standard (+1 MG breastplate, mwk -great terbutje); gold jewelry and adornments worth 500 gp, other treasure
+Treasure: Standard (+1 gold breastplate, masterwork great terbutje, gold jewelry and adornments worth 500 gp, other treasure)
 :::
 
 ### Special Abilities

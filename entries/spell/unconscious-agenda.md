@@ -18,7 +18,7 @@ page = "61"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 6 },
   { class = "Bard", level = 6 },
@@ -51,7 +51,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: One humanoid
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 This spell plants a subconscious directive in the target's mind that forces him to act as you

@@ -83,7 +83,7 @@ Skills: Climb +8, Handle Animal +6, Ride +6
 Languages: Aquan, Common; speak with sharks
 Special qualities: fast movement
 Combat gear: potion of cure light wounds
-Other gear: mwk -harpoon, Iclk1, silk rope (50 ft.), 280 gp
+Other gear: mwk harpoon, cloak of resistance +1, silk rope (50 ft.), 280 gp
 :::
 
 ### Ecology

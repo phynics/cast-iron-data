@@ -84,7 +84,7 @@ Languages: Common, Goblin
 ::: statblock
 Environment: temperate hills
 Organization: gang (4-9), warband (10-24), or tribe (25+ plus 50% noncombatants, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 6-12 [leopards](ref/monster/cat-leopard), and 1-4 [ogres](ref/monster/ogre) or 1-2 [trolls](ref/monster/troll))
-Treasure: NPC gear (studded leather armor, light steel shield, longsword, lb20); other treasure
+Treasure: NPC gear (studded leather armor, light steel shield, longsword, longbow with 20 arrows, other treasure)
 :::
 
 ### Description

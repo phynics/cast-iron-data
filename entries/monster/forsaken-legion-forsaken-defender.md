@@ -79,7 +79,7 @@ Languages: Common, Jistka
 ::: statblock
 Environment: any ruins (Cheliax or Rahadoum)
 Organization: solitary, squad (2-10), or company (12-24 [forsaken arbalesters](ref/monster/forsaken-legion-forsaken-arbalester), defenders, and [foot soldiers](ref/monster/forsaken-legion-forsaken-foot-soldier))
-Treasure: Standard (Ah, heavy pick, short sword)
+Treasure: Standard (hide armor, heavy pick, short sword)
 :::
 
 ### Special Abilities

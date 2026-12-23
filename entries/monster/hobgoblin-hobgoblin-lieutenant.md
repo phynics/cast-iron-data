@@ -89,7 +89,7 @@ Skills: Acrobatics +5 (+1 when jumping), Climb +9
 Languages: Common, Goblin
 Special qualities: [favored terrain](ref/ability/favored-terrain) (plains +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 4 oil of magic weapon, potion of cure moderate wounds, 2 alchemist's fire
-Other gear: +1 Ah, lb20, 2 mwk sickles, Iclk1, 57 gp
+Other gear: +1 hide armor, longbow with 20 arrows, mwk sickles (2), cloak of resistance +1, 57 gp
 :::
 
 ### Ecology

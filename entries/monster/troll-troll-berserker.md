@@ -88,7 +88,7 @@ Skills: Intimidate +18, Perception +12
 Languages: Giant
 Special qualities: fast movement
 Combat gear: potion of protection from energy (fire)
-Other gear: +1 chain shirt, MWgr, 50 gp
+Other gear: +1 chain shirt, gauntlets of rending, 50 gp
 :::
 
 ### Ecology

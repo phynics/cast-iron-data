@@ -115,7 +115,7 @@ Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/
 ::: statblock
 Environment: any good-aligned planes
 Organization: solitary
-Treasure: Double (mwk halberd, mwk cl+10); other treasure
+Treasure: Double (mwk halberd, mwk composite longbow \[+10 Str\], other treasure)
 :::
 
 ### Special Abilities

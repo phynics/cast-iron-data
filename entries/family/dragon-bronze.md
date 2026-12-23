@@ -20,16 +20,16 @@ kind = "none"
 | --- | --- | --- |
 |Wyrmling|Immunity to electricity, repulsion breath, water breathing|-|
 |Very young|Speak with animals|-|
-|Young|Change shape|-|
-|Juvenile|Wave mastery, create food and water|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|3rd|
-|Adult|Frightful presence, fog cloud|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Electricity aura, detect thoughts|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Vortex, control water|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|Tidal wave, control weather|17th|
+|Young|Change shape|1st|
+|Juvenile|Wave mastery, create food and water|3rd|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
+|Adult|Frightful presence, fog cloud|7th|
+|Mature adult|DR 10/magic|9th|
+|Old|Electricity aura, detect thoughts|11th|
+|Very old|DR 15/magic|13th|
+|Ancient|Vortex, control water|15th|
+|Wyrm|DR 20/magic|17th|
+|Great wyrm|Tidal wave, control weather|19th|
 
 **Family:** [True Dragon](ref/family/dragon-true)
 

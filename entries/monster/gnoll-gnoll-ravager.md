@@ -101,7 +101,7 @@ Skills: Intimidate +16
 Languages: Gnoll
 Special qualities: cruelties (fatigued, nauseated, staggered), fiendish boon (weapon +2, 2/day), touch of corruption (6/day, 5d6)
 Combat gear: potion of cure moderate wounds
-Other gear: +1 full plate, +1 BANE-human falchion, Ibomc2, Iclk1, 125 gp
+Other gear: +1 full plate, +1 human-bane falchion, belt of mighty constitution +2, cloak of resistance +1, 125 gp
 :::
 
 ### Ecology

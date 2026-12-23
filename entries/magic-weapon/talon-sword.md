@@ -13,7 +13,7 @@ page = "26"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "(19,515 gp)"
+price = "19,515 gp (38,715 gp for talonstrike)"
 weight = "6 lbs."
 slot = "none"
 aura = "moderate abjuration"
@@ -24,7 +24,7 @@ caster_level = "8th"
 Aura: moderate abjuration
 CL: 8th
 Slot: none
-Price: (19,515 gp)
+Price: 19,515 gp (38,715 gp for talonstrike)
 Weight: 6 lbs.
 :::
 
@@ -41,5 +41,5 @@ hit; these modified blades are called [talonstrike swords](ref/magic-weapon/talo
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield) or [shield of faith](ref/spell/shield-of-faith), [shield other](ref/spell/shield-other)
-Price: 10,015 gp
+Cost: 10,015 gp (19,615 gp for talonstrike)
 :::

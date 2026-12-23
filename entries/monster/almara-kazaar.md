@@ -101,8 +101,8 @@ Skills: Bluff +2, Knowledge (religion) +7, Sense Motive +7, Spellcraft +3, Steal
 Racial Modifiers: +4 Stealth
 Languages: Common, Dwarven, Undercommon
 Special qualities: blessings 8/day (Charm: charming presence, dominance aura; Evil: battle companion, unholy strike)
-Combat gear: I-feather token (whip), scroll of air walk, 2 scroll of dispel magic, scroll of heal, Ddeath knell/50 charges
-Other gear: +2 half-plate, +1 warhammer, Iamu1, Ibogs2, Iclk1, [iron unholy symbol](ref/eq-misc/holy-symbol-iron) of Droskar, 11 pp, 23 gp
+Combat gear: feather token (whip), scroll of air walk, scroll of dispel magic (2), scroll of heal, wand of death knell (50 charges)
+Other gear: +2 half-plate, +1 warhammer, amulet of natural armor +1, belt of giant strength +2, cloak of resistance +1, [iron unholy symbol](ref/eq-misc/holy-symbol-iron) of Droskar, 11 pp, 23 gp
 :::
 
 ### Description

@@ -97,8 +97,8 @@ Skills: Bluff +19, Diplomacy +19, Disguise +19, Perform (oratory) +14
 Racial Modifiers: +4 Knowledge (religion) to identify undead creatures and their abilities
 Languages: Common, Dwarven, Elven, Undercommon
 Special qualities: bardic knowledge +4, haunting refrain (+4 to demoralize, -2 penalty on saves against bard's fear effects), secrets of the grave
-Combat gear: 4 +1 thundering arrows, potion of invisibility, scroll of hold person, Dinflict light wounds/50 charges
-Other gear: +1 chain shirt, mwk csb10, Ihbac2, disguise kit, 10 gp
+Combat gear: +1 thundering arrows (4), potion of invisibility, scroll of hold person, wand of inflict light wounds (50 charges)
+Other gear: +1 chain shirt, mwk composite shortbow with 10 arrows, headband of alluring charisma +2, disguise kit, 10 gp
 :::
 
 ### Ecology

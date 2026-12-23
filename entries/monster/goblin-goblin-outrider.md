@@ -85,7 +85,7 @@ Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Goblin
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +0
 Combat gear: potion of bull's strength, 2 potion of cure light wounds, 4 alchemist's fire, 2 tanglefoot bags
-Other gear: studded leather armor, heavy wooden shield, mwk dogslicer, shortbow, 20 mwk arrows, 7 tts, [giant gecko](ref/monster/lizard-giant-gecko) mount, 2 gp
+Other gear: studded leather, heavy wooden shield, mwk dogslicer, shortbow with 20 mwk arrows, tindertwigs (7), [giant gecko](ref/monster/lizard-giant-gecko) mount, 2 gp
 :::
 
 ### Ecology

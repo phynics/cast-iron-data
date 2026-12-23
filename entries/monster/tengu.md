@@ -86,7 +86,7 @@ Special qualities: gifted linguist, swordtrained, [trapfinding](ref/ability/trap
 ::: statblock
 Environment: temperate mountains or urban
 Organization: solitary, pair, or conspiracy (3-12)
-Treasure: NPC gear (leather armor, dagger, sb20); other treasure
+Treasure: NPC gear (leather armor, dagger, short bow and 20 arrows, other treasure)
 :::
 
 ### Special Abilities

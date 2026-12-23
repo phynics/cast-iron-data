@@ -16,7 +16,8 @@ weight = "Special"
 attributes = [
   { label = "Weapon: Price", value = "+50 gp" },
   { label = "Weapon: Dmg (S)", value = "1d3" },
-  { label = "Weapon: Proficiency", value = "Light Melee Weapons" },
+  { label = "Weapon: Proficiency", value = "Martial Weapons" },
+  { label = "Weapon: Weapon Class", value = "Light Melee Weapons" },
   { label = "Weapon: Critical", value = "×2" },
   { label = "Weapon: Dmg (M)", value = "1d4" },
   { label = "Weapon: Dmg (L)", value = "1d6" },
@@ -30,7 +31,8 @@ Price: 53 GP/59 gp
 Weight: Special
 Weapon\: Price: +50 gp
 Weapon\: Dmg (S): 1d3
-Weapon\: Proficiency: Light Melee Weapons
+Weapon\: Proficiency: Martial Weapons
+Weapon\: Weapon Class: Light Melee Weapons
 Weapon\: Critical: ×2
 Weapon\: Dmg (M): 1d4
 Weapon\: Dmg (L): 1d6

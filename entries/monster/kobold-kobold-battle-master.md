@@ -80,8 +80,8 @@ Feats: Draconic Aspect (blue), Draconic Breath, Improved Initiative, Mounted Com
 Skills: Craft (trapmaking) +3, Ride +5
 Languages: Common, Draconic
 Special qualities: crafty, expert trainer +3, mount (cave salamander), order of the dragon (aid allies), tactician (2/day, 6 rounds, standard action)
-Combat gear: I-dust of dryness
-Other gear: +1 banded mail, mwk heavy steel shield, +1 lance, mwk short sword, Iclk1
+Combat gear: dust of dryness
+Other gear: +1 banded mail, mwk heavy steel shield, +1 lance, mwk short sword, cloak of resistance +1
 :::
 
 ### Ecology

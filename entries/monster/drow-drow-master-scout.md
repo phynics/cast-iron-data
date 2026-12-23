@@ -97,8 +97,8 @@ Feats: Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (short sword)
 Skills: Acrobatics +15, Climb +10
 Languages: Common, Dwarven, Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), rogue talents ([bleeding attack](ref/talent/bleeding-attack) +4, [fast stealth](ref/talent/fast-stealth), [sniper's eye](ref/talent/snipers-eye), [surprise attack](ref/talent/surprise-attack))
-Combat gear: 4 +1 flaming arrows, 4 +1 flaming arrows, 4 +1 shock arrows, potion of cat's grace, potion of cure moderate wounds, potion of invisibility, 4 potion of Xdrow
-Other gear: +1 studded leather armor, +1 csb20, mwk short sword, ring of prot1, 136 gp
+Combat gear: +1 flaming arrows (4), +1 frost arrows (4), +1 shock arrows (4), potion of cat's grace, potion of cure moderate wounds, potion of invisibility, drow poison (4)
+Other gear: +1 studded leather, +1 composite shortbow with 20 arrows, mwk short sword, ring of protection +1, 136 gp
 :::
 
 ### Ecology

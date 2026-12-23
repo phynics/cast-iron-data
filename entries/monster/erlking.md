@@ -101,7 +101,7 @@ Special qualities: warrior fey
 ::: statblock
 Environment: temperate forests
 Organization: solitary, squad (1 plus 2-12 [centaurs](ref/monster/centaur), 2-12 [satyrs](ref/monster/satyr), and 1-2 [treants](ref/monster/treant)), or army (1 plus 4-24 centaurs, 4-24 satyrs, and 2-5 treants)
-Treasure: Double (Iw chain shirt, Iw longbow, Iw longsword); other treasure
+Treasure: Double (ironwood chain shirt, ironwood longbow, ironwood longsword, other treasure)
 :::
 
 ### Special Abilities

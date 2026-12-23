@@ -16,12 +16,12 @@ category = "Artifacts"
 price = "-"
 weight = "-"
 slot = "neck"
-aura = "strong conjuration and enchantmnet"
+aura = "strong conjuration and enchantment"
 caster_level = "18th"
 +++
 
 ::: statblock
-Aura: strong conjuration and enchantmnet
+Aura: strong conjuration and enchantment
 CL: 18th
 Slot: neck
 Price: -

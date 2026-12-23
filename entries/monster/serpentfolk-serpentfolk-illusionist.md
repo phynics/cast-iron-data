@@ -106,8 +106,8 @@ Skills: Acrobatics +11, Bluff +10, Diplomacy +10, Disguise +10, Sense Motive +7,
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Abyssal, Aklo, Common, Draconic, Elven, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane bond (viper), extended illusions (+2 rounds)
-Combat gear: 2 potion of cure moderate wounds, 2 scroll of blur, 2 scroll of daze monster, 2 scroll of hideous laughter, scroll of hold person, 2 scroll of invisibility, 2 scroll of mirror image, 2 scroll of touch of idiocy, Dmage armor/20 charges, Dmagic missile/20 charges
-Other gear: mwk dagger, Iamu1, ring of prot1, spellbook, 273 gp
+Combat gear: potions of cure moderate wounds (2), scrolls of blur (2), scrolls of daze monster (2), scrolls of hideous laughter (2), scroll of hold person, scrolls of invisibility (2), scrolls of mirror image (2), scrolls of touch of idiocy (2), wand of mage armor (20 charges), wand of magic missile (20 charges)
+Other gear: mwk dagger, amulet of natural armor +1, ring of protection +1, spellbook, 273 gp
 :::
 
 ### Ecology

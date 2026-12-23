@@ -113,7 +113,7 @@ Skills: Bluff +13, Intimidate +23, Perception +20, Spellcraft +19, Stealth +28
 Languages: Common, Draconic, Undercommon
 Special qualities: bloodline arcana (heal when casting necromancy spells)
 Combat gear: 2 potion of inflict moderate wounds, scroll of magic jar, scroll of teleport
-Other gear: +2 Asilken ceremonial armor, Iboid2, Ihbac2, ring of prot1, I-stalker's mask, 470 gp
+Other gear: +2 silken ceremonial armor, belt of incredible dexterity +2, headband of alluring charisma +2, ring of protection +1, stalker's mask, 470 gp
 :::
 
 ### Ecology

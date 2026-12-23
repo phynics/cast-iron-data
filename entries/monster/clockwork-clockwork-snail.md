@@ -90,7 +90,7 @@ Bonus feat.
 ::: statblock
 Environment: any
 Organization: solitary, squadron (2-4), or cavalry (5-10)
-Treasure: Incidental (mwk -dire flail); other treasure
+Treasure: Incidental (mwk dire flail, other treasure)
 :::
 
 ### Special Abilities

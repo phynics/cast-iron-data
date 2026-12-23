@@ -84,7 +84,7 @@ Skills: Climb +10, Handle Animal +4, Ride +7
 Languages: Aquan, Common; speak with sharks
 Special qualities: armor training 1
 Combat gear: potion of cure moderate wounds
-Other gear: leather armor, +1 trident, dagger, mwk uhc20, 421 gp
+Other gear: leather armor, +1 trident, dagger, mwk underwater heavy crossbow with 20 bolts, 421 gp
 :::
 
 ### Ecology

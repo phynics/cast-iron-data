@@ -23,7 +23,7 @@ attributes = [
   { label = "Proficiency", value = "Simple Weapons" },
   { label = "Weapon Class", value = "Ranged Weapons" },
   { label = "Gear Type", value = "Ranged Weapons" },
-  { label = "Critical", value = "19-20×2" },
+  { label = "Critical", value = "19-20/×2" },
   { label = "Type", value = "P" },
   { label = "Light: Weight", value = "4 lbs." },
   { label = "Light: Price", value = "70 gp" },
@@ -46,7 +46,7 @@ Heavy\: Dmg (T): 1d6
 Proficiency: Simple Weapons
 Weapon Class: Ranged Weapons
 Gear Type: Ranged Weapons
-Critical: 19-20×2
+Critical: 19-20/×2
 Type: P
 Light\: Weight: 4 lbs.
 Light\: Price: 70 gp

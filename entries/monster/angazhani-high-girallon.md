@@ -90,7 +90,7 @@ Feats: Cleave, Combat Reflexes, Iron Will, Multiweapon Fighting, Power Attack, W
 Skills: Climb +20, Intimidate +11, Knowledge (religion) +14, Perception +11
 Languages: Abyssal, Common, Polyglot
 Special qualities: martial training
-Gear: mwk Ah, 8 mwk throwing axes, leather axe harness
+Gear: masterwork hide armor, masterwork throwing axes (8), leather axe harness
 :::
 
 ### Ecology

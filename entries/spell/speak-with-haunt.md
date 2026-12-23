@@ -14,7 +14,7 @@ page = "193"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Cleric", level = 4 },
   { class = "Medium", level = 2 },
@@ -49,7 +49,7 @@ Duration: 1 minute/level
 Saving throw: Will negates (see text)
 Spell resistance: no
 Target: one haunt
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You stir a haunt to a limited sense of awareness and consciousness, allowing it to answer questions.

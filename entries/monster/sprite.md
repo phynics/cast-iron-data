@@ -94,7 +94,7 @@ Special qualities: luminous
 ::: statblock
 Environment: temperate forests
 Organization: solitary, pair, troop (3-6), band (7-14), or tribe (15-40)
-Treasure: Standard (short sword, sb20); other treasure
+Treasure: Standard (short sword, short bow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

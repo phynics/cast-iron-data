@@ -81,7 +81,7 @@ Skills: Acrobatics +13 (+25 when jumping), Bluff +10, Intimidate +13, Knowledge 
 Languages: Common, Elven, Sylvan
 Special qualities: courser, greater tactician (3/day, 8 rounds, swift action), natural mount, order of the cockatrice (braggart, steal glory), [undersized weapons](ref/umr/undersized-weapons)
 Combat gear: potion of cure serious wounds, potion of heroism, potion of spider climb
-Other gear: +2 MM breastplate, +2 heavy steel shield, +2 lance, mwk longsword, 4 spears, Iamu1, Ibomc2, Iclk1, I-horseshoes of speed, ring of prot1, 3 [banners](ref/eq-misc/banner)
+Other gear: +2 mithral breastplate, +2 heavy steel shield, +2 lance, mwk longsword, spears (4), amulet of natural armor +1, belt of mighty constitution +2, cloak of resistance +1, horseshoes of speed, ring of protection +1, [banners](ref/eq-misc/banner) (3)
 :::
 
 ###### B {#footnote-b}

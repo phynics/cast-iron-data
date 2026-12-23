@@ -92,7 +92,7 @@ Special qualities: [poison use](ref/ability/poison-use)
 ::: statblock
 Environment: temperate forests
 Organization: solitary, gang (2-5), or band (4-11 plus one advanced leader)
-Treasure: NPC gear (S short sword); [blue whinnis poison](ref/eq-poison/blue-whinnis) \[4 doses\], other treasure
+Treasure: NPC gear ([blue whinnis poison](ref/eq-poison/blue-whinnis) \[4 doses\], Small short sword, other treasure)
 :::
 
 ### Special Abilities

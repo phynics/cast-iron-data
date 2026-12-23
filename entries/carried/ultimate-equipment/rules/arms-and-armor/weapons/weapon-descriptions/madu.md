@@ -36,7 +36,8 @@ attributes = [
   { label = "Weapon: Special", value = "Performance" },
   { label = "Weapon: Price", value = "40 gp/50 gp" },
   { label = "Weapon: Dmg (S)", value = "1d3" },
-  { label = "Weapon: Proficiency", value = "Light Melee Weapons" },
+  { label = "Weapon: Proficiency", value = "Exotic Weapons" },
+  { label = "Weapon: Weapon Class", value = "Light Melee Weapons" },
   { label = "Weapon: Critical", value = "×2" },
   { label = "Weapon: Dmg (M)", value = "1d4" },
   { label = "Weapon: Type", value = "P" },
@@ -89,7 +90,8 @@ Weight: 5 lbs./6 lbs.
 Weapon\: Special: Performance
 Weapon\: Price: 40 gp/50 gp
 Weapon\: Dmg (S): 1d3
-Weapon\: Proficiency: Light Melee Weapons
+Weapon\: Proficiency: Exotic Weapons
+Weapon\: Weapon Class: Light Melee Weapons
 Weapon\: Critical: ×2
 Weapon\: Dmg (M): 1d4
 Weapon\: Type: P

@@ -109,7 +109,7 @@ Skills: Knowledge (religion) +4, Perception +2, Stealth +4
 Languages: Common, Orc
 Special qualities: weapon familiarity
 Combat gear: scroll of sound burst, scroll of summon monster II
-Other gear: breastplate, battleaxe, 4 javelins, Iclk1, wooden holy symbol, 135 gp
+Other gear: breastplate, battleaxe, javelins (4), cloak of resistance +1, wooden holy symbol, 135 gp
 :::
 
 ### Ecology

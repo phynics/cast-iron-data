@@ -102,7 +102,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any ([Dimension of Time](ref/rule/dimension-of-time))
 Organization: solitary or pair
-Treasure: Triple (2 +2 MA longswords); other treasure
+Treasure: Triple (2 +2 adamantine longswords, other treasure)
 :::
 
 ### Special Abilities

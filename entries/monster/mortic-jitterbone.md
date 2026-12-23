@@ -88,7 +88,7 @@ Special qualities: loose bones, unliving nature
 ::: statblock
 Environment: any
 Organization: solitary or band (2-6)
-Treasure: Standard (leather armor, mwk sng10); other treasure
+Treasure: Standard (leather armor, mwk sling with 10 bullets, other treasure)
 :::
 
 ### Special Abilities

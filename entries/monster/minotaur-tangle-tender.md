@@ -83,8 +83,8 @@ Skills: Acrobatics +16, Climb +14, Craft (traps) +16, Disable Device +20, Knowle
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Giant
 Special qualities: careful disarm, rogue talents ([fast stealth](ref/talent/fast-stealth), [trap spotter](ref/talent/trap-spotter), [cunning trigger](ref/talent/cunning-trigger), [quick trapsmith](ref/talent/quick-trapsmith)), trap master, [trapfinding](ref/ability/trapfinding) +4
-Combat gear: Dexpeditious retreat/12 charges, Dinvisibility/8 charges
-Other gear: +1 chain shirt, +1 repeating heavy crossbow, mwk short sword, I-cloak of elvenkind, ring of prot1, mtt, trap components (CR 1 arrow trap, CR 1 poison dart trap, CR 1 swinging axe trap, CR 2 javelin trap, CR 4 electricity arc trap)
+Combat gear: wand of expeditious retreat (12 charges), wand of invisibility (8 charges)
+Other gear: +1 chain shirt, +1 repeating heavy crossbow, mwk short sword, cloak of elvenkind, ring of protection +1, masterwork thieves' tools, trap components (CR 1 arrow trap, CR 1 poison dart trap, CR 1 swinging axe trap, CR 2 javelin trap, CR 4 electricity arc trap)
 :::
 
 ### Ecology

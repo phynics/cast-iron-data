@@ -96,8 +96,8 @@ Skills: Appraise +17, Knowledge (arcana) +29, Knowledge (geography) +17, Knowled
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Cyclops, Draconic, Dwarven, Elven, Giant, Gnoll, Goblin, Halfling, Ignan, Infernal, Orc, Sylvan, Terran
 Special qualities: flash of insight
-Combat gear: 2 potion of invisibility, 2 scroll of dimension door, scroll of explosive runes, scroll of grease, 2 scroll of identify, scroll of meld into stone, scroll of remove curse, scroll of stone shape, Dcure serious wounds/6 charges, Dmagic missile/19 charges
-Other gear: mwk heavy crossbow with 22 bolts, quarterstaff, Iamu1, Iclk1, Ihbvi4, ring of prot1, bp, scroll case, spellbook/contains all 0-level spells and all prepared spells as well as an additional four 1st-level, two 2nd-level, four 3rd-level, three 4th-level, and three 5th-level spells of the GM's choice
+Combat gear: potions of invisibility (2), scrolls of dimension door (2), scroll of explosive runes, scroll of grease, scrolls of identify (2), scroll of meld into stone, scroll of remove curse, scroll of stone shape, wand of cure serious wounds (6 charges), wand of magic missile (19 charges)
+Other gear: mwk heavy crossbow with 22 bolts, quarterstaff, amulet of natural armor +1, cloak of resistance +1, headband of vast intelligence +4, ring of protection +1, backpack, scroll case, spellbook (contains all 0-level spells and all prepared spells as well as an additional four 1st-level, two 2nd-level, four 3rd-level, three 4th-level, and three 5th-level spells of the GM's choice)
 :::
 
 ### Ecology

@@ -94,7 +94,7 @@ Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, squad (3-6), or platoon (7-12)
-Treasure: Standard (chainmail, cl, mwk -two-bladed sword); other treasure
+Treasure: Standard (chainmail, composite longbow, mwk two-bladed sword, other treasure)
 :::
 
 ### Special Abilities

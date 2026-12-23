@@ -86,7 +86,7 @@ Skills: Handle Animal +1, Perception +2
 Languages: Common, Dwarven, Undercommon
 Special qualities: slow and steady, stability
 Combat gear: 2 potion of cure light wounds, 2 alchemist's fire
-Other gear: banded mail, heavy crossbow with 10 bolts, mwk -dwarven waraxe, 9 gp
+Other gear: banded mail, heavy crossbow with 10 bolts, mwk dwarven waraxe, 9 gp
 :::
 
 ### Ecology

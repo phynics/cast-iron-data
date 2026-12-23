@@ -94,7 +94,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small, Medium, or Large
 ::: statblock
 Environment: cold hills
 Organization: solitary, pair, or patrol (1-2 plus 2-4 [ogres](ref/monster/ogre))
-Treasure: Double (chain shirt, greatsword, cl20+7); other treasure
+Treasure: Double (chain shirt, greatsword, composite longbow \[+7 Str\] with 20 arrows, other treasure)
 :::
 
 ### Description

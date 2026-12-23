@@ -103,7 +103,7 @@ Skills: Diplomacy +12, Sense Motive +12, Spellcraft +21, Use Magic Device +15
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Common, Dwarven, Elven, Giant, Sylvan, Undercommon
 Special qualities: arcane pool (11 points, +4), [change shape](ref/umr/change-shape) (dire bat or wolf; [beast shape II](ref/spell/beast-shape-2)), elf blood, fighter training (fighter level 7), gaseous form, heavy armor proficiency, improved spell recall, knowledge pool, magus arcana (accurate strike, concentrate, spell shield, spellbreaker) medium armor proficiency, shadowless, spider climb
-Gear: +1 breastplate, +1 flaming longsword, Iamu1, Ibopm2sd, Iclk2, Ihbac4, ring of prot1, granite and diamond dust (worth 500 gp), 835 gp
+Gear: +1 breastplate, +1 frost longsword, amulet of natural armor +1, belt of physical might +2 (Str, Dex), cloak of resistance +2, headband of alluring charisma +4, ring of protection +1, granite and diamond dust (worth 500 gp), 835 gp
 :::
 
 ### Ecology

@@ -102,7 +102,7 @@ Special qualities: tumors
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or infection (3-8)
-Treasure: Standard (+1 -scorpion whip); other treasure
+Treasure: Standard (+1 scorpion whip, other treasure)
 :::
 
 ### Special Abilities

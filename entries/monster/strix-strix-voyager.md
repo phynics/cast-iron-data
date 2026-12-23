@@ -90,7 +90,7 @@ Skills: Acrobatics +11, Climb +5, Knowledge (local, planes) +9, Linguistics +8, 
 Languages: Auran, Common, Elven, Hallit, Skald, Strix
 Special qualities: bardic knowledge +3, lore master 1/day, nocturnal, suspicious, versatile performances (dance, oratory)
 Combat gear: oil of magic weapon, scroll of grease, 2 scroll of invisibility, scroll of scare, scroll of ventriloquism, 2 tanglefoot bags
-Other gear: +1 chain shirt, buckler, mwk sng10, mwk shortspear, Iamu1, bp, wooden mask (10 gp)
+Other gear: +1 chain shirt, buckler, mwk sling with 10 bullets, mwk shortspear, amulet of natural armor +1, backpack, wooden mask (10 gp)
 :::
 
 ### Ecology

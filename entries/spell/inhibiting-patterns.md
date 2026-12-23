@@ -25,7 +25,7 @@ levels = [
   { class = "Wizard", level = 4 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (a sprikle of ground glass)"
+components = "V, S, M (a sprinkle of ground glass)"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "one cylinder (10-ft. radius, 40-ft. high)/3 levels" },
@@ -41,7 +41,7 @@ School: illusion
 Level: 3: Bard, Skald\
 4: Arcanist, Psychic, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: V, S, M (a sprikle of ground glass)
+Components: V, S, M (a sprinkle of ground glass)
 Range: medium (100 ft. + 10 ft./level)
 Duration: concentration+ 1 round/level (D)
 Saving throw: Will negates

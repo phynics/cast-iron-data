@@ -90,8 +90,8 @@ Feats: Combat Casting, Eschew Materials, Silent Spell, Spell Focus (evocation)
 Skills: Knowledge (arcana) +7, Spellcraft +6, Stealth +9 (+13 in rocky areas)
 Languages: Draconic
 Special qualities: bloodline arcana (summoned creatures gain DR 2/good)
-Combat gear: potion of cure light wounds, Dinvisibility/10 charges
-Other gear: mwk club, Iclk1, 150 gp
+Combat gear: potion of cure light wounds, wand of invisibility (10 charges)
+Other gear: mwk club, cloak of resistance +1, 150 gp
 :::
 
 ### Ecology

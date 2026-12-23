@@ -15,7 +15,7 @@ page = "288"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["curse", "language-dependant", "mind-affecting"]
+descriptors = ["curse", "language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 4 },
   { class = "Bard", level = 3 },
@@ -51,7 +51,7 @@ Duration: 1 day/level or until discharged (D)
 Saving throw: Will negates
 Spell resistance: yes
 Subschool: compulsion
-Descriptors: curse, language-dependant, mind-affecting
+Descriptors: curse, language-dependent, mind-affecting
 :::
 
 A lesser geas places a magical command on a creature to carry out some service or to refrain from

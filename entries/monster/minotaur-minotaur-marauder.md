@@ -84,8 +84,8 @@ Skills: Acrobatics +7, Climb +11, Handle Animal +5, Heal +6
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Giant
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +2
-Combat gear: potion of cure moderate wounds, potion of delay poison, potion of magic fang, potion of resist energy, Dentangle/12 charges, 3 sss, tanglefoot bag
-Other gear: mwk studded leather armor, +1 greataxe, mwk cl40+6, at, bp, hk, rope (50 ft), 10 tts
+Combat gear: potion of cure moderate wounds, potion of delay poison, potion of magic fang, potion of resist energy, wand of entangle (12 charges), smokesticks (3), tanglefoot bag
+Other gear: mwk studded leather, +1 greataxe, mwk composite longbow (+6 Str) with 40 arrows, antitoxin, backpack, healer's kit, rope (50 feet), tindertwigs (10)
 :::
 
 ### Ecology

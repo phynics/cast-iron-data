@@ -91,7 +91,7 @@ Skills: Bluff +16, Intimidate +16, Perception +21
 Racial Modifiers: +4 Perception
 Languages: Common, Draconic
 Special qualities: [favored terrain](ref/ability/favored-terrain) (jungle +2), hunter's bond (constrictor snake), track +2, [wild empathy](ref/ability/wild-empathy) +8
-Gear: +2 chain shirt, +2 SK cl40+2, mwk scimitar, Iamu1, Iboa1
+Gear: +2 chain shirt, +2 seeking composite longbow (+2 Str) with 40 arrows, masterwork scimitar, amulet of natural armor +1, bracers of armor +1
 :::
 
 ### Special Abilities

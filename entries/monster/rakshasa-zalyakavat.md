@@ -100,7 +100,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter se
 ::: statblock
 Environment: any
 Organization: solitary, pair, or muster (3-6)
-Treasure: Standard (+2 -urumi); other treasure
+Treasure: Standard (+2 urumi, other treasure)
 :::
 
 ### Special Abilities

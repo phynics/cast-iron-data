@@ -97,8 +97,8 @@ Combat maneuver defense: 16
 Feats: Combat Casting, Improved Channel, Power Attack
 Skills: Craft (alchemy) +3, Heal +10, Spellcraft +3, Stealth +5
 Languages: Common, Goblin
-Combat gear: potion of cure moderate wounds, 3 scroll of cause fear, Dcure light wounds/35 charges, 4 alchemist's fire, 2 tanglefoot bags
-Other gear: mwk studded leather armor, buckler, bastard sword, light crossbow with 20 bolts, hk, silver unholy symbol, scp, 228 gp
+Combat gear: potion of cure moderate wounds, scrolls of cause fear (3), wand of cure light wounds (35 charges), alchemist's fire (4), tanglefoot bags (2)
+Other gear: mwk studded leather, buckler, bastard sword, light crossbow with 20 bolts, healer's kit, silver unholy symbol, spell component pouch, 228 gp
 :::
 
 ### Ecology

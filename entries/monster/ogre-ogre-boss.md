@@ -86,7 +86,7 @@ Feats: Improved Initiative, Iron Will, Lunge, Power Attack, Vital Strike, Weapon
 Skills: Intimidate +3, Perception +7
 Languages: Giant
 Special qualities: armor training 1
-Combat gear: 2 potion of cure light wounds, potion of cure moderate wounds, I-bag of tricks (gray)
+Combat gear: potions of cure light wounds (2), potion of cure moderate wounds, bag of tricks (gray)
 Other gear: full plate, greatclub, 3 javelins, mwk greatsword, 342 gp
 :::
 

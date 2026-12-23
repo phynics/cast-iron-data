@@ -102,7 +102,7 @@ Special qualities: item use
 ::: statblock
 Environment: any underground
 Organization: single, pair, or expedition (3-8)
-Treasure: Double (mwk short sword, Dmagic missile/CL 5th, 1d20+30 charges)
+Treasure: Double (masterwork short sword, wand of magic missile \[CL 5th, 1d20+30 charges\])
 :::
 
 ### Special Abilities

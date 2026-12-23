@@ -85,8 +85,8 @@ Feats: Dodge, Mobility, Skill Focus (Perception), Spell Penetration, Weapon Focu
 Skills: Bluff +14, Diplomacy +17, Handle Animal +9, Perform (wind) +21, Sense Motive +10, Spellcraft +8, Stealth +17
 Racial Modifiers: +4 Perception, +4 Perform, +4 Stealth
 Languages: Common, Sylvan
-Combat gear: 3 MWsleep, 5 +1 SK arrows
-Other gear: +1 lb20, dagger, I-efficient quiver
+Combat gear: sleep arrows (3), +1 seeking arrows (5)
+Other gear: +1 longbow with 20 arrows, dagger, efficient quiver
 :::
 
 ### Special Abilities

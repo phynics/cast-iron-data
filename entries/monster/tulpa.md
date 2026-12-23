@@ -95,7 +95,7 @@ Special qualities: creator link, fast movement, high jump, ki pool (5 points, ma
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: NPC gear (Iamu1, potion of cure moderate wounds, potion of fly, potion of invisibility)
+Treasure: NPC gear (amulet of natural armor +1, potion of cure moderate wounds, potion of fly, potion of invisibility)
 :::
 
 ### Description

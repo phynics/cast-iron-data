@@ -105,7 +105,7 @@ Skills: Bluff +16, Diplomacy +19, Spellcraft +17, Stealth +18
 Languages: Aklo, Common, Draconic, Terran, Undercommon; _[tongues](ref/spell/tongues)_ (understands only)
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues) \[Aklo\]), revelations (crystal sight, earth glide, rock throwing, stone stability)
 Combat gear: potion of greater magic fang, potion of mage armor
-Other gear: Ibogs2, Iclk1, flaming I-amulet of mighty fists, ring of prot1, 10 throwing stones, onyx gems (worth 1,000 gp total), silver dust (worth 25 gp)
+Other gear: belt of giant strength +2, cloak of resistance +1, frost amulet of mighty fists, ring of protection +1, throwing stones (10), onyx gems (worth 1,000 gp total), silver dust (worth 25 gp)
 :::
 
 ### Ecology

@@ -96,7 +96,7 @@ Bonus feat.
 ::: statblock
 Environment: cold mountains or forests
 Organization: solitary, warband (2-7), or tribe (20-50 plus 30% noncombatants, 1 druid or oracle of 3rd-5th level, 2-4 barbarian or ranger hunters of 3rd-5th level, 1 chieftain barbarian or fighter of 4th-7th level, 2-6 [dire bears](ref/monster/bear-dire-bear-cave-bear), 2-6 [dire tigers](ref/monster/tiger-dire-tiger-smilodon), and 8-12 [stone giants](ref/monster/giant-stone-giant))
-Treasure: Standard (Ah, spear); other treasure
+Treasure: Standard (hide armor, spear, other treasure)
 :::
 
 ### Special Abilities

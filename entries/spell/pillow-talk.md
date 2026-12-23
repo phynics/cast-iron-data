@@ -15,7 +15,7 @@ page = "63"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 3 },
   { class = "Bard", level = 3 },
@@ -50,7 +50,7 @@ Saving throw: Will negates; see text
 Spell resistance: yes
 Target: sleeping, living creature touched
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 This spell can be cast only on a sleeping creature, which must be present for the full duration of

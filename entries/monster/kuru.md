@@ -91,7 +91,7 @@ Special qualities: fast movement, kuru courage
 ::: statblock
 Environment: any coastal
 Organization: pair, gang (3-6), raid (7-15), or tribe (16+ plus 33% noncombatants, 1 shaman of 3rd level per 20 adults, and 1 leader of 5th-7th level)
-Treasure: NPC gear (Ah); other treasure
+Treasure: NPC gear (hide armor, other treasure)
 :::
 
 ### Special Abilities

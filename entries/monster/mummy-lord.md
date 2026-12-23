@@ -119,7 +119,7 @@ Special qualities: eyes of darkness (4 rounds/day)
 ::: statblock
 Environment: any
 Organization: solitary or court (mummy lord and 6-14 standard [mummies](ref/monster/mummy) or [mummified creatures](ref/template/mummified-creature))
-Treasure: NPC gear (MM breastplate, +1 spear, Ihbw2, ring of prot1, scroll of spiritual weapon, scroll of summon monster III)
+Treasure: NPC gear (mithral breastplate, +1 spear, headband of inspired wisdom +2, ring of protection +1, scroll of spiritual weapon, scroll of summon monster III)
 :::
 
 ### Description

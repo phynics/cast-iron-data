@@ -96,7 +96,7 @@ Special qualities: reaper's scythe, spirit touch
 ::: statblock
 Environment: any ([Purgatory](ref/rule/purgatory))
 Organization: solitary, pair, or flock (2-12)
-Treasure: Double (MA scythe)
+Treasure: Double (adamantine scythe)
 :::
 
 ### Special Abilities

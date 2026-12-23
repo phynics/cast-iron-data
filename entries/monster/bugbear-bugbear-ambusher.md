@@ -90,7 +90,7 @@ Skills: Climb +11, Disable Device +18, Intimidate +15, Perception +11
 Languages: Common, Goblin
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +4, underground +2), hunter's bond (companions), stalker, swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +6, [woodland stride](ref/ability/woodland-stride)
 Combat gear: 2 potion of cure light wounds, 2 potion of cure moderate wounds, potion of invisibility
-Other gear: +1 chain shirt, +1 longsword, +1 short sword, 2 mwk daggers, Iamu1, Iclk1, ring of prot1, 271 gp
+Other gear: +1 chain shirt, +1 longsword, +1 short sword, mwk daggers (2), amulet of natural armor +1, cloak of resistance +1, ring of protection +1, 271 gp
 :::
 
 ### Ecology

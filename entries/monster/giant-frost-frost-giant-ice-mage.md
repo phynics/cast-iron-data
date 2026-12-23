@@ -108,8 +108,8 @@ Skills: Bluff +12, Climb +21, Craft (alchemy) +15, Intimidate +16, Knowledge (ar
 Racial Modifiers: +4 Stealth in snow
 Languages: Abyssal, Auran, Common, Giant
 Special qualities: icewalker
-Combat gear: 2 potion of cure serious wounds, potion of invisibility, potion of protection from energy (fire), Dice storm/10 charges, Dlightning bolt/10 charges, Dsolid fog/5 charges, 4 alchemist's fire
-Other gear: mwk morningstar, Iamu1, Iboa2, ring of prot1, 362 gp
+Combat gear: potions of cure serious wounds (2), potion of invisibility, potion of protection from energy (fire), wand of ice storm (10 charges), wand of lightning bolt (10 charges), wand of solid fog (5 charges), alchemist's fire (4)
+Other gear: mwk morningstar, amulet of natural armor +1, bracers of armor +2, ring of protection +1, 362 gp
 :::
 
 ### Ecology

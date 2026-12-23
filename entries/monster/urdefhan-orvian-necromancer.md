@@ -103,8 +103,8 @@ Feats: Arcane Armor Training, Combat Casting, Craft Wand, Great Fortitude, Great
 Skills: Bluff +13, Intimidate +14, Knowledge (arcana, dungeoneering, planes, religion) +20, Linguistics +18, Perception +11, Sense Motive +12, Spellcraft +22, Stealth +16
 Languages: Aboleth, Abyssal, Aklo, Common, Dark Folk, Dwarven, Elven, Gm, Goblin, Infernal, Orc, Orvian, Shae, Thassilonian, Undercommon, Yithian
 Special qualities: arcane bond (ring of protection +2), daemonic pact, life sight 10 ft. (11 rounds/day), power over undead
-Combat gear: scroll of summon monster V, Ddimension door/22 charges
-Other gear: +1 SSa studded leather armor, mwk dagger, Iclk2, ring of prot2, spellbook (contains all prepared spells, plus [animate dead](ref/spell/animate-dead), [create undead](ref/spell/create-undead), six 1st-level, four 2nd-level, three 3rd-level, three 4th-level, and two 5th-level spells of the GM's choice), 20 onyx gems (50 gp each)
+Combat gear: scroll of summon monster V, wand of dimension door (22 charges)
+Other gear: +1 spell storing studded leather, mwk dagger, cloak of resistance +2, ring of protection +2, spellbook (contains all prepared spells, plus [animate dead](ref/spell/animate-dead), [create undead](ref/spell/create-undead), six 1st-level, four 2nd-level, three 3rd-level, three 4th-level, and two 5th-level spells of the GM's choice), 20 onyx gems (50 gp each)
 :::
 
 ### Ecology

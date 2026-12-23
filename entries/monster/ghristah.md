@@ -93,7 +93,7 @@ Racial Modifiers: +4 Stealth, +4 Stealth in rocky areas
 Languages: Draconic
 Special qualities: animal focus (7 minutes/day), feral focus, nature training, summon pack, track +3, [wild empathy](ref/ability/wild-empathy) +7, [woodland stride](ref/ability/woodland-stride)
 Combat gear: 2 potion of cure moderate wounds, scroll of neutralize poison
-Other gear: +1 MN scale mail, 5 mwk javelins, mwk net, I-aspect mask/snake
+Other gear: +1 bone scale mail, mwk javelins (5), mwk net, aspect mask (snake)
 :::
 
 ### Description

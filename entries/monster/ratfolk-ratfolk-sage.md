@@ -115,8 +115,8 @@ Skills: Appraise +15, Climb +6, Craft (alchemy) +7, Knowledge (arcana, history) 
 Racial Modifiers: +8 Climb, +2 Craft (alchemy), +2 Perception, +2 Use Magic Device
 Languages: Abyssal, Aklo, Common, Dark Folk, Draconic, Dwarven, Giant, Gnoll, Goblin, Infernal, Sylvan, Terran, Undercommon
 Special qualities: arcane bond (staff), forewarned
-Combat gear: potion of cure light wounds, scroll of clairaudience/clairvoyance, scroll of locate object, 4 scroll of magic weapon, Dblur/13 charges, Dburning hands/CL 5th, 8 charges
-Other gear: light crossbow with 10 bolts, mwk quarterstaff, Iclk1, Ihbvi2, spellbook (contains all prepared spells plus clairaudience/clairvoyance, [floating disk](ref/spell/floating-disk), [identify](ref/spell/identify), locate object, magic weapon, [minor image](ref/spell/minor-image), and [shield](ref/spell/shield)), 92 gp
+Combat gear: potion of cure light wounds, scroll of clairaudience/clairvoyance, scroll of locate object, scrolls of magic weapon (4), wand of blur (13 charges), wand of burning hands (CL 5th, 8 charges)
+Other gear: light crossbow with 10 bolts, mwk quarterstaff, cloak of resistance +1, headband of vast intelligence +2, spellbook (contains all prepared spells plus clairaudience/clairvoyance, [floating disk](ref/spell/floating-disk), [identify](ref/spell/identify), locate object, magic weapon, [minor image](ref/spell/minor-image), and [shield](ref/spell/shield)), 92 gp
 :::
 
 ### Ecology

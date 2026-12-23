@@ -100,8 +100,8 @@ Feats: Cleave, Combat Casting, Critical Focus, Empower Spell, Extra Revelation, 
 Skills: Climb +19, Intimidate +17, Perception +32, Spellcraft +34
 Languages: Common, Giant; _[tongues](ref/spell/tongues)_
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues)), revelations (doomsayer \[30 ft., swift action\], erosion touch \[16d6, 5/day\], near death, pass the torch \[4/day, up to 8 rounds\], power of the fallen \[6/day\], spell blast)
-Combat gear: 3 potion of cure serious wounds, scroll of mass bear's endurance, scroll of wall of stone, Dbestow curse/15 charges
-Other gear: +3 unrighteous MA breastplate, +2 light steel shield, +2 conductive lfx, Ibopm2sd, Ihbac4, ring of prot1, scp, 495 gp
+Combat gear: potions of cure serious wounds (3), scroll of mass bear's endurance, scroll of wall of stone, wand of bestow curse (15 charges)
+Other gear: +3 unrighteous adamantine breastplate, +2 light steel shield, +2 conductive flail, belt of physical might +2 (Str, Dex), headband of alluring charisma +4, ring of protection +1, spell component pouch, 495 gp
 :::
 
 ### Ecology

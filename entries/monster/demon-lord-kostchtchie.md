@@ -113,7 +113,7 @@ Faith: Kostchtchie
 ::: statblock
 Environment: any cold ([the Abyss](ref/rule/the-abyss))
 Organization: solitary (unique)
-Treasure: Triple (+5 MA I warhammer); other treasure
+Treasure: Triple (+5 adamantine icy burst warhammer, other treasure)
 :::
 
 ### Special Abilities

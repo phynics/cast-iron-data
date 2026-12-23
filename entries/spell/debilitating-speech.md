@@ -14,7 +14,7 @@ page = "10"
 [fields]
 kind = "spell"
 school = "enchantment"
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 4 },
   { class = "Sorcerer", level = 4 },
@@ -42,7 +42,7 @@ Duration: 1 round/level
 Saving throw: Will negates
 Spell resistance: yes
 Targets: 1 or more living creatures/level, no two of which may be more than 30 feet apart
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 By speaking eloquently on the subject of your opponents' ineptitude in combat, past failures,

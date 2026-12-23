@@ -81,8 +81,8 @@ Feats: Point-Blank Shot, Precise Shot, Rapid Shot, Toughness, Weapon Focus (comp
 Skills: Acrobatics +16, Bluff +10, Climb +14, Disable Device +8, Escape Artist +16, Intimidate +10, Knowledge (dungeoneering) +12, Perception +14, Sense Motive +14, Stealth +16
 Languages: Common
 Special qualities: rogue talents ([finesse rogue](ref/talent/finesse-rogue), [ledge walker](ref/talent/ledge-walker), [weapon training](ref/talent/weapon-training)), [trapfinding](ref/ability/trapfinding) +3
-Combat gear: 4 +1 flaming arrows, 3 +1 BANE-human arrows, potion of inflict light wounds
-Other gear: +1 csb20, Iboa1, 62 gp
+Combat gear: +1 frost arrows (4), +1 human-bane arrows (3), potion of inflict light wounds
+Other gear: +1 composite shortbow with 20 arrows, bracers of armor +1, 62 gp
 :::
 
 ### Ecology

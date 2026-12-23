@@ -98,7 +98,7 @@ Special qualities: spirit touch
 ::: statblock
 Environment: any ([Boneyard](ref/rule/purgatory))
 Organization: solitary
-Treasure: Double (+2 MC quarterstaff); other treasure
+Treasure: Double (+2 cold iron quarterstaff, other treasure)
 :::
 
 ### Special Abilities

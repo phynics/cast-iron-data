@@ -94,7 +94,7 @@ Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary, pair, or squad (3-6)
-Treasure: Double (+2 DR warhammer)
+Treasure: Double (+2 disrupting warhammer)
 :::
 
 ### Special Abilities

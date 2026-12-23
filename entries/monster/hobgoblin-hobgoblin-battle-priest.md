@@ -110,8 +110,8 @@ Combat maneuver defense: 18
 Feats: Combat Casting, Heavy Armor Proficiency, Improved Channel, Selective Channeling, Toughness
 Skills: Heal +15, Knowledge (religion) +12, Spellcraft +12, Stealth -2
 Languages: Common, Goblin
-Combat gear: Dcure moderate wounds/10 charges, 2 acid, 2 alchemist's fire, at
-Other gear: +1 Asplint mail, +1 morningstar, mwk heavy crossbow with 20 bolts, Iclk1, Ihbac2, scp, [unholy symbol](ref/eq-misc/wooden-holy-symbol), 24 gp
+Combat gear: wand of cure moderate wounds (10 charges), acid (2), alchemist's fire (2), antitoxin
+Other gear: +1 splint mail, +1 morningstar, mwk heavy crossbow with 20 bolts, cloak of resistance +1, headband of alluring charisma +2, spell component pouch, [unholy symbol](ref/eq-misc/wooden-holy-symbol), 24 gp
 :::
 
 ### Ecology

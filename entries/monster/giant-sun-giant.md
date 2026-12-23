@@ -98,7 +98,7 @@ Languages: Common, Giant, Ignan
 ::: statblock
 Environment: warm deserts or mountains
 Organization: solitary, pair, or family (3-5 plus 35% noncombatants and 1 cleric of 7th-10th level)
-Treasure: Standard (mwk -atlatl, mwk morningstar, mwk scale mail); other treasure
+Treasure: Standard (mwk atlatl, mwk morningstar, mwk scale mail, other treasure)
 :::
 
 ### Special Abilities

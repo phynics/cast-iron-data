@@ -103,7 +103,7 @@ Special qualities: daemonic pact
 ::: statblock
 Environment: any land ([Abaddon](ref/rule/abaddon))
 Organization: solitary, pair, gang (3-12), or cult (13-30 plus 2-6 fighters of 2nd-4th level, 1-4 necromancer wizards of 3rd-6th level, 1 cleric high priest of 5th-9th level, 8-12 [skavelings](ref/monster/bat-skaveling), and 1-3 [ceustodaemons](ref/monster/daemon-ceustodaemon))
-Treasure: NPC gear (studded leather armor, -rhoka sword, cl20+4); other treasure
+Treasure: NPC gear (studded leather, rhoka sword, composite longbow (+4 Str) with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

@@ -95,8 +95,8 @@ Feats: Corpse Companion, Endurance, Improved Natural Attack (claw), Point-Blank 
 Skills: Acrobatics +13 (+17 when jumping), Climb +13
 Languages: Common, Undercommon
 Special qualities: [favored terrain](ref/ability/favored-terrain) (underground +2), hunter's bond (animal), track +3, [wild empathy](ref/ability/wild-empathy) +10
-Combat gear: 3 +1 BANE-human arrows, 2 +1 SK arrows, potion of inflict moderate wounds, Dgreater magic fang/12 charges
-Other gear: mwk studded leather armor, mwk cl50, 42 gp
+Combat gear: +1 human-bane arrows (3), +1 seeking arrows (2), potion of inflict moderate wounds, wand of greater magic fang (12 charges)
+Other gear: mwk studded leather, mwk composite longbow with 50 arrows, 42 gp
 :::
 
 ### Ecology

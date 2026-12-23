@@ -15,7 +15,7 @@ page = "246"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["emotion", "language-dependant", "mind-affecting"]
+descriptors = ["emotion", "language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 6 },
   { class = "Bard", level = 5 },
@@ -50,7 +50,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
 Subschool: compulsion
-Descriptors: emotion, language-dependant, mind-affecting
+Descriptors: emotion, language-dependent, mind-affecting
 :::
 
 You place a magical command upon a creature to seek out and destroy a single enemy that has

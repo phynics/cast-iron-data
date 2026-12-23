@@ -25,7 +25,7 @@ kind = "none"
 
 **Onset:** 1 day
 
-**Frequency:** 1/ day
+**Frequency:** 1/day
 
 **Effect:** 1d4 [Str damage](ref/rule/ability-damage-drain) until host reaches 0, then 3d6 damage as
 parasite bursts free

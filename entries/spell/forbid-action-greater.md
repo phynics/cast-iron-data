@@ -18,7 +18,7 @@ page = "220"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Cleric", level = 5 },
   { class = "Inquisitor", level = 5 },
@@ -52,7 +52,7 @@ Duration: 1 round/level
 Saving throw: Will negates
 Spell resistance: yes
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 ### Greater Forbid Action

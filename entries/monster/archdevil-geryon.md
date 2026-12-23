@@ -107,7 +107,7 @@ Faith: Geryon
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (+5 AD bashing heavy steel shield, +5 cruel DB unholy light flail, Horn of Lies); other treasure
+Treasure: Triple (+5 arrow deflection bashing heavy steel shield, +5 cruel dispelling burst unholy flail, Horn of Lies, other treasure)
 :::
 
 ### Special Abilities

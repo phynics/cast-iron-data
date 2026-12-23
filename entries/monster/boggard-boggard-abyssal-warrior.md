@@ -96,7 +96,7 @@ Skills: Acrobatics +0 (+16 when jumping), Bluff +6, Intimidate +8, Knowledge (re
 Languages: Boggard
 Special qualities: cruelties (sickened, staggered), fiendish boon (weapon +1, 1/day), [hold breath](ref/umr/hold-breath), swamp stride, touch of corruption 5/day (3d6)
 Combat gear: 3 potion of cure moderate wounds
-Other gear: +1 breastplate, +1 greataxe, throwing axe, Iclk1, 922 gp
+Other gear: +1 breastplate, +1 greataxe, throwing axe, cloak of resistance +1, 922 gp
 :::
 
 ### Ecology

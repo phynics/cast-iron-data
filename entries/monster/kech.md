@@ -88,7 +88,7 @@ Languages: Kech
 ::: statblock
 Environment: warm forests
 Organization: solitary, pair, or tribe (3-36 plus 2-6 [dire apes](ref/monster/ape-dire-ape-gigantopithecus))
-Treasure: Standard (lb20); other treasure
+Treasure: Standard (longbow with 20 arrows, other treasure)
 :::
 
 ### Description

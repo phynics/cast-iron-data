@@ -92,7 +92,7 @@ Racial Modifiers: +8 Perception
 Languages: Common, Cyclops, Giant
 Special qualities: battle scavenger, flash of insight
 Combat gear: 2 potion of cure serious wounds, potion of fly
-Other gear: +1 leather armor, +1 greatclub, lb15, Iclk2
+Other gear: +1 leather armor, +1 greatclub, longbow with 15 arrows, cloak of resistance +2
 :::
 
 ### Ecology

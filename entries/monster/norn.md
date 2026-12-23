@@ -104,7 +104,7 @@ Bonus feat.
 ::: statblock
 Environment: cold mountains
 Organization: solitary, pair, or trio
-Treasure: Double (+3 Ah); [shears](ref/eq-misc/shears-small), golden thread worth 500 gp, other treasure
+Treasure: Double (+3 hide armor, [shears](ref/eq-misc/shears-small), golden thread worth 500 gp, other treasure)
 :::
 
 ### Special Abilities

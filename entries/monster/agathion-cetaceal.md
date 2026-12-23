@@ -102,7 +102,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [lay on hands](ref/ability/
 ::: statblock
 Environment: any water ([Nirvana](ref/rule/nirvana))
 Organization: solitary, pair, or pod (3-6)
-Treasure: Double (+1 SF shortspear); other treasure
+Treasure: Double (+1 shocking burst shortspear, other treasure)
 :::
 
 ### Special Abilities

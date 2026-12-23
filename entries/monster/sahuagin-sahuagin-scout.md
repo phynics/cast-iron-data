@@ -87,8 +87,8 @@ Feats: Combat Expertise, Rapid Reload (heavy crossbow)
 Skills: Acrobatics +10, Climb +11, Disable Device +12, Escape Artist +10, Knowledge (geography) +7, Perception +8, Ride +7
 Languages: Aquan, Common, Elven; speak with sharks
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +1), [trapfinding](ref/ability/trapfinding) +1
-Combat gear: 3 +1 BANE-elf bolts, 3 +1 BANE-human bolts, 3 +1 BANE-merfolk bolts, potion of cure moderate wounds
-Other gear: mwk trident, mwk uhc20, I-feather token (anchor), dagger, thieves' tools, 53 gp
+Combat gear: +1 elf-bane bolts (3), +1 human-bane bolts (3), +1 merfolk-bane bolts (3), potion of cure moderate wounds
+Other gear: mwk trident, mwk underwater heavy crossbow with 20 bolts, feather token (anchor), dagger, thieves' tools, 53 gp
 :::
 
 ### Ecology

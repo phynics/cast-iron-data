@@ -99,7 +99,7 @@ Racial Modifiers: +4 Acrobatics when jumping, +4 Stealth (+8 in rocky areas)
 Languages: Draconic
 Special qualities: fast movement
 Combat gear: potion of barkskin, potion of cure serious wounds
-Other gear: Ifist1, Iboa2, Iclk1
+Other gear: amulet of mighty fists +1, bracers of armor +2, cloak of resistance +1
 :::
 
 ### Ecology

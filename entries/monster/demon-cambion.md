@@ -96,7 +96,7 @@ Languages: Abyssal, Common; [telepathy](ref/umr/telepathy) 30 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, gang (3-7), or cult (8-13)
-Treasure: NPC gear (studded leather armor, mwk scimitar, mwk cl20+2); other treasure
+Treasure: NPC gear (studded leather, mwk scimitar, mwk composite longbow \[+2 Str\] with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

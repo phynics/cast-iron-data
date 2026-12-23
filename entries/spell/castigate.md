@@ -15,7 +15,7 @@ page = "210"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["emotion", "fear", "language-dependant", "mind-affecting"]
+descriptors = ["emotion", "fear", "language-dependent", "mind-affecting"]
 levels = [
   { class = "Inquisitor", level = 2 },
   { class = "Mesmerist", level = 2 },
@@ -43,7 +43,7 @@ Saving throw: Will partial
 Spell resistance: yes
 Target: one living creature
 Subschool: compulsion
-Descriptors: emotion, fear, language-dependant, mind-affecting
+Descriptors: emotion, fear, language-dependent, mind-affecting
 :::
 
 You compel the target to beg for forgiveness. On a failed save, the target cowers with fear. On a

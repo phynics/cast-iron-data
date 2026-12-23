@@ -47,5 +47,5 @@ allows use of the following spells:
 
 ::: statblock
 Requirements: [Craft Staff](ref/feat/craft-staff), [baleful polymorph](ref/spell/baleful-polymorph), [bestow curse](ref/spell/bestow-curse), [blindness/deafness](ref/spell/blindness-deafness), [charm person](ref/spell/charm-person), [hold person](ref/spell/hold-person), [inflict moderate wounds](ref/spell/inflict-moderate-wounds), [vampiric touch](ref/spell/vampiric-touch)
-Cost: 28,450 gp
+Cost: 28,350 gp
 :::
