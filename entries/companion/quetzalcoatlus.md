@@ -20,61 +20,31 @@ group = "animal-companion"
 
 ## Pterosaur (Quetzalcoatlus)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Quetzalcoatlus](ref/monster/dinosaur-quetzalcoatlus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Quetzalcoatlus](ref/monster/dinosaur-quetzalcoatlus)
+:::
 
 This immense flying reptile has a staggering wingspan and a brightly colored head with a razor-sharp
 beak.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft., fly 50 ft. (clumsy)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 9, Dex 21, Con 10, Int 2, Wis 14, Cha 12
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft., fly 50 ft. (clumsy)
+AC: +2 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 9, Dex 21, Con 10, Int 2, Wis 14, Cha 12
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 9th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (2d6/×3), 2 wings (1d4)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Qualities**
-
-**Details:** razor-sharp beak
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: bite (2d6/×3), 2 wings (1d4)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Qualities: razor-sharp beak
+:::

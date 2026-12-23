@@ -15,45 +15,27 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Dire Rat](ref/monster/rat-dire-rat)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Dire Rat](ref/monster/rat-dire-rat)
+:::
 
 This filthy rat is the size of a small dog. It has a coat of coarse fur, a long and scabby tail, and
 two glittering eyes.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 40 ft., climb 20 ft., swim 20 ft.
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 17, Con 12, Int 2, Wis 12, Cha 4
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 40 ft., climb 20 ft., swim 20 ft.
+Attack: bite (1d4)
+Ability Scores: Str 10, Dex 17, Con 12, Int 2, Wis 12, Cha 4
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Attack**
-
-**Details:** bite (1d4 plus disease)
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
+::: statblock
+Attack: bite (1d4 plus disease)
+Ability Scores: Str +2, Con +2
+:::

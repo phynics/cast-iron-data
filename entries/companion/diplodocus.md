@@ -17,61 +17,31 @@ group = "animal-companion"
 
 ## Dinosaur (Diplodocus)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Diplodocus](ref/monster/dinosaur-diplodocus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Diplodocus](ref/monster/dinosaur-diplodocus)
+:::
 
 This enormous, long-necked quadruped moves with an uncanny grace, holding its lengthy, whip-like
 tail out level behind it.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +6 natural armor
-
-**Attack**
-
-**Details:** tail (1d8)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 14, Con 10, Int 2, Wis 12, Cha 10
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft.
+AC: +6 natural armor
+Attack: tail (1d8)
+Ability Scores: Str 10, Dex 14, Con 10, Int 2, Wis 12, Cha 10
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** tail (2d6)
-
-**Ability Scores**
-
-**Details:** Str +6, Con +4
-
-**Special Attacks**
-
-**Details:** tail lash
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: tail (2d6)
+Ability Scores: Str +6, Con +4
+Special Attacks: tail lash
+:::

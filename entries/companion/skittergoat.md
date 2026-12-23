@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Skittergoat](ref/monster/skittergoat)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Skittergoat](ref/monster/skittergoat)
+:::
 
 This small goat has sharp horns that wrap around its head to point forward, making it resemble a
 tiny bull.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** gore (1d4)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 14, Con 11, Int 2, Wis 10, Cha 5
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Small
+Speed: 30 ft.
+AC: +1 natural armor
+Attack: gore (1d4)
+Ability Scores: Str 13, Dex 14, Con 11, Int 2, Wis 10, Cha 5
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Attack**
-
-**Details:** gore (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
-
-**Special Qualities**
-
-**Details:** egg cracker
+::: statblock
+Size: Medium
+Attack: gore (1d6)
+Ability Scores: Str +4, Dex -2, Con +2
+Special Qualities: egg cracker
+:::

@@ -15,62 +15,36 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Monstrous
-
-**Monster Entry**
-
-**Details:** [Worg](ref/monster/worg)
+::: statblock
+Companion Type: Monstrous
+Monster Entry: [Worg](ref/monster/worg)
+:::
 
 This unusually large wolf has an evil, almost intelligent light shining in its deep red eyes.
 
-**Prerequisites** Alignment within one step of neutral evil.
+::: statblock
+Prerequisites: Alignment within one step of neutral evil.
+:::
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 50 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 17, Dex 15, Con 13, Int 6, Wis 14, Cha 10
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision) 60 ft.,
-[low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
-
-**Languages**
-
-**Details:** Common, Goblin
+::: statblock
+Size: Medium
+Speed: 50 ft.
+AC: +2 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 17, Dex 15, Con 13, Int 6, Wis 14, Cha 10
+Special Qualities: [darkvision](ref/rule/darkvision) 60 ft., [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+Languages: Common, Goblin
+:::
 
 ### 4th-Level Advancement
 
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8 plus [trip](ref/umr/trip))
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
+::: statblock
+AC: +2 natural armor
+Attack: bite (1d8 plus [trip](ref/umr/trip))
+Ability Scores: Str +2, Con +2
+:::
 
 ### [Mastery](ref/feat/monstrous-mount-mastery) (7th Level)
 

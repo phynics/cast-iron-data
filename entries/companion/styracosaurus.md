@@ -17,61 +17,31 @@ group = "animal-companion"
 
 ## Dinosaur (Styracosaurus)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Styracosaurus](ref/monster/dinosaur-styracosaurus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Styracosaurus](ref/monster/dinosaur-styracosaurus)
+:::
 
 This bulky, four-legged dinosaur has a long nasal horn and a crest studded with additional horns
 sweeping back from its skull.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +6 natural armor
-
-**Attack**
-
-**Details:** gore (1d8)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 13, Con 11, Int 2, Wis 12, Cha 7
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft.
+AC: +6 natural armor
+Attack: gore (1d8)
+Ability Scores: Str 10, Dex 13, Con 11, Int 2, Wis 12, Cha 7
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** gore (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** [ferocity](ref/umr/ferocity), reflexive strike
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: gore (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Attacks: [ferocity](ref/umr/ferocity), reflexive strike
+:::

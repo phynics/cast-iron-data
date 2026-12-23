@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Kangaroo](ref/monster/kangaroo)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Kangaroo](ref/monster/kangaroo)
+:::
 
 As tall as a grown human, this mouse-faced creature stands on powerful hind legs and has a stout
 tail trailing behind.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**Attack**
-
-**Details:** kick (1d4)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 14, Con 13, Int 2, Wis 11, Cha 7
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+Attack: kick (1d4)
+Ability Scores: Str 12, Dex 14, Con 13, Int 2, Wis 11, Cha 7
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** kick (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex +2, Con +2
-
-**Special Qualities**
-
-**Details:** speed increase (50 ft.)
+::: statblock
+Size: Medium
+AC: +2 natural armor
+Attack: kick (1d6)
+Ability Scores: Str +4, Dex +2, Con +2
+Special Qualities: speed increase (50 ft.)
+:::

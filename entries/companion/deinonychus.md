@@ -17,61 +17,31 @@ group = "animal-companion"
 
 ## Dinosaur (Deinonychus)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Deinonychus](ref/monster/dinosaur-deinonychus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Deinonychus](ref/monster/dinosaur-deinonychus)
+:::
 
 This brightly colored dinosaur exudes a dangerous ferocity. Each foot is armed with a large,
 sickle-shaped claw.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 60 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** 2 talons (1d6), bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 11, Dex 17, Con 17, Int 2, Wis 12, Cha 14
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 60 ft.
+AC: +1 natural armor
+Attack: 2 talons (1d6), bite (1d4)
+Ability Scores: Str 11, Dex 17, Con 17, Int 2, Wis 12, Cha 14
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** 2 talons (1d8), bite (1d6), 2 claws (1d4)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
-
-**Special Attacks**
-
-**Details:** [pounce](ref/umr/pounce)
+::: statblock
+Size: Medium
+AC: +2 natural armor
+Attack: 2 talons (1d8), bite (1d6), 2 claws (1d4)
+Ability Scores: Str +4, Dex -2, Con +2
+Special Attacks: [pounce](ref/umr/pounce)
+:::

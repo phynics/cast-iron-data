@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Vermin
-
-**Monster Entry**
-
-**Details:** [Giant Stag Beetle](ref/monster/beetle-giant-stag-beetle)
+::: statblock
+Companion Type: Vermin
+Monster Entry: [Giant Stag Beetle](ref/monster/beetle-giant-stag-beetle)
+:::
 
 With a sleek body and huge mandibles raised in a threatening pose, this large beetle stands firm in
 defense of its territory.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 20 ft., fly 20 ft. (poor)
-
-**AC**
-
-**Details:** +6 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 12, Con 13, Int -, Wis 11, Cha 4
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision)
-
-**CMD**
-
-**Details:** +8 vs. trip
+::: statblock
+Size: Small
+Speed: 20 ft., fly 20 ft. (poor)
+AC: +6 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 13, Dex 12, Con 13, Int -, Wis 11, Cha 4
+Special Qualities: [darkvision](ref/rule/darkvision)
+CMD: +8 vs. trip
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
-
-**Special Attacks**
-
-**Details:** [trample](ref/umr/trample) (1d4)
+::: statblock
+Size: Medium
+Attack: bite (1d8)
+Ability Scores: Str +4, Dex -2, Con +2
+Special Attacks: [trample](ref/umr/trample) (1d4)
+:::

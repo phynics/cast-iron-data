@@ -18,61 +18,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Deinotherium (Megafauna)](ref/monster/megafauna-deinotherium)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Deinotherium (Megafauna)](ref/monster/megafauna-deinotherium)
+:::
 
 This creature resembles an elephant, though it has a shorter, thicker trunk and sharp,
 downward-curving tusks.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** gore (1d8), slam (1d6)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 10, Con 15, Int 2, Wis 13, Cha 3
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft.
+AC: +4 natural armor
+Attack: gore (1d8), slam (1d6)
+Ability Scores: Str 14, Dex 10, Con 15, Int 2, Wis 13, Cha 3
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** gore (2d6), slam (1d8)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** sweep, [trample](ref/umr/trample)
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: gore (2d6), slam (1d8)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Attacks: sweep, [trample](ref/umr/trample)
+:::

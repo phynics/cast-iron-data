@@ -15,52 +15,28 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Goliath Frog](ref/monster/frog-goliath-frog)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Goliath Frog](ref/monster/frog-goliath-frog)
+:::
 
 This massive, mottled amphibian glistens with slime, and its tongue drips with saliva.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft., swim 30 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 15, Dex 13, Con 16, Int 1, Wis 9, Cha 6
-
-**Special Attacks**
-
-**Details:** tongue, [pull](ref/umr/pull)
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft., swim 30 ft.
+AC: +1 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 15, Dex 13, Con 16, Int 1, Wis 9, Cha 6
+Special Attacks: tongue, [pull](ref/umr/pull)
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Str +2, Dex +2
-
-**Special Attacks**
-
-**Details:** [swallow whole](ref/umr/swallow-whole)
+::: statblock
+Ability Scores: Str +2, Dex +2
+Special Attacks: [swallow whole](ref/umr/swallow-whole)
+:::

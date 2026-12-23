@@ -15,41 +15,26 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 The eohippus is a small, primeval ancestor of the modern horse. It has three-toed feet rather than
 hooves.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 11, Dex 15, Con 12, Int 2, Wis 11, Cha 4
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 40 ft.
+AC: +2 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 11, Dex 15, Con 12, Int 2, Wis 11, Cha 4
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Dex +2, Con +2
+::: statblock
+Ability Scores: Dex +2, Con +2
+:::

@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Pilo](ref/monster/pilo)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Pilo](ref/monster/pilo)
+:::
 
 Sharp quills cover this bright yellow, six-legged animal, and its long, twitching snout probes the
 air around it.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** gore (1d6)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 13, Con 14, Int 2, Wis 14, Cha 7
-
-**Special Attacks**
-
-**Details:** roll up
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 30 ft.
+AC: +2 natural armor
+Attack: gore (1d6)
+Ability Scores: Str 13, Dex 13, Con 14, Int 2, Wis 14, Cha 7
+Special Attacks: roll up
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** tail slap (1d4)
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
-
-**Special Attacks**
-
-**Details:** [poison](ref/umr/poison), quills
+::: statblock
+AC: +2 natural armor
+Attack: tail slap (1d4)
+Ability Scores: Str +2, Con +2
+Special Attacks: [poison](ref/umr/poison), quills
+:::

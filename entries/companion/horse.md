@@ -15,49 +15,28 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Horse](ref/monster/horse)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Horse](ref/monster/horse)
+:::
 
 This proud horse thunders across the grassy plain with fluid grace, wind tugging at its
 loose-fitting barding.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** 50 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d4), 2 hooves (secondary natural attack, 1d6)
-
-**Ability Scores**
-
-**Details:** Str 16, Dex 13, Con 15, Int 2, Wis 12, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Large
+Speed: 50 ft.
+AC: +4 natural armor
+Attack: bite (1d4), 2 hooves (secondary natural attack, 1d6)
+Ability Scores: Str 16, Dex 13, Con 15, Int 2, Wis 12, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Str +2, Con +2
-
-**Special Qualities**
-
-**Details:** combat trained
+::: statblock
+Ability Scores: Str +2, Con +2
+Special Qualities: combat trained
+:::

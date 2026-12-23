@@ -17,57 +17,30 @@ group = "animal-companion"
 
 ## Dinosaur (Elasmosaurus)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Elasmosaurus](ref/monster/dinosaur-elasmosaurus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Elasmosaurus](ref/monster/dinosaur-elasmosaurus)
+:::
 
 Long-necked and long-tailed, this large, predatory reptile glides through the water on four powerful
 flippers.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 20 ft., swim 50 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 18, Con 12, Int 2, Wis 13, Cha 9
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 20 ft., swim 50 ft.
+AC: +2 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 10, Dex 18, Con 12, Int 2, Wis 13, Cha 9
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

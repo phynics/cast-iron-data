@@ -15,53 +15,29 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 This large creature is built like a rhinoceros, but with fangs like a saber-toothed tiger and
 smaller horn-like ridges.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 12, Con 17, Int 1, Wis 13, Cha 3
-
-**Special Qualities**
-
-**Details:** [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft.
+AC: +4 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 14, Dex 12, Con 17, Int 1, Wis 13, Cha 3
+Special Qualities: [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

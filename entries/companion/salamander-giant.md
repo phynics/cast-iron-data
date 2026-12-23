@@ -15,49 +15,27 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 This oversized amphibian has a mouth full of tiny but rather sharp teeth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 20 ft., swim 30 ft.
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 14, Con 15, Int 1, Wis 12, Cha 4
-
-**Special Qualities**
-
-**Details:** amphibious, [tremorsense](ref/umr/tremorsense) 30 ft. (underwater only),
-[scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 20 ft., swim 30 ft.
+AC: +3 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 13, Dex 14, Con 15, Int 1, Wis 12, Cha 4
+Special Qualities: amphibious, [tremorsense](ref/umr/tremorsense) 30 ft. (underwater only), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**AC**
-
-**Details:** +2 natural armor
-
-**Ability Scores**
-
-**Details:** Str +2, Dex -2, Con +4
-
-**Racial Skill Modifiers**
-
-**Details:** +4 Stealth
+::: statblock
+AC: +2 natural armor
+Ability Scores: Str +2, Dex -2, Con +4
+Racial Skill Modifiers: +4 Stealth
+:::

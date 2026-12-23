@@ -15,60 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Rhinoceros](ref/monster/rhinoceros)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Rhinoceros](ref/monster/rhinoceros)
+:::
 
 This rhinoceros has a low-slung head with twisted ears that lie back along its neck.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** gore (1d8)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 14, Con 15, Int 2, Wis 13, Cha 5
-
-**Special Qualities**
-
-**Details:** [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+AC: +4 natural armor
+Attack: gore (1d8)
+Ability Scores: Str 14, Dex 14, Con 15, Int 2, Wis 13, Cha 5
+Special Qualities: [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** gore (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** [powerful charge](ref/umr/powerful-charge)
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: gore (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Attacks: [powerful charge](ref/umr/powerful-charge)
+:::

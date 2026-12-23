@@ -15,67 +15,38 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Mome Rath](ref/monster/mome-rath)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Mome Rath](ref/monster/mome-rath)
+:::
 
 Moss and lichen grow from the shaggy back of this boar-like animal. Its curving claws and prehensile
 tail hold it in the trees.
 
 ### Starting Statistics
 
-**Size**
+::: statblock
+Size: Small
+Speed: 30 ft., climb 10 ft.
+AC: +1 natural armor
+Attack: 2 claws (1d3 plus poison)
+Ability Scores: Str 12, Dex 14, Con 15, Int 2, Wis 14, Cha 17
+Special Attacks: [poison](ref/umr/poison)
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft., climb 10 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** 2 claws (1d3 plus poison)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 14, Con 15, Int 2, Wis 14, Cha 17
-
-**Special Attacks**
-
-**Details:** [poison](ref/umr/poison)
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
-
-**Type:** Poison
-
-**Save:** Fortitude 10 + 1/2 the companion's HD + its Con modifier
-
-**Frequency:** 1/round for 3 rounds
-
-**Effect:** sickened for 1d3 rounds
-
-**Cure:** 1 save
+::: statblock
+Type: Poison
+Save: Fortitude 10 + 1/2 the companion's HD + its Con modifier
+Frequency: 1/round for 3 rounds
+Effect: sickened for 1d3 rounds
+Cure: 1 save
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Attack**
-
-**Details:** 2 claws (1d4 plus poison)
-
-**Special Attacks**
-
-**Details:** poison (as above, but the sickened condition lasts for 1d6 rounds)
+::: statblock
+Size: Medium
+Attack: 2 claws (1d4 plus poison)
+Special Attacks: poison (as above, but the sickened condition lasts for 1d6 rounds)
+:::

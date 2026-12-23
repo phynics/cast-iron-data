@@ -15,58 +15,32 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Monstrous
-
-**Monster Entry**
-
-**Details:** [Hippocampus](ref/monster/hippocampus)
+::: statblock
+Companion Type: Monstrous
+Monster Entry: [Hippocampus](ref/monster/hippocampus)
+:::
 
 This creature has the foreparts of a horse and the hindquarters of a fish. Its forelegs end in
 splayed fins rather than hooves.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** 5 ft., swim 40 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 16, Dex 9, Con 15, Int 2, Wis 12, Cha 11
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision) 60 ft.,
-[low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent),
-[water dependency](ref/umr/water-dependency)
+::: statblock
+Size: Large
+Speed: 5 ft., swim 40 ft.
+AC: +4 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 16, Dex 9, Con 15, Int 2, Wis 12, Cha 11
+Special Qualities: [darkvision](ref/rule/darkvision) 60 ft., [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), [water dependency](ref/umr/water-dependency)
+:::
 
 ### 4th-Level Advancement
 
-**Speed**
-
-**Details:** Swim 60 ft.
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +2, Dex +4
+::: statblock
+Speed: Swim 60 ft.
+Attack: bite (1d6)
+Ability Scores: Str +2, Dex +4
+:::
 
 ### [Mastery](ref/feat/monstrous-mount-mastery) (7th Level)
 

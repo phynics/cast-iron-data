@@ -15,40 +15,25 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 This toothy marsupial has a perhaps undeserved reputation for ferocity.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 20 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 15, Dex 13, Con 12, Int 2, Wis 10, Cha 7
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 20 ft.
+AC: +1 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 15, Dex 13, Con 12, Int 2, Wis 10, Cha 7
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Str +4, Con +2
+::: statblock
+Ability Scores: Str +4, Con +2
+:::

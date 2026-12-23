@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Giant Vulture](ref/monster/vulture-giant-vulture)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Giant Vulture](ref/monster/vulture-giant-vulture)
+:::
 
 A wickedly hooked beak and an immense bald head draw attention from this enormous scavenger's vast
 wingspan.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 10 ft., fly 50 ft. (average)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 15, Con 14, Int 2, Wis 15, Cha 7
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), +4 on saves vs. disease
+::: statblock
+Size: Medium
+Speed: 10 ft., fly 50 ft. (average)
+AC: +2 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 12, Dex 15, Con 14, Int 2, Wis 15, Cha 7
+Special Qualities: [low-light vision](ref/rule/low-light-vision), +4 on saves vs. disease
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

@@ -15,74 +15,39 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Vermin
-
-**Monster Entry**
-
-**Details:** [Giant Spider](ref/monster/spider-giant-spider)
+::: statblock
+Companion Type: Vermin
+Monster Entry: [Giant Spider](ref/monster/spider-giant-spider)
+:::
 
 A spider the size of a man crawls silently from the depths of its funnel-shaped web.
 
 ### Starting Statistics
 
-**Size**
+::: statblock
+Size: Small
+Speed: 30 ft., climb 30 ft.
+AC: +0 natural armor
+Attack: bite (1d4 plus poison)
+Ability Scores: Str 6, Dex 17, Con 10, Int -, Wis 10, Cha 2
+Special Attacks: [poison](ref/umr/poison)
+Special Qualities: [darkvision](ref/rule/darkvision), [tremorsense](ref/umr/tremorsense) 30 ft.
+CMD: +12 vs. trip
+:::
 
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft., climb 30 ft.
-
-**AC**
-
-**Details:** +0 natural armor
-
-**Attack**
-
-**Details:** bite (1d4 plus poison)
-
-**Ability Scores**
-
-**Details:** Str 6, Dex 17, Con 10, Int -, Wis 10, Cha 2
-
-**Special Attacks**
-
-**Details:** [poison](ref/umr/poison)
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision), [tremorsense](ref/umr/tremorsense) 30 ft.
-
-**CMD**
-
-**Details:** +12 vs. trip
-
-**Type:** Poison
-
-**Save:** Fortitude 10 + 1/2 the companion's HD + its Con modifier
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** Strength damage 1
-
-**Cure:** 1 save
+::: statblock
+Type: Poison
+Save: Fortitude 10 + 1/2 the companion's HD + its Con modifier
+Frequency: 1/round for 4 rounds
+Effect: Strength damage 1
+Cure: 1 save
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6 plus poison)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
+::: statblock
+Size: Medium
+AC: +1 natural armor
+Attack: bite (1d6 plus poison)
+Ability Scores: Str +4, Dex -2, Con +2
+:::

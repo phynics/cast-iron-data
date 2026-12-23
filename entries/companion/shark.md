@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Shark](ref/monster/shark)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Shark](ref/monster/shark)
+:::
 
 This blue shark's fins slice through the water, its black eyes rolling and its gaping jaws showing
 countless teeth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** swim 60 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 15, Con 15, Int 1, Wis 12, Cha 2
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: swim 60 ft.
+AC: +4 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 13, Dex 15, Con 15, Int 1, Wis 12, Cha 2
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
-
-**Special Qualities**
-
-**Details:** [blindsense](ref/umr/blindsense)
+::: statblock
+Size: Medium
+Attack: bite (1d6)
+Ability Scores: Str +4, Dex -2, Con +2
+Special Qualities: [blindsense](ref/umr/blindsense)
+:::

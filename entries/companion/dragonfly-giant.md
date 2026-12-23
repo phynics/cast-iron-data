@@ -15,64 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Vermin
-
-**Monster Entry**
-
-**Details:** [Giant Dragonfly](ref/monster/giant-dragonfly)
+::: statblock
+Companion Type: Vermin
+Monster Entry: [Giant Dragonfly](ref/monster/giant-dragonfly)
+:::
 
 These long-winged insects have dazzlingly colorful bodies.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 20 ft., fly 40 ft. (perfect)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 17, Con 12, Int -, Wis 12, Cha 9
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision) 60 ft.
-
-**CMD**
-
-**Details:** +8 vs. trip
+::: statblock
+Size: Small
+Speed: 20 ft., fly 40 ft. (perfect)
+AC: +2 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 13, Dex 17, Con 12, Int -, Wis 12, Cha 9
+Special Qualities: [darkvision](ref/rule/darkvision) 60 ft.
+CMD: +8 vs. trip
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +4
-
-**Bonus Feat(s)**
-
-**Details:** [Flyby Attack](ref/feat/flyby-attack)
+::: statblock
+Size: Medium
+AC: +3 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +4, Dex -2, Con +4
+Bonus Feat(s): [Flyby Attack](ref/feat/flyby-attack)
+:::
