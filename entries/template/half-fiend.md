@@ -54,7 +54,7 @@ land speed (good).
 
 > **Smite Good (Su):** Once per day as a swift action the half-fiend can smite good as the smite
 > evil ability of a [paladin](ref/class/paladin) of the same level as the half-fiend's Hit Dice,
-> except affecting a good target. The smite persists until the target is dead of the half-fiend
+> except affecting a good target. The smite persists until the target is dead or the half-fiend
 > rests.
 
 **Spell-Like Abilities:** A half-fiend with an Int or Wis score of 8 or higher has a cumulative

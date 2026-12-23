@@ -77,7 +77,7 @@ Ability scores: Str 16, Dex 15, Con 19, Int 11, Wis 12, Cha 8
 Base attack bonus: +9
 Combat maneuver bonus: +11 (+19 bull rush and trip)
 Combat maneuver defense: 23
-Feats: Combat Expertise, Improved Bull Rush, Improved Trip, Lightning Reflexes, Power Attack, Weapon Focus (claw)
+Feats: Combat Expertise^B^, Improved Bull Rush, Improved Trip, Lightning Reflexes, Power Attack, Weapon Focus (claw)
 Skills: Intimidate +6, Knowledge (religion) +4, Perception +13, Swim +18
 Languages: Aklo, Undercommon
 Special qualities: [amphibious](ref/umr/amphibious), cold vigor, overwhelming

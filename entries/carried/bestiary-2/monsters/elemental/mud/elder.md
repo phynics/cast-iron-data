@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+17"
 will = "+5"
 melee = "2 slams +24 (2d10+10/19-20 plus entrap)"
-special_attacks = "entrap (DC 22, 10 minutes, hardness 5, hp 15)"
+special_attacks = "entrap (DC 22, 10 minutes, hardness 10, hp 15)"
 abilities = ["30", "20", "19", "10", "11", "11"]
 +++
 
@@ -46,7 +46,7 @@ Speed: 20 ft., burrow 10 ft., swim 30 ft.; earth glide
 Melee: 2 slams +24 (2d10+10/19-20 plus entrap)
 Space: 15 ft.
 Reach: 15 ft.
-Special Attacks: entrap (DC 22, 10 minutes, [hardness](ref/umr/hardness) 5, hp 15)
+Special Attacks: entrap (DC 22, 10 minutes, [hardness](ref/umr/hardness) 10, hp 15)
 Ability Scores: Str 30, Dex 20, Con 19, Int 10, Wis 11, Cha 11
 Base Atk: +16
 CMB: +28

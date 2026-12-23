@@ -125,7 +125,7 @@ A half-fiend gains the following.
 ::: paragraph indented
 _Smite Good_ Once per day as a swift action the half-fiend can smite good as the smite evil ability
 of a paladin of the same level as the half-fiend's Hit Dice, except affecting a good target. The
-smite persists until the target is dead of the half-fiend rests.
+smite persists until the target is dead or the half-fiend rests.
 :::
 
 ::: paragraph indented

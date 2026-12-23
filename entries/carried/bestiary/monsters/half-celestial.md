@@ -122,7 +122,7 @@ Ability Type: Supernatural
 A half-celestial gains the following.
 
 _Smite Evil_ Once per day as a swift action the half-celestial can smite evil as a paladin of the
-same level as its Hit Dice. The smite persists until the target is dead of the half-celestial rests.
+same level as its Hit Dice. The smite persists until the target is dead or the half-celestial rests.
 
 _Spell-Like Abilities_: A half-celestial with an Int or Wis score of 8 or higher has a cumulative
 number of [spell-like abilities](ref/umr/spell-like-abilities) depending on its Hit Dice. Unless

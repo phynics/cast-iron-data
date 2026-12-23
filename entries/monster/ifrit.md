@@ -66,14 +66,21 @@ Melee: scimitar +0 (1d6/18-20)
 :::
 
 ::: statblock
-title = "Spell-Like Abilities"
+title = "Bloodline Spell-Like Abilities"
 Caster level: 1
 Concentration: +4
-Per day: 6/day: burning hands (DC 15), elemental ray, 1d6 fire
+Per day: 6/day: elemental ray (1d6 fire)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Ifrit Spell-Like Abilities"
+Caster level: 1
+Concentration: +4
+Per day: 1/day: burning hands (DC 14)
+:::
+
+::: statblock
+title = "Sorcerer Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: burning hands (DC 15), mage armor
@@ -90,7 +97,7 @@ Combat maneuver bonus: +0
 Combat maneuver defense: 13
 Feats: Eschew Materials, Martial Weapon Proficiency (scimitar)
 Skills: Bluff +7, Knowledge (arcana) +5, Spellcraft +5
-Languages: Common, Gm, Ignan
+Languages: Common, Gnome, Ignan
 Special qualities: bloodline arcana, fire affinity
 :::
 

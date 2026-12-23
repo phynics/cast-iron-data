@@ -125,7 +125,8 @@ Tophets stand 10 feet tall and weigh 3,000 pounds.
 ### Construction
 
 A tophet's hollow body is made of 3,000 pounds of iron or steel forged in heats comparable to those
-found in active volcanoes. Tophets can be made of other metals as well, such as bronze or cold iron.
+found in active volcanoes worth 2,000 gp. Tophets can be made of other metals as well, such as
+bronze or cold iron.
 
 **CL** 12th; **Price** 45,000 gp\
 **Requirements** [Craft Construct](ref/feat/craft-construct),

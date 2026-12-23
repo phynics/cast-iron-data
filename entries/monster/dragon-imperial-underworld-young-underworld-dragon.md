@@ -78,14 +78,6 @@ Concentration: +9
 At will: soften earth and stone
 :::
 
-::: statblock
-title = "Spells Known"
-Caster level: 1
-Concentration: +2
-1st-level spells: 4/day: burning hands (DC 12), cause fear (DC 12)
-Cantrips: At will: acid splash, bleed (DC 11), flare (DC 11), read magic
-:::
-
 ### Statistics
 
 ::: statblock
