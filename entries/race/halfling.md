@@ -155,8 +155,6 @@ suspect that halflings deliberately spread these reports for just that reason.
 - [Weapon Familiarity](ref/racial-trait/halfling/weapon-familiarity)
 - [Languages](ref/racial-trait/halfling/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following favored options are available to all halflings who have the listed favored class, and

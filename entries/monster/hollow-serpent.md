@@ -120,7 +120,7 @@ focus. The save DC is Charisma-based.
 around the body of a hollow serpent, causing living creatures within the area to make a DC 26
 Fortitude save or take 1d6 points of Charisma damage. Whether or not the save is successful, a
 creature cannot be affected again by the same hollow serpent's desiccation aura for 24 hours. The
-save DC is Constitution-based.
+save DC is Charisma-based.
 
 **Life-Draining Coils (Su)** A hollow serpent seethes with negative energy capable of draining the
 life force of creatures trapped within its coils. While holding such victims, the hollow serpent's

@@ -108,8 +108,6 @@ Stealth checks.
 **Languages:** Goblins begin play speaking Goblin. Goblins with high Intelligence scores can choose
 from the following bonus languages: Common, Draconic, Dwarven, Gnoll, Gnome, Halfling, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to any goblins that have the listed favored class, and unless

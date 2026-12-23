@@ -86,8 +86,6 @@ speed is 50 feet. They are amphibious, but prefer not to spend long periods out 
 **Languages:** Merfolk begin play speaking Common and Aquan. Merfolk with high Intelligence scores
 can choose from the following bonus languages: Aboleth, Aklo, Draconic, Elven, Sahuagin, and Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all merfolk who have the listed favored class, and unless

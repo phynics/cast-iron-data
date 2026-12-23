@@ -30,7 +30,7 @@ trades = [
 
 The knife master is a trained killer who specializes in close-up combat and the wave and weave of
 knife fighting. In her hands, daggers and other similar light blades become truly deadly
-instruments..
+instruments.
 
 ## Hidden Blade {#hidden-blade}
 

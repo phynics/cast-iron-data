@@ -112,8 +112,6 @@ weapon with the word "orc" in its name as a martial weapon.
 **Languages:** Orcs begin play speaking Common and Orc. Orcs with high Intelligence scores can
 choose from the following bonus languages: Dwarven, Giant, Gnoll, Goblin, and Undercommon.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all orcs who have the listed favored class, and unless

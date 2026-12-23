@@ -82,7 +82,7 @@ Ability scores: Str 15, Dex 14, Con 13, Int 6, Wis 13, Cha 14
 Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 17 (29 vs. trip)
-Feats: Great Fortitude, Lightning Reflexes, Skill Focus (Perception)
+Feats: Great Fortitude^B^, Lightning Reflexes, Skill Focus (Perception)
 Skills: Acrobatics +9, Climb +9, Perception +11, Stealth +13 (+15 in rocky areas)
 Racial Modifiers: +2 Stealth in rocky areas
 Languages: Terran

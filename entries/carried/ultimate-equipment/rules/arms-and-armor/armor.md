@@ -534,7 +534,7 @@ body = [
   ],
   [
     { text = "Kikko" },
-    { text = "30 gp" },
+    { text = "250 gp" },
     { text = "+5" },
     { text = "+4" },
     { text = "–3" },
@@ -600,7 +600,7 @@ body = [
   ],
   [
     { text = "Four-mirror" },
-    { text = "45 gp" },
+    { text = "125 gp" },
     { text = "+6" },
     { text = "+2" },
     { text = "–5" },

@@ -400,7 +400,7 @@ kind = "none"
 |96|[legend lore](ref/spell/legend-lore)|33,500 gp|
 |97-98|[stoneskin](ref/spell/stoneskin)|33,500 gp|
 |99|[planar ally, lesser](ref/spell/planar-ally-lesser)|46,000 gp ^[2](ref/rule/random-wands#footnote-2)^|
-|100|[restoration](ref/spell/restoration)|71,000 gp|
+|100|[restoration](ref/spell/restoration)|71,000 gp ^[2](ref/rule/random-wands#footnote-2)^|
 
 ###### ^1^ {#footnote-1}
 

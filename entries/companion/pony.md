@@ -38,5 +38,5 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 
 ::: statblock
 Ability Scores: Str +2, Con +2
-Special Qualities: combat trained
+Special Qualities: combat trained (see the [Handle Animal](ref/skill/handle-animal) skill)
 :::

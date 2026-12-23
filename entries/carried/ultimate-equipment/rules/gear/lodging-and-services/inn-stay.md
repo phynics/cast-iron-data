@@ -12,9 +12,9 @@ provenance = [
 [fields]
 kind = "item"
 category = "Lodging and Services"
-price = "2 gp-32 gp"
+price = "2 sp-32 gp"
 attributes = [
-  { label = "Poor: Price", value = "2 gp" },
+  { label = "Poor: Price", value = "2 sp" },
   { label = "Good: Price", value = "2 gp" },
   { label = "Suite, Small: Price", value = "4 gp" },
   { label = "Suite, Average: Price", value = "16 gp" },
@@ -25,8 +25,8 @@ attributes = [
 +++
 
 ::: statblock
-Price: 2 gp-32 gp
-Poor\: Price: 2 gp
+Price: 2 sp-32 gp
+Poor\: Price: 2 sp
 Good\: Price: 2 gp
 Suite, Small\: Price: 4 gp
 Suite, Average\: Price: 16 gp

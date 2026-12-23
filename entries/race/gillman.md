@@ -91,8 +91,6 @@ painful cracking of the skin, and death within 4d6 hours.
 **Languages:** Gillmen begin play speaking Common and Aboleth. Gillmen with high Intelligence scores
 can choose from the following bonus languages: Aklo, Aquan, Draconic, and Elven.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all gillmen who have the listed favored class, and unless

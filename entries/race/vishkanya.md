@@ -75,8 +75,6 @@ vishkanya to be injured when he uses this ability). Applying venom in this way i
 Intelligence scores can choose from the following bonus languages: Aklo, Draconic, Elven, Goblin,
 Sylvan, and Undercommon.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all vishkanyas who have the listed favored class, and unless

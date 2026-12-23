@@ -14,7 +14,7 @@ kind = "item"
 category = "Adventuring Gear"
 attributes = [
   { label = "Gear Type", value = "Item" },
-  { label = "Mithral: Price", value = "1,260 gp" },
+  { label = "Mithral: Price", value = "2,501 gp" },
   { label = "Mithral: Weight", value = "2-1/2 lbs." },
   { label = "Common: Price", value = "1 gp" },
   { label = "Common: Weight", value = "5 lbs." },
@@ -23,7 +23,7 @@ attributes = [
 
 ::: statblock
 Gear Type: Item
-Mithral\: Price: 1,260 gp
+Mithral\: Price: 2,501 gp
 Mithral\: Weight: 2-1/2 lbs.
 Common\: Price: 1 gp
 Common\: Weight: 5 lbs.
@@ -34,7 +34,7 @@ Common\: Weight: 5 lbs.
 |Type|Price|Weight|
 | --- | --- | --- |
 |Common|1 gp|5 lbs.|
-|Mithral|1,001 gp|2-1/2 lbs.|
+|Mithral|2,501 gp|2-1/2 lbs.|
 
 ::: paragraph statline
 This pair of hinged metal plates is decorated with studs to add texture to the pastry cakes you cook

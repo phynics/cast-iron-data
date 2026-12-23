@@ -123,8 +123,6 @@ clerics with the Water domain cast their Water domain powers and spells at +1 ca
 can choose from the following bonus languages: Auran, Dwarven, Elven, Gnome, Halfling, Ignan, and
 Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all undines who have the listed favored class, and unless

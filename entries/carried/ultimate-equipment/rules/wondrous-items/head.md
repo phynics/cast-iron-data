@@ -62,7 +62,7 @@ body = [
   [
     { text = "01–10" },
     { text = "_Mask of stony demeanor_" },
-    { text = "500 gp" },
+    { text = "8,000 gp" },
   ],
   [
     { text = "11–22" },
@@ -227,7 +227,7 @@ body = [
   [
     { text = "95–100" },
     { text = "_Plague mask_" },
-    { text = "27,000 gp" },
+    { text = "7,500 gp" },
   ],
   [
     { text = "01–14" },

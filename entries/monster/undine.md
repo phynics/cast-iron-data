@@ -21,7 +21,7 @@ alignment = "neutral"
 ac = "17/12/15"
 hp = "8~1d8"
 fortitude = "+1"
-reflex = "+3"
+reflex = "+2"
 will = "+5"
 melee = "trident +0 (1d8)"
 ranged = "sling +2 (1d4)"
@@ -55,7 +55,7 @@ Flat-footed: 15
 AC modifiers: +5 armor, +2 Dex
 Hit points: 8 (1d8)
 Fort: +1
-Ref: +3
+Ref: +2
 Will: +5
 Resist: cold 5
 :::
@@ -120,8 +120,8 @@ Treasure: NPC gear (scale mail, trident); other treasure
 
 ### Special Abilities
 
-**Elemental Affinity (Ex)** Undine sorcerers with the elemental (water) bloodline treat their
-Charisma score as 2 points higher for all sorcerer class abilities. Undine clerics with the Water
+**Water Affinity (Ex)** Undine sorcerers with the elemental (water) bloodline treat their Charisma
+score as 2 points higher for all sorcerer spells and class abilities. Undine clerics with the Water
 domain cast their Water domain powers and spells at +1 caster level.
 
 ### Description

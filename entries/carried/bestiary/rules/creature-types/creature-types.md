@@ -190,7 +190,7 @@ use of the features of the humanoid type._
 - Skill points equal to 2 + Int modifier (minimum 1) per Hit Die or by character class. The
   following are class skills for humanoids without a character class: Climb, Craft, Handle Animal,
   Heal, Profession, Ride, and Survival. Humanoids with a character class use their class's skill
-  list instead. Humanoids with both a character class and racial HD add these skill sto their list
+  list instead. Humanoids with both a character class and racial HD add these skills to their list
   of class skills.
 
 ### Traits {#traits-6}

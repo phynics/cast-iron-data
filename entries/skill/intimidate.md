@@ -45,8 +45,8 @@ target attempts to deceive you or otherwise hinder your activities.
 You can use this skill to cause an opponent to become [shaken](ref/misc/shaken) for a number of
 rounds. The DC of this check is equal to 10 + the target's Hit Dice + the target's Wisdom modifier.
 If you are successful, the target is shaken for 1 round. This duration increases by 1 round for
-every 5 by which you beat the DC. You can only threaten an opponent in this way if they are within
-30 feet and can clearly see and hear you. Using demoralize on the same creature only extends the
+every 5 by which you beat the DC. You can only threaten an opponent in this way if it is within 30
+feet and can clearly see and hear you. Using demoralize on the same creature only extends the
 duration; it does not create a stronger fear condition.
 
 ### Action

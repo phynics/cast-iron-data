@@ -261,8 +261,6 @@ Charisma scores as 2 points higher for the purposes of all sorcerer class abilit
 high Intelligence scores can choose from the following bonus languages: Abyssal, Draconic, Dwarven,
 Elven, Gnome, Goblin, Halfling, Infernal, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all tieflings who have the listed favored class, and unless

@@ -28,7 +28,7 @@ effects = [
 ]
 duration = "1 round/level (see text)"
 saving_throw = "yes (harmless)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -41,7 +41,7 @@ Components: V, S, DF
 Range: touch
 Duration: 1 round/level (see text)
 Saving throw: yes (harmless)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: lawful good creature touched
 Descriptors: good, lawful
 :::

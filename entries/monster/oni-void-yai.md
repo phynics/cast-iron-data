@@ -22,7 +22,7 @@ hp = "379~23d10+253"
 fortitude = "+24"
 reflex = "+9"
 will = "+21"
-melee = "mwk greatclub +39/+34/+29/+24 (3d8+25/19-20) or 2 slams +28 (2d6+17)"
+melee = "mwk greatclub +39/+34/+29/+24 (3d8+25/19-20) or 2 slams +38 (2d6+17)"
 ranged = "void missile +23 touch (6d6 plus energy drain)"
 special_attacks = "commanding voice~void trap"
 special_qualities = "change shape (Large, Huge, or Gargantuan humanoid; giant form II), void form"
@@ -65,7 +65,7 @@ Sr: 31
 ::: statblock
 Speed: 40 ft., fly 40 ft. (good)
 E Drain: 2 levels, DC 28
-Melee: mwk greatclub +39/+34/+29/+24 (3d8+25/19-20) or 2 slams +28 (2d6+17)
+Melee: mwk greatclub +39/+34/+29/+24 (3d8+25/19-20) or 2 slams +38 (2d6+17)
 Ranged: void missile +23 touch (6d6 plus energy drain)
 Reach: 15
 Sp Extra: 60 ft., fly 60 ft. without armor

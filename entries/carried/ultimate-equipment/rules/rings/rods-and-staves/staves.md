@@ -122,7 +122,7 @@ body = [
   [
     { text = "68–84" },
     { text = "_Staff of understanding_" },
-    { text = "16,000 gp" },
+    { text = "14,400 gp" },
   ],
   [
     { text = "85–100" },
@@ -137,7 +137,7 @@ body = [
   [
     { text = "12–21" },
     { text = "_Staff of courage_" },
-    { text = "19,200 gp" },
+    { text = "20,800 gp" },
   ],
   [
     { text = "22–29" },
@@ -187,7 +187,7 @@ body = [
   [
     { text = "05–08" },
     { text = "_Staff of shrieking_" },
-    { text = "28,800 gp" },
+    { text = "36,000 gp" },
   ],
   [
     { text = "09–11" },
@@ -252,7 +252,7 @@ body = [
   [
     { text = "51–54" },
     { text = "_Staff of stealth_" },
-    { text = "36,800 gp" },
+    { text = "39,300 gp" },
   ],
   [
     { text = "55–58" },
@@ -267,7 +267,7 @@ body = [
   [
     { text = "63–66" },
     { text = "_Staff of speaking_" },
-    { text = "39,600 gp" },
+    { text = "57,200 gp" },
   ],
   [
     { text = "67–70" },
@@ -292,7 +292,7 @@ body = [
   [
     { text = "86–89" },
     { text = "_Staff of cackling wrath_" },
-    { text = "47,200 gp" },
+    { text = "56,700 gp" },
   ],
   [
     { text = "90–93" },
@@ -317,7 +317,7 @@ body = [
   [
     { text = "05–07" },
     { text = "_Staff of obstacles_" },
-    { text = "51,600 gp" },
+    { text = "52,850 gp" },
   ],
   [
     { text = "08–10" },

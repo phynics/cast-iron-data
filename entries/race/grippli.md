@@ -60,8 +60,6 @@ swamp. Magically altered terrain affects a grippli normally.
 scores can choose from the following bonus languages: Boggard, Draconic, Elven, Gnome, Goblin, and
 Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all gripplis who have the listed favored class, and unless

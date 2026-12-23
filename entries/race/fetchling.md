@@ -121,8 +121,6 @@ level for these abilities is equal to his character level.
 choose from the following bonus languages: Aklo, Aquan, Auran, Draconic, D'ziriak (understanding
 only, cannot speak), Ignan, Terran, and any regional human language.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all fetchlings who have the listed favored class, and unless

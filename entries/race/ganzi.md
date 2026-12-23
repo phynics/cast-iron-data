@@ -192,8 +192,6 @@ option, but the quibble ability is the most common.
 Protean. Ganzis with high Intelligence scores can choose from the following bonus languages:
 Abyssal, Aklo, Aquan, Auran, Celestial, Ignan, Protean, Sylvan, and or Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all ganzis who have the listed favored class, and unless

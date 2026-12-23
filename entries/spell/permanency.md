@@ -157,7 +157,7 @@ Additionally, the following spells can be cast upon objects or areas only and re
 |[Teleport trap](ref/spell/teleport-trap)|-|7,000 gp|
 |[Teleportation circle](ref/spell/teleportation-circle)|17th|22,500 gp|
 |[Wall of fire](ref/spell/wall-of-fire)|12th|10,000 gp|
-|[Wall of force](ref/spell/wall-of-force)|13th|7,500 gp|
+|[Wall of force](ref/spell/wall-of-force)|13th|12,500 gp|
 |[Wall of light](ref/spell/wall-of-light)|13th|11,000 gp|
 |[Web](ref/spell/web)|10th|5,000 gp|
 |[Yellow sign](ref/spell/yellow-sign)|18th|40,000 gp|

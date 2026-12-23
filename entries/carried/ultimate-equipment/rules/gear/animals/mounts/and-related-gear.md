@@ -82,7 +82,7 @@ body = [
   ],
   [
     { text = "Goat" },
-    { text = "6 gp" },
+    { text = "1–6 gp" },
     { text = "50 lbs." },
   ],
   [
@@ -112,7 +112,7 @@ body = [
   ],
   [
     { text = "Owl" },
-    { text = "10 gp" },
+    { text = "20 gp" },
     { text = "1–3 lbs." },
   ],
   [
@@ -122,7 +122,7 @@ body = [
   ],
   [
     { text = "Pig" },
-    { text = "10 gp" },
+    { text = "3–10 gp" },
     { text = "100–300 lbs." },
   ],
   [
@@ -297,7 +297,7 @@ body = [
   ],
   [
     { text = "Cattle" },
-    { text = "50 gp" },
+    { text = "10–50 gp" },
     { text = "1,500 lbs." },
   ],
   [
@@ -322,17 +322,17 @@ body = [
   ],
   [
     { text = "Goat" },
-    { text = "6 gp" },
+    { text = "1–6 gp" },
     { text = "50 lbs." },
   ],
   [
     { text = "Pig" },
-    { text = "20 gp" },
+    { text = "3–10 gp" },
     { text = "100–300 lbs." },
   ],
   [
     { text = "Sheep" },
-    { text = "20 gp" },
+    { text = "2–20 gp" },
     { text = "150 lbs." },
   ],
   [
@@ -964,7 +964,7 @@ body = [
   ],
   [
     { text = "Sleigh" },
-    { text = "50 gp" },
+    { text = "100 gp" },
     { text = "2 cp" },
   ],
   [

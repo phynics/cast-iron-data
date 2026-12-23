@@ -64,8 +64,6 @@ a +2 racial bonus on Perception checks.
 can choose from the following bonus languages: any human language, Abyssal, Aklo, Celestial,
 Draconic, Giant, Infernal, and Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all nagaji who have the listed favored class, and unless

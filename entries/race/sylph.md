@@ -99,8 +99,6 @@ the Air domain use their domain powers and spells at +1 caster level.
 choose from the following bonus languages: Aquan, Dwarven, Elven, Gnome, Halfling, Ignan, and
 Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all sylphs who have the listed favored class, and unless

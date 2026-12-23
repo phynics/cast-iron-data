@@ -74,8 +74,6 @@ subschool.
 can choose from the following bonus languages: any human language, Abyssal, Aklo, Draconic, Goblin,
 Infernal, Nagaji, Samsaran, and Tengu.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all wayangs who have the listed favored class, and unless

@@ -44,7 +44,7 @@ The Esoteric Knight's class skills are [Appraise](ref/skill/appraise) (Int),
 [Knowledge (planes)](ref/skill/knowledge-planes) (Int),
 [Knowledge (religion)](ref/skill/knowledge-religion) (Int), [Linguistics](ref/skill/linguistics)
 (Int), [Ride](ref/skill/ride) (Dex), [Spellcraft](ref/skill/spellcraft) (Int), and
-[Swim](ref/skill/swim) (Str)..
+[Swim](ref/skill/swim) (Str).
 
 **Skill Points at each Level:** 4 + Int modifier.\
 **Hit Die:** d10

@@ -60,7 +60,7 @@ body = [
   ],
   [
     { text = "Inn stay, poor" },
-    { text = "2 gp" },
+    { text = "2 sp" },
   ],
   [
     { text = "Inn stay, common" },

@@ -120,8 +120,8 @@ up to 5 minutes per day. This duration does not have to be consecutive, but it m
 Silvanshees are curious but reclusive cat agathions. Unobtrusive and able to blend in among normal
 animals (unlike the more anthropomorphic agathions), they are the eyes and ears of the good planes
 in the mortal world. Most roam hills, forests, and plains, keeping an eye out for evil influences.
-They can be taken as familiars by 7th-level good spellcasters who utilize the
-[Improved Familiar](ref/feat/improved-familiar) feat and meet the proper prerequisites. As
+They can be taken as familiars by 7th-level good spellcasters with the
+[Improved Familiar](ref/feat/improved-familiar) feat who meet the proper prerequisites. As
 familiars, silvanshees act as moral guides and steer their mortal allies toward corruptive forces
 that must be eliminated. In some mortal lands, they are called cat sith or cath sidhe, and are
 believed to be disguised witches or fairies - and not necessarily benign creatures, which only

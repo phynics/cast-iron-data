@@ -372,7 +372,7 @@ body = [
   [
     { text = "01–06" },
     { text = "_Benevolent_" },
-    { text = "+2,000 gp" },
+    { text = "+1 bonus" },
   ],
   [
     { text = "07–12" },
@@ -397,7 +397,7 @@ body = [
   [
     { text = "31–36" },
     { text = "_Brawling_" },
-    { text = "+1 bonus" },
+    { text = "+3 bonus" },
   ],
   [
     { text = "37–42" },
@@ -1091,7 +1091,7 @@ Craft Magic Arms and Armor, _[bull's strength](ref/spell/bulls-strength)_
 ### Benevolent {#benevolent}
 
 ::: paragraph statline
-**Price** +2,000 gp
+**Price** +1 bonus
 :::
 
 ::: paragraph statline
@@ -1117,7 +1117,7 @@ adds the _benevolent_ armor's enhancement bonus to the ally's AC.
 #### Construction Requirements {#construction-requirements-7}
 
 ::: paragraph statline
-Cost +1,000 gp
+Cost +1 bonus
 :::
 
 ::: paragraph statline
@@ -1238,7 +1238,7 @@ Craft Magic Arms and Armor, _[heroism](ref/spell/heroism)_
 ### Brawling {#brawling}
 
 ::: paragraph statline
-**Price** +1 bonus
+**Price** +3 bonus
 :::
 
 ::: paragraph statline
@@ -1265,7 +1265,7 @@ can be applied only to light armor.
 #### Construction Requirements {#construction-requirements-11}
 
 ::: paragraph statline
-Cost +1 bonus
+Cost +3 bonus
 :::
 
 ::: paragraph statline
@@ -2752,8 +2752,8 @@ Craft Magic Arms and Armor, _[spell resistance](ref/spell/spell-resistance)_
 ::: paragraph statline
 This armor allows a spellcaster to store a single touch spell of up to 3rd level in it. Anytime a
 creature hits the wearer with a melee attack or melee touch attack, the armor can cast the spell on
-that creature as a swift action if the wearer desires. Once the spell has been cast from the armor,
-a spellcaster can cast any other targeted touch spell of up to 3rd level into it. The armor
+that creature as an immediate action if the wearer desires. Once the spell has been cast from the
+armor, a spellcaster can cast any other targeted touch spell of up to 3rd level into it. The armor
 magically imparts to the wielder the name of the spell currently stored within it. A randomly rolled
 suit of spell storing armor has a 50% chance to have a spell stored in it already. _Spell storing
 _armor emits a strong aura of the evocation school, plus the aura of the stored spell.

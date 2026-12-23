@@ -77,7 +77,7 @@ Combat maneuver defense: 10
 Feats: Skill Focus (Perception)
 Skills: Craft (trapmaking) +6, Perception +5, Stealth +5
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
-Languages: Common, Draconic
+Languages: Draconic
 Special qualities: crafty
 :::
 

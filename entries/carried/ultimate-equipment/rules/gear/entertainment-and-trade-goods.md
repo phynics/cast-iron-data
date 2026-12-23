@@ -310,7 +310,7 @@ body = [
   ],
   [
     { text = "1 gp" },
-    { text = "Allspice (1 lb.), basil (1 lb.), cinnamon (1 lb.), cloves (1 lb.), dill (1 lb.), glass (1 lb.), goat, honey (1 lb.), maple syrup (1 lb.), nutmeg (1 lb.), rosemary (1 lb.)" },
+    { text = "Allspice (1 lb.), basil (1 lb.), cinnamon (1 lb.), dill (1 lb.), glass (1 lb.), goat, honey (1 lb.), maple syrup (1 lb.), nutmeg (1 lb.), rosemary (1 lb.)" },
   ],
   [
     { text = "2 gp" },

@@ -16,7 +16,7 @@ attributes = [
   { label = "Gear Type", value = "Item" },
   { label = "Weight", value = "2 lbs." },
   { label = "Masterwork: Price", value = "50 gp" },
-  { label = "Mithral: Price", value = "1,000 gp" },
+  { label = "Mithral: Price", value = "2,015 gp" },
   { label = "Common: Price", value = "15 gp" },
 ]
 +++
@@ -25,7 +25,7 @@ attributes = [
 Gear Type: Item
 Weight: 2 lbs.
 Masterwork\: Price: 50 gp
-Mithral\: Price: 1,000 gp
+Mithral\: Price: 2,015 gp
 Common\: Price: 15 gp
 :::
 
@@ -35,7 +35,7 @@ Common\: Price: 15 gp
 | --- | --- | --- |
 |Common|15 gp|2 lbs.|
 |Masterwork|50 gp|2 lbs.|
-|Mithral|1,000 gp|2 lbs.|
+|Mithral|2,015 gp|2 lbs.|
 
 ::: paragraph statline
 Manacles can bind a Medium creature. A manacled creature can use the Escape Artist skill to slip

@@ -75,8 +75,8 @@ Trample: 1d8+6, DC 17
 Ability scores: Str 19, Dex 10, Con 16, Int 2, Wis 13, Cha 5
 Base attack bonus: +5
 Combat maneuver bonus: +10
-Combat maneuver defense: 20
-Feats: Endurance, Improved Initiative, Power Attack, Skill Focus (bite)
+Combat maneuver defense: 20 (24 vs. trip)
+Feats: Endurance, Improved Initiative, Power Attack, Skill Focus (Perception)
 Skills: Perception +8, Stealth +1 (+11 underwater), Swim +11
 Racial Modifiers: +10 Stealth underwater
 Special qualities: [hold breath](ref/umr/hold-breath)

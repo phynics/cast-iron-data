@@ -93,8 +93,6 @@ of damage each).
 societies. Changelings with high Intelligence scores can choose from the following bonus languages:
 Aklo, Draconic, Dwarven, Elven, Giant, Gnoll, Goblin, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all changelings who have the listed favored class, and unless

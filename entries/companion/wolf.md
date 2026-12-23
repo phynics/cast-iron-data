@@ -31,7 +31,7 @@ Speed: 50 ft.
 AC: +2 natural armor
 Attack: bite (1d6 plus [trip](ref/umr/trip))
 Ability Scores: Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6
-Special Qualities: [scent](ref/umr/scent)
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
 :::
 
 ### 7th-Level Advancement

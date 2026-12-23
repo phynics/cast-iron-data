@@ -75,7 +75,7 @@ Ability scores: Str 24, Dex 17, Con 23, Int 8, Wis 14, Cha 18
 Base attack bonus: +7
 Combat maneuver bonus: +15
 Combat maneuver defense: 28 (32 vs. trip)
-Feats: Combat Reflexes, Deflect Arrows, Improved Initiative
+Feats: Combat Reflexes, Deflect Arrows, Improved Initiative, Lightning Reflexes, Weapon Focus (tentacle)
 Skills: Climb +20, Perception +15, Stealth +12
 Languages: Elven (can't speak)
 :::
