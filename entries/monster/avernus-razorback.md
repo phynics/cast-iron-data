@@ -79,7 +79,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +18
 Combat maneuver defense: 27
 Feats: Improved Critical (gore), Improved Initiative, Iron Will, Power Attack, Skill Focus (Perception), Toughness
-Skills: Perception +21
+Skills: Perception +21, Survival +15
 Languages: Infernal (can't speak)
 :::
 

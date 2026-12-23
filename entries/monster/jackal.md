@@ -70,7 +70,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 12 (16 vs. trip)
 Feats: Toughness
-Skills: Bluff +2, Perception +5
+Skills: Bluff +2, Perception +5, Survival +0 (+4 when tracking by scent)
 Racial Modifiers: +4 Bluff, +4 Survival when tracking by scent
 :::
 

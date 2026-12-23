@@ -87,7 +87,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 34 (46 vs. trip)
 Feats: Critical Focus, Improved Critical (claw), Improved Initiative, Lightning Reflexes, Power Attack, Sickening Critical, Wingover
-Skills: Climb +21, Fly +15
+Skills: Climb +21, Fly +15, Intimidate +15, Knowledge (nature) +13, Perception +18, Spellcraft +10, Stealth +10 (+18 in jungles), Survival +10, Swim +25
 Racial Modifiers: +8 Stealth in jungles
 Languages: Draconic
 Special qualities: [compression](ref/umr/compression)

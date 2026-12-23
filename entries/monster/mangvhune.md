@@ -90,7 +90,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22
 Combat maneuver defense: 39
 Feats: Babau Rogue Talent, Combat Reflexes, Dodge, Exotic Weapon Proficiency (bastard sword), Flensing Strike, Improved Critical (bastard sword), Improved Initiative, Iron Will, Toughness
-Skills: Acrobatics +24, Bluff +22, Disguise +16, Sense Motive +21, Stealth +32
+Skills: Acrobatics +24, Bluff +22, Disguise +16, Knowledge (local) +20, Knowledge (planes) +16, Knowledge (religion) +13, Perception +29, Sense Motive +21, Stealth +32
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: hidden weapons, hide in plain sight, improved uncanny dodge, [poison use](ref/ability/poison-use)
 :::

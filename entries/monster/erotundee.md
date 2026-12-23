@@ -104,7 +104,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +33 (+35 bull rush)
 Combat maneuver defense: 50 (52 vs. bull rush)
 Feats: Arcane Strike, Awesome Blow, Combat Expertise, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Staff, Craft Wondrous Item, Dodge, Eschew Materials, Extend Spell, Greater Spell Penetration, Improved Bull Rush, Improved Initiative, Lightning Reflexes, Power Attack, Quicken Spell, Scribe Scroll, Spell Penetration
-Skills: Bluff +42, Diplomacy +42, Sense Motive +38, Spellcraft +45, Use Magic Device +39
+Skills: Bluff +42, Diplomacy +42, Fly +24, Intimidate +42, Knowledge (arcana) +45, Knowledge (dungeoneering) +45, Knowledge (engineering) +45, Knowledge (history) +45, Knowledge (local) +45, Knowledge (nature) +45, Knowledge (nobility) +45, Knowledge (planes) +45, Knowledge (religion) +45, Perception +46, Sense Motive +38, Spellcraft +45, Use Magic Device +39
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane bond (ring of wizardry IV)
 Combat gear: [staff of power](ref/magic-staff/staff-of-power)

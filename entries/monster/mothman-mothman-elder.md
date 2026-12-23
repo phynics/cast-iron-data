@@ -89,7 +89,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +21
 Combat maneuver defense: 34
 Feats: Agile Maneuvers, Blind-Fight, Improved Critical (claw), Improved Initiative, Improved Iron Will, Iron Will, Weapon Finesse, Weapon Focus (claw)
-Skills: Fly +25, Knowledge (arcana) +21, Perception +23, Sense Motive +20, Spellcraft +18, Stealth +19
+Skills: Fly +25, Knowledge (arcana) +21, Knowledge (dungeoneering) +21, Perception +23, Sense Motive +20, Spellcraft +18, Stealth +19
 Languages: Common, Sylvan, Undercommon (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

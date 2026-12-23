@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 12
 Feats: Improved Bull Rush, Power Attack
-Skills: Climb +6
+Skills: Climb +6, Escape Artist +3, Knowledge (planes) +1, Perception +5, Stealth +7, Swim +10
 :::
 
 ### Ecology
@@ -156,7 +156,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 17
 Feats: Cleave, Improved Bull Rush, Power Attack
-Skills: Climb +8
+Skills: Climb +8, Escape Artist +5, Knowledge (planes) +2, Perception +7, Stealth +5, Swim +11
 :::
 
 ## Large Mud Elemental {#stat-large}
@@ -208,7 +208,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +14
 Combat maneuver defense: 25
 Feats: Cleave, Great Cleave, Greater Bull Rush, Improved Bull Rush, Power Attack
-Skills: Climb +12
+Skills: Climb +12, Escape Artist +8, Knowledge (planes) +4, Perception +11, Stealth +4, Swim +13
 :::
 
 ## Huge Mud Elemental {#stat-huge}
@@ -260,7 +260,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19
 Combat maneuver defense: 33
 Feats: Cleave, Dodge, Great Cleave, Greater Bull Rush, Improved Bull Rush, Power Attack
-Skills: Climb +17
+Skills: Climb +17, Escape Artist +13, Knowledge (planes) +7, Perception +13, Stealth +8, Swim +15
 :::
 
 ## Greater Mud Elemental {#stat-greater}
@@ -312,7 +312,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +24
 Combat maneuver defense: 39
 Feats: Awesome Blow, Cleave, Dodge, Great Cleave, Greater Bull Rush, Improved Bull Rush, Lightning Reflexes, Power Attack
-Skills: Climb +25
+Skills: Climb +25, Escape Artist +20, Knowledge (planes) +15, Perception +16, Stealth +12, Swim +17
 :::
 
 ## Elder Mud Elemental {#stat-elder}
@@ -364,5 +364,5 @@ Base attack bonus: +16
 Combat maneuver bonus: +28
 Combat maneuver defense: 44
 Feats: Awesome Blow, Cleave, Dodge, Great Cleave, Greater Bull Rush, Improved Bull Rush, Improved Critical (slams), Lightning Reflexes, Power Attack
-Skills: Climb +29
+Skills: Climb +29, Escape Artist +24, Intimidate +19, Knowledge (planes) +19, Perception +19, Stealth +16, Swim +18
 :::

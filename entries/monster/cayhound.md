@@ -81,7 +81,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 23 (27 vs. trip)
 Feats: Dimensional Agility, Dimensional Assault, Improved Initiative
-Skills: Acrobatics +10 (+14 when jumping), Intimidate +6, Knowledge (planes) +6, Perception +10
+Skills: Acrobatics +10 (+14 when jumping), Intimidate +6, Knowledge (planes) +6, Perception +10, Sense Motive +8, Stealth +10, Survival +8
 Languages: Celestial
 Special qualities: unbound
 :::

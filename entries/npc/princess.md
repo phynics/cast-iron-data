@@ -61,7 +61,7 @@ Base Atk: +1
 CMB: +0
 CMD: 12
 Feats: [Dodge](ref/feat/dodge), [Skill Focus](ref/feat/skill-focus) (Diplomacy)
-Skills: Bluff +6, Diplomacy +10, Knowledge (nobility) +5, Knowledge (religion) +4, Perform (dance) +7, Perform (sing, string) +6, Ride +5, Sense Motive +4
+Skills: Bluff +6, Diplomacy +10, Knowledge (nobility) +5, Knowledge (religion) +4, Perform (dance) +7, Perform (sing, string instruments) +6, Ride +5, Sense Motive +4
 Languages: Common
 Gear: [noble's outfit](ref/eq-misc/nobles-outfit), [signet ring](ref/eq-misc/signet-ring), 310 gp
 :::

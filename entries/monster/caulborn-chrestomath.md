@@ -81,7 +81,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
 Feats: Ability Focus (mind flood), Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will
-Skills: Appraise +19, Fly +9, Knowledge (arcana, history, local, planes, religion) +32, Perception +18, Sense Motive +18, Spellcraft +19
+Skills: Appraise +19, Fly +9, Knowledge (arcana, history, local, planes, religion) +32, Knowledge (dungeoneering, engineering, geography, nature, nobility) +29, Perception +18, Sense Motive +18, Spellcraft +19
 Racial Modifiers: +10 Knowledge (all)
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Elven, Infernal, Thassilonian, Undercommon; _[tongues](ref/spell/tongues),_ [telepathy](ref/umr/telepathy) 1 mile.
 Special qualities: advanced hive mind, cooperative scrying, psychic deflection, racial memory, [thoughtsense](ref/umr/thoughtsense)

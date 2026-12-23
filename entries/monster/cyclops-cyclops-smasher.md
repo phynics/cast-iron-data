@@ -87,7 +87,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +21 (+23 sunder)
 Combat maneuver defense: 29 (31 vs. sunder)
 Feats: Alertness, Extra Rage, Improved Initiative, Improved Sunder, Power Attack, Step Up, Weapon Focus (greatclub)
-Skills: Climb +14, Handle Animal +6, Ride +5
+Skills: Climb +14, Handle Animal +6, Intimidate +6, Knowledge (nature) +4, Perception +22, Ride +5, Sense Motive +5, Survival +10, Swim +14
 Racial Modifiers: +8 Perception
 Languages: Common, Cyclops, Giant
 Special qualities: battle scavenger, flash of insight

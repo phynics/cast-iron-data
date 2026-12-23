@@ -84,7 +84,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15
 Combat maneuver defense: 25 (can't be disarmed)
 Feats: Critical Focus, Improved Critical (scimitar), Improved Initiative, Mounted Combat, Power Attack, Ride-By Attack, Trample, Weapon Focus (scimitar)
-Skills: Acrobatics +12, Diplomacy +24, Ride +24, Sense Motive +23, Stealth +20
+Skills: Acrobatics +12, Diplomacy +24, Intimidate +21, Knowledge (arcana) +15, Knowledge (history) +15, Knowledge (nature) +18, Knowledge (planes) +15, Perception +23, Ride +24, Sense Motive +23, Stealth +20
 Languages: Common, Hallit, Skald, Sylvan; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: conjure mount, Rider's robes
 :::

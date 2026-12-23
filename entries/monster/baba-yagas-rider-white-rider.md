@@ -86,7 +86,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 23
 Feats: Improved Critical (composite longbow), Manyshot, Mounted Archery, Mounted Combat, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (composite longbow)
-Skills: Bluff +18, Diplomacy +23, Ride +26, Sense Motive +24, Stealth +26
+Skills: Bluff +18, Diplomacy +23, Intimidate +20, Knowledge (arcana) +18, Knowledge (history) +18, Knowledge (nature) +21, Knowledge (planes) +18, Perception +24, Ride +26, Sense Motive +24, Stealth +26
 Languages: Common, Hallit, Skald, Sylvan; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: conjure mount, Rider's robes
 :::

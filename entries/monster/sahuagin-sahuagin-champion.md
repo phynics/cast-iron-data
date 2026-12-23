@@ -90,7 +90,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 28
 Feats: Great Fortitude, Improved Initiative, Improved Shield Bash, Intimidating Prowess, Multiattack, Power Attack, Toughness
-Skills: Acrobatics +14 (+18 when jumping), Intimidate +20, Perception +13, Ride +8
+Skills: Acrobatics +14 (+18 when jumping), Intimidate +20, Perception +13, Ride +8, Stealth +11, Swim +27
 Languages: Aquan, Common; speak with sharks
 Special qualities: fast movement
 Combat gear: potion of barkskin

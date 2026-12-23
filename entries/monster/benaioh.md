@@ -232,7 +232,7 @@ Ability scores: Str 26, Dex 6, Con 23, Int -, Wis 3, Cha 1
 Base attack bonus: +6
 Combat maneuver bonus: +15
 Combat maneuver defense: 23 (can't be tripped)
-Skills: Climb +16
+Skills: Climb +16, Swim +16
 :::
 
 ### Ecology

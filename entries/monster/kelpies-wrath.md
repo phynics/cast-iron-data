@@ -94,7 +94,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +41
 Combat maneuver defense: 55
 Feats: Combat Casting, Combat Reflexes, Disruptive, Greater Overrun, Improved Initiative, Improved Overrun, Power Attack, Spellbreaker, Stand Still
-Skills: Knowledge (engineering, nature) +11, Perception +23, Swim +44
+Skills: Knowledge (engineering) +11, Knowledge (nature) +11, Knowledge (planes) +11, Perception +23, Sense Motive +14, Survival +23, Swim +44
 Languages: Common; [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: fighter training, [no breath](ref/umr/no-breath)
 :::

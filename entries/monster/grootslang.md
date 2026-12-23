@@ -79,7 +79,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +38
 Combat maneuver defense: 53 (55 vs. trip)
 Feats: Awesome Blow, Bleeding Critical, Cleave, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (bite), Mobility, Multiattack, Power Attack, Spring Attack
-Skills: Acrobatics +15 (+19 when jumping), Bluff +4, Intimidate +15, Perception +28, Sense Motive +13, Stealth +10, Swim +45
+Skills: Acrobatics +15 (+19 when jumping), Bluff +4, Intimidate +12, Perception +28, Sense Motive +13, Stealth +10, Swim +45
 Languages: Aquan, Common, Draconic
 Special qualities: aquatic elusion, [hold breath](ref/umr/hold-breath)
 :::

@@ -89,7 +89,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +22 (+26 bull rush, +26 grapple, +26 overrun)
 Combat maneuver defense: 37 (39 vs. bull rush, 39 vs. overrun)
 Feats: Dodge, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Overrun, Mobility, Power Attack, Spring Attack
-Skills: Bluff +23, Diplomacy +23, Sense Motive +23, Spellcraft +20, Stealth +18
+Skills: Bluff +23, Diplomacy +23, Intimidate +23, Knowledge (planes) +20, Perception +23, Sense Motive +23, Spellcraft +20, Stealth +18
 Languages: Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: dual form
 :::

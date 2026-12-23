@@ -70,7 +70,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Dodge, Flyby Attack, Great Fortitude, Skill Focus (Bluff)
-Skills: Bluff +7, Fly +12, Intimidate +7, Perception +7, Perform (sing) +5
+Skills: Bluff +7, Fly +12, Intimidate +7, Perception +7, Perform (song) +5
 Languages: Common
 :::
 

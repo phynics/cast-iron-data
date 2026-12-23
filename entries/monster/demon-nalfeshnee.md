@@ -86,7 +86,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +27
 Combat maneuver defense: 42
 Feats: Awesome Blow, Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Power Attack
-Skills: Bluff +22, Diplomacy +22, Sense Motive +23, Spellcraft +23, Stealth +10, Use Magic Device +22
+Skills: Bluff +22, Diplomacy +22, Fly +10, Intimidate +19, Knowledge (arcana) +23, Knowledge (planes) +23, Knowledge (any one other) +20, Perception +31, Sense Motive +23, Spellcraft +23, Stealth +10, Use Magic Device +22
 Racial Modifiers: +8 on Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

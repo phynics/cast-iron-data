@@ -97,7 +97,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +4
 Combat maneuver defense: 20
 Feats: Brew Potion, Improved Initiative, Lightning Reflexes, Point-Blank Shot, Precise Shot, Throw Anything
-Skills: Appraise +11, Craft (alchemy) +17, Spellcraft +11, Survival +7, Use Magic Device +1
+Skills: Appraise +11, Craft (alchemy) +17, Disable Device +16, Heal +7, Knowledge (arcana) +15, Knowledge (nature) +15, Perception +13, Profession (herbalist) +11, Spellcraft +11, Survival +7, Use Magic Device +1
 Racial Modifiers: +2 Craft (alchemy), +2 Perception, +2 Use Magic Device
 Languages: Common, Draconic, Dwarven, Gm, Undercommon
 Special qualities: alchemy (alchemy crafting +8, identify potions), discoveries ([fast bombs](ref/discovery/fast-bombs), [frost bomb](ref/discovery/frost-bomb), [infusion](ref/discovery/infusion), [precise bombs](ref/discovery/precise-bombs) \[4 squares\]), mutagen (+4/-2, +2 natural, 80 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning

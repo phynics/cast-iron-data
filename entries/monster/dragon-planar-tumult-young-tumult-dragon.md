@@ -85,7 +85,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22 (+24 dirty trick)
 Combat maneuver defense: 33 (35 vs. dirty trick, 37 vs. trip)
 Feats: Blind-Fight, Combat Expertise, Hover, Improved Dirty Trick, Improved Initiative, Multiattack, Weapon Focus (wing)
-Skills: Acrobatics +15, Bluff +20, Climb +15, Fly +12
+Skills: Acrobatics +15, Bluff +20, Climb +15, Fly +12, Knowledge (local, nature, planes) +19, Perception +20, Spellcraft +19, Swim +15
 Languages: Common, Draconic, Protean
 :::
 

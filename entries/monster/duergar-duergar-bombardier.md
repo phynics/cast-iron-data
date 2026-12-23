@@ -104,7 +104,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 16 (20 vs. bull rush or trip)
 Feats: Brew Potion, Extra Bombs, Throw Anything
-Skills: Craft (alchemy) +7, Disable Device +8, Heal +4, Knowledge (arcana) +7, Perception +6
+Skills: Craft (alchemy) +7, Disable Device +8, Heal +4, Knowledge (arcana) +7, Perception +6, Survival +4
 Languages: Aklo, Common, Draconic, Dwarven, Undercommon
 Special qualities: alchemy (alchemy crafting +2, identify potions), discovery ([acid bomb](ref/discovery/acid-bomb)), ironskinned, mutagen (+4/-2, +2 natural, 20 minutes), [poison use](ref/ability/poison-use), slow and steady, stability
 Combat gear: potions of cure light wounds (2), potions of detect secret doors (2), potions of expeditious retreat (2), potions of negate aroma (2), acid (6), alchemist's fire (6), smokesticks (6), tanglefoot bags (6), thunderstones (6)

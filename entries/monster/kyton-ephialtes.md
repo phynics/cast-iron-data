@@ -93,7 +93,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28 (+32 grapple or pull)
 Combat maneuver defense: 40 (44 vs. trip)
 Feats: Alertness, Bleeding Critical, Combat Reflexes, Critical Focus, Improved Critical (chains), Improved Initiative, Iron Will, Stand Still, Weapon Focus (chains)
-Skills: Bluff +12, Climb +15, Escape Artist +13, Intimidate +24, Knowledge (planes) +13, Perception +24
+Skills: Bluff +12, Climb +15, Escape Artist +13, Intimidate +24, Knowledge (planes) +13, Perception +24, Sense Motive +18, Stealth +15, Survival +22
 Languages: Infernal
 :::
 

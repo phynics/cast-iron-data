@@ -90,7 +90,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +27
 Combat maneuver defense: 44 (52 vs. trip)
 Feats: alertness, Dodge, Flyby Attack, Hover, Improved Initiative, Lightning Reflexes, Multiattack, Snatch, Wind Stance
-Skills: Diplomacy +28, Fly +2, Knowledge (geography, religion) +23, Perception +29
+Skills: Diplomacy +28, Fly +2, Handle Animal +25, Heal +22, Knowledge (geography, religion) +23, Knowledge (nature, planes) +26, Perception +29, Sense Motive +29, Stealth +19, Survival +25
 Languages: Auran, Celestial, Common (can't speak); [telepathy](ref/umr/telepathy) touch
 Special qualities: [no breath](ref/umr/no-breath) (itself and riders)
 :::

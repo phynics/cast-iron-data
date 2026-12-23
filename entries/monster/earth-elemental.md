@@ -75,7 +75,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 13
 Feats: Improved Bull Rush^B^, Power Attack
-Skills: Appraise +1, Climb +7, Knowledge (dungeoneering) +1, Perception +4, Stealth +7
+Skills: Appraise +1, Climb +7, Knowledge (dungeoneering) +1, Knowledge (planes) +1, Perception +4, Stealth +7
 :::
 
 ###### B {#footnote-b}
@@ -173,7 +173,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 18
 Feats: Cleave, Improved Bull Rush^B^, Power Attack
-Skills: Appraise +1, Climb +10, Knowledge (dungeoneering) +2, Perception +7, Stealth +3
+Skills: Appraise +1, Climb +10, Knowledge (dungeoneering) +2, Knowledge (planes) +2, Perception +7, Stealth +3
 :::
 
 ###### B {#footnote-b-2}
@@ -229,7 +229,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +16
 Combat maneuver defense: 25
 Feats: Cleave, Greater Bull Rush, Improved Bull Rush^B^, Improved Overrun, Power Attack
-Skills: Appraise +6, Climb +15, Knowledge (dungeoneering) +3, Perception +11, Stealth +5
+Skills: Appraise +6, Climb +15, Knowledge (dungeoneering) +3, Knowledge (planes) +6, Perception +11, Stealth +5
 :::
 
 ###### B {#footnote-b-3}
@@ -285,7 +285,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +21
 Combat maneuver defense: 30
 Feats: Awesome Blow, Cleave, Greater Bull Rush, Improved Bull Rush^B^, Improved Overrun, Power Attack
-Skills: Appraise +6, Climb +18, Knowledge (dungeoneering) +4, Perception +13, Stealth +4
+Skills: Appraise +6, Climb +18, Knowledge (dungeoneering) +4, Knowledge (planes) +7, Perception +13, Stealth +4
 :::
 
 ###### B {#footnote-b-4}
@@ -341,7 +341,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +25
 Combat maneuver defense: 34
 Feats: Awesome Blow, Cleave, Greater Bull Rush, Greater Overrun, Improved Bull Rush^B^, Improved Overrun, Improved Sunder, Power Attack
-Skills: Appraise +10, Climb +25, Knowledge (dungeoneering) +10, Perception +16, Stealth +7
+Skills: Appraise +10, Climb +25, Knowledge (dungeoneering) +10, Knowledge (planes) +13, Perception +16, Stealth +7
 :::
 
 ###### B {#footnote-b-5}
@@ -397,7 +397,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +30
 Combat maneuver defense: 39
 Feats: Awesome Blow, Cleave, Greater Bull Rush, Greater Overrun, Improved Bull Rush^B^, Improved Critical (slam), Improved Overrun, Improved Sunder, Power Attack
-Skills: Appraise +19, Climb +31, Knowledge (dungeoneering) +19, Perception +19, Stealth +10
+Skills: Appraise +19, Climb +31, Knowledge (dungeoneering) +19, Knowledge (planes) +19, Perception +19, Stealth +10
 :::
 
 ###### B {#footnote-b-6}

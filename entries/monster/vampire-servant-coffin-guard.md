@@ -82,7 +82,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Endurance, Toughness, Two-Weapon Fighting, Weapon Finesse
-Skills: Intimidate +6, Knowledge (geography) +8, Perception +10
+Skills: Intimidate +6, Knowledge (geography) +8, Knowledge (local) +5, Perception +10, Sense Motive +5, Stealth +10, Survival +8
 Languages: Common, Draconic, Elven
 Special qualities: elven magic, [favored terrain](ref/ability/favored-terrain) (urban +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: potion of cat's grace, potion of cure moderate wounds, potion of protective penumbra, scroll of animal messenger, scroll of longstrider

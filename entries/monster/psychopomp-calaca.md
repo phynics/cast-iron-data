@@ -86,7 +86,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +11 (+13 disarm)
 Combat maneuver defense: 24 (26 vs. disarm)
 Feats: Combat Expertise, Ensemble, Improved Disarm, Iron Will, Lingering Performance, Persuasive
-Skills: Bluff +18, Diplomacy +22, Disguise +18, Perform (string) +18, Sense Motive +16
+Skills: Bluff +18, Diplomacy +22, Disguise +18, Intimidate +19, Knowledge (planes) +17, Perception +16, Perform (string instruments) +18, Profession (musician) +16, Sense Motive +16
 Languages: Abyssal, Celestial, Infernal; _[tongues](ref/spell/tongues)_
 Special qualities: antique weapon, spirit touch
 Gear: [pistol](ref/eq-weapon/pistol) with 1 bullet, [guitar](ref/eq-misc/musical-instrument-common)

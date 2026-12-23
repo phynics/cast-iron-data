@@ -89,7 +89,7 @@ Base attack bonus: +27
 Combat maneuver bonus: +48 (+52 grapple, +68 overrun)
 Combat maneuver defense: 59 (can't be tripped)
 Feats: Ability Focus (hungry gaze), Awesome Blow, Bleeding Critical, Blind-Fight, Critical Focus, Great Fortitude, Improved Bull Rush, Improved Critical (ray), Improved Critical (toothed tentacle), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (toothed tentacle)
-Skills: Climb +20
+Skills: Climb +20, Perception +27, Swim +17
 Languages: Aklo
 Special qualities: hibernation, unstoppable force
 :::
