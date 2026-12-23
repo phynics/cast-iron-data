@@ -31,7 +31,7 @@ Senses: [darkvision](ref/rule/darkvision) 60 ft.; Perception +2
 AC: 16, touch 9, flat-footed 16 (+7 armor, -1 Dex)
 hp: 23 (2d10+8)
 Fort: +7
-Ref: 0
+Ref: +0
 Will: +5
 Defensive Abilities: orc ferocity
 :::
