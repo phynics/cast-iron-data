@@ -25,13 +25,13 @@ features = [
 trades = [
   { replaces = "4th-, 8th-, 10th-, 14th-, and 16th-level vigilante talents", feature = "vigilante-talent", levels = [4, 8, 10, 14, 16], by = ["spellcasting"] },
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["animal-guide"] },
-  { alters = "Skill ranks per level" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Armor and weapon proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Startling appearance", feature = "startling-appearance", by = ["staunch-ally"] },
   { alters = "frightening appearance", feature = "frightening-appearance", by = ["staunch-ally"] },
   { alters = "stunning appearance", feature = "stunning-appearance", by = ["staunch-ally"] },
   { alters = "vengeance strike", feature = "vengeance-strike", by = ["staunch-ally"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

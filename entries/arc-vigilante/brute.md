@@ -27,7 +27,7 @@ trades = [
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["brute-form"] },
   { replaces = "Vengeance strike", feature = "vengeance-strike", by = ["tear-them-apart"] },
   { alters = "Dual identity", feature = "dual-identity", by = ["chaotic-vigilante"] },
-  { alters = "Base saving throws", by = ["brutish-fortitude"] },
+  { alters = "Base saving throws", feature = "saving-throws", by = ["brutish-fortitude"] },
   { alters = "Armor and weapon proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Vigilante talents", feature = "vigilante-talent", by = ["brute-talents"] },
 ]

@@ -26,7 +26,7 @@ trades = [
   { replaces = "Damage reduction", feature = "damage-reduction", by = ["adopted-magic"] },
   { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Bloodrage", feature = "bloodrage", by = ["controlled-bloodrage"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

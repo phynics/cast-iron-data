@@ -28,7 +28,7 @@ trades = [
   { replaces = "Knockout", feature = "knockout", by = ["sparring-partners"] },
   { alters = "The brawler's armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { alters = "Brawler's flurry", feature = "brawler-s-flurry", by = ["rolling-flurry"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

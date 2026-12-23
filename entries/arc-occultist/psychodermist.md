@@ -32,7 +32,7 @@ trades = [
   { replaces = "Binding circles", feature = "binding-circles", by = ["manifest-abilities"] },
   { replaces = "fast circles", feature = "fast-circles", by = ["manifest-abilities"] },
   { alters = "Implements", feature = "implements", by = ["trophies"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

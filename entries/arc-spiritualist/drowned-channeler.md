@@ -31,7 +31,7 @@ trades = [
   { alters = "shared consciousness", feature = "shared-consciousness", by = ["drowned-phantom"] },
   { alters = "etheric tether", feature = "etheric-tether", by = ["drowned-phantom"] },
   { alters = "bonded manifestation", feature = "bonded-manifestation", by = ["drowned-phantom"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

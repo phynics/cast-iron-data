@@ -33,7 +33,7 @@ trades = [
   { replaces = "Trackless step", feature = "trackless-step", by = ["countercurrent"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["deep-breath"] },
   { replaces = "Timeless body", feature = "timeless-body", by = ["tongue-of-the-sun-and-moon"] },
-  { alters = "Class skills", by = ["ferrier"] },
+  { alters = "Class skills", feature = "class-skills", by = ["ferrier"] },
   { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
 ]
 +++

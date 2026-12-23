@@ -35,8 +35,8 @@ trades = [
   { replaces = "Armor training 3", feature = "armor-training", levels = [11], by = ["greater-tactician"] },
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["inspire-heroics"] },
   { replaces = "Weapon training 4", feature = "weapon-training", levels = [17], by = ["master-tactician"] },
-  { alters = "Skill ranks per level", by = ["strategic-training"] },
-  { alters = "class skills", by = ["strategic-training"] },
+  { alters = "Skill ranks per level", feature = "skill-ranks", by = ["strategic-training"] },
+  { alters = "class skills", feature = "class-skills", by = ["strategic-training"] },
 ]
 +++
 

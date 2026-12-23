@@ -32,7 +32,7 @@ trades = [
   { replaces = "Teamwork feat granted at 6th level", feature = "teamwork-feat", levels = [6], by = ["informed-hunch"] },
   { replaces = "Teamwork feat granted at 12th", feature = "teamwork-feat", levels = [12], by = ["greater-detect-magic"] },
   { replaces = "Teamwork feat granted at 18th level", feature = "teamwork-feat", levels = [18], by = ["final-sway"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

@@ -27,7 +27,7 @@ trades = [
   { replaces = "Greater tactician", feature = "greater-tactician", by = ["champion-of-the-roads"] },
   { replaces = "Master tactician", feature = "master-tactician", by = ["paragon-of-the-roads"] },
   { alters = "The cavalier's mount", feature = "mount", by = ["feytouched-mount"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

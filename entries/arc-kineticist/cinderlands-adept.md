@@ -27,7 +27,7 @@ trades = [
   { alters = "Elemental focus", feature = "elemental-focus", by = ["fire-focus"] },
   { alters = "expanded element", feature = "expanded-element", by = ["fire-focus"] },
   { alters = "Gather power", feature = "gather-power", by = ["galloping-siphon"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

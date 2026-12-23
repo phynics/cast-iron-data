@@ -27,7 +27,7 @@ trades = [
   { replaces = "improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["death-mark"] },
   { replaces = "ninja tricks gained at 12th and 16th levels", feature = "ninja-tricks", levels = [12, 16], by = ["death-mark"] },
   { replaces = "Ninja trick gained at 10th level", feature = "ninja-tricks", levels = [10], by = ["certain-demise"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

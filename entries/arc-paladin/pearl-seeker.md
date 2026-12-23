@@ -30,7 +30,7 @@ trades = [
   { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { alters = "Spells", feature = "spells", by = ["vision-magic"] },
   { alters = "Divine bond", feature = "divine-bond", by = ["divine-hippocampus"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

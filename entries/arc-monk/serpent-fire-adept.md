@@ -33,7 +33,7 @@ trades = [
   { replaces = "Bonus feat gained at 6th level", feature = "bonus-feat", levels = [6], by = ["chakra-adept"] },
   { replaces = "Wholeness of body", feature = "wholeness-of-body", by = ["linked-chakras"] },
   { replaces = "Bonus feats gained at 10th, 14th, and 18th level", feature = "bonus-feat", levels = [10, 14, 18], by = ["chakra-mastery"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

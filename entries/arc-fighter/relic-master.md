@@ -25,7 +25,7 @@ trades = [
   { replaces = "Armor training", feature = "armor-training", by = ["improved-item-mastery"] },
   { replaces = "Weapon training", feature = "weapon-training", by = ["relic-channeler"] },
   { replaces = "Armor mastery", feature = "armor-mastery", by = ["improvised-item-mastery"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

@@ -26,8 +26,8 @@ trades = [
   { replaces = "Bravery", feature = "bravery", by = ["reconnaissance-training"] },
   { replaces = "Armor training", feature = "armor-training", by = ["mobility-training"] },
   { replaces = "Armor mastery", feature = "armor-mastery", by = ["mobile-mastery"] },
-  { alters = "Class skills", by = ["wilderness-training"] },
-  { alters = "skill ranks per level", by = ["wilderness-training"] },
+  { alters = "Class skills", feature = "class-skills", by = ["wilderness-training"] },
+  { alters = "skill ranks per level", feature = "skill-ranks", by = ["wilderness-training"] },
 ]
 +++
 

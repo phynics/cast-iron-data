@@ -25,7 +25,7 @@ features = [
 trades = [
   { replaces = "Wild shape", feature = "wild-shape", by = ["wicker-talismans"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["stored-life"] },
-  { alters = "Alignment requirements" },
+  { alters = "Alignment requirements", feature = "alignment" },
   { alters = "Nature bond", feature = "nature-bond", by = ["plant-preservation"] },
 ]
 +++

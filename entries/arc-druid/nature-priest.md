@@ -29,7 +29,7 @@ trades = [
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["divine-servants"] },
   { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons" },
   { alters = "Nature bond", feature = "nature-bond", by = ["chosen-druid"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

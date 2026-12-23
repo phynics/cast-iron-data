@@ -25,7 +25,7 @@ trades = [
   { replaces = "Fast movement", feature = "fast-movement", by = ["rune-training"] },
   { replaces = "Bloodline feats gained at 6th, 12th, and 18th levels", feature = "bloodline", levels = [6, 12, 18], power = "bloodline feat", by = ["weapon-rune"] },
   { replaces = "Bloodline feat gained at 9th level", feature = "bloodline", levels = [9], power = "bloodline feat", by = ["rune-trap"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

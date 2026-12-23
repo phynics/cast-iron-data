@@ -29,7 +29,7 @@ trades = [
   { replaces = "Aura of resolve", feature = "aura-of-resolve", by = ["cloak-of-shadow"] },
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["clouding-smite"] },
   { alters = "Smite evil", feature = "smite-evil", by = ["shadow-smite"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

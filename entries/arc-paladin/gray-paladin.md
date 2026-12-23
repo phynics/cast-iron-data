@@ -30,13 +30,13 @@ trades = [
   { replaces = "Divine health", feature = "divine-health", by = ["enhanced-health"] },
   { replaces = "Channel positive energy", feature = "channel-positive-energy", by = ["smite-foe"] },
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["aura-of-subtlety"] },
-  { alters = "Alignment restrictions" },
+  { alters = "Alignment restrictions", feature = "alignment" },
   { alters = "Smite evil", feature = "smite-evil", by = ["weakened-grace", "smite-foe"] },
   { alters = "aura of courage", feature = "aura-of-courage", by = ["weakened-grace"] },
   { alters = "aura of resolve", feature = "aura-of-resolve", by = ["weakened-grace"] },
   { alters = "aura of righteousness", feature = "aura-of-righteousness", by = ["weakened-grace"] },
   { alters = "Section on ex-paladins", feature = "sec-ex-paladins", by = ["code-of-conduct"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

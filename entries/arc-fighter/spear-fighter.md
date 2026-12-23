@@ -29,7 +29,7 @@ trades = [
   { alters = "The fighter's armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { alters = "Weapon training", feature = "weapon-training", by = ["weapon-training"] },
   { alters = "Weapon mastery", feature = "weapon-mastery", by = ["weapon-mastery"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

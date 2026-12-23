@@ -29,7 +29,7 @@ trades = [
   { alters = "Hexes", feature = "hex", by = ["aquatic-hexes"] },
   { alters = "Spirit ability", by = ["deep-spirit", "aquatic-spirit-abilities"] },
   { alters = "greater spirit ability", by = ["aquatic-spirit-abilities"] },
-  { alters = "Class skills", by = ["deep-spirit"] },
+  { alters = "Class skills", feature = "class-skills", by = ["deep-spirit"] },
 ]
 +++
 

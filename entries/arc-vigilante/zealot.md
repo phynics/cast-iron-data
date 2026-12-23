@@ -31,8 +31,8 @@ trades = [
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["inquisition"] },
   { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons" },
   { alters = "Vigilante talents", feature = "vigilante-talent", by = ["zealot-talents"] },
-  { alters = "Class skills" },
-  { alters = "Skill ranks per level" },
+  { alters = "Class skills", feature = "class-skills" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
 ]
 +++
 

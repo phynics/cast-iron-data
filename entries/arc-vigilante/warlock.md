@@ -27,10 +27,10 @@ trades = [
   { replaces = "4th-, 8th-, 10th-, 14th-, and 16th-level vigilante talents", feature = "vigilante-talent", levels = [4, 8, 10, 14, 16], by = ["spellcasting"] },
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["mystic-bolts"] },
   { replaces = "Unshakable", feature = "unshakable", by = ["piercing-bolts"] },
-  { alters = "Skill ranks per level" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { alters = "Vigilante talents", feature = "vigilante-talent", by = ["warlock-talents"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

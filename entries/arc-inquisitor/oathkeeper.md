@@ -23,8 +23,8 @@ features = [
 trades = [
   { replaces = "Monster lore", feature = "monster-lore", by = ["divine-witness"] },
   { replaces = "Track", feature = "track", by = ["oathbreaker-s-scourge"] },
-  { alters = "Alignment requirements" },
-  { alters = "Class skills" },
+  { alters = "Alignment requirements", feature = "alignment" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

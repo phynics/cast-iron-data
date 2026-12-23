@@ -31,10 +31,10 @@ trades = [
   { replaces = "Startling appearance", feature = "startling-appearance", by = ["bloodbound-spell"] },
   { replaces = "Frightening appearance", feature = "frightening-appearance", by = ["bloody-horror"] },
   { replaces = "Stunning appearance", feature = "stunning-appearance", by = ["shadowy-appearance"] },
-  { alters = "Skill ranks per level" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Armor and weapon proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Vigilante talents", feature = "vigilante-talent", by = ["cabalist-talents"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

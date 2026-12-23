@@ -25,8 +25,8 @@ features = [
 trades = [
   { replaces = "Trap sense", feature = "trap-sense", by = ["haunt-channeler"] },
   { replaces = "Rage powers gained at 4th, 8th, and 12th levels", feature = "rage-powers", levels = [4, 8, 12], by = ["spirit-conduit"] },
-  { alters = "The barbarian's class skills", by = ["contemplative"] },
-  { alters = "alignment", by = ["contemplative"] },
+  { alters = "The barbarian's class skills", feature = "class-skills", by = ["contemplative"] },
+  { alters = "alignment", feature = "alignment", by = ["contemplative"] },
   { alters = "Rage", feature = "rage", by = ["trance"] },
 ]
 +++

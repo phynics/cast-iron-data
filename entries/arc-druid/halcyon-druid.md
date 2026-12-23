@@ -33,7 +33,7 @@ trades = [
   { replaces = "Wild shape", feature = "wild-shape", by = ["natural-arcana"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-fiendish-influence"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["embody-mask"] },
-  { alters = "Class skills", by = ["magaambya-trained"] },
+  { alters = "Class skills", feature = "class-skills", by = ["magaambya-trained"] },
 ]
 +++
 

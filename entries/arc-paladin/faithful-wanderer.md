@@ -28,7 +28,7 @@ trades = [
   { replaces = "aura of justice", feature = "aura-of-justice", by = ["hidden-aura"] },
   { replaces = "Smite evil", feature = "smite-evil", by = ["stalk-evil"] },
   { replaces = "Holy champion", feature = "holy-champion", by = ["champion-s-bond"] },
-  { alters = "Class skills", by = ["wanderer-s-lore"] },
+  { alters = "Class skills", feature = "class-skills", by = ["wanderer-s-lore"] },
   { alters = "Aura of courage", feature = "aura-of-courage", by = ["hidden-aura"] },
   { alters = "aura of resolve", feature = "aura-of-resolve", by = ["hidden-aura"] },
   { alters = "aura of faith", feature = "aura-of-faith", by = ["hidden-aura"] },

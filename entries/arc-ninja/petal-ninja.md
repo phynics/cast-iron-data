@@ -27,7 +27,7 @@ trades = [
   { replaces = "uncanny dodge", feature = "uncanny-dodge", by = ["burst-of-blossoms"] },
   { replaces = "improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["burst-of-blossoms"] },
   { replaces = "Light steps", feature = "light-steps", by = ["sundial"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

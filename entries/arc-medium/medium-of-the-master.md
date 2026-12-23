@@ -36,7 +36,7 @@ trades = [
   { alters = "Spirit power (lesser)", by = ["master-s-power"] },
   { alters = "Spirit power (intermediate)", by = ["master-s-strike"] },
   { alters = "Spirit power (supreme)", by = ["master-s-style"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

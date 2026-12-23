@@ -28,7 +28,7 @@ trades = [
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["shingle-stride"] },
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["alley-ghost"] },
   { alters = "Master hunter", feature = "master-hunter", by = ["master-climber"] },
-  { alters = "Class skills", by = ["skilled"] },
+  { alters = "Class skills", feature = "class-skills", by = ["skilled"] },
   { replaces = "The hunter's proficiency with medium armor and shields", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["skilled"] },
 ]
 +++

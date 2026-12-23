@@ -28,7 +28,7 @@ trades = [
   { replaces = "Wandering spirit", feature = "wandering-spirit", by = ["wandering-ritual"] },
   { replaces = "wandering hex", feature = "wandering-hex", by = ["wandering-ritual"] },
   { replaces = "8th-level hex", feature = "hex", levels = [8], by = ["esoteric-rites"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

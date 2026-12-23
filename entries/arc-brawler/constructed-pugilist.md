@@ -24,7 +24,7 @@ features = [
 trades = [
   { replaces = "Martial flexibility", feature = "martial-flexibility", by = ["limb-modifications"] },
   { alters = "Bonus combat feats", feature = "bonus-combat-feats", by = ["bonus-item-creation-feats"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

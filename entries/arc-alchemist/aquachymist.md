@@ -25,7 +25,7 @@ trades = [
   { replaces = "The discovery at 2nd level", feature = "discovery", levels = [2], by = ["amphibious-mutagen"] },
   { alters = "Alchemy", feature = "alchemy", by = ["sureseal-alchemy"] },
   { alters = "Bombs", feature = "bomb", by = ["underwater-bombs"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

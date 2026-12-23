@@ -34,10 +34,10 @@ trades = [
   { replaces = "still mind", feature = "still-mind", by = ["crucible-of-pain"] },
   { replaces = "Wholeness of body", feature = "wholeness-of-body", by = ["hellcat-ki"] },
   { replaces = "diamond body", feature = "diamond-body", by = ["hellcat-ki"] },
-  { alters = "Alignment requirements" },
+  { alters = "Alignment requirements", feature = "alignment" },
   { alters = "Bonus feat", feature = "bonus-feat", by = ["bonus-feat"] },
   { alters = "Ki pool", feature = "ki-pool", by = ["hellcat-ki"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

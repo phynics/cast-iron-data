@@ -30,7 +30,7 @@ trades = [
   { replaces = "Mass suggestion", feature = "bardic-performance", power = "mass suggestion", by = ["mass-break-curse"] },
   { replaces = "Well-versed", feature = "well-versed", by = ["pure-heart"] },
   { replaces = "The 2nd-level versatile performance", feature = "versatile-performance", levels = [2], by = ["silver-mastery"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
 ]
 +++
 

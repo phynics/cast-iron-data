@@ -28,7 +28,7 @@ trades = [
   { replaces = "The bonus feat gained at 2nd level", feature = "bonus-feats", levels = [2], by = ["defender-s-reflexes"] },
   { replaces = "Bravery", feature = "bravery", by = ["unassailable-allegiance"] },
   { replaces = "The bonus feat gained at 4th level", feature = "bonus-feats", levels = [4], by = ["royal-protector"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

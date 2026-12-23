@@ -27,7 +27,7 @@ trades = [
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["river-stride"] },
   { replaces = "Hex gained at 10th level", feature = "hex", levels = [10], by = ["breath-siphon"] },
   { alters = "Patron spells", feature = "patron-spells", by = ["patron-spells"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

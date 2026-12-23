@@ -31,7 +31,7 @@ trades = [
   { alters = "Kinetic blast", feature = "kinetic-blast", by = ["elemental-blade"] },
   { alters = "infusions", feature = "infusion", by = ["elemental-blade"] },
   { alters = "Elemental defense", feature = "elemental-defense", by = ["elemental-bastion"] },
-  { alters = "Class skills", by = ["courtly"] },
+  { alters = "Class skills", feature = "class-skills", by = ["courtly"] },
 ]
 +++
 

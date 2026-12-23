@@ -25,8 +25,8 @@ trades = [
   { replaces = "Bonus feats gained at 1st and 10th levels", feature = "bonus-feats", levels = [1, 10], by = ["studious-squire"] },
   { replaces = "Bravery", feature = "bravery", by = ["ardent"] },
   { alters = "Bonus feats", feature = "bonus-feats" },
-  { alters = "Class skills", by = ["studious-squire"] },
-  { alters = "skill points per level", by = ["studious-squire"] },
+  { alters = "Class skills", feature = "class-skills", by = ["studious-squire"] },
+  { alters = "skill points per level", feature = "skill-ranks", by = ["studious-squire"] },
 ]
 +++
 

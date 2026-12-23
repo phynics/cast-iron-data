@@ -28,7 +28,7 @@ trades = [
   { alters = "Aura of faith", feature = "aura-of-faith", by = ["aura-of-order"] },
   { alters = "Aura of righteousness", feature = "aura-of-righteousness", by = ["armor-of-law"] },
   { alters = "holy champion", feature = "holy-champion", by = ["armor-of-law"] },
-  { replaces = "The paladin's class skills list" },
+  { replaces = "The paladin's class skills list", feature = "class-skills" },
 ]
 +++
 

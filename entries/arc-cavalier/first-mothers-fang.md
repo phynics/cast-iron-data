@@ -24,7 +24,7 @@ trades = [
   { replaces = "Order", feature = "order", by = ["honored-warrior"] },
   { alters = "The cavalier's weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons" },
   { alters = "Mount", feature = "mount", by = ["serpent-mount"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 
