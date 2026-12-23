@@ -18,6 +18,8 @@ kind = "none"
 
 **Type:** Poison (Injury)
 
+**Save:** DC 25
+
 **Frequency:** 1/round for 10 rounds
 
 **Effect:** Constitution damage 1d6

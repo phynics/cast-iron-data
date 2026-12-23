@@ -18,6 +18,8 @@ kind = "none"
 
 **Type:** Disease
 
+**Save:** DC 25
+
 **Onset:** immediate
 
 **Frequency:** 1/day
