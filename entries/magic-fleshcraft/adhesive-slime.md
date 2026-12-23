@@ -13,11 +13,11 @@ page = "21"
 [fields]
 kind = "item"
 category = "Fleshcraft"
-price = "gp"
+price = "500 gp"
 +++
 
 ::: statblock
-Price: gp
+Price: 500 gp
 Elixir Price: 500 gp
 Saving Throw DC: 14
 Slot:
@@ -33,7 +33,7 @@ Temporary Duration: 1 hour
 ### Creation Requirements
 
 ::: statblock
-Cost: N/A
+Cost: 250 gp
 :::
 
 [Fleshwarper](ref/feat/fleshwarper), Craft (alchemy) 8 ranks; Heal DC 18; **Elixir Cost** 250 gp

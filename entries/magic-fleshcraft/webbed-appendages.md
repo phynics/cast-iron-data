@@ -13,11 +13,11 @@ page = "21"
 [fields]
 kind = "item"
 category = "Fleshcraft"
-price = "gp"
+price = "300 gp"
 +++
 
 ::: statblock
-Price: gp
+Price: 300 gp
 Elixir Price: 300 gp
 Saving Throw DC: 12
 Slot:
@@ -33,7 +33,7 @@ held weapons.
 ### Creation Requirements
 
 ::: statblock
-Cost: N/A
+Cost: 150 gp
 :::
 
 [Fleshwarper](ref/feat/fleshwarper), Craft (alchemy) 8 ranks; Heal DC 16; **Elixir Cost** 150 gp

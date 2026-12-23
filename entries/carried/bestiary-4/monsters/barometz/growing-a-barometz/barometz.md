@@ -10,13 +10,13 @@ provenance = [
 
 [fields]
 kind = "item"
-price = "80,500"
+price = "80,500 gp"
 caster_level = "15th"
 +++
 
 ::: statblock
 CL: 15th
-Price: 80,500
+Price: 80,500 gp
 :::
 
 ## Ritual {#ritual}
