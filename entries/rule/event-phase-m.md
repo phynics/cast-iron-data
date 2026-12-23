@@ -61,6 +61,46 @@ are resolved in the order in which they began; thus, the oldest persistent event
 |97-99|Double Agent|
 |100|Week of Pain|
 
+::: entry-link
+target = "ref/rule/week-of-serenity-war-games-night-ops"
+title = "Week of Serenity, War Games, Night Ops"
+:::
+
+::: entry-link
+target = "ref/rule/broke-the-code-found-fire-high-morale"
+title = "Broke the Code, Found Fire, High Morale"
+:::
+
+::: entry-link
+target = "ref/rule/turn-around-festival-market-day"
+title = "Turn Around, Festival, Market Day"
+:::
+
+::: entry-link
+target = "ref/rule/hidden-agenda-all-is-calm-roll-twice"
+title = "Hidden Agenda, All Is Calm, Roll Twice"
+:::
+
+::: entry-link
+target = "ref/rule/calm-before-the-storm-turncoat-cache-discovered"
+title = "Calm Before the Storm, Turncoat, Cache Discovered"
+:::
+
+::: entry-link
+target = "ref/rule/rivalry-missing-in-action-theft"
+title = "Rivalry, Missing in Action, Theft"
+:::
+
+::: entry-link
+target = "ref/rule/raid-invasion-low-morale"
+title = "Raid, Invasion, Low Morale"
+:::
+
+::: entry-link
+target = "ref/rule/sickness-double-agent-week-of-pain"
+title = "Sickness, Double Agent, Week of Pain"
+:::
+
 ### Persistent Events
 
 Sometimes, an event becomes persistent. In this case, the event does not go away after 1 week, but

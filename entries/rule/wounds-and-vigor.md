@@ -27,3 +27,28 @@ the enemy a little less lucky.
 
 This variant system for tracking wounds and vigor should help to remedy that. As with the other
 systems in this section, this system is entirely optional.
+
+::: entry-link
+target = "ref/rule/determining-wound-points-and-vigor-points"
+title = "Determining Wound Points and Vigor Points"
+:::
+
+::: entry-link
+target = "ref/rule/regaining-wound-points-and-vigor-points"
+title = "Regaining Wound Points and Vigor Points"
+:::
+
+::: entry-link
+target = "ref/rule/attacks-that-deal-wound-point-damage"
+title = "Attacks that Deal Wound Point Damage"
+:::
+
+::: entry-link
+target = "ref/rule/other-considerations-uc"
+title = "Other Considerations"
+:::
+
+::: entry-link
+target = "ref/rule/wounds-and-vigor-variant-feats"
+title = "Wounds and Vigor Variant Feats"
+:::

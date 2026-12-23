@@ -15,3 +15,23 @@ kind = "none"
 +++
 
 Unlike with buildings, there is no generic organization event table.
+
+::: entry-link
+target = "ref/rule/cabal-events"
+title = "Cabal Events"
+:::
+
+::: entry-link
+target = "ref/rule/cult-events"
+title = "Cult Events"
+:::
+
+::: entry-link
+target = "ref/rule/mercenary-company-events"
+title = "Mercenary Company Events"
+:::
+
+::: entry-link
+target = "ref/rule/thieves-guild-events"
+title = "Thieves' Guild Events"
+:::

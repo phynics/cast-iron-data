@@ -60,3 +60,28 @@ stay on track and gain the rewards allowed later on.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |Lawful|Lawful|Lawful|Neutral|Neutral|Neutral|Chaotic|Chaotic|Chaotic|
 |Good|Good|Good|Neutral|Neutral|Neutral|Evil|Evil|Evil|
+
+::: entry-link
+target = "ref/rule/moral-challengers-and-dilemmas"
+title = "Moral Challengers and Dilemmas"
+:::
+
+::: entry-link
+target = "ref/rule/timing-and-focus"
+title = "Timing and Focus"
+:::
+
+::: entry-link
+target = "ref/rule/shifts-and-affirmations"
+title = "Shifts and Affirmations"
+:::
+
+::: entry-link
+target = "ref/rule/going-cosmic"
+title = "Going Cosmic"
+:::
+
+::: entry-link
+target = "ref/rule/alignment-feats"
+title = "Alignment Feats"
+:::

@@ -15,3 +15,18 @@ kind = "none"
 +++
 
 The following racial traits augment the defenses of members of the race.
+
+::: entry-link
+target = "ref/rule/standard-defense-traits"
+title = "Standard Defense Traits"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-defense-traits"
+title = "Advanced Defense Traits"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-defense-traits"
+title = "Monstrous Defense Traits"
+:::

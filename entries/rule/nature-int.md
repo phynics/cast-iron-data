@@ -24,3 +24,18 @@ oozes, plants, vermin), recall knowledge (about dungeons, geography, or nature).
 
 **Core Skills:** Handle Animal, Knowledge (dungeoneering), Knowledge (geography), Knowledge
 (nature).
+
+::: entry-link
+target = "ref/rule/handle-animals"
+title = "Handle Animals"
+:::
+
+::: entry-link
+target = "ref/rule/indentify-monsters"
+title = "Identify Monsters (Nature)"
+:::
+
+::: entry-link
+target = "ref/rule/recall-knowledge-nature"
+title = "Recall Knowledge (Nature)"
+:::

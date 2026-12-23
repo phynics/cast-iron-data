@@ -54,3 +54,13 @@ tomes and gleaning those rare pieces of information.
 characters to easily detect lies, charm creatures who have needed knowledge, or otherwise bypass
 social interactions. [This section](ref/rule/spells-of-intrigue) talks about these spells both in
 general terms and in specifics for certain prominent spells.
+
+::: entry-link
+target = "ref/rule/intrigue-elements"
+title = "Intrigue Elements"
+:::
+
+::: entry-link
+target = "ref/rule/intrigue-themes"
+title = "Intrigue Themes"
+:::

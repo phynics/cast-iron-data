@@ -27,3 +27,38 @@ to its own will, it responds to the will of those inside it. Typically, the crea
 the mindscape controls its traits. Depending on her level of expertise, the creator can alter one or
 more of the traits of the mindscape to suit her purposes. The psychic duel rules and some spells
 allow other creatures to alter mindscapes, but usually only if they're aware they're within one.
+
+::: entry-link
+target = "ref/rule/transparency"
+title = "Transparency"
+:::
+
+::: entry-link
+target = "ref/rule/shape-and-size-traits-oa"
+title = "Shape and Size Traits"
+:::
+
+::: entry-link
+target = "ref/rule/feedback-oa"
+title = "Feedback"
+:::
+
+::: entry-link
+target = "ref/rule/gravity-traits-oa"
+title = "Gravity Traits"
+:::
+
+::: entry-link
+target = "ref/rule/time-traits-oa"
+title = "Time Traits"
+:::
+
+::: entry-link
+target = "ref/rule/alignment-traits-oa"
+title = "Alignment Traits"
+:::
+
+::: entry-link
+target = "ref/rule/magic-traits-oa"
+title = "Magic Traits"
+:::

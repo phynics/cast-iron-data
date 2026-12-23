@@ -32,3 +32,33 @@ unfolds, however, you'll have many opportunities to make improvements to Sandru'
 can handle what destiny has in store for you all. Some of these opportunities will come in the form
 of discoveries and new allies that you recruit along the way, while others can be purchased by you
 or by using the caravan's trade funds (explained later).
+
+::: entry-link
+target = "ref/rule/caravan-statistics"
+title = "Caravan Statistics"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-construction"
+title = "Caravan Construction"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-feats"
+title = "Caravan Feats"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-encounters"
+title = "Caravan Encounters"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-combat"
+title = "Caravan Combat"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events"
+title = "Caravan Events"
+:::

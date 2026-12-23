@@ -22,3 +22,23 @@ can cast per day. These openings for daily spells are called spell slots. A spel
 the option to fill a higher-level spell slot with a lower-level spell. A spellcaster who lacks a
 high enough ability score to cast spells that would otherwise be his due still gets the slots but
 must fill them with spells of lower levels.
+
+::: entry-link
+target = "ref/rule/preparing-wizard-spells"
+title = "Preparing Wizard Spells"
+:::
+
+::: entry-link
+target = "ref/rule/arcane-magical-writing"
+title = "Arcane Magical Writing"
+:::
+
+::: entry-link
+target = "ref/rule/sorcerers-and-bards"
+title = "Sorcerers and Bards"
+:::
+
+::: entry-link
+target = "ref/rule/arcane-spells-and-armor"
+title = "Arcane Spells and Armor"
+:::

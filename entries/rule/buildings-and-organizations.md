@@ -35,3 +35,13 @@ not intended to exactly correspond to the buildings described in this section. R
 these maps as inspiration for buildings of their type or adapt them to other purposes. For example,
 even if players aren't using the downtime system to construct or purchase buildings of their own, a
 busy GM can use the maps for encounters in town.
+
+::: entry-link
+target = "ref/rule/buildings"
+title = "Buildings"
+:::
+
+::: entry-link
+target = "ref/rule/organizations"
+title = "Organizations"
+:::

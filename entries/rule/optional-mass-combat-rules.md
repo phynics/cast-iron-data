@@ -17,3 +17,23 @@ kind = "none"
 The following sections describe ways armies can be altered or assigned that come up less frequently
 than the other rules in the mass combat system. They're optional, and the GM can bring them into the
 game only if necessary.
+
+::: entry-link
+target = "ref/rule/combining-armies"
+title = "Combining Armies"
+:::
+
+::: entry-link
+target = "ref/rule/reforming-an-army"
+title = "Reforming an Army"
+:::
+
+::: entry-link
+target = "ref/rule/reserve-army"
+title = "Reserve Army"
+:::
+
+::: entry-link
+target = "ref/rule/splitting-an-army"
+title = "Splitting an Army"
+:::

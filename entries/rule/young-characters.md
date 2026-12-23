@@ -22,3 +22,18 @@ they're often underestimated, such youths are rarely the ready victims they're o
 default, newly made characters are adults, their ages randomly assigned or at least influenced by
 [Table 7-1: Random Starting Ages](ref/rule/age). However, should you wish to play a young prodigy
 getting an early start on her legend, the rules here detail how to bring such a character to life.
+
+::: entry-link
+target = "ref/rule/creating-young-characters"
+title = "Creating Young Characters"
+:::
+
+::: entry-link
+target = "ref/rule/leaving-youth-behind"
+title = "Leaving Youth Behind"
+:::
+
+::: entry-link
+target = "ref/rule/considerations-of-youth"
+title = "Considerations of Youth"
+:::

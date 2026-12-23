@@ -95,3 +95,98 @@ or using monsters built using the core system.
 |Use Magic Device\*|Spellcraft|
 
 \* This skill's key ability changes under the consolidated skills system.
+
+::: entry-link
+target = "ref/rule/skill-descriptions-pu"
+title = "Skill Descriptions"
+:::
+
+::: entry-link
+target = "ref/rule/acrobatics-dex"
+title = "Acrobatics"
+:::
+
+::: entry-link
+target = "ref/rule/athletics-str"
+title = "Athletics"
+:::
+
+::: entry-link
+target = "ref/rule/finesse-dex"
+title = "Finesse"
+:::
+
+::: entry-link
+target = "ref/rule/influence-cha"
+title = "Influence"
+:::
+
+::: entry-link
+target = "ref/rule/nature-int"
+title = "Nature"
+:::
+
+::: entry-link
+target = "ref/rule/perception-wis"
+title = "Perception"
+:::
+
+::: entry-link
+target = "ref/rule/performance-cha"
+title = "Performance"
+:::
+
+::: entry-link
+target = "ref/rule/religion-int"
+title = "Religion"
+:::
+
+::: entry-link
+target = "ref/rule/society-int"
+title = "Society"
+:::
+
+::: entry-link
+target = "ref/rule/spellcraft-int"
+title = "Spellcraft"
+:::
+
+::: entry-link
+target = "ref/rule/stealth-dex"
+title = "Stealth"
+:::
+
+::: entry-link
+target = "ref/rule/survival-wis"
+title = "Survival"
+:::
+
+::: entry-link
+target = "ref/rule/racial-bonuses"
+title = "Racial Bonuses"
+:::
+
+::: entry-link
+target = "ref/rule/class-skills-2"
+title = "Class Skills"
+:::
+
+::: entry-link
+target = "ref/rule/altering-skill-bonuses"
+title = "Altering Skill Bonuses"
+:::
+
+::: entry-link
+target = "ref/rule/altering-feats"
+title = "Altering Feats"
+:::
+
+::: entry-link
+target = "ref/rule/altering-traits"
+title = "Altering Traits"
+:::
+
+::: entry-link
+target = "ref/rule/special-class-rules"
+title = "Special Class Rules"
+:::

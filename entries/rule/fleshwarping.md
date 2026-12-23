@@ -33,3 +33,18 @@ called a fleshwarp mutation, which also involves the nightmarish metamorphosis o
 new form. This type of fleshwarping, however, is a phenomenon rather than a willful act, and
 typically occurs after a creature interacts with a particularly strong magical or alchemical hazard.
 The more a creature is exposed to that hazard, the greater the effects of the fleshwarp mutation.
+
+::: entry-link
+target = "ref/rule/true-fleshwarping"
+title = "True Fleshwarping"
+:::
+
+::: entry-link
+target = "ref/rule/fleshcrafting"
+title = "Fleshcrafting"
+:::
+
+::: entry-link
+target = "ref/rule/fleshwarp-mutations"
+title = "Fleshwarp Mutations"
+:::

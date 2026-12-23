@@ -33,3 +33,18 @@ regarding specific areas of the dungeon. Second, a dungeon guide can provide its
 up to three skill checks. Anyone can consult the guide for information on the dungeon, but only
 readers who possess ranks in the skill associated with the text can benefit from the guide's skill
 bonuses.
+
+::: entry-link
+target = "ref/rule/consulting-a-guide"
+title = "Consulting a Guide"
+:::
+
+::: entry-link
+target = "ref/rule/improving-skill-checks"
+title = "Improving Skill Checks"
+:::
+
+::: entry-link
+target = "ref/rule/format-and-gm-tips"
+title = "Format and GM Tips"
+:::

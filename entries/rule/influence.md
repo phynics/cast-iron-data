@@ -23,3 +23,18 @@ system provides a dynamic framework for social encounters in which the PCs gain 
 key NPCs, as well as a mechanic for calling in debts. The second system models the way the PCs'
 actions affect their clout within allied organizations, and how far organizations at cross-purposes
 with the PCs will go to undermine them.
+
+::: entry-link
+target = "ref/rule/individual-influence"
+title = "Individual Influence"
+:::
+
+::: entry-link
+target = "ref/rule/using-the-individual-influence-system"
+title = "Using the Individual Influence System"
+:::
+
+::: entry-link
+target = "ref/rule/organizational-influence"
+title = "Organizational Influence"
+:::

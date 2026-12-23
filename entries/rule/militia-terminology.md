@@ -52,3 +52,53 @@ basis.
 |18|2,700|+11|+6|5|7|Gift (magic item)|
 |19|3,850|+11|+6|6|7|Title (Champion)|
 |20|5,350|+12|+6|6|8|25,600 XP|
+
+::: entry-link
+target = "ref/rule/rank-mt"
+title = "Rank"
+:::
+
+::: entry-link
+target = "ref/rule/organization-checks-mt"
+title = "Organization Checks"
+:::
+
+::: entry-link
+target = "ref/rule/focus-mt"
+title = "Focus"
+:::
+
+::: entry-link
+target = "ref/rule/training-mt"
+title = "Training"
+:::
+
+::: entry-link
+target = "ref/rule/reputation-mt"
+title = "Reputation"
+:::
+
+::: entry-link
+target = "ref/rule/treasury-mt"
+title = "Treasury"
+:::
+
+::: entry-link
+target = "ref/rule/notoriety-mt"
+title = "Notoriety"
+:::
+
+::: entry-link
+target = "ref/rule/militia-actions-mt"
+title = "Militia Actions"
+:::
+
+::: entry-link
+target = "ref/rule/event-chance-mt"
+title = "Event Chance"
+:::
+
+::: entry-link
+target = "ref/rule/officers-teams-and-allies-mt"
+title = "Officers, Teams, and Allies"
+:::

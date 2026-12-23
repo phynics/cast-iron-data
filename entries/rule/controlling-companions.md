@@ -19,3 +19,13 @@ abilities. In some cases, the rules do not specify whether you or the GM control
 you're entirely in control, the companion acts like a subsidiary PC, doing exactly what you want
 just like a true PC. If the GM is control, you can make suggestions or attempt to influence the
 companion, but the GM determines whether the creature is willing or able to attempt what you want.
+
+::: entry-link
+target = "ref/rule/aspects-of-control"
+title = "Aspects of Control"
+:::
+
+::: entry-link
+target = "ref/rule/issues-of-control"
+title = "Issues of Control"
+:::

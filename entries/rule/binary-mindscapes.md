@@ -21,3 +21,8 @@ mimics a real-world locale the creator knows well, but even then, the details at
 are usually fuzzy and indistinct, and features that invoke lesser senses, such as smell and taste,
 are lacking. A binary mindscape has no effect on the psychic battle; it's merely a mental construct
 used to assist the participants in visualizing their actions.
+
+::: entry-link
+target = "ref/rule/creation-and-control"
+title = "Creation and Control"
+:::

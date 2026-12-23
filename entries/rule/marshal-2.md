@@ -33,6 +33,21 @@ abilities that will help in her noble endeavors.
 **Bonus Hit Points:** Whenever you gain a marshal tier, you gain 4 bonus hit points. These hit
 points stack with themselves, and don't affect your overall Hit Dice or other statistics.
 
+::: entry-link
+target = "ref/rule/marshal-2-1"
+title = "1st-Tier Marshal Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/marshal-2-3"
+title = "3rd-Tier Marshal Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/marshal-2-6"
+title = "6th-Tier Marshal Path Abilities"
+:::
+
 ### Path Features
 
 As you gain tiers, you gain the following abilities.

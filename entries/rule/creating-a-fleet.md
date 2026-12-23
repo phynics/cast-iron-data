@@ -45,3 +45,13 @@ portion of this adventure covers the steps necessary to recruit squadrons of ves
 Each squadron recruited has its own statistics to go along with it, but if the PCs wish to build up
 their own squadrons from scratch, they can do that as well (although this is fantastically
 expensive).
+
+::: entry-link
+target = "ref/rule/creating-a-squadron"
+title = "Creating a Squadron"
+:::
+
+::: entry-link
+target = "ref/rule/flagships-and-significant-characters"
+title = "Flagships and Significant Characters"
+:::

@@ -26,6 +26,26 @@ expected average, others will likely generate less. The GM should decide whether
 such variance, and adjust his rolls accordingly if he desires more even treasure distribution
 (rerolling as necessary to get closer to the expected value).
 
+::: entry-link
+target = "ref/rule/step-1-determine-treasure-budget"
+title = "Step 1: Determine Treasure Budget"
+:::
+
+::: entry-link
+target = "ref/rule/step-2-determine-treasure-type"
+title = "Step 2: Determine Treasure Type"
+:::
+
+::: entry-link
+target = "ref/rule/step-3-generate-treasure"
+title = "Step 3: Generate Treasure"
+:::
+
+::: entry-link
+target = "ref/rule/treasure-types"
+title = "Treasure Types"
+:::
+
 ### Using This System
 
 When using these rules to generate random treasure, you need to know the general type of encounter

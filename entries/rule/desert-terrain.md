@@ -69,3 +69,8 @@ this distance, elevation changes and heat distortion in warm deserts makes sight
 impossible. The presence of dunes in sandy deserts limits spotting distance to 6d6 × 10 feet. The
 scarcity of undergrowth or other elements that offer [concealment](ref/rule/concealment) or
 [cover](ref/rule/cover) makes using Stealth more difficult.
+
+::: entry-link
+target = "ref/rule/sandstorms"
+title = "Sandstorms"
+:::

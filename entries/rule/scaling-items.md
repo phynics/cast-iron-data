@@ -46,3 +46,33 @@ assumptions of the game at their highest level. Such items approach the power of
 though they're not indestructible and can still be created normally.
 
 **Also See:** [Relics](ref/rule/relics) and [Legacy Items](ref/rule/legacy-items)
+
+::: entry-link
+target = "ref/rule/adjusting-treasure"
+title = "Adjusting Treasure"
+:::
+
+::: entry-link
+target = "ref/rule/buying-and-selling-scaling-items"
+title = "Buying and Selling Scaling Items"
+:::
+
+::: entry-link
+target = "ref/rule/crafting-scaling-items"
+title = "Crafting Scaling Items"
+:::
+
+::: entry-link
+target = "ref/rule/pricing-new-scaling-items"
+title = "Pricing New Scaling Items"
+:::
+
+::: entry-link
+target = "ref/rule/standalone-new-scaling-items"
+title = "Standalone New Scaling Items"
+:::
+
+::: entry-link
+target = "ref/rule/scaling-item-examples"
+title = "Scaling Item Examples"
+:::

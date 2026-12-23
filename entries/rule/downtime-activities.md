@@ -26,3 +26,103 @@ Some downtime activities allow you to spend Goods, Influence, Labor, or Magic to
 of a check. You must decide to spend this capital before you attempt the check.
 
 Also see: [Criminal Downtime Activities](ref/rule/criminal-downtime-activities)
+
+::: entry-link
+target = "ref/rule/add-spells-to-your-spellbook"
+title = "Add Spells to Your Spellbook"
+:::
+
+::: entry-link
+target = "ref/rule/construct-buildings"
+title = "Construct Buildings"
+:::
+
+::: entry-link
+target = "ref/rule/craft-magic-items"
+title = "Craft Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/craft-mundane-items"
+title = "Craft Mundane Items"
+:::
+
+::: entry-link
+target = "ref/rule/earn-capital"
+title = "Earn Capital"
+:::
+
+::: entry-link
+target = "ref/rule/earn-xp"
+title = "Earn XP"
+:::
+
+::: entry-link
+target = "ref/rule/gather-information"
+title = "Gather Information"
+:::
+
+::: entry-link
+target = "ref/rule/heal-others"
+title = "Heal Others"
+:::
+
+::: entry-link
+target = "ref/rule/lead-your-kingdom"
+title = "Lead Your Kingdom"
+:::
+
+::: entry-link
+target = "ref/rule/promote-a-business"
+title = "Promote a Business"
+:::
+
+::: entry-link
+target = "ref/rule/replace-your-animal-companion"
+title = "Replace Your Animal Companion"
+:::
+
+::: entry-link
+target = "ref/rule/replace-your-familiar"
+title = "Replace Your Familiar"
+:::
+
+::: entry-link
+target = "ref/rule/recruit-for-an-organization"
+title = "Recruit for an Organization"
+:::
+
+::: entry-link
+target = "ref/rule/research-a-spell"
+title = "Research a Spell"
+:::
+
+::: entry-link
+target = "ref/rule/research-facts-and-lore"
+title = "Research Facts and Lore"
+:::
+
+::: entry-link
+target = "ref/rule/rest"
+title = "Rest"
+:::
+
+::: entry-link
+target = "ref/rule/retrain"
+title = "Retrain"
+:::
+
+::: entry-link
+target = "ref/rule/run-a-business"
+title = "Run a Business"
+:::
+
+::: entry-link
+target = "ref/rule/scheme-for-an-upcoming-adventure"
+title = "Scheme for an Upcoming Adventure"
+:::
+
+::: entry-link
+target = "ref/rule/train-an-animal"
+title = "Train an Animal"
+:::

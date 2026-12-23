@@ -64,3 +64,18 @@ time to cultivate and provides fewer benefits in terms of game mechanics. It is,
 available to all classes to add excitement and intrigue to campaigns, allowing adventuring parties
 to battle corrupt governments or entrenched crime organizations without having to flee their base of
 operations or permanently go into hiding.
+
+::: entry-link
+target = "ref/rule/maintaining-a-masked-persona"
+title = "Maintaining a Masked Persona"
+:::
+
+::: entry-link
+target = "ref/rule/benefits-of-a-masked-persona"
+title = "Benefits of a Masked Persona"
+:::
+
+::: entry-link
+target = "ref/rule/masked-persona-feats"
+title = "Masked Persona Feats"
+:::

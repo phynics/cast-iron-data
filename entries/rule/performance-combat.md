@@ -24,3 +24,23 @@ efficiency.
 The following rules for performance combat allow you as the GM to run an encounter, or even a series
 of combat encounters, in which the combatants must not only win the battle, but also win over the
 crowd.
+
+::: entry-link
+target = "ref/rule/types-of-performance-combat"
+title = "Types of Performance Combat"
+:::
+
+::: entry-link
+target = "ref/rule/crowd-attitudes"
+title = "Crowd Attitudes"
+:::
+
+::: entry-link
+target = "ref/rule/performance-combat-check"
+title = "Performance Combat Check"
+:::
+
+::: entry-link
+target = "ref/rule/affecting-the-crowds-attitude"
+title = "Affecting the Crowd's Attitude"
+:::

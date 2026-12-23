@@ -19,3 +19,13 @@ campaign may depend on how old or young the world is, and what this means to the
 plots that play out upon it. While the standard fantasy world assumes such things as ancient empires
 and lost races as an explanation for the many dungeons, artifacts, and legends that feature in
 adventures, this is merely a default. Consider these other options.
+
+::: entry-link
+target = "ref/rule/youthful-worlds"
+title = "Youthful Worlds"
+:::
+
+::: entry-link
+target = "ref/rule/ancient-worlds"
+title = "Ancient Worlds"
+:::

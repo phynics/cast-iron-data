@@ -22,3 +22,23 @@ lifting ability uses a Strength check rather than an Athletics check.
 **Functions:** Catch, climb, jump, swim.
 
 **Core Skills:** Acrobatics (jumping only), Climb, Swim.
+
+::: entry-link
+target = "ref/rule/catch"
+title = "Catch"
+:::
+
+::: entry-link
+target = "ref/rule/climb"
+title = "Climb"
+:::
+
+::: entry-link
+target = "ref/rule/jump"
+title = "Jump"
+:::
+
+::: entry-link
+target = "ref/rule/swim"
+title = "Swim"
+:::

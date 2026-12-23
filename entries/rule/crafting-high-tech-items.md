@@ -52,3 +52,23 @@ on work accomplished in a single day, but does require separate power expenditur
 Technological items can be repaired using the appropriate crafting feats in the same way magical
 items can be repaired, but such methods cannot repair the more fundamental ravages of time that
 afflict timeworn technological items.
+
+::: entry-link
+target = "ref/rule/technological-feats"
+title = "Technological Feats"
+:::
+
+::: entry-link
+target = "ref/rule/crafting-laboratories"
+title = "Crafting Laboratories"
+:::
+
+::: entry-link
+target = "ref/rule/hybrid-items"
+title = "Hybrid Magic/Tech Items"
+:::
+
+::: entry-link
+target = "ref/rule/pricing-and-creating-new-technological-items"
+title = "Pricing and Creating New Technological Items"
+:::

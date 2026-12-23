@@ -23,6 +23,86 @@ described below. The monsters are presented in order from simplest to most compl
 monsters that appear early on - particularly combatants - have a high CR but simple abilities, so
 they're still easy to create.
 
+::: entry-link
+target = "ref/rule/me-worg"
+title = "Worg"
+:::
+
+::: entry-link
+target = "ref/rule/me-mastodon"
+title = "Mastodon"
+:::
+
+::: entry-link
+target = "ref/rule/me-griffon"
+title = "Griffon"
+:::
+
+::: entry-link
+target = "ref/rule/me-goblin-fighter"
+title = "Goblin Fighter"
+:::
+
+::: entry-link
+target = "ref/rule/me-zombie-minotaur"
+title = "Zombie Minotaur"
+:::
+
+::: entry-link
+target = "ref/rule/me-bat-swarm"
+title = "Bat Swarm"
+:::
+
+::: entry-link
+target = "ref/rule/me-imp"
+title = "Imp"
+:::
+
+::: entry-link
+target = "ref/rule/me-fire-giant"
+title = "Fire Giant"
+:::
+
+::: entry-link
+target = "ref/rule/me-satyr"
+title = "Satyr"
+:::
+
+::: entry-link
+target = "ref/rule/me-frost-giant-explorer"
+title = "Frost Giant Explorer"
+:::
+
+::: entry-link
+target = "ref/rule/me-vampire-cleric"
+title = "Vampire Cleric"
+:::
+
+::: entry-link
+target = "ref/rule/me-ogre-mage"
+title = "Ogre Mage"
+:::
+
+::: entry-link
+target = "ref/rule/me-night-hag-soul-collector"
+title = "Night Hag Soul Collector"
+:::
+
+::: entry-link
+target = "ref/rule/me-marilith-general"
+title = "Marilith General"
+:::
+
+::: entry-link
+target = "ref/rule/me-ancient-blue-dragon"
+title = "Ancient Blue Dragon"
+:::
+
+::: entry-link
+target = "ref/rule/me-pit-fiend"
+title = "Pit Fiend"
+:::
+
 ### Unchained Monster Statistics
 
 The monster statistics presented in this section use an alternate format meant to make important

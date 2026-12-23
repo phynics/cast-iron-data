@@ -27,3 +27,13 @@ happen only when it's important to the story.
 
 By using the rules for bargaining, you give up some control over your PC's decisions and accept the
 risk of the deal falling through to gain the chance of getting a better price.
+
+::: entry-link
+target = "ref/rule/steps-of-bargaining"
+title = "The 5 Steps of Bargaining"
+:::
+
+::: entry-link
+target = "ref/rule/examples-of-bargaining"
+title = "Examples of Bargaining"
+:::

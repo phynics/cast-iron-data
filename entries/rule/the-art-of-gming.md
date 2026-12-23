@@ -29,3 +29,28 @@ players will respond in kind. If you show up unprepared and harried, they may no
 either. Delivering the best possible performance as a GM depends on how you see yourself when you
 game, how well you prepare, and what tricks and techniques you use to keep your campaign moving
 smoothly.
+
+::: entry-link
+target = "ref/rule/making-it-happen"
+title = "Making it Happen"
+:::
+
+::: entry-link
+target = "ref/rule/gm-as-actor"
+title = "GM as Actor"
+:::
+
+::: entry-link
+target = "ref/rule/presentation"
+title = "Presentation"
+:::
+
+::: entry-link
+target = "ref/rule/narrative-techniques"
+title = "Narrative Techniques"
+:::
+
+::: entry-link
+target = "ref/rule/cheatings"
+title = "Cheatings"
+:::

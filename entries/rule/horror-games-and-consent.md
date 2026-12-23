@@ -23,3 +23,13 @@ on board to see a horror movie aimed at teenage audiences but not one exclusivel
 Anyone planning on participating in a horror adventure should read the following section-GMs and
 players alike. Of all the content in this section, this particular area is the most serious because
 it doesn't deal with fictional characters, but with real people and reactions.
+
+::: entry-link
+target = "ref/rule/for-game-masters"
+title = "For Game Masters"
+:::
+
+::: entry-link
+target = "ref/rule/for-players"
+title = "For Players"
+:::

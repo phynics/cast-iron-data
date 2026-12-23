@@ -29,3 +29,18 @@ detective stories and consider the logic of impossible realms in their schemes.
 When planning an adventure based around a mystery, a GM needs to consider the plot from two angles,
 conceiving both the mystery's elements and the investigative techniques of the detectives (typically
 the PCs).
+
+::: entry-link
+target = "ref/rule/the-fantasy-mystery"
+title = "The Fantasy Mystery"
+:::
+
+::: entry-link
+target = "ref/rule/running-a-mystery"
+title = "Running a Mystery"
+:::
+
+::: entry-link
+target = "ref/rule/magical-investigations"
+title = "Magical Investigations"
+:::

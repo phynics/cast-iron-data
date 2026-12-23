@@ -35,3 +35,23 @@ account, as few enjoy seeing a favorite PC portrayed poorly.
 The decision to include ex-PCs is not one to make lightly, but the benefits typically far outweigh
 the risks. Continuing to use ex-PCs reinforces the idea that characters' actions have real and vital
 consequences for the game world, even after the last battle.
+
+::: entry-link
+target = "ref/rule/the-simple-life"
+title = "The Simple Life"
+:::
+
+::: entry-link
+target = "ref/rule/relationship-to-the-pcs"
+title = "Relationship to the PCs"
+:::
+
+::: entry-link
+target = "ref/rule/taking-a-different-path"
+title = "Taking a Different Path"
+:::
+
+::: entry-link
+target = "ref/rule/betrayal"
+title = "Betrayal"
+:::

@@ -29,3 +29,38 @@ type of pursuit, the pursuers don't know where the quarries will go - they're fo
 trail that their prey left behind. By contrast, in a race, both sides know the destination, and the
 pursuers simply want to get there first, perhaps to catch their quarries or prevent them from
 acquiring something at the destination.
+
+::: entry-link
+target = "ref/rule/the-core-mechanic"
+title = "The Core Mechanic"
+:::
+
+::: entry-link
+target = "ref/rule/building-a-pursuit"
+title = "Building a Pursuit"
+:::
+
+::: entry-link
+target = "ref/rule/running-a-pursuit"
+title = "Running a Pursuit"
+:::
+
+::: entry-link
+target = "ref/rule/terrain-tiles"
+title = "Terrain Tiles"
+:::
+
+::: entry-link
+target = "ref/rule/pursuit-advantages"
+title = "Pursuit Advantages"
+:::
+
+::: entry-link
+target = "ref/rule/pursuit-tactics"
+title = "Pursuit Tactics"
+:::
+
+::: entry-link
+target = "ref/rule/damage-fatigue-and-exhaustion"
+title = "Damage, Fatigue, and Exhaustion"
+:::

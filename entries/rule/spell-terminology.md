@@ -25,6 +25,46 @@ making a balanced spell. For example, the components of a spell have very little
 power level unless an expensive focus or material component is involved, so components are discussed
 well after damage, range, duration, and saving throws.
 
+::: entry-link
+target = "ref/rule/spell-damage"
+title = "Spell Damage and Damage Caps"
+:::
+
+::: entry-link
+target = "ref/rule/target"
+title = "Target"
+:::
+
+::: entry-link
+target = "ref/rule/range-um"
+title = "Range and Duration"
+:::
+
+::: entry-link
+target = "ref/rule/saving-throw-um"
+title = "Saving Throw"
+:::
+
+::: entry-link
+target = "ref/rule/spell-resistance-um"
+title = "Spell Resistance"
+:::
+
+::: entry-link
+target = "ref/rule/casting-time-um"
+title = "Casting Time"
+:::
+
+::: entry-link
+target = "ref/rule/components-um"
+title = "Components"
+:::
+
+::: entry-link
+target = "ref/rule/school"
+title = "School and Descriptors"
+:::
+
 ### Intended Level
 
 Before you start, you typically need an idea of the general power level of the new spell - probably

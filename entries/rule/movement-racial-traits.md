@@ -15,3 +15,18 @@ kind = "none"
 +++
 
 The following racial traits augment a race's ability to move about the world.
+
+::: entry-link
+target = "ref/rule/standard-movement-traits"
+title = "Standard Movement Traits"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-movement-traits"
+title = "Advanced Movement Traits"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-movement-traits"
+title = "Monstrous Movement Traits"
+:::

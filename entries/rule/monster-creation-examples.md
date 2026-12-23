@@ -16,3 +16,13 @@ kind = "none"
 
 To show the end result of the simple monster creation process described in this section, this
 section shows existing Pathfinder RPG monsters recreated using this system.
+
+::: entry-link
+target = "ref/rule/extended-example-medusa"
+title = "Extended Example: Medusa"
+:::
+
+::: entry-link
+target = "ref/rule/monster-examples"
+title = "Monster Examples"
+:::

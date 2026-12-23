@@ -17,3 +17,18 @@ kind = "none"
 Not every game session involves half a dozen people sitting around a table, with dice and character
 sheets in hand. Other popular play experiences include solo campaigns, convention play, and online
 games.
+
+::: entry-link
+target = "ref/rule/solo-campaigns"
+title = "Solo Campaigns"
+:::
+
+::: entry-link
+target = "ref/rule/convention-play"
+title = "Convention Play"
+:::
+
+::: entry-link
+target = "ref/rule/online-games"
+title = "Online Games"
+:::

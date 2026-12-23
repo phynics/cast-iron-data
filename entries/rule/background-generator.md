@@ -54,3 +54,18 @@ access to at least one drawback, you can take one of those drawbacks to gain an 
 have access to (following the normal rules for trait selection). When you gain access to a story
 feat, it means you've met the prerequisite for the feat and can take it at any time, not just at
 character creation.
+
+::: entry-link
+target = "ref/rule/step-1-homeland-family-childhood"
+title = "Step 1-Homeland, Family, and Childhood"
+:::
+
+::: entry-link
+target = "ref/rule/step-2-adolescence-and-training"
+title = "Step 2-Adolescence And Training"
+:::
+
+::: entry-link
+target = "ref/rule/step-3-moral-conflicts-relationships-and-drawbacks"
+title = "Step 3-Moral Conflicts, Relationships, and Drawbacks"
+:::

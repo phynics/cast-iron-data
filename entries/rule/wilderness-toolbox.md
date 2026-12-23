@@ -19,3 +19,33 @@ locations go, but also in terms of hazards one might encounter, creatures to be 
 or travelers also venturing through such areas. The following charts should help GMs add additional
 details to their adventures in the wilds, whether suggesting discoveries to make along the road, or
 serving as a reminder to mention the weather.
+
+::: entry-link
+target = "ref/rule/wt-1"
+title = "Things Found on the Roadside, Types of Weather"
+:::
+
+::: entry-link
+target = "ref/rule/wt-2"
+title = "Scenic Spots, Terrain Types"
+:::
+
+::: entry-link
+target = "ref/rule/wt-3"
+title = "Encounters: Beach/Coast, Eldritch Forest"
+:::
+
+::: entry-link
+target = "ref/rule/wt-4"
+title = "Encounters: Oasis, Polar"
+:::
+
+::: entry-link
+target = "ref/rule/wt-5"
+title = "Encounters: Sky, Temperate Plains"
+:::
+
+::: entry-link
+target = "ref/rule/wt-6"
+title = "Encounters: Volcano, Wasteland"
+:::

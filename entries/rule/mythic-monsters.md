@@ -36,3 +36,23 @@ to create and balance new mythic monsters, and several new universal monster rul
 monsters in this section.
 
 You can find all of the mythic monsters here.
+
+::: entry-link
+target = "ref/rule/mythic-monster-origins"
+title = "Mythic Monster Origins"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-rank"
+title = "Mythic Rank"
+:::
+
+::: entry-link
+target = "ref/rule/reading-a-mythic-monster-stat-block"
+title = "Reading a Mythic Monster Stat Block"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-monster-advancement"
+title = "Mythic Monster Advancement"
+:::

@@ -19,3 +19,23 @@ to settle disputes in situations where a chaotic melee would be disruptive or ev
 duels are often considered honorable, this does not necessarily make them any less deadly. Duels
 often permit combatants to engage in more even fights than the fracas of the battlefield, allowing
 the true skill, power, and wit of each to determine the victor.
+
+::: entry-link
+target = "ref/rule/starting-a-duel"
+title = "Starting a Duel"
+:::
+
+::: entry-link
+target = "ref/rule/duel-combat"
+title = "Duel Combat"
+:::
+
+::: entry-link
+target = "ref/rule/duels-and-performance-combat"
+title = "Duels and Performance Combat"
+:::
+
+::: entry-link
+target = "ref/rule/duel-results"
+title = "Duel Results"
+:::

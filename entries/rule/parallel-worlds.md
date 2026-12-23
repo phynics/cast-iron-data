@@ -25,3 +25,18 @@ dimension, one so strange that it's an adventure just surviving, or so similar t
 slowly come to understand what's happened. Whether it's a dream world, an alternate history, a
 parallel dimension, or some entirely new creation, alternate realities offer possibilities
 unavailable anywhere else.
+
+::: entry-link
+target = "ref/rule/creating-a-parallel-world"
+title = "Creating a Parallel World"
+:::
+
+::: entry-link
+target = "ref/rule/sample-parallel-worlds"
+title = "Sample Parallel Worlds"
+:::
+
+::: entry-link
+target = "ref/rule/going-home"
+title = "Going Home"
+:::

@@ -21,3 +21,23 @@ possibilities and dangers by untold orders of magnitude. In capable hands, a pla
 inspire stories unlike any other. But if handled poorly, a romp across the planes can turn into a
 disjointed series of accidents or sudden endings that could potentially harm a long-term game. So
 how can you as a GM convey a creative, fun, and memorable experience?
+
+::: entry-link
+target = "ref/rule/why-the-planes"
+title = "Why the Planes?"
+:::
+
+::: entry-link
+target = "ref/rule/presenting-the-planes"
+title = "Presenting the Planes"
+:::
+
+::: entry-link
+target = "ref/rule/planar-tuning-forks"
+title = "Planar Tuning Forks"
+:::
+
+::: entry-link
+target = "ref/rule/alternate-cosmologies"
+title = "Alternate Cosmologies"
+:::

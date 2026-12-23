@@ -52,3 +52,8 @@ If you have an army without a commander and you have no commanders available to 
 may promote a unit from the army to be an unexceptional commander. This commander has a +0 Charisma
 modifier, 0 ranks in Profession (soldier), and a Leadership score based on the level or HD of a
 typical unit in that army.
+
+::: entry-link
+target = "ref/rule/losing-commanders"
+title = "Losing Commanders"
+:::

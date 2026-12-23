@@ -31,3 +31,13 @@ games, but does not claim to be inclusive of all the situations that might arise
 Rather, GMs should utilize these new rules and details in the same way they might use those in the
 Pathfinder RPG Core Rulebook, employing them as written when possible or altering them to serve as
 departure points customized to specific stories, or as the basis for wholly unique subsystems.
+
+::: entry-link
+target = "ref/rule/when-to-design"
+title = "When to Design?"
+:::
+
+::: entry-link
+target = "ref/rule/when-to-disguise"
+title = "When to Disguise?"
+:::

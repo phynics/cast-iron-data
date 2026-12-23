@@ -20,3 +20,18 @@ roleplaying or elaborate plots. Each player around the game table brings his own
 preferences, and it is the job of the Game Master to play to each player's interests while balancing
 the needs of the whole group - including himself as world-builder and chief storyteller - to make
 sure everyone is having fun.
+
+::: entry-link
+target = "ref/rule/fair-gameplay"
+title = "Fair Gameplay"
+:::
+
+::: entry-link
+target = "ref/rule/player-knowledge"
+title = "Player Knowledge"
+:::
+
+::: entry-link
+target = "ref/rule/plot-development"
+title = "Plot Development"
+:::

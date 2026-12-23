@@ -26,3 +26,23 @@ terrifying, wondrous, and deadly adventures.
 > [updated these rules](ref/rule/planar-adventures) somewhat. Some plane names were changed and some
 > planar traits were presented differently, but for the most part they are very compatible with each
 > other.\*
+
+::: entry-link
+target = "ref/rule/what-is-a-plane"
+title = "What is a Plane?"
+:::
+
+::: entry-link
+target = "ref/rule/planar-traits"
+title = "Planar Traits"
+:::
+
+::: entry-link
+target = "ref/rule/the-great-beyond"
+title = "The Great Beyond"
+:::
+
+::: entry-link
+target = "ref/rule/planar-toolbox"
+title = "Planar Toolbox"
+:::

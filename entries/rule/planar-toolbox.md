@@ -18,3 +18,23 @@ The planes offer limitless possibilities for destinations, inhabitants, and adve
 might find on the other side of a portal might be an exotic foray in a wondrous land, or a
 campaign-changing expedition into the impossible. In either case, the following tables should help
 GMs planning adventures beyond the realms of mortals.
+
+::: entry-link
+target = "ref/rule/pt-1"
+title = "Random Planes, Demiplanes, and Portal Descriptions"
+:::
+
+::: entry-link
+target = "ref/rule/pt-2"
+title = "Encounters: Astral, Etheral, and Shadow Planes"
+:::
+
+::: entry-link
+target = "ref/rule/pt-3"
+title = "Encounters: Aligned Planes"
+:::
+
+::: entry-link
+target = "ref/rule/pt-4"
+title = "Encounters: Elemental Planes"
+:::

@@ -27,3 +27,18 @@ quest you've spent all week on, but instead the party accidentally goes off in a
 or worse, sees the hook for your quest and deliberately decides not to bite because it doesn't
 interest them enough, or doesn't offer enough of a reward. When such things happen, you have several
 options.
+
+::: entry-link
+target = "ref/rule/forcing-things"
+title = "Forcing Things"
+:::
+
+::: entry-link
+target = "ref/rule/follow-the-pcs-lead"
+title = "Follow the PCs' Lead"
+:::
+
+::: entry-link
+target = "ref/rule/the-illusion-of-free-choice"
+title = "The Illusion of Free Choice"
+:::

@@ -56,3 +56,18 @@ existing maladies.
 |67-78|[Moral Insanity](ref/madness/moral-insanity)|
 |79-85|[Psychosomatic Loss](ref/madness/psychosomatic-loss)|
 |86-100|[Schizophrenia](ref/madness/schizophrenia)|
+
+::: entry-link
+target = "ref/rule/reading-a-madness-stat-block"
+title = "Reading a Madness Stat Block"
+:::
+
+::: entry-link
+target = "ref/rule/curing-madness"
+title = "Curing Madness"
+:::
+
+::: entry-link
+target = "ref/rule/horrific-madnesses"
+title = "Horrific Madnesses"
+:::

@@ -58,3 +58,23 @@ than she initially seemed to be.
 **Voice:** An NPC's voice - accent, tone, and choice of words - is an invaluable tool in conveying
 personality. Not every GM has the acting talent to present pitchperfect NPCs by voice alone, but
 most GMs can surprise themselves - and their players - with a little effort.
+
+::: entry-link
+target = "ref/rule/naming-npcs"
+title = "Naming NPCs"
+:::
+
+::: entry-link
+target = "ref/rule/avoiding-npc-overwork"
+title = "Avoiding NPC Overwork"
+:::
+
+::: entry-link
+target = "ref/rule/stereotypes"
+title = "Stereotypes"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-npcs"
+title = "Monstrous NPCs"
+:::

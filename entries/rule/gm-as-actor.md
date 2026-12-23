@@ -16,3 +16,13 @@ kind = "none"
 
 As both performer and director, a good GM needs some of the skills of the stage, from use of accents
 to scene management.
+
+::: entry-link
+target = "ref/rule/volume-and-style"
+title = "Volume and Style"
+:::
+
+::: entry-link
+target = "ref/rule/giving-direction"
+title = "Giving Direction"
+:::

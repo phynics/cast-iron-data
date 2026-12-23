@@ -70,3 +70,58 @@ adventuring caster).
 
 A character can work on only one item at a time. If a character starts work on a new item, all
 materials used on the under-construction item are wasted.
+
+::: entry-link
+target = "ref/rule/magic-item-gold-piece-values"
+title = "Magic Item Gold Piece Values"
+:::
+
+::: entry-link
+target = "ref/rule/creating-magic-armor"
+title = "Creating Magic Armor"
+:::
+
+::: entry-link
+target = "ref/rule/creating-magic-weapons"
+title = "Creating Magic Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/creating-potions"
+title = "Creating Potions"
+:::
+
+::: entry-link
+target = "ref/rule/creating-rings"
+title = "Creating Rings"
+:::
+
+::: entry-link
+target = "ref/rule/creating-rods"
+title = "Creating Rods"
+:::
+
+::: entry-link
+target = "ref/rule/creating-scrolls"
+title = "Creating Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/creating-staves"
+title = "Creating Staves"
+:::
+
+::: entry-link
+target = "ref/rule/creating-wands"
+title = "Creating Wands"
+:::
+
+::: entry-link
+target = "ref/rule/creating-wondrous-items"
+title = "Creating Wondrous Items"
+:::
+
+::: entry-link
+target = "ref/rule/adding-new-abilities"
+title = "Adding New Abilities"
+:::

@@ -16,3 +16,23 @@ kind = "none"
 
 Listed below are some of the familial relationships likely to be significant to a character, as well
 as adventure hooks, roleplaying advice, and ways to make the relationship grow over time.
+
+::: entry-link
+target = "ref/rule/parent"
+title = "Parent"
+:::
+
+::: entry-link
+target = "ref/rule/sibiling"
+title = "Sibiling"
+:::
+
+::: entry-link
+target = "ref/rule/childhood-rival"
+title = "Childhood Rival"
+:::
+
+::: entry-link
+target = "ref/rule/spouse"
+title = "Spouse"
+:::

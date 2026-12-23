@@ -31,3 +31,8 @@ limited time.
 
 An AI that is installed in a robot enhances that robot with the
 [aggregate template](ref/template/aggregate).
+
+::: entry-link
+target = "ref/rule/creating-an-ai"
+title = "Creating an AI"
+:::

@@ -15,3 +15,23 @@ kind = "none"
 +++
 
 These tables can be used to construct NPCs quickly.
+
+::: entry-link
+target = "ref/rule/npc-toolbox-1"
+title = "Backgrounds and Goals"
+:::
+
+::: entry-link
+target = "ref/rule/npc-toolbox-2"
+title = "Physical and Personality Characteristics"
+:::
+
+::: entry-link
+target = "ref/rule/npc-toolbox-3"
+title = "Occupations and Secrets"
+:::
+
+::: entry-link
+target = "ref/rule/npc-toolbox-4"
+title = "Rewards and Random Name Generator"
+:::

@@ -16,6 +16,26 @@ kind = "none"
 
 Build your heist encounters using the following four steps.
 
+::: entry-link
+target = "ref/rule/step-1-establish-a-goal"
+title = "Step 1: Establish a Goal"
+:::
+
+::: entry-link
+target = "ref/rule/step-2-determine-scope"
+title = "Step 2: Determine Scope"
+:::
+
+::: entry-link
+target = "ref/rule/step-3-devise-obstacles"
+title = "Step 3: Devise Obstacles"
+:::
+
+::: entry-link
+target = "ref/rule/step-4-diagram-the-heist"
+title = "Step 4: Diagram the Heist"
+:::
+
 ### Other Factors
 
 Limitations and betrayal aren't part of every heist, but they are common enough to be addressed

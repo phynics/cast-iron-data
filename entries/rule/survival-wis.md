@@ -21,3 +21,23 @@ You know how to survive in the wild, navigate the wilderness, and tend wounds.
 **Functions:** Determine true north, follow tracks, survive in the wild, tend wounds and ailments.
 
 **Core Skills:** Heal, Survival.
+
+::: entry-link
+target = "ref/rule/determine-true-north"
+title = "Determine True North"
+:::
+
+::: entry-link
+target = "ref/rule/follow-tracks"
+title = "Follow Tracks"
+:::
+
+::: entry-link
+target = "ref/rule/survive-in-the-wild"
+title = "Survive in the Wild"
+:::
+
+::: entry-link
+target = "ref/rule/tend-wounds-and-ailments"
+title = "Tend Wounds and Ailments"
+:::

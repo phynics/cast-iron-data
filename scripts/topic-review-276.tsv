@@ -1,0 +1,170 @@
+entry	topic	problem	candidates	chosen	settled_by
+ref/rule/acrobatics-dex	squeeze	collision	ref/rule/squeeze ref/spell/squeeze	ref/rule/squeeze	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/activity-phase-m	lie_low	collision	ref/feat/lie-low ref/rule/lie-low	ref/rule/lie-low	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/activity-phase-m	sabotage	collision	ref/rule/sabotage ref/stare/sabotage	ref/rule/sabotage	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/advanced-gm-topics	infiltration	collision	ref/rule/infiltration ref/stare/infiltration	ref/rule/infiltration	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/advanced-topics	hazards	no-record		ref/carried/game-mastery-guide/rules/hazards	the record is the Game Mastery Guide section Hazards, with the topic sample_hazards; this entry has that title and book and links Sample Hazards
+ref/rule/adventures	planar	collision	ref/magic-enh/planar ref/rule/planar	ref/rule/planar	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/adventures	water	collision	ref/arcaneschool/water ref/blessing/water ref/domain/water ref/patron/water ref/rule/water ref/spelldef/water ref/subtype/water	ref/rule/water	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/afflictions	poison	collision	ref/evolution/poison ref/rule/poison ref/spell/poison ref/spelldef/poison ref/umr/poison ref/unchevolution/poison	ref/rule/poison	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/athletics-str	climb	collision	ref/evolution/climb ref/rule/climb ref/skill/climb ref/unchevolution/climb	ref/rule/climb	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/athletics-str	jump	collision	ref/rule/jump ref/spell/jump	ref/rule/jump	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/athletics-str	swim	collision	ref/evolution/swim ref/rule/swim ref/skill/swim ref/unchevolution/swim	ref/rule/swim	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/attack	natural_attacks	collision	ref/rule/natural-attacks ref/umr/natural-attacks	ref/rule/natural-attacks	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/auras	emotion_aura	collision	ref/rule/emotion-aura ref/umr/emotion-aura	ref/rule/emotion-aura	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/auras	magic_aura	collision	ref/rule/magic-aura ref/spell/magic-aura	ref/rule/magic-aura	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	alchemist	collision	ref/class/alchemist ref/rule/alchemist	ref/rule/alchemist	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	cavalier	collision	ref/class/cavalier ref/rule/cavalier	ref/rule/cavalier	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	gunslinger	collision	ref/class/gunslinger ref/rule/gunslinger	ref/rule/gunslinger	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	inquisitor	collision	ref/class/inquisitor ref/rule/inquisitor	ref/rule/inquisitor	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	magus	collision	ref/class/magus ref/rule/magus	ref/rule/magus	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	oracle	collision	ref/class/oracle ref/rule/oracle	ref/rule/oracle	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	summoner	collision	ref/class/summoner ref/rule/summoner	ref/rule/summoner	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/base-classes-pu	witch	collision	ref/class/witch ref/rule/witch	ref/rule/witch	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/basics	alignment	collision	ref/misc/alignment ref/rule/alignment	ref/rule/alignment	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/basics	magic	collision	ref/blessing/magic ref/rule/magic	ref/rule/magic	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/bonuses	deflection	collision	ref/rule/deflection ref/spell/deflection	ref/rule/deflection	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/bonuses	resistance	collision	ref/evolution/resistance ref/rule/resistance ref/spell/resistance ref/umr/resistance ref/unchevolution/resistance	ref/rule/resistance	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/called-shot-effects	chest	collision	ref/eq-misc/chest ref/rule/chest	ref/rule/chest	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/called-shot-effects	head	collision	ref/evolution/head ref/rule/head	ref/rule/head	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/casting-spells	caster_level	collision	ref/misc/caster-level ref/rule/caster-level	ref/rule/caster-level	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/catastrophes	fire	collision	ref/arcaneschool/fire ref/blessing/fire ref/domain/fire ref/rule/fire ref/spelldef/fire ref/subtype/fire	ref/rule/fire	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-maneuvers	disarm	collision	ref/misc/disarm ref/rule/disarm	ref/rule/disarm	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-maneuvers	grapple	collision	ref/misc/grapple ref/rule/grapple	ref/rule/grapple	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-maneuvers	steal	collision	ref/rule/steal ref/umr/steal	ref/rule/steal	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-maneuvers	sunder	collision	ref/misc/sunder ref/rule/sunder	ref/rule/sunder	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-maneuvers	trip	collision	ref/evolution/trip ref/misc/trip ref/rule/trip ref/umr/trip ref/unchevolution/trip	ref/rule/trip	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-options	cunning	collision	ref/feat/cunning ref/magic-enh/cunning ref/rule/cunning	ref/rule/cunning	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-statistics	armor_class	collision	ref/misc/armor-class ref/rule/armor-class	ref/rule/armor-class	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-statistics	hit_points	collision	ref/misc/hit-points ref/rule/hit-points	ref/rule/hit-points	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/combat-statistics	speed	collision	ref/magic-enh/speed ref/rule/speed	ref/rule/speed	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/companion-plot-hooks	animal_companion	collision	ref/rule/animal-companion ref/sidekick/animal-companion	ref/rule/animal-companion	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/companion-plot-hooks	eidolon	collision	ref/rule/eidolon ref/sidekick/eidolon	ref/rule/eidolon	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/companion-plot-hooks	familiar	collision	ref/arcana/familiar ref/exploit/familiar ref/family/familiar ref/magic-rod/familiar ref/rule/familiar ref/sidekick/familiar ref/talent/familiar	ref/rule/familiar	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/conditions	bleed	collision	ref/evolution/bleed ref/rule/bleed ref/spell/bleed ref/umr/bleed	ref/rule/bleed	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/conditions	incorporeal	collision	ref/rule/incorporeal ref/subtype/incorporeal ref/umr/incorporeal	ref/rule/incorporeal	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/conditions	paralyzed	collision	ref/mercy/paralyzed ref/rule/paralyzed	ref/rule/paralyzed	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/conditions	petrified	collision	ref/mercy/petrified ref/rule/petrified	ref/rule/petrified	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	barbarian	collision	ref/class/barbarian ref/rule/barbarian ref/template/barbarian	ref/rule/barbarian	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	bard	collision	ref/class/bard ref/rule/bard ref/template/bard	ref/rule/bard	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	cleric	collision	ref/class/cleric ref/rule/cleric ref/template/cleric	ref/rule/cleric	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	druid	collision	ref/class/druid ref/rule/druid ref/template/druid	ref/rule/druid	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	fighter	collision	ref/class/fighter ref/rule/fighter ref/template/fighter	ref/rule/fighter	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	monk	collision	ref/class/monk ref/misc/monk ref/rule/monk ref/template/monk	ref/rule/monk	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	paladin	collision	ref/class/paladin ref/rule/paladin ref/template/paladin	ref/rule/paladin	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	ranger	collision	ref/class/ranger ref/rule/ranger ref/template/ranger	ref/rule/ranger	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	rogue	collision	ref/class/rogue ref/rule/rogue ref/template/rogue	ref/rule/rogue	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	sorcerer	collision	ref/class/sorcerer ref/rule/sorcerer ref/template/sorcerer	ref/rule/sorcerer	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/core-classes	wizard	collision	ref/class/wizard ref/rule/wizard ref/template/wizard	ref/rule/wizard	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	aboleth	collision	ref/oraclecurse/aboleth ref/rule/aboleth	ref/rule/aboleth	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	accursed	collision	ref/feat/accursed ref/rule/accursed ref/sorcbloodline/accursed ref/template/accursed	ref/rule/accursed	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	deep_one	collision	ref/monster/deep-one ref/oraclecurse/deep-one ref/rule/deep-one ref/subtype/deep-one	ref/rule/deep-one	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	demonic	collision	ref/oraclecurse/demonic ref/rule/demonic	ref/rule/demonic	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	ghoul	collision	ref/monster/ghoul ref/oraclecurse/ghoul ref/rule/ghoul ref/sorcbloodline/ghoul	ref/rule/ghoul	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	hellbound	collision	ref/oraclecurse/hellbound ref/rule/hellbound	ref/rule/hellbound	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	hive	collision	ref/family/hive ref/oraclecurse/hive ref/rule/hive ref/subtype/hive	ref/rule/hive	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	lich	collision	ref/oraclecurse/lich ref/rule/lich ref/spirit/lich ref/template/lich	ref/rule/lich	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	lycanthropy	collision	ref/oraclecurse/lycanthropy ref/rule/lycanthropy	ref/rule/lycanthropy	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	plagued	collision	ref/oraclecurse/plagued ref/rule/plagued	ref/rule/plagued	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	possessed	collision	ref/oraclecurse/possessed ref/rule/possessed ref/sorcbloodline/possessed ref/trait/possessed	ref/rule/possessed	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	promethean	collision	ref/oraclecurse/promethean ref/rule/promethean	ref/rule/promethean	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	shadowbound	collision	ref/oraclecurse/shadowbound ref/patron/shadowbound ref/rule/shadowbound	ref/rule/shadowbound	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/corruptions	vampirism	collision	ref/oraclecurse/vampirism ref/rule/vampirism	ref/rule/vampirism	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/creating-a-world	time	collision	ref/mystery/time ref/patron/time ref/rule/time	ref/rule/time	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/environment-gg	plains	collision	ref/druiddomain/plains ref/rule/plains	ref/rule/plains	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/environmental-rules	darkness	collision	ref/blessing/darkness ref/rule/darkness ref/spell/darkness ref/spelldef/darkness	ref/rule/darkness	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/environmental-rules	suffocation	collision	ref/rule/suffocation ref/spell/suffocation	ref/rule/suffocation	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/espionage-backgrounds	saboteur	collision	ref/arc-alchemist/saboteur ref/rule/saboteur	ref/rule/saboteur	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/example-of-intrigue-spells	vision	collision	ref/hex/vision ref/rule/vision ref/spell/vision	ref/rule/vision	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/fighting-underwater	freedom_of_movement	collision	ref/kipower/freedom-of-movement ref/rule/freedom-of-movement ref/spell/freedom-of-movement	ref/rule/freedom-of-movement	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/fighting-underwater	spells	collision	ref/rule/spells ref/umr/spells	ref/rule/spells	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/fractional-base-bonuses	base_attack_bonus	collision	ref/misc/base-attack-bonus ref/rule/base-attack-bonus	ref/rule/base-attack-bonus	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/full-round-actions	run	collision	ref/feat/run ref/rule/run	ref/rule/run	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/gamemastery	weather	collision	ref/blessing/weather ref/domain/weather ref/rule/weather	ref/rule/weather	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/gathering-a-group	flash_forward	collision	ref/rule/flash-forward ref/spell/flash-forward	ref/rule/flash-forward	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/haunts	echoes_of_the_first_world	collision	ref/feat/echoes-of-the-first-world ref/rule/echoes-of-the-first-world	ref/rule/echoes-of-the-first-world	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/hazards-and-disasters	earthquake	collision	ref/blessing/earthquake ref/rule/earthquake ref/spell/earthquake	ref/rule/earthquake	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/hazards-and-disasters	volcano	collision	ref/mystery/volcano ref/rule/volcano	ref/rule/volcano	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/hex-terrain-types	desert	collision	ref/druiddomain/desert ref/rule/desert	ref/rule/desert	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/hex-terrain-types	mountain	collision	ref/druiddomain/mountain ref/patron/mountain ref/rule/mountain	ref/rule/mountain	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/horror-rules	corruption	collision	ref/oath/corruption ref/rule/corruption	ref/rule/corruption	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/horror-rules	madness	collision	ref/blessing/madness ref/domain/madness ref/rule/madness	ref/rule/madness	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/how-combat-works	initiative	collision	ref/misc/initiative ref/rule/initiative	ref/rule/initiative	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/influence-cha	intimidate	collision	ref/rule/intimidate ref/skill/intimidate	ref/rule/intimidate	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/injury-and-death	dead	collision	ref/misc/dead ref/rule/dead	ref/rule/dead	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/injury-and-death	healing	collision	ref/blessing/healing ref/domain/healing ref/hex/healing ref/patron/healing ref/rule/healing ref/shamanhex/healing ref/spelldef/healing	ref/rule/healing	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/leadership	monstrous_allies	no-entry			
+ref/rule/leadership-roles	marshal	collision	ref/rule/marshal ref/spirit/marshal	ref/rule/marshal	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/leadership-roles	warden	collision	ref/arc-ranger/warden ref/rule/warden	ref/rule/warden	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/magic	psychic_magic	collision	ref/rule/psychic-magic ref/umr/psychic-magic	ref/rule/psychic-magic	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/magic-item-creation-ucp	cooperative_crafting	collision	ref/feat/cooperative-crafting ref/rule/cooperative-crafting	ref/rule/cooperative-crafting	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/magic-options	creature	collision	ref/misc/creature ref/rule/creature	ref/rule/creature	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/mass-combat	recovery	collision	ref/inquisition/recovery ref/patron/recovery ref/rule/recovery	ref/rule/recovery	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/masterwork-special-material-and-magic-armor	adamantine	collision	ref/eq-material/adamantine ref/rule/adamantine	ref/rule/adamantine	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/masterwork-special-material-and-magic-armor	dragonhide	collision	ref/eq-material/dragonhide ref/rule/dragonhide	ref/rule/dragonhide	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/masterwork-special-material-and-magic-armor	mithral	collision	ref/eq-material/mithral ref/rule/mithral	ref/rule/mithral	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/mythic-paths	archmage	collision	ref/rule/archmage ref/spirit/archmage	ref/rule/archmage	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/mythic-paths	champion	collision	ref/feat/champion ref/magic-enh/champion ref/rule/champion ref/spirit/champion	ref/rule/champion	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/mythic-paths	guardian	collision	ref/magic-enh/guardian ref/rule/guardian ref/spirit/guardian	ref/rule/guardian	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/mythic-paths	hierophant	no-record	ref/spirit/hierophant	ref/carried/mythic-adventures/rules/mythic-heroes/hierophant	aliases.toml: the retired id ref/rule/hierophant points to the chosen entry
+ref/rule/mythic-paths	trickster	collision	ref/rule/trickster ref/spirit/trickster	ref/rule/trickster	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/narrative-techniques	spotlight	collision	ref/eq-misc/spotlight ref/rule/spotlight ref/spell/spotlight	ref/rule/spotlight	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/narrative-techniques	secrets	collision	ref/inquisition/secrets ref/rule/secrets	ref/rule/secrets	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/npc-boons	adept	collision	ref/npcclass/adept ref/rule/adept	ref/rule/adept	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/npc-boons	aristocrat	collision	ref/npcclass/aristocrat ref/rule/aristocrat	ref/rule/aristocrat	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/npc-boons	commoner	collision	ref/npcclass/commoner ref/rule/commoner	ref/rule/commoner	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/npc-boons	expert	collision	ref/npcclass/expert ref/rule/expert	ref/rule/expert	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/npc-boons	warrior	collision	ref/npcclass/warrior ref/rule/warrior	ref/rule/warrior	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/occult-rules	possession	collision	ref/inquisition/possession ref/rule/possession ref/spell/possession	ref/rule/possession	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/optional-subsystems	influence	collision	ref/rule/influence ref/trait/influence	ref/rule/influence	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/optional-subsystems	primal_magic	collision	ref/exploit/primal-magic ref/rule/primal-magic	ref/rule/primal-magic	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/outsider-categories	aeon	collision	ref/eidolon/aeon ref/family/aeon ref/rule/aeon ref/spirit/aeon ref/subtype/aeon	ref/rule/aeon	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/outsider-categories	agathion	collision	ref/eidolon/agathion ref/family/agathion ref/rule/agathion ref/spirit/agathion ref/subtype/agathion	ref/rule/agathion	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/outsider-categories	azata	collision	ref/eidolon/azata ref/family/azata ref/rule/azata ref/spirit/azata ref/subtype/azata	ref/rule/azata	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/outsider-categories	qlippoth	collision	ref/family/qlippoth ref/rule/qlippoth ref/subtype/qlippoth	ref/rule/qlippoth	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/perception-wis	sense_motive	collision	ref/rule/sense-motive ref/skill/sense-motive	ref/rule/sense-motive	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/player-interactions	entrepreneur	collision	ref/rule/entrepreneur ref/soctalent/entrepreneur	ref/rule/entrepreneur	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/player-interactions	loner	collision	ref/rule/loner ref/trait/loner	ref/rule/loner	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/possession-actions	object_possession	collision	ref/rule/object-possession ref/spell/object-possession	ref/rule/object-possession	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/races	core_races	no-record		ref/carried/advanced-race-guide/rules/core-races	aliases.toml: the retired id ref/rule/core-races points to the chosen entry
+ref/rule/races	less_common_races	no-record		ref/carried/advanced-race-guide/rules/featured-races	aliases.toml: the retired id ref/rule/less-common-races points to the chosen entry
+ref/rule/reading-a-fleet-stat-block	sample_fleet	no-entry			
+ref/rule/retirement	betrayal	collision	ref/haunt/betrayal ref/rule/betrayal	ref/rule/betrayal	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/retraining	feat	collision	ref/misc/feat ref/ninjatrick/feat ref/rule/feat ref/talent/feat	ref/rule/feat	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/role-of-the-divine	divine_power	collision	ref/rule/divine-power ref/spell/divine-power	ref/rule/divine-power	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/rooms-and-teams	rooms	no-entry			
+ref/rule/rooms-and-teams	teams	no-entry			
+ref/rule/rules-improvisation	buried_alive	collision	ref/haunt/buried-alive ref/rule/buried-alive	ref/rule/buried-alive	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/running-a-heist	tactics	collision	ref/inquisition/tactics ref/rule/tactics	ref/rule/tactics	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/ships-in-combat	ramming	collision	ref/magic-enh/ramming ref/rule/ramming	ref/rule/ramming	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/skill-group-rules	linguistics	collision	ref/rule/linguistics ref/skill/linguistics	ref/rule/linguistics	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/skills-in-conflict	bluff	collision	ref/rule/bluff ref/skill/bluff	ref/rule/bluff	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/skills-in-conflict	diplomacy	collision	ref/rule/diplomacy ref/skill/diplomacy	ref/rule/diplomacy	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/skills-in-conflict	disguise	collision	ref/hex/disguise ref/rule/disguise ref/skill/disguise	ref/rule/disguise	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	channel_resistance	collision	ref/evolution/channel-resistance ref/rule/channel-resistance ref/umr/channel-resistance	ref/rule/channel-resistance	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	damage_reduction	collision	ref/evolution/damage-reduction ref/misc/damage-reduction ref/rule/damage-reduction ref/umr/damage-reduction ref/unchevolution/damage-reduction	ref/rule/damage-reduction	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	darkvision	collision	ref/ninjatrick/darkvision ref/rule/darkvision ref/spell/darkvision ref/umr/darkvision	ref/rule/darkvision	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	fear	collision	ref/emotionalfocus/fear ref/rule/fear ref/spell/fear ref/spelldef/fear ref/umr/fear	ref/rule/fear	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	invisibility	collision	ref/rule/invisibility ref/spell/invisibility	ref/rule/invisibility	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	low_light_vision	collision	ref/evolution/low-light-vision ref/ragepower/low-light-vision ref/rule/low-light-vision ref/umr/low-light-vision	ref/rule/low-light-vision	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	paralysis	collision	ref/rule/paralysis ref/umr/paralysis	ref/rule/paralysis	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-abilities-2	scent	collision	ref/evolution/scent ref/ragepower/scent ref/rule/scent ref/umr/scent ref/unchevolution/scent	ref/rule/scent	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-attacks	mounted_combat	collision	ref/feat/mounted-combat ref/rule/mounted-combat	ref/rule/mounted-combat	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/special-attacks	two_weapon_fighting	collision	ref/feat/two-weapon-fighting ref/rule/two-weapon-fighting	ref/rule/two-weapon-fighting	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/specific-rulesets	leadership	collision	ref/feat/leadership ref/rule/leadership	ref/rule/leadership	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/spell-alterations	wild_magic	collision	ref/rule/wild-magic ref/talent/wild-magic	ref/rule/wild-magic	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/spell-descriptions	level	collision	ref/misc/level ref/rule/level	ref/rule/level	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/spell-descriptions	saving_throw	collision	ref/misc/saving-throw ref/rule/saving-throw	ref/rule/saving-throw	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/spell-descriptions	spell_resistance	collision	ref/evolution/spell-resistance ref/exploit/spell-resistance ref/magic-enh/spell-resistance ref/misc/spell-resistance ref/rule/spell-resistance ref/spell/spell-resistance ref/umr/spell-resistance ref/unchevolution/spell-resistance	ref/rule/spell-resistance	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/stamina-and-combat-tricks	combat_stamina	collision	ref/feat/combat-stamina ref/rule/combat-stamina	ref/rule/combat-stamina	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/swimming-and-aquatic-adventures	buoyancy	collision	ref/rule/buoyancy ref/spell/buoyancy	ref/rule/buoyancy	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/technological-equipment	spells_and_technology	no-entry			
+ref/rule/the-abilities	strength	collision	ref/blessing/strength ref/patron/strength ref/rule/strength	ref/rule/strength	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/the-abilities	wisdom	collision	ref/patron/wisdom ref/rule/wisdom	ref/rule/wisdom	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/the-great-beyond	plane_of_air	collision	ref/druiddomain/plane-of-air ref/rule/plane-of-air	ref/rule/plane-of-air	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/the-great-beyond	plane_of_earth	collision	ref/druiddomain/plane-of-earth ref/rule/plane-of-earth	ref/rule/plane-of-earth	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/the-great-beyond	plane_of_fire	collision	ref/druiddomain/plane-of-fire ref/rule/plane-of-fire	ref/rule/plane-of-fire	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/the-great-beyond	plane_of_water	collision	ref/druiddomain/plane-of-water ref/rule/plane-of-water	ref/rule/plane-of-water	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/villainous-archetypes	crime_lord	collision	ref/npc/crime-lord ref/rule/crime-lord	ref/rule/crime-lord	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/weather	storms	collision	ref/patron/storms ref/rule/storms	ref/rule/storms	the dataset record of the chosen entry names this entry's record as a parent topic
+ref/rule/words-of-power	words_of_power_in_the_worlds	no-record		ref/carried/ultimate-magic/rules/words-of-power/words-of-power-in-the-world	aliases.toml: the retired id ref/rule/words-of-power-in-the-worlds points to the chosen entry

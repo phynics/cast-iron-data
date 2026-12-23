@@ -24,3 +24,28 @@ languages.
 languages, recall knowledge (about history, locales, or nobility).
 
 **Core Skills:** Knowledge (history), Knowledge (local), Knowledge (nobility), Linguistics.
+
+::: entry-link
+target = "ref/rule/create-or-detect-forgeries"
+title = "Create or Detect Forgeries"
+:::
+
+::: entry-link
+target = "ref/rule/decipher-writing"
+title = "Decipher Writing"
+:::
+
+::: entry-link
+target = "ref/rule/identify-monsters-society"
+title = "Identify Monsters (Society)"
+:::
+
+::: entry-link
+target = "ref/rule/learn-language"
+title = "Learn Language"
+:::
+
+::: entry-link
+target = "ref/rule/recall-knowledge-society"
+title = "Recall Knowledge (Society)"
+:::

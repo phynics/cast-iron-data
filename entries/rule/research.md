@@ -36,3 +36,18 @@ historical archive, a complicated legal contract, a city's hall of records, a ho
 scrolls, a magical tome of esoteric lore, a wizard's personal collection of books and scrolls, or
 even a psychic's memory palace. For the purposes of these rules, however, the term "library" is used
 to represent all of these possibilities.
+
+::: entry-link
+target = "ref/rule/using-a-library"
+title = "Using a Library"
+:::
+
+::: entry-link
+target = "ref/rule/designing-a-library"
+title = "Designing a Library"
+:::
+
+::: entry-link
+target = "ref/rule/sample-libraries"
+title = "Sample Libraries"
+:::

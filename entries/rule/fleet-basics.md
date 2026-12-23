@@ -30,3 +30,13 @@ squadrons equal to 3 + the admiral's Charisma modifier. A PC fleet can have a nu
 equal to the party's [Infamy score](ref/rule/infamy-and-disrepute-scores) divided by 10 (round
 down) - this base number is then increased by the admiral's Charisma modifier. A character whose
 Charisma modifier is -3 or worse cannot serve as an admiral.
+
+::: entry-link
+target = "ref/rule/reading-a-fleet-stat-block"
+title = "Reading a Fleet Stat Block"
+:::
+
+::: entry-link
+target = "ref/rule/terminology"
+title = "Terminology"
+:::

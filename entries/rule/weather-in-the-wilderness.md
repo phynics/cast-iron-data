@@ -35,6 +35,21 @@ generating those weather events or picking and choosing ones that support your c
 narrative. This makes it easier for PCs whose classes enhance their skills in certain terrain types
 to better thwart environmental dangers that are created or provoked by such terrains' weather.
 
+::: entry-link
+target = "ref/rule/weather-baseline"
+title = "Weather Baseline"
+:::
+
+::: entry-link
+target = "ref/rule/temperature-variations-and-precipitation"
+title = "Temperature Variations and Precipitation"
+:::
+
+::: entry-link
+target = "ref/rule/weather-details"
+title = "Weather Details"
+:::
+
 ### Extreme Temperatures
 
 Temperatures of 40° F and lower or 90° F or higher are hazardous, growing more dangerous the more

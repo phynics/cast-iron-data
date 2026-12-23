@@ -36,6 +36,21 @@ druid, ranger, or even the summoner, granting bonuses to companions and allies.
 **Bonus Hit Points:** Whenever you gain a guardian tier, you gain 5 bonus hit points. These hit
 points stack with themselves, and don't affect your overall Hit Dice or other statistics.
 
+::: entry-link
+target = "ref/rule/guardian-1"
+title = "1st-Tier Guardian Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/guardian-3"
+title = "3rd-Tier Guardian Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/guardian-6"
+title = "6th-Tier Guardian Path Abilities"
+:::
+
 ### Path Features
 
 As you increase in tier, you gain the following abilities.

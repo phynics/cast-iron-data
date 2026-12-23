@@ -23,3 +23,8 @@ Each day of pursuit consists of eight 1-hour pursuit phases. Pursuits take place
 of time and cover plenty of ground, so pursuers and quarries might encounter terrain tile denizens
 or environmental hazards along the way. Consider using these encounters to provide spikes of tension
 and to control the pursuit's pacing.
+
+::: entry-link
+target = "ref/rule/direct-pursuits-and-tracking"
+title = "Direct Pursuits and Tracking"
+:::

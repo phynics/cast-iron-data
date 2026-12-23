@@ -16,3 +16,18 @@ kind = "none"
 
 The following rules allow you to adjust monsters, increasing (or even decreasing) their statistics
 and abilities while still creating a balanced and fun encounter.
+
+::: entry-link
+target = "ref/rule/templates"
+title = "Templates"
+:::
+
+::: entry-link
+target = "ref/rule/adding-racial-hit-dice"
+title = "Adding Racial Hit Dice"
+:::
+
+::: entry-link
+target = "ref/rule/adding-class-levels"
+title = "Adding Class Levels"
+:::

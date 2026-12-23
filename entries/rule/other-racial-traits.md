@@ -16,3 +16,18 @@ kind = "none"
 
 This category covers various traits that other categories do not, which can augment your race in a
 number of different ways.
+
+::: entry-link
+target = "ref/rule/standard-other-traits"
+title = "Standard Other Traits"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-other-traits"
+title = "Advanced Other Traits"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-other-traits"
+title = "Monstrous Other Traits"
+:::

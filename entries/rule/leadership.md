@@ -20,3 +20,28 @@ through the [Leadership](ref/feat/leadership) feat, though getting the most out 
 be a challenge for both players and GMs. This section offers an in-depth overview of the Leadership
 feat, presenting suggestions for how to include cohorts and followers in your game and incorporate
 them into various rules systems.
+
+::: entry-link
+target = "ref/rule/leadership-modifiers"
+title = "Leadership Modifiers"
+:::
+
+::: entry-link
+target = "ref/rule/high-leadership-scores-and-followers"
+title = "High Leadership Scores and Followers"
+:::
+
+::: entry-link
+target = "ref/rule/loyalty-and-the-leadership-feat"
+title = "Loyalty and the Leadership Feat"
+:::
+
+::: entry-link
+target = "ref/rule/the-role-of-cohorts-and-followers"
+title = "The Role of Cohorts and Followers"
+:::
+
+::: entry-link
+target = "ref/rule/variant-leadership"
+title = "Variant Leadership"
+:::

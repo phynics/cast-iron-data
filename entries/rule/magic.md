@@ -23,3 +23,33 @@ have access to a wide variety of options.
 Most spellcasters prepare spells in advance - whether from a spellbook or through prayers - while
 some cast spells spontaneously without preparation. Despite these different ways characters use to
 learn or prepare their spells, when it comes to casting them, the spells are very much alike.
+
+::: entry-link
+target = "ref/rule/casting-spells"
+title = "Casting Spells"
+:::
+
+::: entry-link
+target = "ref/rule/spell-descriptions"
+title = "Spell Descriptions"
+:::
+
+::: entry-link
+target = "ref/rule/arcane-spells"
+title = "Arcane Spells"
+:::
+
+::: entry-link
+target = "ref/rule/divine-spells"
+title = "Divine Spells"
+:::
+
+::: entry-link
+target = "ref/rule/psychic-magic"
+title = "Psychic Magic"
+:::
+
+::: entry-link
+target = "ref/rule/special-abilities"
+title = "Special Abilities"
+:::

@@ -31,3 +31,18 @@ assisting in its performance.
 
 Occult rituals, listed here, are formatted in a similar manner as spells, but also feature a
 backlash and failure entry.
+
+::: entry-link
+target = "ref/rule/casting-occult-rituals"
+title = "Casting Occult Rituals"
+:::
+
+::: entry-link
+target = "ref/rule/discovering-occult-rituals"
+title = "Discovering Occult Rituals"
+:::
+
+::: entry-link
+target = "ref/rule/creating-occult-rituals"
+title = "Creating Occult Rituals"
+:::

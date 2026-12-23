@@ -22,3 +22,18 @@ fates that await travelers who dare to sail out of sight of land. What better pl
 adventure than on a twisting river, upon the high seas, or deep in the briny world below?
 
 Also See: [Aquatic Adventures](ref/rule/aquatic-adventures) (a separate publication from Paizo)
+
+::: entry-link
+target = "ref/rule/nautical-adventures"
+title = "Nautical Adventures"
+:::
+
+::: entry-link
+target = "ref/rule/fast-play-ship-combat"
+title = "Fast-Play Ship Combat"
+:::
+
+::: entry-link
+target = "ref/rule/water-toolbox"
+title = "Water Toolbox"
+:::

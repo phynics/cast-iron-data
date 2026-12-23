@@ -23,3 +23,13 @@ the GM is using a published adventure or otherwise has access to a nice-looking 
 it might be interesting to have a map big enough for miniatures or tokens to sit on each tile. The
 GM can then draw in the tiles, providing a bit of a game board to help the players visualize the
 pursuit.
+
+::: entry-link
+target = "ref/rule/direct-pursuits"
+title = "Direct Pursuits"
+:::
+
+::: entry-link
+target = "ref/rule/races-ui"
+title = "Races (Pursuits)"
+:::

@@ -26,3 +26,23 @@ Regardless, the creator must meet all item creation feats and minimum caster lev
 Crafting a construct takes 1 day per 1,000 gp in the item's base price, excluding any special
 material costs. This process is identical to the process for crafting a magic item, including the
 rules for accelerating creation and handling interruptions.
+
+::: entry-link
+target = "ref/rule/animated-objects"
+title = "Animated Objects"
+:::
+
+::: entry-link
+target = "ref/rule/building-new-constructs"
+title = "Building New Constructs"
+:::
+
+::: entry-link
+target = "ref/rule/repairing-constructs"
+title = "Repairing Constructs"
+:::
+
+::: entry-link
+target = "ref/rule/construct-modifications"
+title = "Construct Modifications"
+:::

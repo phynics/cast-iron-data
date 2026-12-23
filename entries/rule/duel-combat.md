@@ -46,3 +46,23 @@ In addition to his normal actions, each participant in a duel may use one of a n
 immediate actions, available only to characters participating in a duel. They may take dueling
 counters, dueling dodges, dueling parries, or dueling resolve actions, each of which is described
 below.
+
+::: entry-link
+target = "ref/rule/dueling-counter"
+title = "Dueling Counter"
+:::
+
+::: entry-link
+target = "ref/rule/dueling-dodge"
+title = "Dueling Dodge"
+:::
+
+::: entry-link
+target = "ref/rule/dueling-parry"
+title = "Dueling Parry"
+:::
+
+::: entry-link
+target = "ref/rule/dueling-resolve"
+title = "Dueling Resolve"
+:::

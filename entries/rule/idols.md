@@ -37,3 +37,23 @@ leading to larger cults that can become benevolent organizations or dangerous fo
 
 As they possess Intelligence, Wisdom, and Charisma scores, idols can sometimes be considered
 creatures, and should be treated as [constructs](ref/type/construct) when such situations arise.
+
+::: entry-link
+target = "ref/rule/idol-stats"
+title = "Idol Statistics"
+:::
+
+::: entry-link
+target = "ref/rule/idol-sacrifices"
+title = "Sacrifices"
+:::
+
+::: entry-link
+target = "ref/rule/idol-abilities"
+title = "Idol Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/sample-idols"
+title = "Sample Idols"
+:::

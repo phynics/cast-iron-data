@@ -22,3 +22,28 @@ are likely to kill all the NPCs. This is how it should be; your job is to create
 challenging, which means the PCs are expected to win, but should have to work for it. The following
 section gives advice on building encounters that are challenging, memorable, effective, and
 interesting.
+
+::: entry-link
+target = "ref/rule/play-to-the-pcs-strengths"
+title = "Play to the PCs' Strengths"
+:::
+
+::: entry-link
+target = "ref/rule/high-and-low-cr-encounters"
+title = "High- and Low-CR Encounters"
+:::
+
+::: entry-link
+target = "ref/rule/solo-monsters-vs-groups-of-monsters"
+title = "Solo Monsters vs. Groups of Monsters"
+:::
+
+::: entry-link
+target = "ref/rule/winning-monster-combos"
+title = "Winning Monster Combos"
+:::
+
+::: entry-link
+target = "ref/rule/dont-stymie-the-pcs"
+title = "Don't Stymie the PCs"
+:::

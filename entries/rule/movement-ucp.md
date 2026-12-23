@@ -51,6 +51,16 @@ more than one terrain type, treat it as the most prevalent terrain for the purpo
 |40 feet|1 day|1 day|2 days|
 |50 feet|1 day|1 day|1 day|
 
+::: entry-link
+target = "ref/rule/keep-things-interesting"
+title = "Keep Things Interesting"
+:::
+
+::: entry-link
+target = "ref/rule/getting-lost-ucp"
+title = "Getting Lost"
+:::
+
 ### Tracking Movement
 
 The simplest method of tracking the PCs' progress as they travel and survey the wilderness is to do

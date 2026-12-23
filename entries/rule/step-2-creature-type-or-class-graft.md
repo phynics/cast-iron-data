@@ -32,3 +32,13 @@ adjustments in that graft as described in the next section. If the focus is on a
 a creature type graft but only apply its "automatic traits" entry, then apply the class graft. Even
 if a dragon has 20 levels in rogue (thus using the rogue class graft), for example, it still gets a
 dragon's normal vision types and immunities.
+
+::: entry-link
+target = "ref/rule/creature-type-grafts"
+title = "Creature Type Grafts"
+:::
+
+::: entry-link
+target = "ref/rule/class-grafts"
+title = "Class Grafts"
+:::

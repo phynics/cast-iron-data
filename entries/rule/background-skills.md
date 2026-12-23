@@ -39,6 +39,31 @@ the [Gaining Background Skills](ref/rule/gaining-background-skills) section. The
 characters and their skills more versatile, but because they boost non-adventuring skills, they're
 unlikely to unbalance a campaign.
 
+::: entry-link
+target = "ref/rule/skill-changes"
+title = "Skill Changes"
+:::
+
+::: entry-link
+target = "ref/rule/gaining-adventuring-skills"
+title = "Gaining Adventuring Skills"
+:::
+
+::: entry-link
+target = "ref/rule/monsters-and-npcs"
+title = "Monsters and NPCs"
+:::
+
+::: entry-link
+target = "ref/rule/new-skills"
+title = "New Skills"
+:::
+
+::: entry-link
+target = "ref/rule/expanded-skill-uses"
+title = "Expanded Skill Uses"
+:::
+
 ### Converting Characters
 
 Implementing background skills in an established campaign is easy. To convert a character's skill

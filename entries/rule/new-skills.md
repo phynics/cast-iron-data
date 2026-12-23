@@ -17,3 +17,13 @@ kind = "none"
 The section presents full entries for two new skills: Artistry and Lore. Even if you're not using
 the background skills system, you can still incorporate these skills into your game as normal
 skills.
+
+::: entry-link
+target = "ref/rule/artistry-int"
+title = "Artistry"
+:::
+
+::: entry-link
+target = "ref/rule/lore-int"
+title = "Lore"
+:::

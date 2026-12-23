@@ -69,3 +69,8 @@ possible.
 
 The background noise in the forest makes Perception checks that rely on sound more difficult,
 increasing the DC of the check by 2 per 10 feet, not 1.
+
+::: entry-link
+target = "ref/rule/forest-fires"
+title = "Forest Fires"
+:::

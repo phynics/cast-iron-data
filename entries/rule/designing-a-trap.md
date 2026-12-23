@@ -24,3 +24,23 @@ features until you get a CR of 1 or higher.
 
 **Magic Trap:** For a spell trap or magic device trap, the base CR is 1. The highest-level spell
 used modifies the CR.
+
+::: entry-link
+target = "ref/rule/mechanical-trap-cost"
+title = "Mechanical Trap CR, Craft DC, and Cost"
+:::
+
+::: entry-link
+target = "ref/rule/magic-device-trap-cost"
+title = "Spell and Magic Device Trap CR and Cost"
+:::
+
+::: entry-link
+target = "ref/rule/other-modifiers-to-trap-cr"
+title = "Other Modifiers to Trap CR"
+:::
+
+::: entry-link
+target = "ref/rule/wilderness-traps"
+title = "Wilderness Traps"
+:::

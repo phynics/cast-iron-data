@@ -19,3 +19,28 @@ take a long time. Since a character's subsequent attacks have a bonus that's so 
 lead to a lot of time spent on missed attacks. With this new system, an entire full attack resolves
 with a single d20 roll. Other sorts of attacks (such as attack actions, attacks of opportunity, and
 attacks granted by the [Whirlwind Attack](ref/feat/whirlwind-attack) feat) are resolved as normal.
+
+::: entry-link
+target = "ref/rule/the-basics"
+title = "The Basics"
+:::
+
+::: entry-link
+target = "ref/rule/two-weapon-fighting-pu"
+title = "Two-Weapon Fighting"
+:::
+
+::: entry-link
+target = "ref/rule/natural-attacks-pu"
+title = "Natural Attacks"
+:::
+
+::: entry-link
+target = "ref/rule/special-cases"
+title = "Special Cases"
+:::
+
+::: entry-link
+target = "ref/rule/variant-mobile-melee"
+title = "Variant: Mobile Melee"
+:::

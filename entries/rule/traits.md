@@ -43,3 +43,18 @@ The master list of traits can be found here.
 
 See [Filling Out the Details](ref/rule/traits-and-other-details) for the shared introduction to
 character details and traits.
+
+::: entry-link
+target = "ref/rule/gaining-traits"
+title = "Gaining Traits"
+:::
+
+::: entry-link
+target = "ref/rule/types-of-traits"
+title = "Types of Traits"
+:::
+
+::: entry-link
+target = "ref/rule/restrictions-on-trait-selection"
+title = "Restrictions on Trait Selection"
+:::

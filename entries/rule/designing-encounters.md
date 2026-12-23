@@ -158,3 +158,8 @@ reduced by 1 (provided that loss of gear actually hampers the NPC), while a clas
 has gear equivalent to that of a PC (as listed on [Table 12-4](ref/rule/placing-treasure)) has a CR
 of 1 higher than his actual CR. Be careful awarding NPCs this extra gear, though - especially at
 high levels, where you can blow out your entire adventure's treasure budget in one fell swoop!
+
+::: entry-link
+target = "ref/rule/awarding-experience"
+title = "Awarding Experience"
+:::

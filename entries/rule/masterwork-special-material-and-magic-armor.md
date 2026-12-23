@@ -53,3 +53,18 @@ adamantine and similar armors, the item gains the material benefit of the lighte
 ([damage reduction](ref/rule/damage-reduction) 1/- in the case of the chain torso armor piece worn
 as a chain shirt, or damage reduction 2/- in the case of plate torso armor piece worn as a
 breastplate).
+
+::: entry-link
+target = "ref/rule/adamantine"
+title = "Adamantine"
+:::
+
+::: entry-link
+target = "ref/rule/dragonhide"
+title = "Dragonhide"
+:::
+
+::: entry-link
+target = "ref/rule/mithral"
+title = "Mithral"
+:::

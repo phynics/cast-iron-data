@@ -51,3 +51,28 @@ the GM comes up with names and personalities for team members.
 tier 3 teams show from which teams they were upgraded.
 
 **Description:** Finally, a short description is given of the team's general role in a militia.
+
+::: entry-link
+target = "ref/rule/espionage-teams"
+title = "Espionage Teams"
+:::
+
+::: entry-link
+target = "ref/rule/intelligence-teams"
+title = "Intelligence Teams"
+:::
+
+::: entry-link
+target = "ref/rule/military-teams"
+title = "Military Teams"
+:::
+
+::: entry-link
+target = "ref/rule/treasury-teams"
+title = "Treasury Teams"
+:::
+
+::: entry-link
+target = "ref/rule/team-conditions"
+title = "Team Conditions"
+:::

@@ -29,3 +29,23 @@ elemental's spirit. That gives the weapon a sense of history and opens the door 
 about who originally created the sword, where the creator got the materials for it, and who it was
 crafted for. Interactions with merchants and traders likewise take on a new flavor if caravans full
 of goods from distant lands carry a small selection of these obscure crafting components.
+
+::: entry-link
+target = "ref/rule/using-components"
+title = "Using Components"
+:::
+
+::: entry-link
+target = "ref/rule/requiring-components"
+title = "Requiring Components"
+:::
+
+::: entry-link
+target = "ref/rule/components-as-treasure"
+title = "Components as Commodities and Treasure"
+:::
+
+::: entry-link
+target = "ref/rule/example-components"
+title = "Example Components"
+:::

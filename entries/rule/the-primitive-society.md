@@ -52,3 +52,23 @@ Some examples of "primitive" culture include:
 - Polar nomads, hunting seals, whales, and polar bears.
 - Jungle dwellers defending themselves against constant warfare by rival tribes.
 - Barbarian tribes dwelling in rough huts, slowly becoming a more settled civilization.
+
+::: entry-link
+target = "ref/rule/defining-primitive-culture"
+title = "Defining Primitive Culture"
+:::
+
+::: entry-link
+target = "ref/rule/leadership-and-control"
+title = "Leadership and Control"
+:::
+
+::: entry-link
+target = "ref/rule/religion-taboos-rituals-and-superstitions"
+title = "Religion, Taboos, Rituals, and Superstitions"
+:::
+
+::: entry-link
+target = "ref/rule/questions-about-your-primitive-society"
+title = "Questions about Your Primitive Society"
+:::

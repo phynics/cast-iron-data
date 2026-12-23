@@ -63,3 +63,23 @@ technically this land belongs to their liege), and stamp out uprisings, rebellio
 incursions. They can pass their titles to their children, if their liege allows it; many titles
 begin as granted titles but later turn into hereditary titles, with the holder being responsible for
 the fief's tithe. At the top of this pyramid sits the all-powerful monarch.
+
+::: entry-link
+target = "ref/rule/ruling-a-feudal-society"
+title = "Ruling a Feudal Society"
+:::
+
+::: entry-link
+target = "ref/rule/the-feudal-hierarchy"
+title = "The Feudal Hierarchy"
+:::
+
+::: entry-link
+target = "ref/rule/religions-role"
+title = "Religion's Role"
+:::
+
+::: entry-link
+target = "ref/rule/questions-about-your-feudal-society"
+title = "Questions about Your Feudal Society"
+:::

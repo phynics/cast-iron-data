@@ -56,3 +56,8 @@ In addition, each trial should include at least three of the elements noted in
 [Elements of a Mythic Adventure](ref/rule/elements-of-a-mythic-adventure). These elements define a
 trial as mythic and help the players understand that they're approaching a vital stage of their
 journey without directly telling them that a trial is forthcoming.
+
+::: entry-link
+target = "ref/rule/sample-trials"
+title = "Sample Trials"
+:::

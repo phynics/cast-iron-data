@@ -46,6 +46,26 @@ factions may not fit for the campaign because of alignment, location, mission, o
 for this extra effort is a richer campaign, one where PCs really feel themselves a part of a living,
 breathing campaign world.
 
+::: entry-link
+target = "ref/rule/faction-basics"
+title = "Faction Basics"
+:::
+
+::: entry-link
+target = "ref/rule/faction-prestige"
+title = "Faction Prestige Awards"
+:::
+
+::: entry-link
+target = "ref/rule/faction-list"
+title = "Faction List"
+:::
+
+::: entry-link
+target = "ref/rule/faction-costs"
+title = "Standard Faction Costs"
+:::
+
 ### Important Note
 
 There was also a separate publication with rules for [Affiliations](ref/rule/affiliations) that can

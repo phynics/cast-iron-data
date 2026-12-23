@@ -44,3 +44,28 @@ defenses (such as [damage reduction](ref/rule/damage-reduction)) and high damage
 single targets, which should affect an opposing army in a greater way than the standard
 monster-to-army conversion rules would indicate. Determining army stat block values for small
 numbers of powerful monsters is more of an art than a science.
+
+::: entry-link
+target = "ref/rule/army-examples-human"
+title = "Human Armies"
+:::
+
+::: entry-link
+target = "ref/rule/army-examples-common-humanoid"
+title = "Common Humanoid Armies"
+:::
+
+::: entry-link
+target = "ref/rule/army-examples-uncommon-humanoid"
+title = "Uncommon Humanoid Armies"
+:::
+
+::: entry-link
+target = "ref/rule/army-examples-undead"
+title = "Undead Armies"
+:::
+
+::: entry-link
+target = "ref/rule/army-examples-monstrous"
+title = "Monstrous Armies"
+:::

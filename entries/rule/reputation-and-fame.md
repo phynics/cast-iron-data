@@ -43,3 +43,28 @@ reputation and maximum potential for cashing in on your fame (for a heroic chara
 a villainous character). Sphere of Influence defines the places where you can apply the benefits of
 your reputation. You can reap the benefits of your reputation by spending Prestige Points on awards,
 including temporary bonuses and favors.
+
+::: entry-link
+target = "ref/rule/fame"
+title = "Fame"
+:::
+
+::: entry-link
+target = "ref/rule/sphere-of-influence"
+title = "Sphere of Influence"
+:::
+
+::: entry-link
+target = "ref/rule/prestige-points"
+title = "Prestige Points"
+:::
+
+::: entry-link
+target = "ref/rule/shared-fame"
+title = "Shared Fame"
+:::
+
+::: entry-link
+target = "ref/rule/alter-egos-aliases-and-secret-identities"
+title = "Alter Egos, Aliases, and Secret Identities"
+:::

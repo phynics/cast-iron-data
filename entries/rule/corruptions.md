@@ -40,3 +40,83 @@ does the possibility of the corruption taking hold entirely, defiling its host f
 |Psychometabolic|Those who survive a brush with cosmic phenomena, occult mysteries, or horrors from beyond the veil occasionally find psychic abilities awakening in their minds. Although potent, such power corrupts the body, subconscious mind, and emotions - often with disastrous results.|
 |Shadowbound|Darkness and fear are all that guide you. As the shadow consumes you, you are becoming a gaunt caricature of your former self, emptied of life and color.|
 |Vampirism|You salivate when blood is spilled, and struggle against the urge to sink your teeth into the necks of friends and innocents.|
+
+::: entry-link
+target = "ref/rule/aboleth"
+title = "Aboleth"
+:::
+
+::: entry-link
+target = "ref/rule/accursed"
+title = "Accursed"
+:::
+
+::: entry-link
+target = "ref/rule/amoral"
+title = "Amoral"
+:::
+
+::: entry-link
+target = "ref/rule/deep-one"
+title = "Deep One"
+:::
+
+::: entry-link
+target = "ref/rule/demonic"
+title = "Demonic"
+:::
+
+::: entry-link
+target = "ref/rule/ghoul"
+title = "Ghoul"
+:::
+
+::: entry-link
+target = "ref/rule/hellbound"
+title = "Hellbound"
+:::
+
+::: entry-link
+target = "ref/rule/hive"
+title = "Hive"
+:::
+
+::: entry-link
+target = "ref/rule/lich"
+title = "Lich"
+:::
+
+::: entry-link
+target = "ref/rule/lycanthropy"
+title = "Lycanthropy"
+:::
+
+::: entry-link
+target = "ref/rule/plagued"
+title = "Plagued"
+:::
+
+::: entry-link
+target = "ref/rule/possessed"
+title = "Possessed"
+:::
+
+::: entry-link
+target = "ref/rule/promethean"
+title = "Promethean"
+:::
+
+::: entry-link
+target = "ref/rule/psychometabolic"
+title = "Psychometabolic"
+:::
+
+::: entry-link
+target = "ref/rule/shadowbound"
+title = "Shadowbound"
+:::
+
+::: entry-link
+target = "ref/rule/vampirism"
+title = "Vampirism"
+:::
