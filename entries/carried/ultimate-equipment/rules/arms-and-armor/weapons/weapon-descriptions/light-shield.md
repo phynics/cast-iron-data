@@ -16,7 +16,8 @@ weight = "Special"
 attributes = [
   { label = "Weapon: Price", value = "9 gp" },
   { label = "Weapon: Dmg (S)", value = "1d2" },
-  { label = "Weapon: Proficiency", value = "Light Melee Weapons" },
+  { label = "Weapon: Proficiency", value = "Martial Weapons" },
+  { label = "Weapon: Weapon Class", value = "Light Melee Weapons" },
   { label = "Weapon: Critical", value = "×2" },
   { label = "Weapon: Dmg (M)", value = "1d3" },
   { label = "Weapon: Dmg (L)", value = "1d4" },
@@ -30,7 +31,8 @@ Price: varies
 Weight: Special
 Weapon\: Price: 9 gp
 Weapon\: Dmg (S): 1d2
-Weapon\: Proficiency: Light Melee Weapons
+Weapon\: Proficiency: Martial Weapons
+Weapon\: Weapon Class: Light Melee Weapons
 Weapon\: Critical: ×2
 Weapon\: Dmg (M): 1d3
 Weapon\: Dmg (L): 1d4

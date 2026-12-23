@@ -16,7 +16,8 @@ weight = "Special"
 attributes = [
   { label = "Weapon: Price", value = "57 gp/70 gp" },
   { label = "Weapon: Dmg (S)", value = "1d4" },
-  { label = "Weapon: Proficiency", value = "One-Handed Melee Weapons" },
+  { label = "Weapon: Proficiency", value = "Martial Weapons" },
+  { label = "Weapon: Weapon Class", value = "One-Handed Melee Weapons" },
   { label = "Weapon: Critical", value = "×2" },
   { label = "Weapon: Dmg (M)", value = "1d6" },
   { label = "Weapon: Dmg (L)", value = "1d8" },
@@ -30,7 +31,8 @@ Price: 57 GP/70 gp
 Weight: Special
 Weapon\: Price: 57 gp/70 gp
 Weapon\: Dmg (S): 1d4
-Weapon\: Proficiency: One-Handed Melee Weapons
+Weapon\: Proficiency: Martial Weapons
+Weapon\: Weapon Class: One-Handed Melee Weapons
 Weapon\: Critical: ×2
 Weapon\: Dmg (M): 1d6
 Weapon\: Dmg (L): 1d8

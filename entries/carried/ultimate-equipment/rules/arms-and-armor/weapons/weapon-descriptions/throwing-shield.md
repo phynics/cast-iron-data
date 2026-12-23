@@ -17,7 +17,8 @@ attributes = [
   { label = "Weapon: Special", value = "Performance, trip" },
   { label = "Weapon: Price", value = "+50 gp" },
   { label = "Weapon: Dmg (S)", value = "1d4" },
-  { label = "Weapon: Proficiency", value = "Ranged Weapons" },
+  { label = "Weapon: Proficiency", value = "Exotic Weapons" },
+  { label = "Weapon: Weapon Class", value = "Ranged Weapons" },
   { label = "Weapon: Range", value = "20 ft." },
   { label = "Weapon: Critical", value = "×2" },
   { label = "Weapon: Dmg (M)", value = "1d6" },
@@ -33,7 +34,8 @@ Weight: —
 Weapon\: Special: Performance, trip
 Weapon\: Price: +50 gp
 Weapon\: Dmg (S): 1d4
-Weapon\: Proficiency: Ranged Weapons
+Weapon\: Proficiency: Exotic Weapons
+Weapon\: Weapon Class: Ranged Weapons
 Weapon\: Range: 20 ft.
 Weapon\: Critical: ×2
 Weapon\: Dmg (M): 1d6
