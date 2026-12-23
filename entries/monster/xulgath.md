@@ -83,7 +83,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Animal Affinity, Iron Will, Skill Focus (Perception)
-Skills: Handle Animal +12, Ride +5, Stealth +13 (+17 in rocky areas)
+Skills: Handle Animal +12, Perception +11, Ride +5, Stealth +13 (+17 in rocky areas)
 Racial Modifiers: +4 Stealth (+8 in rocky areas)
 Languages: Draconic, Undercommon; [telepathy](ref/umr/telepathy) 30 ft. (see _Psychogenic Secretions_ below)
 :::

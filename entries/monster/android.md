@@ -79,7 +79,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Weapon Finesse
-Skills: Acrobatics +7, Climb +5, Disable Device +7, Escape Artist +7, Knowledge (engineering) +3, Perception +6, Sense Motive +0, Sleight of Hand +7, Stealth +7
+Skills: Acrobatics +7, Climb +5, Disable Device +7, Escape Artist +7, Knowledge (engineering) +3, Knowledge (local) +6, Perception +6, Sense Motive +0, Sleight of Hand +7, Stealth +7
 Racial Modifiers: +2 Perception, -4 Sense Motive
 Languages: Common, Dwarven, Elven
 Special qualities: emotionless, exceptional senses, nanite surge, [trapfinding](ref/ability/trapfinding) +1

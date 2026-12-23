@@ -87,7 +87,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +19
 Combat maneuver defense: 34
 Feats: Blind-Fight, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Iron Will, Mobility
-Skills: Fly +20, Handle Animal +13, Knowledge (geography) +16, Perception +17
+Skills: Fly +20, Handle Animal +13, Knowledge (geography) +16, Knowledge (nature) +16, Perception +17, Sense Motive +14, Stealth +22, Survival +8
 Languages: Sylvan, _[speak with animals](ref/spell/speak-with-animals)_
 :::
 

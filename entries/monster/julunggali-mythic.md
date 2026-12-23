@@ -100,7 +100,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +44 (+48 grapple)
 Combat maneuver defense: 57 (can't be tripped)
 Feats: Cleave, Mythic Combat Reflexes, Great Cleave, Mythic Improved Initiative, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Mythic Lightning Reflexes, Mythic Power Attack, Weapon Focus (bite), Weapon Focus (gore)
-Skills: Fly -7, Handle Animal +16, Heal +27
+Skills: Fly -7, Handle Animal +16, Heal +27, Intimidate +27, Knowledge (nature) +26, Knowledge (religion) +15, Perception +30, Sense Motive +27, Swim +22
 Languages: Celestial, Druidic, Sylvan; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (any snake; [polymorph](ref/spell/polymorph)), [compression](ref/umr/compression)
 :::

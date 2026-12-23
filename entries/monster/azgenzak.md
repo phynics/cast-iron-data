@@ -83,7 +83,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12 (+16 grapple)
 Combat maneuver defense: 25
 Feats: Blind-Fight, Nimble Moves, Skill Focus (Perception), Step Up, Weapon Focus (slam)
-Skills: Climb +8
+Skills: Climb +8, Perception +20, Stealth +10 (+18 when underwater), Swim +16
 Racial Modifiers: +8 Stealth when underwater
 Languages: Aklo
 Special qualities: [amphibious](ref/umr/amphibious), [compression](ref/umr/compression), inversion

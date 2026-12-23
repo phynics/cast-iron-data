@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 16
 Feats: Deceitful, Deft Hands, Extra Investigator Talent, Focused Inspiration, Persuasive
-Skills: Bluff +16, Diplomacy +16, Disable Device +13, Disguise +11, Sense Motive +12, Sleight of Hand +13, Stealth +7, Swim +13
+Skills: Bluff +16, Diplomacy +16, Disable Device +13, Disguise +11, Intimidate +8, Knowledge (arcana) +10, Knowledge (geography) +8, Knowledge (history) +10, Knowledge (local) +10, Knowledge (nobility) +10, Perception +12, Sense Motive +12, Sleight of Hand +13, Stealth +7, Swim +13
 Languages: Aboleth, Aklo, Aquan, Common, Draconic
 Special qualities: a quiet word, alchemy (alchemy crafting +7), [amphibious](ref/umr/amphibious), inspiration (6/day), investigator talents ([charmer](ref/talent/charmer), [coax information](ref/talent/coax-information), [empathy](ref/invtalent/empathy), [underworld inspiration](ref/invtalent/underworld-inspiration)), keen recollection, mastermind defense, poison lore, servitor
 Combat gear: 2 potion of cure moderate wounds, potion of invisibility, potion of shield of faith

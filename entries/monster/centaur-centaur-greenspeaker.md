@@ -91,7 +91,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Combat Casting, Dodge, Improved Initiative
-Skills: Diplomacy +9, Heal +10, Knowledge (geography) +3, Knowledge (planes) +7, Perception +11
+Skills: Diplomacy +9, Handle Animal +9, Heal +10, Knowledge (geography) +3, Knowledge (nature) +9, Knowledge (planes) +7, Knowledge (religion) +7, Perception +11, Spellcraft +11, Survival +13
 Languages: Auran, Common, Elven, Sylvan, Terran
 Special qualities: spirit animal (owl), spirit magic, [undersized weapons](ref/umr/undersized-weapons)
 Combat gear: wand of burning hands (CL 3rd, 11 charges), wand of charm animal (23 charges)

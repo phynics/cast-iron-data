@@ -78,7 +78,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Endurance, Point-Blank Shot, Precise Shot, Rapid Shot
-Skills: Climb +6, Stealth +14, Survival +9, Use Magic Device +2
+Skills: Climb +6, Craft (alchemy) +2, Handle Animal +7, Knowledge (dungeoneering, geography, nature) +5, Perception +11, Ride +10, Stealth +14, Survival +9, Use Magic Device +2
 Languages: Common
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), hunter's bond (animal companion, riding rat), surface sprinter, track +2, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: +1 frost arrows (4), sleep arrows (2), alchemist's fire (2)

@@ -83,7 +83,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +10
 Combat maneuver defense: 23
 Feats: Acrobatic Steps, Blind-Fight, Combat Reflexes, Dodge, Lightning Reflexes, Mobility, Nimble Moves
-Skills: Escape Artist +19, Handle Animal +20, Intimidate +20, Knowledge (arcana) +16, Perception +21
+Skills: Escape Artist +19, Handle Animal +20, Intimidate +20, Knowledge (arcana) +16, Knowledge (nature) +19, Perception +21, Stealth +19, Survival +18
 Special qualities: [change shape](ref/umr/change-shape) (elk; [beast shape II](ref/spell/beast-shape-2)), hide in plain sight
 :::
 

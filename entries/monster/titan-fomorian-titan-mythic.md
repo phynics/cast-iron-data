@@ -98,7 +98,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +42 (+44 bull rush)
 Combat maneuver defense: 53 (55 vs. bull rush)
 Feats: Awesome Blow, Critical Focus, Improved Bull Rush, Mythic Improved Critical (heavy mace), Mythic Iron Will, Lightning Reflexes, Mythic Power Attack, Staggering Critical, Mythic Vital Strike
-Skills: Acrobatics +14, Bluff +29, Craft (any one) +30, Diplomacy +20, Heal +23, Use Magic Device +29
+Skills: Acrobatics +14, Bluff +29, Craft (any one) +30, Diplomacy +20, Heal +23, Intimidate +29, Knowledge (arcana, history) +21, Knowledge (planes, religion) +30, Perception +26, Sense Motive +26, Spellcraft +30, Survival +23, Swim +29, Use Magic Device +29
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft.
 :::
 

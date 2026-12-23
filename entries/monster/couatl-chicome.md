@@ -103,7 +103,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +32 (+36 grapple)
 Combat maneuver defense: 48 (can't be tripped)
 Feats: Alertness, Dodge, Empower Spell, Eschew Materials^B^, Hover, Improved Initiative, Lightning Reflexes, Natural Spell, Spell Penetration, Widen Spell, Wingover
-Skills: Bluff +31, Fly +20, Intimidate +31, Knowledge (geography) +27, Perception +36
+Skills: Bluff +31, Fly +20, Intimidate +31, Knowledge (geography) +27, Knowledge (nature) +27, Perception +36, Sense Motive +36, Spellcraft +24, Stealth +20, Survival +32
 Languages: Celestial, Common, Draconic, Druidic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: natural form, [wild empathy](ref/ability/wild-empathy) +32
 :::

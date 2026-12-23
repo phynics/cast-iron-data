@@ -86,7 +86,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 20
 Feats: Alertness, Combat Casting, Deceitful, Iron Will
-Skills: Bluff +6, Diplomacy +5, Disguise +10, Sense Motive +11, Spellcraft +10, Stealth +8 (+12 in burned or ash-covered environments)
+Skills: Bluff +6, Diplomacy +5, Disguise +10, Intimidate +7, Knowledge (arcana) +10, Perception +14, Sense Motive +11, Spellcraft +10, Stealth +8 (+12 in burned or ash-covered environments)
 Languages: Aklo, Common, Giant; _[tongues](ref/spell/tongues)_
 Special qualities: ash affinity
 :::

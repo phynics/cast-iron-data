@@ -81,7 +81,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 14
 Feats: Endurance, Nimble Moves
-Skills: Acrobatics +2, Perception +7
+Skills: Acrobatics +2, Perception +7, Stealth +10 (+14 in deserts), Survival +2 (+6 in deserts)
 Racial Modifiers: +4 Stealth and Survival in deserts
 Languages: Druidic, Sylvan; _plantspeech_ (cacti)
 Special qualities: [change shape](ref/umr/change-shape) (Small cactus; [tree shape](ref/spell/tree-shape)), grow fruit, verdant burst

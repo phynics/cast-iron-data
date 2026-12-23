@@ -95,7 +95,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +23
 Combat maneuver defense: 37
 Feats: Double Slice, Great Fortitude, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Iron Will, Two-Weapon Fighting, Weapon Focus (scimitar)
-Skills: Acrobatics +19, Diplomacy +24, Sense Motive +24, Stealth +18
+Skills: Acrobatics +19, Diplomacy +24, Fly +6, Heal +21, Intimidate +24, Knowledge (history, planes, religion) +22, Perception +24, Sense Motive +24, Stealth +18
 Languages: Celestial, Common; _truespeech_
 Special qualities: divine trigger, [change shape](ref/umr/change-shape) (Small or Medium humanoid or elemental; [alter self](ref/spell/alter-self) or [elemental body II](ref/spell/elemental-body-2))
 :::

@@ -90,7 +90,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 33
 Feats: Combat Reflexes, Command Undead, Dodge, Improved Critical (bite), Improved Initiative, Power Attack, Skill Focus (Stealth)
-Skills: Acrobatics +18, Climb +23, Knowledge (religion) +18, Perception +20
+Skills: Acrobatics +18, Climb +23, Knowledge (religion) +18, Perception +20, Stealth +23 (+31 in dim light and darkness), Survival +17
 Racial Modifiers: +8 Stealth in dim light and darkness
 Languages: Abyssal, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

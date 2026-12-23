@@ -106,7 +106,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +32
 Combat maneuver defense: 57 (can't be tripped)
 Feats: Alertness, Combat Casting, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Lightning Stance, Mobility, Wind Stance
-Skills: Appraise +30, Bluff +32, Fly +16, Intimidate +27, Knowledge (arcana, planes) +47, Knowledge (engineering) +44, Perception +41, Sense Motive +39, Spellcraft +30, Stealth +27, Use Magic Device +27
+Skills: Appraise +30, Bluff +32, Fly +16, Heal +30, Intimidate +27, Knowledge (arcana) +47, Knowledge (dungeoneering) +44, Knowledge (engineering) +44, Knowledge (nature) +47, Knowledge (planes) +47, Knowledge (religion) +47, Perception +41, Sense Motive +39, Spellcraft +30, Stealth +27, Use Magic Device +27
 Languages: _envisaging_
 Special qualities: extension of all, void form
 :::

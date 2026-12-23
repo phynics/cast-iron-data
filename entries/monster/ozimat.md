@@ -73,7 +73,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +21
 Combat maneuver defense: 38
 Feats: Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Hover, Lightning Reflexes, Toughness, Vital Strike
-Skills: Acrobatics +21, Appraise +18, Fly +28, Intimidate +22, Knowledge (dungeoneering) +18, Perception +23, Stealth +24
+Skills: Acrobatics +21, Appraise +18, Fly +28, Intimidate +22, Knowledge (dungeoneering) +18, Knowledge (planes) +21, Perception +23, Stealth +24
 Languages: Common, Terran
 Special qualities: earthen host
 :::

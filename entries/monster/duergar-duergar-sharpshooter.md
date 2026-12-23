@@ -82,7 +82,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +3
 Combat maneuver defense: 15 (19 vs. bull rush or trip)
 Feats: Rapid Reload (light crossbow)
-Skills: Climb +5, Handle Animal +1, Knowledge (dungeoneering) +4, Perception +6
+Skills: Climb +5, Handle Animal +1, Knowledge (dungeoneering) +4, Perception +6, Stealth +5, Survival +6
 Languages: Common, Dwarven, Undercommon
 Special qualities: ironskinned, slow and steady, stability, track +1, [wild empathy](ref/ability/wild-empathy) -2
 Gear: studded leather armor, mwk light crossbow with 20 bolts, warhammer, 16 gp

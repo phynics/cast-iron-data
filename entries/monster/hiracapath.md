@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16 (+20 bull rush)
 Combat maneuver defense: 27 (29 vs. bull rush, 31 vs. trip)
 Feats: Greater Bull Rush, Improved Bull Rush, Lightning Reflexes, Multiattack, Power Attack
-Skills: Intimidate +12, Perception +12
+Skills: Intimidate +12, Perception +12, Survival +12
 Languages: Celestial (can't speak)
 Special qualities: glorious nimbus
 :::

@@ -91,7 +91,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +25
 Combat maneuver defense: 44
 Feats: Combat Casting, Combat Reflexes, Command Undead, Dodge, Great Fortitude, Greater Spell Penetration, Improved Initiative, Iron Will, Spell Penetration
-Skills: Craft (alchemy) +30, Sense Motive +25, Spellcraft +30, Stealth +28, Use Magic Device +28
+Skills: Craft (alchemy) +30, Diplomacy +25, Fly +36, Heal +22, Intimidate +25, Knowledge (arcana, planes, religion) +30, Knowledge (history) +27, Linguistics +27, Perception +25, Perform (sing) +25, Sense Motive +25, Spellcraft +30, Stealth +28, Use Magic Device +28
 Languages: Abyssal, Ancient Osiriani, Celestial, Common, Draconic, Infernal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: change shape (corporeal form)
 :::

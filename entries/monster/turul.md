@@ -89,7 +89,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +46
 Combat maneuver defense: 60
 Feats: Combat Reflexes, Deflect Arrows, Dodge, Flyby Attack, Hover, Improved Critical (talons), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Power Attack, Snatch, Vital Strike, Weapon Focus (talons), Wingover
-Skills: Acrobatics +34, Diplomacy +36, Sense Motive +37, Spellcraft +31
+Skills: Acrobatics +34, Diplomacy +36, Fly +32, Heal +37, Intimidate +36, Knowledge (planes) +34, Perception +37, Sense Motive +37, Spellcraft +31
 Languages: Auran, Common, Ignan
 :::
 

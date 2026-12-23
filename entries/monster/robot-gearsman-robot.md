@@ -80,7 +80,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 20
 Feats: Combat Reflexes, Power Attack
-Skills: Craft (any one) +7, Sense Motive +8
+Skills: Craft (any one) +7, Disable Device +8, Perception +8, Profession (any one) +8, Sense Motive +8
 Languages: Common
 Special qualities: adaptive learning, charge weapon, nanite repair
 :::

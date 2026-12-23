@@ -95,7 +95,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 26
 Feats: Combat Casting, Craft Wondrous Item, Elemental Focus (fire), Greater Elemental Focus (fire), Improved Initiative, Improved Iron Will, Iron Will, Split Hex
-Skills: Bluff +7, Intimidate +14, Knowledge (arcana) +14, Perception +16, Swim +9
+Skills: Bluff +7, Intimidate +14, Knowledge (arcana) +14, Knowledge (nature) +11, Perception +16, Sense Motive +8, Spellcraft +11, Stealth +8, Survival +8, Swim +9
 Languages: Abyssal, Giant, Goblin, Orc
 Special qualities: witch's familiar (bat)
 Combat gear: dust of disappearance

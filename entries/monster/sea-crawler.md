@@ -71,7 +71,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +1
 Combat maneuver defense: 13
 Feats: Multiattack, Weapon Finesse^B^
-Skills: Climb +8
+Skills: Climb +8, Perception +6, Swim +8
 Special qualities: regrowth
 :::
 

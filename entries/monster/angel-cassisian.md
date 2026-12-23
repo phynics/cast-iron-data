@@ -84,7 +84,7 @@ Base attack bonus: +2
 Combat maneuver bonus: -3
 Combat maneuver defense: 7 (can't be tripped)
 Feats: Iron Will
-Skills: Diplomacy +2, Sense Motive +4, Stealth +8
+Skills: Diplomacy +2, Fly +10, Knowledge (planes) +2, Knowledge (religion) +2, Perception +5, Sense Motive +4, Stealth +8
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) (2 of the following forms: Small human-like angel, dove, dog, or Tiny fish; [polymorph](ref/spell/polymorph)), perfect memory
 :::

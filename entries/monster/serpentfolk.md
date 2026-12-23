@@ -80,7 +80,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +4
 Combat maneuver defense: 19
 Feats: Great Fortitude, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +10, Disguise +8, Sense Motive +7, Spellcraft +9, Use Magic Device +12
+Skills: Acrobatics +10, Disguise +8, Escape Artist +18, Knowledge (arcana) +9, Perception +10, Sense Motive +7, Spellcraft +9, Use Magic Device +12
 Racial Modifiers: +4 Use Magic Device, +8 Escape Artist
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 :::

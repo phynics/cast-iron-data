@@ -115,7 +115,7 @@ Base attack bonus: +34
 Combat maneuver bonus: +44
 Combat maneuver defense: 67
 Feats: Combat Reflexes, Deadly Aim, Dodge, Improved Critical (longbow), Improved Critical (scimitar), Improved Initiative, Improved Precise Shot, Mobility, Point-Blank Shot, Power Attack, Precise Shot, Quick Draw, Rapid Shot, Shot on the Run, Weapon Focus (club), Weapon Focus (gore), Weapon Focus (longbow)
-Skills: Acrobatics +46 (+50 when jumping), Diplomacy +22, Fly +10, Handle Animal +22, Ride +32
+Skills: Acrobatics +46 (+50 when jumping), Diplomacy +22, Disguise +22, Fly +10, Handle Animal +22, Intimidate +22, Knowledge (geography) +24, Knowledge (nature) +24, Knowledge (planes) +24, Knowledge (religion) +21, Perception +43, Ride +32, Sense Motive +43, Stealth +45, Survival +43, Swim +26
 Languages: Celestial, Draconic, Infernal, Sylvan; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), [empyreal lord traits](ref/umr/empyreal-lord-traits), perfect archer, seed of life
 Faith: Cernunnos

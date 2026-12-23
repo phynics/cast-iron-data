@@ -101,7 +101,7 @@ Base attack bonus: +31
 Combat maneuver bonus: +52 (+54 bull rush, +56 grapple, +56 sunder)
 Combat maneuver defense: 86 (88 vs. bull rush, 88 vs. sunder)
 Feats: Awesome Blow, Catch Off-Guard, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Greater Sunder, Greater Vital Strike, Improved Bull Rush, Improved Critical (warhammer), Improved Sunder, Improved Vital Strike, Power Attack, Quick Draw, Staggering Critical, Vital Strike
-Skills: Bluff +42, Climb +58, Intimidate +42, Knowledge (arcana, planes) +41, Knowledge (engineering) +38, Perception +52, Sense Motive +44, Spellcraft +41, Stealth +32, Use Magic Device +39
+Skills: Bluff +42, Climb +58, Intimidate +42, Knowledge (arcana) +41, Knowledge (engineering) +38, Knowledge (local) +41, Knowledge (planes) +41, Knowledge (religion) +38, Perception +52, Sense Motive +44, Spellcraft +41, Stealth +32, Use Magic Device +39
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic, Giant; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: demon lord traits

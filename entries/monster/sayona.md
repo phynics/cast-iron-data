@@ -84,7 +84,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +13
 Combat maneuver defense: 29
 Feats: Dodge, Iron Will, Lightning Reflexes, Mobility, Spring Attack, Vital Strike, Weapon Finesse, Weapon Focus (bite), Weapon Focus (claw)
-Skills: Bluff +14, Diplomacy +14, Disguise +17, Sense Motive +12, Stealth +16
+Skills: Bluff +14, Diplomacy +14, Disguise +17, Knowledge (nobility) +8, Perception +21, Sense Motive +12, Stealth +16
 Languages: Abyssal, Common, Infernal
 Special qualities: create spawn, living form
 :::

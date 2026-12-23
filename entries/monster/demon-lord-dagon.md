@@ -99,7 +99,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +52 (+56 bull rush, +54 disarm, +56 grapple, +54 trip)
 Combat maneuver defense: 87 (89 vs. bull rush, 89 vs. disarm, can't be tripped)
 Feats: Awesome Blow, Bleeding Critical, Combat Expertise, Combat Reflexes, Craft Wondrous Item, Critical Focus, Greater Bull Rush, Improved Bull Rush, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Trip, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater dispel magic), Vital Strike
-Skills: Acrobatics +40 (+44 when jumping), Bluff +46, Intimidate +46, Knowledge (arcana, planes) +45, Knowledge (history) +42, Perception +55, Sense Motive +47, Spellcraft +45, Stealth +35, Swim +61, Use Magic Device +43
+Skills: Acrobatics +40 (+44 when jumping), Bluff +46, Intimidate +46, Knowledge (arcana) +45, Knowledge (geography) +42, Knowledge (history) +42, Knowledge (nature) +45, Knowledge (planes) +45, Knowledge (religion) +42, Perception +55, Sense Motive +47, Spellcraft +45, Stealth +35, Swim +61, Use Magic Device +43
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Aquan, Celestial, Common, Draconic; _[speak with animals](ref/spell/speak-with-animals)_ (aquatic animals only)\~[telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), demon lord traits

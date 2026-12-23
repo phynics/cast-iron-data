@@ -81,7 +81,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +23
 Combat maneuver defense: 40
 Feats: Combat Reflexes, Dodge, Mobility, Skill Focus (Fly), Skill Focus (Intimidate), Spring Attack, Weapon Finesse, Weapon Focus (touch)
-Skills: Acrobatics +22, Bluff +25, Diplomacy +19, Sense Motive +20, Spellcraft +22, Stealth +22
+Skills: Acrobatics +22, Bluff +25, Diplomacy +19, Fly +40, Intimidate +31, Knowledge (arcana) +20, Knowledge (history) +10, Knowledge (local) +10, Knowledge (nobility) +12, Knowledge (planes) +18, Knowledge (religion) +13, Perception +20, Sense Motive +20, Spellcraft +22, Stealth +22
 Languages: Abyssal, Celestial, Common, Draconic, Giant, Infernal
 :::
 

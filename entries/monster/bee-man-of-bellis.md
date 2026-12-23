@@ -82,7 +82,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +9
 Combat maneuver defense: 26
 Feats: Ability Focus (poison), Acrobatic, Dodge, Mobility, Spring Attack, Step Up, Wind Stance
-Skills: Acrobatics +23, Fly +27, Intimidate +19, Perception +18
+Skills: Acrobatics +23, Fly +27, Intimidate +19, Perception +18, Stealth +22, Survival +11
 Languages: Common, Druidic
 Special qualities: apian emissaries, swarmlike, taboo name
 :::

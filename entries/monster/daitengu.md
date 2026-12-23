@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +15 (+17 disarm)
 Combat maneuver defense: 39 (41 vs. disarm)
 Feats: Combat Expertise, Combat Reflexes, Improved Disarm, Improved Unarmed Strike, Quick Draw, Snatch Arrows, Stunning Fist, Weapon Finesse
-Skills: Acrobatics +20, Bluff +19, Diplomacy +19, Fly +24, Intimidate +19, Knowledge (history, local, nobility, religion) +9, Perception +21
+Skills: Acrobatics +20, Bluff +19, Diplomacy +19, Disguise +22, Fly +24, Intimidate +19, Knowledge (history, local, nobility, religion) +9, Perception +21, Sense Motive +21, Sleight of Hand +20, Stealth +20, Survival +18
 Racial Modifiers: +6 Disguise
 Languages: Common, Tengu; _[speak with animals](ref/spell/speak-with-animals)_ (birds only)
 Special qualities: ascetic master, [change shape](ref/umr/change-shape) (any humanoid, [alter self](ref/spell/alter-self)), daitengu's blessing

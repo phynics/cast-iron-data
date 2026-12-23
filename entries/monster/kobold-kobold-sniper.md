@@ -75,7 +75,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -1
 Combat maneuver defense: 12
 Feats: Point-Blank Shot, Precise Shot
-Skills: Acrobatics +3, Craft (trapmaking) +2
+Skills: Acrobatics +3, Craft (trapmaking) +2, Perception +4, Profession (miner) +3
 Languages: Common, Draconic
 Special qualities: crafty
 Combat gear: alchemist's fire

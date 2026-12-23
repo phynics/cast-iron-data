@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +27
 Combat maneuver defense: 42 (46 vs. trip)
 Feats: Ability Focus (smiting absolution), Cleave, Dodge, Improved Initiative, Iron Will, Mobility, Power Attack, Spring Attack
-Skills: Acrobatics +24 (+28 when jumping), Climb +18, Intimidate +22, Knowledge (local) +20, Perception +23
+Skills: Acrobatics +24 (+28 when jumping), Climb +18, Intimidate +22, Knowledge (local) +20, Knowledge (planes) +20, Perception +23, Sense Motive +23, Survival +23
 Racial Modifiers: +4 Acrobatics (+8 when jumping), +8 Perception
 Languages: Abyssal, Celestial, Common
 Special qualities: ritual of atonement, sacrificial wound, true resurrection

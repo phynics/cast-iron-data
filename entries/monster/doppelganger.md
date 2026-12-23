@@ -78,7 +78,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Dodge, Great Fortitude
-Skills: Bluff +9 (+13 while using change shape ability), Diplomacy +4, Disguise +9 (+29 while using change shape ability), Sense Motive +6, Stealth +5
+Skills: Bluff +9 (+13 while using change shape ability), Diplomacy +4, Disguise +9 (+29 while using change shape ability), Perception +9, Sense Motive +6, Stealth +5
 Racial Modifiers: +4 Bluff, +4 Disguise
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/alter-self)), mimicry, perfect copy

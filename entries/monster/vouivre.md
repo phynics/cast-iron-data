@@ -88,7 +88,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +21 (+25 grapple)
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Critical Focus, Deafening Critical, Great Fortitude, Improved Critical (claw), Improved Initiative, Iron Will, Weapon Focus (bite), Weapon Focus (claw)
-Skills: Bluff +20, Fly +6
+Skills: Bluff +20, Fly +6, Intimidate +15, Perception +17, Sense Motive +10, Stealth +12, Swim +12
 Languages: Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), snake empathy
 :::

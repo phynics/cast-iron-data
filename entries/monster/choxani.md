@@ -76,7 +76,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 15
 Feats: Dodge, Mobility, Weapon Finesse
-Skills: Acrobatics +10, Disguise +10, Stealth +14
+Skills: Acrobatics +10, Disguise +10, Fly +10, Knowledge (nature) +8, Perception +10, Stealth +14
 Racial Modifiers: +4 Stealth
 Languages: First Speech (written only)
 Special qualities: pattern reading

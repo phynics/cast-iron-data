@@ -97,7 +97,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Combat Casting, Combat Expertise, Lightning Reflexes, Multiattack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (true strike), Weapon Focus (tentacles)
-Skills: Knowledge (arcana, geography) +14, Perception +19, Sense Motive +16, Spellcraft +17, Use Magic Device +14
+Skills: Knowledge (arcana, geography) +14, Knowledge (engineering) +17, Perception +19, Sense Motive +16, Spellcraft +17, Use Magic Device +14
 Languages: Aklo; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: [no breath](ref/umr/no-breath)
 :::

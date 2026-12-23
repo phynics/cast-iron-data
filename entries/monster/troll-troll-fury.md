@@ -93,7 +93,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15
 Combat maneuver defense: 27
 Feats: Combat Casting, Greater Spell Focus (evocation), Improved Initiative, Iron Will, Skill Focus (Perception), Spell Focus (evocation)
-Skills: Intimidate +5, Knowledge (nature) +6, Perception +24
+Skills: Intimidate +5, Knowledge (nature) +6, Perception +24, Survival +10
 Languages: Druidic, Giant
 Special qualities: inspire fervor +2, nature bond (Fire domain), nature sense, trackless step, [woodland stride](ref/ability/woodland-stride)
 Combat gear: pearl of power (1st), scroll of fog cloud, scroll of protection from energy (fire)

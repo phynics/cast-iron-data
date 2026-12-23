@@ -89,7 +89,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +31 (+35 sunder)
 Combat maneuver defense: 46 (48 vs. sunder)
 Feats: Dimensional Agility, Dimensional Assault, Dimensional Dervish, Dimensional Maneuvers, Dimensional Savant, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (disintegrate), Greater Sunder, Improved Critical (claw), Improved Initiative, Improved Sunder, Power Attack
-Skills: Bluff +30, Disable Device +29, Fly +29, Knowledge (arcana) +27, Perception +37, Sense Motive +29, Spellcraft +27, Use Magic Device +30
+Skills: Bluff +30, Disable Device +29, Fly +29, Knowledge (arcana) +27, Knowledge (planes) +31, Perception +37, Sense Motive +29, Spellcraft +27, Use Magic Device +30
 Racial Modifiers: +4 Knowledge (planes), +8 Perception
 Languages: Abyssal, Aklo, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: teleportation disruption, warp sense

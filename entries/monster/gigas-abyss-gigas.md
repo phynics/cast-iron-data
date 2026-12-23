@@ -91,7 +91,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +32 (+34 bull rush, +36 sunder)
 Combat maneuver defense: 43 (45 vs. bull rush and sunder)
 Feats: Awesome Blow, Catch Off-Guard, Combat Reflexes, Greater Sunder, Improved Bull Rush, Improved Critical (warhammer), Improved Initiative, Improved Sunder, Power Attack, Stand Still, Throw Anything
-Skills: Climb +32, Intimidate +26, Knowledge (planes) +26, Perception +27
+Skills: Climb +32, Intimidate +26, Knowledge (planes) +26, Perception +27, Sense Motive +24, Stealth +5, Survival +27
 Languages: Abyssal, Common, Giant
 Special qualities: planar empowerment
 :::

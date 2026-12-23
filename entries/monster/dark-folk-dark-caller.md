@@ -83,7 +83,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 22
 Feats: Augment Summoning, Dodge, Spell Focus (conjuration), Weapon Finesse
-Skills: Climb +6, Intimidate +5, Knowledge (arcana) +9, Perception +8, Stealth +10, Use Magic Device +5
+Skills: Climb +6, Intimidate +5, Knowledge (arcana) +9, Knowledge (planes) +9, Perception +8, Stealth +10, Use Magic Device +5
 Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Dark Folk, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), shadow ritual

@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 21
 Feats: Endurance, Mounted Archery, Point-Blank Shot, Power Attack, Rapid Shot, Ride-By Attack
-Skills: Climb +7, Handle Animal +7, Ride +16
+Skills: Climb +7, Handle Animal +7, Perception +10, Ride +16, Stealth +20, Survival +10, Swim +7
 Languages: Goblin
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: potion of bull's strength, potion of cure moderate wounds, 5 +1 flaming arrows, 2 alchemist's fire, 2 tanglefoot bags

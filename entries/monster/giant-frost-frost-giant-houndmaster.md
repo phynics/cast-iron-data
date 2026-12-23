@@ -100,7 +100,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27
 Combat maneuver defense: 38
 Feats: Cleave, Great Cleave, Improved Natural Armor, Intimidating Prowess, Lightning Reflexes, Martial Weapon Proficiency (greataxe), Natural Spell, Power Attack, Scribe Scroll, Spell Focus (evocation), Toughness, Weapon Focus (greataxe)
-Skills: Bluff +9, Handle Animal +20, Heal +14
+Skills: Bluff +9, Handle Animal +20, Heal +14, Intimidate +29, Knowledge (geography) +9 (+14 in cold or icy terrain), Knowledge (nature) +16, Perception +29 (+34 in cold or icy terrain), Stealth -6 (+3 in cold or icy terrain), Survival +21 (+26 in cold or icy terrain), Swim +15
 Racial Modifiers: +4 Stealth in snow
 Languages: Common, Druidic, Giant, Sylvan
 Special qualities: arctic native, icewalking, nature bond (animal companion), nature sense, [wild empathy](ref/ability/wild-empathy) +12

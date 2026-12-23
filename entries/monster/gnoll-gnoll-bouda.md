@@ -97,7 +97,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Combat Casting, Improved Initiative, Improved Natural Armor, Iron Will, Lightning Reflexes, Spell Focus (enchantment), Toughness
-Skills: Heal +12, Intimidate +16, Knowledge (arcana) +21, Perception +16
+Skills: Heal +12, Intimidate +16, Knowledge (arcana) +21, Perception +16, Sense Motive +16, Spellcraft +21, Survival +12
 Languages: Abyssal, Common, Giant, Gnoll, Orc
 Special qualities: fetish, hyena shape
 Combat gear: potions of cure moderate wounds (2), scrolls of black tentacles (2), wand of lightning bolt (20 charges)

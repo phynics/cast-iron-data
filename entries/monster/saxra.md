@@ -88,7 +88,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +33
 Combat maneuver defense: 56
 Feats: Combat Reflexes, Critical Focus, Defensive Combat Training, Exhausting Critical, Greater Vital Strike, Improved Critical (bite), Improved Critical (claw), Improved Vital Strike, Lightning Reflexes, Power Attack, Tiring Critical, Vital Strike
-Skills: Bluff +20, Diplomacy +10, Sense Motive +21, Stealth +26
+Skills: Bluff +20, Diplomacy +10, Fly +19, Intimidate +35, Knowledge (religion) +17, Perception +33, Sense Motive +21, Stealth +26
 Languages: Auran, Common
 :::
 

@@ -89,7 +89,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +34
 Combat maneuver defense: 47
 Feats: Greater Vital Strike, Improved Vital Strike, Iron Will, Lightning Reflexes, Martial Weapon Proficiency (atlatl), Point-Blank Shot, Power Attack, Precise Shot, Quick Draw, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (blistering invective), Rapid Reload (atlatl), Vital Strike
-Skills: Climb +25
+Skills: Climb +25, Intimidate +29, Perception +31, Survival +31, Swim +25
 Languages: Common, Giant, Ignan
 :::
 

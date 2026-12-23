@@ -89,7 +89,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +26
 Combat maneuver defense: 47
 Feats: Combat Reflexes, Dodge, Great Fortitude, Improved Great Fortitude, Improved Initiative, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility
-Skills: Acrobatics +27, Diplomacy +25, Sense Motive +26, Spellcraft +25, Stealth +23, Use Magic Device +25
+Skills: Acrobatics +27, Diplomacy +25, Fly +33, Knowledge (history) +35, Knowledge (all other) +13, Perception +26, Sense Motive +26, Spellcraft +25, Stealth +23, Use Magic Device +25
 Racial Modifiers: +10 Knowledge
 Languages: Abyssal, Aklo, Common; [telepathy](ref/umr/telepathy) 100 ft., [tongues](ref/spell/tongues)
 :::

@@ -73,7 +73,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 21 (can't be tripped)
 Feats: Skill Focus (Stealth), Toughness, Weapon Focus (bite)
-Skills: Acrobatics +10 (+6 jump), Climb +10
+Skills: Acrobatics +10 (+6 jump), Climb +10, Perception +11, Stealth +11, Swim +10
 Racial Modifiers: +8 Acrobatics, +4 Perception, +4 Stealth
 :::
 

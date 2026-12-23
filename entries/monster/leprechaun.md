@@ -81,7 +81,7 @@ Base attack bonus: +2
 Combat maneuver bonus: -1
 Combat maneuver defense: 12
 Feats: Improved Initiative, Weapon Finesse
-Skills: Bluff +10, Escape Artist +10, Knowledge (nature) +9, Perception +17, Perform (comedy) +8, Sense Motive +9, Sleight of Hand +14, Stealth +14
+Skills: Bluff +10, Escape Artist +10, Knowledge (nature) +9, Perception +17, Perform (comedy) +8, Perform (dance) +8, Sense Motive +9, Sleight of Hand +14, Stealth +14
 Racial Modifiers: +8 Perception, +4 Sleight of Hand
 Languages: Common, Elven, Halfling, Sylvan
 Special qualities: leprechaun magic

@@ -90,7 +90,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 34
 Feats: Combat Casting, Improved Initiative, Improved Iron Will, Iron Will, Power Attack, Skill Focus (Perception)
-Skills: Bluff +17, Intimidate +20, Knowledge (planes) +14, Perception +20, Sense Motive +14
+Skills: Bluff +17, Intimidate +20, Knowledge (planes) +14, Knowledge (religion) +17, Perception +20, Sense Motive +14
 Languages: Common, Infernal
 Special qualities: cabal, herecite domains (Fire, Trickery), profane insight, unleash heresy
 :::

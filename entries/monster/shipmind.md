@@ -94,7 +94,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +24
 Combat maneuver defense: 43 (can't be tripped)
 Feats: Combat Casting, Combat Reflexes, Improved Critical (plasma bolt), Improved Initiative, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (touch of idiocy)
-Skills: Knowledge (engineering, geography, planes) +19, Perception +20, Sense Motive +20
+Skills: Knowledge (engineering) +19, Knowledge (geography) +19, Knowledge (nature) +19, Knowledge (planes) +19, Knowledge (religion) +19, Perception +20, Sense Motive +20
 Languages: Abyssal, Aklo, Common, Draconic, Infernal, Undercommon, Protean; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: container, ship interface
 :::

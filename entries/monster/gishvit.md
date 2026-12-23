@@ -77,7 +77,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +1 (+3 grapple, +11 when maintaining grapple with ribbon)
 Combat maneuver defense: 9 (11 vs. grapple, 17 vs. trip)
 Feats: Improved Grapple^B^, Improved Initiative
-Skills: Climb +10, Knowledge (arcana, history) +4, Perception +4, Sense Motive +4
+Skills: Climb +10, Knowledge (arcana) +4, Knowledge (history) +4, Knowledge (planes) +4, Perception +4, Sense Motive +4
 Languages: _truespeech_ (can't speak)
 Special qualities: transcription
 :::

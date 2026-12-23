@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 12 (16 vs. trip)
 Feats: Improved Initiative, Weapon Finesse
-Skills: Diplomacy +4, Stealth +15
+Skills: Diplomacy +4, Knowledge (arcana) +4, Perception +6, Stealth +15
 Languages: Common (can't speak)
 :::
 

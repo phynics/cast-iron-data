@@ -70,7 +70,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 12 (16 vs. trip)
 Feats: Skill Focus (Perception)
-Skills: Climb +11
+Skills: Climb +11, Perception +4, Stealth +11, Swim +11
 Racial Modifiers: uses Dex to modify Climb and Swim
 :::
 

@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +6
 Combat maneuver defense: 17
 Feats: Improved Natural Attack (claw), Multiattack, Point-Blank Shot
-Skills: Acrobatics +5, Knowledge (nature) +4, Perception +8, Stealth +7, Swim +16
+Skills: Acrobatics +5, Knowledge (nature) +4, Perception +8, Survival +6, Stealth +7, Swim +16
 Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: [hold breath](ref/umr/hold-breath), track +1, [wild empathy](ref/ability/wild-empathy) +1

@@ -84,7 +84,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 29
 Feats: Combat Expertise, Dodge, Improved Critical (kukri), Improved Initiative, Weapon Finesse
-Skills: Bluff +20, Diplomacy +16, Disguise +24, Perform () +16, Sense Motive +14, Stealth +18
+Skills: Bluff +20, Diplomacy +16, Disguise +24, Perception +14, Perform () +16, Sense Motive +14, Stealth +18
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

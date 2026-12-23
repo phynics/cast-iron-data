@@ -92,7 +92,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +29
 Combat maneuver defense: 44
 Feats: Awesome Blow, Combat Reflexes, Improved Bull Rush, Improved Critical (claw), Improved Initiative, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Vital Strike, Weapon Focus (claw)
-Skills: Fly +35, Knowledge (arcana) +28, Knowledge (planes) +25, Perception +31, Use Magic Device +30
+Skills: Fly +35, Knowledge (arcana) +28, Knowledge (nature) +27, Knowledge (planes) +25, Knowledge (religion) +30, Perception +31, Sense Motive +31, Spellcraft +23, Survival +21, Use Magic Device +30
 Languages: Abyssal, Aklo, Celestial, Common
 :::
 

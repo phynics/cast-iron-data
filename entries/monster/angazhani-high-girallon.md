@@ -87,7 +87,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 31
 Feats: Cleave, Combat Reflexes, Iron Will, Multiweapon Fighting, Power Attack, Weapon Focus (throwing axe)
-Skills: Climb +20, Intimidate +11, Knowledge (religion) +14, Perception +11
+Skills: Climb +20, Intimidate +11, Knowledge (religion) +14, Perception +11, Stealth +6, Survival +11
 Languages: Abyssal, Common, Polyglot
 Special qualities: martial training
 Gear: masterwork hide armor, masterwork throwing axes (8), leather axe harness

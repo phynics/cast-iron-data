@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +27
 Combat maneuver defense: 44 (48 vs. trip)
 Feats: Dodge, Lightning Reflexes, Mobility, Multiattack, Point-Blank Shot, Power Attack, Spring Attack, Vital Strike
-Skills: Acrobatics +20, Diplomacy +20, Intimidate +20, Knowledge (nature, planes) +15, Perception +23, Swim +23
+Skills: Acrobatics +20, Diplomacy +20, Intimidate +20, Knowledge (nature, planes) +15, Perception +23, Spellcraft +9, Stealth +20, Survival +20, Swim +23
 Languages: Common, Sylvan
 :::
 

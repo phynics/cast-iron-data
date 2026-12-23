@@ -84,7 +84,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 28
 Feats: Alertness, Combat Expertise, Great Fortitude, Improved Great Fortitude, Improved Iron Will, Iron Will, Vital Strike
-Skills: Climb +14, Knowledge (arcana, engineering, geography, history) +21, Linguistics +21, Perception +25, Sense Motive +22, Use Magic Device +18
+Skills: Climb +14, Diplomacy +18, Heal +18, Knowledge (arcana, engineering, geography, history) +21, Knowledge (planes) +24, Linguistics +21, Perception +25, Sense Motive +22, Use Magic Device +18
 Languages: Aklo, Common, Yithian, 20 other languages; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: scholar
 :::

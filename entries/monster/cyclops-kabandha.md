@@ -84,7 +84,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +21
 Combat maneuver defense: 34
 Feats: Alertness, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Intimidate +9, Perception +20
+Skills: Intimidate +9, Perception +20, Profession (soldier) +8, Sense Motive +9, Stealth +1, Survival +10
 Racial Modifiers: +8 Perception
 Languages: Common, Cyclops, Giant
 :::

@@ -105,7 +105,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Combat Casting, Nature Magic, Persuasive, Skill Focus (Knowledge \[history\]), Spell Focus (evocation), Spirit Talker
-Skills: Acrobatics -2 (-6 when jumping), Diplomacy +17, Fly +9, Intimidate +7, Knowledge (arcana) +7, Knowledge (history) +23, Perception +12 (+14 in dim light or darkness)
+Skills: Acrobatics -2 (-6 when jumping), Diplomacy +17, Fly +9, Heal +17, Intimidate +7, Knowledge (arcana) +7, Knowledge (history) +23, Knowledge (nature) +10, Perception +12 (+14 in dim light or darkness), Spellcraft +15, Stealth -2 (+0 in dim light or darkness), Survival +9
 Languages: Auran, Goblin, Strix
 Special qualities: nocturnal, revelations of the past (momentary glimpse, voice of the grave, wisdom of the ancestors), shocking touch (1d6+6 electricity), spark soul (12d4 electricity), suspicious
 Combat gear: potion of invisibility, scroll of eagle's splendor, scroll of flame strike, scroll of fog cloud, wand of owl's wisdom (9 charges)

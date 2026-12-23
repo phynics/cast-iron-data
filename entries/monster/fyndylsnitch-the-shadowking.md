@@ -91,7 +91,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3
 Combat maneuver defense: 17
 Feats: Combat Casting, Eschew Materials, Great Fortitude, Improved Initiative, Toughness, Weapon Finesse
-Skills: Bluff +16, Escape Artist +11, Knowledge (nature) +9, Perception +20, Perform (comedy) +11, Sense Motive +11, Sleight of Hand +14, Spellcraft +10, Stealth +20
+Skills: Bluff +16, Escape Artist +11, Knowledge (nature) +9, Perception +20, Perform (comedy) +11, Perform (dance) +13, Sense Motive +11, Sleight of Hand +14, Spellcraft +10, Stealth +20
 Racial Modifiers: +8 Perception, +4 Sleight of Hand
 Languages: Aklo, Common, Elven, Halfling, Shadowtongue, Sylvan
 Special qualities: bloodline arcana, leprechaun magic, nighteye

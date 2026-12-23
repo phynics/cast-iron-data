@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12 (+18 grapple)
 Combat maneuver defense: 22 (can't be tripped)
 Feats: Great Fortitude, Greater Grapple^B^, Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Multiattack, Skill Focus (Perception), Weapon Focus (tentacle)
-Skills: Climb +15, Disguise -1 (+11 as tree stump), Sense Motive +8, Stealth +9
+Skills: Climb +15, Disguise -1 (+11 as tree stump), Knowledge (nature) +4, Perception +14, Sense Motive +8, Stealth +9
 Racial Modifiers: +12 Disguise as tree stump
 Special qualities: corpse lure
 :::

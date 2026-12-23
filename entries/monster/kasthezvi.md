@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +14
 Combat maneuver defense: 29
 Feats: Blind-Fight, Dodge, Improved Initiative, Iron Will, Lunge, Mobility, Nimble Moves, Spring Attack
-Skills: Climb +21, Knowledge (arcana) +22, Perception +22
+Skills: Climb +21, Knowledge (arcana) +22, Knowledge (dungeoneering) +19, Perception +22, Spellcraft +22, Stealth +31, Survival +22
 Racial Modifiers: +8 Stealth
 Languages: Common, Kasthezvi, Thassilonian (can't speak)
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), death throes, soundless

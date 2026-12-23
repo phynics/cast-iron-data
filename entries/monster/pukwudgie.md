@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +10
 Combat maneuver defense: 25
 Feats: Dodge, Iron Will, Mobility, Weapon Finesse, Weapon Focus (quill)
-Skills: Bluff +10, Heal +10, Knowledge (arcana) +11, Perception +13, Spellcraft +11, Stealth +16
+Skills: Bluff +10, Heal +10, Knowledge (arcana) +11, Knowledge (religion) +11, Perception +13, Spellcraft +11, Stealth +16
 Languages: Common, Draconic, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (porcupine; [beast shape II](ref/spell/beast-shape-2))
 :::

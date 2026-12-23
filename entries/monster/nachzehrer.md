@@ -77,7 +77,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19
 Combat maneuver defense: 34
 Feats: Alertness, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Bluff +21, Intimidate +24, Knowledge (nature) +17, Perception +23
+Skills: Bluff +21, Intimidate +24, Knowledge (nature) +17, Perception +23, Sense Motive +23, Stealth +21, Survival +16
 Languages: Common, Elven, Sylvan
 Special qualities: fey disguise
 :::

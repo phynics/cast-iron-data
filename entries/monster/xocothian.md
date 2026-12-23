@@ -85,7 +85,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 20 (can't be tripped)
 Feats: Combat Reflexes, Lightning Reflexes, Power Attack
-Skills: Fly +8
+Skills: Fly +8, Handle Animal +9, Knowledge (nature) +9, Knowledge (religion) +9, Perception +9, Stealth +6, Swim +10
 Languages: Druidic, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: form of sea and sky
 :::

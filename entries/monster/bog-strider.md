@@ -75,7 +75,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 17 (21 vs. trip)
 Feats: Dodge
-Skills: Perception +6, Swim +11
+Skills: Perception +6, Stealth +7, Survival +6, Swim +11
 Racial Modifiers: +4 Swim
 Languages: Aquan; tremor tap 120 ft.
 Special qualities: [hold breath](ref/umr/hold-breath), water sprint

@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 16 (24 vs. trip)
 Feats: Diehard^B^, Endurance^B^
-Skills: Climb +10, Perception +5, Stealth +1
+Skills: Climb +10, Fly -5, Perception +5, Stealth +1
 Racial Modifiers: +4 Perception, +4 Stealth
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::

@@ -102,7 +102,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +44 (+48 grapple)
 Combat maneuver defense: 51 (55 vs. grapple, can't be tripped)
 Feats: Blinding Critical, Mythic Cleave, Mythic Critical Focus, Death from Above, Flyby Attack, Great Cleave, Hover, Mythic Improved Initiative, Mythic Iron Will, Multiattack, Mythic Power Attack, Staggering Critical, Stunning Critical
-Skills: Climb +38, Fly +11, Use Magic Device +23
+Skills: Climb +38, Fly +11, Intimidate +36, Knowledge (geography) +26, Knowledge (local, religion) +18, Perception +44, Sense Motive +36, Spellcraft +18, Stealth +13, Survival +44, Swim +22, Use Magic Device +23
 Racial Modifiers: +8 Knowledge (geography), +8 Perception, +8 Stealth, +8 Survival
 Languages: Abyssal, Celestial, Common, Draconic, Infernal, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), heroic challenge, [mythic immortality](ref/umr/mythic-immortality), recuperation, secret lair, vengeful seeker

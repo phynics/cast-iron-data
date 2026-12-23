@@ -83,7 +83,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12 (+14 steal)
 Combat maneuver defense: 25 (27 vs. steal)
 Feats: Agile Maneuvers, Combat Expertise, Dodge, Improved Steal, Mobility, Spring Attack, Weapon Finesse, Weapon Focus (claw)
-Skills: Bluff +19, Climb +11, Diplomacy +19, Sense Motive +12, Sleight of Hand +22, Stealth +26
+Skills: Bluff +19, Climb +11, Diplomacy +19, Escape Artist +22, Knowledge (arcana, planes) +8, Perception +18, Sense Motive +12, Sleight of Hand +22, Stealth +26
 Languages: Aklo, Common, Sylvan
 Special qualities: no shadow
 :::

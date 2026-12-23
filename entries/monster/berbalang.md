@@ -80,7 +80,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 26
 Feats: Defensive Combat Training, Dodge, Flyby Attack, Mobility
-Skills: Bluff +10, Escape Artist +10, Fly +17, Knowledge (local) +5, Perception +14, Stealth +15
+Skills: Bluff +10, Escape Artist +10, Fly +17, Knowledge (local) +5, Knowledge (religion) +6, Perception +14, Stealth +15
 Languages: Common
 :::
 

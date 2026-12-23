@@ -77,7 +77,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 25 (29 vs. trip)
 Feats: Combat Reflexes, Improved Initiative, Iron Will, Power Attack
-Skills: Fly +3
+Skills: Fly +3, Intimidate +10, Perception +12, Survival +12, Swim +22
 Languages: Draconic
 Special qualities: [amphibious](ref/umr/amphibious), hibernate
 :::

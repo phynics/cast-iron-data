@@ -100,7 +100,7 @@ Base attack bonus: +31
 Combat maneuver bonus: +46 (+50 sunder)
 Combat maneuver defense: 77 (79 vs. sunder)
 Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Great Fortitude, Greater Sunder, Greater Vital Strike, Improved Critical (bite, claw, tail slap), Improved Initiative, Improved Sunder, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, poison), Vital Strike
-Skills: Acrobatics +42, Climb +56, Handle Animal +41, Heal +42, Use Magic Device +41
+Skills: Acrobatics +42, Climb +56, Handle Animal +41, Heal +42, Intimidate +44, Knowledge (nature, religion) +41, Perception +45, Sense Motive +42, Spellcraft +41, Stealth +41, Survival +45, Swim +56, Use Magic Device +41
 Languages: Aklo, Common, Draconic, Undercommon; _[speak with animals](ref/spell/speak-with-animals)_ (reptiles only), [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any serpentine form; [shapechange](ref/spell/shapechange)), devastating, otherworldly insight
 Faith: Yig

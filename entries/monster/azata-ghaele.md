@@ -101,7 +101,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +20
 Combat maneuver defense: 31
 Feats: Combat Casting, Combat Expertise, Dodge, Improved Disarm, Improved Initiative, Improved Trip, Lightning Reflexes
-Skills: Diplomacy +19, Escape Artist +17, Fly +25, Handle Animal +19, Sense Motive +20, Stealth +17
+Skills: Diplomacy +19, Escape Artist +17, Fly +25, Handle Animal +19, Knowledge (nature) +16, Knowledge (planes) +19, Perception +20, Sense Motive +20, Stealth +17
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: light form
 :::

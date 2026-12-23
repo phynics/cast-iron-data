@@ -84,7 +84,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 12
 Feats: Weapon Finesse
-Skills: Acrobatics +4, Fly +15, Knowledge (local) +6, Perception +7
+Skills: Acrobatics +4, Fly +15, Knowledge (local) +6, Perception +7, Sense Motive +7, Stealth +15, Survival +7
 Languages: Common, Draconic, Infernal
 :::
 

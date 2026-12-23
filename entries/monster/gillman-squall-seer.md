@@ -87,7 +87,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +7
 Combat maneuver defense: 21 (23 vs. grapple, overrun, and trip)
 Feats: Arcane Strike, Extra Performance, Lingering Performance, Skill Focus (Survival), Two-Weapon Fighting
-Skills: Acrobatics +11, Climb +8
+Skills: Acrobatics +11, Climb +8, Knowledge (geography) +11, Knowledge (local) +13, Knowledge (nature) +11, Linguistics +4, Perception +10, Perform (sing) +16, Survival +11, Swim +14
 Languages: Aboleth, Common
 Special qualities: [amphibious](ref/umr/amphibious), familiar (parrot), jack-of-all-trades (use any skill), lore master 1/day, sea legs, world traveler
 Combat gear: 2 potion of cure moderate wounds, 2 potion of endure elements, potion of shield of faith

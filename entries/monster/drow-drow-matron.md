@@ -114,7 +114,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +11
 Combat maneuver defense: 25
 Feats: Combat Casting, Dodge, Extra Channel, Improved Initiative, Improved Iron Will, Iron Will, Spell Focus (necromancy), Toughness
-Skills: Bluff +10, Diplomacy +9, Sense Motive +20, Spellcraft +13
+Skills: Bluff +10, Diplomacy +9, Intimidate +12, Knowledge (arcana) +9, Knowledge (history) +8, Knowledge (nobility) +9, Knowledge (planes) +9, Knowledge (religion) +15, Perception +19, Sense Motive +20, Spellcraft +13
 Languages: Abyssal, Common, Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), quasit familiar
 Combat gear: potion of displacement, potion of invisibility, scroll of blade barrier, 2 scroll of cure moderate wounds, scroll of mass cure serious wounds, scroll of summon monster VII

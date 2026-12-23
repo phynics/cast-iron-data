@@ -87,7 +87,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 30
 Feats: Improved Initiative, Iron Will, Toughness, Weapon Focus (quarterstaff), Weapon Specialization (quarterstaff)
-Skills: Bluff +16, Diplomacy +16, Sense Motive +16, Spellcraft +15
+Skills: Bluff +16, Diplomacy +16, Fly +21, Intimidate +16, Knowledge (local) +15, Knowledge (religion) +12, Perception +16, Sense Motive +16, Spellcraft +15
 Languages: Celestial, Draconic, Infernal; _truespeech_
 :::
 

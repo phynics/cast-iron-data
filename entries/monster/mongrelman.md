@@ -69,7 +69,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 15
 Feats: Skill Focus (Stealth)
-Skills: Climb +6, Perception +6
+Skills: Climb +6, Perception +6, Sleight of Hand +7, Stealth +13, Survival +5
 Racial Modifiers: +4 Sleight of Hand, +4 Stealth
 Languages: Common, Undercommon
 Special qualities: sound mimicry (voices)

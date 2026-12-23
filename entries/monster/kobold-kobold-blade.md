@@ -76,7 +76,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3 (+5 dirty trick)
 Combat maneuver defense: 17 (19 vs. dirty trick)
 Feats: Combat Expertise, Improved Dirty Trick, Weapon Finesse, Weapon Focus (rapier), Weapon Specialization (rapier)
-Skills: Craft (trapmaking) +3, Stealth +13
+Skills: Craft (trapmaking) +3, Intimidate +6, Knowledge (dungeoneering) +8, Perception +2, Profession (miner) +2, Stealth +13
 Languages: Common, Draconic
 Special qualities: armor training 1, crafty
 Combat gear: elixir of fire breath, potion of cure moderate wounds

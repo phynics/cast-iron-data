@@ -81,7 +81,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -3
 Combat maneuver defense: 9
 Feats: Run
-Skills: Fly +6
+Skills: Fly +6, Knowledge (arcana) +0, Knowledge (the planes) +3, Perception +6, Spellcraft +0, Stealth +14, Swim +6
 Languages: Aquan, Auran, Common, Ignan, Terran
 :::
 

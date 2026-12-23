@@ -77,7 +77,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Fling, Flyby Attack, Point-Blank Shot, Powerful Wings, Rapid Shot, Skill Focus (Fly), Snatch and Drop, Weapon Focus (longbow)
-Skills: Acrobatics +11 (+7 when jumping), Climb +5, Intimidate +6, Knowledge (geography) +5, Perception +12 (+14 in dim light or darkness)
+Skills: Acrobatics +11 (+7 when jumping), Climb +5, Fly +21, Intimidate +6, Knowledge (geography) +5, Perception +12 (+14 in dim light or darkness), Stealth +13 (+15 in dim light or darkness), Survival +12
 Languages: Strix
 Special qualities: nocturnal, slayer talents ([combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth), [ranger combat style](ref/slayertalent/ranger-combat-style) \[archery\], [sniper's eye](ref/talent/snipers-eye), [weapon training](ref/talent/weapon-training)), stalker, suspicious, track +5
 Combat gear: +1 human-bane arrows (8), potion of barkskin, potion of invisibility

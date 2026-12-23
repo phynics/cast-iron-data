@@ -85,7 +85,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7 (+9 drag)
 Combat maneuver defense: 19 (21 vs. drag)
 Feats: Agile Maneuvers, Combat Expertise, Improved Drag, Weapon Finesse
-Skills: Acrobatics +13, Bluff +10, Climb +12
+Skills: Acrobatics +13, Bluff +10, Climb +12, Craft (traps) +10, Handle Animal +8, Intimidate +11, Knowledge (geography) +8, Knowledge (nature) +9, Perception +12, Sense Motive +4, Stealth +23, Swim +16
 Racial Modifiers: +2 Perception, +4 Stealth
 Languages: Common, Sylvan
 :::

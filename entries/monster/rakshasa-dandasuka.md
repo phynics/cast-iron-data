@@ -90,7 +90,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 21
 Feats: Dodge, Mobility, Spring Attack
-Skills: Acrobatics +10, Bluff +15, Climb +10, Disguise +19, Sense Motive +10, Sleight of Hand +10, Stealth +17
+Skills: Acrobatics +10, Bluff +15, Climb +10, Disguise +19, Perception +9, Sense Motive +10, Sleight of Hand +10, Stealth +17
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

@@ -85,7 +85,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Combat Casting, Flyby Attack, Lightning Reflexes, Lucid Dreamer, Skill Focus (Perception), Vital Strike, Weapon Focus (bite)
-Skills: Acrobatics +22, Bluff +16, Fly +20, Knowledge (arcana) +17, Perception +24
+Skills: Acrobatics +22, Bluff +16, Fly +20, Knowledge (arcana) +17, Knowledge (planes) +20, Perception +24, Sense Motive +15, Survival +18
 Languages: Aklo, Celestial, Common, Infernal
 Special qualities: dream passage
 :::

@@ -79,7 +79,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19
 Combat maneuver defense: 32
 Feats: Bleeding Critical, Critical Focus, Flyby Attack, Improved Initiative, Power Attack, Weapon Focus (bite)
-Skills: Climb +15, Intimidate +12, Perception +14
+Skills: Climb +15, Fly +14, Intimidate +12, Perception +14, Sense Motive +11, Stealth +12, Survival +13
 Languages: Draconic
 Special qualities: speed surge
 :::

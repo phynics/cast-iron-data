@@ -82,7 +82,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 13 (17 vs. bull rush or trip)
 Feats: Improved Initiative
-Skills: Acrobatics +5, Climb +4, Disable Device +5, Escape Artist +5, Knowledge (dungeoneering) +5, Perception +7
+Skills: Acrobatics +5, Climb +4, Disable Device +5, Escape Artist +5, Knowledge (dungeoneering) +5, Perception +7, Sense Motive +7, Stealth +5, Survival +4
 Languages: Common, Dwarven, Undercommon
 Special qualities: slow and steady, stability, [trapfinding](ref/ability/trapfinding) +1
 Gear: studded leather, mwk light crossbow with 20 bolts, sap, short sword, 18 gp

@@ -79,7 +79,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +23
 Combat maneuver defense: 40 (can't be tripped)
 Feats: Ability Focus (consume flesh), Dodge, Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Run, Skill Focus (Perception), Step Up, Toughness
-Skills: Acrobatics +30, Intimidate +25, Perception +31
+Skills: Acrobatics +30, Intimidate +25, Perception +31, Stealth +12, Survival +11
 Languages: Abyssal
 :::
 

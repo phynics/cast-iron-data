@@ -92,7 +92,7 @@ Base attack bonus: +30
 Combat maneuver bonus: +41 (+45 bull rush)
 Combat maneuver defense: 65 (67 vs. bull rush, 69 vs. trip)
 Feats: Combat Casting, Combat Reflexes, Critical Focus, Dodge, Greater Bull Rush, Improved Bull Rush, Improved Critical (bite, hoof), Improved Initiative, Improved Iron Will, Iron Will, Mobility, Power Attack, Spring Attack, Staggering Critical
-Skills: Acrobatics +42, Intimidate +40, Knowledge (planes) +34, Perception +38
+Skills: Acrobatics +42, Intimidate +40, Knowledge (planes) +34, Perception +38, Sense Motive +38, Stealth +38, Survival +38
 Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: favor of the four
 :::

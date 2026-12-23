@@ -85,7 +85,7 @@ Base attack bonus: +16
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Ability Focus (curse of lycanthropy), Ability Focus (distraction), Mythic Dodge, Extra Mythic Power, Great Fortitude, Mythic Improved Initiative, Mythic Lightning Reflexes, Lightning Stance, Wind Stance
-Skills: Acrobatics +20, Climb +31
+Skills: Acrobatics +20, Climb +31, Diplomacy +18, Perception +23, Stealth +31, Swim +31
 Languages: Abyssal (can't speak), Celestial (can't speak), Common (can't speak), Infernal (can't speak); [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: hivemind, multiply (rat swarm with curse of lycanthropy \[Fort DC 12\])
 :::

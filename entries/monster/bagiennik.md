@@ -83,7 +83,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Alertness, Self-Sufficient, Skill Focus (Heal), Toughness, Weapon Finesse, Weapon Focus (nasal spray)
-Skills: Bluff +10, Diplomacy +12, Escape Artist +9, Heal +22, Use Magic Device +18
+Skills: Bluff +10, Diplomacy +12, Escape Artist +9, Heal +22, Knowledge (arcana) +5, Knowledge (nature) +12, Perception +19, Sense Motive +11, Stealth +21, Survival +8, Swim +22, Use Magic Device +18
 Languages: Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

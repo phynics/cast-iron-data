@@ -83,7 +83,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 11
 Feats: Great Fortitude
-Skills: Bluff +8, Diplomacy +7, Sense Motive +5, Use Magic Device +7
+Skills: Bluff +8, Diplomacy +7, Knowledge (local, nobility) +6, Linguistics +6, Perception +5, Sense Motive +5, Use Magic Device +7
 Languages: Common, Elven, Reptoid
 Special qualities: change shape, consummate liar, mental potency
 :::

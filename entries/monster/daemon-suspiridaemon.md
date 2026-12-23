@@ -94,7 +94,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14 (+18 grapple)
 Combat maneuver defense: 28 (30 vs. trip)
 Feats: Combat Reflexes, Dodge, Great Fortitude, Improved Critical (tongue), Improved Initiative
-Skills: Climb +17, Diplomacy +15, Sense Motive +14, Stealth +15
+Skills: Climb +17, Diplomacy +15, Intimidate +15, Knowledge (nature, planes) +14, Perception +14, Sense Motive +14, Stealth +15
 Languages: Abyssal, Draconic, Infernal (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [no breath](ref/umr/no-breath)
 :::

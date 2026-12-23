@@ -93,7 +93,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 28
 Feats: Combat Reflexes, Improved Initiative, Lightning Reflexes, Multiattack, Weapon Focus (bite)
-Skills: Acrobatics +15, Fly +9
+Skills: Acrobatics +15, Fly +9, Intimidate +14, Perception +15, Stealth +11, Survival +15, Swim +25
 Languages: Abyssal, Protean
 Special qualities: [change shape](ref/umr/change-shape) ([polymorph](ref/spell/polymorph))
 :::

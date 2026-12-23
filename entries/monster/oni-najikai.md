@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 32
 Feats: Combat Expertise, Combat Reflexes, Dodge, Improved Initiative, Mobility
-Skills: Bluff +16, Disguise +13, Sense Motive +17, Spellcraft +17, Stealth +14, Use Magic Device +16
+Skills: Bluff +16, Disguise +13, Fly +24, Knowledge (arcana, local) +17, Perception +17, Sense Motive +17, Spellcraft +17, Stealth +14, Use Magic Device +16
 Languages: Common, Draconic, Nagaji
 Special qualities: [change shape](ref/umr/change-shape) (nagaji, [alter self](ref/spell/alter-self))
 :::

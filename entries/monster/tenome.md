@@ -75,7 +75,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Dodge, Improved Initiative, Iron Will
-Skills: Intimidate +10, Perception +9
+Skills: Intimidate +10, Perception +9, Stealth +11, Survival +9
 Languages: Common
 :::
 

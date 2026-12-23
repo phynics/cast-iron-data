@@ -85,7 +85,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 25
 Feats: Combat Reflexes, Great Fortitude, Improved Initiative, Multiattack
-Skills: Acrobatics +11, Diplomacy +11, Perform (dance) +11, Sleight of Hand +6, Stealth +12
+Skills: Acrobatics +11, Diplomacy +11, Fly +11, Perception +10, Perform (dance) +11, Sleight of Hand +6, Stealth +12
 Languages: Common, Thriae
 :::
 

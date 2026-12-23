@@ -88,7 +88,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 26
 Feats: Ability Focus (stygian bite), Alertness, Improved Initiative, Improved Natural Attack (bite), Lightning Reflexes
-Skills: Climb +15, Use Magic Device +11
+Skills: Climb +15, Intimidate +8, Knowledge (planes) +6, Perception +16, Sense Motive +11, Stealth +8 (+13 in swampy terrain or underwater), Survival +14, Swim +26, Use Magic Device +11
 Racial Modifiers: +5 Stealth in swampy terrain or underwater
 Languages: Abyssal (can't speak), Draconic (can't speak), Infernal (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::

@@ -85,7 +85,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +18
 Combat maneuver defense: 30
 Feats: Cleave, Endurance, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Vital Strike, Weapon Focus (greatsword)
-Skills: Climb +15, Handle Animal +5, Intimidate +5, Perception +13
+Skills: Climb +15, Handle Animal +5, Intimidate +5, Perception +13, Stealth +9, Survival +8
 Languages: Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), hunter's bond (wolf animal companion), track +3, [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: potion of cure moderate wounds

@@ -77,7 +77,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Combat Reflexes, Improved Initiative, Multiattack, Vital Strike
-Skills: Climb +23, Perception +14
+Skills: Climb +23, Perception +14, Stealth +13, Survival +14
 Languages: Aklo (can't speak)
 Special qualities: blind
 :::

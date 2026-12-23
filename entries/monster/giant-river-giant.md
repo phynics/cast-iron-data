@@ -76,7 +76,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12 (+14 bull rush)
 Combat maneuver defense: 22 (24 vs. bull rush)
 Feats: Improved Bull Rush, Improved Initiative, Martial Weapon Proficiency (spear), Weapon Focus (spear)
-Skills: Acrobatics +0 (+4 when boating), Perception +6, Swim +10
+Skills: Acrobatics +0 (+4 when boating), Perception +6, Profession (sailor) +9, Survival +6 (+10 when boating), Swim +10
 Racial Modifiers: +4 Acrobatics when boating, +4 Profession (sailor), +4 Survival when boating, +4 Swim
 Languages: Common, Giant
 Special qualities: [hold breath](ref/umr/hold-breath)

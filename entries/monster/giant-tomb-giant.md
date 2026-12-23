@@ -93,7 +93,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +21 (+23 trip)
 Combat maneuver defense: 34 (36 vs. trip)
 Feats: Combat Expertise, Improved Critical (scythe), Improved Iron Will, Improved Trip, Iron Will, Martial Weapon Proficiency (scythe), Power Attack
-Skills: Climb +12, Knowledge (religion) +14, Perception +15
+Skills: Climb +12, Heal +12, Knowledge (religion) +14, Perception +15, Stealth +5, Survival +10
 Languages: Common, Giant
 Special qualities: corpse stitcher, sinister synergy
 :::

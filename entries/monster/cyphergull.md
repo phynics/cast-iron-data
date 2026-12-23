@@ -82,7 +82,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 12
 Feats: Flyby Attack, Iron Will
-Skills: Acrobatics +15, Fly +15
+Skills: Acrobatics +15, Fly +15, Perception +5, Swim +11
 Racial Modifiers: +8 Acrobatics
 Languages: Common (can't speak)
 Special qualities: cypher synergy, devour scroll

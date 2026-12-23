@@ -80,7 +80,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 33 (41 vs. trip)
 Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Critical (claw), Improved Initiative, Weapon Focus (claw)
-Skills: Acrobatics +8, Fly +18, Perception +9
+Skills: Acrobatics +8, Fly +18, Perception +9, Stealth +16, Survival +8
 Racial Modifiers: +4 Fly, +8 Stealth
 Special qualities: bond of the void
 :::

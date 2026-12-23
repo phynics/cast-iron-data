@@ -94,7 +94,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 22
 Feats: Alertness^B^, Combat Casting, Dodge^B^, Extra Performance, Greater Spell Focus (enchantment), Improved Initiative^B^, Lightning Reflexes^B^, Spell Focus (enchantment), Toughness^B^
-Skills: Bluff +22, Diplomacy +14, Perform (act) +14, Sense Motive +19, Stealth +19
+Skills: Bluff +22, Diplomacy +14, Intimidate +14, Knowledge (local) +12, Knowledge (nobility) +12, Perception +19, Perform (act) +14, Perform (dance) +14, Sense Motive +19, Stealth +19
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Common, Dwarven, Elven
 Special qualities: bardic knowledge +2, [change shape](ref/umr/change-shape) (dire bat or wolf; [beast shape II](ref/spell/beast-shape-2)), gaseous form, lore master 1/day, shadowless, spider climb, versatile performance (dance)

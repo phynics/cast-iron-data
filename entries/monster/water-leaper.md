@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Flyby Attack, Improved Initiative
-Skills: Acrobatics +11 (+15 when jumping), Fly -3
+Skills: Acrobatics +11 (+15 when jumping), Fly -3, Perception +6, Stealth +11, Swim +9
 Racial Modifiers: +4 Acrobatics (+8 when jumping)
 Languages: Aquan
 Special qualities: [amphibious](ref/umr/amphibious)

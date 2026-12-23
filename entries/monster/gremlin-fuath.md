@@ -86,7 +86,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 7
 Feats: Improved Initiative, Toughness^B^, Weapon Finesse^B^
-Skills: Climb +9, Use Magic Device +3
+Skills: Climb +9, Escape Artist +5, Handle Animal +4, Perception +5, Stealth +13, Swim +13, Use Magic Device +3
 Racial Modifiers: +4 Handle Animal
 Languages: Aquan
 Special qualities: [amphibious](ref/umr/amphibious)

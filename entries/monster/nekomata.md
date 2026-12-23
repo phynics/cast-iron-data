@@ -82,7 +82,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 26
 Feats: Combat Casting, Combat Expertise, Improved Initiative, Iron Will
-Skills: Acrobatics +15, Bluff +12, Disguise +12, Stealth +15
+Skills: Acrobatics +15, Bluff +12, Disguise +12, Knowledge (religion) +12, Perception +14, Stealth +15
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (cat and humanoid; [polymorph](ref/spell/polymorph)), perfect copy
 :::

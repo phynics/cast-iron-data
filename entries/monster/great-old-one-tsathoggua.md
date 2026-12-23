@@ -110,7 +110,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +44 (+48 sunder)
 Combat maneuver defense: 75 (77 vs. sunder)
 Feats: Arcane Strike, Blinding Critical, Combat Reflexes, Critical Focus, Empower Spell, Eschew Materials, Greater Sunder, Greater Vital Strike, Improved Critical (bite), Improved Critical (claw), Improved Sunder, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken Spell, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Vital Strike
-Skills: Bluff +45, Fly +45, Intimidate +48, Knowledge (arcana) +46, Perception +47, Sense Motive +44, Spellcraft +46, Stealth +43, Use Magic Device +45
+Skills: Bluff +45, Fly +45, Intimidate +48, Knowledge (arcana) +46, Knowledge (dungeoneering, geography, history, nature, religion) +43, Perception +47, Sense Motive +44, Spellcraft +46, Stealth +43, Use Magic Device +45
 Languages: Aklo; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: adaptive spellcasting, item creation, powerful blows
 Faith: Tsathoggua

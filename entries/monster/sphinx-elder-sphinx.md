@@ -89,7 +89,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +39 (+41 bull rush)
 Combat maneuver defense: 50 (52 vs. bull rush, 54 vs. trip)
 Feats: Alertness, Awesome Blow, Flyby Attack, Improved Bull Rush, Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Diplomacy +20, Sense Motive +24, Spellcraft +28, Use Magic Device +20
+Skills: Diplomacy +20, Fly +8, Intimidate +15, Knowledge (arcana) +20, Knowledge (dungeoneering) +20, Knowledge (engineering) +15, Knowledge (geography) +20, Knowledge (history) +20, Knowledge (local) +20, Knowledge (nature) +20, Knowledge (nobility) +20, Knowledge (planes) +20, Knowledge (religion) +20, Linguistics +15, Perception +27, Sense Motive +24, Spellcraft +28, Use Magic Device +20
 Languages: Abyssal, Aquan, Ancient Osiriani, Auran, Celestial, Common, Draconic, Giant, Ignan, Infernal, Jistka, Sphinx, Sylvan, Tekritanin, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: enigma, sphinx monolith
 :::

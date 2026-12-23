@@ -72,7 +72,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 27
 Feats: Awesome Blow, Improved Bull Rush, Power Attack, Weapon Focus (claw)
-Skills: Perception +13
+Skills: Perception +13, Survival +6
 Racial Modifiers: +4 Perception
 Languages: Giant
 Special qualities: double damage against objects

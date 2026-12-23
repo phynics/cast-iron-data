@@ -75,7 +75,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 21
 Feats: Animal Affinity, Beast Rider (gorthek), Dazzling Display, Horde Charge, Intimidating Prowess, Quick Draw, Toughness
-Skills: Handle Animal +9, Ride +6
+Skills: Handle Animal +9, Intimidate +13, Perception +6, Ride +6
 Languages: Common, Orc
 Special qualities: expert trainer +3, mount (gorthek), order of the cockatrice (braggart), tactician (2/day, 6 rounds, standard action), weapon familiarity
 Combat gear: potion of cure moderate wounds, potion of eagle's splendor

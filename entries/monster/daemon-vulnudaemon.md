@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Ability Focus (aura of doom), Combat Casting, Weapon Finesse
-Skills: Bluff +12, Diplomacy +10, Sense Motive +10, Spellcraft +8, Stealth +16
+Skills: Bluff +12, Diplomacy +10, Fly +11, Knowledge (arcana) +7, Knowledge (planes) +8, Perception +10, Sense Motive +10, Spellcraft +8, Stealth +16
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

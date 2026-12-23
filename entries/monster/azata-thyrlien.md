@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Flyby Attack, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +11, Fly +8, Knowledge (planes) +10, Perception +11
+Skills: Acrobatics +11, Fly +8, Knowledge (planes) +10, Knowledge (religion) +10, Perception +11, Perform (any one) +11, Stealth +15, Survival +11
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) (giant moth \[use [giant wasp](ref/monster/wasp-giant-wasp) stats\]; [vermin shape II](ref/spell/vermin-shape-2))
 :::

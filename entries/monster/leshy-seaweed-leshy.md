@@ -82,7 +82,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 13
 Feats: Ability Focus (water jet), Toughness
-Skills: Perception +7, Swim +8
+Skills: Perception +7, Stealth +9 (+13 in water), Survival +3 (+7 in water), Swim +8
 Racial Modifiers: +4 Stealth and Survival in water
 Languages: Druidic, Sylvan; _plantspeech_ (seaweed)
 Special qualities: air cyst, [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (Small seaweed; [tree shape](ref/spell/tree-shape)), verdant burst

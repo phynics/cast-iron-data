@@ -69,7 +69,7 @@ Ability scores: Str 7, Dex 15, Con 10, Int -, Wis 10, Cha 2
 Base attack bonus: +0
 Combat maneuver bonus: -3
 Combat maneuver defense: 9 (17 vs. trip)
-Skills: Fly +0
+Skills: Fly +0, Perception +4, Swim +2
 Racial Modifiers: +4 Perception, +4 Swim
 Special qualities: water skating (see [giant water strider](ref/monster/water-strider-giant-water-strider))
 :::

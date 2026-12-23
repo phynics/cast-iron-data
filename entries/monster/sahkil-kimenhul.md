@@ -92,7 +92,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +38 (+42 trip)
 Combat maneuver defense: 57 (61 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dazing Assault, Dazzling Display, Greater Trip, Improved Critical (claw), Improved Trip, Power Attack, Staggering Critical, Stunning Critical, Weapon Focus (bite), Weapon Focus (claw)
-Skills: Acrobatics +26, Bluff +36, Climb +37, Diplomacy +36, Sense Motive +37, Spellcraft +31, Stealth +29, Use Magic Device +33
+Skills: Acrobatics +26, Bluff +36, Climb +37, Diplomacy +36, Intimidate +36, Knowledge (arcana, religion) +20, Knowledge (dungeoneering, nature, nobility) +10, Knowledge (local, planes) +23, Perception +37, Sense Motive +37, Spellcraft +31, Stealth +29, Use Magic Device +33
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: easy to call, emotional focus, skip between
 :::

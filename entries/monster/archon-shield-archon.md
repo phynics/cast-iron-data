@@ -89,7 +89,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 26 (30 vs. bull rush and trip)
 Feats: Combat Reflexes, Improved Initiative, Iron Will, Shield Focus, Stand Still, Weapon Specialization (shortspear)
-Skills: Diplomacy +14, Fly +0, Intimidate +14, Knowledge (religion) +14, Perception +15
+Skills: Diplomacy +14, Fly +0, Intimidate +14, Knowledge (religion) +14, Perception +15, Sense Motive +15, Stealth -6, Survival +15
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: spear and shield, stability
 :::

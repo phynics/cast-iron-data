@@ -101,7 +101,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27
 Combat maneuver defense: 41
 Feats: Combat Expertise, Dodge, Improved Critical (greatsword), Lunge, Mobility, Power Attack, Shield of Swings, Spring Attack, Whirlwind Attack
-Skills: Acrobatics +17 (+13 when jumping), Fly +24, Intimidate +25, Knowledge (planes) +24, Perception +26, Use Magic Device +25
+Skills: Acrobatics +17 (+13 when jumping), Fly +24, Intimidate +25, Knowledge (planes) +24, Perception +26, Sense Motive +26, Spellcraft +24, Stealth +20, Survival +26, Use Magic Device +25
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: graven wings, stoneblade
 :::

@@ -86,7 +86,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +32
 Combat maneuver defense: 47
 Feats: Blind-Fight, Diehard, Dodge, Endurance, Great Fortitude, Improved Critical (bite), Improved Critical (shortspear), Improved Initiative, Improved Shield Bash, Intimidating Prowess, Two-Weapon Fighting
-Skills: Craft (weapons) +27, Intimidate +38, Knowledge (geography, nature) +24, Perception +31
+Skills: Craft (weapons) +27, Intimidate +38, Knowledge (geography, nature) +24, Perception +31, Sense Motive +28, Survival +31
 Languages: Common, Ignan, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: dinosaur empathy +26
 :::

@@ -91,7 +91,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +20
 Combat maneuver defense: 35
 Feats: Alertness, Blind-Fight, Combat Casting, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cone of cold), Great Fortitude, Persuasive, Toughness
-Skills: Bluff +14, Craft (leather) +16, Diplomacy +18, Sense Motive +18, Sleight of Hand +12, Spellcraft +16, Stealth +18
+Skills: Bluff +14, Craft (leather) +16, Diplomacy +18, Heal +12, Intimidate +21, Knowledge (arcana) +11, Knowledge (history) +19, Knowledge (local) +11, Knowledge (nature) +11, Perception +21, Sense Motive +18, Sleight of Hand +12, Spellcraft +16, Stealth +18
 Languages: Aklo, Common, Draconic, Giant, Goblin, Sylvan (can't speak)
 Special qualities: blind and mute, [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))
 :::

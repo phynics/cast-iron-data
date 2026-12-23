@@ -96,7 +96,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +28
 Combat maneuver defense: 38 (42 vs. trip)
 Feats: Improved Initiative, Improved Natural Armor, Iron Will, Multiattack, Power Attack, Skill Focus (Stealth), Stealthy, Toughness, Weapon Focus (bite)
-Skills: Acrobatics +8 (+11 when jumping), Bluff +23, Climb +37, Intimidate +23, Knowledge (arcana, nature) +14, Perception +23
+Skills: Acrobatics +8 (+11 when jumping), Bluff +23, Climb +37, Escape Artist +2, Fly +12, Intimidate +23, Knowledge (arcana, nature) +14, Perception +23, Spellcraft +23, Stealth +22, Survival +16
 Languages: Common, Draconic, Sylvan
 Special qualities: change shape, sound imitation, [woodland stride](ref/ability/woodland-stride)
 :::

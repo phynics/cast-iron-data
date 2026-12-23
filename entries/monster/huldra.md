@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 21
 Feats: Deceitful, Dodge, Mobility, Power Attack
-Skills: Bluff +16, Disguise +16, Stealth +13, Use Magic Device +14
+Skills: Bluff +16, Disguise +16, Escape Artist +13, Knowledge (nature) +11, Perception +12, Stealth +13, Use Magic Device +14
 Languages: Common, Giant, Sylvan
 :::
 

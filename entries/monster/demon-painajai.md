@@ -97,7 +97,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +23
 Combat maneuver defense: 36
 Feats: Combat Reflexes, Improved Critical (spear), Improved Initiative, Improved Vital Strike, Iron Will, Vital Strike, Weapon Focus (spear)
-Skills: Acrobatics +20 (+24 when jumping), Bluff +21, Climb +33, Intimidate +21, Knowledge (local, nature) +18, Perception +21
+Skills: Acrobatics +20 (+24 when jumping), Bluff +21, Climb +33, Intimidate +21, Knowledge (local) +18, Knowledge (nature) +18, Knowledge (planes) +21, Perception +21, Stealth +16, Survival +21
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: dreamwalker
 :::

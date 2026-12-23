@@ -91,7 +91,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +24
 Combat maneuver defense: 43
 Feats: Cleave, Combat Expertise, Combat Reflexes, Critical Focus, Improved Bull Rush, Iron Will, Lunge, Power Attack, Staggering Critical, Toughness
-Skills: Craft (any one) +24, Sense Motive +26
+Skills: Craft (any one) +24, Escape Artist +27, Fly +9, Heal +26, Knowledge (nature) +24, Knowledge (planes) +24, Perception +26, Perform (oratory) +25, Sense Motive +26
 Languages: Celestial, Draconic, Ignan, Infernal, Terran; _truespeech_
 Special qualities: heat stone, obsidian blade
 :::

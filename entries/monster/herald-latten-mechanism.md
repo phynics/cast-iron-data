@@ -91,7 +91,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28
 Combat maneuver defense: 42 (50 vs. trip)
 Feats: Cleave, Combat Expertise, Combat Reflexes, Great Fortitude, Gunsmithing, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Stand Still, Toughness, Weapon Focus (bite)
-Skills: Climb +18, Craft (any one) +23, Disable Device +22, Knowledge (engineering) +23, Perception +22, Sense Motive +13, Spellcraft +22, Use Magic Device +12
+Skills: Climb +18, Craft (any one) +23, Disable Device +22, Knowledge (engineering) +23, Knowledge (religion) +23, Perception +22, Sense Motive +13, Spellcraft +22, Use Magic Device +12
 Languages: Abyssal, Celestial, Common, Draconic, Infernal
 Special qualities: always armed, change size, create soldiers, double damage against objects, emissary, integrated masterwork tools, master of crafting
 :::

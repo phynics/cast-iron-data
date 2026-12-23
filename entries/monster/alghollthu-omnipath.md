@@ -104,7 +104,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +33
 Combat maneuver defense: 52
 Feats: Combat Casting, Combat Reflexes, Great Fortitude, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Multiattack, Power Attack, Weapon Focus (bite), Hidden Presence, Intrusive Presence, Manipulative Presence
-Skills: Bluff +25, Diplomacy +23, Disguise +25, Sense Motive +24, Spellcraft +35, Stealth +24, Swim +28, Use Magic Device +30
+Skills: Bluff +25, Diplomacy +23, Disguise +25, Intimidate +25, Knowledge (arcana, dungeoneering, engineering, geography, history, local, nature, nobility, planes, religion) +25, Perception +30, Sense Motive +24, Spellcraft +35, Stealth +24, Swim +28, Use Magic Device +30
 Languages: Aboleth, Aklo, Aquan, Azlanti, Common, Undercommon; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: servant of the mesh, telepathic mesh, vast knowledge
 :::

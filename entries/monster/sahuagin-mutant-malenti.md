@@ -80,7 +80,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Deceitful, Great Fortitude, Skill Focus (Bluff)
-Skills: Bluff +6, Disguise +3, Handle Animal +3, Ride +8
+Skills: Bluff +6, Disguise +3, Handle Animal +3, Perception +6, Ride +8, Stealth +8, Survival +6, Swim +15
 Languages: Aquan, Common; speak with sharks
 :::
 

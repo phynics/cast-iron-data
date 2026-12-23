@@ -76,7 +76,7 @@ Base attack bonus: +2
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Improved Initiative, Lightning Reflexes
-Skills: Climb +14
+Skills: Climb +14, Perception +9, Stealth +18, Swim +10
 Racial Modifiers: +4 Perception, +4 Stealth, uses Dex to modify Climb and Swim
 :::
 

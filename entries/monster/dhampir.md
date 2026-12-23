@@ -79,7 +79,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 15
 Feats: Toughness, Weapon Finesse
-Skills: Bluff +5, Intimidate +7, Perception +1
+Skills: Bluff +5, Intimidate +7, Perception +1, Ride +5, Survival +3
 Racial Modifiers: +2 Bluff, +2 Perception
 Languages: Common
 :::

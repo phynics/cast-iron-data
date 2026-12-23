@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Combat Expertise, Rapid Reload (heavy crossbow)
-Skills: Acrobatics +10, Climb +11, Disable Device +12, Escape Artist +10, Knowledge (geography) +7, Perception +8, Ride +7
+Skills: Acrobatics +10, Climb +11, Disable Device +12, Escape Artist +10, Knowledge (geography) +7, Perception +8, Ride +7, Sense Motive +8, Stealth +10, Survival +7, Swim +12
 Languages: Aquan, Common, Elven; speak with sharks
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +1), [trapfinding](ref/ability/trapfinding) +1
 Combat gear: +1 elf-bane bolts (3), +1 human-bane bolts (3), +1 merfolk-bane bolts (3), potion of cure moderate wounds

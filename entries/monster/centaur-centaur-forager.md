@@ -78,7 +78,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 25 (29 vs. trip)
 Feats: Cleave, Endurance, Lunge, Power Attack, Quick Draw, Rapid Shot
-Skills: Diplomacy +4, Heal +8, Intimidate +4, Knowledge (geography) +6, Perception +13
+Skills: Diplomacy +4, Heal +8, Intimidate +4, Knowledge (geography) +6, Knowledge (nature) +6, Perception +13, Stealth +9, Survival +13
 Languages: Common, Elven, Sylvan
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), track +1, [undersized weapons](ref/umr/undersized-weapons), [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: 2 potion of cure moderate wounds, smokestick

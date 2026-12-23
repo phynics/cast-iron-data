@@ -87,7 +87,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +26
 Combat maneuver defense: 40
 Feats: Alertness, Cleave, Combat Reflexes, Great Fortitude, Improved Initiative, Lightning Reflexes, Power Attack
-Skills: Intimidate +22, Knowledge (arcana, history, planes, religion) +20, Linguistics +10, Perception +28, Sense Motive +28, Spellcraft +10
+Skills: Intimidate +22, Knowledge (arcana, history, planes, religion) +20, Knowledge (geography) +17, Linguistics +10, Perception +28, Sense Motive +28, Spellcraft +10
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Dwarven, Elven, Gm, Infernal; [telepathy](ref/umr/telepathy) 100 ft., _truespeech_
 Special qualities: change size, [no breath](ref/umr/no-breath)
 :::

@@ -91,7 +91,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Agile Maneuvers, Combat Casting
-Skills: Acrobatics +8, Fly +9, Handle Animal +9, Stealth +16
+Skills: Acrobatics +8, Fly +9, Handle Animal +9, Knowledge (local) +7, Knowledge (religion) +7, Perception +8, Stealth +16
 Languages: Celestial, Common, Dwarven, Elven, Halfling
 Special qualities: staggering drunk
 :::

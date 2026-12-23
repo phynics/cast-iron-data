@@ -87,7 +87,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18 (+20 grapple)
 Combat maneuver defense: 39 (41 vs. grapple)
 Feats: Cleave, Combat Reflexes^B^, Deflect Arrows^B^, Dodge, Great Cleave, Improved Grapple^B^, Mobility, Power Attack, Spring Attack
-Skills: Acrobatics +19 (+27 when jumping), Bluff +16, Diplomacy +13, Perform (dance) +16, Sense Motive +19, Stealth +19
+Skills: Acrobatics +19 (+27 when jumping), Bluff +16, Diplomacy +13, Escape Artist +25, Intimidate +16, Knowledge (arcana) +8, Knowledge (planes) +14, Perception +23, Perform (dance) +16, Sense Motive +19, Stealth +19
 Racial Modifiers: +8 Acrobatics when jumping, +6 Escape Artist, +4 Perception
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

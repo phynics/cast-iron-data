@@ -90,7 +90,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16 (+23 tresses, +27 grapple with tresses)
 Combat maneuver defense: 32
 Feats: Agile Maneuvers, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm monster), Skill Focus (Perception), Skill Focus (Stealth), Weapon Finesse
-Skills: Acrobatics +14, Bluff +24, Diplomacy +15, Perform (dance) +14, Sense Motive +15, Spellcraft +18, Stealth +27, Swim +31
+Skills: Acrobatics +14, Bluff +24, Diplomacy +15, Escape Artist +18, Knowledge (arcana) +6, Knowledge (nature) +18, Perception +22, Perform (dance) +14, Perform (sing) +27, Sense Motive +15, Spellcraft +18, Stealth +27, Swim +31
 Languages: Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

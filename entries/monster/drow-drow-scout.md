@@ -86,7 +86,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 15
 Feats: Weapon Focus (shortbow)
-Skills: Acrobatics +8, Climb +6
+Skills: Acrobatics +8, Climb +6, Disable Device +7, Knowledge (dungeoneering) +5, Knowledge (local) +4, Perception +8, Sense Motive +5, Stealth +8, Survival +3, Swim +5
 Languages: Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), [trapfinding](ref/ability/trapfinding) +1
 Combat gear: potion of cure light wounds, drow poison (2), tanglefoot bag

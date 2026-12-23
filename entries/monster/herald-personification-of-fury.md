@@ -92,7 +92,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +28 (+30 bull rush)
 Combat maneuver defense: 51 (53 vs. bull rush)
 Feats: Blind-Fight, Combat Reflexes, Dodge, Flyby Attack, Improved Bull Rush, Improved Critical (slam), Improved Initiative^B^, Iron Will, Mobility, Power Attack, Weapon Finesse^B^
-Skills: Acrobatics +29, Escape Artist +32, Fly +27
+Skills: Acrobatics +29, Escape Artist +32, Fly +27, Knowledge (nature, religion) +22, Knowledge (planes) +13, Perception +22, Sense Motive +14, Stealth +24, Survival +11, Swim +17
 Languages: Aquan, Auran, Common, Druidic, Ignan, Sylvan, Terran
 Special qualities: [change shape](ref/umr/change-shape) (air or water elemental; [elemental body IV](ref/spell/elemental-body-4))
 :::

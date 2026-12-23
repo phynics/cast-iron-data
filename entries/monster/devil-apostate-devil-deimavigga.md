@@ -92,7 +92,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28
 Combat maneuver defense: 47
 Feats: Agile Maneuvers, Combat Expertise, Combat Reflexes, Improved Critical (claw), Improved Disarm, Improved Initiative, Iron Will, Persuasive, Weapon Focus (claw)
-Skills: Acrobatics +28, Bluff +30, Diplomacy +34, Disguise +27, Sense Motive +28, Stealth +36
+Skills: Acrobatics +28, Bluff +30, Diplomacy +34, Disguise +27, Fly +18, Intimidate +34, Knowledge (history, planes, religion) +26, Perception +28, Sense Motive +28, Stealth +36
 Languages: Abyssal, Celestial, Common, Draconic, Infernal; _indomitable oration,_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: armor bond, evangelization, indomitable oration, malleable form
 :::

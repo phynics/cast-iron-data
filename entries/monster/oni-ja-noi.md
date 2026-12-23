@@ -81,7 +81,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Cleave, Outflank, Power Attack
-Skills: Bluff +11, Disguise +11, Sense Motive +10, Stealth +11
+Skills: Bluff +11, Disguise +11, Fly +11, Intimidate +11, Perception +10, Sense Motive +10, Stealth +11
 Languages: Common, Goblin
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), serene fighter
 :::

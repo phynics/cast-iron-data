@@ -90,7 +90,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +21
 Combat maneuver defense: 39 (can't be tripped)
 Feats: Combat Reflexes, Dodge, Improved Initiative, Lightning Reflexes, Mobility, Spring Attack, Vital Strike
-Skills: Acrobatics +23 (+27 jump), Climb +32
+Skills: Acrobatics +23 (+27 jump), Climb +32, Escape Artist +23, Knowledge (dungeoneering) +18, Knowledge (planes) +18, Perception +28, Sense Motive +20, Stealth +23 (+33 when submerged), Swim +32
 Racial Modifiers: +16 Escape Artist, +8 Perception, +10 Stealth when submerged
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: amorphous, [amphibious](ref/umr/amphibious), [compression](ref/umr/compression)

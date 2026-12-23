@@ -80,7 +80,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 23 (27 vs. trip)
 Feats: Alertness, Improved Initiative, Run
-Skills: Fly +13, Intimidate +10, Knowledge (planes) +10, Perception +12
+Skills: Fly +13, Intimidate +10, Knowledge (planes) +10, Perception +12, Sense Motive +12, Stealth +7, Survival +10
 Languages: Abyssal, Infernal
 :::
 

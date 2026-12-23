@@ -91,7 +91,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +21
 Combat maneuver defense: 39
 Feats: Dodge, Flyby Attack, Hover, Improved Critical (tendrils), Improved Initiative, Iron Will, Weapon Focus (tendrils)
-Skills: Fly +20, Intimidate +20, Knowledge (planes) +10, Perception +18
+Skills: Fly +20, Intimidate +20, Knowledge (planes) +10, Perception +18, Sense Motive +10, Stealth +19, Survival +9
 Languages: Aklo; [telepathy](ref/umr/telepathy) 20 ft.
 Special qualities: [no breath](ref/umr/no-breath)
 :::

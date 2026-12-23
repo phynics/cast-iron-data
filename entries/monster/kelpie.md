@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5 (+9 grapple)
 Combat maneuver defense: 18
 Feats: Alertness, Deceitful, Improved Initiative, Weapon Finesse
-Skills: Bluff +15, Disguise +15, Sense Motive +13, Stealth +13, Swim +10
+Skills: Bluff +15, Disguise +15, Perception +13, Sense Motive +13, Stealth +13, Swim +10
 Languages: Aquan, Common, Sylvan; [telepathy](ref/umr/telepathy) (1 mile, previously touched creatures only)
 Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (hippocampus or horse, [beast shape IV](ref/spell/beast-shape-4); Small or Medium humanoid, [alter self](ref/spell/alter-self))
 :::

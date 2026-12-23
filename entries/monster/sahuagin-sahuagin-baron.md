@@ -88,7 +88,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 32
 Feats: Blood Tide, Combat Expertise, Greater Blood Frenzy, Improved Critical (claw), Lunge, Multiattack, Power Attack, Weapon Focus (claw), Weapon Specialization (claw)
-Skills: Climb +12, Intimidate +10, Knowledge (nobility) +12, Perception +13, Ride +14
+Skills: Climb +12, Intimidate +10, Knowledge (nobility) +12, Perception +13, Ride +14, Sense Motive +10, Swim +18
 Languages: Aquan, Common, Infernal; speak with sharks
 Special qualities: armor training 2
 Combat gear: potion of bear's endurance, potion of bull's strength, potion of cure moderate wounds

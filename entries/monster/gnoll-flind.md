@@ -72,7 +72,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Improved Initiative, Power Attack
-Skills: Handle Animal +8
+Skills: Handle Animal +8, Intimidate +5, Perception +6
 Languages: Common, Gnoll
 Special qualities: weapon familiarity
 :::

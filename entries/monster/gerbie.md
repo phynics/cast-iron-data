@@ -82,7 +82,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 14
 Feats: Dodge, Toughness, Weapon Finesse, Weapon Focus (touch)
-Skills: Acrobatics +12, Diplomacy +19, Heal +10
+Skills: Acrobatics +12, Diplomacy +19, Handle Animal +12, Heal +10, Perception +13, Perform (comedy) +9, Ride +10
 Racial Modifiers: +4 Diplomacy
 Languages: First Speech; _truespeech_
 Special qualities: charmer

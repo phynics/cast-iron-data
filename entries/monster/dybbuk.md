@@ -85,7 +85,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +24
 Combat maneuver defense: 41
 Feats: Alertness, Blind-Fight, Combat Reflexes, Flyby Attack, Improved Initiative, Iron Will, Lunge, Step Up, Weapon Focus (pain touch)
-Skills: Bluff +25, Diplomacy +25, Sense Motive +29, Stealth +32
+Skills: Bluff +25, Diplomacy +25, Fly +19, Intimidate +28, Perception +29, Sense Motive +29, Stealth +32
 Languages: Abyssal, Celestial, Common
 :::
 

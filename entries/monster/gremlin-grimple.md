@@ -86,7 +86,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 5
 Feats: Skill Focus (Stealth), Weapon Finesse^B^
-Skills: Climb +13, Fly +1
+Skills: Climb +13, Fly +1, Perception +4, Sleight of Hand +5, Stealth +16, Swim +5
 Languages: Undercommon
 Special qualities: gremlin lice
 :::

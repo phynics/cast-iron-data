@@ -109,7 +109,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +38
 Combat maneuver defense: 57 (can't be tripped)
 Feats: Alertness, Combat Casting, Dodge, Empower Spell, Greater Spell Penetration, Improved Initiative, Iron Will, Mobility, Power Attack, Quicken Spell, Skill Focus (Perception), Spell Penetration
-Skills: Acrobatics +25, Bluff +29, Diplomacy +26, Sense Motive +34, Spellcraft +27, Stealth +21, Use Magic Device +26
+Skills: Acrobatics +25, Bluff +29, Diplomacy +26, Escape Artist +22, Heal +27, Intimidate +29, Knowledge (arcana) +30, Knowledge (nature) +27, Knowledge (planes) +34, Knowledge (religion) +31, Perception +48, Sense Motive +34, Spellcraft +27, Stealth +21, Use Magic Device +26
 Racial Modifiers: +4 Perception
 Languages: xCe, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: celestial focus, divine insight, [lay on hands](ref/ability/lay-on-hands) (10d6, 16/day, as a 20th-level paladin)

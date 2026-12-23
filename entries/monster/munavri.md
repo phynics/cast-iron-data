@@ -94,7 +94,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 12
 Feats: Intimidating Glance
-Skills: Bluff +7, Diplomacy +7, Sense Motive +6, Spellcraft +5
+Skills: Bluff +7, Diplomacy +7, Knowledge (arcana and dungeoneering) +5, Perception +6, Sense Motive +6, Spellcraft +5
 Languages: Munavri, Undercommon; [telepathy](ref/umr/telepathy) 60 ft. (other munavris only)
 Special qualities: advanced object reading, consummate liar (+1)
 :::

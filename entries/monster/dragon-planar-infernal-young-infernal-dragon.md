@@ -85,7 +85,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22
 Combat maneuver defense: 32 (36 vs. trip)
 Feats: Combat Expertise, Improved Critical (claw), Improved Initiative, Iron Will, Power Attack, Weapon Focus (bite, claw)
-Skills: Appraise +22, Bluff +20, Diplomacy +20, Sense Motive +20, Spellcraft +22
+Skills: Appraise +22, Bluff +20, Diplomacy +20, Fly +11, Knowledge (history, local, planes) +22, Linguistics +22, Perception +20, Sense Motive +20, Spellcraft +22
 Languages: Common, Draconic, Infernal, plus any 14 others
 :::
 

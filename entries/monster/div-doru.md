@@ -88,7 +88,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 13 (can't be tripped)
 Feats: Weapon Finesse, Weapon Focus (bite)
-Skills: Bluff +8, Fly +15, Knowledge (arcana) +6, Perception +7, Spellcraft +6, Stealth +17
+Skills: Bluff +8, Fly +15, Knowledge (arcana) +6, Knowledge (planes) +6, Perception +7, Spellcraft +6, Stealth +17
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

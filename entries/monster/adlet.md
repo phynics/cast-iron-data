@@ -85,7 +85,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +15
 Combat maneuver defense: 35
 Feats: Diehard, Dodge, Endurance, Improved Initiative, Power Attack, Run, Self-Sufficient, Weapon Focus (spear)
-Skills: Acrobatics +13 (+17 when jumping), Climb +12, Handle Animal +9, Heal +5
+Skills: Acrobatics +13 (+17 when jumping), Climb +12, Handle Animal +9, Heal +5, Perception +13, Stealth +13 (+21 in snow), Survival +20, Swim +9
 Racial Modifiers: +8 Stealth in snow
 Languages: Common, Adlet
 Special qualities: arctic stride

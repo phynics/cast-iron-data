@@ -89,7 +89,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +16
 Combat maneuver defense: 38
 Feats: Dodge, Lightning Stance, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility), Spring Attack, Weapon Finesse, Wind Stance
-Skills: Acrobatics +21, Bluff +23, Diplomacy +23, Sense Motive +32, Spellcraft +22, Stealth +28, Use Magic Device +23
+Skills: Acrobatics +21, Bluff +23, Diplomacy +23, Fly +32, Knowledge (arcana, planes) +22, Perception +32, Sense Motive +32, Spellcraft +22, Stealth +28, Use Magic Device +23
 Racial Modifiers: +8 Perception, +4 Stealth
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 300 ft.
 :::

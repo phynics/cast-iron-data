@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +35
 Combat maneuver defense: 50
 Feats: Critical Focus, Double Slice, Great Fortitude, Improved Critical (warhammer), Improved Vital Strike, Power Attack, Skill Focus (Stealth), Staggering Critical, Two-Weapon Defense, Two-Weapon Fighting, Vital Strike
-Skills: Intimidate +25, Knowledge (nature) +25, Perception +29
+Skills: Intimidate +25, Knowledge (nature) +25, Perception +29, Stealth +21 (+29 in mountains or underground), Survival +32
 Racial Modifiers: +8 Stealth in mountains or underground
 Languages: Common, Giant, Terran
 :::

@@ -81,7 +81,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12
 Combat maneuver defense: 25 (can't be tripped)
 Feats: Combat Reflexes, Improved Initiative, Lunge, Skill Focus (Stealth), Weapon Focus (slam)
-Skills: Acrobatics +15, Climb +9
+Skills: Acrobatics +15, Climb +9, Escape Artist +15, Intimidate +10, Knowledge (planes) +6, Perception +13, Stealth +18, Swim +17
 Languages: Terran
 Special qualities: [compression](ref/umr/compression), [freeze](ref/umr/freeze) (mud puddle)
 :::

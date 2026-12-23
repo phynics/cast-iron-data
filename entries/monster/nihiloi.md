@@ -88,7 +88,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 31
 Feats: Agile Maneuvers, Dodge, Improved Initiative, Lightning Reflexes, Mobility
-Skills: Acrobatics +20 (+24 to jump), Bluff +17, Diplomacy +17 (+21 against Plane of Shadow natives), Stealth +20 (+30 in dim light)
+Skills: Acrobatics +20 (+24 to jump), Bluff +17, Diplomacy +17 (+21 against Plane of Shadow natives), Escape Artist +20, Fly +24, Knowledge (planes) +15, Perception +18, Stealth +20 (+30 in dim light)
 Racial Modifiers: +10 Stealth in areas of dim light, +4 Diplomacy when dealing with other Plane of Shadow natives
 Languages: Abyssal, Common, Infernal; _broadcast_
 :::

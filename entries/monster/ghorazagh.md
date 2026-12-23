@@ -77,7 +77,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +18
 Combat maneuver defense: 31
 Feats: Bleeding Critical, Critical Focus, Flyby Attack, Great Fortitude, Improved Bull Rush, Lightning Reflexes, Multiattack, Power Attack
-Skills: Bluff +18, Climb +14, Knowledge (dungeoneering) +17, Perception +21
+Skills: Bluff +18, Climb +14, Fly +27, Knowledge (dungeoneering) +17, Perception +21, Stealth +17, Survival +21
 Languages: Aklo; chemical communication
 :::
 

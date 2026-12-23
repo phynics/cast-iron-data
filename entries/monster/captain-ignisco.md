@@ -96,7 +96,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +6
 Combat maneuver defense: 21
 Feats: Combat Expertise, Dodge, Mobility, Weapon Focus (rapier)
-Skills: Acrobatics +10, Bluff +8, Diplomacy +8, Profession (sailor) +7, Sense Motive +5, Sleight of Hand +8, Spellcraft +7, Swim +7
+Skills: Acrobatics +10, Bluff +8, Diplomacy +8, Perception +7, Profession (sailor) +7, Sense Motive +5, Sleight of Hand +8, Spellcraft +7, Swim +7
 Languages: Munavri, Undercommon; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: advanced object reading, detect thoughts, emotional bond, swashbuckler finesse
 Combat gear: feather token (swan boat), scroll of blur, scroll of gaseous form, wand of chill touch (10 charges), wand of cure light wounds (20 charges)

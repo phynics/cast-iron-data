@@ -85,7 +85,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Dodge, Improved Initiative, Scribe Scroll, Weapon Finesse
-Skills: Acrobatics +10, Climb +9, Diplomacy +9, Sense Motive +11, Spellcraft +12, Stealth +15
+Skills: Acrobatics +10, Climb +9, Diplomacy +9, Intimidate +12, Knowledge (arcana) +9, Knowledge (geography, history, nature, nobility, religion) +6, Knowledge (planes) +12, Perception +11, Sense Motive +11, Spellcraft +12, Stealth +15
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (2d6, 6/day, as a 5th-level paladin), relic collector
 :::

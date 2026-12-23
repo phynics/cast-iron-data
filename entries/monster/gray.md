@@ -86,7 +86,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +1
 Combat maneuver defense: 13
 Feats: Combat Casting, Improved Iron Will, Iron Will
-Skills: Heal +8, Knowledge (any one) +10, Knowledge (arcana) +7, Perception +8, Sense Motive +8, Spellcraft +10
+Skills: Heal +8, Knowledge (any one) +10, Knowledge (arcana) +7, Knowledge (planes) +10, Perception +8, Sense Motive +8, Spellcraft +10
 Languages: Aklo (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

@@ -70,7 +70,7 @@ Ability scores: Str 1, Dex 15, Con 14, Int -, Wis 11, Cha 2
 Base attack bonus: +0
 Combat maneuver bonus: -2
 Combat maneuver defense: 3 (11 vs. trip)
-Skills: Climb +3
+Skills: Climb +3, Fly +4
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::
 

@@ -90,7 +90,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +21 (+25 grapple)
 Combat maneuver defense: 41
 Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Improved Critical (scimitar), Improved Initiative, Multiattack, Power Attack, Weapon Focus (scimitar)
-Skills: Acrobatics +24 (+32 when jumping), Bluff +23, Fly +24, Intimidate +23, Knowledge (planes) +21, Perception +30, Sense Motive +22, Stealth +24
+Skills: Acrobatics +24 (+32 when jumping), Bluff +23, Fly +24, Intimidate +23, Knowledge (planes) +21, Knowledge (religion) +21, Perception +30, Sense Motive +22, Stealth +24
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

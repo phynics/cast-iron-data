@@ -91,7 +91,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 39
 Feats: Improved Critical (bite), Improved Initiative, Power Attack, Run, Weapon Focus (claw), Weapon Focus (bite)
-Skills: Acrobatics +22 (+30 when jumping), Bluff +20, Climb +24, Intimidate +20, Perception +21
+Skills: Acrobatics +22 (+30 when jumping), Bluff +20, Climb +24, Intimidate +20, Perception +21, Stealth +18, Survival +21
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

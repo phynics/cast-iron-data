@@ -72,7 +72,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 21
 Feats: Great Fortitude, Improved Bull Rush, Power Attack
-Skills: Intimidate +5, Perception +10
+Skills: Intimidate +5, Perception +10, Stealth +2, Survival +10
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Giant
 :::

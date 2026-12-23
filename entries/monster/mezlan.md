@@ -82,7 +82,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +22
 Combat maneuver defense: 40
 Feats: Alertness, Dodge, Improved Initiative, Iron Will, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Stealthy
-Skills: Acrobatics +15, Bluff +14, Climb +18
+Skills: Acrobatics +15, Bluff +14, Climb +18, Disguise +25, Escape Artist +9, Linguistics +11, Perception +20, Sense Motive +20, Stealth +25, Swim +18
 Racial Modifiers: +12 Disguise, +4 Linguistics, +4 Stealth
 Languages: Aklo, Common; versatile speech
 Special qualities: morphic body, [no breath](ref/umr/no-breath), skill pool

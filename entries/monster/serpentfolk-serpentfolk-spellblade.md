@@ -102,7 +102,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +14
 Combat maneuver defense: 32
 Feats: Combat Expertise, Craft Magic Arms and Armor, Dodge, Great Fortitude, Improved Critical (scimitar), Improved Initiative, Toughness, Weapon Focus (scimitar)
-Skills: Acrobatics +10 (+6 when jumping), Climb +10, Use Magic Device +15
+Skills: Acrobatics +10 (+6 when jumping), Climb +10, Craft (alchemy) +13, Disguise +9, Escape Artist +19, Intimidate +15, Knowledge (arcana) +18, Knowledge (dungeoneering) +12, Knowledge (history) +8, Knowledge (nobility) +6, Perception +18, Sense Motive +8, Spellcraft +16, Stealth +15, Survival +8, Swim +4, Use Magic Device +15
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane pool (9 points, +3), knowledge pool, magus arcana (hasted assault, pool strike +4d6, spell shield), medium armor proficiency, spell recall

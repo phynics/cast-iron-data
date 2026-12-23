@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +6
 Combat maneuver defense: 20
 Feats: Dodge, Mobility, Weapon Finesse
-Skills: Acrobatics +1, Fly +7, Intimidate +9, Knowledge (geography, planes) +8, Perception +12
+Skills: Acrobatics +1, Fly +7, Intimidate +9, Knowledge (geography) +8, Knowledge (planes) +8, Knowledge (religion) +5, Perception +12
 Racial Modifiers: +4 Perception
 Languages: Celestial, Infernal; _truespeech_
 Special qualities: shield form

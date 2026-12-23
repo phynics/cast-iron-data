@@ -72,7 +72,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Improved Initiative, Point-Blank Shot, Precise Shot, Weapon Finesse
-Skills: Bluff +10, Disguise +10, Stealth +13
+Skills: Bluff +10, Disguise +10, Intimidate +13, Perception +16, Stealth +13
 Racial Modifiers: +4 Perception
 Languages: Common
 :::

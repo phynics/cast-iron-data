@@ -89,7 +89,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +29
 Combat maneuver defense: 47
 Feats: Blind-Fight, Cleave, Combat Reflexes, Flyby Attack, Improved Critical (bite), Improved Critical (claw), Improved Vital Strike, Intimidating Prowess, Power Attack, Vital Strike
-Skills: Acrobatics +26, Bluff +27, Climb +22, Intimidate +36, Knowledge (planes) +14, Perception +24
+Skills: Acrobatics +26, Bluff +27, Climb +22, Fly +21, Intimidate +36, Knowledge (planes) +14, Perception +24, Sense Motive +14, Stealth +26, Survival +14
 Languages: Abyssal, Celestial, Common
 Special qualities: heretical soul
 :::

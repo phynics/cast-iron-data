@@ -73,7 +73,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +17
 Combat maneuver defense: 29
 Feats: Improved Critical (bite), Improved Initiative, Lightning Reflexes, Snatch, Weapon Focus (bite)
-Skills: Climb +17
+Skills: Climb +17, Perception +12, Stealth +7, Swim +17
 Racial Modifiers: +4 Perception, +4 Stealth
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::

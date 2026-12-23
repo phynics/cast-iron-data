@@ -87,7 +87,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +31 (+33 bull rush)
 Combat maneuver defense: 41 (43 vs. bull rush)
 Feats: Augment Summoning^B^ (with conch), Combat Reflexes, Critical Focus, Improved Bull Rush, Improved Initiative, Iron Will, Lightning Reflexes, Martial Weapon Proficiency (trident), Power Attack, Vital Strike, Weapon Focus (trident)
-Skills: Intimidate +17, Knowledge (nature) +11, Perception +24, Swim +24
+Skills: Intimidate +17, Knowledge (nature) +11, Perception +24, Perform (wind) +13, Survival +14, Swim +24
 Languages: Aquan, Common, Giant
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

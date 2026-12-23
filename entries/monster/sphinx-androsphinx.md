@@ -82,7 +82,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22
 Combat maneuver defense: 32 (36 vs. trip)
 Feats: Alertness, Cleave, Flyby Attack, Great Cleave, Hover, Improved Critical (claw), Power Attack
-Skills: Fly +5, Intimidate +13, Knowledge (any one) +16, Perception +23
+Skills: Fly +5, Intimidate +13, Knowledge (any one) +16, Perception +23, Sense Motive +13, Survival +16
 Languages: Common, Draconic, Sphinx
 :::
 

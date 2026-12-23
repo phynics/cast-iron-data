@@ -88,7 +88,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Improved Initiative, Mounted Combat, Ride-By Attack, Skill Focus (Ride), Spirited Charge, Trample, Weapon Focus (glaive)
-Skills: Acrobatics +19, Handle Animal +16, Ride +22, Sense Motive +18, Stealth +19
+Skills: Acrobatics +19, Handle Animal +16, Intimidate +16, Knowledge (nature) +18, Perception +18, Ride +22, Sense Motive +18, Stealth +19
 Languages: Common, Elven, Sylvan
 :::
 

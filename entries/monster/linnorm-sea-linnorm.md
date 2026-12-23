@@ -83,7 +83,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +51
 Combat maneuver defense: 70 (can't be tripped)
 Feats: Cleave, Combat Reflexes, Following Step, Great Cleave, Greater Vital Strike, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Power Attack, Snatch, Step Up, Step Up and Strike, Vital Strike
-Skills: Acrobatics +9 (+13 when jumping), Fly +30
+Skills: Acrobatics +9 (+13 when jumping), Fly +30, Perception +37, Stealth +22, Swim +54
 Languages: Aklo, Draconic, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

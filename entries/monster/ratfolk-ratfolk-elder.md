@@ -116,7 +116,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +5
 Combat maneuver defense: 15
 Feats: Extra Channel, Great Fortitude, Improved Initiative, Selective Channeling, Toughness
-Skills: Appraise +5, Craft (alchemy) +3, Diplomacy +14, Sense Motive +14, Use Magic Device +4
+Skills: Appraise +5, Craft (alchemy) +3, Diplomacy +14, Heal +12, Knowledge (religion) +9, Perception +6, Sense Motive +14, Use Magic Device +4
 Racial Modifiers: +2 Craft (alchemy), +2 Perception, +2 Use Magic Device
 Languages: Celestial, Common
 Special qualities: agile feet (7/day), aura of protection (+1 deflection, energy resistance 5, 9 rounds/day), +10 base speed from Travel domain

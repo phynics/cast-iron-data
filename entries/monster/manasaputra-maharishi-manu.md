@@ -89,7 +89,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +21
 Combat maneuver defense: 52
 Feats: Blind-Fight, Combat Reflexes, Dodge, Improved Initiative, Improved Unarmed Strike, Lightning Stance, Mobility, Skill Focus (Knowledge \[history\]), Vital Strike, Wind Stance
-Skills: Acrobatics +25, Diplomacy +26, Sense Motive +28
+Skills: Acrobatics +25, Diplomacy +26, Fly +14, Intimidate +23, Knowledge (any one) +25, Knowledge (history) +31, Knowledge (local, planes) +25, Perception +28, Sense Motive +28
 Languages: Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: evolutionary sentinel, formless, [no breath](ref/umr/no-breath), positive energy affinity, subjective appearance, timeless
 :::

@@ -91,7 +91,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +26 (+28 disarm)
 Combat maneuver defense: 49 (51 vs. disarm)
 Feats: Combat Casting, Combat Expertise, Dodge, Improved Disarm, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Mobility, Spell Penetration
-Skills: Bluff +19, Diplomacy +16, Sense Motive +27, Stealth +15
+Skills: Bluff +19, Diplomacy +16, Fly +15, Handle Animal +16, Heal +27, Intimidate +28, Knowledge (history, planes, religion) +26, Knowledge (nature) +13, Perception +27, Sense Motive +27, Stealth +15
 Languages: Abyssal, Celestial, Common, Draconic, Infernal
 Special qualities: change shape (incorporeal form), spirit touch
 :::

@@ -72,7 +72,7 @@ Ability scores: Str 13, Dex 13, Con 14, Int -, Wis 10, Cha 2
 Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 16 (24 vs. trip)
-Skills: Fly -5
+Skills: Fly -5, Perception +4, Swim +5
 Racial Modifiers: +4 Perception, +4 Swim
 Special qualities: water skating
 :::

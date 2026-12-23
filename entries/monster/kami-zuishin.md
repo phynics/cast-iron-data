@@ -88,7 +88,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +17
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Improved Initiative, Improved Precise Shot, Iron Will, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow)
-Skills: Fly +10, Intimidate +18, Knowledge (nature) +16, Perception +20, Sense Motive +20, Stealth +18
+Skills: Fly +10, Heal +20, Intimidate +18, Knowledge (nature) +16, Perception +20, Sense Motive +20, Stealth +18
 Languages: Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, ward (gate, doorway, or shrine)
 :::

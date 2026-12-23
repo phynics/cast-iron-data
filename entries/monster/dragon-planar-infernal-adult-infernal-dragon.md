@@ -91,7 +91,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +32
 Combat maneuver defense: 41 (45 vs. trip)
 Feats: Bleeding Critical, Combat Expertise, Critical Focus, Improved Critical (bite, claw), Improved Initiative, Iron Will, Power Attack, Weapon Focus (bite, claw)
-Skills: Appraise +30, Bluff +28, Diplomacy +28, Sense Motive +28, Spellcraft +30
+Skills: Appraise +30, Bluff +28, Diplomacy +28, Fly +14, Intimidate +28, Knowledge (history, local, nobility, planes) +30, Linguistics +30, Perception +28, Sense Motive +28, Spellcraft +30
 Languages: Common, Draconic, Infernal, plus any 20 others
 Special qualities: planar infusion (180 ft.)
 :::

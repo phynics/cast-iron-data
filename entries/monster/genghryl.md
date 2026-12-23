@@ -79,7 +79,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 34 (can't be tripped)
 Feats: Combat Reflexes, Improved Initiative, Iron Will, Multiattack, Power Attack, Skill Focus (Disguise, Perception), Weapon Focus (tentacle)
-Skills: Disguise +9 (+17 as burrowing animals), Stealth +5 (+10 underground)
+Skills: Disguise +9 (+17 as burrowing animals), Perception +16, Stealth +5 (+10 underground)
 Racial Modifiers: +8 Disguise as burrowing animals, +5 Stealth underground
 Languages: Terran (can't speak)
 Special qualities: [compression](ref/umr/compression), lure tentacles

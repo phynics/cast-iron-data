@@ -82,7 +82,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Alertness, Dodge, Improved Initiative, Weapon Finesse, Weapon Focus (slam)
-Skills: Bluff +17, Diplomacy +9, Perform (sing) +10, Sense Motive +16, Sleight of Hand +10, Stealth +15, Swim +18
+Skills: Bluff +17, Diplomacy +9, Knowledge (geography) +6, Knowledge (nature) +10, Perception +16, Perform (sing) +10, Perform (string) +21, Sense Motive +16, Sleight of Hand +10, Stealth +15, Swim +18
 Racial Modifiers: +4 Perform (string), +4 Swim
 Languages: Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), transparency, treasure form

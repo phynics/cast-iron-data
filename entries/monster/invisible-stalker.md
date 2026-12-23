@@ -73,7 +73,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 25
 Feats: Combat Reflexes, Improved Initiative, Lightning Reflexes, Weapon Focus (slam)
-Skills: Acrobatics +14, Bluff +10, Fly +22, Knowledge (planes) +12, Perception +12
+Skills: Acrobatics +14, Bluff +10, Fly +22, Knowledge (planes) +12, Perception +12, Sense Motive +12, Stealth +14, Survival +12
 Languages: Auran, Common
 Special qualities: improved tracking
 :::

@@ -81,7 +81,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27
 Combat maneuver defense: 40 (44 vs. trip)
 Feats: Blind-Fight, Combat Casting, Dodge, Endurance, Improved Initiative, Iron Will, Mobility, Multiattack, Toughness, Wind Stance
-Skills: Climb +19
+Skills: Climb +19, Intimidate +10, Knowledge (any one) +10, Perception +23, Swim +19
 Languages: Aklo; [telepathy](ref/umr/telepathy) 5 ft.
 Special qualities: exploit stellar conjunction, [hold breath](ref/umr/hold-breath)
 :::

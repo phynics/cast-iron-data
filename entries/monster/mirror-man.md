@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 26
 Feats: Alertness, Dodge, Quick Draw
-Skills: Knowledge (local) +8, Linguistics +7, Perception +12
+Skills: Knowledge (local) +8, Knowledge (nobility) +8, Linguistics +7, Perception +12, Sense Motive +12, Stealth +10, Survival +5
 Racial Modifiers: +4 Linguistics, +4 Perception, +4 Sense Motive, +4 Stealth
 Languages: Common (can't speak), Giant (can't speak), Hallit (can't speak), Skald (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: alert master, mirror sight, scrying focus, soul mirror

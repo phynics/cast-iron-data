@@ -93,7 +93,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +35 (+37 bull rush)
 Combat maneuver defense: 51 (53 vs. bull rush, 55 vs. trip)
 Feats: Blind-Fight, Critical Focus, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Lunge, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities)^B^ (ear-piercing scream), Staggering Critical
-Skills: Climb +24, Intimidate +30, Knowledge (planes) +20, Perception +30, Sense Motive +30, Stealth +21
+Skills: Climb +24, Intimidate +30, Knowledge (planes) +20, Knowledge (religion) +20, Perception +30, Sense Motive +30, Stealth +21
 Languages: Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

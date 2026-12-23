@@ -88,7 +88,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +46
 Combat maneuver defense: 57 (can't be tripped)
 Feats: Mythic Cleave, Combat Reflexes, Critical Focus, Great Cleave, Mythic Improved Critical (slam), Improved Vital Strike, Mythic Power Attack, Stand Still, Toughness, Vital Strike
-Skills: Climb +27
+Skills: Climb +27, Intimidate +9, Perception +11, Swim +27
 Languages: Vudrani
 Special qualities: alternate form, blessing of the Gilded Host, mythic creation, mythic resilience
 :::

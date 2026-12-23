@@ -78,7 +78,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +21
 Combat maneuver defense: 35
 Feats: Endurance, Great Fortitude, Improved Initiative, Iron Will, Lunge, Multiattack, Run
-Skills: Climb +10, Perception +7
+Skills: Climb +10, Perception +7, Survival +14
 Special qualities: [amphibious](ref/umr/amphibious), shoreline mastery
 :::
 

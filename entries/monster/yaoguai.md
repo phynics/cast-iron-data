@@ -78,7 +78,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +16
 Combat maneuver defense: 26
 Feats: Blind-Fight, Cleave, Iron Will, Power Attack
-Skills: Climb +11
+Skills: Climb +11, Perception +7, Swim +11
 Special qualities: maker's gift (grab and constrict)
 :::
 

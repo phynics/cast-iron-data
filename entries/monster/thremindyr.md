@@ -78,7 +78,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +18
 Combat maneuver defense: 30
 Feats: Agile Maneuvers, Flyby Attack, Great Fortitude, Lightning Reflexes, Toughness, Weapon Finesse
-Skills: Acrobatics +15, Bluff +11, Escape Artist +20, Fly +25, Intimidate +16, Knowledge (planes) +10, Perception +15, Stealth +15
+Skills: Acrobatics +15, Bluff +11, Escape Artist +20, Fly +25, Intimidate +16, Knowledge (planes) +10, Knowledge (religion) +10, Perception +15, Stealth +15
 Languages: Auran, Giant
 Special qualities: indistinct
 :::

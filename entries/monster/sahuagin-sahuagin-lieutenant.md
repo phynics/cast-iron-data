@@ -80,7 +80,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Greater Blood Frenzy, Intimidating Prowess, Power Attack, Toughness, Weapon Focus (trident)
-Skills: Climb +10, Handle Animal +4, Ride +7
+Skills: Climb +10, Handle Animal +4, Intimidate +11, Perception +10, Ride +7, Stealth +7, Survival +6, Swim +16
 Languages: Aquan, Common; speak with sharks
 Special qualities: armor training 1
 Combat gear: potion of cure moderate wounds

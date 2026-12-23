@@ -92,7 +92,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +17
 Combat maneuver defense: 28
 Feats: Alertness, Combat Casting, Extend Spell, Improved Initiative, Improved Natural Armor, Iron Will, Magical Aptitude, Scribe Scroll, Skill Focus (Knowledge \[arcana\]), Skill Focus (Knowledge \[history\]), Spell Penetration, Toughness
-Skills: Appraise +17, Knowledge (arcana) +29, Knowledge (geography) +17, Knowledge (local) +15, Knowledge (planes) +16, Linguistics +19, Perception +29, Use Magic Device +29
+Skills: Appraise +17, Knowledge (arcana) +29, Knowledge (geography) +17, Knowledge (history) +29, Knowledge (local) +15, Knowledge (nature) +15, Knowledge (planes) +16, Knowledge (religion) +17, Linguistics +19, Perception +29, Sense Motive +27, Spellcraft +25, Survival +6, Use Magic Device +29
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Cyclops, Draconic, Dwarven, Elven, Giant, Gnoll, Goblin, Halfling, Ignan, Infernal, Orc, Sylvan, Terran
 Special qualities: flash of insight

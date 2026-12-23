@@ -82,7 +82,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Multiattack, Weapon Focus (horn)
-Skills: Acrobatics +8, Perception +10
+Skills: Acrobatics +8, Perception +10, Stealth +8, Survival +7 (+10 in forests)
 Racial Modifiers: +3 Survival in forests, +4 Stealth
 Languages: Common, Sylvan
 Special qualities: magical strike, [wild empathy](ref/ability/wild-empathy) +17

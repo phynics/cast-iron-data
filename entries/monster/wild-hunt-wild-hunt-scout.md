@@ -89,7 +89,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +17
 Combat maneuver defense: 42
 Feats: Combat Expertise, Combat Reflexes, Dodge, Great Fortitude, Greater Feint, Improved Critical (scimitar), Improved Feint, Improved Initiative, Mobility, Skill Focus (Bluff), Spring Attack, Weapon Focus (scimitar)
-Skills: Acrobatics +36, Bluff +38, Intimidate +29, Knowledge (nature) +30, Perception +34
+Skills: Acrobatics +36, Bluff +38, Intimidate +29, Knowledge (nature) +30, Perception +34, Ride +33, Sense Motive +34, Stealth +36, Survival +31
 Languages: Aklo, Common, Sylvan; _speak with animals, speak with plants_
 Special qualities: planar acclimation, wild hunt link
 :::

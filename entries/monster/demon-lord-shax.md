@@ -92,7 +92,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +43 (+47 disarm)
 Combat maneuver defense: 81
 Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Craft Magic Arms and Armor, Critical Focus, Double Slice, Greater Disarm, Greater Two-Weapon Fighting, Improved Critical (dagger), Improved Disarm, Improved Initiative, Improved Two-Weapon Fighting, Improvised Weapon Mastery, Quick Draw, Throw Anything, Two-Weapon Fighting, Two-Weapon Rend
-Skills: Acrobatics +50, Bluff +46, Craft (alchemy) +46, Disable Device +50, Fly +47, Intimidate +46, Knowledge (arcana) +43, Knowledge (planes) +46, Perception +54, Sense Motive +46, Sleight of Hand +47, Spellcraft +43, Stealth +50, Use Magic Device +46
+Skills: Acrobatics +50, Bluff +46, Craft (alchemy) +46, Disable Device +50, Fly +47, Heal +43, Intimidate +46, Knowledge (arcana) +43, Knowledge (engineering) +21, Knowledge (planes) +46, Knowledge (religion) +43, Perception +54, Sense Motive +46, Sleight of Hand +47, Spellcraft +43, Stealth +50, Use Magic Device +46
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: master of lies

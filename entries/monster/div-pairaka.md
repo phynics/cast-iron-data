@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Deceitful, Flyby Attack, Hover, Improved Initiative, Weapon Finesse
-Skills: Bluff +20, Diplomacy +18, Disguise +18, Sense Motive +13, Stealth +17
+Skills: Bluff +20, Diplomacy +18, Disguise +18, Fly +16, Intimidate +16, Knowledge (local) +13, Knowledge (planes) +13, Perception +16, Sense Motive +13, Stealth +17
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any Small or Medium animal or humanoid; [polymorph](ref/spell/polymorph))
 :::

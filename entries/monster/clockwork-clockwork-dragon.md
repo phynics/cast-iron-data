@@ -85,7 +85,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +39
 Combat maneuver defense: 55 (59 vs. trip)
 Feats: Improved Initiative^B^, Lightning Reflexes^B^
-Skills: Fly +8
+Skills: Fly +8, Perception +8, Swim +20
 Racial Modifiers: +8 Fly, +8 Perception
 Special qualities: difficult to create, efficient winding, swift reactions
 :::

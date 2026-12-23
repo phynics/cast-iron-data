@@ -90,7 +90,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +39
 Combat maneuver defense: 53
 Feats: Awesome Blow, Blinding Critical, Critical Focus, Improved Bull Rush, Improved Critical (longsword), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Quick Draw, Staggering Critical, Stunning Critical, Vital Strike, Weapon Focus (longsword), Weapon Specialization (longsword)
-Skills: Acrobatics +22, Craft (weapons) +31, Intimidate +35, Knowledge (history) +31, Perception +32
+Skills: Acrobatics +22, Craft (weapons) +31, Intimidate +35, Knowledge (history) +31, Knowledge (nobility) +31, Perception +32
 Languages: Common, Giant, Tien
 Special qualities: armor training 1
 :::

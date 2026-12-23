@@ -93,7 +93,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28 (+32 grapple)
 Combat maneuver defense: 47
 Feats: Ability Focus (howl), Critical Focus, Flyby Attack, Improved Critical (bite, claws), Improved Initiative, Lightning Reflexes, Persuasive, Tiring Critical
-Skills: Acrobatics +30, Bluff +28, Diplomacy +9, Fly +36, Intimidate +32, Knowledge (arcana, geography, nature, religion) +26, Perception +26
+Skills: Acrobatics +30, Bluff +28, Diplomacy +9, Fly +36, Intimidate +32, Knowledge (arcana, geography, nature, religion) +26, Knowledge (planes) +29, Perception +26, Sense Motive +26, Spellcraft +29, Stealth +26, Survival +26
 Languages: Aklo, Common, Giant; [telepathy](ref/umr/telepathy) 1 mile
 Special qualities: [no breath](ref/umr/no-breath)
 :::

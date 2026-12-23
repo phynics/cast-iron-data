@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 18
 Feats: Dodge, Improved Initiative, Iron Will
-Skills: Heal +8, Intimidate +9, Knowledge (arcana) +8, Perception +8, Stealth +14
+Skills: Heal +8, Intimidate +9, Knowledge (arcana) +8, Knowledge (planes) +8, Perception +8, Stealth +14
 Racial Modifiers: +4 Stealth
 Languages: Common, Infernal, Shadowtongue
 :::

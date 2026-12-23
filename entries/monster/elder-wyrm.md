@@ -104,7 +104,7 @@ Base attack bonus: +32
 Combat maneuver bonus: +56
 Combat maneuver defense: 78 (86 vs. trip)
 Feats: Alertness, Arcane Strike, Combat Reflexes, Empower Spell, Flyby Attack, Greater Spell Penetration, Greater Vital Strike, Hover, Improved Critical (bite, tail slap), Improved Initiative, Improved Vital Strike, Lunge, Power Attack, Quicken Spell, Vital Strike
-Skills: Acrobatics +44, Bluff +42, Climb +24, Diplomacy +42, Fly +0, Use Magic Device +42
+Skills: Acrobatics +44, Bluff +42, Climb +24, Diplomacy +42, Fly +0, Intimidate +42, Knowledge (arcana) +38, Perception +49, Sense Motive +45, Spellcraft +38, Swim +24, Use Magic Device +42
 Racial Modifiers: +4 Perception
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Infernal, Undercommon
 Special qualities: impossible coordination

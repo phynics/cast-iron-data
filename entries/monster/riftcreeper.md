@@ -91,7 +91,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +31 (+33 bull rush, +35 grapple)
 Combat maneuver defense: 49 (51 vs. bull rush, can't be tripped)
 Feats: Awesome Blow, Combat Reflexes, Improved Bull Rush, Improved Initiative, Improved Vital Strike, Power Attack, Vital Strike, Weapon Focus (slam)
-Skills: Climb +39
+Skills: Climb +39, Swim +24
 Languages: Abyssal (can't speak)
 :::
 

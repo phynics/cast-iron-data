@@ -80,7 +80,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 15 (can't be tripped)
 Feats: Skill Focus (Stealth), Weapon Finesse
-Skills: Escape Artist +13, Fly +11
+Skills: Escape Artist +13, Fly +11, Perception +5, Stealth +20, Swim +13
 Racial Modifiers: +8 Escape Artist
 Languages: Draconic (can't speak)
 Special qualities: [amphibious](ref/umr/amphibious), elusive

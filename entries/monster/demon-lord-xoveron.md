@@ -88,7 +88,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +52 (+56 bull rush, +56 sunder)
 Combat maneuver defense: 86 (88 vs. bull rush, 88 vs. sunder)
 Feats: Awesome Blow, Bleeding Critical, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Greater Bull Rush, Greater Sunder, Improved Bull Rush, Improved Critical (claw, bite, sting), Improved Lightning Reflexes, Improved Sunder, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (flesh to stone)
-Skills: Acrobatics +39 (+47 when jumping), Disable Device +42, Fly +42, Intimidate +45, Knowledge (arcana) +40, Knowledge (engineering) +43, Perception +55, Sense Motive +47, Spellcraft +43, Stealth +34, Use Magic Device +42
+Skills: Acrobatics +39 (+47 when jumping), Disable Device +42, Fly +42, Intimidate +45, Knowledge (arcana) +40, Knowledge (religion) +40, Knowledge (engineering) +43, Knowledge (planes) +43, Perception +55, Sense Motive +47, Spellcraft +43, Stealth +34, Use Magic Device +42
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic, Terran; [telepathy](ref/umr/telepathy) 300 ft.
 Faith: Xoveron

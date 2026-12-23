@@ -89,7 +89,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 33
 Feats: Flyby Attack, Hover, Improved Initiative, Iron Will, Vital Strike, Weapon Focus (bite), Weapon Focus (talons)
-Skills: Bluff +22, Diplomacy +19, Sense Motive +21, Spellcraft +19, Stealth +22
+Skills: Bluff +22, Diplomacy +19, Fly +9, Intimidate +15, Knowledge (arcana) +12, Knowledge (nature) +12, Knowledge (planes) +12, Perception +21, Sense Motive +21, Spellcraft +19, Stealth +22
 Languages: Abyssal, Common, Infernal, Polyglot, Sylvan; _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (one humanoid), shaman form
 :::

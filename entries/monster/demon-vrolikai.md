@@ -87,7 +87,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +30
 Combat maneuver defense: 47
 Feats: Cleave, Combat Expertise, Dodge, Flyby Attack, Improved Initiative, Improved Vital Strike, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (enervation), Vital Strike
-Skills: Acrobatics +25 (+29 jump), Bluff +30, Fly +34, Intimidate +27, Knowledge (arcana) +25, Perception +36, Use Magic Device +27
+Skills: Acrobatics +25 (+29 jump), Bluff +30, Fly +34, Intimidate +27, Knowledge (arcana) +25, Knowledge (planes) +28, Perception +36, Sense Motive +28, Spellcraft +25, Stealth +24 (+32 in shadowy areas), Survival +25, Use Magic Device +27
 Racial Modifiers: +8 Perception, +8 Stealth in shadowy areas
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

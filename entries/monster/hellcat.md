@@ -78,7 +78,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 31 (35 vs. trip)
 Feats: Combat Reflexes, Dodge, Improved Initiative, Lightning Reflexes, Mobility
-Skills: Acrobatics +17 (+21 jump), Climb +17
+Skills: Acrobatics +17 (+21 jump), Climb +17, Perception +18, Stealth +17, Survival +14, Swim +17
 Racial Modifiers: +4 Perception, +4 Stealth
 Languages: Infernal (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::

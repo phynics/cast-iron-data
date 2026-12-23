@@ -96,7 +96,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +33
 Combat maneuver defense: 43 (47 vs. trip)
 Feats: Deceitful, Flyby Attack, Hover, Improved Critical (bite), Improved Critical (claw), Iron Will, Multiattack, Power Attack, Skill Focus (Perception), Snatch
-Skills: Appraise +30, Bluff +32, Diplomacy +28, Disguise +29, Sense Motive +29
+Skills: Appraise +30, Bluff +32, Diplomacy +28, Disguise +29, Fly +15, Intimidate +28, Knowledge (arcana, geography, history, planes, religion) +30, Perception +35, Sense Motive +29
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Infernal, Sylvan
 Special qualities: change shape, item mastery
 :::

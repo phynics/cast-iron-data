@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +13 (+17 grapple)
 Combat maneuver defense: 23
 Feats: Flyby Attack, Mythic Power Attack, Mythic Weapon Focus (pincer)
-Skills: Bluff +11, Fly +11, Intimidate +11, Perception +10
+Skills: Bluff +11, Fly +11, Intimidate +11, Perception +10, Stealth +5, Survival +10
 Languages: Abyssal
 :::
 

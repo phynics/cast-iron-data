@@ -90,7 +90,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15
 Combat maneuver defense: 33
 Feats: Critical Focus, Disruptive, Greater Weapon Focus (longsword), Greater Weapon Specialization (longsword), Power Attack, Spellbreaker, Toughness, Vital Strike, Weapon Focus (longsword), Weapon Specialization (longsword)
-Skills: Acrobatics +19 (+35 when jumping), Bluff +18, Climb +12, Diplomacy +13, Perform (any one) +13, Ride +16
+Skills: Acrobatics +19 (+35 when jumping), Bluff +18, Climb +12, Diplomacy +13, Fly +18, Handle Animal +15, Heal +10, Intimidate +25, Knowledge (geography) +17, Knowledge (nature) +27, Knowledge (nobility) +9, Perception +28, Perform (any one) +13, Ride +16, Sense Motive +18, Spellcraft +14, Stealth +29, Survival +15, Swim +17
 Racial Modifiers: +16 Acrobatics when jumping
 Languages: Common, Elven, Sylvan; _speak with animals, speak with plants_
 Special qualities: warrior fey

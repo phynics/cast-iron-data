@@ -87,7 +87,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +32 (+34 bull rush)
 Combat maneuver defense: 44 (46 vs. bull rush)
 Feats: Combat Reflexes, Critical Focus, Improved Bull Rush, Improved Critical (spear), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Vital Strike, Weapon Focus (spear)
-Skills: Acrobatics +12 (+20 when jumping), Climb +36
+Skills: Acrobatics +12 (+20 when jumping), Climb +36, Knowledge (arcana, local) +15, Perception +29, Sense Motive +26, Spellcraft +20, Survival +24, Swim +44
 Languages: Aquan, Common, Draconic, Giant, Undercommon
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

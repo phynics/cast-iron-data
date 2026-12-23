@@ -84,7 +84,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 13
 Feats: Dodge
-Skills: Acrobatics +7, Appraise +6, Bluff +4, Climb +3, Diplomacy +4, Sleight of Hand +7, Stealth +7, Use Magic Device +4
+Skills: Acrobatics +7, Appraise +6, Bluff +4, Climb +3, Diplomacy +4, Knowledge (local) +6, Perception +6, Sleight of Hand +7, Stealth +7, Use Magic Device +4
 Languages: Auran, Common, Elven, Halfling
 Special qualities: air affinity, [trapfinding](ref/ability/trapfinding) +1
 :::

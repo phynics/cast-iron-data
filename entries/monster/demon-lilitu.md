@@ -93,7 +93,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +25
 Combat maneuver defense: 49
 Feats: Critical Focus, Deceitful, Dodge, Improved Critical (claw), Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm monster), Spring Attack, Staggering Critical
-Skills: Acrobatics +25, Bluff +40, Diplomacy +28, Disguise +29, Sense Motive +26
+Skills: Acrobatics +25, Bluff +40, Diplomacy +28, Disguise +29, Fly +37, Intimidate +25, Knowledge (local, nobility) +25, Knowledge (religion) +22, Perception +34, Sense Motive +26
 Racial Modifiers: +8 Bluff, +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), profane wishcraft

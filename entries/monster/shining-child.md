@@ -85,7 +85,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +16
 Combat maneuver defense: 37
 Feats: Ability Focus (blinding light), Dodge, Improved Initiative, Lightning Reflexes, Mobility, Skill Focus (Perception), Spring Attack, Weapon Finesse
-Skills: Bluff +26, Diplomacy +23, Spellcraft +21, Use Magic Device +26
+Skills: Bluff +26, Diplomacy +23, Fly +11, Intimidate +26, Knowledge (arcana) +21, Knowledge (planes) +21, Perception +25, Spellcraft +21, Use Magic Device +26
 Languages: telepathy 120 ft.
 Special qualities: radiant armor
 :::

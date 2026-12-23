@@ -97,7 +97,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +26
 Combat maneuver defense: 40
 Feats: Cleave, Combat Reflexes, Critical Focus, Dodge, Great Cleave, Improved Critical (unarmed strike), Improved Vital Strike, Power Attack, Vital Strike
-Skills: Acrobatics +18 (+22 when jumping), Bluff +23, Climb +17
+Skills: Acrobatics +18 (+22 when jumping), Bluff +23, Climb +17, Disguise +26, Intimidate +23, Knowledge (religion) +10, Perception +19, Sense Motive +19, Survival +16, Swim +18
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self) or [giant form I](ref/spell/giant-form-1))

@@ -95,7 +95,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +44
 Combat maneuver defense: 55 (59 vs. trip)
 Feats: Critical Focus, Hover, Improved Critical (bite, tail slap), Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell, Tiring Critical, Weapon Focus (bite, tail slap), Wingover
-Skills: Bluff +39, Diplomacy +39, Perform (comedy, sing) +39, Sense Motive +37, Spellcraft +38, Use Magic Device +39
+Skills: Bluff +39, Diplomacy +39, Fly +18, Intimidate +39, Knowledge (local, nature, planes) +38, Perception +37, Perform (comedy, sing) +39, Sense Motive +37, Spellcraft +38, Use Magic Device +39
 Languages: Celestial, Common, Draconic, Sylvan
 Special qualities: change shape (3/day), planar artist, planar infusion (300 ft.)
 :::

@@ -81,7 +81,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Alertness, Self-Sufficient, Weapon Finesse
-Skills: Bluff +13, Climb +8, Knowledge (geography, nature) +7, Perception +14
+Skills: Bluff +13, Climb +8, Heal +5, Knowledge (geography, nature) +7, Perception +14, Sense Motive +14, Stealth +16, Survival +18
 Racial Modifiers: +4 Survival
 Languages: Common, Sylvan
 Special qualities: island bond, isolation, never come back

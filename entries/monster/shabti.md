@@ -92,7 +92,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 11
 Feats: Martial weapon Proficiency (longsword)
-Skills: Diplomacy +7, Sense Motive +3, Spellcraft +5
+Skills: Diplomacy +7, Knowledge (religion) +5, Perception +3, Sense Motive +3, Spellcraft +5
 Languages: Celestial, Common
 Special qualities: immortal, oracle's curse ([haunted](ref/oraclecurse/haunted)), past-life knowledge, revelations (coat of many stars), shattered soul
 :::

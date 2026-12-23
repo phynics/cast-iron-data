@@ -95,7 +95,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +27 (+31 grapple)
 Combat maneuver defense: 44 (can't be tripped)
 Feats: Cleave, Command Undead, Critical Focus, Improved Critical (bite), Improved Initiative^B^, Improved Iron Will, Improved Lightning Reflexes, Lightning Reflexes, Power Attack, Staggering Critical, Stunning Critical^B^, Toughness
-Skills: Acrobatics +27 (+19 jump), Fly +28, Intimidate +29, Knowledge (planes) +25, Perception +28, Profession (cook) +25, Sense Motive +28, Stealth +26
+Skills: Acrobatics +27 (+19 jump), Fly +28, Intimidate +29, Knowledge (planes) +25, Knowledge (religion) +28, Perception +28, Profession (cook) +25, Sense Motive +28, Stealth +26
 Special qualities: deathless, true herald
 :::
 

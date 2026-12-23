@@ -89,7 +89,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +18
 Combat maneuver defense: 45
 Feats: Combat Expertise, Combat Reflexes, Dodge, Improved Initiative, Mobility, Power Attack, Spring Attack, Whirlwind Attack, Wind Stance
-Skills: Acrobatics +18, Diplomacy +23, Sense Motive +22
+Skills: Acrobatics +18, Diplomacy +23, Fly +12, Intimidate +17, Knowledge (any one) +20, Knowledge (history, local, planes) +20, Perception +25, Sense Motive +22
 Languages: Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: aura of unity, creature bond, formless, [no breath](ref/umr/no-breath), positive energy affinity, subjective appearance
 :::

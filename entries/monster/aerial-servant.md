@@ -79,7 +79,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +19 (+23 grapple)
 Combat maneuver defense: 35
 Feats: Combat Reflexes, Following Step, Improved Initiative, Iron Will, Power Attack, Step Up, Step Up and Strike
-Skills: Fly +20, Knowledge (planes) +5, Perception +16
+Skills: Fly +20, Knowledge (planes) +5, Perception +16, Stealth +20, Survival +14 (+24 to track)
 Racial Modifiers: +4 Survival
 Languages: Auran, Common
 Special qualities: improved tracking

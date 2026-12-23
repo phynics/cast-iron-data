@@ -78,7 +78,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +45 (+49 grapple)
 Combat maneuver defense: 62 (can't be tripped)
 Feats: Awesome Blow, Blind-Fight, Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Fly +23
+Skills: Fly +23, Perception +30, Stealth +15 (+23 in forests), Swim +48
 Racial Modifiers: +8 Stealth in forests
 Languages: Aklo, Draconic, Sylvan
 :::

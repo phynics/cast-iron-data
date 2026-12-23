@@ -88,7 +88,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 29
 Feats: Dodge, Mobility, Spring Attack, Weapon Finesse
-Skills: Acrobatics +17 (+25 jump), Appraise +5, Bluff +14, Climb +16
+Skills: Acrobatics +17 (+25 jump), Appraise +5, Bluff +14, Climb +16, Diplomacy +7, Disable Device +16, Disguise +13, Escape Artist +17, Knowledge (arcana) +5, Knowledge (local) +6, Perception +13, Sense Motive +11, Sleight of Hand +10, Stealth +17, Swim +5
 Languages: Common, Draconic, Giant, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid or animal; [alter self](ref/spell/alter-self) or [beast shape I](ref/spell/beast-shape-1)), fleet distraction, poison use
 :::

@@ -75,7 +75,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +4
 Combat maneuver defense: 15 (19 vs. trip)
 Feats: Weapon Focus (claw)
-Skills: Climb +8, Perception +6
+Skills: Climb +8, Perception +6, Stealth +6, Survival +3
 Languages: Common
 :::
 

@@ -78,7 +78,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15
 Combat maneuver defense: 26 (30 vs. trip)
 Feats: Flyby Attack, Improved Initiative, Multiattack, Power Attack
-Skills: Appraise +13, Fly +12, Intimidate +12, Knowledge (planes) +13, Perception +12
+Skills: Appraise +13, Fly +12, Intimidate +12, Knowledge (planes) +13, Perception +12, Sense Motive +12, Stealth +12, Survival +12
 Languages: Draconic
 Special qualities: [compression](ref/umr/compression)
 :::

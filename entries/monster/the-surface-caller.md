@@ -98,7 +98,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 20
 Feats: Eschew Materials, Extra Panache, Improved Initiative, Weapon Focus (punching dagger), Weapon Specialization (punching dagger)
-Skills: Acrobatics +9, Climb +6, Disguise +4, Escape Artist +7, Intimidate +7, Perception +7
+Skills: Acrobatics +9, Climb +6, Disguise +4, Escape Artist +7, Intimidate +7, Perception +7, Sense Motive +4, Spellcraft +3, Stealth +4, Survival +2
 Racial Modifiers: +2 Perception
 Languages: Elven, Undercommon
 Special qualities: dare (out for blood), horrific visage, [poison use](ref/ability/poison-use), swashbuckler finesse, wretched endurance

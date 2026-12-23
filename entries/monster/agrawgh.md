@@ -75,7 +75,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12 (+14 [bull rush](ref/rule/bull-rush))
 Combat maneuver defense: 22 (24 vs. bull rush, can't be tripped)
 Feats: Improved Bull Rush, Lunge, Power Attack, Weapon Focus (bite)
-Skills: Intimidate +8, Perception +9
+Skills: Intimidate +8, Perception +9, Stealth +6, Survival +9
 Languages: Common, Terran
 :::
 

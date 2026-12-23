@@ -88,7 +88,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +2
 Combat maneuver defense: 18
 Feats: Brew Potion, Fire Tamer, Flame Heart, Point-Blank Shot, Precise Shot, Throw Anything
-Skills: Craft (alchemy) +13, Disable Device +16, Heal +4, Sleight of Hand +11, Spellcraft +11, Stealth +21, Survival +4, Use Magic Device +5
+Skills: Craft (alchemy) +13, Disable Device +16, Heal +4, Intimidate +6 (+8 vs. goblins), Knowledge (arcana, nature) +7, Perception +10, Ride +10, Sleight of Hand +11, Spellcraft +11, Stealth +21, Survival +4, Use Magic Device +5
 Languages: Aklo, Aquan, Goblin, Undercommon
 Special qualities: alchemy (alchemy crafting +7, identify potions), discoveries ([precise bombs](ref/discovery/precise-bombs) \[3 squares\], [tanglefoot bomb](ref/discovery/tanglefoot-bomb), [wings](ref/discovery/wings)), mutagen (+4/-2, +2 natural, 70 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning
 Combat gear: potion of fly, potion of fox's cunning, potion of invisibility, wand of freedom of movement (2 charges), tanglefoot bags (8)

@@ -75,7 +75,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Paired Opportunists, Slurk Rider
-Skills: Craft (trapmaking) +1, Ride +4
+Skills: Craft (trapmaking) +1, Handle Animal +9, Intimidate +6, Perception +2, Profession (miner) +2, Ride +4
 Languages: Common, Draconic
 Special qualities: crafty, mount (cave salamander or slurk), order of the lion (lion's call), tactician (1/day, 4 rounds, standard action)
 Combat gear: liquid ice, potion of cure light wounds

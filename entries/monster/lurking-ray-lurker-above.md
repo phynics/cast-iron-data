@@ -76,7 +76,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +19 (+23 grapple)
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Blind-Fight, Combat Reflexes, Improved Initiative, Skill Focus (Perception), Skill Focus (Stealth)
-Skills: Climb +18, Perception +5, Stealth +8 (+16 in rocky areas)
+Skills: Climb +18, Fly +1, Perception +5, Stealth +8 (+16 in rocky areas)
 Racial Modifiers: +4 Stealth (+12 in rocky areas)
 :::
 

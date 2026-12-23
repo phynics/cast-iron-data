@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 22
 Feats: Combat Casting, Combat Reflexes, Improved Initiative
-Skills: Acrobatics +13, Bluff +12, Disguise +12, Stealth +13
+Skills: Acrobatics +13, Bluff +12, Disguise +12, Fly +13, Knowledge (planes) +10, Perception +15, Stealth +13
 Racial Modifiers: +4 Perception
 Languages: Common, Tengu, Tien
 Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [alter self](ref/spell/alter-self)), yamabushi weapons

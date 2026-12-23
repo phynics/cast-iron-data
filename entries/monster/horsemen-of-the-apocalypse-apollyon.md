@@ -95,7 +95,7 @@ Base attack bonus: +35
 Combat maneuver bonus: +51
 Combat maneuver defense: 86
 Feats: Combat Expertise, Combat Reflexes, Critical Focus, Deadly Aim, Dodge, Flyby Attack, Improved Critical (scythe), Improved Initiative, Mobility, Mounted Archery, Mounted Combat, Point-Blank Shot, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (epidemic, plague storm), Ride-By Attack, Sickening Critical, Spirited Charge
-Skills: Acrobatics +43, Bluff +49, Diplomacy +46, Fly +50, Sense Motive +49, Spellcraft +48, Stealth +46, Use Magic Device +49
+Skills: Acrobatics +43, Bluff +49, Diplomacy +46, Fly +50, Intimidate +49, Knowledge (arcana, engineering, history, religion) +45, Knowledge (planes) +48, Perception +49, Ride +46, Sense Motive +49, Spellcraft +48, Stealth +46, Use Magic Device +49
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: Horseman traits
 Faith: Apollyon

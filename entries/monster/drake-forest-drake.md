@@ -79,7 +79,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Improved Initiative, Power Attack, Skill Focus (Perception)
-Skills: Fly +8
+Skills: Fly +8, Intimidate +9, Perception +11, Stealth +6, Swim +20
 Languages: Draconic
 Special qualities: aquatic adaptation, speed surge
 :::

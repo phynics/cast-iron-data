@@ -95,7 +95,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 31 (35 vs. trip)
 Feats: Combat Casting, Eschew Materials^B^, Flyby Attack, Hover, Iron Will, Weapon Focus (gore)
-Skills: Diplomacy +15, Perform (sing) +15, Sense Motive +14
+Skills: Diplomacy +15, Fly +20, Knowledge (history) +13, Perception +17, Perform (sing) +15, Sense Motive +14
 Languages: Abyssal, Auran, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

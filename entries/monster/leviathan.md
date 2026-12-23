@@ -91,7 +91,7 @@ Base attack bonus: +34
 Combat maneuver bonus: +62 (+66 bull rush)
 Combat maneuver defense: 83 (85 vs. bull rush, can't be tripped)
 Feats: Combat Reflexes, Critical Focus, Greater Bull Rush, Greater Vital Strike, Hover, Improved Bull Rush, Improved Critical (bite, slam, tail slap), Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Power Attack, Staggering Critical, Vital Strike, Wingover
-Skills: Fly +36
+Skills: Fly +36, Perception +48, Sense Motive +45, Swim +65
 Languages: Aklo, Common, Sylvan
 Special qualities: labyrinthine innards, massive, planar acclimation, powerful blows (bite, slam, tail slap)
 :::

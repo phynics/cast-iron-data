@@ -78,7 +78,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +9
 Combat maneuver defense: 23
 Feats: Dodge, Endurance, Exotic Weapon Proficiency (two-bladed sword), Improved Two-Weapon Fighting, Two-Weapon Defense, Two-Weapon Fighting, Weapon Focus (two-bladed sword)
-Skills: Climb +9, Knowledge (dungeoneering, geography, nature) +8, Perception +14, Ride +10
+Skills: Climb +9, Craft (alchemy) +3, Handle Animal +6, Heal +8, Knowledge (dungeoneering, geography, nature) +8, Perception +14, Ride +10, Spellcraft +6, Stealth +18, Survival +12, Swim +7
 Languages: Common, Gnoll
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +4, urban +2), hunter's bond (companions), surface sprinter, swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +7, [woodland stride](ref/ability/woodland-stride)
 Combat gear: oil of magic weapon, potion of cure serious wounds

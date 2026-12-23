@@ -82,7 +82,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +0
 Combat maneuver defense: 18
 Feats: Dodge, Mobility, Spring Attack, Weapon Finesse
-Skills: Acrobatics +14 (+50 jump), Bluff +9, Craft (any one) +9, Escape Artist +14, Perception +9, Use Magic Device +7
+Skills: Acrobatics +14 (+50 jump), Bluff +9, Craft (any one) +9, Escape Artist +14, Perception +9, Spellcraft +6, Stealth +18, Survival +4, Use Magic Device +7
 Languages: Aklo, Common, Sylvan
 Special qualities: [poison use](ref/ability/poison-use)
 :::

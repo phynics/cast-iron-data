@@ -76,7 +76,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +14
 Combat maneuver defense: 28
 Feats: Dodge, Endurance, Manyshot, Mobility, Point-Blank Shot, Precise Shot, Rapid Shot, Shot on the Run, Weapon Focus (longbow)
-Skills: Acrobatics +11 (+7 when jumping), Climb +15, Perception +15
+Skills: Acrobatics +11 (+7 when jumping), Climb +15, Heal +7, Perception +15, Stealth +14, Survival +15
 Languages: Gnoll
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +4, jungle +2), hunter's bond (companions), swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +7, [woodland stride](ref/ability/woodland-stride)
 Combat gear: potion of invisibility, 2 alchemist's fire

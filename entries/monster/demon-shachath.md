@@ -88,7 +88,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +18
 Combat maneuver defense: 36
 Feats: Combat Reflexes, Deceitful, Dodge, Improved Initiative, Iron Will, Weapon Focus (claw)
-Skills: Bluff +23, Diplomacy +19, Disguise +14, Sense Motive +19, Sleight of Hand +18, Stealth +21, Use Magic Device +19
+Skills: Bluff +23, Diplomacy +19, Disguise +14, Fly +21, Knowledge (planes) +16, Knowledge (religion) +16, Perception +27, Sense Motive +19, Sleight of Hand +18, Stealth +21, Use Magic Device +19
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (Medium or Large humanoid; [alter self](ref/spell/alter-self)), subtle magic, trophy taker

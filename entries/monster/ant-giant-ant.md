@@ -69,7 +69,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +3 (+7 grapple)
 Combat maneuver defense: 13 (21 vs. trip)
 Feats: Toughness^B^
-Skills: Climb +10, Perception +5
+Skills: Climb +10, Perception +5, Survival +5
 Racial Modifiers: +4 Perception, +4 Survival
 :::
 

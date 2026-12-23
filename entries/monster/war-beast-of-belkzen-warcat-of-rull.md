@@ -72,7 +72,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +26
 Combat maneuver defense: 40
 Feats: Acrobatic, Cleave, Diehard, Endurance, Improved Critical (claw), Iron Will, Power Attack, Run
-Skills: Acrobatics +11, Climb +25
+Skills: Acrobatics +11, Climb +25, Perception +7, Stealth +3, Swim +19
 :::
 
 ### Ecology

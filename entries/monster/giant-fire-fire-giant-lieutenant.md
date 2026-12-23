@@ -88,7 +88,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27 (+29 overrun, +29 sunder)
 Combat maneuver defense: 38 (40 vs. overrun, 40 vs. sunder)
 Feats: Cleave, Exotic Weapon Proficiency (bastard sword), Great Cleave, Improved Initiative, Improved Overrun, Improved Sunder, Iron Will, Mounted Combat, Power Attack, Precise Strike, Pushing Assault, Trample, Weapon Focus (bastard sword)
-Skills: Climb +15
+Skills: Climb +15, Craft (weapons) +9, Diplomacy +14, Handle Animal +17, Intimidate +14, Knowledge (nobility) +12, Perception +19, Ride +10
 Languages: Common, Giant, Orc
 Special qualities: expert trainer +3, mount (giant dire boar), order of the lion (lion's call), tactician (2/day, 6 rounds, standard action)
 Combat gear: 3 potion of cure serious wounds, potion of haste

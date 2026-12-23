@@ -86,7 +86,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +23 (+27 trip)
 Combat maneuver defense: 39 (41 vs. trip)
 Feats: Alertness, Combat Expertise, Greater Trip, Improved Critical (bite), Improved Trip, Iron Will, Power Attack
-Skills: Bluff +25, Climb +34, Disguise +29, Sense Motive +26, Stealth +23
+Skills: Bluff +25, Climb +34, Disguise +29, Intimidate +21, Knowledge (local, planes) +12, Perception +26, Sense Motive +26, Stealth +23
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

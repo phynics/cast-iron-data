@@ -87,7 +87,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +21 (+25 grapple)
 Combat maneuver defense: 38 (50 vs. trip)
 Feats: Deadly Aim, Dodge, Improved Initiative, Lightning Reflexes, Mobility, Multiattack, Point-Blank Shot, Shot on the Run, Spring Attack
-Skills: Acrobatics +22 (+30 when jumping), Bluff +9, Climb +20, Knowledge (geography, history) +7, Perception +25
+Skills: Acrobatics +22 (+30 when jumping), Bluff +9, Climb +20, Craft (alchemy) +16, Disable Device +15, Escape Artist +14, Heal +13, Knowledge (geography, history) +7, Knowledge (local) +15, Perception +25, Sense Motive +16, Stealth +26, Survival +24
 Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Girtablilu, Gnoll, Kelish
 Special qualities: rogue talents ([assault leader](ref/talent/assault-leader), [lasting poison](ref/talent/lasting-poison), [survivalist](ref/talent/survivalist), [swift poison](ref/talent/swift-poison)), scorpion empathy +18, [trapfinding](ref/ability/trapfinding) +4, [undersized weapons](ref/umr/undersized-weapons)

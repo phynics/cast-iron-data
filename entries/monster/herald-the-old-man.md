@@ -92,7 +92,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27 (+29 disarm, +31 grapple, +29 trip)
 Combat maneuver defense: 57 (59 vs. disarm, 59 vs. grapple, 59 vs. trip)
 Feats: Agile Maneuvers, Combat Expertise, Dodge, Greater Grapple, Improved Disarm, Improved Grapple, Improved Trip, Improved Unarmed Strike^B^, Mobility, Stunning Fist^B^, Weapon Finesse^B^, Wind Stance
-Skills: Acrobatics +30 (+66 when jumping), Climb +13, Knowledge (history) +22, Perception +30, Perform (string) +23, Ride +27
+Skills: Acrobatics +30 (+66 when jumping), Climb +13, Diplomacy +23, Handle Animal +14, Heal +22, Knowledge (history) +22, Knowledge (religion) +13, Perception +30, Perform (string) +23, Ride +27, Sense Motive +30, Sleight of Hand +30, Stealth +30, Swim +25
 Languages: Common, Tien, Vudrani; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: monk abilities
 :::

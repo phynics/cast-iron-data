@@ -81,7 +81,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +1
 Combat maneuver defense: 15
 Feats: Alertness, Dodge, Weapon Finesse
-Skills: Diplomacy +12, Fly +13
+Skills: Diplomacy +12, Fly +13, Perception +12, Perform (sing) +12, Sense Motive +12, Stealth +15, Swim +8
 Languages: Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: speak with water
 :::

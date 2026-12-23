@@ -99,7 +99,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +24
 Combat maneuver defense: 50 (62 vs. trip)
 Feats: Arcane Strike, Combat Casting, Combat Expertise, Eschew Materials^B^, Greater Spell Focus (necromancy), Improved Initiative, Lightning Reflexes, Spell Focus (necromancy), Vital Strike
-Skills: Bluff +21, Diplomacy +13, Spellcraft +25, Use Magic Device +21
+Skills: Bluff +21, Diplomacy +13, Fly +21, Intimidate +24, Knowledge (arcana) +37, Knowledge (engineering) +37, Knowledge (geography) +37, Knowledge (planes) +37, Perception +26, Spellcraft +25, Use Magic Device +21
 Languages: Abyssal, Aklo, Common, Draconic, Infernal, Protean, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: brain collection, strange knowledge
 :::

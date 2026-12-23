@@ -94,7 +94,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +32
 Combat maneuver defense: 48 (52 vs. trip)
 Feats: Combat Casting, Combat Reflexes, Deadly Aim, Dodge, Lightning Reflexes, Manyshot, Mobility, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (composite longbow)
-Skills: Acrobatics +29, Climb +31, Diplomacy +28, Intimidate +25, Knowledge (arcana, nature, planes) +28, Perception +31
+Skills: Acrobatics +29, Climb +31, Diplomacy +28, Intimidate +25, Knowledge (arcana, nature, planes) +28, Perception +31, Stealth +25, Survival +28
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (10d6, 14/day, as a 20th-level paladin), [undersized weapons](ref/umr/undersized-weapons)
 :::

@@ -101,7 +101,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13 (+17 trip)
 Combat maneuver defense: 27 (31 vs. bull rush, 33 vs. trip)
 Feats: Combat Reflexes, Extra Rage, Greater Trip, Improved Natural Armor, Improved Trip, Power Attack, Quick Draw, Weapon Focus (claw)
-Skills: Bluff +16, Diplomacy +19, Spellcraft +17, Stealth +18
+Skills: Bluff +16, Diplomacy +19, Intimidate +19, Perception +17, Spellcraft +17, Stealth +18
 Languages: Aklo, Common, Draconic, Terran, Undercommon; _[tongues](ref/spell/tongues)_ (understands only)
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues) \[Aklo\]), revelations (crystal sight, earth glide, rock throwing, stone stability)
 Combat gear: potion of greater magic fang, potion of mage armor

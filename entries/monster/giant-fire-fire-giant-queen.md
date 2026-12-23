@@ -99,7 +99,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +31 (+33 overrun, +33 sunder)
 Combat maneuver defense: 46 (48 vs. overrun, 48 vs. sunder)
 Feats: Cleave, Combat Casting, Critical Focus, Dodge, Enlarge Spell, Eschew Materials, Extend Spell, Great Cleave, Improved Critical (heavy mace), Improved Overrun, Improved Sunder, Iron Will, Maximize Spell, Power Attack, Quicken Spell, Scribe Scroll, Stunning Critical, Tiring Critical, Weapon Focus (heavy mace)
-Skills: Climb +22, Craft (weapons) +11, Diplomacy +21, Spellcraft +34, Use Magic Device +36
+Skills: Climb +22, Craft (weapons) +11, Diplomacy +21, Intimidate +16, Knowledge (arcana) +24, Perception +33, Spellcraft +34, Use Magic Device +36
 Languages: Common, Giant, Infernal
 Special qualities: arcane bond (mace), armor training 1, bloodline arcana (+1 DC for metamagic spells that increase spell level), metamagic adept (2/day)
 Combat gear: potions of cure serious wounds (3), potions of invisibility (2), scrolls of darkness (2), scroll of flame arrow, scrolls of lightning bolt (2), scroll of summon monster IV, wand of scorching ray (22 charges)

@@ -81,7 +81,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 23
 Feats: Combat Expertise, Iron Will
-Skills: Acrobatics +13, Bluff +10, Diplomacy +10, Disguise +10, Sense Motive +8, Stealth +13 (+23 in regions of low light or darkness), Use Magic Device +10
+Skills: Acrobatics +13, Bluff +10, Diplomacy +10, Disguise +10, Intimidate +7, Knowledge (arcana) +9, Knowledge (planes) +12, Perception +8, Sense Motive +8, Stealth +13 (+23 in regions of low light or darkness), Use Magic Device +10
 Racial Modifiers: +10 Stealth in regions of low light or darkness
 Languages: Aklo, Common, Shae
 :::

@@ -75,7 +75,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13 (+17 grapple)
 Combat maneuver defense: 26 (34 vs. trip)
 Feats: Improved Critical^B^ (claw)
-Skills: Climb +13, Stealth +11
+Skills: Climb +13, Disguise +6 (+14 when disguised as a humanoid), Fly -5, Stealth +11
 Racial Modifiers: +8 Disguise (+16 when disguised as a humanoid), +8 Stealth
 Special qualities: entangling slime
 :::

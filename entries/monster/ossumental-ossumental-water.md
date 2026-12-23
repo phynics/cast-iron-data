@@ -74,7 +74,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23 (+27 bull rush, +25 overrun)
 Combat maneuver defense: 36 (38 vs. bull rush, 38 vs. overrun)
 Feats: Alertness, Awesome Blow, Cleave, Greater Bull Rush, Improved Bull Rush, Improved Critical (slams), Improved Overrun, Power Attack, Vital Strike
-Skills: Climb +14
+Skills: Climb +14, Intimidate +16, Knowledge (planes) +16, Perception +26, Sense Motive +4, Stealth +10, Swim +18
 Languages: Ancient Osiriani, Aquan
 :::
 

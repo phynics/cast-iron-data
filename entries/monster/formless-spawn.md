@@ -82,7 +82,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 36
 Feats: Combat Expertise, Combat Reflexes, Power Attack, Weapon Finesse, Weapon Focus (bite), Weapon Focus (tentacle)
-Skills: Climb +20
+Skills: Climb +20, Knowledge (religion) +14, Perception +13, Stealth +13, Swim +20
 Languages: Aklo
 Special qualities: [compression](ref/umr/compression), [freeze](ref/umr/freeze), improved swallow whole, tentacles
 :::

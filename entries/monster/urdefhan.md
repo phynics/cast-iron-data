@@ -93,7 +93,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 18
 Feats: Iron Will, Weapon Focus (rhoka sword)
-Skills: Intimidate +8, Knowledge (dungeoneering) +5, Perception +7
+Skills: Intimidate +8, Knowledge (dungeoneering) +5, Knowledge (planes, religion) +8, Perception +7, Ride +4, Sense Motive +7, Survival +7
 Languages: Aklo, Undercommon
 Special qualities: daemonic pact
 :::

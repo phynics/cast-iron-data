@@ -72,7 +72,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +14
 Combat maneuver defense: 26
 Feats: Endurance, Multiattack, Run, Weapon Focus (hooves)
-Skills: Acrobatics +7, Perception +9
+Skills: Acrobatics +7, Perception +9, Survival +5
 Languages: see below
 Special qualities: genie-touched abilities
 :::

@@ -75,7 +75,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Improved Initiative, Weapon Focus (falcata)
-Skills: Acrobatics +8, Climb +10
+Skills: Acrobatics +8, Climb +10, Perception +7, Profession (sailor) +7, Stealth +8, Swim +18
 Languages: Common (can't speak)
 Special qualities: [trapfinding](ref/ability/trapfinding) +1
 :::

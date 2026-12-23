@@ -74,7 +74,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +23
 Combat maneuver defense: 37 (can't be tripped)
 Feats: Combat Reflexes, Flyby Attack, Hover, Improved Initiative, Multiattack, Power Attack, Wingover
-Skills: Fly +19, Intimidate +15, Perception +19
+Skills: Fly +19, Intimidate +15, Perception +19, Sense Motive +17, Stealth +15, Survival +17
 Languages: Draconic
 :::
 

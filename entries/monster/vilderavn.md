@@ -89,7 +89,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +22
 Combat maneuver defense: 46
 Feats: Critical Focus, Dodge, Flyby Attack, Great Fortitude, Improved Critical (bite), Improved Initiative, Lunge, Mobility, Power Attack, Weapon Focus (falchion), Wind Stance
-Skills: Acrobatics +31, Bluff +30, Diplomacy +21, Disguise +30, Profession (soldier) +15, Sense Motive +25, Stealth +25, Use Magic Device +20
+Skills: Acrobatics +31, Bluff +30, Diplomacy +21, Disguise +30, Fly +20, Intimidate +27, Knowledge (history, nobility) +20, Knowledge (local) +15, Perception +29, Profession (soldier) +15, Sense Motive +25, Stealth +25, Use Magic Device +20
 Languages: Aklo, Common, Infernal, Sylvan; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid, peryton, wolf, or dire wolf; [alter self](ref/spell/alter-self) or [beast shape III](ref/spell/beast-shape-3)), raven knight
 :::

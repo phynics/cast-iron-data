@@ -84,7 +84,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +17 (+19 trip)
 Combat maneuver defense: 32 (34 trip)
 Feats: Combat Expertise, Combat Reflexes, Improved Critical (claw), Improved Initiative, Improved Trip, Iron Will, Lightning Reflexes
-Skills: Appraise +20, Bluff +21, Craft (any one) +20, Diplomacy +21, Sense Motive +21, Spellcraft +20, Stealth +21
+Skills: Appraise +20, Bluff +21, Craft (any one) +20, Diplomacy +21, Fly +14, Intimidate +21, Knowledge (planes) +20, Perception +21, Sense Motive +21, Spellcraft +20, Stealth +21
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: dark traveler
 :::

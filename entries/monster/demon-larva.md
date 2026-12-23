@@ -68,7 +68,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 12
 Feats: Toughness
-Skills: Intimidate +2, Knowledge (planes) +5, Perception +5
+Skills: Intimidate +2, Knowledge (planes) +5, Perception +5, Sense Motive +5, Stealth +5, Survival +2
 Languages: Abyssal
 :::
 

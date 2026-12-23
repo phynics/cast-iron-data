@@ -102,7 +102,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +28
 Combat maneuver defense: 52
 Feats: Combat Casting, Combat Reflexes, Dodge, Hover, Improved Critical (falchion), Improved Initiative, Mobility, Quicken Spell, Silent Spell, Still Spell
-Skills: Acrobatics +27 (+31 when jumping), Appraise +25, Bluff +35, Diplomacy +30, Disguise +30, Sense Motive +27, Spellcraft +25, Stealth +30
+Skills: Acrobatics +27 (+31 when jumping), Appraise +25, Bluff +35, Diplomacy +30, Disguise +30, Fly +31, Intimidate +30, Knowledge (arcana, history, nobility, religion) +25, Perception +31, Sense Motive +27, Spellcraft +25, Stealth +30
 Racial Modifiers: +4 Bluff, +8 Disguise, +4 Perception
 Languages: Abyssal, Common, Infernal, Undercommon; _comprehend languages, tongues_
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

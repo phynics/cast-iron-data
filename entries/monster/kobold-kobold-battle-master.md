@@ -77,7 +77,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +7
 Combat maneuver defense: 18
 Feats: Draconic Aspect (blue), Draconic Breath, Improved Initiative, Mounted Combat, Shield Wall, Weapon Focus (lance)
-Skills: Craft (trapmaking) +3, Ride +5
+Skills: Craft (trapmaking) +3, Handle Animal +9, Perception +13, Profession (miner) +3, Ride +5, Stealth +9, Swim +5
 Languages: Common, Draconic
 Special qualities: crafty, expert trainer +3, mount (cave salamander), order of the dragon (aid allies), tactician (2/day, 6 rounds, standard action)
 Combat gear: dust of dryness

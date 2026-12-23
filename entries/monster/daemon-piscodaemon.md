@@ -85,7 +85,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 32
 Feats: Critical Focus, Improved Initiative, Multiattack, Power Attack, Sickening Critical, Vital Strike
-Skills: Escape Artist +18, Intimidate +17, Knowledge (planes) +16, Perception +16, Swim +29
+Skills: Escape Artist +18, Intimidate +17, Knowledge (planes) +16, Perception +16, Sense Motive +16, Stealth +18, Survival +16, Swim +29
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), augmented critical
 :::

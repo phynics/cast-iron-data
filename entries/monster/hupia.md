@@ -82,7 +82,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12
 Combat maneuver defense: 28
 Feats: Combat Reflexes, Dodge, Improved Initiative, Iron Will, Mobility
-Skills: Disguise +16, Stealth +17
+Skills: Disguise +16, Fly +25, Perception +14, Stealth +17
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (bat; [beast shape III](ref/spell/beast-shape-3)), misdirected appearance
 :::

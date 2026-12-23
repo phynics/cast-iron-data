@@ -79,7 +79,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10 (+14 grapple)
 Combat maneuver defense: 20 (can't be tripped)
 Feats: Combat Reflexes, Iron Will, Power Attack, Weapon Focus (slam)
-Skills: Escape Artist +10, Fly +12, Handle Animal +7, Stealth +6
+Skills: Escape Artist +10, Fly +12, Handle Animal +7, Perception +12, Stealth +6
 Languages: Brethedan; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: adaptation, combine
 :::

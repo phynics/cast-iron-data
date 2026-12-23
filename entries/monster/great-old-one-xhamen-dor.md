@@ -96,7 +96,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +38
 Combat maneuver defense: 68
 Feats: Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (tentacle), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, wither limb), Staggering Critical, Vital Strike
-Skills: Climb +21
+Skills: Climb +21, Knowledge (arcana) +18, Knowledge (geography) +18, Knowledge (nature) +32, Knowledge (religion) +32, Perception +40, Spellcraft +32, Swim +52
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [compression](ref/umr/compression), contagious lore, [no breath](ref/umr/no-breath), powerful tentacles
 Faith: Xhamen-Dor

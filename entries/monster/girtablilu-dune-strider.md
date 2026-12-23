@@ -86,7 +86,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 33 (45 vs. trip)
 Feats: Deadly Aim, Dodge, Endurance, Far Shot, Improved Initiative, Mobility, Point-Blank Shot, Precise Shot, Shot on the Run
-Skills: Climb +20, Craft (weapons) +8, Knowledge (history) +8, Perception +24
+Skills: Climb +20, Craft (weapons) +8, Knowledge (history) +8, Knowledge (nature) +7, Perception +24, Sense Motive +9, Stealth +19, Survival +20
 Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Girtablilu
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), scorpion empathy +13, track +1, [undersized weapons](ref/umr/undersized-weapons), [wild empathy](ref/ability/wild-empathy) +4

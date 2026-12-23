@@ -70,7 +70,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 15 (19 vs. trip)
 Feats: Go Unnoticed, Mobility^B^, Skill Focus (Perception), Stealthy^B^
-Skills: Acrobatics +5 (+17 when jumping), Climb +9, Escape Artist +7, Perception +10
+Skills: Acrobatics +5 (+17 when jumping), Climb +9, Escape Artist +7, Perception +10, Stealth +19, Survival +3 (+7 when tracking by scent)
 Racial Modifiers: +4 Acrobatics when jumping, +4 Survival when tracking by scent
 Special qualities: fade away
 :::

@@ -79,7 +79,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +16
 Combat maneuver defense: 30
 Feats: Dodge, Improved Initiative, Iron Will, Magical Aptitude, Mobility, Point-Blank Shot, Skill Focus (Stealth)
-Skills: Acrobatics +16, Climb +14, Craft (traps) +16, Disable Device +20, Knowledge (dungeoneering) +12, Perception +20, Use Magic Device +16
+Skills: Acrobatics +16, Climb +14, Craft (traps) +16, Disable Device +20, Knowledge (dungeoneering) +12, Knowledge (history) +3, Perception +20, Sense Motive +9, Sleight of Hand +6, Spellcraft +8, Stealth +23, Survival +9, Use Magic Device +16
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Giant
 Special qualities: careful disarm, rogue talents ([fast stealth](ref/talent/fast-stealth), [trap spotter](ref/talent/trap-spotter), [cunning trigger](ref/talent/cunning-trigger), [quick trapsmith](ref/talent/quick-trapsmith)), trap master, [trapfinding](ref/ability/trapfinding) +4

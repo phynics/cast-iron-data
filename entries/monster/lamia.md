@@ -81,7 +81,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 28 (32 vs. trip)
 Feats: Dodge, Great Fortitude, Iron Will, Mobility, Spring Attack
-Skills: Bluff +9, Diplomacy +4, Intimidate +10, Knowledge (religion) +4, Perception +15
+Skills: Bluff +9, Diplomacy +4, Disguise +6, Intimidate +10, Knowledge (religion) +4, Perception +15, Stealth +15, Survival +12
 Racial Modifiers: +4 Bluff, +4 Stealth
 Languages: Abyssal, Common
 Special qualities: [undersized weapons](ref/umr/undersized-weapons)

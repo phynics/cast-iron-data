@@ -89,7 +89,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +37 (+39 bull rush and overrun)
 Combat maneuver defense: 55 (57 vs. bull rush and overrun)
 Feats: Alertness, Combat Casting, Combat Reflexes, Dodge, Great Fortitude, Improved Bull Rush, Improved Initiative, Improved Overrun, Iron Will, Lightning Reflexes, Power Attack, Two-Weapon Fighting
-Skills: Acrobatics +31 (+39 when jumping), Bluff +37, Diplomacy +34, Heal +34, Intimidate +34, Knowledge (geography) +33, Perception +38
+Skills: Acrobatics +31 (+39 when jumping), Bluff +37, Diplomacy +34, Heal +34, Intimidate +34, Knowledge (geography) +33, Knowledge (nature) +33, Perception +38, Sense Motive +38, Spellcraft +33, Stealth +22, Survival +31
 Languages: Common, Terran; _speak with animals, speak with plants, stone tell,_ [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: infused quarterstaff, manipulate terrain, merge with ward, ward (region)
 :::

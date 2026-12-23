@@ -89,7 +89,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 36
 Feats: Ability Focus (roar), Dodge, Improved Initiative, Mobility, Spring Attack, Weapon Focus (bite, claw)
-Skills: Acrobatics +24 (+36 jump), Handle Animal +19, Sense Motive +19, Spellcraft +16, Stealth +24
+Skills: Acrobatics +24 (+36 jump), Handle Animal +19, Intimidate +19, Knowledge (any one) +19, Perception +19, Sense Motive +19, Spellcraft +16, Stealth +24
 Racial Modifiers: +4 Acrobatics, +4 Stealth
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (7d6, 9/day, as a 14th-level paladin)

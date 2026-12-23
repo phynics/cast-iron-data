@@ -82,7 +82,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10
 Combat maneuver defense: 28 (can't be tripped)
 Feats: Agile Maneuvers, Deceitful, Improved Initiative, Toughness, Weapon Finesse
-Skills: Bluff +22, Diplomacy +18, Disguise +7, Perform (dance) +13, Sense Motive +11, Stealth +18, Swim +15
+Skills: Bluff +22, Diplomacy +18, Disguise +7, Escape Artist +18, Knowledge (local) +9, Perception +17, Perform (dance) +13, Perform (sing) +13, Sense Motive +11, Stealth +18, Swim +15
 Languages: Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: [change shape](ref/umr/change-shape) (dolphin or Medium humanoid; [alter self](ref/spell/alter-self) or [beast shape I](ref/spell/beast-shape-1)), enchanting grace, [hold breath](ref/umr/hold-breath)
 :::

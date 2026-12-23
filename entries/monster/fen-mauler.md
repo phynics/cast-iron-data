@@ -77,7 +77,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22
 Combat maneuver defense: 37
 Feats: Dodge, Great Fortitude, Improved Initiative, Intimidating Prowess, Mobility, Power Attack, Skill Focus (Stealth)
-Skills: Intimidate +16, Perception +17
+Skills: Intimidate +16, Perception +17, Stealth +11 (+19 in swamps), Survival +18
 Racial Modifiers: +4 Perception, +8 Stealth in swamps, +4 Survival
 Languages: Sasquatch
 Special qualities: swamp stride, trophy hunter

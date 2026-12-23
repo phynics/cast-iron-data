@@ -93,7 +93,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +33 (+37 grapple)
 Combat maneuver defense: 49 (can't be tripped)
 Feats: Combat Reflexes, Dodge, Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Lightning Reflexes, Mobility, Spring Attack, Vital Strike
-Skills: Acrobatics +25 (+29 jump), Bluff +30, Climb +17, Diplomacy +27, Disguise +27, Sense Motive +29, Spellcraft +31, Stealth +16, Use Magic Device +27
+Skills: Acrobatics +25 (+29 jump), Bluff +30, Climb +17, Diplomacy +27, Disguise +27, Intimidate +27, Knowledge (arcana) +31, Knowledge (any two) +31, Linguistics +28, Perception +29, Sense Motive +29, Spellcraft +31, Stealth +16, Use Magic Device +27
 Languages: Abyssal, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to Disguise checks; [alter self](ref/spell/alter-self))
 :::

@@ -98,7 +98,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Double Slice, Extend Spell, Improved Critical (scimitar), Improved Two-Weapon Fighting, Two-Weapon Fighting, Weapon Focus (scimitar)
-Skills: Acrobatics +8 (+12 jump), Bluff +21, Climb +13, Use Magic Device +21
+Skills: Acrobatics +8 (+12 jump), Bluff +21, Climb +13, Diplomacy +11, Disguise +11, Intimidate +20, Knowledge (any one) +15, Knowledge (arcana) +15, Spellcraft +15, Swim +13, Use Magic Device +21
 Racial Modifiers: +4 Acrobatics, +4 Bluff, +4 Use Magic Device
 Languages: Abyssal, Common, Draconic
 Special qualities: [change shape](ref/umr/change-shape) (fixed Medium humanoid form; [alter self](ref/spell/alter-self)), [undersized weapons](ref/umr/undersized-weapons)

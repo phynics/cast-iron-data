@@ -95,7 +95,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +33 (+37 grapple)
 Combat maneuver defense: 52
 Feats: Ability Focus (howl), Critical Focus, Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (sirocco), Exhausting Critical, Flyby Attack, Improved Critical (claws), Improved Initiative, Iron Will, Tiring Critical
-Skills: Bluff +31, Disguise +31, Fly +35, Intimidate +31, Knowledge (arcana, nature) +27, Perception +29
+Skills: Bluff +31, Disguise +31, Fly +35, Intimidate +31, Knowledge (arcana) +27, Knowledge (geography) +27, Knowledge (nature) +27, Knowledge (religion) +27, Perception +29, Sense Motive +29, Spellcraft +30, Stealth +23, Survival +29
 Languages: Aklo, Common, Giant; [telepathy](ref/umr/telepathy) 1 mile
 Special qualities: [no breath](ref/umr/no-breath)
 :::

@@ -88,7 +88,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +46 (+48 bull rush)
 Combat maneuver defense: 58 (60 vs. bull rush)
 Feats: Awesome Blow, Critical Focus, Diehard, Endurance, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Power Attack, Staggering Critical
-Skills: Fly -1
+Skills: Fly -1, Perception +16, Perform (sing) +6, Swim +26
 Languages: Aquan, Auran, Ignan, Terran (can't speak)
 Special qualities: elemental heart, [no breath](ref/umr/no-breath)
 :::

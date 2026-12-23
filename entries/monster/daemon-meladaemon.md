@@ -88,7 +88,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +21
 Combat maneuver defense: 37
 Feats: Blind-Fight, Combat Reflexes, Great Fortitude, Improved Critical (bite), Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (magic missile), Weapon Focus (bite)
-Skills: Bluff +21, Fly +17, Intimidate +21, Knowledge (planes) +22, Perception +20, Use Magic Device +14
+Skills: Bluff +21, Fly +17, Heal +11, Intimidate +21, Knowledge (planes) +22, Knowledge (religion) +22, Perception +20, Sense Motive +20, Spellcraft +22, Stealth +19, Survival +20, Use Magic Device +14
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

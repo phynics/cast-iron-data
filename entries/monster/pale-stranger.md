@@ -76,7 +76,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +14
 Combat maneuver defense: 33
 Feats: Deadly Aim, Dodge, Improved Critical (pistol), Improved Initiative, Improved Two-Weapon Fighting, Point-Blank Shot, Precise Shot, Quick Draw^B^, Two-Weapon Fighting
-Skills: Acrobatics +10, Climb +11, Intimidate +22, Perception +22, Ride +15
+Skills: Acrobatics +10, Climb +11, Intimidate +22, Perception +22, Ride +15, Stealth +13, Swim +8
 Languages: Common
 Special qualities: stranger's luck
 :::

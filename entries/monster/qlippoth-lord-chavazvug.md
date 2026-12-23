@@ -98,7 +98,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +46
 Combat maneuver defense: 68 (74 vs. trip)
 Feats: Combat Reflexes, Critical Focus, Dodge, Greater Spell Penetration, Improved Critical (bite, talon), Improved Initiative, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (contagious flame), Spell Penetration, Staggering Critical, Vital Strike
-Skills: Acrobatics +35, Fly +42, Intimidate +34, Knowledge (arcana, religion) +31, Perception +34, Use Magic Device +34
+Skills: Acrobatics +35, Fly +42, Intimidate +34, Knowledge (arcana, religion) +31, Knowledge (planes) +34, Perception +34, Sense Motive +34, Spellcraft +31, Stealth +19, Survival +34, Use Magic Device +34
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: tainted resurrection
 Faith: Chavazvug

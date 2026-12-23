@@ -71,7 +71,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 16
 Feats: Deceitful, Weapon Finesse
-Skills: Acrobatics +10, Bluff +12, Disguise +16 (+26 with stolen skin), Sense Motive +7, Sleight of Hand +10, Stealth +14
+Skills: Acrobatics +10, Bluff +12, Disguise +16 (+26 with stolen skin), Escape Artist +10, Heal +8, Perception +7, Sense Motive +7, Sleight of Hand +10, Stealth +14
 Racial Modifiers: +4 Disguise, +4 Heal, +4 Stealth
 Languages: Aklo, Common, Elven, Sylvan
 :::

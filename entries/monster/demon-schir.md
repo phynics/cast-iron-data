@@ -83,7 +83,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Iron Will, Power Attack, Weapon Focus (halberd)
-Skills: Acrobatics +10 (+18 jumping), Climb +11, Intimidate +6, Perception +13
+Skills: Acrobatics +10 (+18 jumping), Climb +11, Intimidate +6, Perception +13, Survival +2
 Racial Modifiers: +8 Acrobatics when jumping, +8 Perception
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 :::

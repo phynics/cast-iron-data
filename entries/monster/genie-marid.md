@@ -85,7 +85,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +19
 Combat maneuver defense: 34
 Feats: Combat Casting, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative^B^, Improved Natural Attack, Power Attack
-Skills: Craft (any one) +17, Diplomacy +18, Sense Motive +17, Spellcraft +17, Stealth +15, Swim +29
+Skills: Craft (any one) +17, Diplomacy +18, Knowledge (planes) +17, Perception +17, Sense Motive +17, Spellcraft +17, Stealth +15, Swim +29
 Languages: Aquan, Auran, Common, Ignan, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (water elemental, humanoid or giant; [alter self](ref/spell/alter-self), [elemental body III](ref/spell/elemental-body-3), or [giant form I](ref/spell/giant-form-1))
 :::

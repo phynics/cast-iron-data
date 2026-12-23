@@ -74,7 +74,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 17
 Feats: Improved Initiative, Iron Will, Two-Weapon Fighting
-Skills: Escape Artist +11, Knowledge (planes) +7, Perception +8, Swim +18
+Skills: Escape Artist +11, Knowledge (planes) +7, Perception +8, Stealth +7, Survival +8, Swim +18
 Racial Modifiers: +4 Escape Artist
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), beacon

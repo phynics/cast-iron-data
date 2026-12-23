@@ -67,7 +67,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 19 (23 vs. trip)
 Feats: Run, Skill Focus (Perception)
-Skills: Perception +11
+Skills: Perception +11, Stealth +9, Survival +5
 Racial Modifiers: +2 Perception, +2 Stealth, +2 Survival
 Languages: Common, Goblin
 :::

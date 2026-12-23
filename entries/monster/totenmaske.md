@@ -78,7 +78,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 27
 Feats: Ability Focus (Charisma drain), Combat Expertise, Combat Reflexes, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +16 (+24 jump), Bluff +14, Diplomacy +14, Disguise +17, Sense Motive +15, Stealth +19
+Skills: Acrobatics +16 (+24 jump), Bluff +14, Diplomacy +14, Disguise +17, Perception +15, Sense Motive +15, Stealth +19
 Languages: Abyssal, Celestial, Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (the previous humanoid it successfully used its fleshdrink ability on; [alter self](ref/spell/alter-self))
 :::

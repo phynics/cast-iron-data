@@ -89,7 +89,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +23
 Combat maneuver defense: 42
 Feats: Blinding Critical, Combat Casting, Critical Focus, Improved Critical (scythe), Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dispel magic), Weapon Focus (scythe)
-Skills: Bluff +24, Diplomacy +24, Sense Motive +24, Stealth +28
+Skills: Bluff +24, Diplomacy +24, Fly +32, Intimidate +24, Knowledge (planes) +22, Knowledge (religion) +22, Perception +24, Sense Motive +24, Stealth +28
 Languages: Abyssal, Celestial, Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (owl, raven, or vulture; [beast shape I](ref/spell/beast-shape-1)), spirit touch
 :::

@@ -91,7 +91,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +27 (+31 bull rush, +31 sunder)
 Combat maneuver defense: 38 (40 vs. sunder)
 Feats: Cleave, Great Cleave, Greater Sunder, Improved Initiative, Improved Sunder, Improved Vital Strike, Power Attack, Sundering Strike, Vital Strike, Weapon Focus (lucerne hammer)
-Skills: Diplomacy +27, Fly +21, Intimidate +27, Knowledge (engineering, history) +26, Perception +28
+Skills: Diplomacy +27, Fly +21, Intimidate +27, Knowledge (engineering) +26, Knowledge (history) +26, Knowledge (planes) +26, Perception +28, Sense Motive +28, Survival +28
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: immovable object
 :::

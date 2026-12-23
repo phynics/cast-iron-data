@@ -89,7 +89,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +32 (+34 reposition)
 Combat maneuver defense: 45 (47 vs. reposition, 49 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Hover, Improved Critical (bite), Improved Initiative, Improved Reposition, Lightning Reflexes, Repositioning Strike, Stand Still, Weapon Focus (wing)
-Skills: Diplomacy +28, Sense Motive +30, Spellcraft +28
+Skills: Diplomacy +28, Fly +14, Knowledge (engineering, history, local, nobility, planes) +28, Linguistics +28, Perception +30, Sense Motive +30, Spellcraft +28
 Languages: Common, Draconic, plus any 20 others; _truespeech_
 Special qualities: planar infusion (180 ft.)
 :::

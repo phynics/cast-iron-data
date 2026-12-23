@@ -95,7 +95,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +48
 Combat maneuver defense: 82
 Feats: Acrobatic, Agile Maneuvers, Combat Expertise, Dodge, Flyby Attack, Greater Feint, Improved Critical (javelin), Improved Feint, Improved Initiative, Iron Will, Lightning Stance, Mobility, Point-Blank Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (moonstruck), Sidestep, Skill Focus (Perform \[dance\]), Wind Stance
-Skills: Acrobatics +55, Bluff +51, Diplomacy +48, Perform (dance) +54, Sense Motive +46, Stealth +51
+Skills: Acrobatics +55, Bluff +51, Diplomacy +48, Escape Artist +48, Fly +63, Heal +43, Intimidate +48, Knowledge (arcana, nature, planes, religion) +45, Perception +46, Perform (dance) +54, Sense Motive +46, Stealth +51
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 300 ft., _truespeech_
 Special qualities: luminescent form, lyrical grace, seed of life, [empyreal lord traits](ref/umr/empyreal-lord-traits)
 Faith: Ashava

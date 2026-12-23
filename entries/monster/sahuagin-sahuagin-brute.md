@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Exotic Weapon Proficiency (harpoon), Greater Blood Frenzy
-Skills: Climb +8, Handle Animal +6, Ride +6
+Skills: Climb +8, Handle Animal +6, Intimidate +6, Perception +7, Ride +6, Stealth +6, Survival +6, Swim +16
 Languages: Aquan, Common; speak with sharks
 Special qualities: fast movement
 Combat gear: potion of cure light wounds

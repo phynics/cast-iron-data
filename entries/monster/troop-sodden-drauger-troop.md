@@ -89,7 +89,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 26 (can't be tripped)
 Feats: Combat Reflexes, Dodge, Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Toughness
-Skills: Climb +19
+Skills: Climb +19, Intimidate +17, Perception +16, Profession (sailor) +11, Stealth +16, Swim +13
 Languages: Common (can't speak)
 :::
 

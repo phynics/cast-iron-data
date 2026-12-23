@@ -83,7 +83,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Dodge, Improved Initiative
-Skills: Acrobatics +9 (+13 when jumping), Bluff +7, Disguise +7 (+11 when using change shape), Sense Motive +7, Stealth +9
+Skills: Acrobatics +9 (+13 when jumping), Bluff +7, Disguise +7 (+11 when using change shape), Perception +7, Sense Motive +7, Stealth +9
 Racial Modifiers: +4 Acrobatics when jumping, +4 Disguise when using change shape
 Languages: Aklo, Common
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), [compression](ref/umr/compression), mirror travel, perfect copy, sound mimicry (voices)

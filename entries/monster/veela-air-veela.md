@@ -83,7 +83,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 27
 Feats: Ability Focus (beckoning dance), Combat Reflexes, Double Slice, Improved Two-Weapon Fighting, Two-Weapon Fighting
-Skills: Acrobatics +15, Bluff +17, Diplomacy +17, Perform (dance) +21, Sense Motive +11, Stealth +15
+Skills: Acrobatics +15, Bluff +17, Diplomacy +17, Fly +15, Knowledge (any one) +14, Perception +12, Perform (dance) +21, Sense Motive +11, Stealth +15
 Racial Modifiers: +4 Perform (dance)
 Languages: Auran, Common
 :::

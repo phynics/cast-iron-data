@@ -89,7 +89,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +27
 Combat maneuver defense: 40
 Feats: Combat Reflexes, Dodge, Intimidating Prowess, Lightning Reflexes, Mobility, Point-Blank Shot, Power Attack, Precise Shot, Toughness, Vital Strike
-Skills: Climb +17, Intimidate +37, Knowledge (religion) +7, Perception +27
+Skills: Climb +17, Intimidate +37, Knowledge (religion) +7, Perception +27, Sense Motive +17, Stealth +14, Survival +24
 Languages: Common, Giant
 :::
 

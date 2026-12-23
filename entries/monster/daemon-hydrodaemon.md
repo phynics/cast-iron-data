@@ -89,7 +89,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15 (+9 grapple)
 Combat maneuver defense: 27
 Feats: Cleave, Point-Blank Shot, Power Attack, Precise Shot, Skill Focus (Perception)
-Skills: Fly +0
+Skills: Fly +0, Intimidate +14, Knowledge (planes) +10, Perception +15, Sense Motive +12, Stealth +10, Swim +21
 Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), glide
 :::

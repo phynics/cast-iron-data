@@ -83,7 +83,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +14
 Combat maneuver defense: 29
 Feats: Agile Maneuvers, Alertness, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Mobility, Weapon Finesse, Weapon Focus (rapier)
-Skills: Bluff +23, Diplomacy +23, Disguise +23, Sense Motive +27, Stealth +26
+Skills: Bluff +23, Diplomacy +23, Disguise +23, Fly +30, Knowledge (nature) +22, Perception +27, Sense Motive +27, Stealth +26
 Languages: Common, Polyglot, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [alter self](ref/spell/alter-self))
 :::

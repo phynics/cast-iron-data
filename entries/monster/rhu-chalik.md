@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Combat Expertise, Combat Reflexes, Improved Initiative, Weapon Focus (tendril)
-Skills: Bluff +8, Diplomacy +8, Sense Motive +7, Stealth +15, Use Magic Device +10
+Skills: Bluff +8, Diplomacy +8, Fly +13, Intimidate +10, Perception +10, Sense Motive +7, Stealth +15, Use Magic Device +10
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression), [no breath](ref/umr/no-breath)
 :::

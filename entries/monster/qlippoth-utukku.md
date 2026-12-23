@@ -85,7 +85,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 31
 Feats: Combat Reflexes, Deceitful, Improved Initiative, Lunge, Skill Focus (Stealth)
-Skills: Bluff +18, Diplomacy +13, Disguise +18, Sense Motive +17, Spellcraft +16, Stealth +20, Use Magic Device +16
+Skills: Bluff +18, Diplomacy +13, Disguise +18, Knowledge (planes, religion) +16, Perception +17, Sense Motive +17, Spellcraft +16, Stealth +20, Use Magic Device +16
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (consume humanity target; [alter self](ref/spell/alter-self)), false prophet (Community, Healing), healer's blessing, unity (1/day)
 :::

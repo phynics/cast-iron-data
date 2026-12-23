@@ -81,7 +81,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +27 (+35 grapple)
 Combat maneuver defense: 42 (44 vs. grapple, 46 vs. trip)
 Feats: Alertness, Cleave, Combat Reflexes, Greater Grapple, Improved Critical (bite), Improved Grapple, Improved Vital Strike, Iron Will, Power Attack, Vital Strike
-Skills: Perception +28
+Skills: Perception +28, Sense Motive +25, Stealth +19, Survival +21
 Racial Modifiers: +4 Stealth
 Languages: Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 :::

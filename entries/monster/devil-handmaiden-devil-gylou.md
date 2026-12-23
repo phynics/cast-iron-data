@@ -90,7 +90,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 39 (can't be tripped)
 Feats: Acrobatic Steps, Combat Expertise, Combat Reflexes, Improved Initiative, Improved Trip, Multiattack, Nimble Moves, Strike Back
-Skills: Acrobatics +25 (+29 jump), Bluff +23, Diplomacy +23, Disguise +23, Perform (sing) +23, Sense Motive +23, Spellcraft +21, Stealth +25
+Skills: Acrobatics +25 (+29 jump), Bluff +23, Diplomacy +23, Disguise +23, Escape Artist +22, Fly +14, Knowledge (arcana) +21, Knowledge (planes) +24, Perception +23, Perform (sing) +23, Sense Motive +23, Spellcraft +21, Stealth +25
 Languages: Celestial, Common, Draconic, Infernal, telepathy 100 ft.
 Special qualities: agile grappler
 :::

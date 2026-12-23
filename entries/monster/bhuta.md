@@ -85,7 +85,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 34
 Feats: Animal Affinity, Dodge, Flyby Attack, Iron Will, Lunge, Mobility, Stealthy
-Skills: Bluff +16, Escape Artist +9, Fly +15, Sense Motive +13, Stealth +24
+Skills: Bluff +16, Escape Artist +9, Fly +15, Handle Animal +14, Knowledge (nature) +8, Perception +13, Ride +9, Sense Motive +13, Stealth +24
 Languages: Common
 :::
 

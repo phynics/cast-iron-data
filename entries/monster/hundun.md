@@ -92,7 +92,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +33
 Combat maneuver defense: 57
 Feats: Befuddling Strike, Blind-Fight, Combat Reflexes, Dimensional Agility, Dimensional Assault, Dimensional Dervish, Greater Blind-Fight, Improved Blind-Fight, Improved Critical (unarmed strike), Improved Initiative, Improved Unarmed Strike, Punishing Kick, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dimension door), Quicken Spell-Like Ability (mass inflict moderate wounds), Weapon Focus (unarmed strike)
-Skills: Acrobatics +36, Climb +30
+Skills: Acrobatics +36, Climb +30, Escape Artist +36, Intimidate +38, Knowledge (planes) +22, Perception +36, Sense Motive +27, Spellcraft +22, Stealth +32, Swim +30
 Languages: Abyssal (can't speak), Aklo (can't speak), Protean (can't speak); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: faceless, [no breath](ref/umr/no-breath)
 :::

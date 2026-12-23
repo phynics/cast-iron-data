@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 24
 Feats: Double Slice, Great Fortitude, Quick Draw, Two-Weapon Defense, Two-Weapon Fighting
-Skills: Acrobatics +14, Bluff +11, Climb +9, Disable Device +16, Disguise +11, Ride +7
+Skills: Acrobatics +14, Bluff +11, Climb +9, Disable Device +16, Disguise +11, Intimidate +11, Knowledge (local) +8, Linguistics +8, Perception +13, Ride +7, Sense Motive +13, Stealth +19, Swim +13
 Languages: Aquan, Common, Elven, Giant, Goblin; speak with sharks
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +3, [combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth)), [trapfinding](ref/ability/trapfinding) +3
 Combat gear: potion of cure moderate wounds, potion of invisibility

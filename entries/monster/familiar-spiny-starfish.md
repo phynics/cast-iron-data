@@ -72,7 +72,7 @@ Ability scores: Str 4, Dex 13, Con 14, Int -, Wis 11, Cha 3
 Base attack bonus: +0
 Combat maneuver bonus: -1 (+5 when grappling)
 Combat maneuver defense: 6 (can't be tripped)
-Skills: Climb +5
+Skills: Climb +5, Swim +5
 Special qualities: firm grip
 :::
 

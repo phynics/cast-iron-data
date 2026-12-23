@@ -82,7 +82,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 18
 Feats: Improved Initiative, Iron Will, Power Attack
-Skills: Acrobatics +9, Intimidate +10, Perception +10
+Skills: Acrobatics +9, Intimidate +10, Perception +10, Sense Motive +10, Stealth +13, Survival +14
 Racial Modifiers: +4 Stealth, +4 Survival
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) ([beast shape II](ref/spell/beast-shape-2))

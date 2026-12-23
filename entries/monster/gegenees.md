@@ -76,7 +76,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +30 (+32 bull rush, +34 grapple)
 Combat maneuver defense: 42 (44 vs. bull rush)
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Improved Bull Rush, Improved Initiative, Intimidating Prowess, Power Attack, Quick Draw, Staggering Critical, Stunning Critical
-Skills: Climb +16
+Skills: Climb +16, Craft (any one) +6, Intimidate +31, Perception +24, Stealth +17, Survival +11, Swim +16
 Languages: Giant
 :::
 

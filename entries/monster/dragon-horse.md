@@ -75,7 +75,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +18
 Combat maneuver defense: 32 (36 vs. trip)
 Feats: Dodge, Flyby Attack, Improved Initiative, Iron Will, Mobility
-Skills: Fly +18, Knowledge (planes) +13, Perception +17
+Skills: Fly +18, Knowledge (planes) +13, Perception +17, Sense Motive +14, Survival +14
 Languages: Auran, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: shift planes
 :::

@@ -88,7 +88,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11
 Combat maneuver defense: 22
 Feats: Improved Bull Rush, Improved Critical^B\|greatsword^, Power Attack, Vital Strike, Weapon Focus (greatsword), Whirlwind Attack^B^
-Skills: Diplomacy +14, Fly +12, Intimidate +14, Knowledge (religion) +11, Perception +13
+Skills: Diplomacy +14, Fly +12, Intimidate +14, Knowledge (religion) +11, Perception +13, Sense Motive +9, Survival +9
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: second skin
 :::

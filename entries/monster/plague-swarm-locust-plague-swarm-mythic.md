@@ -88,7 +88,7 @@ Base attack bonus: +21
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Ability Focus (distraction), Mythic Dodge, Extra Mythic Power, Great Fortitude, Mythic Improved Initiative, Improved Lightning Reflexes, Iron Will, Mythic Lightning Reflexes, Lightning Stance, Skill Focus (Fly), Skill Focus (Perception), Wind Stance
-Skills: Climb +12, Perception +24
+Skills: Climb +12, Fly +35, Perception +24
 Languages: Abyssal (can't speak)
 Special qualities: multiply (locust swarm with the devour ability)
 :::

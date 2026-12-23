@@ -75,7 +75,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 15 (can't be tripped)
 Feats: Nimble Moves, Skill Focus (Perception)
-Skills: Acrobatics +7, Perception +10
+Skills: Acrobatics +7, Perception +10, Stealth +7, Survival +7
 Languages: Ignan (can't speak)
 :::
 

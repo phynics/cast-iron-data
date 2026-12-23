@@ -83,7 +83,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Combat Reflexes, Improved Initiative, Multiattack
-Skills: Climb +20, Intimidate +11, Perception +11
+Skills: Climb +20, Intimidate +11, Perception +11, Stealth +12, Survival +8
 Languages: Strix
 Special qualities: hatred
 :::

@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 28 (32 vs. trip)
 Feats: Combat Casting, Combat Reflexes, Improved Initiative, Great Fortitude, Lightning Reflexes
-Skills: Acrobatics +14, Bluff +16, Climb +15
+Skills: Acrobatics +14, Bluff +16, Climb +15, Diplomacy +16, Intimidate +16, Perception +16, Sense Motive +16, Stealth +10, Survival +16, Swim +15
 Languages: Common, Goblin, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (goblin or wolf; [polymorph](ref/spell/polymorph))
 :::

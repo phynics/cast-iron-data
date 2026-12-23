@@ -95,7 +95,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +23
 Combat maneuver defense: 33 (37 vs. trip)
 Feats: Improved Critical (claws), Improved Initiative, Improved Natural Armor, Lunge, Skill Focus (Stealth), Weapon Focus (bite, claw)
-Skills: Appraise +20, Bluff +20, Climb +25, Intimidate +20, Knowledge (dungeoneering, geography) +20, Perception +20, Stealth +19
+Skills: Appraise +20, Bluff +20, Climb +25, Fly +11, Intimidate +20, Knowledge (dungeoneering, geography) +20, Perception +20, Stealth +19
 Languages: Common, Draconic, Ignan, Terran
 Special qualities: change shape, underworld burrower
 :::

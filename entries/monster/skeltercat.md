@@ -74,7 +74,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 24
 Feats: Dodge, Iron Will, Run
-Skills: Acrobatics +12 (+16 when jumping), Climb +8, Perception +5
+Skills: Acrobatics +12 (+16 when jumping), Climb +8, Perception +5, Stealth +12, Survival +2
 Racial Modifiers: +4 Acrobatics (+8 when jumping), +4 Stealth
 Languages: Common (can't speak)
 Special qualities: partial transformation

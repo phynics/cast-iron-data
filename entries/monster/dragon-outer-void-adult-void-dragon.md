@@ -93,7 +93,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +26
 Combat maneuver defense: 37 (41 vs. trip)
 Feats: Flyby Attack, Hover, Improved Critical (bite), Improved Initiative, Iron Will, Multiattack, Weapon Focus (bite), Wingover
-Skills: Acrobatics +17, Bluff +24, Diplomacy +18, Fly +20, Intimidate +22, Knowledge (arcana, planes) +24, Perception +22, Use Magic Device +16
+Skills: Acrobatics +17, Bluff +24, Diplomacy +18, Fly +20, Intimidate +22, Knowledge (arcana, planes) +24, Perception +22, Sense Motive +22, Spellcraft +20, Stealth +12, Survival +14, Use Magic Device +16
 Languages: Abyssal, Aklo, Celestial, Draconic, Ignan, Infernal
 Special qualities: agile, [no breath](ref/umr/no-breath), starflight
 :::

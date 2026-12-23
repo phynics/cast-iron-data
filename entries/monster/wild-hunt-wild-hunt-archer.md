@@ -90,7 +90,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +16
 Combat maneuver defense: 40
 Feats: Deadly Aim, Far Shot, Improved Critical (composite longbow), Improved Initiative, Improved Precise Shot, Mounted Archery, Mounted Combat, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (composite longbow)
-Skills: Acrobatics +34, Handle Animal +27, Intimidate +27, Knowledge (nature) +28, Perception +31
+Skills: Acrobatics +34, Handle Animal +27, Intimidate +27, Knowledge (nature) +28, Perception +31, Ride +31, Sense Motive +31, Stealth +34, Survival +28
 Languages: Aklo, Common, Sylvan; _speak with animals, speak with plants_
 Special qualities: living bow, planar acclimation, wild hunt link
 :::

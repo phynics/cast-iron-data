@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23
 Combat maneuver defense: 35
 Feats: Critical Focus, Improved Critical (bite), Improved Initiative, Iron Will, Lunge, Power Attack
-Skills: Fly +23, Intimidate +17, Perception +17
+Skills: Fly +23, Intimidate +17, Perception +17, Stealth +13, Survival +17
 Languages: Draconic; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: etheric shift, speed surge
 :::

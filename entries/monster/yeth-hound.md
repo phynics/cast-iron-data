@@ -72,7 +72,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 19 (23 vs. trip)
 Feats: Improved Initiative, Skill Focus (Fly)
-Skills: Fly +16, Perception +9
+Skills: Fly +16, Perception +9, Stealth +9, Survival +9
 Languages: Abyssal or Infernal (can't speak)
 :::
 

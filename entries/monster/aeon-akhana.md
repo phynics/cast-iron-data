@@ -86,7 +86,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 34 (38 vs. trip)
 Feats: Combat Reflexes, Great Fortitude, Hover, Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Bluff +18, Fly +2, Intimidate +18, Knowledge (planes) +22, Perception +19, Sense Motive +19, Spellcraft +17, Stealth +20
+Skills: Bluff +18, Fly +2, Heal +19, Intimidate +18, Knowledge (planes) +22, Knowledge (religion) +22, Perception +19, Sense Motive +19, Spellcraft +17, Stealth +20
 Languages: _envisaging_
 Special qualities: extension of all, void form
 :::

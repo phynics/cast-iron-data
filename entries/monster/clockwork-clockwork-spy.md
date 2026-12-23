@@ -75,7 +75,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 12
 Feats: Improved Initiative, Lightning Reflexes
-Skills: Climb +3, Stealth +11
+Skills: Climb +3, Fly -3, Stealth +11
 Racial Modifiers: +2 Climb, +2 Stealth
 Special qualities: swift reactions, winding
 :::

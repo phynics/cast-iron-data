@@ -75,7 +75,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +22
 Combat maneuver defense: 32 (36 vs. trip)
 Feats: Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Initiative, Power Attack
-Skills: Diplomacy +16, Intimidate +16, Perception +16, Swim +31
+Skills: Diplomacy +16, Intimidate +16, Perception +16, Sense Motive +16, Stealth +7 (+15 in water), Survival +16, Swim +31
 Racial Modifiers: +8 Stealth in water
 Languages: Aquan, Common, Draconic
 :::

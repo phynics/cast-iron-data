@@ -74,7 +74,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +10
 Combat maneuver defense: 23 (can't be tripped)
 Feats: Combat Reflexes, Improved Initiative, Skill Focus (Perception)
-Skills: Disguise +8 (+16 as cloak), Sense Motive +8, Stealth +8
+Skills: Disguise +8 (+16 as cloak), Fly +10, Knowledge (religion) +11, Perception +14, Sense Motive +8, Stealth +8
 Racial Modifiers: +8 Disguise to appear as a cloak, sheet, manta ray, or similarly shaped object or creature
 Languages: Undercommon
 :::

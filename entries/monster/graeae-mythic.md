@@ -90,7 +90,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Mythic Combat Casting, Iron Will, Toughness
-Skills: Bluff +5, Craft (alchemy) +15, Fly +15, Intimidate +8, Knowledge (arcana) +12, Perception +10, Use Magic Device +5
+Skills: Bluff +5, Craft (alchemy) +15, Fly +15, Intimidate +8, Knowledge (arcana) +12, Perception +10, Spellcraft +12, Stealth +12, Survival +10, Use Magic Device +5
 Languages: Aklo, Common, Giant, Goblin, Sylvan
 Special qualities: coven, fate casting
 :::

@@ -85,7 +85,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 17
 Feats: Improved Initiative, Iron Will, Weapon Finesse
-Skills: Acrobatics +7, Knowledge (history) +8, Perception +10, Perform (any one) +10, Sense Motive +10
+Skills: Acrobatics +7, Knowledge (history) +8, Knowledge (religion) +8, Perception +10, Perform (any one) +10, Sense Motive +10
 Languages: Celestial, Draconic, Infernal, _speak with animals, truespeech_
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid or a cloud of perfume; [alter self](ref/spell/alter-self) or [gaseous form](ref/spell/gaseous-form)), versatile performance, weapon proficiencies
 :::

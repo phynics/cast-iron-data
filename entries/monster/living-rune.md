@@ -85,7 +85,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +13
 Combat maneuver defense: 41 (can't be tripped)
 Feats: Alertness, Combat Expertise, Deceitful, Dodge, Improved Initiative, Iron Will, Mobility, Skill Focus (Stealth), Spring Attack
-Skills: Acrobatics +15, Bluff +15, Climb +12, Disguise +7, Sense Motive +19, Stealth +35
+Skills: Acrobatics +15, Bluff +15, Climb +12, Disguise +7, Knowledge (arcana) +15, Knowledge (history) +15, Knowledge (planes) +15, Knowledge (religion) +15, Perception +27, Sense Motive +19, Stealth +35
 Languages: truescript
 Special qualities: camouflage, [compression](ref/umr/compression), two-dimensional
 :::

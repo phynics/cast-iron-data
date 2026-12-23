@@ -89,7 +89,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19 (+21 bull rush)
 Combat maneuver defense: 29 (31 vs. bull rush)
 Feats: Awesome Blow, Cleave, Deceitful, Improved Bull Rush, Iron Will, Power Attack, Throw Anything
-Skills: Acrobatics +3, Bluff +21, Climb +25
+Skills: Acrobatics +3, Bluff +21, Climb +25, Disguise +25, Escape Artist +17, Intimidate +20, Knowledge (local) +7, Perception +17, Stealth +11, Survival +8, Swim +15
 Racial Modifiers: +4 Disguise, +8 Escape Artist
 Languages: Aquan, Common
 Special qualities: [change shape](ref/umr/change-shape) (Large humanoid; [alter self](ref/spell/alter-self)), [compression](ref/umr/compression), faceless

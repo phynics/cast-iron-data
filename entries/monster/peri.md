@@ -85,7 +85,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +25
 Combat maneuver defense: 43
 Feats: Combat Expertise, Combat Reflexes, Dodge, Great Fortitude, Improved Disarm, Iron Will, Mobility, Power Attack, Spring Attack, Whirlwind Attack
-Skills: Acrobatics +29, Diplomacy +30, Perform (any one) +30, Sense Motive +26, Spellcraft +27, Stealth +29
+Skills: Acrobatics +29, Diplomacy +30, Fly +33, Heal +23, Knowledge (planes) +27, Knowledge (religion) +24, Perception +26, Perform (any one) +30, Sense Motive +26, Spellcraft +27, Stealth +29
 Languages: Celestial, Common, Draconic, Elven, Ignan; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

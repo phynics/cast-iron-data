@@ -75,7 +75,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Improved Initiative, Intimidating Prowess, Power Attack, Weapon Focus (greataxe)
-Skills: Climb +16
+Skills: Climb +16, Intimidate +12, Perception +12, Swim +16
 Languages: Aklo, Common, Sylvan
 :::
 

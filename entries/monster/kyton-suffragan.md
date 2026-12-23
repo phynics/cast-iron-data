@@ -74,7 +74,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 21 (25 vs. trip)
 Feats: Dodge, Power Attack, Weapon Focus (bladed limb)
-Skills: Acrobatics +12, Climb +9, Intimidate +11, Knowledge (planes) +6, Perception +12, Sense Motive +9, Stealth +12
+Skills: Acrobatics +12, Climb +9, Heal +12, Intimidate +11, Knowledge (planes) +6, Perception +12, Sense Motive +9, Stealth +12
 Languages: Common, Infernal
 Special qualities: configuration of chains, slow fall
 :::

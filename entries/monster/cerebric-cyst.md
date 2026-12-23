@@ -92,7 +92,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 22 (can't be tripped)
 Feats: Defensive Combat Training, Dodge, Great Fortitude, Iron Will, Weapon Finesse
-Skills: Bluff +14, Diplomacy +6, Sense Motive +16, Stealth +15
+Skills: Bluff +14, Diplomacy +6, Fly +20, Perception +16, Sense Motive +16, Stealth +15
 Languages: Aklo (can't speak), Common (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

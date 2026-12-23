@@ -82,7 +82,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Weapon Finesse
-Skills: Appraise +3, Bluff +6, Diplomacy +6, Sense Motive +3, Stealth +7
+Skills: Appraise +3, Bluff +6, Diplomacy +6, Knowledge (local) +3, Knowledge (planes) +2, Perception +3, Sense Motive +3, Stealth +7
 Racial Modifiers: +2 Knowledge (planes), +2 Stealth
 Languages: Common
 Special qualities: [trapfinding](ref/ability/trapfinding) +1

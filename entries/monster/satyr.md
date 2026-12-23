@@ -80,7 +80,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 18
 Feats: Dodge, Mobility, Skill Focus (Perception), Weapon Finesse
-Skills: Bluff +15, Diplomacy +15, Intimidate +9, Knowledge (nature) +10, Perception +18
+Skills: Bluff +15, Diplomacy +15, Disguise +9, Intimidate +9, Knowledge (nature) +10, Perception +18, Perform (wind instruments) +19, Stealth +17, Survival +7
 Racial Modifiers: +4 Perception, +4 Perform, +4 Stealth
 Languages: Common, Sylvan
 :::

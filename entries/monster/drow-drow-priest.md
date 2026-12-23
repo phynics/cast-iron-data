@@ -120,7 +120,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Combat Casting, Extra Channel, Improved Initiative
-Skills: Bluff +3, Diplomacy +6, Sense Motive +12
+Skills: Bluff +3, Diplomacy +6, Intimidate +7, Knowledge (arcana) +6, Knowledge (history) +6, Knowledge (nobility) +6, Knowledge (religion) +10, Perception +11, Sense Motive +12
 Languages: Abyssal, Common, Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use)
 Combat gear: potion of invisibility, potion of owl's wisdom, scroll of cure moderate wounds, scroll of cure serious wounds, scroll of magic weapon

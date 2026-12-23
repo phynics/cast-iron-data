@@ -78,7 +78,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 23
 Feats: Improved Initiative, Improved Two-Weapon Fighting, Quick Draw, Skill Focus (Craft \[leatherworking\]), Signature Skill (Craft \[leatherworking\]), Two-Weapon Fighting, Weapon Focus (dagger)
-Skills: Craft (leatherworking) +18, Disguise +7
+Skills: Craft (leatherworking) +18, Disguise +7, Knowledge (nature) +12, Stealth +15, Survival +14
 Languages: Common
 Special qualities: obsession skill, unliving nature
 :::

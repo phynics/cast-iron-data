@@ -96,7 +96,7 @@ Base attack bonus: +32
 Combat maneuver bonus: +41 (+43 disarm or grapple, +45 trip)
 Combat maneuver defense: 84 (86 vs. disarm, grapple, or trip)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Trip, Improved Disarm, Improved Grapple, Improved Initiative, Improved Trip, Improved Unarmed Strike^B^, Lunge, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mirror image), Scorpion Style, Snatch Arrows, Spring Attack, Step Up, Stunning Fist^B^, Weapon Finesse
-Skills: Acrobatics +44 (+68 when jumping), Bluff +32, Climb +50, Diplomacy +45, Disguise +32, Sense Motive +46, Spellcraft +22, Stealth +40
+Skills: Acrobatics +44 (+68 when jumping), Bluff +32, Climb +50, Diplomacy +45, Disguise +32, Escape Artist +26, Fly +8, Heal +27, Knowledge (arcana, geography, history, nature) +23, Knowledge (local) +22, Knowledge (planes, religion) +41, Perception +46, Sense Motive +46, Spellcraft +22, Stealth +40
 Racial Modifiers: +24 Acrobatics when jumping
 Languages: xCe, Infernal; _speak with animals, truespeech_
 Special qualities: abundant step, [change shape](ref/umr/change-shape) (avoral or any humanoid; [shapechange](ref/spell/shapechange)), combat style master, [empyreal lord traits](ref/umr/empyreal-lord-traits), ki pool (22 points; adamantine, epic, good, lawful, magic, mythic, silver), [lay on hands](ref/ability/lay-on-hands) (15d6, 29/day), seed of life, tranquil master

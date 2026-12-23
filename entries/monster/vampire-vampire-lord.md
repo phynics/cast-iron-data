@@ -99,7 +99,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +18
 Combat maneuver defense: 32
 Feats: Alertness, Combat Casting, Critical Focus, Disruptive, Dodge, Flanking Foil, Improved Critical (longsword), Improved Initiative, Lightning Reflexes, Mobility, Power Attack, Skill Focus (Perception), Spellbreaker, Toughness, Weapon Focus (longsword), Weapon Specialization (longsword)
-Skills: Diplomacy +12, Sense Motive +12, Spellcraft +21, Use Magic Device +15
+Skills: Diplomacy +12, Intimidate +22, Knowledge (arcana) +21, Knowledge (dungeoneering) +21, Knowledge (local) +11, Knowledge (nobility) +11, Perception +35, Sense Motive +12, Spellcraft +21, Use Magic Device +15
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Common, Dwarven, Elven, Giant, Sylvan, Undercommon
 Special qualities: arcane pool (11 points, +4), [change shape](ref/umr/change-shape) (dire bat or wolf; [beast shape II](ref/spell/beast-shape-2)), elf blood, fighter training (fighter level 7), gaseous form, heavy armor proficiency, improved spell recall, knowledge pool, magus arcana (accurate strike, concentrate, spell shield, spellbreaker) medium armor proficiency, shadowless, spider climb

@@ -90,7 +90,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +22 (+26 overrun)
 Combat maneuver defense: 40 (42 vs. overrun, 44 vs. trip)
 Feats: Dodge, Endurance, Great Fortitude, Greater Overrun, Improved Overrun, Multiattack, Power Attack, Run, Weapon Focus (bite, hoof)
-Skills: Acrobatics +26, Perception +23
+Skills: Acrobatics +26, Perception +23, Sense Motive +23, Stealth +22, Survival +20
 Languages: Common, Sylvan; _speak with animals, speak with plants_
 Special qualities: planar acclimation, rider synergy, wild hunt link
 :::

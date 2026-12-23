@@ -79,7 +79,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +31 (+35 disarm, +35 grapple, +33 trip)
 Combat maneuver defense: 38 (40 vs. disarm, can't be tripped)
 Feats: Alertness, Combat Expertise, Greater Disarm, Improved Disarm, Improved Initiative, Improved Iron Will, Improved Trip, Iron Will, Multiattack, Skill Focus (Knowledge \[nature\])
-Skills: Disguise +27, Sense Motive +27
+Skills: Disguise +27, Knowledge (geography, history, local, nobility) +20, Knowledge (nature) +31, Perception +30, Sense Motive +27
 Racial Modifiers: +5 Disguise
 Languages: Common (can't speak), Dwarven (can't speak), Elven (can't speak), Orc (can't speak), Sylvan (can't speak); [telepathy](ref/umr/telepathy) 1,000 ft. (with spawn only)
 Special qualities: spawn pod creature

@@ -72,7 +72,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12
 Combat maneuver defense: 24 (28 vs. trip)
 Feats: Flyby Attack, Hover, Weapon Focus (spikes)
-Skills: Fly -3, Perception +9
+Skills: Fly -3, Perception +9, Survival +4 (+8 tracking)
 Racial Modifiers: +4 Perception, +4 Survival when tracking
 Languages: Common
 :::

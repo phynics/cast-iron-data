@@ -83,7 +83,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 13
 Feats: Dodge, Improved Initiative, Mobility
-Skills: Acrobatics +7, Bluff +8, Diplomacy +8, Handle Animal +7, Sense Motive +7, Stealth +17
+Skills: Acrobatics +7, Bluff +8, Diplomacy +8, Handle Animal +7, Knowledge (local) +4, Perception +7, Sense Motive +7, Stealth +17
 Languages: Common, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (cat or dog; [beast shape I](ref/spell/beast-shape-1)), [compression](ref/umr/compression)
 :::

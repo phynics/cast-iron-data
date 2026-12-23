@@ -87,7 +87,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +20
 Combat maneuver defense: 39
 Feats: Mounted Combat, Power Attack, Ride-By Attack, Skill Focus (Ride), Spirited Charge, Trample, Vital Strike, Weapon Focus (spear)
-Skills: Fly +27, Handle Animal +25, Heal +24, Sense Motive +24
+Skills: Fly +27, Handle Animal +25, Heal +24, Knowledge (planes) +20, Perception +24, Ride +28, Sense Motive +24
 Languages: Celestial, Common; _[tongues](ref/spell/tongues)_
 Special qualities: battle trained, choose the slain, holy zeal
 :::

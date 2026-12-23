@@ -106,7 +106,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +47
 Combat maneuver defense: 64 (can't be tripped)
 Feats: Combat Casting, Great Fortitude, Hidden Presence, Improved Critical (bite, slam), Improved Great Fortitude, Improved Initiative, Intrusive Presence, Iron Will, Lightning Reflexes, Logical Spell, Manipulative Presence, Quicken Spell, Vital Strike
-Skills: Bluff +37, Diplomacy +37, Sense Motive +34, Spellcraft +41, Use Magic Device +37
+Skills: Bluff +37, Diplomacy +37, Intimidate +40, Knowledge (arcana, engineering, geography, history, local, nobility, religion) +38, Perception +37, Sense Motive +34, Spellcraft +41, Use Magic Device +37
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Dwarven, Elven, Gm, Halfling, Infernal, Terran, Undercommon; [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: deific
 :::

@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 10 (14 vs. trip)
 Feats: Weapon Finesse
-Skills: Diplomacy +5, Fly +15, Perception +6
+Skills: Diplomacy +5, Fly +15, Perception +6, Sense Motive +6, Stealth +19 (+23 in forests), Survival +6
 Racial Modifiers: +4 Stealth (improves to +8 in forests)
 Languages: Draconic; [telepathy](ref/umr/telepathy) (60 ft.)
 :::

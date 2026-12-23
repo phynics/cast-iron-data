@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 28
 Feats: Alertness, Cleave, Great Cleave, Lightning Reflexes, Power Attack, Weapon Focus (bite)
-Skills: Acrobatics +15 (+19 when jumping), Climb +28, Intimidate +10, Knowledge (planes) +10, Perception +22, Sense Motive +22, Stealth +5
+Skills: Acrobatics +15 (+19 when jumping), Climb +28, Diplomacy +19, Heal +12, Intimidate +10, Knowledge (planes) +10, Perception +22, Sense Motive +22, Stealth +5
 Languages: Celestial, Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (Medium or Large animal only; [beast shape II](ref/spell/beast-shape-2)), peaceful intent, silver claws
 :::

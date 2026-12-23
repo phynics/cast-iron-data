@@ -91,7 +91,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +20
 Combat maneuver defense: 43
 Feats: Combat Expertise, Combat Reflexes, Deflect Arrows, Dodge, Greater Feint, Improved Feint, Improved Initiative, Improved Iron Will, Iron Will, Mobility, Scorpion Style, Spring Attack, Two-Weapon Fighting, Weapon Finesse
-Skills: Appraise +12, Bluff +22, Climb +11, Craft (alchemy) +13, Knowledge (arcana, nature) +10, Knowledge (planes) +12, Perception +26, Sense Motive +13, Stealth +32
+Skills: Appraise +12, Bluff +22, Climb +11, Craft (alchemy) +13, Knowledge (arcana, nature) +10, Knowledge (local) +13, Knowledge (planes) +12, Knowledge (religion) +9, Perception +26, Sense Motive +13, Stealth +32
 Racial Modifiers: +8 Bluff, +4 Perception
 Languages: Abyssal, Celestial, Common, Infernal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (Huge scorpion or scorpion-tailed human; [shapechange](ref/spell/shapechange)), murderer's reward

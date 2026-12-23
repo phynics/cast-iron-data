@@ -80,7 +80,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 25
 Feats: Point-Blank Shot, Power Attack, Rapid Shot, Toughness, Weapon Focus (composite longbow)
-Skills: Acrobatics +7, Climb +11, Handle Animal +5, Heal +6
+Skills: Acrobatics +7, Climb +11, Handle Animal +5, Heal +6, Knowledge (geography) +7, Perception +16, Survival +16, Swim +10
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Giant
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +2

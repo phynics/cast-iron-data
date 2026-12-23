@@ -80,7 +80,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +14 (+18 when grappling)
 Combat maneuver defense: 27 (can't be tripped)
 Feats: Flyby Attack, Power Attack, Vital Strike
-Skills: Acrobatics +6, Fly +10
+Skills: Acrobatics +6, Fly +10, Perception +8, Swim +19
 Languages: Azlanti (can't speak)
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

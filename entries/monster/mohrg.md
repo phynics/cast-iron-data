@@ -75,7 +75,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 30
 Feats: Ability Focus (paralysis), Dodge, Improved Initiative, Lightning Reflexes, Mobility, Skill Focus (Perception), Spring Attack
-Skills: Climb +22
+Skills: Climb +22, Perception +23, Stealth +21, Swim +19
 :::
 
 ### Ecology

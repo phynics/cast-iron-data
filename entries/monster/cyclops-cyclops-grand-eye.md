@@ -89,7 +89,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +18
 Combat maneuver defense: 27
 Feats: Alertness, Brew Potion, Combat Casting, Extra Revelation, Iron Will, Power Attack, Scribe Scroll, Skill Focus (Knowledge \[history\]), Toughness
-Skills: Diplomacy +10, Heal +7, Knowledge (arcana) +13, Knowledge (history) +21, Knowledge (nature) +10, Knowledge (planes) +11, Linguistics +9, Perception +16
+Skills: Diplomacy +10, Heal +7, Knowledge (arcana) +13, Knowledge (geography) +9, Knowledge (history) +21, Knowledge (local) +11, Knowledge (nature) +10, Knowledge (nobility) +10, Knowledge (planes) +11, Knowledge (religion) +11, Linguistics +9, Perception +16, Perform (oratory) +5, Profession (soothsayer) +13, Sense Motive +19, Spellcraft +15, Survival +7
 Racial Modifiers: +8 Perception
 Languages: Aklo, Celestial, Common, Cyclops, Draconic, Dwarven, Giant, Orc, Terran
 Special qualities: flash of insight, oracle's curse ([hunger](ref/oraclecurse/hunger)), revelations (assume fate \[3/day\], brutal trance \[8 rounds\], doomsaying \[3/day\], wisdom of the ancestors \[commune, 1/day\])

@@ -77,7 +77,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Deceitful, Lightning Reflexes
-Skills: Bluff +2, Climb +10, Disguise +6, Stealth +10
+Skills: Bluff +2, Climb +10, Disguise +6, Perception +5, Stealth +10
 Languages: Sylvan
 :::
 

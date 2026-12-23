@@ -93,7 +93,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +48 (+52 bull rush)
 Combat maneuver defense: 69 (71 vs. bull rush, can't be tripped)
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Greater Bull Rush, Greater Vital Strike, Improved Bull Rush, Improved Critical (claw), Improved Initiative, Improved Lightning Reflexes, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Stunning Critical, Vital Strike, Weapon Focus (claw)
-Skills: Climb +51
+Skills: Climb +51, Intimidate +44, Knowledge (arcana, geography, history, local, nature, planes) +41, Perception +45, Sense Motive +42, Stealth +20, Survival +45, Swim +51
 Languages: Aklo, Ignan, Terran; [telepathy](ref/umr/telepathy) (100 ft.)
 Special qualities: massive, otherworldly insight
 Faith: Mhar

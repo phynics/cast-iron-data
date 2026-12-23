@@ -87,7 +87,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27
 Combat maneuver defense: 39
 Feats: Awesome Blow, Combat Reflexes, Flyby Attack, Improved Bull Rush, Iron Will, Lightning Reflexes, Power Attack, Stand Still, Weapon Focus (bite)
-Skills: Bluff +17, Diplomacy +17, Fly +7
+Skills: Bluff +17, Diplomacy +17, Fly +7, Intimidate +17, Knowledge (arcana) +14, Knowledge (nature) +14, Perception +23, Sense Motive +16, Spellcraft +14, Stealth +14, Swim +24
 Languages: Common, Draconic, Sylvan
 Special qualities: multi-headed
 :::

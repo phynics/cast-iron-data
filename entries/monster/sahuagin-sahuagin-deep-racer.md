@@ -84,7 +84,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 20 (can't be tripped)
 Feats: Cleave, Power Attack, Pushing Assault
-Skills: Handle Animal +5, Knowledge (geography) +9, Perception +9, Swim +18
+Skills: Handle Animal +5, Knowledge (geography) +9, Knowledge (nature) +9, Perception +9, Stealth +10, Survival +9, Swim +18
 Languages: Aquan, Common; speak with sharks
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +0
 Combat gear: potion of cure light wounds

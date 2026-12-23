@@ -78,7 +78,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 27 (can't be tripped)
 Feats: Dodge, Improved Initiative, Lightning Reflexes, Mobility, Nimble Moves
-Skills: Climb +21, Intimidate +18, Perception +16
+Skills: Climb +21, Intimidate +18, Perception +16, Survival +13
 Languages: Common
 Special qualities: trench mist symbiosis
 :::
