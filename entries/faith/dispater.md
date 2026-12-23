@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dispater"
-kind = "rule"
+kind = "deity"
 title = "Dispater"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

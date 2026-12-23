@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/aroggus"
-kind = "rule"
+kind = "deity"
 title = "Aroggus"
 source_ids = ["book-of-the-damned"]
 provenance = [

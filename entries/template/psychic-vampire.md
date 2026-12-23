@@ -1,6 +1,6 @@
 +++
 id = "ref/template/psychic-vampire"
-kind = "rule"
+kind = "template"
 title = "Psychic Vampire"
 source_ids = ["occult-bestiary"]
 provenance = [

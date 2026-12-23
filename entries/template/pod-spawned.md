@@ -1,6 +1,6 @@
 +++
 id = "ref/template/pod-spawned"
-kind = "rule"
+kind = "template"
 title = "Pod-Spawned"
 source_ids = ["bestiary-4"]
 provenance = [

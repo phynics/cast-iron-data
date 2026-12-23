@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hathor"
-kind = "rule"
+kind = "deity"
 title = "Hathor"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

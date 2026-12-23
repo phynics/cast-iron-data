@@ -1,6 +1,6 @@
 +++
 id = "ref/template/seeded"
-kind = "rule"
+kind = "template"
 title = "Seeded"
 source_ids = ["pathfinder-113-what-grows-within"]
 provenance = [

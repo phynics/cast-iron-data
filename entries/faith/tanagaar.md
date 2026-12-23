@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/tanagaar"
-kind = "rule"
+kind = "deity"
 title = "Tanagaar"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

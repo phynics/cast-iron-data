@@ -1,6 +1,6 @@
 +++
 id = "ref/template/druid"
-kind = "rule"
+kind = "template"
 title = "Druid"
 source_ids = ["monster-codex"]
 provenance = [

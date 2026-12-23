@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chavazvug"
-kind = "rule"
+kind = "deity"
 title = "Chavazvug"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

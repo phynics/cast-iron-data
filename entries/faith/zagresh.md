@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zagresh"
-kind = "rule"
+kind = "deity"
 title = "Zagresh"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

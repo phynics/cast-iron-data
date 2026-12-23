@@ -1,6 +1,6 @@
 +++
 id = "ref/template/possessed-creature"
-kind = "rule"
+kind = "template"
 title = "Possessed Creature"
 source_ids = ["horror-adventures"]
 provenance = [

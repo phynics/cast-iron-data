@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zohls"
-kind = "rule"
+kind = "deity"
 title = "Zohls"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

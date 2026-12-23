@@ -1,6 +1,6 @@
 +++
 id = "ref/template/ectoplasmic"
-kind = "rule"
+kind = "template"
 title = "Ectoplasmic"
 source_ids = ["bestiary-4"]
 provenance = [

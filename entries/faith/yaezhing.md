@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yaezhing"
-kind = "rule"
+kind = "deity"
 title = "Yaezhing"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

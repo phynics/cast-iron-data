@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/torag"
-kind = "rule"
+kind = "deity"
 title = "Torag"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-62-curse-of-the-ladys-light"]
 provenance = [

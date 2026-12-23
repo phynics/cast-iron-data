@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/tsukiyo"
-kind = "rule"
+kind = "deity"
 title = "Tsukiyo"
 source_ids = ["dragon-empires-gazetteer", "faiths-of-golarion"]
 provenance = [

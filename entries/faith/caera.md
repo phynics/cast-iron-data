@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/caera"
-kind = "rule"
+kind = "deity"
 title = "Caera"
 source_ids = ["book-of-the-damned"]
 provenance = [

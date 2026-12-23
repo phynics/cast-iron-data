@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/abraxas"
-kind = "rule"
+kind = "deity"
 title = "Abraxas"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

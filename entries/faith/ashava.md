@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ashava"
-kind = "rule"
+kind = "deity"
 title = "Ashava"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous", "pathfinder-134-it-came-from-hollow-mountain"]
 provenance = [

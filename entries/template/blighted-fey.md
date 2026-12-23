@@ -1,6 +1,6 @@
 +++
 id = "ref/template/blighted-fey"
-kind = "rule"
+kind = "template"
 title = "Blighted Fey"
 source_ids = ["bestiary-6"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/phlegyas"
-kind = "rule"
+kind = "deity"
 title = "Phlegyas"
 source_ids = ["concordance-of-rivals"]
 provenance = [

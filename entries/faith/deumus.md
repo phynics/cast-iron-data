@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/deumus"
-kind = "rule"
+kind = "deity"
 title = "Deumus"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

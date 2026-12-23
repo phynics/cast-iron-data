@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dradjit"
-kind = "rule"
+kind = "deity"
 title = "Dradjit"
 source_ids = ["book-of-the-damned"]
 provenance = [

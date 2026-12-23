@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/maat"
-kind = "rule"
+kind = "deity"
 title = "Maat"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

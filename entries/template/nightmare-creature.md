@@ -1,6 +1,6 @@
 +++
 id = "ref/template/nightmare-creature"
-kind = "rule"
+kind = "template"
 title = "Nightmare Creature"
 source_ids = ["bestiary-4"]
 provenance = [

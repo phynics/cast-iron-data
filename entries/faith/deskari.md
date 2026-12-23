@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/deskari"
-kind = "rule"
+kind = "deity"
 title = "Deskari"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "pathfinder-78-city-of-locusts", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

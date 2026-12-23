@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/arshea"
-kind = "rule"
+kind = "deity"
 title = "Arshea"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

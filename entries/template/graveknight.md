@@ -1,6 +1,6 @@
 +++
 id = "ref/template/graveknight"
-kind = "rule"
+kind = "template"
 title = "Graveknight"
 source_ids = ["bestiary-3", "undead-revisited"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ceyannan"
-kind = "rule"
+kind = "deity"
 title = "Ceyannan"
 source_ids = ["concordance-of-rivals"]
 provenance = [

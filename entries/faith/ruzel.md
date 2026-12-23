@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ruzel"
-kind = "rule"
+kind = "deity"
 title = "Ruzel"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

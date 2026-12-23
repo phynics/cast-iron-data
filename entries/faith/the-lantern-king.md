@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/the-lantern-king"
-kind = "rule"
+kind = "deity"
 title = "The Lantern King"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

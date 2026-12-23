@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zabha"
-kind = "rule"
+kind = "deity"
 title = "Zabha"
 source_ids = ["book-of-the-damned"]
 provenance = [

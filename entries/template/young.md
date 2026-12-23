@@ -1,6 +1,6 @@
 +++
 id = "ref/template/young"
-kind = "rule"
+kind = "template"
 title = "Young"
 source_ids = ["bestiary"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/xhasnaphar"
-kind = "rule"
+kind = "deity"
 title = "Xhasnaphar"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

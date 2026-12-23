@@ -1,6 +1,6 @@
 +++
 id = "ref/template/implacable-stalker"
-kind = "rule"
+kind = "template"
 title = "Implacable Stalker"
 source_ids = ["horror-adventures"]
 provenance = [

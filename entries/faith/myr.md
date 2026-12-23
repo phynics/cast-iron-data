@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/myr"
-kind = "rule"
+kind = "deity"
 title = "Myr"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

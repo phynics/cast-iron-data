@@ -1,6 +1,6 @@
 +++
 id = "ref/template/apostle-kyton"
-kind = "rule"
+kind = "template"
 title = "Apostle Kyton"
 source_ids = ["horror-adventures"]
 provenance = [

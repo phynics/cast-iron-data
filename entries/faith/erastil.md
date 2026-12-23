@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/erastil"
-kind = "rule"
+kind = "deity"
 title = "Erastil"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-32-rivers-run-red"]
 provenance = [

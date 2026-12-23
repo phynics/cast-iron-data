@@ -1,6 +1,6 @@
 +++
 id = "ref/template/counterpoised"
-kind = "rule"
+kind = "template"
 title = "Counterpoised"
 source_ids = ["champions-of-balance"]
 provenance = [

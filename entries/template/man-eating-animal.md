@@ -1,6 +1,6 @@
 +++
 id = "ref/template/man-eating-animal"
-kind = "rule"
+kind = "template"
 title = "Man-Eating Animal"
 source_ids = ["pathfinder-74-sword-of-valor"]
 provenance = [

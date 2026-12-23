@@ -1,6 +1,6 @@
 +++
 id = "ref/template/aggregate"
-kind = "rule"
+kind = "template"
 title = "Aggregate"
 source_ids = ["technology-guide"]
 provenance = [

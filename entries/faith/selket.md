@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/selket"
-kind = "rule"
+kind = "deity"
 title = "Selket"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

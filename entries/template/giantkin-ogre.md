@@ -1,6 +1,6 @@
 +++
 id = "ref/template/giantkin-ogre"
-kind = "rule"
+kind = "template"
 title = "Giantkin Ogre"
 source_ids = ["monster-codex"]
 provenance = [

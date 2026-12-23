@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shelyn"
-kind = "rule"
+kind = "deity"
 title = "Shelyn"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-50-night-of-frozen-shadows"]
 provenance = [

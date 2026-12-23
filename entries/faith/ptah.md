@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ptah"
-kind = "rule"
+kind = "deity"
 title = "Ptah"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

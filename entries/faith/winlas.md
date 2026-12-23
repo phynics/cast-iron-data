@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/winlas"
-kind = "rule"
+kind = "deity"
 title = "Winlas"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

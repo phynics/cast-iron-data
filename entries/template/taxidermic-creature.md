@@ -1,6 +1,6 @@
 +++
 id = "ref/template/taxidermic-creature"
-kind = "rule"
+kind = "template"
 title = "Taxidermic Creature"
 source_ids = ["bestiary-5"]
 provenance = [

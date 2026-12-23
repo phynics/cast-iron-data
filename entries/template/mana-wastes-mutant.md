@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mana-wastes-mutant"
-kind = "rule"
+kind = "template"
 title = "Mana Wastes Mutant"
 source_ids = ["inner-sea-bestiary"]
 provenance = [

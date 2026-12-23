@@ -1,6 +1,6 @@
 +++
 id = "ref/template/broken-soul"
-kind = "rule"
+kind = "template"
 title = "Broken Soul"
 source_ids = ["bestiary-4"]
 provenance = [

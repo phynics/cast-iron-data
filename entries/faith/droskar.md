@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/droskar"
-kind = "rule"
+kind = "deity"
 title = "Droskar"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

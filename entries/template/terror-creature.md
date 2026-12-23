@@ -1,6 +1,6 @@
 +++
 id = "ref/template/terror-creature"
-kind = "rule"
+kind = "template"
 title = "Terror Creature"
 source_ids = ["city-of-golden-death"]
 provenance = [

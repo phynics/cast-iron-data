@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yhidothrus"
-kind = "rule"
+kind = "deity"
 title = "Yhidothrus"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

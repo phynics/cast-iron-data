@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/grandmother-spider"
-kind = "rule"
+kind = "deity"
 title = "Grandmother Spider"
 source_ids = ["faiths-of-golarion"]
 provenance = [

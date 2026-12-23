@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kostchtchie"
-kind = "rule"
+kind = "deity"
 title = "Kostchtchie"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned", "pathfinder-69-maiden-mother-crone"]
 provenance = [

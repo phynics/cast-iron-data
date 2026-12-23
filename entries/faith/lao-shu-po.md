@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lao-shu-po"
-kind = "rule"
+kind = "deity"
 title = "Lao Shu Po"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

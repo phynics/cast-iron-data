@@ -1,6 +1,6 @@
 +++
 id = "ref/template/tsukumogami"
-kind = "rule"
+kind = "template"
 title = "Tsukumogami"
 source_ids = ["bestiary-5"]
 provenance = [

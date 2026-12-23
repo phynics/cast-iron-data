@@ -150,7 +150,7 @@ from pathlib import Path
 
 TAG_ORDER = ["hub-keep", "family-leak", "inherited", "uncited", "review", "weak", "cite-off"]
 REMOVAL_TAGS = ("family-leak", "inherited", "uncited", "review")
-HUB_KINDS = ("rule", "ability", "misc")
+HUB_KINDS = ("rule", "deity", "template", "ability", "misc")
 
 # Publication id -> other spellings of the title that the owner's PDF uses.
 ALT_TITLES = {

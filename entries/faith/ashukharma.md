@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ashukharma"
-kind = "rule"
+kind = "deity"
 title = "Ashukharma"
 source_ids = ["distant-shores"]
 provenance = [

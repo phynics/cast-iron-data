@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/farfarello"
-kind = "rule"
+kind = "deity"
 title = "Farfarello"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vavaalrav"
-kind = "rule"
+kind = "deity"
 title = "Vavaalrav"
 source_ids = ["concordance-of-rivals"]
 provenance = [

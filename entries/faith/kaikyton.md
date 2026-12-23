@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kaikyton"
-kind = "rule"
+kind = "deity"
 title = "Kaikyton"
 source_ids = ["book-of-the-damned"]
 provenance = [

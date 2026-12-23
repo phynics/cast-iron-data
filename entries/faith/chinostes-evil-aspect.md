@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chinostes-evil-aspect"
-kind = "rule"
+kind = "deity"
 title = "Chinostes (Evil Aspect)"
 source_ids = ["pathfinder-144-midwives-to-death"]
 provenance = [

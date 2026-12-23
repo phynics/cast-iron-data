@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/crocell"
-kind = "rule"
+kind = "deity"
 title = "Crocell"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

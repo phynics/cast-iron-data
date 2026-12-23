@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bundha"
-kind = "rule"
+kind = "deity"
 title = "Bundha"
 source_ids = ["book-of-the-damned"]
 provenance = [

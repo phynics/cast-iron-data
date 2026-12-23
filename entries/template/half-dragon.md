@@ -1,6 +1,6 @@
 +++
 id = "ref/template/half-dragon"
-kind = "rule"
+kind = "template"
 title = "Half-Dragon"
 source_ids = ["bestiary"]
 provenance = [

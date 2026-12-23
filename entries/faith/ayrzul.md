@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ayrzul"
-kind = "rule"
+kind = "deity"
 title = "Ayrzul"
 source_ids = ["inner-sea-gods", "the-great-beyond-a-guide-to-the-multiverse"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vibhishah"
-kind = "rule"
+kind = "deity"
 title = "Vibhishah"
 source_ids = ["book-of-the-damned"]
 provenance = [

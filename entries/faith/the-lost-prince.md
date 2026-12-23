@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/the-lost-prince"
-kind = "rule"
+kind = "deity"
 title = "The Lost Prince"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

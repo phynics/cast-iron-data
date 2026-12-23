@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/keltheald"
-kind = "rule"
+kind = "deity"
 title = "Keltheald"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

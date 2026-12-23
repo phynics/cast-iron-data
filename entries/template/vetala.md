@@ -1,6 +1,6 @@
 +++
 id = "ref/template/vetala"
-kind = "rule"
+kind = "template"
 title = "Vetala"
 source_ids = ["inner-sea-bestiary"]
 provenance = [

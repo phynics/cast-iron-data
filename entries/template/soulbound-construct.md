@@ -1,6 +1,6 @@
 +++
 id = "ref/template/soulbound-construct"
-kind = "rule"
+kind = "template"
 title = "Soulbound Construct"
 source_ids = ["construct-handbook"]
 provenance = [

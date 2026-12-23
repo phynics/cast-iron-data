@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/uzumae"
-kind = "rule"
+kind = "deity"
 title = "Uzumae"
 source_ids = ["book-of-the-damned"]
 provenance = [

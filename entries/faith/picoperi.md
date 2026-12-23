@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/picoperi"
-kind = "rule"
+kind = "deity"
 title = "Picoperi"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

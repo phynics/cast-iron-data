@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/gavidya"
-kind = "rule"
+kind = "deity"
 title = "Gavidya"
 source_ids = ["book-of-the-damned"]
 provenance = [

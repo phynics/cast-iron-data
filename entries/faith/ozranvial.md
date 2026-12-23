@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ozranvial"
-kind = "rule"
+kind = "deity"
 title = "Ozranvial"
 source_ids = ["book-of-the-damned"]
 provenance = [

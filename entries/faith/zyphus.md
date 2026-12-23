@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zyphus"
-kind = "rule"
+kind = "deity"
 title = "Zyphus"
 source_ids = ["inner-sea-faiths", "pathfinder-89-palace-of-fallen-stars"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/barbariccia"
-kind = "rule"
+kind = "deity"
 title = "Barbariccia"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

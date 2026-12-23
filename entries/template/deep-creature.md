@@ -1,6 +1,6 @@
 +++
 id = "ref/template/deep-creature"
-kind = "rule"
+kind = "template"
 title = "Deep Creature"
 source_ids = ["horror-adventures"]
 provenance = [

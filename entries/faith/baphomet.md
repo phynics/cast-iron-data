@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/baphomet"
-kind = "rule"
+kind = "deity"
 title = "Baphomet"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "pathfinder-77-herald-of-the-ivory-labyrinth", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

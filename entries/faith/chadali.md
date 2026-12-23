@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chadali"
-kind = "rule"
+kind = "deity"
 title = "Chadali"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

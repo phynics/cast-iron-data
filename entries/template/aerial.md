@@ -1,6 +1,6 @@
 +++
 id = "ref/template/aerial"
-kind = "rule"
+kind = "template"
 title = "Aerial"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/brigh"
-kind = "rule"
+kind = "deity"
 title = "Brigh"
 source_ids = ["inner-sea-faiths", "pathfinder-86-lords-of-rust"]
 provenance = [

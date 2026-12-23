@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/uskyeria"
-kind = "rule"
+kind = "deity"
 title = "Uskyeria"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

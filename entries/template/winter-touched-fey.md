@@ -1,6 +1,6 @@
 +++
 id = "ref/template/winter-touched-fey"
-kind = "rule"
+kind = "template"
 title = "Winter-Touched Fey"
 source_ids = ["pathfinder-67-the-snows-of-summer"]
 provenance = [

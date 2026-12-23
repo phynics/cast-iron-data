@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mythic-lich"
-kind = "rule"
+kind = "template"
 title = "Mythic Lich"
 source_ids = ["mythic-adventures"]
 provenance = [

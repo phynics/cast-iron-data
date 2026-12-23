@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/reymenda"
-kind = "rule"
+kind = "deity"
 title = "Reymenda"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

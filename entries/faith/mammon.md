@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/mammon"
-kind = "rule"
+kind = "deity"
 title = "Mammon"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

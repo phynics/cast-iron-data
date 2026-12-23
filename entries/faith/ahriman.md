@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ahriman"
-kind = "rule"
+kind = "deity"
 title = "Ahriman"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

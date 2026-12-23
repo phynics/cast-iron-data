@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/akuma"
-kind = "rule"
+kind = "deity"
 title = "Akuma"
 source_ids = ["book-of-the-damned"]
 provenance = [

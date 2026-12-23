@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/aesocar"
-kind = "rule"
+kind = "deity"
 title = "Aesocar"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

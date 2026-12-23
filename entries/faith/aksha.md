@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/aksha"
-kind = "rule"
+kind = "deity"
 title = "Aksha"
 source_ids = ["book-of-the-damned"]
 provenance = [

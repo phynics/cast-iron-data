@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/jiraviddain"
-kind = "rule"
+kind = "deity"
 title = "Jiraviddain"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

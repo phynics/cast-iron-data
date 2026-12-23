@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yuelral"
-kind = "rule"
+kind = "deity"
 title = "Yuelral"
 source_ids = ["inner-sea-gods", "divine-anthology"]
 provenance = [

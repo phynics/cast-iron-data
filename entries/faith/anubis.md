@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/anubis"
-kind = "rule"
+kind = "deity"
 title = "Anubis"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

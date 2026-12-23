@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hshurha"
-kind = "rule"
+kind = "deity"
 title = "Hshurha"
 source_ids = ["inner-sea-gods"]
 provenance = [

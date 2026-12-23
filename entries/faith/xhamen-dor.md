@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/xhamen-dor"
-kind = "rule"
+kind = "deity"
 title = "Xhamen-Dor"
 source_ids = ["pathfinder-113-what-grows-within", "pathfinder-109-in-search-of-sanity"]
 provenance = [

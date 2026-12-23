@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/gruhastha"
-kind = "rule"
+kind = "deity"
 title = "Gruhastha"
 source_ids = ["faiths-of-golarion"]
 provenance = [

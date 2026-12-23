@@ -1,6 +1,6 @@
 +++
 id = "ref/template/juju-zombie"
-kind = "rule"
+kind = "template"
 title = "JuJu Zombie"
 source_ids = ["bestiary-2", "pathfinder-71-rasputin-must-die"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/count-ranalc"
-kind = "rule"
+kind = "deity"
 title = "Count Ranalc"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

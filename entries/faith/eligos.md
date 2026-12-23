@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/eligos"
-kind = "rule"
+kind = "deity"
 title = "Eligos"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

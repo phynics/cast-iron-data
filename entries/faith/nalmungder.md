@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nalmungder"
-kind = "rule"
+kind = "deity"
 title = "Nalmungder"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

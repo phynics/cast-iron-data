@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/muronna"
-kind = "rule"
+kind = "deity"
 title = "Muronna"
 source_ids = ["book-of-the-damned"]
 provenance = [

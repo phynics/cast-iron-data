@@ -1,6 +1,6 @@
 +++
 id = "ref/template/haunted-one"
-kind = "rule"
+kind = "template"
 title = "Haunted One"
 source_ids = ["rival-guide"]
 provenance = [

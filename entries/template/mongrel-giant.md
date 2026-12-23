@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mongrel-giant"
-kind = "rule"
+kind = "template"
 title = "Mongrel Giant"
 source_ids = ["bestiary-6"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/abhoth"
-kind = "rule"
+kind = "deity"
 title = "Abhoth"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

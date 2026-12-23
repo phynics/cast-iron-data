@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/izyagna"
-kind = "rule"
+kind = "deity"
 title = "Izyagna"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

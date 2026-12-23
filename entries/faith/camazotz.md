@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/camazotz"
-kind = "rule"
+kind = "deity"
 title = "Camazotz"
 source_ids = ["inner-sea-gods", "pathfinder-18-descent-into-midnight", "planar-adventures"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/colour-blighted"
-kind = "rule"
+kind = "template"
 title = "Colour-Blighted"
 source_ids = ["bestiary-4", "pathfinder-46-wake-of-the-watcher"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/eldas"
-kind = "rule"
+kind = "deity"
 title = "Eldas"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/benorus"
-kind = "rule"
+kind = "deity"
 title = "Benorus"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ydersius"
-kind = "rule"
+kind = "deity"
 title = "Ydersius"
 source_ids = ["inner-sea-gods", "pathfinder-42-sanctum-of-the-serpent-god"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/andirifkhu"
-kind = "rule"
+kind = "deity"
 title = "Andirifkhu"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

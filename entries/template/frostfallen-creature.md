@@ -1,6 +1,6 @@
 +++
 id = "ref/template/frostfallen-creature"
-kind = "rule"
+kind = "template"
 title = "Frostfallen Creature"
 source_ids = ["pathfinder-51-the-hungry-storm"]
 provenance = [

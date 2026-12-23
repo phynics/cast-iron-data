@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lissala"
-kind = "rule"
+kind = "deity"
 title = "Lissala"
 source_ids = ["inner-sea-gods", "pathfinder-65-into-the-nightmare-rift", "inner-sea-world-guide", "planar-adventures"]
 provenance = [

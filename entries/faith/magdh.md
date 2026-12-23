@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/magdh"
-kind = "rule"
+kind = "deity"
 title = "Magdh"
 source_ids = ["the-first-world-realm-of-the-fey", "legacy-of-the-first-world"]
 provenance = [

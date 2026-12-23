@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/wadjet"
-kind = "rule"
+kind = "deity"
 title = "Wadjet"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

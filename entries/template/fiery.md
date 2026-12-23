@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fiery"
-kind = "rule"
+kind = "template"
 title = "Fiery"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

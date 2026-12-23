@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fungal-creature"
-kind = "rule"
+kind = "template"
 title = "Fungal Creature"
 source_ids = ["bestiary-4"]
 provenance = [

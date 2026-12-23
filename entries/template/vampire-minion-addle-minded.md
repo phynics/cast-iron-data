@@ -1,6 +1,6 @@
 +++
 id = "ref/template/vampire-minion-addle-minded"
-kind = "rule"
+kind = "template"
 title = "Vampire Minion, Addle-Minded"
 source_ids = ["monster-codex"]
 provenance = [

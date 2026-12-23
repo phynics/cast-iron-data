@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/pulura"
-kind = "rule"
+kind = "deity"
 title = "Pulura"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

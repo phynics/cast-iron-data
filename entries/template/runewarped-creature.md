@@ -1,6 +1,6 @@
 +++
 id = "ref/template/runewarped-creature"
-kind = "rule"
+kind = "template"
 title = "Runewarped Creature"
 source_ids = ["pathfinder-133-secrets-of-roderics-cove"]
 provenance = [

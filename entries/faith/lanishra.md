@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lanishra"
-kind = "rule"
+kind = "deity"
 title = "Lanishra"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

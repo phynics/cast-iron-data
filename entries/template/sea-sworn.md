@@ -1,6 +1,6 @@
 +++
 id = "ref/template/sea-sworn"
-kind = "rule"
+kind = "template"
 title = "Sea-Sworn"
 source_ids = ["treasure-of-chimera-cove"]
 provenance = [

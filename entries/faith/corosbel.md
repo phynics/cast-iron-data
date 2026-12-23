@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/corosbel"
-kind = "rule"
+kind = "deity"
 title = "Corosbel"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/soralyon"
-kind = "rule"
+kind = "deity"
 title = "Soralyon"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

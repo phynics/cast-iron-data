@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/trudd"
-kind = "rule"
+kind = "deity"
 title = "Trudd"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

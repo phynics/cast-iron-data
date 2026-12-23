@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kroina"
-kind = "rule"
+kind = "deity"
 title = "Kroina"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/draghignazzo"
-kind = "rule"
+kind = "deity"
 title = "Draghignazzo"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

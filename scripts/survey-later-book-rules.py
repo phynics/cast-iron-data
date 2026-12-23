@@ -176,7 +176,7 @@ def survey(corpus: Path, rw):
             theirs = set(tfront["source_ids"])
             if theirs & mine:
                 continue
-            if tfront["kind"] == "rule" and not target.startswith("ref/ability/"):
+            if tfront["kind"] in ("rule", "deity", "template") and not target.startswith("ref/ability/"):
                 continue
             if min((publications.get(s, "") for s in theirs), default="") > last_own:
                 found.append((eid, group, "later-link", target, f"{target} ({', '.join(sorted(theirs))})"))

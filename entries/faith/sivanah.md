@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sivanah"
-kind = "rule"
+kind = "deity"
 title = "Sivanah"
 source_ids = ["inner-sea-faiths"]
 provenance = [

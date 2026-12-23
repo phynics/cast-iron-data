@@ -1,6 +1,6 @@
 +++
 id = "ref/template/shadow"
-kind = "rule"
+kind = "template"
 title = "Shadow"
 source_ids = ["bestiary-4", "advanced-race-guide"]
 provenance = [

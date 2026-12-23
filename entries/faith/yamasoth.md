@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yamasoth"
-kind = "rule"
+kind = "deity"
 title = "Yamasoth"
 source_ids = ["inner-sea-gods", "pathfinder-135-runeplague", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

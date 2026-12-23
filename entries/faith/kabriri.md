@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kabriri"
-kind = "rule"
+kind = "deity"
 title = "Kabriri"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "mythic-realms", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

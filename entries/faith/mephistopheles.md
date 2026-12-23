@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/mephistopheles"
-kind = "rule"
+kind = "deity"
 title = "Mephistopheles"
 source_ids = ["pathfinder-102-breaking-the-bones-of-hell", "book-of-the-damned"]
 provenance = [

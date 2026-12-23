@@ -1,6 +1,6 @@
 +++
 id = "ref/template/promethean-creature"
-kind = "rule"
+kind = "template"
 title = "Promethean Creature"
 source_ids = ["horror-adventures"]
 provenance = [

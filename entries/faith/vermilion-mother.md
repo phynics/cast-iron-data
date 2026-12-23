@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vermilion-mother"
-kind = "rule"
+kind = "deity"
 title = "Vermilion Mother"
 source_ids = ["book-of-the-damned"]
 provenance = [

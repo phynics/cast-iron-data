@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/urazra"
-kind = "rule"
+kind = "deity"
 title = "Urazra"
 source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [

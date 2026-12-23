@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ulon"
-kind = "rule"
+kind = "deity"
 title = "Ulon"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

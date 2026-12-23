@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/cihua-couatl"
-kind = "rule"
+kind = "deity"
 title = "Cihua Couatl"
 source_ids = ["pathfinder-143-borne-by-the-suns-grace"]
 provenance = [

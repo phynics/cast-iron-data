@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/thuskchoon"
-kind = "rule"
+kind = "deity"
 title = "Thuskchoon"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

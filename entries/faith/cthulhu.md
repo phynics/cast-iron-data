@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/cthulhu"
-kind = "rule"
+kind = "deity"
 title = "Cthulhu"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

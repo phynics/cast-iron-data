@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hanspur"
-kind = "rule"
+kind = "deity"
 title = "Hanspur"
 source_ids = ["inner-sea-faiths"]
 provenance = [

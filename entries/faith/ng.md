@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ng"
-kind = "rule"
+kind = "deity"
 title = "Ng"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

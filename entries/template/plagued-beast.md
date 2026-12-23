@@ -1,6 +1,6 @@
 +++
 id = "ref/template/plagued-beast"
-kind = "rule"
+kind = "template"
 title = "Plagued Beast"
 source_ids = ["bestiary-5"]
 provenance = [

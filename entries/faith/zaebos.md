@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zaebos"
-kind = "rule"
+kind = "deity"
 title = "Zaebos"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

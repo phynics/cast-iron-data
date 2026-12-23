@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/thremyr"
-kind = "rule"
+kind = "deity"
 title = "Thremyr"
 source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [

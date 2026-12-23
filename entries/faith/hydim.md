@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hydim"
-kind = "rule"
+kind = "deity"
 title = "Hydim"
 source_ids = ["book-of-the-damned"]
 provenance = [

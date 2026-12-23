@@ -1,6 +1,6 @@
 +++
 id = "ref/template/radiant-creature"
-kind = "rule"
+kind = "template"
 title = "Radiant Creature"
 source_ids = ["planar-adventures"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ardad-lili"
-kind = "rule"
+kind = "deity"
 title = "Ardad Lili"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

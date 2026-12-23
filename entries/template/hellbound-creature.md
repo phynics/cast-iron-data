@@ -1,6 +1,6 @@
 +++
 id = "ref/template/hellbound-creature"
-kind = "rule"
+kind = "template"
 title = "Hellbound Creature"
 source_ids = ["horror-adventures", "bestiary-4"]
 provenance = [

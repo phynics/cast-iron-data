@@ -1,6 +1,6 @@
 +++
 id = "ref/template/unknown"
-kind = "rule"
+kind = "template"
 title = "Unknown"
 source_ids = ["horror-adventures"]
 provenance = [

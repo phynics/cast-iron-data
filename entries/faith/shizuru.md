@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shizuru"
-kind = "rule"
+kind = "deity"
 title = "Shizuru"
 source_ids = ["dragon-empires-gazetteer", "faiths-of-golarion", "legacy-of-dragons"]
 provenance = [

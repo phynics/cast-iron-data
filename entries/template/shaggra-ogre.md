@@ -1,6 +1,6 @@
 +++
 id = "ref/template/shaggra-ogre"
-kind = "rule"
+kind = "template"
 title = "Shaggra Ogre"
 source_ids = ["monster-codex"]
 provenance = [

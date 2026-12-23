@@ -1,6 +1,6 @@
 +++
 id = "ref/template/floodslain"
-kind = "rule"
+kind = "template"
 title = "Floodslain"
 source_ids = ["belkzen-hold-of-the-orc-hordes"]
 provenance = [

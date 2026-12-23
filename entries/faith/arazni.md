@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/arazni"
-kind = "rule"
+kind = "deity"
 title = "Arazni"
 source_ids = ["inner-sea-gods", "pathfinder-140-eulogy-for-roslars-coffer"]
 provenance = [

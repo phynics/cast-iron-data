@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/upion-and-warrik"
-kind = "rule"
+kind = "deity"
 title = "Upion and Warrik"
 source_ids = ["pathfinder-144-midwives-to-death"]
 provenance = [

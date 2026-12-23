@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/prihasta"
-kind = "rule"
+kind = "deity"
 title = "Prihasta"
 source_ids = ["book-of-the-damned"]
 provenance = [

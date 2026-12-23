@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/haggakal"
-kind = "rule"
+kind = "deity"
 title = "Haggakal"
 source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [

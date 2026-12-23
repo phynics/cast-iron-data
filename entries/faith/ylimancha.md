@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ylimancha"
-kind = "rule"
+kind = "deity"
 title = "Ylimancha"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

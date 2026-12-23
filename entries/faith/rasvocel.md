@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/rasvocel"
-kind = "rule"
+kind = "deity"
 title = "Rasvocel"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

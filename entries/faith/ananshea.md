@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ananshea"
-kind = "rule"
+kind = "deity"
 title = "Ananshea"
 source_ids = ["book-of-the-damned"]
 provenance = [

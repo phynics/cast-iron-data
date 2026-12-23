@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lalaci"
-kind = "rule"
+kind = "deity"
 title = "Lalaci"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/desna"
-kind = "rule"
+kind = "deity"
 title = "Desna"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-2-the-skinsaw-murders", "monster-summoners-handbook"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sugroz"
-kind = "rule"
+kind = "deity"
 title = "Sugroz"
 source_ids = ["book-of-the-damned"]
 provenance = [

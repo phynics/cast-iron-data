@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zogmugot"
-kind = "rule"
+kind = "deity"
 title = "Zogmugot"
 source_ids = ["inner-sea-gods"]
 provenance = [

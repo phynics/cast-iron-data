@@ -1,6 +1,6 @@
 +++
 id = "ref/template/dark"
-kind = "rule"
+kind = "template"
 title = "Dark"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

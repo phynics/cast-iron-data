@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ruapceras"
-kind = "rule"
+kind = "deity"
 title = "Ruapceras"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

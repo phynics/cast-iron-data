@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/achaekek"
-kind = "rule"
+kind = "deity"
 title = "Achaekek"
 source_ids = ["inner-sea-faiths", "inner-sea-gods"]
 provenance = [

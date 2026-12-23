@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/milani"
-kind = "rule"
+kind = "deity"
 title = "Milani"
 source_ids = ["inner-sea-faiths", "pathfinder-68-the-shackled-hut"]
 provenance = [

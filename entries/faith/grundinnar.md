@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/grundinnar"
-kind = "rule"
+kind = "deity"
 title = "Grundinnar"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

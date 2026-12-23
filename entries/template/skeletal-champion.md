@@ -1,6 +1,6 @@
 +++
 id = "ref/template/skeletal-champion"
-kind = "rule"
+kind = "template"
 title = "Skeletal Champion"
 source_ids = ["bestiary", "classic-horrors-revisited"]
 provenance = [

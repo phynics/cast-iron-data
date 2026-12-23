@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/velgaas"
-kind = "rule"
+kind = "deity"
 title = "Velgaas"
 source_ids = ["book-of-the-damned"]
 provenance = [

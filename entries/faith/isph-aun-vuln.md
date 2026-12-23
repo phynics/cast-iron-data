@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/isph-aun-vuln"
-kind = "rule"
+kind = "deity"
 title = "Isph-Aun-Vuln"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

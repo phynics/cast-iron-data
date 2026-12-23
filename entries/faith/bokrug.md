@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bokrug"
-kind = "rule"
+kind = "deity"
 title = "Bokrug"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

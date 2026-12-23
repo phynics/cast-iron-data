@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/jalaijatali"
-kind = "rule"
+kind = "deity"
 title = "Jalaijatali"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/zombie-lord"
-kind = "rule"
+kind = "template"
 title = "Zombie Lord"
 source_ids = ["bestiary-4"]
 provenance = [

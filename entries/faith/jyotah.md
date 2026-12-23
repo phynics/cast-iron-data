@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/jyotah"
-kind = "rule"
+kind = "deity"
 title = "Jyotah"
 source_ids = ["book-of-the-damned"]
 provenance = [

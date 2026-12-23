@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dretha"
-kind = "rule"
+kind = "deity"
 title = "Dretha"
 source_ids = ["inner-sea-gods"]
 provenance = [

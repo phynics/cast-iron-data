@@ -1,6 +1,6 @@
 +++
 id = "ref/template/gnarled-creature"
-kind = "rule"
+kind = "template"
 title = "Gnarled Creature"
 source_ids = ["the-witchwar-legacy"]
 provenance = [

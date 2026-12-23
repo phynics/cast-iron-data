@@ -1,6 +1,6 @@
 +++
 id = "ref/template/vahana"
-kind = "rule"
+kind = "template"
 title = "Vahana"
 source_ids = ["bestiary-5"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lorcan"
-kind = "rule"
+kind = "deity"
 title = "Lorcan"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

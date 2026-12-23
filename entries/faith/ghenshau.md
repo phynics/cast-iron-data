@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ghenshau"
-kind = "rule"
+kind = "deity"
 title = "Ghenshau"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

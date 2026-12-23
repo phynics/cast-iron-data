@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/falayna"
-kind = "rule"
+kind = "deity"
 title = "Falayna"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

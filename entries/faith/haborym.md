@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/haborym"
-kind = "rule"
+kind = "deity"
 title = "Haborym"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

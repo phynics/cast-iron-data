@@ -1,6 +1,6 @@
 +++
 id = "ref/template/penanggalen"
-kind = "rule"
+kind = "template"
 title = "Penanggalen"
 source_ids = ["bestiary-3"]
 provenance = [

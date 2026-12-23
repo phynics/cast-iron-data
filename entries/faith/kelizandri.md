@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kelizandri"
-kind = "rule"
+kind = "deity"
 title = "Kelizandri"
 source_ids = ["inner-sea-gods", "planes-of-power"]
 provenance = [

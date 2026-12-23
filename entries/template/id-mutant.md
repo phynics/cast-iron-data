@@ -1,6 +1,6 @@
 +++
 id = "ref/template/id-mutant"
-kind = "rule"
+kind = "template"
 title = "Id Mutant"
 source_ids = ["doom-comes-to-dustpawn"]
 provenance = [

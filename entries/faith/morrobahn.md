@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/morrobahn"
-kind = "rule"
+kind = "deity"
 title = "Morrobahn"
 source_ids = ["book-of-the-damned"]
 provenance = [

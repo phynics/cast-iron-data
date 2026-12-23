@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/iapholi"
-kind = "rule"
+kind = "deity"
 title = "Iapholi"
 source_ids = ["pathfinder-144-midwives-to-death"]
 provenance = [

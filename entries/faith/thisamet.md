@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/thisamet"
-kind = "rule"
+kind = "deity"
 title = "Thisamet"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mutant-goblin"
-kind = "rule"
+kind = "template"
 title = "Mutant Goblin"
 source_ids = ["monster-codex"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/rytara"
-kind = "rule"
+kind = "deity"
 title = "Rytara"
 source_ids = ["book-of-the-damned"]
 provenance = [

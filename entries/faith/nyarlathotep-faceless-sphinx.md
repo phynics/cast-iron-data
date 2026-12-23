@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nyarlathotep-faceless-sphinx"
-kind = "rule"
+kind = "deity"
 title = "Nyarlathotep (Faceless Sphinx)"
 source_ids = ["pathfinder-65-into-the-nightmare-rift", "pathfinder-46-wake-of-the-watcher"]
 provenance = [

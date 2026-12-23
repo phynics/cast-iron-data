@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/pharasma"
-kind = "rule"
+kind = "deity"
 title = "Pharasma"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-44-trial-of-the-beast"]
 provenance = [

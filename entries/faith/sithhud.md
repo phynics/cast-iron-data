@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sithhud"
-kind = "rule"
+kind = "deity"
 title = "Sithhud"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

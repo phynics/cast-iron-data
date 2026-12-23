@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/osiris"
-kind = "rule"
+kind = "deity"
 title = "Osiris"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

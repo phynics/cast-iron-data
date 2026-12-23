@@ -1,6 +1,6 @@
 +++
 id = "ref/template/dream-eater"
-kind = "rule"
+kind = "template"
 title = "Dream Eater"
 source_ids = ["dungeons-of-golarion"]
 provenance = [

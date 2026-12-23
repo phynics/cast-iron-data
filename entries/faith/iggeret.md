@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/iggeret"
-kind = "rule"
+kind = "deity"
 title = "Iggeret"
 source_ids = ["book-of-the-damned"]
 provenance = [

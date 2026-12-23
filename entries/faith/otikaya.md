@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/otikaya"
-kind = "rule"
+kind = "deity"
 title = "Otikaya"
 source_ids = ["book-of-the-damned"]
 provenance = [

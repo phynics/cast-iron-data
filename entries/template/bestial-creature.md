@@ -1,6 +1,6 @@
 +++
 id = "ref/template/bestial-creature"
-kind = "rule"
+kind = "template"
 title = "Bestial Creature"
 source_ids = ["lost-treasures"]
 provenance = [

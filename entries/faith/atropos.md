@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/atropos"
-kind = "rule"
+kind = "deity"
 title = "Atropos"
 source_ids = ["concordance-of-rivals"]
 provenance = [

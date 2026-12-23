@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mummified-creature"
-kind = "rule"
+kind = "template"
 title = "Mummified Creature"
 source_ids = ["bestiary-4", "pathfinder-81-shifting-sands"]
 provenance = [

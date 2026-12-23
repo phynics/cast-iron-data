@@ -1,6 +1,6 @@
 +++
 id = "ref/template/animus-shade"
-kind = "rule"
+kind = "template"
 title = "Animus Shade"
 source_ids = ["bestiary-6"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/belial"
-kind = "rule"
+kind = "deity"
 title = "Belial"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

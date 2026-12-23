@@ -1,6 +1,6 @@
 +++
 id = "ref/template/vampire-minion-repeatedly-drained"
-kind = "rule"
+kind = "template"
 title = "Vampire Minion, Repeatedly Drained"
 source_ids = ["monster-codex"]
 provenance = [

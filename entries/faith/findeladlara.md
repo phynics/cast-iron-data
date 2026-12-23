@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/findeladlara"
-kind = "rule"
+kind = "deity"
 title = "Findeladlara"
 source_ids = ["inner-sea-gods", "elves-of-golarion"]
 provenance = [

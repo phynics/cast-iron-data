@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/the-pale-horse"
-kind = "rule"
+kind = "deity"
 title = "The Pale Horse"
 source_ids = ["concordance-of-rivals"]
 provenance = [

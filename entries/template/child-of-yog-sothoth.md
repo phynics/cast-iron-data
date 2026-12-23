@@ -1,6 +1,6 @@
 +++
 id = "ref/template/child-of-yog-sothoth"
-kind = "rule"
+kind = "template"
 title = "Child of Yog-Sothoth"
 source_ids = ["pathfinder-113-what-grows-within"]
 provenance = [

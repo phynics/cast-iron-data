@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/malthus"
-kind = "rule"
+kind = "deity"
 title = "Malthus"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

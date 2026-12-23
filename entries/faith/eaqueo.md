@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/eaqueo"
-kind = "rule"
+kind = "deity"
 title = "Eaqueo"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

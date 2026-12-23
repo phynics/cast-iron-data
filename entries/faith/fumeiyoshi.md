@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/fumeiyoshi"
-kind = "rule"
+kind = "deity"
 title = "Fumeiyoshi"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kitumu"
-kind = "rule"
+kind = "deity"
 title = "Kitumu"
 source_ids = ["inner-sea-gods"]
 provenance = [

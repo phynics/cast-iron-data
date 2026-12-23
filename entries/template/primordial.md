@@ -1,6 +1,6 @@
 +++
 id = "ref/template/primordial"
-kind = "rule"
+kind = "template"
 title = "Primordial"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

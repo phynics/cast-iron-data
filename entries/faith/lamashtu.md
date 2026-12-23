@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lamashtu"
-kind = "rule"
+kind = "deity"
 title = "Lamashtu"
 source_ids = ["inner-sea-gods", "planar-adventures", "book-of-the-damned", "pathfinder-5-sins-of-the-saviors", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

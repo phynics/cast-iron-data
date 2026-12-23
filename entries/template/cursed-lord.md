@@ -1,6 +1,6 @@
 +++
 id = "ref/template/cursed-lord"
-kind = "rule"
+kind = "template"
 title = "Cursed Lord"
 source_ids = ["horror-adventures"]
 provenance = [

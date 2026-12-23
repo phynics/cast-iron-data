@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kofusachi"
-kind = "rule"
+kind = "deity"
 title = "Kofusachi"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

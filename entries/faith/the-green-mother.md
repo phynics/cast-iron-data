@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/the-green-mother"
-kind = "rule"
+kind = "deity"
 title = "The Green Mother"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

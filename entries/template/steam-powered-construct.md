@@ -1,6 +1,6 @@
 +++
 id = "ref/template/steam-powered-construct"
-kind = "rule"
+kind = "template"
 title = "Steam-Powered Construct"
 source_ids = ["construct-handbook"]
 provenance = [

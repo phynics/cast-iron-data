@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/psomeira"
-kind = "rule"
+kind = "deity"
 title = "Psomeira"
 source_ids = ["distant-shores"]
 provenance = [

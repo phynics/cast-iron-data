@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/baalzebul"
-kind = "rule"
+kind = "deity"
 title = "Baalzebul"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

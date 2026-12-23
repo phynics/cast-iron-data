@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chucaro"
-kind = "rule"
+kind = "deity"
 title = "Chucaro"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

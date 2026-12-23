@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/gyronna"
-kind = "rule"
+kind = "deity"
 title = "Gyronna"
 source_ids = ["inner-sea-faiths"]
 provenance = [

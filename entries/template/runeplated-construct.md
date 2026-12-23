@@ -1,6 +1,6 @@
 +++
 id = "ref/template/runeplated-construct"
-kind = "rule"
+kind = "template"
 title = "Runeplated Construct"
 source_ids = ["construct-handbook"]
 provenance = [

@@ -26,7 +26,7 @@ rules existed twice. Four passes fix that, in this order. A pass changes no `id`
                           are their own kind, with no typed fields). Until then they stayed `rule`
                           (owner decision of 2026-11-22), because the GameMastery Guide (p. 242) does
                           not say a haunt is a kind of trap. `HAUNT_KIND = None` keeps them `rule`.
-                template  stays `rule` (issue).
+                template  stayed `rule` (issue); it is its own kind since phynics/cast-iron#673.
                 eq-poison stays `item` (issue).
 
   print-fixes Corrects a kept entry to print where a pair differed in a number (`PRINT_FIXES`, each

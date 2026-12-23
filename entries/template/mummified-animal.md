@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mummified-animal"
-kind = "rule"
+kind = "template"
 title = "Mummified Animal"
 source_ids = ["pathfinder-81-shifting-sands"]
 provenance = [

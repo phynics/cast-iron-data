@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/isis"
-kind = "rule"
+kind = "deity"
 title = "Isis"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

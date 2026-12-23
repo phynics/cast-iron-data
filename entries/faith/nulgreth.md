@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nulgreth"
-kind = "rule"
+kind = "deity"
 title = "Nulgreth"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

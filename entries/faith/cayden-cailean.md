@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/cayden-cailean"
-kind = "rule"
+kind = "deity"
 title = "Cayden Cailean"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-14-children-of-the-void"]
 provenance = [

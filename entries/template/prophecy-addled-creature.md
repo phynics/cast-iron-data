@@ -1,6 +1,6 @@
 +++
 id = "ref/template/prophecy-addled-creature"
-kind = "rule"
+kind = "template"
 title = "Prophecy-Addled Creature"
 source_ids = ["pathfinder-125-tower-of-the-drowned-dead"]
 provenance = [

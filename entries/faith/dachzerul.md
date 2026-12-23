@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dachzerul"
-kind = "rule"
+kind = "deity"
 title = "Dachzerul"
 source_ids = ["book-of-the-damned"]
 provenance = [

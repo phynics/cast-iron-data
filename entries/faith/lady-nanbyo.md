@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lady-nanbyo"
-kind = "rule"
+kind = "deity"
 title = "Lady Nanbyo"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

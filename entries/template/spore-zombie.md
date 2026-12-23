@@ -1,6 +1,6 @@
 +++
 id = "ref/template/spore-zombie"
-kind = "rule"
+kind = "template"
 title = "Spore Zombie"
 source_ids = ["bestiary-6"]
 provenance = [

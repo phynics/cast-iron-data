@@ -1,6 +1,6 @@
 +++
 id = "ref/template/haunted-construct"
-kind = "rule"
+kind = "template"
 title = "Haunted Construct"
 source_ids = ["construct-handbook"]
 provenance = [

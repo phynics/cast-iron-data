@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vildeis"
-kind = "rule"
+kind = "deity"
 title = "Vildeis"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

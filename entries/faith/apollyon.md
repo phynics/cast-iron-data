@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/apollyon"
-kind = "rule"
+kind = "deity"
 title = "Apollyon"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

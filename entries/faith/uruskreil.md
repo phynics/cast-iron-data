@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/uruskreil"
-kind = "rule"
+kind = "deity"
 title = "Uruskreil"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

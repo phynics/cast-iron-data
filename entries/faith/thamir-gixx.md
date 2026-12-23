@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/thamir-gixx"
-kind = "rule"
+kind = "deity"
 title = "Thamir Gixx"
 source_ids = ["inner-sea-gods", "pathfinder-131-the-reapers-right-hand", "gods-and-magic"]
 provenance = [

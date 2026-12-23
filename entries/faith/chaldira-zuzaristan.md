@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chaldira-zuzaristan"
-kind = "rule"
+kind = "deity"
 title = "Chaldira Zuzaristan"
 source_ids = ["inner-sea-gods", "faiths-of-golarion"]
 provenance = [

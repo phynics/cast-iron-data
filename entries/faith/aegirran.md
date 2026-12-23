@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/aegirran"
-kind = "rule"
+kind = "deity"
 title = "Aegirran"
 source_ids = ["inner-sea-gods", "giants-revisited"]
 provenance = [

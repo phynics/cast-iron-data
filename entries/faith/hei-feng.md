@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hei-feng"
-kind = "rule"
+kind = "deity"
 title = "Hei Feng"
 source_ids = ["dragon-empires-gazetteer", "faiths-of-golarion"]
 provenance = [

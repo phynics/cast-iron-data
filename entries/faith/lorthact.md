@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lorthact"
-kind = "rule"
+kind = "deity"
 title = "Lorthact"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

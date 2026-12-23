@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/mahathallah"
-kind = "rule"
+kind = "deity"
 title = "Mahathallah"
 source_ids = ["pathfinder-99-dance-of-the-damned", "book-of-the-damned"]
 provenance = [

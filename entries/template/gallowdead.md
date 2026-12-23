@@ -1,6 +1,6 @@
 +++
 id = "ref/template/gallowdead"
-kind = "rule"
+kind = "template"
 title = "Gallowdead"
 source_ids = ["dungeons-of-golarion"]
 provenance = [

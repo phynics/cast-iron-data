@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fey-touched-creature"
-kind = "rule"
+kind = "template"
 title = "Fey-Touched Creature"
 source_ids = ["heroes-from-the-fringe"]
 provenance = [

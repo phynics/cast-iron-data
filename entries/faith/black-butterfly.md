@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/black-butterfly"
-kind = "rule"
+kind = "deity"
 title = "Black Butterfly"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

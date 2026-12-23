@@ -1,6 +1,6 @@
 +++
 id = "ref/template/entropic"
-kind = "rule"
+kind = "template"
 title = "Entropic"
 source_ids = ["bestiary-2"]
 provenance = [

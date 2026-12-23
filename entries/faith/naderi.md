@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/naderi"
-kind = "rule"
+kind = "deity"
 title = "Naderi"
 source_ids = ["inner-sea-faiths"]
 provenance = [

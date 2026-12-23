@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/amaznen"
-kind = "rule"
+kind = "deity"
 title = "Amaznen"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

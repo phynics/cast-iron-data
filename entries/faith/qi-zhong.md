@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/qi-zhong"
-kind = "rule"
+kind = "deity"
 title = "Qi Zhong"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

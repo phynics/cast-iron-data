@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shawnari"
-kind = "rule"
+kind = "deity"
 title = "Shawnari"
 source_ids = ["book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/magrim"
-kind = "rule"
+kind = "deity"
 title = "Magrim"
 source_ids = ["inner-sea-gods", "faiths-of-golarion"]
 provenance = [

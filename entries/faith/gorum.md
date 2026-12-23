@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/gorum"
-kind = "rule"
+kind = "deity"
 title = "Gorum"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-35-war-of-the-river-kings"]
 provenance = [

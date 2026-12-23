@@ -1,6 +1,6 @@
 +++
 id = "ref/template/energized"
-kind = "rule"
+kind = "template"
 title = "Energized"
 source_ids = ["construct-handbook"]
 provenance = [

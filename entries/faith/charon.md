@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/charon"
-kind = "rule"
+kind = "deity"
 title = "Charon"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [
