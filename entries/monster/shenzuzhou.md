@@ -95,7 +95,7 @@ Languages: Giant (can't speak)
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Standard (2 L +1 battleaxes)
+Treasure: Standard (2 Large +1 battleaxes)
 :::
 
 ### Special Abilities

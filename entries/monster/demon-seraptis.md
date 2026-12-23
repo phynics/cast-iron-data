@@ -100,7 +100,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or cult (1 plus 2-6 [succubi](ref/monster/demon-succubus))
-Treasure: Double (+3 W scimitar); other
+Treasure: Double (+3 wounding scimitar, other)
 :::
 
 ### Special Abilities

@@ -89,7 +89,7 @@ Feats: Dodge, Endurance, Iron Will, Mobility, Point-Blank Shot, Power Attack, Pr
 Skills: Acrobatics +11 (+15 when jumping), Climb +21, Handle Animal +11, Knowledge (local) +9, Perception +30
 Languages: Common, Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (cold +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +3
-Gear: +2 chain shirt, +1 spear, Iamu1, Ibopm2dc, I-boots of the winterlands, ring of prot1, 3,773 gp
+Gear: +2 chain shirt, +1 spear, amulet of natural armor +1, belt of physical might +2 (Dex, Con), boots of the winterlands, ring of protection +1, 3,773 gp
 :::
 
 ### Ecology

@@ -87,7 +87,7 @@ Feats: Dodge, Endurance, Flyby Attack, Great Fortitude, Manyshot, Point-Blank Sh
 Skills: Bluff +24, Fly +22, Intimidate +8, Knowledge (local) +1, Perception +19, Perform (sing) +6, Stealth +9
 Languages: Common
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +11, [woodland stride](ref/ability/woodland-stride)
-Gear: +3 studded leather armor, +1 flaming longbow, mwk morningstar, Iamu1, Iboid2, ring of prot1, 7 gp
+Gear: +3 studded leather armor, +1 frost longbow, masterwork morningstar, amulet of natural armor +1, belt of incredible dexterity +2, ring of protection +1, 7 gp
 :::
 
 ### Special Abilities

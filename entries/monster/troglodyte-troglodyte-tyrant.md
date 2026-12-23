@@ -117,7 +117,7 @@ Feats: Ability Focus (stench), Combat Casting, Lightning Reflexes, Power Attack,
 Skills: Intimidate +13, Knowledge (planes) +11, Perception +13, Sense Motive +16, Spellcraft +11, Stealth +0 (+4 in rocky areas)
 Languages: Abyssal, Draconic, Undercommon
 Combat gear: 2 potion of cure moderate wounds, Dbear's endurance/6 charges
-Other gear: mwk half-plate, +1 battleaxe, 6 javelins, Ibogs2, Ihbw2, gold crown set with jet and bloodstones (worth 500 gp), 44 gp
+Other gear: mwk half-plate, +1 battleaxe, javelins (6), belt of giant strength +2, headband of inspired wisdom +2, gold crown set with jet and bloodstones (worth 500 gp), 44 gp
 :::
 
 ### Ecology

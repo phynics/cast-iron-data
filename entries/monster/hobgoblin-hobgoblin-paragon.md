@@ -97,7 +97,7 @@ Skills: Acrobatics +18 (+41 when jumping), Escape Artist +18, Intimidate +13, St
 Languages: Common, Goblin
 Special qualities: fast movement, high jump, maneuver training, ki pool (7 points, cold iron/lawful/magic), slow fall 50 ft., wholeness of body (11 hit points)
 Combat gear: potion of bear's endurance, potion of bull's strength, potion of cure serious wounds, 2 alchemist's fire, fervor juice
-Other gear: 3 mwk javelins, Iboa2, Iclk2, ring of prot1, Ifist1, 7 gp
+Other gear: mwk javelins (3), bracers of armor +2, cloak of resistance +2, ring of protection +1, amulet of mighty fists, 7 gp
 :::
 
 ### Ecology

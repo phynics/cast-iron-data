@@ -108,8 +108,8 @@ Feats: Brew Potion, Extra Bombs, Improved Initiative, Point-Blank Shot, Precise 
 Skills: Craft (alchemy) +20, Disable Device +19, Fly +13, Knowledge (arcana) +20, Perception +17, Use Magic Device +15
 Languages: Elven, Undercommon
 Special qualities: alchemy (alchemy crafting +12, identify potions), discoveries ([explosive bomb](ref/discovery/explosive-bomb), [fast bombs](ref/discovery/fast-bombs), [poison bomb](ref/discovery/poison-bomb) \[12 rounds/level\], [smoke bomb](ref/discovery/smoke-bomb), [strafe bomb](ref/discovery/strafe-bomb), [wings](ref/discovery/wings)), mutagen (+4/-2, +2 natural, 120 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning
-Combat gear: 2 potion of cure serious wounds, potion of gaseous form, potion of ghostly disguise, potion of invisibility, potion of Xdeathblade, potion of Xdragon bile, 4 potion of Xdrow, potion of Xpurple worm poison
-Other gear: +2 chain shirt, mwk hand20, mwk rapier, Iamu1, Iboid2, Iclk1, Ihbvi2, ring of prot1, 170 gp
+Combat gear: potions of cure serious wounds (2), potion of gaseous form, potion of ghostly disguise, potion of invisibility, deathblade, dragon bile, drow poison (4), purple worm poison
+Other gear: +2 chain shirt, mwk hand crossbow with 20 bolts, mwk rapier, amulet of natural armor +1, belt of incredible dexterity +2, cloak of resistance +1, headband of vast intelligence +2, ring of protection +1, 170 gp
 :::
 
 ### Ecology

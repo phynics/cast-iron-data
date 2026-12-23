@@ -93,7 +93,7 @@ Skills: Acrobatics +10, Bluff +11, Diplomacy +10, Profession (sailor) +9, Ride +
 Languages: Aklo, Dwarven, Infernal, Orvian, Undercommon
 Special qualities: daemonic pact, swashbuckler finesse
 Combat gear: 3 potion of cure light wounds, potion of cure moderate wounds, potion of jump
-Other gear: M-eel hide studded leather armor, mwk dagger, mwk -rhoka sword
+Other gear: eel hide studded leather, mwk dagger, mwk rhoka sword
 :::
 
 ### Ecology

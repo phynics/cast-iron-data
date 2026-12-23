@@ -126,7 +126,7 @@ Skills: Knowledge (religion) +8, Perception +18, Spellcraft +9
 Languages: Common, Dwarven, Undercommon
 Special qualities: slow and steady, stability
 Combat gear: scroll of cure critical wounds
-Other gear: +3 chainmail, +1 heavy mace, mwk light crossbow with 20 bolts, Iamu2, Ihbw2, ring of prot1, silver unholy symbol, scp, 321 gp
+Other gear: +3 chainmail, +1 heavy mace, mwk light crossbow with 20 bolts, amulet of natural armor +2, headband of inspired wisdom +2, ring of protection +1, silver unholy symbol, spell component pouch, 321 gp
 :::
 
 ### Ecology

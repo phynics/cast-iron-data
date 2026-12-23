@@ -83,7 +83,7 @@ Skills: Handle Animal +8, Knowledge (dungeoneering) +5, Perception +10
 Languages: Draconic
 Special qualities: [favored terrain](ref/ability/favored-terrain) (underground +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 2 potion of cure moderate wounds, potion of protection from arrows, 2 tanglefoot bags
-Other gear: 15 javelins, mwk club, Iboa1, 85 gp
+Other gear: javelins (15), mwk club, bracers of armor +1, 85 gp
 :::
 
 ### Ecology

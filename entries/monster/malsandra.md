@@ -103,7 +103,7 @@ Skills: Acrobatics +20, Bluff +35, Diplomacy +19, Perform (dance) +21, Sense Mot
 Languages: Aquan, Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), rogue talents ([combat trick](ref/talent/combat-trick), [finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +2
 Combat gear: potion of barkskin, 3 potion of cure serious wounds
-Other gear: +1 hand20, +2 V flaming rapier, ring of prot3, gems and art objects worth 3,000 gp, 230 gp
+Other gear: +1 hand crossbow with 20 bolts, +2 vicious frost rapier, ring of protection +3, gems and art objects worth 3,000 gp, 230 gp
 :::
 
 ### Description

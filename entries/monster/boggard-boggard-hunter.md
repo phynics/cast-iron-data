@@ -79,7 +79,7 @@ Skills: Acrobatics +5 (+21 when jumping), Knowledge (nature) +5, Perception +14,
 Languages: Boggard
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +2), [hold breath](ref/umr/hold-breath), swamp stride, track +1, [wild empathy](ref/ability/wild-empathy) +2
 Combat gear: potion of cure moderate wounds
-Other gear: +1 studded leather armor, morningstar, mwk cl+4, Iclk1, 267 gp
+Other gear: +1 studded leather, morningstar, mwk composite longbow (+4 Str), cloak of resistance +1, 267 gp
 :::
 
 ### Ecology

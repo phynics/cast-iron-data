@@ -96,7 +96,7 @@ Racial Modifiers: +8 Perception, +4 Sleight of Hand
 Languages: Aklo, Common, Elven, Halfling, Shadowtongue, Sylvan
 Special qualities: bloodline arcana, leprechaun magic, nighteye
 Combat gear: Dmemory lapse/30 charges, 5 thunderstones
-Other gear: club, Iamu1, I-bag of tricks (gray)
+Other gear: club, amulet of natural armor +1, gray bag of tricks
 :::
 
 ### Description

@@ -102,8 +102,8 @@ Skills: Acrobatics +9, Climb +6, Disguise +4, Escape Artist +7, Intimidate +7, P
 Racial Modifiers: +2 Perception
 Languages: Elven, Undercommon
 Special qualities: dare (out for blood), horrific visage, [poison use](ref/ability/poison-use), swashbuckler finesse, wretched endurance
-Combat gear: 2 potion of cure moderate wounds, scroll of fly, Danimate rope/50 charges, 5 potion of Xdrow
-Other gear: +1 MM chain shirt, mwk buckler, +1 -punching dagger, 6 daggers, Iclk1, 13 pp
+Combat gear: potions of cure moderate wounds (2), scroll of fly, wand of animate rope (50 charges), drow poison (5 doses)
+Other gear: +1 mithral chain shirt, mwk buckler, +1punching dagger, daggers (6), cloak of resistance +1, 13 pp
 :::
 
 ### Description

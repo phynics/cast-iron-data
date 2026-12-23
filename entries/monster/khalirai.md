@@ -107,7 +107,7 @@ Feats: Agile Maneuvers, Combat Casting, Command Undead, Dodge, Extra Revelation,
 Skills: Climb +7, Diplomacy +29, Heal +30
 Languages: Aklo, Celestial, Common, Elven, Polyglot, Sylvan
 Special qualities: inspiration, oracle's curse ([clouded vision](ref/oraclecurse/clouded-vision)), revelations (armor of bones, near death, undead servitude, voice of the grave), unearthly grace, [wild empathy](ref/ability/wild-empathy) +24
-Gear: +2 DR light mace, Iamu1, 495 gp
+Gear: +2 disruption light mace, amulet of natural armor +1, 495 gp
 :::
 
 ### Description

@@ -89,7 +89,7 @@ Skills: Climb +15, Handle Animal +5, Intimidate +5, Perception +13
 Languages: Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), hunter's bond (wolf animal companion), track +3, [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: potion of cure moderate wounds
-Other gear: [rhino hide](ref/magic-armor/rhino-hide), mwk csb20, mwk greatsword, Iclk1, ring of prot1, 60 gp
+Other gear: [rhino hide](ref/magic-armor/rhino-hide), mwk composite shortbow with 20 arrows, mwk greatsword, cloak of resistance +1, ring of protection +1, 60 gp
 :::
 
 ### Ecology

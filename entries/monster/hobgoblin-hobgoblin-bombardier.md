@@ -95,8 +95,8 @@ Feats: Point-Blank Shot, Precise Shot, Throw Anything, Toughness, Weapon Focus (
 Skills: Craft (alchemy) +15, Heal +7, Knowledge (arcana) +11, Knowledge (engineering) +8, Perception +16, Spellcraft +13, Use Magic Device +6
 Languages: Aklo, Common, Goblin, Sylvan
 Special qualities: alchemy (alchemy crafting +8, identify potions), alternate racial features, discoveries ([concussive bomb](ref/discovery/concussive-bomb) \[4d4+2 sonic plus deafness\], [fast bombs](ref/discovery/fast-bombs), [precise bombs](ref/discovery/precise-bombs) \[2 squares\], [smoke bomb](ref/discovery/smoke-bomb), [stink bomb](ref/discovery/stink-bomb)), mutagen (+4/-2, +2 natural, 80 minutes), swift alchemy
-Combat gear: Dcure light wounds/40 charges, 3 acid, 4 alchemist's fire, 2 sss, 2 tanglefoot bags, 3 unstable accelerant
-Other gear: +2 leather armor, bombchucker, mwk short sword, I-eyes of the eagle, 30 gp
+Combat gear: wand of cure light wounds (40 charges), acid (3), alchemist's fire (4), smokesticks (2), tanglefoot bags (2), unstable accelerant (3)
+Other gear: +2 leather armor, bombchucker, mwk short sword, eyes of the eagle, 30 gp
 :::
 
 ### Ecology

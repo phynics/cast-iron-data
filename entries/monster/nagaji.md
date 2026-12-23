@@ -87,7 +87,7 @@ Languages: Common, Draconic
 ::: statblock
 Environment: warm forests or hills
 Organization: solitary, war band (2-12), or clan (12-24)
-Treasure: NPC gear (leather armor, lb20, -naginata); other treasure
+Treasure: NPC gear (leather armor, longbow with 20 arrows, naginata, other treasure)
 :::
 
 ### Description

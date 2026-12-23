@@ -86,7 +86,7 @@ Skills: Acrobatics +5 (+21 when jumping), Climb +9
 Languages: Boggard
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +2), [hold breath](ref/umr/hold-breath), hunter's bond (companions), swamp stride, track +3, [wild empathy](ref/ability/wild-empathy) +6, [woodland stride](ref/ability/woodland-stride)
 Combat gear: potion of barkskin, potion of cure moderate wounds, potion of invisibility
-Other gear: +1 studded leather armor, 2 +1 handaxes, 3 javelins, Iclk1, ring of prot1, 360 gp
+Other gear: +1 studded leather, +1 handaxes (2), javelins (3), cloak of resistance +1, ring of protection +1, 360 gp
 :::
 
 ### Ecology

@@ -87,7 +87,7 @@ Skills: Acrobatics +11, Perception +10
 Languages: Gnoll
 Special qualities: fast movement
 Combat gear: alchemist's fire
-Other gear: +1 breastplate, +1 falchion, mwk javelin, Iamu1, Iclk2, 4 gp
+Other gear: +1 breastplate, +1 falchion, mwk javelin, amulet of natural armor +1, cloak of resistance +2, 4 gp
 :::
 
 ### Ecology

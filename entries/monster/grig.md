@@ -93,7 +93,7 @@ Languages: Common, Sylvan
 ::: statblock
 Environment: temperate forests
 Organization: solitary, gang (2-5), or band (6-11)
-Treasure: NPC gear (short sword, lb20); other treasure
+Treasure: NPC gear (short sword, longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

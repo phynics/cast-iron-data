@@ -99,8 +99,8 @@ Skills: Acrobatics +5 (+1 when jumping), Bluff +15, Diplomacy +15, Disguise +15,
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: oracle's curse ([lame](ref/oraclecurse/lame)), revelations (bleeding wounds, death's touch, undead servitude \[8/day, DC 18\])
-Combat gear: I-bead of force, 2 potion of cure moderate wounds, potion of invisibility, scroll of greater command, scroll of slay living, Dcure moderate wounds/10 charges
-Other gear: +1 chainmail, +1 quarterstaff, Iclk1, Ihbw2, [unholy symbol](ref/eq-misc/wooden-holy-symbol), 175 gp
+Combat gear: bead of force, potions of cure moderate wounds (2), potion of invisibility, scroll of greater command, scroll of slay living, wand of cure moderate wounds (10 charges)
+Other gear: +1 chainmail, +1 quarterstaff, cloak of resistance +1, headband of inspired wisdom +2, [unholy symbol](ref/eq-misc/wooden-holy-symbol), 175 gp
 :::
 
 ### Ecology

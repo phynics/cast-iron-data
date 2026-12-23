@@ -87,7 +87,7 @@ Bonus feat.
 ::: statblock
 Environment: any
 Organization: solitary, pair, or squad (3-8)
-Treasure: Incidental (-guisarme); other treasure
+Treasure: Incidental (guisarme, other treasure)
 :::
 
 ### Special Abilities

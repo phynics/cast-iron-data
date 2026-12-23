@@ -118,7 +118,7 @@ Racial Modifiers: +4 Stealth in snow
 Languages: Abyssal, Common, Giant
 Special qualities: icicle 9/day (1d6+3)
 Combat gear: 2 potion of bull's strength, 4 potion of cure serious wounds, 2 potion of protection from energy, potion of water breathing, Dcure critical wounds/15 charges, Dcure moderate wounds/15 charges
-Other gear: mwk chainmail, +1 battleaxe, Iamu1, I-boots of the winterlands, Ihbw2, ring of prot1, ring of ring of sustenance, 2 golden bracelets for sacred bond, silver unholy symbol, scp, 4,410 gp
+Other gear: mwk chainmail, +1 battleaxe, amulet of natural armor +1, boots of the winterlands, headband of inspired wisdom +2, ring of protection +1, ring of sustenance, golden bracelets for sacred bond (2), silver unholy symbol, spell component pouch, 4,410 gp
 :::
 
 ### Ecology

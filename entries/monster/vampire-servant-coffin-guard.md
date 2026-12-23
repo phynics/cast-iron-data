@@ -86,7 +86,7 @@ Skills: Intimidate +6, Knowledge (geography) +8, Perception +10
 Languages: Common, Draconic, Elven
 Special qualities: elven magic, [favored terrain](ref/ability/favored-terrain) (urban +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: potion of cat's grace, potion of cure moderate wounds, potion of protective penumbra, scroll of animal messenger, scroll of longstrider
-Other gear: mwk chain shirt, mwk cl20, 2 mwk rapiers, 5 srs, 9 gp
+Other gear: mwk chain shirt, mwk composite longbow with 20 arrows, mwk rapiers (2), sunrods (5), 9 gp
 :::
 
 ### Ecology

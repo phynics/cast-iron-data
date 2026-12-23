@@ -82,8 +82,8 @@ Feats: Two-Weapon Fighting, Weapon Finesse
 Skills: Acrobatics +8, Climb +4
 Languages: Goblin
 Special qualities: rogue talents ([finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +1, weapon familiarity
-Combat gear: potion of cure light wounds, potion of jump, potion of feather fall, 4 alchemist's fire, 2 sss, 4 thunderstones
-Other gear: studded leather armor, dogslicer, mwk dogslicer, sb20, 18 gp
+Combat gear: potion of cure light wounds, potion of jump, potion of feather fall, alchemist's fire (4), smokesticks (2), thunderstones (4)
+Other gear: studded leather, dogslicer, mwk dogslicer, shortbow with 20 arrows, 18 gp
 :::
 
 ### Ecology

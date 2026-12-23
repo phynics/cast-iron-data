@@ -90,7 +90,7 @@ Special qualities: oversized weapon, vermin empathy +14
 ::: statblock
 Environment: any wastelands
 Organization: solitary, gang (2-5), band (6-9), raid (9-12 plus 1d4 giant vermin), or tribe (13-30 plus 35% noncombatants, plus 1 barbarian or fighter chief of 6th-8th level and 6-8 giant vermin)
-Treasure: Standard (Ah, H club); other treasure
+Treasure: Standard (hide armor, Huge club, other treasure)
 :::
 
 ### Special Abilities

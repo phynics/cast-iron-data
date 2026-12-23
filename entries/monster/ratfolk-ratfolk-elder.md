@@ -121,7 +121,7 @@ Racial Modifiers: +2 Craft (alchemy), +2 Perception, +2 Use Magic Device
 Languages: Celestial, Common
 Special qualities: agile feet (7/day), aura of protection (+1 deflection, energy resistance 5, 9 rounds/day), +10 base speed from Travel domain
 Combat gear: scroll of bear's endurance, scroll of invisibility purge, scroll of sending, Dcure moderate wounds/15 charges
-Other gear: +1 chainmail, light steel shield, light crossbow with 10 bolts, mwk light mace, Iclk1, Ihbw2, silver holy symbol, scp, sunrod, pair of platinum rings (worth 50 gp total), 768 gp
+Other gear: +1 chainmail, light steel shield, light crossbow with 10 bolts, mwk light mace, cloak of resistance +1, headband of inspired wisdom +2, silver holy symbol, spell component pouch, sunrod, pair of platinum rings (worth 50 gp total), 768 gp
 :::
 
 ### Ecology

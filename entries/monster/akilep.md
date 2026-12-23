@@ -87,7 +87,7 @@ Combat maneuver defense: 43 (47 vs. trip)
 Feats: Alertness, Cleave, Combat Casting, Flyby Attack, Hover, Improved Critical (claw), Improved Initiative, Iron Will, Power Attack
 Skills: Diplomacy +23, Sense Motive +16, Spellcraft +26, Use Magic Device +14
 Languages: Aklo, Ancient Osiriani, Celestial, Common, Cyclops, Draconic, Elven, Infernal, Osiriani, Kelish, Polyglot, Sphinx
-Gear: I-chime of opening/7 uses left, I-goggles of minute seeing, I-marvelous pigments, 2,000 gp in assorted gems.
+Gear: chime of opening (7 uses left), goggles of minute seeing, marvelous pigments, 2,000 gp in assorted gems.
 :::
 
 ### Description

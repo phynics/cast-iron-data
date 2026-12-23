@@ -85,7 +85,7 @@ Skills: Intimidate +10, Perception +5
 Languages: Giant
 Special qualities: cruelties (fatigued, staggered), fiendish boon (fiendish rhinoceros servant), touch of corruption 5/day (3d6)
 Combat gear: 2 potion of cure light wounds, potion of cure moderate wounds, potion of fly
-Other gear: mwk full plate, +1 greatsword, 3 javelins, Ibomc2, Iclk1, Ihbac2, ring of prot1, 196 gp
+Other gear: mwk full plate, +1 greatsword, javelins (3), belt of mighty constitution +2, cloak of resistance +1, headband of alluring charisma +2, ring of protection +1, 196 gp
 :::
 
 ### Ecology

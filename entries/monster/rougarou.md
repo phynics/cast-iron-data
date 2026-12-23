@@ -85,7 +85,7 @@ Special qualities: [change shape](ref/umr/change-shape) (wolf; [beast shape I](r
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or pack (3-12)
-Treasure: Standard (leather armor, lb20); other treasure
+Treasure: Standard (leather armor, longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

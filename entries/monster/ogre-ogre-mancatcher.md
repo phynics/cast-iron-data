@@ -84,7 +84,7 @@ Skills: Perception +9, Profession (cook) +5
 Languages: Giant
 Special qualities: armor training 1
 Combat gear: 3 potion of cure light wounds, potion of cure moderate wounds
-Other gear: +1 brawling chain shirt, +1 -ogre hook, 3 javelins, Iclk1, ring of prot1, 23 gp
+Other gear: +1 brawling chain shirt, +1ogre hook, javelins (3), cloak of resistance +1, ring of protection +1, 23 gp
 :::
 
 ### Ecology

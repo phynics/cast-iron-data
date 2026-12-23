@@ -100,7 +100,7 @@ Skills: Intimidate +18, Knowledge (religion) +7, Perception +14
 Languages: Common, Giant, Goblin, Infernal
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues)), revelations (battlefield clarity 1/day, surprising charge 1/day), stalker
 Combat gear: Dcure moderate wounds/25 charges
-Other gear: mwk chain shirt, mwk morningstar, Iclk1, scp, 186 gp
+Other gear: mwk chain shirt, mwk morningstar, cloak of resistance +1, spell component pouch, 186 gp
 :::
 
 ### Ecology

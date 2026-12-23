@@ -99,7 +99,7 @@ Bonus feat.
 ::: statblock
 Environment: warm hills
 Organization: solitary, pair, mob (3-12), or infestation (13-20 with 1-3 druids of 1st-3rd level, 1 fighter leader of 2nd-4th level, 2-8 trained [stirges](ref/monster/stirge), and 2-5 trained [baboons](ref/monster/baboon))
-Treasure: Standard (dagger, sb20); other treasure
+Treasure: Standard (dagger, shortbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

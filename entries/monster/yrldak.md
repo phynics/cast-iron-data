@@ -94,7 +94,7 @@ Feats: Combat Expertise, Combat Reflexes, Diehard^B^, Great Fortitude, Improved 
 Skills: Bluff +12, Craft (cloth) +10, Sense Motive +19, Use Magic Device +16
 Languages: Common, Giant, Sylvan; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (humanoid; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2)), sister seeking
-Gear: +2 Ah, shears
+Gear: +2 hide armor, shears
 :::
 
 ###### B {#footnote-b}

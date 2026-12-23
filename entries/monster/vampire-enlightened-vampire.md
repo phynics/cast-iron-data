@@ -91,7 +91,7 @@ Racial Modifiers: +8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Celestial, Common, Elven
 Special qualities: [change shape](ref/umr/change-shape) (dire bat or wolf; [beast shape II](ref/spell/beast-shape-2)), fast movement, gaseous form, high jump, ki pool (9 points, cold iron/lawful/magic), life funnel, maneuver training, shadowless, slow fall 50 ft., spider climb
 Combat gear: potion of displacement, potion of haste
-Other gear: Iamu1, Ibopm2sd, Iboa1, Ihbac2, ring of prot1, 500 gp
+Other gear: amulet of natural armor +1, belt of physical might +2 (Str, Dex), bracers of armor +1, headband of alluring charisma +2, ring of protection +1, 500 gp
 :::
 
 ###### B {#footnote-b}

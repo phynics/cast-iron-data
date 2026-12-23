@@ -130,7 +130,7 @@ Feats: Blind-Fight, Combat Expertise, Demonic Obedience, Dodge, Eschew Materials
 Skills: Bluff +33, Diplomacy +33, Sense Motive +23
 Languages: Abyssal, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: eyes of darkness (7 rounds/day)
-Gear: +5 GL GA studded leather armor, IOdeep red sphere, IOdusty rose prism, IOpink and green sphere, IOpink rhomboid, I-manual of bodily health +1/used
+Gear: +5 glamered ghost touch studded leather, deep red sphere ioun stone, dusty rose prism ioun stone, pink and green sphere ioun stone, pink rhomboid ioun stone, manual of bodily health +1(used)
 :::
 
 ### Special Abilities

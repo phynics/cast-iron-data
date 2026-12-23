@@ -126,7 +126,7 @@ Faith: Cernunnos
 ::: statblock
 Environment: any forest or plain ([Elysium](ref/rule/elysium))
 Organization: unique
-Treasure: Standard (+5 holy MC club, +5 BANE-evil-outsider longbow); other treasure
+Treasure: Standard (+5 holy cold iron club, +5 evil-outsider-bane longbow, other treasure)
 :::
 
 ### Special Abilities

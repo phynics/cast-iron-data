@@ -92,7 +92,7 @@ Skills: Climb +12, Intimidate +10, Knowledge (nobility) +12, Perception +13, Rid
 Languages: Aquan, Common, Infernal; speak with sharks
 Special qualities: armor training 2
 Combat gear: potion of bear's endurance, potion of bull's strength, potion of cure moderate wounds
-Other gear: +1 breastplate, mwk trident, mwk uhc20, Iclk1, flaming I-amulet of mighty fists, 1,033 gp
+Other gear: +1 breastplate, mwk trident, mwk underwater heavy crossbow with 20 bolts, cloak of resistance +1, frost amulet of mighty fists, 1,033 gp
 :::
 
 ### Ecology

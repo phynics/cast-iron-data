@@ -107,7 +107,7 @@ Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Abyssal, Aklo, Common, Draconic, Elven, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane bond (viper), extended illusions (+2 rounds)
 Combat gear: 2 potion of cure moderate wounds, 2 scroll of blur, 2 scroll of daze monster, 2 scroll of hideous laughter, scroll of hold person, 2 scroll of invisibility, 2 scroll of mirror image, 2 scroll of touch of idiocy, Dmage armor/20 charges, Dmagic missile/20 charges
-Other gear: mwk dagger, Iamu1, ring of prot1, spellbook, 273 gp
+Other gear: mwk dagger, amulet of natural armor +1, ring of protection +1, spellbook, 273 gp
 :::
 
 ### Ecology

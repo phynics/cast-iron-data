@@ -107,7 +107,7 @@ Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Druidic, Girtablilu, Kelish
 Special qualities: desert endurance, desert native +5, nature bond (Ruins domain), nature sense, sandwalker, scorpion empathy +20, shaded vision, [undersized weapons](ref/umr/undersized-weapons), [wild empathy](ref/ability/wild-empathy) +13
 Combat gear: 3 oil of make whole, Dcall lightning/13 charges
-Other gear: +2 scorpion-hide [breastplate](ref/eq-armor/breastplate) (worth 5,350 gp), +1 spear, mwk sling, Iamu1, Ibogs2, Iclk2, Ihbmp2wc, ring of prot1, granite and diamond dust (1,000 gp)
+Other gear: +2 scorpion-hide [breastplate](ref/eq-armor/breastplate) (worth 5,350 gp), +1 spear, mwk sling, amulet of natural armor +1, belt of giant strength +2, cloak of resistance +2, headband of mental prowess +2 (Wis, Cha), ring of protection +1, granite and diamond dust (1,000 gp)
 :::
 
 ### Ecology

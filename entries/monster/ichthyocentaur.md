@@ -86,7 +86,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [undersized weapons](ref/um
 ::: statblock
 Environment: temperate oceans or coastlines
 Organization: solitary, pair, band (3-6), or school (7-20 plus 3 hunters of 2nd level and 1 spellcaster mentor of 7th level)
-Treasure: Standard (mwk -harpoon, 6 javelins); other treasure
+Treasure: Standard (mwk harpoon, 6 javelins, other treasure)
 :::
 
 ### Special Abilities

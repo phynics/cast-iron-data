@@ -107,7 +107,7 @@ Skills: Climb +41, Intimidate +32, Knowledge (arcana) +15, Perception +35, Spell
 Languages: Common, Draconic, Giant, Infernal, Orc
 Special qualities: arcane pool (12 points, +4), fighter training (fighter level 7), heavy armor proficiency, improved spell recall, knowledge pool, magus arcana (arcane edge, critical strike, maximized magic, spell shield), medium armor proficiency
 Combat gear: 2 potion of cure serious wounds, scroll of bear's endurance, scroll of haste, 2 scroll of shield, Dtrue strike/50 charges
-Other gear: +3 [spell\_storing](ref/magic-enh/spell-storing-armor) [stone](ref/eq-material/stone) [coat](ref/eq-armor/armored-coat) (scorching ray), +1 dispelling keen battleaxe, Iamu2, Iclk1, Ihbvi4, I-pearl of power/3rd level, ring of prot1, granite and diamond dust worth 250 gp
+Other gear: +3 [spell storing](ref/magic-enh/spell-storing-armor) [stone](ref/eq-material/stone) [coat](ref/eq-armor/armored-coat) (scorching ray), +1 dispelling keen battleaxe, amulet of natural armor +2, cloak of resistance +1, headband of vast intelligence +4, pearl of power (3rd level), ring of protection +1, granite and diamond dust worth 250 gp
 :::
 
 ### Ecology

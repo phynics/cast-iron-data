@@ -100,7 +100,7 @@ Racial Modifiers: +8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Common, Orc
 Special qualities: [change shape](ref/umr/change-shape) (dire bat or wolf; [beast shape II](ref/spell/beast-shape-2)), fast movement, gaseous form, orc blood, shadowless, spider climb
 Combat gear: potion of blur, potion of haste, potion of resist energy (fire)
-Other gear: +1 greataxe, Iamu1, Ibogs2, Iclk1, ring of prot1, 80 gp
+Other gear: +1 greataxe, amulet of natural armor +1, belt of giant strength +2, cloak of resistance +1, ring of protection +1, 80 gp
 :::
 
 ###### B {#footnote-b}

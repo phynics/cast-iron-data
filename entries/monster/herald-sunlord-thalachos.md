@@ -105,7 +105,7 @@ Special qualities: divine trigger, [change shape](ref/umr/change-shape) (Small o
 ::: statblock
 Environment: any (extraplanar)
 Organization: solitary
-Treasure: Triple (2 +1 flaming holy scimitars, +1 flaming holy cl40)
+Treasure: Triple (2 +1 flaming holy scimitars, +1 flaming holy composite longbow with 40 arrows)
 :::
 
 ### Special Abilities

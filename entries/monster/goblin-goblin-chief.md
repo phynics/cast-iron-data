@@ -86,7 +86,7 @@ Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Goblin
 Special qualities: armor training 2
 Combat gear: 3 potion of cure light wounds, potion of fly, potion of invisibility
-Other gear: mwk full plate, +1 horsechopper, cl20, I-campfire bead, I-cloak of fangs, I-necklace of fireballs/type I, 2,119 gp
+Other gear: mwk full plate, +1 horsechopper, composite longbow with 20 arrows, campfire bead, cloak of fangs, necklace of fireballs (type I), 2,119 gp
 :::
 
 ### Ecology

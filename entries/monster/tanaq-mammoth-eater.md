@@ -103,7 +103,7 @@ Skills: Climb +28 (+33 in mountains), Knowledge (nature) +16, Perception +23 (+2
 Languages: Common, Giant
 Special qualities: mountaineer, nature bond (Arctic domain), nature sense, spire walker, spirit summoning, sure-footed, [wild empathy](ref/ability/wild-empathy) +13
 Combat gear: scroll of hide campsite, Dneutralize poison/5 charges, Dspeak with animals/13 charges
-Other gear: +1 wild Ah, MWbloodstone impaler, Iamu2, Iboid2, Iclk2, I-druid's vestment, Ihbmp2wc, I-pearl of power/2nd level
+Other gear: +1 wild hide armor, bloodstone impaler, amulet of natural armor +2, belt of incredible dexterity +2, cloak of resistance +2, druid's vestments, headband of mental prowess +2 (Wis, Cha), pearl of power (2nd level)
 :::
 
 ### Description

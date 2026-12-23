@@ -84,7 +84,7 @@ Feats: Combat Reflexes, Fleet, Iron Will, Night Stalker, Skill Focus (Stealth), 
 Skills: Climb +12, Perception +8
 Languages: Giant
 Special qualities: ogre blood, track +1, [wild empathy](ref/ability/wild-empathy) -2
-Gear: +1 studded leather armor, csb20, Ifist1, 49 gp
+Gear: +1 studded leather, composite shortbow with 20 arrows, amulet of mighty fists +1, 49 gp
 :::
 
 ### Ecology

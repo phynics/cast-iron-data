@@ -121,7 +121,7 @@ Skills: Acrobatics +0, Climb +3, Intimidate +11, Perception +11, Stealth +8
 Languages: Elven, Undercommon
 Special qualities: cruelties (dazed, nauseated, sickened, staggered), fiendish boon (weapon +2, 2/day), [poison use](ref/ability/poison-use), touch of corruption 8/day (5d6)
 Combat gear: potion of cure serious wounds, potion of delay poison, potion of haste, scroll of defile armor, scroll of invisibility, 2 acid, 2 alchemist's fire, at
-Other gear: +1 full plate, +1 heavy steel shield, +1 scimitar, heavy crossbow, 10 mwk bolts, Ibogs2, 69 gp
+Other gear: +1 full plate, +1 heavy steel shield, +1 scimitar, heavy crossbow with 10 mwk bolts, belt of giant strength +2, 69 gp
 :::
 
 ### Ecology

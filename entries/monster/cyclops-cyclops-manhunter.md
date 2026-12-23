@@ -86,7 +86,7 @@ Racial Modifiers: +8 Perception
 Languages: Common, Cyclops, Giant
 Special qualities: flash of insight, track +1, [wild empathy](ref/ability/wild-empathy) +2
 Combat gear: potion of cure serious wounds, smokestick, 2 tanglefoot bags
-Other gear: +1 studded leather armor, +1 cl32+7, mwk greataxe, Iclk1, 5 tts
+Other gear: +1 studded leather, +1 composite longbow (+7 Str) with 32 arrows, mwk greataxe, cloak of resistance +1, tindertwigs (5)
 :::
 
 ### Ecology

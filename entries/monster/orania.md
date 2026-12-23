@@ -105,7 +105,7 @@ Skills: Climb +28, Intimidate +25, Knowledge (history) +17, Perception +31, Perf
 Languages: Auran, Common, Draconic, Giant; _[tongues](ref/spell/tongues)_ (understand only)
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues)), oversized weapon, revelations (air barrier, thunderburst, wind sight, wings of air)
 Combat gear: potion of bear's endurance, 2 potion of cure serious wounds
-Other gear: +1 MF breastplate, +1 shocking burst longspear, Iamu1, Iclk3, Ihbac4, I-necklace of adaptation, ring of prot1
+Other gear: +1 moderate fortification breastplate, +1 shocking burst longspear, amulet of natural armor +1, cloak of resistance +3, headband of alluring charisma +4, necklace of adaptation, ring of protection +1
 :::
 
 ### Description

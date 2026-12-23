@@ -82,7 +82,7 @@ Languages: Common, Sylvan
 ::: statblock
 Environment: any
 Organization: pair, troop (3-8), or company (9-20 soldiers, 2-4 rangers of 3-5th level, 1-2 rogues of 4-6th level, and 1 fighter commander of 5-8th level)
-Treasure: Standard (chain shirt, cl20+5); 1 dose of merope, other treasure
+Treasure: Standard (chain shirt, composite longbow \[+5 Str\] with 20 arrows, 1 dose of merope, other treasure)
 :::
 
 ### Special Abilities

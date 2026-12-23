@@ -87,7 +87,7 @@ Skills: Intimidate +12
 Languages: Common, Orc
 Special qualities: armor training 1, weapon familiarity
 Combat gear: potion of bull's strength, potion of cure moderate wounds
-Other gear: mwk Ah, falchion, 5 javelins, mwk spear, 203 gp
+Other gear: mwk hide armor, falchion, javelins (5), mwk spear, 203 gp
 :::
 
 ### Ecology

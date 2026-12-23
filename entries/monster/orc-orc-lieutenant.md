@@ -80,8 +80,8 @@ Feats: Deadly Aim, Great Fortitude, Point-Blank Shot, Precise Shot, Rapid Shot, 
 Skills: Intimidate +9
 Languages: Common, Orc
 Special qualities: armor training 1, weapon familiarity
-Combat gear: 2 +1 BANE-dwarf arrows, potion of cure moderate wounds
-Other gear: mwk Ah, cl20+3, falchion, Iclk1, 127 gp
+Combat gear: +1 dwarf-bane arrows (2), potion of cure moderate wounds
+Other gear: mwk hide armor, composite longbow (+3 Str) with 20 arrows, falchion, cloak of resistance +1, 127 gp
 :::
 
 ### Ecology

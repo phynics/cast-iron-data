@@ -98,8 +98,8 @@ Skills: Bluff +22, Diplomacy +14, Perform (act) +14, Sense Motive +19, Stealth +
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Common, Dwarven, Elven
 Special qualities: bardic knowledge +2, [change shape](ref/umr/change-shape) (dire bat or wolf; [beast shape II](ref/spell/beast-shape-2)), gaseous form, lore master 1/day, shadowless, spider climb, versatile performance (dance)
-Combat gear: I-feather token (whip), I-necklace of fireballs/type I, potion of inflict moderate wounds, potion of invisibility, scroll of haste, Ddisguise self/15 charges, 2 sss, 2 thunderstones
-Other gear: mwk chain shirt, I-animated portrait, 450 gp
+Combat gear: feather token (whip), necklace of fireballs (type I), potion of inflict moderate wounds, potion of invisibility, scroll of haste, wand of disguise self (15 charges), smokesticks (2), thunderstones (2)
+Other gear: mwk chain shirt, animated portrait, 450 gp
 :::
 
 ###### B {#footnote-b}

@@ -93,8 +93,8 @@ Feats: Deflect Arrows, Destructive Dispel, Dispel Synergy, Dodge, Empower [Spell
 Skills: Acrobatics +36, Bluff +48, Craft (alchemy) +30, Sense Motive +30, Sleight of Hand +30, Spellcraft +45, Stealth +46, Use Magic Device +45
 Languages: Abyssal, Aklo, Azlanti, Celestial, Common, Draconic, Dwarven, Elven, Giant, Ignan, Infernal, Undercommon; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: infernal duke traits, temporal anomaly
-Combat gear: I-boots of speed, 2 [rods of cancellation](ref/magic-rod/rod-of-cancellation), scroll of OP
-Other gear: Iboa6, I-mirror of life trapping, ring of eva, ring of prot5
+Combat gear: boots of speed, [rods of cancellation](ref/magic-rod/rod-of-cancellation) (2), staff of power
+Other gear: bracers of armor +6, mirror of life trapping, ring of evasion, ring of protection +5
 Faith: lorthact
 :::
 

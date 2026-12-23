@@ -94,7 +94,7 @@ Special qualities: [change shape](ref/umr/change-shape) (boar; [beast shape I](r
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or team (3-5)
-Treasure: Standard (mwk -cestus); other treasure
+Treasure: Standard (masterwork cestus, other treasure)
 :::
 
 ### Special Abilities

@@ -93,7 +93,7 @@ Special qualities: tree meld, [wild empathy](ref/ability/wild-empathy), woodcraf
 ::: statblock
 Environment: temperate forests
 Organization: solitary, pair, or grove (3-8)
-Treasure: Standard (dagger, mwk lb20); other treasure
+Treasure: Standard (dagger, masterwork longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

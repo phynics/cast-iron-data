@@ -104,8 +104,8 @@ Skills: Bluff +9, Handle Animal +20, Heal +14
 Racial Modifiers: +4 Stealth in snow
 Languages: Common, Druidic, Giant, Sylvan
 Special qualities: arctic native, icewalking, nature bond (animal companion), nature sense, [wild empathy](ref/ability/wild-empathy) +12
-Combat gear: I-pearl of power/2nd, 2 scroll of cure serious wounds, 2 at
-Other gear: +3 Ah, +1 greataxe, Iamu1, Ibomc2, Iclk1, Ihbw2, 2 I-manacles of cooperation, ring of prot1, 1,465 gp
+Combat gear: pearl of power (2nd), scrolls of cure serious wounds (2), antitoxin (2)
+Other gear: +3 hide armor, +1 greataxe, amulet of natural armor +1, belt of mighty constitution +2, cloak of resistance +1, headband of inspired wisdom +2, manacles of cooperation (2), ring of protection +1, 1,465 gp
 :::
 
 ### Ecology

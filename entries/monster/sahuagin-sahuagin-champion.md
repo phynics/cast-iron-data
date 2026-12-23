@@ -94,7 +94,7 @@ Skills: Acrobatics +14 (+18 when jumping), Intimidate +20, Perception +13, Ride 
 Languages: Aquan, Common; speak with sharks
 Special qualities: fast movement
 Combat gear: potion of barkskin
-Other gear: mwk studded leather armor, mwk AS heavy steel shield, +1 trident, mwk uhc20, Ibogs2, Iclk2, 1,038 gp
+Other gear: mwk studded leather, mwk spiked heavy steel shield, +1 trident, mwk underwater heavy crossbow with 20 bolts, belt of giant strength +2, cloak of resistance +2, 1,038 gp
 :::
 
 ### Ecology

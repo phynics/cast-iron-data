@@ -79,7 +79,7 @@ Feats: Combat Expertise, Improved Dirty Trick, Weapon Finesse, Weapon Focus (rap
 Skills: Craft (trapmaking) +3, Stealth +13
 Languages: Common, Draconic
 Special qualities: armor training 1, crafty
-Combat gear: I-elixir of fire breath, potion of cure moderate wounds
+Combat gear: elixir of fire breath, potion of cure moderate wounds
 Other gear: mwk breastplate, mwk light crossbow with 10 bolts, mwk rapier
 :::
 

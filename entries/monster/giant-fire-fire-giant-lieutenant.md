@@ -92,7 +92,7 @@ Skills: Climb +15
 Languages: Common, Giant, Orc
 Special qualities: expert trainer +3, mount (giant dire boar), order of the lion (lion's call), tactician (2/day, 6 rounds, standard action)
 Combat gear: 3 potion of cure serious wounds, potion of haste
-Other gear: +1 human-[defiant](ref/magic-enh/defiant) [full plate](ref/eq-armor/full-plate), +2 ramming heavy steel shield, +1 bastard sword, +1 valiant lance, Ihbmp2ic, I-horn of battle clarity, I-horn of fog, ring of prot1, I-vambraces of the tactician
+Other gear: +1 human-[defiant](ref/magic-enh/defiant) [full plate](ref/eq-armor/full-plate), +2 ramming heavy steel shield, +1 bastard sword, +1 valiant lance, headband of mental prowess +2 (Int, Cha), horn of battle clarity, horn of fog, ring of protection +1, vambraces of the tactician
 :::
 
 ### Ecology

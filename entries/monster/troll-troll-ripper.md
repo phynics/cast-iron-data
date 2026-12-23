@@ -79,7 +79,7 @@ Skills: Intimidate +5, Perception +5
 Languages: Giant
 Special qualities: armor training 1
 Combat gear: potion of barkskin, 2 potion of bull's strength, potion of protection from energy (fire)
-Other gear: +1 Ah, Ifist1, Iclk1, barbed troll claws, 265 gp
+Other gear: +1 hide armor, amulet of mighty fists +1, cloak of resistance +1, barbed troll claws, 265 gp
 :::
 
 ### Ecology

@@ -106,7 +106,7 @@ Faith: Baalzebul
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (+5 MA BANE-good-outsider I unholy longsword); other treasure
+Treasure: Triple (+5 adamantine good-outsider-bane icy burst unholy longsword, other treasure)
 :::
 
 ### Special Abilities

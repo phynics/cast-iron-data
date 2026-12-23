@@ -97,7 +97,7 @@ Feats: Bleeding Critical, Blind-Fight, Critical Focus, Improved Critical (halber
 Skills: Climb +31
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), fast movement
-Gear: +5 studded leather armor, +2 W halberd, I-gauntlet of rust, I-helm of telepathy
+Gear: +5 studded leather, +2 wounding halberd, gauntlet of rust, helm of telepathy
 :::
 
 ### Description

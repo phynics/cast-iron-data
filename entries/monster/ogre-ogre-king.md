@@ -108,8 +108,8 @@ Feats: Critical Focus, Extra Revelation (Combat Healer), Extra Revelation (Iron 
 Skills: Intimidate +16, Perception +17, Spellcraft +4
 Languages: Giant
 Special qualities: oracle's curse ([lame](ref/oraclecurse/lame)), revelations (battlefield clarity 2/day, combat healer 2/day, iron skin 1/day, skill at arms, surprising charge 2/day, weapon mastery)
-Combat gear: I-boots of speed
-Other gear: mwk full plate, +1 falchion, Iamu1, Ibomc2, Iclk1, Ihbac2, ring of prot1, jewelry and gems (worth 5,000 gp in total), 775 gp
+Combat gear: boots of speed
+Other gear: mwk full plate, +1 falchion, amulet of natural armor +1, belt of mighty constitution +2, cloak of resistance +1, headband of alluring charisma +2, ring of protection +1, jewelry and gems (worth 5,000 gp in total), 775 gp
 :::
 
 ### Ecology

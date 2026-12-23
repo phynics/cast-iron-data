@@ -104,7 +104,7 @@ Feats: Combat Expertise, Craft Magic Arms and Armor, Dodge, Double Slice, Greate
 Skills: Acrobatics +45, Bluff +45, Diplomacy +45, Disguise +45, Perform (act, dance, oratory, sing) +45, Sense Motive +45, Stealth +36, Use Magic Device +45
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: bardic knowledge +10, [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), jack-of-all-trades (use any skill, all skills are class skills, take 10 on any skill), lore master 3/day, versatile performance (act, dance, oratory, sing, string)
-Gear: +5 MM chain shirt, +5 speed W rapier, +5 W unholy whip, Iamu3, Ibopm6sc, Iclk5, Ihbac6, ring of prot5, I-strand of prayer beads (standard), statuette of herself worth 3,400 gp (for project image), 3,479 gp
+Gear: +5 mithral chain shirt, +5 speed wounding rapier, +5 wounding unholy whip, amulet of natural armor +3, belt of physical might +6 (Str, Con), cloak of resistance +5, headband of alluring charisma +6, ring of protection +5, strand of prayer beads (standard), statuette of herself worth 3,400 gp (for project image), 3,479 gp
 :::
 
 ### Description

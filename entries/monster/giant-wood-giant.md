@@ -94,7 +94,7 @@ Languages: Common, Giant, Sylvan; _[speak with animals](ref/spell/speak-with-ani
 ::: statblock
 Environment: temperate forests
 Organization: solitary, gang (2-4), hunting party (5-9, plus 1-4 [dire wolves](ref/monster/wolf-dire-wolf)), or clan (10-40, plus 35% noncombatants, 1-3 druids or witches of 2nd-4th level, 1 ranger chieftain of 3rd-7th level, 4-10 dire wolves, and 2-8 [giant eagles](ref/monster/eagle-giant-eagle))
-Treasure: Standard (leather armor, longsword, mwk cl20); other treasure
+Treasure: Standard (leather armor, longsword, masterwork composite longbow with 20 arrows, other treasure)
 :::
 
 ### Description

@@ -98,7 +98,7 @@ Special qualities: judicious
 ::: statblock
 Environment: any urban
 Organization: solitary, investigation (1 hykariut plus 4-8 [arbiters](ref/monster/inevitable-arbiter)), or mitigation (1 hykariut plus 5-10 arbiters and 2-8 [kolyaruts](ref/monster/inevitable-kolyarut) or [zelekhuts](ref/monster/inevitable-zelekhut))
-Treasure: Standard (L +1 axiomatic warhammer); other treasure
+Treasure: Standard (Large +1 axiomatic warhammer, other treasure)
 :::
 
 ### Special Abilities

@@ -86,8 +86,8 @@ Feats: Dodge, Improved Initiative, Two-Weapon Fighting, Weapon Finesse
 Skills: Acrobatics +13, Climb +8
 Languages: Goblin
 Special qualities: rogue talents ([finesse rogue](ref/talent/finesse-rogue), [surprise attack](ref/talent/surprise-attack)), [trapfinding](ref/ability/trapfinding) +2, weapon familiarity
-Combat gear: 5 +1 flaming arrows, I-goblin skull bomb, potion of cure moderate wounds, potion of jump, 4 alchemist's fire, 2 sss, 2 thunderstones
-Other gear: mwk studded leather armor, 2 mwk dogslicers, sb20, 4 tts, 64 gp
+Combat gear: +1 flaming arrows (5), goblin skull bomb, potion of cure moderate wounds, potion of jump, alchemist's fire (4), smokesticks (2), thunderstones (2)
+Other gear: mwk studded leather, mwk dogslicers (2), shortbow with 20 arrows, tindertwigs (4), 64 gp
 :::
 
 ### Ecology

@@ -100,7 +100,7 @@ Feats: Combat Casting, Iron Will, Power Attack
 Skills: Perception +7, Spellcraft +4
 Languages: Giant
 Combat gear: potion of cure light wounds, potion of invisibility, scroll of cure moderate wounds, 2 alchemist's fire
-Other gear: mwk breastplate, 3 javelins, mwk greatsword, Iamu1, [unholy symbol](ref/eq-misc/wooden-holy-symbol), 157 gp
+Other gear: mwk breastplate, javelins (3), mwk greatsword, amulet of natural armor +1, [unholy symbol](ref/eq-misc/wooden-holy-symbol), 157 gp
 :::
 
 ### Ecology

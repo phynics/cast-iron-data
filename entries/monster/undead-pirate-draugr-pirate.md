@@ -85,7 +85,7 @@ Special qualities: [trapfinding](ref/ability/trapfinding) +1
 ::: statblock
 Environment: any oceans or coastlines
 Organization: solitary or gang (2-5)
-Treasure: NPC gear (mwk studded leather armor, light wooden shield, mwk -falcata); other treasure
+Treasure: NPC gear (masterwork studded leather, light wooden shield, masterwork falcata, other treasure)
 :::
 
 ### Description

@@ -106,8 +106,8 @@ Combat maneuver defense: 32 (34 vs. bull rush)
 Feats: Combat Reflexes, Improved Bull Rush, Improved Critical (glaive), Improved Initiative, Lightning Reflexes, Power Attack, Spell Focus (evocation), Toughness, Weapon Focus (glaive)
 Skills: Intimidate +11, Knowledge (planes) +6, Linguistics +4, Perception +12, Spellcraft +8
 Languages: Abyssal, Common, Giant
-Combat gear: potion of bear's endurance, potion of rage, 2 scroll of find traps, scroll of invisibility purge, scroll of lesser planar ally, scroll of mass bull's strength, Dcure serious wounds/12 charges, Dprotection from law/22 charges, Dshield of faith/15 charges, 5 alchemist's fire, 2 -unholy water
-Other gear: +2 breastplate, +1 glaive, mwk light crossbow with 20 bolts, Iamu1, Iclk2, Ihbw2, ring of prot1, brass [unholy symbol](ref/eq-misc/wooden-holy-symbol), scp, granite and diamond dust (500 gp)
+Combat gear: potion of bear's endurance, potion of rage, scrolls of find traps (2), scroll of invisibility purge, scroll of lesser planar ally, scroll of mass bull's strength, wand of cure serious wounds (12 charges), wand of protection from law (22 charges), wand of shield of faith (15 charges), alchemist's fire (5), unholy water (2)
+Other gear: +2 breastplate, +1 glaive, mwk light crossbow with 20 bolts, amulet of natural armor +1, cloak of resistance +2, headband of inspired wisdom +2, ring of protection +1, brass [unholy symbol](ref/eq-misc/wooden-holy-symbol), spell component pouch, granite and diamond dust (500 gp)
 :::
 
 ### Ecology

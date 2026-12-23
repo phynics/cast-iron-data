@@ -93,7 +93,7 @@ Special qualities: greater flash of insight, protective foresight
 ::: statblock
 Environment: any temperate or tropical
 Organization: solitary, conclave (2-6), or tribe (7-18)
-Treasure: Standard (Ah, greataxe, heavy crossbow); other treasure
+Treasure: Standard (hide armor, greataxe, heavy crossbow,)
 :::
 
 ### Special Abilities

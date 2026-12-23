@@ -95,7 +95,7 @@ Special qualities: skyrunner, [undersized weapons](ref/umr/undersized-weapons)
 ::: statblock
 Environment: cold hills, mountains, or plains
 Organization: solitary, pair, war band (3-6), or clan (1-4 svathurim plus 2-12 [frost giants](ref/monster/giant-frost-frost-giant))
-Treasure: Standard (mwk chain shirt, mwk light steel shield, mwk cl40, mwk lance); other treasure
+Treasure: Standard (mwk chain shirt, mwk light steel shield, mwk composite longbow with 40 arrows, mwk lance, other treasure)
 :::
 
 ### Special Abilities

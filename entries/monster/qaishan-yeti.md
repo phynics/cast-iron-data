@@ -85,7 +85,7 @@ Skills: Acrobatics +10 (+23 when jumping), Climb +24, Intimidate +8, Perception 
 Racial Modifiers: +13 Acrobatics when jumping, +4 Stealth (+12 in snow)
 Languages: Aklo
 Special qualities: fast movement, high jump, ki pool (5 points, magic), maneuver training, purity of body, slow fall 20 ft.
-Gear: Ifist1
+Gear: amulet of mighty fists +1
 :::
 
 ### Special Abilities

@@ -85,7 +85,7 @@ Languages: Common, Ignan
 ::: statblock
 Environment: any land ([Plane of Fire](ref/rule/plane-of-fire))
 Organization: solitary, pair, team (3-6), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level), or clan (30-100 plus 50% noncombatants plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, and 3 captains of 7th level)
-Treasure: Standard (mwk scale mail, mwk warhammer, -light hammer); other treasure
+Treasure: Standard (masterwork scale mail, masterwork warhammer, light hammer, other treasure)
 :::
 
 ### Description

@@ -95,7 +95,7 @@ Special qualities: militant, water breathing
 ::: statblock
 Environment: any warm
 Organization: solitary or family (2-5 plus 1 sorcerer or cleric of 7th-10th level, 1-2 [rocs](ref/monster/roc), 2-6 [griffons](ref/monster/griffon), and 2-8 [sharks](ref/monster/shark))
-Treasure: Standard (mwk breastplate, mwk cl20+14, mwk greatsword); other treasure
+Treasure: Standard (mwk breastplate, mwk composite longbow \[+14 Str bonus\] with 20 arrows, mwk greatsword, other treasure)
 :::
 
 ### Special Abilities

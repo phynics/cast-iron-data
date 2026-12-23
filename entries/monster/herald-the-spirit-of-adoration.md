@@ -103,7 +103,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Nirvana](ref/rule/nirvana))
 Organization: solitary
-Treasure: Triple (+2 D glaive)
+Treasure: Triple (+2 dancing glaive)
 :::
 
 ### Special Abilities

@@ -94,7 +94,7 @@ Special qualities: druid magic, tree meld, [wild empathy](ref/ability/wild-empat
 ::: statblock
 Environment: temperate forests
 Organization: retinue (1 plus 2-5 [dryads](ref/monster/dryad)) or court (1 plus 2-12 [centaurs](ref/monster/centaur), 2-12 dryads, 2-8 [satyrs](ref/monster/satyr), and 1-2 [treants](ref/monster/treant))
-Treasure: Triple (+2 speed cl20+5, mwk dagger); other treasure
+Treasure: Triple (+2 speed composite longbow \[+5\] with 20 arrows, masterwork dagger, other treasure)
 :::
 
 ### Special Abilities

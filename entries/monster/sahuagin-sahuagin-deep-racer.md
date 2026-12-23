@@ -88,7 +88,7 @@ Skills: Handle Animal +5, Knowledge (geography) +9, Perception +9, Swim +18
 Languages: Aquan, Common; speak with sharks
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +0
 Combat gear: potion of cure light wounds
-Other gear: mwk longspear, mwk uhc20, I-hand of the mage, agate earring worth 25 gp, 7 pearls (worth 100 gp each), 18 gp
+Other gear: mwk longspear, mwk underwater heavy crossbow with 20 bolts, hand of the mage, agate earring worth 25 gp, pearls (7, worth 100 gp each), 18 gp
 :::
 
 ### Ecology

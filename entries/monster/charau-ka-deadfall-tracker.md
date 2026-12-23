@@ -79,7 +79,7 @@ Racial Modifiers: +4 Stealth
 Languages: Abyssal, Polyglot
 Special qualities: shrieking frenzy, slayer talents ([bleeding attack](ref/talent/bleeding-attack) +1, [slowing strike](ref/slayertalent/slowing-strike)), thrown-weapon mastery, track +2
 Combat gear: 2 potion of cure light wounds, potion of hide from animals, 4 caltrops, 4 potion of Xgiant wasp poison, 2 tanglefoot bags
-Other gear: mwk leather armor, +1 light wooden shield, mwk csb40+4, mwk scimitar, Iclk1, bear trap, [hemp rope (100 ft.)](ref/eq-misc/rope-50-ft), surgeon's tools
+Other gear: mwk leather armor, +1 light wooden shield, mwk composite shortbow (Str +4) with 40 arrows, mwk scimitar, cloak of resistance +1, bear trap, [hemp rope (100 ft.)](ref/eq-misc/rope-50-ft), surgeon's tools
 :::
 
 ### Ecology

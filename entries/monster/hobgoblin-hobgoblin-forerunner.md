@@ -82,7 +82,7 @@ Skills: Handle Animal +12, Ride +13, Stealth +4
 Languages: Common, Goblin
 Special qualities: armor training 2
 Combat gear: potion of cure serious wounds
-Other gear: +1 chainmail, +1 bastard sword, sb20, spear, Iclk1, heavy horse (combat trained), military saddle, scale mail Abb, 62 gp
+Other gear: +1 chainmail, +1 bastard sword, shortbow with 20 arrows, spear, cloak of resistance +1, heavy horse (combat trained), military saddle, scale mail barding, 62 gp
 :::
 
 ### Ecology

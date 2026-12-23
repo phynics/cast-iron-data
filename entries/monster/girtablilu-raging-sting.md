@@ -97,7 +97,7 @@ Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Girtablilu
 Special qualities: fast movement, scorpion empathy +11, [undersized weapons](ref/umr/undersized-weapons)
 Combat gear: 2 potion of cure moderate wounds, 2 potion of lesser restoration
-Other gear: +1 Ah, +1 greatclub, 4 throwing axes, Ifist1, Iclk1, artisan's tools (mwk)
+Other gear: +1 hide armor, +1 greatclub, throwing axes (4), amulet of mighty fists +1, cloak of resistance +1, mwk artisan's tools
 :::
 
 ### Ecology

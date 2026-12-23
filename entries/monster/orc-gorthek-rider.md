@@ -79,7 +79,7 @@ Skills: Handle Animal +9, Ride +6
 Languages: Common, Orc
 Special qualities: expert trainer +3, mount (gorthek), order of the cockatrice (braggart), tactician (2/day, 6 rounds, standard action), weapon familiarity
 Combat gear: potion of cure moderate wounds, potion of eagle's splendor
-Other gear: +1 half-plate, +1 lance, 8 javelins, Iclk1, 182 gp
+Other gear: +1 half-plate, +1 lance, javelins (8), cloak of resistance +1, 182 gp
 :::
 
 ### Ecology

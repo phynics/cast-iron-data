@@ -98,7 +98,7 @@ Racial Modifiers: +4 Knowledge (religion) to identify undead creatures and their
 Languages: Common, Dwarven, Elven, Undercommon
 Special qualities: bardic knowledge +4, haunting refrain (+4 to demoralize, -2 penalty on saves against bard's fear effects), secrets of the grave
 Combat gear: 4 +1 thundering arrows, potion of invisibility, scroll of hold person, Dinflict light wounds/50 charges
-Other gear: +1 chain shirt, mwk csb10, Ihbac2, disguise kit, 10 gp
+Other gear: +1 chain shirt, mwk composite shortbow with 10 arrows, headband of alluring charisma +2, disguise kit, 10 gp
 :::
 
 ### Ecology

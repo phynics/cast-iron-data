@@ -98,7 +98,7 @@ Gear: leather armor
 ::: statblock
 Environment: temperate mountains
 Organization: solitary, pair, or patrol (1-2 plus 3-8 tengus or dire corbies)
-Treasure: Double (leather armor, +1 -kusarigama, cl20+2); other treasure
+Treasure: Double (leather armor, +1kusarigama, composite longbow \[+2 Str\] with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

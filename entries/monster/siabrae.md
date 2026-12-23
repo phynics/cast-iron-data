@@ -118,7 +118,7 @@ Special qualities: blightbond (Earth domain), nature sense, a thousand faces, tr
 ::: statblock
 Environment: any blighted land
 Organization: solitary or circle (2-8 plus 3-12 undead minions or undead-friendly monsters)
-Treasure: NPC gear (+2 wild Ah, +2 defending quarterstaff, Ihbmp2wc, ring of prot2)
+Treasure: NPC gear (+2 wild hide armor, +2 defending quarterstaff, headband of mental prowess +2 \[Wis, Cha\], ring of protection +2)
 :::
 
 ### Description

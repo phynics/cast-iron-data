@@ -90,7 +90,7 @@ Skills: Acrobatics +6 (+2 when jumping), Bluff +9, Climb +5, Disguise +6, Intimi
 Languages: Aklo, Common, Undercommon
 Special qualities: [favored terrain](ref/ability/favored-terrain) (urban +2), madness, [poison use](ref/ability/poison-use), slayer talents ([slowing strike](ref/slayertalent/slowing-strike), [terrain mastery](ref/talent/terrain-mastery)), track +2
 Combat gear: potion of bull's strength, potion of enlarge person, 2 potion of invisibility, 4 potion of Xmsv
-Other gear: chain shirt, +1 -aklys, 10 dart, mwk -spiked gauntlet, I-hat of disguise
+Other gear: chain shirt, +1aklys, darts (10), mwk spiked gauntlet, hat of disguise
 :::
 
 ### Ecology

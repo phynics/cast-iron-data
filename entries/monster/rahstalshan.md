@@ -112,7 +112,7 @@ Skills: Climb +16, Intimidate +15, Knowledge (arcana) +13, Perception +8 (+10 to
 Languages: Common, Giant
 Special qualities: bloodline arcana, rockseer
 Combat gear: 2 potion of cure serious wounds, potion of invisibility, scroll of invisibility sphere, scroll of dimension door, Dblur/13 charges
-Other gear: mwk greatclub, 6 rocks, Iamu1, Iboa2, Iclk2, Ihbac2, lesser rod of [maximize](ref/magic-rod/maximize), ring of prot1
+Other gear: masterwork greatclub, 6 rocks, amulet of natural armor +1, bracers of armor +2, cloak of resistance +2, headband of alluring charisma +2, lesser rod of [maximize](ref/magic-rod/maximize), ring of protection +1
 :::
 
 ### Description

@@ -87,7 +87,7 @@ Skills: Intimidate +16, Perception +8, Sense Motive +5
 Languages: Common, Orc
 Special qualities: fast movement, weapon familiarity
 Combat gear: potion of bull's strength, potion of cure serious wounds
-Other gear: mwk Ah, +1 falchion, 10 javelins, mwk shortspear, ring of prot1, 99 gp
+Other gear: mwk hide armor, +1 falchion, javelins (10), mwk shortspear, ring of protection +1, 99 gp
 :::
 
 ### Ecology

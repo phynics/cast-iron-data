@@ -108,7 +108,7 @@ Skills: Bluff +42, Diplomacy +42, Sense Motive +38, Spellcraft +45, Use Magic De
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane bond (ring of wizardry IV)
 Combat gear: scroll of OP
-Other gear: Iboa8, Ihbmp6ic/Knowledge \[dungeoneering, local, nature\], ring of ring of wizardry type IV, lesser rod of [quicken](ref/magic-rod/quicken) metamagic
+Other gear: bracers of armor +8, headband of mental prowess +6 (Int, Cha; Knowledge \[dungeoneering, local, nature\]), ring of wizardry IV, lesser rod of [quicken](ref/magic-rod/quicken) metamagic
 :::
 
 ### Description

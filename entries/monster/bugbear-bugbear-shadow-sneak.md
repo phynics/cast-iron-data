@@ -93,7 +93,7 @@ Feats: Combat Reflexes, Dodge, Extra Ki, Improved Critical (short sword), Mobili
 Skills: Acrobatics +19, Climb +20, Intimidate +5, Perception +15
 Languages: Common, Goblin
 Special qualities: hide in plain sight, ki pool (5), ninja tricks ([fast stealth](ref/ninjatrick/fast-stealth), [stand up](ref/talent/stand-up)), no trace +1, [poison use](ref/ability/poison-use), rogue talent ([slow reactions](ref/talent/slow-reactions)), shadow jump (40 ft./day), stalker, summon shadow
-Gear: +2 leather armor, +1 short sword, 3 mwk daggers, Iamu1, Iclk1, ring of prot1, 374 gp
+Gear: +2 leather armor, +1 short sword, mwk daggers (3), amulet of natural armor +1, cloak of resistance +1, ring of protection +1, 374 gp
 :::
 
 ### Ecology

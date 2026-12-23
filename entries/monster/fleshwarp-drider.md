@@ -103,7 +103,7 @@ Special qualities: [undersized weapons](ref/umr/undersized-weapons)
 ::: statblock
 Environment: any underground
 Organization: solitary, pair, or group (3-8)
-Treasure: Double (mwk heavy mace, mwk cl20+2); additional treasure
+Treasure: Double (masterwork heavy mace, masterwork composite longbow \[+2 Str\] with 20 arrows, additional treasure)
 :::
 
 ### Special Abilities

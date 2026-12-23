@@ -96,7 +96,7 @@ Special qualities: change shape, verdant step, [wild empathy](ref/ability/wild-e
 ::: statblock
 Environment: temperate plains
 Organization: solitary, pair, or gathering (3-8)
-Treasure: Double (mwk sng20); other treasure
+Treasure: Double standard (masterwork sling with 20 sling bullets, other treasure)
 :::
 
 ### Special Abilities

@@ -114,7 +114,7 @@ Skills: Acrobatics +0 (+16 when jumping), Diplomacy +8, Sense Motive +13, Spellc
 Languages: Boggard
 Special qualities: [hold breath](ref/umr/hold-breath), priest-king, swamp stride
 Combat gear: Dcure light wounds/35 charges, Dowl's wisdom/25 charges, Dprayer/13 charges
-Other gear: +2 Ah, mwk light wooden shield, +1 morningstar, Iamu1, Iclk1, scp, 24 gp
+Other gear: +2 hide armor, mwk light wooden shield, +1 morningstar, amulet of natural armor +1, cloak of resistance +1, spell component pouch, 24 gp
 :::
 
 ### Ecology

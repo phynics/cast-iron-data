@@ -93,7 +93,7 @@ Skills: Bluff +14, Climb +11, Disable Device +16, Disguise +13, Stealth +16, Use
 Languages: Aklo, Undercommon
 Special qualities: madness, [poison use](ref/ability/poison-use), rogue talents ([combat trick](ref/talent/combat-trick), [surprise attack](ref/talent/surprise-attack), [weapon training](ref/talent/weapon-training)), [trapfinding](ref/ability/trapfinding) +3
 Combat gear: 20 +1 M bolts, potion of invisibility, Dsilence/11 charges, 2 tanglefoot bags, 10 potion of Xmsv
-Other gear: +1 chain shirt, +1 repeating heavy crossbow with 10 bolts, mwk -sap, net, Iamu1, mwk manacles, mtt, silk rope (50 feet)
+Other gear: +1 chain shirt, +1 repeating heavy crossbow with 10 bolts, mwk sap, net, amulet of natural armor +1, mwk manacles, mwk thieves' tools, silk rope (50 feet)
 :::
 
 ### Ecology

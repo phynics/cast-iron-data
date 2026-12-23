@@ -85,7 +85,7 @@ Languages: Giant
 ::: statblock
 Environment: temperate hills
 Organization: solitary, gang (2-5), band (6-8), raiding party (9-12 plus 1d4 [dire wolves](ref/monster/wolf-dire-wolf)), or tribe (13-30 plus 35% noncombatants plus 1 barbarian or fighter chief of 4th-6th level, 11-16 dire wolves, 1-4 [ogres](ref/monster/ogre), and 13-20 [orc](ref/monster/orc) slaves)
-Treasure: Standard (Ah, greatclub); other treasure
+Treasure: Standard (hide armor, greatclub, other treasure)
 :::
 
 ### Description

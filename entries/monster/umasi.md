@@ -84,7 +84,7 @@ Special qualities: graft flesh, harvest organs, immortal flesh
 ::: statblock
 Environment: tropical jungle
 Organization: solitary, hunting party (2-8), or tribe (10-30)
-Treasure: NPC gear (heavy wooden shield, MO dagger, sb20); other treasure
+Treasure: NPC gear (heavy wooden shield, obsidian dagger, shortbow and 20 arrows, other treasure)
 :::
 
 ### Special Abilities

@@ -102,7 +102,7 @@ Special qualities: planar empowerment
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary
-Treasure: Standard (+2 MM full plate); other treasure
+Treasure: Standard (+2 mithral full plate, other treasure)
 :::
 
 ### Special Abilities

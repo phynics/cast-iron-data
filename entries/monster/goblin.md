@@ -84,7 +84,7 @@ Languages: Goblin
 ::: statblock
 Environment: temperate forest and plains (usually coastal regions)
 Organization: gang (4-9), warband (10-16 with [goblin dog](ref/monster/goblin-dog) mounts), or tribe (17+ plus 100% noncombatants; 1 sergeant of 3rd level per 20 adults; 1 or 2 lieutenants of 4th or 5th level; 1 leader of 6th-8th level; and 10-40 goblin dogs, [wolves](ref/monster/wolf), or [worgs](ref/monster/worg))
-Treasure: NPC gear (leather armor, light wooden shield, short sword, sb20); other treasure
+Treasure: NPC gear (leather armor, light wooden shield, short sword, short bow with 20 arrows, other treasure)
 :::
 
 ### Description

@@ -89,7 +89,7 @@ Special qualities: archery expert
 ::: statblock
 Environment: warm forests
 Organization: solitary, hunting party (2-9 plus 1-3 [girallons](ref/monster/girallon)), or tribe (10-40, plus 35% noncombatants, 1-3 druids or sorcerers of 2nd-5th level, 1 ranger or barbarian of 3rd-7th level, and 2-8 girallons)
-Treasure: Standard (mwk cl40+8); other treasure
+Treasure: Standard (masterwork composite longbow \[+8 Str\] with 40 arrows, other treasure)
 :::
 
 ### Special Abilities

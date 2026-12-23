@@ -91,7 +91,7 @@ Skills: Acrobatics +14, Bluff +11, Climb +9, Disable Device +16, Disguise +11, R
 Languages: Aquan, Common, Elven, Giant, Goblin; speak with sharks
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +3, [combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth)), [trapfinding](ref/ability/trapfinding) +3
 Combat gear: potion of cure moderate wounds, potion of invisibility
-Other gear: mwk studded leather armor, 2 mwk daggers, 4 daggers, Iclk1, I-stalker's mask, mtt, 13 gp
+Other gear: mwk studded leather, mwk daggers (2), daggers (4), cloak of resistance +1, stalker's mask, masterwork thieves' tools, 13 gp
 :::
 
 ### Ecology

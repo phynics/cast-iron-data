@@ -90,7 +90,7 @@ Skills: Appraise +18, Bluff +8, Diplomacy +14, Intimidate +8, Knowledge (arcana)
 Languages: Aklo, Common, Elven, Sylvan, Varisian, Vudrani
 Special qualities: arcane bond (wand of comprehend languages) [undersized weapons](ref/umr/undersized-weapons)
 Combat gear: potion of barkskin, scroll of charm person, 2 scroll of endure elements, scroll of identify, scroll of resist energy, 2 scroll of silent image, scroll of stoneskin, Dcomprehend languages/12 charges, Dscorching ray/CL 5th, 22 charges
-Other gear: quarterstaff, ring of prot1, bp, [reading glasses](ref/eq-misc/eyeglasses), saddlebags, scholar's outfit, 2 [scroll boxes](ref/eq-misc/scroll-box), 2 [spell component pouches](ref/eq-misc/spell-component-pouch), spellbook/containing all prepared spells, all 0-level spells, and 10 additional spells of the GM's choice
+Other gear: quarterstaff, ring of protection +1, backpack, [reading glasses](ref/eq-misc/eyeglasses), saddlebags, scholar's outfit, [scroll boxes](ref/eq-misc/scroll-box) (2), [spell component pouches](ref/eq-misc/spell-component-pouch) (2), spellbook (containing all prepared spells, all 0-level spells, and 10 additional spells of the GM's choice)
 :::
 
 ### Ecology

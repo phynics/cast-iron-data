@@ -105,7 +105,7 @@ Faith: Arshea
 ::: statblock
 Environment: any ([Nirvana](ref/rule/nirvana))
 Organization: solitary (unique)
-Treasure: Triple (+5 DR holy M light flail); other treasure
+Treasure: Triple (+5 disrupting holy merciful flail, other treasure)
 :::
 
 ### Special Abilities

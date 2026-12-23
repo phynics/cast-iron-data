@@ -100,7 +100,7 @@ Special qualities: burst of restoration, lucid rain
 ::: statblock
 Environment: any ([Elysium](ref/rule/elysium))
 Organization: solitary, pair, or liberty (3-6)
-Treasure: Standard (+2 BANE-aberration returning trident); other treasure
+Treasure: Standard (+2 aberration-bane returning trident, other treasure)
 :::
 
 ### Special Abilities

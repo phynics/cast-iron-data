@@ -104,7 +104,7 @@ Special qualities: [lay on hands](ref/ability/lay-on-hands) (10d6, 14/day, as a 
 ::: statblock
 Environment: any land ([Nirvana](ref/rule/nirvana))
 Organization: solitary, collective (2-3), or herd (4-6)
-Treasure: Double (+3 cl+10); other treasure
+Treasure: Double (+3 composite longbow \[+10 Str\], other treasure)
 :::
 
 ### Special Abilities

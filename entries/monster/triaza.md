@@ -104,7 +104,7 @@ Skills: Intimidate +7, Knowledge (dungeoneering, planes, religion) +17, Percepti
 Languages: Abyssal, Aklo, Azlanti, Infernal, Undercommon
 Special qualities: daemonic pact, knowledge pool, medium armor
 Combat gear: scroll of animate dead, scroll of inflict critical wounds
-Other gear: +1 chainmail, +1 V -rhoka sword, 5 daggers, Ibomc2
+Other gear: +1 chainmail, +1 vicious rhoka sword, daggers (5), belt of mighty constitution +2
 :::
 
 ### Description

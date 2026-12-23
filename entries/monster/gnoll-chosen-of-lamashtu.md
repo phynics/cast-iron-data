@@ -110,7 +110,7 @@ Feats: Cleave, Combat Casting, Extra Channel, Iron Will, Power Attack, Selective
 Skills: Perception +8, Spellcraft +10
 Languages: Gnoll
 Combat gear: Dcure moderate wounds/20 charges
-Other gear: +2 chainmail, +1 falchion, +1 spear, Iamu1, Iclk1, Ihbac2, ring of prot1, silver holy symbol, granite and diamond dust (worth 750 gp), 448 gp
+Other gear: +2 chainmail, +1 falchion, +1 spear, amulet of natural armor +1, cloak of resistance +1, headband of alluring charisma +2, ring of protection +1, silver holy symbol, granite and diamond dust (worth 750 gp), 448 gp
 :::
 
 ### Ecology

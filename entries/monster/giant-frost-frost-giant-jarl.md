@@ -101,7 +101,7 @@ Racial Modifiers: +4 Acrobatics when jumping, +4 Stealth in snow
 Languages: Common, Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (cold +4, forest +2), hunter's bond (companions), swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +9, [woodland stride](ref/ability/woodland-stride)
 Combat gear: 3 potion of cure serious wounds, potion of protection from energy (fire), 2 alchemist's fire
-Other gear: +4 chain shirt, 2 +1 warhammer, Iamu2, Ibopm4dc, I-boots of the winterlands, Iclk3, ring of prot2, I-stone of alarm, 1,886 gp
+Other gear: +4 chain shirt, +1 warhammer (2), amulet of natural armor +2, belt of physical might +4 (Dex, Con), boots of the winterlands, cloak of resistance +3, ring of protection +2, stone of alarm, 1,886 gp
 :::
 
 ### Ecology

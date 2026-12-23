@@ -99,7 +99,7 @@ Feats: Combat Expertise, Dodge, Mobility, Weapon Focus (rapier)
 Skills: Acrobatics +10, Bluff +8, Diplomacy +8, Profession (sailor) +7, Sense Motive +5, Sleight of Hand +8, Spellcraft +7, Swim +7
 Languages: Munavri, Undercommon; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: advanced object reading, detect thoughts, emotional bond, swashbuckler finesse
-Combat gear: I-feather token (swan boat), scroll of blur, scroll of gaseous form, Dchill touch/10 charges, Dcure light wounds/20 charges
+Combat gear: feather token (swan boat), scroll of blur, scroll of gaseous form, wand of chill touch (10 charges), wand of cure light wounds (20 charges)
 Other gear: +1 studded leather armor, +1 rapier, 3 MS daggers, prismatic crystal
 :::
 

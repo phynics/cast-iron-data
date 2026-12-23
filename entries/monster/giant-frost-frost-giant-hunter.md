@@ -84,7 +84,7 @@ Feats: Deadly Aim, Far Shot, Iron Will, Point-Blank Shot, Power Attack, Precise 
 Skills: Perception +22
 Languages: Common, Giant
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +1
-Gear: +1 chain shirt, +1 spear, Iamu1, Iboid2, I-boots of the winterlands, ring of prot1, 2,298 gp
+Gear: +1 chain shirt, +1 spear, amulet of natural armor +1, belt of incredible dexterity +2, boots of the winterlands, ring of protection +1, 2,298 gp
 :::
 
 ### Ecology

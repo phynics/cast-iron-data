@@ -107,7 +107,7 @@ Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or war band (3-6)
-Treasure: Double (+3 speed W heavy mace, +4 MF full plate); other treasure
+Treasure: Double (+3 speed wounding heavy mace, +4 moderate fortification full plate, other treasure)
 :::
 
 ### Special Abilities

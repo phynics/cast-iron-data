@@ -93,7 +93,7 @@ Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +1
 ::: statblock
 Environment: any
 Organization: single, pair, or group (3-6)
-Treasure: NPC gear (chainmail, scimitar, sb20); other treasure
+Treasure: NPC gear (chainmail, scimitar, shortbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

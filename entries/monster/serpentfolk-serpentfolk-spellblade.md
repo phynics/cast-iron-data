@@ -107,7 +107,7 @@ Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane pool (9 points, +3), knowledge pool, magus arcana (hasted assault, pool strike +4d6, spell shield), medium armor proficiency, spell recall
 Combat gear: 2 potion of cure serious wounds, scroll of force hook charge, scroll of gaseous form, scroll of greater invisibility, scroll of protection from energy, 4 acid
-Other gear: +2 GL scale mail, +2 corrosive scimitar, mwk cl, 20 +1 arrows, Iamu1, Ibogs2, Iclk1, ring of prot1, spellbook, 449 gp
+Other gear: +2 glamered scale mail, +2 corrosive scimitar, mwk composite longbow with 20 +1 arrows, amulet of natural armor +1, belt of giant strength +2, cloak of resistance +1, ring of protection +1, spellbook, 449 gp
 :::
 
 ### Ecology

@@ -78,7 +78,7 @@ Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: bardic knowledge +2, [hold breath](ref/umr/hold-breath), versatile performance (percussion)
 Combat gear: potion of cure light wounds, 2 alchemist's fire
-Other gear: mwk leather armor, mwk club, Iclk1, masterwork war rattle
+Other gear: mwk leather armor, mwk club, cloak of resistance +1, mwk war rattle
 :::
 
 ### Ecology

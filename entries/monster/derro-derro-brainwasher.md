@@ -100,7 +100,7 @@ Skills: Acrobatics +8 (+4 when jumping), Bluff +12, Disguise +10, Perform (orato
 Languages: Aklo, Common, Undercommon
 Special qualities: bardic knowledge +1, madness, [poison use](ref/ability/poison-use), versatile performance (oratory)
 Combat gear: Dcharm person/15 charges, Dhold person/8 charges, Dmodify memory/12 charges, 5 potion of Xmsv, 5 potion of Xstriped toadstool
-Other gear: mwk chain shirt, -aklys, repeating light crossbow, 20 mwk bolts
+Other gear: mwk chain shirt, aklys, repeating light crossbow with 20 mwk bolts
 :::
 
 ### Ecology

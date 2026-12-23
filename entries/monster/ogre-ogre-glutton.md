@@ -89,8 +89,8 @@ Feats: Gluttonous Gobbler, Greater Grapple, Improved Grapple, Improved Unarmed S
 Skills: Perception +14
 Languages: Giant
 Special qualities: fast movement
-Combat gear: 3 potion of cure moderate wounds, potion of neutralize poison, I-shirt of immolation
-Other gear: +1 chain shirt, +1 greataxe, Iboid2, I-campfire bead, Iclk1, ring of prot1, 60 gp
+Combat gear: potions of cure moderate wounds (3), potion of neutralize poison, shirt of immolation
+Other gear: +1 chain shirt, +1 greataxe, belt of incredible dexterity +2, campfire bead, cloak of resistance +1, ring of protection +1, 60 gp
 :::
 
 ### Ecology

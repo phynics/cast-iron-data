@@ -95,7 +95,7 @@ Skills: Climb +11, Sense Motive +6, Stealth +11, Survival +11
 Languages: Aklo, Orvian, Undercommon
 Special qualities: daemonic pact, expert trainer +3, mount (skaveling), order of the cockatrice
 Combat gear: potion of cat's grace
-Other gear: +2 studded leather armor, buckler, +1 csb40+7, +1 -rhoka sword, mwk glaive, Iamu1, Iclk1
+Other gear: +2 studded leather, buckler, +1 composite shortbow (+7 Str) with 40 arrows, +1 rhoka sword, mwk glaive, amulet of natural armor +1, cloak of resistance +1
 :::
 
 ### Ecology

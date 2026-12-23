@@ -107,7 +107,7 @@ Faith: Ragathiel
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary (unique)
-Treasure: Triple (+5 BANE-evil-outsider flaming burst holy bastard sword, +5 full plate); other treasure
+Treasure: Triple (+5 evil-outsider-bane flaming burst holy bastard sword, +5 full plate, other treasure)
 :::
 
 ### Special Abilities

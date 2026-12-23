@@ -91,7 +91,7 @@ Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Girtablilu
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), scorpion empathy +13, track +1, [undersized weapons](ref/umr/undersized-weapons), [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 10 +1 flaming arrows, potion of cat's grace, 3 potion of cure serious wounds, potion of owl's wisdom, 2 potion of pass without trace, 2 potion of spider climb
-Other gear: +1 expeditious leather armor, +1 cl50, mwk falchion, I-eyes of the eagle, bp, camouflage netting, compass
+Other gear: +1 expeditious leather armor, +1 composite longbow with 50 arrows, mwk falchion, eyes of the eagle, backpack, camouflage netting, compass
 :::
 
 ### Ecology

@@ -99,8 +99,8 @@ Skills: Craft (alchemy) +9, Intimidate +8, Perception +7, Ride +7
 Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Common, Giant, Goblin, Orc
 Special qualities: witch's familiar (frog)
-Combat gear: potion of air bubble, 2 potion of alter self, 3 potion of cure moderate wounds, potion of fly, 2 potion of ghostly disguise, potion of hex ward, 2 alchemist's fire, 2 at, 2 sss, 2 tanglefoot bags
-Other gear: dagger, javelin, Iclk1, ring of prot1, delicious poisoned food (1 lb.), 79 gp
+Combat gear: potion of air bubble, potions of alter self (2), potions of cure moderate wounds (3), potion of fly, potions of ghostly disguise (2), potion of hex ward, alchemist's fire (2), antitoxin (2), smokesticks (2), tanglefoot bags (2)
+Other gear: dagger, javelin, cloak of resistance +1, ring of protection +1, delicious poisoned food (1 lb.), 79 gp
 :::
 
 ### Ecology

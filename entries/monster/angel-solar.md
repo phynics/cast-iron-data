@@ -115,7 +115,7 @@ Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary or pair
-Treasure: Double (+5 full plate, +5 D greatsword, +5 cl+9)
+Treasure: Double (+5 full plate, +5 dancing greatsword, +5 composite longbow \[+9 Str bonus\])
 :::
 
 ### Special Abilities

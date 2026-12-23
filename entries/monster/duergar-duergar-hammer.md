@@ -88,7 +88,7 @@ Skills: Acrobatics +20 (+32 when jumping), Escape Artist +20, Perception +17, St
 Languages: Common, Dwarven, Undercommon
 Special qualities: born in darkness, earth glide, fade from sight, fast movement, gray heart, ki pool (10 points, cold iron, lawful, magic), maneuver training, slow and steady, stability
 Combat gear: potion of cure serious wounds
-Other gear: 10 +2 shuriken, Iamu1, Iboid2, Iboa3, Iclk1, ring of prot1, 588 gp
+Other gear: +2 shuriken (10), amulet of natural armor +1, belt of incredible dexterity +2, bracers of armor +3, cloak of resistance +1, ring of protection +1, 588 gp
 :::
 
 ### Ecology

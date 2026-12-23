@@ -98,7 +98,7 @@ Special qualities: merge with ward, ward (gate, doorway, or shrine)
 ::: statblock
 Environment: any
 Organization: solitary, pair, or warband (3-8)
-Treasure: Double (+1 cl+4, +1 halberd, mwk breastplate); other treasure
+Treasure: Double (+1 composite longbow \[+4 Str\], +1 halberd, masterwork breastplate, other treasure)
 :::
 
 ### Special Abilities

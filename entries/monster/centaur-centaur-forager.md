@@ -82,7 +82,7 @@ Skills: Diplomacy +4, Heal +8, Intimidate +4, Knowledge (geography) +6, Percepti
 Languages: Common, Elven, Sylvan
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), track +1, [undersized weapons](ref/umr/undersized-weapons), [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: 2 potion of cure moderate wounds, smokestick
-Other gear: +1 leather armor, greatsword, mwk cl40+4, Iamu1, bp, signal whistle
+Other gear: +1 leather armor, greatsword, mwk composite longbow (Str +4) with 40 arrows, amulet of natural armor +1, backpack, signal whistle
 :::
 
 ### Ecology

@@ -85,7 +85,7 @@ Feats: Improved Initiative
 Skills: Acrobatics +5, Climb +4, Disable Device +5, Escape Artist +5, Knowledge (dungeoneering) +5, Perception +7
 Languages: Common, Dwarven, Undercommon
 Special qualities: slow and steady, stability, [trapfinding](ref/ability/trapfinding) +1
-Gear: studded leather armor, mwk light crossbow with 20 bolts, -sap, short sword, 18 gp
+Gear: studded leather, mwk light crossbow with 20 bolts, sap, short sword, 18 gp
 :::
 
 ### Ecology

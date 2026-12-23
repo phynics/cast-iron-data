@@ -78,7 +78,7 @@ Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: expert trainer +4, greater tactician (2/day, 7 rounds, swift action), [hold breath](ref/umr/hold-breath), mount (styracosaurus), order of the dragon (aid allies, strategy)
 Combat gear: 2 potion of cure moderate wounds, 2 alchemist's fire
-Other gear: +1 half-plate, +1 heavy wooden shield, +1 lance, 2 javelins, Ibogs2, 191 gp
+Other gear: +1 half-plate, +1 heavy wooden shield, +1 lance, javelins (2), belt of giant strength +2, 191 gp
 :::
 
 ### Ecology

@@ -89,7 +89,7 @@ Skills: Acrobatics +2 (+18 when jumping), Intimidate +6, Knowledge (planes) +5, 
 Languages: Boggard
 Special qualities: bloodline arcana (summoned creatures gain DR 2/good), [hold breath](ref/umr/hold-breath), swamp stride
 Combat gear: potion of invisibility, 2 scroll of blindness/deafness, scroll of enlarge person
-Other gear: sng10, Iclk1, I-elixir of vision, ring of prot1, 75 gp
+Other gear: sling with 10 bullets, cloak of resistance +1, elixir of vision, ring of protection +1, 75 gp
 :::
 
 ### Ecology

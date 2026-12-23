@@ -81,7 +81,7 @@ Skills: Intimidate +4, Perception +15
 Languages: Giant
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) -1
 Combat gear: potion of invisibility
-Other gear: +1 chain shirt, Iclk1, ring of prot1, 100 gp
+Other gear: +1 chain shirt, cloak of resistance +1, ring of protection +1, 100 gp
 :::
 
 ### Ecology

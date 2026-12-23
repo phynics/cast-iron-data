@@ -94,7 +94,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any urban
 Organization: solitary, pair, or intervention (3-5)
-Treasure: Standard (+1 MM longsword); other treasure
+Treasure: Standard (+1 mithral longsword, other treasure)
 :::
 
 ### Special Abilities

@@ -96,7 +96,7 @@ Special qualities: grace, tied to day
 ::: statblock
 Environment: temperate plains
 Organization: solitary
-Treasure: Standard (+1 scythe, MM chain shirt); other treasure
+Treasure: Standard (+1 scythe, mithral chain shirt, other treasure)
 :::
 
 ### Special Abilities

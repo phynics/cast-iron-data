@@ -115,7 +115,7 @@ Skills: Craft (trapmaking) +2, Spellcraft +11, Stealth +18
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
 Languages: Draconic
 Special qualities: crafty
-Combat gear: I-feather token (whip), I-pearl of power/2nd level, Dcure light wounds
+Combat gear: feather token (whip), pearl of power (2nd level), wand of cure light wounds
 Other gear: +1 studded leather armor, +1 light wooden shield, dagger, mwk dagger, various onyx gems worth 200 gp
 :::
 

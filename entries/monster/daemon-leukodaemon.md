@@ -101,7 +101,7 @@ Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary or wake (2-10)
-Treasure: Standard (+1 cl); other treasure
+Treasure: Standard (+1 composite longbow, other treasure)
 :::
 
 ### Special Abilities

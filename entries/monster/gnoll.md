@@ -81,7 +81,7 @@ Languages: Gnoll
 ::: statblock
 Environment: warm plains or desert
 Organization: solitary, pair, hunting party (2-5 gnolls and 1-2 [hyenas](ref/monster/hyena)), band (10-100 adults plus 50% noncombatant children, 1 sergeant of 3rd level per 20 adults, 1 leader of 4th-6th level, and 5-8 hyenas), or tribe (20-200 plus 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 7-12 hyenas, and 4-7 [hyaenodons](ref/monster/hyena-dire-hyena-hyaenodon))
-Treasure: NPC gear (leather armor, heavy wooden shield, battleaxe, lb20); other treasure
+Treasure: NPC gear (leather armor, heavy wooden shield, battleaxe, longbow with 20 arrows, other treasure)
 :::
 
 ### Description

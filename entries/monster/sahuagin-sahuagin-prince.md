@@ -91,7 +91,7 @@ Skills: Handle Animal +15, Ride +15 (+18 with personal mount)
 Languages: Aquan, Common; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: exotic mount (shark), greater tactician (3/day, 8 rounds, swift action), multiweapon mastery, order of the lion (for the king, lion's call)
 Combat gear: 2 potion of cure moderate wounds, 2 potion of barkskin, potion of heroism
-Other gear: +1 breastplate, MWlance of jousting, mwk uhc20, Ibomc2, Iclk2, ring of prot1, +1 Aleather Abb, I-stone of alliance/swallowed by mount, exotic military saddle, 2,678 gp
+Other gear: +1 breastplate, lance of jousting, mwk underwater heavy crossbow (20 bolts), belt of mighty constitution +2, cloak of resistance +2, ring of protection +1, +1 studded leather barding, stone of alliance (swallowed by mount), exotic military saddle, 2,678 gp
 :::
 
 ### Ecology

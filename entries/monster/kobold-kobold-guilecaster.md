@@ -96,7 +96,7 @@ Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
 Languages: Draconic, Dwarven
 Special qualities: bloodline arcana (+2 to spell DC if target is denied Dex bonus to AC), crafty, trap sense +2
 Combat gear: at, thunderstone
-Other gear: quarterstaff, I-circlet of persuasion, artisan's tools (mwk), 15 gp
+Other gear: quarterstaff, circlet of persuasion, masterwork artisan's tools, 15 gp
 :::
 
 ### Ecology

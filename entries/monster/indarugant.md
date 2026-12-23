@@ -98,7 +98,7 @@ Languages: Common, Giant
 ::: statblock
 Environment: cold mountains
 Organization: solitary or warband (1 indarugant and 2-6 [taiga giants](ref/monster/giant-taiga-giant))
-Treasure: Standard (Ah, spear)
+Treasure: Standard (hide armor, spear)
 :::
 
 ### Special Abilities

@@ -92,7 +92,7 @@ Feats: Blind-Fight, Dodge, Improved Iron Will, Improved Sunder, Iron Will, Mobil
 Skills: Acrobatics +13 (+17 jump), Bluff +18, Diplomacy +18, Disguise +15, Perform (dance) +27, Sense Motive +27, Spellcraft +22, Stealth +21, Use Magic Device +15
 Languages: Auran, Common, Celestial, Ignan, Shadowtongue
 Special qualities: bardic magic, [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), inspiration, unearthly grace
-Gear: +2 D glaive
+Gear: +2 dancing glaive
 :::
 
 ### Ecology

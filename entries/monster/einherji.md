@@ -104,7 +104,7 @@ Bonus feat.
 ::: statblock
 Environment: any
 Organization: solitary, squad (3-6), or warband (7-16)
-Treasure: Triple (+2 scale mail, +2 heavy wooden shield, +2 battleaxe, mwk -throwing axe)
+Treasure: Triple (+2 scale mail, +2 heavy wooden shield, +2 battleaxe, masterwork throwing axe)
 :::
 
 ### Special Abilities

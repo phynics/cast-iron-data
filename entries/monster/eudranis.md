@@ -101,7 +101,7 @@ Racial Modifiers: +8 Acrobatics, +8 Climb
 Languages: Undercommon
 Special qualities: +4 stealth in caverns, expert climber, leap attack, swarming
 Combat gear: potion of bestow curse, scroll of daze monster, Dcure light wounds/30 charges
-Other gear: +1 chainmail, mwk falchion, Iclk1, [silver holy symbol](ref/eq-misc/holy-symbol-silver) of Lamashtu
+Other gear: +1 chainmail, mwk falchion, cloak of resistance +1, [silver holy symbol](ref/eq-misc/holy-symbol-silver) of Lamashtu
 :::
 
 ### Description

@@ -92,7 +92,7 @@ Special qualities: island bond, isolation, never come back
 ::: statblock
 Environment: any island
 Organization: solitary
-Treasure: Double (dagger, spear, lb20); other treasure
+Treasure: Double (dagger, spear, longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

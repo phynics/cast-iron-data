@@ -102,7 +102,7 @@ Special qualities: lifebound, oracle's curse ([haunted](ref/oraclecurse/haunted)
 ::: statblock
 Environment: any land
 Organization: solitary or clan (3-12)
-Treasure: NPC gear (studded leather armor, spear, sng10); [thieves' tools](ref/eq-misc/thieves-tools), other treasure
+Treasure: NPC gear (studded leather, spear, sling with 10 bullets, [thieves' tools](ref/eq-misc/thieves-tools), other treasure)
 :::
 
 ### Description

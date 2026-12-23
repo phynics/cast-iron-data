@@ -89,7 +89,7 @@ Special qualities: axe wielder
 ::: statblock
 Environment: any underground
 Organization: solitary, gang (2-5), band (6-8 plus 1-2 [monitor lizards](ref/monster/lizard-monitor-lizard)), raiding party (9-12 plus 1-4 monitor lizards), or tribe (13-20 plus 30% noncombatants, plus 1 barbarian, fighter, or ranger chief of 3rd-5th level; 2-9 monitor lizards; 1-4 [giant frilled lizards](ref/monster/lizard-giant-frilled-lizard); and 10-15 dwarf, orc, or [troglodyte](ref/monster/troglodyte) slaves)
-Treasure: Standard (battleaxe, Ah); other treasure
+Treasure: Standard (battleaxe, hide armor, other treasure)
 :::
 
 ### Special Abilities

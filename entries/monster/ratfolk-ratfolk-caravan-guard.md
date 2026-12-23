@@ -81,8 +81,8 @@ Feats: Endurance, Point-Blank Shot, Precise Shot, Rapid Shot
 Skills: Climb +6, Stealth +14, Survival +9, Use Magic Device +2
 Languages: Common
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), hunter's bond (animal companion, riding rat), surface sprinter, track +2, [wild empathy](ref/ability/wild-empathy) +4
-Combat gear: 4 +1 flaming arrows, 2 MWsleep, 2 alchemist's fire
-Other gear: mwk studded leather armor, mwk cl20+1, mwk scimitar, 491 gp
+Combat gear: +1 frost arrows (4), sleep arrows (2), alchemist's fire (2)
+Other gear: mwk studded leather, mwk composite longbow (+1 Str) with 20 arrows, mwk scimitar, 491 gp
 :::
 
 ### Ecology

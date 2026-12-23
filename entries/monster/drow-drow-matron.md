@@ -118,7 +118,7 @@ Skills: Bluff +10, Diplomacy +9, Sense Motive +20, Spellcraft +13
 Languages: Abyssal, Common, Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), quasit familiar
 Combat gear: potion of displacement, potion of invisibility, scroll of blade barrier, 2 scroll of cure moderate wounds, scroll of mass cure serious wounds, scroll of summon monster VII
-Other gear: +2 MM chainmail, +1 heavy mace, Iboid2, Ihbw4, ring of prot1, reliquary, scp, 183 gp
+Other gear: +2 mithral chainmail, +1 heavy mace, belt of incredible dexterity +2, headband of inspired wisdom +4, ring of protection +1, reliquary, spell component pouch, 183 gp
 :::
 
 ### Ecology

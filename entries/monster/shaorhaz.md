@@ -115,7 +115,7 @@ Skills: Acrobatics +36, Fly +42, Intimidate +44, Knowledge (dungeoneering, plane
 Racial Modifiers: +8 Perception, +8 Stealth in shadowy areas
 Languages: Abyssal, Aklo, Celestial, Draconic, Druidic, Sylvan; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: cunning initiative, judgment (2, 3/day), monster lore +9, solo tactics, stern gaze, track +4
-Gear: +4 GA shadow undead-controlling breastplate, Ibogs6, ring of ring of elemental command/earth, ring of fom
+Gear: +4 ghost touch shadow undead-controlling breastplate, belt of giant strength +6, ring of earth elemental command, ring of freedom of movement
 :::
 
 ### Description

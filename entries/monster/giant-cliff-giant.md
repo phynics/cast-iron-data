@@ -99,7 +99,7 @@ Special qualities: earth attunement
 ::: statblock
 Environment: temperate or warm deserts or plains
 Organization: solitary, pair or family (3-5 plus 2-3 non-combatants)
-Treasure: Standard (Ah, greatclub); other treasure
+Treasure: Standard (hide armor, greatclub, other treasure)
 :::
 
 ### Special Abilities

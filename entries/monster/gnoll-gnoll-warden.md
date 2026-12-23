@@ -80,7 +80,7 @@ Skills: Acrobatics +11 (+7 when jumping), Climb +15, Perception +15
 Languages: Gnoll
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +4, jungle +2), hunter's bond (companions), swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +7, [woodland stride](ref/ability/woodland-stride)
 Combat gear: potion of invisibility, 2 alchemist's fire
-Other gear: +1 scale mail, +1 cl20+4, +1 scimitar, Iamu1, Iclk2, 94 gp
+Other gear: +1 scale mail, +1 composite longbow (+4 Str) with 20 arrows, +1 scimitar, amulet of natural armor +1, cloak of resistance +2, 94 gp
 :::
 
 ### Ecology

@@ -100,7 +100,7 @@ Special qualities: madness, [no breath](ref/umr/no-breath)
 ::: statblock
 Environment: any ([Astral Plane](ref/rule/astral-plane) or Pharasma's [Boneyard](ref/rule/purgatory))
 Organization: solitary
-Treasure: Standard (L +1 shock heavy flail); other treasure
+Treasure: Standard (Large +1 shock heavy flail, other treasure)
 :::
 
 ### Special Abilities

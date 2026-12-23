@@ -96,7 +96,7 @@ Special qualities: ruin bond, unliving nature
 ::: statblock
 Environment: any ruins
 Organization: solitary, family (2-6), or clan (7-12)
-Treasure: Standard (studded leather armor, MA warhammer); other treasure
+Treasure: Standard (studded leather armor, adamantine warhammer, other treasure)
 :::
 
 ### Special Abilities

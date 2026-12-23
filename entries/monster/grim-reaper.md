@@ -97,7 +97,7 @@ Languages: Celestial, Common, Infernal
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Standard (+5 keen MA scythe); other treasure
+Treasure: Standard (+5 keen adamantine scythe, other treasure)
 :::
 
 ### Special Abilities

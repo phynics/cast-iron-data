@@ -85,7 +85,7 @@ Skills: Acrobatics +0 (+5 when jumping), Intimidate +6, Perception +6
 Languages: Giant
 Special qualities: armor training 1
 Combat gear: potion of barkskin, 2 potion of bull's strength, potion of protection from energy (fire)
-Other gear: +1 Ah, Ifist1, I-elixir of fire breath, ring of ring of jumping, ring of prot1, barbed troll claws, 315 gp
+Other gear: +1 hide armor, amulet of mighty fists +1, elixir of fire breath, ring of jumping, ring of protection +1, barbed troll claws, 315 gp
 :::
 
 ### Ecology

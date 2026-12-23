@@ -99,7 +99,7 @@ Special qualities: arcane bond (amulet), arcane school (universalist), cosmic mi
 ::: statblock
 Environment: any
 Organization: solitary, pair, or conclave (3-16)
-Treasure: NPC gear (+1 dagger, Iamu1, Ihh, ring of prot1, Dacid arrow/50 charges); other treasure
+Treasure: NPC gear (+1 dagger, amulet of natural armor +1, handy haversack, ring of protection +1, wand of acid arrow \[50 charges\], other treasure)
 :::
 
 ### Special Abilities

@@ -111,7 +111,7 @@ Special qualities: graven wings, stoneblade
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary or pair
-Treasure: Standard (MM full plate, +3 conductive greatsword); other treasure
+Treasure: Standard (mithral full plate, +3 conductive greatsword, other treasure)
 :::
 
 ### Special Abilities

@@ -93,7 +93,7 @@ Special qualities: elemental affinity
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or team (3-5)
-Treasure: NPC gear (leather armor, longsword, cl20); other treasure
+Treasure: NPC gear (leather armor, longsword, composite longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

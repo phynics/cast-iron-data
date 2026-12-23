@@ -105,7 +105,7 @@ Skills: Acrobatics -1 (-5 when jumping), Bluff +14, Fly +7, Intimidate +19, Know
 Languages: Aklo, Elven, Infernal, Orvian, Undercommon
 Special qualities: blessings (evil: battle companion, unholy strike; war: battle lust,\_war\_mind), daemonic pact
 Combat gear: potion of barkskin (CL 9th), potion of bear's endurance, potion of cat's grace, potion of haste
-Other gear: +2 GL chainmail, +1 V -rhoka sword, mwk MS light mace, Ibogs2, Iclk3, Ihbw2, I-incense of meditation, ring of prot2, [iron unholy symbol](ref/eq-misc/holy-symbol-iron)
+Other gear: +2 glamered chainmail, +1 vicious rhoka sword, mwk silver light mace, belt of giant strength +2, cloak of resistance +3, headband of inspired wisdom +2, incense of meditation, ring of protection +2, [iron unholy symbol](ref/eq-misc/holy-symbol-iron)
 :::
 
 ### Ecology

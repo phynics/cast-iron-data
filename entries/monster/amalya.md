@@ -99,7 +99,7 @@ Racial Modifiers: +6 Craft (wood)
 Languages: Abyssal, Common, Druidic, Elven, Sylvan; _[speak with plants](ref/spell/speak-with-plants)_
 Special qualities: enlarge (7/day), nature bond ([Growth](ref/domain/plant)), nature sense, trackless step, tree meld, [wild empathy](ref/ability/wild-empathy) +14, woodcraft, [woodland stride](ref/ability/woodland-stride)
 Combat gear: 2 potion of cure moderate wounds, potion of remove curse, 2 scroll of resist energy, Dcalm animals/24 charges
-Other gear: club, dagger, mwk lb20, ring of prot1, pinecone amulet (divine focus), wooden art objects worth 600 gp, 35 gp
+Other gear: club, dagger, mwk longbow with 20 arrows, ring of protection +1, pinecone amulet (divine focus), wooden art objects worth 600 gp, 35 gp
 :::
 
 ### Description

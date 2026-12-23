@@ -105,7 +105,7 @@ Skills: Knowledge (religion) +6, Sense Motive +9, Spellcraft +6
 Racial Modifiers: +2 Perception
 Languages: Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use)
-Gear: mwk breastplate, heavy steel shield, mwk rapier, 4 potion of Xdrow, potion of invisibility, scroll of dispel magic, Dcure light wounds/CL 1st, 20 charges, 400 gp
+Gear: masterwork breastplate, heavy steel shield, masterwork rapier, drow poison (4), potion of invisibility, scroll of dispel magic, wand of cure light wounds (CL 1st, 20 charges), 400 gp
 :::
 
 ### Ecology

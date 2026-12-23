@@ -95,7 +95,7 @@ Special qualities: superior grappler, shared senses, swarming
 ::: statblock
 Environment: [Hell](ref/rule/hell)
 Organization: solitary or flock (2d4)
-Treasure: Standard (S mwk spear); other treasure
+Treasure: Standard (masterwork Small spear, other treasure)
 :::
 
 ### Special Abilities

@@ -97,7 +97,7 @@ Bonus feat.
 ::: statblock
 Environment: warm deserts
 Organization: solitary, pair, company (3-6), or band (7-12)
-Treasure: Standard (chainmail, cl+3, scimitar); other gear
+Treasure: Standard (chainmail, composite longbow \[+3 Str\], scimitar, other gear)
 :::
 
 ### Special Abilities

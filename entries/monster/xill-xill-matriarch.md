@@ -86,7 +86,7 @@ Special qualities: matriarch weapon mastery, swift planewalk
 ::: statblock
 Environment: any ([Ethereal Plane](ref/rule/ethereal-plane))
 Organization: solitary or gang (1 plus 2-6 [xills](ref/monster/xill))
-Treasure: Standard (mwk heavy steel shield, 2 mwk short swords, 2 mwk cls40); other treasure
+Treasure: Standard (mwk heavy steel shield, 2 mwk short swords, 2 mwk composite longbows with 40 arrows, other treasure)
 :::
 
 ### Special Abilities

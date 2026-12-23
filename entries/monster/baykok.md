@@ -81,7 +81,7 @@ Languages: Common
 ::: statblock
 Environment: any
 Organization: solitary, gang (2-5), or flight (6-12)
-Treasure: Standard (+1 cl+3); other treasure
+Treasure: Standard (+1 composite longbow \[+3 Str\], other treasure)
 :::
 
 ### Special Abilities

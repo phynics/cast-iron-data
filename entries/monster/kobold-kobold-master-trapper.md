@@ -88,8 +88,8 @@ Skills: Acrobatics +11, Appraise +8, Climb +6, Craft (trapmaking) +13, Sleight o
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
 Languages: Draconic
 Special qualities: crafty, rogue talents ([trap spotter](ref/talent/trap-spotter), [cunning trigger](ref/talent/cunning-trigger)), [trapfinding](ref/ability/trapfinding) +2
-Combat gear: I-necklace of fireballs/type I
-Other gear: +1 chain shirt, dagger, mwk sb20, artisan's tools (mwk), mtt, 62 gp
+Combat gear: necklace of fireballs (type I)
+Other gear: +1 chain shirt, dagger, mwk shortbow with 20 arrows, mwk artisan's tools , mwk thieves' tools, 62 gp
 :::
 
 ### Ecology

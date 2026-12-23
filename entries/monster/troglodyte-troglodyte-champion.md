@@ -83,7 +83,7 @@ Skills: Handle Animal +6, Ride +6, Stealth +3 (+7 in rocky areas)
 Languages: Draconic
 Special qualities: armor training 1
 Combat gear: potion of cure moderate wounds
-Other gear: mwk breastplate, 7 javelins, mwk lance, Ibogs2, Iclk1, 33 gp
+Other gear: mwk breastplate, javelins (7), mwk lance, belt of giant strength +2, cloak of resistance +1, 33 gp
 :::
 
 ### Ecology

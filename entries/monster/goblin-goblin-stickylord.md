@@ -92,7 +92,7 @@ Skills: Craft (alchemy) +13, Disable Device +16, Heal +4, Sleight of Hand +11, S
 Languages: Aklo, Aquan, Goblin, Undercommon
 Special qualities: alchemy (alchemy crafting +7, identify potions), discoveries ([precise bombs](ref/discovery/precise-bombs) \[3 squares\], [tanglefoot bomb](ref/discovery/tanglefoot-bomb), [wings](ref/discovery/wings)), mutagen (+4/-2, +2 natural, 70 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning
 Combat gear: potion of fly, potion of fox's cunning, potion of invisibility, Dfreedom of movement/2 charges, 8 tanglefoot bags
-Other gear: +1 MM chain shirt, heavy mace, light crossbow with 20 bolts, Iclk1, 2 I-universal solvent, 11 gp
+Other gear: +1 mithral chain shirt, heavy mace, light crossbow with 20 bolts, cloak of resistance +1, universal solvent (2), 11 gp
 :::
 
 ### Ecology

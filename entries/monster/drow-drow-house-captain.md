@@ -90,7 +90,7 @@ Feats: Deadly Aim, Exotic Weapon Proficiency (heavy repeating crossbow), Point-B
 Skills: Climb +5, Perception +8, Sense Motive +3, Stealth +12
 Languages: Elven, Undercommon
 Special qualities: armor training 2, [poison use](ref/ability/poison-use)
-Combat gear: 6 +1 flaming bolts, potion of cure moderate wounds, 2 acid, 4 potion of Xdrow
+Combat gear: +1 frost bolts (6), potion of cure moderate wounds, acid (2), drow poison (4)
 Other gear: +1 chainmail, +1 longsword, mwk repeating heavy crossbow with 20 bolts, 66 gp
 :::
 

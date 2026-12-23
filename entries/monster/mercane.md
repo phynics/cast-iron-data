@@ -92,7 +92,7 @@ Special qualities: secret chest
 ::: statblock
 Environment: any land or underground
 Organization: solitary or company (1-4 and 3-12 bodyguards of various races)
-Treasure: Double (L mwk falchion); other treasure
+Treasure: Double (masterwork Large falchion, other treasure)
 :::
 
 ### Special Abilities

@@ -86,8 +86,8 @@ Skills: Climb +10
 Racial Modifiers: +8 Escape Artist, +4 Perception
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +1
-Combat gear: 4 +1 BANE-human arrows, 2 potion of cure moderate wounds
-Other gear: +1 csb20, mwk scimitar, 95 gp
+Combat gear: +1 human-bane arrows (4), potions of cure moderate wounds (2)
+Other gear: +1 composite shortbow with 20 arrows, mwk scimitar, 95 gp
 :::
 
 ### Ecology

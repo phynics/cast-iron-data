@@ -91,7 +91,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: temperate or warm hills
 Organization: solitary, patrol (2-4), warband (5-7 plus 8-15 [hobgoblins](ref/monster/hobgoblin)), or company (8-12 plus 20-50 hobgoblins, 1-2 lieutenants of 4th-5th level, and 1 general of 7th-10th level)
-Treasure: Standard (mwk leather armor, mwk handaxe, lb20); other treasure
+Treasure: Standard (masterwork leather armor, masterwork tetsubo, longbow with 20 arrows, other treasure)
 :::
 
 ### Special Abilities

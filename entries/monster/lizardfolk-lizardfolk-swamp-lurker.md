@@ -78,8 +78,8 @@ Skills: Acrobatics +5, Climb +14, Handle Animal +3, Heal +6
 Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +2), [hold breath](ref/umr/hold-breath), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +6, [woodland stride](ref/ability/woodland-stride)
-Combat gear: 4 +1 BANE-human arrows, 2 potion of barkskin, potion of cure moderate wounds, scroll of speak with plants, tanglefoot bag
-Other gear: +1 studded leather armor, +1 cl30+4, fishing net, 55 gp
+Combat gear: +1 human-bane arrows (4), potions of barkskin (2), potion of cure moderate wounds, scroll of speak with plants, tanglefoot bag
+Other gear: +1 studded leather, +1 composite longbow (+4 Str) with 30 arrows, fishing net, 55 gp
 :::
 
 ### Ecology

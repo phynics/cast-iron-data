@@ -101,7 +101,7 @@ Skills: Heal +12, Intimidate +16, Knowledge (arcana) +21, Perception +16
 Languages: Abyssal, Common, Giant, Gnoll, Orc
 Special qualities: fetish, hyena shape
 Combat gear: 2 potion of cure moderate wounds, 2 scroll of black tentacles, Dlightning bolt/20 charges
-Other gear: +2 dagger, Iamu1, Iclk2, Ihbvi2, ring of prot1, 198 gp
+Other gear: +2 dagger, amulet of natural armor +1, cloak of resistance +2, headband of vast intelligence +2, ring of protection +1, 198 gp
 :::
 
 ### Ecology

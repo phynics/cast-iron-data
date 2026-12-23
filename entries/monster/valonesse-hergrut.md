@@ -97,7 +97,7 @@ Racial Modifiers: +4 Stealth in snow
 Languages: Common, Giant
 Special qualities: fast movement
 Combat gear: 2 potion of cure serious wounds
-Other gear: +5 breastplate, +2 I greataxe, Iamu2, Ibopm2sd, I-cape of the mountebank, ring of prot2
+Other gear: +5 breastplate, +2 icy burst greataxe, amulet of natural armor +2, belt of physical might +2 (Str, Dex), cape of the mountebank, ring of protection +2
 :::
 
 ### Description

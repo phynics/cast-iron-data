@@ -96,7 +96,7 @@ Special qualities: dinosaur empathy +26
 ::: statblock
 Environment: warm mountains
 Organization: solitary, pair, or clan (3-12 plus 2-8 [tyrannosauruses](ref/monster/dinosaur-tyrannosaurus))
-Treasure: NPC gear (+1 Ah, +1 scroll of S heavy wooden shield, +1 returning shortspear); other treasure
+Treasure: NPC gear (+1 hide armor, +1 spiked heavy shield, +1 returning shortspear, other treasure)
 :::
 
 ### Special Abilities

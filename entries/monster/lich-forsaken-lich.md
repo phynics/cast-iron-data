@@ -103,7 +103,7 @@ Feats: Combat Expertise, Craft Wondrous Item, Extra Channel, Improved Critical (
 Skills: Knowledge (arcana) +15, Perception +16, Sense Motive +19, Spellcraft +15
 Languages: Common, Necril
 Special qualities: death's embrace
-Gear: +1 breastplate, +1 scythe, ring of prot1
+Gear: +1 breastplate, +1 scythe, ring of protection +1
 :::
 
 ### Description

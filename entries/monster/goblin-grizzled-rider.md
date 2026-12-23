@@ -91,7 +91,7 @@ Skills: Climb +7, Handle Animal +7, Ride +16
 Languages: Goblin
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: potion of bull's strength, potion of cure moderate wounds, 5 +1 flaming arrows, 2 alchemist's fire, 2 tanglefoot bags
-Other gear: +1 chain shirt, +1 buckler, mwk csb20, mwk horsechopper, [giant gecko](ref/monster/lizard-giant-gecko) mount, 81 gp
+Other gear: +1 chain shirt, +1 buckler, mwk composite shortbow with 20 arrows, mwk horsechopper, [giant gecko](ref/monster/lizard-giant-gecko) mount (Pathfinder RPG Bestiary 3186), 81 gp
 :::
 
 ### Ecology

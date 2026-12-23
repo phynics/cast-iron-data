@@ -101,7 +101,7 @@ Special qualities: stone giant blood, summon boulders
 ::: statblock
 Environment: temperate mountains ([Hell](ref/rule/hell))
 Organization: solitary or council (Great Elder Iuu plus 3d6 [stone giants](ref/monster/giant-stone-giant) or [fiendish](ref/template/fiendish) stone giants)
-Treasure: Standard (+3 MA corrosive warhammer); other treasure
+Treasure: Standard (+3 adamantine corrosive warhammer, other treasure)
 :::
 
 ### Special Abilities

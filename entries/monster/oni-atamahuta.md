@@ -96,7 +96,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Large humanoid; [alter 
 ::: statblock
 Environment: temperate mountains
 Organization: solitary, pair, or cohort (1-2 plus 3-5 [ettins](ref/monster/ettin))
-Treasure: Double (banded mail, +2 -orc double axe); other treasure
+Treasure: Double (banded mail, +2 orc double axe, other treasure)
 :::
 
 ### Special Abilities

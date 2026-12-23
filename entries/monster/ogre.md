@@ -86,7 +86,7 @@ Languages: Giant
 ::: statblock
 Environment: temperate or cold hills
 Organization: solitary, pair, gang (3-4), or family (5-16)
-Treasure: Standard (Ah, greatclub, 4 javelins); other treasure
+Treasure: Standard (hide armor, greatclub, 4 javelins, other treasure)
 :::
 
 ### Description

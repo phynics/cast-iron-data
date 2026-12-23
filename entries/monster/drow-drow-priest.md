@@ -124,7 +124,7 @@ Skills: Bluff +3, Diplomacy +6, Sense Motive +12
 Languages: Abyssal, Common, Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use)
 Combat gear: potion of invisibility, potion of owl's wisdom, scroll of cure moderate wounds, scroll of cure serious wounds, scroll of magic weapon
-Other gear: mwk full plate, heavy steel shield, mwk lfx, scp, 167 gp
+Other gear: mwk full plate, heavy steel shield, mwk flail, spell component pouch, 167 gp
 :::
 
 ### Ecology

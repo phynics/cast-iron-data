@@ -88,7 +88,7 @@ Skills: Handle Animal +7, Intimidate +7, Perception +10
 Languages: Common, Orc
 Special qualities: [favored terrain](ref/ability/favored-terrain) (mountain +2), hunter's bond (companions), track +3, weapon familiarity, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 2 +1 flaming arrows, potion of cure moderate wounds, 2 tanglefoot bags
-Other gear: +1 studded leather armor, +1 csb40, mwk battleaxe, 56 gp
+Other gear: +1 studded leather, +1 composite shortbow with 40 arrows, mwk battleaxe, 56 gp
 :::
 
 ### Ecology

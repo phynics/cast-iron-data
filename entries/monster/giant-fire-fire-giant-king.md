@@ -104,8 +104,8 @@ Feats: Cleave, Endurance, Great Cleave, Improved Bull Rush, Improved Critical (g
 Skills: Climb +28, Craft (armor) +9, Intimidate +30, Knowledge (geography) +14, Perception +38, Spellcraft +17, Stealth +7
 Languages: Common, Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (mountain +4, underground +2), hunter's bond (companions), swift tracker, track +5, [wild empathy](ref/ability/wild-empathy) +12, [woodland stride](ref/ability/woodland-stride)
-Combat gear: I-boots of speed, 2 potion of cure serious wounds
-Other gear: +5 breastplate, +1 BE greatsword, Iamu2, Ibopm4sc, Ihbms2, ring of prot3
+Combat gear: boots of speed, potions of cure serious wounds (2)
+Other gear: +5 breastplate, +1 brilliant energy greatsword, amulet of natural armor +2, belt of physical might +4 (Str, Con), headband of mental superiority +2, ring of protection +3
 :::
 
 ### Ecology
