@@ -25,16 +25,6 @@ good idea to use either this variant system or normal multiclassing, but it's po
 systems to be used together. In a game using both systems, a character can't take levels in the
 secondary class she gains from this variant.
 
-::: entry-link
-target = "ref/rule/core-classes"
-title = "Core Classes"
-:::
-
-::: entry-link
-target = "ref/rule/base-classes-pu"
-title = "Base Classes"
-:::
-
 ### Table 2-8: Multiclass Character Advancement
 
 |Character Level|Ability|
@@ -59,3 +49,13 @@ title = "Base Classes"
 |18th|-|
 |19th|Secondary class feature|
 |20th|-|
+
+::: entry-link
+target = "ref/rule/core-classes"
+title = "Core Classes"
+:::
+
+::: entry-link
+target = "ref/rule/base-classes-pu"
+title = "Base Classes"
+:::

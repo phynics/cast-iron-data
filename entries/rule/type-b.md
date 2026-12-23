@@ -20,21 +20,6 @@ generated using Table 7-50 (see Generating Gemstones below). Note that you can r
 with a piece of simple jewelry that is one grade lower, or a piece of complex jewelry that is two
 grades lower.
 
-::: entry-link
-target = "ref/rule/generating-gemstones"
-title = "Generating Gemstones"
-:::
-
-::: entry-link
-target = "ref/rule/semi-precious-stones"
-title = "Semi-Precious Stones"
-:::
-
-::: entry-link
-target = "ref/rule/jewelry-and-precious-stones"
-title = "Jewelry and Precious Stones"
-:::
-
 ### Table 7-4: Type B Treasure, Coins and Gems
 
 |Value|Reward|
@@ -61,6 +46,21 @@ title = "Jewelry and Precious Stones"
 |10,000 gp|Five grade 5 gemstones, grade 6 gemstone|
 |20,000 gp|4d8 × 100 gp, 6d10 × 10 pp, three grade 6 gemstones|
 |50,000 gp|4d4 × 10 pp, ten grade 3 gemstones, four grade 4 gemstones , six grade 5 gemstones , eight grade 6 gemstones|
+
+::: entry-link
+target = "ref/rule/generating-gemstones"
+title = "Generating Gemstones"
+:::
+
+::: entry-link
+target = "ref/rule/semi-precious-stones"
+title = "Semi-Precious Stones"
+:::
+
+::: entry-link
+target = "ref/rule/jewelry-and-precious-stones"
+title = "Jewelry and Precious Stones"
+:::
 
 ### Gems and Jewelry
 

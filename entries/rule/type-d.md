@@ -18,21 +18,6 @@ This treasure is made up coins and small magic items, such as potions, scrolls, 
 magic items included in these rewards are determined using the tables listed. The specific table
 used is specified by the reward.
 
-::: entry-link
-target = "ref/rule/type-d-potions-and-oils"
-title = "Random Potions and Oils"
-:::
-
-::: entry-link
-target = "ref/rule/type-d-scrolls"
-title = "Random Scrolls"
-:::
-
-::: entry-link
-target = "ref/rule/type-d-wands"
-title = "Random Wands"
-:::
-
 ### Table 7-5: Type D Treasure, Coins and Small Objects
 
 |Value|Reward|
@@ -68,3 +53,18 @@ title = "Random Wands"
 |25,000 gp|Five greater major scrolls, greater medium wand|
 |30,000 gp|6d6 pp, four greater major potions, three greater major scrolls, greater major wand|
 |50,000 gp|8d4 × 10 pp, four greater major scrolls, two greater major wands|
+
+::: entry-link
+target = "ref/rule/type-d-potions-and-oils"
+title = "Random Potions and Oils"
+:::
+
+::: entry-link
+target = "ref/rule/type-d-scrolls"
+title = "Random Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/type-d-wands"
+title = "Random Wands"
+:::

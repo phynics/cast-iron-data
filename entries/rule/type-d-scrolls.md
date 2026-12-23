@@ -31,6 +31,15 @@ kind = "none"
 
 > _\*Consult Table 7-21 to determine the type and rarity of the scroll._
 
+### Table 7-21: Type of Scroll
+
+|d%|Scroll|Type|
+| --- | --- | --- |
+|01-45|Common|arcane scroll|
+|46-60|Uncommon|arcane scroll|
+|61-90|Common|divine scroll|
+|91-100|Uncommon|divine scroll|
+
 ::: entry-link
 target = "ref/rule/tds-0-1-arcane"
 title = "0- and 1st-Level Arcane Scrolls"
@@ -120,12 +129,3 @@ title = "8th-Level Divine Scrolls"
 target = "ref/rule/tds-9-divine"
 title = "9th-Level Divine Scrolls"
 :::
-
-### Table 7-21: Type of Scroll
-
-|d%|Scroll|Type|
-| --- | --- | --- |
-|01-45|Common|arcane scroll|
-|46-60|Uncommon|arcane scroll|
-|61-90|Common|divine scroll|
-|91-100|Uncommon|divine scroll|

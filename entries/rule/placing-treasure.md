@@ -53,11 +53,6 @@ valuable objects sometime in the near future to make up for the imbalance. As a 
 should not own any magic item worth more than half their total character wealth, so make sure to
 check before awarding expensive magic items.
 
-::: entry-link
-target = "ref/rule/building-a-treasure-hoard"
-title = "Building a Treasure Hoard"
-:::
-
 ### Table 12-4: Character Wealth by Level
 
 |PC Level|Wealth|
@@ -109,3 +104,8 @@ title = "Building a Treasure Hoard"
 |20|44,000 gp|67,000 gp|100,000 gp|
 
 \* [Average Party Level](ref/rule/designing-encounters)
+
+::: entry-link
+target = "ref/rule/building-a-treasure-hoard"
+title = "Building a Treasure Hoard"
+:::

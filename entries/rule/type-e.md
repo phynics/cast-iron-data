@@ -19,21 +19,6 @@ determined using the tables found in this section. The specific table used is sp
 reward. Note that the value of some types of armor and weapons can significantly increase the value
 of some low-level rewards.
 
-::: entry-link
-target = "ref/rule/type-e-masterwork"
-title = "Random Masterwork Armor and Weapons"
-:::
-
-::: entry-link
-target = "ref/rule/type-e-armor"
-title = "Random Magic Armor and Shields"
-:::
-
-::: entry-link
-target = "ref/rule/type-e-weapons"
-title = "Random Magic Weapons"
-:::
-
 ### Table 7-7: Type E Treasure, Armor and Weapons
 
 |Value|Reward|
@@ -66,3 +51,18 @@ title = "Random Magic Weapons"
 |50,000 gp|Greater major armor, lesser medium weapon|
 |75,000 gp|Greater minor armor, greater major weapon|
 |100,000 gp|Greater major armor, greater major weapon|
+
+::: entry-link
+target = "ref/rule/type-e-masterwork"
+title = "Random Masterwork Armor and Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/type-e-armor"
+title = "Random Magic Armor and Shields"
+:::
+
+::: entry-link
+target = "ref/rule/type-e-weapons"
+title = "Random Magic Weapons"
+:::

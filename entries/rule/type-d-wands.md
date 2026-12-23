@@ -26,26 +26,6 @@ kind = "none"
 
 > _\* Roll d%: on a result of 01-75, the wand is common; on a result of 76-100, it is uncommon_
 
-::: entry-link
-target = "ref/rule/tdw-1"
-title = "1st-Level Wands"
-:::
-
-::: entry-link
-target = "ref/rule/tdw-2"
-title = "2nd-Level Wands"
-:::
-
-::: entry-link
-target = "ref/rule/tdw-3"
-title = "3rd-Level Wands"
-:::
-
-::: entry-link
-target = "ref/rule/tdw-4"
-title = "4th-Level Wands"
-:::
-
 ### Table 7-44: 0-Level Wands
 
 |d%|Common Wand|Price|
@@ -81,3 +61,23 @@ title = "4th-Level Wands"
 |80-86|[Resistance](ref/spell/resistance)|375 gp|
 |87-94|[Spark](ref/spell/spark)|375 gp|
 |95-100|[Virtue](ref/spell/virtue)|375 gp|
+
+::: entry-link
+target = "ref/rule/tdw-1"
+title = "1st-Level Wands"
+:::
+
+::: entry-link
+target = "ref/rule/tdw-2"
+title = "2nd-Level Wands"
+:::
+
+::: entry-link
+target = "ref/rule/tdw-3"
+title = "3rd-Level Wands"
+:::
+
+::: entry-link
+target = "ref/rule/tdw-4"
+title = "4th-Level Wands"
+:::

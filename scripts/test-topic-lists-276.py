@@ -33,7 +33,7 @@ class TopicLists(unittest.TestCase):
         self.root, self.ds, self.review = t / "corpus", t / "dataset", t / "review.tsv"
         for d in (self.root / "entries" / "rule", self.root / "books", self.ds / "json"):
             d.mkdir(parents=True)
-        body = "word " * 60 + "\nSee [Linked](ref/rule/linked).\n\n## Role {#role}\n\nText."
+        body = "word " * 60 + "\nSee [Linked](ref/rule/linked).\n\n### Table 1-1: Odds\n\n|a|\n| --- |\n|1|\n\n## Role {#role}\n\nText."
         files = [
             ("parent", "Parent", "rules_x", "parent", body),
             ("weather", "Weather", "rules_x", "weather", "Rain."),
@@ -83,7 +83,7 @@ class TopicLists(unittest.TestCase):
         text = self.parent.read_text(encoding="utf-8")
         self.assertIn('title = "The \\"Tail\\""', text)
         # after the introduction and before the entry's own first section
-        self.assertLess(text.index("See [Linked]"), text.index("::: entry-link"))
+        self.assertLess(text.index("|1|"), text.index("::: entry-link"))
         self.assertLess(text.rindex("::: entry-link"), text.index("## Role"))
         rows = {r.split("\t")[1]: r.split("\t")[2:5] for r in self.review.read_text(encoding="utf-8").splitlines()[1:]}
         self.assertEqual(rows["twin"], ["collision", "ref/rule/twin ref/rule/twin-two", "ref/rule/twin"])

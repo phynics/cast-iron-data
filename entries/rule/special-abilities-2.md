@@ -34,6 +34,26 @@ areas where magic is suppressed or negated (such as an antimagic field). A super
 effect cannot be dispelled and is not subject to counterspells. See Table 16-1 for a summary of the
 types of special abilities.
 
+### Table 16-1: Special Ability Types
+
+|Ability|Extraordinary|Spell-Like|Supernatural|
+| --- | --- | --- | --- |
+|Dispel|No|Yes|No|
+|[Spell resistance](ref/rule/spell-resistance)|No|Yes|No|
+|Antimagic field|No|Yes|Yes|
+|Attack of opportunity|No|Yes|No|
+
+**Dispel:** Can [dispel magic](ref/spell/dispel-magic) and similar spells dispel the effects of
+abilities of that type?
+
+**Spell Resistance:** Does [spell resistance](ref/rule/spell-resistance) protect a creature from
+these abilities?
+
+**Antimagic Field:** Does an antimagic field or similar magic suppress the ability?
+
+**Attack of Opportunity:** Does using the ability provoke attacks of opportunity the way that
+casting a spell does?
+
 ::: entry-link
 target = "ref/rule/ability-score-bonuses"
 title = "Ability Score Bonuses"
@@ -118,23 +138,3 @@ title = "Scent"
 target = "ref/rule/spell-resistance-2"
 title = "Spell Resistance"
 :::
-
-### Table 16-1: Special Ability Types
-
-|Ability|Extraordinary|Spell-Like|Supernatural|
-| --- | --- | --- | --- |
-|Dispel|No|Yes|No|
-|[Spell resistance](ref/rule/spell-resistance)|No|Yes|No|
-|Antimagic field|No|Yes|Yes|
-|Attack of opportunity|No|Yes|No|
-
-**Dispel:** Can [dispel magic](ref/spell/dispel-magic) and similar spells dispel the effects of
-abilities of that type?
-
-**Spell Resistance:** Does [spell resistance](ref/rule/spell-resistance) protect a creature from
-these abilities?
-
-**Antimagic Field:** Does an antimagic field or similar magic suppress the ability?
-
-**Attack of Opportunity:** Does using the ability provoke attacks of opportunity the way that
-casting a spell does?

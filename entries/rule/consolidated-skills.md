@@ -34,6 +34,68 @@ adventuring, but can be put back into your game using the
 consolidated skills system using Table 2-2. This is most helpful when running published adventures
 or using monsters built using the core system.
 
+### Table 2-1: Consolidated Skills
+
+|New Skill|Untrained|Ability|Core Skills Included|
+| --- | --- | --- | --- |
+|Acrobatics|Yes|Dex\*|Acrobatics (except jumping), Escape Artist, Fly, Ride|
+|Athletics|Yes|Str\*|Acrobatics (jumping), Climb, Swim|
+|Finesse|No|Dex\*|Disable Device, Sleight of Hands|
+|Influence|Yes|Cha|Bluff, Diplomacy, Intimidate|
+|Nature|No|Int|Handle Animal, Knowledge (dungeoneering, geography, nature)|
+|Perception|Yes|Wis|Perception, Sense Motive|
+|Performance|Yes|Cha|Disguise, Perform|
+|Religion|No|Int|Knowledge (planes, religion)|
+|Society|No|Int|Knowledge (history, local, nobility), Linguistics|
+|Spellcraft|No|Int|Knowledge (arcana), Spellcraft, Use Magic Device|
+|Stealth|Yes|Dex\*|Stealth|
+|Survival|Yes|Wis|Heal, Survival|
+
+\*Armor check penalty applies.
+
+### Table 2-2: Converting Core Skills
+
+|Core Skill|Consolidated Skill|
+| --- | --- |
+|Acrobatics (except jumping)|Acrobatics|
+|Acrobatics (jumping)\*|Athletics|
+|Appraise|-|
+|Bluff|Influence|
+|Climb|Athletics|
+|Craft|-|
+|Diplomacy|Influence|
+|Disable Device|Finesse|
+|Disguise|Performance|
+|Escape Artist|Acrobatics|
+|Fly|Acrobatics|
+|Handle Animal\*|Nature|
+|Heal|Survival|
+|Intimidate|Influence|
+|Knowledge (arcana)|Spellcraft|
+|Knowledge (dungeoneering)|Nature|
+|Knowledge (engineering)|-|
+|Knowledge (geography)|Nature|
+|Knowledge (history)|Society|
+|Knowledge (local)|Society|
+|Knowledge (nature)|Nature|
+|Knowledge (nobility)|Society|
+|Knowledge (planes)|Religion|
+|Knowledge (religion)|Religion|
+|Linguistics|Society|
+|Perception|Perception|
+|Perform|Performance|
+|Profession|-|
+|Ride|Acrobatics|
+|Sense Motive|Perception|
+|Sleight of Hand|Finesse|
+|Spellcraft|Spellcraft|
+|Stealth|Stealth|
+|Survival|Survival|
+|Swim|Athletics|
+|Use Magic Device\*|Spellcraft|
+
+\* This skill's key ability changes under the consolidated skills system.
+
 ::: entry-link
 target = "ref/rule/skill-descriptions-pu"
 title = "Skill Descriptions"
@@ -128,65 +190,3 @@ title = "Altering Traits"
 target = "ref/rule/special-class-rules"
 title = "Special Class Rules"
 :::
-
-### Table 2-1: Consolidated Skills
-
-|New Skill|Untrained|Ability|Core Skills Included|
-| --- | --- | --- | --- |
-|Acrobatics|Yes|Dex\*|Acrobatics (except jumping), Escape Artist, Fly, Ride|
-|Athletics|Yes|Str\*|Acrobatics (jumping), Climb, Swim|
-|Finesse|No|Dex\*|Disable Device, Sleight of Hands|
-|Influence|Yes|Cha|Bluff, Diplomacy, Intimidate|
-|Nature|No|Int|Handle Animal, Knowledge (dungeoneering, geography, nature)|
-|Perception|Yes|Wis|Perception, Sense Motive|
-|Performance|Yes|Cha|Disguise, Perform|
-|Religion|No|Int|Knowledge (planes, religion)|
-|Society|No|Int|Knowledge (history, local, nobility), Linguistics|
-|Spellcraft|No|Int|Knowledge (arcana), Spellcraft, Use Magic Device|
-|Stealth|Yes|Dex\*|Stealth|
-|Survival|Yes|Wis|Heal, Survival|
-
-\*Armor check penalty applies.
-
-### Table 2-2: Converting Core Skills
-
-|Core Skill|Consolidated Skill|
-| --- | --- |
-|Acrobatics (except jumping)|Acrobatics|
-|Acrobatics (jumping)\*|Athletics|
-|Appraise|-|
-|Bluff|Influence|
-|Climb|Athletics|
-|Craft|-|
-|Diplomacy|Influence|
-|Disable Device|Finesse|
-|Disguise|Performance|
-|Escape Artist|Acrobatics|
-|Fly|Acrobatics|
-|Handle Animal\*|Nature|
-|Heal|Survival|
-|Intimidate|Influence|
-|Knowledge (arcana)|Spellcraft|
-|Knowledge (dungeoneering)|Nature|
-|Knowledge (engineering)|-|
-|Knowledge (geography)|Nature|
-|Knowledge (history)|Society|
-|Knowledge (local)|Society|
-|Knowledge (nature)|Nature|
-|Knowledge (nobility)|Society|
-|Knowledge (planes)|Religion|
-|Knowledge (religion)|Religion|
-|Linguistics|Society|
-|Perception|Perception|
-|Perform|Performance|
-|Profession|-|
-|Ride|Acrobatics|
-|Sense Motive|Perception|
-|Sleight of Hand|Finesse|
-|Spellcraft|Spellcraft|
-|Stealth|Stealth|
-|Survival|Survival|
-|Swim|Athletics|
-|Use Magic Device\*|Spellcraft|
-
-\* This skill's key ability changes under the consolidated skills system.

@@ -21,16 +21,6 @@ are determined by referring to other tables in this section. The specific table 
 the reward. Note that the value of some types of armor and weapons can significantly increase the
 value of some low-level rewards.
 
-::: entry-link
-target = "ref/rule/type-f-rings"
-title = "Random Magic Rings"
-:::
-
-::: entry-link
-target = "ref/rule/type-f-wondrous-items"
-title = "Random Wondrous Items"
-:::
-
 ### Table 7-8: Type F Treasure, Combatant Gear
 
 |Value|Reward|
@@ -61,3 +51,13 @@ title = "Random Wondrous Items"
 |60,000 gp|Greater medium armor, greater medium weapon, two greater minor rings, two greater minor wondrous items|
 |75,000 gp|Lesser major armor, greater medium weapon, greater minor ring, greater medium wondrous item, three greater major potions|
 |100,000 gp|Lesser major armor, lesser major weapon, lesser medium ring, greater minor ring, two lesser medium wondrous items|
+
+::: entry-link
+target = "ref/rule/type-f-rings"
+title = "Random Magic Rings"
+:::
+
+::: entry-link
+target = "ref/rule/type-f-wondrous-items"
+title = "Random Wondrous Items"
+:::

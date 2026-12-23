@@ -10,7 +10,8 @@ extends `scripts/hub-topic-lists-461.py`, which did the same for the 14 navigati
 its functions. It covers every entry whose dataset record has a `subtopics` list. Each topic that
 the entry does not link gets an `::: entry-link` block, in dataset order, with the title of the
 target. The blocks stand after the entry's text; when the entry has sections of its own, they stand
-before the first section heading, so they do not read as a part of the last section.
+before the first section heading, so they do not read as a part of the last section. A table caption
+is no section: the text before it introduces the table. The entries of `AT_END` keep the links last.
 
 How a topic name resolves to one entry. The first rule that applies wins:
 
@@ -53,9 +54,12 @@ HAND = {
         "this entry has that title and book and links Sample Hazards",
     ),
 }
+# the introduction of these entries announces the section that follows it
+AT_END = {"ref/rule/alternate-crafting-rules", "ref/rule/alternate-profession-rules"}
 # like the hub script's BLOCK, but a title may hold a quote (escaped, or a literal string)
 BLOCK = re.compile(r'^::: entry-link\ntarget = "([^"]+)"\ntitle = .*\n:::$', re.M)
 HEADING = re.compile(r"^#{1,6} +(.*?)(?: \{#[^}]*\})?$", re.M)
+CAPTION = re.compile(r"Tables? \d")
 HEADER = "entry\ttopic\tproblem\tcandidates\tchosen\tsettled_by\n"
 
 
@@ -170,12 +174,13 @@ def plan(c: Corpus):
     return out, list(dict.fromkeys(review)), skipped
 
 
-def render(body: str, blocks) -> str:
+def render(body: str, blocks, at_end: bool = False) -> str:
     escaped = [(t, title.replace("\\", "\\\\").replace('"', '\\"'), r) for t, title, r in blocks]
     # a heading that opens the body is the entry's own title, not a section
     section = next((m for m in HEADING.finditer(body)
-                    if "{#footnote" not in m.group(0) and body[:m.start()].strip()), None)
-    if section is None or BLOCK.search(body):
+                    if "{#footnote" not in m.group(0) and not CAPTION.match(m.group(1))
+                    and body[:m.start()].strip()), None)
+    if at_end or section is None or BLOCK.search(body):
         return hub.render(body, escaped)
     return hub.render(body[:section.start()], escaped) + "\n" + body[section.start():]
 
@@ -215,7 +220,7 @@ def main() -> int:
     for eid, file, body, add, _bad in changed:
         if a.apply:
             m = hub.FRONT.match(file.read_text(encoding="utf-8"))
-            file.write_text("+++\n" + m.group(1) + "\n+++\n" + render(m.group(2), add), encoding="utf-8")
+            file.write_text("+++\n" + m.group(1) + "\n+++\n" + render(m.group(2), add, eid in AT_END), encoding="utf-8")
         else:
             print(f"{eid}\t{len(add)} blocks")
     print(f"{len(entries)} entries with a topic list; {len(changed)} entries, {links} links"

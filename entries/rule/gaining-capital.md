@@ -41,26 +41,6 @@ outright. It is easier to keep track of your earned capital if you pay for it as
 it; otherwise, you also need to track earned capital you don't yet have (because you haven't paid gp
 for it yet).
 
-::: entry-link
-target = "ref/rule/working-weekends"
-title = "Working Weekends"
-:::
-
-::: entry-link
-target = "ref/rule/converting-capital"
-title = "Converting Capital"
-:::
-
-::: entry-link
-target = "ref/rule/moving-capital"
-title = "Moving Capital"
-:::
-
-::: entry-link
-target = "ref/rule/using-followers"
-title = "Using Followers"
-:::
-
 ### Table 2-1: Capital Values
 
 |Capital|Purchased Cost|Earned Cost|
@@ -197,3 +177,23 @@ These kinds of rewards are always decided by the GM. Keep in mind that a settlem
 usually has jurisdiction over what happens to an abandoned property. For example, just because you
 kill all the cultists using a building as their secret lair doesn't mean you can claim that building
 as your own.
+
+::: entry-link
+target = "ref/rule/working-weekends"
+title = "Working Weekends"
+:::
+
+::: entry-link
+target = "ref/rule/converting-capital"
+title = "Converting Capital"
+:::
+
+::: entry-link
+target = "ref/rule/moving-capital"
+title = "Moving Capital"
+:::
+
+::: entry-link
+target = "ref/rule/using-followers"
+title = "Using Followers"
+:::

@@ -30,6 +30,15 @@ point (or another bonus based on their race). If you select a level in a new cla
 skills are automatically added to your list of class skills, and you gain a +3 bonus on these skills
 if you have ranks in them.
 
+### Table 4-1: Skill Ranks
+
+|Class|Skill Ranks per Level|
+| --- | --- |
+|Antipaladin, Arcanist, Brawler, Cleric, Fighter, Magus, Paladin, Psychic, Sorcerer, Summoner, Warpriest, Witch, Wizard|2 + Int modifier|
+|Alchemist, Barbarian, Bloodrager, Cavalier, Druid, Gunslinger, Kineticist, Medium, Monk, Oracle, Occultist, Samurai, Shaman, Shifter, Skald, Spiritualist, Swashbuckler|4 + Int modifier|
+|Bard, Hunter, Inquisitor, Mesmerist, Ranger, Slayer, Vigilante|6 + Int modifier|
+|Ninja, Rogue|8 + Int modifier|
+
 ::: entry-link
 target = "ref/rule/skill-checks"
 title = "Skill Checks"
@@ -49,12 +58,3 @@ title = "Aid Another"
 target = "ref/rule/skill-descriptions"
 title = "Skill Descriptions"
 :::
-
-### Table 4-1: Skill Ranks
-
-|Class|Skill Ranks per Level|
-| --- | --- |
-|Antipaladin, Arcanist, Brawler, Cleric, Fighter, Magus, Paladin, Psychic, Sorcerer, Summoner, Warpriest, Witch, Wizard|2 + Int modifier|
-|Alchemist, Barbarian, Bloodrager, Cavalier, Druid, Gunslinger, Kineticist, Medium, Monk, Oracle, Occultist, Samurai, Shaman, Shifter, Skald, Spiritualist, Swashbuckler|4 + Int modifier|
-|Bard, Hunter, Inquisitor, Mesmerist, Ranger, Slayer, Vigilante|6 + Int modifier|
-|Ninja, Rogue|8 + Int modifier|

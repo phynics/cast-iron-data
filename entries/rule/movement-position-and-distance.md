@@ -37,6 +37,14 @@ addition, many spells and magic items can affect a character's speed. Always app
 a character's speed before adjusting the character's speed based on armor or encumbrance, and
 remember that multiple bonuses of the same type to a character's speed don't stack.
 
+### Table 8-3: Tactical Speed
+
+|Race|No Armor or Light Armor|Medium or Heavy Armor|
+| --- | --- | --- |
+|Human, elf, half-elf, half-orc|30 ft. (6 squares)|20 ft. (4 squares)|
+|Dwarf|20 ft. (4 squares)|20 ft. (4 squares)|
+|Gnome, halfling|20 ft. (4 squares)|15 ft. (3 squares)|
+
 ::: entry-link
 target = "ref/rule/measuring-distance"
 title = "Measuring Distance"
@@ -56,11 +64,3 @@ title = "Difficult Terrain and Obstacles"
 target = "ref/rule/special-movement-rules"
 title = "Special Movement Rules"
 :::
-
-### Table 8-3: Tactical Speed
-
-|Race|No Armor or Light Armor|Medium or Heavy Armor|
-| --- | --- | --- |
-|Human, elf, half-elf, half-orc|30 ft. (6 squares)|20 ft. (4 squares)|
-|Dwarf|20 ft. (4 squares)|20 ft. (4 squares)|
-|Gnome, halfling|20 ft. (4 squares)|15 ft. (3 squares)|

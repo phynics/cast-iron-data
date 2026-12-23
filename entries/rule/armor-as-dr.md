@@ -33,11 +33,6 @@ natural armor), the skeleton's DR/armor reduces 9 points of damage from non-blud
 4 damage from bludgeoning weapon attacks. Magic weapons and attacks from Large or larger creatures
 bypass the DR 4/armor, but not the DR 5/bludgeoning.
 
-::: entry-link
-target = "ref/rule/critical-hits-and-defense"
-title = "Critical Hits and Defense"
-:::
-
 ### Table 5-1: Armor Composition and DR
 
 |Material|DR Provided|Attacker Size to Bypass DR|
@@ -106,3 +101,8 @@ bonus.
 ###### ^3^ {#footnote-3}
 
 Elementals, oozes, ooze-like creatures, and any creature with the amorphous defensive ability.
+
+::: entry-link
+target = "ref/rule/critical-hits-and-defense"
+title = "Critical Hits and Defense"
+:::

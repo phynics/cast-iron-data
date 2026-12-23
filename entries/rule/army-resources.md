@@ -26,11 +26,6 @@ Each resource added to an army increases the army's weekly Consumption by the li
 The costs listed are for a Medium army. Resources for a smaller or larger army cost proportionately
 less or more than this amount, as per Table 4-16: Resource Scaling.
 
-::: entry-link
-target = "ref/rule/transfering-resources"
-title = "Transfering Resources"
-:::
-
 ### Table 4-16: Resource Scaling
 
 |Army Size|Multiplier|
@@ -80,3 +75,8 @@ number of siege engines in the army) and Consumption by 3 per siege engine. Each
 the enemy's bonus to DV from fortifications by 1d4 per siege engine in your army. Unlike other
 resources, the cost of a siege engine doesn't scale with the army's size. To purchase this resource,
 a settlement in your kingdom must have an Academy, Foreign Quarter, Military Academy, or University.
+
+::: entry-link
+target = "ref/rule/transfering-resources"
+title = "Transfering Resources"
+:::
