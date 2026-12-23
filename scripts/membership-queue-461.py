@@ -153,7 +153,7 @@ def warning_pairs(entries: dict) -> set[tuple[str, str]]:
     out = set()
     for e, d in entries.items():
         rows = {s["publication"] for s in d.get("sources", [])}
-        for b in d["source_ids"][1:]:
+        for b in d.get("source_ids", [])[1:]:
             if b not in rows:
                 out.add((b, e))
     return out
@@ -166,7 +166,7 @@ def is_figurine(d: dict) -> bool:
 
 
 def figurine_pairs(entries: dict) -> set[tuple[str, str]]:
-    return {(b, e) for e, d in entries.items() if is_figurine(d) for b in d["source_ids"][1:]}
+    return {(b, e) for e, d in entries.items() if is_figurine(d) for b in d.get("source_ids", [])[1:]}
 
 
 def group_of(d: dict, body_line: bool, pdf: bool) -> str:
@@ -244,8 +244,8 @@ def corpus_row(d: dict, book: str, title_to_pub: dict) -> dict:
         tag = "uncited"
     else:
         tag = "review"
-    return {"kind": d["kind"], "title": d["title"].replace("\t", " "), "member": d["source_ids"].index(book) + 1,
-            "n_books": len(d["source_ids"]), "tag": tag, "status": "no-pdf", "cited": page, "cite": cite,
+    return {"kind": d["kind"], "title": d["title"].replace("\t", " "), "member": d.get("source_ids", []).index(book) + 1,
+            "n_books": len(d.get("source_ids", [])), "tag": tag, "status": "no-pdf", "cited": page, "cite": cite,
             "hits": 0, "found": "", "via": "", "family": "",
             "parent_has_book": "yes" if parent and book in PARENT_BOOKS.get(parent, ()) else "",
             "gate": "", "proposed_primary": "", "proposed_status": "", "verdict": "", "print_page": "", "evidence": ""}
@@ -257,7 +257,7 @@ PARENT_BOOKS: dict[str, set[str]] = {}
 def build(root: Path, queue_path: Path, screen_all: Path) -> list[dict]:
     pubs, entries, title_to_pub = load(root)
     PARENT_BOOKS.clear()
-    PARENT_BOOKS.update({e: set(d["source_ids"]) for e, d in entries.items()})
+    PARENT_BOOKS.update({e: set(d.get("source_ids", [])) for e, d in entries.items()})
     old = {(r["book"], r["entry"]): r for r in read_tsv(queue_path)}
     fresh = {(r["book"], r["entry"]): r for r in read_tsv(screen_all)}
     pdf_books = {b for b, _ in fresh}
@@ -294,7 +294,7 @@ def build(root: Path, queue_path: Path, screen_all: Path) -> list[dict]:
         # The verdicts this script assigns (S0).
         assigned = False
         if not verdict:
-            if book not in d["source_ids"]:
+            if book not in d.get("source_ids", []):
                 exp = expanded_pages(d)
                 if book in exp:
                     verdict, r["print_page"], r["evidence"] = "resolved", exp[book], "expanded-in-row"
@@ -374,7 +374,7 @@ def check(root: Path, queue_path: Path) -> int:
         if d is None:
             problems.append(f"{e} is not an entry")
             continue
-        in_ids = b in d["source_ids"]
+        in_ids = b in d.get("source_ids", [])
         row = next((s for s in d.get("sources", []) if s["publication"] == b), None)
         in_warning = (b, e) in warn
         if (r["in_warning"] == "yes") != in_warning:

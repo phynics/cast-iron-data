@@ -481,7 +481,7 @@ def screen(args) -> int:
     multi = {e: d for e, d in entries.items() if len(d.get("source_ids", [])) > 1}
     members = collections.defaultdict(list)  # book -> [entry ids]
     for e, d in sorted(multi.items()):
-        for b in d["source_ids"]:
+        for b in d.get("source_ids", []):
             members[b].append(e)
     links = build_links(entries)
     # Linked entries with a single book are screened too, as family evidence only (never queued).
@@ -489,7 +489,7 @@ def screen(args) -> int:
     for e in sorted(multi):
         for kind in links.get(e, {}):
             for o in sorted(links[e][kind]):
-                for b in multi[e]["source_ids"]:
+                for b in multi[e].get("source_ids", []):
                     if b in entries[o].get("source_ids", []) and o not in screen_set[b]:
                         screen_set[b].append(o)
     wanted = {b for b in members if b in pubs}
@@ -649,7 +649,7 @@ def run(args, root, pubs, entries, multi, members, screen_set, links, pdfs, cach
             tag = "review"
         allrows.append({
             "book": book, "entry": e, "kind": d["kind"], "title": d["title"].replace("\t", " "),
-            "member": d["source_ids"].index(book) + 1, "n_books": len(d["source_ids"]),
+            "member": d.get("source_ids", []).index(book) + 1, "n_books": len(d.get("source_ids", [])),
             "tag": tag, "status": st, "cited": r["cited"], "cite": r["cite"], "hits": r["hits"],
             "found": ",".join(map(str, r["found"])),
             "via": ",".join(dict.fromkeys(via)), "family": ",".join(fam[:3]),
@@ -667,7 +667,7 @@ def run(args, root, pubs, entries, multi, members, screen_set, links, pdfs, cach
     for q in queue:
         if q["member"] == 1 and q["tag"] not in ("hub-keep", "cite-off"):
             q["gate"] = "primary"
-            rest = [b for b in entries[q["entry"]]["source_ids"][1:] if b not in removal_books[q["entry"]]]
+            rest = [b for b in entries[q["entry"]].get("source_ids", [])[1:] if b not in removal_books[q["entry"]]]
             q["proposed_primary"] = rest[0] if rest else "(none)"
             if rest:
                 q["proposed_status"] = status.get((q["entry"], rest[0]), {}).get("status", "unscreened")

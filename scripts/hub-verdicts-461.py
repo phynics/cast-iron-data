@@ -28,8 +28,8 @@ there is written as it stands. A decisions row for a pair that the script derive
 empties `ruling` (the queue script does the same for a decided row). It never changes a row that
 has a verdict already, and a second run changes nothing. `--check` writes nothing and exits 1 when
 a derived or decided row is missing or differs. The Gamemastery row of the GameMastery Guide is
-left out on purpose: its curated node stays until phynics/cast-iron-data#277 (owner ruling of
-2026-11-24), so the membership stays. Output has ids and book ids only.
+left out on purpose: since phynics/cast-iron-data#277 the page is a topic page and has no book, so
+there is no membership left to decide. Output has ids and book ids only.
 """
 from __future__ import annotations
 
@@ -47,8 +47,10 @@ HUBS = {
     "traits-and-other-details", "universal-path-abilities",
 }
 S10_GROUPS = ("hub-cited", "link-only-hub", "faith-excerpt")
-# Left out on purpose, with no verdict (see the module docstring): the memberships stay.
-SKIP: set[tuple[str, str]] = set()
+# Left out on purpose, with no verdict (see the module docstring).
+SKIP = {
+    ("ref/rule/gamemastery", "game-mastery-guide"),  # a topic page has no book (data #277)
+}
 
 
 def load(name: str, file: str):
@@ -93,7 +95,7 @@ class Corpus:
         return out
 
     def carries(self, eid: str, book: str) -> bool:
-        return eid in self.ents and book in self.ents[eid][0]["source_ids"]
+        return eid in self.ents and book in self.ents[eid][0].get("source_ids", [])
 
     def page(self, eid: str, book: str) -> str:
         for s in self.ents[eid][0].get("sources", []):

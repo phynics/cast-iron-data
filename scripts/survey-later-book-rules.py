@@ -166,14 +166,14 @@ def survey(corpus: Path, rw):
             prose = (b.kind == "para" or styled or (b.kind == "row" and b.label in PROSE_ROWS))
             if prose and SELECTION.search(b.text) and FEATURE_TYPE.search(b.text):
                 found.append((eid, group, "selection", key_of(b.text), b.text.replace("\n", " ")))
-        mine = set(front["source_ids"])
+        mine = set(front.get("source_ids", []))
         last_own = max((publications.get(s, "") for s in mine), default="")
         unattributed = "\n\n".join(b.text for b, done in zip(blocks, flags) if not done)
         for target in sorted(set(LINK.findall(unattributed))):
             if target not in entries or target.startswith(SKIP_TARGETS):
                 continue
             tfront = entries[target][0]
-            theirs = set(tfront["source_ids"])
+            theirs = set(tfront.get("source_ids", []))
             if theirs & mine:
                 continue
             if tfront["kind"] in ("rule", "deity", "template") and not target.startswith("ref/ability/"):

@@ -88,7 +88,7 @@ class Dataset:
 def in_warning(fm: dict) -> list[str]:
     """Non-first books of the entry that have no `[[sources]]` row."""
     rows = {s.get("publication") for s in fm.get("sources", [])}
-    return [b for b in fm["source_ids"][1:] if b not in rows]
+    return [b for b in fm.get("source_ids", [])[1:] if b not in rows]
 
 
 def candidates(ents, ds: Dataset):
