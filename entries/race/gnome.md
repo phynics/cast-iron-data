@@ -171,8 +171,6 @@ conflicts.
 - [Weapon Familiarity](ref/racial-trait/gnome/weapon-familiarity)
 - [Languages](ref/racial-trait/gnome/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all gnomes who have the listed favored class, and unless

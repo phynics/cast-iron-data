@@ -60,8 +60,6 @@ darkness.
 **Languages:** Strix begin play speaking Strix. Strix with high Intelligence scores can choose from
 the following bonus languages: Auran, Azlanti, Common, Draconic, Giant, Gnome, Goblin, and Infernal.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all strix who have the listed favored class, and unless

@@ -68,8 +68,6 @@ Once made, this choice can't be altered.
 scores can choose from the following bonus languages: any human language, Abyssal, Aquan, Auran,
 Celestial, Draconic, Giant, Ignan, Infernal, Nagaji, Tengu, and Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all samsarans who have the listed favored class, and unless

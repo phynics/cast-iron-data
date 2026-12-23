@@ -56,8 +56,6 @@ points of damage of the appropriate energy type.
 Terran). Sulis with high Intelligence scores can choose from the following bonus languages: Aquan,
 Auran, Draconic, Ignan, and Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all sulis who have the listed favored class, and unless

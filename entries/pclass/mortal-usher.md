@@ -40,7 +40,7 @@ The Mortal Usher's class skills are [Bluff](ref/skill/bluff) (Cha), [Diplomacy](
 [Knowledge (planes)](ref/skill/knowledge-planes) (Int),
 [Knowledge (religion)](ref/skill/knowledge-religion) (Int), [Perception](ref/skill/perception)
 (Wis), [Sense Motive](ref/skill/sense-motive) (Cha), and
-[Use Magic Device](ref/skill/use-magic-device) (Cha)..
+[Use Magic Device](ref/skill/use-magic-device) (Cha).
 
 **Skill Points at each Level:** 4 + Int modifier.\
 **Hit Die:** d8

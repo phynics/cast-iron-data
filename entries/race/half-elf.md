@@ -154,8 +154,6 @@ years enjoying it.
 - [Multitalented](ref/racial-trait/half-elf/multitalented)
 - [Languages](ref/racial-trait/half-elf/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following favored options are available to all half-elves who have the listed favored class, and

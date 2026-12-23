@@ -120,8 +120,6 @@ they are dazzled as long as they remain in the affected area.
 can choose from the following bonus languages: Abyssal, Aklo, Aquan, Common, Draconic, Gnome,
 Goblin, and Sakvroth.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all drow who have the listed favored class, and unless

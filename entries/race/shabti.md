@@ -75,8 +75,6 @@ level.
 **Languages:** Shabti begin play speaking Common. Shabti with high Intelligence scores can choose
 any languages they want (except secret languages, such as Druidic).
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all shabti who have the listed favored class, and unless

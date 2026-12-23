@@ -60,8 +60,6 @@ carried on her person as a swift action.
 **Languages:** Vanaras begin play speaking Common and Vanaran. Vanaras with high Intelligence scores
 can choose from the following bonus languages: Aklo, Celestial, Elven, Gnome, Goblin, and Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all vanaras who have the listed favored class, and unless

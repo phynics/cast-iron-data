@@ -253,8 +253,6 @@ resistance 5.
 scores can choose from the following bonus languages: Draconic, Dwarven, Elven, Gnome, Halfling, and
 Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all aasimars who have the listed favored class, and unless

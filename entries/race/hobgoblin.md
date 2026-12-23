@@ -102,8 +102,6 @@ Noranillim, Vortiga.
 **Languages:** Hobgoblins begin play speaking Common and Goblin. Hobgoblins with high Intelligence
 scores can choose from the following bonus languages: Draconic, Dwarven, Infernal, Giant, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all hobgoblins who have the listed favored class, and unless

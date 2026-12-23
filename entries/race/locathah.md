@@ -81,8 +81,6 @@ interested in travel and experiences than in academia.
 scores can choose from the following bonus languages: Aklo, Draconic, Elven, Giant, Gnome, Goblin,
 and Halfling.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all locathahs who have the listed favored class, and unless

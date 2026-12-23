@@ -71,8 +71,6 @@ checks. Craft (traps) and Stealth are always class skills for a kobold.
 **Languages:** Kobolds begin play speaking Draconic. Kobolds with high Intelligence scores can
 choose from the following bonus languages: Common, Dwarven, Gnome, and Undercommon.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all kobolds who have the listed favored class, and unless

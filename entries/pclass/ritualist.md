@@ -52,7 +52,7 @@ cast at least one [occult ritual](ref/rule/occult-rituals) as the primary caster
 
 The Ritualist's class skills are [Appraise](ref/skill/appraise) (Int),
 [Knowledge (all)](ref/skill/knowledge-all) (Int), [Linguistics](ref/skill/linguistics) (Int),
-[Spellcraft](ref/skill/spellcraft) (Int), and [Use Magic Device](ref/skill/use-magic-device) (Cha)..
+[Spellcraft](ref/skill/spellcraft) (Int), and [Use Magic Device](ref/skill/use-magic-device) (Cha).
 
 **Skill Points at each Level:** 2 + Int modifier.\
 **Hit Die:** d6
