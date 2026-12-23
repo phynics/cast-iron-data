@@ -24,6 +24,7 @@ features = [
   { anchor = "improved-stone-scouting", level = 8 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Track", feature = "track", by = ["stone-scouting"] },
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["vermin-affinity"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["subterranean-stride"] },

@@ -27,6 +27,7 @@ features = [
   { anchor = "zealot-talents" },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "4th-, 8th-, 10th-, 14th-, and 16th-level vigilante talents", feature = "vigilante-talent", levels = [4, 8, 10, 14, 16], by = ["spellcasting"] },
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["inquisition"] },
   { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons" },

@@ -6164,7 +6164,8 @@ def recheck(corpus: Path, args, written: list[Entry], originals: dict[Path, str]
 # same file, so the two never disagree. A sentence matches when its squashed text contains the row's squashed `sentence`.
 def trade_sentence_exceptions(root: Path) -> list[dict]:
     path = root / "trade-sentence-exceptions.toml"
-    return tomllib.loads(path.read_text(encoding="utf-8")).get("exception", []) if path.exists() else []
+    rows = tomllib.loads(path.read_text(encoding="utf-8")).get("exception", []) if path.exists() else []
+    return [r for r in rows if "sentence" in r]      # a row with `section` settles a section without a trade (#599), not a sentence
 
 
 def printed_trade_gaps(e: Entry) -> list[str]:

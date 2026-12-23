@@ -22,6 +22,8 @@ features = [
   { anchor = "new-talents" },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { replaces = "Rogue talent rogues gained at 2nd level", feature = "rogue-talents", levels = [2], by = ["detect-magic"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["eldritch-intuition"] },
 ]

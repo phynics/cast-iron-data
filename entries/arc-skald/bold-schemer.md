@@ -21,11 +21,12 @@ features = [
   { anchor = "bold-strategy", level = 10 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["skald-of-twists-and-turns"] },
   { replaces = "improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["skald-of-twists-and-turns"] },
   { replaces = "damage reduction", feature = "damage-reduction", by = ["skald-of-twists-and-turns"] },
   { replaces = "Dirge of doom", feature = "dirge-of-doom", by = ["bold-strategy"] },
-  { alters = "Class skills and bardic knowledge", feature = "bardic-knowledge" },
+  { alters = "bardic knowledge", feature = "bardic-knowledge" },
 ]
 +++
 

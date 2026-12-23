@@ -23,6 +23,7 @@ features = [
   { anchor = "crack-shot", level = 5 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Uncanny Dodge", feature = "uncanny-dodge", by = ["sword-and-gun"] },
   { replaces = "Improved Uncanny Dodge", feature = "improved-uncanny-dodge", by = ["crack-shot"] },

@@ -23,6 +23,7 @@ features = [
   { anchor = "blood-possession", level = 16 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Shield ally", feature = "shield-ally", by = ["blood-offering"] },
   { replaces = "Transposition", feature = "transposition", by = ["blood-travel"] },
   { replaces = "Greater shield ally", feature = "greater-shield-ally", by = ["fiendish-calling"] },

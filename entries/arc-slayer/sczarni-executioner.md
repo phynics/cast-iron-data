@@ -24,6 +24,7 @@ features = [
   { anchor = "swift-death", level = 14 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["painful-strike"] },
   { replaces = "Quarry", feature = "quarry", by = ["swift-death"] },
   { replaces = "improved quarry", feature = "improved-quarry", by = ["swift-death"] },

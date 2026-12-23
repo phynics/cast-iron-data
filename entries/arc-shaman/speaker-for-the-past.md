@@ -21,6 +21,7 @@ features = [
   { anchor = "revelations-of-the-past", level = 4 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["mysteries-of-the-past"] },
   { replaces = "Familiar", feature = "spirit-animal", by = ["mysteries-of-the-past"] },
   { replaces = "Wandering spirit", feature = "wandering-spirit", by = ["revelations-of-the-past"] },
   { replaces = "wandering hex", feature = "wandering-hex", by = ["revelations-of-the-past"] },

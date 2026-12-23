@@ -24,6 +24,7 @@ features = [
   { anchor = "insidious-emotions", level = 11 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Consummate liar", feature = "consummate-liar", by = ["mental-manipulator"] },
   { replaces = "Mental potency", feature = "mental-potency", by = ["xenophobe"] },
   { replaces = "manifold tricks", feature = "manifold-tricks", by = ["xenophobe"] },

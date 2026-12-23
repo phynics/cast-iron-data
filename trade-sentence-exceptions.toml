@@ -39,3 +39,27 @@ feature = "bloodline-arcana"
 sentence = "the spell's type to match the type of your bloodline"
 reason = "The arcana changes the energy damage type of a spell when it is cast. It alters no class feature."
 issue = "phynics/cast-iron-data#419"
+
+[[exception]]
+entry = "ref/arc-alchemist/blood-alchemist"
+section = "alignment"
+reason = "The section limits who can use one ability. It sets no alignment requirement for the class."
+issue = "phynics/cast-iron-data#599"
+
+[[exception]]
+entry = "ref/arc-summoner/leshy-caller"
+section = "alignment"
+reason = "\"Any.\" is the requirement of the summoner itself, so nothing changes."
+issue = "phynics/cast-iron-data#599"
+
+[[exception]]
+entry = "ref/arc-unchained-summoner/leshy-caller"
+section = "alignment"
+reason = "\"Any.\" is the requirement of the summoner itself, so nothing changes."
+issue = "phynics/cast-iron-data#599"
+
+[[exception]]
+entry = "ref/arc-unchained-summoner/fey-caller"
+section = "alignment"
+reason = "\"Any.\" is the requirement of the summoner itself, so nothing changes."
+issue = "phynics/cast-iron-data#599"

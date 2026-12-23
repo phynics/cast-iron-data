@@ -26,6 +26,7 @@ features = [
   { anchor = "primal-summons", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Nature sense", feature = "nature-sense", by = ["primal-size"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["face-nature-s-might"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["primal-bond"] },

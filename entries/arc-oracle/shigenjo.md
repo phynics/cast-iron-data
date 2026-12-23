@@ -22,6 +22,8 @@ features = [
   { anchor = "final-revelation", level = 20 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Mystery bonus spells at these levels", feature = "mystery", levels = [2, 4, 8, 12, 14, 16], power = "bonus spells" },
   { replaces = "7th-level revelation", feature = "revelation", levels = [7], by = ["ki-pool"] },
   { replaces = "Final revelation of the shigenjo's mystery", feature = "final-revelation", by = ["final-revelation"] },

@@ -24,6 +24,7 @@ features = [
   { anchor = "weapon-training", level = 6 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Stunning fist", feature = "stunning-fist", by = ["devoted-guardian"] },
   { replaces = "Fast movement", feature = "fast-movement", by = ["monastic-mount"] },
   { replaces = "increased unarmed damage", by = ["monastic-mount"] },

@@ -24,6 +24,7 @@ features = [
   { anchor = "incorporeal-armament", level = 8 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["graveyard-stride"] },
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["incorporeal-armament"] },
   { alters = "Favored enemy", feature = "favored-enemy", by = ["undead-exterminator"] },

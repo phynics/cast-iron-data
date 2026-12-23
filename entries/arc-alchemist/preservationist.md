@@ -25,6 +25,7 @@ features = [
   { anchor = "bottled-ally-vi", level = 18 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["bottled-ally-i"] },
   { replaces = "Poison use", feature = "poison-use", by = ["bottled-ally-i"] },
   { replaces = "Poison resistance +4", feature = "poison-resistance", levels = [5], by = ["bottled-ally-ii"] },
   { replaces = "Poison resistance +6", feature = "poison-resistance", levels = [8], by = ["bottled-ally-iii"] },

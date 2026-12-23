@@ -25,6 +25,7 @@ features = [
   { anchor = "unravel-array", level = 20 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Detect alignment", feature = "detect-alignment", by = ["eye-of-the-harrow"] },
   { replaces = "True judgment", feature = "true-judgment", by = ["unravel-array"] },
   { alters = "Domain", feature = "domain", by = ["domain"] },

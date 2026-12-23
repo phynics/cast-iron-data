@@ -28,6 +28,7 @@ features = [
   { anchor = "ultimate-payback", level = 20 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Bravery", feature = "bravery", by = ["dirty-maneuvers"] },
   { replaces = "Armor training 1", feature = "armor-training", levels = [3], by = ["catch-off-guard"] },

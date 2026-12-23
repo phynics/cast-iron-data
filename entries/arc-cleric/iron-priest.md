@@ -21,6 +21,7 @@ features = [
   { anchor = "spontaneous-casting", level = 1 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Channel energy", feature = "channel-energy", by = ["channel-energy"] },
   { alters = "Casting", feature = "spontaneous-casting", by = ["spontaneous-casting"] },
 ]

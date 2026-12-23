@@ -27,6 +27,7 @@ features = [
   { anchor = "celestial-master", level = 13 },
 ]
 trades = [
+  { alters = "Bonus spells", feature = "mystery", power = "bonus spells" },
   { replaces = "Revelations from her mystery gained at 3rd, 7th, and 11th levels", feature = "revelation", levels = [3, 7, 11], by = ["revelations"] },
   { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
 ]

@@ -21,6 +21,7 @@ features = [
   { anchor = "soul-power", level = 1 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Internal buffer", feature = "internal-buffer", by = ["soul-power"] },
   { alters = "Base saving throws", feature = "saving-throws", by = ["dark-studies"] },
   { alters = "the key ability score of wild talents", by = ["dark-studies"] },

@@ -35,13 +35,12 @@ ref/arc-bard/luring-piper	extra	Bardic performance	Luring Presentation says it m
 ref/arc-bard/luring-piper	extra	Fascinate	Charming Melody says it modifies fascinate; row omits it
 ref/arc-bard/sorrowsoul	extra	Bardic performance	Lyric Sorrow alters it; the row names only Soothing Performance
 ref/arc-bard/wit	extra	Countersong	Counterargument says it alters countersong; the row omits it
+ref/arc-bloodrager/bloodline-familiars	extra	Bonus spells	the text changes when or which bloodline spells are gained; the row names it in other words
 ref/arc-bloodrager/bloodline-familiars	missing	Bloodline	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
-ref/arc-bloodrager/bloodline-familiars	missing	Bloodline Spells	no trade sentence; needs the format change
+ref/arc-bloodrager/bloodline-familiars	missing	Bloodline Spells	same thing in other words: the trade Bonus spells
 ref/arc-bloodrager/crossblooded-rager	extra	Bloodrage	Drawbacks removes bloodrage's Will bonus; the row says saving throws
 ref/arc-bloodrager/crossblooded-rager	extra	Greater bloodrage	Drawbacks adds a smaller Will bonus at greater bloodrage
 ref/arc-bloodrager/crossblooded-rager	extra	Mighty bloodrage	Drawbacks changes the Will bonus again at mighty bloodrage
-ref/arc-bloodrager/crossblooded-rager	missing	Bonus Feats	open: the text describes a change and no trade stores it: the bonus feat lists of two bloodlines are combined
-ref/arc-bloodrager/crossblooded-rager	missing	Bonus Spells	open: the text describes a change and no trade stores it: bonus spells are chosen from two bloodlines
 ref/arc-bloodrager/hag-riven	extra	Bloodline	Arcane Influence limits the bloodline choice; the row omits it
 ref/arc-brawler/hinyasi	extra	The bonus combat feat gained at 2nd level	Improvisation Training replaces it; the row says 2nd-level Bonus Feat
 ref/arc-brawler/hinyasi	missing	Bonus Feat	same thing in other words: the trade The bonus combat feat gained at 2nd level
@@ -248,9 +247,6 @@ ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 12th level for a
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 14th level for an unchained monk	Hone Soul replaces it; the row lists only chained features
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 4th level for an unchained monk	Healing Ki replaces it; the row lists only chained features
 ref/arc-monk/far-strike-monk	missing	Bonus Feats	the text adds feats to the list and grants two feats; adding options is no trade (#173)
-ref/arc-monk/hamatulatsu-master	missing	Bonus Feats	no trade sentence; needs the format change
-ref/arc-monk/hamatulatsu-master	missing	Ki Pool	open: the text describes a change and no trade stores it: ki pool gains another use
-ref/arc-monk/hamatulatsu-master	missing	Stunning Fist	open: the text describes a change and no trade stores it: the conditions of stunning fist are expanded
 ref/arc-monk/invested-regent	extra	Bonus feat the invested regent gives up for the vested power	an optional swap that print states with "replaces"; no single feature fits
 ref/arc-monk/ironskin-monk	extra	AC bonus	Iron Skin replaces it; the row says Monk's AC
 ref/arc-monk/ironskin-monk	extra	Dodge	Bonus Feat replaces it on the list; row says Bonus Feats
@@ -261,7 +257,6 @@ ref/arc-monk/ironskin-monk	missing	Ki Pool	same thing in other words: the trade 
 ref/arc-monk/ironskin-monk	missing	Monk's AC	same thing in other words: the trade AC bonus
 ref/arc-monk/martial-artist	extra	Quivering palm	Its Quivering Palm adds daily uses; the row omits it
 ref/arc-monk/monk-of-the-empty-hand	extra	Flurry of blows	Its Flurry of Blows alters it; the row omits it
-ref/arc-monk/monk-of-the-seven-forms	missing	Bonus Feats	no trade sentence; needs the format change
 ref/arc-monk/qinggong-monk	extra	The monk class ability the qinggong monk gives up for this ki power	an optional swap that print states with "replaces"; no single feature fits
 ref/arc-monk/qinggong-monk	missing	Abundant Step	optional swaps for ki powers, stored as one unresolved trade
 ref/arc-monk/qinggong-monk	missing	Diamond Body	optional swaps for ki powers, stored as one unresolved trade
@@ -285,10 +280,8 @@ ref/arc-ninja/frozen-shadow	extra	ability to reduce Acrobatics jump checks by ha
 ref/arc-occultist/curator	extra	Mental focus	Split Focus says it alters mental focus; row omits it
 ref/arc-occultist/panoply-savant	extra	Implements	Panoply Specialization restricts how implement schools are learned
 ref/arc-occultist/silksworn	extra	Mental focus	The archetype's Mental Focus alters it; the row omits it
-ref/arc-oracle/dual-cursed-oracle	missing	Mystery Class Skills	no trade sentence; needs the format change
 ref/arc-oracle/keleshite-prophet	extra	Additional skills gained from the oracle's mystery	Class Skills replaces the mystery's skills; row says Mystery Skills
 ref/arc-oracle/keleshite-prophet	missing	Mystery Skills	same thing in other words: the trade on the skills of the oracle's mystery
-ref/arc-oracle/purifier	missing	Bonus Spells	open: the text describes a change and no trade stores it: the archetype has its own list of bonus spells
 ref/arc-paladin/banishing-warden	extra	Aura of justice	Smiting Aura says it modifies it; the row omits it
 ref/arc-paladin/banishing-warden	extra	Smite evil	Smite Evil says it modifies it; the row omits it
 ref/arc-paladin/divine-hunter	extra	Aura of faith	Righteous Hunter replaces it; the row leaves it out
@@ -311,7 +304,6 @@ ref/arc-ranger/blightwarden	extra	Favored terrain	Blightwalker says it alters it
 ref/arc-ranger/bow-nomad	missing	Combat Feat	same thing in other words: the trade on the 6th-level combat style feat
 ref/arc-ranger/horse-lord	extra	Combat style feat	Its Combat Style Feat forces the mounted style; the row omits it
 ref/arc-ranger/nirmathi-irregular	extra	Wild empathy	Forest Ghost replaces it; the row leaves it out
-ref/arc-ranger/planar-scout	extra	The ranger's skills	The Class Skills text alters them; the row says Class Skills
 ref/arc-ranger/shapeshifter	extra	Combat style feat	Its Combat Style Feat section forces the natural weapon style
 ref/arc-ranger/trophy-hunter	extra	All combat style feats	Firearm Style replaces them all; the row says Combat Feat Style
 ref/arc-ranger/trophy-hunter	missing	Combat Feat Style	same thing in other words: the trade All combat style feats
@@ -352,9 +344,13 @@ ref/arc-skald/serpent-herald	missing	must have Inspired Rage	a prerequisite, not
 ref/arc-slayer/butterfly-blade	extra	Slayer talents	Bonus Feats says it alters them; the row omits them
 ref/arc-slayer/covenbane	extra	Studied target	Studied Coven changes how studied target works; row omits it
 ref/arc-slayer/spiritslayer	extra	Sneak attack	stated by an optional talent (Disrupt Possession), not by a feature that every character gains
+ref/arc-sorcerer/bloodline-familiars	extra	Bonus spells	the text changes when or which bloodline spells are gained; the row names it in other words
 ref/arc-sorcerer/bloodline-familiars	missing	Bloodline	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
-ref/arc-sorcerer/bloodline-familiars	missing	Bloodline Spells	no trade sentence; needs the format change
+ref/arc-sorcerer/bloodline-familiars	missing	Bloodline Spells	same thing in other words: the trade Bonus spells
+ref/arc-sorcerer/crossblooded	extra	Bloodline arcana	the section gives the arcana of both bloodlines; the row omits it
 ref/arc-sorcerer/crossblooded	extra	Bloodline powers	Its Bloodline Powers changes which powers are gained; row omits it
+ref/arc-sorcerer/crossblooded	extra	Bonus feat	the section combines the feat lists of two bloodlines; the row omits it
+ref/arc-sorcerer/crossblooded	extra	Bonus spells	the section lets the sorcerer choose from two bloodlines; the row omits it
 ref/arc-sorcerer/stone-warder	extra	Bloodline	Blood of the Earth limits bloodline choice; row omits it
 ref/arc-sorcerer/umbral-scion	missing	Bloodline (Shadow Only)	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
 ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 13th level	Twisted Wish replaces it; the row says Bloodline Feats
@@ -407,8 +403,7 @@ ref/arc-witch/havocker	extra	Patron	Patron Element gives an element instead; the
 ref/arc-witch/havocker	extra	grand hex	Infusion replaces it; the row only says Hexes
 ref/arc-witch/havocker	extra	major hex	Infusion replaces it; the row only says Hexes
 ref/arc-witch/nexian-spellspy	extra	Familiar	Infiltrating Vessel alters it; row names only Deliver Touch Spells
-ref/arc-witch/patron-familiars	missing	Familiar	no trade sentence; needs the format change
-ref/arc-witch/patron-familiars	missing	Patron spells	no trade sentence; needs the format change
+ref/arc-witch/patron-familiars	extra	Familiar	the opening text gives a patron familiar in place of the standard one; the row names it in other words
 ref/arc-wizard/bonded-wizard	extra	Arcane bond	Its Arcane Bond requires a tougher item; the row omits it
 ref/arc-wizard/scroll-scholar	extra	Diviner's fortune (if a diviner) or hand of the apprentice (if a universalist)	Diligent Student replaces it; the row names it in other words
 ref/arc-wizard/scroll-scholar	missing	Diviner's Fortune (diviner) or Hand of the Apprentice (universalist)	same thing in other words: the trade with the same two names

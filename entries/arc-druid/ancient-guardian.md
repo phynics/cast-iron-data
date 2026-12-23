@@ -26,6 +26,7 @@ features = [
   { anchor = "undo-artifice", level = 13 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["patience-of-nature"] },
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["patience-of-nature"] },
   { replaces = "Trackless step", feature = "trackless-step", by = ["ancient-ways"] },
   { replaces = "woodland stride", feature = "woodland-stride", by = ["ancient-ways"] },

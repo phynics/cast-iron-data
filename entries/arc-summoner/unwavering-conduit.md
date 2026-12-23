@@ -22,6 +22,7 @@ features = [
   { anchor = "law-magic" },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Eidolon", feature = "eidolon", by = ["eidolon-of-law"] },
   { alters = "Summon monster", feature = "summon-monster-i", by = ["unwavering-monsters"] },
   { alters = "Spells known", feature = "sec-spells-known", by = ["law-magic"] },

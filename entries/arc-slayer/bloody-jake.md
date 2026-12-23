@@ -29,6 +29,7 @@ features = [
   { anchor = "woodland-shortcut", level = 13 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Proficiency in medium armor", feature = "weapon-and-armor-proficiencies", power = "medium armor", by = ["favored-terrain"] },
   { replaces = "shields", feature = "weapon-and-armor-proficiencies", power = "shields", by = ["favored-terrain"] },
   { replaces = "The 1st-level studied target", feature = "studied-target", levels = [1], by = ["the-woods-have-eyes"] },

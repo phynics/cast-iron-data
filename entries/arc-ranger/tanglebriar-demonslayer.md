@@ -24,6 +24,7 @@ features = [
   { anchor = "improved-fiendish-quarry", level = 19 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Favored enemy", feature = "favored-enemy", by = ["favored-enemy"] },
   { replaces = "Endurance", feature = "endurance", by = ["demonologist"] },
   { replaces = "Quarry", feature = "quarry", by = ["fiendish-quarry"] },

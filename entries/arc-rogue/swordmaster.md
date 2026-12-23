@@ -20,6 +20,7 @@ features = [
   { anchor = "trance", level = 3 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "All increments of trap sense", feature = "trap-sense", by = ["trance"] },
 ]
 +++

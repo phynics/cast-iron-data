@@ -25,6 +25,7 @@ features = [
   { anchor = "curse-eater", level = 11 },
 ]
 trades = [
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Domains", feature = "domains", by = ["dedicated-wanderer"] },
   { alters = "channel energy", feature = "channel-energy", by = ["dedicated-wanderer"] },
   { alters = "armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["dedicated-wanderer"] },

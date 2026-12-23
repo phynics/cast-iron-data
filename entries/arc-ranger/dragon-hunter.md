@@ -25,6 +25,7 @@ features = [
   { anchor = "elemental-resilience", level = 20 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Track", feature = "track", by = ["predatory-deduction"] },
   { replaces = "The additional favored enemy and any bonuses to existing favored enemies gained at 5th level", feature = "favored-enemy", levels = [5], by = ["dragoncrafting"] },
   { replaces = "The additional favored enemy and any bonuses to existing favored enemies gained at 10th level", feature = "favored-enemy", levels = [10], by = ["undaunted"] },

@@ -28,6 +28,7 @@ features = [
   { anchor = "greater-defensive-roll", level = 19 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Still mind", feature = "still-mind", by = ["pain-points"] },
   { replaces = "Slow fall", feature = "slow-fall", by = ["martial-arts-master"] },
   { replaces = "Ki pool", feature = "ki-pool", by = ["exploit-weakness"] },

@@ -22,6 +22,7 @@ features = [
   { anchor = "smiting-aura", level = 11 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Mercy gained at 3rd level", feature = "mercy", levels = [3], by = ["banishing-smite"] },
   { alters = "Smite evil", feature = "smite-evil", by = ["smite-evil"] },
   { alters = "Aura of justice", feature = "aura-of-justice", by = ["smiting-aura"] },

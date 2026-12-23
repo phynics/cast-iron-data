@@ -24,6 +24,7 @@ features = [
   { anchor = "locate-nithveil", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["nithveil-skills"] },
   { replaces = "Spontaneous casting", feature = "spontaneous-casting", by = ["animal-speech"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-fey-influence"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },

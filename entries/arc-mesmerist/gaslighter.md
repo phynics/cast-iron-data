@@ -24,6 +24,7 @@ features = [
   { anchor = "corrosion-of-sanity", level = 14 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Consummate liar", feature = "consummate-liar", by = ["consummate-cruelty"] },
   { replaces = "Touch treatment (minor)", feature = "touch-treatment", levels = [3], by = ["horrid-mask"] },
   { replaces = "Touch treatment (moderate)", feature = "touch-treatment", levels = [6], by = ["phantasmal-force"] },

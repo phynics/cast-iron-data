@@ -22,6 +22,7 @@ features = [
   { anchor = "sovereign-breath", level = 6 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Mount", feature = "mount", by = ["dogmatic-denial"] },
   { replaces = "Mounted archer", feature = "mounted-archer", by = ["golden-armor"] },
   { replaces = "Bonus feats a samurai gained at 6th, 12th, and 18th level", feature = "bonus-feat", levels = [6, 12, 18], by = ["sovereign-breath"] },

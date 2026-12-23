@@ -22,6 +22,7 @@ features = [
   { anchor = "steel-will", level = 2 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "The bonus feat gained at 1st level", feature = "bonus-feats", levels = [1], by = ["familiar"] },
   { replaces = "The bonus feat gained at 2nd level", feature = "bonus-feats", levels = [2], by = ["share-training"] },
   { replaces = "Bravery", feature = "bravery", by = ["steel-will"] },

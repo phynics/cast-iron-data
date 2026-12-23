@@ -21,6 +21,7 @@ features = [
   { anchor = "circumvent-obfuscation" },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Domains", feature = "domains", by = ["divine-judgment"] },
 ]
 +++

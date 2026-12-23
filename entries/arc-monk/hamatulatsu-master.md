@@ -22,6 +22,10 @@ features = [
   { anchor = "infernal-resilience", level = 5 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
+  { replaces = "Normal monk bonus feats", feature = "bonus-feat" },
+  { alters = "Stunning fist", feature = "stunning-fist", by = ["stunning-fist"] },
+  { alters = "Ki pool", feature = "ki-pool", by = ["ki-pool"] },
   { replaces = "Purity of body", feature = "purity-of-body", by = ["infernal-resilience"] },
 ]
 +++

@@ -34,6 +34,7 @@ features = [
   { anchor = "personal-champion", level = 20 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Aura of evil", feature = "aura-of-evil", by = ["invocation"] },
   { replaces = "Smite good", feature = "smite-good", by = ["smite-impudence"] },
   { replaces = "Touch of corruption", feature = "touch-of-corruption", by = ["selfish-healing"] },

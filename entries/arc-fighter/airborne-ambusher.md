@@ -23,6 +23,7 @@ features = [
   { anchor = "plummeting-charge", level = 13 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Bravery", feature = "bravery", by = ["combat-flyer"] },
   { replaces = "Weapon training 1", feature = "weapon-training", levels = [5], by = ["aerobatics"] },

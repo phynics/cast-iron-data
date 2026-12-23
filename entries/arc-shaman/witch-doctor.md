@@ -22,6 +22,7 @@ features = [
   { anchor = "countering-hex", level = 10 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Hexes gained at 4th and 12th levels", feature = "hex", levels = [4, 12], by = ["channel-energy"] },
   { replaces = "Hex gained at 8th level", feature = "hex", levels = [8], by = ["counter-curse"] },
   { replaces = "Hex gained at 10th level", feature = "hex", levels = [10], by = ["countering-hex"] },

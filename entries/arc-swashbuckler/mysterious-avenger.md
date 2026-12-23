@@ -23,6 +23,7 @@ features = [
   { anchor = "avenger-s-target", level = 5 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Nimble", feature = "nimble", by = ["secret-identity"] },
   { replaces = "Bonus feat gained at 4th level", feature = "bonus-feats", levels = [4], by = ["greater-charmed-life"] },
   { replaces = "Swashbuckler weapon training", feature = "swashbuckler-weapon-training", by = ["avenger-s-target"] },

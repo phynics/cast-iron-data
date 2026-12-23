@@ -28,6 +28,7 @@ features = [
   { anchor = "aura-of-perfection", level = 11 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Proficiency with medium armor", feature = "weapon-and-armor-proficiencies", power = "medium armor", by = ["confident-defense"] },
   { replaces = "heavy armor", feature = "weapon-and-armor-proficiencies", power = "heavy armor", by = ["confident-defense"] },
   { replaces = "shields", feature = "weapon-and-armor-proficiencies", power = "shields", by = ["confident-defense"] },

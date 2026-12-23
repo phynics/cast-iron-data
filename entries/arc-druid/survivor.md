@@ -24,6 +24,7 @@ features = [
   { anchor = "launch-trap", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons" },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["element-of-surprise"] },
   { replaces = "Wild shape", feature = "wild-shape", by = ["trap"] },

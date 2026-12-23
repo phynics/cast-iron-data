@@ -22,6 +22,7 @@ features = [
   { anchor = "dark-sight", level = 12 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Hunter's bond", feature = "hunter-s-bond", by = ["shadow-bond"] },
   { replaces = "Camouflage", feature = "camouflage", by = ["dark-sight"] },
   { alters = "Favored terrain", feature = "favored-terrain", by = ["shadow-guide"] },

@@ -23,6 +23,7 @@ features = [
   { anchor = "mighty-heralds", level = 4 },
 ]
 trades = [
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Class skills", feature = "class-skills" },
   { alters = "Domains", feature = "domains", by = ["dedicated-summoner"] },
   { alters = "armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["dedicated-summoner"] },

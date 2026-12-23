@@ -27,6 +27,7 @@ features = [
   { anchor = "soft-underbelly", level = 20 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["athletic-prowess"] },
   { replaces = "The bonus feat a fighter gains at first level, and can't be replaced at a later level", feature = "bonus-feats", levels = [1], by = ["mobility"] },
   { replaces = "Bravery", feature = "bravery", by = ["safety-in-numbers"] },
   { replaces = "The bonus combat feats the fighter normally receives at those levels", feature = "bonus-feats", levels = [2, 6, 10, 14, 18], by = ["bonus-teamwork-feats"] },

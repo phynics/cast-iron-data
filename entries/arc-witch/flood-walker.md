@@ -23,6 +23,7 @@ features = [
   { anchor = "breath-siphon", level = 10 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Hex gained at 1st level", feature = "hex", levels = [1], by = ["gasping-breath-aura"] },
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["river-stride"] },
   { replaces = "Hex gained at 10th level", feature = "hex", levels = [10], by = ["breath-siphon"] },

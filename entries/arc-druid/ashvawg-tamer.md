@@ -23,6 +23,7 @@ features = [
   { anchor = "exotic-companion", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["exotic-companion"] },
   { replaces = "Second daily use of wild shape at level 6", feature = "wild-shape", levels = [6], by = ["exotic-companion"] },
   { replaces = "venom immunity", feature = "venom-immunity", by = ["exotic-companion"] },

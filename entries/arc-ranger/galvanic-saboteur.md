@@ -25,6 +25,7 @@ features = [
   { anchor = "sensor-evasion", level = 17 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["reprogram"] },
   { replaces = "Favored terrain", feature = "favored-terrain", by = ["lucky-dodge"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["technological-trapsmith"] },

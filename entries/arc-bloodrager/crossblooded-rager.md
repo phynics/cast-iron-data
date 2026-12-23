@@ -21,6 +21,8 @@ features = [
   { anchor = "drawbacks" },
 ]
 trades = [
+  { alters = "Bonus feats", feature = "bloodline", power = "bloodline feat" },
+  { alters = "Bonus spells", feature = "bloodline", power = "bloodline spell" },
   { alters = "Bloodline powers", feature = "bloodline", power = "bloodline power", by = ["bloodline-powers"] },
   { alters = "Bloodrage", feature = "bloodrage", by = ["drawbacks"] },
   { alters = "Greater bloodrage", feature = "greater-bloodrage", by = ["drawbacks"] },

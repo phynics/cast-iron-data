@@ -23,6 +23,7 @@ features = [
   { anchor = "sworn-defender", level = 7 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Hunter's bond", feature = "hunter-s-bond", by = ["defend-charge"] },
   { replaces = "Endurance", feature = "endurance", by = ["bodyguard"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["sworn-defender"] },

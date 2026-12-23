@@ -22,6 +22,7 @@ features = [
   { anchor = "sirocco-fury", level = 11 },
 ]
 trades = [
+  { alters = "Bonus feats", feature = "bonus-feat" },
   { replaces = "Stunning fist", feature = "stunning-fist", by = ["lightning-finish"] },
   { replaces = "Maneuver training", feature = "maneuver-training", by = ["endurance"] },
   { replaces = "Abundant step", feature = "abundant-step", by = ["sirocco-fury"] },

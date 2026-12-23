@@ -23,6 +23,7 @@ features = [
   { anchor = "enhanced-safecracking", level = 3 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["breaking-and-entering"] },
   { replaces = "The Brew Potion bonus feat", feature = "brew-potion", by = ["breaking-and-entering"] },
   { replaces = "The Throw Anything bonus feat", feature = "throw-anything", by = ["safecracking"] },
   { replaces = "Poison use", feature = "poison-use", by = ["enhanced-safecracking"] },

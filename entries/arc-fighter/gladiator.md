@@ -20,6 +20,7 @@ features = [
   { anchor = "fame", level = 2 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Proficiency with heavy armor", feature = "weapon-and-armor-proficiencies", power = "heavy armor" },
   { alters = "tower shields", feature = "weapon-and-armor-proficiencies", power = "shields" },
   { replaces = "Bravery", feature = "bravery", by = ["fame"] },

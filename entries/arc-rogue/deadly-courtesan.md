@@ -22,6 +22,7 @@ features = [
   { anchor = "performance-strike", level = 8 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Rogue trick gained at 2nd level", feature = "rogue-talents", levels = [2], by = ["bardic-performance"] },
   { replaces = "All levels of trap sense", feature = "trap-sense", by = ["inspire-competence"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["performance-strike"] },
