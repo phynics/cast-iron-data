@@ -16,14 +16,12 @@ page = "62"
 kind = "none"
 +++
 
-**Type:** Poison (Spine-injury)
-
-**Save:** Fortitude DC 24
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** Constitution damage 1d2 and Wisdom damage 1d2
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Spine-injury)
+Save: Fortitude DC 24
+Frequency: 1/round for 4 rounds
+Effect: Constitution damage 1d2 and Wisdom damage 1d2
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

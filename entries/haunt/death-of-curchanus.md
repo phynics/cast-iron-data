@@ -23,21 +23,21 @@ his withered husk.
 
 **Death of Curchanus**
 
-**Challenge rating:** 6
+::: statblock
+CR: 6
+:::
 
 **XP** 2,400\
 CE persistent variant haunt (20-ft. radius)\
 **Caster Level** 6th; **Deity** [Lamashtu](ref/faith/lamashtu)
 
-**Notice:** Perception DC 0 (to hear the sound of howling and screeching beasts)
-
-**Hit points:** 27
-
-**Weakness:** good or lawful spells or effects
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+Notice: Perception DC 0 (to hear the sound of howling and screeching beasts)
+hp: 27
+Weakness: good or lawful spells or effects
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

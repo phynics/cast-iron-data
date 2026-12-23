@@ -15,13 +15,13 @@ page = "187"
 kind = "none"
 +++
 
-**Type** greater madness; **Save DC** 20\
-**Onset** immediate\
-**Effect** The afflicted character becomes [blinded](ref/misc/blinded) or
-[deafened](ref/misc/deafened), loses another special sense (like [scent](ref/umr/scent) or
-[blindsense](ref/umr/blindsense)), loses the use of limbs, or loses a special movement speed (like a
-fly or swim speed). The GM chooses how the psychosomatic loss manifests.\
-**Dormancy Effect** None
+::: statblock
+Type: greater madness
+Save DC: 20
+Onset: immediate
+Effect: The afflicted character becomes [blinded](ref/misc/blinded) or [deafened](ref/misc/deafened), loses another special sense (like [scent](ref/umr/scent) or [blindsense](ref/umr/blindsense)), loses the use of limbs, or loses a special movement speed (like a fly or swim speed). The GM chooses how the psychosomatic loss manifests.
+Dormancy Effect: None
+:::
 
 While there is nothing physically wrong with the afflicted character, some kind of mental trauma has
 forced her brain to shut down sensory or motor systems. Furthermore, magical effects that typically

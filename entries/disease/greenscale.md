@@ -15,15 +15,11 @@ page = "7"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 15
-
-**Onset:** 1d6 days
-
-**Frequency:** 1/week
-
-**Effect:** 1d2 Cha damage and 1d2 Dex damage, target must make a second Fort save or 1 point of the
-Cha damage is drain instead
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 15
+Onset: 1d6 days
+Frequency: 1/week
+Effect: 1d2 Cha damage and 1d2 Dex damage, target must make a second Fort save or 1 point of the Cha damage is drain instead
+Cure: 2 consecutive saves
+:::

@@ -16,12 +16,10 @@ page = "201"
 kind = "none"
 +++
 
-**Type:** Poison (Bite or claw-injury)
-
-**Save:** Fortitude DC 15
-
-**Frequency:** 1/round for 2 rounds
-
-**Effect:** Constitution damage 1d3
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Bite or claw-injury)
+Save: Fortitude DC 15
+Frequency: 1/round for 2 rounds
+Effect: Constitution damage 1d3
+Cure: 1 save
+:::

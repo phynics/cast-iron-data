@@ -18,12 +18,13 @@ page = "251"
 kind = "none"
 +++
 
-**Type** greater madness; **Save DC** 22\
-**Onset** 3d6 days\
-**Effect** The afflicted character's alignment shifts to evil, and he gains a +10 competence bonus
-on Bluff checks to hide this madness. Once per day, the afflicted character can attempt a Will
-saving throw to suppress this effect for 24 hours.\
-**Dormancy Effect** None
+::: statblock
+Type: greater madness
+Save DC: 22
+Onset: 3d6 days
+Effect: The afflicted character's alignment shifts to evil, and he gains a +10 competence bonus on Bluff checks to hide this madness. Once per day, the afflicted character can attempt a Will saving throw to suppress this effect for 24 hours.
+Dormancy Effect: None
+:::
 
 This complex madness fills the afflicted character with hatred for the world and a detached feeling
 about others, as if they were nothing more than pawns for the afflicted character's own uses. A
@@ -35,10 +36,12 @@ character whenever the madness is dominant. Evil characters can't gain this madn
 
 ### Psychosis (original rules version)
 
-**Type** insanity; **Save** Will DC 20\
-**Onset** 3d6 days\
-**Effect** character becomes chaotic evil; gains +10 competence bonus on Bluff checks to hide
-insanity
+::: statblock
+Type: insanity
+Save: Will DC 20
+Onset: 3d6 days
+Effect: character becomes chaotic evil; gains +10 competence bonus on Bluff checks to hide insanity
+:::
 
 This complex insanity fills the victim with hate for the world. He may suppress his psychosis for a
 period of 1 day by making a Will save against the DC of his insanity, otherwise he cannot help but

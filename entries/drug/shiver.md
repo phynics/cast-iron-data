@@ -15,14 +15,11 @@ page = "237"
 kind = "none"
 +++
 
-**Type:** Injury or ingested
-
-**Addiction:** severe
-
-**Fortitude DC:** 18
-
-**Price:** 500 gp
-
-**Effect:** variable; 50% chance to sleep for 1d4 hours or gain immunity to fear for 1d4 minutes
-
-**Damage:** Constitution 1d2
+::: statblock
+Type: Injury or ingested
+Addiction: severe
+Fortitude DC: 18
+Price: 500 gp
+Effect: variable; 50% chance to sleep for 1d4 hours or gain immunity to fear for 1d4 minutes
+Damage: Constitution 1d2
+:::

@@ -15,17 +15,12 @@ page = "422"
 kind = "none"
 +++
 
-**Type:** Magic
-
-**Challenge rating:** 20
-
-**Perception DC:** 34
-
-**Disable Device DC:** 34
-
-**Trigger:** proximity (alarm)
-
-**Effect:** spell effect ([heightened](ref/feat/heighten-spell)
-[destruction](ref/spell/destruction), 190 damage, DC 23 Fortitude save reduces damage to 10d6)
-
-**Reset:** none
+::: statblock
+Type: Magic
+CR: 20
+Perception: DC 34
+Disable Device: DC 34
+Trigger: proximity (alarm)
+Effect: spell effect ([heightened](ref/feat/heighten-spell) [destruction](ref/spell/destruction), 190 damage, DC 23 Fortitude save reduces damage to 10d6)
+Reset: none
+:::

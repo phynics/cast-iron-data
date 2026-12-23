@@ -18,14 +18,11 @@ page = "8"
 kind = "none"
 +++
 
-**Type:** Disease (Contact (fungus))
-
-**Save:** Fortitude DC 18
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Dex damage and 1d2 Cha damage
-
-**Cure:** 2 consecutive saves or amputation of infected limb
+::: statblock
+Type: Disease (Contact (fungus))
+Save: Fortitude DC 18
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Dex damage and 1d2 Cha damage
+Cure: 2 consecutive saves or amputation of infected limb
+:::

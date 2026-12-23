@@ -16,14 +16,12 @@ page = "30"
 kind = "none"
 +++
 
-**Type:** Poison (Claw-injury)
-
-**Save:** Will DC 20
-
-**Frequency:** 1/round for 10 rounds
-
-**Effect:** 1d3 damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Claw-injury)
+Save: Will DC 20
+Frequency: 1/round for 10 rounds
+Effect: 1d3 damage
+Cure: 2 consecutive saves
+:::
 
 The save DC is Wisdom-based.

@@ -16,16 +16,12 @@ page = "86"
 kind = "none"
 +++
 
-**Type:** Disease (Slam-contact)
-
-**Save:** Fortitude DC 25
-
-**Onset:** immediate
-
-**Frequency:** 1/round for 5 rounds, then 1/day for 10 days
-
-**Initial effect:** Wisdom damage 1d2 and [nauseated](ref/misc/nauseated)
-
-**Secondary effect:** Constitution drain 1d3
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Disease (Slam-contact)
+Save: Fortitude DC 25
+Onset: immediate
+Frequency: 1/round for 5 rounds, then 1/day for 10 days
+Initial effect: Wisdom damage 1d2 and [nauseated](ref/misc/nauseated)
+Secondary effect: Constitution drain 1d3
+Cure: 3 consecutive saves
+:::

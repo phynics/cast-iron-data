@@ -16,10 +16,9 @@ page = "24"
 kind = "none"
 +++
 
-**Type:** Curse (Claw-contact)
-
-**Save:** Will DC 31
-
-**Frequency:** 1/day
-
-**Effect:** Wisdom drain 1d6
+::: statblock
+Type: Curse (Claw-contact)
+Save: Will DC 31
+Frequency: 1/day
+Effect: Wisdom drain 1d6
+:::

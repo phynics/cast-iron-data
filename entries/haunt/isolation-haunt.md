@@ -18,19 +18,16 @@ See the [Haunted Construct](ref/template/haunted-construct) monster template.
 
 **Isolation Haunt**
 
-**Challenge rating:** -
-
-**XP** 0\
-NE haunt (30-ft. radius)\
-**Caster Level** 5th
-
-**Notice:** Perception DC 20 (to notice ambient sound disappear and other sounds grow quiet)
-
-**Hit points:** -
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: -
+XP: 0
+Alignment and area: NE haunt (30-ft. radius)
+Caster Level: 5th
+Notice: Perception DC 20 (to notice ambient sound disappear and other sounds grow quiet)
+hp: -
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

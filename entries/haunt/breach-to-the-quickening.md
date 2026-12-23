@@ -24,21 +24,17 @@ haunt.
 
 **Breach to the Quickening**
 
-**Challenge rating:** 12
-
-**XP** 19,200\
-CN persistent variant haunt (30-ft. radius)\
-**Caster Level** 12th
-
-**Notice:** Perception DC 20 (to notice nearby plant and animal life beginning to twist and deform)
-
-**Hit points:** 54
-
-**Weakness:** negative energy (immune to positive energy)
-
-**Trigger:** proximity
-
-**Reset:** 1d20 days
+::: statblock
+CR: 12
+XP: 19,200
+Alignment and area: CN persistent variant haunt (30-ft. radius)
+Caster Level: 12th
+Notice: Perception DC 20 (to notice nearby plant and animal life beginning to twist and deform)
+hp: 54
+Weakness: negative energy (immune to positive energy)
+Trigger: proximity
+Reset: 1d20 days
+:::
 
 ### Effect
 

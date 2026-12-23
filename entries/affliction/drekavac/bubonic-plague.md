@@ -16,14 +16,11 @@ page = "78"
 kind = "none"
 +++
 
-**Type:** Disease (Touch-injury)
-
-**Save:** Fortitude DC 15
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d4, Charisma damage 1, and victim is [fatigued](ref/misc/fatigued)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Touch-injury)
+Save: Fortitude DC 15
+Onset: 1 day
+Frequency: 1/day
+Effect: Constitution damage 1d4, Charisma damage 1, and victim is [fatigued](ref/misc/fatigued)
+Cure: 2 consecutive saves
+:::

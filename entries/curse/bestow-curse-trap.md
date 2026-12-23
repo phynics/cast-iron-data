@@ -15,8 +15,8 @@ page = "556"
 kind = "none"
 +++
 
-**Type:** Curse (Curse, spell, trap)
-
-**Save:** Will DC 14
-
-**Effect:** -6 penalty to Strength
+::: statblock
+Type: Curse (Curse, spell, trap)
+Save: Will DC 14
+Effect: -6 penalty to Strength
+:::

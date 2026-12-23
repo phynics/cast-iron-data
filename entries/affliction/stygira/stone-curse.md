@@ -16,12 +16,10 @@ page = "88"
 kind = "none"
 +++
 
-**Type:** Curse (Claw-curse)
-
-**Save:** Will DC 18
-
-**Frequency:** 1/1d3 hours
-
-**Effect:** Dexterity damage 1d6 and failing 3 saves results in petrification
-
-**Cure:** casting [remove curse](ref/spell/remove-curse) or spending 1 hour in natural sunlight
+::: statblock
+Type: Curse (Claw-curse)
+Save: Will DC 18
+Frequency: 1/1d3 hours
+Effect: Dexterity damage 1d6 and failing 3 saves results in petrification
+Cure: casting [remove curse](ref/spell/remove-curse) or spending 1 hour in natural sunlight
+:::

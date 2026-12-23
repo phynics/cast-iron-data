@@ -16,12 +16,10 @@ page = "80"
 kind = "none"
 +++
 
-**Type:** Poison
-
-**Save:** Fortitude DC 12
-
-**Frequency:** 1 minute
-
-**Effect:** Intelligence damage 1d2
-
-**Cure:** 2 saves
+::: statblock
+Type: Poison
+Save: Fortitude DC 12
+Frequency: 1 minute
+Effect: Intelligence damage 1d2
+Cure: 2 saves
+:::

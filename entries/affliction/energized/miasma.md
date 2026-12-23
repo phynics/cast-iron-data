@@ -16,12 +16,10 @@ page = "38"
 kind = "none"
 +++
 
-**Type:** Poison (Aura-inhaled)
-
-**Save:** Fort
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1, Dexterity damage 1, and Constitution damage 1
-
-**Cure:** 2 saves
+::: statblock
+Type: Poison (Aura-inhaled)
+Save: Fort
+Frequency: 1/round for 6 rounds
+Effect: Strength damage 1, Dexterity damage 1, and Constitution damage 1
+Cure: 2 saves
+:::

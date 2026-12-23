@@ -15,14 +15,11 @@ page = "7"
 kind = "none"
 +++
 
-**Type:** Disease (Injury or inhaled)
-
-**Save:** Fortitude DC 17
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** target is staggered
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Disease (Injury or inhaled)
+Save: Fortitude DC 17
+Onset: 1 day
+Frequency: 1/day
+Effect: target is staggered
+Cure: 3 consecutive saves
+:::

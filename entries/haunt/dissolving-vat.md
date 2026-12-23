@@ -21,21 +21,17 @@ any who come near.
 
 **Dissolving Vat**
 
-**Challenge rating:** 12
-
-**XP** 19,200\
-CE fast persistent haunt (60-ft. radius centered around the vat)\
-**Caster Level** 11th
-
-**Notice:** Perception DC 20 (to smell the acrid chemical tang growing stronger)
-
-**Hit points:** 54
-
-**Weakness:** vulnerable to acid damage (these effects damage the haunt)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 12
+XP: 19,200
+Alignment and area: CE fast persistent haunt (60-ft. radius centered around the vat)
+Caster Level: 11th
+Notice: Perception DC 20 (to smell the acrid chemical tang growing stronger)
+hp: 54
+Weakness: vulnerable to acid damage (these effects damage the haunt)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

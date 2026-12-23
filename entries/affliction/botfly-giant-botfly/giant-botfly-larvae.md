@@ -16,12 +16,10 @@ page = "59"
 kind = "none"
 +++
 
-**Type:** Infestation
-
-**Save:** Fortitude DC 10
-
-**Onset:** 1 day
-
-**Frequency:** 1/day for 7 days
-
-**Effect:** 1 [Con damage](ref/rule/ability-damage-drain) per larva
+::: statblock
+Type: Infestation
+Save: Fortitude DC 10
+Onset: 1 day
+Frequency: 1/day for 7 days
+Effect: 1 [Con damage](ref/rule/ability-damage-drain) per larva
+:::

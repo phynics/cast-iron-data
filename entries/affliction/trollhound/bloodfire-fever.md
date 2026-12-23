@@ -19,16 +19,13 @@ page = "88"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d3, Dexterity damage 1d3, and target is [fatigued](ref/misc/fatigued)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 14
+Onset: 1 day
+Frequency: 1/day
+Effect: Strength damage 1d3, Dexterity damage 1d3, and target is [fatigued](ref/misc/fatigued)
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

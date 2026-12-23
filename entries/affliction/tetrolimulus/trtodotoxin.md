@@ -16,14 +16,11 @@ page = "88"
 kind = "none"
 +++
 
-**Type:** Poison (Sting-injury)
-
-**Save:** Fortitude DC 22
-
-**Frequency:** once
-
-**Initial effect:** [staggered](ref/misc/staggered) for 1 round
-
-**Secondary effect:** [paralysis](ref/rule/paralysis) for 1d4 rounds
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Sting-injury)
+Save: Fortitude DC 22
+Frequency: once
+Initial effect: [staggered](ref/misc/staggered) for 1 round
+Secondary effect: [paralysis](ref/rule/paralysis) for 1d4 rounds
+Cure: 2 consecutive saves
+:::

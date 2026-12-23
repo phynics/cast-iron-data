@@ -16,11 +16,9 @@ page = "33"
 kind = "none"
 +++
 
-**Type:** Curse (Gaze-failed save)
-
-**Save:** Will DC 20
-
-**Frequency:** 1/day
-
-**Effect:** [staggered](ref/misc/staggered) (or fall comatose if already under the effects of the
-evil eye)
+::: statblock
+Type: Curse (Gaze-failed save)
+Save: Will DC 20
+Frequency: 1/day
+Effect: [staggered](ref/misc/staggered) (or fall comatose if already under the effects of the evil eye)
+:::

@@ -23,21 +23,21 @@ prove themselves against its fury.
 
 **Drought's End**
 
-**Challenge rating:** 7
+::: statblock
+CR: 7
+:::
 
 **XP** 3,200\
 N persistent variant haunt (30-ft. radius)\
 **Caster Level** 7th; **Deity** [Gozreh](ref/faith/gozreh)
 
-**Notice:** Perception DC 0 (to hear a rumbling thunderstorm)
-
-**Hit points:** 31
-
-**Weakness:** chaotic, evil, good, or lawful effects
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+Notice: Perception DC 0 (to hear a rumbling thunderstorm)
+hp: 31
+Weakness: chaotic, evil, good, or lawful effects
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

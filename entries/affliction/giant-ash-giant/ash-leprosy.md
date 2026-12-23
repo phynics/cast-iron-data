@@ -16,16 +16,13 @@ page = "126"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 23
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d2 and Charisma drain 1d2
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 23
+Onset: 1 minute
+Frequency: 1/day
+Effect: Constitution damage 1d2 and Charisma drain 1d2
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

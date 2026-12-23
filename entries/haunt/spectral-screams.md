@@ -19,21 +19,17 @@ who have banded together to increase the amount of terror they can spread.
 
 **Spectral Screams**
 
-**Challenge rating:** 2
-
-**XP** 600\
-NE haunt (10-ft. radius)\
-**Caster Level** 3rd
-
-**Notice:** Perception DC 10 (to hear the moaning spirits approaching)
-
-**Hit points:** 4
-
-**Weakness:** [Intimidate](ref/skill/intimidate)
-
-**Trigger:** proximity
-
-**Reset:** 1 hour
+::: statblock
+CR: 2
+XP: 600
+Alignment and area: NE haunt (10-ft. radius)
+Caster Level: 3rd
+Notice: Perception DC 10 (to hear the moaning spirits approaching)
+hp: 4
+Weakness: [Intimidate](ref/skill/intimidate)
+Trigger: proximity
+Reset: 1 hour
+:::
 
 ### Effect
 

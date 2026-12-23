@@ -15,16 +15,12 @@ page = "421"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 9
-
-**Perception DC:** 25
-
-**Disable Device DC:** 25
-
-**Trigger:** visual (arcane eye)
-
-**Effect:** Atk +20 ranged (6d6); multiple targets (all targets in a 20-ft. line)
-
-**Reset:** repair
+::: statblock
+Type: Mechanical
+CR: 9
+Perception: DC 25
+Disable Device: DC 25
+Trigger: visual (arcane eye)
+Effect: Atk +20 ranged (6d6); multiple targets (all targets in a 20-ft. line)
+Reset: repair
+:::
