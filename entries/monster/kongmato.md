@@ -79,7 +79,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +32
 Combat maneuver defense: 45 (49 vs. trip)
 Feats: Flyby Attack, Hover, Improved Initiative, Improved Sunder, Lightning Reflexes, Multiattack, Power Attack, Snatch, Wingover
-Skills: Climb +19, Intimidate +16, Perception +23
+Skills: Climb +19, Fly +20, Intimidate +16, Perception +23, Sense Motive +15, Stealth +13, Survival +20
 Languages: Draconic
 Special qualities: narrow flight, piercing beak
 :::

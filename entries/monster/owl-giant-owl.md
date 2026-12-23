@@ -70,7 +70,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +13 (+15 disarm)
 Combat maneuver defense: 25 (27 disarm)
 Feats: Alertness, Combat Expertise, Improved Disarm
-Skills: Fly +11, Knowledge (geography, history) +11, Perception +17, Sense Motive +15, Stealth +9
+Skills: Fly +11, Knowledge (geography) +11, Knowledge (history) +11, Knowledge (nature) +11, Perception +17, Sense Motive +15, Stealth +9
 Racial Modifiers: +4 Fly, +8 on all Knowledge skills, +8 Perception, +4 Sense Motive, +8 Stealth
 Languages: Sylvan (can't speak); animal [telepathy](ref/umr/telepathy) (30 ft.)
 Special qualities: insightful senses, piercing stare

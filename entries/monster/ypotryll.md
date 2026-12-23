@@ -77,7 +77,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +35 (+37 bull rush, +39 overrun)
 Combat maneuver defense: 44 (46 vs. bull rush, 46 vs. overrun)
 Feats: Charge Through, Endurance, Great Fortitude, Greater Overrun, Improved Bull Rush, Improved Overrun, Iron Will, Multiattack, Power Attack, Run, Toughness
-Skills: Acrobatics +6 (+18 when jumping), Perception +12, Swim +23
+Skills: Acrobatics +6 (+18 when jumping), Perception +12, Survival +4, Swim +23
 Racial Modifiers: +12 Acrobatics when jumping, +4 Swim
 Special qualities: bloody-minded
 :::

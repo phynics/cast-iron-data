@@ -80,7 +80,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 11
 Feats: Flyby Attack, Weapon Finesse
-Skills: Acrobatics +9, Disguise +7, Stealth +16
+Skills: Acrobatics +9, Disguise +7, Fly +15, Perception +7, Stealth +16
 Languages: Sylvan (prefers to speak gibberish)
 Special qualities: mock
 :::

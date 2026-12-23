@@ -73,7 +73,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +2
 Combat maneuver defense: 17
 Feats: Dodge, Improved Initiative, Weapon Finesse
-Skills: Bluff +9, Climb +8, Knowledge (history) +8, Perception +12, Stealth +17
+Skills: Bluff +9, Climb +8, Knowledge (history) +8, Knowledge (local) +8, Perception +12, Stealth +17
 Languages: Common (plus any 2d4 from victims)
 :::
 

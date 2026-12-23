@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 12 (can't be tripped)
 Feats: Dodge, Weapon Finesse
-Skills: Acrobatics +8 (+0 when jumping), Fly +20
+Skills: Acrobatics +8 (+0 when jumping), Fly +20, Knowledge (nature) +6, Perception +7, Survival +7 (+11 to predict the weather), Swim +12
 Racial Modifiers: -8 Acrobatics when jumping, +4 Survival to predict the weather
 Languages: Common; _rain speaker, speak with animals_
 Special qualities: elemental alignment

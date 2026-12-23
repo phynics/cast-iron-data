@@ -73,7 +73,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 27
 Feats: Ability Focus (inebriate), Alertness, Power Attack
-Skills: Disguise +2 (+6 when appearing human), Intimidate +9, Perception +4
+Skills: Disguise +2 (+6 when appearing human), Intimidate +9, Perception +4, Sense Motive +4, Stealth +10, Survival +10
 :::
 
 ### Ecology

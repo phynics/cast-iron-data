@@ -70,7 +70,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +9 (+13 grapple)
 Combat maneuver defense: 20 (24 vs. trip)
 Feats: Endurance, Run, Skill Focus (Survival)
-Skills: Perception +6, Swim +14
+Skills: Perception +6, Survival +5, Swim +14
 Racial Modifiers: +4 Swim
 :::
 

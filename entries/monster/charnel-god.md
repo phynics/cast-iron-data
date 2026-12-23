@@ -92,7 +92,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +39
 Combat maneuver defense: 72
 Feats: Clustered Shots, Combat Reflexes, Deadly Aim, Far Shot, Improved Critical (composite longbow), Improved Precise Shot, Improved Snap Shot, Iron Will, Point-Blank Shot, Precise Shot, Rapid Shot, Snap Shot, Weapon Focus (composite longbow)
-Skills: Fly +42, Intimidate +38, Knowledge (arcana, planes, religion) +34, Perception +36
+Skills: Fly +42, Intimidate +38, Knowledge (arcana, planes, religion) +34, Perception +36, Sleight of Hand +37, Spellcraft +34, Stealth +33, Survival +36
 Languages: Abyssal, Common; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: divinity lost, favored weapon, hideous will
 :::

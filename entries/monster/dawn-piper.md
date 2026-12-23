@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 20
 Feats: Dodge, Improved Initiative, Mobility, Weapon Finesse
-Skills: Acrobatics +12, Bluff +11, Craft (musical instruments) +6, Sense Motive +9, Spellcraft +8, Stealth +10, Use Magic Device +13
+Skills: Acrobatics +12, Bluff +11, Craft (musical instruments) +6, Diplomacy +10, Knowledge (nature) +10, Knowledge (planes) +8, Perception +11, Perform (wind) +12, Sense Motive +9, Spellcraft +8, Stealth +10, Use Magic Device +13
 Languages: Aklo, Common, Sylvan
 :::
 

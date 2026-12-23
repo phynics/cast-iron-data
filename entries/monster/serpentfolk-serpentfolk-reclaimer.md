@@ -81,7 +81,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +8
 Combat maneuver defense: 24
 Feats: Improved Initiative, Iron Will, Lunge, Weapon Finesse
-Skills: Acrobatics +10, Bluff +11, Disguise +13, Sense Motive +10, Spellcraft +12, Stealth +13, Use Magic Device +17
+Skills: Acrobatics +10, Bluff +11, Disguise +13, Escape Artist +18, Knowledge (arcana) +10, Perception +13, Sense Motive +10, Spellcraft +12, Stealth +13, Use Magic Device +17
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: spiritspeaker

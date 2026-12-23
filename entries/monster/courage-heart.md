@@ -91,7 +91,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +23
 Combat maneuver defense: 39
 Feats: Blind-Fight, Dazzling Display, Deflect Arrows, Improved Initiative, Improved Iron Will, Iron Will, Lookout, Outflank, Point-Blank Shot, Rapid Shot, Swap Places, Vital Strike, Weapon Focus (morningstar)
-Skills: Bluff +19, Climb +23, Intimidate +29, Knowledge (local) +25, Perception +27, Perform (oratory) +19, Ride +13
+Skills: Bluff +19, Climb +23, Handle Animal +29, Heal +20, Intimidate +29, Knowledge (local) +25, Perception +27, Perform (oratory) +19, Ride +13, Sense Motive +27, Spellcraft +25, Stealth +26, Survival +27, Swim +23
 Languages: Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (owl or mouse), martyr's blood, tactician
 :::

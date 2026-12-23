@@ -84,7 +84,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +4
 Combat maneuver defense: 21
 Feats: Dodge, Improved Initiative, Skill Focus (Knowledge \[religion\]), Weapon Finesse
-Skills: Diplomacy +9, Heal +11, Knowledge (religion) +13, Perception +14
+Skills: Diplomacy +9, Heal +11, Knowledge (religion) +13, Perception +14, Sense Motive +11, Stealth +6 (+10 in aquatic terrain), Survival +0 (+4 in aquatic terrain)
 Racial Modifiers: +4 Stealth in aquatic terrain, +4 Survival in aquatic terrain
 Languages: Druidic, Sylvan; _plantspeech_ (lotuses)
 Special qualities: [change shape](ref/umr/change-shape) (small lotus flower; [tree shape](ref/spell/tree-shape)), verdant burst

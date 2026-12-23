@@ -77,7 +77,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27 (+31 grapple)
 Combat maneuver defense: 42 (can't be tripped)
 Feats: Combat Reflexes, Critical Focus, Dodge, Improved Critical (slams), Improved Initiative, Iron Will, Lightning Reflexes, Mobility, Spring Attack
-Skills: Bluff +25, Fly +30, Intimidate +25, Knowledge (planes, religion) +23, Perception +27, Sense Motive +27, Stealth +20
+Skills: Bluff +25, Fly +30, Heal +27, Intimidate +25, Knowledge (planes, religion) +23, Perception +27, Sense Motive +27, Stealth +20
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

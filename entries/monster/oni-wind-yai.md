@@ -89,7 +89,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +34
 Combat maneuver defense: 47
 Feats: Awesome Blow, Cleave, Combat Casting, Combat Reflexes, Great Cleave, Great Fortitude, Improved Bull Rush, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (shout), Weapon Focus (morningstar)
-Skills: Bluff +28, Disguise +28, Perform (string) +28, Sense Motive +28, Stealth +17
+Skills: Bluff +28, Disguise +28, Fly +25, Intimidate +28, Perception +28, Perform (string) +28, Sense Motive +28, Stealth +17
 Languages: Common, Giant
 Special qualities: [change shape](ref/umr/change-shape) (Medium, Large, or Huge humanoid; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2))
 :::

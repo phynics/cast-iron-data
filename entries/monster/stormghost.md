@@ -91,7 +91,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +26
 Combat maneuver defense: 43 (47 vs. trip)
 Feats: Acrobatic Steps, Combat Reflexes, Dodge, Improved Critical (claws), Improved Initiative, Mobility, Nimble Moves, Power Attack, Spring Attack
-Skills: Acrobatics +22, Climb +24, Perception +22
+Skills: Acrobatics +22, Climb +24, Perception +22, Stealth +24 (+28 in icy or snowy areas), Survival +20
 Racial Modifiers: +4 Stealth in icy or snowy areas
 Languages: Auran
 Special qualities: adaptive camouflage

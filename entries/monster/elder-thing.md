@@ -77,7 +77,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7 (+11 grapple)
 Combat maneuver defense: 19 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Endurance, Great Fortitude
-Skills: Disable Device +9, Fly +4, Heal +10, Use Magic Device +10
+Skills: Disable Device +9, Fly +4, Heal +10, Knowledge (arcana) +12, Perception +13, Spellcraft +15, Survival +13, Swim +20, Use Magic Device +10
 Languages: Elder Thing
 Special qualities: [amphibious](ref/umr/amphibious), hibernation, limited starflight, [no breath](ref/umr/no-breath)
 :::

@@ -82,7 +82,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -3
 Combat maneuver defense: 9
 Feats: Toughness
-Skills: Perception +4
+Skills: Perception +4, Stealth +6 (+10 in plains and undergrowth), Survival +0 (+4 in plains and undergrowth)
 Racial Modifiers: +4 Stealth
 Languages: Druidic, Sylvan; _plantspeech_ (gourds)
 Special qualities: [change shape](ref/umr/change-shape) (Small gourd; [tree shape](ref/spell/tree-shape)), keepsake, verdant burst

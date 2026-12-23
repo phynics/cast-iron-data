@@ -86,7 +86,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +26
 Combat maneuver defense: 44
 Feats: Improved Bull Rush, Improved Sunder, Improved Vital Strike, Iron Will, Multiattack, Power Attack, Vital Strike, Weapon Focus (spiked chain)
-Skills: Bluff +24, Diplomacy +21, Sense Motive +21, Spellcraft +20, Stealth +22
+Skills: Bluff +24, Diplomacy +21, Fly +15, Intimidate +24, Knowledge (planes) +20, Perception +24, Sense Motive +21, Spellcraft +20, Stealth +22
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

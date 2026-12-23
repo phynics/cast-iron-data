@@ -75,7 +75,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7 (+19 grapple)
 Combat maneuver defense: 19
 Feats: Agile Maneuvers, Combat Reflexes
-Skills: Climb +10, Craft (cloth) +3, Perception +5, Stealth +11
+Skills: Climb +10, Craft (cloth) +3, Craft (traps) +1, Perception +5, Stealth +11
 Racial Modifiers: +2 Craft (cloth), +4 Stealth
 Languages: Aklo
 Special qualities: adhesive

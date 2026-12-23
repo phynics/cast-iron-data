@@ -88,7 +88,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +31
 Combat maneuver defense: 51
 Feats: Combat Expertise, Combat Reflexes, Greater Vital Strike, Improved Critical (halberd), Improved Initiative, Improved Sunder, Improved Vital Strike, Lunge, Power Attack, Quick Draw, Vital Strike, Weapon Focus (halberd)
-Skills: Acrobatics +28, Bluff +21, Diplomacy +17, Fly +16, Intimidate +27, Knowledge (planes) +25, Perception +26
+Skills: Acrobatics +28, Bluff +21, Diplomacy +17, Fly +16, Intimidate +27, Knowledge (planes) +25, Perception +26, Sense Motive +26, Spellcraft +23, Stealth +24, Survival +17
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

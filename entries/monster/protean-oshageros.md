@@ -89,7 +89,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +23
 Combat maneuver defense: 41 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility
-Skills: Acrobatics +27, Bluff +25, Diplomacy +25, Fly +35
+Skills: Acrobatics +27, Bluff +25, Diplomacy +25, Fly +35, Intimidate +25, Knowledge (planes) +25, Perception +24, Sense Motive +24, Stealth +27, Survival +24, Swim +31
 Languages: Abyssal, Protean
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))
 :::

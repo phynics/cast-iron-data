@@ -93,7 +93,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +51
 Combat maneuver defense: 71
 Feats: Alertness, Cleave, Combat Expertise, Critical Focus, Great Cleave, Greater Vital Strike, Improved Bull Rush, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Acrobatics +29 (+41 when jumping), Bluff +34, Climb +46, Craft (any) +33, Diplomacy +31, Escape Artist +29, Intimidate +34, Knowledge (history) +30, Perception +35
+Skills: Acrobatics +29 (+41 when jumping), Bluff +34, Climb +46, Craft (any) +33, Diplomacy +31, Escape Artist +29, Intimidate +34, Knowledge (history) +30, Knowledge (planes) +33, Perception +35, Sense Motive +35, Survival +28
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: hands of war, planar leap
 :::

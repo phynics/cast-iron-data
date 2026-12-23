@@ -80,7 +80,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +22
 Combat maneuver defense: 36
 Feats: Combat Reflexes, Improved Critical (bite), Improved Critical (claw), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Vital Strike
-Skills: Climb +35
+Skills: Climb +35, Perception +22, Sleight of Hand +19, Stealth +14, Survival +22, Swim +27
 Languages: Aklo, Common (can't speak); [telepathy](ref/umr/telepathy) 1 mile (hive)
 Special qualities: blind, egg layer
 :::

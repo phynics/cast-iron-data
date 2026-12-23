@@ -89,7 +89,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Dodge, Improved Initiative, Two-Weapon Fighting, Weapon Finesse, Weapon Focus (lancet)
-Skills: Bluff +14, Diplomacy +14, Heal +12, Intimidate +14, Knowledge (arcana, nobility) +6, Linguistics +15, Sense Motive +12, Sleight of Hand +14
+Skills: Bluff +14, Diplomacy +14, Heal +12, Intimidate +14, Knowledge (arcana) +6, Knowledge (local) +6, Knowledge (nobility) +6, Knowledge (religion) +12, Linguistics +15, Sense Motive +12, Sleight of Hand +14
 Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Ignan, Infernal, Necril, Shadowtongue, Terran, Undercommon
 Special qualities: lancet mastery, truthspeaker
 :::

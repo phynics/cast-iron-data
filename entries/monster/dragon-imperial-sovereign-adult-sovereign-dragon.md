@@ -93,7 +93,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +30
 Combat maneuver defense: 40 (44 vs. trip)
 Feats: Flyby Attack, Hover, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Multiattack, Persuasive, Weapon Focus (bite)
-Skills: Appraise +26, Bluff +26, Diplomacy +30, Sense Motive +26, Spellcraft +26
+Skills: Appraise +26, Bluff +26, Diplomacy +30, Fly -8, Heal +26, Intimidate +30, Knowledge (arcana, history, nobility) +26, Perception +26, Sense Motive +26, Spellcraft +26
 Languages: Abyssal, Auran, Celestial, Common, Draconic, Infernal
 Special qualities: change shape, dogmatic discordance
 :::

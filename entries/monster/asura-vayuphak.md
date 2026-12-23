@@ -92,7 +92,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11
 Combat maneuver defense: 25
 Feats: Dodge, Flyby Attack, Lightning Reflexes, Mobility
-Skills: Acrobatics +13, Bluff +15, Diplomacy +10, Perform (dance) +13, Spellcraft +9, Stealth +10
+Skills: Acrobatics +13, Bluff +15, Diplomacy +10, Escape Artist +15, Fly +15, Intimidate +12, Knowledge (planes) +10, Perception +18, Perform (dance) +13, Spellcraft +9, Stealth +10
 Racial Modifiers: +6 Escape Artist, +4 Perception
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

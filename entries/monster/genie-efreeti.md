@@ -84,7 +84,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 31
 Feats: Combat Casting, Combat Reflexes, Deceitful, Dodge, Improved Initiative^B^, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (scorching ray)
-Skills: Bluff +19, Craft (any one) +14, Disguise +10, Sense Motive +15, Spellcraft +14, Stealth +8
+Skills: Bluff +19, Craft (any one) +14, Disguise +10, Fly +13, Intimidate +15, Perception +15, Sense Motive +15, Spellcraft +14, Stealth +8
 Languages: Auran, Aquan, Common, Ignan, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (humanoid or giant; [alter self](ref/spell/alter-self) or [giant form I](ref/spell/giant-form-1))
 :::

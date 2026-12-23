@@ -107,7 +107,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +46 (+50 grapple)
 Combat maneuver defense: 58 (62 vs. trip)
 Feats: Critical Focus, Exhausting Critical, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Tiring Critical, Vital Strike, Wingover
-Skills: Climb +21, Fly +22, Use Magic Device +30
+Skills: Climb +21, Fly +22, Intimidate +20, Knowledge (arcana) +32, Knowledge (dungeoneering, engineering, geography, history, nature, religion) +17, Knowledge (local, nobility) +8, Knowledge (planes) +22, Linguistics +10, Perception +30, Sense Motive +20, Spellcraft +32, Swim +49, Use Magic Device +30
 Languages: Abyssal, Aklo, Aquan, Celestial, Common, Draconic, Sylvan; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: vishapakar affinity
 :::

@@ -87,7 +87,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 18 (can't be tripped)
 Feats: Improved Initiative, Weapon Focus (bite)
-Skills: Acrobatics +10, Disguise +9, Fly +20
+Skills: Acrobatics +10, Disguise +9, Fly +20, Perception +9, Sleight of Hand +10, Spellcraft +6, Stealth +14, Swim +14
 Languages: Abyssal, Protean
 Special qualities: [change shape](ref/umr/change-shape) ([polymorph](ref/spell/polymorph)), text immersion
 :::

@@ -96,7 +96,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 29 (can't be tripped)
 Feats: Alertness, Eschew Materials^B^, Hover, Improved Initiative, Iron Will, Weapon Focus (bite)
-Skills: Diplomacy +16, Sense Motive +20, Stealth +0 (+20 in the night sky)
+Skills: Diplomacy +16, Fly +19, Knowledge (geography) +15, Knowledge (nature) +15, Perception +20, Sense Motive +20, Stealth +0 (+20 in the night sky)
 Languages: Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: gift of knowledge, star child
 :::

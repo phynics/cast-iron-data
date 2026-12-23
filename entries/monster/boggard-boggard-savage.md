@@ -81,7 +81,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +10
 Combat maneuver defense: 18
 Feats: Lightning Reflexes, Power Attack, Weapon Focus (greatclub)
-Skills: Acrobatics +6 (+22 when jumping), Climb +11
+Skills: Acrobatics +6 (+22 when jumping), Climb +11, Intimidate +4, Perception +10, Stealth +0 (+8 in swamps), Swim +19
 Languages: Boggard
 Special qualities: fast movement, [hold breath](ref/umr/hold-breath), swamp stride
 Combat gear: oil of magic weapon, 2 potion of cure moderate wounds

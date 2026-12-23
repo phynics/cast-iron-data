@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 14
 Feats: Mounted Combat, Ride-By Attack
-Skills: Craft (any one) +7, Diplomacy +6, Ride +6
+Skills: Craft (any one) +7, Diplomacy +6, Perception +7, Ride +6, Sense Motive +7, Stealth +6, Survival +7, Swim +9
 Languages: Aquan, Common
 :::
 

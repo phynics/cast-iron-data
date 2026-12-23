@@ -75,7 +75,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +20 (+24 grapple)
 Combat maneuver defense: 33
 Feats: Flyby Attack, Hover, Improved Critical (bite), Iron Will, Power Attack, Skill Focus (Perception)
-Skills: Fly +7, Perception +11
+Skills: Fly +7, Perception +11, Stealth +9, Survival +9
 Racial Modifiers: +4 Stealth, +4 Survival
 Languages: Common (can't speak)
 :::

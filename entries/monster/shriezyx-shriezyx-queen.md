@@ -88,7 +88,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 25 (37 vs. trip)
 Feats: Alertness, Great Fortitude, Improved Initiative, Iron Will, Toughness, Weapon Focus (bite)
-Skills: Climb +18, Diplomacy +8, Sense Motive +9
+Skills: Climb +18, Diplomacy +8, Knowledge (history) +5, Perception +19, Sense Motive +9
 Languages: Aklo; [tongues](ref/spell/tongues)
 :::
 

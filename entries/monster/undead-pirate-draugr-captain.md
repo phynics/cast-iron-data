@@ -81,7 +81,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +10
 Combat maneuver defense: 24
 Feats: Combat Reflexes, Power Attack, Weapon Focus (scimitar)
-Skills: Acrobatics +12, Bluff +9, Climb +15
+Skills: Acrobatics +12, Bluff +9, Climb +15, Intimidate +11, Perception +11, Profession (sailor) +11, Stealth +12, Swim +23
 Languages: Common (can't speak)
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +1), [trapfinding](ref/ability/trapfinding) +1
 :::

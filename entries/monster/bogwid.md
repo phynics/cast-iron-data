@@ -75,7 +75,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 21 (33 vs. trip)
 Feats: Improved Initiative, Stealthy, Toughness
-Skills: Climb +16
+Skills: Climb +16, Escape Artist +6, Perception +2, Stealth +11 (+19 in swamps), Swim +12
 Racial Modifiers: +8 Stealth in swamps
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

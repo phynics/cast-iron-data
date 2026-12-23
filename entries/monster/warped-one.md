@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 30 (34 vs. trip)
 Feats: Combat Reflexes, Improved Critical (claws), Improved Initiative, Lightning Reflexes, Skill Focus (Stealth)
-Skills: Acrobatics +17, Climb +19, Use Magic Device +15
+Skills: Acrobatics +17, Climb +19, Knowledge (planes) +14, Perception +10, Stealth +23, Swim +19, Use Magic Device +15
 Languages: Abyssal
 :::
 

@@ -82,7 +82,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +13
 Combat maneuver defense: 26
 Feats: Great Fortitude, Improved Initiative, Point-Blank Shot, Rapid Shot, Weapon Focus (composite shortbow)
-Skills: Climb +10
+Skills: Climb +10, Escape Artist +14, Intimidate +5, Knowledge (dungeoneering) +5, Knowledge (nature) +3, Perception +13, Stealth +12, Survival +6 (+7 to identify or follow tracks), Swim +10
 Racial Modifiers: +8 Escape Artist, +4 Perception
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +1

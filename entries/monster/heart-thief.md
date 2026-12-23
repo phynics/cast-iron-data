@@ -89,7 +89,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +19
 Combat maneuver defense: 32
 Feats: Blind-Fight, Combat Casting, Improved Critical (claws), Improved Initiative, Power Attack, Vital Strike
-Skills: Bluff +20, Climb +14, Craft (trap) +18, Handle Animal +20, Knowledge (nature) +18, Perception +19
+Skills: Bluff +20, Climb +14, Craft (trap) +18, Handle Animal +20, Knowledge (nature) +18, Perception +19, Sense Motive +19, Spellcraft +18, Stealth +14, Survival +19
 Languages: Abyssal, Aklo, Common, Druidic, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 :::
 

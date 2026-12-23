@@ -86,7 +86,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +20
 Combat maneuver defense: 34
 Feats: Alertness, Blind-Fight, Dodge, Improved Initiative, Iron Will, Lunge, Mobility, Power Attack
-Skills: Acrobatics +21, Bluff +22, Diplomacy +22, Intimidate +22, Knowledge (planes) +21, Perception +25
+Skills: Acrobatics +21, Bluff +22, Diplomacy +22, Intimidate +22, Knowledge (planes) +21, Knowledge (religion) +21, Perception +25, Sense Motive +25, Stealth +14, Survival +10
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

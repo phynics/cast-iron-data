@@ -89,7 +89,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +13
 Combat maneuver defense: 29
 Feats: Combat Casting, Dodge, Flyby Attack, Iron Will, Mobility, Wind Stance
-Skills: Fly +9, Intimidate +16, Knowledge (planes) +19, Perception +20, Sense Motive +16, Stealth +19
+Skills: Fly +9, Heal +16, Intimidate +16, Knowledge (planes) +19, Knowledge (religion) +19, Perception +20, Sense Motive +16, Stealth +19
 Racial Modifiers: +4 Knowledge (planes), +4 Knowledge (religion), +4 Perception
 Languages: Aquan, Auran, Common, Ignan, Terran
 :::

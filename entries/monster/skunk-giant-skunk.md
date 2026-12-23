@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Ability Focus (musk), Power Attack, Toughness
-Skills: Climb +7, Perception +7
+Skills: Climb +7, Perception +7, Survival +2
 :::
 
 ### Ecology

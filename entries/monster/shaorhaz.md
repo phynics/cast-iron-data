@@ -111,7 +111,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +40
 Combat maneuver defense: 59
 Feats: Combat Expertise, Critical Focus, Dodge, Flyby Attack, Greater Vital Strike, Improved Critical (black flame knife), Improved Initiative, Improved Vital Strike, Mobility, Multiattack, Outflank, Power Attack, Precise Strike, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (enervation), Staggering Critical, Swap Places, Vital Strike
-Skills: Acrobatics +36, Fly +42, Intimidate +44, Knowledge (dungeoneering, planes) +37, Linguistics +10, Perception +44, Sense Motive +44, Spellcraft +37, Stealth +37 (+45 in shadowy areas), Use Magic Device +37
+Skills: Acrobatics +36, Fly +42, Intimidate +44, Knowledge (dungeoneering) +37, Knowledge (nature) +37, Knowledge (planes) +37, Knowledge (religion) +37, Linguistics +10, Perception +44, Sense Motive +44, Spellcraft +37, Stealth +37 (+45 in shadowy areas), Use Magic Device +37
 Racial Modifiers: +8 Perception, +8 Stealth in shadowy areas
 Languages: Abyssal, Aklo, Celestial, Draconic, Druidic, Sylvan; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: cunning initiative, judgment (2, 3/day), monster lore +9, solo tactics, stern gaze, track +4

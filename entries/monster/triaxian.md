@@ -77,7 +77,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 14
 Feats: Mounted Archery, Mounted Combat
-Skills: Knowledge (arcana) +1, Perception +8
+Skills: Knowledge (arcana) +1, Knowledge (nature) +4, Perception +8, Ride +1, Stealth +1, Survival +6
 Racial Modifiers: +2 Perception
 Languages: Triaxian
 Special qualities: seasoned, track +1, [wild empathy](ref/ability/wild-empathy) +0

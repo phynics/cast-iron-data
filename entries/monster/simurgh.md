@@ -89,7 +89,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +40
 Combat maneuver defense: 54
 Feats: Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Disarm, Improved Initiative, Iron Will, Mobility, Multiattack, Snatch, Wingover
-Skills: Diplomacy +26, Fly +7, Knowledge (arcana) +33, Knowledge (dungeoneering) +21, Perception +27
+Skills: Diplomacy +26, Fly +7, Heal +14, Knowledge (arcana) +33, Knowledge (dungeoneering) +21, Knowledge (all others) +15, Perception +27, Perform (sing) +19, Survival +14
 Racial Modifiers: +10 Knowledge (all)
 Languages: Celestial, Common, Draconic; _[tongues](ref/spell/tongues)_
 :::

@@ -93,7 +93,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +28 (+30 sunder)
 Combat maneuver defense: 40 (42 vs. sunder, 44 vs. trip)
 Feats: Awesome Blow, Cleave, Improved Bull Rush, Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack, Snatch
-Skills: Fly +10, Knowledge (nature) +20, Perception +26
+Skills: Fly +10, Knowledge (nature) +20, Perception +26, Stealth +8, Survival +23
 Languages: Common, Sylvan, Terran
 :::
 

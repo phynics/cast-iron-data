@@ -73,7 +73,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 14
 Feats: Great Fortitude
-Skills: Intimidate +5, Knowledge (religion) +6, Perception +7, Swim +16
+Skills: Intimidate +5, Knowledge (religion) +6, Perception +7, Stealth +4 (+8 underwater), Survival +7, Swim +16
 Racial Modifiers: +4 Stealth underwater
 Languages: Aklo, Common
 Special qualities: [amphibious](ref/umr/amphibious), devoted, item use

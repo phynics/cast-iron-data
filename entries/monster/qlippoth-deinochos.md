@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7
 Combat maneuver defense: 17 (can't be tripped)
 Feats: Improved Initiative, Lightning Reflexes, Weapon Focus (bite)
-Skills: Climb +19
+Skills: Climb +19, Perception +10, Stealth +13, Swim +19
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

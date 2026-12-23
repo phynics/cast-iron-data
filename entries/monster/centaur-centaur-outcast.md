@@ -86,7 +86,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Cosmopolitan (Bluff, Intimidate), Improved Initiative, Iron Will, Merciful Spell, Point-Blank Shot, Precise Shot, Scribe Scroll, Toughness
-Skills: Appraise +18, Bluff +8, Diplomacy +14, Intimidate +8, Knowledge (arcana) +13, Knowledge (geography) +8, Knowledge (nature) +12, Perception +16
+Skills: Appraise +18, Bluff +8, Diplomacy +14, Disguise +8, Intimidate +8, Knowledge (arcana) +13, Knowledge (geography) +8, Knowledge (history) +8, Knowledge (nature) +12, Knowledge (planes) +13, Perception +16, Spellcraft +18, Survival +10
 Languages: Aklo, Common, Elven, Sylvan, Varisian, Vudrani
 Special qualities: arcane bond (wand of comprehend languages) [undersized weapons](ref/umr/undersized-weapons)
 Combat gear: potion of barkskin, scroll of charm person, scrolls of endure elements (2), scroll of identify, scroll of resist energy, scrolls of silent image (2), scroll of stoneskin, wand of comprehend languages (12 charges), wand of scorching ray (CL 5th, 22 charges)

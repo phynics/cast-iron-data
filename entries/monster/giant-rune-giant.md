@@ -90,7 +90,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +34
 Combat maneuver defense: 44
 Feats: Awesome Blow, Critical Focus, Improved Bull Rush, Improved Critical (longsword), Improved Vital Strike, Iron Will, Power Attack, Quick Draw, Staggering Critical, Vital Strike
-Skills: Acrobatics +15 (+23 jump), Craft (any one) +25, Knowledge (history) +12, Perception +29
+Skills: Acrobatics +15 (+23 jump), Craft (any one) +25, Knowledge (history) +12, Knowledge (nobility) +12, Perception +29
 Languages: Common, Giant, Terran
 :::
 

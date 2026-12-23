@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7
 Combat maneuver defense: 21 (can't be tripped)
 Feats: Alertness, Improved Initiative, Lightning Reflexes
-Skills: Diplomacy +7, Sense Motive +11
+Skills: Diplomacy +7, Fly +17, Knowledge (nature) +3, Knowledge (planes) +7, Perception +13, Sense Motive +11
 Languages: Auran
 Special qualities: illuminating flames
 :::

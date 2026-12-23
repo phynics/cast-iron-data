@@ -93,7 +93,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8 (+12 grapple)
 Combat maneuver defense: 23 (can't be tripped)
 Feats: Improved Initiative, Multiattack, Weapon Focus (bite)
-Skills: Acrobatics +14, Bluff +12, Disguise +12 (+32 when using mimic form), Fly +24
+Skills: Acrobatics +14, Bluff +12, Disguise +12 (+32 when using mimic form), Fly +24, Knowledge (planes) +12, Perception +11, Sense Motive +11, Stealth +18, Survival +11, Swim +11
 Racial Modifiers: +20 Disguise when using mimic form
 Languages: Abyssal, Protean
 Special qualities: [change shape](ref/umr/change-shape) ([polymorph](ref/spell/polymorph)), mimic form

@@ -75,7 +75,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22
 Combat maneuver defense: 33 (37 vs. trip)
 Feats: Alertness, Combat Reflexes, Greater Bull Rush, Improved Bull Rush, Improved Initiative, Power Attack, Stand Still
-Skills: Acrobatics +18 (+22 jump), Perception +23
+Skills: Acrobatics +18 (+22 jump), Perception +23, Sense Motive +4, Stealth +14, Survival +19
 Languages: Infernal (can't speak)
 :::
 

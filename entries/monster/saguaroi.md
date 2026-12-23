@@ -74,7 +74,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10
 Combat maneuver defense: 24
 Feats: Alertness, Combat Reflexes, Improved Initiative, Lightning Reflexes
-Skills: Perception +10
+Skills: Perception +10, Sense Motive +5, Survival +5
 Languages: Sylvan
 Special qualities: [freeze](ref/umr/freeze), produce water
 :::

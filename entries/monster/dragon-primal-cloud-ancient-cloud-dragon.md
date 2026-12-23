@@ -99,7 +99,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +39
 Combat maneuver defense: 47 (51 vs. trip)
 Feats: Critical Focus, Dazzling Display, Flyby Attack, Improved Critical (bite), Improved Initiative, Multiattack, Power Attack, Skill Focus (Diplomacy), Snatch, Staggering Critical, Weapon Focus (bite, claws)
-Skills: Appraise +32, Diplomacy +39, Fly +11
+Skills: Appraise +32, Diplomacy +39, Fly +11, Intimidate +33, Knowledge (local) +32, Knowledge (planes) +32, Perception +34, Sense Motive +34, Stealth +13, Survival +34, Swim +46
 Languages: Auran, Common, Draconic, Elven
 Special qualities: cloud form (24 rounds/day)
 :::

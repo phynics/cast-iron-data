@@ -87,7 +87,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +36
 Combat maneuver defense: 46
 Feats: Alertness, Combat Casting, Combat Expertise, Critical Focus, Greater Spell Penetration, Improved Critical (sting), Improved Critical (light mace), Improved Initiative, Improved Iron Will, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (slow), Spell Penetration, Weapon Focus (light mace)
-Skills: Bluff +34, Diplomacy +34, Sense Motive +34, Spellcraft +30, Use Magic Device +34
+Skills: Bluff +34, Diplomacy +34, Fly +28, Knowledge (arcana) +30, Knowledge (religion) +30, Perception +37, Sense Motive +34, Spellcraft +30, Use Magic Device +34
 Languages: Common, Sylvan, Thriae; [telepathy](ref/umr/telepathy) 300 ft.
 :::
 

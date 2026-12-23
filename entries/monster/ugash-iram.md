@@ -86,7 +86,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +36 (+40 grapple)
 Combat maneuver defense: 50 (can't be tripped)
 Feats: Cleave, Combat Expertise, Combat Reflexes, Deadly Finish, Greater Disarm, Improved Disarm, Improved Initiative, Power Attack, Stand Still
-Skills: Bluff +13, Knowledge (geography) +10, Perception +20, Sense Motive +13, Stealth -8, Swim +23
+Skills: Bluff +13, Knowledge (geography) +10, Knowledge (planes) +11, Perception +20, Sense Motive +13, Stealth -8, Swim +23
 Languages: Abyssal, Aquan, Common; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

@@ -112,7 +112,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 39
 Feats: Arcane Strike, Craft Wondrous Item, Dual Path, Empower Spell, Extend Spell, Greater Spell Focus (enchantment), Improved Initiative, Iron Will, Leadership, Lightning Reflexes, Mythic Spell Lore, Quicken Spell, Persistent Spell, Scribe Scroll, Spell Focus (enchantment), Spell Focus (necromancy), Spell Perfection (fireball), Toughness
-Skills: Appraise +18, Bluff +11, Craft (alchemy) +18, Diplomacy +31, Fly +19, Handle Animal +11, Sense Motive +17, Spellcraft +37, Stealth +35, Use Magic Device +31
+Skills: Appraise +18, Bluff +11, Craft (alchemy) +18, Diplomacy +31, Disguise +24, Fly +19, Handle Animal +11, Intimidate +33, Knowledge (arcana, dungeoneering, engineering, history, local, nobility, planes, religion) +38, Knowledge (geography, nature) +32, Linguistics +27, Perception +40, Sense Motive +17, Spellcraft +37, Stealth +35, Use Magic Device +31
 Racial Modifiers: +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Abyssal, Aklo, Ancient Osiriani, Aquan, Auran, Azlanti, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnoll, Gm, Goblin, Halfling, Ignan, Infernal, Kelish, Orc, Osiriani, Sylvan, Terran, Undercommon
 Special qualities: amazing initiative, arcane bond (rapier), divine source (Evil, Nobility \[Leadership subdomain\], Protection \[Defense subdomain\]), exceptional resources, permanent spells, recuperation

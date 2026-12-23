@@ -92,7 +92,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 24
 Feats: Improved Initiative, Power Attack, Weapon Focus (claw)
-Skills: Bluff +12, Diplomacy +12, Sense Motive +11, Spellcraft +12, Stealth +13, Use Magic Device +9
+Skills: Bluff +12, Diplomacy +12, Knowledge (religion) +11, Knowledge (planes) +16, Knowledge (all others) +8, Perception +11, Sense Motive +11, Spellcraft +12, Stealth +13, Use Magic Device +9
 Racial Modifiers: +4 Knowledge
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: easily forgotten

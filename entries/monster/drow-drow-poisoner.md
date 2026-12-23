@@ -105,7 +105,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +9
 Combat maneuver defense: 25
 Feats: Brew Potion, Extra Bombs, Improved Initiative, Point-Blank Shot, Precise Shot, Quick Draw, Rapid Shot, Throw Anything
-Skills: Craft (alchemy) +20, Disable Device +19, Fly +13, Knowledge (arcana) +20, Perception +17, Use Magic Device +15
+Skills: Craft (alchemy) +20, Disable Device +19, Fly +13, Heal +9, Knowledge (arcana) +20, Knowledge (nature) +14, Perception +17, Spellcraft +20, Stealth +16, Survival +9, Use Magic Device +15
 Languages: Elven, Undercommon
 Special qualities: alchemy (alchemy crafting +12, identify potions), discoveries ([explosive bomb](ref/discovery/explosive-bomb), [fast bombs](ref/discovery/fast-bombs), [poison bomb](ref/discovery/poison-bomb) \[12 rounds/level\], [smoke bomb](ref/discovery/smoke-bomb), [strafe bomb](ref/discovery/strafe-bomb), [wings](ref/discovery/wings)), mutagen (+4/-2, +2 natural, 120 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning
 Combat gear: potions of cure serious wounds (2), potion of gaseous form, potion of ghostly disguise, potion of invisibility, deathblade, dragon bile, drow poison (4), purple worm poison

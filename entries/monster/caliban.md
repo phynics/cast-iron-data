@@ -70,7 +70,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 17
 Feats: Athletic, Nimble Moves
-Skills: Acrobatics +6, Climb +10
+Skills: Acrobatics +6, Climb +10, Intimidate +5, Perception +6, Survival +4, Swim +11
 Languages: Common
 :::
 

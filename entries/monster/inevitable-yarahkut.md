@@ -89,7 +89,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +23 (+27 disarm, +27 steal)
 Combat maneuver defense: 39 (41 vs. disarm, 41 vs. steal)
 Feats: Combat Expertise, Combat Reflexes, Flyby Attack, Greater Disarm, Greater Steal, Improved Disarm, Improved Steal, Quick Steal
-Skills: Diplomacy +16, Disable Device +16, Fly +16, Intimidate +16, Knowledge (engineering) +15, Perception +18, Use Magic Device +14
+Skills: Diplomacy +16, Disable Device +16, Fly +16, Intimidate +16, Knowledge (engineering) +15, Knowledge (planes) +10, Perception +18, Sense Motive +16, Sleight of Hand +20, Survival +14, Use Magic Device +14
 Languages: truespeech
 :::
 

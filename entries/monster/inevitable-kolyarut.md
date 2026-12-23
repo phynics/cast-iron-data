@@ -81,7 +81,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 32
 Feats: Alertness, Combat Casting, Combat Reflexes, Improved Initiative, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (suggestion)
-Skills: Diplomacy +22, Knowledge (planes) +15, Perception +22
+Skills: Diplomacy +22, Disguise +22, Knowledge (planes) +15, Perception +22, Sense Motive +22, Survival +18
 Racial Modifiers: +4 Diplomacy, +4 Disguise
 Languages: truespeech
 :::

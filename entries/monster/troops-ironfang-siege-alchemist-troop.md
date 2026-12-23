@@ -77,7 +77,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +19
 Combat maneuver defense: 36
 Feats: Dodge, Endurance, Exotic Weapon Proficiency (firedrake), Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Siege Engineer, Throw Anything, Toughness
-Skills: Craft (alchemy) +27, Heal +14, Knowledge (engineering) +24, Perception +22
+Skills: Craft (alchemy) +27, Craft (siege engines) +17, Heal +14, Knowledge (engineering) +24, Perception +22, Stealth +8, Survival +25
 Racial Modifiers: +4 Stealth
 Languages: Common, Draconic, Giant, Goblin, Orc
 Special qualities: alchemical revitalization

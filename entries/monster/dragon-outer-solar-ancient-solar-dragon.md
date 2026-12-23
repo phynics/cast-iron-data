@@ -99,7 +99,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +42
 Combat maneuver defense: 52 (56 vs. trip)
 Feats: Improved Initiative, Iron Will, Lightning Reflexes, Maximize Spell, Multiattack, Power Attack, Quick Channel, Quicken Spell, Selective Channeling, Silent Spell, Skill Focus (Perception), Spell Focus (enchantment), Toughness
-Skills: Diplomacy +35, Sense Motive +33
+Skills: Diplomacy +35, Fly +14, Heal +31, Knowledge (arcana, geography, history, local, nature, planes, religion) +34, Linguistics +11, Perception +39, Sense Motive +33
 Languages: Auran, Celestial, Common, Draconic, Elven, Gm, Ignan, Sylvan, Terran
 Special qualities: [no breath](ref/umr/no-breath), starflight
 :::

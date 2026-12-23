@@ -78,7 +78,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 15
 Feats: Alertness, Improved Initiative, Iron Will
-Skills: Bluff +11, Climb +8, Diplomacy +11, Sense Motive +14, Stealth +8
+Skills: Bluff +11, Climb +8, Diplomacy +11, Knowledge (history, planes, religion) +10, Perception +14, Sense Motive +14, Stealth +8
 Languages: Abyssal, Celestial, Common, Infernal
 Special qualities: spirit touch, transformation
 :::

@@ -95,7 +95,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +29
 Combat maneuver defense: 45
 Feats: Combat Reflexes, Critical Focus, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (displacement, mirror image), Staggering Critical
-Skills: Acrobatics +26, Bluff +26, Diplomacy +26, Fly +24
+Skills: Acrobatics +26, Bluff +26, Diplomacy +26, Fly +24, Knowledge (arcana, planes) +24, Perception +26, Sense Motive +26, Spellcraft +24, Swim +36
 Languages: Abyssal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))
 :::

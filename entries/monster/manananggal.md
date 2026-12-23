@@ -81,7 +81,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11 (+15 grapple)
 Combat maneuver defense: 25
 Feats: Deceitful, Dodge, Flyby Attack, Lightning Reflexes, Weapon Focus (claws)
-Skills: Bluff +18, Disguise +21, Sense Motive +11, Spellcraft +6
+Skills: Bluff +18, Disguise +21, Fly +16, Knowledge (religion) +11, Perception +16, Sense Motive +11, Spellcraft +6
 Languages: Abyssal, Common
 Special qualities: separate
 :::

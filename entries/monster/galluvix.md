@@ -80,7 +80,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 11
 Feats: Deceitful, Stealthy
-Skills: Bluff +6, Disguise +6, Stealth +18
+Skills: Bluff +6, Disguise +6, Escape Artist +4, Fly +2, Perception +5, Stealth +18
 Languages: Common, Sylvan, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (chicken or fox; [beast shape II](ref/spell/beast-shape-2)), trickster's egg, unlikely form
 :::

@@ -94,7 +94,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 32 (44 vs. trip)
 Feats: Dodge, Improved Initiative, Iron Will, Quick Draw, Skill Focus (Spellcraft), Spell Focus (illusion)
-Skills: Diplomacy +11, Knowledge (arcana) +14, Perception +16, Swim +12, Use Magic Device +11
+Skills: Diplomacy +11, Knowledge (arcana) +14, Perception +16, Spellcraft +20, Stealth +11, Survival +16, Swim +12, Use Magic Device +11
 Languages: Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious), embedded magic, [undersized weapons](ref/umr/undersized-weapons)
 :::

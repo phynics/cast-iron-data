@@ -70,7 +70,7 @@ Ability scores: Str 27, Dex 12, Con 16, Int -, Wis 10, Cha 1
 Base attack bonus: +6
 Combat maneuver bonus: +15
 Combat maneuver defense: 26 (34 vs. trip)
-Skills: Climb +16, Perception +4
+Skills: Climb +16, Fly -1, Perception +4
 Racial Modifiers: +4 Perception
 :::
 

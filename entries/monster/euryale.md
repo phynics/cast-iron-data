@@ -107,7 +107,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +30
 Combat maneuver defense: 62 (can't be tripped)
 Feats: Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Extend Spell, Improved Initiative, Multiattack, Power Attack, Quicken Spell, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (flesh to stone), Skill Focus (Perception)
-Skills: Bluff +31, Diplomacy +31, Disguise +31, Perform (sing) +31, Sense Motive +29, Spellcraft +30, Stealth +35, Use Magic Device +31
+Skills: Bluff +31, Diplomacy +31, Disguise +31, Intimidate +34, Knowledge (arcana, history, religion) +30, Perception +38, Perform (sing) +31, Sense Motive +29, Spellcraft +30, Stealth +35, Use Magic Device +31
 Languages: Abyssal, Celestial, Common, Draconic, Infernal, Terran, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [alter self](ref/spell/alter-self))
 :::

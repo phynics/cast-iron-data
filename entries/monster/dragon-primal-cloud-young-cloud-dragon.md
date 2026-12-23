@@ -79,7 +79,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15
 Combat maneuver defense: 25 (29 vs. trip)
 Feats: Dazzling Display, Multiattack, Power Attack, Skill Focus (Diplomacy), Weapon Focus (claws)
-Skills: Appraise +14, Diplomacy +21, Fly +7
+Skills: Appraise +14, Diplomacy +21, Fly +7, Intimidate +15, Knowledge (planes) +14, Perception +16, Stealth +9, Swim +12
 Languages: Auran, Draconic
 :::
 

@@ -67,7 +67,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 6 (10 vs. trip)
 Feats: Acrobatic^B^, Weapon Finesse
-Skills: Acrobatics +16 (+12 when jumping), Climb +10
+Skills: Acrobatics +16 (+12 when jumping), Climb +10, Fly +4
 Racial Modifiers: +12 Acrobatics, +8 Climb
 Special qualities: glide
 :::

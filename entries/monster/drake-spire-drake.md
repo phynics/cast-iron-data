@@ -74,7 +74,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15
 Combat maneuver defense: 26
 Feats: Flyby Attack, Power Attack, Vital Strike, Wingover
-Skills: Climb +20, Knowledge (arcana) +10, Perception +11, Spellcraft +10, Use Magic Device +13
+Skills: Climb +20, Fly +10, Knowledge (arcana) +10, Knowledge (religion) +10, Perception +11, Spellcraft +10, Use Magic Device +13
 Languages: Draconic
 Special qualities: speed surge
 :::

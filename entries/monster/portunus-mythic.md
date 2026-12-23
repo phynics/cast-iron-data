@@ -96,7 +96,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +28
 Combat maneuver defense: 44
 Feats: Mythic Combat Reflexes, Great Fortitude, Greater Vital Strike, Improved Vital Strike, Mythic Iron Will, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (rusting grasp), Stand Still, Mythic Vital Strike
-Skills: Diplomacy +27, Sense Motive +26, Spellcraft +24, Stealth +18, Swim +37
+Skills: Diplomacy +27, Intimidate +24, Knowledge (local, nature, planes) +24, Perception +26, Sense Motive +26, Spellcraft +24, Stealth +18, Swim +37
 Languages: Aquan, Common
 Special qualities: alter luck, bonded harbor, boon, liquid form
 :::

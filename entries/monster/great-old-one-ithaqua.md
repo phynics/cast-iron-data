@@ -97,7 +97,7 @@ Base attack bonus: +32
 Combat maneuver bonus: +54 (+58 bull rush)
 Combat maneuver defense: 95 (97 vs. bull rush)
 Feats: Awesome Blow, Blinding Critical, Critical Focus, Dodge, Greater Bull Rush, Improved Bull Rush, Improved Critical (slam), Improved Critical (wind blast), Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, gust of wind), Spring Attack
-Skills: Acrobatics +42, Knowledge (arcana, geography, history, nature, planes, religion) +41, Perception +45, Use Magic Device +42
+Skills: Acrobatics +42, Knowledge (arcana, geography, history, nature, planes, religion) +41, Perception +45, Sense Motive +42, Spellcraft +41, Stealth +33, Survival +45, Use Magic Device +42
 Languages: Aklo, Aquan, Giant; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: otherworldly insight, wind walk
 Faith: Ithaqua

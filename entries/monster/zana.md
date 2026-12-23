@@ -82,7 +82,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15
 Combat maneuver defense: 33
 Feats: Greater Weapon Focus (longspear), Greater Weapon Focus (longsword), Greater Weapon Specialization (longspear), Greater Weapon Specialization (longsword), Improved Initiative, Toughness, Weapon Focus (longspear), Weapon Focus (longsword), Weapon Specialization (longspear), Weapon Specialization (longsword)
-Skills: Climb +18, Heal +23
+Skills: Climb +18, Heal +23, Knowledge (geography) +25, Knowledge (local) +15, Knowledge (nature) +25, Perception +26, Sense Motive +26, Stealth +26, Survival +13, Swim +18
 Languages: Common, Sylvan, Terran
 Special qualities: fighter training, instant armament, sitebound
 :::

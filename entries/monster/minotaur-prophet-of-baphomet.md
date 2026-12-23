@@ -104,7 +104,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +21 (+23 bull rush)
 Combat maneuver defense: 32 (34 vs. bull rush)
 Feats: Combat Reflexes, Improved Bull Rush, Improved Critical (glaive), Improved Initiative, Lightning Reflexes, Power Attack, Spell Focus (evocation), Toughness, Weapon Focus (glaive)
-Skills: Intimidate +11, Knowledge (planes) +6, Linguistics +4, Perception +12, Spellcraft +8
+Skills: Intimidate +11, Knowledge (planes) +6, Knowledge (religion) +6, Linguistics +4, Perception +12, Spellcraft +8
 Languages: Abyssal, Common, Giant
 Combat gear: potion of bear's endurance, potion of rage, scrolls of find traps (2), scroll of invisibility purge, scroll of lesser planar ally, scroll of mass bull's strength, wand of cure serious wounds (12 charges), wand of protection from law (22 charges), wand of shield of faith (15 charges), alchemist's fire (5), unholy water (2)
 Other gear: +2 breastplate, +1 glaive, mwk light crossbow with 20 bolts, amulet of natural armor +1, cloak of resistance +2, headband of inspired wisdom +2, ring of protection +1, brass [unholy symbol](ref/eq-misc/wooden-holy-symbol), spell component pouch, granite and diamond dust (500 gp)

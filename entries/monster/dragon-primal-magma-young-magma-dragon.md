@@ -89,7 +89,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 26 (30 vs. trip)
 Feats: Great Fortitude, Improved Initiative, Iron Will, Power Attack, Vital Strike
-Skills: Acrobatics +11 (+15 jump), Climb +17, Fly +14
+Skills: Acrobatics +11 (+15 jump), Climb +17, Fly +14, Intimidate +13, Perception +14, Sense Motive +14, Stealth +14, Swim +17
 Languages: Common, Draconic, Ignan
 Special qualities: superheated
 :::

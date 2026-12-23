@@ -95,7 +95,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +12
 Combat maneuver defense: 19
 Feats: Command Undead, Craft Construct, Craft Wondrous Item, Empower Spell, Eschew Materials, Extend Spell, Extra Mythic Power, Greater Spell Focus (necromancy), Improved Initiative, Improved Iron Will, Iron Will, Mythic Spell Lore, Quicken Spell, Scribe Scroll, Silent Spell, Spell Focus (necromancy), Spell Penetration, Still Spell, Toughness
-Skills: Acrobatics +25, Bluff +30, Diplomacy +30, Sense Motive +34, Spellcraft +37, Stealth +36, Use Magic Device +30
+Skills: Acrobatics +25, Bluff +30, Diplomacy +30, Escape Artist +25, Fly +28, Intimidate +33, Knowledge (arcana, dungeoneering, history, planes, religion) +37, Perception +34, Sense Motive +34, Spellcraft +37, Stealth +36, Use Magic Device +30
 Racial Modifiers: +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Dwarven, Elven, Giant, Infernal, Orc, Undercommon
 Special qualities: arcane bond (amulet), life sight (40 feet, 20 rounds/day), mythic phylactery, perfect necromancer

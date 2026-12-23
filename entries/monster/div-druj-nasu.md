@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +14
 Combat maneuver defense: 30
 Feats: Alertness, Flyby Attack, Hover, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +19, Bluff +19, Fly +22, Knowledge (arcana, planes) +9, Perception +21, Sense Motive +14, Stealth +19
+Skills: Acrobatics +19, Bluff +19, Fly +22, Knowledge (arcana) +9, Knowledge (dungeoneering) +9, Knowledge (planes) +9, Knowledge (religion) +9, Perception +21, Sense Motive +14, Stealth +19
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: swarmwalking, untouched by flame
 :::

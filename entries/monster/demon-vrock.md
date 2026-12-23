@@ -84,7 +84,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 27
 Feats: Cleave, Combat Reflexes, Improved Initiative, Lightning Reflexes, Power Attack
-Skills: Fly +12, Intimidate +15, Knowledge (planes) +14, Perception +23
+Skills: Fly +12, Intimidate +15, Knowledge (planes) +14, Perception +23, Sense Motive +15, Spellcraft +14, Stealth +10, Survival +15
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 :::

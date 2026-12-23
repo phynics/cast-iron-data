@@ -92,7 +92,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +19 (+23 sunder)
 Combat maneuver defense: 34 (36 vs. sunder)
 Feats: Combat Reflexes, Greater Sunder, Improved Critical (wing), Improved Sunder, Infernal Legist, Iron Will, Power Attack
-Skills: Bluff +21, Disable Device +21, Fly +25, Intimidate +21, Knowledge (engineering) +20, Knowledge (history) +17, Perception +20, Profession (architect) +20, Sense Motive +20
+Skills: Bluff +21, Disable Device +21, Fly +25, Intimidate +21, Knowledge (engineering) +20, Knowledge (history) +17, Knowledge (planes) +20, Perception +20, Profession (architect) +20, Sense Motive +20
 Languages: Celestial, Draconic, Infernal, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: slashing wings
 :::

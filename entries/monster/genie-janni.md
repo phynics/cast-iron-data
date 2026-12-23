@@ -83,7 +83,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Combat Reflexes, Dodge, Improved Initiative^B^, Mobility
-Skills: Appraise +11, Craft (any one - usually weaponsmith) +11, Fly +14, Sense Motive +11, Spellcraft +11, Stealth +6
+Skills: Appraise +11, Craft (any one - usually weaponsmith) +11, Fly +14, Perception +11, Ride +6, Sense Motive +11, Spellcraft +11, Stealth +6
 Languages: Common, one elemental language (Aquan, Auran, Ignan, or Terran), one planar language (Abyssal, Celestial, or Infernal); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: elemental endurance
 :::

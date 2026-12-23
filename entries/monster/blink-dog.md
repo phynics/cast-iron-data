@@ -76,7 +76,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 16 (20 vs. trip)
 Feats: Combat Reflexes, Iron Will
-Skills: Perception +7
+Skills: Perception +7, Stealth +7, Survival +2 (+6 scent tracking)
 Languages: Sylvan
 :::
 

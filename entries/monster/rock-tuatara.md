@@ -69,7 +69,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 5 (9 vs. trip)
 Feats: Weapon Finesse
-Skills: Climb +9, Perception +4
+Skills: Climb +9, Perception +4, Stealth +9 (+13 in rocky areas), Survival +4
 Racial Modifiers: +4 Stealth in rocky areas, +4 Survival
 :::
 

@@ -96,7 +96,7 @@ Base attack bonus: +31
 Combat maneuver bonus: +41 (+45 trip)
 Combat maneuver defense: 77 (79 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Deflect Arrows, Dodge, Double Slice, Greater Trip, Greater Two-Weapon Fighting, Improved Critical (quarterstaff), Improved Initiative, Improved Lightning Reflexes, Improved Trip, Improved Two-Weapon Fighting, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (contagion), Two-Weapon Fighting
-Skills: Acrobatics +40, Bluff +44, Diplomacy +41, Handle Animal +44, Sense Motive +44, Spellcraft +43, Stealth +43, Use Magic Device +41
+Skills: Acrobatics +40, Bluff +44, Diplomacy +41, Handle Animal +44, Intimidate +41, Knowledge (arcana, religion) +40, Knowledge (nature, planes) +43, Linguistics +43, Perception +44, Sense Motive +44, Spellcraft +43, Stealth +43, Use Magic Device +41
 Languages: all (language mastery); _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (animal, humanoid, and magical beast; [shapechange](ref/spell/shapechange)), hear name, sphere of souls
 Faith: Barbatos

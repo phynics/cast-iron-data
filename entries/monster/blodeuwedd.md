@@ -85,7 +85,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 23
 Feats: Combat Casting, Dodge, Mobility, Weapon Finesse
-Skills: Diplomacy +14, Heal +9, Knowledge (nature) +12, Perception +11
+Skills: Diplomacy +14, Escape Artist +10, Handle Animal +9, Heal +9, Knowledge (nature) +12, Perception +11, Perform (wind) +12, Sense Motive +11, Stealth +15, Survival +10
 Racial Modifiers: +4 Stealth in grasslands
 Languages: Aklo, Common, Sylvan
 Special qualities: change shape, verdant step, [wild empathy](ref/ability/wild-empathy) +10

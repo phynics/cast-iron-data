@@ -95,7 +95,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +26
 Combat maneuver defense: 36 (40 vs. trip)
 Feats: Flyby Attack, Hover, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Multiattack, Skill Focus (Perception)
-Skills: Acrobatics +16 (+20 when jumping), Diplomacy +24, Perform (sing) +21, Sense Motive +24, Spellcraft +24
+Skills: Acrobatics +16 (+20 when jumping), Diplomacy +24, Fly +19, Heal +24, Knowledge (arcana, geography, religion) +24, Perception +30, Perform (sing) +21, Sense Motive +24, Spellcraft +24
 Languages: Auran, Celestial, Common, Draconic, Infernal, Sylvan
 Special qualities: borne aloft, change shape
 :::

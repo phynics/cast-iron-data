@@ -82,7 +82,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 26
 Feats: Double Slice, Endurance, Improved Critical (handaxe), Improved Initiative, Improved Two-Weapon Fighting, Toughness, Two-Weapon Fighting, Weapon Focus (handaxe)
-Skills: Acrobatics +5 (+21 when jumping), Climb +9
+Skills: Acrobatics +5 (+21 when jumping), Climb +9, Handle Animal +4, Knowledge (nature) +5, Perception +18, Stealth +14 (+22 in swamps), Survival +14, Swim +17
 Languages: Boggard
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +2), [hold breath](ref/umr/hold-breath), hunter's bond (companions), swamp stride, track +3, [wild empathy](ref/ability/wild-empathy) +6, [woodland stride](ref/ability/woodland-stride)
 Combat gear: potion of barkskin, potion of cure moderate wounds, potion of invisibility

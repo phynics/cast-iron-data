@@ -87,7 +87,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +24
 Combat maneuver defense: 38
 Feats: Cleave, Combat Reflexes, Command Undead, Great Cleave, Improved Critical (bite), Improved Initiative, Improved Sunder, Power Attack, Snatch
-Skills: Fly +24
+Skills: Fly +24, Knowledge (arcana) +24, Knowledge (religion) +24, Perception +25, Sense Motive +25, Spellcraft +24, Stealth +16 (+24 in darkness), Swim +27
 Racial Modifiers: +8 Stealth in dim light and darkness
 Languages: Abyssal, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

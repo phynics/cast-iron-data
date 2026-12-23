@@ -80,7 +80,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5 (+9 grapple)
 Combat maneuver defense: 17
 Feats: Combat Reflexes, Weapon Focus (claw)
-Skills: Climb +8, Knowledge (arcana) +8, Perception +9, Use Magic Device +8
+Skills: Climb +8, Knowledge (arcana) +8, Knowledge (planes) +8, Perception +9, Sense Motive +9, Stealth +9, Survival +7, Use Magic Device +8
 Languages: D'ziriak; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: glow
 :::

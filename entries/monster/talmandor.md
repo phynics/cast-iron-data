@@ -93,7 +93,7 @@ Base attack bonus: +27
 Combat maneuver bonus: +36
 Combat maneuver defense: 59
 Feats: Bleeding Critical, Dimensional Agility, Dimensional Assault, Dimensional Dervish, Critical Focus, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (chain lightning), Flyby Attack, Multiattack, Power Attack, Quicken Spell-Like Ability (chain lightning), Staggering Critical, Stunning Critical, Weapon Finesse, Weapon Focus (claws)
-Skills: Acrobatics +40, Bluff +20, Diplomacy +30, Fly +45, Handle Animal +30, Perform (oratory) +10, Sense Motive +36, Spellcraft +10, Stealth +38, Use Magic Device +34
+Skills: Acrobatics +40, Bluff +20, Diplomacy +30, Fly +45, Handle Animal +30, Intimidate +30, Knowledge (history, local, nobility, planes) +10, Perception +44, Perform (oratory) +10, Sense Motive +36, Spellcraft +10, Stealth +38, Use Magic Device +34
 Racial Modifiers: +8 Perception
 Languages: Celestial, Common, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: benevolent mercy, [lay on hands](ref/ability/lay-on-hands) (10d6, 10/day, as a 20th-level paladin)

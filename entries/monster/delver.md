@@ -78,7 +78,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +20
 Combat maneuver defense: 34 (can't be tripped)
 Feats: Alertness, Blind-Fight, Great Fortitude, Improved Initiative, Power Attack, Toughness
-Skills: Intimidate +10, Knowledge (dungeoneering) +17, Knowledge (local) +10, Perception +21
+Skills: Intimidate +10, Knowledge (dungeoneering) +17, Knowledge (local) +10, Knowledge (nature) +10, Perception +21, Sense Motive +16, Stealth -8 (+0 in rocky areas), Survival +17
 Racial Modifiers: +8 Stealth in rocky areas
 Languages: Aklo, Terran, Undercommon
 Special qualities: [compression](ref/umr/compression), sculpt stone

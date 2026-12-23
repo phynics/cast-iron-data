@@ -72,7 +72,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 15
 Feats: Precise Strike, Shield Wall
-Skills: Diplomacy +4, Profession (soldier) +5
+Skills: Diplomacy +4, Intimidate +7, Perception +8, Profession (soldier) +5
 Languages: Common, Jistka
 Special qualities: undying loyalty
 :::

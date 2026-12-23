@@ -83,7 +83,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 14 (18 vs. trip)
 Feats: Iron Will, Lookout, Paired Opportunists, Weapon Finesse
-Skills: Climb +7, Perception +8, Stealth +15
+Skills: Climb +7, Fly +14, Perception +8, Stealth +15
 Languages: Common (can't speak)
 Special qualities: psychic gestalt
 :::

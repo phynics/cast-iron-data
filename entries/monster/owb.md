@@ -87,7 +87,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 29
 Feats: Dodge, Flyby Attack, Improved Initiative, Point-Blank Shot
-Skills: Bluff +12, Diplomacy +11, Sense Motive +13, Spellcraft +7, Stealth +17
+Skills: Bluff +12, Diplomacy +11, Fly +18, Knowledge (planes) +11, Perception +13, Sense Motive +13, Spellcraft +7, Stealth +17
 Languages: Dark Folk (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

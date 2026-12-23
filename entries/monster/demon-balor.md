@@ -87,7 +87,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +33
 Combat maneuver defense: 54
 Feats: Cleave, Combat Reflexes, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Two-Weapon Fighting, Weapon Focus (longsword)
-Skills: Acrobatics +27, Bluff +31, Diplomacy +31, Sense Motive +30, Stealth +26, Use Magic Device +31
+Skills: Acrobatics +27, Bluff +31, Diplomacy +31, Fly +32, Intimidate +31, Knowledge (history) +27, Knowledge (nobility) +27, Knowledge (planes) +30, Knowledge (religion) +27, Perception +38, Sense Motive +30, Stealth +26, Use Magic Device +31
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: death throes, vorpal strike, whip mastery

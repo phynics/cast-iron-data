@@ -98,7 +98,7 @@ Base attack bonus: +27
 Combat maneuver bonus: +45 (+47 sunder)
 Combat maneuver defense: 57 (59 vs. sunder, 61 vs. trip)
 Feats: Cleave, Critical Focus, Improved Critical (claw), Improved Initiative, Improved Sunder, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell, Skill Focus (Knowledge \[history\]), Spell Penetration, Step Up, Weapon Focus (bite, claw)
-Skills: Bluff +36, Diplomacy +36, Sense Motive +36, Spellcraft +36
+Skills: Bluff +36, Diplomacy +36, Fly +16, Knowledge (arcana, geography, nobility, planes, religion) +36, Knowledge (history) +42, Perception +36, Sense Motive +36, Spellcraft +36
 Languages: Celestial, Common, Draconic, Dwarven, Elven, Infernal, Sylvan
 Special qualities: immortal, [no breath](ref/umr/no-breath), read the threads, starflight
 :::

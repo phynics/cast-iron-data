@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +4
 Combat maneuver defense: 19
 Feats: Dodge, Point-Blank Shot, Precise Shot, Weapon Focus (shortbow)
-Skills: Acrobatics +14, Bluff +13, Craft (trapmaking) +3, Perception +2, Perform (oratory, sing) +13, Sleight of Hand +14, Spellcraft +12, Stealth +18
+Skills: Acrobatics +14, Bluff +13, Craft (trapmaking) +3, Perception +2, Perform (oratory) +13, Perform (sing) +13, Profession (miner) +2, Sleight of Hand +14, Spellcraft +12, Stealth +18
 Languages: Common, Draconic, Sylvan
 Special qualities: bardic knowledge +4, crafty, lore master 1/day, versatile performance (sing, oratory)
 Gear: +1 chain shirt, +1 short sword, +1 shortbow, 410 gp

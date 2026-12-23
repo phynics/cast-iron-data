@@ -87,7 +87,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +27
 Combat maneuver defense: 36 (44 vs. trip)
 Feats: Flyby Attack, Hover, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Climb +19, Perception +22, Stealth +24
+Skills: Climb +19, Fly +12, Perception +22, Stealth +24
 Racial Modifiers: +16 Stealth
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

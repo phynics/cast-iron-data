@@ -91,7 +91,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 36 (40 vs. trip)
 Feats: Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Overrun, Iron Will, Power Attack
-Skills: Acrobatics +9 (+17 when jumping), Fly -6
+Skills: Acrobatics +9 (+17 when jumping), Fly -6, Perception +19, Stealth +0 (+8 in swamps), Swim +17
 Racial Modifiers: +8 Acrobatics when jumping, +8 Perception, +8 Stealth in swamps
 Languages: Boggard; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: [amphibious](ref/umr/amphibious), swamp stride

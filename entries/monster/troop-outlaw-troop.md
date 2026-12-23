@@ -74,7 +74,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 28 (can't be tripped)
 Feats: Dodge, Improved Initiative, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility
-Skills: Acrobatics +11, Perception +12
+Skills: Acrobatics +11, Perception +12, Stealth +12, Survival +11
 Languages: Common
 Special qualities: protect ally
 :::

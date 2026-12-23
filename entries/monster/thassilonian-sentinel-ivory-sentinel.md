@@ -78,7 +78,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +14
 Combat maneuver defense: 30 (38 vs. trip)
 Feats: Flyby Attack, Improved Initiative, Skill Focus (Perception), Toughness, Weapon Focus (claws)
-Skills: Acrobatics +8, Climb +15, Perception +5, Stealth +12
+Skills: Acrobatics +8, Climb +15, Fly +17, Perception +5, Stealth +12
 Languages: Thassilonian (can't speak)
 Special qualities: alert, [freeze](ref/umr/freeze)
 :::

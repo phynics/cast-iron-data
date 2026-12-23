@@ -78,7 +78,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 18
 Feats: Improved Initiative
-Skills: Fly +11, Perception +8
+Skills: Fly +11, Perception +8, Stealth +5, Survival +4 (+8 to follow or identify tracks)
 Racial Modifiers: +4 Perception, +4 Survival to follow or identify tracks
 Languages: Androffan
 Special qualities: adaptive tracker

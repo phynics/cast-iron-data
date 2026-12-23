@@ -72,7 +72,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 20 (can't be tripped)
 Feats: Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Bluff +10, Disguise +11, Sense Motive +10, Stealth +11
+Skills: Bluff +10, Disguise +11, Fly +14, Intimidate +11, Knowledge (planes) +11, Knowledge (religion) +11, Perception +10, Sense Motive +10, Stealth +11
 Languages: Common, Infernal, Shadowtongue
 :::
 

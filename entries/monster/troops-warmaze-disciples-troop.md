@@ -72,7 +72,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +25
 Combat maneuver defense: 37
 Feats: Dodge, Extra Rage, Great Fortitude, Improved Initiative, Improved Iron Will, Intimidating Prowess, Iron Will, Skill Focus (Intimidate)
-Skills: Intimidate +32, Perception +13
+Skills: Intimidate +32, Perception +13, Stealth +5, Survival +12
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Giant
 :::

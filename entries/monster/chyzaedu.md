@@ -90,7 +90,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +25 (+27 bull rush)
 Combat maneuver defense: 35 (37 vs. bull rush, can't be tripped)
 Feats: Awesome Blow, Combat Casting, Eschew Materials^B^, Extend Spell, Improved Bull Rush, Intimidating Prowess, Power Attack, Vital Strike
-Skills: Climb +16, Diplomacy +16, Intimidate +30, Knowledge (religion) +20, Perception +22
+Skills: Climb +16, Diplomacy +16, Intimidate +30, Knowledge (religion) +20, Perception +22, Sense Motive +19, Spellcraft +20, Survival +22
 Languages: Aklo, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: alien vestment
 :::

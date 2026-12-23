@@ -73,7 +73,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 13 (can't be tripped)
 Feats: Improved Initiative, Step Up
-Skills: Climb +15, Escape Artist +7, Perception +7
+Skills: Climb +15, Escape Artist +7, Perception +7, Stealth +7, Survival +4
 Languages: Common, Sylvan
 Special qualities: [compression](ref/umr/compression), revolting taste
 :::

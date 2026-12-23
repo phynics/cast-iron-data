@@ -82,7 +82,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +13
 Combat maneuver defense: 20
 Feats: Endurance, Lightning Reflexes, Power Attack, Weapon Focus (spear)
-Skills: Acrobatics +5 (+21 when jumping), Climb +12
+Skills: Acrobatics +5 (+21 when jumping), Climb +12, Intimidate +8, Perception +12, Stealth +0 (+8 in swamps), Swim +20
 Languages: Boggard
 Special qualities: fast movement, [hold breath](ref/umr/hold-breath), swamp stride
 Combat gear: 2 potion of cure serious wounds, potion of shield of faith

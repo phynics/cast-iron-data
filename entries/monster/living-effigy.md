@@ -85,7 +85,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 25 (can't be tripped)
 Feats: Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (sound burst), Hover, Improved Critical (slam), Skill Focus (Intimidate), Skill Focus (Perception)
-Skills: Fly +2, Intimidate +12, Knowledge (history) +10, Perception +19, Sense Motive +8, Spellcraft +6
+Skills: Fly +2, Intimidate +12, Knowledge (history) +10, Knowledge (religion) +10, Perception +19, Sense Motive +8, Spellcraft +6
 Racial Modifiers: +4 Knowledge (history), +4 Knowledge (religion)
 Languages: Common, Giant
 Special qualities: preserved mind, silent watcher, statue

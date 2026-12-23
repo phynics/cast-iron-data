@@ -92,7 +92,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 33 (can't be tripped)
 Feats: Agile Maneuvers, Combat Reflexes, Dodge, Weapon Finesse, Wind Stance
-Skills: Bluff +16, Diplomacy +16, Fly +5
+Skills: Bluff +16, Diplomacy +16, Fly +5, Intimidate +16, Knowledge (nature) +15, Knowledge (planes) +15, Perception +17, Sense Motive +17, Stealth +15, Swim +25
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

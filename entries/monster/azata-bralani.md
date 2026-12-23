@@ -85,7 +85,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 26
 Feats: Blind-Fight, Improved Initiative, Iron Will, Skill Focus (Perception)
-Skills: Bluff +12, Fly +22, Sense Motive +12, Stealth +14
+Skills: Bluff +12, Fly +22, Handle Animal +12, Perception +15, Ride +14, Sense Motive +12, Stealth +14
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: wind form
 :::

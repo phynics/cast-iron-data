@@ -383,6 +383,6 @@ Base attack bonus: +16
 Combat maneuver bonus: +26
 Combat maneuver defense: 35
 Feats: Cleave, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Initiative, Improved Overrun, Power Attack, Vital Strike
-Skills: Climb +27, Intimidate +19, Knowledge (dungeoneering) +19, Perception +19, Stealth +10
+Skills: Climb +27, Intimidate +19, Knowledge (dungeoneering) +19, Knowledge (planes) +19, Perception +19, Stealth +10
 Special qualities: earth glide
 :::

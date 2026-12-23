@@ -107,7 +107,7 @@ Base attack bonus: +29
 Combat maneuver bonus: +48
 Combat maneuver defense: 60 (64 vs. trip)
 Feats: Flyby Attack, Greater Spell Focus (illusion), Improved Critical (bite), Improved Critical (claws), Mythic Improved Initiative, Mythic Iron Will, Mythic Lightning Reflexes, Lunge, Multiattack, Power Attack, Snatch, Mythic Spell Focus (illusion), Mythic Vital Strike, Weapon Focus (bite, claw)
-Skills: Bluff +38, Disable Device +31, Fly +28
+Skills: Bluff +38, Disable Device +31, Fly +28, Intimidate +38, Knowledge (arcana, geography, history, nature) +38, Perception +38, Sense Motive +38, Stealth +22, Swim +55
 Languages: Aquan, Auran, Celestial, Common, Draconic, Sylvan, Terran
 Special qualities: [change shape](ref/umr/change-shape) (pheasant, shellfish, swallow; [beast shape III](ref/spell/beast-shape-3)), competent caster, dragon cantrips, gaseous form, mirage castle, mythic spellcasting, pearl soul
 :::

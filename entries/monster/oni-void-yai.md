@@ -91,7 +91,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +42
 Combat maneuver defense: 54
 Feats: Awesome Blow, Cleave, Combat Reflexes, Critical Focus, Improved Bull Rush, Improved Critical (greatclub), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Staggering Critical, Vital Strike
-Skills: Acrobatics +17 (+25 when jumping), Bluff +30, Fly +20, Intimidate +30, Knowledge (arcana) +27, Knowledge (nobility) +24, Perception +29, Sense Motive +29, Spellcraft +24, Use Magic Device +30
+Skills: Acrobatics +17 (+25 when jumping), Bluff +30, Fly +20, Intimidate +30, Knowledge (arcana) +27, Knowledge (history) +24, Knowledge (nobility) +24, Knowledge (planes) +27, Perception +29, Sense Motive +29, Spellcraft +24, Use Magic Device +30
 Languages: Common, Giant
 Special qualities: [change shape](ref/umr/change-shape) (Large, Huge, or Gargantuan humanoid; [giant form II](ref/spell/giant-form-2)), void form
 :::

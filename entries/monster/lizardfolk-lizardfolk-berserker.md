@@ -84,7 +84,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +11
 Combat maneuver defense: 21
 Feats: Cleave, Multiattack, Weapon Focus (morningstar)
-Skills: Acrobatics +12 (+16 when jumping), Perception +10, Swim +21
+Skills: Acrobatics +12 (+16 when jumping), Perception +10, Survival +7, Swim +21
 Languages: Draconic
 Special qualities: fast movement, [hold breath](ref/umr/hold-breath)
 Combat gear: potion of cure moderate wounds, 2 potion of magic fang, 2 tanglefoot bags

@@ -95,7 +95,7 @@ Base attack bonus: +35
 Combat maneuver bonus: +52
 Combat maneuver defense: 93
 Feats: Combat Expertise, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Wondrous Item, Critical Focus, Deceitful, Dodge, Flyby Attack, Forge Ring, Improved Critical (trident, wing), Improved Initiative, Iron Will, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person), Staggering Critical
-Skills: Bluff +56, Diplomacy +52, Disguise +56, Sense Motive +50, Sleight of Hand +45, Spellcraft +47, Stealth +44, Use Magic Device +49
+Skills: Bluff +56, Diplomacy +52, Disguise +56, Fly +54, Intimidate +52, Knowledge (arcana, history, local, nobility, religion) +47, Knowledge (planes) +50, Linguistics +50, Perception +50, Sense Motive +50, Sleight of Hand +45, Spellcraft +47, Stealth +44, Use Magic Device +49
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: flattering inquisitor
 Faith: Mephistopheles

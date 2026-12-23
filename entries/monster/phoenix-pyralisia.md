@@ -91,7 +91,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +36
 Combat maneuver defense: 53
 Feats: Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Improved Critical (talon), Improved Initiative, Iron Will, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (wall of fire), Vital Strike
-Skills: Bluff +30, Fly +30, Intimidate +30, Knowledge (arcana) +29, Perception +39, Sense Motive +28, Stealth +20
+Skills: Bluff +30, Fly +30, Intimidate +30, Knowledge (arcana) +29, Knowledge (nature) +29, Perception +39, Sense Motive +28, Stealth +20
 Racial Modifiers: +8 Perception
 Languages: Auran, Celestial, Common, Ignan
 Special qualities: corrupted flames (DC 28)

@@ -78,7 +78,7 @@ Base attack bonus: +30
 Combat maneuver bonus: +52 (+54 bull rush, +56 sunder)
 Combat maneuver defense: 67 (69 vs. bull rush, 69 vs. sunder, 83 vs. trip)
 Feats: Awesome Blow, Blind-Fight, Critical Focus, Greater Sunder, Improved Bull Rush, Improved Critical (bite), Improved Critical (claws), Improved Sunder, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Staggering Critical, Stunning Critical, Vital Strike
-Skills: Climb +26, Fly +8
+Skills: Climb +26, Fly +8, Perception +30, Swim +22
 Languages: Aklo (can't speak)
 Special qualities: hibernation, massive, [no breath](ref/umr/no-breath)
 :::

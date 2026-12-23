@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 28 (32 vs. trip)
 Feats: Blind-Fight, Combat Reflexes, Improved Initiative, Vital Strike, Weapon Finesse
-Skills: Acrobatics +18 (+22 jump), Intimidate +16, Knowledge (arcana) +16, Knowledge (geography) +13, Perception +18
+Skills: Acrobatics +18 (+22 jump), Intimidate +16, Knowledge (arcana) +16, Knowledge (geography) +13, Knowledge (planes) +16, Perception +18, Sense Motive +18, Stealth +18, Survival +18
 Languages: Aklo
 Special qualities: angled entry, otherworldly mind
 :::

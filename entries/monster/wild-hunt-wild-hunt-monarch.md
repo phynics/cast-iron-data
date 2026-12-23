@@ -106,7 +106,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +24
 Combat maneuver defense: 50
 Feats: Blind-Fight, Combat Reflexes, Critical Focus, Dodge, Furious Focus, Great Fortitude, Improved Critical (glaive), Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm monster), Step Up, Tiring Critical, Weapon Focus (glaive)
-Skills: Acrobatics +36, Diplomacy +37, Intimidate +34, Knowledge (geography, nature) +35, Perception +37, Use Magic Device +37
+Skills: Acrobatics +36, Diplomacy +37, Intimidate +34, Knowledge (geography, nature) +35, Perception +37, Perform (wind) +37, Ride +33, Sense Motive +37, Stealth +36, Survival +34, Use Magic Device +37
 Languages: Aklo, Common, Draconic, Sylvan; _speak with animals, speak with plants_
 Special qualities: planar acclimation, wild hunt link
 :::

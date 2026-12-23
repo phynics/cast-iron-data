@@ -88,7 +88,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +19
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Improved Initiative, Iron Will, Power Attack, Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (tentacle)
-Skills: Bluff +15, Climb +21
+Skills: Bluff +15, Climb +21, Perception +24, Sense Motive +15, Stealth +18 (+26 in rocky areas), Swim +21
 Racial Modifiers: +8 Stealth in rocky areas
 Languages: Aquan, Common
 Special qualities: [freeze](ref/umr/freeze), water dependency

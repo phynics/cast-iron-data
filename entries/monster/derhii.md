@@ -81,7 +81,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +13
 Combat maneuver defense: 26
 Feats: Acrobatic, Combat Reflexes, Iron Will, Skill Focus (Perception)
-Skills: Acrobatics +12, Climb +13, Perception +14
+Skills: Acrobatics +12, Climb +13, Fly +9, Perception +14
 Languages: Auran, Common
 Special qualities: booming voice
 :::

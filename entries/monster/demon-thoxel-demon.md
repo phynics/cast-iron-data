@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Double Slice, Two-Weapon Fighting, Weapon Focus (two-bladed sword)
-Skills: Bluff +11, Craft (weapons, armor) +4
+Skills: Bluff +11, Craft (weapons) +4, Craft (armor) +4, Disguise +8, Intimidate +8, Perception +13, Profession (soldier) +9
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

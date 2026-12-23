@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +6
 Combat maneuver defense: 21
 Feats: Blind-Fight, Combat Reflexes, Improved Initiative
-Skills: Diplomacy +10, Sense Motive +10, Stealth +11
+Skills: Diplomacy +10, Fly +7, Intimidate +13, Knowledge (planes) +7, Perception +10, Sense Motive +10, Stealth +11
 Languages: Common, Infernal
 :::
 

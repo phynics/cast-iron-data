@@ -90,7 +90,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 41
 Feats: Dodge, Flyby Attack, Improved Initiative, Mobility, Power Attack, Skill Focus (Intimidate), Toughness, Weapon Focus (bite), Weapon Focus (talons)
-Skills: Acrobatics +15, Bluff +24, Climb +14, Disguise +15, Perform (act) +15, Sense Motive +12, Stealth +27
+Skills: Acrobatics +15, Bluff +24, Climb +14, Disguise +15, Intimidate +33, Knowledge (local) +21, Perception +24, Perform (act) +15, Sense Motive +12, Stealth +27
 Languages: Common
 Special qualities: horrid haunting, [change shape](ref/umr/change-shape) (bat, dire bat, or humanoid; [polymorph](ref/spell/polymorph))
 :::

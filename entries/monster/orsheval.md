@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8 (+10 overrun)
 Combat maneuver defense: 19 (21 vs. overrun, 23 vs. trip)
 Feats: Alertness, Endurance, Improved Overrun^B^, Run
-Skills: Acrobatics +4, Appraise +6, Knowledge (local) +3, Knowledge (planes) +6, Perception +11, Sense Motive +11, Swim +5
+Skills: Acrobatics +4, Appraise +6, Knowledge (local) +3, Knowledge (nobility) +6, Knowledge (planes) +6, Knowledge (religion) +6, Perception +11, Sense Motive +11, Swim +5
 Languages: Celestial, Infernal; _truespeech_
 :::
 

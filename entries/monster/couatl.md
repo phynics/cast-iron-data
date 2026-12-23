@@ -89,7 +89,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Alertness, Dodge, Empower Spell, Eschew Materials^B^, Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Acrobatics +18, Bluff +9, Diplomacy +18, Fly +20, Knowledge (arcana) +9, Perception +23, Use Magic Device +18
+Skills: Acrobatics +18, Bluff +9, Diplomacy +18, Fly +20, Knowledge (arcana) +9, Knowledge (religion) +12, Perception +23, Sense Motive +15, Spellcraft +15, Survival +16, Use Magic Device +18
 Languages: Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

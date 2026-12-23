@@ -87,7 +87,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11 (+15 grapple)
 Combat maneuver defense: 23
 Feats: Deflect Arrows^B^, Great Fortitude, Improved Initiative, Iron Will, Persuasive
-Skills: Appraise +12, Bluff +13, Diplomacy +11, Sense Motive +5, Use Magic Device +9
+Skills: Appraise +12, Bluff +13, Diplomacy +11, Intimidate +18, Knowledge (arcana) +12, Knowledge (geography) +12, Knowledge (planes) +12, Perception +8, Sense Motive +5, Use Magic Device +9
 Languages: Common, Draconic, one or more planar languages; _[tongues](ref/spell/tongues)_
 :::
 

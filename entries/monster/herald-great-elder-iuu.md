@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +26
 Combat maneuver defense: 40
 Feats: Blind-Fight, Cleave, Dodge, Iron Will, Point-Blank Shot, Power Attack, Precise Shot, Quick Draw
-Skills: Climb +15, Craft (stonemasonry, weapons) +15, Sense Motive +16, Stealth +17 (+25 in rocky terrain)
+Skills: Climb +15, Craft (stonemasonry, weapons) +15, Diplomacy +15, Intimidate +22, Knowledge (dungeoneering, history, planes, religion) +12, Perception +21, Perform (sing) +12, Sense Motive +16, Stealth +17 (+25 in rocky terrain)
 Racial Modifiers: +8 Stealth in rocky terrain
 Languages: Common, Giant, Infernal
 Special qualities: stone giant blood, summon boulders

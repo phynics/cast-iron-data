@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +17
 Combat maneuver defense: 33 (can't be tripped)
 Feats: Dazing Assault, Flyby Attack, Improved Critical (tentacle), Improved Initiative, Power Attack, Weapon Focus (tentacle)
-Skills: Acrobatics +21, Fly +25, Knowledge (geography) +15, Knowledge (nature) +14, Perception +19, Spellcraft +12, Stealth +21
+Skills: Acrobatics +21, Fly +25, Knowledge (geography) +15, Knowledge (nature) +14, Knowledge (planes) +11, Perception +19, Spellcraft +12, Stealth +21
 Languages: Common (can't speak)
 :::
 

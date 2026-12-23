@@ -80,7 +80,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 23
 Feats: Ability Focus (curse), Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +20, Disguise +21, Sense Motive +17, Sleight of Hand +20, Stealth +20, Use Magic Device +21
+Skills: Acrobatics +20, Disguise +21, Escape Artist +20, Knowledge (local) +18, Perception +17, Sense Motive +17, Sleight of Hand +20, Stealth +20, Use Magic Device +21
 Languages: Aklo, Common, Sylvan
 :::
 

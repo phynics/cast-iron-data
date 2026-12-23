@@ -83,7 +83,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 31
 Feats: Combat Reflexes, Dodge^B^, Mobility^B^, Point-Blank Shot, Precise Shot, Rapid Shot, Shot on the Run
-Skills: Acrobatics +18, Bluff +17, Diplomacy +14, Sense Motive +10, Stealth +15
+Skills: Acrobatics +18, Bluff +17, Diplomacy +14, Escape Artist +12, Fly +19, Intimidate +17, Knowledge (planes) +8, Knowledge (religion) +8, Perception +16, Sense Motive +10, Stealth +15
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

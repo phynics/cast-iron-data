@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Skill Focus (Stealth), Weapon Focus (dagger)
-Skills: Bluff +5, Disable Device +6, Disguise +5, Sleight of Hand +9, Stealth +12
+Skills: Bluff +5, Disable Device +6, Disguise +5, Perception +7, Sleight of Hand +9, Stealth +12
 Languages: Common, Sylvan
 :::
 

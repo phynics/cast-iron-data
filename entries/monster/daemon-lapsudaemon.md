@@ -89,7 +89,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +29 (+31 bull rush or trip, +33 grapple)
 Combat maneuver defense: 43 (45 vs. bull rush, can't be tripped)
 Feats: Acrobatic, Agile Maneuvers, Combat Expertise, Dodge, Improved Bull Rush, Improved Critical (slam), Improved Trip, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (gust of wind)
-Skills: Acrobatics +32, Bluff +21, Escape Artist +28, Fly +35, Knowledge (geography, local) +14, Perception +26, Sense Motive +26, Stealth +23 (see below)
+Skills: Acrobatics +32, Bluff +21, Escape Artist +28, Fly +35, Knowledge (geography) +14, Knowledge (local) +14, Knowledge (planes) +14, Perception +26, Sense Motive +26, Stealth +23 (see below)
 Languages: Abyssal, Common, Draconic; [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: constant motion
 :::

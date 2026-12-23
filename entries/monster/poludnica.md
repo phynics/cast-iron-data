@@ -86,7 +86,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +13
 Combat maneuver defense: 33
 Feats: Cleave, Combat Reflexes, Dodge, Great Fortitude, Power Attack, Stand Still, Weapon Focus (scythe)
-Skills: Bluff +12, Diplomacy +13, Intimidate +9, Knowledge (local) +17, Perception +19
+Skills: Bluff +12, Diplomacy +13, Intimidate +9, Knowledge (local) +17, Perception +19, Sense Motive +15, Spellcraft +10, Stealth +20, Survival +10
 Languages: Common, Sylvan
 Special qualities: grace, tied to day
 :::

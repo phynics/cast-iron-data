@@ -90,7 +90,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +17
 Combat maneuver defense: 30
 Feats: Combat Reflexes, Improved Initiative, Improved Iron Will^B^, Iron Will, Power Attack, Stand Still, Step Up, Strike Back
-Skills: Intimidate +16, Knowledge (engineering) +16, Perception +18
+Skills: Intimidate +16, Knowledge (engineering) +16, Knowledge (planes) +16, Perception +18, Ride +16, Survival +18
 Languages: Celestial, Common
 Special qualities: battle-trained, thirst for battle
 :::

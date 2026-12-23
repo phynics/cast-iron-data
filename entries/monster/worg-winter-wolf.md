@@ -74,7 +74,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12
 Combat maneuver defense: 23 (27 vs. trip)
 Feats: Improved Initiative, Run, Skill Focus (Perception)
-Skills: Perception +11
+Skills: Perception +11, Stealth +4 (+10 in snow), Survival +5
 Racial Modifiers: +2 Perception, +2 Stealth (+8 in snow), +2 Survival
 Languages: Common, Giant
 :::

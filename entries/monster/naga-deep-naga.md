@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23
 Combat maneuver defense: 38 (can't be tripped)
 Feats: Combat Reflexes, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Multiattack, Step Up, Vital Strike, Weapon Focus (bite)
-Skills: Acrobatics +8, Intimidate +18, Knowledge (arcana) +12, Perception +21, Sense Motive +15, Spellcraft +16 (+20 to attune to ley lines), Stealth +12, Swim +17
+Skills: Acrobatics +8, Intimidate +18, Knowledge (arcana) +12, Knowledge (local) +15, Perception +21, Sense Motive +15, Spellcraft +16 (+20 to attune to ley lines), Stealth +12, Swim +17
 Racial Modifiers: +4 Spellcraft to attune to ley lines
 Languages: Aklo, Undercommon
 :::

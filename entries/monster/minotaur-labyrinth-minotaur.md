@@ -79,7 +79,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +27 (+31 bull rush)
 Combat maneuver defense: 41 (43 vs. bull rush)
 Feats: Awesome Blow, Cleave, Greater Bull Rush, Improved Bull Rush, Improved Critical (greataxe), Intimidating Prowess, Power Attack, Quick Bull Rush
-Skills: Climb +24, Intimidate +31, Knowledge (engineering) +21, Perception +26
+Skills: Climb +24, Craft (armor) +21, Craft (weapons) +21, Heal +18, Intimidate +31, Knowledge (engineering) +21, Knowledge (planes) +21, Perception +26, Sense Motive +26, Survival +21
 Languages: Abyssal, Common, Giant
 Special qualities: [compression](ref/umr/compression)
 :::

@@ -73,7 +73,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 21
 Feats: Great Fortitude, Improved Initiative, Multiweapon Fighting
-Skills: Heal +13, Intimidate +6, Perception +12
+Skills: Heal +13, Intimidate +6, Perception +12, Stealth +11, Survival +8
 Racial Modifiers: +8 Heal, +4 Perception, +4 Stealth
 Languages: Polyglot
 Special qualities: graft flesh, harvest organs, immortal flesh

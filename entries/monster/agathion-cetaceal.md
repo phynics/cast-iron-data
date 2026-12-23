@@ -91,7 +91,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +26
 Combat maneuver defense: 41 (can't be tripped)
 Feats: Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Mobility, Spell Penetration, Weapon Focus (shortspear, tail slap), Wind Stance
-Skills: Diplomacy +12, Heal +21
+Skills: Diplomacy +12, Handle Animal +14, Heal +21, Knowledge (arcana) +22, Knowledge (nature) +19, Knowledge (planes) +22, Perception +28, Sense Motive +24, Stealth +24, Swim +17
 Racial Modifiers: +4 Perception
 Languages: xCe, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [amphibious](ref/umr/amphibious), [lay on hands](ref/ability/lay-on-hands) (8d6, 11/day, as a 17th-level paladin)

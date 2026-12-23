@@ -89,7 +89,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +48 (+52 grapple)
 Combat maneuver defense: 61 (can't be tripped)
 Feats: Combat Reflexes, Command Undead, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (bite, tail slap), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (cone of cold), Staggering Critical, Vital Strike
-Skills: Fly +31
+Skills: Fly +31, Intimidate +39, Knowledge (arcana) +38, Knowledge (planes) +35, Knowledge (religion) +38, Perception +37, Sense Motive +37, Spellcraft +38, Stealth +19 (+27 in darkness), Swim +59
 Racial Modifiers: +8 Stealth in dim light and darkness
 Languages: Abyssal, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

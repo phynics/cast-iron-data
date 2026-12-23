@@ -66,7 +66,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 8 (can't be tripped)
 Feats: Weapon Finesse
-Skills: Climb +11
+Skills: Climb +11, Perception +9, Stealth +15, Swim +11
 Racial Modifiers: +4 Perception, +4 Stealth
 :::
 

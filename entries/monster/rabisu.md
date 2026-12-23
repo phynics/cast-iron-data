@@ -84,7 +84,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12 (+16 grapple)
 Combat maneuver defense: 30 (34 vs. grapple)
 Feats: Ability Focus (ray of enfeeblement), Combat Casting, Dodge, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility, ray of enfeeblement), Skill Focus (Stealth), Weapon Finesse, Weapon Focus (claw)
-Skills: Acrobatics +24, Disguise +23, Escape Artist +24, Fly +28, Intimidate +20, Knowledge (nature) +21, Perception +22
+Skills: Acrobatics +24, Disguise +23, Escape Artist +24, Fly +28, Intimidate +20, Knowledge (nature) +21, Perception +22, Sense Motive +22, Stealth +38, Survival +19
 Racial Modifiers: +8 Stealth
 Languages: Aklo, Auran, Common
 Special qualities: blood frenzy

@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +2
 Combat maneuver defense: 18
 Feats: Dodge, Point-Blank Shot, Precise Shot, Weapon Finesse, Weapon Focus (shortbow)
-Skills: Acrobatics +16, Bluff +13, Disguise +13, Sense Motive +13, Stealth +22, Use Magic Device +13
+Skills: Acrobatics +16, Bluff +13, Disguise +13, Escape Artist +16, Fly +20, Knowledge (local) +10, Knowledge (nature) +14, Perception +15, Sense Motive +13, Stealth +22, Use Magic Device +13
 Languages: Common, Sylvan, Undercommon
 Gear: +1 shortbow
 :::

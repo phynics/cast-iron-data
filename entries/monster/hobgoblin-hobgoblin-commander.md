@@ -82,7 +82,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +16
 Combat maneuver defense: 27
 Feats: Chain Challenge, Improved Critical (katana), Improved Initiative, Iron Will, Mounted Archery, Mounted Combat, Toughness, Vital Strike, Weapon Focus (katana)
-Skills: Diplomacy +18, Intimidate +18, Knowledge (history) +17, Ride +9, Stealth -3
+Skills: Diplomacy +18, Handle Animal +18, Intimidate +18, Knowledge (history) +17, Ride +9, Stealth -3
 Languages: Common, Goblin, Infernal
 Special qualities: mount (horse), mounted archer, order of the warrior (honor in all things 3/day, way of the samurai), weapon expertise (katana)
 Combat gear: 8 +1 flaming burst arrows, potion of cure serious wounds

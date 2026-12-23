@@ -83,7 +83,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 23
 Feats: Nimble Moves, Skill Focus (Perform \[dance\]), Step Up, Weapon Finesse
-Skills: Acrobatics +14 (+18 when jumping), Bluff +18, Disguise +22, Perform (dance) +17, Stealth +14
+Skills: Acrobatics +14 (+18 when jumping), Bluff +18, Disguise +22, Escape Artist +14, Perception +11, Perform (dance) +17, Stealth +14
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: beguiling dance, [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), swift change

@@ -87,7 +87,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +21
 Combat maneuver defense: 33
 Feats: Alertness, Combat Reflexes, Diehard, Endurance, Iron Will, Lightning Reflexes, Power Attack, Toughness
-Skills: Climb +20, Disable Device +11, Perception +22
+Skills: Climb +20, Disable Device +11, Perception +22, Sense Motive +9, Stealth +18, Survival +9
 Racial Modifiers: +8 Perception, +8 Stealth
 Languages: Common; _[speak with plants](ref/spell/speak-with-plants)_
 Special qualities: tree meld

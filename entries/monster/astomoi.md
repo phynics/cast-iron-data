@@ -86,7 +86,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 13
 Feats: Combat Casting
-Skills: Diplomacy +4, Spellcraft +7
+Skills: Diplomacy +4, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +7, Spellcraft +7
 Languages: Celestial (can't speak), Common (can't speak), Sylvan (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: mouthless
 :::

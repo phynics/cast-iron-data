@@ -85,7 +85,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Catch Off-Guard, Combat Reflexes, Throw Anything, Two-Handed Thrower
-Skills: Acrobatics +10, Bluff +10, Diplomacy +9, Knowledge (nature) +5, Perception +9
+Skills: Acrobatics +10, Bluff +10, Diplomacy +9, Handle Animal +13, Knowledge (nature) +5, Perception +9, Sense Motive +6, Stealth +16, Survival +3
 Racial Modifiers: +4 Handle Animal
 Languages: Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: [compression](ref/umr/compression), oversized weapons, [wild empathy](ref/ability/wild-empathy) +18

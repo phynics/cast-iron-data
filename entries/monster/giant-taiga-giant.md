@@ -81,7 +81,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +23
 Combat maneuver defense: 39
 Feats: Alertness, Cleave, Endurance, Iron Will, Lightning Reflexes, Power Attack, Self-Sufficient, Shot on the Run^B^, Vital Strike
-Skills: Climb +15, Knowledge (religion) +11, Perception +13
+Skills: Climb +15, Knowledge (religion) +11, Perception +13, Stealth +6 (+12 in undergrowth), Survival +20
 Racial Modifiers: +6 Stealth in undergrowth
 Languages: Common, Giant
 Special qualities: spirit summoning

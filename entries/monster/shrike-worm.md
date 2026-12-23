@@ -87,7 +87,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +27 (+31 grapple)
 Combat maneuver defense: 40 (can't be tripped)
 Feats: Combat Reflexes, Following Step, Great Fortitude, Improved Initiative, Lunge, Multiattack, Step Up, Step Up and Strike, Toughness, Weapon Focus (claw), Weapon Focus (tentacle)
-Skills: Perception +29
+Skills: Perception +29, Survival +29
 Languages: Aklo (can't speak)
 :::
 

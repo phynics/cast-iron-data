@@ -81,7 +81,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 23
 Feats: Alertness, Dodge, Improved Initiative, Lightning Reflexes
-Skills: Bluff +6, Intimidate +13, Knowledge (arcana) +6, Knowledge (dungeoneering) +5, Perception +15, Sense Motive +15, Stealth +9
+Skills: Bluff +6, Intimidate +13, Knowledge (arcana) +6, Knowledge (dungeoneering) +5, Knowledge (history) +3, Perception +15, Sense Motive +15, Stealth +9
 Languages: Common
 :::
 

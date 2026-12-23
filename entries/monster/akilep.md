@@ -85,7 +85,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +34 (+38 grapple)
 Combat maneuver defense: 43 (47 vs. trip)
 Feats: Alertness, Cleave, Combat Casting, Flyby Attack, Hover, Improved Critical (claw), Improved Initiative, Iron Will, Power Attack
-Skills: Diplomacy +23, Sense Motive +16, Spellcraft +26, Use Magic Device +14
+Skills: Diplomacy +23, Fly +10, Intimidate +23, Knowledge (arcana) +26, Knowledge (engineering) +17, Knowledge (history) +26, Knowledge (local) +26, Knowledge (religion) +15, Linguistics +10, Perception +30, Sense Motive +16, Spellcraft +26, Use Magic Device +14
 Languages: Aklo, Ancient Osiriani, Celestial, Common, Cyclops, Draconic, Elven, Infernal, Osiriani, Kelish, Polyglot, Sphinx
 Gear: chime of opening (7 uses left), goggles of minute seeing, marvelous pigments, 2,000 gp in assorted gems.
 :::

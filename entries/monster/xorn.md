@@ -75,7 +75,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +10
 Combat maneuver defense: 20 (22 vs. trip)
 Feats: Cleave, Improved Bull Rush, Power Attack, Toughness
-Skills: Appraise +10, Intimidate +10, Knowledge (dungeoneering) +10, Perception +14
+Skills: Appraise +10, Intimidate +10, Knowledge (dungeoneering) +10, Perception +14, Stealth +10, Survival +10
 Racial Modifiers: +4 Perception
 Languages: Common, Terran
 :::

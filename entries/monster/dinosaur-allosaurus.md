@@ -71,7 +71,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +18
 Combat maneuver defense: 29
 Feats: Alertness, Improved Critical (bite), Improved Initiative, Iron Will, Nimble Moves, Run
-Skills: Perception +28
+Skills: Perception +30
 Racial Modifiers: +8 Perception
 :::
 

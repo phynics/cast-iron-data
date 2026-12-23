@@ -89,7 +89,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +22
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Mythic Alertness, Combat Casting, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Mythic Great Fortitude, Mythic Iron Will, Quicken Spell-Like Ability (telekinesis), Mythic Toughness
-Skills: Bluff +12, Diplomacy +14, Intimidate +18, Knowledge (arcana, history) +9, Knowledge (planes) +18, Perception +32
+Skills: Bluff +12, Diplomacy +14, Intimidate +18, Knowledge (arcana, history) +9, Knowledge (nature) +14, Knowledge (planes) +18, Knowledge (religion) +16, Perception +32, Sense Motive +29, Spellcraft +20, Survival +17
 Languages: Common (can't speak), Druidic (can't speak), Elven (can't speak), Sylvan (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: planar portal
 :::

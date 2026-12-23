@@ -92,7 +92,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +32 (+36 bull rush)
 Combat maneuver defense: 49 (51 vs. bull rush, 53 vs. trip)
 Feats: Awesome Blow, Flyby Attack, Greater Bull Rush, Hover, Improved Bull Rush, Improved Initiative, Multiattack, Power Attack, Toughness
-Skills: Acrobatics +25 (+29 when jumping), Bluff +28, Diplomacy +28, Sense Motive +28, Spellcraft +24, Stealth +20
+Skills: Acrobatics +25 (+29 when jumping), Bluff +28, Diplomacy +28, Fly +24, Intimidate +28, Knowledge (arcana, planes, religion) +27, Perception +28, Sense Motive +28, Spellcraft +24, Stealth +20
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: devil mark, false divinity (Trickery)

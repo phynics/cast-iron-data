@@ -84,7 +84,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +26
 Combat maneuver defense: 37
 Feats: Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Overrun, Intimidating Prowess, Iron Will, Power Attack
-Skills: Climb +19, Craft (any one) +10
+Skills: Climb +19, Craft (any one) +10, Diplomacy +9, Intimidate +26, Perception +17, Perform (string instruments) +8
 Languages: Common, Giant
 Special qualities: oversized weapon
 :::

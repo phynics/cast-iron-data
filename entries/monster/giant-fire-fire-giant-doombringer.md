@@ -97,7 +97,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +34 (+36 overrun, +36 sunder)
 Combat maneuver defense: 47 (49 vs. overrun, 49 vs. sunder)
 Feats: Cleave, Combat Casting, Critical Focus, Empower Spell, Extra Revelation, Great Cleave, Improved Initiative, Improved Overrun, Improved Sunder, Iron Will, Martial Weapon Proficiency (flail), Maximize Spell, Power Attack, Quicken Spell, Selective Spell, Weapon Focus (flail)
-Skills: Climb +19, Intimidate +17, Perception +32, Spellcraft +34
+Skills: Climb +19, Craft (armor) +8, Heal +21, Intimidate +17, Perception +32, Spellcraft +34
 Languages: Common, Giant; _[tongues](ref/spell/tongues)_
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues)), revelations (doomsayer \[30 ft., swift action\], erosion touch \[16d6, 5/day\], near death, pass the torch \[4/day, up to 8 rounds\], power of the fallen \[6/day\], spell blast)
 Combat gear: potions of cure serious wounds (3), scroll of mass bear's endurance, scroll of wall of stone, wand of bestow curse (15 charges)

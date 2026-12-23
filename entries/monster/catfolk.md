@@ -76,7 +76,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +3
 Combat maneuver defense: 16
 Feats: Weapon Focus (longbow)
-Skills: Climb +5, Handle Animal +5, Knowledge (nature) +3, Perception +2
+Skills: Climb +5, Handle Animal +5, Knowledge (nature) +3, Perception +2, Stealth +8, Survival +6
 Racial Modifiers: +2 Perception, +2 Stealth, +2 Survival
 Languages: Catfolk, Common
 Special qualities: cat's luck, sprinter, track +1, [wild empathy](ref/ability/wild-empathy) +2

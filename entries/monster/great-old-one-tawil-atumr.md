@@ -98,7 +98,7 @@ Base attack bonus: +35
 Combat maneuver bonus: +53
 Combat maneuver defense: 91 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Greater Disarm, Greater Sunder, Improved Critical (tentacle), Improved Disarm, Improved Initiative, Improved Sunder, Mobility, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (disintegrate, feeblemind, mislead), Staggering Critical
-Skills: Acrobatics +48, Bluff +50, Diplomacy +47, Disguise +47, Sense Motive +49, Spellcraft +47, Stealth +47, Use Magic Device +47
+Skills: Acrobatics +48, Bluff +50, Diplomacy +47, Disguise +47, Fly +57, Intimidate +47, Knowledge (arcana, engineering, geography, history, nature, religion) +47, Knowledge (planes) +50, Perception +49, Sense Motive +49, Spellcraft +47, Stealth +47, Use Magic Device +47
 Languages: Aklo; [telepathy](ref/umr/telepathy) 1 mile, _[tongues](ref/spell/tongues)_
 Special qualities: otherworldly insight
 :::

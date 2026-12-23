@@ -92,7 +92,7 @@ Base attack bonus: +36
 Combat maneuver bonus: +48
 Combat maneuver defense: 89
 Feats: Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Deadly Aim, Flyby Attack, Greater Feint, Improved Critical (hand crossbow), Improved Critical (sting), Improved Feint, Point-Blank Shot, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion), Rapid Reload (hand crossbow), Rapid Shot, Staggering Critical
-Skills: Acrobatics +52, Bluff +62, Diplomacy +54, Disguise +51, Perform (dance) +51, Sense Motive +50, Sleight of Hand +49, Spellcraft +48, Stealth +52, Use Magic Device +54
+Skills: Acrobatics +52, Bluff +62, Diplomacy +54, Disguise +51, Fly +56, Intimidate +51, Knowledge (arcana, local, nobility) +48, Knowledge (planes, religion) +51, Perception +58, Perform (dance) +51, Sense Motive +50, Sleight of Hand +49, Spellcraft +48, Stealth +52, Use Magic Device +54
 Racial Modifiers: +8 Bluff, +8 Perception
 Languages: xA, Celestial, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), swift transformation

@@ -82,7 +82,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Weapon Focus (scimitar)
-Skills: Diplomacy +3
+Skills: Diplomacy +3, Knowledge (geography) +4, Knowledge (nature) +4, Ride +0, Sense Motive +2, Survival +3
 Racial Modifiers: +2 Diplomacy, +2 Sense Motive
 Languages: Common plus one elemental language (Auran, Aquan, Ignan, or Terran)
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +1

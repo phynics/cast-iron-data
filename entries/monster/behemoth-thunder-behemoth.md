@@ -94,7 +94,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +49 (+53 bull rush, grapple, overrun, or sunder)
 Combat maneuver defense: 57 (59 vs. bull rush, overrun, or sunder, 61 vs. trip)
 Feats: Awesome Blow, Cleave, Great Cleave, Greater Bull Rush, Greater Overrun, Greater Sunder, Improved Bull Rush, Improved Overrun, Improved Sunder, Iron Will, Lunge, Power Attack, Snatch
-Skills: Perception +27, Swim +20
+Skills: Perception +27, Survival +14, Swim +20
 Racial Modifiers: +10 Perception
 :::
 

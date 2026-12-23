@@ -98,7 +98,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +31 (+35 grapple)
 Combat maneuver defense: 53 (can't be tripped)
 Feats: Combat Casting, Combat Reflexes, Dodge, Mythic Great Fortitude, Greater Vital Strike, Improved Great Fortitude, Mythic Improved Initiative, Improved Iron Will, Improved Vital Strike, Mythic Iron Will, Vital Strike
-Skills: Bluff +32, Heal +31, Use Magic Device +29
+Skills: Bluff +32, Heal +31, Intimidate +29, Knowledge (arcana, dungeoneering, geography, nature, planes) +32, Perception +34, Sense Motive +34, Spellcraft +29, Stealth +23, Swim +15, Use Magic Device +29
 Languages: x_[speak with animals](ref/spell/speak-with-animals),_ telepathy 100 ft.
 Special qualities: compression, create life, natural spellcasting, no breath, plantbringer
 :::

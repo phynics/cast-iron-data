@@ -102,7 +102,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 38 (50 vs. trip)
 Feats: Dazzling Display, Deadly Stroke, Dodge, Improved Initiative, Improved Natural Armor, Multiattack, Persuasive, Shatter Defenses, Weapon Focus (claw, sting)
-Skills: Climb +12, Diplomacy +23, Intimidate +23, Knowledge (dungeoneering, engineering, geography, history, nature, religion) +11, Perception +22
+Skills: Climb +12, Diplomacy +23, Intimidate +23, Knowledge (dungeoneering, engineering, geography, history, nature, religion) +11, Perception +22, Sense Motive +23, Stealth +17, Survival +20
 Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Druidic, Girtablilu, Kelish
 Special qualities: desert endurance, desert native +5, nature bond (Ruins domain), nature sense, sandwalker, scorpion empathy +20, shaded vision, [undersized weapons](ref/umr/undersized-weapons), [wild empathy](ref/ability/wild-empathy) +13

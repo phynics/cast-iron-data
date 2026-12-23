@@ -89,7 +89,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 32
 Feats: Dodge, Improved Initiative, Lightning Reflexes, Mobility, Stealthy, Weapon Focus (claw)
-Skills: Climb +25, Disguise +15 (+25 when disguised as former living self), Stealth +15
+Skills: Climb +25, Disguise +15 (+25 when disguised as former living self), Escape Artist +6, Perception +13, Stealth +15
 Racial Modifiers: +10 Disguise when disguised as former living self
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (as its previously living humanoid form; [alter self](ref/spell/alter-self)), feral possession

@@ -98,7 +98,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 20 (24 vs. bull rush or trip)
 Feats: Cleave, Endurance, Mounted Combat, Power Attack, Weapon Focus (warhammer)
-Skills: Climb +11, Survival +11
+Skills: Climb +11, Handle Animal +6, Knowledge (dungeoneering) +9, Perception +11, Ride +9, Survival +11
 Languages: Common, Dwarven, Undercommon
 Special qualities: [favored terrain](ref/ability/favored-terrain) (underground +2), hunter's bond (companions), ironskinned, slow and steady, stability, track +3, twilight touched, [wild empathy](ref/ability/wild-empathy) +3
 Combat gear: potion of cure moderate wounds, potion of invisibility, 2 alchemist's fire, 2 thunderstones

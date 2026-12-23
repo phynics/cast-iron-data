@@ -77,7 +77,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 21
 Feats: Blind-Fight, Skill Focus (Perception)
-Skills: Fly +11, Intimidate +13, Knowledge (history) +10, Perception +17
+Skills: Fly +11, Intimidate +13, Knowledge (history) +10, Knowledge (local) +13, Perception +17, Stealth +14, Survival +11
 Languages: Common, Goblin
 :::
 

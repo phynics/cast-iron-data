@@ -81,7 +81,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 20
 Feats: Alertness, Iron Will, Point-Blank Shot, Precise Shot
-Skills: Acrobatics +8 (+4 when jumping), Craft (alchemy) +17, Heal +7
+Skills: Acrobatics +8 (+4 when jumping), Craft (alchemy) +17, Heal +7, Knowledge (dungeoneering) +10, Knowledge (nature) +13, Perception +12, Sense Motive +10, Stealth +19 (+23 in caves or swamps), Survival +7 (+11 in caves or swamps), Swim +7
 Racial Modifiers: +4 Craft (alchemy), +4 Stealth in caves or swamps, +4 Survival in caves or swamps
 Languages: Aklo, Common, Sylvan, Undercommon
 Special qualities: fungal alchemy

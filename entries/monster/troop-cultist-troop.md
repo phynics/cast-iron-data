@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +17
 Combat maneuver defense: 33 (can't be tripped)
 Feats: Combat Casting, Dodge, Great Fortitude, Improved Initiative, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Selective Channeling
-Skills: Knowledge (arcana) +5, Perception +22, Sense Motive +5, Spellcraft +5
+Skills: Knowledge (arcana) +5, Knowledge (religion) +5, Perception +22, Sense Motive +5, Spellcraft +5
 Racial Modifiers: +2 Perception
 Languages: Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), spellcasting

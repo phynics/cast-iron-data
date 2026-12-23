@@ -83,7 +83,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12 (+16 trip)
 Combat maneuver defense: 32 (34 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Trip, Improved Trip, Mobility, Spring Attack, Weapon Finesse, Weapon Focus (rapier), Whirlwind Attack
-Skills: Acrobatics +30, Bluff +27, Diplomacy +15, Disguise +20, Perform (dance) +15, Sense Motive +15, Sleight of Hand +15, Stealth +30, Use Magic Device +28
+Skills: Acrobatics +30, Bluff +27, Diplomacy +15, Disguise +20, Escape Artist +20, Knowledge (dungeoneering, history, local, nature, nobility, planes) +10, Perception +25, Perform (dance) +15, Sense Motive +15, Sleight of Hand +15, Stealth +30, Use Magic Device +28
 Languages: Aklo, Common, Sylvan, Terran, Undercommon
 Special qualities: fey bargain
 :::

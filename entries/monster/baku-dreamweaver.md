@@ -91,7 +91,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +16
 Combat maneuver defense: 41
 Feats: Alertness, Flyby Attack, Improved Initiative, Iron Will, Lucid Dreamer, Weapon Finesse
-Skills: Diplomacy +20, Sense Motive +22, Spellcraft +16, Stealth +22
+Skills: Diplomacy +20, Fly +15, Knowledge (planes) +16, Perception +25, Sense Motive +22, Spellcraft +16, Stealth +22
 Languages: Aklo, Celestial, Common
 Special qualities: consume dream, dream shepherd, dream whispers, dreaming grace, oneiromancy
 :::

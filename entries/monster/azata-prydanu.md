@@ -90,7 +90,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +27
 Combat maneuver defense: 47
 Feats: Combat Reflexes, Flyby Attack, Hover, Improved Critical (trident), Improved Initiative, Iron Will, Power Attack, Spell Penetration, Toughness
-Skills: Fly +32, Heal +28
+Skills: Fly +32, Heal +28, Intimidate +24, Knowledge (dungeoneering, planes) +24, Perception +28, Sense Motive +28, Spellcraft +24, Swim +29 (+37 when performing a special action or avoiding a hazard)
 Languages: Aklo, Celestial, Common, Draconic, Infernal; _truespeech_
 Special qualities: burst of restoration, lucid rain
 :::

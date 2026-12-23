@@ -85,7 +85,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 32
 Feats: Blind-Fight, Dodge, Flyby Attack, Hover, Power Attack, Weapon Focus (bite)
-Skills: Acrobatics +12, Climb +14, Knowledge (dungeoneering) +10, Perception +17
+Skills: Acrobatics +12, Climb +14, Fly +20, Knowledge (dungeoneering) +10, Knowledge (planes) +10, Perception +17, Stealth +14, Survival +15
 Languages: Abyssal
 Special qualities: [compression](ref/umr/compression), swarm mother
 :::

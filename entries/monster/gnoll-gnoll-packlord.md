@@ -83,7 +83,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 25
 Feats: Cleave, Disarm Partner, Improved Disarm Partner, Power Attack, Snapping Flank, Snapping Jaws, Step Up
-Skills: Acrobatics +11, Perception +10
+Skills: Acrobatics +11, Perception +10, Survival +14
 Languages: Gnoll
 Special qualities: fast movement
 Combat gear: alchemist's fire

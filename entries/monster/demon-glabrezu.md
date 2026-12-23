@@ -85,7 +85,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +24
 Combat maneuver defense: 34
 Feats: Cleave, Great Cleave, Improved Critical (pincer), Persuasive, Power Attack, Vital Strike
-Skills: Bluff +28, Diplomacy +22, Sense Motive +18, Stealth +7, Use Magic Device +17
+Skills: Bluff +28, Diplomacy +22, Intimidate +22, Knowledge (history) +18, Knowledge (local) +18, Perception +26, Sense Motive +18, Stealth +7, Use Magic Device +17
 Racial Modifiers: +8 Bluff, +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

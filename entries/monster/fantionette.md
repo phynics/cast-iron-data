@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Following Step, Improved Initiative, Step Up
-Skills: Acrobatics +12, Bluff +11, Climb +9, Knowledge (local) +9, Perception +10, Sense Motive +10, Stealth +16
+Skills: Acrobatics +12, Bluff +11, Climb +9, Knowledge (local) +9, Knowledge (nobility) +9, Perception +10, Sense Motive +10, Stealth +16
 Languages: Abyssal, Common, Halfling, Undercommon
 Special qualities: puppet strings
 :::

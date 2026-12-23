@@ -86,7 +86,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 31
 Feats: Alertness, Combat Reflexes, Improved Initiative, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility)
-Skills: Bluff +17, Diplomacy +17, Sense Motive +19, Spellcraft +16, Stealth +14
+Skills: Bluff +17, Diplomacy +17, Fly +21, Intimidate +17, Knowledge (planes) +16, Perception +19, Sense Motive +19, Spellcraft +16, Stealth +14
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

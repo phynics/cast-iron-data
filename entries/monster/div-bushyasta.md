@@ -87,7 +87,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Combat Reflexes, Improved Initiative, Vital Strike, Weapon Finesse
-Skills: Bluff +15, Climb +19, Knowledge (arcana, planes, religion) +15, Perception +14, Sense Motive +14, Spellcraft +15, Stealth +16, Use Magic Device +15
+Skills: Bluff +15, Climb +19, Knowledge (arcana, planes, religion) +15, Knowledge (local) +12, Perception +14, Sense Motive +14, Spellcraft +15, Stealth +16, Use Magic Device +15
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

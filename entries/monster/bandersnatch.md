@@ -84,7 +84,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +40 (+44 grapple)
 Combat maneuver defense: 57 (65 vs. trip)
 Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Critical Mastery, Exhausting Critical, Improved Critical (claws), Improved Critical (quills), Improved Initiative, Improved Iron Will, Iron Will, Skill Focus (Stealth), Tiring Critical
-Skills: Acrobatics +19 (+31 when jumping), Climb +21, Perception +26
+Skills: Acrobatics +19 (+31 when jumping), Climb +21, Perception +26, Stealth +18 (+26 forests), Survival +3 (+23 tracking)
 Racial Modifiers: +8 Acrobatics, +10 Perception, +4 Stealth (+12 forests), +20 Survival when tracking
 Special qualities: planar acclimation, relentless tracker
 :::

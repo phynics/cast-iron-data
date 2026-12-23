@@ -78,7 +78,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3 (+7 grapple)
 Combat maneuver defense: 15 (can't be tripped)
 Feats: Improved Initiative, Step Up
-Skills: Bluff +3, Climb +10
+Skills: Bluff +3, Climb +10, Disguise +3, Perception +8, Stealth +17, Swim +17
 Languages: Aklo, Aquan; [telepathy](ref/umr/telepathy) 30 ft.
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

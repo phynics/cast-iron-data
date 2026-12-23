@@ -93,7 +93,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +31 (+33 bull rush)
 Combat maneuver defense: 47 (49 vs. bull rush)
 Feats: Awesome Blow, Greater Vital Strike, Improved Bull Rush, Improved Iron Will, Improved Vital Strike, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (enervation), Vital Strike
-Skills: Bluff +27, Fly +16
+Skills: Bluff +27, Fly +16, Intimidate +27, Knowledge (arcana, planes) +25, Perception +34, Sense Motive +26, Spellcraft +25, Stealth +20, Swim +26
 Racial Modifiers: +8 Perception, +8 Stealth
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

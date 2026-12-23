@@ -83,7 +83,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +19
 Combat maneuver defense: 36 (can't be tripped)
 Feats: Dodge, Improved Initiative, Lightning Reflexes, Mobility, Spring Attack, Weapon Finesse
-Skills: Fly +27, Knowledge (geography, nature) +16, Perception +18, Stealth +12
+Skills: Fly +27, Knowledge (geography) +16, Knowledge (nature) +16, Knowledge (planes) +16, Perception +18, Stealth +12
 Languages: Aklo (can't speak)
 :::
 

@@ -89,7 +89,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 22
 Feats: Improved Initiative, Iron Will, Weapon Finesse
-Skills: Craft (books) +12, Stealth +11
+Skills: Craft (books) +12, Fly +7, Knowledge (arcana) +12, Knowledge (dungeoneering) +12, Knowledge (history) +12, Knowledge (nature) +12, Knowledge (planes) +12, Linguistics +9, Perception +10, Profession (scribe) +7, Stealth +11
 Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Draconic, Ignan, Infernal, Terran
 Special qualities: ambient knowledge, soul tome, tome form
 :::

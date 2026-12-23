@@ -89,7 +89,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +21 (+23 sunder)
 Combat maneuver defense: 42 (44 vs. sunder)
 Feats: Blind-Fight, Dodge, Improved Iron Will, Improved Sunder^B^, Iron Will^B^, Mobility, Skill Focus (Perception), Step Up, Weapon Focus (glaive), Wind Stance
-Skills: Acrobatics +12, Bluff +17, Diplomacy +17, Disguise +14, Perform (dance) +22, Sense Motive +25, Spellcraft +20, Stealth +19, Use Magic Device +14
+Skills: Acrobatics +12, Bluff +17, Diplomacy +17, Disguise +14, Fly +17, Handle Animal +14, Heal +14, Intimidate +17, Knowledge (religion) +12, Perception +31, Perform (dance) +22, Sense Motive +25, Spellcraft +20, Stealth +19, Use Magic Device +14
 Languages: Auran, Celestial, Common, Ignan, Shadowtongue
 Special qualities: inspiration, unearthly grace, [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self))
 :::

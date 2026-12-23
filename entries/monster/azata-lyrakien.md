@@ -90,7 +90,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 12
 Feats: Agile Maneuvers, Improved Initiative
-Skills: Acrobatics +10, Bluff +11, Diplomacy +11, Perform (any one) +11, Spellcraft +5, Stealth +18
+Skills: Acrobatics +10, Bluff +11, Diplomacy +11, Fly +16, Knowledge (any one) +8, Perception +9, Perform (any one) +11, Spellcraft +5, Stealth +18
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: traveler's friend
 :::

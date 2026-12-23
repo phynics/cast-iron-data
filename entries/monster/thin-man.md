@@ -73,7 +73,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7
 Combat maneuver defense: 21
 Feats: Dodge, Improved Initiative, Iron Will, Weapon Focus (claw)
-Skills: Climb +14, Escape Artist +17, Perception +10
+Skills: Climb +14, Escape Artist +17, Perception +10, Stealth +13 (+25 in cane fields), Survival +7
 Racial Modifiers: +4 Escape Artist, +12 Stealth in cane fields
 Languages: Aklo
 Special qualities: [compression](ref/umr/compression), vanish

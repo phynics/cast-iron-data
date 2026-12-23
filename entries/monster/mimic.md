@@ -73,7 +73,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 20 (can't be tripped)
 Feats: Improved Initiative, Lightning Reflexes, Skill Focus (Perception), Weapon Focus (slam)
-Skills: Climb +14, Disguise +10 (+30 when mimicking objects)
+Skills: Climb +14, Disguise +10 (+30 when mimicking objects), Knowledge (dungeoneering) +10, Perception +14
 Racial Modifiers: +20 Disguise when mimicking objects
 Languages: Common
 Special qualities: mimic object

@@ -79,7 +79,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -2
 Combat maneuver defense: 10
 Feats: Improved Initiative
-Skills: Climb +3, Craft (traps) +5, Knowledge (nature) +5, Perception +6
+Skills: Climb +3, Craft (traps) +5, Knowledge (nature) +5, Perception +6, Stealth +11, Survival +3
 Languages: Common, Sylvan
 Special qualities: persuasion
 :::

@@ -75,7 +75,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +1
 Combat maneuver defense: 12
 Feats: Point-Blank Shot, Rapid Shot
-Skills: Acrobatics +11, Climb +11, Craft (bows) +8, Knowledge (nature) +4, Perception +7
+Skills: Acrobatics +11, Climb +11, Craft (bows) +8, Craft (traps) +8, Knowledge (nature) +4, Perception +7, Stealth +11, Survival +4
 Racial Modifiers: +4 Acrobatics, +4 Climb, +4 Craft (bows), +4 Craft (traps)
 Languages: Sylvan
 Special qualities: effortless leap, mountain stride

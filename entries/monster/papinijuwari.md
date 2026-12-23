@@ -83,7 +83,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +29 (+31 bull rush)
 Combat maneuver defense: 43 (45 vs. bull rush)
 Feats: Awesome Blow, Flyby Attack, Improved Bull Rush, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack
-Skills: Climb +31, Intimidate +20, Knowledge (planes) +18
+Skills: Climb +31, Fly +15, Intimidate +20, Knowledge (planes) +18, Knowledge (religion) +18
 Languages: Auran, Common, Giant
 :::
 

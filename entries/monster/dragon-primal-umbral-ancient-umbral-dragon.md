@@ -100,7 +100,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +41
 Combat maneuver defense: 50 (54 vs. trip)
 Feats: Bleeding Critical, Critical Focus, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Skill Focus (Stealth), Snatch, Vital Strike
-Skills: Appraise +35, Bluff +35, Diplomacy +35, Fly +13, Knowledge (arcana, local, planes, religion) +35, Perception +35
+Skills: Appraise +35, Bluff +35, Diplomacy +35, Fly +13, Knowledge (arcana, local, planes, religion) +35, Perception +35, Sense Motive +35, Spellcraft +35, Stealth +21, Survival +35
 Languages: Abyssal, Common, Draconic, Undercommon, 4 more
 Special qualities: ghost bane, umbral scion
 :::

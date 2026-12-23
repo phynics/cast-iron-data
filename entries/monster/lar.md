@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
 Feats: Alertness, Improved Lightning Reflexes, Lightning Reflexes
-Skills: Craft (any two) +10, Heal +11, Knowledge (local) +10, Perception +13, Sense Motive +13
+Skills: Craft (any two) +10, Heal +11, Knowledge (local) +10, Knowledge (religion) +7, Perception +13, Sense Motive +13
 Languages: telepathy (100 ft.)
 Special qualities: genius loci, naturally invisible, statua
 :::

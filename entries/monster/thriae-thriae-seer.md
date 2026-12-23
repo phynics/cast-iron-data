@@ -83,7 +83,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +19
 Combat maneuver defense: 31
 Feats: Agile Maneuvers, Alertness, Combat Casting, Combat Reflexes, Improved Two-Weapon Fighting, Lightning Reflexes, Two-Weapon Fighting
-Skills: Bluff +22, Diplomacy +22, Sense Motive +24, Spellcraft +18, Use Magic Device +22
+Skills: Bluff +22, Diplomacy +22, Fly +26, Knowledge (arcana) +18, Perception +27, Sense Motive +24, Spellcraft +18, Use Magic Device +22
 Languages: Common, Sylvan, Thriae
 :::
 

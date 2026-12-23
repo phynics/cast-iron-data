@@ -80,7 +80,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Martial Weapon Proficiency (battleaxe), Nimble Moves, Power Attack
-Skills: Climb +11, Intimidate +11, Perception +11
+Skills: Climb +11, Intimidate +11, Perception +11, Stealth +16, Survival +7
 Racial Modifiers: +4 Intimidate, +4 Perception, +4 Stealth
 Languages: Common, Giant, Goblin
 Special qualities: thuggery, trackless step

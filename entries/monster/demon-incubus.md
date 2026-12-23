@@ -85,7 +85,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 25
 Feats: Flyby Attack, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Acrobatics +6, Bluff +16, Diplomacy +16, Sense Motive +13, Spellcraft +11, Stealth +11
+Skills: Acrobatics +6, Bluff +16, Diplomacy +16, Escape Artist +6, Fly +13, Intimidate +24, Knowledge (planes) +14, Perception +21, Sense Motive +13, Spellcraft +11, Stealth +11
 Racial Modifiers: +8 Intimidate, +8 Perception
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self))

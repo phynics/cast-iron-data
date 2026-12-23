@@ -87,7 +87,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 23
 Feats: Improved Initiative, Lightning Reflexes, Skill Focus (Perception), Weapon Focus (talons)
-Skills: Disguise +0 (+16 as shells while discorporated), Swim +12
+Skills: Disguise +0 (+16 as shells while discorporated), Perception +8, Swim +12
 Racial Modifiers: +16 Disguise as shells while discorporated
 Languages: Aklo, Aboleth
 Special qualities: discorporate, sense the masters

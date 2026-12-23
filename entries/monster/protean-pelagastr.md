@@ -94,7 +94,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Combat Reflexes, Great Fortitude, Improved Initiative, Skill Focus (Bluff), Weapon Focus (tail slap)
-Skills: Acrobatics +19, Bluff +23, Diplomacy +17, Perform (sing) +17, Sense Motive +16, Stealth +19 (+39 when motionless)
+Skills: Acrobatics +19, Bluff +23, Diplomacy +17, Fly +27, Knowledge (planes) +16, Perception +16, Perform (sing) +17, Sense Motive +16, Stealth +19 (+39 when motionless)
 Racial Modifiers: +20 Stealth when motionless
 Languages: Common, Protean; _[comprehend languages](ref/spell/comprehend-languages)_
 Special qualities: blending scales, [change shape](ref/umr/change-shape) ([polymorph](ref/spell/polymorph))

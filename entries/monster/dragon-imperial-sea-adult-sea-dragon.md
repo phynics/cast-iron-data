@@ -95,7 +95,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +25
 Combat maneuver defense: 35 (39 vs. trip)
 Feats: Alertness, Great Fortitude, Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Weapon Focus (bite and claw)
-Skills: Diplomacy +23, Fly +10
+Skills: Diplomacy +23, Fly +10, Intimidate +23, Knowledge (arcana, geography, nature) +23, Perception +27, Sense Motive +27, Stealth +10, Survival +23, Swim +34
 Languages: Aquan, Auran, Celestial, Common, Draconic, Elven
 Special qualities: change shape, unfettered swimmer, water breathing
 :::

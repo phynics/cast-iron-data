@@ -71,7 +71,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +8
 Combat maneuver defense: 23
 Feats: Endurance, Multiattack, Run^B^, Weapon Focus (hoof)
-Skills: Perception +8 (+12 in deserts)
+Skills: Perception +8 (+12 in deserts), Survival +4 (+8 in deserts)
 Racial Modifiers: +4 Perception and +4 Survival in deserts
 Special qualities: desert dweller, easily trained
 :::

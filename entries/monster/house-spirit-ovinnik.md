@@ -84,7 +84,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Go Unnoticed, Weapon Finesse
-Skills: Acrobatics +8, Climb +11, Escape Artist +10, Intimidate +5, Knowledge (local) +4, Perception +9, Stealth +18
+Skills: Acrobatics +8, Climb +11, Escape Artist +10, Intimidate +5, Knowledge (local) +4, Knowledge (nature) +4, Perception +9, Stealth +18
 Languages: Common, Sylvan
 Special qualities: [compression](ref/umr/compression)
 :::

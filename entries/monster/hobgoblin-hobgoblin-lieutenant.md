@@ -85,7 +85,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Combat Reflexes, Double Slice, Endurance, Two-Weapon Fighting, Weapon Focus (sickle)
-Skills: Acrobatics +5 (+1 when jumping), Climb +9
+Skills: Acrobatics +5 (+1 when jumping), Climb +9, Intimidate +7, Perception +9, Stealth +12, Survival +9, Swim +9
 Languages: Common, Goblin
 Special qualities: [favored terrain](ref/ability/favored-terrain) (plains +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 4 oil of magic weapon, potion of cure moderate wounds, 2 alchemist's fire

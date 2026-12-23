@@ -69,7 +69,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 9 (13 vs. trip)
 Feats: Skill Focus (Perception)
-Skills: Acrobatics +2 (+10 when jumping), Perception +8
+Skills: Acrobatics +2 (+10 when jumping), Perception +8, Stealth +10, Survival +1 (+5 scent tracking)
 Racial Modifiers: +4 Acrobatics when jumping, +4 Survival when tracking by scent
 :::
 

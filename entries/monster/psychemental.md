@@ -84,7 +84,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +14
 Combat maneuver defense: 28
 Feats: Combat Casting, Dodge, Great Fortitude, Improved Initiative, Mobility, Spring Attack
-Skills: Bluff +17, Diplomacy +17, Sense Motive +18, Stealth +8
+Skills: Bluff +17, Diplomacy +17, Fly +14, Intimidate +17, Knowledge (arcana, planes, religion) +16, Perception +18, Sense Motive +18, Stealth +8
 Languages: telepathy 100 ft.
 :::
 

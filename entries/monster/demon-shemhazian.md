@@ -92,7 +92,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +33
 Combat maneuver defense: 48
 Feats: Awesome Blow, Combat Reflexes, Dodge, Improved Bull Rush, Improved Vital Strike, Lightning Reflexes, Multiattack, Power Attack, Vital Strike
-Skills: Bluff +23, Climb +20, Fly +2, Intimidate +23, Knowledge (religion) +20, Perception +36, Sense Motive +28
+Skills: Bluff +23, Climb +20, Fly +2, Heal +28, Intimidate +23, Knowledge (religion) +20, Perception +36, Sense Motive +28
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

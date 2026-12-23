@@ -95,7 +95,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +34
 Combat maneuver defense: 57 (61 vs. trip)
 Feats: Acrobatic, Dodge, Flyby Attack, Hover, Improved Initiative, Multiattack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (finger of death), Skill Focus (Intimidate), Skill Focus (Perception), Stealthy, Weapon Focus (incorporeal bite), Weapon Focus (incorporeal claw)
-Skills: Acrobatics +40, Escape Artist +14, Fly +45, Intimidate +39, Knowledge (arcana) +20, Knowledge (planes) +17, Perception +38
+Skills: Acrobatics +40, Escape Artist +14, Fly +45, Intimidate +39, Knowledge (arcana) +20, Knowledge (planes) +17, Knowledge (religion) +32, Perception +38, Sense Motive +32, Stealth +31, Survival +29
 Languages: Abyssal, Common, Draconic, Elven, Infernal
 Special qualities: phase lurch
 :::

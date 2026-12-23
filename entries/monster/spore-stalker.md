@@ -79,7 +79,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +14 (+18 grapple)
 Combat maneuver defense: 27 (can't be tripped)
 Feats: Improved Initiative, Power Attack, Skill Focus (Stealth), Step Up, Vital Strike
-Skills: Climb +16, Perception +14
+Skills: Climb +16, Perception +14, Stealth +14, Survival +10
 Racial Modifiers: +8 Stealth, +8 Survival
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 :::

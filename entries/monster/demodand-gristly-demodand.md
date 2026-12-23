@@ -89,7 +89,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +33
 Combat maneuver defense: 49
 Feats: Combat Reflexes, Critical Focus, Improved Critical (maul), Improved Initiative, Intimidating Prowess, Lightning Reflexes, Lunge, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (excruciating deformation), Quicken Spell-Like Ability (pain strike), Staggering Critical, Stunning Critical
-Skills: Acrobatics +21, Bluff +22, Climb +25, Intimidate +40, Knowledge (arcana, planes, religion) +14, Perception +25
+Skills: Acrobatics +21, Bluff +22, Climb +25, Fly +29, Intimidate +40, Knowledge (arcana, planes, religion) +14, Perception +25, Sense Motive +20, Spellcraft +23, Stealth +29, Survival +25
 Languages: Abyssal, Celestial, Common
 Special qualities: heretical soul
 :::

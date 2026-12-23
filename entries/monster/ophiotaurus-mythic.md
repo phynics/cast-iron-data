@@ -97,7 +97,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +35
 Combat maneuver defense: 49
 Feats: Mythic Combat Reflexes, Greater Vital Strike, Mythic Improved Initiative, Improved Vital Strike, Iron Will, Multiattack, Mythic Power Attack, Mythic Vital Strike
-Skills: Climb +20
+Skills: Climb +20, Perception +24, Swim +27
 Languages: Common
 Special qualities: questing beast
 :::

@@ -81,7 +81,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +3
 Combat maneuver defense: 16
 Feats: Point-Blank Shot, Weapon Finesse
-Skills: Acrobatics +8, Bluff +9, Perception +8
+Skills: Acrobatics +8, Bluff +9, Perception +8, Perform (wind) +11, Sense Motive +7, Stealth +9, Survival +4
 Languages: Common, Sylvan
 :::
 

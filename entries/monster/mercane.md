@@ -82,7 +82,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Combat Casting, Combat Expertise, Dodge
-Skills: Appraise +14, Bluff +11, Diplomacy +8, Profession (merchant) +9, Sense Motive +12, Sleight of Hand +11, Spellcraft +14
+Skills: Appraise +14, Bluff +11, Diplomacy +8, Intimidate +8, Knowledge (arcana) +14, Knowledge (planes) +14, Perception +12, Profession (merchant) +9, Sense Motive +12, Sleight of Hand +11, Spellcraft +14
 Languages: Abyssal, Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: secret chest
 :::

@@ -89,7 +89,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Combat Reflexes, Improved Initiative, Lightning Reflexes, Weapon Finesse
-Skills: Acrobatics +10 (+18 jump), Bluff +13, Knowledge (arcana plus one additional) +21, Perception +12, Perform (any one) +13, Spellcraft +14, Stealth +17, Use Magic Device +10
+Skills: Acrobatics +10 (+18 jump), Bluff +13, Knowledge (any one) +21, Knowledge (arcana) +21, Knowledge (planes) +21, Perception +12, Perform (any one) +13, Spellcraft +14, Stealth +17, Use Magic Device +10
 Racial Modifiers: +8 Acrobatics when jumping
 Languages: Celestial, Common, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: bardic knowledge +7, [lay on hands](ref/ability/lay-on-hands) (3d6, 6/day, as a 7th-level paladin)

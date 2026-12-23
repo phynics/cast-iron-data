@@ -94,7 +94,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +47 (+51 bull rush, sunder)
 Combat maneuver defense: 60 (62 vs. bull rush or sunder, 64 vs. trip)
 Feats: Awesome Blow, Cleave, Greater Bull Rush, Greater Sunder, Improved Bull Rush, Improved Critical (gore), Improved Initiative, Improved Sunder, Iron Will, Power Attack, Spell Focus (conjuration), Spell Focus (evocation), Sundering Strike
-Skills: Acrobatics +3 (+11 when jumping), Climb +22, Intimidate +31, Perception +32
+Skills: Acrobatics +3 (+11 when jumping), Climb +22, Intimidate +31, Perception +32, Sense Motive +32, Survival +32
 Languages: Abyssal, Celestial, Infernal
 Special qualities: paramnesia, spirit touch
 :::

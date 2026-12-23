@@ -88,7 +88,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22
 Combat maneuver defense: 36 (38 vs. trip)
 Feats: Cleave, Combat Reflexes, Dodge, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack
-Skills: Heal +23, Intimidate +22, Knowledge (arcana, local, religion) +9, Perception +23, Sense Motive +23, Stealth +16
+Skills: Heal +23, Intimidate +22, Knowledge (arcana, local, religion) +9, Knowledge (dungeoneering, nature, planes) +12, Perception +23, Sense Motive +23, Stealth +16
 Languages: Common, Infernal
 :::
 

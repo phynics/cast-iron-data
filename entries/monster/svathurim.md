@@ -84,7 +84,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +25 (+27 bull rush, +29 overrun)
 Combat maneuver defense: 38 (40 vs. bull rush, 40 vs. overrun, 50 vs. trip)
 Feats: Charge Through, Great Fortitude, Greater Overrun, Improved Bull Rush, Improved Overrun, Intimidating Prowess, Power Attack
-Skills: Acrobatics +12 (+20 when jumping), Climb +12
+Skills: Acrobatics +12 (+20 when jumping), Climb +12, Intimidate +25, Perception +19, Survival +14, Swim +20
 Racial Modifiers: +8 Acrobatics when jumping
 Languages: Common, Giant
 Special qualities: skyrunner, [undersized weapons](ref/umr/undersized-weapons)

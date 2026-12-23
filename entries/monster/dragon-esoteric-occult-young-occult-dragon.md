@@ -91,7 +91,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Deceitful, Multiattack, Skill Focus (Perception)
-Skills: Appraise +12, Bluff +12, Disguise +9, Sense Motive +11
+Skills: Appraise +12, Bluff +12, Disguise +9, Fly +11, Knowledge (arcana, history, religion) +12, Perception +14, Sense Motive +11
 Languages: Celestial, Common, Draconic
 :::
 

@@ -91,7 +91,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +25 (+29 grapple)
 Combat maneuver defense: 39
 Feats: Critical Focus, Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hold person), Step Up, Throw Anything
-Skills: Acrobatics +15, Bluff +14, Climb +27
+Skills: Acrobatics +15, Bluff +14, Climb +27, Diplomacy +11, Intimidate +30, Knowledge (nature) +10, Knowledge (planes) +13, Perception +22, Sense Motive +14, Stealth +19, Survival +19, Swim +16
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

@@ -76,7 +76,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Combat Reflexes, Critical Focus, Dodge, Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Perception +12, Swim +15
+Skills: Perception +12, Stealth +14, Survival +12, Swim +15
 Languages: Aklo, Aquan, Undercommon
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

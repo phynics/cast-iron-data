@@ -86,7 +86,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Hurtful, Intimidating Prowess, Power Attack, Skill Focus (Perception)
-Skills: Intimidate +17, Perception +9
+Skills: Intimidate +17, Perception +9, Stealth +11, Survival +4
 Languages: Common, Goblin
 Special qualities: fast movement, stalker
 Combat gear: elixir of oppression

@@ -68,7 +68,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 11 (can't be tripped)
 Feats: Improved Initiative, Weapon Finesse^B^
-Skills: Acrobatics +9, Climb +9
+Skills: Acrobatics +9, Climb +9, Perception +9, Stealth +9, Swim +9
 Racial Modifiers: +4 Perception, +4 Stealth, +8 Acrobatics
 :::
 

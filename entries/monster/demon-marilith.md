@@ -88,7 +88,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 42 (can't be tripped)
 Feats: Bleeding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Improved Critical (longsword), Improved Disarm, Power Attack, Weapon Focus (longsword)
-Skills: Acrobatics +23, Bluff +26, Diplomacy +26, Sense Motive +23, Stealth +19, Use Magic Device +26
+Skills: Acrobatics +23, Bluff +26, Diplomacy +26, Fly +18, Intimidate +26, Knowledge (engineering) +20, Perception +31, Sense Motive +23, Stealth +19, Use Magic Device +26
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

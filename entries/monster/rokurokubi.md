@@ -94,7 +94,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +21
 Combat maneuver defense: 37
 Feats: Combat Casting, Combat Expertise, Combat Reflexes, Deceitful, Improved Critical (bite), Improved Initiative, Iron Will, Weapon Finesse, Weapon Focus (bite)
-Skills: Bluff +26, Climb +24, Disguise +26, Stealth +26
+Skills: Bluff +26, Climb +24, Disguise +26, Intimidate +25, Perception +21, Stealth +26
 Languages: Aklo, Common
 Special qualities: no sleep
 :::

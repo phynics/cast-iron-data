@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 20
 Feats: Alertness, Dazzling Display, Weapon Focus (katana)
-Skills: Diplomacy +11, Intimidate +11, Knowledge (planes) +9, Perception +18
+Skills: Diplomacy +11, Intimidate +11, Knowledge (planes) +9, Perception +18, Sense Motive +14, Survival +12
 Racial Modifiers: +4 Perception
 Languages: truespeech
 :::

@@ -103,7 +103,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 38
 Feats: Alertness, Combat Expertise, Combat Reflexes, Deflect Arrows^B^, Eschew Materials, Following Step^B^, Improved Initiative, Iron Will, Persuasive, Step Up, Step Up and Strike
-Skills: Bluff +15, Climb +11
+Skills: Bluff +15, Climb +11, Diplomacy +25, Disguise +15, Intimidate +17, Knowledge (planes) +13, Perception +28, Sense Motive +25, Sleight of Hand +10, Stealth +22, Survival +15, Swim +6
 Languages: Abyssal, Celestial, Infernal; _[speak with animals](ref/spell/speak-with-animals)_ (including vermin), _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (any animal or humanoid), spirit touch
 :::

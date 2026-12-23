@@ -79,7 +79,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19
 Combat maneuver defense: 30
 Feats: Awesome Blow, Blind-Fight, Combat Reflexes, Greater Bull Rush, Improved Bull Rush, Lunge, Power Attack, Skill Focus (Perception)
-Skills: Climb +15, Escape Artist +13, Knowledge (dungeoneering) +10, Perception +27
+Skills: Climb +15, Escape Artist +13, Knowledge (dungeoneering) +10, Perception +27, Stealth +15, Survival +21
 Racial Modifiers: +4 Escape Artist
 Languages: Undercommon
 Special qualities: [compression](ref/umr/compression)

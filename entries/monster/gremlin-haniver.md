@@ -87,7 +87,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 8
 Feats: Improved Initiative
-Skills: Disable Device +3, Disguise +5, Fly +5
+Skills: Disable Device +3, Disguise +5, Fly +5, Perception +4, Sleight of Hand +7, Stealth +13, Swim +11
 Racial Modifiers: +2 Disable Device, +2 Sleight of Hand
 Languages: Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious)

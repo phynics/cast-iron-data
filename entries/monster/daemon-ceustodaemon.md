@@ -86,7 +86,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 24
 Feats: Alertness, Blind-Fight, Power Attack, Step Up
-Skills: Bluff +13, Intimidate +11, Knowledge (planes) +9, Perception +15
+Skills: Bluff +13, Intimidate +11, Knowledge (planes) +9, Perception +15, Sense Motive +15, Stealth +8, Survival +9
 Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: drawn to service
 :::

@@ -77,7 +77,7 @@ Base attack bonus: +11
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Ability Focus (caustic cloud), Alertness, Great Fortitude, Improved Initiative, Iron Will, Toughness
-Skills: Acrobatics +12, Fly +24, Perception +8
+Skills: Acrobatics +12, Fly +24, Perception +8, Sense Motive +8, Stealth +13, Survival +11
 Racial Modifiers: +4 Survival
 Special qualities: homing
 :::

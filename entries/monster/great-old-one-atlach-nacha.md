@@ -95,7 +95,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +43 (+47 bull rush)
 Combat maneuver defense: 77 (79 vs. bull rush)
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Dodge, Greater Bull Rush, Greater Vital Strike, Improved Bull Rush, Improved Critical (bite), Improved Critical (claw), Improved Vital Strike, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Spring Attack, Staggering Critical, Vital Strike
-Skills: Acrobatics +48 (+88 when jumping), Climb +60, Intimidate +44, Knowledge (arcana, dungeoneering, history, religion) +41, Perception +46, Use Magic Device +41
+Skills: Acrobatics +48 (+88 when jumping), Climb +60, Intimidate +44, Knowledge (arcana, dungeoneering, history, religion) +41, Perception +46, Sense Motive +43, Spellcraft +44, Stealth +40, Survival +46, Use Magic Device +41
 Racial Modifiers: +40 Acrobatics when jumping
 Languages: Aklo, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: otherworldly leap, swift construction

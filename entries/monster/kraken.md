@@ -85,7 +85,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +34 (+38 grappling)
 Combat maneuver defense: 44 (can't be tripped)
 Feats: Bleeding Critical, Blind-Fight, Cleave, Combat Expertise, Critical Focus, Improved Critical (arm), Improved Initiative, Improved Trip, Multiattack, Power Attack
-Skills: Intimidate +25, Knowledge (geography) +25, Perception +28, Stealth +11, Swim +41, Use Magic Device +25
+Skills: Intimidate +25, Knowledge (geography) +25, Knowledge (nature) +25, Perception +28, Stealth +11, Swim +41, Use Magic Device +25
 Languages: Aquan, Common
 Special qualities: tenacious grapple
 :::

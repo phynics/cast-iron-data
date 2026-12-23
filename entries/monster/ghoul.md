@@ -73,7 +73,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 14
 Feats: Weapon Finesse
-Skills: Acrobatics +4, Climb +6
+Skills: Acrobatics +4, Climb +6, Perception +7, Stealth +7, Swim +3
 Languages: Common
 :::
 

@@ -90,7 +90,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +50
 Combat maneuver defense: 60
 Feats: Awesome Blow, Bleeding Critical, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (battleaxe), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Bluff +33, Craft (any one) +34, Diplomacy +30, Sense Motive +31, Spellcraft +34, Stealth +5, Use Magic Device +33
+Skills: Bluff +33, Craft (any one) +34, Diplomacy +30, Intimidate +30, Knowledge (arcana, history, and planes) +34, Knowledge (religion) +31, Perception +31, Perform (any one) +30, Sense Motive +31, Spellcraft +34, Stealth +5, Use Magic Device +33
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))
 :::

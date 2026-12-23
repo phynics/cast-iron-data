@@ -83,7 +83,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +42
 Combat maneuver defense: 61 (can't be tripped)
 Feats: Blind-Fight, Critical Focus, Dazing Assault, Improved Critical (slam), Improved Initiative, Lightning Reflexes, Power Attack, Snatch, Staggering Critical, Weapon Focus (slam)
-Skills: Climb +36
+Skills: Climb +36, Knowledge (history) +13, Knowledge (nature) +10, Perception +31, Stealth +7 (+27 in natural rocks), Survival +31, Swim +38
 Racial Modifiers: +20 Stealth in natural rocks
 Languages: Aquan, Terran
 :::

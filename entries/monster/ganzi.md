@@ -84,7 +84,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 11
 Feats: Arcane Strike
-Skills: Acrobatics +4, Diplomacy +7, Perception +3
+Skills: Acrobatics +4, Diplomacy +7, Perception +3, Perform (act) +7, Sense Motive +5, Spellcraft +4, Survival +1
 Racial Modifiers: +2 Sense Motive, +2 Survival
 Languages: Common, Protean
 Special qualities: bardic knowledge +1

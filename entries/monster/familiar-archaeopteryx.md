@@ -67,7 +67,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 6
 Feats: Weapon Finesse
-Skills: Climb +10
+Skills: Climb +10, Fly +6
 Special qualities: weak flier
 :::
 

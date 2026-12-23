@@ -96,7 +96,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +21 (+25 grapple)
 Combat maneuver defense: 34 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Improved Feint, Improved Initiative, Iron Will, Multiattack, Persuasive
-Skills: Acrobatics +19, Bluff +21, Diplomacy +25, Disable Device +16, Fly +9
+Skills: Acrobatics +19, Bluff +21, Diplomacy +25, Disable Device +16, Fly +9, Intimidate +25, Knowledge (arcana) +22, Knowledge (planes) +22, Knowledge (any two) +19, Perception +20, Sense Motive +20, Stealth +15, Swim +15
 Languages: Abyssal, Protean; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))
 :::

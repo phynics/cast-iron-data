@@ -88,7 +88,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +40 (+42 bull rush, +44 grapple)
 Combat maneuver defense: 52 (54 vs. bull rush, can't be tripped)
 Feats: Blind-Fight, Cleave, Combat Reflexes, Great Fortitude, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Power Attack, Skill Focus (Perception)
-Skills: Fly -6, Intimidate +22, Knowledge (planes) +21, Perception +31
+Skills: Fly -6, Intimidate +22, Knowledge (planes) +21, Perception +31, Survival +22
 Languages: telepathy 30 ft.
 :::
 

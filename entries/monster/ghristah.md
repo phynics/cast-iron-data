@@ -88,7 +88,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Exotic Weapon Proficiency (net), Great Fortitude, Net Adept, Net Maneuvering, Point-Blank Shot, Precise Shot, Stealth Synergy
-Skills: Knowledge (dungeoneering) +4, Perception +12
+Skills: Knowledge (dungeoneering) +4, Knowledge (geography, nature) +5, Perception +12, Stealth +14 (+18 in rocky areas), Survival +7
 Racial Modifiers: +4 Stealth, +4 Stealth in rocky areas
 Languages: Draconic
 Special qualities: animal focus (7 minutes/day), feral focus, nature training, summon pack, track +3, [wild empathy](ref/ability/wild-empathy) +7, [woodland stride](ref/ability/woodland-stride)

@@ -82,7 +82,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Iron Will, Multiattack, Power Attack
-Skills: Acrobatics +9, Perception +10
+Skills: Acrobatics +9, Perception +10, Survival +5
 Languages: Common
 Special qualities: magical strike, sure-footed
 :::

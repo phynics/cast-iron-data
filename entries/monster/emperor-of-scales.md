@@ -95,7 +95,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28 (+32 grapple)
 Combat maneuver defense: 45 (can't be tripped)
 Feats: Combat Reflexes, Great Fortitude, Hover, Improved Critical (bite), Improved Initiative, Multiattack, Power Attack, Snatch, Toughness
-Skills: Bluff +27, Climb +16, Knowledge (history, planes) +12, Perception +26, Sense Motive +22, Spellcraft +19, Stealth +16, Use Magic Device +21
+Skills: Bluff +27, Climb +16, Escape Artist +22, Fly +20, Knowledge (history) +12, Knowledge (planes) +12, Knowledge (religion) +12, Perception +26, Sense Motive +22, Spellcraft +19, Stealth +16, Use Magic Device +21
 Racial Modifiers: +4 Escape Artist, +4 Perception, +4 Stealth, +4 Use Magic Device
 Languages: Abyssal (can't speak), Aklo (can't speak), Azlanti (can't speak), telepathy 100 ft.
 Special qualities: command snakes

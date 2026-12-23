@@ -94,7 +94,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +29
 Combat maneuver defense: 39
 Feats: Bleeding Critical, Blind-Fight, Critical Focus, Improved Critical (halberd), Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Climb +31
+Skills: Climb +31, Intimidate +26, Knowledge (arcana) +15, Knowledge (religion) +15, Perception +31, Spellcraft +19, Stealth +18, Swim +39
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), fast movement
 Gear: +5 studded leather, +2 wounding halberd, gauntlet of rust, helm of telepathy

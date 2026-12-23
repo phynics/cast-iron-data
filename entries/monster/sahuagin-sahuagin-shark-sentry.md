@@ -95,7 +95,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 23
 Feats: Aquatic Advantage, Combat Reflexes, Endurance, Improved Natural Attack (claw), Toughness
-Skills: Climb +9
+Skills: Climb +9, Handle Animal +10, Intimidate +10, Knowledge (nature) +10, Perception +10, Stealth +11, Survival +10, Swim +17
 Languages: Aquan, Common; speak with sharks
 Special qualities: [favored terrain](ref/ability/favored-terrain) (water +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +5
 Combat gear: potion of cure moderate wounds, potion of greater magic fang, scrolls of barkskin (2), +1 elf-bane bolts (4)

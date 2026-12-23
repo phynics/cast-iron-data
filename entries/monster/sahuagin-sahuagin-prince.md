@@ -87,7 +87,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +17
 Combat maneuver defense: 31
 Feats: Dreadful Carnage, Furious Focus, Intimidating Prowess, Lookout, Mounted Combat, Multiattack, Outflank, Power Attack, Ride-By Attack, Spirited Charge, Toughness
-Skills: Handle Animal +15, Ride +15 (+18 with personal mount)
+Skills: Handle Animal +15, Knowledge (nobility) +16, Perception +16, Ride +15 (+18 with personal mount), Sense Motive +10, Swim +19
 Languages: Aquan, Common; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: exotic mount (shark), greater tactician (3/day, 8 rounds, swift action), multiweapon mastery, order of the lion (for the king, lion's call)
 Combat gear: 2 potion of cure moderate wounds, 2 potion of barkskin, potion of heroism
@@ -148,7 +148,7 @@ Base Atk: +6
 CMB: +13
 CMD: 26
 Feats: [Dodge](ref/feat/dodge), [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes), Toughness
-Skills: Perception +12\~Swim +18
+Skills: Perception +12, Swim +18
 Languages: AquanX
 SQ: link
 :::

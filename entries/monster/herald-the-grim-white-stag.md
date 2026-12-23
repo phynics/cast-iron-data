@@ -94,7 +94,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +40 (+44 bull rush)
 Combat maneuver defense: 53 (55 vs. bull rush, 57 vs. trip)
 Feats: Dodge, Endurance, Greater Bull Rush, Improved Bull Rush, Improved Critical (gore), Mobility, Power Attack, Run, Weapon Focus (gore)
-Skills: Acrobatics +11, Handle Animal +13, Intimidate +19, Knowledge (nature) +12, Perception +22, Swim +26
+Skills: Acrobatics +11, Handle Animal +13, Intimidate +19, Knowledge (nature) +12, Perception +22, Sense Motive +13, Stealth +7 (+15 in forests), Survival +13, Swim +26
 Racial Modifiers: +8 Stealth in forests
 Languages: Celestial (can't speak), Common (can't speak), Druidic (can't speak), Sylvan (can't speak)
 Special qualities: bugle, cascade of spears

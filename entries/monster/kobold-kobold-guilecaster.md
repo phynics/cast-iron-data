@@ -91,7 +91,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 12
 Feats: Combat Expertise, Eschew Materials, Improved Feint, Skill Focus (Craft \[trapmaking\])
-Skills: Bluff +15, Craft (trapmaking) +15, Use Magic Device +15
+Skills: Bluff +15, Craft (trapmaking) +15, Perception +1, Profession (miner) +1, Use Magic Device +15
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
 Languages: Draconic, Dwarven
 Special qualities: bloodline arcana (+2 to spell DC if target is denied Dex bonus to AC), crafty, trap sense +2

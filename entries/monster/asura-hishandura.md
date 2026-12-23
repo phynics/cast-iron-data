@@ -89,7 +89,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +26
 Combat maneuver defense: 39
 Feats: Combat Reflexes, Critical Focus, Improved Critical (punching dagger), Improved Initiative, Lightning Reflexes, Multiweapon Fighting, Nimble Moves, Power Attack, Staggering Critical
-Skills: Escape Artist +9, Intimidate +27, Knowledge (local, planes) +13, Perception +29, Sense Motive +25, Spellcraft +19, Use Magic Device +27
+Skills: Escape Artist +9, Intimidate +27, Knowledge (local) +13, Knowledge (planes) +13, Knowledge (religion) +22, Perception +29, Sense Motive +25, Spellcraft +19, Use Magic Device +27
 Racial Modifiers: +6 Escape Artist, +4 Perception
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

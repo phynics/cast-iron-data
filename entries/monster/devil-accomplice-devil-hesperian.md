@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 17
 Feats: Combat Casting, Improved Initiative, Iron Will
-Skills: Bluff +15, Climb +9
+Skills: Bluff +15, Climb +9, Diplomacy +15, Intimidate +11, Knowledge (local) +11, Knowledge (planes) +11, Knowledge (religion) +11, Perception +10, Sense Motive +10, Swim +9
 Racial Modifiers: +4 Bluff, +4 Diplomacy
 Languages: Celestial, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any Medium humanoid or Medium [amphisbaena](ref/monster/amphisbaena); [alter self](ref/spell/alter-self) or [beast shape III](ref/spell/beast-shape-3))

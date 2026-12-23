@@ -89,7 +89,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 31
 Feats: Bloody Assault, Dreadful Carnage, Flyby Attack, Furious Focus, Improved Initiative, Power Attack
-Skills: Bluff +20, Diplomacy +20, Profession (soldier) +18, Sense Motive +18, Spellcraft +12
+Skills: Bluff +20, Diplomacy +20, Fly +19, Intimidate +24, Knowledge (arcana) +12, Knowledge (planes) +12, Knowledge (religion) +15, Perception +18, Profession (soldier) +18, Sense Motive +18, Spellcraft +12
 Racial Modifiers: +4 Intimidate
 Languages: Abyssal, Celestial, Infernal; _truespeech_
 Special qualities: hunger for life and death

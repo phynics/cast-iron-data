@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +18
 Combat maneuver defense: 36
 Feats: Dodge, Flyby Attack, Improved Critical (bite), Improved Initiative, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (summon swarm), Vital Strike
-Skills: Acrobatics +23, Disguise +17 (+27 when using charnel deception), Fly +27, Perception +21
+Skills: Acrobatics +23, Disguise +17 (+27 when using charnel deception), Fly +27, Perception +21, Stealth +23, Survival +21
 Racial Modifiers: +10 Disguise when using charnel deception
 Languages: Aklo, Common
 Special qualities: charnel deception, [freeze](ref/umr/freeze) (as human skeleton when using charnel deception), grave link, [no breath](ref/umr/no-breath)

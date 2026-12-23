@@ -87,7 +87,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 24
 Feats: Alertness, Improved Initiative, Persuasive, Weapon Focus (warhammer)
-Skills: Diplomacy +13, Intimidate +13, Knowledge (history, religion) +6, Perception +14
+Skills: Diplomacy +13, Intimidate +13, Knowledge (history, religion) +6, Knowledge (planes) +9, Perception +14, Sense Motive +14, Survival +12
 Languages: truespeech
 Special qualities: discern heritage, slow and steady
 :::

@@ -96,7 +96,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +35
 Combat maneuver defense: 51 (can't be tripped)
 Feats: Ability Focus (hope theft), Alertness, Combat Reflexes, Greater Spell Focus (divination), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Quicken Spell, Spell Focus (divination), Toughness, Weapon Focus (slam)
-Skills: Bluff +32, Diplomacy +32, Sense Motive +37, Spellcraft +29
+Skills: Bluff +32, Diplomacy +32, Knowledge (arcana, history, nature) +29, Perception +40, Sense Motive +37, Spellcraft +29
 Languages: Aklo, Common, Elven, Giant, Gm, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
 :::
 

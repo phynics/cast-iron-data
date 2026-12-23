@@ -96,7 +96,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +41
 Combat maneuver defense: 61
 Feats: Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Greater Two-Weapon Fighting, Improved Two-Weapon Fighting, Improved Vital Strike, Lightning Reflexes, Master Craftsman, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Staggering Critical, Toughness, Two-Weapon Fighting, Vital Strike, Weapon Focus (longsword), Weapon Specialization (longsword)
-Skills: Acrobatics +32 (+36 when jumping), Bluff +37, Craft (weaponsmith) +38, Diplomacy +37, Sense Motive +35, Stealth +28, Use Magic Device +37
+Skills: Acrobatics +32 (+36 when jumping), Bluff +37, Craft (weaponsmith) +38, Diplomacy +37, Fly +34, Intimidate +37, Knowledge (history) +28, Knowledge (nobility) +28, Knowledge (planes) +31, Knowledge (religion) +31, Perception +43, Sense Motive +35, Stealth +28, Use Magic Device +37
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: armor training 1, death throes, vorpal strike, whip mastery
 Gear: +5 adamantine spiked heavy fortification breastplate, +3 good outsider-bane flaming burst unholy longsword, +4 good outsider-bane flaming burst unholy whip, +5 good outsider-bane flaming burst unholy composite longbow (20 greater good outsider slaying arrows, 10 greater human slaying arrows, and 30 cold iron arrows), efficient quiver, ring of freedom of movement, ring of spell turning

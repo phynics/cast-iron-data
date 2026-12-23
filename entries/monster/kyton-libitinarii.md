@@ -89,7 +89,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +22
 Combat maneuver defense: 39
 Feats: Alertness, Combat Reflexes, Deadly Aim, Improved Critical (icicles), Improved Initiative, Iron Will, Point-Blank Shot, Precise Shot
-Skills: Intimidate +22, Knowledge (local, planes) +21, Perception +29
+Skills: Intimidate +22, Knowledge (local) +21, Knowledge (planes) +21, Knowledge (religion) +21, Perception +29, Sense Motive +29, Stealth +26, Survival +25
 Languages: Common, Infernal, Shadowtongue
 :::
 

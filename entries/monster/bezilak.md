@@ -95,7 +95,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +31
 Combat maneuver defense: 45
 Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Improved Critical (pincers), Improved Initiative, Mobility, Persuasive, Power Attack, Spring Attack, Staggering Critical
-Skills: Bluff +30, Climb +19, Diplomacy +34, Disguise +30, Sense Motive +26, Spellcraft +27, Stealth +28
+Skills: Bluff +30, Climb +19, Diplomacy +34, Disguise +30, Intimidate +34, Knowledge (arcana) +15, Knowledge (local) +15, Knowledge (nobility) +14, Knowledge (planes) +27, Knowledge (religion) +14, Perception +34, Sense Motive +26, Spellcraft +27, Stealth +28
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) +4, [combat trick](ref/talent/combat-trick), [honeyed words](ref/talent/honeyed-words), [surprise attack](ref/talent/surprise-attack)), [trapfinding](ref/ability/trapfinding) +4
 Combat gear: rod of rod of withering

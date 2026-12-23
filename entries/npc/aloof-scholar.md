@@ -74,7 +74,7 @@ Base Atk: +6
 CMB: +5
 CMD: 19
 Feats: [Dodge](ref/feat/dodge), [Extra Performance](ref/feat/extra-performance), [Greater Spell Focus](ref/feat/greater-spell-focus) (enchantment), [Improved Initiative](ref/feat/improved-initiative), [Mobility](ref/feat/mobility), [Spell Focus](ref/feat/spell-focus) (enchantment)
-Skills: Knowledge (arcana, local, nobility, religion) +17, Knowledge (history) +13, Linguistics +7, Perception +13, Perform (keyboard) +7, Perform (oratory) +15, Profession (scribe) +9, Spellcraft +12 (+14 to identify magic item properties), Stealth +12
+Skills: Knowledge (arcana, local, nobility, religion) +17, Knowledge (history) +13, Linguistics +7, Perception +13, Perform (keyboard instruments) +7, Perform (oratory) +15, Profession (scribe) +9, Spellcraft +12 (+14 to identify magic item properties), Stealth +12
 Languages: Celestial, Common, Draconic, Dwarven
 SQ: bardic knowledge +4, deep pockets (200 gp), elven magic, lore master 1/day, master scribe, pathfinding, versatile performance (keyboard, oratory)
 Combat Gear: potion of [invisibility](ref/spell/invisibility), scroll of [cure serious wounds](ref/spell/cure-serious-wounds), scroll of [disguise self](ref/spell/disguise-self), scroll of [haste](ref/spell/haste), scroll of [identify](ref/spell/identify), scroll of [see invisibility](ref/spell/see-invisibility), scroll of [speak with animals](ref/spell/speak-with-animals), scroll of [tiny hut](ref/spell/tiny-hut), wand of [cure light wounds](ref/spell/cure-light-wounds) (20 charges)

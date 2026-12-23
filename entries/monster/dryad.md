@@ -82,7 +82,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 17
 Feats: Great Fortitude, Stealthy, Weapon Finesse
-Skills: Climb +9, Craft (sculpture) +11, Escape Artist +15, Handle Animal +10, Knowledge (nature) +11, Perception +11
+Skills: Climb +9, Craft (sculpture) +11, Escape Artist +15, Handle Animal +10, Knowledge (nature) +11, Perception +11, Stealth +15, Survival +8
 Racial Modifiers: +6 Craft (wood)
 Languages: Common, Elven, Sylvan; _[speak with plants](ref/spell/speak-with-plants)_
 Special qualities: tree meld, [wild empathy](ref/ability/wild-empathy), woodcraft

@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +31
 Combat maneuver defense: 44
 Feats: Awesome Blow, Combat Reflexes, Dodge, Improved Bull Rush, Point-Blank Shot, Power Attack, Precise Shot, Vital Strike
-Skills: Appraise +22, Bluff +23, Fly +15, Intimidate +23, Knowledge (engineering) +22, Perception +25, Sense Motive +25, Stealth +9
+Skills: Appraise +22, Bluff +23, Fly +15, Intimidate +23, Knowledge (engineering) +22, Knowledge (nature) +22, Perception +25, Sense Motive +25, Stealth +9
 Languages: Common, Draconic
 :::
 

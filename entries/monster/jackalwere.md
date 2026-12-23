@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Alertness, Dodge
-Skills: Acrobatics +7, Bluff +6, Perception +7
+Skills: Acrobatics +7, Bluff +6, Perception +7, Sense Motive +3, Stealth +7, Survival +6
 Racial Modifiers: +2 Bluff, +2 Survival
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (human, hybrid, and jackal; [polymorph](ref/spell/polymorph)), jackal empathy

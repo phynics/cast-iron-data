@@ -70,7 +70,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +17
 Combat maneuver defense: 28 (32 vs. trip)
 Feats: Iron Will, Lunge, Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (bite)
-Skills: Climb +12
+Skills: Climb +12, Perception +10, Stealth +10 (+14 in rocks or undergrowth), Swim +16
 Racial Modifiers: +4 Stealth (+8 in rocks or undergrowth)
 :::
 

@@ -84,7 +84,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 34
 Feats: Alertness, Cleave, Combat Reflexes, Improved Critical (claws), Iron Will, Power Attack
-Skills: Acrobatics +15, Diplomacy +13, Intimidate +19, Knowledge (planes) +16, Perception +21
+Skills: Acrobatics +15, Diplomacy +13, Intimidate +19, Knowledge (planes) +16, Perception +21, Sense Motive +21, Spellcraft +12, Stealth +13, Survival +14
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

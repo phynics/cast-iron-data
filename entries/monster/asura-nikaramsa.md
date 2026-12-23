@@ -91,7 +91,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +22 (+24 trip)
 Combat maneuver defense: 40 (42 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Deflect Arrows, Dodge, Great Fortitude, Improved Initiative, Improved Trip, Mobility, Spring Attack
-Skills: Bluff +24, Disguise +24, Sense Motive +26, Spellcraft +20, Stealth +22, Use Magic Device +24
+Skills: Bluff +24, Disguise +24, Escape Artist +32, Fly +24, Knowledge (planes, religion) +19, Perception +30, Sense Motive +26, Spellcraft +20, Stealth +22, Use Magic Device +24
 Racial Modifiers: +6 Escape Artist, +4 Perception
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: savor heresy

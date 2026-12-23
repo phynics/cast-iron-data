@@ -82,7 +82,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -2
 Combat maneuver defense: 9
 Feats: Point-Blank Shot
-Skills: Climb +7, Sleight of Hand +9, Stealth +13
+Skills: Climb +7, Handle Animal +0, Perception +5, Ride +2, Sleight of Hand +9, Stealth +13
 Racial Modifiers: +4 Sleight of Hand, +4 Stealth
 Languages: Undercommon
 Special qualities: vermin empathy +4

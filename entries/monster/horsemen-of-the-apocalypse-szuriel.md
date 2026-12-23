@@ -94,7 +94,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +51
 Combat maneuver defense: 86
 Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Critical Mastery, Flyby Attack, Greater Weapon Focus (greatsword), Greater Weapon Specialization (greatsword), Improved Critical (greatsword), Improved Initiative, Mounted Combat, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Ride-By Attack, Spirited Charge, Staggering Critical, Weapon Focus (greatsword), Weapon Specialization (greatsword)
-Skills: Acrobatics +45, Bluff +46, Fly +49, Sense Motive +46, Spellcraft +42, Stealth +45, Use Magic Device +46
+Skills: Acrobatics +45, Bluff +46, Fly +49, Intimidate +46, Knowledge (arcana, engineering, history, religion) +42, Knowledge (planes) +45, Perception +46, Ride +45, Sense Motive +46, Spellcraft +42, Stealth +45, Use Magic Device +46
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: corrupted flames, Horseman traits, warmonger
 Faith: Szuriel

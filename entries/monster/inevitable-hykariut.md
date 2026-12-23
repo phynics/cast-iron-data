@@ -88,7 +88,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +29 (33 disarm)
 Combat maneuver defense: 43 (45 vs. disarm)
 Feats: Cleave, Combat Expertise, Disarming Strike, Great Cleave, Greater Disarm, Improved Critical (warhammer), Improved Disarm, Improved Initiative, Intimidating Prowess, Power Attack
-Skills: Diplomacy +21, Fly +8, Intimidate +39, Knowledge (geography, history, nobility) +12, Knowledge (local) +22, Perception +30
+Skills: Diplomacy +21, Fly +8, Intimidate +39, Knowledge (geography, history, nobility) +12, Knowledge (local) +22, Knowledge (planes) +15, Perception +30, Sense Motive +30, Stealth +9, Survival +20
 Languages: truespeech
 Special qualities: judicious
 :::

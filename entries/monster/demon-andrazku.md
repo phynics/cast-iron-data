@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 22
 Feats: Improved Initiative, Power Attack, Skill Focus (Perception)
-Skills: Bluff +11, Climb +12
+Skills: Bluff +11, Climb +12, Intimidate +8, Perception +20, Sense Motive +9, Survival +6, Swim +10
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Giant; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: icewalking

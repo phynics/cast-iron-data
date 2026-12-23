@@ -85,7 +85,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +8 (+10 grapple)
 Combat maneuver defense: 19 (21 vs. grapple, can't be tripped)
 Feats: Improved Grapple, Improved Initiative, Lightning Reflexes, Toughness
-Skills: Diplomacy +14, Sense Motive +11, Spellcraft +14
+Skills: Diplomacy +14, Intimidate +14, Knowledge (local) +11, Knowledge (nobility) +11, Knowledge (planes) +14, Knowledge (religion) +14, Perception +11, Sense Motive +11, Spellcraft +14
 Languages: Common, Hallit, Shadowtongue
 Special qualities: blessing of pain, exploid pain, umbral embrace
 :::

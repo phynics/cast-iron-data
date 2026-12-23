@@ -95,7 +95,7 @@ Base attack bonus: +35
 Combat maneuver bonus: +51 (+55 sunder)
 Combat maneuver defense: 92 (94 vs. sunder)
 Feats: Bleeding Critical, Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Greater Vital Strike, Improved Initiative, Improved Sunder, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person), Vital Strike
-Skills: Acrobatics +47 (+59 when jumping), Bluff +51, Diplomacy +51, Fly +53, Intimidate +48, Knowledge (arcana, planes) +49, Knowledge (nature) +46, Perception +58, Use Magic Device +48
+Skills: Acrobatics +47 (+59 when jumping), Bluff +51, Diplomacy +51, Fly +53, Intimidate +48, Knowledge (arcana) +49, Knowledge (local) +46, Knowledge (nature) +46, Knowledge (nobility) +46, Knowledge (planes) +49, Knowledge (religion) +46, Perception +58, Sense Motive +50, Spellcraft +49, Stealth +43, Survival +47, Use Magic Device +48
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Auran, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: demon lord traits

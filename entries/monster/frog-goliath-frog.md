@@ -75,7 +75,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +8 (+12 grapple)
 Combat maneuver defense: 19 (23 vs. trip)
 Feats: Lightning Reflexes, Skill Focus (Acrobatics)
-Skills: Acrobatics +12 (+20 when jumping), Climb +16
+Skills: Acrobatics +12 (+20 when jumping), Climb +16, Perception +8, Stealth +5, Swim +12
 Racial Modifiers: +4 Acrobatics (+12 when jumping), +4 Perception, +4 Stealth
 :::
 

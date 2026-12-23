@@ -72,7 +72,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Combat Reflexes, Stealthy, Toughness, Weapon Finesse, Weapon Focus (claw)
-Skills: Acrobatics +17, Climb +14, Escape Artist +21, Perception +14
+Skills: Acrobatics +17, Climb +14, Escape Artist +21, Perception +14, Stealth +25, Survival +11
 Special qualities: thicket stride
 :::
 

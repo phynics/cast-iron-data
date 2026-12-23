@@ -97,7 +97,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +10
 Combat maneuver defense: 21
 Feats: Alertness, Brew Potion, Improved Initiative, Natural Spell, Skill Focus (Diplomacy), Toughness, Wild Speech
-Skills: Acrobatics +2, Diplomacy +23, Heal +14
+Skills: Acrobatics +2, Diplomacy +23, Handle Animal +11, Heal +14, Knowledge (nature) +13, Linguistics +2, Perception +22, Perform (oratory) +15, Sense Motive +27, Spellcraft +11, Survival +16, Swim +15
 Racial Modifiers: +4 Acrobatics
 Languages: Common, Draconic, Druidic, Sylvan
 Special qualities: ancient ways, [hold breath](ref/umr/hold-breath), nature bond (Protection domain), nature sense, patience of nature

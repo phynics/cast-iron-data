@@ -89,7 +89,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +9 (+21 grapple)
 Combat maneuver defense: 24 (32 vs. grapple, can't be tripped)
 Feats: Combat Reflexes, Critical Focus, Flyby Attack, Hover^B^, Improved Initiative, Skill Focus (Perception), Weapon Finesse, Weapon Focus (tentacle), Wingover^B^
-Skills: Acrobatics +21, Diplomacy +17, Sense Motive +13, Spellcraft +15, Stealth +21, Use Magic Device +17
+Skills: Acrobatics +21, Diplomacy +17, Fly +20, Knowledge (arcana) +14, Perception +28, Sense Motive +13, Spellcraft +15, Stealth +21, Use Magic Device +17
 Racial Modifiers: +6 Perception
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression), float, [no breath](ref/umr/no-breath)

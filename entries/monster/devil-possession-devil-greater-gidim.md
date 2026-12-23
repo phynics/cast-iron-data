@@ -84,7 +84,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +23
 Combat maneuver defense: 39
 Feats: Alertness, Combat Reflexes, Dodge, Improved Iron Will, Iron Will, Lightning Reflexes, Mobility, Stand Still
-Skills: Acrobatics +26, Bluff +23, Diplomacy +23, Sense Motive +27, Stealth +26
+Skills: Acrobatics +26, Bluff +23, Diplomacy +23, Disable Device +26, Fly +16, Intimidate +23, Knowledge (planes) +21, Perception +27, Sense Motive +27, Stealth +26
 Languages: Aklo, Common, Infernal
 Special qualities: nourished by negativity, otherworldly
 :::

@@ -89,7 +89,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +23
 Combat maneuver defense: 53
 Feats: Deadly Aim, Greater Snap Shot, Improved Initiative, Improved Precise Shot, Improved Snap Shot, Point-Blank Shot, Precise Shot, Rapid Shot, Snap Shot, Weapon Focus (silkbow)
-Skills: Bluff +32, Disguise +32, Sense Motive +30, Spellcraft +27
+Skills: Bluff +32, Disguise +32, Fly +36, Intimidate +29, Knowledge (arcana, planes, religion) +27, Knowledge (history) +24, Perception +30, Sense Motive +30, Spellcraft +27
 Languages: Abyssal, Celestial, Common, Infernal; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [alter self](ref/spell/alter-self)), spirit touch
 :::

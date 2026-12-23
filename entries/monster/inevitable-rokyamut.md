@@ -94,7 +94,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +35 (+37 bull rush)
 Combat maneuver defense: 49 (51 vs. bull rush, 53 vs. trip)
 Feats: Awesome Blow, Cleave, Combat Expertise, Deflect Arrows, Improved Bull Rush, Improved Critical (starknife), Lunge, Point-Blank Shot, Power Attack, Two-Weapon Fighting, Weapon Focus (starknife)
-Skills: Appraise +27, Fly +21, Intimidate +29, Knowledge (arcana, nature) +14, Knowledge (engineering) +27, Linguistics +24, Perception +29, Sense Motive +29, Spellcraft +14
+Skills: Appraise +27, Fly +21, Intimidate +29, Knowledge (arcana) +14, Knowledge (engineering) +27, Knowledge (geography) +14, Knowledge (nature) +14, Knowledge (planes) +27, Linguistics +24, Perception +29, Sense Motive +29, Spellcraft +14
 Languages: truespeech
 :::
 

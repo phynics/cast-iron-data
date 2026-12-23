@@ -90,7 +90,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13 (+17 grapple)
 Combat maneuver defense: 25
 Feats: Blind-Fight, Combat Reflexes, Lightning Reflexes, Stand Still
-Skills: Knowledge (nature) +9, Perception +13, Swim +23
+Skills: Knowledge (nature) +9, Perception +13, Stealth +13, Survival +13, Swim +23
 Languages: Aklo, Aquan, Common, Giant
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

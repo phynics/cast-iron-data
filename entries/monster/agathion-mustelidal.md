@@ -87,7 +87,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +25 (+27 grapple)
 Combat maneuver defense: 40 (42 vs. grapple)
 Feats: Dodge, Improved Critical (unarmed strike), Improved Grapple, Improved Initiative, Improved Unarmed Strike, Lunge, Mobility, Spring Attack, Weapon Focus (unarmed strike)
-Skills: Acrobatics +25, Bluff +23, Climb +28, Escape Artist +25, Knowledge (planes) +14, Perception +23
+Skills: Acrobatics +25, Bluff +23, Climb +28, Escape Artist +25, Knowledge (planes) +14, Perception +23, Sense Motive +14, Stealth +25, Survival +23
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: celestial strike, [lay on hands](ref/ability/lay-on-hands) (9d6, 11/day, as an 18th-level paladin), poison purge
 :::

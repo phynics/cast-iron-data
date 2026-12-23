@@ -69,7 +69,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 11 (can't be tripped)
 Feats: Agile Maneuvers, Weapon Finesse^B^
-Skills: Climb +7
+Skills: Climb +7, Perception +9, Stealth +14, Swim +7
 Racial Modifiers: +4 Perception, +4 Stealth
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::

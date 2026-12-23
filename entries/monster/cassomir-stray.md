@@ -71,7 +71,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 15 (19 vs. trip)
 Feats: Great Fortitude, Skill Focus (Perception), Weapon Focus (bite)
-Skills: Climb +10
+Skills: Climb +10, Perception +10, Stealth +9 (+13 in urban environments), Swim +7
 Racial Modifiers: +4 Stealth in urban environments
 :::
 

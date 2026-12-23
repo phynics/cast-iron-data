@@ -94,7 +94,7 @@ Base attack bonus: +18
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Ability Focus (vibrating combustion), Combat Casting, Dodge, Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will, Mobility, Skill Focus (Heal)
-Skills: Acrobatics +21, Diplomacy +16, Fly +46, Intimidate +25, Perception +24
+Skills: Acrobatics +21, Diplomacy +16, Fly +46, Heal +30, Intimidate +25, Perception +24, Stealth +46, Survival +21
 Languages: Celestial, Common, Infernal; _truespeech_
 Special qualities: controlled swarm, superlative healer
 :::

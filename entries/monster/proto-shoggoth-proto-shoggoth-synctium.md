@@ -80,7 +80,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +24 (+26 sunder)
 Combat maneuver defense: 41 (43 vs. sunder)
 Feats: Cleave, Great Cleave, Great Fortitude, Improved Critical (slam), Improved Initiative, Improved Sunder, Iron Will, Power Attack
-Skills: Climb +19
+Skills: Climb +19, Perception +19, Swim +19
 Special qualities: [compression](ref/umr/compression), merge
 :::
 

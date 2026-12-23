@@ -99,7 +99,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +10
 Combat maneuver defense: 32
 Feats: Dodge, Lightning Reflexes, Mobility, Scribe Scroll, Weapon Finesse, Wind Stance
-Skills: Appraise +16, Bluff +18, Diplomacy +18, Disguise +18, Sense Motive +17, Sleight of Hand +16, Spellcraft +16, Stealth +19
+Skills: Appraise +16, Bluff +18, Diplomacy +18, Disguise +18, Fly +14, Knowledge (arcana) +19, Knowledge (planes) +19, Knowledge (religion) +19, Perception +17, Sense Motive +17, Sleight of Hand +16, Spellcraft +16, Stealth +19
 Languages: Aklo, Celestial, Common, Draconic, Infernal, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: infernal arcana, scroll mastery, witch token
 :::

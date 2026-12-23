@@ -89,7 +89,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +34 (+38 grapple)
 Combat maneuver defense: 53
 Feats: Cleave, Great Cleave, Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (fireball), Vital Strike
-Skills: Appraise +17, Bluff +31, Diplomacy +31, Fly +30, Intimidate +31, Knowledge (arcana) +28, Knowledge (planes) +31, Perception +33, Use Magic Device +28
+Skills: Appraise +17, Bluff +31, Diplomacy +31, Disguise +27, Fly +30, Intimidate +31, Knowledge (arcana) +28, Knowledge (planes) +31, Knowledge (religion) +31, Perception +33, Sense Motive +33, Spellcraft +31, Stealth +28, Survival +22, Use Magic Device +28
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

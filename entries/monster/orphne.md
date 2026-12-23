@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Dodge, Point-Blank Shot, Precise Shot
-Skills: Bluff +11, Diplomacy +11, Disguise +8, Sense Motive +9, Stealth +12
+Skills: Bluff +11, Diplomacy +11, Disguise +8, Escape Artist +9, Intimidate +5, Knowledge (arcana) +5, Knowledge (local) +8, Knowledge (religion) +5, Perception +9, Sense Motive +9, Stealth +12
 Languages: Common, Sylvan, Undercommon
 :::
 

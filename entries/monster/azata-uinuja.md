@@ -100,7 +100,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +26
 Combat maneuver defense: 46
 Feats: Critical Focus, Deadly Aim, Flyby Attack, Improved Critical (starknife), Improved Initiative, Iron Will, Power Attack, Spell Penetration, Tiring Critical
-Skills: Bluff +26, Diplomacy +26, Sense Motive +27, Stealth +22
+Skills: Bluff +26, Diplomacy +26, Fly +32, Knowledge (geography, planes, religion) +24, Perception +27, Sense Motive +27, Stealth +22
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: dreamwalker
 :::

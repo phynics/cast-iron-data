@@ -96,7 +96,7 @@ Base attack bonus: +34
 Combat maneuver bonus: +50 (+54 disarm, trip)
 Combat maneuver defense: 84 (86 vs. disarm, can't be tripped)
 Feats: Blinding Critical, Combat Expertise, Critical Focus, Double Slice, Greater Disarm, Greater Trip, Improved Critical (flail, heavy shield, tail slap), Improved Disarm, Improved Initiative, Improved Shield Bash, Improved Trip, Improved Two-Weapon Fighting, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mindwipe), Spellbreaker, Two-Weapon Fighting
-Skills: Bluff +48, Diplomacy +48, Sense Motive +47, Spellcraft +48, Swim +21
+Skills: Bluff +48, Diplomacy +48, Intimidate +48, Knowledge (arcana, dungeoneering, engineering, geography, history, local, nature, nobility, religion) +45, Knowledge (planes) +48, Linguistics +48, Perception +47, Sense Motive +47, Spellcraft +48, Swim +21
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (humanoid and serpentine; [shapechange](ref/spell/shapechange))
 Faith: Geryon

@@ -91,7 +91,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 10
 Feats: Scribe Scroll, Toughness
-Skills: Diplomacy +4, Handle Animal +4, Spellcraft +7, Use Magic Device +4
+Skills: Diplomacy +4, Handle Animal +4, Knowledge (arcana) +9, Perception +2, Spellcraft +7, Use Magic Device +4
 Racial Modifiers: +2 Knowledge (arcana)
 Languages: Celestial, Common, Draconic, Elven, Lashunta; limited [telepathy](ref/umr/telepathy)
 Special qualities: arcane bond (amulet)

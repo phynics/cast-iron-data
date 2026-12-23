@@ -75,7 +75,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 24
 Feats: Iron Will, Mounted Combat, Ride-By Attack, Trample, Weapon Focus (longsword)
-Skills: Handle Animal +14, Ride +7, Spellcraft +15, Stealth +10
+Skills: Handle Animal +14, Intimidate +17, Perception +16, Ride +7, Spellcraft +15, Stealth +10
 Languages: Common, Sylvan
 :::
 

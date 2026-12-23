@@ -85,7 +85,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 18
 Feats: Combat Reflexes, Step Up, Weapon Finesse
-Skills: Acrobatics +13, Escape Artist +10, Intimidate +5, Perception +8
+Skills: Acrobatics +13, Escape Artist +10, Intimidate +5, Perception +8, Stealth +17, Survival +3
 Languages: Common, Sylvan
 Special qualities: brimstone essence
 :::

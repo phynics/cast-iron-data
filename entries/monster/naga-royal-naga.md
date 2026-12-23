@@ -97,7 +97,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 31 (can't be tripped)
 Feats: Alertness, Blind-Fight, Combat Casting, Combat Reflexes, Eschew Materials, Improved Initiative, Lightning Reflexes, Stand Still
-Skills: Acrobatics +20 (+24 when jumping), Bluff +18, Diplomacy +18, Sense Motive +24, Stealth +12
+Skills: Acrobatics +20 (+24 when jumping), Bluff +18, Diplomacy +18, Knowledge (arcana) +18, Knowledge (history) +11, Knowledge (nobility) +11, Perception +27, Sense Motive +24, Stealth +12
 Languages: Celestial, Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (five humanoid shapes; [alter self](ref/spell/alter-self))
 :::

@@ -74,7 +74,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 23
 Feats: Dodge, Great Fortitude, Mobility, Skill Focus (Stealth)
-Skills: Climb +15, Disguise +9, Knowledge (religion) +13, Perception +11
+Skills: Climb +15, Disguise +9, Knowledge (religion) +13, Perception +11, Stealth +16, Survival +11
 Languages: Aklo, Common, Necril
 Special qualities: blind, feign undeath
 :::

@@ -90,7 +90,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +29
 Combat maneuver defense: 47 (can't be tripped)
 Feats: Blind-Fight, Combat Reflexes, Critical Focus, Dodge, Improved Critical (claw), Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (displacement), Staggering Critical
-Skills: Bluff +27, Climb +18, Intimidate +27, Knowledge (arcana, planes) +23, Perception +27, Sense Motive +27, Spellcraft +23, Stealth +24
+Skills: Bluff +27, Climb +18, Fly +17, Intimidate +27, Knowledge (arcana, planes) +23, Perception +27, Sense Motive +27, Spellcraft +23, Stealth +24
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: despoil, easy to call, emotional focus, skip between, spirit touch
 :::

@@ -82,7 +82,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 22
 Feats: Dodge, Mobility, Skill Focus (Perception), Spell Penetration, Weapon Focus (longbow)
-Skills: Bluff +14, Diplomacy +17, Handle Animal +9, Perform (wind) +21, Sense Motive +10, Spellcraft +8, Stealth +17
+Skills: Bluff +14, Diplomacy +17, Handle Animal +9, Intimidate +9, Knowledge (local) +13, Knowledge (nature) +13, Perception +22, Perform (wind) +21, Sense Motive +10, Spellcraft +8, Stealth +17
 Racial Modifiers: +4 Perception, +4 Perform, +4 Stealth
 Languages: Common, Sylvan
 Combat gear: sleep arrows (3), +1 seeking arrows (5)

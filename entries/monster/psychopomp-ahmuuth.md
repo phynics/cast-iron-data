@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 17
 Feats: Great Fortitude, Iron Will, Weapon Focus (dagger)
-Skills: Knowledge (religion) +9, Perception +10, Use Magic Device +10
+Skills: Knowledge (religion) +9, Perception +10, Sense Motive +10, Stealth +10, Survival +10, Use Magic Device +10
 Languages: Abyssal, Celestial, Infernal
 Special qualities: death's dagger, ectoplasmic focus, spirit touch
 :::

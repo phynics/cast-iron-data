@@ -77,7 +77,7 @@ Base attack bonus: +3
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Improved Initiative, Lightning Reflexes, Skill Focus (Perception)
-Skills: Acrobatics +7 (+3 when jumping), Climb +15
+Skills: Acrobatics +7 (+3 when jumping), Climb +15, Perception +13, Stealth +19, Swim +11
 Racial Modifiers: +4 Perception, +4 Stealth
 :::
 

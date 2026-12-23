@@ -91,7 +91,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +31
 Combat maneuver defense: 41 (45 vs. trip)
 Feats: Alertness, Critical Focus, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Step Up, Vital Strike, Weapon Focus (bite)
-Skills: Diplomacy +28, Sense Motive +34, Spellcraft +28, Stealth +15
+Skills: Diplomacy +28, Fly +15, Intimidate +28, Knowledge (engineering, history, planes, religion) +28, Perception +34, Sense Motive +34, Spellcraft +28, Stealth +15
 Languages: Abyssal, Celestial, Common, Draconic, Infernal
 Special qualities: [compression](ref/umr/compression), planar infusion (180 ft.)
 :::

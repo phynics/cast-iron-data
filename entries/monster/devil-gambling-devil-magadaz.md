@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8
 Combat maneuver defense: 19
 Feats: Alertness, Deft Hands, Iron Will
-Skills: Appraise +10, Bluff +12, Diplomacy +9, Profession (gambler) +8, Sense Motive +10, Sleight of Hand +11
+Skills: Appraise +10, Bluff +12, Diplomacy +9, Intimidate +12, Perception +10, Profession (gambler) +8, Sense Motive +10, Sleight of Hand +11
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any Small or Medium humanoid; [alter self](ref/spell/alter-self))
 :::

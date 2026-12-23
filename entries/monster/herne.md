@@ -84,7 +84,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 25
 Feats: Deadly Aim, Point-Blank Shot, Precise Shot, Weapon Focus (composite longbow)
-Skills: Handle Animal +8, Intimidate +12, Knowledge (geography) +6 (+8 in forests), Perception +14 (+16 in forests)
+Skills: Handle Animal +8, Intimidate +12, Knowledge (geography) +6 (+8 in forests), Perception +14 (+16 in forests), Ride +6, Stealth +12 (+14 in forests), Survival +12 (+14 in forests)
 Racial Modifiers: +2 Knowledge (geography) in forests, +2 Perception in forests, +2 Stealth in forests, +2 Survival in forests
 Languages: Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), martial training, swift tracking

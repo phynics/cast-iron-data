@@ -90,7 +90,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Alertness, Great Fortitude, Improved Initiative, Toughness
-Skills: Acrobatics +14, Diplomacy +14, Perform (sing) +14, Sense Motive +16
+Skills: Acrobatics +14, Diplomacy +14, Escape Artist +11, Fly +20, Knowledge (planes) +14, Knowledge (religion) +14, Perception +16, Perform (sing) +14, Sense Motive +16
 Languages: Celestial, Draconic, Infernal; _truespeech_
 :::
 

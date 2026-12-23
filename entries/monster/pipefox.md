@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 8
 Feats: Improved Initiative, Weapon Finesse
-Skills: Climb +7, Knowledge (arcana) +5, Perception +5, Sense Motive +2, Stealth +19
+Skills: Climb +7, Knowledge (arcana) +5, Knowledge (religion) +5, Perception +5, Sense Motive +2, Stealth +19
 Languages: Common, Draconic; _[comprehend languages](ref/spell/comprehend-languages)_
 Special qualities: [compression](ref/umr/compression)
 :::

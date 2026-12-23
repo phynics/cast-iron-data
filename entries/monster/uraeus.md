@@ -75,7 +75,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 24
 Feats: Acrobatic, Combat Expertise, Flyby Attack, Improved Initiative
-Skills: Acrobatics +15, Climb +18, Fly +11
+Skills: Acrobatics +15, Climb +18, Fly +11, Knowledge (religion) +5, Perception +16, Sense Motive +9, Stealth +9, Swim +18
 Racial Modifiers: +4 Acrobatics, +8 Perception
 Languages: Aquan, Celestial, Common
 :::

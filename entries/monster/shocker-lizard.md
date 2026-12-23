@@ -71,7 +71,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 14 (18 vs. trip)
 Feats: Improved Initiative, Skill Focus (Stealth)
-Skills: Climb +8
+Skills: Climb +8, Perception +8, Stealth +17, Swim +8
 Racial Modifiers: +2 Perception, +4 Stealth
 :::
 

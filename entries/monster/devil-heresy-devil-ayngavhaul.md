@@ -94,7 +94,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22
 Combat maneuver defense: 41
 Feats: Diehard, Endurance, Great Fortitude, Improved Initiative, Persuasive, Toughness
-Skills: Bluff +21, Diplomacy +25, Perform (oratory) +18, Sense Motive +21, Spellcraft +22
+Skills: Bluff +21, Diplomacy +25, Fly +12, Intimidate +25, Knowledge (arcana, planes, religion) +22, Knowledge (history) +19, Perception +21, Perform (oratory) +18, Profession (librarian) +12, Sense Motive +21, Spellcraft +22
 Languages: Abyssal, Celestial, Draconic, Infernal
 Special qualities: corpulence
 :::

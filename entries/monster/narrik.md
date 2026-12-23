@@ -75,7 +75,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +13
 Combat maneuver defense: 28
 Feats: Combat Reflexes, Dodge, Improved Initiative, Mobility, Spring Attack
-Skills: Climb +15, Intimidate +13, Perception +12
+Skills: Climb +15, Intimidate +13, Perception +12, Stealth +9, Survival +12
 Languages: Aklo
 Special qualities: [compression](ref/umr/compression)
 :::

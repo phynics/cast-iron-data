@@ -86,7 +86,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 11
 Feats: Alertness, Catch Off-Guard^B^, Iron Will, Throw Anything^B^
-Skills: Heal +9, Knowledge (nature) +6, Perception +11
+Skills: Heal +9, Knowledge (nature) +6, Perception +11, Sense Motive +11, Stealth +15, Survival +9
 Languages: Common
 Special qualities: improvised weapon mastery, merge with ward, ward (minor works of civilization)
 :::

@@ -99,7 +99,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +25
 Combat maneuver defense: 39
 Feats: Combat Reflexes, Improved Initiative, Intimidating Prowess, Iron Will, Lightning Reflexes, Power Attack, Stealthy, Skill Focus (Stealth)
-Skills: Acrobatics +22, Bluff +23, Intimidate +32, Knowledge (planes) +21, Perception +21, Sense Motive +21, Spellcraft +21, Stealth +32
+Skills: Acrobatics +22, Bluff +23, Intimidate +32, Knowledge (planes) +21, Knowledge (religion) +21, Perception +21, Sense Motive +21, Spellcraft +21, Stealth +32
 Languages: Abyssal, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: [compression](ref/umr/compression), hide in plain sight
 :::

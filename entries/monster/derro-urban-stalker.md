@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7 (+11 trip)
 Combat maneuver defense: 20 (22 vs. trip)
 Feats: Combat Expertise, Greater Trip, Improved Trip, Two-Weapon Fighting
-Skills: Acrobatics +6 (+2 when jumping), Bluff +9, Climb +5, Disguise +6, Intimidate +8, Knowledge (local) +8, Perception +7
+Skills: Acrobatics +6 (+2 when jumping), Bluff +9, Climb +5, Disguise +6, Intimidate +8, Knowledge (local) +8, Perception +7, Sense Motive +5, Stealth +10, Survival +7
 Languages: Aklo, Common, Undercommon
 Special qualities: [favored terrain](ref/ability/favored-terrain) (urban +2), madness, [poison use](ref/ability/poison-use), slayer talents ([slowing strike](ref/slayertalent/slowing-strike), [terrain mastery](ref/talent/terrain-mastery)), track +2
 Combat gear: potion of bull's strength, potion of enlarge person, potion of invisibility (2), medium spider venom (4 doses)

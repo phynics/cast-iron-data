@@ -87,7 +87,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3
 Combat maneuver defense: 17
 Feats: Deft Hands, Pack Rat, Weapon Finesse
-Skills: Acrobatics +13 (+9 when jumping), Appraise +7, Bluff +5, Climb +6, Craft (alchemy) +3, Diplomacy +5, Sense Motive +10, Sleight of Hand +6, Stealth +17, Use Magic Device +10
+Skills: Acrobatics +13 (+9 when jumping), Appraise +7, Bluff +5, Climb +6, Craft (alchemy) +3, Diplomacy +5, Disable Device +20, Escape Artist +13, Knowledge (local) +10, Perception +12, Sense Motive +10, Sleight of Hand +6, Stealth +17, Use Magic Device +10
 Languages: Common, Undercommon
 Special qualities: rogue talents ([fast stealth](ref/talent/fast-stealth), [quick disable](ref/talent/quick-disable), [trap spotter](ref/talent/trap-spotter)), [trapfinding](ref/ability/trapfinding) +3
 Combat gear: elixir of hiding, potion of cure light wounds, potions of invisibility (2), wand of shocking grasp (CL 4th, 12 charges), acid (2)

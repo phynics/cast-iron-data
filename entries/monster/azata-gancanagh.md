@@ -81,7 +81,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +6
 Combat maneuver defense: 21
 Feats: Combat Reflexes, Persuasive, Weapon Finesse
-Skills: Bluff +13, Diplomacy +15, Disguise +13, Perform (wind) +13, Sense Motive +7, Stealth +9, Use Magic Device +10
+Skills: Bluff +13, Diplomacy +15, Disguise +13, Intimidate +15, Knowledge (planes) +6, Perception +9, Perform (wind instruments) +13, Sense Motive +7, Stealth +9, Use Magic Device +10
 Languages: Celestial, Infernal, Sylvan; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), gancanagh's grace, invigorating passion
 :::

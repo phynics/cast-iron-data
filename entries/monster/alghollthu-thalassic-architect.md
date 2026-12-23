@@ -88,7 +88,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15 (+17 sunder)
 Combat maneuver defense: 29 (31 vs. sunder)
 Feats: Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hydraulic torrent)
-Skills: Craft (stonemasonry) +13, Knowledge (arcana) +16, Knowledge (dungeoneering) +11, Knowledge (history) +13, Stealth +11, Swim +26, Use Magic Device +12
+Skills: Craft (stonemasonry) +13, Knowledge (arcana) +16, Knowledge (dungeoneering) +11, Knowledge (engineering) +13, Knowledge (history) +13, Knowledge (nature) +13, Stealth +11, Swim +26, Use Magic Device +12
 Languages: Aboleth, Aklo, Aquan, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

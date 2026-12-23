@@ -85,7 +85,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +26
 Combat maneuver defense: 42
 Feats: Agile Maneuvers, Combat Reflexes, Dodge, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Iron Will, Lightning Reflexes, Two-Weapon Fighting, Weapon Focus (quarterstaff)
-Skills: Bluff +30, Diplomacy +30, Fly +20, Knowledge (nature) +25, Perception +25
+Skills: Bluff +30, Diplomacy +30, Fly +20, Heal +25, Knowledge (nature) +25, Perception +25, Sense Motive +25, Stealth +29, Survival +25
 Languages: Common; _[speak with plants](ref/spell/speak-with-plants),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, ward (cherry tree)
 :::

@@ -93,7 +93,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 26 (30 vs. trip)
 Feats: Alertness, Great Fortitude, Improved Initiative, Lunge, Multiattack
-Skills: Diplomacy +15, Fly +7
+Skills: Diplomacy +15, Fly +7, Intimidate +15, Knowledge (arcana, nature) +15, Perception +5, Sense Motive +17, Stealth +9, Survival +15, Swim +25
 Languages: Aquan, Common, Draconic
 Special qualities: change shape, water breathing
 :::

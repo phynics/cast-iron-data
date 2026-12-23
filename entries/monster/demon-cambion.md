@@ -87,7 +87,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 16
 Feats: Deceitful, Power Attack
-Skills: Acrobatics +7, Bluff +10, Disguise +10, Sense Motive +7, Stealth +7
+Skills: Acrobatics +7, Bluff +10, Disguise +10, Intimidate +8, Perception +7, Sense Motive +7, Stealth +7
 Languages: Abyssal, Common; [telepathy](ref/umr/telepathy) 30 ft.
 :::
 

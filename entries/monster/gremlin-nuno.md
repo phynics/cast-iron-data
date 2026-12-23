@@ -74,7 +74,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 8
 Feats: Ability Focus (nuno's curse)
-Skills: Bluff +6, Knowledge (dungeoneering) +6, Perception +6
+Skills: Bluff +6, Knowledge (dungeoneering) +6, Knowledge (nature) +5, Perception +6, Sense Motive +6, Stealth +14, Survival +3
 Racial Modifiers: +4 Knowledge (dungeoneering)
 Languages: Aklo, Sylvan, Terran
 Special qualities: wax locator

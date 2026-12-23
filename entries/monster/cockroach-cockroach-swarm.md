@@ -77,7 +77,7 @@ Ability scores: Str 1, Dex 15, Con 14, Int -, Wis 10, Cha 2
 Base attack bonus: +3
 Combat maneuver bonus: -
 Combat maneuver defense: -
-Skills: Climb +10, Perception +4, Stealth +14
+Skills: Climb +10, Fly +4, Perception +4, Stealth +14
 Racial Modifiers: +4 Perception
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::

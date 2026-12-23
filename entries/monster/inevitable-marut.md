@@ -87,7 +87,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +29
 Combat maneuver defense: 43
 Feats: Ability Focus (fists of lightning and thunder), Awesome Blow, Combat Casting, Dodge, Improved Bull Rush, Improved Vital Strike, Power Attack, Vital Strike
-Skills: Diplomacy +26, Intimidate +26, Knowledge (planes) +20, Perception +26
+Skills: Diplomacy +26, Intimidate +26, Knowledge (planes) +20, Knowledge (religion) +20, Perception +26, Sense Motive +22, Survival +22
 Racial Modifiers: +4 Perception
 Languages: truespeech
 :::

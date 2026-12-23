@@ -92,7 +92,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +31 (+33 bull rush)
 Combat maneuver defense: 46 (48 vs. bull rush)
 Feats: Awesome Blow, Combat Casting, Combat Reflexes, Flyby Attack, Improved Bull Rush, Multiattack, Power Attack, Snatch
-Skills: Fly +20, Knowledge (geography) +12, Perception +19
+Skills: Fly +20, Knowledge (geography) +12, Knowledge (local) +12, Perception +19, Spellcraft +20, Survival +27
 Racial Modifiers: +8 Spellcraft, +8 Survival
 Languages: Aklo, Common, Draconic
 Special qualities: answer beckoning, contingency, hunter, manipulate magic, powerful tail

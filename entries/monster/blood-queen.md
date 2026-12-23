@@ -91,7 +91,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +37 (+41 grapple)
 Combat maneuver defense: 47
 Feats: Alertness, Awesome Blow, Bleeding Critical, Critical Focus, Improved Bull Rush, Improved Critical (sting), Improved Critical (tentacles), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Bluff +39, Diplomacy +39, Sense Motive +39, Spellcraft +31
+Skills: Bluff +39, Diplomacy +39, Heal +32, Intimidate +39, Knowledge (arcana) +28, Knowledge (history) +28, Knowledge (planes) +31, Knowledge (religion) +31, Perception +39, Sense Motive +39, Spellcraft +31
 Languages: Abyssal, Aklo, Common, Draconic, Kuru, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: blood link
 :::

@@ -84,7 +84,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28 (+32 grapple)
 Combat maneuver defense: 41 (can't be tripped)
 Feats: Combat Reflexes, Following Step, Greater Vital Strike, Improved Vital Strike, Iron Will, Power Attack, Step Up, Step Up and Strike, Vital Strike
-Skills: Perception +29
+Skills: Perception +29, Stealth +16, Survival +22
 Racial Modifiers: +4 Perception
 Languages: Abyssal, Thassilonian (can't speak)
 :::

@@ -80,7 +80,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +18
 Combat maneuver defense: 32 (36 vs. disarm and sunder)
 Feats: Combat Reflexes, Dodge, Improved Critical (scimitar), Improved Two-Weapon Fighting, Mobility, Two-Weapon Fighting, Weapon Focus (scimitar)
-Skills: Acrobatics +16 (+24 when jumping), Intimidate +11, Perception +9
+Skills: Acrobatics +16 (+24 when jumping), Intimidate +11, Perception +9, Survival +17
 Languages: Common, Giant
 Special qualities: sandwalking
 :::

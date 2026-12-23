@@ -109,7 +109,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +8
 Combat maneuver defense: 17
 Feats: Combat Casting, Improved Channel, Weapon Focus (spiked gauntlet)
-Skills: Heal +7, Knowledge (planes) +4, Sense Motive +7, Spellcraft +5, Stealth +1 (+5 in rocky areas)
+Skills: Heal +7, Knowledge (planes) +4, Knowledge (religion) +6, Sense Motive +7, Spellcraft +5, Stealth +1 (+5 in rocky areas)
 Languages: Draconic
 Combat gear: potions of cure moderate wounds (2), scroll of spiritual weapon, wand of cure light wounds (20 charges), thunderstone
 Other gear: mwk hide armor, javelins (6), mwk obsidian spiked gauntlet, wooden holy symbol, 96 gp

@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 22
 Feats: Alertness, Weapon Finesse, Weapon Focus (gore)
-Skills: Acrobatics +10 (+18 when jumping), Bluff +11, Disguise +11, Escape Artist +13, Perception +13
+Skills: Acrobatics +10 (+18 when jumping), Bluff +11, Disguise +11, Escape Artist +13, Perception +13, Sense Motive +13 (+23 to detect enchantments), Stealth +13, Survival +11
 Racial Modifiers: +8 Acrobatics when jumping, +10 Sense Motive to detect enchantments
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (3d6, 5/day, as a 6th-level paladin), mental purge, mercies ([diseased](ref/mercy/diseased), [fatigued](ref/mercy/fatigued))

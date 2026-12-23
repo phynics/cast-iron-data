@@ -86,7 +86,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Improved Initiative, Weapon Finesse
-Skills: Climb +6
+Skills: Climb +6, Handle Animal +4, Perception +7, Stealth +10, Survival +11, Swim +14
 Racial Modifiers: +4 Survival
 Languages: Aklo; [telepathy](ref/umr/telepathy) 30 ft.
 Special qualities: jellyfish empathy, transparent flesh

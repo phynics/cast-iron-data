@@ -75,7 +75,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 18 (can't be tripped)
 Feats: Dodge, Skill Focus (Perception)
-Skills: Climb +11
+Skills: Climb +11, Diplomacy +3, Perception +3, Swim +11
 Languages: Celestial, Common
 Special qualities: amorphous aegis, [compression](ref/umr/compression)
 :::

@@ -76,7 +76,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8 (+10 steal)
 Combat maneuver defense: 20 (22 vs. steal)
 Feats: Combat Expertise, Improved Initiative, Improved Steal
-Skills: Climb +8, Use Magic Device +7
+Skills: Climb +8, Diplomacy +4, Knowledge (arcana) +7, Perception +9, Survival +9, Swim +18, Use Magic Device +7
 Languages: Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious), arcane scavanger, [undersized weapons](ref/umr/undersized-weapons)
 :::

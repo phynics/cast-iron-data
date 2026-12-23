@@ -78,7 +78,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 34
 Feats: Great Fortitude^B^, Iron Will^B^
-Skills: Climb +16
+Skills: Climb +16, Swim +16
 Special qualities: [compression](ref/umr/compression), merge
 :::
 

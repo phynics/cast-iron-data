@@ -74,7 +74,7 @@ Base attack bonus: +18
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Alertness, Dodge, Following Step, Improved Initiative, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Step Up, Toughness
-Skills: Fly +20, Perception +30
+Skills: Fly +20, Perception +30, Sense Motive +10, Stealth +20, Survival +9
 Racial Modifiers: +4 Perception
 Languages: Androffan, Common
 Special qualities: camouflage, transmit senses

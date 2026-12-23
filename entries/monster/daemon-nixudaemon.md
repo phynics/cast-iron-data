@@ -90,7 +90,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +14 (+16 disarm, +16 trip, +18 grapple)
 Combat maneuver defense: 25 (27 vs. disarm, 27 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Improved Disarm, Improved Initiative, Improved Trip
-Skills: Acrobatics +12, Bluff +16, Diplomacy +14, Sense Motive +15, Stealth +10
+Skills: Acrobatics +12, Bluff +16, Diplomacy +14, Heal +13, Intimidate +16, Knowledge (planes) +11, Perception +15, Sense Motive +15, Stealth +10
 Languages: Abyssal, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

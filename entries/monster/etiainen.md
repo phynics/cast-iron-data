@@ -81,7 +81,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +6
 Combat maneuver defense: 18
 Feats: Skill Focus (Stealth), Weapon Finesse^B^
-Skills: Disguise +7, Stealth +14
+Skills: Disguise +7, Perception +5, Stealth +14
 Racial Modifiers: +4 Stealth
 Languages: Common (can't speak)
 Special qualities: assume visage, ephemeral existence

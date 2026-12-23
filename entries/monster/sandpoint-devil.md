@@ -89,7 +89,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +19
 Combat maneuver defense: 33 (37 vs. trip)
 Feats: Dodge, Hover, Improved Vital Strike, Mobility, Spring Attack, Vital Strike
-Skills: Fly +12, Intimidate +12, Knowledge (geography) +5, Perception +18
+Skills: Fly +12, Intimidate +12, Knowledge (geography) +5, Perception +18, Stealth +14, Survival +18
 Languages: Abyssal, Varisian
 :::
 

@@ -89,7 +89,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +44
 Combat maneuver defense: 67
 Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Escape Route, Greater Feint, Improved Critical (longsword), Improved Feint, Improved Initiative, Lunge, Mobility, Multiweapon Fighting, Precise Strike, Seize the Moment, Spring Attack, Toughness, Two-Weapon Feint
-Skills: Acrobatics +48, Bluff +46, Diplomacy +43, Perform (dance) +46, Sense Motive +42, Spellcraft +41, Stealth +44, Use Magic Device +43
+Skills: Acrobatics +48, Bluff +46, Diplomacy +43, Escape Artist +45, Fly +29, Intimidate +46, Knowledge (arcana, history, local, nobility, religion) +18, Knowledge (planes) +44, Perception +50, Perform (dance) +46, Sense Motive +42, Spellcraft +41, Stealth +44, Use Magic Device +43
 Racial Modifiers: +8 Perception
 Languages: Aquan, Auran, Draconic, Ignan, Terran, telepathy 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any fire elemental; [elemental body IV](ref/spell/elemental-body-4)), elemental realm, fire tyrant, pyroportation

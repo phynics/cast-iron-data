@@ -64,7 +64,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 4 (8 vs. trip)
 Feats: Athletic
-Skills: Climb +5
+Skills: Climb +5, Stealth +19, Swim +5
 :::
 
 ### Ecology

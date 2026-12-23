@@ -89,7 +89,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +30 (+32 bull rush)
 Combat maneuver defense: 48 (50 vs. bull rush)
 Feats: Critical Focus, Improved Bull Rush, Improved Critical (falchion), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hold monster), Staggering Critical, Vital Strike
-Skills: Bluff +29, Disguise +29, Fly +30, Sense Motive +28
+Skills: Bluff +29, Disguise +29, Fly +30, Intimidate +37, Knowledge (engineering) +26, Knowledge (history) +26, Knowledge (planes) +26, Perception +36, Ride +26, Sense Motive +28
 Racial Modifiers: +8 Intimidate, +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self))

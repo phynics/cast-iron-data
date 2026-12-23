@@ -92,7 +92,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +28
 Combat maneuver defense: 41
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Initiative, Improved Overrun, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Bluff +22, Craft (weapons) +12, Diplomacy +11, Disguise +11, Sense Motive +23, Spellcraft +11, Use Magic Device +14
+Skills: Bluff +22, Craft (weapons) +12, Craft (armor) +12, Diplomacy +11, Disguise +11, Fly +19, Intimidate +22, Knowledge (arcana) +14, Perception +23, Sense Motive +23, Spellcraft +11, Use Magic Device +14
 Languages: Common, Giant
 Special qualities: [change shape](ref/umr/change-shape) (Medium or Large humanoid; [alter self](ref/spell/alter-self) or [giant form I](ref/spell/giant-form-1))
 :::

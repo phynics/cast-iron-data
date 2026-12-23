@@ -73,7 +73,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 16 (20 vs. trip)
 Feats: Improved Initiative, Run
-Skills: Acrobatics +8, Perception +7
+Skills: Acrobatics +8, Perception +7, Stealth +13, Survival +7
 Racial Modifiers: +5 Stealth
 Languages: Infernal (can't speak)
 :::

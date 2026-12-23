@@ -82,7 +82,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +2
 Combat maneuver defense: 14
 Feats: Combat Casting, Dodge
-Skills: Bluff +9, Diplomacy +9, Fly +9, Handle Animal +9, Sense Motive +7, Spellcraft +11, Use Magic Device +9
+Skills: Bluff +9, Diplomacy +9, Fly +9, Handle Animal +9, Knowledge (arcana, history, planes) +11, Linguistics +11, Perception +10, Sense Motive +7, Spellcraft +11, Use Magic Device +9
 Languages: telepathy 100 ft., _[tongues](ref/spell/tongues)_
 :::
 

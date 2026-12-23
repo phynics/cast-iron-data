@@ -92,7 +92,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 13
 Feats: Combat Casting, Improved Initiative, Lightning Reflexes
-Skills: Climb +8, Knowledge (nature) +2, Perception +10
+Skills: Climb +8, Heal +7, Knowledge (nature) +2, Perception +10, Spellcraft +6, Stealth +7 (+11 in rocky areas), Survival +10
 Languages: Draconic, Druidic
 Special qualities: nature bond (Animal domain), nature sense, speak with animals (6 rounds/day), trackless step, [wild empathy](ref/ability/wild-empathy) +5, [woodland stride](ref/ability/woodland-stride)
 Combat gear: potion of cure moderate wounds, scroll of dominate animal, scroll of summon nature's ally II

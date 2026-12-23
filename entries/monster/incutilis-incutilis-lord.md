@@ -75,7 +75,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +14
 Combat maneuver defense: 27 (can't be tripped)
 Feats: Alertness, Combat Reflexes, Great Fortitude, Iron Will, Toughness, Weapon Focus (tentacle)
-Skills: Climb +18
+Skills: Climb +18, Intimidate +13, Knowledge (arcana) +6, Knowledge (local) +6, Knowledge (nature) +10, Perception +20, Sense Motive +12, Spellcraft +12, Stealth +11, Survival +11, Swim +21
 Languages: Aklo, Aquan, Common; [telepathy](ref/umr/telepathy) (100 ft.)
 Special qualities: [amphibious](ref/umr/amphibious), black coral secretion, calcified minion
 :::

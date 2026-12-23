@@ -86,7 +86,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15
 Combat maneuver defense: 27
 Feats: Dodge, Double Slice, Endurance, Improved Initiative, Improved Natural Armor, Quick Draw, Two-Weapon Defense, Two-Weapon Fighting, Two-Weapon Rend
-Skills: Climb +11, Disable Device +18, Intimidate +15, Perception +11
+Skills: Climb +11, Disable Device +18, Intimidate +15, Perception +11, Stealth +18, Survival +11
 Languages: Common, Goblin
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +4, underground +2), hunter's bond (companions), stalker, swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +6, [woodland stride](ref/ability/woodland-stride)
 Combat gear: 2 potion of cure light wounds, 2 potion of cure moderate wounds, potion of invisibility

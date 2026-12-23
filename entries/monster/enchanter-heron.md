@@ -72,7 +72,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Dodge, Flyby Attack, Hover
-Skills: Acrobatics +5, Fly +3
+Skills: Acrobatics +5, Fly +3, Perception +6, Swim +8
 Special qualities: throat sack
 :::
 

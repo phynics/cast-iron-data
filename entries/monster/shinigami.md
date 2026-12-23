@@ -88,7 +88,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +28
 Combat maneuver defense: 44
 Feats: Cleave, Combat Expertise, Combat Reflexes, Dodge, Improved Initiative, Mobility, Power Attack, Spring Attack, Stand Still, Weapon Focus (scythe), Whirlwind Attack
-Skills: Acrobatics +30, Diplomacy +34, Sense Motive +31, Spellcraft +28, Stealth +26
+Skills: Acrobatics +30, Diplomacy +34, Fly +36, Intimidate +34, Knowledge (planes) +28, Perception +31, Sense Motive +31, Spellcraft +28, Stealth +26
 Languages: Celestial, Common, Draconic, Infernal; _[tongues](ref/spell/tongues)_
 :::
 

@@ -84,7 +84,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +16
 Combat maneuver defense: 31
 Feats: Agile Maneuvers, Combat Casting, Flyby Attack, Greater Spell Focus (evocation), Spell Focus (evocation), Weapon Finesse
-Skills: Acrobatics +18, Bluff +19, Fly +20, Intimidate +19, Knowledge (nature) +17, Perception +16, Sense Motive +16, Stealth +14
+Skills: Acrobatics +18, Bluff +19, Fly +20, Intimidate +19, Knowledge (nature) +17, Knowledge (planes) +17, Perception +16, Sense Motive +16, Stealth +14
 Languages: Auran, Common, Draconic
 Special qualities: crackling whip, unearthly grace
 :::

@@ -111,7 +111,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +2
 Combat maneuver defense: 15
 Feats: Channeled Shield Wall, Combat Casting, Selective Channeling, Toughness
-Skills: Craft (trapmaking) +2, Spellcraft +11, Stealth +18
+Skills: Craft (trapmaking) +2, Heal +14, Perception +5, Profession (miner) +5, Spellcraft +11, Stealth +18
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
 Languages: Draconic
 Special qualities: crafty

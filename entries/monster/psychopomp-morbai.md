@@ -84,7 +84,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +8
 Combat maneuver defense: 22
 Feats: Great Fortitude, Improved Channel, Selective Channeling, Skill Focus (Heal)
-Skills: Craft (alchemy, poison) +13, Sense Motive +14
+Skills: Craft (alchemy) +13, Craft (poison) +13, Fly +14, Heal +17, Knowledge (nature) +13, Knowledge (planes) +13, Perception +14 (+18 on sight-based checks), Profession (herbalist) +14, Sense Motive +14
 Racial Modifiers: +4 on sight-based Perception checks
 Languages: Abyssal, Celestial, Infernal
 Special qualities: healer's muse, spirit touch, who lives and who dies

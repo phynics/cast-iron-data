@@ -77,7 +77,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +12 (+14 bull rush)
 Combat maneuver defense: 22 (24 vs. bull rush)
 Feats: Awesome Blow, Improved Bull Rush, Power Attack
-Skills: Climb +7 (+11 when climbing rocks), Intimidate +4, Perception +6
+Skills: Climb +7 (+11 when climbing rocks), Intimidate +4, Perception +6, Survival +6 (+10 in snow)
 Racial Modifiers: +4 Climb when climbing rocks, +4 Survival in snow
 Languages: Giant
 :::

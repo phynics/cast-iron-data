@@ -111,7 +111,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +40 (+44 grapple, +42 sunder)
 Combat maneuver defense: 81 (83 vs. sunder)
 Feats: Combat Reflexes, Craft Staff, Craft Wondrous Item, Defensive Combat Training, Diehard, Dodge, Endurance, Greater Spell Penetration, Improved Critical (slam, vine), Improved Initiative, Improved Sunder, Lightning Reflexes, Power Attack, Quicken Spell, Spell Penetration, Stand Still
-Skills: Acrobatics +44, Climb +40, Disguise +43, Knowledge (geography, history, religion) +24, Perception +11
+Skills: Acrobatics +44, Climb +40, Disguise +43, Knowledge (geography, history, religion) +24, Perception +11, Sense Motive +45, Spellcraft +41, Stealth +47, Survival +45
 Languages: Druidic, Sylvan; _[speak with plants](ref/spell/speak-with-plants)_
 Special qualities: [change shape](ref/umr/change-shape) (Colossal or smaller tree; [tree shape](ref/spell/tree-shape)), deific, green empathy +43
 :::

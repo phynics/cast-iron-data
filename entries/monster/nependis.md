@@ -73,7 +73,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23 (+27 grapple)
 Combat maneuver defense: 35
 Feats: Great Fortitude, Improved Initiative, Iron Will, Lunge, Mobility, Power Attack, Skill Focus (Stealth)
-Skills: Acrobatics +3 (+11 when jumping), Climb +18, Perception +15
+Skills: Acrobatics +3 (+11 when jumping), Climb +18, Perception +15, Stealth +17, Survival +6
 Racial Modifiers: +8 Acrobatics (when jumping)
 Languages: Giant
 :::

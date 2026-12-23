@@ -72,7 +72,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17
 Combat maneuver defense: 32
 Feats: Alertness, Combat Expertise, Dodge, Improved Feint, Improved Initiative, Mobility
-Skills: Bluff +12, Climb +15, Diplomacy +12, Sense Motive +19, Stealth +15
+Skills: Bluff +12, Climb +15, Diplomacy +12, Knowledge (arcana) +10, Knowledge (dungeoneering) +10, Knowledge (history) +10, Knowledge (local) +13, Knowledge (nature) +10, Knowledge (planes) +10, Knowledge (religion) +10, Perception +22, Sense Motive +19, Stealth +15
 Languages: Aklo, Common, Undercommon; broodspeak
 :::
 

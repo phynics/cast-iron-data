@@ -85,7 +85,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +18
 Combat maneuver defense: 33
 Feats: Cleave, Dodge, Great Cleave, Improved Critical (bastard sword), Mobility, Power Attack, Spring Attack, Weapon Focus (bastard sword)
-Skills: Acrobatics +4, Disguise +15, Sense Motive +9, Stealth +11
+Skills: Acrobatics +4, Disguise +15, Intimidate +20, Knowledge (engineering) +12, Knowledge (religion) +12, Perception +20, Sense Motive +9, Stealth +11
 Languages: Common, Infernal
 Special qualities: unkillable
 :::

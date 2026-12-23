@@ -76,7 +76,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 13 (can't be tripped)
 Feats: Power Attack, Weapon Focus (tendril)
-Skills: Bluff +7, Heal +6
+Skills: Bluff +7, Heal +6, Knowledge (planes) +5, Perception +7, Sense Motive +7, Stealth +14, Swim +15
 Languages: Aquan
 Special qualities: living battery, servitor
 :::

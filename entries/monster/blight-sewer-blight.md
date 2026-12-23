@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +25
 Combat maneuver defense: 43 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Great Fortitude, Improved Critical (claw), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Climb +38
+Skills: Climb +38, Intimidate +22, Knowledge (geography) +20, Perception +23, Stealth +25 (+33 in sewers), Swim +21
 Racial Modifiers: +8 Stealth in sewers
 Languages: Aklo, Undercommon; domain [telepathy](ref/umr/telepathy)
 Special qualities: command ooze, cursed domain, [favored terrain](ref/ability/favored-terrain) (underground)

@@ -87,7 +87,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +26 (+30 disarm and trip)
 Combat maneuver defense: 41 (43 vs. disarm and trip)
 Feats: Combat Casting, Combat Expertise, Great Fortitude, Greater Disarm, Greater Trip, Improved Disarm, Improved Initiative, Improved Trip, Iron Will
-Skills: Heal +26, Knowledge (religion) +20, Perception +26
+Skills: Heal +26, Knowledge (religion) +20, Perception +26, Survival +26
 Languages: Common, Giant
 :::
 

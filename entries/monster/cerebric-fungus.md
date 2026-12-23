@@ -89,7 +89,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 15 (21 vs. trip)
 Feats: Improved Initiative, Multiattack
-Skills: Bluff +6, Diplomacy +6, Stealth +7
+Skills: Bluff +6, Diplomacy +6, Perception +12, Stealth +7
 Languages: telepathy 100 ft.
 :::
 

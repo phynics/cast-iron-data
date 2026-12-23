@@ -100,7 +100,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +55 (+57 bull rush, +57 sunder)
 Combat maneuver defense: 87 (89 vs. bull rush, 89 vs. sunder, can't be tripped)
 Feats: Ability Focus (unspeakable presence), Awesome Blow, Combat Reflexes, Critical Focus, Dodge, Great Fortitude, Improved Bull Rush, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Sunder, Lightning Reflexes, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Staggering Critical, Weapon Focus (bite), Weapon Focus (tentacle)
-Skills: Climb +59, Use Magic Device +45
+Skills: Climb +59, Intimidate +48, Knowledge (arcana) +47, Knowledge (dungeoneering, geography, nature, planes, religion) +44, Perception +49, Sense Motive +46, Spellcraft +47, Swim +67, Use Magic Device +45
 Languages: Aklo, Aquan, Undercommon; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), Great Old One traits, otherworldly insight
 Faith: Ghatanothoa

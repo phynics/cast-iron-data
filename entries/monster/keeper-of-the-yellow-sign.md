@@ -83,7 +83,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +11
 Combat maneuver defense: 23
 Feats: Great Fortitude, Improved Initiative, Toughness, Weapon Focus (slams)
-Skills: Climb +11, Intimidate +14, Knowledge (arcana) +8, Perception +10, Sense Motive +7, Stealth +12
+Skills: Climb +11, Intimidate +14, Knowledge (arcana) +8, Knowledge (religion) +8, Perception +10, Sense Motive +7, Stealth +12
 Languages: Aklo, Common
 Special qualities: Yellow Sign affinity
 :::

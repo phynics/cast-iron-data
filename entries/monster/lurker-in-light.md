@@ -86,7 +86,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +4
 Combat maneuver defense: 18
 Feats: Alertness, Flyby Attack, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +15, Escape Artist +15, Fly +17, Knowledge (arcana) +10, Perception +16
+Skills: Acrobatics +15, Escape Artist +15, Fly +17, Knowledge (arcana) +10, Knowledge (planes) +10, Perception +16, Stealth +19, Survival +11
 Languages: Aklo, Common, Sylvan
 Special qualities: daylight door, [poison use](ref/ability/poison-use), ritual gate
 :::

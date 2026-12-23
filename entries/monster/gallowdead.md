@@ -75,7 +75,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +25
 Combat maneuver defense: 40
 Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Dodge, Improved Critical (spiked chain), Improved Initiative, Improved Vital Strike, Lunge, Power Attack, Step Up, Vital Strike, Weapon Focus (spiked chain)
-Skills: Climb +34
+Skills: Climb +34, Escape Artist +28, Intimidate +32, Swim +31
 Languages: Common
 :::
 

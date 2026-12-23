@@ -77,7 +77,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 24
 Feats: Deadly Aim, Dodge, Improved Initiative, Point-Blank Shot, Precise Shot, Rapid Shot, Toughness, Weapon Focus (rifle), Weapon Specialization (rifle)
-Skills: Climb +15, Stealth +10, Survival +5
+Skills: Climb +15, Craft (firearms) +4, Knowledge (engineering) +4, Perception +7, Profession (soldier) +5, Ride +8, Stealth +10, Survival +5
 Racial Modifiers: +8 Climb
 Languages: Russian
 Special qualities: symbiote

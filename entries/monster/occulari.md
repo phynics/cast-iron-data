@@ -79,7 +79,7 @@ Base attack bonus: +8
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Dodge, Flyby Attack, Great Fortitude, Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes
-Skills: Bluff +11, Diplomacy +11, Fly +29, Knowledge (dungeoneering) +12, Linguistics +6, Perception +26
+Skills: Bluff +11, Diplomacy +11, Fly +29, Knowledge (dungeoneering) +12, Knowledge (local) +12, Linguistics +6, Perception +26, Stealth +22, Survival +13
 Racial Modifiers: +10 Perception
 Languages: Aklo, Common, Dwarven, Orc, Terran, Undercommon (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: unavoidable gaze

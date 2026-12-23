@@ -86,7 +86,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +18
 Combat maneuver defense: 34 (38 vs. trip)
 Feats: Dodge, Improved Initiative, Mobility, Weapon Focus (chain), Vital Strike
-Skills: Acrobatics +18 (+26 jump), Diplomacy +16, Fly +16, Perception +20
+Skills: Acrobatics +18 (+26 jump), Diplomacy +16, Fly +16, Perception +20, Sense Motive +20, Survival +16
 Racial Modifiers: +4 Perception, +4 Sense Motive
 Languages: truespeech
 Special qualities: chains

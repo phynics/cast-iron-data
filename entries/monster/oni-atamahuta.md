@@ -85,7 +85,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22
 Combat maneuver defense: 33
 Feats: Cleave, Combat Casting, Improved Initiative, Improved Sunder, Power Attack, Spell Penetration, Vital Strike
-Skills: Bluff +20, Disguise +20, Sense Motive +20, Spellcraft +18
+Skills: Bluff +20, Disguise +20, Intimidate +20, Knowledge (planes) +18, Perception +24, Sense Motive +20, Spellcraft +18
 Racial Modifiers: +4 Perception
 Languages: Common, Giant, Orc, Tien
 Special qualities: [change shape](ref/umr/change-shape) (Large humanoid; [alter self](ref/spell/alter-self)), ward off distractions

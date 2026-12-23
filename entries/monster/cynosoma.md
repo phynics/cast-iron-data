@@ -90,7 +90,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +13
 Combat maneuver defense: 35
 Feats: Acrobatic, Flyby Attack, Improved Critical (starknife), Iron Will, Lucid Dreamer, Weapon Finesse
-Skills: Acrobatics +22, Fly +25, Knowledge (geography) +14, Knowledge (planes) +11, Perception +21, Perform (dance) +17, Sense Motive +21, Stealth +21
+Skills: Acrobatics +22, Fly +25, Knowledge (geography) +14, Knowledge (planes) +11, Knowledge (religion) +8, Perception +21, Perform (dance) +17, Sense Motive +21, Stealth +21
 Languages: Celestial, Common
 Special qualities: [no breath](ref/umr/no-breath)
 :::

@@ -90,7 +90,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 22
 Feats: Dodge, Improved Initiative, Mobility, Power Attack, Spring Attack, Weapon Finesse
-Skills: Acrobatics +20, Bluff +18, Craft (traps) +10, Diplomacy +10, Disguise +18, Sleight of Hand +11, Stealth +24
+Skills: Acrobatics +20, Bluff +18, Craft (traps) +10, Diplomacy +10, Disguise +18, Escape Artist +11, Intimidate +15, Knowledge (local, nature) +10, Perception +15, Sleight of Hand +11, Stealth +24
 Languages: Aklo, Common, Sylvan; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (Medium or Small land animal or humanoid; [polymorph](ref/spell/polymorph)), sideways glance, sunlight transparency
 :::

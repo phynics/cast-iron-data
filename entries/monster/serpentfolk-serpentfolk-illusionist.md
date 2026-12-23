@@ -102,7 +102,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +7
 Combat maneuver defense: 24
 Feats: Combat Casting, Improved Initiative, Scribe Scroll, Spell Focus (enchantment), Spell Focus (illusion), Toughness
-Skills: Acrobatics +11, Bluff +10, Diplomacy +10, Disguise +10, Sense Motive +7, Spellcraft +18, Use Magic Device +15
+Skills: Acrobatics +11, Bluff +10, Diplomacy +10, Disguise +10, Escape Artist +19, Intimidate +12, Knowledge (arcana) +18, Knowledge (dungeoneering, nobility, religion) +10, Knowledge (history, planes) +12, Perception +13, Sense Motive +7, Spellcraft +18, Use Magic Device +15
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Abyssal, Aklo, Common, Draconic, Elven, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: arcane bond (viper), extended illusions (+2 rounds)

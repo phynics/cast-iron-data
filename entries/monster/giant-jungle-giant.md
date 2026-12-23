@@ -78,7 +78,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +21
 Combat maneuver defense: 39
 Feats: Deadly Aim, Improved Critical (longbow), Improved Precise Shot, Point-Blank Shot, Precise Shot, Rapid Shot, Skill Focus (Stealth), Weapon Focus (longbow)
-Skills: Climb +12, Craft (bows) +8, Perception +15
+Skills: Climb +12, Craft (bows) +8, Perception +15, Stealth +12 (+20 in forests), Survival +10
 Racial Modifiers: +4 Climb, +8 Stealth in forests
 Languages: Common, Giant
 Special qualities: archery expert

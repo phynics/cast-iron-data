@@ -87,7 +87,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 12
 Feats: Dodge, Improved Initiative
-Skills: Diplomacy +7, Sense Motive +7
+Skills: Diplomacy +7, Fly +20, Knowledge (planes) +6, Knowledge (religion) +6, Perception +7, Sense Motive +7
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: disassemble, minor archon
 :::

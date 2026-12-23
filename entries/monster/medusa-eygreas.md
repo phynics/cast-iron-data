@@ -87,7 +87,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 31
 Feats: Dodge, Endurance, Far Shot, Improved Initiative, Lightning Reflexes, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Finesse
-Skills: Bluff +16, Intimidate +16, Perception +21
+Skills: Bluff +16, Intimidate +16, Perception +21, Stealth +15, Survival +17
 Racial Modifiers: +4 Perception
 Languages: Common, Draconic
 Special qualities: [favored terrain](ref/ability/favored-terrain) (jungle +2), hunter's bond (constrictor snake), track +2, [wild empathy](ref/ability/wild-empathy) +8

@@ -95,7 +95,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 14
 Feats: Brew Potion, Extra Hex, Toughness
-Skills: Craft (alchemy) +9, Intimidate +8, Perception +7, Ride +7
+Skills: Craft (alchemy) +9, Intimidate +8, Perception +7, Ride +7, Spellcraft +12, Stealth +17, Swim +1
 Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Common, Giant, Goblin, Orc
 Special qualities: witch's familiar (frog)

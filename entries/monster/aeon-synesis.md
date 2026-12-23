@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Combat Casting, Combat Reflexes, Improved Initiative
-Skills: Fly +15, Knowledge (engineering, planes) +14, Perception +11, Sense Motive +11, Stealth +11, Use Magic Device +11
+Skills: Fly +15, Knowledge (engineering) +14, Knowledge (nature) +14, Knowledge (planes) +14, Knowledge (religion) +14, Perception +11, Sense Motive +11, Stealth +11, Use Magic Device +11
 Languages: _envisaging_
 Special qualities: extension of all, void form
 :::

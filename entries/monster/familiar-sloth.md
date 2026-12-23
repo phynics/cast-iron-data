@@ -66,7 +66,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -4
 Combat maneuver defense: 3 (7 vs. trip)
 Feats: Skill Focus (Stealth)
-Skills: Climb +10
+Skills: Climb +10, Stealth +17, Swim +2
 Racial Modifiers: +4 Climb, +4 Stealth, +4 Swim
 :::
 

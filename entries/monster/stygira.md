@@ -78,7 +78,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11
 Combat maneuver defense: 24
 Feats: Alertness, Blind-Fight, Improved Initiative, Iron Will
-Skills: Bluff +10, Knowledge (arcana, dungeoneering) +11, Perception +23, Sense Motive +16, Spellcraft +11
+Skills: Bluff +10, Knowledge (arcana) +11, Knowledge (dungeoneering) +11, Knowledge (religion) +11, Perception +23, Sense Motive +16, Spellcraft +11
 Racial Modifiers: +4 Perception (with gemstone)
 Languages: Cyclops, Giant, Terran
 Special qualities: gem eye

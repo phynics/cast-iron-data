@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 28
 Feats: Dazzling Display, Improved Initiative, Iron Will, Power Attack, Weapon Focus (bite)
-Skills: Fly +12, Intimidate +13, Perception +12
+Skills: Fly +12, Intimidate +13, Perception +12, Stealth +10, Survival +12
 Languages: Draconic
 Special qualities: speed surge
 :::

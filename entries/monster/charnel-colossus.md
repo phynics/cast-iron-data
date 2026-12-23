@@ -89,7 +89,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +42 (+46 grapple)
 Combat maneuver defense: 51 (can't be tripped)
 Feats: Ability Focus (voice of the ancients), Alertness, Blind-Fight, Combat Reflexes, Critical Focus, Great Fortitude, Improved Critical (slam), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Staggering Critical, Stand Still, Stunning Critical
-Skills: Climb +45, Intimidate +40, Knowledge (arcana) +37, Knowledge (history) +34, Perception +50, Sense Motive +50, Spellcraft +37
+Skills: Climb +45, Intimidate +40, Knowledge (arcana) +37, Knowledge (history) +34, Knowledge (religion) +37, Perception +50, Sense Motive +50, Spellcraft +37
 Languages: Common (or the most commonly spoken language of its corporate body)
 Special qualities: corporate will
 :::

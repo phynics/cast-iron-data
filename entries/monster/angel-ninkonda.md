@@ -93,7 +93,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +29
 Combat maneuver defense: 44
 Feats: Alertness, Combat Reflexes, Deflect Arrows, Dodge, Greater Two-Weapon Fighting, Improved Critical (spiked gauntlet), Improved Two-Weapon Fighting, Lightning Reflexes, Two-Weapon Fighting, Weapon Focus (spiked gauntlet)
-Skills: Diplomacy +28, Sense Motive +31, Spellcraft +25
+Skills: Diplomacy +28, Fly +29, Heal +17, Intimidate +28, Knowledge (history) +15, Knowledge (planes) +15, Knowledge (religion) +15, Perception +31, Sense Motive +31, Spellcraft +25
 Languages: Celestial, Common; _truespeech_
 :::
 

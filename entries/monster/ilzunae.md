@@ -127,7 +127,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +24
 Combat maneuver defense: 44
 Feats: Blind-Fight, Combat Expertise, Demonic Obedience, Dodge, Eschew Materials, Improved Possession, Lightning Stance, Mobility, Quicken Spell, Spring Attack, Toughness, Wind Stance
-Skills: Bluff +33, Diplomacy +33, Sense Motive +23
+Skills: Bluff +33, Diplomacy +33, Fly +32, Knowledge (planes) +20, Knowledge (religion) +17, Perception +31, Sense Motive +23
 Languages: Abyssal, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: eyes of darkness (7 rounds/day)
 Gear: +5 glamered ghost touch studded leather, deep red sphere ioun stone, dusty rose prism ioun stone, pink and green sphere ioun stone, pink rhomboid ioun stone, manual of bodily health +1(used)

@@ -89,7 +89,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +29
 Combat maneuver defense: 41
 Feats: Combat Expertise, Command Undead, Greater Sunder, Greater Vital Strike, Improved Critical (claws), Improved Disarm, Improved Sunder, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (unholy blight), Vital Strike
-Skills: Intimidate +29, Knowledge (arcana) +29, Knowledge (planes) +26, Perception +29, Sense Motive +29, Spellcraft +29, Stealth +18 (+26 in darkness), Swim +33
+Skills: Intimidate +29, Knowledge (arcana) +29, Knowledge (planes) +26, Knowledge (religion) +29, Perception +29, Sense Motive +29, Spellcraft +29, Stealth +18 (+26 in darkness), Swim +33
 Racial Modifiers: +8 Stealth in dim light and darkness
 Languages: Abyssal, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

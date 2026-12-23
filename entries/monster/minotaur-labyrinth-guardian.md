@@ -85,7 +85,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +15
 Combat maneuver defense: 26
 Feats: Exotic Weapon Proficiency (bastard sword), Improved Initiative^B^, Lightning Reflexes, Mounted Combat^B^, Power Attack, Ride-By Attack^B^, Toughness^B^, Vital Strike, Weapon Focus (bastard sword)
-Skills: Climb +12, Survival +13
+Skills: Climb +12, Intimidate +18, Knowledge (dungeoneering) +12, Knowledge (engineering) +10, Knowledge (religion) +12, Perception +20, Ride +14, Survival +13
 Racial Modifiers: +8 Intimidate, +12 Perception, +8 Ride, +4 Survival
 Languages: Common, Giant
 Special qualities: phantom mount, ruinous revivification

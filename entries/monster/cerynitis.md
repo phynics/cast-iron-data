@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 39 (43 vs. trip)
 Feats: Dodge, Improved Initiative, Lightning Stance, Mobility, Run, Wind Stance
-Skills: Acrobatics +16 (+76 when jumping), Escape Artist +21, Knowledge (religion) +5, Perception +17
+Skills: Acrobatics +16 (+76 when jumping), Escape Artist +21, Knowledge (religion) +5, Perception +17, Stealth +10, Survival +8
 Racial Modifiers: +60 Acrobatics when jumping, +10 Escape Artist, +4 Knowledge (religion)
 Languages: Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 :::

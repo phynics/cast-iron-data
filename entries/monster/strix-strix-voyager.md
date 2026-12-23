@@ -86,7 +86,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Augment Summoning, Skill Focus (Perform \[oratory\]), Spell Focus (conjuration)
-Skills: Acrobatics +11, Climb +5, Knowledge (local, planes) +9, Linguistics +8, Perception +9 (+11 in dim light or darkness)
+Skills: Acrobatics +11, Climb +5, Handle Animal +4, Heal +3, Knowledge (local) +9, Knowledge (nature) +14, Knowledge (planes) +9, Knowledge (religion) +9, Linguistics +8, Perception +9 (+11 in dim light or darkness), Perform (dance) +11, Perform (oratory) +14, Spellcraft +10, Stealth -1 (+1 in dim light or darkness), Survival +6
 Languages: Auran, Common, Elven, Hallit, Skald, Strix
 Special qualities: bardic knowledge +3, lore master 1/day, nocturnal, suspicious, versatile performances (dance, oratory)
 Combat gear: oil of magic weapon, scroll of grease, 2 scroll of invisibility, scroll of scare, scroll of ventriloquism, 2 tanglefoot bags

@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3 (+7 to grapple)
 Combat maneuver defense: 18
 Feats: Multiattack, Weapon Finesse, Weapon Focus (stings)
-Skills: Bluff +11, Disguise +15, Sense Motive +8, Stealth +12
+Skills: Bluff +11, Disguise +15, Knowledge (local) +8, Perception +8, Sense Motive +8, Stealth +12
 Racial Modifiers: +4 Disguise
 Languages: Aklo, Common
 Special qualities: cockroach empathy +8

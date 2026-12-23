@@ -72,7 +72,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 15
 Feats: Power Attack, Toughness
-Skills: Climb +9
+Skills: Climb +9, Perception +6, Stealth +6, Swim +11
 Languages: Common (can't speak)
 :::
 

@@ -89,7 +89,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +23
 Combat maneuver defense: 44
 Feats: Blind-Fight, Dodge, Improved Iron Will, Improved Sunder, Iron Will, Mobility, Skill Focus (Perception), Step Up, Weapon Focus (glaive), Wind Stance
-Skills: Acrobatics +13 (+17 jump), Bluff +18, Diplomacy +18, Disguise +15, Perform (dance) +27, Sense Motive +27, Spellcraft +22, Stealth +21, Use Magic Device +15
+Skills: Acrobatics +13 (+17 jump), Bluff +18, Diplomacy +18, Disguise +15, Fly +18, Handle Animal +15, Heal +15, Intimidate +18, Knowledge (religion) +13, Perception +33, Perform (dance) +27, Sense Motive +27, Spellcraft +22, Stealth +21, Use Magic Device +15
 Languages: Auran, Common, Celestial, Ignan, Shadowtongue
 Special qualities: bardic magic, [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), inspiration, unearthly grace
 Gear: +2 dancing glaive

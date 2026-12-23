@@ -78,7 +78,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 25
 Feats: Alertness, Improved Initiative, Improved Natural Attack (bite), Lightning Reflexes
-Skills: Climb +15
+Skills: Climb +15, Intimidate +0, Perception +13, Sense Motive +11, Stealth +6 (+11 in swampy terrain or underwater), Swim +24
 Racial Modifiers: +5 Stealth in swampy terrain or underwater
 Languages: Abyssal (can't speak), Infernal (can't speak)
 :::

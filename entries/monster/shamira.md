@@ -93,7 +93,7 @@ Base attack bonus: +27
 Combat maneuver bonus: +36 (+40 grapple)
 Combat maneuver defense: 71
 Feats: Blinding Critical, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Deadly Aim, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (delayed blast fireball), Improved Critical (composite longbow), Improved Precise Shot, Pinpoint Targeting, Point-Blank Shot, Precise Shot, Quicken Spell-Like Ability (dominate person), Rapid Shot
-Skills: Acrobatics +41, Bluff +51, Diplomacy +40, Disguise +43, Perform (dance) +40, Sense Motive +37, Sleight of Hand +38, Spellcraft +36, Stealth +41, Use Magic Device +43
+Skills: Acrobatics +41, Bluff +51, Diplomacy +40, Disguise +43, Fly +49, Intimidate +40, Knowledge (planes, religion) +39, Perception +45, Perform (dance) +40, Sense Motive +37, Sleight of Hand +38, Spellcraft +36, Stealth +41, Use Magic Device +43
 Racial Modifiers: +8 Bluff, +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic, Ignan; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), divine deception, nascent demon lord traits

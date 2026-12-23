@@ -87,7 +87,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +21
 Combat maneuver defense: 39
 Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Iron Will, Lightning Reflexes, Lunge, Mobility, Toughness
-Skills: Bluff +25, Diplomacy +25, Sense Motive +28, Spellcraft +27, Stealth +29
+Skills: Bluff +25, Diplomacy +25, Fly +37, Intimidate +28, Knowledge (arcana) +27, Knowledge (religion) +27, Perception +28, Sense Motive +28, Spellcraft +27, Stealth +29
 Languages: Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: rejuvenation
 :::

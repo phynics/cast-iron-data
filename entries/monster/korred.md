@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +6
 Combat maneuver defense: 20
 Feats: Dodge, Mobility, Skill Focus (Perception)
-Skills: Acrobatics +12, Bluff +10, Craft (rope, sculpture) +10, Stealth +16
+Skills: Acrobatics +12, Bluff +10, Craft (rope) +10, Craft (sculpture) +10, Perception +14, Perform (dance) +10, Stealth +16
 Languages: Common, Sylvan
 Special qualities: stone stride
 :::

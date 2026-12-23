@@ -91,7 +91,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +29
 Combat maneuver defense: 42 (can't be tripped)
 Feats: Awesome Blow, Blind-Fight, Greater Overrun, Improved Bull Rush, Improved Overrun, Lightning Reflexes, Power Attack, Step Up, Strike Back
-Skills: Climb +33
+Skills: Climb +33, Perception +27, Swim +30
 Languages: Common (can't speak)
 Special qualities: profane magic
 :::

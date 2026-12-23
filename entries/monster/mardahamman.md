@@ -81,7 +81,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +24 (+26 bull rush, overrun, sunder)
 Combat maneuver defense: 39 (41 vs. bull rush, overrun, sunder)
 Feats: Alertness, Cleave, Dodge, Great Cleave, Improved Bull Rush, Improved Critical (greatclub), Improved Initiative, Improved Overrun, Improved Sunder, Intimidating Prowess, Iron Will, Lightning Reflexes, Power Attack, Vital Strike, Weapon Focus (greatclub), Weapon Specialization (greatclub)
-Skills: Climb +18, Intimidate +24, Perception +15
+Skills: Climb +18, Intimidate +24, Perception +15, Profession (soothsayer) +7, Sense Motive +4, Survival +8
 Languages: Common, Cyclops, Giant
 Special qualities: armor training 2, flash of insight
 Combat gear: 2 potion of cure serious wounds, 2 potion of bull's strength

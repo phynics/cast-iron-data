@@ -73,7 +73,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +7
 Combat maneuver defense: 19 (23 vs. trip)
 Feats: Improved Initiative, Run
-Skills: Diplomacy +5, Intimidate +6, Knowledge (nature) +4, Perception +7
+Skills: Diplomacy +5, Intimidate +6, Knowledge (nature) +4, Perception +7, Survival +9
 Languages: Common, Elven, Sylvan
 Special qualities: [undersized weapons](ref/umr/undersized-weapons)
 :::

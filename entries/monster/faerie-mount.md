@@ -69,7 +69,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 12 (16 vs. bull rush, 20 vs. trip)
 Feats: Endurance, Nimble Moves^B^
-Skills: Perception +5
+Skills: Perception +5, Survival +2 (+6 when tracking by scent)
 Racial Modifiers: +4 Survival when tracking by scent
 Special qualities: sure-footed
 :::

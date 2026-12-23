@@ -96,7 +96,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +33 (+35 bull rush, +37 grapple)
 Combat maneuver defense: 48 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Empower [Spell-like Ability](ref/umr/spell-like-abilities) (chaos hammer), Great Fortitude, Improved Bull Rush, Improved Vital Strike, Iron Will, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-like Ability (confusion), Vital Strike
-Skills: Acrobatics +31, Bluff +33, Diplomacy +33, Fly +11
+Skills: Acrobatics +31, Bluff +33, Diplomacy +33, Fly +11, Intimidate +33, Knowledge (arcana, planes) +31, Knowledge (any two) +28, Perception +33, Stealth +27, Swim +40
 Languages: Abyssal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))
 :::

@@ -83,7 +83,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 24
 Feats: Dodge, Improved Initiative, Skill Focus (Heal)
-Skills: Diplomacy +3, Heal +18
+Skills: Diplomacy +3, Heal +18, Knowledge (arcana) +3, Knowledge (nature) +5, Perception +14, Sense Motive +11, Swim +18
 Racial Modifiers: +4 Heal
 Languages: Aquan, Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious)

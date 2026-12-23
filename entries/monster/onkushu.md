@@ -90,7 +90,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +23 (+25 bull rush)
 Combat maneuver defense: 37 (39 bull rush)
 Feats: Flyby Attack, Improved Bull Rush, Intimidating Prowess, Iron Will, Lightning Reflexes, Power Attack, Toughness, Weapon Focus (slam)
-Skills: Acrobatics +22, Appraise +22, Bluff +23, Fly +24, Intimidate +30, Knowledge (planes) +22, Perception +21, Sense Motive +21, Stealth +18
+Skills: Acrobatics +22, Appraise +22, Bluff +23, Fly +24, Intimidate +30, Knowledge (planes) +22, Knowledge (religion) +22, Perception +21, Sense Motive +21, Stealth +18
 Languages: Celestial, Common, Draconic, Ignan
 :::
 

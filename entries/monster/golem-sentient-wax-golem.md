@@ -70,7 +70,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 15
 Feats: Great Fortitude, Improved Initiative, Lightning Reflexes
-Skills: Appraise +6, Craft (carpentry) +7, Disguise +7 (+17 to appear as the individual it was crafted to resemble)
+Skills: Appraise +6, Craft (carpentry) +7, Disguise +7 (+17 to appear as the individual it was crafted to resemble), Perception +6
 Racial Modifiers: +12 Disguise
 Languages: Common
 Special qualities: conditional sentience

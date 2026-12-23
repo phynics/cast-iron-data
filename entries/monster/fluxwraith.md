@@ -86,7 +86,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +28
 Combat maneuver defense: 45
 Feats: Ability Focus (time shift), Alertness, Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Initiative, Lunge, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (deja vu), Stand Still
-Skills: Acrobatics +25, Diplomacy +25, Sense Motive +37, Spellcraft +23, Stealth +20
+Skills: Acrobatics +25, Diplomacy +25, Fly +36, Intimidate +28, Knowledge (arcana) +23, Knowledge (dungeoneering, planes) +18, Knowledge (history) +24, Perception +37, Sense Motive +37, Spellcraft +23, Stealth +20
 Languages: Ancient Osiriani, Azlanti, Common, Cyclops, Thassilonian
 :::
 

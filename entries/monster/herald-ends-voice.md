@@ -89,7 +89,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +23 (+25 sunder)
 Combat maneuver defense: 39 (41 vs. sunder, can't be tripped)
 Feats: Combat Casting, Combat Expertise, Dodge, Improved Critical (heavy flail), Improved Initiative, Improved Iron Will, Improved Sunder, Iron Will, Weapon Focus (heavy flail)
-Skills: Disable Device +18, Fly +16, Intimidate +24, Knowledge (geography) +18, Knowledge (history) +21, Perception +21, Sense Motive +21, Spellcraft +18, Stealth +17, Use Magic Device +24
+Skills: Disable Device +18, Fly +16, Intimidate +24, Knowledge (geography) +18, Knowledge (history) +21, Knowledge (religion) +21, Perception +21, Sense Motive +21, Spellcraft +18, Stealth +17, Use Magic Device +24
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Aklo, Ancient Osiriani, Azlanti, Common, Cyclops, Draconic, Orvian; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: madness, [no breath](ref/umr/no-breath)

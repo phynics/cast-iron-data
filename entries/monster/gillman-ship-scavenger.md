@@ -85,7 +85,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Athletic, Endurance, Quick Draw, Two-Weapon Defense, Two-Weapon Fighting, Weapon Focus (shortspear)
-Skills: Climb +8
+Skills: Climb +8, Handle Animal +8, Knowledge (engineering) +6, Knowledge (nature) +9, Perception +9, Stealth +10, Survival +10, Swim +17
 Languages: Aboleth, Common
 Special qualities: [amphibious](ref/umr/amphibious), [favored terrain](ref/ability/favored-terrain) (water +2), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +6
 Combat gear: potion of barkskin, potion of bull's strength, 2 potion of cure light wounds

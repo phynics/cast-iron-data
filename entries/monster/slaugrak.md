@@ -87,7 +87,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +14
 Combat maneuver defense: 25
 Feats: Diehard, Endurance, Iron Will, Weapon Focus (bite)
-Skills: Climb +12
+Skills: Climb +12, Intimidate +13, Stealth +8 (+12 in rocky areas), Swim +12
 Racial Modifiers: +4 Stealth in rocky areas
 Languages: Abyssal
 :::

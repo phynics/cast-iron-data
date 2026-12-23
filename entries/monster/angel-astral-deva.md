@@ -84,7 +84,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +23
 Combat maneuver defense: 37
 Feats: Alertness, Cleave, Great Fortitude, Improved Initiative, Iron Will, Power Attack, Toughness, Weapon Focus (warhammer)
-Skills: Acrobatics +22, Craft (any one) +22, Diplomacy +24, Sense Motive +26, Stealth +22
+Skills: Acrobatics +22, Craft (any one) +22, Diplomacy +24, Fly +26, Intimidate +24, Knowledge (planes) +22, Knowledge (religion) +19, Perception +26, Sense Motive +26, Stealth +22
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/alter-self))
 :::

@@ -93,7 +93,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 15
 Feats: Combat Casting, Improved Initiative, Lightning Reflexes
-Skills: Intimidate +11, Knowledge (arcana) +8, Perception +9, Spellcraft +8, Stealth +4, Use Magic Device +11
+Skills: Intimidate +11, Knowledge (arcana) +8, Knowledge (planes) +8, Perception +9, Spellcraft +8, Stealth +4, Use Magic Device +11
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Celestial, Draconic, Protean; _[read magic](ref/spell/read-magic)_
 :::

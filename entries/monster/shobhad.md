@@ -77,7 +77,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +11
 Combat maneuver defense: 22
 Feats: Combat Reflexes, Improved Initiative, Multiweapon Fighting, Weapon Focus^B^ (shobhad longrifle)
-Skills: Intimidate +9, Perception +8
+Skills: Intimidate +9, Perception +8, Stealth +2, Survival +8
 Languages: Giant
 :::
 

@@ -76,7 +76,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 26
 Feats: Combat Reflexes, Flyby Attack, Improved Initiative, Iron Will, Skill Focus (Perception)
-Skills: Fly +7
+Skills: Fly +7, Intimidate +12, Perception +20, Stealth +9, Swim +25
 Racial Modifiers: +4 Perception
 Languages: Draconic
 Special qualities: [hold breath](ref/umr/hold-breath)

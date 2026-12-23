@@ -96,7 +96,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +27
 Combat maneuver defense: 38 (42 vs. trip)
 Feats: Flyby Attack, Great Fortitude, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Multiattack, Power Attack, Snatch, Wingover
-Skills: Bluff +25, Diplomacy +25, Sense Motive +24, Spellcraft +25
+Skills: Bluff +25, Diplomacy +25, Fly +21, Intimidate +25, Knowledge (arcana, geography, planes, religion) +25, Perception +24, Sense Motive +24, Spellcraft +25
 Languages: Abyssal, Auran, Celestial, Common, Draconic, Infernal
 Special qualities: agile, galactic emissary, [no breath](ref/umr/no-breath), starflight
 :::

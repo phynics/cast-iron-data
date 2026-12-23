@@ -88,7 +88,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +34
 Combat maneuver defense: 49
 Feats: Blind-Fight, Cleave, Combat Reflexes, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (chain lightning), Great Cleave, Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Stand Still, Trample, Vital Strike
-Skills: Bluff +33, Diplomacy +33, Perform (percussion) +30, Sense Motive +29
+Skills: Bluff +33, Diplomacy +33, Fly +35, Intimidate +33, Knowledge (nature) +29, Knowledge (planes) +29, Perception +29, Perform (percussion) +30, Sense Motive +29
 Languages: Auran, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, storm ward
 :::

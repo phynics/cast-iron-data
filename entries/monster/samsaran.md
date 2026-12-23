@@ -91,7 +91,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 11
 Feats: Toughness
-Skills: Diplomacy +6, Spellcraft +5
+Skills: Diplomacy +6, Disable Device +7, Heal +6, Knowledge (religion) +5, Perception +8, Spellcraft +5
 Racial Modifiers: +2 Disable Device, +2 Perception
 Languages: Celestial, Common, Draconic, Samsaran
 Special qualities: lifebound, oracle's curse ([haunted](ref/oraclecurse/haunted)), revelations (think on it), shards of the past (Disable Device, Perception)

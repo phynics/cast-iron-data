@@ -81,7 +81,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 13
 Feats: Combat Casting, Improved Initiative, Lucky Halfling
-Skills: Acrobatics +4, Bluff +12, Climb -1, Diplomacy +12
+Skills: Acrobatics +4, Bluff +12, Climb -1, Diplomacy +12, Intimidate +12, Knowledge (local) +6, Knowledge (religion) +9, Perception +7
 Languages: Abyssal, Common, Halfling
 Special qualities: oracle's curse ([clouded vision](ref/oraclecurse/clouded-vision)), revelations (bleeding wounds, death's touch)
 Combat gear: potion of invisibility, scrolls of dread bolt (2), scroll of helping hand, scroll of hide from undead, scroll of lesser animate dead, scroll of protective penumbra, scroll of silence, scroll of status, unholy water (4)

@@ -95,7 +95,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +26 (+30 grapple)
 Combat maneuver defense: 41
 Feats: Cleave, Combat Reflexes, Craft Magic Arms and Armor, Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (detonate), Skill Focus (Perception), Vital Strike, Weapon Focus (spear)
-Skills: Bluff +20, Craft (armorsmithing, blacksmithing) +34, Intimidate +23, Knowledge (engineering, planes) +26, Perception +28, Spellcraft +29
+Skills: Bluff +20, Craft (armorsmithing) +34, Craft (blacksmithing) +34, Craft (weaponsmithing) +34, Intimidate +23, Knowledge (engineering, planes) +26, Perception +28, Spellcraft +29
 Racial Modifiers: +8 Craft (armorsmithing, blacksmithing, and weaponsmithing)
 Languages: Common, Ignan
 Special qualities: prison forge

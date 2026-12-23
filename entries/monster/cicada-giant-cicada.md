@@ -69,7 +69,7 @@ Ability scores: Str 11, Dex 13, Con 16, Int -, Wis 11, Cha 2
 Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 11 (19 vs. trip)
-Skills: Acrobatics +0 (+8 when jumping), Climb +8
+Skills: Acrobatics +0 (+8 when jumping), Climb +8, Fly +3
 Racial Modifiers: +8 Acrobatics when jumping
 :::
 

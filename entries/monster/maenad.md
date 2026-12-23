@@ -82,7 +82,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 28
 Feats: Dodge, Improved Critical (claw), Improved Initiative, Persuasive, Power Attack
-Skills: Bluff +14, Diplomacy +13, Disguise +11, Sense Motive +9
+Skills: Bluff +14, Diplomacy +13, Disguise +11, Intimidate +19, Perception +15, Sense Motive +9
 Languages: Common, Sylvan
 Special qualities: mad feast
 :::

@@ -85,7 +85,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +10
 Combat maneuver defense: 21
 Feats: Deflect Arrows, Improved Initiative, Lightning Reflexes
-Skills: Climb +12, Knowledge (nature) +6, Perception +8
+Skills: Climb +12, Knowledge (nature) +6, Perception +8, Sense Motive +5, Stealth +1, Survival +8
 Languages: Common, Giant
 :::
 

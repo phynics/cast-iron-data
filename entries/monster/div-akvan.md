@@ -93,7 +93,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +40
 Combat maneuver defense: 58
 Feats: Awesome Blow, Cleave, Combat Reflexes, Critical Focus, Great Cleave, Improved Bull Rush, Improved Initiative, Improved Critical (bite), Multiattack, Power Attack, Staggering Critical, Stunning Critical
-Skills: Acrobatics +28 (+36 when jumping), Bluff +43, Diplomacy +31, Sense Motive +30, Spellcraft +19, Use Magic Device +23
+Skills: Acrobatics +28 (+36 when jumping), Bluff +43, Diplomacy +31, Fly +27, Intimidate +31, Knowledge (arcana) +31, Knowledge (planes) +31, Knowledge (religion) +19, Perception +34, Sense Motive +30, Spellcraft +19, Use Magic Device +23
 Racial Modifiers: +8 Acrobatics when jumping, +8 Bluff
 Languages: Abyssal, Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: armor training 4

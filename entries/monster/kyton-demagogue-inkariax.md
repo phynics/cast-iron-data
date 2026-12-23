@@ -93,7 +93,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +53
 Combat maneuver defense: 85
 Feats: Bleeding Critical, Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Improved Critical (dagger, rapier), Improved Feint, Improved Initiative, Point-Blank Shot, Power Attack, Precise Shot, Quick Draw, Weapon Focus (dagger, rapier)
-Skills: Bluff +42, Diplomacy +42, Fly +45, Use Magic Device +39
+Skills: Bluff +42, Diplomacy +42, Fly +45, Intimidate +42, Knowledge (planes, religion) +44, Perception +41, Sense Motive +41, Sleight of Hand +46, Spellcraft +41, Stealth +33, Survival +38, Swim +48, Use Magic Device +39
 Languages: Abyssal, Aklo, Celestial, Common, Infernal, Shadowtongue; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) ([libitinarii](ref/monster/kyton-libitinarii); [polymorph](ref/spell/polymorph)), icy logic
 Faith: Inkariax

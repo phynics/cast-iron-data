@@ -92,7 +92,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +20 (+22 bull rush, sunder, +24 grapple)
 Combat maneuver defense: 32 (34 vs. bull rush or sunder)
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Sunder, Power Attack, Vital Strike
-Skills: Climb +31
+Skills: Climb +31, Diplomacy +21, Intimidate +21, Perception +19, Sense Motive +19, Swim +23
 Languages: Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: automaton core, intelligent construct
 :::

@@ -90,7 +90,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +27 (+29 bull rush or drag)
 Combat maneuver defense: 42 (44 vs. bull rush or drag, 46 vs. trip)
 Feats: Cleave, Flyby Attack, Hover, Improved Bull Rush, Improved Critical (bite), Improved Drag, Improved Initiative, Power Attack, Skill Focus (perception)
-Skills: Acrobatics +26, Bluff +27, Climb +17, Intimidate +27, Knowledge (planes) +24, Perception +33
+Skills: Acrobatics +26, Bluff +27, Climb +17, Fly +7, Intimidate +27, Knowledge (planes) +24, Knowledge (religion) +15, Perception +33, Sense Motive +27, Stealth +22, Survival +27
 Languages: Abyssal, Common, Infernal
 :::
 

@@ -89,7 +89,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +31
 Combat maneuver defense: 49
 Feats: Blind-Fight, Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Iron Will, Multiattack, Power Attack, Stand Still
-Skills: Bluff +28, Diplomacy +28, Sense Motive +27, Spellcraft +28, Stealth +25
+Skills: Bluff +28, Diplomacy +28, Disable Device +26, Fly +31, Intimidate +28, Knowledge (arcana, nobility) +25, Knowledge (engineering, planes) +28, Perception +27, Sense Motive +27, Spellcraft +28, Stealth +25
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

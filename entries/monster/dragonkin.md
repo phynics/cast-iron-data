@@ -77,7 +77,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19
 Combat maneuver defense: 31
 Feats: Combat Reflexes, Flyby Attack, Power Attack, Vital Strike, Weapon Focus (bite)
-Skills: Bluff +16, Fly +17, Intimidate +16, Perception +14
+Skills: Bluff +16, Fly +17, Intimidate +16, Perception +14, Stealth +11, Survival +14
 Languages: Common, Draconic
 Special qualities: rider bond
 :::

@@ -82,7 +82,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 13
 Feats: Endurance, Skill Focus (Knowledge \[geography\]), Toughness
-Skills: Climb +8, Knowledge (geography) +5, Perception +10
+Skills: Climb +8, Knowledge (geography) +5, Perception +10, Stealth +10 (+14 in hills and mountains), Survival +3 (+7 in hills and mountains)
 Racial Modifiers: +4 Stealth and Survival in hills and mountains
 Languages: Druidic, Sylvan; _plantspeech_ (lichens)
 Special qualities: [change shape](ref/umr/change-shape) (Small lichen; [tree shape](ref/spell/tree-shape)), expert climber, verdant burst, weathering

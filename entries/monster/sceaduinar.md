@@ -92,7 +92,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12
 Combat maneuver defense: 28
 Feats: Dodge, Mobility, Skill Focus (Perception), Step Up, Weapon Finesse
-Skills: Escape Artist +17, Fly +9, Intimidate +15, Knowledge (nature) +13, Perception +17, Sense Motive +14, Stealth +25
+Skills: Escape Artist +17, Fly +9, Intimidate +15, Knowledge (nature) +13, Knowledge (planes) +17, Perception +17, Sense Motive +14, Stealth +25
 Racial Modifiers: +4 Knowledge (planes), +8 Stealth
 Languages: Aklo, Common
 :::

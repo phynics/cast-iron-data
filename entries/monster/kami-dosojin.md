@@ -85,7 +85,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +12
 Combat maneuver defense: 25
 Feats: Alertness, Improved Initiative, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility), Weapon Focus (slam)
-Skills: Bluff +16, Diplomacy +16, Disguise +16 (+36 as statue), Knowledge (nature) +14, Perception +4
+Skills: Bluff +16, Diplomacy +16, Disguise +16 (+36 as statue), Handle Animal +16, Knowledge (nature) +14, Perception +4, Sense Motive +19, Survival +15
 Languages: Common; _[speak with plants](ref/spell/speak-with-plants),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, ward (roads or trails)
 :::

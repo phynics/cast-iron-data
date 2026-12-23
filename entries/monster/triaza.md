@@ -100,7 +100,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +14
 Combat maneuver defense: 28
 Feats: Dodge, Improved Critical (rhoka sword), Improved Initiative, Iron Will, Power Attack, Weapon Focus (rhoka sword)
-Skills: Intimidate +7, Knowledge (dungeoneering, planes, religion) +17, Perception +14, Use Magic Device +14
+Skills: Intimidate +7, Knowledge (dungeoneering, planes, religion) +17, Perception +14, Ride +5, Sense Motive +7, Spellcraft +17, Survival +7, Use Magic Device +14
 Languages: Abyssal, Aklo, Azlanti, Infernal, Undercommon
 Special qualities: daemonic pact, knowledge pool, medium armor
 Combat gear: scroll of animate dead, scroll of inflict critical wounds

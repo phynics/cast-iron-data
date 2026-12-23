@@ -86,7 +86,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 12 (can't be tripped)
 Feats: Alertness, Weapon Finesse
-Skills: Bluff +12, Climb +14
+Skills: Bluff +12, Climb +14, Disguise +16, Escape Artist +6, Perception +9, Sense Motive +9, Stealth +17, Swim +11
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon; _[comprehend languages](ref/spell/comprehend-languages)_
 Special qualities: [change shape](ref/umr/change-shape) (Tiny living object), master's eyes

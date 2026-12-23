@@ -85,7 +85,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +19 (+21 bull rush, sunder)
 Combat maneuver defense: 35 (37 vs. bull rush or sunder)
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Sunder, Power Attack
-Skills: Acrobatics +18, Fly +22
+Skills: Acrobatics +18, Fly +22, Intimidate +22, Knowledge (planes) +17, Perception +21, Sense Motive +21, Stealth +18, Swim +19
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

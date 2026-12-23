@@ -79,7 +79,7 @@ Base attack bonus: +3
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Improved Initiative, Skill Focus (Stealth)
-Skills: Perception +5, Stealth +18, Swim +9
+Skills: Perception +5, Stealth +19, Swim +15
 :::
 
 ### Ecology
