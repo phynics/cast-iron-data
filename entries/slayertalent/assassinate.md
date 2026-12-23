@@ -12,7 +12,7 @@ page = "54"
 
 [fields]
 kind = "class_option"
-group = "slayer-talent"
+group = "advanced-slayer-talent"
 ability_type = "Ex"
 +++
 

@@ -12,7 +12,7 @@ page = "6"
 
 [fields]
 kind = "class_option"
-group = "ninja-trick"
+group = "ninja-master-trick"
 ability_type = "Ex"
 +++
 

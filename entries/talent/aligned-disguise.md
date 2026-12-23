@@ -12,7 +12,7 @@ page = "8"
 
 [fields]
 kind = "class_option"
-group = "rogue-talent"
+group = "advanced-rogue-talent"
 ability_type = "Sp"
 +++
 

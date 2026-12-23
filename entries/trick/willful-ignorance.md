@@ -12,7 +12,7 @@ page = "12"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 The subject gains the ability to tell one undetectable lie.

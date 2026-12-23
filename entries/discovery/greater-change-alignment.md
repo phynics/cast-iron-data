@@ -12,7 +12,7 @@ page = "24-25"
 
 [fields]
 kind = "class_option"
-group = "alchemist-discovery"
+group = "alchemist-grand-discovery"
 ability_type = "Su"
 +++
 

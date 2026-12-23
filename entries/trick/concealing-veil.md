@@ -12,7 +12,7 @@ page = "12"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 When this trick is triggered, the subject is affected by a _[nondetection](ref/spell/nondetection)_

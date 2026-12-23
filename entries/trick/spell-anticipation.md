@@ -12,7 +12,7 @@ page = "44"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 The mesmerist can choose a spell to strike back at enemy spellcasters. When the mesmerist implants

@@ -12,7 +12,7 @@ page = "16"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 Masterful Tricks: The following masterful tricks are available to all mesmerists.

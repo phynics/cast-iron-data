@@ -12,7 +12,7 @@ page = "32"
 
 [fields]
 kind = "class_option"
-group = "alchemist-discovery"
+group = "alchemist-grand-discovery"
 +++
 
 The alchemist's mutagen now grants a +8 natural armor bonus and a +8 alchemical bonus to Strength,

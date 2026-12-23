@@ -12,7 +12,7 @@ page = "31"
 
 [fields]
 kind = "class_option"
-group = "alchemist-discovery"
+group = "alchemist-grand-discovery"
 +++
 
 The alchemist has discovered a cure for aging, and from this point forward he takes no penalty to

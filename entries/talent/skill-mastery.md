@@ -12,7 +12,7 @@ page = "70"
 
 [fields]
 kind = "class_option"
-group = "rogue-talent"
+group = "advanced-rogue-talent"
 +++
 
 The rogue becomes so confident in the use of certain skills that she can use them reliably even

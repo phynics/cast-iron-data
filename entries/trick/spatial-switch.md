@@ -12,7 +12,7 @@ page = "44"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 The mesmerist allows himself and an ally to physically swap places. The mesmerist can trigger this

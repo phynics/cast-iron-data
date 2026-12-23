@@ -12,7 +12,7 @@ page = "44"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 When constrained, the subject can easily slip loose. The mesmerist can trigger this trick when the

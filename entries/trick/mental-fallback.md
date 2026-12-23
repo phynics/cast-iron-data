@@ -12,7 +12,7 @@ page = "44"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 Mental commands placed deep in the subject's mind trigger when she would fall under mind control,

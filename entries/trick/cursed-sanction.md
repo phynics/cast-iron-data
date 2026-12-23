@@ -12,7 +12,7 @@ page = "43"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 A ward curses an enemy who attacks the subject. While this trick is implanted, a visible, circular

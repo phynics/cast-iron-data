@@ -12,7 +12,7 @@ page = "9"
 
 [fields]
 kind = "class_option"
-group = "rogue-talent"
+group = "advanced-rogue-talent"
 +++
 
 A rogue who selects this talent gains [Blinding Critical](ref/feat/blinding-critical) as a bonus

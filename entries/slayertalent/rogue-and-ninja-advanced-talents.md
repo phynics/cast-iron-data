@@ -12,7 +12,7 @@ page = "55"
 
 [fields]
 kind = "class_option"
-group = "slayer-talent"
+group = "advanced-slayer-talent"
 +++
 
 A slayer can select one of the following rogue advanced talents or ninja master tricks in place of a

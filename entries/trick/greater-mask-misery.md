@@ -12,7 +12,7 @@ page = "44"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 This trick functions as the _[mask misery](ref/trick/mask-misery)_ trick, but can be used to ignore

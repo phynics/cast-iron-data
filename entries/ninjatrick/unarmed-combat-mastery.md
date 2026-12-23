@@ -12,7 +12,7 @@ page = "17"
 
 [fields]
 kind = "class_option"
-group = "ninja-trick"
+group = "ninja-master-trick"
 +++
 
 A ninja who selects this trick deals damage with her unarmed strikes as if she were a
