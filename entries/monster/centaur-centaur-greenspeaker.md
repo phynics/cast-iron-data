@@ -94,7 +94,7 @@ Feats: Combat Casting, Dodge, Improved Initiative
 Skills: Diplomacy +9, Heal +10, Knowledge (geography) +3, Knowledge (planes) +7, Perception +11
 Languages: Auran, Common, Elven, Sylvan, Terran
 Special qualities: spirit animal (owl), spirit magic, [undersized weapons](ref/umr/undersized-weapons)
-Combat gear: Dburning hands/CL 3rd, 11 charges, Dcharm animal/23 charges
+Combat gear: wand of burning hands (CL 3rd, 11 charges), wand of charm animal (23 charges)
 Other gear: +1 leather armor, javelins (4), mwk sickle, healer's kit
 :::
 

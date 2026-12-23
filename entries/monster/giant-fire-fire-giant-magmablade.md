@@ -106,7 +106,7 @@ Feats: Burning Spell, Cleave, Combat Casting, Critical Focus, Disruptive, Great 
 Skills: Climb +41, Intimidate +32, Knowledge (arcana) +15, Perception +35, Spellcraft +37, Use Magic Device +32
 Languages: Common, Draconic, Giant, Infernal, Orc
 Special qualities: arcane pool (12 points, +4), fighter training (fighter level 7), heavy armor proficiency, improved spell recall, knowledge pool, magus arcana (arcane edge, critical strike, maximized magic, spell shield), medium armor proficiency
-Combat gear: 2 potion of cure serious wounds, scroll of bear's endurance, scroll of haste, 2 scroll of shield, Dtrue strike/50 charges
+Combat gear: potions of cure serious wounds (2), scroll of bear's endurance, scroll of haste, scrolls of shield (2), wand of true strike (50 charges)
 Other gear: +3 [spell storing](ref/magic-enh/spell-storing-armor) [stone](ref/eq-material/stone) [coat](ref/eq-armor/armored-coat) (scorching ray), +1 dispelling keen battleaxe, amulet of natural armor +2, cloak of resistance +1, headband of vast intelligence +4, pearl of power (3rd level), ring of protection +1, granite and diamond dust worth 250 gp
 :::
 

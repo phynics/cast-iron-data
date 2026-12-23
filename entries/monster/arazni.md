@@ -116,7 +116,7 @@ Skills: Appraise +18, Bluff +11, Craft (alchemy) +18, Diplomacy +31, Fly +19, Ha
 Racial Modifiers: +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Abyssal, Aklo, Ancient Osiriani, Aquan, Auran, Azlanti, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnoll, Gm, Goblin, Halfling, Ignan, Infernal, Kelish, Orc, Osiriani, Sylvan, Terran, Undercommon
 Special qualities: amazing initiative, arcane bond (rapier), divine source (Evil, Nobility \[Leadership subdomain\], Protection \[Defense subdomain\]), exceptional resources, permanent spells, recuperation
-Combat gear: Arazni's staff of the magi, Harlot's Kiss, rod of lesser maximize metamagic rod, 2 [pearls of power](ref/magic-wondrous/pearl-of-power-3rd) (3rd level), scroll of greater scrying, scroll of teleport, scroll of tongues, Dinflict light wounds/50 charges
+Combat gear: Arazni's staff of the magi, Harlot's Kiss, lesser maximize metamagic rod, [pearls of power](ref/magic-wondrous/pearl-of-power-3rd) (2, 3rd level), scroll of greater scrying, scroll of teleport, scroll of tongues, wand of inflict light wounds (50 charges)
 Other gear: +5 arrow deflection mithral buckler, amulet of natural armor +5, belt of physical might +6 (Str, Dex), cloak of resistance +5, dusty rose prism ioun stone, eyes of the eagle, handy haversack, headband of mental superiority +6, pale green ioun stone, ring of freedom of movement, ring of protection +5, spellbook (includes all sorcerer/wizard spells, plus unique spells Arazni personally researched), diamond worth 25,000 gp
 Faith: arazni
 :::

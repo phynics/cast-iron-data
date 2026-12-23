@@ -97,7 +97,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter se
 ::: statblock
 Environment: any land ([Elysium](ref/rule/elysium))
 Organization: solitary, pair, or crusade (3-6)
-Treasure: Standard (+3 breastplate, Imaul); other treasure
+Treasure: Standard (+3 breastplate, maul of the titans, other treasure)
 :::
 
 ### Description

@@ -113,7 +113,7 @@ Combat maneuver defense: 28
 Feats: Combat Casting, Extra Channel, Great Fortitude, Improved Channel, Improved Initiative, Selective Channeling, Toughness, Weapon Finesse
 Skills: Acrobatics +7 (+3 when jumping), Diplomacy +15, Disguise +10, Sense Motive +15, Spellcraft +15, Stealth +11, Use Magic Device +15
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
-Combat gear: potion of aid, Dcure moderate wounds/10 charges
+Combat gear: potion of aid, wand of cure moderate wounds (10 charges)
 Other gear: +2 breastplate, +1 heavy steel shield, +3 unholy light mace, mwk light crossbow with 10 bolts, amulet of natural armor +1, belt of incredible dexterity +2, headband of inspired wisdom +2, pearl of power (1st), phylactery of faithfulness, silver unholy symbol, spell component pouch, 1,434 gp
 :::
 

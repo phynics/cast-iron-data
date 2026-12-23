@@ -85,7 +85,7 @@ Special qualities: boot stomp, heavy weapons, red cap
 ::: statblock
 Environment: temperate forests, mountains, or underground
 Organization: solitary, pair, or gang (3-12)
-Treasure: NPC gear (leather armor, M scythe); other treasure
+Treasure: NPC gear (leather armor, Medium scythe, other treasure)
 :::
 
 ### Special Abilities

@@ -88,7 +88,7 @@ Feats: Cloak of Feathers, Deceitful
 Skills: Bluff +10, Craft (alchemy) +6 (+10 to create alchemical items), Disable Device +9, Disguise +10, Sense Motive +4, Sleight of Hand +5, Stealth +6 (+8 in dim light or darkness), Use Magic Device +8
 Languages: Common, Elven, Infernal, Strix
 Special qualities: alchemy (alchemy crafting +4), inspiration (4/day), investigator talent ([underworld inspiration](ref/invtalent/underworld-inspiration)), keen recollection, nocturnal, poison lore, suspicious, swift alchemy, [trapfinding](ref/ability/trapfinding) +2
-Combat gear: oil of disguise weapon, potion of cure light wounds, Dalter self/6 charges, Dcure light wounds/18 charges
+Combat gear: oil of disguise weapon, potion of cure light wounds, wand of alter self (6 charges), wand of cure light wounds (18 charges)
 Other gear: +1 studded leather, dagger, short sword, shortbow with 20 arrows, courtier's outfit, disguise kit, entertainer's outfit, glass cutter, mwk thieves' tools, scholar's outfit, small steel [mirror](ref/eq-misc/mirror), traveler's outfit
 :::
 

@@ -111,7 +111,7 @@ Feats: Combat Casting, Dodge, Empower Spell, Eschew Materials, Heighten Spell, I
 Skills: Climb +16, Intimidate +15, Knowledge (arcana) +13, Perception +8 (+10 to notice unusual stonework), Spellcraft +13, Stealth +6, Use Magic Device +14
 Languages: Common, Giant
 Special qualities: bloodline arcana, rockseer
-Combat gear: 2 potion of cure serious wounds, potion of invisibility, scroll of invisibility sphere, scroll of dimension door, Dblur/13 charges
+Combat gear: potions of cure serious wounds (2), potion of invisibility, scroll of invisibility sphere, scroll of dimension door, wand of blur (13 charges)
 Other gear: masterwork greatclub, 6 rocks, amulet of natural armor +1, bracers of armor +2, cloak of resistance +2, headband of alluring charisma +2, lesser rod of [maximize](ref/magic-rod/maximize), ring of protection +1
 :::
 

@@ -89,7 +89,7 @@ Feats: Cosmopolitan (Bluff, Intimidate), Improved Initiative, Iron Will, Mercifu
 Skills: Appraise +18, Bluff +8, Diplomacy +14, Intimidate +8, Knowledge (arcana) +13, Knowledge (geography) +8, Knowledge (nature) +12, Perception +16
 Languages: Aklo, Common, Elven, Sylvan, Varisian, Vudrani
 Special qualities: arcane bond (wand of comprehend languages) [undersized weapons](ref/umr/undersized-weapons)
-Combat gear: potion of barkskin, scroll of charm person, 2 scroll of endure elements, scroll of identify, scroll of resist energy, 2 scroll of silent image, scroll of stoneskin, Dcomprehend languages/12 charges, Dscorching ray/CL 5th, 22 charges
+Combat gear: potion of barkskin, scroll of charm person, scrolls of endure elements (2), scroll of identify, scroll of resist energy, scrolls of silent image (2), scroll of stoneskin, wand of comprehend languages (12 charges), wand of scorching ray (CL 5th, 22 charges)
 Other gear: quarterstaff, ring of protection +1, backpack, [reading glasses](ref/eq-misc/eyeglasses), saddlebags, scholar's outfit, [scroll boxes](ref/eq-misc/scroll-box) (2), [spell component pouches](ref/eq-misc/spell-component-pouch) (2), spellbook (containing all prepared spells, all 0-level spells, and 10 additional spells of the GM's choice)
 :::
 

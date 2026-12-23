@@ -102,7 +102,7 @@ Skills: Acrobatics +6, Climb +7, Use Magic Device +13
 Racial Modifiers: +4 Acrobatics
 Languages: Common, Draconic
 Special qualities: bloodline arcana (spells that deal acid damage deal +1 damage per die), [hold breath](ref/umr/hold-breath)
-Combat gear: potion of cure moderate wounds, scroll of false life, 2 scroll of invisibility, Dfireball/12 charges, Dmagic missile/50 charges
+Combat gear: potion of cure moderate wounds, scroll of false life, scrolls of invisibility (2), wand of fireball (12 charges), wand of magic missile (50 charges)
 Other gear: amulet of natural armor +1, cloak of resistance +2, headband of alluring charisma +2, ring of protection +1, 150 gp
 :::
 

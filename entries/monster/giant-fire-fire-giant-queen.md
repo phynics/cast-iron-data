@@ -102,7 +102,7 @@ Feats: Cleave, Combat Casting, Critical Focus, Dodge, Enlarge Spell, Eschew Mate
 Skills: Climb +22, Craft (weapons) +11, Diplomacy +21, Spellcraft +34, Use Magic Device +36
 Languages: Common, Giant, Infernal
 Special qualities: arcane bond (mace), armor training 1, bloodline arcana (+1 DC for metamagic spells that increase spell level), metamagic adept (2/day)
-Combat gear: 3 potion of cure serious wounds, 2 potion of invisibility, 2 scroll of darkness, scroll of flame arrow, 2 scroll of lightning bolt, scroll of summon monster IV, Dscorching ray/22 charges
+Combat gear: potions of cure serious wounds (3), potions of invisibility (2), scrolls of darkness (2), scroll of flame arrow, scrolls of lightning bolt (2), scroll of summon monster IV, wand of scorching ray (22 charges)
 Other gear: +3 mithral spell storing chain shirt, +1 dispelling furyborn heavy mace, amulet of natural armor +2, belt of physical perfection +2, headband of mental prowess +4 (Int, Cha), ring of protection +2
 :::
 

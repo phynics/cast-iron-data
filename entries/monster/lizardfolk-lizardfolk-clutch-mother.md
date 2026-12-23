@@ -101,7 +101,7 @@ Skills: Acrobatics +2, Diplomacy +23, Heal +14
 Racial Modifiers: +4 Acrobatics
 Languages: Common, Draconic, Druidic, Sylvan
 Special qualities: ancient ways, [hold breath](ref/umr/hold-breath), nature bond (Protection domain), nature sense, patience of nature
-Combat gear: scroll of charm animal, scroll of resist energy, Dcure light wounds/15 charges
+Combat gear: scroll of charm animal, scroll of resist energy, wand of cure light wounds (15 charges)
 Other gear: +2 hide armor, +1 spear, mwk sling with 12 bullets, druid's vestments, headband of inspired wisdom +2, pearl of power (2nd), ring of protection +1, healer's kit (9 uses), 38 gp
 :::
 

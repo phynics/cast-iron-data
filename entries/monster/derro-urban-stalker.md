@@ -89,7 +89,7 @@ Feats: Combat Expertise, Greater Trip, Improved Trip, Two-Weapon Fighting
 Skills: Acrobatics +6 (+2 when jumping), Bluff +9, Climb +5, Disguise +6, Intimidate +8, Knowledge (local) +8, Perception +7
 Languages: Aklo, Common, Undercommon
 Special qualities: [favored terrain](ref/ability/favored-terrain) (urban +2), madness, [poison use](ref/ability/poison-use), slayer talents ([slowing strike](ref/slayertalent/slowing-strike), [terrain mastery](ref/talent/terrain-mastery)), track +2
-Combat gear: potion of bull's strength, potion of enlarge person, 2 potion of invisibility, 4 potion of Xmsv
+Combat gear: potion of bull's strength, potion of enlarge person, potion of invisibility (2), medium spider venom (4 doses)
 Other gear: chain shirt, +1aklys, darts (10), mwk spiked gauntlet, hat of disguise
 :::
 

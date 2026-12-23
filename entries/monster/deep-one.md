@@ -84,7 +84,7 @@ Special qualities: [amphibious](ref/umr/amphibious), devoted, item use
 ::: statblock
 Environment: any water
 Organization: solitary, gang (2-5), cult (6-12), or shoal (13+)
-Treasure: Standard (Dprotection from good/5 charges); other treasure
+Treasure: Standard (wand of protection from good \[5 charges\], other treasure)
 :::
 
 ### Special Abilities

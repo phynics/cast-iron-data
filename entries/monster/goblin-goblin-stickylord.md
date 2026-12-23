@@ -91,7 +91,7 @@ Feats: Brew Potion, Fire Tamer, Flame Heart, Point-Blank Shot, Precise Shot, Thr
 Skills: Craft (alchemy) +13, Disable Device +16, Heal +4, Sleight of Hand +11, Spellcraft +11, Stealth +21, Survival +4, Use Magic Device +5
 Languages: Aklo, Aquan, Goblin, Undercommon
 Special qualities: alchemy (alchemy crafting +7, identify potions), discoveries ([precise bombs](ref/discovery/precise-bombs) \[3 squares\], [tanglefoot bomb](ref/discovery/tanglefoot-bomb), [wings](ref/discovery/wings)), mutagen (+4/-2, +2 natural, 70 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning
-Combat gear: potion of fly, potion of fox's cunning, potion of invisibility, Dfreedom of movement/2 charges, 8 tanglefoot bags
+Combat gear: potion of fly, potion of fox's cunning, potion of invisibility, wand of freedom of movement (2 charges), tanglefoot bags (8)
 Other gear: +1 mithral chain shirt, heavy mace, light crossbow with 20 bolts, cloak of resistance +1, universal solvent (2), 11 gp
 :::
 

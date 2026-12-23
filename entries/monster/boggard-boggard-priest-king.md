@@ -113,7 +113,7 @@ Feats: Brew Potion, Combat Casting, Craft Wand, Improved Initiative, Lightning R
 Skills: Acrobatics +0 (+16 when jumping), Diplomacy +8, Sense Motive +13, Spellcraft +8, Stealth +0 (+8 in swamps), Swim +10
 Languages: Boggard
 Special qualities: [hold breath](ref/umr/hold-breath), priest-king, swamp stride
-Combat gear: Dcure light wounds/35 charges, Dowl's wisdom/25 charges, Dprayer/13 charges
+Combat gear: wand of cure light wounds (35 charges), wand of owl's wisdom (25 charges), wand of prayer (13 charges)
 Other gear: +2 hide armor, mwk light wooden shield, +1 morningstar, amulet of natural armor +1, cloak of resistance +1, spell component pouch, 24 gp
 :::
 

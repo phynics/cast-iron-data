@@ -104,7 +104,7 @@ Feats: Accursed Hex, Combat Casting, Extra Hex, Iron Will, Toughness
 Skills: Heal +7, Intimidate +12, Perception +10, Spellcraft +13
 Languages: Common, Orc
 Special qualities: constitution dependent, fetish mask, hex scar, scarshield (+4, 9 min./day), weapon familiarity
-Combat gear: potion of cure serious wounds, Dray of exhaustion/4 charges
+Combat gear: potion of cure serious wounds, wand of ray of exhaustion (4 charges)
 Other gear: mwk dagger, sling with 20 stones, belt of incredible dexterity +2, bracers of armor +1, cloak of resistance +1, ring of protection +1, 98 gp
 :::
 

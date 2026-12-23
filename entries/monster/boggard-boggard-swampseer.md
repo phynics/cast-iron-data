@@ -89,7 +89,7 @@ Feats: Improved Initiative, Toughness, Weapon Focus (club)
 Skills: Acrobatics +4 (+20 when jumping), Handle Animal +7, Heal +8
 Languages: Boggard, Druidic
 Special qualities: [hold breath](ref/umr/hold-breath), nature bond (Swamp domain), nature sense, swamp stride, trackless step, [wild empathy](ref/ability/wild-empathy) +4, [woodland stride](ref/ability/woodland-stride)
-Combat gear: scroll of barkskin, scroll of fog cloud, Dcure light wounds/30 charges
+Combat gear: scroll of barkskin, scroll of fog cloud, wand of cure light wounds (30 charges)
 Other gear: +1 leather armor, mwk club, cloak of resistance +1, 240 gp
 :::
 
