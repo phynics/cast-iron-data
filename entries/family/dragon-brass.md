@@ -20,16 +20,16 @@ kind = "none"
 | --- | --- | --- |
 |Wyrmling|fire subtype, sleep breath|-|
 |Very young|Speak with animals|-|
-|Young|Move sand|-|
-|Juvenile|Desert wind, endure elements|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|3rd|
-|Adult|Frightful presence, suggestion|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Fire aura, control winds|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Sandstorm, control weather|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|Summon djinni, whirlwind|17th|
+|Young|Move sand|1st|
+|Juvenile|Desert wind, endure elements|3rd|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
+|Adult|Frightful presence, suggestion|7th|
+|Mature adult|DR 10/magic|9th|
+|Old|Fire aura, control winds|11th|
+|Very old|DR 15/magic|13th|
+|Ancient|Sandstorm, control weather|15th|
+|Wyrm|DR 20/magic|17th|
+|Great wyrm|Summon djinni, whirlwind|19th|
 
 **Family:** [True Dragon](ref/family/dragon-true)
 

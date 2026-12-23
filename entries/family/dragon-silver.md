@@ -20,16 +20,16 @@ kind = "none"
 | --- | --- | --- |
 |Wyrmling|Change shape, cold subtype, immune to acid, paralyzing breath|-|
 |Very young|Cloudwalking detect evil|-|
-|Young|Graceful flight|-|
-|Juvenile|Fog vision, feather fall|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|3rd|
-|Adult|Frightful presence, fog cloud|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Cold aura, control winds|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Reflective scales, control weather|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|True courage, reverse gravity|17th|
+|Young|Graceful flight|1st|
+|Juvenile|Fog vision, feather fall|3rd|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
+|Adult|Frightful presence, fog cloud|7th|
+|Mature adult|DR 10/magic|9th|
+|Old|Cold aura, control winds|11th|
+|Very old|DR 15/magic|13th|
+|Ancient|Reflective scales, control weather|15th|
+|Wyrm|DR 20/magic|17th|
+|Great wyrm|True courage, reverse gravity|19th|
 
 **Family:** [True Dragon](ref/family/dragon-true)
 

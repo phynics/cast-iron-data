@@ -20,16 +20,16 @@ kind = "none"
 | --- | --- | --- |
 |Wyrmling|Immunity to acid, climb stone, slow breath|-|
 |Very young|Grease|-|
-|Young|Uncanny dodge|-|
-|Juvenile|Trap master, hideous laughter|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|3rd|
-|Adult|Frightful presence, stone shape|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Slow aura, transmute rock/mud|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Mass laughter, wall of stone|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|Deadly joke, move earth|17th|
+|Young|Uncanny dodge|1st|
+|Juvenile|Trap master, hideous laughter|3rd|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
+|Adult|Frightful presence, stone shape|7th|
+|Mature adult|DR 10/magic|9th|
+|Old|Slow aura, transmute rock/mud|11th|
+|Very old|DR 15/magic|13th|
+|Ancient|Mass laughter, wall of stone|15th|
+|Wyrm|DR 20/magic|17th|
+|Great wyrm|Deadly joke, move earth|19th|
 
 **Family:** [True Dragon](ref/family/dragon-true)
 

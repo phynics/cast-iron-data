@@ -20,16 +20,16 @@ kind = "none"
 | --- | --- | --- |
 |Wyrmling|fire subtype, weakening breath|-|
 |Very young|Change shape, detect evil|-|
-|Young|Fast flight, detect gems|-|
-|Juvenile|Bless|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|3rd|
-|Adult|Frightful presence, luck, daylight|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Fire aura, geas/quest|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Sunburst|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|Divine aid, foresight|17th|
+|Young|Fast flight, detect gems|1st|
+|Juvenile|Bless|3rd|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
+|Adult|Frightful presence, luck, daylight|7th|
+|Mature adult|DR 10/magic|9th|
+|Old|Fire aura, geas/quest|11th|
+|Very old|DR 15/magic|13th|
+|Ancient|Sunburst|15th|
+|Wyrm|DR 20/magic|17th|
+|Great wyrm|Divine aid, foresight|19th|
 
 **Family:** [True Dragon](ref/family/dragon-true)
 

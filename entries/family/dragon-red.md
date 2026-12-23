@@ -22,16 +22,16 @@ kind = "none"
 | --- | --- | --- |
 |Wyrmling|Fire subtype|-|
 |Very young|Smoke vision|-|
-|Young|Detect magic|-|
-|Juvenile|Frightful presence, pyrotechnics|1st|
-|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|3rd|
-|Adult|Fire aura, suggestion|5th|
-|Mature adult|DR 10/magic|7th|
-|Old|Manipulate flames, wall of fire|9th|
-|Very old|DR 15/magic|11th|
-|Ancient|Melt stone, find the path|13th|
-|Wyrm|DR 20/magic|15th|
-|Great wyrm|Incinerate, discern location|17th|
+|Young|Detect magic|1st|
+|Juvenile|Frightful presence, pyrotechnics|3rd|
+|Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
+|Adult|Fire aura, suggestion|7th|
+|Mature adult|DR 10/magic|9th|
+|Old|Manipulate flames, wall of fire|11th|
+|Very old|DR 15/magic|13th|
+|Ancient|Melt stone, find the path|15th|
+|Wyrm|DR 20/magic|17th|
+|Great wyrm|Incinerate, discern location|19th|
 
 ### Special Abilities
 
