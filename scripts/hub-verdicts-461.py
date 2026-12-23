@@ -48,9 +48,7 @@ HUBS = {
 }
 S10_GROUPS = ("hub-cited", "link-only-hub", "faith-excerpt")
 # Left out on purpose, with no verdict (see the module docstring): the memberships stay.
-SKIP = {
-    ("ref/rule/gamemastery", "game-mastery-guide"),  # the curated node of the GameMastery Guide stays (data #277)
-}
+SKIP: set[tuple[str, str]] = set()
 
 
 def load(name: str, file: str):
