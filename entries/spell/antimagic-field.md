@@ -73,7 +73,7 @@ A normal creature can enter the area, as can normal missiles. Furthermore, while
 not function magically within the area, it is still a sword (and a masterwork sword at that). The
 spell has no effect on golems and other constructs that are imbued with magic during their creation
 process and are thereafter self-supporting (unless they have been summoned, in which case they are
-treated like any other summoned creatures). Elementals, corporeal undead, and outsiders are likewise
+treated like any other summoned creatures). Elementals, undead, and outsiders are likewise
 unaffected unless summoned. These creatures' spell-like or supernatural abilities may be temporarily
 nullified by the field. [Dispel magic](ref/spell/dispel-magic) does not remove the field.
 

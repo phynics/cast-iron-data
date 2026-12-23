@@ -60,4 +60,4 @@ loose-fitting barding.
 
 **Special Qualities**
 
-**Details:** combat trained
+**Details:** combat trained (see the [Handle Animal](ref/skill/handle-animal) skill)

@@ -1243,7 +1243,7 @@ moving or engaged in a noisy activity.
 
 ### Invisible creature is... {#invisible-creature-is}
 
-|Invisible creature is...|Perception|
+|Invisible creature is...|Perception DC Modifier|
 | --- | --- |
 |In combat or speaking|–20|
 |Moving at half speed|–5|

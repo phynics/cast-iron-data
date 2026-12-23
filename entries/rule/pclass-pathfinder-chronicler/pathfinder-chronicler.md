@@ -68,7 +68,7 @@ The Pathfinder Chronicler's class skills are [Appraise](ref/skill/appraise) (Int
 | --- | --- | --- | --- | --- | --- |
 |1st|+0|+0|+1|+1|Bardic knowledge, deep pockets, master scribe|
 |2nd|+1|+1|+1|+1|Live to tell the tale, pathfinding|
-|3rd|+2|+1|+2|+2|Bardic music, improved aid|
+|3rd|+2|+1|+2|+2|Bardic performance, improved aid|
 |4th|+3|+1|+2|+2|Epic tales|
 |5th|+3|+2|+3|+3|Whispering campaign|
 |6th|+4|+2|+3|+3|Inspired action (move)|
@@ -128,20 +128,20 @@ Starting at 3rd level, a Pathfinder chronicler using the aid another action gran
 rather than the normal +2.
 
 **Epic Tales (Su):** A 4th-level Pathfinder chronicler can inscribe a tale so evocative and so
-moving that it conveys the effects of bardic music through the written word. To create an epic tale
-requires the pathfinder chronicler to expend a number of rounds of her bardic performance ability
-equal to twice the duration of the epic tale (maximum duration of 10 rounds), and any relevant
-Performance skill check is made with Profession (scribe) instead. An epic tale affects only the
-reader, but it grants all the benefits that would normally apply for hearing a performance. A
-Pathfinder chronicler may apply the effects of any feats that affect bardic music to her epic tales.
-An epic tale retains its supernatural potency for 1 day per class level. It requires 1 hour to
-inscribe, a full-round action to activate, and has a duration equal to 1/2 the number of bardic
+moving that it conveys the effects of bardic performance through the written word. To create an epic
+tale requires the pathfinder chronicler to expend a number of rounds of her bardic performance
+ability equal to twice the duration of the epic tale (maximum duration of 10 rounds), and any
+relevant Performance skill check is made with Profession (scribe) instead. An epic tale affects only
+the reader, but it grants all the benefits that would normally apply for hearing a performance. A
+Pathfinder chronicler may apply the effects of any feats that affect bardic performance to her epic
+tales. An epic tale retains its supernatural potency for 1 day per class level. It requires 1 hour
+to inscribe, a full-round action to activate, and has a duration equal to 1/2 the number of bardic
 performance rounds expended during its creation. Once activated, an epic tale's magic is consumed.
 
 **Whispering Campaign (Ex):** Pathfinder chroniclers influence the world through their control of
-information and ability to shape public perception. At 5th level, as a special use of bardic music,
-the Pathfinder chronicler can create the effect of a doom spell as cast by a sorcerer of her class
-level by denouncing a creature in person. This is a language-dependent effect.
+information and ability to shape public perception. At 5th level, as a special use of bardic
+performance, the Pathfinder chronicler can create the effect of a doom spell as cast by a sorcerer
+of her class level by denouncing a creature in person. This is a language-dependent effect.
 
 Alternatively, the chronicler can denounce a particular target (an individual or a definable group
 of creatures) to others. This form of bardic music creates the effect of the enthrall spell, but at
@@ -149,8 +149,8 @@ the end of the performance all creatures who failed to save shift their attitude
 of the oration by one step (in the direction of the Pathfinder chronicler's choice) for 1 day per
 class level.
 
-**Inspire Action (Su):** As a special use of bardic music, a 6th-level Pathfinder chronicler can
-exhort any one ally within hearing to a sudden surge of action, allowing her ally to immediately
+**Inspire Action (Su):** As a special use of bardic performance, a 6th-level Pathfinder chronicler
+can exhort any one ally within hearing to a sudden surge of action, allowing her ally to immediately
 take an extra move action. This does not count against the ally's number of actions on his own turn.
 
 At 9th level, she can enable an ally to immediately take a standard action instead.
@@ -164,8 +164,8 @@ designates.
 
 **Greater Epic Tales (Su):** At 8th level, the Pathfinder chronicler's written word gains power.
 This ability functions like the chronicler's epic tales ability, except that if read aloud, the
-bardic music takes effect as if the author had used the ability, but the effects are targeted by the
-reader and use the reader's Charisma score where applicable.
+bardic performance takes effect as if the author had used the ability, but the effects are targeted
+by the reader and use the reader's Charisma score where applicable.
 
 **Lay of the Exalted Dead (Su):** Once per week as a full-round action, a 10th-level Pathfinder
 chronicler can summon 1d4+1 5th-level human barbarians, as if she used an

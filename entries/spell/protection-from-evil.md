@@ -67,7 +67,7 @@ bonuses apply against attacks made or effects created by evil creatures.
 Second, the subject immediately receives another saving throw (if one was allowed to begin with)
 against any spells or effects that possess or exercise mental control over the creature (including
 enchantment \[charm\] effects and enchantment \[compulsion\] effects, such as charm person, command,
-and dominate person. This saving throw is made with a +2 morale bonus, using the same DC as the
+and dominate person). This saving throw is made with a +2 morale bonus, using the same DC as the
 original effect. If successful, such effects are suppressed for the duration of this spell. The
 effects resume when the duration of this spell expires. While under the effects of this spell, the
 target is immune to any new attempts to possess or exercise mental control over the target. This
