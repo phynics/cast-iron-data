@@ -147,7 +147,7 @@ Ability Type: Extraordinary
 
 A fungal creature gains the following.
 
-_Create Spawn _A creature killed by Constitution damage from a fungal creature's poison spore cloud
+_Create Spawn:_ A creature killed by Constitution damage from a fungal creature's poison spore cloud
 transforms into a fungal spawn over a period of 24 hours. A _[plant growth](ref/spell/plant-growth)_
 spell halves the transformation time, and a _[diminish plants](ref/spell/diminish-plants)_ spell
 doubles it. A _[blight](ref/spell/blight)_ spell destroys the fungal spores and prevents the
@@ -161,18 +161,18 @@ spawn awakens as a free-willed being that knows all it needs to know (including 
 to use its abilities and survive. Although it bears no allegiance to the fungal creature that
 created it, the new fungal creature immediately recognizes other fungal creatures as its own kind.
 
-_Poison Spore Cloud (Ex)_Once per day, a fungal creature can release a choking cloud of spores in a
-15-foot-radius spread that lingers in the air for 10 rounds. This cloud functions as an inhaled
+_Poison Spore Cloud (Ex):_ Once per day, a fungal creature can release a choking cloud of spores in
+a 15-foot-radius spread that lingers in the air for 10 rounds. This cloud functions as an inhaled
 poison. Any breathing creature in the cloud must succeed at a Fortitude save or inhale the spores. A
 creature that remains in the area of the spore cloud must continue to attempt Fortitude saves
 against its effects. Multiple spore clouds from multiple fungal creatures require multiple saves
 from any creature in an area where the clouds overlap.
 
-_Fungal Spores_Poison—inhaled; _save_ Fort DC 10 + 1/2 the fungal creature's racial Hit Dice + the
+_Fungal Spores:_ Poison—inhaled; _save_ Fort DC 10 + 1/2 the fungal creature's racial Hit Dice + the
 fungal creature's Con modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage and
 fatigued for 1 minute; _cure_ 2 saves.
 
-_Poisonous Blood (Ex)_A fungal creature's blood and flesh are ingested poisons. Any creature that
+_Poisonous Blood (Ex):_ A fungal creature's blood and flesh are ingested poisons. Any creature that
 makes a bite attack against a fungal creature, swallows one whole, or otherwise ingests part of one
 must succeed at a Fortitude save or be afflicted by the poison.
 
@@ -184,7 +184,7 @@ deal at least 1 point of damage to itself to get a full dose of poison, and the 
 amputated flesh) retains its poisonous nature for only 24 hours unless additional living fungal
 blood is mixed into it.
 
-_Fungal Blood or Flesh_Poison—ingested; _save_ Fort DC 10 + 1/2 the fungal creature's racial Hit
+_Fungal Blood or Flesh:_ Poison—ingested; _save_ Fort DC 10 + 1/2 the fungal creature's racial Hit
 Dice + the fungal creature's Con modifier; _frequency_ 1/minute for 6 minutes; _effect_ 1 Str
 damage, 1 Dex damage, and nauseated for 1 minute; _cure_ 2 saves.
 
@@ -196,9 +196,9 @@ Ability Type: Extraordinary
 
 A fungal creature gains the following.
 
-_Fungal Metabolism _Fungal creatures breathe, but they do not eat or sleep in the typical manner.
+_Fungal Metabolism:_ Fungal creatures breathe, but they do not eat or sleep in the typical manner.
 
-_Rejuvenation (Ex)_A fungal creature gains all the sustenance it requires from contact with moist
+_Rejuvenation (Ex):_ A fungal creature gains all the sustenance it requires from contact with moist
 natural earth, but it must rejuvenate itself as often and for as long as humans need sleep. As long
 as it is in contact with moist natural earth, a resting fungal creature regains hit points as though
 it were undergoing complete bed rest and long term care (4 hit points per Hit Die for each day of

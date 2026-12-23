@@ -125,7 +125,7 @@ light weapon is an object two size categories smaller than the wielder, a one-ha
 object one size category smaller than the wielder, and a two-handed weapon is an object of the same
 size category as the wielder.
 
-> _Inappropriately Sized Weapons_A creature can't make optimum use of a weapon that isn't properly
+> _Inappropriately Sized Weapons:_ A creature can't make optimum use of a weapon that isn't properly
 > sized for it. A cumulative –2 penalty applies on attack rolls for each size category of difference
 > between the size of its intended wielder and the size of its actual wielder. If the creature isn't
 > proficient with the weapon, a –4 nonproficiency penalty also applies.
@@ -176,7 +176,7 @@ critical multiplier (using all applicable modifiers on each roll), and add all t
 Extra damage over and above a weapon's normal damage (such as sneak attack damage or bonus damage
 from the flaming weapon quality) is not multiplied when you score a critical hit.
 
-> _×2_The weapon deals double damage on a critical hit. Some weapons deal triple or quadruple
+> _×2:_ The weapon deals double damage on a critical hit. Some weapons deal triple or quadruple
 > damage.
 >
 > _×2/×3_: One head of this double weapon deals double damage on a critical hit. The other head

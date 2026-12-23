@@ -171,7 +171,7 @@ instantaneously changes as appropriate to allow the use of that ability, growing
 fangs as necessary. The animal lord can use this ability to take the shape of the base animal (as
 _[shapechange](ref/spell/shapechange)_) as a move action.
 
-_Dominion (Su)_In both forms, an animal lord is treated as if constantly under the effects of a
+_Dominion (Su):_ In both forms, an animal lord is treated as if constantly under the effects of a
 _[speak with animals](ref/spell/speak-with-animals)_ spell, but this only applies to creatures of
 the animal lord's species affinity (see below). In addition, an animal lord can cast
 _[charm animal](ref/spell/charm-animal)_ on any animal of its affinity as a

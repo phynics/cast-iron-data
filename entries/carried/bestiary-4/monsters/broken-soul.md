@@ -149,17 +149,17 @@ Ability Type: Supernatural
 A broken soul gains the following special attacks. Save DCs are equal to 10 + 1/2 the broken soul's
 Hit Dice + the broken soul's Charisma modifier unless otherwise noted.
 
-_Agonized Wail _As a standard action, a broken soul can emit an agonized wail that inspires terror
+_Agonized Wail:_ As a standard action, a broken soul can emit an agonized wail that inspires terror
 in those who hear it. All creatures within 120 feet must succeed at a Will save or become shaken for
 as long as they remain within 120 feet of the broken soul. A successful save renders a creature
 immune to that broken soul's agonized wail for 24 hours. This is a sonic mind-affecting fear effect.
 
-_Baleful Gaze (Su)_Any creature within 60 feet of a broken soul must succeed at a Fortitude save or
-take 1d4 points of Strength, Constitution, and Charisma drain. Whatever the result of the saving
+_Baleful Gaze (Su):_ Any creature within 60 feet of a broken soul must succeed at a Fortitude save
+or take 1d4 points of Strength, Constitution, and Charisma drain. Whatever the result of the saving
 throw, the creature cannot be affected by the same broken soul's baleful gaze again for 1 minute.
 
-_Torturous Touch (Su)_A broken soul can make a touch attack to cause hideous, painful wounds to rip
-open in the target's body. This touch deals 2d6 points of slashing damage and 1d6 points of
+_Torturous Touch (Su):_ A broken soul can make a touch attack to cause hideous, painful wounds to
+rip open in the target's body. This touch deals 2d6 points of slashing damage and 1d6 points of
 Dexterity damage, and causes the touched creature to fall prone in a fit of convulsions and be dazed
 for 1d4 rounds. A successful Fortitude save negates the Dexterity damage and the convulsive fit.
 

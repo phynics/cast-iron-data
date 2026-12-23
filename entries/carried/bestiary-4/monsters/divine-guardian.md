@@ -136,14 +136,14 @@ Ability Type: Extraordinary
 A divine guardian is immune to disease, poison, and all mind-affecting effects. It also gains
 [fast healing](ref/umr/fast-healing) 5. In addition, it gains the following defensive ability.
 
-_Ability Healing _A divine guardian heals 1 point of ability damage per round in each damaged
+_Ability Healing:_ A divine guardian heals 1 point of ability damage per round in each damaged
 ability score.
 
 ### Special Attacks {#special-attacks}
 
 A divine guardian gains the following.
 
-_[Spell-Like Abilities](ref/umr/spell-like-abilities)_A divine guardian has a cumulative number of
+_[Spell-Like Abilities](ref/umr/spell-like-abilities):_ A divine guardian has a cumulative number of
 spell-like abilities depending on its Hit Dice. Unless otherwise noted, these abilities are usable
 1/day. CL is equal to the divine guardian's HD or the CL of the base creature's spell-like
 abilities, whichever is higher.
@@ -170,25 +170,25 @@ Ability Type: Extraordinary
 
 A divine guardian gains the following.
 
-_Aura _A divine guardian with the chaotic, evil, good, or lawful subtypes has an aura as if it were
+_Aura:_ A divine guardian with the chaotic, evil, good, or lawful subtypes has an aura as if it were
 an aligned outsider of equivalent Hit Dice (see the _[detect evil](ref/spell/detect-evil)_ spell for
 details).
 
-_Blessed Life (Ex)_A divine guardian does not age or breathe. It does not require food, drink, or
+_Blessed Life (Ex):_ A divine guardian does not age or breathe. It does not require food, drink, or
 sleep.
 
-_Divine Swiftness (Ex)_A divine guardian is gifted with incredible speed, granting it a +4 bonus on
-initiative rolls. In addition, each of the base creature's speeds is doubled. If the base creature
-has a fly speed, the divine guardian's maneuverability becomes perfect if it was not already. If the
-divine guardian acquires the air, earth, or water subtype, it gains a fly, burrow, or swim speed
-equal to its highest speed.
+_Divine Swiftness (Ex):_ A divine guardian is gifted with incredible speed, granting it a +4 bonus
+on initiative rolls. In addition, each of the base creature's speeds is doubled. If the base
+creature has a fly speed, the divine guardian's maneuverability becomes perfect if it was not
+already. If the divine guardian acquires the air, earth, or water subtype, it gains a fly, burrow,
+or swim speed equal to its highest speed.
 
-_Sacred Site (Ex)_Each divine guardian is assigned to guard a specific site sacred to the deity that
-invested it with power. This area may be a structure, a series of structures, or a natural site with
-clearly defined borders. It can be as large as a city, but in most cases it's a single temple or a
-sacred grove. Gods don't waste their powers on places that their worshipers can protect, so most
-divine guardians keep watch over abandoned burial grounds or lost temples. The divine guardian of
-such a site is charged with protecting it from harm and preventing incursions by those not of the
+_Sacred Site (Ex):_ Each divine guardian is assigned to guard a specific site sacred to the deity
+that invested it with power. This area may be a structure, a series of structures, or a natural site
+with clearly defined borders. It can be as large as a city, but in most cases it's a single temple
+or a sacred grove. Gods don't waste their powers on places that their worshipers can protect, so
+most divine guardians keep watch over abandoned burial grounds or lost temples. The divine guardian
+of such a site is charged with protecting it from harm and preventing incursions by those not of the
 faith. It must keep its vigil until the god deems the guardian's task done.
 
 If the divine guardian ever moves out of the area defined as the sacred site, it immediately loses

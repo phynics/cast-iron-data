@@ -118,7 +118,7 @@ Ability Type: Extraordinary
 
 The devil-bound creature gains the following weakness.
 
-_Contract Bound _The creature has signed a contract of service in return for this template. The
+_Contract Bound:_ The creature has signed a contract of service in return for this template. The
 devil must reveal its nature as a creature of Hell when it offers a contract, and it can't hide the
 details of the contract in any way. The creature must enter the agreement willingly (without magical
 compulsion). Usually the creature must perform one or more tasks for the devil, and in exchange the
@@ -166,45 +166,46 @@ the kind of devil it is bound to. The creature uses its Hit Dice or caster level
 higher, as the caster level for its spell-like abilities. Save DCs are based on the creature's
 Intelligence, Wisdom, or Charisma, whichever is highest.
 
-_Accuser_3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, invisibility
+_Accuser:_ 3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, invisibility
 (self only), _[summon swarm](ref/spell/summon-swarm)_
 
-_Barbed_3/day—_[hold monster](ref/spell/hold-monster)_
+_Barbed:_ 3/day—_[hold monster](ref/spell/hold-monster)_
 
-_Bearded_3/day—_[dimension door](ref/spell/dimension-door)_, _rage_
+_Bearded:_ 3/day—_[dimension door](ref/spell/dimension-door)_, _rage_
 
-_Belier_3/day—_[charm monster](ref/spell/charm-monster)_
+_Belier:_ 3/day—_[charm monster](ref/spell/charm-monster)_
 
-_Bone_3/day—_[fly](ref/spell/fly)_, _invisibility_ (self only)
+_Bone:_ 3/day—_[fly](ref/spell/fly)_, _invisibility_ (self only)
 
-_Contract_3/day—_[bestow curse](ref/spell/bestow-curse)_,
+_Contract:_ 3/day—_[bestow curse](ref/spell/bestow-curse)_,
 _[detect thoughts](ref/spell/detect-thoughts)_, locate creature
 
-_Drowning_3/day—_[hydraulic push](ref/spell/hydraulic-push)_,_
+_Drowning:_ 3/day—_[hydraulic push](ref/spell/hydraulic-push)_,_
 [water breathing](ref/spell/water-breathing)_
 
-_Erinyes_3/day—_fear_ (single target), _[unholy blight](ref/spell/unholy-blight)_
+_Erinyes:_ 3/day—_fear_ (single target), _[unholy blight](ref/spell/unholy-blight)_
 
-_Handmaiden_3/day—_[black tentacles](ref/spell/black-tentacles)_;
+_Handmaiden:_ 3/day—_[black tentacles](ref/spell/black-tentacles)_;
 1/day—_[true seeing](ref/spell/true-seeing)_
 
-_Horned_3/day—_[dispel good](ref/spell/dispel-good)_, _[fireball](ref/spell/fireball)_
+_Horned:_ 3/day—_[dispel good](ref/spell/dispel-good)_, _[fireball](ref/spell/fireball)_
 
-_Host_3/day—_[dimension door](ref/spell/dimension-door)_, _[fly](ref/spell/fly)_
+_Host:_ 3/day—_[dimension door](ref/spell/dimension-door)_, _[fly](ref/spell/fly)_
 
-_Ice_3/day—_[cone of cold](ref/spell/cone-of-cold)_, _[ice storm](ref/spell/ice-storm)_
+_Ice:_ 3/day—_[cone of cold](ref/spell/cone-of-cold)_, _[ice storm](ref/spell/ice-storm)_
 
-_Immolation_3/day—_[fire shield](ref/spell/fire-shield)_,_ [fireball](ref/spell/fireball)_
+_Immolation:_ 3/day—_[fire shield](ref/spell/fire-shield)_,_ [fireball](ref/spell/fireball)_
 
-_Imp_3/day—_invisibility_ (self only), _[polymorph](ref/spell/polymorph)_ (self only, same size as
+_Imp:_ 3/day—_invisibility_ (self only), _[polymorph](ref/spell/polymorph)_ (self only, same size as
 base creature)
 
-_Nemesis_3/day—_invisibility_, _[scorching ray](ref/spell/scorching-ray)_;
+_Nemesis:_ 3/day—_invisibility_, _[scorching ray](ref/spell/scorching-ray)_;
 1/day—_[blasphemy](ref/spell/blasphemy)_
 
-_Pit Fiend_3/day—quickened _fireball, invisibility_; 1/day—_[blasphemy](ref/spell/blasphemy)_
+_Pit Fiend:_ 3/day—quickened _fireball, invisibility_; 1/day—_[blasphemy](ref/spell/blasphemy)_
 
-_Abilities_Adjust the base creature's ability scores according to the kind of devil it is bound to.
+_Abilities:_ Adjust the base creature's ability scores according to the kind of devil it is bound
+to.
 
 ::: table
 head = [

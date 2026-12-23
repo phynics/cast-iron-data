@@ -83,13 +83,13 @@ a standard action (unless otherwise noted) that does not provoke an attack of op
 are Intelligence-based.
 
 ::: paragraph indented
-_Cackle Hex (Su) _As a move action, the penanggalen may cackle. Any creature within 30 feet that is
+_Cackle Hex (Su)_ As a move action, the penanggalen may cackle. Any creature within 30 feet that is
 under the effects of the penanggalen's evil eye or misfortune hex has the duration of that hex
 extended by 1 round.
 :::
 
 ::: paragraph indented
-_Evil Eye Hex (Su) _This hex causes the target creature to take a –2 penalty on one of the following
+_Evil Eye Hex (Su)_ This hex causes the target creature to take a –2 penalty on one of the following
 (penanggalen's choice): AC, ability checks, attack rolls, saving throws, or skill checks. This
 effect lasts for 6 rounds, or only 1 round if the target succeeds at a DC 15 Will save. This is a
 mind-affecting effect.

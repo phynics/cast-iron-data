@@ -178,25 +178,25 @@ successful Reflex save halves the damage and reduces the energy drain to 1 negat
 DC to remove these negative levels is equal to the ravener's breath weapon DC. The ravener adds 1
 hit point to its soul ward ability for each negative level bestowed in this way.
 
-_Cowering Fear (Su)_Any creature shaken by the ravener's frightful presence is cowering instead of
+_Cowering Fear (Su):_ Any creature shaken by the ravener's frightful presence is cowering instead of
 shaken for the first round of the effect, and shaken for the rest of the duration. Any creature that
 is panicked by its frightful presence is instead cowering for the duration.
 
-_Soul Consumption (Su)_When a living creature within 30 feet of a ravener dies, that creature's soul
-is torn from its body and pulled into the ravener's maw if the dying creature fails a Will save (DC
-equals the save DC of the ravener's breath weapon). This adds a number of hit points to the
+_Soul Consumption (Su):_ When a living creature within 30 feet of a ravener dies, that creature's
+soul is torn from its body and pulled into the ravener's maw if the dying creature fails a Will save
+(DC equals the save DC of the ravener's breath weapon). This adds a number of hit points to the
 ravener's soul ward equal to the dead creature's Hit Dice. Creatures that have their souls consumed
 in this way can only be brought back to life through _miracle, true resurrection_, or
 _[wish](ref/spell/wish)_.
 
-_Soul Magic (Sp)_A ravener retains the base creature's spellcasting capability, adding three levels
-to the base creature's caster level. This increases the number of spells known by the ravener, but
-the ravener loses all spell slots. Instead, whenever the ravener wishes to cast any one of its
-spells known, it consumes a number of hit points from its soul ward equal to the spell slot level
-necessary to cast the spell (including increased levels for metamagic feats and so on). If the soul
-ward has insufficient hit points, the ravener cannot cast that spell. Casting a spell that reduces
-its soul ward to exactly 0 hit points does not harm the ravener (though most are not comfortable
-without this buffer of soul-energy and try to replenish it quickly).
+_Soul Magic (Sp):_ A ravener retains the base creature's spellcasting capability, adding three
+levels to the base creature's caster level. This increases the number of spells known by the
+ravener, but the ravener loses all spell slots. Instead, whenever the ravener wishes to cast any one
+of its spells known, it consumes a number of hit points from its soul ward equal to the spell slot
+level necessary to cast the spell (including increased levels for metamagic feats and so on). If the
+soul ward has insufficient hit points, the ravener cannot cast that spell. Casting a spell that
+reduces its soul ward to exactly 0 hit points does not harm the ravener (though most are not
+comfortable without this buffer of soul-energy and try to replenish it quickly).
 
 #### Abilities {#abilities}
 

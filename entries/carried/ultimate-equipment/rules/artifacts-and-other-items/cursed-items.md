@@ -66,7 +66,7 @@ get rid of the item.
 The three varieties of intermittent functioning items all function perfectly as intended—at least
 some of the time. The three varieties are unreliable, dependent, and uncontrolled items.
 
-> _Unreliable_Each time the item is activated, there is a 5% chance (01–05 on d%) that it does not
+> _Unreliable:_ Each time the item is activated, there is a 5% chance (01–05 on d%) that it does not
 > function.
 >
 > _Dependent_: The item only functions in certain situations. To determine the situation, select or
@@ -97,8 +97,8 @@ some of the time. The three varieties are unreliable, dependent, and uncontrolle
 |97–99|On holy days or during particular astrological events|
 |100|More than 100 miles from a particular site|
 
-> _Uncontrolled_An uncontrolled item occasionally activates at random times. Roll d% every day. On a
-> result of 01–05, the item activates at some random point during that day.
+> _Uncontrolled:_ An uncontrolled item occasionally activates at random times. Roll d% every day. On
+> a result of 01–05, the item activates at some random point during that day.
 
 ### Requirement {#requirement}
 

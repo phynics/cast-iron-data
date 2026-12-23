@@ -188,11 +188,12 @@ Ability Type: Supernatural
 
 A mummified creature gains the following special attacks.
 
-_Burst of Vengeance _Despite its slow, lumbering nature, a mummified creature is capable of lurching
-forward to attack with a short but surprising explosion of speed. Twice per day as a swift action, a
-mummified creature may act as if affected by a _[haste](ref/spell/haste)_ spell for 1 round.
+_Burst of Vengeance:_ Despite its slow, lumbering nature, a mummified creature is capable of
+lurching forward to attack with a short but surprising explosion of speed. Twice per day as a swift
+action, a mummified creature may act as if affected by a _[haste](ref/spell/haste)_ spell for 1
+round.
 
-_Dust Stroke (Su)_A creature killed by a mummified creature's natural attack or slam attack is
+_Dust Stroke (Su):_ A creature killed by a mummified creature's natural attack or slam attack is
 disintegrated into a cloud of dust and ash, completely destroying the victim's body (as
 _[disintegrate](ref/spell/disintegrate)_).
 

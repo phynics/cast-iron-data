@@ -172,20 +172,20 @@ Ability Type: Extraordinary
 A nosferatu gains several special attacks. Its save DCs are equal to 10 + 1/2 the nosferatu's Hit
 Dice + the nosferatu's Cha modifier unless otherwise noted.
 
-_[Blood Drain](ref/carried/bestiary/rules/universal-monster-rules/blood-drain) _A nosferatu can suck
-blood from a helpless, willing, or grappled living victim with its fangs by making a successful
+_[Blood Drain](ref/carried/bestiary/rules/universal-monster-rules/blood-drain):_ A nosferatu can
+suck blood from a helpless, willing, or grappled living victim with its fangs by making a successful
 grapple check. If it pins the foe, it drains blood, draining 1d4 points of Constitution and Wisdom
 each round the pin is maintained. On each round it drains blood, the nosferatu gains 5 temporary hit
 points that last for 1 hour (up to a maximum number of temporary hit points equal to its full normal
 hit points).
 
-_Dominate (Su)_A nosferatu can crush a humanoid opponent's will as a standard action. Anyone the
+_Dominate (Su):_ A nosferatu can crush a humanoid opponent's will as a standard action. Anyone the
 nosferatu targets must succeed at a Will save or fall instantly under the nosferatu's influence, as
 though by a _[dominate person](ref/spell/dominate-person)_ spell (caster level 12th). This ability
 has a range of 30 feet. At the GM's discretion, some nosferatu (such as a very old one or with an
 unusually strong bloodline) might be able to affect different creature types with this power.
 
-_Telekinesis (Su)_As a standard action, a nosferatu can use _[telekinesis](ref/spell/telekinesis)_
+_Telekinesis (Su):_ As a standard action, a nosferatu can use _[telekinesis](ref/spell/telekinesis)_
 (caster level 12th).
 
 ### Special Qualities {#special-qualities}
@@ -196,18 +196,18 @@ Ability Type: Extraordinary
 
 A nosferatu gains the following.
 
-_[Spider Climb](ref/spell/spider-climb) _A nosferatu can climb sheer surfaces as though under the
+_[Spider Climb](ref/spell/spider-climb):_ A nosferatu can climb sheer surfaces as though under the
 effects of a _[spider climb](ref/spell/spider-climb)_ spell.
 
-_Swarm Form (Su)_As a standard action, a nosferatu can change into a bat swarm, centipede swarm, rat
-swarm, or spider swarm. The nosferatu gains the natural weapons and extraordinary special attacks of
-the swarm it has transformed into. The swarm has the same number of hit points as the nosferatu.
-While in swarm form, a nosferatu can't use its claw attacks or any of its special attacks. It
-retains the defensive abilities, weaknesses, and special qualities it gains from being a nosferatu,
-counts as an undead creature, and can use any of the swarm's abilities and defenses. It can remain
-in swarm form until it assumes another form or until the next sunrise.
+_Swarm Form (Su):_ As a standard action, a nosferatu can change into a bat swarm, centipede swarm,
+rat swarm, or spider swarm. The nosferatu gains the natural weapons and extraordinary special
+attacks of the swarm it has transformed into. The swarm has the same number of hit points as the
+nosferatu. While in swarm form, a nosferatu can't use its claw attacks or any of its special
+attacks. It retains the defensive abilities, weaknesses, and special qualities it gains from being a
+nosferatu, counts as an undead creature, and can use any of the swarm's abilities and defenses. It
+can remain in swarm form until it assumes another form or until the next sunrise.
 
-_Telepathy (Su)_A nosferatu can communicate telepathically with any creature within 60 feet that
+_Telepathy (Su):_ A nosferatu can communicate telepathically with any creature within 60 feet that
 speaks the same language it does. In addition, a nosferatu can use this ability to communicate with
 any animal, magical beast, or vermin.
 
