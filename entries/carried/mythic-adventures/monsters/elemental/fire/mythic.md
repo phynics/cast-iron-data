@@ -49,8 +49,8 @@ Space: 15 ft.
 Reach: 15 ft.
 Special Attacks: blinding blaze, burn (2d10, DC 22), inferno, mythic power (5/day, surge +1d8)
 Spell-like abilities: (CL 16th; concentration +16)\
-At will-_[produce flame](ref/spell/produce-flame)_\
-5/day-_[flame arrow](ref/spell/flame-arrow)_, _[wall of fire](ref/spell/wall-of-fire)_
+At will—_[produce flame](ref/spell/produce-flame)_\
+5/day—_[flame arrow](ref/spell/flame-arrow)_, _[wall of fire](ref/spell/wall-of-fire)_
 Ability Scores: Str 26, Dex 29, Con 18, Int 12, Wis 13, Cha 11
 Base Atk: +16
 CMB: +26

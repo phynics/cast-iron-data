@@ -34,8 +34,10 @@ Self-Realization (Strength)^[1](ref/faith/kurgess#footnote-a)^, [Trade](ref/doma
 **Centers of Worship** Andoran, Druma, Isger, Taldor\
 **Nationality** Taldan
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Find the nearest boulder, log, or other unattended object that you can reliably lift over your
 > head, and hold it up high for the duration of the obedience while meditating on the ennobling
 > nature of sports and tests of physical might. If you are interrupted at any time by any creature

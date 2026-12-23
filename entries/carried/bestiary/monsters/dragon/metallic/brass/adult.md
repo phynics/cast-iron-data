@@ -49,12 +49,12 @@ Speed: 60 ft., burrow 30 ft., fly 200 ft. (poor)
 Melee: bite +20 (2d6+10), 2 claws +20 (1d8+7), 2 wings +15 (1d6+3), tail slap +15 (1d8+10)
 Special Attacks: breath weapon (80-ft. line, DC 22, 12d4 fire), desert wind, sleep breath
 Spell-like abilities: (CL 14th)\
-At will-_[endure elements](ref/spell/endure-elements)_, _[speak with animals](ref/spell/speak-with-animals)_, _[suggestion](ref/spell/suggestion)_ (DC 18)
+At will—_[endure elements](ref/spell/endure-elements)_, _[speak with animals](ref/spell/speak-with-animals)_, _[suggestion](ref/spell/suggestion)_ (DC 18)
 Spells known: (CL 7th)\
-3rd (5/day)-_[hold person](ref/spell/hold-person)_ (DC 18), _[tongues](ref/spell/tongues)_\
-2nd (7/day)-_alter self, detect thoughts_ (DC 15)_, see invisibility_\
-1st (7/day)-_alarm, charm person_ (DC 16), _protection from evil, shield, ventriloquism_\
-0 (at will)-_arcane mark, dancing lights, detect magic, ghost sound_ (DC 13)_, mage hand, message, prestidigitation_
+3rd (5/day)—_[hold person](ref/spell/hold-person)_ (DC 18), _[tongues](ref/spell/tongues)_\
+2nd (7/day)—_alter self, detect thoughts_ (DC 15)_, see invisibility_\
+1st (7/day)—_alarm, charm person_ (DC 16), _protection from evil, shield, ventriloquism_\
+0 (at will)—_arcane mark, dancing lights, detect magic, ghost sound_ (DC 13)_, mage hand, message, prestidigitation_
 Ability Scores: Str 25, Dex 12, Con 21, Int 16, Wis 17, Cha 16
 Base Atk: +14
 CMB: +22

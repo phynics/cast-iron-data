@@ -30,8 +30,10 @@ kind = "none"
 **Sacred Animal(s)** None\
 **Sacred Color(s)** Yellow
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend an hour in absolute stillness, meditating in an area surrounded by rich furnishings and
 > dressed in elegant and expensive clothing and jewelry. The total combined value of your clothing
 > and the furnishings of the area within 30 feet of your meditation spot must be at least 1,000 gp

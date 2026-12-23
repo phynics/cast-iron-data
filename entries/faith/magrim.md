@@ -36,8 +36,10 @@ kind = "none"
 **Centers of Worship** Highhelm, Larrad, Janderhoff, Rolgrimmdur, Tar-Kazmukh, Undercroft\
 **Nationality** Five Kings Mountains, dwarf
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Using a chisel and hammer, carve the rune for "repose" on a stone entryway or cave entrance. If no
 > appropriate entryway is available, carve multiple runes on a stone surface, creating an arch of
 > runes related to Magrim. These runes can be marked on a stone surface representative of some

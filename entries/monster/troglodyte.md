@@ -163,8 +163,8 @@ Troglodyte paragons are Large troglodytes with 7 Hit Dice. Their natural armor b
 their claw attacks deal 1d8 points of damage, and their bite attacks deal 1d6 points of damage.
 Troglodyte paragons have the following ability scores instead of the standard troglodyte ability
 scores: Str 22, Dex 9, Con 16, Int 13, Wis 10, and Cha 15. They can use the following spell-like
-abilities: constant-arcane sight; at will-hypnotism, speak with animals (dinosaurs and reptiles
-only); 3/day-cause fear, charm monster. Troglodyte paragons with at least 14 Hit Dice (including
+abilities: constant—arcane sight; at will—hypnotism, speak with animals (dinosaurs and reptiles
+only); 3/day—cause fear, charm monster. Troglodyte paragons with at least 14 Hit Dice (including
 both racial HD and those from class levels) can also use dominate monster once per day. A typical
 troglodyte paragon's skills (not counting ranks gained through class levels) are Intimidate +9,
 Perception +7, Stealth +10 (+14 in rocky areas).

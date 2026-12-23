@@ -255,16 +255,16 @@ while making Climb checks.
 The following new advanced rogue talents can be selected by any rogue of 10th level or higher who
 meets the prerequisites.
 
-### Confounding Blades {#confounding-blades}
+### Confounding Blades\* {#confounding-blades}
 
 ::: statblock
 Ability Type: Extraordinary
 :::
 
 ::: paragraph indented
-\* When a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage,
+When a rogue with this talent hits a creature with a melee weapon that deals sneak attack damage,
 her target cannot make attacks of opportunity for 1d4+1 rounds. The rogue must have the slow
-reaction rogue talent before she can choose this talent.
+reactions rogue talent before she can choose this talent.
 :::
 
 ### Familiar {#familiar}

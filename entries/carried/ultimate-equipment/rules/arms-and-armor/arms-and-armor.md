@@ -31,3 +31,8 @@ qualities, and damage for weapons of unusual sizes.
 Lastly, special materials ensure that your weapons and armor have mechanics as unique as their
 appearances. Will your armor be made from dragonhide or adamantine? Angelskin or blood crystal?
 Perhaps your primitive character carries only stone weapons, or bronze? The choice is yours.
+
+::: entry-link
+target = "ref/carried/ultimate-equipment/rules/arms-and-armor"
+title = "Arms And Armor"
+:::

@@ -20,11 +20,7 @@ the new troll options presented here complement these racial abilities.
 
 The following archetype is available to trolls.
 
-### Troll Fury {#troll-fury}
-
-::: statblock
-Abbrev: Druid
-:::
+### Troll Fury (Druid) {#troll-fury}
 
 Troll furies combine a druid's love of natural balance with a single-minded devotion to the welfare
 of the troll tribe. Trolls require a lot of prey to keep fed, and if their hunting grounds are upset
@@ -79,11 +75,7 @@ venom immunity.
 
 The following feats are available to trolls.
 
-### Cooperative Rend {#cooperative-rend}
-
-::: statblock
-Abbrev: Combat, Teamwork
-:::
+### Cooperative Rend (Combat, Teamwork) {#cooperative-rend}
 
 You and an ally each sink a claw into your foe—then all you have to do is pull.
 
@@ -106,11 +98,7 @@ target with at least one of your claw attacks to use your rend ability.
 You must hit with two of your claw attacks to use your rend ability.
 :::
 
-### Great Rend {#great-rend}
-
-::: statblock
-Abbrev: Combat
-:::
+### Great Rend (Combat) {#great-rend}
 
 You use your teeth and claws to rip your foes to shreds.
 
@@ -127,11 +115,7 @@ If you are able to use your rend ability on the same turn that you also succeed 
 your rend deals an amount of additional damage equal to half your Strength modifier.
 :::
 
-### Mighty Bite {#mighty-bite}
-
-::: statblock
-Abbrev: Combat
-:::
+### Mighty Bite (Combat) {#mighty-bite}
 
 Your rending claws expose your opponent's vital organs to your teeth.
 
@@ -150,11 +134,7 @@ effects that increase your bite's critical threat range (such as the _keen_ weap
 or the Improved Critical feat).
 :::
 
-### Raging Regeneration {#raging-regeneration}
-
-::: statblock
-Abbrev: Combat
-:::
+### Raging Regeneration (Combat) {#raging-regeneration}
 
 Your rage pushes your ability to regenerate beyond its normal limits.
 

@@ -41,7 +41,7 @@ Ref: +1
 Will: +6
 Speed: 30 ft.
 Melee: mwk sickle +4 (1d6)
-Adept spells prepared: (CL 7th; concentration +8); 2nd-cure moderate wounds, web (DC 13); 1st-bless, command (DC 12), cure light wounds, obscuring mist; 0 (at will)-guidance, stabilize, touch of fatigue (DC 11)
+Adept spells prepared: (CL 7th; concentration +8); 2nd-cure moderate wounds, web (DC 13); 1st-bless, command (DC 12), cure light wounds, obscuring mist; 0 (at will)—guidance, stabilize, touch of fatigue (DC 11)
 Ability Scores: Str 10, Dex 8, Con 12, Int 12, Wis 13, Cha 11
 Base Atk: +3
 CMB: +3

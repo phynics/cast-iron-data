@@ -49,8 +49,8 @@ Space: 15 ft.
 Reach: 15 ft.
 Special Attacks: earth mastery, mythic power (5/day, surge +1d8), petrify, stun, trample (4d6+18, DC 30)
 Spell-like abilities: (CL 16th; concentration +16)\
-At will-_[stone shape](ref/spell/stone-shape)_\
-5/day-_[transmute mud to rock](ref/spell/transmute-mud-to-rock)_ (DC 15)
+At will—_[stone shape](ref/spell/stone-shape)_\
+5/day—_[transmute mud to rock](ref/spell/transmute-mud-to-rock)_ (DC 15)
 Ability Scores: Str 34, Dex 8, Con 21, Int 12, Wis 13, Cha 11
 Base Atk: +16
 CMB: +30 (+34 bull rush or overrun, +32 sunder)

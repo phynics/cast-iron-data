@@ -28,8 +28,10 @@ kind = "none"
 **Sacred Animal(s)** Dove\
 **Sacred Color(s)** Gray, white
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Recite all the names you can recall of those who have died by your hand. Mediate upon their faces
 > and the circumstances of their deaths, evaluating your actions in the light of cold law. Gain a +4
 > sacred bonus to AC against critical hit confirmation rolls.

@@ -62,8 +62,10 @@ release of a wagonload of butterflies; autumnal equinox)\
 Varisia\
 **Nationality** Varisian
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 75\
 > The character gains 20 luck points that can be spent at any time as a free action to increase the
 > rolled result of a single d20 roll on a one-to-one basis. This ability can be used as many times
@@ -71,8 +73,10 @@ Varisia\
 > luck points can be spent after the result of the roll is determined, but must be spent immediately
 > or the opportunity to adjust the luck of that roll is lost.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Dance in a random pattern beneath the light of the stars, trusting in the guidance of destiny. If
 > no stars are currently visible, softly sing or chant all of the names of stars that you know as
 > you perform your dance. Let your mind expand and turn your thoughts away from where your feet
@@ -141,7 +145,9 @@ Varisia\
 >   actions available to draw the starknife, or have the [Quick Draw](ref/feat/quick-draw) feat or a
 >   similar ability.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Desna's Shooting Star](ref/feat/divine-fighting-technique#sec-desna-s-shooting-star)
 

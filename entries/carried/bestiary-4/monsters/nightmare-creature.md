@@ -46,9 +46,9 @@ Speed: 30 ft., climb 30 ft., fly 10 ft. (perfect)
 Melee: bite +5 (1d6+2 plus poison), 2 claws +5 (1d4+2)
 Special Attacks: night terrors (DC 13), poison, traps, web (+8 ranged, DC 15, 4 hp)
 Spell-like abilities: (CL 4th; concentration +5)\
-Constant-_[protection from good](ref/spell/protection-from-good)_\
-3/day-_[detect thoughts](ref/spell/detect-thoughts)_ (DC 13), _[dream](ref/spell/dream)_ (DC 16), _[nightmare](ref/spell/nightmare)_ (DC 16), _[suggestion](ref/spell/suggestion)_ (DC 14)\
-1/day-_[shadow walk](ref/spell/shadow-walk)_
+Constant—_[protection from good](ref/spell/protection-from-good)_\
+3/day—_[detect thoughts](ref/spell/detect-thoughts)_ (DC 13), _[dream](ref/spell/dream)_ (DC 16), _[nightmare](ref/spell/nightmare)_ (DC 16), _[suggestion](ref/spell/suggestion)_ (DC 14)\
+1/day—_[shadow walk](ref/spell/shadow-walk)_
 Ability Scores: Str 14, Dex 21, Con 17, Int 8, Wis 15, Cha 12
 Base Atk: +3
 CMB: +5
@@ -143,17 +143,17 @@ Ability Type: Extraordinary
 
 A nightmare creature gains DR 5/good or silver and the following defensive abilities.
 
-_Feign Death _Whenever a nightmare creature is unconscious, it appears dead. A conscious nightmare
+_Feign Death:_ Whenever a nightmare creature is unconscious, it appears dead. A conscious nightmare
 creature can also make itself appear dead as an immediate action. Any creature that physically
 interacts with a nightmare creature feigning death must succeed at a Heal check or Will saving throw
 (DC 10 + 1/2 the nightmare creature's Hit Dice + the nightmare creature's Intelligence or Charisma
 modifier, whichever is higher) to recognize it is actually alive.
 
-_Illusion Resistance_ _(Ex)_A nightmare creature automatically disbelieves illusions (no saving
+_Illusion Resistance (Ex):_ A nightmare creature automatically disbelieves illusions (no saving
 throw required) and has a +4 bonus on saving throws to resist illusion effects.
 
-_Regeneration 5 (Ex)_Good-aligned weapons, silver weapons, and spells with the good descriptor cause
-a nightmare creature's regeneration to stop functioning for 1 round.
+_Regeneration 5 (Ex):_ Good-aligned weapons, silver weapons, and spells with the good descriptor
+cause a nightmare creature's regeneration to stop functioning for 1 round.
 
 ### Speed {#speed}
 
@@ -167,16 +167,16 @@ creature's Hit Dice + its Charisma modifier unless otherwise noted. The nightmar
 level is equal to its total Hit Dice (or the caster level of the base creature's
 [spell-like abilities](ref/umr/spell-like-abilities), whichever is higher).
 
-_Fear Aura (Su)_All creatures within a 60-foot radius that see or hear a nightmare creature must
+_Fear Aura (Su):_ All creatures within a 60-foot radius that see or hear a nightmare creature must
 succeed at a Will save or be shaken for as long as they are within the aura. Whether or not the save
 is successful, that creature cannot be affected again by the same nightmare creature's fear aura for
 24 hours. This is a mind-affecting fear affect.
 
-_Frightful Presence (Su)_This ability activates when the nightmare creature charges, attacks during
-a surprise round, or succeeds at a DC 15 Intimidate or Perform check. Its frightful presence has a
-range of 30 feet.
+_Frightful Presence (Su):_ This ability activates when the nightmare creature charges, attacks
+during a surprise round, or succeeds at a DC 15 Intimidate or Perform check. Its frightful presence
+has a range of 30 feet.
 
-_Night Terrors (Su)_Once a nightmare creature enters a target's mind with its
+_Night Terrors (Su):_ Once a nightmare creature enters a target's mind with its
 _[dream](ref/spell/dream)_ or _[nightmare](ref/spell/nightmare)_
 [spell-like ability](ref/umr/spell-like-abilities), it can attempt to control the target's dream. If
 the target fails a Will saving throw, it remains asleep and trapped in the dream world with the
@@ -187,7 +187,7 @@ damage each hour it is trapped in the dream; if it takes any Charisma damage, it
 unable to regain arcane spells for the next 24 hours. The target dies if this Charisma damage equals
 or exceeds its actual Charisma score.
 
-_[Spell-Like Abilities](ref/umr/spell-like-abilities)_A nightmare creature gains the following
+_[Spell-Like Abilities](ref/umr/spell-like-abilities):_ A nightmare creature gains the following
 spell-like abilities: Constant—_[protection from good](ref/spell/protection-from-good)_;
 3/day—_[detect thoughts](ref/spell/detect-thoughts)_, _[dream](ref/spell/dream)_,
 _[nightmare](ref/spell/nightmare)_, _[suggestion](ref/spell/suggestion)_;
@@ -216,14 +216,14 @@ Ability Type: Supernatural
 
 A nightmare lord gains several special attacks.
 
-_Dream Slave _Instead of killing a target with its night terror ability, a nightmare lord may
+_Dream Slave:_ Instead of killing a target with its night terror ability, a nightmare lord may
 instead enslave it with a permanent _[dominate monster](ref/spell/dominate-monster)_ effect. The
 enslaved creature is healed of all Charisma damage taken from night terrors.
 
-_Nightmare Magic (Su)_The nightmare lord gains a +4 bonus to the DCs of its spells and
+_Nightmare Magic (Su):_ The nightmare lord gains a +4 bonus to the DCs of its spells and
 [spell-like abilities](ref/umr/spell-like-abilities) of the phantasm and shadow subschools.
 
-_[Spell-Like Abilities](ref/umr/spell-like-abilities)_A nightmare lord gains the following
+_[Spell-Like Abilities](ref/umr/spell-like-abilities):_ A nightmare lord gains the following
 spell-like abilities: 3/day—_[deep slumber](ref/spell/deep-slumber)_, _invisibility_, _plane
 __shift_ (from the Material Plane to the Dimension of Dreams or back again),
 _[shadow walk](ref/spell/shadow-walk)_; 1/day—_[feeblemind](ref/spell/feeblemind)_,

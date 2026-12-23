@@ -36,19 +36,19 @@ rat as her mount.
 :::
 
 ::: paragraph statline
-**Size **Medium
+**Size** Medium
 :::
 
 ::: paragraph statline
-**Speed **40 ft., climb 20 ft., swim 20 ft.
+**Speed** 40 ft., climb 20 ft., swim 20 ft.
 :::
 
 ::: paragraph statline
-**AC **+1 natural armor
+**AC** +1 natural armor
 :::
 
 ::: paragraph statline
-**Attack **bite (1d6)
+**Attack** bite (1d6)
 :::
 
 ::: paragraph statline
@@ -64,7 +64,7 @@ rat as her mount.
 :::
 
 ::: paragraph statline
-**AC **+2 natural armor
+**AC** +2 natural armor
 :::
 
 ::: paragraph statline

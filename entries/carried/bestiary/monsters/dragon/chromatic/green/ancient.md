@@ -50,15 +50,15 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, DC 28, 20d6 acid), crush (Medium creatures, DC 28, 4d6+18), miasma, tail sweep
 Spell-like abilities: (CL 23rd)\
-At will-_[charm person](ref/spell/charm-person)_ (DC 16), _[dominate person](ref/spell/dominate-person)_ (DC 20), _[entangle](ref/spell/entangle)_ (DC 16), _plant growth, suggestion_ (DC 18)
+At will—_[charm person](ref/spell/charm-person)_ (DC 16), _[dominate person](ref/spell/dominate-person)_ (DC 20), _[entangle](ref/spell/entangle)_ (DC 16), _plant growth, suggestion_ (DC 18)
 Spells known: (CL 13th)\
-6th (4/day)-_[disintegrate](ref/spell/disintegrate)_ (DC 21), _[true seeing](ref/spell/true-seeing)_\
-5th (7/day)-_polymorph, summon monster V, teleport_\
-4th (7/day)-_dimension door, ice storm, scrying_ (DC 19)_, stoneskin_\
-3rd (7/day)-_dispel magic, displacement, fireball_ (DC 18), _[haste](ref/spell/haste)_\
-2nd (7/day)-_alter self, detect thoughts_ (DC 17), _locate object, mirror image, see invisibility_\
-1st (7/day)-_magic missile, shield, silent image_ (DC 16)_, summon monster I, ventriloquism_ (DC 16)\
-0 (at will)-_dancing lights, detect magic, ghost sound, mage hand, message, prestidigitation_
+6th (4/day)—_[disintegrate](ref/spell/disintegrate)_ (DC 21), _[true seeing](ref/spell/true-seeing)_\
+5th (7/day)—_polymorph, summon monster V, teleport_\
+4th (7/day)—_dimension door, ice storm, scrying_ (DC 19)_, stoneskin_\
+3rd (7/day)—_dispel magic, displacement, fireball_ (DC 18), _[haste](ref/spell/haste)_\
+2nd (7/day)—_alter self, detect thoughts_ (DC 17), _locate object, mirror image, see invisibility_\
+1st (7/day)—_magic missile, shield, silent image_ (DC 16)_, summon monster I, ventriloquism_ (DC 16)\
+0 (at will)—_dancing lights, detect magic, ghost sound, mage hand, message, prestidigitation_
 Ability Scores: Str 35, Dex 8, Con 25, Int 20, Wis 21, Cha 20
 Base Atk: +23
 CMB: +39

@@ -48,10 +48,10 @@ Space: 5 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (60-ft. line, DC 17, 6d4 fire), sleep breath
 Spell-like abilities: (CL 8th)\
-At will-_[speak with animals](ref/spell/speak-with-animals)_
+At will—_[speak with animals](ref/spell/speak-with-animals)_
 Spells known: (CL 1st)\
-1st (4/day)-_[charm person](ref/spell/charm-person)_ (DC 13), _[comprehend languages](ref/spell/comprehend-languages)_\
-0 (at will)-_dancing lights, detect magic, mage hand, message_
+1st (4/day)—_[charm person](ref/spell/charm-person)_ (DC 13), _[comprehend languages](ref/spell/comprehend-languages)_\
+0 (at will)—_dancing lights, detect magic, mage hand, message_
 Ability Scores: Str 19, Dex 14, Con 17, Int 12, Wis 13, Cha 12
 Base Atk: +8
 CMB: +12

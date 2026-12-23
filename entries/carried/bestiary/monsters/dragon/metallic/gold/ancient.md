@@ -51,16 +51,16 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, DC 31, 20d10 fire), crush, tail sweep, weaken breath
 Spell-like abilities: (CL 26th)\
-At will-_bless, daylight, detect evil, geas/quest, sunburst_ (DC 25)
+At will—_bless, daylight, detect evil, geas/quest, sunburst_ (DC 25)
 Spells known: (CL 15th)\
-7th (5/day)-_[greater teleport](ref/spell/teleport-greater)_, _[resurrection](ref/spell/resurrection)_\
-6th (7/day)-_antimagic field, greater dispel magic, heal_\
-5th (7/day)-_dispel evil, plane shift, teleport, true seeing_\
-4th (7/day)-_divination, restoration, spell immunity, stoneskin_\
-3rd (7/day)-_dispel magic, haste, invisibility purge, prayer_\
-2nd (8/day)-_aid, cure moderate wounds, lesser restoration, resist energy, silence_\
-1st (8/day)-_alarm, divine favor, mage armor, shield, shield of faith_\
-0 (at will)-_detect magic, light, mending, stabilize_, 6 more
+7th (5/day)—_[greater teleport](ref/spell/teleport-greater)_, _[resurrection](ref/spell/resurrection)_\
+6th (7/day)—_antimagic field, greater dispel magic, heal_\
+5th (7/day)—_dispel evil, plane shift, teleport, true seeing_\
+4th (7/day)—_divination, restoration, spell immunity, stoneskin_\
+3rd (7/day)—_dispel magic, haste, invisibility purge, prayer_\
+2nd (8/day)—_aid, cure moderate wounds, lesser restoration, resist energy, silence_\
+1st (8/day)—_alarm, divine favor, mage armor, shield, shield of faith_\
+0 (at will)—_detect magic, light, mending, stabilize_, 6 more
 Ability Scores: Str 39, Dex 8, Con 27, Int 24, Wis 25, Cha 24
 Base Atk: +26
 CMB: +44

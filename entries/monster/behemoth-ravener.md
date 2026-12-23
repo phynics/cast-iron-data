@@ -167,13 +167,13 @@ abilities is CR 19 and has Int 14, Wis 18, and Cha 18. It speaks Celestial, Sylv
 
 **Spell-Like Abilities (CL 15th):**\
 _Always active_-[nondetection](ref/spell/nondetection);\
-_At will_-[create water](ref/spell/create-water),
+_At will_—[create water](ref/spell/create-water),
 [detect animals or plants](ref/spell/detect-animals-or-plants),
 [purify food and drink](ref/spell/purify-food-and-drink),
 [soften earth and stone](ref/spell/soften-earth-and-stone);\
-_3/day_-[cure critical wounds](ref/spell/cure-critical-wounds),
+_3/day_—[cure critical wounds](ref/spell/cure-critical-wounds),
 [heroes' feast](ref/spell/heroes-feast), [move earth](ref/spell/move-earth),
 [plant growth](ref/spell/plant-growth);\
-_1/day_-[find the path](ref/spell/find-the-path), [restoration](ref/spell/restoration)
+_1/day_—[find the path](ref/spell/find-the-path), [restoration](ref/spell/restoration)
 
 **Family:** [Behemoth](ref/family/behemoth)

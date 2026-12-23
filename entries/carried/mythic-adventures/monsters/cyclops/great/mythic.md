@@ -51,7 +51,7 @@ Space: 15 ft.
 Reach: 15 ft.
 Special Attacks: contemptuous toss, earthquake, mythic power (6/day, surge +1d8), powerful charge (gore, 4d6+21), rock throwing (120 ft.)
 Spell-like abilities: (CL 12th; concentration +13)\
-1/day-_[chain lightning](ref/spell/chain-lightning)_ (DC 17)
+1/day—_[chain lightning](ref/spell/chain-lightning)_ (DC 17)
 Ability Scores: Str 38, Dex 13, Con 25, Int 7, Wis 14, Cha 12
 Base Atk: +12
 CMB: +28 (+30 bull rush or overrun)

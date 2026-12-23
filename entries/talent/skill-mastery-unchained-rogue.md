@@ -1,7 +1,7 @@
 +++
 id = "ref/talent/skill-mastery-unchained-rogue"
 kind = "class_option"
-title = "Skill Mastery"
+title = "Skill Mastery (Unchained Rogue)"
 source_ids = ["pathfinder-unchained"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "skill_mastery_unchained_rogue", path = "json/class_ability_rogue_talents.json" },

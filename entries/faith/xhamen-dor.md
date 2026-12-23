@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** None\
 **Sacred Color(s)** Black, dark green
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > You must ingest a toxic fungus, rotting flesh infested with parasites, or flesh harvested from a
 > creature of your own species while the creature sleeps and dreams. Gain a +4 profane bonus on
 > saving throws against effects that cause ability damage or ability drain.

@@ -49,10 +49,10 @@ Space: 10 ft.
 Reach: 5 ft.
 Special Attacks: burst of vengeance, dust stroke, pounce, rake (2 claws +19, 3d6+8/19–20)
 Spell-like abilities: (CL 12th; concentration +16)\
-Constant-_[comprehend languages](ref/spell/comprehend-languages)_, _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[see invisibility](ref/spell/see-invisibility)_\
-3/day-_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_\
-1/day-_[dispel magic](ref/spell/dispel-magic)_, _[legend lore](ref/spell/legend-lore)_, _[locate object](ref/spell/locate-object)_, _[remove curse](ref/spell/remove-curse)_\
-1/week-any one of the following, with a maximum duration of 1 week: _[symbol of fear](ref/spell/symbol-of-fear)_ (DC 20), _[symbol of pain](ref/spell/symbol-of-pain)_ (DC 19), _[symbol of persuasion](ref/spell/symbol-of-persuasion)_ (DC 20), _[symbol of sleep](ref/spell/symbol-of-sleep)_ (DC 19), _[symbol of stunning](ref/spell/symbol-of-stunning)_ (DC 21)
+Constant—_[comprehend languages](ref/spell/comprehend-languages)_, _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[see invisibility](ref/spell/see-invisibility)_\
+3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_\
+1/day—_[dispel magic](ref/spell/dispel-magic)_, _[legend lore](ref/spell/legend-lore)_, _[locate object](ref/spell/locate-object)_, _[remove curse](ref/spell/remove-curse)_\
+1/week—any one of the following, with a maximum duration of 1 week: _[symbol of fear](ref/spell/symbol-of-fear)_ (DC 20), _[symbol of pain](ref/spell/symbol-of-pain)_ (DC 19), _[symbol of persuasion](ref/spell/symbol-of-persuasion)_ (DC 20), _[symbol of sleep](ref/spell/symbol-of-sleep)_ (DC 19), _[symbol of stunning](ref/spell/symbol-of-stunning)_ (DC 21)
 Ability Scores: Str 26, Dex 13, Con -, Int 16, Wis 19, Cha 19
 Base Atk: +12
 CMB: +21
@@ -188,11 +188,12 @@ Ability Type: Supernatural
 
 A mummified creature gains the following special attacks.
 
-_Burst of Vengeance _Despite its slow, lumbering nature, a mummified creature is capable of lurching
-forward to attack with a short but surprising explosion of speed. Twice per day as a swift action, a
-mummified creature may act as if affected by a _[haste](ref/spell/haste)_ spell for 1 round.
+_Burst of Vengeance:_ Despite its slow, lumbering nature, a mummified creature is capable of
+lurching forward to attack with a short but surprising explosion of speed. Twice per day as a swift
+action, a mummified creature may act as if affected by a _[haste](ref/spell/haste)_ spell for 1
+round.
 
-_Dust Stroke (Su)_A creature killed by a mummified creature's natural attack or slam attack is
+_Dust Stroke (Su):_ A creature killed by a mummified creature's natural attack or slam attack is
 disintegrated into a cloud of dust and ash, completely destroying the victim's body (as
 _[disintegrate](ref/spell/disintegrate)_).
 

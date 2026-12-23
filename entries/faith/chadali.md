@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Gecko\
 **Sacred Color(s)** Orange, yellow
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Deliberately lose yourself in a strange place. If there is nowhere for you to lose yourself,
 > blindfold yourself and wander boldly for 200 steps. Gain a +4 sacred bonus to AC against attacks
 > of opportunity provoked by casting spells or using

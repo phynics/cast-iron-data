@@ -66,39 +66,39 @@ Boon: Vikings can provide fairly safe sea passage to any port within a 1-week sa
 :::
 
 ::: paragraph statline
-**AC **22, touch 12, flat-footed 20
+**AC** 22, touch 12, flat-footed 20
 :::
 
 ::: paragraph statline
-**hp **69
+**hp** 69
 :::
 
 ::: paragraph statline
-**Fort **+12
+**Fort** +12
 :::
 
 ::: paragraph statline
-**Will **+5
+**Will** +5
 :::
 
 ::: paragraph statline
-**Melee **+1 battleaxe +14/+9 (1d8+6/19–20/×3) or shortspear +12/+7 (1d6+4)
+**Melee** +1 battleaxe +14/+9 (1d8+6/19–20/×3) or shortspear +12/+7 (1d6+4)
 :::
 
 ::: paragraph statline
-**Ranged **throwing axe +11 (1d6+5) or shortspear +10 (1d6+4)
+**Ranged** throwing axe +11 (1d6+5) or shortspear +10 (1d6+4)
 :::
 
 ::: paragraph statline
-**Str **18
+**Str** 18
 :::
 
 ::: paragraph statline
-**Con **14
+**Con** 14
 :::
 
 ::: paragraph statline
-**CMB **+12 (+16 to overrun); Climb +6, Swim +10
+**CMB** +12 (+16 to overrun); Climb +6, Swim +10
 :::
 
 Vikings are riders of the waves, marauding plunderers from the frozen northern lands who are always

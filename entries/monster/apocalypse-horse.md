@@ -164,9 +164,9 @@ of Famine. Its body looks particularly emaciated, with its midnight flesh clingi
 frame, showing the bones beneath in stark relief. Its body seems to tremble and shake as it moves,
 yet the Black Horse remains hearty and healthy despite this apparent malnutrition.
 
-> _3/day_-[diminish plants](ref/spell/diminish-plants), [feast of ashes](ref/spell/feast-of-ashes)
+> _3/day_—[diminish plants](ref/spell/diminish-plants), [feast of ashes](ref/spell/feast-of-ashes)
 > (DC 19), [waves of fatigue](ref/spell/waves-of-fatigue)\
-> _1/day_-[curse of fell seasons](ref/spell/curse-of-fell-seasons),
+> _1/day_—[curse of fell seasons](ref/spell/curse-of-fell-seasons),
 > [mass hunger for flesh](ref/spell/hunger-for-flesh-mass) (DC 24)
 
 **Apocalyptic Breath Weapon (Su):** The Black Horse's breath weapon deals 2d4 points of
@@ -179,9 +179,9 @@ The Pale Horse of [Charon](ref/monster/horsemen-of-the-apocalypse-charon) is the
 body looks long-dead; its flesh is tinged green with mold and decay and pocked with holes that allow
 the bones within to show through.
 
-> _3/day_-[death knell](ref/spell/death-knell) (DC 19), [sands of time](ref/spell/sands-of-time) (DC
+> _3/day_—[death knell](ref/spell/death-knell) (DC 19), [sands of time](ref/spell/sands-of-time) (DC
 > 20), [slay living](ref/spell/slay-living) (DC 22)\
-> _1/day_-[destruction](ref/spell/destruction) (DC 24), [power word kill](ref/spell/power-word-kill)
+> _1/day_—[destruction](ref/spell/destruction) (DC 24), [power word kill](ref/spell/power-word-kill)
 
 **Apocalyptic Breath Weapon (Su):** The Pale Horse's breath weapon deals 20d8 points of negative
 energy damage (Reflex half). A creature that takes damage from this breath weapon also gains 1
@@ -195,9 +195,9 @@ appearances), though it is soaked in blood and covered in gore. Often, the Red H
 horrific and gory wounds on its body, but these wounds are entirely cosmetic and do not weaken the
 Red Horse at all.
 
-> _3/day_-[haste](ref/spell/haste), [mass pain strike](ref/spell/pain-strike-mass) (DC 22),
+> _3/day_—[haste](ref/spell/haste), [mass pain strike](ref/spell/pain-strike-mass) (DC 22),
 > [spiritual weapon](ref/spell/spiritual-weapon)\
-> _1/day_-[implosion](ref/spell/implosion) (DC 26),
+> _1/day_—[implosion](ref/spell/implosion) (DC 26),
 > [mass inflict serious wounds](ref/spell/inflict-serious-wounds-mass) (DC 24)
 
 **Apocalyptic Breath Weapon (Su):** The Red Horse's breath weapon causes wracking, crippling pain,
@@ -210,9 +210,9 @@ The White Horse of [Apollyon](ref/monster/horsemen-of-the-apocalypse-apollyon) i
 Pestilence. Its body looks filthy and festering, covered with foul pus-dripping sores and rancid
 boils squirming with maggots.
 
-> _3/day_-[fester](ref/spell/fester) (DC 19), [greater contagion](ref/spell/contagion-greater) (DC
+> _3/day_—[fester](ref/spell/fester) (DC 19), [greater contagion](ref/spell/contagion-greater) (DC
 > 22), [stinking cloud](ref/spell/stinking-cloud) (DC 20)\
-> _1/day_-[cursed earth](ref/spell/cursed-earth), [plague storm](ref/spell/plague-storm) (DC 24)
+> _1/day_—[cursed earth](ref/spell/cursed-earth), [plague storm](ref/spell/plague-storm) (DC 24)
 
 **Apocalyptic Breath Weapon (Su):** The White Horse's breath weapon causes the victim to atrophy and
 grow feeble from wasting disease and leprous symptoms, dealing 2d4 points of Strength damage (Reflex

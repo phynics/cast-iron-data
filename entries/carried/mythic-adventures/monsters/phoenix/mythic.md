@@ -52,9 +52,9 @@ Space: 20 ft.
 Reach: 20 ft.
 Special Attacks: burn (2d6, DC 25), incinerate, mythic power (7/day, surge +1d10)
 Spell-like abilities: (CL 18th; concentration +24)\
-Constant-_[detect magic](ref/spell/detect-magic)_, _[detect poison](ref/spell/detect-poison)_, _[see invisibility](ref/spell/see-invisibility)_, _[true seeing](ref/spell/true-seeing)_\
-At will-_[continual flame](ref/spell/continual-flame)_, _[cure critical wounds](ref/spell/cure-critical-wounds)_, _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[remove curse](ref/spell/remove-curse)_, _[wall of fire](ref/spell/wall-of-fire)_\
-3/day-_[fire storm](ref/spell/fire-storm)_ (DC 24), _[greater restoration](ref/spell/restoration-greater)_, _[heal](ref/spell/heal)_, _[mass cure critical wounds](ref/spell/cure-critical-wounds-mass)_, _quickened wall of fire_
+Constant—_[detect magic](ref/spell/detect-magic)_, _[detect poison](ref/spell/detect-poison)_, _[see invisibility](ref/spell/see-invisibility)_, _[true seeing](ref/spell/true-seeing)_\
+At will—_[continual flame](ref/spell/continual-flame)_, _[cure critical wounds](ref/spell/cure-critical-wounds)_, _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[remove curse](ref/spell/remove-curse)_, _[wall of fire](ref/spell/wall-of-fire)_\
+3/day—_[fire storm](ref/spell/fire-storm)_ (DC 24), _[greater restoration](ref/spell/restoration-greater)_, _[heal](ref/spell/heal)_, _[mass cure critical wounds](ref/spell/cure-critical-wounds-mass)_, _quickened wall of fire_
 Ability Scores: Str 29, Dex 27, Con 20, Int 25, Wis 22, Cha 22
 Base Atk: +20
 CMB: +33 (+37 grapple)

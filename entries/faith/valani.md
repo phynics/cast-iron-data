@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Dinosaur\
 **Sacred Color(s)** Brown, gold
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Build a fire and burn an item or set of items worth at least 50 gp. When the flames have died
 > down, roll among the cinders to extinguish the last bits of fire and grind the ashes into the
 > ground. Each time you perform this obedience, choose either acid, cold, electricity, or fire. Gain

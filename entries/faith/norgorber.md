@@ -59,13 +59,17 @@ worshiped on the winter solstice)\
 **Centers of Worship** Absalom, Galt, Nex, Osirion, River Kingdoms, The Shackles, Taldor, Varisia\
 **Nationality** Taldan
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 78\
 > Norgorber grants a permanent +1 untyped bonus to Dexterity.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > While moving through a crowd of people (at least six individuals), whisper a prayer to Norgorber
 > so quietly that no one hears you. If you suspect a member of the crowd heard you, you must follow
 > that individual and prick her with a poisoned needle or other sharp implement. If you can't locate
@@ -149,7 +153,9 @@ worshiped on the winter solstice)\
 > - Everyone is expendable, and I will sacrifice them all as necessary.
 > - Each life I take shapes the future to my lord's desires.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Norgorber's Silent Shiv](ref/feat/divine-fighting-technique#sec-norgorber-s-silent-shiv)
 

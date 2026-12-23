@@ -38,8 +38,10 @@ kind = "none"
 **Centers of Worship** Absalom, Druma, Mana Wastes, Nex\
 **Nationality** Taldan
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > While reciting formulas from Logic of Design, you must craft a new creation, continue work on an
 > elaborate device or object, or disassemble an existing creation to see how it works. Favored
 > projects among the church include useful gear, magic items, innovative toys, and contraptions

@@ -56,16 +56,20 @@ all four types of elemental)\
 **Centers of Worship** Mwangi Expanse, Sargava, The Shackles, Sodden Lands, Thuvia, Varisia\
 **Nationality** Mwangi
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 77\
 > The recipient gains the ability to call down nature's wrath by casting one of the following spells
 > as a [spell-like ability](ref/umr/spell-like-abilities) (CL 20th):
 > [earthquake](ref/spell/earthquake), [storm of vengeance](ref/spell/storm-of-vengeance),
 > [tsunami](ref/spell/tsunami), or [whirlwind](ref/spell/whirlwind).
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Hang a set of chimes where they will be stirred by either wind or water. If no suitable location
 > exists to hang the chimes, you must hold the chimes and shake them gently to sound them throughout
 > your obedience. Chant prayers from Hymns to the Wind and the Waves as you attune yourself to the

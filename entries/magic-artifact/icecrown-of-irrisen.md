@@ -48,15 +48,15 @@ same age as when she first put on the crown. Once per day, the wearer can summon
 [elder ice elementals](ref/monster/ice-elemental) that remain for 1 hour and follow her commands. In
 addition, the Icecrown gives its wearer the following abilities:
 
-> _Constant_ - [tongues](ref/spell/tongues)\
-> _At will_ - [frigid touch](ref/spell/frigid-touch),
+> _Constant_—[tongues](ref/spell/tongues)\
+> _At will_—[frigid touch](ref/spell/frigid-touch),
 > [ice crystal teleport](ref/spell/ice-crystal-teleport),
 > [Irriseni mirror sight](ref/spell/irriseni-mirror-sight),
 > [unseen servant](ref/spell/unseen-servant)\
-> _3/day_ - [control weather](ref/spell/control-weather),
+> _3/day_—[control weather](ref/spell/control-weather),
 > [dominate monster](ref/spell/dominate-monster) (creatures with the cold subtype only),
 > [ice spears](ref/spell/ice-spears)\
-> _1/day_ - [overwhelming presence](ref/spell/overwhelming-presence),
+> _1/day_—[overwhelming presence](ref/spell/overwhelming-presence),
 > [polar midnight](ref/spell/polar-midnight)
 
 Finally, the Icecrown of Irrisen gives its wearer the ability to shape the ice that forms the Royal

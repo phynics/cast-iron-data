@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 While they are effective enough on their own, these stones have useful interactions with some
 spells.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

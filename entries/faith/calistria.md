@@ -62,16 +62,20 @@ revenge or trickery)\
 **Centers of Worship** Absalom, Galt, Kyonin, Nex, The River Kingdoms, The Shackles, Taldor, Varisia\
 **Nationality** elf
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 74\
 > The character can cast quickened [dominate person](ref/spell/dominate-person) (CL 20th). If the
 > target is someone whom the character seeks revenge against for a past humiliation or injury
 > visited on her, she can increase the save DC of this
 > [spell-like ability](ref/umr/spell-like-abilities) by an amount equal to her Charisma modifier.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Engage in sexual activity with another individual in exchange for money, information, or another
 > valuable resource. This must be a willing act on both your parts; you should not endanger yourself
 > or otherwise enter a situation that makes you uncomfortable. Pray aloud to Calistria before and
@@ -155,7 +159,9 @@ revenge or trickery)\
 > - All slights against me will be repaid tenfold.
 > - I am the instrument of my own justice. If I am wronged, I will take vengeance with my own hands.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Calistria's Poisoned Lash](ref/feat/divine-fighting-technique#sec-calistria-s-poisoned-lash)
 

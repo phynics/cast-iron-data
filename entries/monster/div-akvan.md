@@ -174,33 +174,33 @@ the following sets of abilities, depending on what type of genies it hunts.
 > [tremorsense](ref/umr/tremorsense) 100 feet, and a burrow speed of 100 feet, and its natural
 > attacks are treated as adamantine for the purposes of overcoming
 > [damage reduction](ref/rule/damage-reduction). It also gains the following spell-like abilities:
-> 3/day-[quickened](ref/feat/quicken-spell-like-ability) [stone shape](ref/spell/stone-shape),
+> 3/day—[quickened](ref/feat/quicken-spell-like-ability) [stone shape](ref/spell/stone-shape),
 > [transmute mud to rock](ref/spell/transmute-mud-to-rock),
 > [transmute rock to mud](ref/spell/transmute-rock-to-mud), [wish](ref/spell/wish).
 >
 > **Dying Ember:** An [efreet](ref/monster/genie-efreeti)-hating akvan prince holds dominion over
 > flame. It gains resist fire 30, an efreeti's heat special attack (1d6 when struck, 6d6 when
-> grappling or grappled), and the following spell-like abilities: at will-quickened
+> grappling or grappled), and the following spell-like abilities: at will—quickened
 > [quench](ref/spell/quench), [scorching ray](ref/spell/scorching-ray),
-> [wall of fire](ref/spell/wall-of-fire); 3/day-_[wish](ref/spell/wish)._
+> [wall of fire](ref/spell/wall-of-fire); 3/day—_[wish](ref/spell/wish)._
 >
 > **Gasping Wind:** A [djinn](ref/monster/genie-djinni)-hunting akvan prince gains power over the
 > wind. It gains resist electricity 30 and the [whirlwind](ref/umr/whirlwind) ability, its fly speed
 > increases to 120 feet (perfect maneuverability), and it gains the following spell-like abilities:
-> at will-[invisibility](ref/spell/invisibility); 3/day-[gaseous form](ref/spell/gaseous-form),
+> at will—[invisibility](ref/spell/invisibility); 3/day—[gaseous form](ref/spell/gaseous-form),
 > _[wish](ref/spell/wish)._
 >
 > **Thirsty Sea:** A [marid](ref/monster/genie-marid)-slaying akvan prince controls and poisons
 > water. It gains a swim speed of 100 feet, a marid's water's fury special attack (8d6 points of
 > damage, blinds and stuns for 1d6 rounds), and the following spell-like abilities:
-> constant-[water breathing](ref/spell/water-breathing), [water walk](ref/spell/water-walk); at
+> constant—[water breathing](ref/spell/water-breathing), [water walk](ref/spell/water-walk); at
 > will-quickened [control water](ref/spell/control-water);
-> 3/day-[horrid wilting](ref/spell/horrid-wilting), _[wish](ref/spell/wish)._
+> 3/day—[horrid wilting](ref/spell/horrid-wilting), _[wish](ref/spell/wish)._
 >
 > **Unbalanced Soul:** A [jann](ref/monster/genie-janni)-killing akvan prince spreads failure and
 > defeat. It gains resist acid, cold, and electricity 20, and the following spell-like abilities: at
 > will-[ethereal jaunt](ref/spell/ethereal-jaunt), _invisibility;_
-> 3/day-[insanity](ref/spell/insanity), [mage's disjunction](ref/spell/mages-disjunction),
+> 3/day—[insanity](ref/spell/insanity), [mage's disjunction](ref/spell/mages-disjunction),
 > _[wish](ref/spell/wish)._
 
 **Family:** [Div](ref/family/div)

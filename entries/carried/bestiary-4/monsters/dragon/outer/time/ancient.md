@@ -49,17 +49,17 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, 20d10 electricity, DC 32), crush, second chance, shifting breath (5 rounds), tail sweep
 Spell-like abilities: (CL 27th; concentration +33)\
-Constant-_[detect magic](ref/spell/detect-magic)_\
-At will-_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, _[legend lore](ref/spell/legend-lore)_, _[locate creature](ref/spell/locate-creature)_, _[share memory](ref/spell/share-memory)_
+Constant—_[detect magic](ref/spell/detect-magic)_\
+At will—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, _[legend lore](ref/spell/legend-lore)_, _[locate creature](ref/spell/locate-creature)_, _[share memory](ref/spell/share-memory)_
 Sorcerer spells known: (CL 15th; concentration +21)\
-7th (4/day)-_[plane shift](ref/spell/plane-shift)_ (DC 23), _[sequester](ref/spell/sequester)_\
-6th (7/day)-_[disintegrate](ref/spell/disintegrate)_ (DC 22), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[true seeing](ref/spell/true-seeing)_\
-5th (7/day)-_[dominate person](ref/spell/dominate-person) _(DC 21), _[feeblemind](ref/spell/feeblemind)_ (DC 21), _[telepathic bond](ref/spell/telepathic-bond)_, _[teleport](ref/spell/teleport)_\
-4th (7/day)-_fear _(DC 20), _[scrying](ref/spell/scrying) _(DC 20), _stone shape, stoneskin_\
-3rd (7/day)-_[blink](ref/spell/blink)_, _[dispel magic](ref/spell/dispel-magic)_, _[slow](ref/spell/slow)_ (DC 19), _[tongues](ref/spell/tongues)_\
-2nd (8/day)-_[arcane lock](ref/spell/arcane-lock)_, _[blindness/deafness](ref/spell/blindness-deafness)_ (DC 18), _[blur](ref/spell/blur)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 18), _[memory lapse](ref/spell/memory-lapse)_ (DC 18)\
-1st (8/day)-_[erase](ref/spell/erase)_, _[feather fall](ref/spell/feather-fall)_, _[identify](ref/spell/identify)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
-0 (at will)-_[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_, 5 more
+7th (4/day)—_[plane shift](ref/spell/plane-shift)_ (DC 23), _[sequester](ref/spell/sequester)_\
+6th (7/day)—_[disintegrate](ref/spell/disintegrate)_ (DC 22), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[true seeing](ref/spell/true-seeing)_\
+5th (7/day)—_[dominate person](ref/spell/dominate-person) _(DC 21), _[feeblemind](ref/spell/feeblemind)_ (DC 21), _[telepathic bond](ref/spell/telepathic-bond)_, _[teleport](ref/spell/teleport)_\
+4th (7/day)—_fear _(DC 20), _[scrying](ref/spell/scrying) _(DC 20), _stone shape, stoneskin_\
+3rd (7/day)—_[blink](ref/spell/blink)_, _[dispel magic](ref/spell/dispel-magic)_, _[slow](ref/spell/slow)_ (DC 19), _[tongues](ref/spell/tongues)_\
+2nd (8/day)—_[arcane lock](ref/spell/arcane-lock)_, _[blindness/deafness](ref/spell/blindness-deafness)_ (DC 18), _[blur](ref/spell/blur)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 18), _[memory lapse](ref/spell/memory-lapse)_ (DC 18)\
+1st (8/day)—_[erase](ref/spell/erase)_, _[feather fall](ref/spell/feather-fall)_, _[identify](ref/spell/identify)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
+0 (at will)—_[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_, 5 more
 Ability Scores: Str 38, Dex 11, Con 28, Int 23, Wis 22, Cha 23
 Base Atk: +27
 CMB: +45 (+47 sunder)

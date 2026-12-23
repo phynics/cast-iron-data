@@ -16,21 +16,13 @@ kind = "none"
 The following special abilities include rules commonly used by a number of creatures, spells, and
 traps.
 
-## Extraordinary Abilities {#extraordinary-abilities}
-
-::: statblock
-Abbrev: Ex
-:::
+## Extraordinary Abilities (Ex) {#extraordinary-abilities}
 
 Extraordinary abilities are nonmagical. They are, however, not something that just anyone can do or
 even learn to do without extensive training. Effects or areas that suppress or negate magic have no
 effect on extraordinary abilities.
 
-## Spell-Like Abilities {#spell-like-abilities}
-
-::: statblock
-Abbrev: Sp
-:::
+## Spell-Like Abilities (Sp) {#spell-like-abilities}
 
 [Spell-like abilities](ref/umr/spell-like-abilities), as the name implies, are magical abilities
 that are very much like spells. Spell-like abilities are subject to
@@ -39,11 +31,7 @@ not function in areas where magic is suppressed or negated (such as an
 _[antimagic field](ref/spell/antimagic-field)_). Spell-like abilities can be dispelled but they
 cannot be counterspelled or used to counterspell.
 
-## Supernatural Abilities {#supernatural-abilities}
-
-::: statblock
-Abbrev: Su
-:::
+## Supernatural Abilities (Su) {#supernatural-abilities}
 
 Supernatural abilities are magical but not spell-like. Supernatural abilities are not subject to
 [spell resistance](ref/rule/spell-resistance) and do not function in areas where magic is suppressed

@@ -54,8 +54,8 @@ unobservant (-2 Wisdom). Female lashunta, though beautiful and commanding (+2 Ch
 males' rugged builds (-2 Constitution).
 
 **Lashunta Magic:** A lashunta possessing an Intelligence score of 11 or higher gains the following
-spell-like abilities: at will-[daze](ref/spell/daze), [mage hand](ref/spell/mage-hand);
-1/day-[detect thoughts](ref/spell/detect-thoughts). The caster level for these effects is equal to
+spell-like abilities: at will—[daze](ref/spell/daze), [mage hand](ref/spell/mage-hand);
+1/day—[detect thoughts](ref/spell/detect-thoughts). The caster level for these effects is equal to
 the lashunta's character level.
 
 **Knowledgeable:** A lashunta gains a +2 racial bonus to any one Knowledge skill.

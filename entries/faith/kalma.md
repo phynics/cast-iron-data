@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Cricket\
 **Sacred Color(s)** Black, brown
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Pray over an unburied corpse. Gain a +4 profane bonus on saving throws against death effects.
 >
 > **Sources:** Book of the Damned pg 117\

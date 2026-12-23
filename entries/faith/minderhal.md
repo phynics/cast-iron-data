@@ -30,8 +30,10 @@ star, respectively, at the corners\
 **Sacred Animal(s)** Cave bear\
 **Sacred Color(s)** Brown, gray
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend an hour working a piece of stone into a tool, a vurra, a weapon, or a stone that is destined
 > to be engraved as part of Minderhal's holy text using only your hands or a tool that uses only
 > your own strength and skill (rather than something that requires another person such as a long saw

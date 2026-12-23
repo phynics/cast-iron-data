@@ -34,8 +34,10 @@ kind = "none"
 **Sacred Animal(s)** Goat\
 **Sacred Color(s)** Red, white
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Fill a chalice, cup, or other small receptacle with pure, clean water, then despoil it with 13
 > drops of bodily fluid of any nature. Hold the spoiled concoction in your hands, envision the most
 > sexually enticing image imaginable, and pray aloud to Belial until your throat is parched. Then,

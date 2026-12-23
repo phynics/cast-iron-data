@@ -33,8 +33,10 @@ kind = "none"
 **Centers of Worship** Galt, Nidal, Taldor, Qadira, Ustalav\
 **Nationality** Taldan
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Collect two unblemished white rose blossoms, open to their fullest but without any wilted petals.
 > Stand beside a river and cut the blossoms from the stems, then set them on the water to float
 > downstream. Meditate upon the beautiful perfection of love and the imperfection of a life that

@@ -59,13 +59,17 @@ Taldan Pantheon\
 **Centers of Worship** Absalom, Galt, Sargava, Taldor\
 **Nationality** Taldan
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 80\
 > Shelyn grants a permanent +1 untyped bonus to Charisma.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Paint a small picture, compose a short poem or song, dance a scene from a ballet, or create
 > another work of art, whispering praise to Shelyn's beauty and grace as you do so. The art piece
 > need be neither large nor complex, but heartfelt and made to the best of your ability. Gift the

@@ -65,47 +65,47 @@ Boon: A cannibal can assist the PCs by tracking a single sentient creature (or a
 :::
 
 ::: paragraph statline
-**AC **15, touch 11, flat-footed 14
+**AC** 15, touch 11, flat-footed 14
 :::
 
 ::: paragraph statline
-**hp **21
+**hp** 21
 :::
 
 ::: paragraph statline
-**Fort **+6
+**Fort** +6
 :::
 
 ::: paragraph statline
-**Will **+1
+**Will** +1
 :::
 
 ::: paragraph statline
-**Melee **greatclub +4 (1d10+3) or unarmed strike +4 (1d3+2), no bite
+**Melee** greatclub +4 (1d10+3) or unarmed strike +4 (1d3+2), no bite
 :::
 
 ::: paragraph statline
-**Ranged **throwing axe +3 (1d6+2)
+**Ranged** throwing axe +3 (1d6+2)
 :::
 
 ::: paragraph statline
-**Str **15
+**Str** 15
 :::
 
 ::: paragraph statline
-**Con **16
+**Con** 16
 :::
 
 ::: paragraph statline
-**CMB **+4 (+6 grapple)
+**CMB** +4 (+6 grapple)
 :::
 
 ::: paragraph statline
-**Climb **+4
+**Climb** +4
 :::
 
 ::: paragraph statline
-**Swim **+4
+**Swim** +4
 :::
 
 Cannibals are ferocious, savage humanoids, feral people with a taste for sentient flesh. In battle,

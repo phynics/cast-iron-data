@@ -47,7 +47,7 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (80-ft. line, DC 18, 6d8 electricity), desert thirst (DC 16)
 Spell-like abilities: (CL 10th)\
-At will-_[ghost sound](ref/spell/ghost-sound)_ (DC 11)
+At will—_[ghost sound](ref/spell/ghost-sound)_ (DC 11)
 Ability Scores: Str 21, Dex 12, Con 17, Int 12, Wis 13, Cha 12
 Base Atk: +10
 CMB: +16

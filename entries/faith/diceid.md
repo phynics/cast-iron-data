@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Cockroach\
 **Sacred Color(s)** Brown, gray
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Meditate while pondering various natural disasters such as earthquakes, mudslides, and wildfires.
 > Gain a +4 profane bonus on saving throws related to natural disasters.
 >

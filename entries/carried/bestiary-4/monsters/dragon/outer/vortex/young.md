@@ -48,10 +48,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, 6d8 fire, DC 18)
 Spell-like abilities: (CL 11th; concentration +14)\
-At will-_[anticipate peril](ref/spell/anticipate-peril)_
+At will—_[anticipate peril](ref/spell/anticipate-peril)_
 Sorcerer spells known: (CL 1st; concentration +4)\
-1st (4/day)-_[feather fall](ref/spell/feather-fall)_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_
+1st (4/day)—_[feather fall](ref/spell/feather-fall)_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_
 Ability Scores: Str 21, Dex 14, Con 17, Int 16, Wis 15, Cha 16
 Base Atk: +11
 CMB: +17

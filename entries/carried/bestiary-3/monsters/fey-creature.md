@@ -48,8 +48,8 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: swallow whole (1d4 bludgeoning damage, AC 11, 2 hp)
 Spell-like abilities: (CL 3rd; concentration +2)\
-3/day-_[dancing lights](ref/spell/dancing-lights)_\
-1/day-_[entangle](ref/spell/entangle)_ (DC 10), _[faerie fire](ref/spell/faerie-fire)_, _[glitterdust](ref/spell/glitterdust)_ (DC 11)
+3/day—_[dancing lights](ref/spell/dancing-lights)_\
+1/day—_[entangle](ref/spell/entangle)_ (DC 10), _[faerie fire](ref/spell/faerie-fire)_, _[glitterdust](ref/spell/glitterdust)_ (DC 11)
 Ability Scores: Str 17, Dex 17, Con 16, Int 3, Wis 8, Cha 8
 Base Atk: +2
 CMB: +6 (+10 grapple)
@@ -115,7 +115,7 @@ as at least near-equals, if not full partners.
 ### Fey Creature {#fey-creature}
 
 ::: statblock
-Abbrev: CR +1 or +2
+CR: +1 or +2
 :::
 
 “Fey Creature” is an inherited or acquired template that can be added to any living, corporeal

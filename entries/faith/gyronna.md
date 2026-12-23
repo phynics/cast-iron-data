@@ -34,8 +34,10 @@ kind = "none"
 **Centers of Worship** River Kingdoms\
 **Nationality** Kellid
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend at least 30 minutes working to make another sentient creature's life measurably worse or
 > more miserable, whether by destroying its property, sabotaging its efforts, or afflicting it
 > magically. Your victim must survive this encounter, but your actions can indirectly lead to its

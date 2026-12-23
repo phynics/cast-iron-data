@@ -39,8 +39,10 @@ kind = "none"
 **Centers of Worship** Cheliax, Galt, Irrisen, Isger, Rahadoum\
 **Nationality** half-elf
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend time meditating among roses you have planted yourself, so you can inhale their sacred scent
 > while offering prayers to Milani. If no such roses are available, you can instead brew tea from
 > herbs and rose petals and share the tea with close friends or neighbors. Preferred topics for

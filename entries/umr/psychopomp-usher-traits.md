@@ -50,11 +50,11 @@ not include these abilities):
   ability were a mythic spell.
 - **Spell-Like Abilities:**
 
-  - _At will_-[discern location](ref/spell/discern-location), [fabricate](ref/spell/fabricate),
+  - _At will_—[discern location](ref/spell/discern-location), [fabricate](ref/spell/fabricate),
     [polymorph any object](ref/spell/polymorph-any-object) (when used on objects or creatures that
     are native to the realm, the polymorph duration factor increases by 6), and
     [rest eternal](ref/spell/rest-eternal)
-  - _1/day_-[miracle](ref/spell/miracle) (limited to physical effects that manipulate the realm or
+  - _1/day_—[miracle](ref/spell/miracle) (limited to physical effects that manipulate the realm or
     to effects that are relevant to the usher's area of concern),
     [true resurrection](ref/spell/true-resurrection) (the usher can use
     _[true resurrection](ref/spell/true-resurrection)_ to restore slain outsiders to life).

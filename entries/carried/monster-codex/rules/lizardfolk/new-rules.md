@@ -20,11 +20,7 @@ favored by lizardfolk.
 
 Wise and revered druids preserve the lizardfolk's past.
 
-### Ancient Guardian {#ancient-guardian}
-
-::: statblock
-Abbrev: Druid
-:::
+### Ancient Guardian (Druid) {#ancient-guardian}
 
 Ancient guardians revere nature and draw power from its divine energies, but also protect the
 customs, histories, and lore of their tribe and race. They act as ambassadors and protectors of the
@@ -147,11 +143,7 @@ Hold breath.
 You can breathe water as well as air.
 :::
 
-### Dangerous Tail {#dangerous-tail}
-
-::: statblock
-Abbrev: Combat
-:::
+### Dangerous Tail (Combat) {#dangerous-tail}
 
 You have trained your tail into a powerful weapon, and wield it with deadly skill.
 

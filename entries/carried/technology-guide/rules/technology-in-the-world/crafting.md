@@ -71,53 +71,29 @@ don't draw power from a generator can consume staggering amounts of battery powe
 uses power from a generator applies the listed charges to that generator's dedicated yield for as
 long as work on the item continues.
 
-#### Cybernetics Lab {#cybernetics-lab}
-
-::: statblock
-Abbrev: 100 charges
-:::
+#### Cybernetics Lab (100 charges) {#cybernetics-lab}
 
 A cybernetics lab is used to craft cybernetic equipment and devices that interface directly with a
 living creature's biology.
 
-#### Graviton Lab {#graviton-lab}
-
-::: statblock
-Abbrev: 250 charges
-:::
+#### Graviton Lab (250 charges) {#graviton-lab}
 
 A graviton lab is used to craft items that utilize graviton technology, such as gravity rifles,
 force fields, and magboots.
 
-#### Medical Lab {#medical-lab}
-
-::: statblock
-Abbrev: 20 charges
-:::
+#### Medical Lab (20 charges) {#medical-lab}
 
 This lab is used to craft medical items like trauma packs and medlances and pharmaceuticals.
 
-#### Military Lab {#military-lab}
-
-::: statblock
-Abbrev: 100 charges
-:::
+#### Military Lab (100 charges) {#military-lab}
 
 A military lab is used to craft weapons that don't require more specialized laboratories.
 
-#### Nanotech Lab {#nanotech-lab}
-
-::: statblock
-Abbrev: 150 charges
-:::
+#### Nanotech Lab (150 charges) {#nanotech-lab}
 
 This lab is used to craft devices that utilize nanotechnology, such as id rifles and k-lances.
 
-#### Production Lab {#production-lab}
-
-::: statblock
-Abbrev: 50 charges
-:::
+#### Production Lab (50 charges) {#production-lab}
 
 A production lab is used to craft objects that don't require more specialized laboratories.
 

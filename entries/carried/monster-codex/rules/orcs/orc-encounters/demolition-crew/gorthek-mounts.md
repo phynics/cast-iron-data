@@ -26,6 +26,7 @@ abilities = ["26", "11", "18", "2", "10", "5"]
 +++
 
 ::: statblock
+title = "Gorthek Mounts (2)"
 CR: —
 Alignment: neutral
 Size: large
@@ -50,5 +51,4 @@ CMD: 23 (25 vs. bull rush or sunder)
 Feats: Improved Bull Rush, Improved Sunder, Power Attack
 Skills: Perception +9
 SQ: link, share spells, tricks (attack \[all creatures\], come, defend, heel, guard, seek, stay, work)
-Abbreviation: 2
 :::

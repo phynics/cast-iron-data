@@ -49,8 +49,8 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: bleed (1d6), entrapping vines, greater stunning screech, manic dance of ruin, mythic power (4/day, surge +1d8)
 Spell-like abilities: (CL 12th; concentration +15)\
-At will-_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[telekinesis](ref/spell/telekinesis)_ (DC 18)\
-1/day-_[heroism](ref/spell/heroism)_, _[mirror image](ref/spell/mirror-image)_, summon (level 3, 1 vrock 35%)
+At will—_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[telekinesis](ref/spell/telekinesis)_ (DC 18)\
+1/day—_[heroism](ref/spell/heroism)_, _[mirror image](ref/spell/mirror-image)_, summon (level 3, 1 vrock 35%)
 Ability Scores: Str 23, Dex 17, Con 25, Int 14, Wis 16, Cha 16
 Base Atk: +9
 CMB: +16

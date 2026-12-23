@@ -67,21 +67,21 @@ of magic items.
 
 **Enclave Protector (2 RP):** **Prerequisites:** None; **Benefit:** Members of this race add +1 to
 the caster level of any abjuration spells they cast. Members of this race also gain the following
-spell-like abilities: constant-[nondetection](ref/spell/nondetection);
-1/day-[faerie fire](ref/spell/faerie-fire), [obscure object](ref/spell/obscure-object),
+spell-like abilities: constant—[nondetection](ref/spell/nondetection);
+1/day—[faerie fire](ref/spell/faerie-fire), [obscure object](ref/spell/obscure-object),
 [sanctuary](ref/spell/sanctuary). The caster level for these effects is equal to the user's
 character level.
 
 **Envoy (1 RP):** **Prerequisites:** None; **Benefit:** Members of this race with an Intelligence
 score of 11 or higher gain the following spell-like abilities:
-1/day-[comprehend languages](ref/spell/comprehend-languages),
+1/day—[comprehend languages](ref/spell/comprehend-languages),
 [detect magic](ref/spell/detect-magic), [detect poison](ref/spell/detect-poison),
 [read magic](ref/spell/read-magic). The caster level for these effects is equal to the user's
 character level.
 
 **Fell Magic (3 RP):** **Prerequisites:** None; **Benefit:** Members of this race gain +1 to the DC
 of any saving throws against necromancy spells that they cast. Members of this race with a Wisdom
-score of 11 or higher also gain the following spell-like abilities: 1/day-[bleed](ref/spell/bleed),
+score of 11 or higher also gain the following spell-like abilities: 1/day—[bleed](ref/spell/bleed),
 [chill touch](ref/spell/chill-touch), _[detect poison](ref/spell/detect-poison),_
 [touch of fatigue](ref/spell/touch-of-fatigue). The caster level for these effects is equal to the
 user's character level. The DC for these [spell-like abilities](ref/umr/spell-like-abilities) is
@@ -109,7 +109,7 @@ could already use without this trait.
 **Gnome Magic (2 RP):** **Prerequisite:** Gnome subtype; **Benefit:** Members of this race gain a +1
 bonus to the DC of any saving throws against illusion spells that they cast. Members of this race
 with a Charisma score of 11 or higher also gain the following spell-like abilities:
-1/day-[dancing lights](ref/spell/dancing-lights), [ghost sound](ref/spell/ghost-sound),
+1/day—[dancing lights](ref/spell/dancing-lights), [ghost sound](ref/spell/ghost-sound),
 [prestidigitation](ref/spell/prestidigitation), [speak with animals](ref/spell/speak-with-animals).
 The caster level for these effects is equal to the user's level. The DC for the
 [spell-like abilities](ref/umr/spell-like-abilities) is equal to 10 + the spell's level + the user's
@@ -145,7 +145,7 @@ abilities). If a member of this race has an Intelligence of 10 or higher, it may
 bonus to the DC of spells they cast that have the language-dependent descriptor or that create
 glyphs, symbols, or other magical writings. They also gain a +2 racial bonus on saving throws
 against such spells. Members of this race with a Charisma score of 11 or higher also gain the
-following spell-like abilities: 1/day-[arcane mark](ref/spell/arcane-mark),
+following spell-like abilities: 1/day—[arcane mark](ref/spell/arcane-mark),
 [comprehend languages](ref/spell/comprehend-languages), [message](ref/spell/message),
 [read magic](ref/spell/read-magic). The caster level for these
 [spell-like abilities](ref/umr/spell-like-abilities) is equal to the user's character level.
@@ -167,14 +167,14 @@ using bloodline powers of the fire elemental bloodline, using the revelations of
 mystery, and determining the damage of alchemist bombs that deal fire damage. This trait does not
 give members of this race early access to level-based powers; it only affects powers that they could
 already use without this trait. If a member of this race has a Charisma score of 11 or higher, it
-also gains the following spell-like abilities: 1/day-[dancing lights](ref/spell/dancing-lights),
+also gains the following spell-like abilities: 1/day—[dancing lights](ref/spell/dancing-lights),
 [flare](ref/spell/flare), [prestidigitation](ref/spell/prestidigitation),
 [produce flame](ref/spell/produce-flame). The caster level for these
 [spell-like abilities](ref/umr/spell-like-abilities) is equal to the user's character level.
 
 **Samsaran Magic (2 RP):** **Prerequisite:** Samsaran subtype; **Benefit:** Members of this race
 with a Charisma score of 11 or higher gain the following spell-like abilities:
-1/day-_[comprehend languages](ref/spell/comprehend-languages),_ [deathwatch](ref/spell/deathwatch),
+1/day—_[comprehend languages](ref/spell/comprehend-languages),_ [deathwatch](ref/spell/deathwatch),
 [stabilize](ref/spell/stabilize). The caster level for these effects is equal to the user's
 character level.
 
@@ -191,7 +191,7 @@ illusion (shadow) subschool.
 **Shadow Magic (2 RP):** **Prerequisites:** None; **Benefit:** Members of this race add +1 to the DC
 of any saving throws against spells of the shadow subschool that they cast. Members of this race
 with a Charisma score of 11 or higher also gain the following spell-like abilities:
-1/day-[ghost sound](ref/spell/ghost-sound), [pass without trace](ref/spell/pass-without-trace),
+1/day—[ghost sound](ref/spell/ghost-sound), [pass without trace](ref/spell/pass-without-trace),
 [ventriloquism](ref/spell/ventriloquism). The caster level for these
 [spell-like abilities](ref/umr/spell-like-abilities) is equal to the user's character level.
 
@@ -209,8 +209,8 @@ trait appropriately.
 
 **Stoneseer (2 RP):** **Prerequisites:** None; **Benefit:** Members of this race add +1 to the
 caster level of any spells with the earth descriptor they cast. Members of this race also gain the
-following spell-like abilities: constant-[nondetection](ref/spell/nondetection);
-1/day-[magic stone](ref/spell/magic-stone), [stone shape](ref/spell/stone-shape),
+following spell-like abilities: constant—[nondetection](ref/spell/nondetection);
+1/day—[magic stone](ref/spell/magic-stone), [stone shape](ref/spell/stone-shape),
 [stone tell](ref/spell/stone-tell). The caster level for these
 [spell-like abilities](ref/umr/spell-like-abilities) is equal to the user's character level.
 
@@ -222,8 +222,8 @@ powers they could already use without this trait.
 
 **Svirfneblin Magic (2 RP):** **Prerequisite:** Gnome subtype; **Benefit:** Members of this race add
 +1 to the DC of any illusion spells they cast. They also gain the following spell-like abilities:
-constant-_[nondetection](ref/spell/nondetection);_
-1/day-[blindness/deafness](ref/spell/blindness-deafness), [blur](ref/spell/blur),
+constant—_[nondetection](ref/spell/nondetection);_
+1/day—[blindness/deafness](ref/spell/blindness-deafness), [blur](ref/spell/blur),
 [disguise self](ref/spell/disguise-self). The DC for the spells is equal to 10 + the spell's level +
 the caster's Charisma modifier.
 

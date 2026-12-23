@@ -47,19 +47,19 @@ Weaknesses: contract bound
 Speed: 30 ft.
 Melee: dagger +5/+0 (1d4–1/19–20)
 Bloodline spell-like abilities: (CL 13th; concentration +20)\
-10/day-elemental ray (1d6+6 cold)\
-1/day-elemental blast (13d6 cold, DC 23)
+10/day—elemental ray (1d6+6 cold)\
+1/day—elemental blast (13d6 cold, DC 23)
 Devilbound spell-like abilities: (CL 13th; concentration +20)\
-3/day-quickened _[fireball](ref/spell/fireball)_ (DC 20), _invisibility_\
-1/day-_[blasphemy](ref/spell/blasphemy) _(DC 24), summon (level 7, 1 lemure, 1 bearded devil, or 1 erinyes 100%)
+3/day—quickened _[fireball](ref/spell/fireball)_ (DC 20), _invisibility_\
+1/day—_[blasphemy](ref/spell/blasphemy) _(DC 24), summon (level 7, 1 lemure, 1 bearded devil, or 1 erinyes 100%)
 Sorcerer spells known: (CL 13th; concentration +20)\
-6th (5/day)-_[acid fog](ref/spell/acid-fog)_, _[elemental body III](ref/spell/elemental-body-3)_, _[summon monster VI](ref/spell/summon-monster-6)_\
-5th (7/day)-_[cloudkill](ref/spell/cloudkill)_ (DC 23), _[elemental body II](ref/spell/elemental-body-2)_, _[summon monster V](ref/spell/summon-monster-5)_, _[teleport](ref/spell/teleport)_\
-4th (6/day)-_[charm monster](ref/spell/charm-monster)_ (DC 22), _[confusion](ref/spell/confusion)_ (DC 22), _[elemental body I](ref/spell/elemental-body-1)_, _fear_ (DC 21), _[stoneskin](ref/spell/stoneskin)_ (already cast)\
-3rd (8/day)-_[displacement](ref/spell/displacement)_, _[hold person](ref/spell/hold-person) _(DC 21), _[protection from energy](ref/spell/protection-from-energy)_, _[stinking cloud](ref/spell/stinking-cloud)_ (DC 21), _[summon monster III](ref/spell/summon-monster-3)_\
-2nd (8/day)-_[acid arrow](ref/spell/acid-arrow)_, _[darkness](ref/spell/darkness)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[glitterdust](ref/spell/glitterdust)_ (DC 20), _[scorching ray](ref/spell/scorching-ray)_ (cold), _web_ (DC 20)\
-1st (7/day)-_[burning hands](ref/spell/burning-hands)_ (cold) (DC 18), _[charm person](ref/spell/charm-person)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[feather fall](ref/spell/feather-fall)_, _[mage armor](ref/spell/mage-armor)_ (already cast), _[magic missile](ref/spell/magic-missile)_\
-0 (at will)-_[acid splash](ref/spell/acid-splash)_, _[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 17), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_\
+6th (5/day)—_[acid fog](ref/spell/acid-fog)_, _[elemental body III](ref/spell/elemental-body-3)_, _[summon monster VI](ref/spell/summon-monster-6)_\
+5th (7/day)—_[cloudkill](ref/spell/cloudkill)_ (DC 23), _[elemental body II](ref/spell/elemental-body-2)_, _[summon monster V](ref/spell/summon-monster-5)_, _[teleport](ref/spell/teleport)_\
+4th (6/day)—_[charm monster](ref/spell/charm-monster)_ (DC 22), _[confusion](ref/spell/confusion)_ (DC 22), _[elemental body I](ref/spell/elemental-body-1)_, _fear_ (DC 21), _[stoneskin](ref/spell/stoneskin)_ (already cast)\
+3rd (8/day)—_[displacement](ref/spell/displacement)_, _[hold person](ref/spell/hold-person) _(DC 21), _[protection from energy](ref/spell/protection-from-energy)_, _[stinking cloud](ref/spell/stinking-cloud)_ (DC 21), _[summon monster III](ref/spell/summon-monster-3)_\
+2nd (8/day)—_[acid arrow](ref/spell/acid-arrow)_, _[darkness](ref/spell/darkness)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[glitterdust](ref/spell/glitterdust)_ (DC 20), _[scorching ray](ref/spell/scorching-ray)_ (cold), _web_ (DC 20)\
+1st (7/day)—_[burning hands](ref/spell/burning-hands)_ (cold) (DC 18), _[charm person](ref/spell/charm-person)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[feather fall](ref/spell/feather-fall)_, _[mage armor](ref/spell/mage-armor)_ (already cast), _[magic missile](ref/spell/magic-missile)_\
+0 (at will)—_[acid splash](ref/spell/acid-splash)_, _[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 17), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_\
 **Bloodline** elemental (water)
 Ability Scores: Str 8, Dex 10, Con 18, Int 15, Wis 12, Cha 24
 Base Atk: +6
@@ -118,7 +118,7 @@ Ability Type: Extraordinary
 
 The devil-bound creature gains the following weakness.
 
-_Contract Bound _The creature has signed a contract of service in return for this template. The
+_Contract Bound:_ The creature has signed a contract of service in return for this template. The
 devil must reveal its nature as a creature of Hell when it offers a contract, and it can't hide the
 details of the contract in any way. The creature must enter the agreement willingly (without magical
 compulsion). Usually the creature must perform one or more tasks for the devil, and in exchange the
@@ -166,45 +166,46 @@ the kind of devil it is bound to. The creature uses its Hit Dice or caster level
 higher, as the caster level for its spell-like abilities. Save DCs are based on the creature's
 Intelligence, Wisdom, or Charisma, whichever is highest.
 
-_Accuser_3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, invisibility
+_Accuser:_ 3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, invisibility
 (self only), _[summon swarm](ref/spell/summon-swarm)_
 
-_Barbed_3/day—_[hold monster](ref/spell/hold-monster)_
+_Barbed:_ 3/day—_[hold monster](ref/spell/hold-monster)_
 
-_Bearded_3/day—_[dimension door](ref/spell/dimension-door)_, _rage_
+_Bearded:_ 3/day—_[dimension door](ref/spell/dimension-door)_, _rage_
 
-_Belier_3/day—_[charm monster](ref/spell/charm-monster)_
+_Belier:_ 3/day—_[charm monster](ref/spell/charm-monster)_
 
-_Bone_3/day—_[fly](ref/spell/fly)_, _invisibility_ (self only)
+_Bone:_ 3/day—_[fly](ref/spell/fly)_, _invisibility_ (self only)
 
-_Contract_3/day—_[bestow curse](ref/spell/bestow-curse)_,
+_Contract:_ 3/day—_[bestow curse](ref/spell/bestow-curse)_,
 _[detect thoughts](ref/spell/detect-thoughts)_, locate creature
 
-_Drowning_3/day—_[hydraulic push](ref/spell/hydraulic-push)_,_
+_Drowning:_ 3/day—_[hydraulic push](ref/spell/hydraulic-push)_,_
 [water breathing](ref/spell/water-breathing)_
 
-_Erinyes_3/day—_fear_ (single target), _[unholy blight](ref/spell/unholy-blight)_
+_Erinyes:_ 3/day—_fear_ (single target), _[unholy blight](ref/spell/unholy-blight)_
 
-_Handmaiden_3/day—_[black tentacles](ref/spell/black-tentacles)_;
+_Handmaiden:_ 3/day—_[black tentacles](ref/spell/black-tentacles)_;
 1/day—_[true seeing](ref/spell/true-seeing)_
 
-_Horned_3/day—_[dispel good](ref/spell/dispel-good)_, _[fireball](ref/spell/fireball)_
+_Horned:_ 3/day—_[dispel good](ref/spell/dispel-good)_, _[fireball](ref/spell/fireball)_
 
-_Host_3/day—_[dimension door](ref/spell/dimension-door)_, _[fly](ref/spell/fly)_
+_Host:_ 3/day—_[dimension door](ref/spell/dimension-door)_, _[fly](ref/spell/fly)_
 
-_Ice_3/day—_[cone of cold](ref/spell/cone-of-cold)_, _[ice storm](ref/spell/ice-storm)_
+_Ice:_ 3/day—_[cone of cold](ref/spell/cone-of-cold)_, _[ice storm](ref/spell/ice-storm)_
 
-_Immolation_3/day—_[fire shield](ref/spell/fire-shield)_,_ [fireball](ref/spell/fireball)_
+_Immolation:_ 3/day—_[fire shield](ref/spell/fire-shield)_,_ [fireball](ref/spell/fireball)_
 
-_Imp_3/day—_invisibility_ (self only), _[polymorph](ref/spell/polymorph)_ (self only, same size as
+_Imp:_ 3/day—_invisibility_ (self only), _[polymorph](ref/spell/polymorph)_ (self only, same size as
 base creature)
 
-_Nemesis_3/day—_invisibility_, _[scorching ray](ref/spell/scorching-ray)_;
+_Nemesis:_ 3/day—_invisibility_, _[scorching ray](ref/spell/scorching-ray)_;
 1/day—_[blasphemy](ref/spell/blasphemy)_
 
-_Pit Fiend_3/day—quickened _fireball, invisibility_; 1/day—_[blasphemy](ref/spell/blasphemy)_
+_Pit Fiend:_ 3/day—quickened _fireball, invisibility_; 1/day—_[blasphemy](ref/spell/blasphemy)_
 
-_Abilities_Adjust the base creature's ability scores according to the kind of devil it is bound to.
+_Abilities:_ Adjust the base creature's ability scores according to the kind of devil it is bound
+to.
 
 ::: table
 head = [

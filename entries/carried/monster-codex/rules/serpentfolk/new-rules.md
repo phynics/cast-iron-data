@@ -56,11 +56,7 @@ You gain the compression universal monster ability, allowing you to move through
 one-quarter your space without squeezing, or one-eighth your space when squeezing.
 :::
 
-### Tail Weapon {#tail-weapon}
-
-::: statblock
-Abbrev: Combat
-:::
+### Tail Weapon (Combat) {#tail-weapon}
 
 You have strengthened your tail enough that you can use it to make slap attacks and augment your
 balance.
@@ -99,11 +95,7 @@ mind-affecting effects; the penalty lasts for 1d6 rounds. This is a mind-affecti
 use this ability a number of times per day equal to 1/2 your Hit Dice.
 :::
 
-### Venomous Spray {#venomous-spray}
-
-::: statblock
-Abbrev: Combat
-:::
+### Venomous Spray (Combat) {#venomous-spray}
 
 You can spit your poison into a nearby opponent's face.
 

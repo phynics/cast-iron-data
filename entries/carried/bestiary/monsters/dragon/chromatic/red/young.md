@@ -47,10 +47,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, DC 19, 6d10 fire)
 Spell-like abilities: (CL 11th)\
-At will-_[detect magic](ref/spell/detect-magic)_
+At will—_[detect magic](ref/spell/detect-magic)_
 Spells known: (CL 1st)\
-1st (3/day)-_[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_mage hand, message, prestidigitation, read magic_
+1st (3/day)—_[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_mage hand, message, prestidigitation, read magic_
 Ability Scores: Str 25, Dex 12, Con 19, Int 12, Wis 13, Cha 12
 Base Atk: +11
 CMB: +19

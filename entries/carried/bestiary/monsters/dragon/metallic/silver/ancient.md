@@ -52,16 +52,16 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, DC 29, 20d8 cold), crush, paralyzing breath, tail sweep
 Spell-like abilities: (CL 25th)\
-At will-_control weather, control winds, detect evil, feather fall, fog cloud_
+At will—_control weather, control winds, detect evil, feather fall, fog cloud_
 Spells known: (CL 15th)\
-7th (5/day)-_[holy word](ref/spell/holy-word)_ (DC 24), _[repulsion](ref/spell/repulsion)_ (DC 24)\
-6th (7/day)-_[banishment](ref/spell/banishment)_ (DC 23), _greater dispel magic, heal_\
-5th (7/day)-_break enchantment, flame strike_ (DC 22)_, plane shift, wall of force_\
-4th (7/day)-_dimension door, freedom of movement, restoration, solid fog_\
-3rd (7/day)-_cure serious wounds, dispel magic, hold person_ (DC 20), _[wind wall](ref/spell/wind-wall)_\
-2nd (8/day)-_augury, calm emotions_ (DC 19), _cure moderate wounds, invisibility, web_\
-1st (8/day)-_bless, divine favor, protection from evil, shield, true strike_\
-0 (at will)-_detect magic, flare_ (DC 17), _light, message, prestidigitation, read magic, stabilize, resistance, virtue_
+7th (5/day)—_[holy word](ref/spell/holy-word)_ (DC 24), _[repulsion](ref/spell/repulsion)_ (DC 24)\
+6th (7/day)—_[banishment](ref/spell/banishment)_ (DC 23), _greater dispel magic, heal_\
+5th (7/day)—_break enchantment, flame strike_ (DC 22)_, plane shift, wall of force_\
+4th (7/day)—_dimension door, freedom of movement, restoration, solid fog_\
+3rd (7/day)—_cure serious wounds, dispel magic, hold person_ (DC 20), _[wind wall](ref/spell/wind-wall)_\
+2nd (8/day)—_augury, calm emotions_ (DC 19), _cure moderate wounds, invisibility, web_\
+1st (8/day)—_bless, divine favor, protection from evil, shield, true strike_\
+0 (at will)—_detect magic, flare_ (DC 17), _light, message, prestidigitation, read magic, stabilize, resistance, virtue_
 Ability Scores: Str 35, Dex 8, Con 25, Int 24, Wis 25, Cha 24
 Base Atk: +25
 CMB: +41

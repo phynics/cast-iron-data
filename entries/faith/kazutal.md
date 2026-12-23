@@ -31,8 +31,10 @@ kind = "none"
 **Centers of Worship** Razatlan\
 **Nationality** Razatlani
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Gather with others for an hour and discuss a topic that threatens the bonds of your community,
 > family, or friendship. If you and your allies are fortunate enough that no such malady is
 > currently a challenge, read and recite passages from She of Grace and Might to remind yourselves

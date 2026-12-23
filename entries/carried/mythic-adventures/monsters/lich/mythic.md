@@ -49,8 +49,8 @@ Speed: 30 ft.
 Melee: +1 heavy mace +9/+4 (1d8), touch +3 (1d8+6 plus paralyzing touch)
 Special Attacks: channel negative energy 10/day (DC 23, 7d6), hand of the acolyte (11/day), inspired spell, mythic power (7/day, surge +1d10), mythic spells 2/day, paralyzing touch (DC 28), scythe of evil (6 rounds, 2/day)
 Domain spell-like abilities: (CL 13th; concentration +21)\
-11/day-touch of evil (6 rounds)\
-2/day-dispelling touch
+11/day—touch of evil (6 rounds)\
+2/day—dispelling touch
 Cleric spells prepared: (CL 13th; concentration +21)\
 7th-_[blasphemy](ref/spell/blasphemy)_^D^ (DC 25), _[destruction](ref/spell/destruction)_ (DC 27), _[ethereal jaunt](ref/spell/ethereal-jaunt)_\
 6th-_[antimagic field](ref/spell/antimagic-field)_^D^, _[blade barrier](ref/spell/blade-barrier)_^M^ (DC 24), _[harm](ref/spell/harm)_^M^ (2, DC 26)\
@@ -59,8 +59,8 @@ Cleric spells prepared: (CL 13th; concentration +21)\
 3rd-_[bestow curse](ref/spell/bestow-curse)_ (2, DC 23), _[contagion](ref/spell/contagion)_ (DC 23)^M^, _[dispel magic](ref/spell/dispel-magic)_^D^, _[invisibility purge](ref/spell/invisibility-purge)_, _[meld into stone](ref/spell/meld-into-stone)_, _[protection from energy](ref/spell/protection-from-energy)_\
 2nd-_[align weapon](ref/spell/align-weapon)_^D^ (evil only), _[calm emotions](ref/spell/calm-emotions)_ (DC 20), _[darkness](ref/spell/darkness)_, _[desecrate](ref/spell/desecrate)_, _[hold person](ref/spell/hold-person)_ (DC 20), _[resist energy](ref/spell/resist-energy)_, _[spiritual weapon](ref/spell/spiritual-weapon)_^M^\
 1st-_[bane](ref/spell/bane)_ (DC 19), _[cause fear](ref/spell/cause-fear)_ (DC 21), _[deathwatch](ref/spell/deathwatch)_, _[entropic shield](ref/spell/entropic-shield)_, _[identify](ref/spell/identify)_^D^, _[obscuring mist](ref/spell/obscuring-mist)_ (2)\
-0 (at will)-_bleed_ (DC 20), _[detect magic](ref/spell/detect-magic)_, _[purify food and drink](ref/spell/purify-food-and-drink)_, _[read magic](ref/spell/read-magic)_\
-**D** Domain spell; **Domains** Evil, Magic; **M **Mythic spell
+0 (at will)—_bleed_ (DC 20), _[detect magic](ref/spell/detect-magic)_, _[purify food and drink](ref/spell/purify-food-and-drink)_, _[read magic](ref/spell/read-magic)_\
+**D** Domain spell; **Domains** Evil, Magic; **M** Mythic spell
 Ability Scores: Str 8, Dex 14, Con -, Int 15, Wis 26, Cha 20
 Base Atk: +9
 CMB: +8

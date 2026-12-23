@@ -28,8 +28,10 @@ kind = "none"
 **Sacred Animal(s)** Cougar\
 **Sacred Color(s)** Green, red
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend 1 hour loudly proclaiming (or singing) the superiority of the various goblinoid races: the
 > regimented militaristic mind of [hobgoblins](ref/monster/hobgoblin), the unbounded cruelty of
 > [goblins](ref/monster/goblin), and the sheer physical might of [bugbears](ref/monster/bugbear).

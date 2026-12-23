@@ -48,9 +48,9 @@ Speed: 30 ft.
 Melee: 2 claws +13 (1d4+5), bite +13 (2d6+5 plus disease)
 Special Attacks: dream haunting
 Spell-like abilities: (CL 8th)\
-Constant-_detect chaos, detect evil, detect good, detect law, detect magic_\
-At will-_[deep slumber](ref/spell/deep-slumber)_ (DC 16), _invisibility, magic missile, ray of enfeeblement_ (DC 14)\
-At will (with heartstone)-_[etherealness](ref/spell/etherealness)_, _[soul bind](ref/spell/soul-bind)_
+Constant—_detect chaos, detect evil, detect good, detect law, detect magic_\
+At will—_[deep slumber](ref/spell/deep-slumber)_ (DC 16), _invisibility, magic missile, ray of enfeeblement_ (DC 14)\
+At will (with heartstone)—_[etherealness](ref/spell/etherealness)_, _[soul bind](ref/spell/soul-bind)_
 Ability Scores: Str 21, Dex 19, Con 22, Int 18, Wis 16, Cha 17
 Base Atk: +8
 CMB: +13

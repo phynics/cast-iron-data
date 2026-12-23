@@ -61,13 +61,13 @@ has five good skills beyond the two it receives from the giant subtype.
 
 **Melee** greatsword (reach 10 ft.) +17/+12 (3d6+15/19-20)\
 **Ranged** composite longbow (range 110 ft.) +13/+8 (2d6+12/×3)\
-**Attack Spell-Like Abilities** (DC 13 + spell's level) 1/day-charm monster, cone of cold, deep
+**Attack Spell-Like Abilities** (DC 13 + spell's level) 1/day—charm monster, cone of cold, deep
 slumber\
 **CMB** +19
 
 #### Statistics
 
-**Utility Spell-Like Abilities** 1/day-gaseous form; at will-darkness, invisibility; constant-fly\
+**Utility Spell-Like Abilities** 1/day—gaseous form; at will—darkness, invisibility; constant—fly\
 **Utility Options** change shape (Small, Medium, or Large humanoid; alter self or giant form I)\
 **Str** +6, **Dex** +2, **Con** +6, **Int** +2, **Wis** +2, **Cha** +4; Bluff +13, Disguise +23,
 Intimidate +13, Sense Motive +13, Spellcraft +13, Use Magic Device +13\

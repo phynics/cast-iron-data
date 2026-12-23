@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Wren\
 **Sacred Color(s)** Black, white
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Study an unfamiliar scene and then draw it as perfectly as possible from memory. Mark any
 > inconsistencies on the sketch and keep it in an accessible place for future reference. Gain a +4
 > sacred bonus on saving throws against illusions.

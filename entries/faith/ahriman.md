@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Snake\
 **Sacred Color(s)** Black, silver
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > While praying to Ahriman, destroy something of monetary or sentimental value to another person,
 > preferably in front of someone who feels a strong emotional connection toward it. Alternatively,
 > voluntarily take 1 point of [Constitution damage](ref/rule/ability-damage-drain) while chanting

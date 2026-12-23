@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Tree snake\
 **Sacred Color(s)** Brown, green
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Play a practical joke on an unsuspecting target. If no suitable targets are nearby, write down an
 > original joke and leave it tucked in a place where someone may someday find it. Gain a +4 sacred
 > bonus to AC during surprise rounds, regardless of whether or not you participate in the surprise

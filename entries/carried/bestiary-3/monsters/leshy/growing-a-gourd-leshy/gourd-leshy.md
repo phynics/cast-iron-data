@@ -22,13 +22,13 @@ Price: 1,500 gp
 ## Ritual {#ritual}
 
 ::: paragraph statline
-**Requirements **Knowledge (nature) 5 ranks, entangle, plant growth, summon nature's ally I
+**Requirements** Knowledge (nature) 5 ranks, entangle, plant growth, summon nature's ally I
 :::
 
 ::: paragraph statline
-**Skill **Knowledge (nature) DC 13
+**Skill** Knowledge (nature) DC 13
 :::
 
 ::: paragraph statline
-**Cost **750 gp
+**Cost** 750 gp
 :::

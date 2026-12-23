@@ -51,16 +51,16 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (100-ft. line, DC 28, 20d6 acid), crush, mass laughter, slow breath
 Spell-like abilities: (CL 23rd)\
-At will-_[grease](ref/spell/grease)_ (DC 17), _[hideous laughter](ref/spell/hideous-laughter)_ (DC 18), _stone shape, transmute mud to rock, transmute rock to mud_, _[wall of stone](ref/spell/wall-of-stone)_
+At will—_[grease](ref/spell/grease)_ (DC 17), _[hideous laughter](ref/spell/hideous-laughter)_ (DC 18), _stone shape, transmute mud to rock, transmute rock to mud_, _[wall of stone](ref/spell/wall-of-stone)_
 Spells known: (CL 15th)\
-7th (4/day)-_reverse gravity, teleport object_ (DC 23)\
-6th (7/day)-_antimagic field, mislead, programmed image_ (DC 23)\
-5th (7/day)-_[mind fog](ref/spell/mind-fog)_ (DC 21), _polymorph, sending_, _[teleport](ref/spell/teleport)_\
-4th (7/day)-_[confusion](ref/spell/confusion)_, _rainbow pattern, stone shape_, _[stoneskin](ref/spell/stoneskin)_\
-3rd (7/day)-_dispel magic, haste, suggestion_ (DC 19), _[tongues](ref/spell/tongues)_\
-2nd (7/day)-_[glitterdust](ref/spell/glitterdust)_ (DC 18), _invisibility, phantom trap, pyrotechnics, see invisibility_\
-1st (8/day)-_expeditious retreat, magic aura, obscuring mist, shield, silent image_ (DC 18)\
-0 (at will)-_dancing lights, detect magic, ghost sound_ (DC 17)_, light, mage hand, message, open/close, prestidigitation, read magic_
+7th (4/day)—_reverse gravity, teleport object_ (DC 23)\
+6th (7/day)—_antimagic field, mislead, programmed image_ (DC 23)\
+5th (7/day)—_[mind fog](ref/spell/mind-fog)_ (DC 21), _polymorph, sending_, _[teleport](ref/spell/teleport)_\
+4th (7/day)—_[confusion](ref/spell/confusion)_, _rainbow pattern, stone shape_, _[stoneskin](ref/spell/stoneskin)_\
+3rd (7/day)—_dispel magic, haste, suggestion_ (DC 19), _[tongues](ref/spell/tongues)_\
+2nd (7/day)—_[glitterdust](ref/spell/glitterdust)_ (DC 18), _invisibility, phantom trap, pyrotechnics, see invisibility_\
+1st (8/day)—_expeditious retreat, magic aura, obscuring mist, shield, silent image_ (DC 18)\
+0 (at will)—_dancing lights, detect magic, ghost sound_ (DC 17)_, light, mage hand, message, open/close, prestidigitation, read magic_
 Ability Scores: Str 33, Dex 10, Con 25, Int 22, Wis 23, Cha 22
 Base Atk: +23
 CMB: +36

@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Boar\
 **Sacred Color(s)** Gold, silver
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Consume rotten or spoiled food, then vomit it up where as many people as possible will find it.
 > Gain a +4 profane bonus on saving throws against disease.
 >

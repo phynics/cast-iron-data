@@ -50,17 +50,17 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: bewildering breath, breath weapon (120-ft. line, 20d8 cold, DC 29), crush, moonsilver, tail sweep
 Spell-like abilities: (CL 24th; concentration +31)\
-At will-_[dancing lights](ref/spell/dancing-lights)_, _[life bubble](ref/spell/life-bubble)_, _[moonstruck](ref/spell/moonstruck)_, _[scrying](ref/spell/scrying)_\
-3/day-quickened _[moonstruck](ref/spell/moonstruck)_
+At will—_[dancing lights](ref/spell/dancing-lights)_, _[life bubble](ref/spell/life-bubble)_, _[moonstruck](ref/spell/moonstruck)_, _[scrying](ref/spell/scrying)_\
+3/day—quickened _[moonstruck](ref/spell/moonstruck)_
 Sorcerer spells known: (CL 15th; concentration +22)\
-7th (5/day)-_[greater teleport](ref/spell/teleport-greater)_, _[waves of exhaustion](ref/spell/waves-of-exhaustion)_\
-6th (7/day)-_[cold ice strike](ref/spell/cold-ice-strike)_ (DC 23), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[true seeing](ref/spell/true-seeing)_\
-5th (7/day)-_[dominate person](ref/spell/dominate-person)_ (DC 22), _[feeblemind](ref/spell/feeblemind)_ (DC 22), _[fire snake](ref/spell/fire-snake)_ (DC 22), _[mage's private sanctum](ref/spell/mages-private-sanctum)_\
-4th (7/day)-_[charm monster](ref/spell/charm-monster)_ (DC 21), _[fire shield](ref/spell/fire-shield)_, _[greater invisibility](ref/spell/invisibility-greater)_, _[lesser globe of invulnerability](ref/spell/globe-of-invulnerability-lesser)_\
-3rd (8/day)-_[haste](ref/spell/haste)_, _[heroism](ref/spell/heroism)_, _[tongues](ref/spell/tongues)_, _vampiric_ _touch_\
-2nd (8/day)-_bear's_ _endurance_, _detect_ _thoughts_ (DC 19), _hypnotic_ _pattern_ (DC 19), _[minor image](ref/spell/minor-image)_ (DC 19), _mirror_ _image_\
-1st (8/day)-_[comprehend languages](ref/spell/comprehend-languages)_, _[mage armor](ref/spell/mage-armor)_, _[protection from evil](ref/spell/protection-from-evil)_, _[shocking grasp](ref/spell/shocking-grasp)_, _[vanish](ref/spell/vanish)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _light, read magic_, 4 more
+7th (5/day)—_[greater teleport](ref/spell/teleport-greater)_, _[waves of exhaustion](ref/spell/waves-of-exhaustion)_\
+6th (7/day)—_[cold ice strike](ref/spell/cold-ice-strike)_ (DC 23), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[true seeing](ref/spell/true-seeing)_\
+5th (7/day)—_[dominate person](ref/spell/dominate-person)_ (DC 22), _[feeblemind](ref/spell/feeblemind)_ (DC 22), _[fire snake](ref/spell/fire-snake)_ (DC 22), _[mage's private sanctum](ref/spell/mages-private-sanctum)_\
+4th (7/day)—_[charm monster](ref/spell/charm-monster)_ (DC 21), _[fire shield](ref/spell/fire-shield)_, _[greater invisibility](ref/spell/invisibility-greater)_, _[lesser globe of invulnerability](ref/spell/globe-of-invulnerability-lesser)_\
+3rd (8/day)—_[haste](ref/spell/haste)_, _[heroism](ref/spell/heroism)_, _[tongues](ref/spell/tongues)_, _vampiric_ _touch_\
+2nd (8/day)—_bear's_ _endurance_, _detect_ _thoughts_ (DC 19), _hypnotic_ _pattern_ (DC 19), _[minor image](ref/spell/minor-image)_ (DC 19), _mirror_ _image_\
+1st (8/day)—_[comprehend languages](ref/spell/comprehend-languages)_, _[mage armor](ref/spell/mage-armor)_, _[protection from evil](ref/spell/protection-from-evil)_, _[shocking grasp](ref/spell/shocking-grasp)_, _[vanish](ref/spell/vanish)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _light, read magic_, 4 more
 Ability Scores: Str 35, Dex 7, Con 24, Int 24, Wis 26, Cha 25
 Base Atk: +24
 CMB: +40

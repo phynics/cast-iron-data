@@ -59,8 +59,8 @@ Int: 10
 Wis: 10
 Cha: 12
 Communication: empathy
-Powers: constant - [deathwatch](ref/spell/deathwatch)
+Powers: constant—[deathwatch](ref/spell/deathwatch)
 :::
 
-3/day - [deeper darkness](ref/spell/deeper-darkness), [rage](ref/spell/rage), [slow](ref/spell/slow)
+3/day—[deeper darkness](ref/spell/deeper-darkness), [rage](ref/spell/rage), [slow](ref/spell/slow)
 (DC 14)

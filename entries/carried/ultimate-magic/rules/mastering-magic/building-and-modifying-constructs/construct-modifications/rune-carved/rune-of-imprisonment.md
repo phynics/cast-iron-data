@@ -36,9 +36,9 @@ before the _rune of imprisonment_ can function again.
 ## Modification {#modification}
 
 ::: paragraph statline
-**Requirements **trap the soul, gem worth 20,000 gp to serve as the rune's focus
+**Requirements** trap the soul, gem worth 20,000 gp to serve as the rune's focus
 :::
 
 ::: paragraph statline
-**Cost **57,600 gp
+**Cost** 57,600 gp
 :::

@@ -51,9 +51,9 @@ Space: 15 ft.
 Reach: 15 ft.
 Special Attacks: mythic power (4/day, surge +1d8), rock throwing (180 ft.), trample (3d6+15, DC 26), druidic magic
 Spell-like abilities: (CL 10th; concentration +14; save DCs are Wisdom-based)\
-7/day-_[animal messenger](ref/spell/animal-messenger)_, _[calm animals](ref/spell/calm-animals)_ (DC 15), _[create water](ref/spell/create-water)_, _[entangle](ref/spell/entangle)_ (DC 15), _[magic fang](ref/spell/magic-fang)_, _[neutralize poison](ref/spell/neutralize-poison)_, _[quench](ref/spell/quench)_ (DC 17), _[sleep](ref/spell/sleep)_ (DC 15), _[wind wall](ref/spell/wind-wall)_, _[wood shape](ref/spell/wood-shape)_\
-3/day-_[cure serious wounds](ref/spell/cure-serious-wounds)_, _[darkness](ref/spell/darkness)_, _[rusting grasp](ref/spell/rusting-grasp)_, _[shout](ref/spell/shout)_ (DC 18), _[summon nature's ally IV](ref/spell/summon-natures-ally-4)_\
-1/day-_[call lightning storm](ref/spell/call-lightning-storm)_ (DC 19)
+7/day—_[animal messenger](ref/spell/animal-messenger)_, _[calm animals](ref/spell/calm-animals)_ (DC 15), _[create water](ref/spell/create-water)_, _[entangle](ref/spell/entangle)_ (DC 15), _[magic fang](ref/spell/magic-fang)_, _[neutralize poison](ref/spell/neutralize-poison)_, _[quench](ref/spell/quench)_ (DC 17), _[sleep](ref/spell/sleep)_ (DC 15), _[wind wall](ref/spell/wind-wall)_, _[wood shape](ref/spell/wood-shape)_\
+3/day—_[cure serious wounds](ref/spell/cure-serious-wounds)_, _[darkness](ref/spell/darkness)_, _[rusting grasp](ref/spell/rusting-grasp)_, _[shout](ref/spell/shout)_ (DC 18), _[summon nature's ally IV](ref/spell/summon-natures-ally-4)_\
+1/day—_[call lightning storm](ref/spell/call-lightning-storm)_ (DC 19)
 Ability Scores: Str 31, Dex 8, Con 21, Int 12, Wis 18, Cha 13
 Base Atk: +9
 CMB: +21 (+23 sunder)

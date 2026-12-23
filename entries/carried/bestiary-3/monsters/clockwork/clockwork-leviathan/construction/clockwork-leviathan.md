@@ -22,14 +22,14 @@ Price: 130,000 gp
 ## CONSTRUCTION {#construction}
 
 ::: paragraph statline
-**Requirements **Craft Construct, freedom of movement, geas/quest, heat metal, and limited wish,
+**Requirements** Craft Construct, freedom of movement, geas/quest, heat metal, and limited wish,
 creator must be at least caster level 12th
 :::
 
 ::: paragraph statline
-**Skill **Craft (clockwork) DC 20
+**Skill** Craft (clockwork) DC 20
 :::
 
 ::: paragraph statline
-**Cost **70,000 gp
+**Cost** 70,000 gp
 :::

@@ -48,10 +48,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, DC 20, 6d10 fire), weakening breath
 Spell-like abilities: (CL 12th)\
-At will-_[detect evil](ref/spell/detect-evil)_
+At will—_[detect evil](ref/spell/detect-evil)_
 Spells known: (CL 1st)\
-1st (4/day)-_mage armor, shield_\
-0 (at will)-_detect magic, light, mending, stabilize_
+1st (4/day)—_mage armor, shield_\
+0 (at will)—_detect magic, light, mending, stabilize_
 Ability Scores: Str 25, Dex 12, Con 19, Int 16, Wis 17, Cha 16
 Base Atk: +12
 CMB: +20

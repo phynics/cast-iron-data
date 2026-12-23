@@ -129,7 +129,7 @@ paralysis, poison, polymorph, sleep, and stunning effects that type usually has.
 a grapple against a creature that has a bite attack with the grab ability.
 
 **Natural Magic (Sp):** Ghorans with a Charisma score of 11 or higher gain the following spell-like
-abilities: 1/day-[detect poison](ref/spell/detect-poison), [goodberry](ref/spell/goodberry) (created
+abilities: 1/day—[detect poison](ref/spell/detect-poison), [goodberry](ref/spell/goodberry) (created
 berries bud from the ghoran's own body), and
 [purify food and drink](ref/spell/purify-food-and-drink). The caster level is equal to the ghoran's
 level. The DC for these spells is equal to 10 + the spell's level + the ghoran's Charisma bonus.

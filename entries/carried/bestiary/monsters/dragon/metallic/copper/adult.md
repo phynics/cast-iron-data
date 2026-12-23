@@ -51,12 +51,12 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: b. weapon (80-ft. line, DC 22, 12d6 acid), slow breath
 Spell-like abilities: (CL 15th)\
-At will-_[grease](ref/spell/grease)_ (DC 15), _[hideous laughter](ref/spell/hideous-laughter)_ (DC 16), _[stone shape](ref/spell/stone-shape)_
+At will—_[grease](ref/spell/grease)_ (DC 15), _[hideous laughter](ref/spell/hideous-laughter)_ (DC 16), _[stone shape](ref/spell/stone-shape)_
 Spells known: (CL 7th)\
-3rd (5/day)-_dispel magic, major image_ (DC 17)\
-2nd (7/day)-_[glitterdust](ref/spell/glitterdust)_ (DC 16), _invisibility, phantom trap_\
-1st (7/day)-_alarm, identify, magic missile, shield, silent image_ (DC 15)\
-0 (at will)-_detect magic, ghost sound_ (DC 14)_, light, message, open/close, prestidigitation, read magic_
+3rd (5/day)—_dispel magic, major image_ (DC 17)\
+2nd (7/day)—_[glitterdust](ref/spell/glitterdust)_ (DC 16), _invisibility, phantom trap_\
+1st (7/day)—_alarm, identify, magic missile, shield, silent image_ (DC 15)\
+0 (at will)—_detect magic, ghost sound_ (DC 14)_, light, message, open/close, prestidigitation, read magic_
 Ability Scores: Str 25, Dex 12, Con 21, Int 18, Wis 19, Cha 18
 Base Atk: +15
 CMB: +23

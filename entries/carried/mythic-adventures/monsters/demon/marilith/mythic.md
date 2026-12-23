@@ -51,10 +51,10 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: constrict (tail slap, 2d6+15 plus crushing coils), greater infuse weapon, multiweapon mastery, mythic power (8/day, surge +1d10), poisoned weapons
 Spell-like abilities: (CL 16th; concentration +24)\
-Constant-_[true seeing](ref/spell/true-seeing)_, _[unholy aura](ref/spell/unholy-aura)_ (DC 26)\
-At will-_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[project image](ref/spell/project-image)_ (DC 25), _[telekinesis](ref/spell/telekinesis)_ (DC 23)\
-3/day-_[blade barrier](ref/spell/blade-barrier)_ (DC 24), _[fly](ref/spell/fly)_, _[heal](ref/spell/heal)_ (self only)\
-1/day-summon (level 5, 1 marilith 20%, 1 nalfeshnee 35%, or 1d4 hezrous 60%)
+Constant—_[true seeing](ref/spell/true-seeing)_, _[unholy aura](ref/spell/unholy-aura)_ (DC 26)\
+At will—_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[project image](ref/spell/project-image)_ (DC 25), _[telekinesis](ref/spell/telekinesis)_ (DC 23)\
+3/day—_[blade barrier](ref/spell/blade-barrier)_ (DC 24), _[fly](ref/spell/fly)_, _[heal](ref/spell/heal)_ (self only)\
+1/day—summon (level 5, 1 marilith 20%, 1 nalfeshnee 35%, or 1d4 hezrous 60%)
 Ability Scores: Str 31, Dex 19, Con 32, Int 18, Wis 18, Cha 27
 Base Atk: +16
 CMB: +27 (+29 disarm, +31 grapple)

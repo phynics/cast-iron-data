@@ -45,7 +45,7 @@ Melee: mwk morningstar +5 (1d6-1)
 Ranged: light crossbow +8 (1d6/19-20)
 Special Attacks: sneak attack +2d6
 Spell-like abilities: (CL 4th; concentration +4)\
-At will-_[flare](ref/spell/flare)_ (DC 10), _[scare](ref/spell/scare)_ (DC 12), _[shatter](ref/spell/shatter)_ (DC 12)
+At will—_[flare](ref/spell/flare)_ (DC 10), _[scare](ref/spell/scare)_ (DC 12), _[shatter](ref/spell/shatter)_ (DC 12)
 Ability Scores: Str 9, Dex 19, Con 12, Int 10, Wis 10, Cha 9
 Base Atk: +3
 CMB: +1

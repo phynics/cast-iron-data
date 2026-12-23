@@ -22,14 +22,14 @@ Price: 1,250 gp
 ## CONSTRUCTION {#construction}
 
 ::: paragraph statline
-**Requirements **Craft Construct, geas/quest and ghost sound, creator must be at least caster level
+**Requirements** Craft Construct, geas/quest and ghost sound, creator must be at least caster level
 12th
 :::
 
 ::: paragraph statline
-**Skill **Craft (clockwork) DC 20
+**Skill** Craft (clockwork) DC 20
 :::
 
 ::: paragraph statline
-**Cost **750 gp
+**Cost** 750 gp
 :::

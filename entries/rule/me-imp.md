@@ -64,12 +64,12 @@ with poison.
 #### Attacks
 
 **Melee** sting (reach 0 ft.) +6 (1d4+5 plus poison)\
-**Attack Spell-Like Abilities** (DC 13 + spell's level) 1/day-suggestion\
+**Attack Spell-Like Abilities** (DC 13 + spell's level) 1/day—suggestion\
 **Attack Options** (DC 13) poison (see below); **CMB** +2
 
 #### Statistics
 
-**Utility Spell-Like Abilities** constant-detect good, detect magic; at will-invisibility (self
+**Utility Spell-Like Abilities** constant—detect good, detect magic; at will—invisibility (self
 only)\
 **Utility Options** change shape (boar, giant spider, rat, or raven, beast shape I), summon allies
 (imp, 35%) Str -4, **Dex** +3, **Int** +1, **Cha** +2; Acrobatics +10, Bluff +10, Disguise +12, Fly

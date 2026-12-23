@@ -67,7 +67,7 @@ are far more powerful than their mindless kin, and many gain class levels.
 ### Skeletal Champion {#skeletal-champion}
 
 ::: statblock
-Abbrev: CR +1 to Skeleton
+CR: +1 to Skeleton
 :::
 
 “Skeletal Champion” is an acquired template that can be added to any corporeal creature (other than

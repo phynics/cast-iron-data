@@ -38,8 +38,10 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 **Centers of Worship** Geb, Nidal, Sodden Lands, Ustalav\
 **Nationality** none
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Preach of the coming end times to a listener who has not yet accepted this truth. If the person
 > leaves or otherwise refuses to listen to you for the full hour, you must find another person to
 > preach to so that you are proselytizing the entire time. Alternatively, if no one at all is

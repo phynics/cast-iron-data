@@ -56,7 +56,7 @@ throws against negative energy effects, Fortitude saves to remove negative level
 checks to stabilize if reduced to negative hit points.
 
 **Samsaran Magic:** Samsarans with a Charisma score of 11 or higher gain the following spell-like
-abilities: 1/day-[comprehend languages](ref/spell/comprehend-languages),
+abilities: 1/day—[comprehend languages](ref/spell/comprehend-languages),
 [deathwatch](ref/spell/deathwatch), and [stabilize](ref/spell/stabilize). The caster level for these
 effects equals the samsaran's character level.
 

@@ -30,5 +30,5 @@ A derro with this feat treats its caster level for all
 as a derro with this feat achieves a total of 6 Hit Dice by gaining enough levels in any combination
 of classes, it gains the use of additional spell-like abilities as detailed below.
 
-> _At will_-[levitate](ref/spell/levitate)\
-> _1/day_-[deep slumber](ref/spell/deep-slumber), [modify memory](ref/spell/modify-memory)
+> _At will_—[levitate](ref/spell/levitate)\
+> _1/day_—[deep slumber](ref/spell/deep-slumber), [modify memory](ref/spell/modify-memory)

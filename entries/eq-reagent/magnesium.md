@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 Magnesium is an extremely light and reactive metal that burns brightly when exposed to air. It is
 important for all living things, especially plants.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

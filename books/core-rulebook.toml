@@ -185,16 +185,24 @@ title = "Ability Scores"
 entry = "ref/rule/ability-scores"
 
 [[books.chapters.children]]
-title = "Constitution"
-entry = "ref/rule/constitution"
+title = "The Abilities"
+entry = "ref/rule/the-abilities"
+
+[[books.chapters.children]]
+title = "Strength"
+entry = "ref/rule/strength"
 
 [[books.chapters.children]]
 title = "Dexterity"
 entry = "ref/rule/dexterity"
 
 [[books.chapters.children]]
-title = "The Abilities"
-entry = "ref/rule/the-abilities"
+title = "Constitution"
+entry = "ref/rule/constitution"
+
+[[books.chapters.children]]
+title = "Intelligence"
+entry = "ref/rule/intelligence"
 
 [[books.chapters.children]]
 title = "Wisdom"

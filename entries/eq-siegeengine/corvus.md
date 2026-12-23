@@ -43,7 +43,7 @@ Type: -
 Crew: 1
 Aim: 0
 Load: 0
-Speed: 0 ft.
+Speed: Special
 Category: Close Assault
 Proficiency: Siege Engine
 :::

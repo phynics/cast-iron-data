@@ -88,51 +88,51 @@ spell-like abilities. Save DCs are based on the creature's Intelligence, Wisdom,
 whichever is highest.
 
 > [Accuser:](ref/monster/devil-accuser-devil-zebub)
-> 3/day-[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance),
+> 3/day—[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance),
 > [invisibility](ref/spell/invisibility) (self only), [summon swarm](ref/spell/summon-swarm)
 >
-> [Barbed:](ref/monster/devil-barbed-devil-hamatula) 3/day-[hold monster](ref/spell/hold-monster)
+> [Barbed:](ref/monster/devil-barbed-devil-hamatula) 3/day—[hold monster](ref/spell/hold-monster)
 >
 > [Bearded:](ref/monster/devil-bearded-devil-barbazu)
-> 3/day-[dimension door](ref/spell/dimension-door), [rage](ref/spell/rage)
+> 3/day—[dimension door](ref/spell/dimension-door), [rage](ref/spell/rage)
 >
 > [Belier:](ref/monster/devil-belier-devil-bdellavritra)
-> 3/day-[charm monster](ref/spell/charm-monster)
+> 3/day—[charm monster](ref/spell/charm-monster)
 >
-> [Bone:](ref/monster/devil-bone-devil-osyluth) 3/day-[fly](ref/spell/fly), invisibility (self only)
+> [Bone:](ref/monster/devil-bone-devil-osyluth) 3/day—[fly](ref/spell/fly), invisibility (self only)
 >
 > [Contract:](ref/monster/devil-contract-devil-phistophilus)
-> 3/day-[bestow curse](ref/spell/bestow-curse), [detect thoughts](ref/spell/detect-thoughts),
+> 3/day—[bestow curse](ref/spell/bestow-curse), [detect thoughts](ref/spell/detect-thoughts),
 > [locate creature](ref/spell/locate-creature)
 >
 > [Drowning:](ref/monster/devil-drowning-devil-sarglagon)
-> 3/day-[hydraulic push](ref/spell/hydraulic-push), [water breathing](ref/spell/water-breathing)
+> 3/day—[hydraulic push](ref/spell/hydraulic-push), [water breathing](ref/spell/water-breathing)
 >
-> [Erinyes:](ref/monster/devil-erinyes) 3/day-[fear](ref/spell/fear) (single target),
+> [Erinyes:](ref/monster/devil-erinyes) 3/day—[fear](ref/spell/fear) (single target),
 > [unholy blight](ref/spell/unholy-blight)
 >
 > [Handmaiden:](ref/monster/devil-handmaiden-devil-gylou)
-> 3/day-[black tentacles](ref/spell/black-tentacles); 1/day-[true seeing](ref/spell/true-seeing)
+> 3/day—[black tentacles](ref/spell/black-tentacles); 1/day—[true seeing](ref/spell/true-seeing)
 >
-> [Horned:](ref/monster/devil-horned-devil-cornugon) 3/day-[dispel good](ref/spell/dispel-good),
+> [Horned:](ref/monster/devil-horned-devil-cornugon) 3/day—[dispel good](ref/spell/dispel-good),
 > [fireball](ref/spell/fireball)
 >
-> Host: 3/day-dimension door, fly
+> Host: 3/day—dimension door, fly
 >
-> [Ice:](ref/monster/devil-ice-devil-gelugon) 3/day-[cone of cold](ref/spell/cone-of-cold),
+> [Ice:](ref/monster/devil-ice-devil-gelugon) 3/day—[cone of cold](ref/spell/cone-of-cold),
 > [ice storm](ref/spell/ice-storm)
 >
 > [Immolation:](ref/monster/devil-immolation-devil-puragaus)
-> 3/day-[fire shield](ref/spell/fire-shield), fireball
+> 3/day—[fire shield](ref/spell/fire-shield), fireball
 >
-> [Imp:](ref/monster/devil-imp) 3/day-invisibility (self only), [polymorph](ref/spell/polymorph)
+> [Imp:](ref/monster/devil-imp) 3/day—invisibility (self only), [polymorph](ref/spell/polymorph)
 > (self only, same size as base creature)
 >
-> [Nemesis:](ref/monster/devil-nemesis-devil-advodaza) 3/day-invisibility,
-> [scorching ray](ref/spell/scorching-ray); 1/day-[blasphemy](ref/spell/blasphemy)
+> [Nemesis:](ref/monster/devil-nemesis-devil-advodaza) 3/day—invisibility,
+> [scorching ray](ref/spell/scorching-ray); 1/day—[blasphemy](ref/spell/blasphemy)
 >
-> [Pit Fiend:](ref/monster/devil-pit-fiend) 3/day-[quickened](ref/feat/quicken-spell) fireball,
-> invisibility; 1/day-blasphemy
+> [Pit Fiend:](ref/monster/devil-pit-fiend) 3/day—[quickened](ref/feat/quicken-spell) fireball,
+> invisibility; 1/day—blasphemy
 
 **Abilities:** Adjust the base creature's ability scores according to the kind of devil it is bound
 to.

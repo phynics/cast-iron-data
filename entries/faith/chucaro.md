@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Bird of paradise\
 **Sacred Color(s)** White
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Drape yourself in gauze and eat hallucinogenic mushrooms or fungi while meditating on the
 > teachings of Chucaro. Gain a +4 sacred bonus on saving throws against poison.
 >

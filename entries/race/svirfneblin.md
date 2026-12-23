@@ -61,8 +61,8 @@ equal to 11 + his character level.
 
 **Svirfneblin Magic:** Svirfneblin add 1 to the DCs of any saving throws to resist illusion spells
 they cast. Svirfneblin also gain the following spell-like abilities:
-constant-[nondetection](ref/spell/nondetection);
-1/day-[blindness/deafness](ref/spell/blindness-deafness) (DC 12 + Charisma modifier),
+constant—[nondetection](ref/spell/nondetection);
+1/day—[blindness/deafness](ref/spell/blindness-deafness) (DC 12 + Charisma modifier),
 [blur](ref/spell/blur), [disguise self](ref/spell/disguise-self); caster level equals the
 svirfneblin's character level.
 

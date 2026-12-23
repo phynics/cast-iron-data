@@ -109,20 +109,20 @@ Category: Ammunition
 Proficiency: Exotic
 :::
 
-**Molten Cartridge:** This cartridge holds a handful of alchemically infused pellets that ignite and
-become molten when fired as a scattering shot with a one-handed or two-handed firearm with the
-scatter weapon quality. These molten projectiles deal fire damage to targets hit by the scattering
-shot, and each target hit must succeed at a DC 15 Reflex saving throw or take 1d6 additional points
-of fire damage each round as the projectiles smolder. An affected target can use a full-round action
-to scrape off the smoldering projectile before taking this additional damage. In addition, molten
-metal fragments litter the area, functioning as caltrops in each square of the scattering shot cone
-(except they deal fire damage). These projectiles and fragments cool down after 3 rounds, at which
-point they become harmless bits of metal. Firing this cartridge increases the firearm's misfire
-value by 2, and the cartridge can be used only in early or advanced firearms with the scatter weapon
-quality.
+**Molten Shot Cartridge:** This cartridge holds a handful of alchemically infused pellets that
+ignite and become molten when fired as a scattering shot with a one-handed or two-handed firearm
+with the scatter weapon quality. These molten projectiles deal fire damage to targets hit by the
+scattering shot, and each target hit must succeed at a DC 15 Reflex saving throw or take 1d6
+additional points of fire damage each round as the projectiles smolder. An affected target can use a
+full-round action to scrape off the smoldering projectile before taking this additional damage. In
+addition, molten metal fragments litter the area, functioning as caltrops in each square of the
+scattering shot cone (except they deal fire damage). These projectiles and fragments cool down after
+3 rounds, at which point they become harmless bits of metal. Firing this cartridge increases the
+firearm's misfire value by 2, and the cartridge can be used only in early or advanced firearms with
+the scatter weapon quality.
 
 ::: statblock
-title = "Molten Cartridge"
+title = "Molten Shot Cartridge"
 Cost: 40 gp
 Weight: -
 Category: Ammunition
@@ -185,7 +185,7 @@ Proficiency: Exotic
 
 **Toxic Cartridge:** A toxic cartridge can be used only in early or advanced firearms with the
 scatter weapon quality. To use a toxic cartridge, make a scattering shot against an AC of 5. If you
-succeed, you create a cone of burning toxic gas that lasts for 1 rounds, after which the gas
+succeed, you create a cone of burning toxic gas that lasts for 1 round, after which the gas
 dissipates. Any creature within this area when it is created or any creature that enters the gas
 while it is active must succeed at a DC 15 Fortitude save or become nauseated for 1d2 rounds. Being
 affected by the gas multiple times lengthens the duration of the sickened condition. In addition,

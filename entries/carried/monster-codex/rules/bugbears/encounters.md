@@ -19,7 +19,7 @@ terrorize.
 ## Bugbear Raiding Party {#bugbear-raiding-party}
 
 ::: statblock
-Abbrev: CR 6
+CR: 6
 :::
 
 This raiding party is out to find victims who've fallen behind caravans or strayed too far from
@@ -28,39 +28,35 @@ villages or farms.
 ### Bugbear Gnasher {#bugbear-gnasher}
 
 ::: paragraph statline
-**CR **CR 4
+**CR** 4
 :::
 
 ::: paragraph statline
-**XP **1,200
+**XP** 1,200
 :::
 
 ::: paragraph statline
-**hp **53
+**hp** 53
 :::
 
-### Bugbears {#bugbears}
+### Bugbears (2) {#bugbears}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 2
 :::
 
 ::: paragraph statline
-**CR **CR 2
+**XP** 600 each
 :::
 
 ::: paragraph statline
-**XP **600 each
-:::
-
-::: paragraph statline
-**hp **16 each
+**hp** 16 each
 :::
 
 ## Bugbear Scouts {#bugbear-scouts}
 
 ::: statblock
-Abbrev: CR 9
+CR: 9
 :::
 
 Either working for hobgoblins or some other master, these scouts are silent and lethal, working in
@@ -69,39 +65,35 @@ concert to eliminate their master's foes.
 ### Bugbear Flesh Glutton {#bugbear-flesh-glutton}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **99
+**hp** 99
 :::
 
-### Bugbear Stalkers {#bugbear-stalkers}
+### Bugbear Stalkers (2) {#bugbear-stalkers}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**CR **CR 5
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **41 each
+**hp** 41 each
 :::
 
 ## Bugbear Murder Gang {#bugbear-murder-gang}
 
 ::: statblock
-Abbrev: CR 11
+CR: 11
 :::
 
 Often the best way to spread fear and misery is to kill a beloved member of a community. This group
@@ -111,39 +103,35 @@ respected council member.
 ### Bugbear Cultist {#bugbear-cultist}
 
 ::: paragraph statline
-**CR **CR 7
+**CR** 7
 :::
 
 ::: paragraph statline
-**XP **3,200
+**XP** 3,200
 :::
 
 ::: paragraph statline
-**hp **64
+**hp** 64
 :::
 
-### Bugbear Lurkers {#bugbear-lurkers}
+### Bugbear Lurkers (2) {#bugbear-lurkers}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 8
 :::
 
 ::: paragraph statline
-**CR **CR 8
+**XP** 4,800 each
 :::
 
 ::: paragraph statline
-**XP **4,800 each
-:::
-
-::: paragraph statline
-**hp **81 each
+**hp** 81 each
 :::
 
 ## Inner Circle {#inner-circle}
 
 ::: statblock
-Abbrev: CR 15
+CR: 15
 :::
 
 Clustered around the terrifying power of the bugbear tyrant, this group might represent the brutal
@@ -154,55 +142,55 @@ that actually threatens their rule, they operate as a team to viciously put down
 ### Bugbear Ambusher {#bugbear-ambusher}
 
 ::: paragraph statline
-**CR **CR 10
+**CR** 10
 :::
 
 ::: paragraph statline
-**XP **9,600
+**XP** 9,600
 :::
 
 ::: paragraph statline
-**hp **90
+**hp** 90
 :::
 
 ### Bugbear Bloodmage {#bugbear-bloodmage}
 
 ::: paragraph statline
-**CR **CR 11
+**CR** 11
 :::
 
 ::: paragraph statline
-**XP **12,800
+**XP** 12,800
 :::
 
 ::: paragraph statline
-**hp **97
+**hp** 97
 :::
 
 ### Bugbear Cultist {#bugbear-cultist-2}
 
 ::: paragraph statline
-**CR **CR 7
+**CR** 7
 :::
 
 ::: paragraph statline
-**XP **3,200
+**XP** 3,200
 :::
 
 ::: paragraph statline
-**hp **64
+**hp** 64
 :::
 
 ### Bugbear Tyrant {#bugbear-tyrant}
 
 ::: paragraph statline
-**CR **CR 13
+**CR** 13
 :::
 
 ::: paragraph statline
-**XP **25,600
+**XP** 25,600
 :::
 
 ::: paragraph statline
-**hp **136
+**hp** 136
 :::

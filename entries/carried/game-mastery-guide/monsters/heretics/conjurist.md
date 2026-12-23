@@ -43,13 +43,13 @@ Will: +6
 Speed: 30 ft.
 Melee: cold iron or alchemical silver dagger +2 (1d4-1/19-20)
 Ranged: cold iron or alchemical silver dagger +4 (1d4-1/19-20)
-Arcane spell-like abilities: (CL 7th; concentration +12); 8/day-acid dart (1d6+3 acid)
+Arcane spell-like abilities: (CL 7th; concentration +12); 8/day—acid dart (1d6+3 acid)
 Wizard spells prepared: (CL 7th; concentration +12)\
 4th-_[dimension door](ref/spell/dimension-door)_, _[summon monster IV](ref/spell/summon-monster-4)_\
 3rd-_[haste](ref/spell/haste)_, _[stinking cloud](ref/spell/stinking-cloud) _(DC 18), _[summon monster III](ref/spell/summon-monster-3)_\
 2nd-_[glitterdust](ref/spell/glitterdust)_ (DC 17), _invisibility_, _[minor image](ref/spell/minor-image)_ (DC 17), _[summon monster II](ref/spell/summon-monster-2)_\
 1st-_[grease](ref/spell/grease)_ (DC 16), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_ (2), _[protection from good](ref/spell/protection-from-good)_, _[summon monster I](ref/spell/summon-monster-1)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound) _(DC 15), _[mage hand](ref/spell/mage-hand)_, _[ray of frost](ref/spell/ray-of-frost)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound) _(DC 15), _[mage hand](ref/spell/mage-hand)_, _[ray of frost](ref/spell/ray-of-frost)_\
 **Prohibited Schools** enchantment, necromancy
 Ability Scores: Str 8, Dex 13, Con 14, Int 20, Wis 10, Cha 12
 Base Atk: +3

@@ -55,11 +55,11 @@ Int: 12
 Wis: 10
 Cha: 10
 Communication: empathy
-Powers: at will - [detect magic](ref/spell/detect-magic), ventriloquism (DC 11)
+Powers: at will—[detect magic](ref/spell/detect-magic), ventriloquism (DC 11)
 :::
 
-3/day - [create water](ref/spell/create-water), [dimension door](ref/spell/dimension-door) (during
-the day), [lightning bolt](ref/spell/lightning-bolt) (at night; DC 14),
+3/day—[create water](ref/spell/create-water), [dimension door](ref/spell/dimension-door) (during the
+day), [lightning bolt](ref/spell/lightning-bolt) (at night; DC 14),
 [major image](ref/spell/major-image) (DC 14), [veil](ref/spell/veil) (DC 19)\
-1/day - [hallucinatory terrain](ref/spell/hallucinatory-terrain) (DC 16),
+1/day—[hallucinatory terrain](ref/spell/hallucinatory-terrain) (DC 16),
 [mirage arcana](ref/spell/mirage-arcana) (DC 17)

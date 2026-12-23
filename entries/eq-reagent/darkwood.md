@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 The bark of the darkwood tree is useful in numerous alchemical applications, especially those that
 require a light but strong foundation.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

@@ -137,7 +137,7 @@ rolls, a -1 penalty on combat maneuver checks and to CMD, and a +4 size bonus on
 **Light and Dark (Su):** See stat block above.\
 **Lurker:** Wayangs gain a +2 racial bonus on Perception and Stealth checks.\
 **Shadow Magic:** Wayangs add +1 to the save DC of shadow subschool spells they cast. Wayangs with a
-Charisma score of 11 or higher gain the following spell-like abilities: 1/day-ghost sound, pass
+Charisma score of 11 or higher gain the following spell-like abilities: 1/day—ghost sound, pass
 without trace, ventriloquism (caster level equals the wayang's level, saves are Charisma-based).\
 **Shadow Resistance:** Wayangs get a +2 racial bonus on saves against spells of the shadow
 subschool.\

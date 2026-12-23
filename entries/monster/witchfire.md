@@ -132,7 +132,7 @@ feed off of a witchfire's flames and fury.
 
 Witchfires occasionally join or subjugate existing hag covens (see info under
 [green hag](ref/monster/hag-green-hag)). A hag coven that includes a witchfire gains the following
-additional coven spell-like abilities: 3/day-blight, create undead, fire storm (DC 21), nightmare
+additional coven spell-like abilities: 3/day—blight, create undead, fire storm (DC 21), nightmare
 (DC 18), waves of exhaustion (DC 20). All abilities function at CL 9th, and save DCs are based on a
 Charisma score of 16. The use of these abilities functions identically to other coven abilities.
 Such covens must have at least one living hag, as covens of three witchfires gain no coven-related

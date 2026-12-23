@@ -16,9 +16,9 @@ weight = "500 lbs."
 +++
 
 ::: statblock
+title = "Hippogriff (Combat Trained)"
 Price: 5,000 gp
 Weight: 500 lbs.
-Abbrev: Combat Trained
 :::
 
 ::: paragraph statline

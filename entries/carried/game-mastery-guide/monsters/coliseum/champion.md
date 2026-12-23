@@ -65,48 +65,48 @@ Boon: A champion can introduce the PCs to a general, merchant prince, or noble w
 :::
 
 ::: paragraph statline
-**AC **19, touch 12, flat-footed 17
+**AC** 19, touch 12, flat-footed 17
 :::
 
 ::: paragraph statline
-**hp **85
+**hp** 85
 :::
 
 ::: paragraph statline
-**Fort **+10
+**Fort** +10
 :::
 
 ::: paragraph statline
-**Will **+2
+**Will** +2
 :::
 
 ::: paragraph statline
-**Melee **+1 adamantine vicious greatsword +17/+12 (2d6+10/17–20 plus 2d6 vicious) or spiked
+**Melee** +1 adamantine vicious greatsword +17/+12 (2d6+10/17–20 plus 2d6 vicious) or spiked
 gauntlet +14/+9 (1d3+4)
 :::
 
 ::: paragraph statline
-**Ranged **javelin +12 (1d6+4)
+**Ranged** javelin +12 (1d6+4)
 :::
 
 ::: paragraph statline
-**Str **18
+**Str** 18
 :::
 
 ::: paragraph statline
-**Con **14
+**Con** 14
 :::
 
 ::: paragraph statline
-**CMB **+14 (+18 sunder)
+**CMB** +14 (+18 sunder)
 :::
 
 ::: paragraph statline
-**CMD **26 (28 vs. sunder)
+**CMD** 26 (28 vs. sunder)
 :::
 
 ::: paragraph statline
-**Skills **Climb +8, Swim +7
+**Skills** Climb +8, Swim +7
 :::
 
 The champion is mistress of the arena, leaving in her wake a trail of wrecked armaments, battered

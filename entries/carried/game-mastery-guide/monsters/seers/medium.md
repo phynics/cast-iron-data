@@ -44,12 +44,12 @@ Speed: 20 ft.
 Melee: light mace +2 (1d6-1)
 Ranged: dart +4 (1d4-1)
 Special Attacks: channel positive energy 7/day (DC 14, 3d6)
-Domain spell-like abilities: (CL 5th; concentration +8) 6/day-calming touch (1d6+5 nonlethal), gentle rest
+Domain spell-like abilities: (CL 5th; concentration +8) 6/day—calming touch (1d6+5 nonlethal), gentle rest
 Cleric spells prepared: (CL 5th; concentration +8)\
 3rd-_[bestow curse](ref/spell/bestow-curse) _(DC 16), _[helping hand](ref/spell/helping-hand)_, _[speak with dead](ref/spell/speak-with-dead)_D\
 2nd-_[augury](ref/spell/augury)_, _[gentle repose](ref/spell/gentle-repose)_D, _[silence](ref/spell/silence) _(DC 15), _[spiritual weapon](ref/spell/spiritual-weapon)_\
 1st-_[bless](ref/spell/bless)_, _[command](ref/spell/command) _(DC 14), _[comprehend languages](ref/spell/comprehend-languages)_, _[deathwatch](ref/spell/deathwatch)_D, _[sanctuary](ref/spell/sanctuary) _(DC 14)\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _[read magic](ref/spell/read-magic)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _[read magic](ref/spell/read-magic)_\
 **D** domain spell; **Domains** Community, Repose
 Ability Scores: Str 8, Dex 12, Con 10, Int 14, Wis 17, Cha 14
 Base Atk: +3

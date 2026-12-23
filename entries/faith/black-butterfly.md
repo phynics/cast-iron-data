@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Butterfly\
 **Sacred Color(s)** Black, silver
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Perform an anonymous act of charity without speaking to or gazing upon whoever will benefit from
 > your act. If you accidentally see or speak to the person you help, spend an hour blindfolded and
 > praying in silence, then tithe to a temple of the Black Butterfly (or another good god, giving

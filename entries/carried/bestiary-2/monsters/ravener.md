@@ -52,7 +52,7 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, DC 31, 22d10 fire and 2 negative levels), crush, manipulate flames, melt stone, soul consumption, soul magic, tail sweep
 Spell-like abilities: (CL 27th, concentration +35)\
-At will-_detect magic, find the path, pyrotechnics_ (DC 20), _[suggestion](ref/spell/suggestion)_ (DC 21), _[wall of fire](ref/spell/wall-of-fire)_
+At will—_detect magic, find the path, pyrotechnics_ (DC 20), _[suggestion](ref/spell/suggestion)_ (DC 21), _[wall of fire](ref/spell/wall-of-fire)_
 Sorcerer spells known: (CL 20th, concentration +28)\
 9th-_energy drain, time stop, wish_\
 8th-_dimensional lock, horrid wilting_ (DC 26)_, maze_\
@@ -97,7 +97,7 @@ The ravener presented here is built from a red dragon wyrm.
 ### Ravener {#ravener}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Ravener” is an acquired template that can be added to any evil true dragon of an age category of
@@ -178,25 +178,25 @@ successful Reflex save halves the damage and reduces the energy drain to 1 negat
 DC to remove these negative levels is equal to the ravener's breath weapon DC. The ravener adds 1
 hit point to its soul ward ability for each negative level bestowed in this way.
 
-_Cowering Fear (Su)_Any creature shaken by the ravener's frightful presence is cowering instead of
+_Cowering Fear (Su):_ Any creature shaken by the ravener's frightful presence is cowering instead of
 shaken for the first round of the effect, and shaken for the rest of the duration. Any creature that
 is panicked by its frightful presence is instead cowering for the duration.
 
-_Soul Consumption (Su)_When a living creature within 30 feet of a ravener dies, that creature's soul
-is torn from its body and pulled into the ravener's maw if the dying creature fails a Will save (DC
-equals the save DC of the ravener's breath weapon). This adds a number of hit points to the
+_Soul Consumption (Su):_ When a living creature within 30 feet of a ravener dies, that creature's
+soul is torn from its body and pulled into the ravener's maw if the dying creature fails a Will save
+(DC equals the save DC of the ravener's breath weapon). This adds a number of hit points to the
 ravener's soul ward equal to the dead creature's Hit Dice. Creatures that have their souls consumed
 in this way can only be brought back to life through _miracle, true resurrection_, or
 _[wish](ref/spell/wish)_.
 
-_Soul Magic (Sp)_A ravener retains the base creature's spellcasting capability, adding three levels
-to the base creature's caster level. This increases the number of spells known by the ravener, but
-the ravener loses all spell slots. Instead, whenever the ravener wishes to cast any one of its
-spells known, it consumes a number of hit points from its soul ward equal to the spell slot level
-necessary to cast the spell (including increased levels for metamagic feats and so on). If the soul
-ward has insufficient hit points, the ravener cannot cast that spell. Casting a spell that reduces
-its soul ward to exactly 0 hit points does not harm the ravener (though most are not comfortable
-without this buffer of soul-energy and try to replenish it quickly).
+_Soul Magic (Sp):_ A ravener retains the base creature's spellcasting capability, adding three
+levels to the base creature's caster level. This increases the number of spells known by the
+ravener, but the ravener loses all spell slots. Instead, whenever the ravener wishes to cast any one
+of its spells known, it consumes a number of hit points from its soul ward equal to the spell slot
+level necessary to cast the spell (including increased levels for metamagic feats and so on). If the
+soul ward has insufficient hit points, the ravener cannot cast that spell. Casting a spell that
+reduces its soul ward to exactly 0 hit points does not harm the ravener (though most are not
+comfortable without this buffer of soul-energy and try to replenish it quickly).
 
 #### Abilities {#abilities}
 

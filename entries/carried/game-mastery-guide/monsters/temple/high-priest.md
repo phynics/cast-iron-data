@@ -45,7 +45,7 @@ Speed: 30 ft.
 Melee: dagger +8 (1d4-1/19-20)
 Ranged: light crossbow +9 (1d8/19-20)
 Special Attacks: channel positive energy 5/day (DC 18, 7d6)
-Domain spell-like abilities: (CL 13th; concentration +20) 10/day-calming touch, inspiring word (6 rounds)
+Domain spell-like abilities: (CL 13th; concentration +20) 10/day—calming touch, inspiring word (6 rounds)
 Cleric spells prepared: (CL 13th; concentration +20)\
 7th-_[dictum](ref/spell/dictum) _(DC 24), _[repulsion](ref/spell/repulsion)_D (DC 24), _[summon monster VII](ref/spell/summon-monster-7)_\
 6th-_[banishment](ref/spell/banishment) _(DC 23), _[heal](ref/spell/heal)_, _[heroes' feast](ref/spell/heroes-feast)_D, _[word of recall](ref/spell/word-of-recall)_\
@@ -54,7 +54,7 @@ Cleric spells prepared: (CL 13th; concentration +20)\
 3rd-_[create food and water](ref/spell/create-food-and-water)_, _[dispel magic](ref/spell/dispel-magic)_, _[magic vestment](ref/spell/magic-vestment)_D (2), _[prayer](ref/spell/prayer)_, _[protection from energy](ref/spell/protection-from-energy)_, _[searing light](ref/spell/searing-light)_\
 2nd-_[aid](ref/spell/aid)_, _[calm emotions](ref/spell/calm-emotions)_ (DC 19), _[enthrall](ref/spell/enthrall)_D (DC 19), _[hold person](ref/spell/hold-person) _(DC 19), _[sound burst](ref/spell/sound-burst)_ (DC 19), _[spiritual weapon](ref/spell/spiritual-weapon)_, _[status](ref/spell/status)_\
 1st-_[command](ref/spell/command)_ (DC 18), _[comprehend languages](ref/spell/comprehend-languages)_, _[divine favor](ref/spell/divine-favor)_D, _[hide from undead](ref/spell/hide-from-undead) _(DC 18), _[protection from chaos](ref/spell/protection-from-chaos)_, _[sanctuary](ref/spell/sanctuary)_ (DC 18), _[shield of faith](ref/spell/shield-of-faith)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _[read magic](ref/spell/read-magic)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _[read magic](ref/spell/read-magic)_\
 **D** domain spell; **Domains** Community, Nobility
 Ability Scores: Str 8, Dex 10, Con 15, Int 12, Wis 24, Cha 14
 Base Atk: +9

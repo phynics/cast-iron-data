@@ -29,7 +29,7 @@ Value: 180 gp (440 gp with the preparation ritual)
   [scare](ref/spell/scare)
 - 1st-[cure light wounds](ref/spell/cure-light-wounds),
   [heightened awareness](ref/spell/heightened-awareness), [remove fear](ref/spell/remove-fear)
-- 0 (at will)-_dancing lights, ghost sound, lullaby, mage hand, mending, resistance_
+- 0 (at will)—_dancing lights, ghost sound, lullaby, mage hand, mending, resistance_
 
 #### Ritual
 

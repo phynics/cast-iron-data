@@ -15,7 +15,7 @@ price = "Varies"
 attributes = [
   { label = "Construction Requirements: +2 bonus/+3 Reflex", value = "3,000 gp" },
   { label = "Construction Requirements: +5 bonus/+6 Reflex", value = "18,750 gp Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability" },
-  { label = "Construction Requirements: descriptor", value = "Cost Varies" },
+  { label = "Construction Requirements", value = "Cost Varies" },
   { label = "Construction Requirements: +3 bonus/+4 Reflex", value = "6,750 gp" },
   { label = "Construction Requirements: +4 bonus/+5 Reflex", value = "12,000 gp" },
   { label = "Construction Requirements: +1 bonus/+2 Reflex", value = "750 gp" },
@@ -26,7 +26,7 @@ attributes = [
 Price: Varies
 Construction Requirements\: +2 bonus/+3 Reflex: 3,000 gp
 Construction Requirements\: +5 bonus/+6 Reflex: 18,750 gp Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability
-Construction Requirements\: descriptor: Cost Varies
+Construction Requirements: Cost Varies
 Construction Requirements\: +3 bonus/+4 Reflex: 6,750 gp
 Construction Requirements\: +4 bonus/+5 Reflex: 12,000 gp
 Construction Requirements\: +1 bonus/+2 Reflex: 750 gp

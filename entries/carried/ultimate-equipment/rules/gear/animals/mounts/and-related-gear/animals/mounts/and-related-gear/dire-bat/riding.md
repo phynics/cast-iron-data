@@ -46,11 +46,7 @@ greater space required for training and exercise, though the outriders of some s
 fly them almost to the surface. These creatures require exotic saddles to ride.
 :::
 
-## Dire Bat, Riding {#dire-bat-riding}
-
-::: statblock
-Abbrev: combat trained
-:::
+## Dire Bat, Riding (combat trained) {#dire-bat-riding}
 
 ::: paragraph statline
 These animals are used by scouts and military for war.

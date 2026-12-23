@@ -139,5 +139,5 @@ deeper faith in Gozreh, attaining class levels as a cleric or druid.
 bog striders.
 
 **Water Magic (Sp):** While standing upon the water's surface, bog strider seer-queens can cast the
-following powers as spell-like abilities: 3/day - create water, purify food and drink; 1/day - delay
+following powers as spell-like abilities: 3/day—create water, purify food and drink; 1/day—delay
 poison, fog cloud, quench.

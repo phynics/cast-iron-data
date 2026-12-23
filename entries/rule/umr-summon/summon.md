@@ -28,7 +28,7 @@ Will saves. No experience points are awarded for defeating summoned monsters.
 
 **Format**
 
-**Details:** 1/day-summon (level 4, 1 [hezrou](ref/monster/demon-hezrou) 35%)
+**Details:** 1/day—summon (level 4, 1 [hezrou](ref/monster/demon-hezrou) 35%)
 
 **Location**
 

@@ -84,7 +84,7 @@ thing rises in its grotesque form and seeks living creatures to feed upon.
 ### Jiang-Shi {#jiang-shi}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Jiang-shi” is an acquired template that can be added to any living creature with 5 or more Hit Dice
@@ -201,11 +201,11 @@ unarmed monk damage or its claw damage, whichever is higher, when making such at
 :::
 
 ::: paragraph statline
-_Drain Chi (Su)_Instead of draining blood, a jiang-shi vampire drains “chi,” or life energy, from a
-victim's breath. When a jiang-shi makes a successful grapple check (in addition to any other effects
-caused by a successful check, including additional damage), the jiang-shi can attempt to drain chi
-by drinking the victim's breath. The victim can resist this attack by making a successful Fortitude
-save. On a failed save, the victim gains 1 negative level and is staggered for 1d4 rounds.
+_Drain Chi (Su):_ Instead of draining blood, a jiang-shi vampire drains “chi,” or life energy, from
+a victim's breath. When a jiang-shi makes a successful grapple check (in addition to any other
+effects caused by a successful check, including additional damage), the jiang-shi can attempt to
+drain chi by drinking the victim's breath. The victim can resist this attack by making a successful
+Fortitude save. On a failed save, the victim gains 1 negative level and is staggered for 1d4 rounds.
 :::
 
 #### Ability Scores {#ability-scores}

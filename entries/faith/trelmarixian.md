@@ -36,8 +36,10 @@ kind = "none"
 **Sacred Animal(s)** Horse, jackal\
 **Sacred Color(s)** Black
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Abstain from eating or drinking until you experience the bitter pangs of hunger. Meditate in this
 > state for just under an hour, and then gorge yourself upon any available substance regardless of
 > its suitability as food, such as sand, ashes, or flesh. Gain a +4 profane bonus on saving throws

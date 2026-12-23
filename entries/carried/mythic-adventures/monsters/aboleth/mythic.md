@@ -48,8 +48,8 @@ Space: 15 ft.
 Reach: 15 ft.
 Special Attacks: mucus mist, mythic power (3/day, surge +1d6)
 Spell-like abilities: (CL 16th; concentration +20)\
-At will-_[hypnotic pattern](ref/spell/hypnotic-pattern)_ (DC 16), _[illusory wall](ref/spell/illusory-wall)_ (DC 18), _[mirage arcana](ref/spell/mirage-arcana)_ (DC 19), _[persistent image](ref/spell/persistent-image)_ (DC 19), _[programmed image](ref/spell/programmed-image)_ (DC 20), _[project image](ref/spell/project-image)_ (DC 21), _[veil](ref/spell/veil)_ (DC 20)\
-3/day-_[dominate monster](ref/spell/dominate-monster)_ (DC 23)
+At will—_[hypnotic pattern](ref/spell/hypnotic-pattern)_ (DC 16), _[illusory wall](ref/spell/illusory-wall)_ (DC 18), _[mirage arcana](ref/spell/mirage-arcana)_ (DC 19), _[persistent image](ref/spell/persistent-image)_ (DC 19), _[programmed image](ref/spell/programmed-image)_ (DC 20), _[project image](ref/spell/project-image)_ (DC 21), _[veil](ref/spell/veil)_ (DC 20)\
+3/day—_[dominate monster](ref/spell/dominate-monster)_ (DC 23)
 Ability Scores: Str 20, Dex 12, Con 22, Int 15, Wis 17, Cha 19
 Base Atk: +6
 CMB: +13

@@ -60,14 +60,14 @@ she were 2 caster levels higher and gains a +5 bonus on all Charisma-based check
 with evil outsiders. The bearer can also use these
 [spell-like abilities](ref/umr/spell-like-abilities).
 
-> _At will_ - [align weapon](ref/spell/align-weapon) (evil only),
+> _At will_—[align weapon](ref/spell/align-weapon) (evil only),
 > [bestow curse](ref/spell/bestow-curse), [detect evil](ref/spell/detect-evil),
 > [speak with dead](ref/spell/speak-with-dead)\
-> _3/day_ - [banishment](ref/spell/banishment), [blasphemy](ref/spell/blasphemy),
+> _3/day_—[banishment](ref/spell/banishment), [blasphemy](ref/spell/blasphemy),
 > [dictum](ref/spell/dictum), [magic circle](ref/spell/magic-circle) (all variants),
 > _[unhallow](ref/spell/unhallow),_ [unholy aura](ref/spell/unholy-aura),
 > [unholy blight](ref/spell/unholy-blight), [word of chaos](ref/spell/word-of-chaos)\
-> _1/day_ - [dimensional lock](ref/spell/dimensional-lock), [gate](ref/spell/gate),
+> _1/day_—[dimensional lock](ref/spell/dimensional-lock), [gate](ref/spell/gate),
 > [greater planar binding](ref/spell/planar-binding-greater), [soul bind](ref/spell/soul-bind)
 
 **Reference:** Any character who can read Abyssal, Celestial, and Infernal and who spends a total of

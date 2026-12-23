@@ -21,7 +21,7 @@ category = "Alchemical Reagents"
 
 A common flask of acid has many uses as a power component, particularly with attack spells.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
 
 |Doses|Spells|Effects|
 | --- | --- | --- |
@@ -45,6 +45,6 @@ counterspelling (for example, if you have the
 [Grease](ref/spell/grease) **(M):** The grease is acidic and deals 1 point of acid damage per round
 to any creature in the area or holding the greased object.
 
-[Wall of Ice](ref/spell/wall-of-ice) **(M):** For each flask of acid used as a power component, you
-may designate one 10-foot square of ice wall that, if broken through, deals 1d6 acid damage in
-addition to the normal cold damage.
+[Wall of Ice](ref/spell/wall-of-ice) **(M):** For each flask of acid used as a
+[power component](ref/rule/alchemical-power-components), you may designate one 10-foot square of ice
+wall that, if broken through, deals 1d6 acid damage in addition to the normal cold damage.

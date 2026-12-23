@@ -29,7 +29,7 @@ Intelligence, and a young incorporeal creature is tougher than a normal one.
 ## Advanced Creature {#advanced-creature}
 
 ::: statblock
-Abbrev: CR +1
+CR: +1
 :::
 
 Creatures with the advanced template are fiercer and more powerful than their ordinary cousins.
@@ -50,7 +50,7 @@ of 2 or less).
 ## Celestial Creature {#celestial-creature}
 
 ::: statblock
-Abbrev: CR +0 or +1
+CR: +0 or +1
 :::
 
 Celestial creatures dwell in the higher planes, but can be summoned using spells such as
@@ -101,7 +101,7 @@ body = [
 ## Entropic Creature {#entropic-creature}
 
 ::: statblock
-Abbrev: CR +0 or +1
+CR: +0 or +1
 :::
 
 Creatures with the entropic template live in planes where chaos is paramount. They can be summoned
@@ -152,7 +152,7 @@ body = [
 ## Fiendish Creature {#fiendish-creature}
 
 ::: statblock
-Abbrev: CR +0 or +1
+CR: +0 or +1
 :::
 
 Creatures with the fiendish template live in the Lower Planes, such as the Abyss and Hell, but can
@@ -203,7 +203,7 @@ body = [
 ## Giant Creature {#giant-creature}
 
 ::: statblock
-Abbrev: CR +1
+CR: +1
 :::
 
 Creatures with the giant template are larger and stronger than their normal-sized kin. This template
@@ -225,7 +225,7 @@ rolled by 1 step; **Ability Scores** +4 size bonus to Str and Con, –2 Dex.
 ## Resolute Creature {#resolute-creature}
 
 ::: statblock
-Abbrev: CR +0 or +1
+CR: +0 or +1
 :::
 
 Creatures with the resolute template live in planes where law is paramount. They can be summoned
@@ -276,7 +276,7 @@ body = [
 ## Young Creature {#young-creature}
 
 ::: statblock
-Abbrev: CR -1
+CR: -1
 :::
 
 Creatures with the young template are immature specimens of the base creature. You can also use this

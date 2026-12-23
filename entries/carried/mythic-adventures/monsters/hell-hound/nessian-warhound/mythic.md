@@ -48,7 +48,7 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: breath weapon (30-ft. cone, 10d6 fire plus clinging flames, Reflex DC 21 half, usable every 1d4 rounds), burn (1d6, DC 21), mythic power (4/day, surge +1d8)
 Spell-like abilities: (CL 12th; concentration +10)\
-3/day-_dimension door, locate creature_
+3/day—_dimension door, locate creature_
 Ability Scores: Str 29, Dex 15, Con 21, Int 4, Wis 14, Cha 6
 Base Atk: +12
 CMB: +22

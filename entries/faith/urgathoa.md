@@ -53,8 +53,10 @@ regional holidays\
 **Centers of Worship** Darklands, Geb, Osirion, Ustalav, Varisia\
 **Nationality** Varisian
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 81\
 > The recipient dies and rises at the next sunset (or after 12 hours have passed, whichever comes
 > first, but never in a situation that would result in the gift being granted during the day) as a
@@ -63,8 +65,10 @@ regional holidays\
 > character is already a vampire, he does not suffer any of the traditional vampire weaknesses (such
 > as sunlight or running water) for 24 hours.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Cover a table (or suitable flat surface) with a black velvet cloth and spread a feast atop it. If
 > you are in the wilderness or another area where fine food is not readily available, load the table
 > with the best quality food you can find in whatever amount you have. Eat to the point of painful
@@ -144,7 +148,9 @@ regional holidays\
 > - I have no duty but to my hunger and my goddess.
 > - Existence is hunger. Both life and death feed on life. I am an instrument of transition.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Urgathoa's Hunger](ref/feat/divine-fighting-technique#sec-urgathoa-s-hunger)
 

@@ -25,8 +25,8 @@ company, serve it, protect it, or feed its unearthly hungers. The jealous struct
 building-sized intelligent magic item of any evil alignment with Intelligence, Wisdom, and Charisma
 scores of 16, [fast healing](ref/umr/fast-healing) 5, and the ability to use the following
 [spell-like abilities](ref/umr/spell-like-abilities) at caster level 11th a minimum of the number of
-times per day listed below: 3/day-animate objects (furniture only), heightened fear (DC 19),
-heightened telekinesis (unattended objects only; DC 19); 1/day-guards and wards.
+times per day listed below: 3/day—animate objects (furniture only), heightened fear (DC 19),
+heightened telekinesis (unattended objects only; DC 19); 1/day—guards and wards.
 
 **Cure:** A jealous structure can be put to rest only by a casting of remove curse followed by a
 casting of hallow over the entire structure.

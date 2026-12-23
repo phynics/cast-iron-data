@@ -128,8 +128,8 @@ culture. Many marids become dancers, storytellers, performers, or other types of
 travel to the Material Plane in disguise to seek out new audiences.
 
 A small percentage of marids can lay claim to nobility. Noble marids, often called shahzadas, have
-14 Hit Dice and gain the following spell-like abilities: 3/day-cone of cold, ice storm;
-1/day-elemental swarm (water elementals only), permanent image. A noble marid's caster level for its
+14 Hit Dice and gain the following spell-like abilities: 3/day—cone of cold, ice storm;
+1/day—elemental swarm (water elementals only), permanent image. A noble marid's caster level for its
 [spell-like abilities](ref/umr/spell-like-abilities) is 20th. Noble marids are CR 11.
 
 **Family:** Genie

@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 The spore of the cytillesh fungus is a versatile reagent, and is often combined with other poisonous
 elements to create deliriums, hallucinogens, and psychotics.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

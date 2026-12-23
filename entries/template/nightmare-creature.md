@@ -95,10 +95,10 @@ creature's caster level is equal to its total Hit Dice (or the caster level of t
 > score.
 
 **Spell-Like Abilities:** A nightmare creature gains the following spell-like abilities:
-Constant-[protection from good](ref/spell/protection-from-good);
-3/day-[detect thoughts](ref/spell/detect-thoughts), [dream](ref/spell/dream),
+Constant—[protection from good](ref/spell/protection-from-good);
+3/day—[detect thoughts](ref/spell/detect-thoughts), [dream](ref/spell/dream),
 [nightmare](ref/spell/nightmare), [suggestion](ref/spell/suggestion);
-1/day-[shadow walk](ref/spell/shadow-walk).
+1/day—[shadow walk](ref/spell/shadow-walk).
 
 **Ability Scores:** Dex +4, Int +2, Cha +4.
 
@@ -122,9 +122,9 @@ the following.
 > [spell-like abilities](ref/umr/spell-like-abilities) of the phantasm and shadow subschools.
 
 **Spell-Like Abilities:** A nightmare lord gains the following spell-like abilities:
-3/day-[deep slumber](ref/spell/deep-slumber), [invisibility](ref/spell/invisibility),
+3/day—[deep slumber](ref/spell/deep-slumber), [invisibility](ref/spell/invisibility),
 [plane shift](ref/spell/plane-shift) (from the Material Plane to the Dimension of Dreams or back
-again), [shadow walk](ref/spell/shadow-walk); 1/day-[feeblemind](ref/spell/feeblemind),
+again), [shadow walk](ref/spell/shadow-walk); 1/day—[feeblemind](ref/spell/feeblemind),
 [modify memory](ref/spell/modify-memory), [shadow conjuration](ref/spell/shadow-conjuration),
 [shadow evocation](ref/spell/shadow-evocation).
 

@@ -28,8 +28,10 @@ kind = "none"
 **Sacred Animal(s)** Bat\
 **Sacred Color(s)** Black, gray
 
-## \[Fey Obedience\](ref/feat/fey-obedience)
+## Fey Obedience
 
+> **Rules:** [Fey Obedience](ref/feat/fey-obedience)
+>
 > Find or create an area of shadow. While sitting within it, whisper the name of someone you intend
 > to betray or who has betrayed you, and what you wish to do to them. You gain a +4 sacred bonus to
 > AC against attacks whenever you are denied your Dexterity bonus (such as in a surprise round or
