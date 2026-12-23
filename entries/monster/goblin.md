@@ -74,7 +74,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 12
 Feats: Improved Initiative
-Skills: Ride +10
+Skills: Ride +10, Stealth +10, Swim +4
 Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Goblin
 :::
