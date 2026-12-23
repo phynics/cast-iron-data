@@ -38,7 +38,7 @@ trades = [
   { alters = "Mental focus", feature = "mental-focus", by = ["mental-focus"] },
   { alters = "weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies", by = ["devoted-mystic"] },
   { alters = "Implement mastery", feature = "implement-mastery", by = ["implement-mastery"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

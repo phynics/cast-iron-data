@@ -35,6 +35,7 @@ trades = [
   { replaces = "well-versed", feature = "well-versed", by = ["community-domain"] },
   { replaces = "Lore master", feature = "lore-master", by = ["findeladlara-s-blessing"] },
   { replaces = "Master skald", feature = "master-skald", by = ["findeladlara-s-hand"] },
+  { alters = "Alignment", feature = "alignment", by = ["devout"] },
 ]
 +++
 

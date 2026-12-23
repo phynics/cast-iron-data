@@ -30,7 +30,7 @@ trades = [
   { replaces = "Bleeding wound", feature = "deeds", power = "bleeding wound", by = ["dragon-s-rage"] },
   { replaces = "Swashbuckler's edge", feature = "deeds", power = "swashbuckler's edge", by = ["terror-of-the-great-wyrm"] },
   { alters = "Armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["aldori-swashbuckler"] },
-  { alters = "Class skills", by = ["aldori-swashbuckler"] },
+  { alters = "Class skills", feature = "class-skills", by = ["aldori-swashbuckler"] },
 ]
 +++
 

@@ -22,6 +22,7 @@ features = [
   { anchor = "construct-rider-discoveries" },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Brew Potion", feature = "brew-potion", by = ["craft-mount"] },
   { replaces = "mutagen", feature = "mutagen", by = ["craft-mount"] },
   { replaces = "the discovery gained at 4th level", feature = "discovery", levels = [4], by = ["craft-mount"] },

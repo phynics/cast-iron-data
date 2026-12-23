@@ -28,7 +28,7 @@ trades = [
   { replaces = "Countersong", feature = "bardic-performance", power = "countersong", by = ["inspire-tenacity"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["creative-treatment"] },
   { replaces = "Jack-of-all-trades", feature = "jack-of-all-trades", by = ["invigorating-artistry"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

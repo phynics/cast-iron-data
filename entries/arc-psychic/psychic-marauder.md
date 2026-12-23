@@ -23,6 +23,7 @@ features = [
   { anchor = "unreal-understanding", level = 20 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Detect thoughts", feature = "detect-thoughts", by = ["skewed-mentality"] },
   { replaces = "Phrenic amplifications gained at 3rd, 11th, and 19th levels", feature = "phrenic-amplifications", levels = [3, 11, 19], by = ["aura-of-insanity"] },
   { replaces = "Telepathic bond", feature = "telepathic-bond", by = ["cracked-perspectives"] },

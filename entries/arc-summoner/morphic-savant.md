@@ -22,6 +22,7 @@ features = [
   { anchor = "chaos-magic" },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Eidolon", feature = "eidolon", by = ["eidolon-of-chaos"] },
   { alters = "Summon monster", feature = "summon-monster-i", by = ["morphic-monsters"] },
   { alters = "Spells known", feature = "sec-spells-known", by = ["chaos-magic"] },

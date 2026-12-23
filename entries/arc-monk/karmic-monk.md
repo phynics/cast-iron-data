@@ -30,10 +30,10 @@ trades = [
   { replaces = "7th- and 10th-level ki pool abilities", feature = "ki-pool", levels = [7, 10], by = ["ki-pool"] },
   { replaces = "Improved evasion", feature = "improved-evasion", by = ["harmony"] },
   { replaces = "Slow fall 80 feet", feature = "slow-fall", levels = [16], by = ["karmic-disruption"] },
-  { alters = "Alignment requirement" },
+  { alters = "Alignment requirement", feature = "alignment" },
   { alters = "Slow fall at 19th level to become slow fall 80 feet", feature = "slow-fall", by = ["karmic-disruption"] },
   { alters = "Perfect self", feature = "perfect-self", by = ["harmonic-self"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

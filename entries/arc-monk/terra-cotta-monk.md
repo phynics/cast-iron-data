@@ -25,6 +25,7 @@ features = [
   { anchor = "rainmaker", level = 19 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Evasion", feature = "evasion", by = ["trap-intuition"] },
   { replaces = "High jump", feature = "high-jump", by = ["stone-grip"] },
   { replaces = "Improved evasion", feature = "improved-evasion", by = ["trap-dodge"] },

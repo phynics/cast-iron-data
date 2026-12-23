@@ -25,7 +25,7 @@ features = [
 trades = [
   { replaces = "Countersong", feature = "bardic-performance", power = "countersong", by = ["corpse-speaker"] },
   { replaces = "Jack-of-all-trades", feature = "jack-of-all-trades", by = ["keen-ritualist"] },
-  { alters = "The bard's class skills", by = ["angelic-grace"] },
+  { alters = "The bard's class skills", feature = "class-skills", by = ["angelic-grace"] },
   { alters = "Spells", feature = "spells", by = ["spells"] },
 ]
 +++

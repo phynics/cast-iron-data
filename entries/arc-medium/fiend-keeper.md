@@ -21,6 +21,7 @@ features = [
   { anchor = "dark-communion", level = 3 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Haunt channeler", feature = "haunt-channeler", by = ["dark-communion"] },
   { replaces = "location channel", feature = "location-channel", by = ["dark-communion"] },
   { replaces = "connection channel", feature = "connection-channel", by = ["dark-communion"] },

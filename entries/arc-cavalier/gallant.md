@@ -25,6 +25,7 @@ trades = [
   { replaces = "Banner", feature = "banner", by = ["symbol-of-inspiration"] },
   { replaces = "Greater banner", feature = "greater-banner", by = ["symbol-of-resilience"] },
   { alters = "The cavalier's order", feature = "order", by = ["code-of-gallantry"] },
+  { alters = "Alignment", feature = "alignment", by = ["code-of-gallantry"] },
 ]
 +++
 

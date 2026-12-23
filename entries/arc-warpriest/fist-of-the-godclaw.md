@@ -28,7 +28,7 @@ trades = [
   { replaces = "Bonus feats gained at 6th level and 12th level", feature = "bonus-feats", levels = [6, 12], by = ["alignment-channel"] },
   { replaces = "Aspect of war", feature = "aspect-of-war", by = ["aspect-of-law"] },
   { alters = "Blessings", feature = "blessings", by = ["blessings-of-the-godclaw"] },
-  { alters = "Alignment restriction" },
+  { alters = "Alignment restriction", feature = "alignment" },
 ]
 +++
 

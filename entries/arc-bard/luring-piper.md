@@ -31,7 +31,7 @@ trades = [
   { replaces = "Well-versed", feature = "well-versed", by = ["piper-s-attention"] },
   { alters = "Bardic performance", feature = "bardic-performance", by = ["luring-presentation"] },
   { alters = "Fascinate", feature = "bardic-performance", power = "fascinate", by = ["charming-melody"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

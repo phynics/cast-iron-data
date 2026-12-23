@@ -22,7 +22,7 @@ features = [
 trades = [
   { replaces = "Poison use", feature = "poison-use", by = ["alchemical-antidote"] },
   { replaces = "swift poisoning", feature = "swift-poisoning", by = ["alchemical-antidote"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

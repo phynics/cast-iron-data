@@ -26,7 +26,7 @@ features = [
 trades = [
   { replaces = "Spontaneous casting", feature = "spontaneous-casting", by = ["channel-the-void"] },
   { replaces = "Increases to channel energy gained at 5th, 11th, and 19th levels", feature = "channel-energy", levels = [5, 11, 19], by = ["maddening-gaze"] },
-  { alters = "The cleric's required alignment" },
+  { alters = "The cleric's required alignment", feature = "alignment" },
   { alters = "Domains", feature = "domains", by = ["domains"] },
   { alters = "Channel energy", feature = "channel-energy", by = ["channel-the-void"] },
 ]

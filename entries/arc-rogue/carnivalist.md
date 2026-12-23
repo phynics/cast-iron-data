@@ -24,6 +24,7 @@ features = [
   { anchor = "animal-trainer", level = 3 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Rogue talents gained at 2nd, 4th, and 6th level", feature = "rogue-talents", levels = [2, 4, 6], by = ["pet-performance"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["animal-trainer"] },
   { alters = "Sneak attack", feature = "sneak-attack", by = ["sneak-attack"] },

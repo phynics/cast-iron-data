@@ -21,6 +21,7 @@ features = [
   { anchor = "channel-solar-energy", level = 5 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Song of marching", feature = "song-of-marching", by = ["pillar-of-light"] },
   { replaces = "Spell kenning", feature = "spell-kenning", by = ["channel-solar-energy"] },
 ]

@@ -23,11 +23,12 @@ features = [
   { anchor = "healthy-as-a-mule", level = 19 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["unobtrusive"] },
   { replaces = "The bonus feat gained at 1st level", feature = "bonus-feats", levels = [1], by = ["unobtrusive"] },
   { replaces = "Bravery", feature = "bravery", by = ["efficient-packer"] },
   { replaces = "Armor training 1 through 4", feature = "armor-training", levels = [3, 7, 11, 15], by = ["weight-training"] },
   { replaces = "Armor mastery", feature = "armor-mastery", by = ["healthy-as-a-mule"] },
-  { alters = "The fighter's skill ranks per level" },
+  { alters = "The fighter's skill ranks per level", feature = "skill-ranks" },
 ]
 +++
 

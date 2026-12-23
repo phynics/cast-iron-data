@@ -26,6 +26,7 @@ trades = [
   { replaces = "Spirit magic spells gained from the shaman's spirit", feature = "spirit-magic", by = ["restless-magic"] },
   { replaces = "Hex gained at 2nd level", feature = "hex", levels = [2], by = ["rebuke-spirits"] },
   { replaces = "Hex gained at 10th level", feature = "hex", levels = [10], by = ["laugh-at-death"] },
+  { alters = "Class skills", feature = "class-skills", by = ["unnatural-mien"] },
 ]
 +++
 

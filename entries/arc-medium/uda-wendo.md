@@ -27,7 +27,7 @@ trades = [
   { replaces = "location channel", feature = "location-channel", by = ["wendo-tongue"] },
   { replaces = "connection channel", feature = "connection-channel", by = ["wendo-tongue"] },
   { alters = "Spirit", feature = "spirit", by = ["wendo"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

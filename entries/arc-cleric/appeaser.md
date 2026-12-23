@@ -25,7 +25,7 @@ features = [
 trades = [
   { alters = "Aura", feature = "aura", by = ["aura"] },
   { alters = "Channel energy", feature = "channel-energy", by = ["channel-utility"] },
-  { alters = "Alignment", by = ["divine-apologist"] },
+  { alters = "Alignment", feature = "alignment", by = ["divine-apologist"] },
   { alters = "spells", feature = "spells", by = ["divine-apologist"] },
   { alters = "Domains", feature = "domains", by = ["mollified-domain"] },
 ]

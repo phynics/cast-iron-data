@@ -32,6 +32,7 @@ trades = [
   { alters = "Focus powers", feature = "focus-powers", by = ["diminished-focus-power"] },
   { alters = "Implements", feature = "implements", by = ["sacred-implements"] },
   { alters = "Mental focus", feature = "mental-focus", by = ["divine-focus"] },
+  { alters = "Alignment", feature = "alignment", by = ["faithful"] },
 ]
 +++
 

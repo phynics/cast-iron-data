@@ -25,6 +25,7 @@ features = [
   { anchor = "belly-shot", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "The ability to regain grit from a critical hit with a firearm", feature = "critical-hit-with-a-firearm", by = ["grit"] },
   { replaces = "Deadeye deed", feature = "deeds", power = "deadeye", by = ["flash-and-shock"] },
   { replaces = "Pistol whip deed", feature = "deeds", power = "pistol whip", by = ["powder-burns"] },

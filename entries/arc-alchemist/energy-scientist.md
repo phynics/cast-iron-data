@@ -30,7 +30,7 @@ trades = [
   { replaces = "swift poisoning", feature = "swift-poisoning", by = ["salvage-energy"] },
   { alters = "Bombs", feature = "bomb", by = ["energy-bombs"] },
   { alters = "Alchemy", feature = "alchemy", by = ["limited-extracts"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

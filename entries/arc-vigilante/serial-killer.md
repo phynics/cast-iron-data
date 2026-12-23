@@ -28,6 +28,7 @@ features = [
   { anchor = "swift-death", level = 17 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Unshakable", feature = "unshakable", by = ["thwart-pursuit"] },
   { replaces = "4th- and 14th-level vigilante talents", feature = "vigilante-talent", levels = [4, 14], by = ["studied-target"] },
   { replaces = "9th- and 19th-level social talents", feature = "social-talent", levels = [9, 19], by = ["studied-target"] },

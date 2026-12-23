@@ -31,7 +31,7 @@ trades = [
   { replaces = "Transposition", feature = "transposition", by = ["fiendish-appearance"] },
   { alters = "The normal eidolon rules", feature = "eidolon", by = ["deceptive-eidolon"] },
   { alters = "Summon monster", feature = "summon-monster-i", by = ["fiendish-summons"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

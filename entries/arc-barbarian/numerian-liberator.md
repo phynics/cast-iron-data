@@ -23,6 +23,7 @@ features = [
   { anchor = "hide-from-constructs", level = 14 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["class-skill"] },
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["hard-hitter"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["disruptor"] },
   { replaces = "Indomitable will", feature = "indomitable-will", by = ["hide-from-constructs"] },

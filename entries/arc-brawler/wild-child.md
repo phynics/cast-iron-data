@@ -23,6 +23,7 @@ features = [
   { anchor = "wild-tricks", level = 5 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Bonus combat feats gained at 2nd, 8th, 14th, and 20th levels", feature = "bonus-combat-feats", levels = [2, 8, 14, 20], by = ["animal-companion"] },
   { replaces = "Close weapon mastery", feature = "close-weapon-mastery", by = ["hunter-s-tricks"] },
   { replaces = "Bonus combat feats gained at 5th, 11th, and 17th levels", feature = "bonus-combat-feats", levels = [5, 11, 17], by = ["wild-tricks"] },

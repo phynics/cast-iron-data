@@ -23,9 +23,9 @@ trades = [
   { replaces = "Armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { replaces = "Spontaneous casting ability", feature = "spontaneous-casting", by = ["political-skill"] },
   { alters = "Domains", feature = "domains", by = ["political-skill"] },
-  { alters = "class skills", by = ["political-skill"] },
-  { alters = "skill ranks per level", by = ["political-skill"] },
-  { alters = "base attack bonus", by = ["political-skill"] },
+  { alters = "class skills", feature = "class-skills", by = ["political-skill"] },
+  { alters = "skill ranks per level", feature = "skill-ranks", by = ["political-skill"] },
+  { alters = "base attack bonus", feature = "base-attack-bonus", by = ["political-skill"] },
 ]
 +++
 

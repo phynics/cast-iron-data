@@ -27,7 +27,7 @@ trades = [
   { replaces = "Slow fall", feature = "slow-fall", by = ["learn-from-failure"] },
   { replaces = "Tongue of the sun and moon", feature = "tongue-of-the-sun-and-moon", by = ["eye-of-the-sun-and-moon"] },
   { alters = "Perfect self", feature = "perfect-self", by = ["walk-with-the-master"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

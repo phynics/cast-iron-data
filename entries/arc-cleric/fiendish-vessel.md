@@ -26,6 +26,7 @@ features = [
   { anchor = "fiendish-summoning" },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Channel energy", feature = "channel-energy", by = ["channel-evil"] },
   { alters = "Domains", feature = "domains", by = ["domains"] },
 ]

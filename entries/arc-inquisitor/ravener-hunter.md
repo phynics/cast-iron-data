@@ -23,6 +23,7 @@ features = [
   { anchor = "solo-tactics", level = 6 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Domain", feature = "domain", by = ["charged-by-nature"] },
   { replaces = "Teamwork feat gained at 3rd level", feature = "teamwork-feat", levels = [3], by = ["demon-hunter"] },
   { alters = "Spells", feature = "spells", by = ["holy-magic"] },

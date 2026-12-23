@@ -22,6 +22,7 @@ features = [
   { anchor = "razmiran-channel", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["false-piety"] },
   { replaces = "Eschew Materials bonus feat", feature = "eschew-materials", by = ["false-piety"] },
   { replaces = "Bloodline spells gained at 3rd level and 5th level respectively", feature = "bloodline", levels = [3, 5], power = "bloodline spell", by = ["lay-healer"] },
   { replaces = "Bloodline power gained at 9th level", feature = "bloodline", levels = [9], power = "bloodline power", by = ["razmiran-channel"] },

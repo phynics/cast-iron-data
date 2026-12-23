@@ -34,7 +34,7 @@ trades = [
   { replaces = "investigator talent gained at 9th level", feature = "investigator-talent", levels = [9], by = ["null-aura"] },
   { replaces = "Investigator talents gained at 3rd and 11th levels", feature = "investigator-talent", levels = [3, 11], by = ["evasive"] },
   { replaces = "Investigator talent gained at 7th level", feature = "investigator-talent", levels = [7], by = ["hide-in-plain-sight"] },
-  { alters = "Class skills", by = ["unassuming"] },
+  { alters = "Class skills", feature = "class-skills", by = ["unassuming"] },
   { alters = "inspiration", feature = "inspiration", by = ["unassuming"] },
   { alters = "Studied strike", feature = "studied-strike", by = ["tenuous-threat"] },
   { replaces = "the investigator talent gained at 5th level", feature = "investigator-talent", levels = [5], by = ["tenuous-threat"] },

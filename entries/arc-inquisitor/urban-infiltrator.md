@@ -23,7 +23,7 @@ features = [
 trades = [
   { replaces = "Monster lore", feature = "monster-lore", by = ["gifted-detective"] },
   { replaces = "Stalwart", feature = "stalwart", by = ["a-thousand-faces"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

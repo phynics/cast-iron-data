@@ -32,7 +32,7 @@ trades = [
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["first-world-deceiver"] },
   { alters = "Spontaneous casting", feature = "spontaneous-casting", by = ["enemy-of-the-first-world"] },
   { alters = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["feybane"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

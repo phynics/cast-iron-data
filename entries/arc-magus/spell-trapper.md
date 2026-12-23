@@ -25,7 +25,7 @@ trades = [
   { replaces = "Spell recall", feature = "spell-recall", by = ["spell-traps"] },
   { replaces = "Fighter training", feature = "fighter-training", by = ["distant-trapping"] },
   { alters = "Magus arcana", feature = "magus-arcana", by = ["diminished-arcana"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

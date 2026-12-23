@@ -24,12 +24,14 @@ features = [
   { anchor = "swift-death", level = 14 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["painful-strike"] },
   { replaces = "Quarry", feature = "quarry", by = ["swift-death"] },
   { replaces = "improved quarry", feature = "improved-quarry", by = ["swift-death"] },
   { alters = "Studied target", feature = "studied-target", by = ["focused-killer"] },
   { alters = "Slayer talent received at 4th level", feature = "slayer-talents", levels = [4], by = ["painful-strike"] },
   { alters = "Slayer talent received at 10th level", feature = "slayer-talents", levels = [10], by = ["assassinate"] },
+  { alters = "Alignment", feature = "alignment", by = ["bloodstained-hands"] },
 ]
 +++
 

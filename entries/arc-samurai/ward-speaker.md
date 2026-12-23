@@ -25,7 +25,7 @@ trades = [
   { replaces = "greater resolve", feature = "greater-resolve", by = ["propitiation"] },
   { replaces = "true resolve", feature = "true-resolve", by = ["propitiation"] },
   { alters = "Honorable stand", feature = "honorable-stand", by = ["resilient-stand"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
 ]
 +++
 

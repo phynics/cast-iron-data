@@ -23,7 +23,7 @@ features = [
 ]
 trades = [
   { alters = "The cleric's armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["promise-of-faith"] },
-  { alters = "Alignment", by = ["promise-of-purity"] },
+  { alters = "Alignment", feature = "alignment", by = ["promise-of-purity"] },
   { alters = "Channel energy", feature = "channel-energy", by = ["luminous-font"] },
   { alters = "domains", feature = "domains", by = ["luminous-font"] },
 ]

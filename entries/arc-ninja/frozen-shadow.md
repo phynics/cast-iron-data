@@ -27,7 +27,7 @@ trades = [
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["track-victim"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["swift-tracker"] },
   { alters = "Ki pool", feature = "ki-pool", by = ["hardy-killer"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

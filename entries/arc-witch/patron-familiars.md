@@ -15,6 +15,10 @@ page = "17"
 
 [fields]
 kind = "archetype"
+trades = [
+  { alters = "Familiar", feature = "witch-s-familiar" },
+  { alters = "Patron spells", feature = "patron-spells" },
+]
 +++
 
 Witches' familiars are often tied to their patrons, enhancing and reinforcing the spellcasters'

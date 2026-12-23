@@ -24,6 +24,7 @@ features = [
   { anchor = "dream-possession", level = 10 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Witch's hex gained at 2nd level", feature = "hex", levels = [2], by = ["dream-spinner"] },
   { replaces = "Witch's hex gained at 6th level", feature = "hex", levels = [6], by = ["dream-thief"] },
   { replaces = "Witch's hex gained at 10th level", feature = "hex", levels = [10], by = ["dream-possession"] },

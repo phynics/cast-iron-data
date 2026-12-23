@@ -21,6 +21,7 @@ features = [
   { anchor = "renewing-radiance" },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Additional class skills from her mystery", feature = "mystery", power = "class skills" },
   { replaces = "Mystery bonus spells from these levels", feature = "mystery", levels = [2, 4, 6, 10, 12], power = "bonus spells" },
   { alters = "Revelations", feature = "revelation", levels = [1, 3], by = ["spirit-of-community", "renewing-radiance"] },

@@ -26,6 +26,7 @@ features = [
   { anchor = "mental-strength", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["lorekeeper"] },
   { replaces = "Ability to spontaneously cast summon nature's ally spells", feature = "spontaneous-casting", by = ["spontaneous-casting"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["lorekeeper"] },
   { replaces = "trackless step", feature = "trackless-step", by = ["lorekeeper"] },

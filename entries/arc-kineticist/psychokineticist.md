@@ -22,7 +22,7 @@ features = [
   { anchor = "mental-overflow", level = 3 },
 ]
 trades = [
-  { alters = "Class skills", by = ["emotional-intensity"] },
+  { alters = "Class skills", feature = "class-skills", by = ["emotional-intensity"] },
   { alters = "key ability score of wild talents", by = ["emotional-intensity"] },
   { alters = "Burn", feature = "burn", by = ["mind-burn"] },
   { alters = "Elemental overflow", feature = "elemental-overflow", by = ["mental-overflow"] },

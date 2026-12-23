@@ -26,7 +26,7 @@ trades = [
   { replaces = "Patron", feature = "patron-spells", power = "patron", by = ["crowd-patron"] },
   { replaces = "1st-level hex", feature = "hex", levels = [1], by = ["speak-to-the-city"] },
   { replaces = "6th-level hex", feature = "hex", levels = [6], by = ["hex-trader"] },
-  { alters = "Class skills", by = ["child-of-the-streets"] },
+  { alters = "Class skills", feature = "class-skills", by = ["child-of-the-streets"] },
   { alters = "Witch's familiar", feature = "witch-s-familiar", by = ["crowd-patron"] },
 ]
 +++

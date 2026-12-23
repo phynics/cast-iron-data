@@ -27,7 +27,7 @@ trades = [
   { replaces = "Gunslinger initiative deed", feature = "deeds", power = "gunslinger initiative", by = ["blatherskite-s-initiative"] },
   { replaces = "Pistol-whip deed", feature = "deeds", power = "pistol whip", by = ["cheap-shot"] },
   { replaces = "Startling shot deed", feature = "deeds", power = "startling shot", by = ["blatherskite-s-surprise"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

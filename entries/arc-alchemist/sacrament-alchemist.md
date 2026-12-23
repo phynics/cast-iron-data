@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Mutagen", feature = "mutagen", by = ["sacramental-cognatogen"] },
   { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["divinely-inspired-alchemy"] },
+  { alters = "Alignment", feature = "alignment", by = ["faithful"] },
 ]
 +++
 

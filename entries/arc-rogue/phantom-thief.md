@@ -30,7 +30,7 @@ trades = [
   { replaces = "Master strike", feature = "master-strike", by = ["master-of-all"] },
   { alters = "Rogue's edge", by = ["refined-education"] },
   { alters = "Rogue talent", feature = "rogue-talents", by = ["broad-education"] },
-  { alters = "Class skills", by = ["refined-education"] },
+  { alters = "Class skills", feature = "class-skills", by = ["refined-education"] },
 ]
 +++
 

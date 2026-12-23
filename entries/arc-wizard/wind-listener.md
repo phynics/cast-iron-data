@@ -24,6 +24,7 @@ features = [
   { anchor = "listening-to-the-wind", level = 15 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Arcane bond", feature = "arcane-bond", by = ["spontaneous-divination"] },
   { replaces = "Bonus feat gained at 5th level", feature = "bonus-feats", levels = [5], by = ["abjuration-sense"] },
   { replaces = "Bonus feat gained at 10th level", feature = "bonus-feats", levels = [10], by = ["wispy-form"] },

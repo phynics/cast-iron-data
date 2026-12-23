@@ -30,7 +30,7 @@ trades = [
   { replaces = "Wild shape", feature = "wild-shape", by = ["planar-aspect"] },
   { alters = "Spells", feature = "spells", by = ["spells"] },
   { alters = "A druid's spontaneous casting", feature = "spontaneous-casting", by = ["spontaneous-casting"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
 ]
 +++
 

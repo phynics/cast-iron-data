@@ -25,9 +25,9 @@ trades = [
   { replaces = "Nature sense", feature = "nature-sense", by = ["fey-speech"] },
   { replaces = "The druid's proficiency with medium armor", feature = "weapon-and-armor-proficiencies", power = "medium armor", by = ["wild-mischief"] },
   { alters = "Spellcasting", feature = "spells", by = ["fey-magic"] },
-  { alters = "Base attack bonus", by = ["fey-speech"] },
-  { alters = "class skills", by = ["fey-speech"] },
-  { alters = "skills ranks per level", by = ["fey-speech"] },
+  { alters = "Base attack bonus", feature = "base-attack-bonus", by = ["fey-speech"] },
+  { alters = "class skills", feature = "class-skills", by = ["fey-speech"] },
+  { alters = "skills ranks per level", feature = "skill-ranks", by = ["fey-speech"] },
   { alters = "Wild shape", feature = "wild-shape", by = ["fey-magic"] },
 ]
 +++

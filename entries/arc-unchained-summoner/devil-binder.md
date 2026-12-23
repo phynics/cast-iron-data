@@ -23,6 +23,7 @@ features = [
   { anchor = "smite-chaos", level = 6 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Summon monster I", feature = "summon-monster-i", by = ["infernal-arcana"] },
   { replaces = "Bond senses", feature = "bond-senses", by = ["infernal-affinity"] },
   { replaces = "shield ally", feature = "shield-ally", by = ["infernal-affinity"] },

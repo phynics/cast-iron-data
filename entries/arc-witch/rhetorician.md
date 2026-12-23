@@ -22,6 +22,7 @@ features = [
   { anchor = "public-speaker" },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["public-speaker"] },
   { replaces = "Hex gained at 1st level", feature = "hex", levels = [1], by = ["debater"] },
   { replaces = "All the spells the witch gains from her patron", feature = "patron-spells", by = ["eldritch-glibness"] },
 ]

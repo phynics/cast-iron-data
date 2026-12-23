@@ -24,6 +24,10 @@ features = [
   { anchor = "drawbacks" },
 ]
 trades = [
+  { alters = "Class skill", feature = "bloodline", power = "class skill", by = ["class-skill"] },
+  { alters = "Bonus spells", feature = "bloodline", power = "bloodline spell" },
+  { alters = "Bonus feat", feature = "bloodline", power = "bloodline feat", by = ["bonus-feat"] },
+  { alters = "Bloodline arcana", feature = "bloodline", power = "bloodline arcana", by = ["bloodline-arcana"] },
   { alters = "Bloodline powers", feature = "bloodline", power = "bloodline power", by = ["bloodline-powers"] },
   { alters = "Spells known", feature = "spells", by = ["drawbacks"] },
 ]

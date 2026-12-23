@@ -23,12 +23,13 @@ features = [
   { anchor = "hide-in-plain-sight", level = 12 },
 ]
 trades = [
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { replaces = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Focus weapon", feature = "focus-weapon", by = ["well-hidden"] },
   { replaces = "Bonus feats gained at 3rd, 9th, and 15th levels", feature = "bonus-feats", levels = [3, 9, 15], by = ["sneak-attack"] },
   { replaces = "Channel energy", feature = "channel-energy", by = ["enthrall"] },
   { replaces = "Bonus feat gained at 12th level", feature = "bonus-feats", levels = [12], by = ["hide-in-plain-sight"] },
-  { replaces = "Class skills" },
+  { replaces = "Class skills", feature = "class-skills" },
 ]
 +++
 

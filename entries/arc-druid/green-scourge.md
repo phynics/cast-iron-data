@@ -23,6 +23,7 @@ features = [
   { anchor = "resist-unnatural-influence", level = 4 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["aberration-sense"] },
   { replaces = "Nature sense", feature = "nature-sense", by = ["aberration-sense"] },
   { replaces = "Trackless step", feature = "trackless-step", by = ["scentless"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-unnatural-influence"] },

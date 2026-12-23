@@ -28,7 +28,7 @@ trades = [
   { replaces = "Cavalier's charge", feature = "cavalier-s-charge", by = ["thundering-hooves"] },
   { replaces = "Expert trainer", feature = "expert-trainer", by = ["courser"] },
   { replaces = "Mighty charge", feature = "mighty-charge", by = ["ride-down"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

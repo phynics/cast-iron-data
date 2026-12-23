@@ -21,6 +21,7 @@ features = [
   { anchor = "teamwork-feat", level = 6 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Mercy gained at 3rd level", feature = "mercy", levels = [3], by = ["favored-terrain"] },
   { replaces = "Mercy gained at 6th level", feature = "mercy", levels = [6], by = ["teamwork-feat"] },
 ]

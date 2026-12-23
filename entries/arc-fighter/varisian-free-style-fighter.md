@@ -25,7 +25,7 @@ trades = [
   { replaces = "weapon training", feature = "weapon-training", by = ["martial-flexibility"] },
   { replaces = "weapon mastery", feature = "weapon-mastery", by = ["martial-flexibility"] },
   { replaces = "Armor training", feature = "armor-training", by = ["free-fighting-style"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

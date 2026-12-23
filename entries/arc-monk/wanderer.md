@@ -26,6 +26,7 @@ features = [
   { anchor = "free-step", level = 13 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Bonus feat gained at 1st level", feature = "bonus-feat", levels = [1], by = ["far-traveler"] },
   { replaces = "Still mind", feature = "still-mind", by = ["long-walk"] },
   { replaces = "Slow fall", feature = "slow-fall", by = ["light-step"] },

@@ -22,6 +22,7 @@ features = [
   { anchor = "animal-spirit", level = 4 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["paranormal-scholar"] },
   { replaces = "Nature sense", feature = "nature-sense", by = ["paranormal-scholar"] },
   { replaces = "trackless step", feature = "trackless-step", by = ["paranormal-scholar"] },
   { replaces = "resist nature's lure", feature = "resist-nature-s-lure", by = ["paranormal-scholar"] },

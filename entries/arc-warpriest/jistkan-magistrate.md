@@ -27,7 +27,7 @@ trades = [
   { alters = "Spontaneous casting", feature = "spontaneous-casting", by = ["spontaneous-summons"] },
   { alters = "Bonus languages", feature = "bonus-languages", by = ["bonus-languages"] },
   { alters = "Channel", feature = "channel-energy", by = ["channel-element"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

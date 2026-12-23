@@ -27,7 +27,7 @@ trades = [
   { replaces = "The bonus feat gained at 4th level", feature = "bonus-feats", levels = [4], by = ["eye-for-trouble"] },
   { replaces = "Startling shot", feature = "deeds", power = "startling shot", by = ["warning-shot"] },
   { replaces = "Bleeding wound", feature = "deeds", power = "bleeding wound", by = ["opening-shot"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

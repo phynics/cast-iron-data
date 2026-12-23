@@ -25,6 +25,7 @@ features = [
   { anchor = "weapon-mastery", level = 20 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "The 1st-level fighter bonus feat", feature = "bonus-feats", levels = [1], by = ["imbued-shot"] },
   { replaces = "Bravery", feature = "bravery", by = ["silent-shooter"] },
   { replaces = "The 4th-level fighter bonus feat", feature = "bonus-feats", levels = [4], by = ["quick-and-deadly"] },

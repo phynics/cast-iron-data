@@ -23,7 +23,7 @@ features = [
   { anchor = "planar-guide", level = 14 },
 ]
 trades = [
-  { replaces = "Alignment requirement" },
+  { replaces = "Alignment requirement", feature = "alignment" },
   { replaces = "All of the monk's bonus feats", feature = "bonus-feat", by = ["elemental-strike"] },
   { replaces = "stunning fist", feature = "stunning-fist", by = ["elemental-strike"] },
   { replaces = "Evasion", feature = "evasion", by = ["genie-style"] },

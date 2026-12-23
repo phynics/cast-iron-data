@@ -21,6 +21,7 @@ features = [
   { anchor = "sunder-training", level = 3 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Brawler's strike", feature = "brawler-s-strike", by = ["exploit-weakness"] },
   { alters = "Maneuver training", feature = "maneuver-training", by = ["sunder-training"] },
 ]

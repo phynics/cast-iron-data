@@ -26,7 +26,7 @@ trades = [
   { replaces = "Witch's hex normally gained at 2nd level", feature = "hex", levels = [2], by = ["jinx-eating"] },
   { replaces = "Hex normally gained at 6th level", feature = "hex", levels = [6], by = ["jinx-gorging"] },
   { replaces = "Major hex gained at 10th level", feature = "hex", levels = [10], by = ["jinx-feast"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

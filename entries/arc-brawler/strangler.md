@@ -23,6 +23,7 @@ features = [
   { anchor = "neckbreaker", level = 16 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Unarmed strike", feature = "unarmed-strike", by = ["strangle"] },
   { replaces = "brawler's flurry", feature = "brawler-s-flurry", by = ["strangle"] },
   { replaces = "AC bonus", feature = "ac-bonus", by = ["practiced-strangler"] },

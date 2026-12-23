@@ -26,6 +26,7 @@ features = [
   { anchor = "affection-of-elysium", level = 4 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Menacing swordplay deed", feature = "deeds", power = "menacing swordplay", by = ["bralani-s-swiftness"] },
   { replaces = "Precise strike deed", feature = "deeds", power = "precise strike", by = ["whimsical-riposte"] },
   { replaces = "Targeted strike deed", feature = "deeds", power = "targeted strike", by = ["lillend-s-misdirection"] },

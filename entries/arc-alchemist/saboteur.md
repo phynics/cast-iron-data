@@ -22,6 +22,7 @@ features = [
   { anchor = "grand-discoveries" },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Mutagen", feature = "mutagen", by = ["chameleon-mutagen"] },
 ]
 +++

@@ -24,6 +24,8 @@ features = [
   { anchor = "unexpected-charge", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Trapfinding", feature = "trapfinding", by = ["underhanded-maneuvers"] },
   { replaces = "Trap sense +1 and +4", feature = "trap-sense", levels = [3, 12], by = ["bold-strike"] },

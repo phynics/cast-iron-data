@@ -22,6 +22,7 @@ features = [
   { anchor = "stab-and-grab", level = 6 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Track", feature = "track", by = ["street-stalker"] },
   { replaces = "Slayer talent gained at 2nd level", feature = "slayer-talents", levels = [2], by = ["opportune-target"] },
   { replaces = "Slayer talent gained at 6th level", feature = "slayer-talents", levels = [6], by = ["stab-and-grab"] },

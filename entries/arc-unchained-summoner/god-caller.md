@@ -29,7 +29,7 @@ trades = [
   { replaces = "Greater aspect", feature = "greater-aspect", by = ["divine-might"] },
   { replaces = "Twin eidolon", feature = "twin-eidolon", by = ["overwhelming-presence"] },
   { alters = "Life link", feature = "life-link", by = ["guidance"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

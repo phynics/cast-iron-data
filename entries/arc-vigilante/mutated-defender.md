@@ -23,6 +23,7 @@ features = [
 trades = [
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["mutant-specialization"] },
   { alters = "Vigilante talent", feature = "vigilante-talent", by = ["mutant-talents"] },
+  { alters = "Base attack bonus", feature = "base-attack-bonus", by = ["mutant-specialization"] },
 ]
 +++
 

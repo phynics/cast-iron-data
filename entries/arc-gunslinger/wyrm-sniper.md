@@ -26,6 +26,7 @@ features = [
   { anchor = "master-siege-engineer", level = 12 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["artillery-proficiency"] },
   { replaces = "Startling shot deed", feature = "deeds", power = "startling shot", by = ["munitions-master"] },
   { replaces = "Lightning reload deed", feature = "deeds", power = "lightning reload", by = ["skeleton-crew"] },

@@ -23,6 +23,7 @@ features = [
   { anchor = "demonic-conquest", level = 7 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Rage power gained at 3rd level", feature = "rage-powers", levels = [3], by = ["fiendish-maw"] },
   { alters = "Versatile performance", feature = "versatile-performance", by = ["versatile-performance"] },
   { alters = "Rage powers gained at 6th and 9th levels", feature = "rage-powers", levels = [6, 9], by = ["abyssal-wrath"] },

@@ -32,7 +32,7 @@ trades = [
   { replaces = "Mighty charge", feature = "mighty-charge", by = ["instant-order"] },
   { replaces = "supreme charge", feature = "supreme-charge", by = ["instant-order"] },
   { replaces = "Greater banner", feature = "greater-banner", by = ["greater-badge"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

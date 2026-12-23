@@ -22,6 +22,7 @@ features = [
   { anchor = "opportunist", level = 11 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Martial flexibility", feature = "martial-flexibility", by = ["sneak-attack"] },
   { replaces = "Maneuver training gained at 3rd and 7th levels", feature = "maneuver-training", levels = [3, 7], by = ["snake-feint"] },
   { replaces = "Maneuver training gained at 11th and 19th levels", feature = "maneuver-training", levels = [11, 19], by = ["opportunist"] },

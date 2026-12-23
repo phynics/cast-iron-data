@@ -27,7 +27,7 @@ trades = [
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["dual-master"] },
   { replaces = "Master hunter", feature = "master-hunter", by = ["shrewdest-monarch"] },
   { alters = "Hunter's bond", feature = "hunter-s-bond", by = ["queen-s-bond"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

@@ -22,6 +22,7 @@ features = [
   { anchor = "sand-element", level = 7 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Elemental overflow", feature = "elemental-overflow", by = ["ki-pool"] },
   { alters = "Elemental focus", feature = "elemental-focus", by = ["burning-winds"] },
   { alters = "Expanded element", feature = "expanded-element", by = ["sand-element"] },

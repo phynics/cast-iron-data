@@ -29,7 +29,7 @@ trades = [
   { replaces = "Bonus feats gained at 5th, 10th, and 15th levels", feature = "bonus-feats", levels = [5, 10, 15], by = ["reanimator"] },
   { replaces = "Bonus feat gained at 20th level", feature = "bonus-feats", levels = [20], by = ["lich-loved"] },
   { alters = "Arcane school", feature = "arcane-school", by = ["necromantic-focus"] },
-  { alters = "alignment", by = ["necromantic-focus"] },
+  { alters = "alignment", feature = "alignment", by = ["necromantic-focus"] },
   { alters = "Arcane bond", feature = "arcane-bond", by = ["corpse-bond"] },
 ]
 +++

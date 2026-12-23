@@ -28,7 +28,8 @@ trades = [
   { replaces = "Weapon training", feature = "weapon-training", by = ["spells"] },
   { replaces = "bonus feats gained at 8th, 12th, 16th, and 20th level", feature = "bonus-feats", levels = [8, 12, 16, 20], by = ["spells"] },
   { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
-  { alters = "Skills", by = ["eldritch-lore"] },
+  { alters = "Class skills", feature = "class-skills", by = ["eldritch-lore"] },
+  { alters = "Skill ranks", feature = "skill-ranks", by = ["eldritch-lore"] },
   { alters = "Armor training", feature = "armor-training", by = ["eldritch-armor-training"] },
 ]
 +++

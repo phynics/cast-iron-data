@@ -21,6 +21,7 @@ features = [
   { anchor = "discovery-options" },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Throw anything", feature = "throw-anything", by = ["amphibious-mutagen"] },
 ]
 +++

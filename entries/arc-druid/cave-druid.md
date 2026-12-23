@@ -26,6 +26,7 @@ features = [
   { anchor = "wild-shape", level = 6 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["cavesense"] },
   { replaces = "Nature sense", feature = "nature-sense", by = ["cavesense"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["tunnelrunner"] },
   { replaces = "Trackless step", feature = "trackless-step", by = ["lightfoot"] },

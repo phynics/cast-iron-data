@@ -25,6 +25,7 @@ features = [
   { anchor = "invisibility-trick", level = 17 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["urban-ranger"] },
   { replaces = "Favored terrain", feature = "favored-terrain", by = ["favored-community"] },
   { replaces = "Endurance", feature = "endurance", by = ["trapfinding"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["push-through"] },

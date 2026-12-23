@@ -30,6 +30,7 @@ trades = [
   { replaces = "Vigilante talent gained at 6th level", feature = "vigilante-talent", levels = [6], by = ["deadly-horns"] },
   { replaces = "Vigilante talent gained at 12th level", feature = "vigilante-talent", levels = [12], by = ["third-eye"] },
   { alters = "Dual identity", feature = "dual-identity", by = ["oni-mask"] },
+  { alters = "Alignment", feature = "alignment", by = ["yokai-heart"] },
 ]
 +++
 

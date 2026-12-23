@@ -23,6 +23,7 @@ features = [
 trades = [
   { alters = "Domains", feature = "domains", by = ["devoted-domain"] },
   { alters = "Aura", feature = "aura", by = ["divine-brand"] },
+  { alters = "Alignment", feature = "alignment", by = ["devoted-domain"] },
 ]
 +++
 

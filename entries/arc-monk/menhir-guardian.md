@@ -28,7 +28,7 @@ trades = [
   { replaces = "Stunning fist", feature = "stunning-fist", by = ["rebuking-strike"] },
   { replaces = "high jump", feature = "high-jump", by = ["rebuking-strike"] },
   { replaces = "quivering palm", feature = "quivering-palm", by = ["rebuking-strike"] },
-  { alters = "Alignment requirement" },
+  { alters = "Alignment requirement", feature = "alignment" },
   { alters = "Ki pool", feature = "ki-pool", by = ["claws"] },
   { alters = "Furry of blows", feature = "flurry-of-blows", by = ["wild-flurry"] },
 ]

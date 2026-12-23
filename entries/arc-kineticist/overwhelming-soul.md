@@ -24,7 +24,8 @@ features = [
 trades = [
   { replaces = "Internal buffer", feature = "internal-buffer", by = ["mental-prowess"] },
   { replaces = "Elemental overflow", feature = "elemental-overflow", by = ["overwhelming-power"] },
-  { alters = "Class skills and the key ability score of wild talents", by = ["mind-over-matter"] },
+  { alters = "Class skills", feature = "class-skills", by = ["mind-over-matter"] },
+  { alters = "the key ability score of wild talents", by = ["mind-over-matter"] },
   { alters = "Burn", feature = "burn", by = ["mental-prowess"] },
 ]
 +++

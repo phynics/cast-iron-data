@@ -22,7 +22,7 @@ features = [
 trades = [
   { replaces = "Mutagen", feature = "mutagen", by = ["flying-beast-tamer"] },
   { replaces = "persistent mutagen", feature = "persistent-mutagen", by = ["flying-beast-tamer"] },
-  { replaces = "Disable Device, Sleight of Hand, and Use Magic Device as class skills" },
+  { replaces = "Disable Device, Sleight of Hand, and Use Magic Device as class skills", feature = "class-skills" },
 ]
 +++
 

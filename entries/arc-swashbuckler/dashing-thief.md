@@ -31,7 +31,7 @@ trades = [
   { alters = "Derring-do", feature = "deeds", power = "derring-do", by = ["bold-thief"] },
   { alters = "Swashbuckler's edge deeds", feature = "deeds", power = "swashbuckler's edge", by = ["bold-thief"] },
   { alters = "Panache", feature = "panache", by = ["thief-s-confidence"] },
-  { alters = "Class skills", by = ["bold-thief"] },
+  { alters = "Class skills", feature = "class-skills", by = ["bold-thief"] },
 ]
 +++
 

@@ -24,12 +24,13 @@ features = [
   { anchor = "ghaelelight-blast", level = 15 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment", by = ["elysium-s-soul"] },
   { replaces = "Expanded element", feature = "expanded-element", by = ["elysium-s-soul"] },
   { replaces = "Basic phytokinesis utility wild talent granted by the wood element", feature = "elemental-focus", power = "basic utility wild talent", by = ["basic-elysiokinesis"] },
   { replaces = "Infusion gained at 1st level", feature = "infusion", levels = [1], by = ["elysian-infusion"] },
   { replaces = "Flesh of wood defense wild talent granted by the wood element", feature = "elemental-defense", by = ["elysian-aura"] },
   { alters = "Elemental focus", feature = "elemental-focus", by = ["elysium-s-soul"] },
-  { alters = "The class skills granted by the wood element", by = ["elysium-s-soul"] },
+  { alters = "The class skills granted by the wood element", feature = "elemental-focus", power = "class skills", by = ["elysium-s-soul"] },
 ]
 +++
 

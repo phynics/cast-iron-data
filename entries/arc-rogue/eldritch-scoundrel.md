@@ -26,7 +26,8 @@ features = [
 trades = [
   { replaces = "Trap sense", feature = "trap-sense", by = ["alarm-sense"] },
   { alters = "Armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor" },
-  { alters = "Skills" },
+  { alters = "Class skills", feature = "class-skills" },
+  { alters = "Skill ranks", feature = "skill-ranks" },
   { alters = "Sneak attack progression", feature = "sneak-attack", by = ["sneak-attack"] },
   { alters = "Rogue talent progression", feature = "rogue-talents", by = ["rogue-talents"] },
   { alters = "advanced talent", feature = "advanced-talents", by = ["rogue-talents"] },

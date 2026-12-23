@@ -28,7 +28,7 @@ trades = [
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["animal-insight"] },
   { replaces = "One with the wild", feature = "one-with-the-wild", by = ["frightful-ferocity"] },
   { alters = "Animal companion", feature = "animal-companion", by = ["animal-companion"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

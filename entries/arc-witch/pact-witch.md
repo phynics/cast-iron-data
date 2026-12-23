@@ -21,6 +21,7 @@ features = [
   { anchor = "planar-familiar", level = 1 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Patron", feature = "patron-spells", power = "patron", by = ["planar-pact"] },
   { replaces = "Hex normally gained at 6th level", feature = "hex", levels = [6], by = ["planar-familiar"] },
   { alters = "Familiar", feature = "witch-s-familiar", by = ["planar-familiar"] },

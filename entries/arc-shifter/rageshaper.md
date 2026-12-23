@@ -31,7 +31,7 @@ trades = [
   { replaces = "greater chimeric aspect", feature = "greater-chimeric-aspect", by = ["invulnerable-defenses"] },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["unrestrained-stride"] },
   { replaces = "Trackless step", feature = "trackless-step", by = ["terrible-leap"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Shifter claws", feature = "shifter-claws", by = ["terrible-slam"] },
 ]
 +++

@@ -23,8 +23,8 @@ features = [
 trades = [
   { replaces = "Detect evil", feature = "detect-evil", by = ["eye-for-forgeries"] },
   { replaces = "The mercies gained at 3rd, 9th, and 15th levels", feature = "mercy", levels = [3, 9, 15], by = ["blessing-of-prosperity"] },
-  { alters = "Skill ranks per level" },
-  { alters = "Class skills" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

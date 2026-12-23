@@ -30,6 +30,7 @@ trades = [
   { replaces = "Sacred weapon", feature = "sacred-weapon", by = ["sneak-attack"] },
   { replaces = "Sacred armor", feature = "sacred-armor", by = ["sacred-reflexes"] },
   { alters = "Aspect of war", feature = "aspect-of-war", by = ["aspect-of-the-mantis"] },
+  { alters = "Alignment", feature = "alignment", by = ["mantis-sworn"] },
 ]
 +++
 

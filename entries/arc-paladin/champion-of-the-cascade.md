@@ -26,7 +26,7 @@ trades = [
   { replaces = "Mercy", feature = "mercy", by = ["flowing-stride"] },
   { replaces = "Divine bond", feature = "divine-bond", by = ["rising-tide"] },
   { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

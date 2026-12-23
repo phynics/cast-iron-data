@@ -28,7 +28,7 @@ trades = [
   { replaces = "Hand of the apprentice universalist school ability", feature = "arcane-school", power = "hand of the apprentice", by = ["generous-touch"] },
   { replaces = "Metamagic mastery universalist school ability", feature = "arcane-school", power = "metamagic mastery", by = ["restorative-shelter"] },
   { alters = "Arcane school", feature = "arcane-school", by = ["universal-magic"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

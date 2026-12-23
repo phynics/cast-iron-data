@@ -34,7 +34,7 @@ trades = [
   { replaces = "Slam damage increase gained at 13th level", feature = "phantom", levels = [13], power = "slam damage", by = ["lifedrinker"] },
   { replaces = "Spiritual interference", feature = "spiritual-interference", by = ["channel-energy"] },
   { replaces = "Greater spiritual interference", feature = "greater-spiritual-interference", by = ["necropsychic-conduit"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Bonded manifestation", feature = "bonded-manifestation", by = ["bonded-manifestation"] },
   { alters = "Shared consciousness", feature = "shared-consciousness", by = ["shared-consciousness"] },
   { alters = "Share spells", by = ["cling-of-the-grave"] },

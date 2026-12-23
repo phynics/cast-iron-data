@@ -22,6 +22,7 @@ features = [
   { anchor = "launch-trap", level = 10 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Spells", feature = "spells", by = ["trap"] },
 ]
 +++

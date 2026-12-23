@@ -29,7 +29,7 @@ trades = [
   { replaces = "Defensive instinct", feature = "defensive-instinct", by = ["fiendish-resilience"] },
   { replaces = "Chimeric aspect", feature = "chimeric-aspect", by = ["chimeric-fiend"] },
   { replaces = "Greater chimeric aspect", feature = "greater-chimeric-aspect", by = ["greater-chimeric-fiend"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Shifter claws", feature = "shifter-claws", by = ["infernal-claws"] },
 ]
 +++

@@ -22,6 +22,7 @@ features = [
   { anchor = "ooze-resistance", level = 2 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Brew Potion, though an oozemaster can still select Brew Potion without meeting the feat's prerequisites", feature = "brew-potion", by = ["ooze-toxin"] },
   { replaces = "Poison resistance", feature = "poison-resistance", levels = [2, 5, 8], by = ["ooze-resistance"] },
   { replaces = "poison immunity", feature = "poison-resistance", levels = [10], by = ["ooze-resistance"] },

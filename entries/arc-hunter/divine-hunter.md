@@ -21,6 +21,8 @@ features = [
   { anchor = "otherworldly-companion", level = 3 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Teamwork feats", feature = "teamwork-feat", by = ["domain"] },
   { replaces = "Hunter tactics", feature = "hunter-tactics", by = ["otherworldly-companion"] },
 ]

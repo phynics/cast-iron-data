@@ -21,6 +21,7 @@ features = [
   { anchor = "blessings", level = 4 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["favored-weapon"] },
   { replaces = "Hunter's bond", feature = "hunter-s-bond", by = ["blessings"] },
 ]

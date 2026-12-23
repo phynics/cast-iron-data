@@ -27,7 +27,7 @@ trades = [
   { replaces = "poison immunity", feature = "poison-resistance", levels = [11], by = ["alchemical-illumination"] },
   { replaces = "Keen recollection", feature = "keen-recollection", by = ["ready-for-the-revelation"] },
   { replaces = "trap sense", feature = "trap-sense", by = ["ready-for-the-revelation"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

@@ -23,6 +23,7 @@ features = [
   { anchor = "trump-card", level = 9 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["psychic-reader"] },
   { replaces = "The 1st-level arcanist exploit", feature = "arcanist-exploits", levels = [1], by = ["psychic-reader"] },
   { replaces = "Consume spells", feature = "consume-spells", by = ["harrow-reservoir"] },
   { replaces = "The 9th-level arcanist exploit", feature = "arcanist-exploits", levels = [9], by = ["trump-card"] },

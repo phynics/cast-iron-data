@@ -19,7 +19,7 @@ features = [
   { anchor = "expanded-wishgranter", level = 8 },
 ]
 trades = [
-  { alters = "Class skills", by = ["keen-counselor"] },
+  { alters = "Class skills", feature = "class-skills", by = ["keen-counselor"] },
   { replaces = "Hex normally gained at 2nd level", feature = "hex", levels = [2], by = ["invested-hex"] },
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["wishgranter"] },
   { replaces = "Hex normally gained at 8th level", feature = "hex", levels = [8], by = ["expanded-wishgranter"] },

@@ -27,7 +27,7 @@ trades = [
   { replaces = "Internal buffer", feature = "internal-buffer", by = ["life-buffer"] },
   { replaces = "Elemental defense", feature = "elemental-defense", by = ["stolen-strength"] },
   { replaces = "Omnikinesis", feature = "omnikinesis", by = ["steal-life"] },
-  { alters = "Alignment" },
+  { alters = "Alignment", feature = "alignment" },
   { alters = "Gather power", feature = "gather-power", by = ["steal-power"] },
   { alters = "The key ability score of wild talents", by = ["elemental-might"] },
   { alters = "elemental overflow", feature = "elemental-overflow", by = ["elemental-might"] },

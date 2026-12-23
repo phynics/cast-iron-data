@@ -16,6 +16,7 @@ page = "16"
 [fields]
 kind = "archetype"
 trades = [
+  { alters = "Bonus spells", feature = "bloodline", power = "bloodline spell" },
   { replaces = "1st-level bloodline power granted by the character's bloodline", feature = "bloodline", levels = [1], power = "bloodline power" },
 ]
 +++

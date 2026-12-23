@@ -22,6 +22,7 @@ features = [
   { anchor = "hyena-shape", level = 10 },
 ]
 trades = [
+  { alters = "Alignment", feature = "alignment" },
   { replaces = "Familiar", feature = "witch-s-familiar", by = ["fetish"] },
   { replaces = "1st-level hex", feature = "hex", levels = [1], by = ["bouda-s-eye"] },
   { replaces = "Major hex granted at 10th level", feature = "major-hex", levels = [10], by = ["hyena-shape"] },

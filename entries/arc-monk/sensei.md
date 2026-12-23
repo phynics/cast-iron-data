@@ -22,6 +22,7 @@ features = [
   { anchor = "mystic-wisdom", level = 6 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Flurry of blows", feature = "flurry-of-blows", by = ["advice"] },
   { replaces = "fast movement", feature = "fast-movement", by = ["advice"] },
   { replaces = "improved evasion", feature = "improved-evasion", by = ["advice"] },

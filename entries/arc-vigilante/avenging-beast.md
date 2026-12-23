@@ -28,9 +28,9 @@ trades = [
   { replaces = "Startling appearance", feature = "startling-appearance", by = ["wild-shape"] },
   { replaces = "frightening appearance", feature = "frightening-appearance", by = ["wild-shape"] },
   { replaces = "stunning appearance", feature = "stunning-appearance", by = ["wild-shape"] },
-  { alters = "Skill ranks per level" },
+  { alters = "Skill ranks per level", feature = "skill-ranks" },
   { alters = "Dual identity", feature = "dual-identity", by = ["animal-mask"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

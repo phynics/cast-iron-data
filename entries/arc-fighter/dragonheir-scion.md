@@ -35,7 +35,7 @@ trades = [
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["wings"] },
   { replaces = "armor mastery", feature = "armor-mastery", by = ["wings"] },
   { replaces = "Weapon mastery", feature = "weapon-mastery", by = ["might-of-wyrms"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

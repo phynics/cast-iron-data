@@ -25,7 +25,7 @@ trades = [
   { replaces = "Trapfinding", feature = "trapfinding", by = ["arcane-strike"] },
   { replaces = "Rogue talent gained at 2nd level", feature = "rogue-talents", levels = [2], by = ["arcane-sabotage"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["dismantling-strikes"] },
-  { alters = "Class skills" },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

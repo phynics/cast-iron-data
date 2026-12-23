@@ -25,6 +25,7 @@ features = [
   { anchor = "certain-revenge", level = 20 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills" },
   { replaces = "Armor and weapon proficiencies", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Bravery", feature = "bravery", by = ["tenacious-tracker"] },
   { replaces = "Weapon training 1", feature = "weapon-training", levels = [5], by = ["vengeance"] },

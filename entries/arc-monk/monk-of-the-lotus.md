@@ -23,6 +23,7 @@ features = [
   { anchor = "learned-master", level = 17 },
 ]
 trades = [
+  { alters = "Class skills", feature = "class-skills", by = ["learned-master"] },
   { replaces = "Stunning Fist", feature = "stunning-fist", by = ["touch-of-serenity"] },
   { replaces = "Abundant step", feature = "abundant-step", by = ["touch-of-surrender"] },
   { replaces = "Quivering palm", feature = "quivering-palm", by = ["touch-of-peace"] },
