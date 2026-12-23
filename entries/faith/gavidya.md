@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** Deception, Family, Slavery, Thievery\
 **Favored Weapon** [Sap](ref/eq-weapon/sap)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Count the bearings inside a sap, assigning each the name of someone you know and intend to
 > indoctrinate or deceive. Gain a +4 profane bonus on Bluff checks to tell lies and on saving throws
 > against divination effects.

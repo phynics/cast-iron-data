@@ -37,8 +37,10 @@ Rites^[1](ref/faith/sivanah#footnote-a)^, Thought,
 **Centers of Worship** Absalom, Nex, Nidal, Numeria, Razmiran\
 **Nationality** unknown
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Carry an ordinary scarf or veil and walk through a settlement, making sure you are seen and
 > exchange pleasantries with at least one person. After you reach the settlement's edge, place the
 > scarf or veil over your face so you aren't easily recognizable, and again speak with anyone you

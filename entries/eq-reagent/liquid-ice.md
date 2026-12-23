@@ -21,7 +21,7 @@ category = "Alchemical Reagents"
 
 This substance augments cold magic.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
 
 |Doses|Spells|Effects|
 | --- | --- | --- |
@@ -41,6 +41,7 @@ that strikes the target and deals 1d3 points of piercing damage and 1 point of c
 increase the amount of fire damage absorbed by 5.
 
 [Resist Energy](ref/spell/resist-energy) **(M):** If cast to ward against fire, increase the fire
-resistance to 12. At caster level 7th, you may use two jars of liquid ice as a power component to
-increase the fire resistance to 24. At caster level 11th, you may use three jars as a power
-component to increase the fire resistance to 36.
+resistance to 12. At caster level 7th, you may use two jars of liquid ice as a
+[power component](ref/rule/alchemical-power-components) to increase the fire resistance to 24. At
+caster level 11th, you may use three jars as a power component to increase the fire resistance
+to 36.

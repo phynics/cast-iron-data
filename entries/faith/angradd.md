@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Boar\
 **Sacred Color(s)** Gray, red
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Build a fire, preferably as part of a ritual that includes your closest allies and comrades. Use
 > that fire's smoke to blacken the head of an axe while reciting battle litanies from Angradd's
 > Tempering (or [Torag's](ref/faith/torag) Hammer and Tongs, [Magrim's](ref/faith/magrim) Measure,

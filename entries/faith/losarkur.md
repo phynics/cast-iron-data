@@ -32,8 +32,10 @@ Slavery\
 **Sacred Animal(s)** Hound\
 **Sacred Color(s)** Brown, gray
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Hand-feed raw meat to a beast, and rub the ensuing blood around your eyes like kohl. Gain a +4
 > profane bonus on saving throws against fear effects.
 >

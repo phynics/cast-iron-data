@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** Fear, [Isolation](ref/domain/void), Loss, Night, Sahkil\
 **Favored Weapon** [Shortbow](ref/eq-weapon/shortbow)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Hide an item valuable or sentimental to someone you know. Gain a +4 profane bonus on saving throws
 > against divination effects.
 >

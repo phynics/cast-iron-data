@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Horse\
 **Sacred Color(s)** Green, yellow
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Sit cross-legged at dawn and light a candle before your face. Laugh uproariously until the force
 > of your laughter blows out the candle. When you rise, step out with your right foot first. Gain a
 > +4 sacred bonus on saving throws against spells and effects that would hinder your movement speed.

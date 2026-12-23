@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Maggot\
 **Sacred Color(s)** Gray, yellow
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Consume three maggots plucked from a grave. Gain a +4 profane bonus on saves against poison.
 >
 > **Sources:** Book of the Damned pg 116\

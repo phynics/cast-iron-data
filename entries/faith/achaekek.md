@@ -39,8 +39,10 @@ Thievery\
 **Centers of Worship** Ilizmagorti\
 **Nationality** monster
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Meditate in a private place before a trophy or broken religious symbol taken from a target you
 > have been contracted to kill. This trophy must be anointed with a single drop of your blood, drawn
 > from your flesh by a sawtooth sabre, and the trophy must be destroyed at the end of your

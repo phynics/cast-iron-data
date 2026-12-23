@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 Cold iron is often used to produce alloyed metals, catalysts, and items that interfere with magic.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

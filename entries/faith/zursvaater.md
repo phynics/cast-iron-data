@@ -28,8 +28,10 @@ kind = "none"
 **Sacred Animal(s)** Saber-toothed tiger\
 **Sacred Color(s)** Black, orange
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Immerse yourself in lava or a roaring flame for one hour. During the first half hour, recite
 > passages from the Law of the Shield and meditate upon how your god's will guides your actions.
 > Divide the remainder of the hour between recounting the orders and obligations that your superiors

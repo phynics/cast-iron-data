@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 These items work best with spells that create clouds or smoke.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

@@ -32,8 +32,10 @@ Memory, [Purity](ref/domain/protection)\
 **Sacred Animal(s)** Crow\
 **Sacred Color(s)** Black, green
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Recite the Obeisance of Glorious Preservation from memory while weaving a small basket from willow
 > branches and filling the basket with food, money, or other sources of comfort to give to the poor
 > at your next opportunity. Gain a +4 sacred bonus on saving throws against spells that deal

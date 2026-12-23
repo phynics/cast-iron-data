@@ -59,8 +59,10 @@ intended to blaspheme)\
 **Centers of Worship** Cheliax, Isger, Nidal\
 **Nationality** devil
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 74\
 > Asmodeus grants the service of a [devil](ref/family/devil) to aid in a specific task (which can
 > last no longer than 9 nights). The type of devil is generally one whose CR is equal to the
@@ -141,7 +143,9 @@ intended to blaspheme)\
 >   no different, but anyone who studies you closely notices these traits. You gain fire resistance
 >   10 and a +4 profane bonus on saving throws against poison.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Asmodeus's Mandate](ref/feat/divine-fighting-technique#sec-asmodeus-s-mandate)
 

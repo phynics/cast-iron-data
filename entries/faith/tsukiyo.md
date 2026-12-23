@@ -36,8 +36,10 @@ Souls\
 **Centers of Worship** Goka, Jinin, Minkai, Nagajor, Tianjing, Wall of Heaven, Zi Ha\
 **Nationality** Tian-Min
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Find a quiet place from which to study the moon. Contemplate its transition from full to half to
 > crescent to nothing at all, then back again, comparing its transformation to your own
 > accomplishments. If unable to study the moon clearly, seek a quiet place and spend 1 hour studying

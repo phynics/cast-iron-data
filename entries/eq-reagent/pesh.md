@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 When used as an alchemical reagent, refined pesh is often sublimated along with other reagents to
 create new forms of the famous drug.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

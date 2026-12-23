@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Scorpion\
 **Sacred Color(s)** Green, silver
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Brandish your unholy symbol and recount the tactics you will use to conquer your enemies. Gain a
 > +4 profane bonus on saving throws against mind-affecting effects.
 >

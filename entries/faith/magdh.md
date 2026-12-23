@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Multi-headed animals\
 **Sacred Color(s)** Blue, green
 
-## \[Fey Obedience\](ref/feat/fey-obedience)
+## Fey Obedience
 
+> **Rules:** [Fey Obedience](ref/feat/fey-obedience)
+>
 > Paint two dots above each ear to represent Magdh's three sets of eyes. Cast leaves, bones, or
 > coins into a bowl of clear water, and attempt to divine meaning from the way they land. You gain a
 > +4 bonus on Intelligence-based skill checks.

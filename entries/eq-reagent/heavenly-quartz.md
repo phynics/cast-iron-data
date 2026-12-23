@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 This fragment appears to be made of glass and gold and emits gleaming light, reminiscent of the
 mountain of [Heaven](ref/rule/heaven).
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

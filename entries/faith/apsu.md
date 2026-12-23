@@ -38,8 +38,10 @@ kind = "none"
 **Centers of Worship** Absalom, Taldor, Triaxus\
 **Nationality** dragon
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Pick a direction, and walk that way for the next 30 minutes. During this time, catalog all of the
 > areas you pass and consider any tactical advantages that can be found in the terrain. After this,
 > retrace your steps, but instead of plotting tactics, appreciate the beauty and scenery that you

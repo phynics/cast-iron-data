@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 Brimstone, also called sulfur, has a distinctive odor and caustic properties.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

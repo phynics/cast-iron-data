@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** Fear, Murder, [Rage](ref/domain/destruction), [Torture](ref/domain/destruction)\
 **Favored Weapon** [Battleaxe](ref/eq-weapon/battleaxe)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Ritualistically scrape painful scratches and welts along your limbs' joints. Gain DR 2/slashing.
 >
 > **Sources:** Book of the Damned pg 111\

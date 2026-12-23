@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 Urea is a highly versatile reagent most commonly used in salves and as a stabilizer for particularly
 volatile alchemical reactions.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

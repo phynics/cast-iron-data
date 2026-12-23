@@ -39,8 +39,10 @@ Undead\
 **Centers of Worship** Galt, Nidal, Qadira, Taldor, Ustalav, Varisia\
 **Nationality** Kelishite
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend an hour sitting on the grave of someone who suffered an accidental death. You must reflect
 > on how chance has wronged you and vocally reject the influence of any gods associated with these
 > wrongs. If no suitable grave exists, spend an hour telling strangers how their religious beliefs

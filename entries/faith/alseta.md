@@ -37,8 +37,10 @@ kind = "none"
 **Centers of Worship** Absalom, Brevoy, Lastwall, Taldor\
 **Nationality** Taldan
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Find a physical boundary between two places, such as a doorway, a bridge, or even just a line
 > drawn in the sand. Kneel with your back to this boundary and contemplate all the ways your life
 > has changed during the previous day - this could be as simple as a new person you met in passing.

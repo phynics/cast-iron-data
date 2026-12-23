@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Deinonychus\
 **Sacred Color(s)** Black, green
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Feast on rotting flesh infested with hallucinogenic or poisonous fungus, then meditate upon the
 > harrowing visions they provide.
 >

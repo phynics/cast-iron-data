@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** Murder, [Restoration](ref/domain/healing), [Resurrection](ref/domain/healing), Undead\
 **Favored Weapon** [War razor](ref/eq-weapon/war-razor)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Practice breath control, holding your breath until you nearly pass out. Gain a +4 profane bonus on
 > checks to resist drowning and on saves against inhaled poisons.
 >

@@ -34,8 +34,10 @@ kind = "none"
 **Centers of Worship** River Kingdoms\
 **Nationality** Kellid
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > With the assistance of another priest of Hanspur or by yourself, simulate the act of drowning. You
 > can do this by fully submerging yourself in a body of water, exhaling all of your breath, and
 > painfully inhaling water instead of air. Alternatively, you can lie on your back with your head at

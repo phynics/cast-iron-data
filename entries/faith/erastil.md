@@ -54,8 +54,10 @@ matter)\
 Molthune, Nirmathas, River Kingdoms, Varisia\
 **Nationality** Ulfen
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 76\
 > The character gains three [greater slaying arrows](ref/magic-weapon/slaying-arrow-greater). The
 > designated creatures for each of these three arrows is determined by the GM. The magic of these
@@ -65,8 +67,10 @@ Molthune, Nirmathas, River Kingdoms, Varisia\
 > same type appears in the gifted character's quiver. If this regular slaying arrow is then fired,
 > only to miss its target, it has a 50% chance to be lost, as normal.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Plant five seeds in fertile earth, spacing them out in the shape of an arrow. The seeds may be
 > those of any plant that can potentially grow in the region, though edible plants are preferred.
 > The seeds don't need to be from a type of plant that could thrive in that soil - all they must
@@ -160,7 +164,9 @@ Molthune, Nirmathas, River Kingdoms, Varisia\
 >   ensure that they will be tended in my absence. Even when duty calls, my duties to my home come
 >   first - letting them lapse makes me a burden on my people.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Erastil's Distracting Shot](ref/feat/divine-fighting-technique#sec-erastil-s-distracting-shot)
 

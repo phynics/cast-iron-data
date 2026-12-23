@@ -26,8 +26,10 @@ kind = "none"
 [Fur](ref/domain/animal)\
 **Favored Weapon** [Heavy flail](ref/eq-weapon/heavy-flail)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Find two similar creatures of any type (animals, insects, people, etc.) and make them fight to the
 > death. Gain a +2 profane bonus to your CMD.
 >

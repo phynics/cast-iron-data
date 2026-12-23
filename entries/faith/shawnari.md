@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** Fear, [Isolation](ref/domain/void), Loss, Memory, Sahkil\
 **Favored Weapon** [Sap](ref/eq-weapon/sap)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Pray alone for an hour in a hidden place. Gain a +4 profane bonus on Stealth checks.
 >
 > **Sources:** Book of the Damned pg 133\

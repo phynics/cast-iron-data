@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 Dew of lunary is derived from a potent herb. It is commonly used in the creation of medicinal,
 protective, and divinatory items.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

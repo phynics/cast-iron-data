@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Snake\
 **Sacred Color(s)** Black, green
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Spontaneously compose a song whose lyrics consist of a deliciously profane promise you do not
 > intend to keep. If the promise is to another individual, you must perform the song so that person
 > can hear it, but the intentionally disingenuous promise can instead be one you make to yourself

@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Warhorse\
 **Sacred Color(s)** Brown, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Ingest drugs that put you in a nightmarish fugue state for an hour. Gain a +4 profane bonus on
 > saving throws and checks involving mounts and mounted combat.
 >

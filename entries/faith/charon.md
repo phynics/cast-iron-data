@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Horse, raven\
 **Sacred Color(s)** Pale green
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Meditate upon your infirmities and the slow, inevitable progression of physical and mental decay
 > inherent to the ravages of time. Mimic this progression by immersing yourself or a victim in icy
 > water until nearly unconscious, or by consuming alcohol or drugs that dull memory and mental

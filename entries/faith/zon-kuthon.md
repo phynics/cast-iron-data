@@ -53,8 +53,10 @@ several days, first new moon of the year)\
 **Centers of Worship** Belkzen, Cheliax, Geb, Irrisen, Nidal, Varisia\
 **Nationality** alien
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 81\
 > The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare
 > spells) involving self-flagellation or other forms of self-inflicted pain to replace her body with
@@ -64,8 +66,10 @@ several days, first new moon of the year)\
 > slashing damage as nonlethal damage. The character is treated as undead for the purposes of
 > determining the effects of damage or healing caused by negative or positive energy.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Persuade a creature to allow you to inflict a small amount of pain on it. This can be as subtle as
 > thin needles under the skin or as overt as a lashing with a whip, whatever the subject agrees to.
 > If you can legally procure an individual, such as through legalized slavery, you may use a
@@ -137,7 +141,9 @@ several days, first new moon of the year)\
 >   [blindsense](ref/rule/blindsight-and-blindsense) with a range of 20 feet or greater, instead
 >   increase the range of your blindsense by 10 feet.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Zon-Kuthon's Flensing](ref/feat/divine-fighting-technique#sec-zon-kuthon-s-flensing)
 

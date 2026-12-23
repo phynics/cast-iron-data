@@ -32,8 +32,10 @@ Self-Realization (Liberation)^[1](ref/faith/shei#footnote-a)^\
 **Sacred Animal(s)** Dragonfly\
 **Sacred Color(s)** Green, silver
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Lay a heavy rope across your shoulders and meditate on the strengths and weaknesses of your true
 > self. Remove the rope and continue to meditate on the feeling of lightness that comes with the
 > loss of an unnecessary burden. Gain a +4 sacred bonus on saving throws against effects that

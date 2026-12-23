@@ -55,13 +55,17 @@ November 28)\
 **Centers of Worship** Absalom, Geb, Katapesh, Kyonin, Nex, Numeria, Osirion, Thuvia\
 **Nationality** Garundi
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 78\
 > Nethys grants a permanent +1 untyped bonus to Intelligence.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Inscribe blessings to Nethys, arcane formulae, and lines of prayer on a blank parchment. Don't
 > inscribe a complete spell - only notations sufficient to potentially spur a reader to study magic
 > in an effort to complete the incantation. At the culmination of your obedience, cast any spell or

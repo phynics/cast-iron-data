@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Lacewing\
 **Sacred Color(s)** All
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Mark your brow with five colored stripes and hang suncatchers on as many public buildings as you
 > can. If no buildings are around, hang the suncatchers from a tree or natural formation instead.
 > Never hang a suncatcher in the same place 2 days in a row. Gain a +4 sacred bonus on saving throws

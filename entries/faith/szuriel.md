@@ -36,8 +36,10 @@ kind = "none"
 **Sacred Animal(s)** Horse, vulture\
 **Sacred Color(s)** Red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Select a target or multiple targets of your wrath, studying them for a time before either slaying
 > them in open combat with multiple witnesses or crucifying your enemies in effigy in a public
 > venue. Gain a +4 profane bonus on saving throws against fire-based effects.

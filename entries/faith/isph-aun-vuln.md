@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** None\
 **Sacred Color(s)** Gray
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Consume a handful of live parasites or infested flesh. Gain a +4 profane bonus on saving throws
 > against disease and parasitic infestations.
 >

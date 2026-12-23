@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Toad\
 **Sacred Color(s)** Brown, green
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Fill your mouth with fresh, fragrant herbs. Recline in a tub or pool of cool water with a live
 > toad on your breast and meditate on the teachings of Immonhiel for 1 hour, then let the toad go.
 > Gain a +4 sacred bonus on saves against disease.

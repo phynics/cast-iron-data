@@ -21,7 +21,7 @@ category = "Alchemical Reagents"
 
 This dwarven favorite can make fire spells last longer.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
 
 |Doses|Spells|Effects|
 | --- | --- | --- |
@@ -42,7 +42,7 @@ increase the amount of cold damage absorbed by 5.
 [Resist Energy](ref/spell/resist-energy) **(M):** If cast to ward against cold, increase the cold
 resistance to 12. At caster level 7th, you may use two flasks of alchemist's fire as a power
 component to increase the cold resistance to 24. At caster level 11th, you may use three flasks as a
-power component to increase the cold resistance to 36.
+[power component](ref/rule/alchemical-power-components) to increase the cold resistance to 36.
 
 [Scorching Ray](ref/spell/scorching-ray) **(F):** Add a +1 circumstance bonus on your attack roll
 with all rays from the spell.

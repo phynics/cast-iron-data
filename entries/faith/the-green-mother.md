@@ -29,8 +29,10 @@ kind = "none"
 **Sacred Animal(s)** None (carnivorous plants)\
 **Sacred Color(s)** Green, red
 
-## \[Fey Obedience\](ref/feat/fey-obedience)
+## Fey Obedience
 
+> **Rules:** [Fey Obedience](ref/feat/fey-obedience)
+>
 > Seek out the most verdant plant life in the immediate area and achieve sexual release amidst it,
 > either alone or accompanied. At the moment of climax, whisper a secret belonging to someone else.
 > This secret must be different every time. You gain a +4 profane bonus on saves against

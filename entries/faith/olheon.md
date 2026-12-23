@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Wolf\
 **Sacred Color(s)** Blue, gold
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Drop hot wax onto your brow and press the spot with a signet ring - either your own or that of a
 > legitimate authority - to show your submission to deserved rulership. For that day, so long as
 > your brow remains uncovered, you gain a +4 sacred bonus on saving throws against charm and

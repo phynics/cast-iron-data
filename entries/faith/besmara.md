@@ -44,8 +44,10 @@ kind = "none"
 **Centers of Worship** Garund, Ilizmagorti, The Shackles\
 **Nationality** Kellid
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Steal a gold coin or alcoholic drink by force or trickery. Then, while recounting your latest or
 > most impressive act of piracy and blessing Besmara's name for all to hear, offer your stolen item
 > to her by throwing it into water at least 4 feet deep. Alternatively, you can recount your most
