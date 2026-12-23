@@ -13,7 +13,6 @@ page = "166"
 [fields]
 kind = "item"
 category = "Siege Engines"
-weight = "-"
 +++
 
 ## Gallery
@@ -40,14 +39,10 @@ colossal one has 625 hit points.
 ::: statblock
 title = "Gargantuan"
 Cost: 1,000 gp
-Weight: -
 Damage: -
 Critical: -
-Range: -
 Type: -
 Crew: 9
-Aim: 0
-Load: 0
 Speed: 15 ft.
 Category: Close Assault
 Proficiency: Siege Engine
