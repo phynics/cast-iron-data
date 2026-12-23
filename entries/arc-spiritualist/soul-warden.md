@@ -31,7 +31,7 @@ trades = [
   { replaces = "fused consciousness", feature = "fused-consciousness", by = ["nosoi-scribe"] },
   { replaces = "greater spiritual interference", feature = "greater-spiritual-interference", by = ["nosoi-scribe"] },
   { replaces = "Bonded manifestation", feature = "bonded-manifestation", by = ["warding-vessel"] },
-  { replaces = "Bonded manifestation increases", by = ["phantom-elegy"] },
+  { replaces = "Bonded manifestation increases", feature = "bonded-manifestation", levels = [8, 13, 18], by = ["phantom-elegy"] },
   { replaces = "dual bond", feature = "dual-bond", by = ["phantom-elegy"] },
   { replaces = "Empowered consciousness", feature = "empowered-consciousness", by = ["algea-call"] },
   { alters = "Bonded senses", feature = "bonded-senses", by = ["psychopomp-s-bond"] },

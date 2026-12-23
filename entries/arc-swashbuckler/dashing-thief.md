@@ -24,7 +24,7 @@ features = [
   { anchor = "swaying-charm-deed", level = 15 },
 ]
 trades = [
-  { replaces = "The swashbuckler's ability to regain panache from a killing blow", by = ["thief-s-confidence"] },
+  { replaces = "The swashbuckler's ability to regain panache from a killing blow", feature = "killing-blow-with-a-light-or-one-handed-piercing-melee-weapon", by = ["thief-s-confidence"] },
   { replaces = "Bonus feats", feature = "bonus-feats", by = ["rogue-talents"] },
   { replaces = "Menacing swordplay deed", feature = "deeds", power = "menacing swordplay", by = ["dazing-charm-deed"] },
   { replaces = "Dizzying defense deed", feature = "deeds", power = "dizzying defense", by = ["swaying-charm-deed"] },

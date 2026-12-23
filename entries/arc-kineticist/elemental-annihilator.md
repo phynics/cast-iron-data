@@ -31,7 +31,8 @@ trades = [
   { replaces = "4th-level utility wild talent", feature = "wild-talents", levels = [4], by = ["ever-present-threat"] },
   { replaces = "5th-level infusion", feature = "infusion", levels = [5], by = ["blast-training"] },
   { replaces = "6th-, 12th-, and 16th-level utility wild talents", feature = "wild-talents", levels = [6, 12, 16], by = ["flurry-of-devastation"] },
-  { replaces = "Omnikinesis and the 20th-level utility wild talent", feature = "wild-talents", levels = [20], by = ["omnicide"] },
+  { replaces = "Omnikinesis", feature = "omnikinesis", by = ["omnicide"] },
+  { replaces = "the 20th-level utility wild talent", feature = "wild-talents", levels = [20], by = ["omnicide"] },
   { replaces = "1st-level infusion", feature = "infusion", levels = [1], by = ["devastating-infusion"] },
   { replaces = "the basic utility wild talent normally granted by selecting an element", feature = "elemental-focus", power = "basic utility wild talent", by = ["devastating-infusion"] },
 ]

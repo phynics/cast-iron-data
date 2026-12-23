@@ -34,7 +34,7 @@ trades = [
   { replaces = "Armor training 2", feature = "armor-training", levels = [7], by = ["deadly-surprise"] },
   { replaces = "Weapon training 2", feature = "weapon-training", levels = [9], by = ["razor-sharp-chair-leg"] },
   { replaces = "Armor training 3", feature = "armor-training", levels = [11], by = ["craven-combatant"] },
-  { replaces = "Weapon training 3 and 4", by = ["sweeping-prank"] },
+  { replaces = "Weapon training 3 and 4", feature = "weapon-training", levels = [13, 17], by = ["sweeping-prank"] },
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["treacherous-blow"] },
   { replaces = "Weapon mastery", feature = "weapon-mastery", by = ["ultimate-payback"] },
 ]

@@ -27,7 +27,6 @@ trades = [
   { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["investigator-talents"] },
   { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { alters = "Alchemy", feature = "alchemy", by = ["astrology"] },
-  { alters = "Investigator talents", feature = "investigator-talent", by = ["investigator-talents"] },
 ]
 +++
 

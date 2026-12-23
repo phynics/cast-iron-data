@@ -28,7 +28,7 @@ features = [
 trades = [
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["totemic-summons"] },
   { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
-  { replaces = "The additional use of wild shape at 8th level", by = ["dragon-bite"] },
+  { replaces = "The additional use of wild shape at 8th level", feature = "wild-shape", levels = [8], by = ["dragon-bite"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["bonus-feat"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
   { alters = "Wild empathy", feature = "wild-empathy", by = ["wild-empathy"] },

@@ -30,7 +30,7 @@ trades = [
   { replaces = "Location channel", feature = "location-channel", by = ["site-channeling"] },
   { replaces = "Astral journey", feature = "astral-journey", by = ["ask-the-planes"] },
   { alters = "Spirit", feature = "spirit", by = ["outsider-invocation"] },
-  { alters = "spirit power (intermediate)", by = ["outsider-invocation"] },
+  { alters = "spirit power (intermediate)", feature = "spirit", levels = [6], by = ["outsider-invocation"] },
   { alters = "Taboo", feature = "taboo", by = ["taboo"] },
   { alters = "Shared seance", feature = "shared-seance", by = ["shared-seance"] },
   { alters = "Ask the spirits", feature = "ask-the-spirits", by = ["ask-the-planes"] },

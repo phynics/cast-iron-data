@@ -30,7 +30,7 @@ trades = [
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["augmented-form"] },
   { replaces = "a thousand faces", feature = "a-thousand-faces", by = ["augmented-form"] },
   { replaces = "timeless body", feature = "timeless-body", by = ["augmented-form"] },
-  { replaces = "Wildshape (at will)", by = ["true-naga"] },
+  { replaces = "Wildshape (at will)", feature = "wild-shape", levels = [20], by = ["true-naga"] },
 ]
 +++
 

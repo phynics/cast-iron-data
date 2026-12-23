@@ -26,7 +26,6 @@ trades = [
   { replaces = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Poison lore", feature = "poison-lore", by = ["packing-heat"] },
   { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["shot-in-the-dark"] },
-  { alters = "Investigator talents", feature = "investigator-talent", by = ["investigator-talents"] },
 ]
 +++
 

@@ -29,7 +29,7 @@ trades = [
   { replaces = "Poison resistance +4", feature = "poison-resistance", levels = [5], by = ["precognition"] },
   { replaces = "Poison resistance +6", feature = "poison-resistance", levels = [8], by = ["psychic-senses"] },
   { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["remote-consciousness"] },
-  { replaces = "Increase to bomb damage at this level", by = ["greater-precognition", "master-precognition"] },
+  { replaces = "Increase to bomb damage at this level", feature = "bomb", levels = [15, 17], by = ["greater-precognition", "master-precognition"] },
 ]
 +++
 

@@ -23,7 +23,7 @@ features = [
   { anchor = "hone-soul", level = 13 },
 ]
 trades = [
-  { replaces = "The ability to spend ki to gain an extra attack during a flurry of blows", by = ["healing-ki"] },
+  { replaces = "The ability to spend ki to gain an extra attack during a flurry of blows", feature = "ki-pool", power = "extra attack", by = ["healing-ki"] },
   { replaces = "Purity of body", feature = "purity-of-body", by = ["hone-body"] },
   { replaces = "Diamond body", feature = "diamond-body", by = ["greater-hone-body"] },
   { replaces = "Diamond soul", feature = "diamond-soul", by = ["hone-soul"] },

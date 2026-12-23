@@ -23,7 +23,7 @@ features = [
   { anchor = "create-greater-undead", level = 15 },
 ]
 trades = [
-  { replaces = "Increase to bomb damage at this level", by = ["simple-reanimation", "create-undead", "create-greater-undead"] },
+  { replaces = "Increase to bomb damage at this level", feature = "bomb", levels = [7, 13, 15], by = ["simple-reanimation", "create-undead", "create-greater-undead"] },
   { replaces = "Bombs", feature = "bomb", by = ["bomb"] },
 ]
 +++

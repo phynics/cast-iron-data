@@ -26,7 +26,7 @@ trades = [
   { alters = "Eidolon", feature = "eidolon", by = ["pactbond-curse"] },
   { alters = "Life link", feature = "life-link", by = ["soulbound-life-link"] },
   { replaces = "Summon monster spell-like ability", feature = "summon-monster-i", by = ["weakened-summoning"] },
-  { replaces = "Gate spell-like ability", by = ["weakened-summoning"] },
+  { replaces = "Gate spell-like ability", feature = "summon-monster-i", levels = [19], by = ["weakened-summoning"] },
 ]
 +++
 

@@ -22,7 +22,7 @@ features = [
   { anchor = "flash-of-insight", level = 10 },
 ]
 trades = [
-  { replaces = "Diviner's fortune (if a diviner) or hand of the apprentice (if a universalist)", by = ["diligent-student"] },
+  { replaces = "Diviner's fortune (if a diviner) or hand of the apprentice (if a universalist)", feature = "arcane-school", levels = [1], power = "school powers", by = ["diligent-student"] },
   { replaces = "5th-level bonus feat", feature = "bonus-feats", levels = [5], by = ["secrets-revealed"] },
   { replaces = "The normal addition of a new 4th-level spell slot to the character's spells per day—from this point on, the cleric or wizard has one fewer 4th-level spell slot than other clerics or wizards", by = ["flash-of-insight"] },
 ]
