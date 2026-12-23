@@ -1,6 +1,6 @@
 +++
 id = "ref/template/lich"
-kind = "rule"
+kind = "template"
 title = "Lich"
 source_ids = ["bestiary", "horror-adventures"]
 provenance = [

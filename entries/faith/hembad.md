@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hembad"
-kind = "rule"
+kind = "deity"
 title = "Hembad"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

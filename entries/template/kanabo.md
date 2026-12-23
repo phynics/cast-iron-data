@@ -1,6 +1,6 @@
 +++
 id = "ref/template/kanabo"
-kind = "rule"
+kind = "template"
 title = "Kanabo"
 source_ids = ["distant-shores"]
 provenance = [

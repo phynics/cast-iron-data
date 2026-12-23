@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zurapadyn"
-kind = "rule"
+kind = "deity"
 title = "Zurapadyn"
 source_ids = ["book-of-the-damned"]
 provenance = [

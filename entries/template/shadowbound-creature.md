@@ -1,6 +1,6 @@
 +++
 id = "ref/template/shadowbound-creature"
-kind = "rule"
+kind = "template"
 title = "Shadowbound Creature"
 source_ids = ["horror-adventures"]
 provenance = [

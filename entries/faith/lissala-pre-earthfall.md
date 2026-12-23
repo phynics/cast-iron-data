@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lissala-pre-earthfall"
-kind = "rule"
+kind = "deity"
 title = "Lissala (pre-Earthfall)"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

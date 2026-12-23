@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shub-niggurath"
-kind = "rule"
+kind = "deity"
 title = "Shub-Niggurath"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

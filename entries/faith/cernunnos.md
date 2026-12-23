@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/cernunnos"
-kind = "rule"
+kind = "deity"
 title = "Cernunnos"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

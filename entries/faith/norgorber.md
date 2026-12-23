@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/norgorber"
-kind = "rule"
+kind = "deity"
 title = "Norgorber"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-59-the-price-of-infamy"]
 provenance = [

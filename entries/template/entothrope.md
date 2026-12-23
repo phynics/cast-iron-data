@@ -1,6 +1,6 @@
 +++
 id = "ref/template/entothrope"
-kind = "rule"
+kind = "template"
 title = "Entothrope"
 source_ids = ["bestiary-6"]
 provenance = [

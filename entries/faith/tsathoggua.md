@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/tsathoggua"
-kind = "rule"
+kind = "deity"
 title = "Tsathoggua"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

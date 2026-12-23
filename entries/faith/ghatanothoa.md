@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ghatanothoa"
-kind = "rule"
+kind = "deity"
 title = "Ghatanothoa"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

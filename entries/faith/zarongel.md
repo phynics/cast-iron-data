@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zarongel"
-kind = "rule"
+kind = "deity"
 title = "Zarongel"
 source_ids = ["inner-sea-gods"]
 provenance = [

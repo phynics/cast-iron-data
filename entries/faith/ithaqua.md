@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ithaqua"
-kind = "rule"
+kind = "deity"
 title = "Ithaqua"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

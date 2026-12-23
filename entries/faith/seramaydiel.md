@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/seramaydiel"
-kind = "rule"
+kind = "deity"
 title = "Seramaydiel"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

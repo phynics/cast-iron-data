@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/speakers-of-the-depths"
-kind = "rule"
+kind = "deity"
 title = "Speakers of the Depths"
 source_ids = ["planar-adventures"]
 provenance = [

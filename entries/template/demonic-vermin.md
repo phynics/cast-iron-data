@@ -1,6 +1,6 @@
 +++
 id = "ref/template/demonic-vermin"
-kind = "rule"
+kind = "template"
 title = "Demonic Vermin"
 source_ids = ["the-worldwound"]
 provenance = [

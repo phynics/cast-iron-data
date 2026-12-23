@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/groetus"
-kind = "rule"
+kind = "deity"
 title = "Groetus"
 source_ids = ["inner-sea-faiths", "pathfinder-64-beyond-the-doomsday-door"]
 provenance = [

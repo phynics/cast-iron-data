@@ -1,6 +1,6 @@
 +++
 id = "ref/template/vampire"
-kind = "rule"
+kind = "template"
 title = "Vampire"
 source_ids = ["bestiary", "classic-horrors-revisited", "monster-codex"]
 provenance = [

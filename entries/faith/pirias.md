@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/pirias"
-kind = "rule"
+kind = "deity"
 title = "Pirias"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

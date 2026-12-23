@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/fandarra"
-kind = "rule"
+kind = "deity"
 title = "Fandarra"
 source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [

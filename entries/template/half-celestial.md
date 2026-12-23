@@ -1,6 +1,6 @@
 +++
 id = "ref/template/half-celestial"
-kind = "rule"
+kind = "template"
 title = "Half-Celestial"
 source_ids = ["bestiary"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/furcas"
-kind = "rule"
+kind = "deity"
 title = "Furcas"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bohga"
-kind = "rule"
+kind = "deity"
 title = "Bohga"
 source_ids = ["book-of-the-damned"]
 provenance = [

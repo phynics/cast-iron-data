@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ketephys"
-kind = "rule"
+kind = "deity"
 title = "Ketephys"
 source_ids = ["inner-sea-gods", "faiths-of-golarion"]
 provenance = [

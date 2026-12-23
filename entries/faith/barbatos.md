@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/barbatos"
-kind = "rule"
+kind = "deity"
 title = "Barbatos"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

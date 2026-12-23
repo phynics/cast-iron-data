@@ -179,7 +179,7 @@ def group_of(d: dict, body_line: bool, pdf: bool) -> str:
         return "class-hub"
     if d["kind"] == "race":
         return "race-hub"
-    if d["kind"] == "rule":
+    if d["kind"] in ("rule", "deity", "template"):
         # In a book that is not among the PDFs ruling 4 decides (keep, with the corpus's own page),
         # unless the entry is a collector hub that no body line cites: that one is a link-only hub.
         if not pdf and not (screen.is_hub(d) and not body_line):

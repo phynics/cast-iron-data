@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chamiaholom"
-kind = "rule"
+kind = "deity"
 title = "Chamiaholom"
 source_ids = ["book-of-the-damned"]
 provenance = [

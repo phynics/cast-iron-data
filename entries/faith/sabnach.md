@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sabnach"
-kind = "rule"
+kind = "deity"
 title = "Sabnach"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

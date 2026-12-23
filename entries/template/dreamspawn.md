@@ -1,6 +1,6 @@
 +++
 id = "ref/template/dreamspawn"
-kind = "rule"
+kind = "template"
 title = "Dreamspawn"
 source_ids = ["the-house-on-hook-street"]
 provenance = [

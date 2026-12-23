@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/inkariax"
-kind = "rule"
+kind = "deity"
 title = "Inkariax"
 source_ids = ["book-of-the-damned"]
 provenance = [

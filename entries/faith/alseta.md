@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/alseta"
-kind = "rule"
+kind = "deity"
 title = "Alseta"
 source_ids = ["inner-sea-faiths", "inner-sea-gods"]
 provenance = [

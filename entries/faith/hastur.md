@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hastur"
-kind = "rule"
+kind = "deity"
 title = "Hastur"
 source_ids = ["pathfinder-110-the-thrushmoor-terror"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/calistria"
-kind = "rule"
+kind = "deity"
 title = "Calistria"
 source_ids = ["inner-sea-gods", "planar-adventures", "inner-sea-temples", "pathfinder-17-a-memory-of-darkness"]
 provenance = [

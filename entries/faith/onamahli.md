@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/onamahli"
-kind = "rule"
+kind = "deity"
 title = "Onamahli"
 source_ids = ["book-of-the-damned"]
 provenance = [

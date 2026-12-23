@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/valmallos"
-kind = "rule"
+kind = "deity"
 title = "Valmallos"
 source_ids = ["concordance-of-rivals"]
 provenance = [

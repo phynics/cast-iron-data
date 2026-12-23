@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/khepri"
-kind = "rule"
+kind = "deity"
 title = "Khepri"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

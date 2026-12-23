@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/eritrice"
-kind = "rule"
+kind = "deity"
 title = "Eritrice"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chugarra"
-kind = "rule"
+kind = "deity"
 title = "Chugarra"
 source_ids = ["book-of-the-damned"]
 provenance = [

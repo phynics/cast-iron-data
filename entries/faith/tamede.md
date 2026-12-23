@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/tamede"
-kind = "rule"
+kind = "deity"
 title = "Tamede"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

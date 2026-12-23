@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/libicocco"
-kind = "rule"
+kind = "deity"
 title = "Libicocco"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

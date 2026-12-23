@@ -1,6 +1,6 @@
 +++
 id = "ref/template/divine-guardian"
-kind = "rule"
+kind = "template"
 title = "Divine Guardian"
 source_ids = ["bestiary-4"]
 provenance = [

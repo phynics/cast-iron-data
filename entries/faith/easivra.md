@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/easivra"
-kind = "rule"
+kind = "deity"
 title = "Easivra"
 source_ids = ["inner-sea-gods"]
 provenance = [

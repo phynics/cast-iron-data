@@ -1,6 +1,6 @@
 +++
 id = "ref/template/zombie"
-kind = "rule"
+kind = "template"
 title = "Zombie"
 source_ids = ["bestiary", "horror-realms", "classic-horrors-revisited"]
 provenance = [

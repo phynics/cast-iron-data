@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dammar"
-kind = "rule"
+kind = "deity"
 title = "Dammar"
 source_ids = ["concordance-of-rivals"]
 provenance = [

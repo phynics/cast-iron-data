@@ -1,6 +1,6 @@
 +++
 id = "ref/template/rampant"
-kind = "rule"
+kind = "template"
 title = "Rampant"
 source_ids = ["pathfinder-142-gardens-of-gallowspire"]
 provenance = [

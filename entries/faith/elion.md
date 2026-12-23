@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/elion"
-kind = "rule"
+kind = "deity"
 title = "Elion"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

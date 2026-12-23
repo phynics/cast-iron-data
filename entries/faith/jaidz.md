@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/jaidz"
-kind = "rule"
+kind = "deity"
 title = "Jaidz"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

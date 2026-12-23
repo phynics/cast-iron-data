@@ -1,6 +1,6 @@
 +++
 id = "ref/template/monk"
-kind = "rule"
+kind = "template"
 title = "Monk"
 source_ids = ["monster-codex"]
 provenance = [

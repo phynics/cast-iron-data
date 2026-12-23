@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ragadahn"
-kind = "rule"
+kind = "deity"
 title = "Ragadahn"
 source_ids = ["the-first-world-realm-of-the-fey", "legacy-of-dragons"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/olheon"
-kind = "rule"
+kind = "deity"
 title = "Olheon"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

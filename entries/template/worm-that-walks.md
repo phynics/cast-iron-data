@@ -1,6 +1,6 @@
 +++
 id = "ref/template/worm-that-walks"
-kind = "rule"
+kind = "template"
 title = "Worm that Walks"
 source_ids = ["bestiary-2", "pathfinder-75-demons-heresy"]
 provenance = [

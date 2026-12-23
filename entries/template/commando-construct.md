@@ -1,6 +1,6 @@
 +++
 id = "ref/template/commando-construct"
-kind = "rule"
+kind = "template"
 title = "Commando Construct"
 source_ids = ["construct-handbook"]
 provenance = [

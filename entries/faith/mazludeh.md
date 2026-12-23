@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/mazludeh"
-kind = "rule"
+kind = "deity"
 title = "Mazludeh"
 source_ids = ["distant-shores"]
 provenance = [

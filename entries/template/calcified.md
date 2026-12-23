@@ -1,6 +1,6 @@
 +++
 id = "ref/template/calcified"
-kind = "rule"
+kind = "template"
 title = "Calcified"
 source_ids = ["plunder-and-peril"]
 provenance = [

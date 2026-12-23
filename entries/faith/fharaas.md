@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/fharaas"
-kind = "rule"
+kind = "deity"
 title = "Fharaas"
 source_ids = ["book-of-the-damned"]
 provenance = [

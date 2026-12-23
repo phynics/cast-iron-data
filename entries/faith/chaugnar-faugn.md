@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chaugnar-faugn"
-kind = "rule"
+kind = "deity"
 title = "Chaugnar Faugn"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

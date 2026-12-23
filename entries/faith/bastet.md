@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bastet"
-kind = "rule"
+kind = "deity"
 title = "Bastet"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

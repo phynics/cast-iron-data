@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ioramvol"
-kind = "rule"
+kind = "deity"
 title = "Ioramvol"
 source_ids = ["book-of-the-damned"]
 provenance = [

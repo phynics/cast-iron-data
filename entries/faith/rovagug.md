@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/rovagug"
-kind = "rule"
+kind = "deity"
 title = "Rovagug"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-23-the-impossible-eye"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/pickin-ogre"
-kind = "rule"
+kind = "template"
 title = "Pickin Ogre"
 source_ids = ["monster-codex"]
 provenance = [

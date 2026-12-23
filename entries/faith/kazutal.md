@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kazutal"
-kind = "rule"
+kind = "deity"
 title = "Kazutal"
 source_ids = ["faiths-of-golarion"]
 provenance = [

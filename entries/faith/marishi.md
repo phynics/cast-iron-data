@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/marishi"
-kind = "rule"
+kind = "deity"
 title = "Marishi"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

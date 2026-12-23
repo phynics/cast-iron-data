@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ssilameshnik"
-kind = "rule"
+kind = "deity"
 title = "Ssila'meshnik"
 source_ids = ["concordance-of-rivals"]
 provenance = [

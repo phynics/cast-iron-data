@@ -1,6 +1,6 @@
 +++
 id = "ref/template/ravener"
-kind = "rule"
+kind = "template"
 title = "Ravener"
 source_ids = ["bestiary-2", "undead-revisited"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/otolmens"
-kind = "rule"
+kind = "deity"
 title = "Otolmens"
 source_ids = ["concordance-of-rivals"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/urxehl"
-kind = "rule"
+kind = "deity"
 title = "Urxehl"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

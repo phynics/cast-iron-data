@@ -1,6 +1,6 @@
 +++
 id = "ref/template/petitioner"
-kind = "rule"
+kind = "template"
 title = "Petitioner"
 source_ids = ["bestiary-2"]
 provenance = [

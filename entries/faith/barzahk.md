@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/barzahk"
-kind = "rule"
+kind = "deity"
 title = "Barzahk"
 source_ids = ["concordance-of-rivals", "pathfinder-143-borne-by-the-suns-grace"]
 provenance = [

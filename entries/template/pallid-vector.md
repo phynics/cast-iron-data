@@ -1,6 +1,6 @@
 +++
 id = "ref/template/pallid-vector"
-kind = "rule"
+kind = "template"
 title = "Pallid Vector"
 source_ids = ["villain-codex"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/aroden"
-kind = "rule"
+kind = "deity"
 title = "Aroden"
 source_ids = ["pathfinder-100-a-song-of-silver"]
 provenance = [

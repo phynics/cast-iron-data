@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vois"
-kind = "rule"
+kind = "deity"
 title = "Vois"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

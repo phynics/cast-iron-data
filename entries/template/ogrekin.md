@@ -1,6 +1,6 @@
 +++
 id = "ref/template/ogrekin"
-kind = "rule"
+kind = "template"
 title = "Ogrekin"
 source_ids = ["bestiary-2", "inner-sea-monster-codex"]
 provenance = [

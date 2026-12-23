@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bharnarol"
-kind = "rule"
+kind = "deity"
 title = "Bharnarol"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

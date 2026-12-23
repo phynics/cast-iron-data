@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ushitora"
-kind = "rule"
+kind = "deity"
 title = "Ushitora"
 source_ids = ["book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yan-gant-y-tan"
-kind = "rule"
+kind = "deity"
 title = "Yan-gant-y-tan"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

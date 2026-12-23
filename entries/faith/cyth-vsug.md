@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/cyth-vsug"
-kind = "rule"
+kind = "deity"
 title = "Cyth-V'sug"
 source_ids = ["pathfinder-119-prisoners-of-the-blight", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

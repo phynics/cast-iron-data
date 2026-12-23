@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/uaransaph"
-kind = "rule"
+kind = "deity"
 title = "Uaransaph"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

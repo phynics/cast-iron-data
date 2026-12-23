@@ -1,6 +1,6 @@
 +++
 id = "ref/template/alebrije"
-kind = "rule"
+kind = "template"
 title = "Alebrije"
 source_ids = ["pathfinder-144-midwives-to-death"]
 provenance = [

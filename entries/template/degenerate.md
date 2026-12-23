@@ -1,6 +1,6 @@
 +++
 id = "ref/template/degenerate"
-kind = "rule"
+kind = "template"
 title = "Degenerate"
 source_ids = ["bestiary-5"]
 provenance = [

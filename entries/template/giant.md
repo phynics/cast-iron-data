@@ -1,6 +1,6 @@
 +++
 id = "ref/template/giant"
-kind = "rule"
+kind = "template"
 title = "Giant"
 source_ids = ["bestiary"]
 provenance = [

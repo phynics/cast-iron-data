@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/mneoc"
-kind = "rule"
+kind = "deity"
 title = "Mneoc"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

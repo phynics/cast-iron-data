@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kalma"
-kind = "rule"
+kind = "deity"
 title = "Kalma"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

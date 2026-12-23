@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/feronia"
-kind = "rule"
+kind = "deity"
 title = "Feronia"
 source_ids = ["inner-sea-gods", "planes-of-power"]
 provenance = [

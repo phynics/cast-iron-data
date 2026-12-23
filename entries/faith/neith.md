@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/neith"
-kind = "rule"
+kind = "deity"
 title = "Neith"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

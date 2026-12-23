@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/andak"
-kind = "rule"
+kind = "deity"
 title = "Andak"
 source_ids = ["book-of-the-damned"]
 provenance = [

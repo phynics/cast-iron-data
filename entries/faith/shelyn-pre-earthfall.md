@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shelyn-pre-earthfall"
-kind = "rule"
+kind = "deity"
 title = "Shelyn (pre-Earthfall)"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

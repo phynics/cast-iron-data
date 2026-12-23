@@ -1,6 +1,6 @@
 +++
 id = "ref/template/siabrae"
-kind = "rule"
+kind = "template"
 title = "Siabrae"
 source_ids = ["bestiary-6"]
 provenance = [

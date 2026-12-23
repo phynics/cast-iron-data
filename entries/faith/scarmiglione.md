@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/scarmiglione"
-kind = "rule"
+kind = "deity"
 title = "Scarmiglione"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

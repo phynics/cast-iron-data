@@ -1,6 +1,6 @@
 +++
 id = "ref/template/mummy-lord"
-kind = "rule"
+kind = "template"
 title = "Mummy Lord"
 source_ids = ["bestiary-5"]
 provenance = [

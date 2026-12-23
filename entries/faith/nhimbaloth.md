@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nhimbaloth"
-kind = "rule"
+kind = "deity"
 title = "Nhimbaloth"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

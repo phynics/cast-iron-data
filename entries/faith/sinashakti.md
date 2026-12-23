@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sinashakti"
-kind = "rule"
+kind = "deity"
 title = "Sinashakti"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

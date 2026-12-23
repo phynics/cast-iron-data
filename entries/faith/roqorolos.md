@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/roqorolos"
-kind = "rule"
+kind = "deity"
 title = "Roqorolos"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

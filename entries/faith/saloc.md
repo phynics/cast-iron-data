@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/saloc"
-kind = "rule"
+kind = "deity"
 title = "Saloc"
 source_ids = ["concordance-of-rivals"]
 provenance = [

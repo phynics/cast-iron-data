@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/osolmyr"
-kind = "rule"
+kind = "deity"
 title = "Osolmyr"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

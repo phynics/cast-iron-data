@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/doloras"
-kind = "rule"
+kind = "deity"
 title = "Doloras"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

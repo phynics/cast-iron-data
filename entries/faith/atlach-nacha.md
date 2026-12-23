@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/atlach-nacha"
-kind = "rule"
+kind = "deity"
 title = "Atlach-Nacha"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

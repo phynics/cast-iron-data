@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/jacarkas"
-kind = "rule"
+kind = "deity"
 title = "Jacarkas"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

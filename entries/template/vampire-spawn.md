@@ -1,6 +1,6 @@
 +++
 id = "ref/template/vampire-spawn"
-kind = "rule"
+kind = "template"
 title = "Vampire Spawn"
 source_ids = ["monster-codex"]
 provenance = [

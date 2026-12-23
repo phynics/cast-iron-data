@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/pavnuri"
-kind = "rule"
+kind = "deity"
 title = "Pavnuri"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

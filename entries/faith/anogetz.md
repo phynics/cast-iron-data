@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/anogetz"
-kind = "rule"
+kind = "deity"
 title = "Anogetz"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

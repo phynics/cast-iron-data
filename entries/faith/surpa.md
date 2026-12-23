@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/surpa"
-kind = "rule"
+kind = "deity"
 title = "Surpa"
 source_ids = ["book-of-the-damned"]
 provenance = [

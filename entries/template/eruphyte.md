@@ -1,6 +1,6 @@
 +++
 id = "ref/template/eruphyte"
-kind = "rule"
+kind = "template"
 title = "Eruphyte"
 source_ids = ["pathfinder-142-gardens-of-gallowspire"]
 provenance = [

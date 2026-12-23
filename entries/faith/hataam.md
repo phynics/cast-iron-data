@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hataam"
-kind = "rule"
+kind = "deity"
 title = "Hataam"
 source_ids = ["book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lymnieris"
-kind = "rule"
+kind = "deity"
 title = "Lymnieris"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

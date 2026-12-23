@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/skrymir"
-kind = "rule"
+kind = "deity"
 title = "Skrymir"
 source_ids = ["inner-sea-gods", "giants-revisited"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/cixyron"
-kind = "rule"
+kind = "deity"
 title = "Cixyron"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

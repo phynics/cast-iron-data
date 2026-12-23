@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fiendish"
-kind = "rule"
+kind = "template"
 title = "Fiendish"
 source_ids = ["bestiary"]
 provenance = [

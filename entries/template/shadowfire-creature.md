@@ -1,6 +1,6 @@
 +++
 id = "ref/template/shadowfire-creature"
-kind = "rule"
+kind = "template"
 title = "Shadowfire Creature"
 source_ids = ["the-emerald-spire-superdungeon"]
 provenance = [

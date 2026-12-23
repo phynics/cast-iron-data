@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nataka"
-kind = "rule"
+kind = "deity"
 title = "Nataka"
 source_ids = ["book-of-the-damned"]
 provenance = [

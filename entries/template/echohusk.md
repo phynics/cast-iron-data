@@ -1,6 +1,6 @@
 +++
 id = "ref/template/echohusk"
-kind = "rule"
+kind = "template"
 title = "Echohusk"
 source_ids = ["occult-bestiary"]
 provenance = [

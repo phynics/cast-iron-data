@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sun-wukong"
-kind = "rule"
+kind = "deity"
 title = "Sun Wukong"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

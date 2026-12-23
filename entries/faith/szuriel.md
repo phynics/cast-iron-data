@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/szuriel"
-kind = "rule"
+kind = "deity"
 title = "Szuriel"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "pathfinder-71-rasputin-must-die"]
 provenance = [

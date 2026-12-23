@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/onos"
-kind = "rule"
+kind = "deity"
 title = "Onos"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

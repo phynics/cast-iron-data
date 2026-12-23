@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zelishkar"
-kind = "rule"
+kind = "deity"
 title = "Zelishkar"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

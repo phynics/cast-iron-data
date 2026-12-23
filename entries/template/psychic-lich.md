@@ -1,6 +1,6 @@
 +++
 id = "ref/template/psychic-lich"
-kind = "rule"
+kind = "template"
 title = "Psychic Lich"
 source_ids = ["occult-bestiary"]
 provenance = [

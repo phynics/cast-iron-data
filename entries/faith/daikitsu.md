@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/daikitsu"
-kind = "rule"
+kind = "deity"
 title = "Daikitsu"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

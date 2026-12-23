@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ah-pook"
-kind = "rule"
+kind = "deity"
 title = "Ah Pook"
 source_ids = ["pathfinder-143-borne-by-the-suns-grace"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shivaska"
-kind = "rule"
+kind = "deity"
 title = "Shivaska"
 source_ids = ["inner-sea-gods", "book-of-the-damned", "book-of-the-damned-volume-2-lords-of-chaos"]
 provenance = [

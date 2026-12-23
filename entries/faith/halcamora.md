@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/halcamora"
-kind = "rule"
+kind = "deity"
 title = "Halcamora"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/imot"
-kind = "rule"
+kind = "deity"
 title = "Imot"
 source_ids = ["concordance-of-rivals"]
 provenance = [

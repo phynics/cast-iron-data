@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zursvaater"
-kind = "rule"
+kind = "deity"
 title = "Zursvaater"
 source_ids = ["pathfinder-95-anvil-of-fire"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/tulpa"
-kind = "rule"
+kind = "template"
 title = "Tulpa"
 source_ids = ["bestiary-5"]
 provenance = [

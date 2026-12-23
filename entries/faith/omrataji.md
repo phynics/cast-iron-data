@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/omrataji"
-kind = "rule"
+kind = "deity"
 title = "Omrataji"
 source_ids = ["distant-shores"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/stygidvod"
-kind = "rule"
+kind = "deity"
 title = "Stygidvod"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

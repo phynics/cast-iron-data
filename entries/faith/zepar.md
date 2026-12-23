@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zepar"
-kind = "rule"
+kind = "deity"
 title = "Zepar"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

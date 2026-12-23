@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/svarozic"
-kind = "rule"
+kind = "deity"
 title = "Svarozic"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

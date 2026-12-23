@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/mother-vulture"
-kind = "rule"
+kind = "deity"
 title = "Mother Vulture"
 source_ids = ["concordance-of-rivals"]
 provenance = [

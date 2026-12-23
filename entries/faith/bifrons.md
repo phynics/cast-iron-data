@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bifrons"
-kind = "rule"
+kind = "deity"
 title = "Bifrons"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

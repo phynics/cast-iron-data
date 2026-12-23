@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/braismois"
-kind = "rule"
+kind = "deity"
 title = "Braismois"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

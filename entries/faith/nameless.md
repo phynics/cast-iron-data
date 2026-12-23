@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nameless"
-kind = "rule"
+kind = "deity"
 title = "Nameless"
 source_ids = ["book-of-the-damned"]
 provenance = [

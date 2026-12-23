@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shei"
-kind = "rule"
+kind = "deity"
 title = "Shei"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/varg"
-kind = "rule"
+kind = "deity"
 title = "Varg"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

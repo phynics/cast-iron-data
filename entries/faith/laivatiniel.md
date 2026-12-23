@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/laivatiniel"
-kind = "rule"
+kind = "deity"
 title = "Laivatiniel"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

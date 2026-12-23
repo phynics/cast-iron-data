@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kerkamoth"
-kind = "rule"
+kind = "deity"
 title = "Kerkamoth"
 source_ids = ["concordance-of-rivals"]
 provenance = [

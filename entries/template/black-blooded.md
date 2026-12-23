@@ -1,6 +1,6 @@
 +++
 id = "ref/template/black-blooded"
-kind = "rule"
+kind = "template"
 title = "Black-Blooded"
 source_ids = ["pathfinder-18-descent-into-midnight"]
 provenance = [

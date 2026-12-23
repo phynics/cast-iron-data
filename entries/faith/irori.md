@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/irori"
-kind = "rule"
+kind = "deity"
 title = "Irori"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-53-tide-of-honor"]
 provenance = [

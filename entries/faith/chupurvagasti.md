@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chupurvagasti"
-kind = "rule"
+kind = "deity"
 title = "Chupurvagasti"
 source_ids = ["book-of-the-damned"]
 provenance = [

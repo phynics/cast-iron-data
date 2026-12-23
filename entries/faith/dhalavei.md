@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dhalavei"
-kind = "rule"
+kind = "deity"
 title = "Dhalavei"
 source_ids = ["cult-of-the-ebon-destroyers"]
 provenance = [

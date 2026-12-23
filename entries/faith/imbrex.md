@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/imbrex"
-kind = "rule"
+kind = "deity"
 title = "Imbrex"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

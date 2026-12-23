@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dalenydra"
-kind = "rule"
+kind = "deity"
 title = "Dalenydra"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

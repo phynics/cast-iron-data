@@ -1,6 +1,6 @@
 +++
 id = "ref/template/shadow-animal"
-kind = "rule"
+kind = "template"
 title = "Shadow Animal"
 source_ids = ["nidal-land-of-shadows"]
 provenance = [

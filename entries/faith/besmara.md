@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/besmara"
-kind = "rule"
+kind = "deity"
 title = "Besmara"
 source_ids = ["inner-sea-faiths", "inner-sea-gods", "pathfinder-55-the-wormwood-mutiny", "gods-and-magic"]
 provenance = [

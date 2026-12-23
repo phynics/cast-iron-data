@@ -1,6 +1,6 @@
 +++
 id = "ref/template/trompe-loeil"
-kind = "rule"
+kind = "template"
 title = "Trompe l'Oeil"
 source_ids = ["horror-adventures"]
 provenance = [

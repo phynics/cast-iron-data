@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zaigasnar"
-kind = "rule"
+kind = "deity"
 title = "Zaigasnar"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

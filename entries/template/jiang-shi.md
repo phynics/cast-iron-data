@@ -1,6 +1,6 @@
 +++
 id = "ref/template/jiang-shi"
-kind = "rule"
+kind = "template"
 title = "Jiang-Shi"
 source_ids = ["bestiary-3"]
 provenance = [

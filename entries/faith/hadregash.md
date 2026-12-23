@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hadregash"
-kind = "rule"
+kind = "deity"
 title = "Hadregash"
 source_ids = ["pathfinder-117-assault-on-longshadow"]
 provenance = [

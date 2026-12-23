@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/jaidi"
-kind = "rule"
+kind = "deity"
 title = "Jaidi"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/waxwork"
-kind = "rule"
+kind = "template"
 title = "Waxwork"
 source_ids = ["horror-adventures"]
 provenance = [

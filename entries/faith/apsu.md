@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/apsu"
-kind = "rule"
+kind = "deity"
 title = "Apsu"
 source_ids = ["inner-sea-faiths", "legacy-of-dragons"]
 provenance = [

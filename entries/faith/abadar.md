@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/abadar"
-kind = "rule"
+kind = "deity"
 title = "Abadar"
 source_ids = ["inner-sea-gods", "planar-adventures", "inner-sea-temples", "pathfinder-8-seven-days-to-the-grave"]
 provenance = [

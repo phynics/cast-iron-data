@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/quindiovatos"
-kind = "rule"
+kind = "deity"
 title = "Quindiovatos"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

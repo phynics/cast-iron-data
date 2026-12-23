@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/llamolaek"
-kind = "rule"
+kind = "deity"
 title = "Llamolaek"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

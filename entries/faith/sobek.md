@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sobek"
-kind = "rule"
+kind = "deity"
 title = "Sobek"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

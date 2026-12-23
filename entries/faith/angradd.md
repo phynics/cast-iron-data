@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/angradd"
-kind = "rule"
+kind = "deity"
 title = "Angradd"
 source_ids = ["inner-sea-gods", "pathfinder-144-midwives-to-death"]
 provenance = [

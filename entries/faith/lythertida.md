@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lythertida"
-kind = "rule"
+kind = "deity"
 title = "Lythertida"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

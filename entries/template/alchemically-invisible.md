@@ -1,6 +1,6 @@
 +++
 id = "ref/template/alchemically-invisible"
-kind = "rule"
+kind = "template"
 title = "Alchemically Invisible"
 source_ids = ["rival-guide"]
 provenance = [

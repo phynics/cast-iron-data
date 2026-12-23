@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dranngvit"
-kind = "rule"
+kind = "deity"
 title = "Dranngvit"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

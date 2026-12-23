@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sekhmet"
-kind = "rule"
+kind = "deity"
 title = "Sekhmet"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

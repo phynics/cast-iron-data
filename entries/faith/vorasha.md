@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vorasha"
-kind = "rule"
+kind = "deity"
 title = "Vorasha"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

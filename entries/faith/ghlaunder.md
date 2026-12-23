@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ghlaunder"
-kind = "rule"
+kind = "deity"
 title = "Ghlaunder"
 source_ids = ["inner-sea-faiths"]
 provenance = [

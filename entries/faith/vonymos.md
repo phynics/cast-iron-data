@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vonymos"
-kind = "rule"
+kind = "deity"
 title = "Vonymos"
 source_ids = ["concordance-of-rivals"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/granule-construct-host"
-kind = "rule"
+kind = "template"
 title = "Granule Construct Host"
 source_ids = ["seven-swords-of-sin"]
 provenance = [

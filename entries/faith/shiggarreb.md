@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shiggarreb"
-kind = "rule"
+kind = "deity"
 title = "Shiggarreb"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

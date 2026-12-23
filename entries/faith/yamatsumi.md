@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yamatsumi"
-kind = "rule"
+kind = "deity"
 title = "Yamatsumi"
 source_ids = ["dragon-empires-gazetteer"]
 provenance = [

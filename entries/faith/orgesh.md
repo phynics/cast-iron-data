@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/orgesh"
-kind = "rule"
+kind = "deity"
 title = "Orgesh"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/losarkur"
-kind = "rule"
+kind = "deity"
 title = "Losarkur"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

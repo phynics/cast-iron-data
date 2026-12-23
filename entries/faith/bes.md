@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bes"
-kind = "rule"
+kind = "deity"
 title = "Bes"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

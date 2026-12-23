@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/urgathoa"
-kind = "rule"
+kind = "deity"
 title = "Urgathoa"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-47-ashes-at-dawn"]
 provenance = [

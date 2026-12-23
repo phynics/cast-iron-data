@@ -1,6 +1,6 @@
 +++
 id = "ref/template/animal-lord"
-kind = "rule"
+kind = "template"
 title = "Animal Lord"
 source_ids = ["bestiary-3"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/runeslave"
-kind = "rule"
+kind = "template"
 title = "Runeslave"
 source_ids = ["rise-of-the-runelords-anniversary-edition"]
 provenance = [

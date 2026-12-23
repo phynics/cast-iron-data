@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/general-susumu"
-kind = "rule"
+kind = "deity"
 title = "General Susumu"
 source_ids = ["dragon-empires-gazetteer", "legacy-of-dragons"]
 provenance = [

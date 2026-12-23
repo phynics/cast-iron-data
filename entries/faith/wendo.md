@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/wendo"
-kind = "rule"
+kind = "deity"
 title = "Wendo (JuJu)"
 source_ids = ["faiths-and-philosophies"]
 provenance = [

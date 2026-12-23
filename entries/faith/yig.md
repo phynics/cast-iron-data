@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yig"
-kind = "rule"
+kind = "deity"
 title = "Yig"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

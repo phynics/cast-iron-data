@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/alocer"
-kind = "rule"
+kind = "deity"
 title = "Alocer"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

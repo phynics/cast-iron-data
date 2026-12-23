@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/raetorgash"
-kind = "rule"
+kind = "deity"
 title = "Raetorgash"
 source_ids = ["book-of-the-damned"]
 provenance = [

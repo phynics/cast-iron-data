@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kelksiomides"
-kind = "rule"
+kind = "deity"
 title = "Kelksiomides"
 source_ids = ["distant-shores"]
 provenance = [

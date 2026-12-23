@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bergelmir"
-kind = "rule"
+kind = "deity"
 title = "Bergelmir"
 source_ids = ["inner-sea-gods", "giants-revisited"]
 provenance = [

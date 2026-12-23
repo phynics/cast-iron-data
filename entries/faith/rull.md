@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/rull"
-kind = "rule"
+kind = "deity"
 title = "Rull"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

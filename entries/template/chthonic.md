@@ -1,6 +1,6 @@
 +++
 id = "ref/template/chthonic"
-kind = "rule"
+kind = "template"
 title = "Chthonic"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

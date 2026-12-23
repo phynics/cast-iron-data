@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nivi-rhombodazzle"
-kind = "rule"
+kind = "deity"
 title = "Nivi Rhombodazzle"
 source_ids = ["inner-sea-gods", "faiths-of-golarion"]
 provenance = [

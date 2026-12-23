@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/neshen"
-kind = "rule"
+kind = "deity"
 title = "Neshen"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/venkelvore"
-kind = "rule"
+kind = "deity"
 title = "Venkelvore"
 source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [

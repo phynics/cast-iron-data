@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ragathiel"
-kind = "rule"
+kind = "deity"
 title = "Ragathiel"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

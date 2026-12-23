@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/rhan-tegoth"
-kind = "rule"
+kind = "deity"
 title = "Rhan-Tegoth"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

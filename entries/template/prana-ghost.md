@@ -1,6 +1,6 @@
 +++
 id = "ref/template/prana-ghost"
-kind = "rule"
+kind = "template"
 title = "Prana Ghost"
 source_ids = ["occult-bestiary"]
 provenance = [

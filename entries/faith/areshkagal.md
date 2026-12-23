@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/areshkagal"
-kind = "rule"
+kind = "deity"
 title = "Areshkagal"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

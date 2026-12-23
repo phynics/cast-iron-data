@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/irez"
-kind = "rule"
+kind = "deity"
 title = "Irez"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

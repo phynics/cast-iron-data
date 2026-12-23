@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/iaozrael"
-kind = "rule"
+kind = "deity"
 title = "Iaozrael"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

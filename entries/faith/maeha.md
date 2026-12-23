@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/maeha"
-kind = "rule"
+kind = "deity"
 title = "Maeha"
 source_ids = ["book-of-the-damned"]
 provenance = [

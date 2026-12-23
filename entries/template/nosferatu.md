@@ -1,6 +1,6 @@
 +++
 id = "ref/template/nosferatu"
-kind = "rule"
+kind = "template"
 title = "Nosferatu"
 source_ids = ["bestiary-4"]
 provenance = [

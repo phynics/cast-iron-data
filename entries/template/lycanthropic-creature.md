@@ -1,6 +1,6 @@
 +++
 id = "ref/template/lycanthropic-creature"
-kind = "rule"
+kind = "template"
 title = "Lycanthropic Creature"
 source_ids = ["horror-adventures"]
 provenance = [

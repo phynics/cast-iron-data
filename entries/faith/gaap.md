@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/gaap"
-kind = "rule"
+kind = "deity"
 title = "Gaap"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

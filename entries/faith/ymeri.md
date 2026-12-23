@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ymeri"
-kind = "rule"
+kind = "deity"
 title = "Ymeri"
 source_ids = ["inner-sea-gods", "inner-sea-world-guide"]
 provenance = [

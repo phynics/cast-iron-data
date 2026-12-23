@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shyka"
-kind = "rule"
+kind = "deity"
 title = "Shyka"
 source_ids = ["the-first-world-realm-of-the-fey", "legacy-of-the-first-world"]
 provenance = [

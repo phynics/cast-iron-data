@@ -1,6 +1,6 @@
 +++
 id = "ref/template/guardian-spirit"
-kind = "rule"
+kind = "template"
 title = "Guardian Spirit"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

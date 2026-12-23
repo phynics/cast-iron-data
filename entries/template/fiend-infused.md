@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fiend-infused"
-kind = "rule"
+kind = "template"
 title = "Fiend-Infused"
 source_ids = ["cheliax-the-infernal-empire"]
 provenance = [

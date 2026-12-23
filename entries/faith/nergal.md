@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nergal"
-kind = "rule"
+kind = "deity"
 title = "Nergal"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

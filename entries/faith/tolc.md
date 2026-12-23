@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/tolc"
-kind = "rule"
+kind = "deity"
 title = "Tolc"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

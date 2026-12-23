@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/damerrich"
-kind = "rule"
+kind = "deity"
 title = "Damerrich"
 source_ids = ["chronicle-of-the-righteous"]
 provenance = [

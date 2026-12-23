@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/malacoda"
-kind = "rule"
+kind = "deity"
 title = "Malacoda"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

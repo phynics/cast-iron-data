@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/folca"
-kind = "rule"
+kind = "deity"
 title = "Folca"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

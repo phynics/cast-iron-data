@@ -1,6 +1,6 @@
 +++
 id = "ref/template/recycled-construct"
-kind = "rule"
+kind = "template"
 title = "Recycled Construct"
 source_ids = ["construct-handbook"]
 provenance = [

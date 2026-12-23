@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ondisso"
-kind = "rule"
+kind = "deity"
 title = "Ondisso"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

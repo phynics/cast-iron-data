@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/circiatto"
-kind = "rule"
+kind = "deity"
 title = "Circiatto"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

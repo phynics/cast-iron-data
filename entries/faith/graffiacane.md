@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/graffiacane"
-kind = "rule"
+kind = "deity"
 title = "Graffiacane"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

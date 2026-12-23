@@ -1,6 +1,6 @@
 +++
 id = "ref/template/boreal-creature"
-kind = "rule"
+kind = "template"
 title = "Boreal Creature"
 source_ids = ["pathfinder-67-the-snows-of-summer"]
 provenance = [

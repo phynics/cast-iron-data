@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kurgess"
-kind = "rule"
+kind = "deity"
 title = "Kurgess"
 source_ids = ["inner-sea-faiths"]
 provenance = [

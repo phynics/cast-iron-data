@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nyarlathotep-black-pharaoh"
-kind = "rule"
+kind = "deity"
 title = "Nyarlathotep (Black Pharaoh)"
 source_ids = ["pathfinder-109-in-search-of-sanity", "pathfinder-46-wake-of-the-watcher"]
 provenance = [

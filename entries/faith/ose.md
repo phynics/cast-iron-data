@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ose"
-kind = "rule"
+kind = "deity"
 title = "Ose"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

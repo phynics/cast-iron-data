@@ -1,6 +1,6 @@
 +++
 id = "ref/template/psychoplasmic"
-kind = "rule"
+kind = "template"
 title = "Psychoplasmic"
 source_ids = ["occult-bestiary"]
 provenance = [

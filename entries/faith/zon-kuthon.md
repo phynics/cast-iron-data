@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/zon-kuthon"
-kind = "rule"
+kind = "deity"
 title = "Zon-Kuthon"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-11-skeletons-of-scarwall"]
 provenance = [

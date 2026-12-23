@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fey-animal"
-kind = "rule"
+kind = "template"
 title = "Fey Animal"
 source_ids = ["lands-of-the-linnorm-kings"]
 provenance = [

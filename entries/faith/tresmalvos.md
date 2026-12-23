@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/tresmalvos"
-kind = "rule"
+kind = "deity"
 title = "Tresmalvos"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

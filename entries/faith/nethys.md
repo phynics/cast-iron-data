@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nethys"
-kind = "rule"
+kind = "deity"
 title = "Nethys"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-41-the-thousand-fangs-below"]
 provenance = [

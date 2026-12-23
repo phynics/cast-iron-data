@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/shax"
-kind = "rule"
+kind = "deity"
 title = "Shax"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

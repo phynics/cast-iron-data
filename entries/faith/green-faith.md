@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/green-faith"
-kind = "rule"
+kind = "deity"
 title = "Green Faith"
 source_ids = ["pathfinder-75-demons-heresy", "faiths-and-philosophies"]
 provenance = [

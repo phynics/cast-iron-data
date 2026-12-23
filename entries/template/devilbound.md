@@ -1,6 +1,6 @@
 +++
 id = "ref/template/devilbound"
-kind = "rule"
+kind = "template"
 title = "Devilbound"
 source_ids = ["bestiary-4"]
 provenance = [

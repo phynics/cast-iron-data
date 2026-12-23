@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/daclau-sar"
-kind = "rule"
+kind = "deity"
 title = "Daclau-Sar"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

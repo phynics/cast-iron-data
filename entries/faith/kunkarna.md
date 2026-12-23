@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kunkarna"
-kind = "rule"
+kind = "deity"
 title = "Kunkarna"
 source_ids = ["book-of-the-damned"]
 provenance = [

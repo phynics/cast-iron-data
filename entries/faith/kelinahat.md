@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kelinahat"
-kind = "rule"
+kind = "deity"
 title = "Kelinahat"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

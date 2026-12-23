@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/arlachramas"
-kind = "rule"
+kind = "deity"
 title = "Arlachramas"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

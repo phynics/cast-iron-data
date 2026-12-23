@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/calcabrina"
-kind = "rule"
+kind = "deity"
 title = "Calcabrina"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

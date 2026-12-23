@@ -1,6 +1,6 @@
 +++
 id = "ref/template/hell-engine"
-kind = "rule"
+kind = "template"
 title = "Hell Engine"
 source_ids = ["construct-handbook"]
 provenance = [

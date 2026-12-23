@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/minderhal"
-kind = "rule"
+kind = "deity"
 title = "Minderhal"
 source_ids = ["pathfinder-93-forge-of-the-giant-god"]
 provenance = [

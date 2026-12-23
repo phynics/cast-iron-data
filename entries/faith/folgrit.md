@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/folgrit"
-kind = "rule"
+kind = "deity"
 title = "Folgrit"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

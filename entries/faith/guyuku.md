@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/guyuku"
-kind = "rule"
+kind = "deity"
 title = "Guyuku"
 source_ids = ["book-of-the-damned"]
 provenance = [

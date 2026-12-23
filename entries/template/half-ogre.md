@@ -1,6 +1,6 @@
 +++
 id = "ref/template/half-ogre"
-kind = "rule"
+kind = "template"
 title = "Half-Ogre"
 source_ids = ["inner-sea-monster-codex"]
 provenance = [

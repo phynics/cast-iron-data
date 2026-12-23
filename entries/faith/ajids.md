@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ajids"
-kind = "rule"
+kind = "deity"
 title = "Ajids"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/slandrais"
-kind = "rule"
+kind = "deity"
 title = "Slandrais"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

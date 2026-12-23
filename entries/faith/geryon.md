@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/geryon"
-kind = "rule"
+kind = "deity"
 title = "Geryon"
 source_ids = ["pathfinder-107-scourge-of-the-godclaw", "book-of-the-damned"]
 provenance = [

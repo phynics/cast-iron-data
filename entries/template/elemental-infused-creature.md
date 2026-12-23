@@ -1,6 +1,6 @@
 +++
 id = "ref/template/elemental-infused-creature"
-kind = "rule"
+kind = "template"
 title = "Elemental-Infused Creature"
 source_ids = ["planes-of-power"]
 provenance = [

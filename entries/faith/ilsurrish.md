@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ilsurrish"
-kind = "rule"
+kind = "deity"
 title = "Il'surrish"
 source_ids = ["concordance-of-rivals"]
 provenance = [

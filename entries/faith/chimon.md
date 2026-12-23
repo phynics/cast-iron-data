@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/chimon"
-kind = "rule"
+kind = "deity"
 title = "Chimon"
 source_ids = ["book-of-the-damned"]
 provenance = [

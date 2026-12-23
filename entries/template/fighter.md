@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fighter"
-kind = "rule"
+kind = "template"
 title = "Fighter"
 source_ids = ["monster-codex"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/scal"
-kind = "rule"
+kind = "deity"
 title = "Scal"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

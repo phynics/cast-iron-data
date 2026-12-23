@@ -1,6 +1,6 @@
 +++
 id = "ref/template/hive-creature"
-kind = "rule"
+kind = "template"
 title = "Hive Creature"
 source_ids = ["horror-adventures"]
 provenance = [

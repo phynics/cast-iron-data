@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/valani"
-kind = "rule"
+kind = "deity"
 title = "Valani"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

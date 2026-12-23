@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/gozreh"
-kind = "rule"
+kind = "deity"
 title = "Gozreh"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-38-racing-to-ruin"]
 provenance = [

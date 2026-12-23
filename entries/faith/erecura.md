@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/erecura"
-kind = "rule"
+kind = "deity"
 title = "Erecura"
 source_ids = ["inner-sea-gods"]
 provenance = [

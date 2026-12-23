@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/matravash"
-kind = "rule"
+kind = "deity"
 title = "Matravash"
 source_ids = ["distant-shores"]
 provenance = [

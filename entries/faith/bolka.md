@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/bolka"
-kind = "rule"
+kind = "deity"
 title = "Bolka"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

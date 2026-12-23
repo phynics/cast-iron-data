@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/onmyuza"
-kind = "rule"
+kind = "deity"
 title = "Onmyuza"
 source_ids = ["book-of-the-damned"]
 provenance = [

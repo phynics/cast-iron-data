@@ -1,6 +1,6 @@
 +++
 id = "ref/template/winter-fey"
-kind = "rule"
+kind = "template"
 title = "Winter Fey"
 source_ids = ["pathfinder-68-the-shackled-hut"]
 provenance = [

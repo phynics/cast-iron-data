@@ -1,6 +1,6 @@
 +++
 id = "ref/template/aqueous"
-kind = "rule"
+kind = "template"
 title = "Aqueous"
 source_ids = ["monster-summoners-handbook"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/immonhiel"
-kind = "rule"
+kind = "deity"
 title = "Immonhiel"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

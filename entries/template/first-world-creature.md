@@ -1,6 +1,6 @@
 +++
 id = "ref/template/first-world-creature"
-kind = "rule"
+kind = "template"
 title = "First World Creature"
 source_ids = ["the-first-world-realm-of-the-fey"]
 provenance = [

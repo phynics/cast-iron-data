@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/iomedae"
-kind = "rule"
+kind = "deity"
 title = "Iomedae"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-26-the-sixfold-trial"]
 provenance = [

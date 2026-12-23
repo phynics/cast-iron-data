@@ -1,6 +1,6 @@
 +++
 id = "ref/template/sunbaked-zombie"
-kind = "rule"
+kind = "template"
 title = "Sunbaked Zombie"
 source_ids = ["pathfinder-80-empty-graves"]
 provenance = [

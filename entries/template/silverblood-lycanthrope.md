@@ -1,6 +1,6 @@
 +++
 id = "ref/template/silverblood-lycanthrope"
-kind = "rule"
+kind = "template"
 title = "Silverblood Lycanthrope"
 source_ids = ["andoran-birthplace-of-freedom"]
 provenance = [

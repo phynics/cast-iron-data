@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/taraksun"
-kind = "rule"
+kind = "deity"
 title = "Taraksun"
 source_ids = ["book-of-the-damned"]
 provenance = [

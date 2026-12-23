@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sicva"
-kind = "rule"
+kind = "deity"
 title = "Sicva"
 source_ids = ["pathfinder-123-the-flooded-cathedral"]
 provenance = [

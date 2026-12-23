@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/treerazer"
-kind = "rule"
+kind = "deity"
 title = "Treerazer"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

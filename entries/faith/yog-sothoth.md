@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yog-sothoth"
-kind = "rule"
+kind = "deity"
 title = "Yog-Sothoth"
 source_ids = ["pathfinder-109-in-search-of-sanity"]
 provenance = [

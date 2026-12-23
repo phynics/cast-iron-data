@@ -1,6 +1,6 @@
 +++
 id = "ref/template/ghoulish-creature"
-kind = "rule"
+kind = "template"
 title = "Ghoulish Creature"
 source_ids = ["horror-adventures"]
 provenance = [

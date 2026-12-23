@@ -1,6 +1,6 @@
 +++
 id = "ref/template/failed-prophet"
-kind = "rule"
+kind = "template"
 title = "Failed Prophet"
 source_ids = ["druma-profit-and-prophecy"]
 provenance = [

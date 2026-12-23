@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/andoletta"
-kind = "rule"
+kind = "deity"
 title = "Andoletta"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

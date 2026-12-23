@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/diceid"
-kind = "rule"
+kind = "deity"
 title = "Diceid"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

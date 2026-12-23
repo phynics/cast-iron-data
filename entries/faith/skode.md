@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/skode"
-kind = "rule"
+kind = "deity"
 title = "Skode"
 source_ids = ["inner-sea-gods", "giants-revisited"]
 provenance = [

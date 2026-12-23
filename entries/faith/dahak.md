@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/dahak"
-kind = "rule"
+kind = "deity"
 title = "Dahak"
 source_ids = ["inner-sea-faiths", "legacy-of-dragons"]
 provenance = [

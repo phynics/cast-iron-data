@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/titivilus"
-kind = "rule"
+kind = "deity"
 title = "Titivilus"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

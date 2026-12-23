@@ -1,6 +1,6 @@
 +++
 id = "ref/template/alter-ego"
-kind = "rule"
+kind = "template"
 title = "Alter Ego"
 source_ids = ["bestiary-6"]
 provenance = [

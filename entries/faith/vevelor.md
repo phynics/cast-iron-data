@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/vevelor"
-kind = "rule"
+kind = "deity"
 title = "Vevelor"
 source_ids = ["book-of-the-damned"]
 provenance = [

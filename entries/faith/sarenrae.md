@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sarenrae"
-kind = "rule"
+kind = "deity"
 title = "Sarenrae"
 source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-20-house-of-the-beast"]
 provenance = [

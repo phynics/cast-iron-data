@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/oaur-ooung"
-kind = "rule"
+kind = "deity"
 title = "Oaur-Ooung"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

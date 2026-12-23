@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/rowdrosh"
-kind = "rule"
+kind = "deity"
 title = "Rowdrosh"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

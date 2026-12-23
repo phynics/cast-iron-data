@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/verex"
-kind = "rule"
+kind = "deity"
 title = "Verex"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

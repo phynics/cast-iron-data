@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/yabu"
-kind = "rule"
+kind = "deity"
 title = "Yabu"
 source_ids = ["book-of-the-damned"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/resolute"
-kind = "rule"
+kind = "template"
 title = "Resolute"
 source_ids = ["bestiary-2"]
 provenance = [

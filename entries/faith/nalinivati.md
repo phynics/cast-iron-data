@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/nalinivati"
-kind = "rule"
+kind = "deity"
 title = "Nalinivati"
 source_ids = ["dragon-empires-gazetteer", "legacy-of-dragons"]
 provenance = [

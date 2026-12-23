@@ -1,6 +1,6 @@
 +++
 id = "ref/template/cytillesh-zombie"
-kind = "rule"
+kind = "template"
 title = "Cytillesh Zombie"
 source_ids = ["no-response-from-deepmar"]
 provenance = [

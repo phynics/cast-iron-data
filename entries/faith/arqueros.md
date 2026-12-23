@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/arqueros"
-kind = "rule"
+kind = "deity"
 title = "Arqueros"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

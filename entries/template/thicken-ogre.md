@@ -1,6 +1,6 @@
 +++
 id = "ref/template/thicken-ogre"
-kind = "rule"
+kind = "template"
 title = "Thicken Ogre"
 source_ids = ["monster-codex"]
 provenance = [

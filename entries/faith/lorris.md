@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/lorris"
-kind = "rule"
+kind = "deity"
 title = "Lorris"
 source_ids = ["inner-sea-gods", "chronicle-of-the-righteous"]
 provenance = [

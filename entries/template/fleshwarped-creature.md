@@ -1,6 +1,6 @@
 +++
 id = "ref/template/fleshwarped-creature"
-kind = "rule"
+kind = "template"
 title = "Fleshwarped Creature"
 source_ids = ["horror-adventures"]
 provenance = [

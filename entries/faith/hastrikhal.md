@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/hastrikhal"
-kind = "rule"
+kind = "deity"
 title = "Hastrikhal"
 source_ids = ["inner-sea-gods", "book-of-the-damned"]
 provenance = [

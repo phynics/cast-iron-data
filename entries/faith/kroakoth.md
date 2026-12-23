@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kroakoth"
-kind = "rule"
+kind = "deity"
 title = "Kro'akoth"
 source_ids = ["the-emerald-spire-superdungeon"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/sezelrian"
-kind = "rule"
+kind = "deity"
 title = "Sezelrian"
 source_ids = ["inner-sea-gods", "belkzen-hold-of-the-orc-hordes"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/ongalte"
-kind = "rule"
+kind = "deity"
 title = "Ongalte"
 source_ids = ["pathfinder-144-midwives-to-death"]
 provenance = [

@@ -1,6 +1,6 @@
 +++
 id = "ref/template/half-janni"
-kind = "rule"
+kind = "template"
 title = "Half-Janni"
 source_ids = ["qadira-gateway-to-the-east"]
 provenance = [

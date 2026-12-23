@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/kols"
-kind = "rule"
+kind = "deity"
 title = "Kols"
 source_ids = ["inner-sea-gods", "dwarves-of-golarion"]
 provenance = [

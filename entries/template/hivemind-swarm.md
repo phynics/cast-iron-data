@@ -1,6 +1,6 @@
 +++
 id = "ref/template/hivemind-swarm"
-kind = "rule"
+kind = "template"
 title = "Hivemind Swarm"
 source_ids = ["bestiary-6"]
 provenance = [

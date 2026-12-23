@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/asmodeus"
-kind = "rule"
+kind = "deity"
 title = "Asmodeus"
 source_ids = ["inner-sea-gods", "planar-adventures", "book-of-the-damned", "pathfinder-29-mother-of-flies"]
 provenance = [

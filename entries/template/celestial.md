@@ -1,6 +1,6 @@
 +++
 id = "ref/template/celestial"
-kind = "rule"
+kind = "template"
 title = "Celestial"
 source_ids = ["bestiary"]
 provenance = [

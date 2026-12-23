@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/flauros"
-kind = "rule"
+kind = "deity"
 title = "Flauros"
 source_ids = ["inner-sea-gods", "book-of-the-damned-volume-2-lords-of-chaos", "book-of-the-damned"]
 provenance = [

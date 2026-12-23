@@ -1,6 +1,6 @@
 +++
 id = "ref/faith/moloch"
-kind = "rule"
+kind = "deity"
 title = "Moloch"
 source_ids = ["pathfinder-105-the-inferno-gate", "book-of-the-damned"]
 provenance = [
