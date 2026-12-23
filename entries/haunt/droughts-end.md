@@ -25,13 +25,10 @@ prove themselves against its fury.
 
 ::: statblock
 CR: 7
-:::
-
-**XP** 3,200\
-N persistent variant haunt (30-ft. radius)\
-**Caster Level** 7th; **Deity** [Gozreh](ref/faith/gozreh)
-
-::: statblock
+XP: 3,200
+Alignment and area: N persistent variant haunt (30-ft. radius)
+Caster Level: 7th
+Deity: [Gozreh](ref/faith/gozreh)
 Notice: Perception DC 0 (to hear a rumbling thunderstorm)
 hp: 31
 Weakness: chaotic, evil, good, or lawful effects

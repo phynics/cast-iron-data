@@ -34,7 +34,7 @@ LABELS = {
                    "Cure", "Initial effect", "Secondary effect", "Dormancy Effect", "Addiction",
                    "Price", "Damage", "Track"},
     "haunt": {"Challenge rating", "XP", "Aura", "Caster Level", "Notice", "Hit points",
-              "Weakness", "Trigger", "Reset", "Type", "Save", "Frequency", "Track", "Effect",
+              "Weakness", "Trigger", "Reset", "Type", "Save", "Frequency", "Track", "Effect", "Deity",
               "Cure"},
 }
 ROW = re.compile(r"\*\*([^*\n]+?)\*\*(?:[ \n]+|$)")
@@ -101,7 +101,7 @@ def convert(kind, body):
             continue
         flush()
         m = ROW.match(para)
-        if m and m[1].rstrip().endswith(":") and not para.startswith(":::"):
+        if m and (m[1].rstrip().endswith(":") or label_of(m[1]) in LABELS[kind]):
             left.append(label_of(m[1]))
         out.append(para)
     flush()

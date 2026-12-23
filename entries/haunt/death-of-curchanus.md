@@ -25,13 +25,10 @@ his withered husk.
 
 ::: statblock
 CR: 6
-:::
-
-**XP** 2,400\
-CE persistent variant haunt (20-ft. radius)\
-**Caster Level** 6th; **Deity** [Lamashtu](ref/faith/lamashtu)
-
-::: statblock
+XP: 2,400
+Alignment and area: CE persistent variant haunt (20-ft. radius)
+Caster Level: 6th
+Deity: [Lamashtu](ref/faith/lamashtu)
 Notice: Perception DC 0 (to hear the sound of howling and screeching beasts)
 hp: 27
 Weakness: good or lawful spells or effects
