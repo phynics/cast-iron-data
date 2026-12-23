@@ -34,7 +34,7 @@ necessitated by horrific injuries. A cyber-soldier has the following class featu
 
 ## Cybernetic Combat (Ex) {#cybernetic-combat}
 
-At 5th level, a cyber-soldier gains a +1 bonus on attack rolls with
+At 5th level, a cyber-soldier gains a +1 bonus on attack rolls and damage rolls with
 [implanted weapons](ref/tech-cyber/implanted-weaponry),
 [cybernetic arms](ref/tech-cyber/cybernetic-arm), and melee or thrown weapons wielded with a
 cybernetic arm. Weapons wielded with two cybernetic arms receive double the bonus, except when such

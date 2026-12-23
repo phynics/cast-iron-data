@@ -41,7 +41,7 @@ Defensive Abilities: protective ward 10/day (+2 deflection, 7 rounds), resistanc
 ::: statblock
 Speed: 30 ft.
 Melee: quarterstaff +6/+1 (1d6-1)
-Ranged: dart +7 (1d4)
+Ranged: dart +7 (1d4-1)
 :::
 
 ::: statblock

@@ -29,7 +29,7 @@ Senses: Perception +10
 
 ::: statblock
 AC: 20, touch 10, flat-footed 18 (+7 armor, +2 Dex, +3 shield, -2 rage)
-hp: 64 (8 HD; 2d12+6d10+34)
+hp: 85 (8 HD; 2d12+6d10+34)
 Fort: +14
 Ref: +4
 Will: +7; +2 vs. fear
@@ -48,7 +48,7 @@ Special Attacks: rage (14 rounds per day), rage power (quick reflexes), weapon t
 ### Tactics
 
 **Base Statistics** When not _raging,_ the viking has **AC** 22, touch 12, flat-footed 20; **hp**
-64; **Fort** +12, **Will** +5; **Melee** +1 battleaxe +14/+9 (1d8+6/19-20/×3) or shortspear +12/+7
+69; **Fort** +12, **Will** +5; **Melee** +1 battleaxe +14/+9 (1d8+6/19-20/×3) or shortspear +12/+7
 (1d6+4); **Ranged** throwing axe +11 (1d6+5) or shortspear +10 (1d6+4); **Str** 18, **Con** 14;
 **CMB** +12 (+16 to overrun); Climb +6, Swim +10
 

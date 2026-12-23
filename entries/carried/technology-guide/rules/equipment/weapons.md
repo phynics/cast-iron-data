@@ -550,10 +550,10 @@ body = [
     { text = "—" },
     { text = "120 ft." },
     { text = "10" },
-    { text = "10 (disposable)" },
+    { text = "1 (disposable)" },
     { text = "10 lbs." },
     { text = "B and F" },
-    { text = "Slow-firing" },
+    { text = "Slow-firing, touch" },
   ],
   [
     { text = "Vortex gun" },
