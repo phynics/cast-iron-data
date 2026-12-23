@@ -33,7 +33,7 @@ Attack: 2 claws (1d4 plus grab) and sting (1d4 plus poison)
 Ability Scores: Str 11, Dex 12, Con 12, Int -, Wis 10, Cha 2
 Special Attacks: [poison](ref/umr/poison)
 Special Qualities: [darkvision](ref/rule/darkvision), [tremorsense](ref/umr/tremorsense) 30 ft.
-CMD: +8 vs. trip
+CMD: +12 vs. trip
 :::
 
 ::: statblock
@@ -51,6 +51,6 @@ Size: Large
 AC: +3 natural armor
 Attack: 2 claws (1d6 plus grab) and sting (1d6 plus poison)
 Ability Scores: Str +8, Dex -2, Con +4
-Special Attacks: poison (as above, but Str damage becomes 1d2
+Special Attacks: poison (as above, but Str damage becomes 1d2)
 Special Qualities: [tremorsense](ref/umr/tremorsense) 60 ft.
 :::

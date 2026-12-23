@@ -31,13 +31,12 @@ Speed: 30 ft., swim 30 ft.
 AC: +1 natural armor
 Attack: bite (1d6)
 Ability Scores: Str 15, Dex 13, Con 16, Int 1, Wis 9, Cha 6
-Special Attacks: tongue, pull
-Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), tongue, pull
 :::
 
 ### 4th-Level Advancement
 
 ::: statblock
 Ability Scores: Str +2, Dex +2
-Special Attacks: [swallow whole](ref/umr/swallow-whole)
+Special Qualities: [swallow whole](ref/umr/swallow-whole)
 :::

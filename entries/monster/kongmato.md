@@ -1,7 +1,7 @@
 +++
 id = "ref/monster/kongmato"
 kind = "creature"
-title = "Kongmato"
+title = "Kongamato"
 source_ids = ["pathfinder-42-sanctum-of-the-serpent-god"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kongmato", path = "json/monsters15.json" },

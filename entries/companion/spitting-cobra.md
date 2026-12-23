@@ -46,5 +46,5 @@ Cure: 1 save
 
 ::: statblock
 Ability Scores: Dex +2, Con +2
-Special Attacks: poision (effect becomes [blindness](ref/misc/blinded) 1 round)
+Special Attacks: poison (effect becomes [blindness](ref/misc/blinded) 1 round)
 :::

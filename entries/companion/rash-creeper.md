@@ -50,5 +50,5 @@ Size: Medium
 AC: +2 natural armor
 Attack: slam (1d6 plus poison)
 Ability Scores: Str +4, Dex -2, Con +2
-Special Attacks: poison (same as above, but cure now requires 2 saves)
+Special Attacks: poison (same as above, but Dex damage becomes 1d2 and cure now requires 2 saves)
 :::
