@@ -15,44 +15,26 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 This creature is a dependable hybrid of wolf and dog.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 15, Dex 15, Con 13, Int 2, Wis 12, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+AC: +2 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 15, Dex 15, Con 13, Int 2, Wis 12, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Attack**
-
-**Details:** bite (1d6 plus 1d4 [bleed](ref/umr/bleed))
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
+::: statblock
+Attack: bite (1d6 plus 1d4 [bleed](ref/umr/bleed))
+Ability Scores: Str +2, Con +2
+:::

@@ -15,53 +15,29 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Giant Seahorse](ref/monster/seahorse-giant-seahorse)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Giant Seahorse](ref/monster/seahorse-giant-seahorse)
+:::
 
 This sea creature resembles a cross between fish and horse; it has small fins on its flanks and a
 gracefully curled tail.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** swim 30 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 16, Dex 13, Con 15, Int 1, Wis 12, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Large
+Speed: swim 30 ft.
+AC: +4 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 16, Dex 13, Con 15, Int 1, Wis 12, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 4th-Level Advancement
 
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
-
-**Special Attacks**
-
-**Details:** anchor
+::: statblock
+Attack: bite (1d6)
+Ability Scores: Str +2, Con +2
+Special Attacks: anchor
+:::

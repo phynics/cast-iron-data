@@ -15,45 +15,27 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Donkey Rat](ref/monster/familiar-donkey-rat)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Donkey Rat](ref/monster/familiar-donkey-rat)
+:::
 
 This large, brown-furred rodent is equally at home on land or in the water, and is often found near
 lakes and rivers.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft., swim 20 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 15, Con 12, Int 2, Wis 13, Cha 5
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft., swim 20 ft.
+AC: +1 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 12, Dex 15, Con 12, Int 2, Wis 13, Cha 5
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Str +2, Con +2
+::: statblock
+Ability Scores: Str +2, Con +2
+:::

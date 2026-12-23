@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Ostrich](ref/monster/ostrich)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Ostrich](ref/monster/ostrich)
+:::
 
 This human-sized bird has a long neck and legs sprouting from a round body covered in fluffy gray
 feathers.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** claw (1d4)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 16, Con 12, Int 2, Wis 13, Cha 11
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Small
+Speed: 40 ft.
+AC: +1 natural armor
+Attack: claw (1d4)
+Ability Scores: Str 13, Dex 16, Con 12, Int 2, Wis 13, Cha 11
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 60 ft.
-
-**Attack**
-
-**Details:** claw (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
-
-**Special Qualities**
-
-**Details:** crouch
+::: statblock
+Size: Medium
+Speed: 60 ft.
+Attack: claw (1d6)
+Ability Scores: Str +4, Dex -2, Con +2
+Special Qualities: crouch
+:::

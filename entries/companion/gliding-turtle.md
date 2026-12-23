@@ -15,68 +15,32 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Gliding Turtle](ref/monster/gliding-turtle)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Gliding Turtle](ref/monster/gliding-turtle)
+:::
 
 This giant turtle has a large, thin membrane of scaly skin extending from its shell to its legs.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 10 ft., swim 20 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 12, Con 12, Int 2, Wis 11, Cha 5
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), shell
+::: statblock
+Size: Medium
+Speed: 10 ft., swim 20 ft.
+AC: +2 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 12, Dex 12, Con 12, Int 2, Wis 11, Cha 5
+Special Qualities: [low-light vision](ref/rule/low-light-vision), shell
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** fly 30 ft. (clumsy)
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str +2, Dex -2, Con +2
-
-**Special Attacks**
-
-**Details:** gliding charge
-
-**Special Qualities**
-
-**Details:** glide
+::: statblock
+Size: Large
+Speed: fly 30 ft. (clumsy)
+AC: +3 natural armor
+Attack: bite (1d8)
+Ability Scores: Str +2, Dex -2, Con +2
+Special Attacks: gliding charge
+Special Qualities: glide
+:::

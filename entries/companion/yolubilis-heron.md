@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Yolubilis Heron](ref/monster/yolubilis-heron)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Yolubilis Heron](ref/monster/yolubilis-heron)
+:::
 
 As tall as a tree, this dark gray bird stands on long legs. Its curved neck supports a sleek head
 with a slim but wicked beak.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft., fly 60 ft. (average)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 15, Con 14, Int 2, Wis 12, Cha 9
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Medium
+Speed: 30 ft., fly 60 ft. (average)
+AC: +2 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 13, Dex 15, Con 14, Int 2, Wis 12, Cha 9
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +2
-
-**Special Attacks**
-
-**Details:** still predator
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +8, Dex -2, Con +2
+Special Attacks: still predator
+:::

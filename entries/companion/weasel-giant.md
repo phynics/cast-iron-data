@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Giant Weasel](ref/monster/weasel-giant-weasel)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Giant Weasel](ref/monster/weasel-giant-weasel)
+:::
 
 This massive weasel moves smoothly across the ground, almost slithering like a snake, before
 pouncing with teeth bared.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft., climb 10 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 19, Con 13, Int 2, Wis 12, Cha 10
-
-**Special Attacks**
-
-**Details:** [blood drain](ref/umr/blood-drain) (1 Con), [grab](ref/umr/grab)
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 30 ft., climb 10 ft.
+AC: +1 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 10, Dex 19, Con 13, Int 2, Wis 12, Cha 10
+Special Attacks: [blood drain](ref/umr/blood-drain) (1 Con), [grab](ref/umr/grab)
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
+::: statblock
+Size: Medium
+Attack: bite (1d6)
+Ability Scores: Str +4, Dex -2, Con +2
+:::

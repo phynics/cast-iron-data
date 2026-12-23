@@ -15,61 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Ceratosaurus](ref/monster/dinosaur-ceratosaurus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Ceratosaurus](ref/monster/dinosaur-ceratosaurus)
+:::
 
 Blade-like horns jut from the snout and eye ridges of this toothy, bipedal dinosaur.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 17, Con 11, Int 2, Wis 11, Cha 10
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent),
-[trip](ref/umr/trip)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+AC: +4 natural armor
+Attack: bite (1d8)
+Ability Scores: Str 14, Dex 17, Con 11, Int 2, Wis 11, Cha 10
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), [trip](ref/umr/trip)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Qualities**
-
-**Details:** [blood rage](ref/umr/blood-rage), [ferocity](ref/umr/ferocity)
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Qualities: [blood rage](ref/umr/blood-rage), [ferocity](ref/umr/ferocity)
+:::

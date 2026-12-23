@@ -15,65 +15,32 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Giant Owl](ref/monster/owl-giant-owl)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Giant Owl](ref/monster/owl-giant-owl)
+:::
 
 Unlike the magical beast of the same name, this owl is a mundane but unusually large specimen of its
 kind, with powerful wings and deadly talons.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 10 ft., fly 60 ft. (average)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** 2 talons (1d4)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 17, Con 13, Int 2, Wis 13, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Medium
+Speed: 10 ft., fly 60 ft. (average)
+AC: +2 natural armor
+Attack: 2 talons (1d4)
+Ability Scores: Str 10, Dex 17, Con 13, Int 2, Wis 13, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** 2 talons (1d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Racial Skill Modifiers**
-
-**Details:** +4 Stealth
-
-**Special Attacks**
-
-**Details:** [rend](ref/umr/rend) (2 talons, 1d6)
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: 2 talons (1d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Racial Skill Modifiers: +4 Stealth
+Special Attacks: [rend](ref/umr/rend) (2 talons, 1d6)
+:::

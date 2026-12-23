@@ -17,57 +17,30 @@ group = "animal-companion"
 
 ## Dinosaur (Iguanodon)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Iguanodon](ref/monster/dinosaur-iguanodon)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Iguanodon](ref/monster/dinosaur-iguanodon)
+:::
 
 This dinosaur seems comfortable on two legs or four. Its front limbs are each adorned with a
 cruel-looking, thumb-like spike.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** claw (1d6)
-
-**Ability Scores**
-
-**Details:** Str 17, Dex 15, Con 15, Int 2, Wis 12, Cha 7
+::: statblock
+Size: Medium
+Speed: 30 ft.
+AC: +3 natural armor
+Attack: claw (1d6)
+Ability Scores: Str 17, Dex 15, Con 15, Int 2, Wis 12, Cha 7
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** claw (1d8)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Qualities**
-
-**Details:** thumb spikes
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: claw (1d8)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Qualities: thumb spikes
+:::

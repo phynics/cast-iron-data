@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Goblin Dog](ref/monster/goblin-dog)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Goblin Dog](ref/monster/goblin-dog)
+:::
 
 This mangy dog's face has the flat nose, beady eyes, and protruding teeth of a rat grown grotesquely
 large.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 50 ft.
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 11, Dex 16, Con 11, Int 2, Wis 12, Cha 8
-
-**Special Attacks**
-
-**Details:** allergic reaction
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 50 ft.
+Attack: bite (1d4)
+Ability Scores: Str 11, Dex 16, Con 11, Int 2, Wis 12, Cha 8
+Special Attacks: allergic reaction
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +4
+::: statblock
+Size: Medium
+AC: +1 natural armor
+Attack: bite (1d6)
+Ability Scores: Str +4, Dex -2, Con +4
+:::

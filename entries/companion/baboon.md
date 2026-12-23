@@ -15,41 +15,26 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Baboon](ref/monster/baboon)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Baboon](ref/monster/baboon)
+:::
 
 A hairy, stout animal with opposable thumbs, this creature has a pronounced muzzle and bright red
 buttocks.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft.
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 15, Con 12, Int 2, Wis 12, Cha 5
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Small
+Speed: 30 ft.
+Attack: bite (1d4)
+Ability Scores: Str 12, Dex 15, Con 12, Int 2, Wis 12, Cha 5
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Str +2, Con +2
+::: statblock
+Ability Scores: Str +2, Con +2
+:::

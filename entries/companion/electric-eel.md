@@ -15,53 +15,29 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Electric Eel](ref/monster/eel-electric-eel)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Electric Eel](ref/monster/eel-electric-eel)
+:::
 
 This six-foot-long, snake-like fish moves slowly. A strange popping and snapping sound occasionally
 emits from the creature's body.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 5 ft., swim 30 ft.
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 14, Con 18, Int 1, Wis 10, Cha 6
-
-**Special Qualities**
-
-**Details:** amphibious, [low-light vision](ref/rule/low-light-vision), electricity resistance 5
+::: statblock
+Size: Small
+Speed: 5 ft., swim 30 ft.
+Attack: bite (1d6)
+Ability Scores: Str 12, Dex 14, Con 18, Int 1, Wis 10, Cha 6
+Special Qualities: amphibious, [low-light vision](ref/rule/low-light-vision), electricity resistance 5
+:::
 
 ### 4th-Level Advancement
 
-**AC**
-
-**Details:** +2 natural armor
-
-**Ability Scores**
-
-**Details:** Dex +2, Con +2
-
-**Special Attacks**
-
-**Details:** electricity (1d6)
-
-**Special Qualities**
-
-**Details:** electricity resistance 10
+::: statblock
+AC: +2 natural armor
+Ability Scores: Dex +2, Con +2
+Special Attacks: electricity (1d6)
+Special Qualities: electricity resistance 10
+:::

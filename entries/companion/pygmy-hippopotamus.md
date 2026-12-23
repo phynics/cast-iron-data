@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Hippopotamus](ref/monster/hippopotamus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Hippopotamus](ref/monster/hippopotamus)
+:::
 
 This fleshy behemoth wallows forward on four stumpy legs. Its jaws spread wide in a roar of
 challenge, exposing massive, tusk-like teeth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 10, Con 13, Int 2, Wis 10, Cha 4
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft.
+AC: +4 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 14, Dex 10, Con 13, Int 2, Wis 10, Cha 4
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (2d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** [trample](ref/umr/trample) (1d8)
+::: statblock
+Size: Large
+AC: +4 natural armor
+Attack: bite (2d6)
+Ability Scores: Str +4, Dex -2, Con +4
+Special Attacks: [trample](ref/umr/trample) (1d8)
+:::

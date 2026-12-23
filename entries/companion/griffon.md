@@ -15,75 +15,40 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Monstrous
-
-**Monster Entry**
-
-**Details:** [Griffon](ref/monster/griffon)
+::: statblock
+Companion Type: Monstrous
+Monster Entry: [Griffon](ref/monster/griffon)
+:::
 
 This majestic beast has the body of a lion, the head and forelegs of a great eagle, and a massive
 pair of feathered wings.
 
-**Prerequisites** Diplomacy, Intimidate, or Handle Animal 5 ranks; Ride 5 ranks
+::: statblock
+Prerequisites: Diplomacy, Intimidate, or Handle Animal 5 ranks; Ride 5 ranks
+:::
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** 30 ft., fly 40 ft. (average)
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 16, Dex 15, Con 16, Int 5, Wis 13, Cha 8
-
-**Special Qualities**
-
-**Details:** unable to carry a rider while flying, [darkvision](ref/rule/darkvision) 60 ft.,
-[low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
-
-**Languages**
-
-**Details:** Common (cannot speak)
+::: statblock
+Size: Large
+Speed: 30 ft., fly 40 ft. (average)
+AC: +4 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 16, Dex 15, Con 16, Int 5, Wis 13, Cha 8
+Special Qualities: unable to carry a rider while flying, [darkvision](ref/rule/darkvision) 60 ft., [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+Languages: Common (cannot speak)
+:::
 
 ### 7th-Level Advancement
 
-**Speed**
-
-**Details:** 40 ft., fly 80 ft. (average)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d6), 2 talons (1d6)
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
-
-**Special Attacks**
-
-**Details:** [pounce](ref/umr/pounce), [rake](ref/umr/rake) (1d6)
-
-**Special Qualities**
-
-**Details:** unable to carry a rider while flying
+::: statblock
+Speed: 40 ft., fly 80 ft. (average)
+AC: +2 natural armor
+Attack: bite (1d6), 2 talons (1d6)
+Ability Scores: Str +2, Con +2
+Special Attacks: [pounce](ref/umr/pounce), [rake](ref/umr/rake) (1d6)
+Special Qualities: unable to carry a rider while flying
+:::
 
 ### [Mastery](ref/feat/monstrous-mount-mastery) (7th Level)
 

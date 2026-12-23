@@ -15,45 +15,26 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Camel](ref/monster/herd-animal-camel)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Camel](ref/monster/herd-animal-camel)
+:::
 
 This somewhat irritated-looking, one-humped camel has been outfitted with a bridle and saddle.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** 50 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d4) or spit (ranged touch attack, target is [sickened](ref/misc/sickened) for
-1d4 rounds, range 10 feet)
-
-**Ability Scores**
-
-**Details:** Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Large
+Speed: 50 ft.
+AC: +1 natural armor
+Attack: bite (1d4) or spit (ranged touch attack, target is [sickened](ref/misc/sickened) for 1d4 rounds, range 10 feet)
+Ability Scores: Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Str +2, Con +2
+::: statblock
+Ability Scores: Str +2, Con +2
+:::

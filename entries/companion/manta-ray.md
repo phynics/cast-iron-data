@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Manta Ray](ref/monster/ray-manta-ray)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Manta Ray](ref/monster/ray-manta-ray)
+:::
 
 Gliding gracefully through the water on wing-like fins, this large ray scoops up tiny morsels in its
 wide mouth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** swim 60 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** tail slap (1d4)
-
-**Ability Scores**
-
-**Details:** Str 8, Dex 15, Con 11, Int 1, Wis 13, Cha 2
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Medium
+Speed: swim 60 ft.
+AC: +1 natural armor
+Attack: tail slap (1d4)
+Ability Scores: Str 8, Dex 15, Con 11, Int 1, Wis 13, Cha 2
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** tail slap (1d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Qualities**
-
-**Details:** [blindsense](ref/umr/blindsense) 30 ft.
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: tail slap (1d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Qualities: [blindsense](ref/umr/blindsense) 30 ft.
+:::

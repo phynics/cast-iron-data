@@ -17,53 +17,29 @@ group = "animal-companion"
 
 ## Megafauna (Glyptodon)
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 This armored creature has a bony, turtle-like shell from which protrude short limbs, a blunt head,
 and a short spiky tail.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 20 ft.
-
-**AC**
-
-**Details:** +5 natural armor
-
-**Attack**
-
-**Details:** 2 claws (1d8)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 12, Con 13, Int 2, Wis 13, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 20 ft.
+AC: +5 natural armor
+Attack: 2 claws (1d8)
+Ability Scores: Str 13, Dex 12, Con 13, Int 2, Wis 13, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** 2 claws (1d10)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: 2 claws (1d10)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

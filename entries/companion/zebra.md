@@ -15,40 +15,25 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 The iconic black and white stripes of the zebra make it instantly recognizable.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** 50 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d4), 2 hooves (primary attack, 1d4)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 15, Con 13, Int 2, Wis 14, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Large
+Speed: 50 ft.
+AC: +2 natural armor
+Attack: bite (1d4), 2 hooves (primary attack, 1d4)
+Ability Scores: Str 14, Dex 15, Con 13, Int 2, Wis 14, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Ability Scores**
-
-**Details:** Dex +2, Con +2
+::: statblock
+Ability Scores: Dex +2, Con +2
+:::

@@ -15,69 +15,32 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Vermin
-
-**Monster Entry**
-
-**Details:** [Giant Mantis Shrimp](ref/monster/giant-mantis-shrimp)
+::: statblock
+Companion Type: Vermin
+Monster Entry: [Giant Mantis Shrimp](ref/monster/giant-mantis-shrimp)
+:::
 
 This colorful aquatic vermin has powerful claws capable of striking with blinding speed.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 40 ft., swim 30 ft.
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** 2 pincers (1d6)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 17, Con 14, Int -, Wis 13, Cha 6
-
-**Special Qualities**
-
-**Details:** aquatic [blindsense](ref/umr/blindsense) 10 ft., [darkvision](ref/rule/darkvision) 60
-ft., sonic resistance 5
-
-**CMD**
-
-**Details:** +12 vs. trip
+::: statblock
+Size: Small
+Speed: 40 ft., swim 30 ft.
+AC: +3 natural armor
+Attack: 2 pincers (1d6)
+Ability Scores: Str 12, Dex 17, Con 14, Int -, Wis 13, Cha 6
+Special Qualities: aquatic [blindsense](ref/umr/blindsense) 10 ft., [darkvision](ref/rule/darkvision) 60 ft., sonic resistance 5
+CMD: +12 vs. trip
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** 2 pincers (1d8)
-
-**Ability Scores**
-
-**Details:** Str +6, Dex -2, Con +2
-
-**Special Attacks**
-
-**Details:** speedy pincers (can make iterative attacks with one of its pincer attacks)
-
-**Special Qualities**
-
-**Details:** [blindsight](ref/umr/blindsight) 10 ft., sonic resistance 10
+::: statblock
+Size: Medium
+AC: +2 natural armor
+Attack: 2 pincers (1d8)
+Ability Scores: Str +6, Dex -2, Con +2
+Special Attacks: speedy pincers (can make iterative attacks with one of its pincer attacks)
+Special Qualities: [blindsight](ref/umr/blindsight) 10 ft., sonic resistance 10
+:::

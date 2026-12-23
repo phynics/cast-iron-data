@@ -15,61 +15,31 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Kentrosaurus](ref/monster/dinosaur-kentrosaurus)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Kentrosaurus](ref/monster/dinosaur-kentrosaurus)
+:::
 
 This quadrupedal dinosaur has two rows of dorsal spikes, a spiked tail, and two more spikes
 projecting from its shoulders.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** tail (1d8)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 16, Con 10, Int 2, Wis 13, Cha 10
-
-**Special Qualities**
-
-**Details:** impaling strike, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+AC: +2 natural armor
+Attack: tail (1d8)
+Ability Scores: Str 10, Dex 16, Con 10, Int 2, Wis 13, Cha 10
+Special Qualities: impaling strike, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** tail (2d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Qualities**
-
-**Details:** defensive spikes
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: tail (2d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Qualities: defensive spikes
+:::

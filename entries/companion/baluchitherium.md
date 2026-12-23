@@ -17,61 +17,31 @@ group = "animal-companion"
 
 ## Megafauna (Baluchitherium)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Baluchitherium (Megafauna)](ref/monster/megafauna-baluchitherium)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Baluchitherium (Megafauna)](ref/monster/megafauna-baluchitherium)
+:::
 
 This towering armored herbivore resembles a hornless rhinoceros, but with longer legs and a longer
 neck.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +4 natural armor
-
-**Attack**
-
-**Details:** 2 hooves (1d4)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 14, Con 15, Int 2, Wis 13, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+AC: +4 natural armor
+Attack: 2 hooves (1d4)
+Ability Scores: Str 14, Dex 14, Con 15, Int 2, Wis 13, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** 2 hooves (1d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** [trample](ref/umr/trample)
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: 2 hooves (1d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Attacks: [trample](ref/umr/trample)
+:::

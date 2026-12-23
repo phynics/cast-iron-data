@@ -15,56 +15,29 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
+::: statblock
+Companion Type: Animal
+:::
 
 Somewhat slimmer than the standard lion, the marsupial lion is no less dangerous in battle.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 30 ft., climb 20 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6), 2 claws (1d4)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 16, Con 13, Int 2, Wis 13, Cha 7
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 30 ft., climb 20 ft.
+AC: +1 natural armor
+Attack: bite (1d6), 2 claws (1d4)
+Ability Scores: Str 12, Dex 16, Con 13, Int 2, Wis 13, Cha 7
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**Speed**
-
-**Details:** climb 30 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8), 2 claws (1d6 plus [grab](ref/umr/grab))
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+Speed: climb 30 ft.
+AC: +2 natural armor
+Attack: bite (1d8), 2 claws (1d6 plus [grab](ref/umr/grab))
+Ability Scores: Str +8, Dex -2, Con +4
+:::

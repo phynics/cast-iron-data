@@ -15,56 +15,29 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Boar](ref/monster/boar)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Boar](ref/monster/boar)
+:::
 
 This ill-tempered beast's tiny, bloodshot eyes glare angrily above a mouth filled with sharp tusks.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +6 natural armor
-
-**Attack**
-
-**Details:** gore (1d6)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 12, Con 15, Int 2, Wis 13, Cha 4
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 40 ft.
+AC: +6 natural armor
+Attack: gore (1d6)
+Ability Scores: Str 13, Dex 12, Con 15, Int 2, Wis 13, Cha 4
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**Attack**
-
-**Details:** gore (1d8)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
-
-**Special Attacks**
-
-**Details:** [ferocity](ref/umr/ferocity)
+::: statblock
+Size: Medium
+Attack: gore (1d8)
+Ability Scores: Str +4, Dex -2, Con +2
+Special Attacks: [ferocity](ref/umr/ferocity)
+:::

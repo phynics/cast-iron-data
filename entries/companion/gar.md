@@ -15,60 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Gar](ref/monster/gar)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Gar](ref/monster/gar)
+:::
 
 This long, lean fish has a muscular body and a head with long jaws filled with sharp teeth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** swim 60 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 14, Con 15, Int 1, Wis 13, Cha 2
-
-**Special Attacks**
-
-**Details:** [grab](ref/umr/grab)
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Medium
+Speed: swim 60 ft.
+AC: +1 natural armor
+Attack: bite (1d6)
+Ability Scores: Str 14, Dex 14, Con 15, Int 1, Wis 13, Cha 2
+Special Attacks: [grab](ref/umr/grab)
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +3 natural armor
-
-**Attack**
-
-**Details:** bite (1d8)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +3 natural armor
+Attack: bite (1d8)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

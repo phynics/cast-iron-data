@@ -15,75 +15,40 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Vermin
-
-**Monster Entry**
-
-**Details:** [Giant Wasp](ref/monster/wasp-giant-wasp)
+::: statblock
+Companion Type: Vermin
+Monster Entry: [Giant Wasp](ref/monster/wasp-giant-wasp)
+:::
 
 This horse-sized wasp is covered in yellow and black vertical stripes - its stinger is the size of a
 sword and drips with venom.
 
 ### Starting Statistics
 
-**Size**
+::: statblock
+Size: Medium
+Speed: 20 ft., fly 60 ft. (good)
+AC: +2 natural armor
+Attack: sting (1d6 plus poison)
+Ability Scores: Str 10, Dex 14, Con 11, Int -, Wis 13, Cha 4
+Special Attacks: [poison](ref/umr/poison)
+Special Qualities: [darkvision](ref/rule/darkvision)
+CMD: +8 vs. trip
+:::
 
-**Details:** Medium
-
-**Speed**
-
-**Details:** 20 ft., fly 60 ft. (good)
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** sting (1d6 plus poison)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 14, Con 11, Int -, Wis 13, Cha 4
-
-**Special Attacks**
-
-**Details:** [poison](ref/umr/poison)
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision)
-
-**CMD**
-
-**Details:** +8 vs. trip
-
-**Type:** Poison
-
-**Save:** Fortitude 10 + 1/2 the companion's HD + its Con modifier
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Dexterity damage 1
-
-**Cure:** 1 save
+::: statblock
+Type: Poison
+Save: Fortitude 10 + 1/2 the companion's HD + its Con modifier
+Frequency: 1/round for 6 rounds
+Effect: Dexterity damage 1
+Cure: 1 save
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** sting (1d8 plus poison)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: sting (1d8 plus poison)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

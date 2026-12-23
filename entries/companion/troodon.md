@@ -15,52 +15,28 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Troodon](ref/monster/dinosaur-troodon)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Troodon](ref/monster/dinosaur-troodon)
+:::
 
 This small, slender-necked dinosaur's bright, inquisitive eyes seem to miss nothing.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 40 ft.
-
-**Attack**
-
-**Details:** bite (1d4), 2 claws (1d3)
-
-**Ability Scores**
-
-**Details:** Str 7, Dex 17, Con 10, Int 2, Wis 14, Cha 13
-
-**Special Qualities**
-
-**Details:** easily trained, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 40 ft.
+Attack: bite (1d4), 2 claws (1d3)
+Ability Scores: Str 7, Dex 17, Con 10, Int 2, Wis 14, Cha 13
+Special Qualities: easily trained, [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6), 2 claws (1d4)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex +4, Con +4
+::: statblock
+Size: Medium
+AC: +1 natural armor
+Attack: bite (1d6), 2 claws (1d4)
+Ability Scores: Str +4, Dex +4, Con +4
+:::

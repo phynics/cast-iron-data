@@ -15,56 +15,29 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Impaler Shrike](ref/monster/impaler-shrike)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Impaler Shrike](ref/monster/impaler-shrike)
+:::
 
 This large bird has brown and gray feathers and a vicious hooked beak.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 10 ft., fly 60 ft. (average)
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 12, Dex 13, Con 13, Int 2, Wis 14, Cha 7
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
+::: statblock
+Size: Small
+Speed: 10 ft., fly 60 ft. (average)
+Attack: bite (1d4)
+Ability Scores: Str 12, Dex 13, Con 13, Int 2, Wis 14, Cha 7
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
-
-**Special Attacks**
-
-**Details:** impale
+::: statblock
+Size: Medium
+AC: +2 natural armor
+Attack: bite (1d6)
+Ability Scores: Str +2, Con +2
+Special Attacks: impale
+:::

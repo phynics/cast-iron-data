@@ -15,60 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Vermin
+::: statblock
+Companion Type: Vermin
+:::
 
 The web tyrant spider's bright coloration and long legs make for a stunning but unnerving companion.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 30 ft., climb 30 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 10, Dex 17, Con 10, Int -, Wis 10, Cha 2
-
-**Special Attacks**
-
-**Details:** [web](ref/umr/web)
-
-**Special Qualities**
-
-**Details:** [darkvision](ref/rule/darkvision) 60 ft
-
-**CMD**
-
-**Details:** +12 vs. trip
+::: statblock
+Size: Small
+Speed: 30 ft., climb 30 ft.
+AC: +1 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 10, Dex 17, Con 10, Int -, Wis 10, Cha 2
+Special Attacks: [web](ref/umr/web)
+Special Qualities: [darkvision](ref/rule/darkvision) 60 ft
+CMD: +12 vs. trip
+:::
 
 ### 4th-Level Advancement
 
-**Size**
-
-**Details:** Medium
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +4, Dex -2, Con +2
+::: statblock
+Size: Medium
+AC: +1 natural armor
+Attack: bite (1d6)
+Ability Scores: Str +4, Dex -2, Con +2
+:::

@@ -15,57 +15,30 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Wolf](ref/monster/wolf)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Wolf](ref/monster/wolf)
+:::
 
 This powerful canine watches its prey with piercing yellow eyes, darting its tongue across sharp
 white teeth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 50 ft.
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d6 plus [trip](ref/umr/trip))
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 50 ft.
+AC: +2 natural armor
+Attack: bite (1d6 plus [trip](ref/umr/trip))
+Ability Scores: Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8 plus trip)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: bite (1d8 plus trip)
+Ability Scores: Str +8, Dex -2, Con +4
+:::

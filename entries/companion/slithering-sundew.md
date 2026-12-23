@@ -15,65 +15,32 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Plant
+::: statblock
+Companion Type: Plant
+:::
 
 Looking something like a two-headed serpent, this slithering plant strikes with two sticky,
 constricting slams.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 20 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** 2 slams (1d4 plus 1d2 acid plus grab)
-
-**Ability Scores**
-
-**Details:** Str 14, Dex 17, Con 13, Int 1, Wis 12, Cha 6
-
-**Special Attacks**
-
-**Details:** [constrict](ref/umr/constrict) (1d8 acid)
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision)
-
-**CMD**
-
-**Details:** can't be tripped
+::: statblock
+Size: Medium
+Speed: 20 ft.
+AC: +1 natural armor
+Attack: 2 slams (1d4 plus 1d2 acid plus grab)
+Ability Scores: Str 14, Dex 17, Con 13, Int 1, Wis 12, Cha 6
+Special Attacks: [constrict](ref/umr/constrict) (1d8 acid)
+Special Qualities: [low-light vision](ref/rule/low-light-vision)
+CMD: can't be tripped
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** 2 slams (1d6 plus 1d3 acid plus grab)
-
-**Ability Scores**
-
-**Details:** Str +6, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** constrict (2d6 acid)
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: 2 slams (1d6 plus 1d3 acid plus grab)
+Ability Scores: Str +6, Dex -2, Con +4
+Special Attacks: constrict (2d6 acid)
+:::

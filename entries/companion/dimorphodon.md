@@ -20,63 +20,37 @@ group = "animal-companion"
 
 ## Dinosaur (Dimorphodon)
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Dimorphodon](ref/monster/dinosaur-dimorphodon)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Dimorphodon](ref/monster/dinosaur-dimorphodon)
+:::
 
 The head of this colorful red and purple flying reptile is overly large, and its jaws are lined with
 tiny sharp teeth.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Small
-
-**Speed**
-
-**Details:** 10 ft., fly 80 ft. (clumsy)
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d4)
-
-**Ability Scores**
-
-**Details:** Str 8, Dex 15, Con 12, Int 2, Wis 14, Cha 6
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Small
+Speed: 10 ft., fly 80 ft. (clumsy)
+AC: +1 natural armor
+Attack: bite (1d4)
+Ability Scores: Str 8, Dex 15, Con 12, Int 2, Wis 14, Cha 6
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 4th-Level Advancement
 
-**Attack**
+::: statblock
+Attack: bite (1d6)
+Ability Scores: Str +2, Con +2
+Special Attacks: [poison](ref/umr/poison)
+:::
 
-**Details:** bite (1d6)
-
-**Ability Scores**
-
-**Details:** Str +2, Con +2
-
-**Special Attacks**
-
-**Details:** [poison](ref/umr/poison)
-
-**Type:** Poison
-
-**Save:** Fortitude 10 + 1/2 the companion's HD + its Con modifier
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1
-
-**Cure:** 1 save
+::: statblock
+Type: Poison
+Save: Fortitude 10 + 1/2 the companion's HD + its Con modifier
+Frequency: 1/round for 6 rounds
+Effect: Strength damage 1
+Cure: 1 save
+:::

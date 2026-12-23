@@ -15,65 +15,32 @@ kind = "class_option"
 group = "animal-companion"
 +++
 
-**Companion Type**
-
-**Details:** Animal
-
-**Monster Entry**
-
-**Details:** [Lion](ref/monster/lion), [Tiger](ref/monster/tiger)
+::: statblock
+Companion Type: Animal
+Monster Entry: [Lion](ref/monster/lion), [Tiger](ref/monster/tiger)
+:::
 
 This great cat's muscles flex visibly under its skin as it bares its fangs and shakes its thick mane
 of hair.
 
 ### Starting Statistics
 
-**Size**
-
-**Details:** Medium
-
-**Speed**
-
-**Details:** 40 ft.
-
-**AC**
-
-**Details:** +1 natural armor
-
-**Attack**
-
-**Details:** bite (1d6), 2 claws (1d4)
-
-**Ability Scores**
-
-**Details:** Str 13, Dex 17, Con 13, Int 2, Wis 15, Cha 10
-
-**Special Attacks**
-
-**Details:** [rake](ref/umr/rake) (1d4)
-
-**Special Qualities**
-
-**Details:** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+::: statblock
+Size: Medium
+Speed: 40 ft.
+AC: +1 natural armor
+Attack: bite (1d6), 2 claws (1d4)
+Ability Scores: Str 13, Dex 17, Con 13, Int 2, Wis 15, Cha 10
+Special Attacks: [rake](ref/umr/rake) (1d4)
+Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
+:::
 
 ### 7th-Level Advancement
 
-**Size**
-
-**Details:** Large
-
-**AC**
-
-**Details:** +2 natural armor
-
-**Attack**
-
-**Details:** bite (1d8), 2 claws (1d6)
-
-**Ability Scores**
-
-**Details:** Str +8, Dex -2, Con +4
-
-**Special Attacks**
-
-**Details:** [grab](ref/umr/grab), [pounce](ref/umr/pounce), rake (1d6)
+::: statblock
+Size: Large
+AC: +2 natural armor
+Attack: bite (1d8), 2 claws (1d6)
+Ability Scores: Str +8, Dex -2, Con +4
+Special Attacks: [grab](ref/umr/grab), [pounce](ref/umr/pounce), rake (1d6)
+:::
