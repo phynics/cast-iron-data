@@ -83,7 +83,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +2
 Combat maneuver defense: 10 (16 vs. trip)
 Feats: Dodge
-Skills: Acrobatics +8 (+12 jump), Escape Artist +8, Fly +12, Perception +5, Perform (string) +6, Stealth +16
+Skills: Acrobatics +8 (+12 when jumping), Escape Artist +8, Fly +12, Perception +5, Perform (string) +6, Stealth +16
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Common, Sylvan
 :::

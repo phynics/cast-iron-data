@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "bestiary-2"
-page = "1933"
+page = "193"
 
 [fields]
 kind = "creature"

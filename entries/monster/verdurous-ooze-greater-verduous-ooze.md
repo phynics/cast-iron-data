@@ -77,7 +77,7 @@ Ability scores: Str 24, Dex 1, Con 26, Int -, Wis 1, Cha 1
 Base attack bonus: +11
 Combat maneuver bonus: +19 (+23 grapple)
 Combat maneuver defense: 24 (can't be tripped)
-Skills: Stealth -8 (+12 in forest and plains area)
+Skills: Stealth -8 (+12 in forest and plains areas)
 Racial Modifiers: +0 Stealth (+20 in forest and plains environs)
 :::
 
