@@ -28,7 +28,7 @@ levels = [
   { class = "Wizard", level = 2 },
 ]
 casting_time = "10 minutes"
-components = "V, S, M (the heart of a creature that dwelled in the area and powdered onxy worth 350 gp)"
+components = "V, S, M (the heart of a creature that dwelled in the area and powdered onyx worth 350 gp)"
 range = "touch"
 effects = [
   { label = "Area", value = "300-ft. radius emanating from the touched point" },
@@ -43,7 +43,7 @@ title = "Spell statistics"
 School: necromancy
 Level: 2: Arcanist, Cleric, Druid, Hunter, Oracle, Shaman, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 10 minutes
-Components: V, S, M (the heart of a creature that dwelled in the area and powdered onxy worth 350 gp)
+Components: V, S, M (the heart of a creature that dwelled in the area and powdered onyx worth 350 gp)
 Range: touch
 Area: 300-ft. radius emanating from the touched point
 Duration: 1 day (D)

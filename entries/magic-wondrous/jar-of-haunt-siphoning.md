@@ -16,12 +16,12 @@ category = "Wondrous Items"
 price = "6,250 gp"
 weight = "1 lb."
 slot = "none"
-aura = "miderate necromancy"
+aura = "moderate necromancy"
 caster_level = "6th"
 +++
 
 ::: statblock
-Aura: miderate necromancy
+Aura: moderate necromancy
 CL: 6th
 Slot: none
 Price: 6,250 gp

@@ -16,7 +16,9 @@ page = "24"
 
 [fields]
 kind = "spell"
-school = "divination"
+school = "enchantment"
+subschools = ["compulsion"]
+descriptors = ["mind-affecting"]
 levels = [
   { class = "Arcanist", level = 5 },
   { class = "Bard", level = 4 },
@@ -45,7 +47,7 @@ spell_resistance = "yes"
 
 ::: statblock
 title = "Spell statistics"
-School: divination
+School: enchantment
 Level: 4: Bard, Medium, Mesmerist, Skald\
 5: Arcanist, Cleric, Druid, Hunter, Oracle, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 1 standard action
@@ -55,6 +57,8 @@ Target: one creature/level, no two of which can be more than 30 ft. apart
 Duration: 1 hour/level (D)
 Saving throw: Will negates
 Spell resistance: yes
+Subschool: compulsion
+Descriptors: mind-affecting
 :::
 
 ### Mass Compel Tongue

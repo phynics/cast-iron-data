@@ -27,7 +27,7 @@ casting_time = "1 standard action"
 components = "V, S, DF"
 range = "touch"
 effects = [
-  { label = "Target", value = "you and a touched, neutral creature from another plane, or you and an enchantmnet on a touched creature or object" },
+  { label = "Target", value = "you and a touched, neutral creature from another plane, or you and an enchantment on a touched creature or object" },
 ]
 duration = "1 round/level or until discharged, whichever comes first"
 saving_throw = "see text"
@@ -44,7 +44,7 @@ Range: touch
 Duration: 1 round/level or until discharged, whichever comes first
 Saving throw: see text
 Spell resistance: see text
-Target: you and a touched, neutral creature from another plane, or you and an enchantmnet on a touched creature or object
+Target: you and a touched, neutral creature from another plane, or you and an enchantment on a touched creature or object
 :::
 
 Pulsing bronze energy surrounds you, bestowing three effects.

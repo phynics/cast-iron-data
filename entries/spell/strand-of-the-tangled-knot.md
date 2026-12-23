@@ -23,7 +23,7 @@ levels = [
   { class = "Witch", level = 1 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M/DF (a small knot of twin)"
+components = "V, S, M/DF (a small knot of twine)"
 range = "personal"
 effects = [
   { label = "Target", value = "you" },
@@ -38,7 +38,7 @@ title = "Spell statistics"
 School: abjuration
 Level: 1: Cleric, Inquisitor, Oracle, Shaman, Warpriest, Witch
 Casting time: 1 standard action
-Components: V, S, M/DF (a small knot of twin)
+Components: V, S, M/DF (a small knot of twine)
 Range: personal
 Duration: 1 round/level (D)
 Saving throw: none
