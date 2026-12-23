@@ -21,3 +21,43 @@ the next dungeon, other times they make selling their newly acquired loot their 
 The following sample settlements are designed for precisely such occasions. Rather than a specific
 name, each of these sample settlements bears a generic title that indicates what kind of settlement
 it is or where it might be located.
+
+::: entry-link
+target = "ref/rule/settlements-1"
+title = "Capital City"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-2"
+title = "City of Thieves"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-3"
+title = "City-State of Intrigue"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-4"
+title = "Creepy Backwoods Hamlet"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-5"
+title = "Dwarven Trade Town"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-6"
+title = "Elven Town"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-7"
+title = "Failing Fishing Village"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-8"
+title = "Sleepy Crosswoods Thorp"
+:::

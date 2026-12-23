@@ -49,3 +49,13 @@ secondary class she gains from this variant.
 |18th|-|
 |19th|Secondary class feature|
 |20th|-|
+
+::: entry-link
+target = "ref/rule/core-classes"
+title = "Core Classes"
+:::
+
+::: entry-link
+target = "ref/rule/base-classes-pu"
+title = "Base Classes"
+:::

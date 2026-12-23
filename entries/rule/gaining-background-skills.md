@@ -24,3 +24,8 @@ Even the most dedicated adventurers have other things they enjoy doing in their 
 pursue business interests during their downtime between adventures, and though these can be modeled
 with the [downtime rules](ref/rule/downtime), players who aren't interested in such a robust system
 still might wish to include elements of those interests on their character sheets.
+
+::: entry-link
+target = "ref/rule/class-skills"
+title = "Class Skills"
+:::

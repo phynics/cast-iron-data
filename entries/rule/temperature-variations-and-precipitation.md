@@ -24,3 +24,13 @@ On the other hand, if you know the PCs are going to be in a region for only a fe
 a full week of weather isn't necessary. And of course, you can randomly generate weather on a
 day-by-day basis if you're comfortable with the possibility of an unexpected turn complicating the
 game's other events.
+
+::: entry-link
+target = "ref/rule/temperature-variations"
+title = "Temperature Variations"
+:::
+
+::: entry-link
+target = "ref/rule/precipitation"
+title = "Precipitation"
+:::

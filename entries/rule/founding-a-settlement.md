@@ -59,3 +59,8 @@ requires an adjacent House or Tenement.
 
 When you complete these steps, you've founded your settlement! If this is your first settlement,
 it's considered your kingdom's [capital city](ref/rule/capital-city).
+
+::: entry-link
+target = "ref/rule/magic-items-in-settlements"
+title = "Magic Items in Settlements"
+:::

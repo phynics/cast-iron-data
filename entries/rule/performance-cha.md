@@ -23,3 +23,13 @@ skill applies to performances of any type (unlike in the Core Rulebook).
 **Functions:** Disguise yourself, impress audiences.
 
 **Core Skills:** Disguise, Perform (all).
+
+::: entry-link
+target = "ref/rule/disguise-yourself"
+title = "Disguise Yourself"
+:::
+
+::: entry-link
+target = "ref/rule/impress-audiences"
+title = "Impress Audiences"
+:::

@@ -17,3 +17,18 @@ kind = "none"
 The spells that come into prominence around 7th level can greatly affect campaigns, making it more
 complicated to run mysteries and interaction-heavy adventures. These spells are typically 4th level
 or higher.
+
+::: entry-link
+target = "ref/rule/conjuration-ui"
+title = "Conjuration"
+:::
+
+::: entry-link
+target = "ref/rule/divinations-2"
+title = "Divinations"
+:::
+
+::: entry-link
+target = "ref/rule/enchantments-2"
+title = "Enchantments"
+:::

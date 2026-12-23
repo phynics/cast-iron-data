@@ -52,3 +52,23 @@ porter, sailor, scribe, shepherd, stable master, soldier, tanner, trapper, and w
 how to supervise apprentices and helpers, and how to handle common problems. You can also answer
 questions about your Profession. Basic questions have a DC of 10, while more complex questions have
 a DC of 15 or higher.
+
+::: entry-link
+target = "ref/rule/setting-up-shop"
+title = "Setting Up Shop"
+:::
+
+::: entry-link
+target = "ref/rule/running-the-business"
+title = "Running the Business"
+:::
+
+::: entry-link
+target = "ref/rule/determining-profits"
+title = "Determining Profits"
+:::
+
+::: entry-link
+target = "ref/rule/typical-business-setups"
+title = "Typical Business Setups"
+:::

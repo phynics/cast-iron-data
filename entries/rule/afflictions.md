@@ -81,3 +81,23 @@ must make another DC 15 Fortitude save to avoid taking 1d6 points of Strength da
 point onward, he must make a DC 15 Fortitude save each day (according to the disease's frequency) to
 avoid further Strength damage. If, on two consecutive days, he makes his Fortitude saves, he is
 cured of the disease and any damage it caused begins to heal as normal.
+
+::: entry-link
+target = "ref/rule/curses"
+title = "Curses"
+:::
+
+::: entry-link
+target = "ref/rule/diseases"
+title = "Diseases"
+:::
+
+::: entry-link
+target = "ref/rule/infestations"
+title = "Infestations"
+:::
+
+::: entry-link
+target = "ref/rule/poison"
+title = "Poison"
+:::

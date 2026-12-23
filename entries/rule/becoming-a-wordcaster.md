@@ -20,3 +20,33 @@ character who elects to be a wordcaster in a spellcasting class typically cannot
 that class (though the [Experimental Spellcaster](ref/feat/experimental-spellcaster) feat allows a
 spellcaster to learn and use a limited number of words of power), but he can utilize spell trigger
 and spell completion items just as if he were an ordinary spellcaster of that class.
+
+::: entry-link
+target = "ref/rule/learning-words-of-power"
+title = "Learning Words of Power"
+:::
+
+::: entry-link
+target = "ref/rule/class-specific-rules"
+title = "Class-Specific Rules"
+:::
+
+::: entry-link
+target = "ref/rule/arranging-words-of-power"
+title = "Arranging Words of Power"
+:::
+
+::: entry-link
+target = "ref/rule/casting-wordspells"
+title = "Casting Wordspells"
+:::
+
+::: entry-link
+target = "ref/rule/magic-item-creation-um"
+title = "Magic Item Creation"
+:::
+
+::: entry-link
+target = "ref/rule/examples"
+title = "Examples"
+:::

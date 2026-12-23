@@ -37,3 +37,33 @@ description says otherwise, you can only select a particular title once.
 The following are examples of awards and titles for various thresholds of Fame. You must have at
 least the listed Fame to select a reward from that category. For example, you must have a Fame of at
 least 10 to select the Wanderer title, even if you have the 5 Prestige Points to spend on it.
+
+::: entry-link
+target = "ref/rule/fame-1"
+title = "Fame 1"
+:::
+
+::: entry-link
+target = "ref/rule/fame-10"
+title = "Fame 10"
+:::
+
+::: entry-link
+target = "ref/rule/fame-20"
+title = "Fame 20"
+:::
+
+::: entry-link
+target = "ref/rule/fame-30"
+title = "Fame 30"
+:::
+
+::: entry-link
+target = "ref/rule/fame-40"
+title = "Fame 40"
+:::
+
+::: entry-link
+target = "ref/rule/fame-55"
+title = "Fame 55+"
+:::

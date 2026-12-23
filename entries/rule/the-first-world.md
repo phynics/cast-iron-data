@@ -44,3 +44,23 @@ creatures only in certain areas where life is particularly potent and concentrat
 
 **Mildly Neutral-Aligned:** The First World does not impart alignment-based Charisma check penalties
 to anyone.
+
+::: entry-link
+target = "ref/rule/history-of-the-first-world"
+title = "History of the First World"
+:::
+
+::: entry-link
+target = "ref/rule/features-and-inhabitants"
+title = "Features and Inhabitants"
+:::
+
+::: entry-link
+target = "ref/rule/getting-to-the-first-world"
+title = "Getting to the First World"
+:::
+
+::: entry-link
+target = "ref/rule/hazards-of-the-first-world"
+title = "Hazards of the First World"
+:::

@@ -77,3 +77,8 @@ Warpriest (1 + 1/2 Int): Athletics, Religion, Survival.
 Witch (1 + 1/2 Int): Nature, Religion, Spellcraft.
 
 Wizard (1 + 1/2 Int): Religion, Society, Spellcraft.
+
+::: entry-link
+target = "ref/rule/converting-existing-characters"
+title = "Converting Existing Characters"
+:::

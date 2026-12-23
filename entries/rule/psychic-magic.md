@@ -26,3 +26,13 @@ spells can usually be used with psychic spells (though see the Components sectio
 exceptions). Psychic spellcasters aren't affected by effects that target only arcane or divine
 spellcasters, nor can they use arcane or divine scrolls or other items or feats that state they can
 be utilized by only arcane or divine spellcasters.
+
+::: entry-link
+target = "ref/rule/components-oa"
+title = "Components"
+:::
+
+::: entry-link
+target = "ref/rule/undercasting-spells"
+title = "Undercasting Spells"
+:::

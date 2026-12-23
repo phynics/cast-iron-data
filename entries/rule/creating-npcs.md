@@ -26,3 +26,13 @@ complete statistics, such as town guards, local clerics, and wizened sages. The 
 themselves in combat with these characters, either against them or as allies. Alternatively the PCs
 might find themselves relying on the skills and abilities of the NPCs. In either case, the process
 for creating these NPCs can be performed in seven simple steps.
+
+::: entry-link
+target = "ref/rule/step-1-the-basics-step-2-determine-ability-scores"
+title = "Steps 1 and 2: Basic Info and Determine Ability Scores"
+:::
+
+::: entry-link
+target = "ref/rule/step-6-gear"
+title = "Step 6: Gear"
+:::

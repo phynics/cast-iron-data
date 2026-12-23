@@ -28,3 +28,58 @@ their surroundings at will (as magic weapons do); many cannot see otherwise.
 Unlike most magic items, intelligent items can activate their own powers without waiting for a
 command word from their owner. Intelligent items act during their owner's turn in the initiative
 order.
+
+::: entry-link
+target = "ref/rule/designing-an-intelligent-item"
+title = "Designing an Intelligent Item"
+:::
+
+::: entry-link
+target = "ref/rule/intelligent-item-alignment"
+title = "Intelligent Item Alignment"
+:::
+
+::: entry-link
+target = "ref/rule/intelligent-item-ability-scores"
+title = "Intelligent Item Ability Scores"
+:::
+
+::: entry-link
+target = "ref/rule/languages-spoken-by-item"
+title = "Languages Spoken by Item"
+:::
+
+::: entry-link
+target = "ref/rule/senses-and-communication"
+title = "Senses and Communication"
+:::
+
+::: entry-link
+target = "ref/rule/intelligent-item-powers"
+title = "Intelligent Item Powers"
+:::
+
+::: entry-link
+target = "ref/rule/special-purpose-items"
+title = "Special Purpose Items"
+:::
+
+::: entry-link
+target = "ref/rule/dedicated-powers"
+title = "Dedicated Powers"
+:::
+
+::: entry-link
+target = "ref/rule/item-quirks"
+title = "Item Quirks"
+:::
+
+::: entry-link
+target = "ref/rule/item-ego"
+title = "Item Ego"
+:::
+
+::: entry-link
+target = "ref/rule/items-against-characters"
+title = "Items against Characters"
+:::

@@ -31,3 +31,8 @@ that gave musketeers their name. If you are interested in letting such weapons i
 with the following warning: Advanced guns can substantially change the assumptions of your game
 world, in the same way that they changed the face of warfare in the real world. If you like your
 fantasy to be of the more traditional variety, stand clear. Or, better yet, run for cover.
+
+::: entry-link
+target = "ref/rule/firearm-description"
+title = "Firearm Description"
+:::

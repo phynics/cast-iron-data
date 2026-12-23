@@ -20,3 +20,8 @@ horrifying fates await those who find themselves facing off against true darknes
 thirst for the tears of the innocent and hunger for the flesh of the living. Adventurers who find
 themselves in a horror game must be prepared to face terror, madness, and threats to their very
 souls.
+
+::: entry-link
+target = "ref/rule/playing-a-horror-hero"
+title = "Playing a Horror Hero"
+:::

@@ -33,3 +33,18 @@ specialists falls to you beyond the initial monetary bonus provided partway thro
 adventure. While you'll be unlikely to be able to afford many additional resources for the caravan
 when you first join it during the first adventure in the Jade Regent Adventure Path, you'll have
 numerous opportunities to buy or even find more upgrades as the campaign goes along.
+
+::: entry-link
+target = "ref/rule/caravan-wagons"
+title = "Caravan Wagons"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-travelers"
+title = "Caravan Travelers"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-equipment"
+title = "Caravan Equipment"
+:::

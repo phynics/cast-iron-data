@@ -34,3 +34,23 @@ rolls or speed, can grant or take away supplies, and can even give the caravan a
 travelers. If you wish to assign a Stability or a Resolve check to an encounter, a DC equal to 10 +
 the caravan's level is considered an average challenge. Add or subtract from this DC to make the
 roll as simple or tough as you wish.
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-1-2-to-3"
+title = "Caravan Events CR 1/2 to 3"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-4-to-6"
+title = "Caravan Events CR 4 to 6"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-7-to-9"
+title = "Caravan Events CR 7 to 9"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-10-to-15"
+title = "Caravan Events CR 10 to 15"
+:::

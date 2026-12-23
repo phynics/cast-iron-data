@@ -33,6 +33,8 @@ name: corpus
 #   9. `scripts/faction-traits-285.py generate --check` (phynics/cast-iron-data#285): the 85 faction
 #      traits of the two Pathfinder Society guild guides are the files that
 #      `scripts/faction-traits-285.tsv` writes, and no faction-trait file lacks a row.
+#   10. `scripts/test-topic-lists-276.py` (phynics/cast-iron-data#276): the self-test of the script that
+#      restored the topic links. Its `--check` needs the dataset, so it runs only by hand.
 # When Cast Iron `main` changes the corpus format, this workflow fails until a corpus pull
 # request migrates the corpus; that is the point of building from `main`.
 on:
@@ -131,6 +133,8 @@ jobs:
         run: |
           python3 corpus/scripts/typed-field-spellings-287.py --self-test
           python3 corpus/scripts/typed-field-spellings-287.py corpus --check
+      - name: Topic lists of the rule entries (phynics/cast-iron-data#276)
+        run: python3 corpus/scripts/test-topic-lists-276.py
       - name: Check and content build
         run: |
           "$RUNNER_TEMP/checker/bin/cast-iron-compile" \

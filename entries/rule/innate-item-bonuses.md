@@ -52,3 +52,13 @@ and 3,999 gp. If you need treasure at a value in that range, look at items that 
 bonuses.
 
 To use this system, institute the following changes.
+
+::: entry-link
+target = "ref/rule/rings-pu"
+title = "Rings"
+:::
+
+::: entry-link
+target = "ref/rule/arms-and-armor"
+title = "Arms and Armor"
+:::

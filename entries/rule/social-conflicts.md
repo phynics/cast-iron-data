@@ -45,3 +45,38 @@ find a new event-based structure for adventure design, in which the PCs' actions
 consequences will either determine the next event in a social conflict or modify future events. The
 section closes out with advice on designing social conflict events, giving you all the tools
 necessary to run a social conflict adventure arc, or even an entire campaign.
+
+::: entry-link
+target = "ref/rule/pacing"
+title = "Pacing"
+:::
+
+::: entry-link
+target = "ref/rule/stakes-and-contenders"
+title = "Stakes and Contenders"
+:::
+
+::: entry-link
+target = "ref/rule/events-ui"
+title = "Events"
+:::
+
+::: entry-link
+target = "ref/rule/event-consequences"
+title = "Event Consequences"
+:::
+
+::: entry-link
+target = "ref/rule/freeform-events"
+title = "Freeform Events"
+:::
+
+::: entry-link
+target = "ref/rule/social-conflict-events-and-advancement"
+title = "Social Conflict Events and Advancement"
+:::
+
+::: entry-link
+target = "ref/rule/example-social-conflict-the-taken"
+title = "Example Social Conflict: The Taken"
+:::

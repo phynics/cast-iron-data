@@ -22,3 +22,28 @@ because these afflictions tend to affect ability scores, their effects can be un
 powerful - a poison that damages Intelligence can take down any creature of animal intelligence,
 regardless of CR. The following optional system presents progression tracks for diseases and poisons
 that cause the victim's situation to become increasingly worse.
+
+::: entry-link
+target = "ref/rule/progression-and-end-states"
+title = "Progression and End States"
+:::
+
+::: entry-link
+target = "ref/rule/diseases-pu"
+title = "Diseases"
+:::
+
+::: entry-link
+target = "ref/rule/poisons"
+title = "Poisons"
+:::
+
+::: entry-link
+target = "ref/rule/sample-diseases"
+title = "Sample Diseases"
+:::
+
+::: entry-link
+target = "ref/rule/sample-poisons"
+title = "Sample Poisons"
+:::

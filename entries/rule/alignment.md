@@ -80,3 +80,13 @@ alignment must be within one step of the alignment of her deity.
 |**Good**|Lawful Good|Neutral Good|Chaotic Good|
 |**Neutral**|Lawful Neutral|Neutral|Chaotic Neutral|
 |**Evil**|Lawful Evil|Neutral Evil|Chaotic Evil|
+
+::: entry-link
+target = "ref/rule/the-nine-alignments"
+title = "The Nine Alignments"
+:::
+
+::: entry-link
+target = "ref/rule/changing-alignments"
+title = "Changing Alignments"
+:::

@@ -28,3 +28,23 @@ participants, and to grasp how to build challenges for them that play to their s
 
 An ideal heist allows every character in the party a chance to shine, making it fun for everyone
 involved.
+
+::: entry-link
+target = "ref/rule/what-is-different"
+title = "What is Different?"
+:::
+
+::: entry-link
+target = "ref/rule/building-a-heist"
+title = "Building a Heist"
+:::
+
+::: entry-link
+target = "ref/rule/running-a-heist"
+title = "Running a Heist"
+:::
+
+::: entry-link
+target = "ref/rule/example-heist"
+title = "Example Heist"
+:::

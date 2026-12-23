@@ -57,3 +57,28 @@ The GM might want to allow some amount of retraining to factor in the new backgr
 character who took Profession (poet) might prefer to put those ranks in Artistry (poetry) instead,
 or a character who took Knowledge (geography) to represent the time she spent traveling a specific
 river might take Lore in that river instead.
+
+::: entry-link
+target = "ref/rule/skill-changes"
+title = "Skill Changes"
+:::
+
+::: entry-link
+target = "ref/rule/gaining-adventuring-skills"
+title = "Gaining Adventuring Skills"
+:::
+
+::: entry-link
+target = "ref/rule/monsters-and-npcs"
+title = "Monsters and NPCs"
+:::
+
+::: entry-link
+target = "ref/rule/new-skills"
+title = "New Skills"
+:::
+
+::: entry-link
+target = "ref/rule/expanded-skill-uses"
+title = "Expanded Skill Uses"
+:::

@@ -53,3 +53,18 @@ vantage point that gives an excellent view of the lay of the land, or by stumbli
 road sign) or by researching a region beforehand (such as by consulting gazetteers, maps, or the
 rumor mill), can grant bonus Discovery Points or reveal the existence of previously unknown
 locations - but some way signs may be inaccurate or misleading.
+
+::: entry-link
+target = "ref/rule/the-exploration-process"
+title = "The Exploration Process"
+:::
+
+::: entry-link
+target = "ref/rule/creating-a-territory"
+title = "Creating a Territory"
+:::
+
+::: entry-link
+target = "ref/rule/example-territory-white-canyon"
+title = "Example Territory: White Canyon"
+:::

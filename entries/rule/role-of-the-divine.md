@@ -41,3 +41,33 @@ churches to represent the deity's interests and decide their own fates. It shoul
 element of self-imposed non-intervention does not extend equally to the ranks of demigods. These
 entities, while powerful, can be defeated by the mortals whose lives they manipulate, and they do
 well to keep that possible fate, however unlikely, in mind.
+
+::: entry-link
+target = "ref/rule/divine-power"
+title = "Divine Power"
+:::
+
+::: entry-link
+target = "ref/rule/divine-intervention"
+title = "Divine Intervention"
+:::
+
+::: entry-link
+target = "ref/rule/divine-gifts"
+title = "Divine Gifts"
+:::
+
+::: entry-link
+target = "ref/rule/faith-and-the-divine"
+title = "Faith and the Divine"
+:::
+
+::: entry-link
+target = "ref/rule/deific-realms"
+title = "Deific Realms"
+:::
+
+::: entry-link
+target = "ref/rule/the-core-pantheon"
+title = "The Core Pantheon"
+:::

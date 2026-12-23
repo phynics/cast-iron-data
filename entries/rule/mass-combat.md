@@ -30,3 +30,18 @@ fidelity to strategy, tactics, and the realities of the battlefield. These rules
 accurately represent complex wars, provide a highly tactical simulation, or accurately model a
 tactical warfare miniatures game. Instead, they are intended to incorporate warfare into a campaign
 while still staying primarily focused on traditional, small-scale adventuring and roleplaying.
+
+::: entry-link
+target = "ref/rule/mass-combat-quick-reference-guide"
+title = "Mass Combat Quick Reference Guide"
+:::
+
+::: entry-link
+target = "ref/rule/recruiting-armies"
+title = "Recruiting Armies"
+:::
+
+::: entry-link
+target = "ref/rule/attacking-and-taking-damage"
+title = "Attacking and Taking Damage"
+:::

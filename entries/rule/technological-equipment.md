@@ -137,3 +137,53 @@ While a high-technology setting may have many fully functional technological dev
 isn't the case in the campaign setting. Equipment that has been damaged or degraded over time works
 less consistently and is worth less money than new technological items. Such equipment is called
 "timeworn."
+
+::: entry-link
+target = "ref/rule/tech-weapons"
+title = "Tech Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/tech-armor"
+title = "Tech Armor"
+:::
+
+::: entry-link
+target = "ref/rule/cybertech"
+title = "Cybertech"
+:::
+
+::: entry-link
+target = "ref/rule/pharmaceuticals"
+title = "Pharmaceuticals"
+:::
+
+::: entry-link
+target = "ref/rule/tech-misc"
+title = "Miscellaneous Gear"
+:::
+
+::: entry-link
+target = "ref/rule/tech-artifacts"
+title = "Tech Artifacts"
+:::
+
+::: entry-link
+target = "ref/rule/crafting-high-tech-items"
+title = "Feats and Crafting High-Tech Items"
+:::
+
+::: entry-link
+target = "ref/rule/radiation"
+title = "Radiation"
+:::
+
+::: entry-link
+target = "ref/rule/traps-and-technology"
+title = "Traps and Technology"
+:::
+
+::: entry-link
+target = "ref/rule/artificial-intelligence"
+title = "Artificial Intelligence"
+:::

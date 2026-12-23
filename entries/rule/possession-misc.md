@@ -43,3 +43,18 @@ creatures - good or evil - various forms of undead, unknowable entities from the
 and other even less fathomable beings all might seek to take control of frail mortal bodies or other
 base physical shells. As such, GMs might easily alter or add to these rules to use them for any
 manner of possession-like effect they require.
+
+::: entry-link
+target = "ref/rule/possession-feats"
+title = "Possession Feats"
+:::
+
+::: entry-link
+target = "ref/rule/possession-actions"
+title = "Possession Actions"
+:::
+
+::: entry-link
+target = "ref/rule/exorcism"
+title = "Exorcism"
+:::

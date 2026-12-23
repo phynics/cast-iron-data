@@ -104,3 +104,63 @@ Open Game Content.
 
 **2:** There was also a separate publication with rules for [Factions](ref/rule/factions) that can
 be used with/instead of these rules.
+
+::: entry-link
+target = "ref/rule/aff-swordmasters"
+title = "Swordmasters"
+:::
+
+::: entry-link
+target = "ref/rule/aff-thieves"
+title = "Thieves' Guild"
+:::
+
+::: entry-link
+target = "ref/rule/aff-i-tradition"
+title = "Inheritors of the Ancients"
+:::
+
+::: entry-link
+target = "ref/rule/aff-vangard"
+title = "Vangard of Liberty"
+:::
+
+::: entry-link
+target = "ref/rule/aff-scarred-ladies"
+title = "The Scarred Ladies"
+:::
+
+::: entry-link
+target = "ref/rule/aff-monasteries"
+title = "Elemental Monasteries"
+:::
+
+::: entry-link
+target = "ref/rule/aff-lights"
+title = "Lights in the Dark"
+:::
+
+::: entry-link
+target = "ref/rule/aff-i-school"
+title = "The Ancient School"
+:::
+
+::: entry-link
+target = "ref/rule/aff-beast-riders"
+title = "Beast-Riding Barbarian Tribes"
+:::
+
+::: entry-link
+target = "ref/rule/aff-assassins"
+title = "Cult of the Assassin"
+:::
+
+::: entry-link
+target = "ref/rule/aff-animists"
+title = "Dwarven Animists"
+:::
+
+::: entry-link
+target = "ref/rule/aff-storms"
+title = "Storm Seekers"
+:::

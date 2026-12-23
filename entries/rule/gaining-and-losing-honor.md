@@ -66,3 +66,28 @@ Per 40,000 gp of the item's price.
 ###### ^4^ {#footnote-4}
 
 Per 40,000 gp of the item's price. Artifacts with no price grant 5 honor points for this purpose
+
+::: entry-link
+target = "ref/rule/chivalric-code"
+title = "Chivalric Code"
+:::
+
+::: entry-link
+target = "ref/rule/criminal-code"
+title = "Criminal Code"
+:::
+
+::: entry-link
+target = "ref/rule/political-code"
+title = "Political Code"
+:::
+
+::: entry-link
+target = "ref/rule/samurai-code"
+title = "Samurai Code"
+:::
+
+::: entry-link
+target = "ref/rule/tribal-code"
+title = "Tribal Code"
+:::

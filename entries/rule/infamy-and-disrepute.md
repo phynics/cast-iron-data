@@ -27,3 +27,38 @@ garner support from other pirate lords, win more favorable vessels, and even ral
 armadas under its flag. This system allows characters to track how their legend is growing over the
 course of the campaign, along with providing them tangible rewards for building appropriately
 piratical reputations.
+
+::: entry-link
+target = "ref/rule/infamy-and-disrepute-scores"
+title = "Infamy and Disrepute Scores"
+:::
+
+::: entry-link
+target = "ref/rule/winning-infamy-and-disrepute"
+title = "Winning Infamy and Disrepute"
+:::
+
+::: entry-link
+target = "ref/rule/infamy-and-disrepute-per-port"
+title = "Infamy and Disrepute Per Port"
+:::
+
+::: entry-link
+target = "ref/rule/plunder-and-infamy-2"
+title = "Plunder and Infamy"
+:::
+
+::: entry-link
+target = "ref/rule/spending-disrepute"
+title = "Spending Disrepute"
+:::
+
+::: entry-link
+target = "ref/rule/infamy-threshold"
+title = "Infamy Threshold"
+:::
+
+::: entry-link
+target = "ref/rule/impositions"
+title = "Impositions"
+:::

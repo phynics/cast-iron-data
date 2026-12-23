@@ -27,3 +27,18 @@ indicates that something (a design, inscription, or the like) provides a clue to
 abilities and sometimes extraordinary powers and special purposes.
 
 Wondrous items with charges can never be intelligent.
+
+::: entry-link
+target = "ref/rule/minor-wondrous-items"
+title = "Table 15-18: Minor Wondrous Items"
+:::
+
+::: entry-link
+target = "ref/rule/medium-wondrous-items"
+title = "Table 15-19: Medium Wondrous Items"
+:::
+
+::: entry-link
+target = "ref/rule/major-wondrous-items"
+title = "Table 15-20: Major Wondrous Items"
+:::

@@ -44,3 +44,33 @@ makers. But infernal contracts are not the purview of contract writers alone. Th
 stand as a largely unified threat against mortal life, and most specimens among the legions of
 devilkind can requisition tools from a vast, treacherous arsenal. Thus, a mortal encounter with
 nearly any devil has the potential to end in an offer: What would you give for greatness?
+
+::: entry-link
+target = "ref/rule/variant-contracts"
+title = "Variant Contracts"
+:::
+
+::: entry-link
+target = "ref/rule/negotiating-contracts"
+title = "Negotiating Contracts"
+:::
+
+::: entry-link
+target = "ref/rule/creating-contracts"
+title = "Creating Contracts"
+:::
+
+::: entry-link
+target = "ref/rule/researching-contracts"
+title = "Researching Contracts"
+:::
+
+::: entry-link
+target = "ref/rule/escaping-contracts"
+title = "Escaping Contracts"
+:::
+
+::: entry-link
+target = "ref/rule/sample-contracts"
+title = "Sample Contracts"
+:::

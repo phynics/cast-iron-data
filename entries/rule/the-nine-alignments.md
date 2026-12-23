@@ -68,3 +68,48 @@ for the fight to end, and then take advantage for his own gain or that of his go
 
 **Chaotic Evil** represents the destruction not only of beauty and life, but also of the order on
 which beauty and life depend.
+
+::: entry-link
+target = "ref/rule/lawful-good"
+title = "Lawful Good"
+:::
+
+::: entry-link
+target = "ref/rule/neutral-good"
+title = "Neutral Good"
+:::
+
+::: entry-link
+target = "ref/rule/chaotic-good"
+title = "Chaotic Good"
+:::
+
+::: entry-link
+target = "ref/rule/lawful-neutral"
+title = "Lawful Neutral"
+:::
+
+::: entry-link
+target = "ref/rule/neutral"
+title = "Neutral"
+:::
+
+::: entry-link
+target = "ref/rule/chaotic-neutral"
+title = "Chaotic Neutral"
+:::
+
+::: entry-link
+target = "ref/rule/lawful-evil"
+title = "Lawful Evil"
+:::
+
+::: entry-link
+target = "ref/rule/neutral-evil"
+title = "Neutral Evil"
+:::
+
+::: entry-link
+target = "ref/rule/chaotic-evil"
+title = "Chaotic Evil"
+:::

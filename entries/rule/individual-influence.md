@@ -80,3 +80,53 @@ PCs committed that crime become harder to influence.
 |18|36|
 |19|38|
 |20|40|
+
+::: entry-link
+target = "ref/rule/influence-check"
+title = "Influence Check"
+:::
+
+::: entry-link
+target = "ref/rule/before-a-social-event"
+title = "Before a Social Event"
+:::
+
+::: entry-link
+target = "ref/rule/active-opponents"
+title = "Active Opponents"
+:::
+
+::: entry-link
+target = "ref/rule/influence-and-magic"
+title = "Influence and Magic"
+:::
+
+::: entry-link
+target = "ref/rule/secret-identities-and-hidden-allegiences"
+title = "Secret Identities and Hidden Allegiences"
+:::
+
+::: entry-link
+target = "ref/rule/divided-parties"
+title = "Divided Parties"
+:::
+
+::: entry-link
+target = "ref/rule/benefits-of-influence"
+title = "Benefits of Influence"
+:::
+
+::: entry-link
+target = "ref/rule/countering-influence"
+title = "Countering Influence"
+:::
+
+::: entry-link
+target = "ref/rule/neglect"
+title = "Neglect"
+:::
+
+::: entry-link
+target = "ref/rule/social-stat-block"
+title = "Social Stat Block"
+:::

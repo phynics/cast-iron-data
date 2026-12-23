@@ -30,3 +30,28 @@ training is needed to become proficient in a weapon's use (simple, martial, or e
 usefulness either in close combat (melee) or at a distance (ranged, which includes both thrown and
 projectile weapons), its relative encumbrance (light, one-handed, or two-handed), and its size
 (Small, Medium, or Large).
+
+::: entry-link
+target = "ref/rule/weapon-types"
+title = "Weapon Types"
+:::
+
+::: entry-link
+target = "ref/rule/weapon-encumbrance"
+title = "Weapon Encumbrance and Size"
+:::
+
+::: entry-link
+target = "ref/rule/weapon-descriptions"
+title = "Weapon Descriptions"
+:::
+
+::: entry-link
+target = "ref/rule/weapon-special-features"
+title = "Weapon Special Features"
+:::
+
+::: entry-link
+target = "ref/rule/masterwork-weapons"
+title = "Masterwork Weapons"
+:::

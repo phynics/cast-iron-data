@@ -18,3 +18,18 @@ When determining weather for a region in your campaign, your first step is to es
 baseline for the region. The weather baseline is influenced by the region's climate (this sets the
 baseline temperature), elevation (this provides the baseline precipitation intensity), and season
 (this affects the temperature and dictates the baseline precipitation frequency).
+
+::: entry-link
+target = "ref/rule/climate-uw"
+title = "Climate"
+:::
+
+::: entry-link
+target = "ref/rule/elevation"
+title = "Elevation"
+:::
+
+::: entry-link
+target = "ref/rule/season"
+title = "Season"
+:::

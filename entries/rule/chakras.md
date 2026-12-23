@@ -34,3 +34,8 @@ flows through the seven chakras in a coiling, ophidian manner. The kundalini flo
 chakra in turn. As it progresses from the root chakra at the base of the spine to the crown chakra
 at the top of the head, the serpent-fire opens new vistas of personal power to the initiate,
 granting her unique supernatural abilities.
+
+::: entry-link
+target = "ref/rule/activating-chakras"
+title = "Activating Chakras"
+:::

@@ -56,3 +56,33 @@ the description.
 not having the feat causes no particular drawback, this entry is absent.
 
 **Special:** Additional unusual facts about the feat.
+
+::: entry-link
+target = "ref/rule/feats-basic"
+title = "Basic Feat Types"
+:::
+
+::: entry-link
+target = "ref/rule/feats-multiperson"
+title = "Multiperson Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-class"
+title = "Class-Based Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-mastery"
+title = "Mastery Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-roleplaying"
+title = "Roleplaying Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-other"
+title = "Other Feats"
+:::

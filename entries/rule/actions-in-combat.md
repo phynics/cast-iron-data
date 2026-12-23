@@ -70,3 +70,18 @@ else, such as nocking an arrow as part of an attack with a bow.
 actions. In such cases, you are restricted to taking only a single standard action or a single move
 action (plus free and swift actions as normal). You can't take a full-round action (though you can
 start or complete a full-round action by using a standard action; see below).
+
+::: entry-link
+target = "ref/rule/free-actions"
+title = "Free Actions"
+:::
+
+::: entry-link
+target = "ref/rule/swift-and-immediate-actions"
+title = "Swift and Immediate Actions"
+:::
+
+::: entry-link
+target = "ref/rule/miscellaneous-actions"
+title = "Miscellaneous Actions"
+:::

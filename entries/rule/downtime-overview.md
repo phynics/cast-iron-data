@@ -27,3 +27,13 @@ The key parts of the downtime rules that you'll be referencing often are the fol
   organizations built out of teams.
 - Positive and negative [events](ref/rule/downtime-events) that can occur during downtime.
 - Downtime tracking sheet (included in physical book only).
+
+::: entry-link
+target = "ref/rule/downtime-and-kingdom-building"
+title = "Downtime and Kingdom Building"
+:::
+
+::: entry-link
+target = "ref/rule/spend-capital-to-boost-checks"
+title = "Spend Capital to Boost Checks"
+:::

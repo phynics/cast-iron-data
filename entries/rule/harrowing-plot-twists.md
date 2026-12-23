@@ -47,3 +47,33 @@ from, then roll a d10 to pick a specific card, rerolling a result of 10.
 |4|Books|
 |5|Stars|
 |6|Crowns|
+
+::: entry-link
+target = "ref/rule/hpt-swords"
+title = "Suit of Swords"
+:::
+
+::: entry-link
+target = "ref/rule/hpt-keys"
+title = "Suit of Keys"
+:::
+
+::: entry-link
+target = "ref/rule/hpt-shields"
+title = "Suit of Shields"
+:::
+
+::: entry-link
+target = "ref/rule/hpt-books"
+title = "Suit of Books"
+:::
+
+::: entry-link
+target = "ref/rule/hpt-stars"
+title = "Suit of Stars"
+:::
+
+::: entry-link
+target = "ref/rule/hpt-crowns"
+title = "Suit of Crowns"
+:::

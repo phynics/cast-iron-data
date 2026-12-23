@@ -32,3 +32,8 @@ It's a good idea to give a manager some means of contacting you while you're awa
 address in a city near where you're adventuring. You might want to provide a magical means of
 contacting you (and leave funds set aside to pay for it) in case something requires your urgent
 attention.
+
+::: entry-link
+target = "ref/rule/wilderness-managers"
+title = "Wilderness Managers"
+:::

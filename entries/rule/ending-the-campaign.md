@@ -41,3 +41,8 @@ new abilities beyond what you estimated. Since the classes presented here don't 
 rules provided beyond 20th level, setting a campaign arc to end at 20th level requires great timing
 and, invariably, some manipulation on your part as GM to make sure the story winds up before the PCs
 reach enough XP to theoretically hit 21st level.
+
+::: entry-link
+target = "ref/rule/beyond-20th-level"
+title = "Beyond 20th Level"
+:::

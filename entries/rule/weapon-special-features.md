@@ -107,3 +107,8 @@ attempts.
 during your own trip attempt, you can drop a trip weapon to avoid being tripped. If the weapon has
 any other bonuses that apply during a trip attempt, those bonuses also apply during
 [drag](ref/rule/drag) and [reposition](ref/rule/reposition) combat maneuvers.
+
+::: entry-link
+target = "ref/rule/improvised-weapon-special-features"
+title = "Improvised Weapon Special Features"
+:::

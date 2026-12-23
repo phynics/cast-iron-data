@@ -50,3 +50,18 @@ constellation.
 is between this constellation and Golarion, its light obscures the constellation from view,
 preventing observers from seeing the dominant sign during the month during which it most strongly
 influences Golarion.
+
+::: entry-link
+target = "ref/rule/the-cosmic-caravan"
+title = "The Cosmic Caravan"
+:::
+
+::: entry-link
+target = "ref/rule/astrology-on-golarion"
+title = "Astrology on Golarion"
+:::
+
+::: entry-link
+target = "ref/rule/astrological-events"
+title = "Astrological Events"
+:::

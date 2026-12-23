@@ -101,3 +101,8 @@ bonus.
 ###### ^3^ {#footnote-3}
 
 Elementals, oozes, ooze-like creatures, and any creature with the amorphous defensive ability.
+
+::: entry-link
+target = "ref/rule/critical-hits-and-defense"
+title = "Critical Hits and Defense"
+:::

@@ -61,3 +61,33 @@ adhoc DCs for parties of various levels in the sections on
 creature hit points, Armor Class, damage, saving throw DCs, and more. These aren't just for
 monsters, though. Consider finding the party's level and using these statistics for any challenge
 required, increasing or decreasing the figures as necessary to adjust the difficulty.
+
+::: entry-link
+target = "ref/rule/buried-alive"
+title = "Buried Alive"
+:::
+
+::: entry-link
+target = "ref/rule/burned-at-the-stake"
+title = "Burned at the Stake"
+:::
+
+::: entry-link
+target = "ref/rule/burning-buildings-and-crumbling-structures"
+title = "Burning Buildings and Crumbling Structures"
+:::
+
+::: entry-link
+target = "ref/rule/guillotine"
+title = "Guillotine"
+:::
+
+::: entry-link
+target = "ref/rule/hanging"
+title = "Hanging"
+:::
+
+::: entry-link
+target = "ref/rule/thematic-creepiness"
+title = "Thematic Creepiness"
+:::

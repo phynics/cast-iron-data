@@ -48,3 +48,13 @@ services are banned or stolen.
 ###### ^1^ {#footnote-a}
 
 At this size, nearly all magic items of their category are available for purchase
+
+::: entry-link
+target = "ref/rule/black-market-stat-blocks"
+title = "Black Market Stat Blocks"
+:::
+
+::: entry-link
+target = "ref/rule/black-market-qualities-disadvantages-feats"
+title = "Black Market Qualities, Disadvantages, and Feats"
+:::

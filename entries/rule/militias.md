@@ -24,3 +24,28 @@ flexible enough to allow players to forms bands focused on anything from perform
 gathering intelligence to displaying outright martial might. However, these militia rules are not
 meant to simulate mass combat. For games in which players wish to act as leaders of kingdoms and
 armies, see the [mass combat](ref/rule/mass-combat) rules.
+
+::: entry-link
+target = "ref/rule/militia-terminology"
+title = "Militia Terminology"
+:::
+
+::: entry-link
+target = "ref/rule/pc-boons"
+title = "PC Boons"
+:::
+
+::: entry-link
+target = "ref/rule/officers"
+title = "Officers"
+:::
+
+::: entry-link
+target = "ref/rule/teams-m"
+title = "Teams"
+:::
+
+::: entry-link
+target = "ref/rule/militias-in-play"
+title = "Militias in Play"
+:::

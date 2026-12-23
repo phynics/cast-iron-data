@@ -37,3 +37,18 @@ less than the amount they'd receive for defeating a CR 1 encounter.
 **Medium:** The PCs gain XP as if they had defeated an encounter with a CR equal to their APL - 2.
 
 **High:** The PCs gain XP as if they had defeated an encounter with a CR equal to their APL - 1.
+
+::: entry-link
+target = "ref/rule/simmering-stratagems"
+title = "Simmering Stratagems"
+:::
+
+::: entry-link
+target = "ref/rule/engaged-stratagems"
+title = "Engaged Stratagems"
+:::
+
+::: entry-link
+target = "ref/rule/intense-stratagems"
+title = "Intense Stratagems"
+:::

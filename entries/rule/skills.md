@@ -38,3 +38,23 @@ if you have ranks in them.
 |Alchemist, Barbarian, Bloodrager, Cavalier, Druid, Gunslinger, Kineticist, Medium, Monk, Oracle, Occultist, Samurai, Shaman, Shifter, Skald, Spiritualist, Swashbuckler|4 + Int modifier|
 |Bard, Hunter, Inquisitor, Mesmerist, Ranger, Slayer, Vigilante|6 + Int modifier|
 |Ninja, Rogue|8 + Int modifier|
+
+::: entry-link
+target = "ref/rule/skill-checks"
+title = "Skill Checks"
+:::
+
+::: entry-link
+target = "ref/rule/taking-10-and-taking-20"
+title = "Taking 10 and Taking 20"
+:::
+
+::: entry-link
+target = "ref/rule/aid-another"
+title = "Aid Another"
+:::
+
+::: entry-link
+target = "ref/rule/skill-descriptions"
+title = "Skill Descriptions"
+:::

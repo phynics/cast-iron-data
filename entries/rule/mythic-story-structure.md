@@ -52,3 +52,8 @@ ordinary life before their ascension. This helps to ground them in the world and
 framework by which they can understand the magnitude of this change within them. That's not to say
 the seed of mythic power couldn't have been a part of them since birth, but such latent power should
 be hidden from them until the appropriate time.
+
+::: entry-link
+target = "ref/rule/the-worlds-reaction"
+title = "The World's Reaction"
+:::

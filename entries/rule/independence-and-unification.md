@@ -16,3 +16,13 @@ kind = "none"
 
 Sometimes, breaking a kingdom into multiple pieces or joining with another kingdom is the best
 option for long-term survival.
+
+::: entry-link
+target = "ref/rule/declaring-independence"
+title = "Declaring Independence"
+:::
+
+::: entry-link
+target = "ref/rule/forming-a-union"
+title = "Forming a Union"
+:::

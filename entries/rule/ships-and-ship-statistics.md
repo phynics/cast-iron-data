@@ -88,3 +88,53 @@ given in this section.
 
 **Cargo/Passengers:** The amount of cargo (in tons) a ship can hold, as well as the number of
 non-crew passengers it can carry.
+
+::: entry-link
+target = "ref/rule/ss-galley"
+title = "Galley"
+:::
+
+::: entry-link
+target = "ref/rule/ss-junk"
+title = "Junk"
+:::
+
+::: entry-link
+target = "ref/rule/ss-keelboat"
+title = "Keelboat"
+:::
+
+::: entry-link
+target = "ref/rule/ss-longship"
+title = "Longship"
+:::
+
+::: entry-link
+target = "ref/rule/ss-raft"
+title = "Raft"
+:::
+
+::: entry-link
+target = "ref/rule/ss-rowboat"
+title = "Rowboat"
+:::
+
+::: entry-link
+target = "ref/rule/ss-sailing-ship"
+title = "Sailing Ship"
+:::
+
+::: entry-link
+target = "ref/rule/ss-ships-boat"
+title = "Ship's Boat"
+:::
+
+::: entry-link
+target = "ref/rule/ss-warship"
+title = "Warship"
+:::
+
+::: entry-link
+target = "ref/rule/ship-modifications"
+title = "Ship Modifications"
+:::

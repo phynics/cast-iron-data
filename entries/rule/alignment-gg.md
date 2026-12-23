@@ -40,3 +40,23 @@ evil, lawful, or chaotic, and some magic depends on judging a character by its a
 game effects are associated with an ultimately subjective system, you should make sure your players
 understand your interpretation of alignment ahead of time. The following are a few ways you might
 handle alignment in your game or use it to help players develop their characters.
+
+::: entry-link
+target = "ref/rule/predestination"
+title = "Predestination"
+:::
+
+::: entry-link
+target = "ref/rule/free-will"
+title = "Free Will"
+:::
+
+::: entry-link
+target = "ref/rule/defining-deeds"
+title = "Defining Deeds"
+:::
+
+::: entry-link
+target = "ref/rule/changing-alignment"
+title = "Changing Alignment"
+:::

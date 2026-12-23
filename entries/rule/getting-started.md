@@ -86,3 +86,8 @@ good game going. Whether played at a Victorian dining table lit with candelabras
 spartan apartment, in the library during recess, or in the back of a van on the way to a family
 camping trip, roleplaying games can be tailored to most any situation, as long as there's excitement
 and a desire to play.
+
+::: entry-link
+target = "ref/rule/a-game-masters-glossary"
+title = "A Game Master's Glossary"
+:::

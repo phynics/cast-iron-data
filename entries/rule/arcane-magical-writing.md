@@ -31,3 +31,28 @@ Once a character deciphers a particular piece of magical writing, he does not ne
 again. Deciphering magical writing allows the reader to identify the spell and gives some idea of
 its effects (as explained in the spell description). If the magical writing is a scroll and the
 reader can cast arcane spells, he can attempt to use the scroll.
+
+::: entry-link
+target = "ref/rule/wizard-spells-and-borrowed-spellbooks"
+title = "Wizard Spells and Borrowed Spellbooks"
+:::
+
+::: entry-link
+target = "ref/rule/adding-spells-to-a-wizards-spellbook"
+title = "Adding Spells to a Wizard's Spellbook"
+:::
+
+::: entry-link
+target = "ref/rule/writing-a-new-spell-into-a-spellbook"
+title = "Writing a New Spell into a Spellbook"
+:::
+
+::: entry-link
+target = "ref/rule/replacing-and-copying-spellbooks"
+title = "Replacing and Copying Spellbooks"
+:::
+
+::: entry-link
+target = "ref/rule/selling-a-spellbook"
+title = "Selling a Spellbook"
+:::

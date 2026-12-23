@@ -19,3 +19,18 @@ spells, divine spells draw power from a divine source. Clerics gain spell power 
 divine forces. The divine force of nature powers druid and ranger spells, and the divine forces of
 law and good power paladin spells. Divine spells tend to focus on healing and protection and are
 less flashy, destructive, and disruptive than arcane spells.
+
+::: entry-link
+target = "ref/rule/preparing-divine-spells"
+title = "Preparing Divine Spells"
+:::
+
+::: entry-link
+target = "ref/rule/divine-magical-writing"
+title = "Divine Magical Writing"
+:::
+
+::: entry-link
+target = "ref/rule/new-divine-spells"
+title = "New Divine Spells"
+:::

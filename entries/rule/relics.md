@@ -31,3 +31,18 @@ gradually increase the power of their relics by using them to perform bold deeds
 Taldor to the resplendence of its heyday.
 
 **Also See:** [Scaling Items](ref/rule/scaling-items) and [Legacy Items](ref/rule/legacy-items)
+
+::: entry-link
+target = "ref/rule/triumphs"
+title = "Triumphs"
+:::
+
+::: entry-link
+target = "ref/rule/relics-in-your-own-campaign"
+title = "Relics In Your Own Campaign"
+:::
+
+::: entry-link
+target = "ref/rule/adapting-scaling-items"
+title = "Adapting Scaling Items"
+:::

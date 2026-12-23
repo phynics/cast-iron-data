@@ -31,3 +31,23 @@ Each monster description is presented in the same format, split into three speci
 Introduction, Stat Block, and Description.
 
 Monster listings can be found here.
+
+::: entry-link
+target = "ref/rule/stat-block"
+title = "Stat Block"
+:::
+
+::: entry-link
+target = "ref/rule/monster-creation"
+title = "Monster Creation"
+:::
+
+::: entry-link
+target = "ref/rule/monster-advancement"
+title = "Monster Advancement"
+:::
+
+::: entry-link
+target = "ref/rule/monsters-as-pcs"
+title = "Monsters as PCs"
+:::

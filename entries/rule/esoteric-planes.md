@@ -83,3 +83,48 @@ Elemental Planes, do not feature prominently in the cosmology of the adept conce
 multiversal truths and the journey of the mortal soul. Occultism freely acknowledges the existence
 of these planes, but does not dwell on them, an approach likewise observed here. For more
 information on these planes, including their planar traits, see [here](ref/rule/planar).
+
+::: entry-link
+target = "ref/rule/positive-energy-plane-oa"
+title = "Positive Energy Plane"
+:::
+
+::: entry-link
+target = "ref/rule/negative-energy-plane-oa"
+title = "Negative Energy Plane"
+:::
+
+::: entry-link
+target = "ref/rule/material-plane-oa"
+title = "Material Plane"
+:::
+
+::: entry-link
+target = "ref/rule/ethereal-plane-oa"
+title = "Ethereal Plane"
+:::
+
+::: entry-link
+target = "ref/rule/dimension-of-dreams-oa"
+title = "Dimension of Dreams"
+:::
+
+::: entry-link
+target = "ref/rule/astral-plane-oa"
+title = "Astral Plane"
+:::
+
+::: entry-link
+target = "ref/rule/akashic-record-oa"
+title = "Akashic Record"
+:::
+
+::: entry-link
+target = "ref/rule/the-boneyard-oa"
+title = "The Boneyard"
+:::
+
+::: entry-link
+target = "ref/rule/outer-sphere"
+title = "Outer Sphere"
+:::

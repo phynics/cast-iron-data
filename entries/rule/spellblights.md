@@ -22,3 +22,8 @@ spell-like abilities cannot usually be afflicted by a spellblight.
 
 Unlike many magical effects, a spellblight usually persists in an antimagic field, though because
 they often affect spellcasting, their effect is typically lessened in such a field.
+
+::: entry-link
+target = "ref/rule/optional-ways-to-acquire-spellblights"
+title = "Optional Ways to Acquire Spellblights"
+:::

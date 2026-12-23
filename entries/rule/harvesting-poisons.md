@@ -73,3 +73,8 @@ hours. If a character wishes to preserve harvested poison for a longer period, s
 alchemically, as if crafting the poison with Craft (alchemy) but using the poison dose as the raw
 ingredients normally needed to brew a dose of the poison and thus avoiding the gp cost to craft the
 poison.
+
+::: entry-link
+target = "ref/rule/crafting-antivenom"
+title = "Crafting Antivenom"
+:::

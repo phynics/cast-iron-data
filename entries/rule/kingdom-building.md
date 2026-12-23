@@ -35,3 +35,28 @@ terrain in hexes. Each hex is 12 miles from corner to corner, representing an ar
 95 square miles. The hex measurement is an abstraction; the hexes are easy to quantify and allow the
 GM to categorize a large area as one terrain type without having to worry about precise borders of
 forests and other terrain features.
+
+::: entry-link
+target = "ref/rule/who-rolls-the-kingdom-check"
+title = "Who Rolls the Kingdom Check?"
+:::
+
+::: entry-link
+target = "ref/rule/founding-a-settlement"
+title = "Founding a Settlement"
+:::
+
+::: entry-link
+target = "ref/rule/claiming-water-and-islands"
+title = "Claiming Water and Islands"
+:::
+
+::: entry-link
+target = "ref/rule/buildings-in-the-kingdom"
+title = "Buildings in the Kingdom"
+:::
+
+::: entry-link
+target = "ref/rule/gaining-experience-for-leadership"
+title = "Gaining Experience for Leadership"
+:::

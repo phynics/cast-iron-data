@@ -71,3 +71,8 @@ and plants, the following creatures are among those most often encountered in th
 [will-o'-wisps](ref/monster/will-o-wisp), [worgs](ref/monster/worg),
 [winter wolves](ref/monster/worg-winter-wolf), and [yeth hounds](ref/monster/yeth-hound). Undead are
 incredibly rare in the First World, but those that do exist there tend to be powerful and unique.
+
+::: entry-link
+target = "ref/rule/the-eldest"
+title = "The Eldest"
+:::

@@ -42,3 +42,18 @@ extreme they become. Without the benefit of [endure elements](ref/spell/endure-e
 other form of protection, characters exposed to temperatures beyond these ranges run the risk of
 taking damage and suffering other effects, as explained in [cold dangers](ref/rule/cold-dangers) and
 [heat dangers](ref/rule/heat-dangers).
+
+::: entry-link
+target = "ref/rule/weather-baseline"
+title = "Weather Baseline"
+:::
+
+::: entry-link
+target = "ref/rule/temperature-variations-and-precipitation"
+title = "Temperature Variations and Precipitation"
+:::
+
+::: entry-link
+target = "ref/rule/weather-details"
+title = "Weather Details"
+:::

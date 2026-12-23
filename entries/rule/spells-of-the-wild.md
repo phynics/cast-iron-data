@@ -31,3 +31,18 @@ wilderness-heavy campaigns but were covered in that section include the followin
   poison, speak with animals, speak with plants
 - **[Mid-Level Divinations](ref/rule/divinations-2):** commune with nature, find the path, locate
   creature, stone tell
+
+::: entry-link
+target = "ref/rule/low-level-play-levels-1-6"
+title = "Low-Level Play (Levels 1-6)"
+:::
+
+::: entry-link
+target = "ref/rule/mid-level-play-levels-7-12"
+title = "Mid-Level Play (Levels 7-12)"
+:::
+
+::: entry-link
+target = "ref/rule/high-level-play-level-13"
+title = "High-Level Play (Level 13+)"
+:::

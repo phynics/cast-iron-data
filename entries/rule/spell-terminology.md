@@ -58,3 +58,43 @@ but such spells should always be less powerful than a single-purpose spell of th
 so keep that in mind when designing the spell. Note that "condition or effect" is the broadest
 category in the above list, which includes actual conditions like sickened and panicked, as well as
 effects like teleportation.
+
+::: entry-link
+target = "ref/rule/spell-damage"
+title = "Spell Damage and Damage Caps"
+:::
+
+::: entry-link
+target = "ref/rule/target"
+title = "Target"
+:::
+
+::: entry-link
+target = "ref/rule/range-um"
+title = "Range and Duration"
+:::
+
+::: entry-link
+target = "ref/rule/saving-throw-um"
+title = "Saving Throw"
+:::
+
+::: entry-link
+target = "ref/rule/spell-resistance-um"
+title = "Spell Resistance"
+:::
+
+::: entry-link
+target = "ref/rule/casting-time-um"
+title = "Casting Time"
+:::
+
+::: entry-link
+target = "ref/rule/components-um"
+title = "Components"
+:::
+
+::: entry-link
+target = "ref/rule/school"
+title = "School and Descriptors"
+:::

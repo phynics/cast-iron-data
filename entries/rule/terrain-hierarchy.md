@@ -28,3 +28,33 @@ Here are several handy bits of trivia about the real world that can help with fa
   tallest mountain on Earth, on the other hand, is Mauna Loa, which from seabed to peak rises 33,500
   feet.)
 - The lowest point in the ocean is the Mariana Trench, at a depth of 35,797 feet.
+
+::: entry-link
+target = "ref/rule/coastlines"
+title = "Coastlines"
+:::
+
+::: entry-link
+target = "ref/rule/elevations"
+title = "Elevations"
+:::
+
+::: entry-link
+target = "ref/rule/rivers"
+title = "Rivers"
+:::
+
+::: entry-link
+target = "ref/rule/vegetation"
+title = "Vegetation"
+:::
+
+::: entry-link
+target = "ref/rule/tags"
+title = "Tags"
+:::
+
+::: entry-link
+target = "ref/rule/breaking-the-rules"
+title = "Breaking the Rules"
+:::

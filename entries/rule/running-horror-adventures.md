@@ -44,3 +44,43 @@ subgenres and including tips on how to create horror adventures, cultivate an un
 and use the Pathfinder RPG rules to adjudicate terrifying encounters. Before any of that, though,
 the GM should understand how horror adventures differ from normal Pathfinder adventures and why she
 should take exceptional care to make sure her players are willing participants.
+
+::: entry-link
+target = "ref/rule/horror-versus-heroism"
+title = "Horror Versus Heroism"
+:::
+
+::: entry-link
+target = "ref/rule/horror-games-and-consent"
+title = "Horror Games and Consent"
+:::
+
+::: entry-link
+target = "ref/rule/horror-subgenres"
+title = "Horror Subgenres"
+:::
+
+::: entry-link
+target = "ref/rule/creating-horror-adventures"
+title = "Creating Horror Adventures"
+:::
+
+::: entry-link
+target = "ref/rule/horror-storytelling"
+title = "Horror Storytelling"
+:::
+
+::: entry-link
+target = "ref/rule/going-too-far"
+title = "Going Too Far"
+:::
+
+::: entry-link
+target = "ref/rule/creating-atmosphere"
+title = "Creating Atmosphere"
+:::
+
+::: entry-link
+target = "ref/rule/rules-improvisation"
+title = "Rules Improvisation"
+:::

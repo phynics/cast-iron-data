@@ -25,3 +25,53 @@ kind = "none"
 |Unarmed Combatant|Combines the effects of Improved Grapple and Improved Unarmed Strike.|
 |Weapon Proficiency|Allows you to make attack rolls with a single fighter weapon group normally.|
 |Whirling Cleave|Take a single 5-foot step during a Cleave or Great Cleave.|
+
+::: entry-link
+target = "ref/rule/deft-maneuvers"
+title = "Deft Maneuvers (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/greater-hamstring"
+title = "Greater Hamstring (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/iron-guard"
+title = "Iron Guard (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/powerful-maneuvers"
+title = "Powerful Maneuvers (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/powerful-stride"
+title = "Powerful Stride"
+:::
+
+::: entry-link
+target = "ref/rule/savage-charge"
+title = "Savage Charge (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/scorpion-stance"
+title = "Scorpion Stance (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/unarmed-combatant"
+title = "Unarmed Combatant (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/weapon-proficiency"
+title = "Weapon Proficiency (Combat)"
+:::
+
+::: entry-link
+target = "ref/rule/whirling-cleave"
+title = "Whirling Cleave (Combat)"
+:::

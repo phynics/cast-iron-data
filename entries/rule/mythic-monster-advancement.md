@@ -18,3 +18,23 @@ This section addresses how to turn a non-mythic monster into a mythic monster an
 entirely new mythic creature. Just as characters' abilities depend on their mythic tier, monsters'
 abilities depend on their mythic rank (MR), with a higher rank meaning a creature has additional
 mythic abilities.
+
+::: entry-link
+target = "ref/rule/modify-an-existing-monster"
+title = "Modify an Existing Monster"
+:::
+
+::: entry-link
+target = "ref/rule/create-a-new-monster"
+title = "Create a New Monster"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-subtype"
+title = "Mythic Subtype"
+:::
+
+::: entry-link
+target = "ref/rule/evaluating-monster-statistics"
+title = "Evaluating Monster Statistics"
+:::

@@ -41,3 +41,13 @@ superstitious locals that usually serve as chattel and livestock for the domain'
 populations tend to be incredibly insular and suspicious of outsiders and intrusions on their
 lifestyles, as trespassers into the realm - particularly adventurers - have ways of disrupting the
 locals' tentative impasse with their lord.
+
+::: entry-link
+target = "ref/rule/domain-geography"
+title = "Domain Geography"
+:::
+
+::: entry-link
+target = "ref/rule/cursed-domains"
+title = "Cursed Domains"
+:::

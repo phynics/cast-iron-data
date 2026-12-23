@@ -62,3 +62,18 @@ unworked gemstone is worth half as much as a worked gemstone of the same type.
 
 Gems and jewelry can be bought or sold at their total value, and are sometimes used as currency. For
 simplicity's sake, assume that 50 gems weigh 1 pound.
+
+::: entry-link
+target = "ref/rule/generating-gemstones"
+title = "Generating Gemstones"
+:::
+
+::: entry-link
+target = "ref/rule/semi-precious-stones"
+title = "Semi-Precious Stones"
+:::
+
+::: entry-link
+target = "ref/rule/jewelry-and-precious-stones"
+title = "Jewelry and Precious Stones"
+:::

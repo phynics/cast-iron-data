@@ -73,3 +73,23 @@ Most of them play off racial archetypes, like a half-orc's toughness and procliv
 things or elven grace and finesse.
 
 See [Favored Class](ref/rule/favored-class) for more information.
+
+::: entry-link
+target = "ref/carried/advanced-race-guide/rules/core-races"
+title = "Core Races"
+:::
+
+::: entry-link
+target = "ref/carried/advanced-race-guide/rules/featured-races"
+title = "Featured Races"
+:::
+
+::: entry-link
+target = "ref/rule/uncommon-races"
+title = "Uncommon Races"
+:::
+
+::: entry-link
+target = "ref/rule/rare-races"
+title = "Rare Races"
+:::

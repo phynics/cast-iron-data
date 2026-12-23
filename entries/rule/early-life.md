@@ -22,3 +22,13 @@ your roots in a time long before you gained the knack for the character class yo
 after all, almost nobody starts life with their future profession already laid out for them. This
 information will influence your choice of skills, traits, story feats, and penalties, and help to
 ground you in the campaign world.
+
+::: entry-link
+target = "ref/rule/religion-and-ritual"
+title = "Religion and Ritual"
+:::
+
+::: entry-link
+target = "ref/rule/major-childhood-event"
+title = "Major Childhood Event"
+:::

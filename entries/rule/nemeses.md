@@ -26,3 +26,23 @@ increased XP rewards you might provide to make facing a nemesis deadlier, but al
 Each foiled strategem should provide the PCs with an opportunity to strike back against their foe,
 potentially launching into new adventures plotted to go along with the PCs' schemes. These new
 adventures are also almost certain to deepen the grudge between the characters and their nemesis.
+
+::: entry-link
+target = "ref/rule/provoking-a-nemesis"
+title = "Provoking a Nemesis"
+:::
+
+::: entry-link
+target = "ref/rule/opportunities"
+title = "Opportunities"
+:::
+
+::: entry-link
+target = "ref/rule/stratagems"
+title = "Stratagems"
+:::
+
+::: entry-link
+target = "ref/rule/nemesis-personas"
+title = "Nemesis Personas"
+:::

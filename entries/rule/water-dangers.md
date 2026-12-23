@@ -29,3 +29,8 @@ water pressure damage of 1d6 points per minute for every 100 feet the character 
 surface. A successful Fortitude save (DC 15, +1 for each previous check) means the diver takes no
 damage in that minute. Very cold water deals 1d6 points of nonlethal damage from hypothermia per
 minute of exposure.
+
+::: entry-link
+target = "ref/rule/drowning"
+title = "Drowning"
+:::

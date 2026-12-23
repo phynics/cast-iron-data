@@ -16,3 +16,13 @@ kind = "none"
 
 Monsters with the expert array are the most adept with social options, though a charming
 swashbuckler (combatant) or an inspiring priest (spellcaster) could also benefit from one.
+
+::: entry-link
+target = "ref/rule/inspiration"
+title = "Inspiration"
+:::
+
+::: entry-link
+target = "ref/rule/miscellaneous"
+title = "Miscellaneous"
+:::

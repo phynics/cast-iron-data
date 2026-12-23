@@ -53,3 +53,28 @@ opportunity.
 
 If you aid someone performing an action that would normally provoke an attack of opportunity, then
 the act of aiding another provokes an attack of opportunity as well.
+
+::: entry-link
+target = "ref/rule/attack"
+title = "Attack"
+:::
+
+::: entry-link
+target = "ref/rule/activate-magic-item"
+title = "Activate Magic Item"
+:::
+
+::: entry-link
+target = "ref/rule/cast-a-spell"
+title = "Cast a Spell"
+:::
+
+::: entry-link
+target = "ref/rule/use-special-ability"
+title = "Use Special Ability"
+:::
+
+::: entry-link
+target = "ref/rule/other-standard-actions"
+title = "Other Standard Actions"
+:::

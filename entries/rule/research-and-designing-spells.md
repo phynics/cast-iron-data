@@ -49,3 +49,23 @@ verbal and somatic components, and most divine spells should require a divine fo
 verbal component are particularly rare. If the spell-as-designed lacks them, consider adding
 material component or focus requirements as a means of adding flavor. Expensive components and foci
 are a good way to adjust the effective power of a spell without changing the level.
+
+::: entry-link
+target = "ref/rule/good-spells-and-bad-spells"
+title = "Good Spells and Bad Spells"
+:::
+
+::: entry-link
+target = "ref/rule/creating-a-spell"
+title = "Creating a Spell"
+:::
+
+::: entry-link
+target = "ref/rule/spell-components"
+title = "Spell Components"
+:::
+
+::: entry-link
+target = "ref/rule/components-for-new-spells"
+title = "Components for New Spells"
+:::

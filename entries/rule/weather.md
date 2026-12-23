@@ -71,3 +71,13 @@ Temperate includes forests, hills, marshes, mountains, plains, and warm aquatic 
 
 Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer
 in winter.
+
+::: entry-link
+target = "ref/rule/rain-snow-sleet-and-hail"
+title = "Rain, Snow, Sleet, and Hail"
+:::
+
+::: entry-link
+target = "ref/rule/fog"
+title = "Fog"
+:::

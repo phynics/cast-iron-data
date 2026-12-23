@@ -52,3 +52,38 @@ confiscated at the city's gates.
 
 Walls, doors, poor lighting, and uneven footing: in many ways a city is much like a dungeon. Some
 special considerations for an urban setting are covered in the subtopics below.
+
+::: entry-link
+target = "ref/rule/walls-and-gates"
+title = "Walls and Gates"
+:::
+
+::: entry-link
+target = "ref/rule/guards-and-soldiers"
+title = "Guards and Soldiers"
+:::
+
+::: entry-link
+target = "ref/rule/siege-engines"
+title = "Siege Engines"
+:::
+
+::: entry-link
+target = "ref/rule/city-streets"
+title = "City Streets"
+:::
+
+::: entry-link
+target = "ref/rule/above-and-beneath-the-streets"
+title = "Above and Beneath the Streets"
+:::
+
+::: entry-link
+target = "ref/rule/city-buildings"
+title = "City Buildings"
+:::
+
+::: entry-link
+target = "ref/rule/city-lights"
+title = "City Lights"
+:::

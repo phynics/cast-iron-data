@@ -42,3 +42,23 @@ spooked. If she fails her Will save, her fear level increases to shaken. Later, 
 gruesome undead, she is scared and facing off against an evil cultist who casts
 [doom](ref/spell/doom), which causes the shaken condition, on her. If she fails her save against the
 spell, she is staggered for 1 round (rather than frightened), since shaken is a lesser fear effect.
+
+::: entry-link
+target = "ref/rule/lesser-fear-and-greater-fear"
+title = "Lesser Fear and Greater Fear"
+:::
+
+::: entry-link
+target = "ref/rule/fear-duration"
+title = "Fear Duration"
+:::
+
+::: entry-link
+target = "ref/rule/adding-fear"
+title = "Adding Fear"
+:::
+
+::: entry-link
+target = "ref/rule/fear-immunity"
+title = "Fear Immunity"
+:::

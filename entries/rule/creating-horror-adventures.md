@@ -24,3 +24,28 @@ adventures. As horror adventures are just another type of Pathfinder RPG adventu
 advice still pertains. The difference, though, is that now the GM has an additional goal: to make
 the story scary. The following advice supplements the advice in the _GameMastery Guide_ to help GMs
 do just that.
+
+::: entry-link
+target = "ref/rule/know-the-medium"
+title = "Know the Medium"
+:::
+
+::: entry-link
+target = "ref/rule/choose-the-terror"
+title = "Choose the Terror"
+:::
+
+::: entry-link
+target = "ref/rule/spread-the-terror"
+title = "Spread the Terror"
+:::
+
+::: entry-link
+target = "ref/rule/fear-from-the-unexpected"
+title = "Fear from the Unexpected"
+:::
+
+::: entry-link
+target = "ref/rule/horrible-success-terrible-rewards"
+title = "Horrible Success, Terrible Rewards"
+:::

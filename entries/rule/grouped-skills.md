@@ -57,3 +57,8 @@ You also need to change the skill groups to the following.
 |Scholarly|Religion, Society, Spellcraft|
 |Social|Influence, Performance|
 |Thieving|Finesse, Stealth|
+
+::: entry-link
+target = "ref/rule/skill-group-rules"
+title = "Skill Group Rules"
+:::

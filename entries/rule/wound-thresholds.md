@@ -22,3 +22,28 @@ using the following variant to add tension and increase the strategic value of h
 that it can lead to situations that punish the side that's already behind, and that the pace of
 fights could drag in the late stages as two injured parties slug it out. Wound thresholds also make
 it especially dangerous for a party to take on higher-CR opponents.
+
+::: entry-link
+target = "ref/rule/setup"
+title = "Setup"
+:::
+
+::: entry-link
+target = "ref/rule/thresholds-and-conditions"
+title = "Thresholds and Conditions"
+:::
+
+::: entry-link
+target = "ref/rule/monster-wound-thresholds"
+title = "Monster Wound Thresholds"
+:::
+
+::: entry-link
+target = "ref/rule/wounds-threshold-feats"
+title = "Wounds Threshold Feats"
+:::
+
+::: entry-link
+target = "ref/rule/gritty-mode"
+title = "Gritty Mode"
+:::

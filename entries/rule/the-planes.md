@@ -115,3 +115,13 @@ measurable size and limited access. Other kinds of planes are theoretically infi
 demiplane might be only a few hundred feet across. There are countless demiplanes adrift in reality,
 and while most are connected to the Astral Plane and Ethereal Plane, some are cut off entirely from
 the transitive planes and can only be accessed by well-hidden portals or obscure magic spells.
+
+::: entry-link
+target = "ref/rule/layered-planes"
+title = "Layered Planes"
+:::
+
+::: entry-link
+target = "ref/rule/how-planes-interact"
+title = "How Planes Interact"
+:::

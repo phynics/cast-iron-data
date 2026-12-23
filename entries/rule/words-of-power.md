@@ -25,3 +25,8 @@ While they function in much the same way as every other spellcaster, words of po
 wordcasters, as they tend to call themselves) have a great deal of flexibility in how they prepare
 and cast their spells, which they call wordspells. Each wordcaster learns a number of words of power
 and, with some restrictions, can combine these words to create any effect he can dream up.
+
+::: entry-link
+target = "ref/rule/effect-word-descriptions"
+title = "Effect Word Descriptions"
+:::

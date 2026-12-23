@@ -46,3 +46,38 @@ It's also worth noting that, when estimating average values such as damage, the 
 ### Game Accessories
 
 There are many game aids that help make sessions smoother and more memorable.
+
+::: entry-link
+target = "ref/rule/art"
+title = "Art"
+:::
+
+::: entry-link
+target = "ref/rule/grid"
+title = "Combat Grid"
+:::
+
+::: entry-link
+target = "ref/rule/face-cards"
+title = "Face Cards"
+:::
+
+::: entry-link
+target = "ref/rule/miniatures"
+title = "Miniatures"
+:::
+
+::: entry-link
+target = "ref/rule/initiative-tracker"
+title = "Initiative Tracker"
+:::
+
+::: entry-link
+target = "ref/rule/item-cards"
+title = "Item Cards"
+:::
+
+::: entry-link
+target = "ref/rule/without-accessories"
+title = "Without Accessories"
+:::

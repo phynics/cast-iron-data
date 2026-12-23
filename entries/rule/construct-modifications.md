@@ -31,3 +31,13 @@ the same as an equivalent magic item.
 
 **Complex:** These modifications represent more complex changes to the structure and function of the
 construct. The cost is equivalent to the minimum level to cast the spell × the spell level × 250 gp.
+
+::: entry-link
+target = "ref/rule/basic-modifications"
+title = "Basic Construct Modifications"
+:::
+
+::: entry-link
+target = "ref/rule/complex-modifications"
+title = "Complex Construct Modifications"
+:::

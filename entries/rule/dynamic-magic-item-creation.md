@@ -29,3 +29,58 @@ the story of the item's creation while also adding unique touches to the resulti
 
 For groups that prefer a more in-depth experience, replace the required skill checks below with
 roleplaying scenes.
+
+::: entry-link
+target = "ref/rule/dynamic-magic-item-overview"
+title = "Dynamic Magic Item Overview"
+:::
+
+::: entry-link
+target = "ref/rule/challenges-pu"
+title = "Challenges"
+:::
+
+::: entry-link
+target = "ref/rule/paying-for-the-item"
+title = "Paying for the Item"
+:::
+
+::: entry-link
+target = "ref/rule/creation-time"
+title = "Creation Time"
+:::
+
+::: entry-link
+target = "ref/rule/adjustments"
+title = "Adjustments"
+:::
+
+::: entry-link
+target = "ref/rule/base-challenges"
+title = "Base Challenges"
+:::
+
+::: entry-link
+target = "ref/rule/random-challenges"
+title = "Random Challenges"
+:::
+
+::: entry-link
+target = "ref/rule/class-specific-challenges"
+title = "Class-Specific Challenges"
+:::
+
+::: entry-link
+target = "ref/rule/perks"
+title = "Perks"
+:::
+
+::: entry-link
+target = "ref/rule/quirks"
+title = "Quirks"
+:::
+
+::: entry-link
+target = "ref/rule/flaws"
+title = "Flaws"
+:::

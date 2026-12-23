@@ -51,3 +51,48 @@ sections of these sources, and mentions which ones link with other systems when 
 - Ultimate Magic
 
   - [Binding Outsiders](ref/rule/binding-outsiders)
+
+::: entry-link
+target = "ref/rule/horror-characters"
+title = "Horror Characters"
+:::
+
+::: entry-link
+target = "ref/rule/fear-ha"
+title = "Fear"
+:::
+
+::: entry-link
+target = "ref/rule/sanity"
+title = "Sanity"
+:::
+
+::: entry-link
+target = "ref/rule/corruption"
+title = "Corruption"
+:::
+
+::: entry-link
+target = "ref/rule/curses-ha"
+title = "Curses"
+:::
+
+::: entry-link
+target = "ref/rule/horror-environments"
+title = "Horror Environments"
+:::
+
+::: entry-link
+target = "ref/rule/fleshwarping"
+title = "Fleshwarping"
+:::
+
+::: entry-link
+target = "ref/rule/madness"
+title = "Madness"
+:::
+
+::: entry-link
+target = "ref/rule/running-horror-adventures"
+title = "Running Horror Adventures"
+:::

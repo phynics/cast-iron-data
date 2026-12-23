@@ -19,3 +19,23 @@ moving, adjudicates situations, and tailors the storyline to the player's tastes
 you'll find all the information you need on how to run the best game you possibly can, from tips and
 tricks to the tools of the trade, plus primers on avoiding common problems, the math behind the
 game, and how to design different types of adventures.
+
+::: entry-link
+target = "ref/rule/gming-style-choices"
+title = "GMing Style Choices"
+:::
+
+::: entry-link
+target = "ref/rule/pregame-preparation"
+title = "Pre-Game Preparation"
+:::
+
+::: entry-link
+target = "ref/rule/running-the-game"
+title = "Running the Game"
+:::
+
+::: entry-link
+target = "ref/rule/post-game"
+title = "Post Game"
+:::

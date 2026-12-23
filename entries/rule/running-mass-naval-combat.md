@@ -25,3 +25,18 @@ For each squadron, place a number of appropriately sized ship counters on the ta
 adjacent to each other. Actual placement on the table is irrelevant; since these fleet battle rules
 are streamlined and simplified, the allocation of damage represents the ships maneuvering and
 shifting position during the battle.
+
+::: entry-link
+target = "ref/rule/battle-phase"
+title = "Battle Phase"
+:::
+
+::: entry-link
+target = "ref/rule/rout-phase"
+title = "Rout Phase"
+:::
+
+::: entry-link
+target = "ref/rule/victory"
+title = "Victory"
+:::

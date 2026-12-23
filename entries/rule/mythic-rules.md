@@ -22,3 +22,38 @@ moment is almost here. Their hour is at hand.
 
 _You have toggled Mythic feats and spells off on the settings page. You will need to toggle it back
 on in order to see them._
+
+::: entry-link
+target = "ref/rule/what-is-mythic"
+title = "What is Mythic?"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-heroes"
+title = "Mythic Heroes"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-feats"
+title = "Mythic Feats"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-spells"
+title = "Mythic Spells"
+:::
+
+::: entry-link
+target = "ref/rule/running-a-mythic-game"
+title = "Running a Mythic Game"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-magic-items"
+title = "Mythic Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-monsters"
+title = "Mythic Monsters"
+:::
