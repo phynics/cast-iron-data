@@ -29,7 +29,6 @@ trades = [
   { replaces = "Startling shot deed", feature = "deeds", power = "startling shot", by = ["munitions-master"] },
   { replaces = "Lightning reload deed", feature = "deeds", power = "lightning reload", by = ["skeleton-crew"] },
   { replaces = "Menacing shot deed", feature = "deeds", power = "menacing shot", by = ["anti-air-targeting"] },
-  { alters = "Gun training", feature = "gun-training", by = ["heavy-gunner"] },
 ]
 +++
 

@@ -12,8 +12,8 @@ ref/arc-alchemist/energy-scientist	extra	Bombs	Energy Bombs says it alters bombs
 ref/arc-alchemist/energy-scientist	extra	Brew potion	Energy Bombs replaces brew potion; the row leaves it out
 ref/arc-alchemist/metamorph	extra	Alchemy	Shapechanger replaces alchemy; the row lists its parts differently
 ref/arc-alchemist/metamorph	extra	mutagen	Shapechanger replaces alchemy, which it says includes mutagen
-ref/arc-alchemist/psychonaut	missing	Bomb Damage Increase	same thing in other words: the unresolved trade Increase to bomb damage at this level
-ref/arc-alchemist/reanimator	missing	Bomb Damage Increase	same thing in other words: the unresolved trade Increase to bomb damage at this level
+ref/arc-alchemist/psychonaut	missing	Bomb Damage Increase	same thing in other words: the trade Increase to bomb damage at this level
+ref/arc-alchemist/reanimator	missing	Bomb Damage Increase	same thing in other words: the trade Increase to bomb damage at this level
 ref/arc-alchemist/vaultbreaker	extra	Discoveries	Rogue Talents says it alters discoveries; the row omits them
 ref/arc-antipaladin/blighted-myrmidon	missing	Smite Good use	same thing in other words: the trade Use of smite good gained at 10th level
 ref/arc-antipaladin/tyrant	extra	Section on ex-antipaladins	Tyrant's Code alters it; the row names only the code
@@ -82,7 +82,7 @@ ref/arc-companion/verdant-companion	no-row	-	no row in the class entry; every tr
 ref/arc-companion/wrecker	no-row	-	no row in the class entry; every trade read against the text: Destructive Wrecker replaces Share Spells and Multiattack; no others
 ref/arc-druid/ape-shaman	extra	Nature bond	Its Nature Bond limits companion and domains; row omits it
 ref/arc-druid/ape-shaman	extra	Wild empathy	Its Wild Empathy changes use with primates; row omits it
-ref/arc-druid/ape-shaman	extra	Wild shape	Its Wild Shape changes effective level; row omits it
+ref/arc-druid/ape-shaman	extra	Wild shape	print states no trade; the official FAQ of 2014-01-02 says the animal shamans' wild shape replaces it
 ref/arc-druid/ape-shaman	extra	Woodland stride	Totem Transformation replaces it; the row leaves it out
 ref/arc-druid/aquatic-druid	extra	Wild empathy	Its Wild Empathy changes eligible creatures; the row omits it
 ref/arc-druid/aquatic-druid	extra	Wild shape	Its Wild Shape delays and weakens the ability; the row omits it
@@ -123,7 +123,7 @@ ref/arc-druid/lion-shaman	extra	Wild shape	print states no trade; the official F
 ref/arc-druid/lion-shaman	extra	Woodland stride	print states no trade for the Advanced Player's Guide shamans; the same feature of the Ultimate Combat shamans replaces it, so the trade stays
 ref/arc-druid/mountain-druid	extra	Wild shape	Its Wild Shape delays it and changes forms; the row omits it
 ref/arc-druid/plains-druid	extra	Wild shape	Its Wild Shape delays and weakens it; row omits it
-ref/arc-druid/reincarnated-druid	extra	Wild shape	Wild Shape delays and weakens it without a trade sentence; the stored replacement comes from the import
+ref/arc-druid/reincarnated-druid	extra	Wild shape	Its Wild Shape delays and weakens it; the row omits it
 ref/arc-druid/saurian-shaman	extra	A thousand faces	Totemic Summons works as the dragon shaman's, which replaces it
 ref/arc-druid/saurian-shaman	extra	Nature bond	Nature Bond limits companions and domains; the row omits it
 ref/arc-druid/saurian-shaman	extra	Wild empathy	Wild Empathy changes its use with reptiles; the row omits it
@@ -186,7 +186,6 @@ ref/arc-gunslinger/gulch-gunner	extra	The ability to regain grit from a critical
 ref/arc-gunslinger/mysterious-stranger	extra	Bleeding wound deed	Clipping Shot replaces it; the row leaves it out
 ref/arc-gunslinger/pistolero	extra	Bleeding wound deed	Twin Shot Knockdown replaces it; the row leaves it out
 ref/arc-gunslinger/pistolero	missing	Menacing Shot Deed	the row disagrees with the archetype text: it replaces the bleeding wound deed
-ref/arc-gunslinger/wyrm-sniper	extra	Gun training	the text adds choices to the feature; the official FAQ of 2015-01-06 counts that as altering it
 ref/arc-gunslinger/wyrm-sniper	extra	Startling shot deed	Munitions Master replaces it; the row misspells it Starling Shot
 ref/arc-gunslinger/wyrm-sniper	missing	Starling Shot Deed	misspelling in the row: the trade Startling shot deed
 ref/arc-hunter/packmaster	extra	Precise companion	Pack Bond limits it to one companion; the row omits it
@@ -215,8 +214,6 @@ ref/arc-investigator/gravedigger	extra	Poison lore	Read the Bones replaces it; t
 ref/arc-investigator/gravedigger	extra	investigator talents	Limited Alchemy and Focus Talent alter them; row omits it
 ref/arc-investigator/guardian-of-immortality	missing	Poison Immunity	same thing in other words: the trade Immunity to poison
 ref/arc-investigator/questioner	extra	Investigator talents	Restricted Talents alters them; the row leaves them out
-ref/arc-investigator/star-watcher	extra	Investigator talents	the text adds choices to the feature; the official FAQ of 2015-01-06 counts that as altering it
-ref/arc-investigator/steel-hound	extra	Investigator talents	the text adds choices to the feature; the official FAQ of 2015-01-06 counts that as altering it
 ref/arc-investigator/toxin-codexer	extra	Poison lore	The archetype's Poison Lore grants it at 1st level; row omits it
 ref/arc-kineticist/aquakinetcist	extra	Cold simple blast	Ice Propagation says it alters the cold simple blast
 ref/arc-kineticist/arakineticist	extra	Elemental focus	Living Curse forces the void element; row omits it

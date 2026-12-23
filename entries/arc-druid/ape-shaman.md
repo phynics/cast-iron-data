@@ -30,7 +30,7 @@ trades = [
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["bonus-feat"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
   { alters = "Wild empathy", feature = "wild-empathy", by = ["wild-empathy"] },
-  { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
+  { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
 ]
 +++
 

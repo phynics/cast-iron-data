@@ -27,7 +27,7 @@ features = [
 trades = [
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["mysterious-stranger"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-death-s-touch"] },
-  { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
+  { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["cheat-death"] },
   { replaces = "Timeless body", feature = "timeless-body", by = ["tongue-of-the-sun-and-moon"] },
 ]
