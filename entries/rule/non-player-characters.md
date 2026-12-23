@@ -20,3 +20,33 @@ sometimes aiding, sometimes threatening, yet always contributing something to th
 non-player characters, the populations of entire campaign worlds, the monsters and villains of plots
 crude and nefarious, allies and agents, royals and shopkeeps, and the limitless arsenal of a
 storyteller's imagination.
+
+::: entry-link
+target = "ref/rule/cast-of-characters"
+title = "Cast of Characters"
+:::
+
+::: entry-link
+target = "ref/rule/making-npcs-unique"
+title = "Making NPCs Unique"
+:::
+
+::: entry-link
+target = "ref/rule/life-of-an-npc"
+title = "Life of an NPC"
+:::
+
+::: entry-link
+target = "ref/rule/npc-boons"
+title = "NPC Boons"
+:::
+
+::: entry-link
+target = "ref/rule/villains"
+title = "Villains"
+:::
+
+::: entry-link
+target = "ref/rule/npc-creators-toolbox"
+title = "NPC Creator's Toolbox"
+:::

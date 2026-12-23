@@ -26,6 +26,11 @@ Each resource added to an army increases the army's weekly Consumption by the li
 The costs listed are for a Medium army. Resources for a smaller or larger army cost proportionately
 less or more than this amount, as per Table 4-16: Resource Scaling.
 
+::: entry-link
+target = "ref/rule/transfering-resources"
+title = "Transfering Resources"
+:::
+
 ### Table 4-16: Resource Scaling
 
 |Army Size|Multiplier|

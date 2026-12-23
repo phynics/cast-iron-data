@@ -61,19 +61,6 @@ The seven core races have wildly different abilities, personalities, and societi
 time, all seven races are quite similar - none of the races here deviate too far from humanity, and
 all of their abilities are roughly equal and balanced.
 
-### Favored Class Bonuses
-
-The final section for each racial description describes alternative benefits for members of that
-race taking certain classes as a favored class. The normal benefit of having a favored class is
-simple and effective: your character gains one extra hit point or one extra skill rank each time she
-gains a level in that class. The alternate favored class abilities listed here may not have as broad
-an appeal as the standard choices. They are designed to reflect flavorful options that might be less
-useful in general but prove handy in the right situations or for a character with the right focus.
-Most of them play off racial archetypes, like a half-orc's toughness and proclivity for breaking
-things or elven grace and finesse.
-
-See [Favored Class](ref/rule/favored-class) for more information.
-
 ::: entry-link
 target = "ref/carried/advanced-race-guide/rules/core-races"
 title = "Core Races"
@@ -93,3 +80,16 @@ title = "Uncommon Races"
 target = "ref/rule/rare-races"
 title = "Rare Races"
 :::
+
+### Favored Class Bonuses
+
+The final section for each racial description describes alternative benefits for members of that
+race taking certain classes as a favored class. The normal benefit of having a favored class is
+simple and effective: your character gains one extra hit point or one extra skill rank each time she
+gains a level in that class. The alternate favored class abilities listed here may not have as broad
+an appeal as the standard choices. They are designed to reflect flavorful options that might be less
+useful in general but prove handy in the right situations or for a character with the right focus.
+Most of them play off racial archetypes, like a half-orc's toughness and proclivity for breaking
+things or elven grace and finesse.
+
+See [Favored Class](ref/rule/favored-class) for more information.

@@ -24,3 +24,28 @@ your PCs' skills, you should customize a puzzle to both your players' skills and
 characteristics. When putting together a puzzle, riddle, or similar knowledge-based challenge for
 your campaign, consider the four parts of a well-orchestrated puzzle: the setup, the mechanism, the
 clues, and the answer.
+
+::: entry-link
+target = "ref/rule/the-setup"
+title = "The Setup"
+:::
+
+::: entry-link
+target = "ref/rule/the-mechanism"
+title = "The Mechanism"
+:::
+
+::: entry-link
+target = "ref/rule/the-clues"
+title = "The Clues"
+:::
+
+::: entry-link
+target = "ref/rule/the-answer"
+title = "The Answer"
+:::
+
+::: entry-link
+target = "ref/rule/sample-puzzles"
+title = "Sample Puzzles"
+:::

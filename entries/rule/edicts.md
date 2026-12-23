@@ -23,3 +23,23 @@ In the Edict phase of the kingdom turn, you may set the Holiday, Promotion, and 
 categories to whatever level you want, as well as decide how much of your allowed improvement from
 the Improvement edict you'll use. For example, you may decide that this turn holidays are quarterly,
 promotions are aggressive, taxation is minimal, and you won't build any improvements.
+
+::: entry-link
+target = "ref/rule/holiday-edicts"
+title = "Holiday Edicts"
+:::
+
+::: entry-link
+target = "ref/rule/improvement-edicts"
+title = "Improvement Edicts"
+:::
+
+::: entry-link
+target = "ref/rule/promotion-edicts"
+title = "Promotion Edicts"
+:::
+
+::: entry-link
+target = "ref/rule/taxation-edicts"
+title = "Taxation Edicts"
+:::

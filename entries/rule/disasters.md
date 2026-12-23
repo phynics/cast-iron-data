@@ -25,3 +25,18 @@ natural and supernatural. Some disasters happen quickly, like earthquakes and ts
 progress through several stages, like forest fires, volcanoes, and undead uprisings. Adjust the
 pacing of the adventure to fit the disaster, allowing the events to unfold over mere minutes or over
 several days as your needs require.
+
+::: entry-link
+target = "ref/rule/volcanoes"
+title = "Volcanoes"
+:::
+
+::: entry-link
+target = "ref/rule/tsunamis"
+title = "Tsunamis"
+:::
+
+::: entry-link
+target = "ref/rule/undead-uprising"
+title = "Undead Uprising"
+:::

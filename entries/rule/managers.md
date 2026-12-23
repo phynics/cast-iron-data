@@ -34,6 +34,16 @@ contacting you (and leave funds set aside to pay for it) in case something requi
 attention.
 
 ::: entry-link
+target = "ref/rule/reading-a-manager-stat-block"
+title = "Reading a Manager Stat Block"
+:::
+
+::: entry-link
+target = "ref/rule/example-managers"
+title = "Example Managers"
+:::
+
+::: entry-link
 target = "ref/rule/wilderness-managers"
 title = "Wilderness Managers"
 :::

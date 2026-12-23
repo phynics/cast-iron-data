@@ -39,6 +39,21 @@ has a great deal to offer, though some other paths might also prove useful to th
 **Bonus Hit Points:** Whenever you gain an archmage tier, you gain 3 bonus hit points. These hit
 points stack with themselves, and don't affect your overall Hit Dice or other statistics.
 
+::: entry-link
+target = "ref/rule/archmage-1"
+title = "1st-Tier Archmage Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/archmage-3"
+title = "3rd-Tier Archmage Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/archmage-6"
+title = "6th-Tier Archmage Path Abilities"
+:::
+
 ### Path Features
 
 As you gain new tiers, you gain the following abilities.

@@ -23,6 +23,16 @@ is using a [spell-like ability](ref/umr/spell-like-abilities) that doesn't have 
 use half the caster level of the spell-like ability instead.
 
 ::: entry-link
+target = "ref/rule/minor-spellblights"
+title = "Minor Spellblights"
+:::
+
+::: entry-link
+target = "ref/rule/major-spellblights"
+title = "Major Spellblights"
+:::
+
+::: entry-link
 target = "ref/rule/benefits-of-harmful-conditions"
 title = "Benefits of Harmful Conditions"
 :::

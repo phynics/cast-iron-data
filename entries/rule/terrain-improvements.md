@@ -33,6 +33,71 @@ old improvement but gain the benefit of the new improvement.
 
 **Cost:** This line gives the cost in BP to build the terrain improvement.
 
+::: entry-link
+target = "ref/rule/aqueduct"
+title = "Aqueduct"
+:::
+
+::: entry-link
+target = "ref/rule/bridge"
+title = "Bridge"
+:::
+
+::: entry-link
+target = "ref/rule/canal"
+title = "Canal"
+:::
+
+::: entry-link
+target = "ref/rule/farm"
+title = "Farm"
+:::
+
+::: entry-link
+target = "ref/rule/fishery"
+title = "Fishery"
+:::
+
+::: entry-link
+target = "ref/rule/fort"
+title = "Fort"
+:::
+
+::: entry-link
+target = "ref/rule/highway"
+title = "Highway"
+:::
+
+::: entry-link
+target = "ref/rule/mine"
+title = "Mine"
+:::
+
+::: entry-link
+target = "ref/rule/quarry"
+title = "Quarry"
+:::
+
+::: entry-link
+target = "ref/rule/road"
+title = "Road"
+:::
+
+::: entry-link
+target = "ref/rule/sawmill"
+title = "Sawmill"
+:::
+
+::: entry-link
+target = "ref/rule/watchtower"
+title = "Watchtower"
+:::
+
+::: entry-link
+target = "ref/rule/special-terrain"
+title = "Special Terrain"
+:::
+
 ### Table 4-6: Terrain and Terrain Improvements
 
 |Terrain|Exploration Time^[1](ref/rule/terrain-improvements#footnote-1)^|Preparation Time^[2](ref/rule/terrain-improvements#footnote-2)^|Preparation Cost^[3](ref/rule/terrain-improvements#footnote-3)^|Farm Cost^[4](ref/rule/terrain-improvements#footnote-4)^|Road Cost^[5](ref/rule/terrain-improvements#footnote-5)^ ^[6](ref/rule/terrain-improvements#footnote-6)^|

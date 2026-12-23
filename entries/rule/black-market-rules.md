@@ -23,6 +23,16 @@ normal market price unless noted otherwise. Black markets by their very nature a
 because the sellers and buyers are criminals, local taxes and tariffs aren't paid, or the items or
 services are banned or stolen.
 
+::: entry-link
+target = "ref/rule/black-market-stat-blocks"
+title = "Black Market Stat Blocks"
+:::
+
+::: entry-link
+target = "ref/rule/black-market-qualities-disadvantages-feats"
+title = "Black Market Qualities, Disadvantages, and Feats"
+:::
+
 ### Black Market Statistics
 
 |Type|Population Range|Access DC|Modifiers|Qualities|Danger|Purchase Limit|
@@ -48,13 +58,3 @@ services are banned or stolen.
 ###### ^1^ {#footnote-a}
 
 At this size, nearly all magic items of their category are available for purchase
-
-::: entry-link
-target = "ref/rule/black-market-stat-blocks"
-title = "Black Market Stat Blocks"
-:::
-
-::: entry-link
-target = "ref/rule/black-market-qualities-disadvantages-feats"
-title = "Black Market Qualities, Disadvantages, and Feats"
-:::

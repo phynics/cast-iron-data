@@ -39,25 +39,6 @@ the [Gaining Background Skills](ref/rule/gaining-background-skills) section. The
 characters and their skills more versatile, but because they boost non-adventuring skills, they're
 unlikely to unbalance a campaign.
 
-### Converting Characters
-
-Implementing background skills in an established campaign is easy. To convert a character's skill
-ranks into this system, first determine the total number of background skill ranks she has - this is
-equal to 2 × the PC's character level. Next, find out how many ranks she has already spent on skills
-that are background skills under this system. The character gains that number of regular skill ranks
-to spend on any skills - essentially refunding the regular skill ranks spent on background skills.
-Finally, subtract this number from the character's total number of background skill ranks to
-determine how many background skill ranks she still has to spend. For example, a 5th-level rogue
-would have 10 background skill ranks. If she had already put 5 ranks into skills that are now
-background skills, she would spend 5 of her background skill ranks on those skills, freeing up the
-original 5 ranks to spend on any skills, and she would still have 5 background skill ranks left to
-spend on background skills.
-
-The GM might want to allow some amount of retraining to factor in the new background skills. A
-character who took Profession (poet) might prefer to put those ranks in Artistry (poetry) instead,
-or a character who took Knowledge (geography) to represent the time she spent traveling a specific
-river might take Lore in that river instead.
-
 ::: entry-link
 target = "ref/rule/skill-changes"
 title = "Skill Changes"
@@ -82,3 +63,22 @@ title = "New Skills"
 target = "ref/rule/expanded-skill-uses"
 title = "Expanded Skill Uses"
 :::
+
+### Converting Characters
+
+Implementing background skills in an established campaign is easy. To convert a character's skill
+ranks into this system, first determine the total number of background skill ranks she has - this is
+equal to 2 × the PC's character level. Next, find out how many ranks she has already spent on skills
+that are background skills under this system. The character gains that number of regular skill ranks
+to spend on any skills - essentially refunding the regular skill ranks spent on background skills.
+Finally, subtract this number from the character's total number of background skill ranks to
+determine how many background skill ranks she still has to spend. For example, a 5th-level rogue
+would have 10 background skill ranks. If she had already put 5 ranks into skills that are now
+background skills, she would spend 5 of her background skill ranks on those skills, freeing up the
+original 5 ranks to spend on any skills, and she would still have 5 background skill ranks left to
+spend on background skills.
+
+The GM might want to allow some amount of retraining to factor in the new background skills. A
+character who took Profession (poet) might prefer to put those ranks in Artistry (poetry) instead,
+or a character who took Knowledge (geography) to represent the time she spent traveling a specific
+river might take Lore in that river instead.

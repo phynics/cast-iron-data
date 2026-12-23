@@ -21,6 +21,41 @@ a look at the primary adversary, and ideas for further adventures. Some of these
 heroes' mythic origin, but they can easily be tailored for PCs who have already gone on other mythic
 adventures.
 
+::: entry-link
+target = "ref/rule/eternal-gaze"
+title = "Eternal Gaze"
+:::
+
+::: entry-link
+target = "ref/rule/falling-stars"
+title = "Falling Stars"
+:::
+
+::: entry-link
+target = "ref/rule/for-love-of-sport"
+title = "For Love of Sport"
+:::
+
+::: entry-link
+target = "ref/rule/legacy-of-earth"
+title = "Legacy of Earth"
+:::
+
+::: entry-link
+target = "ref/rule/the-nascent-sphere"
+title = "The Nascent Sphere"
+:::
+
+::: entry-link
+target = "ref/rule/perilous-peaks"
+title = "Perilous Peaks"
+:::
+
+::: entry-link
+target = "ref/rule/unexpected-travels"
+title = "Unexpected Travels"
+:::
+
 ### Moments of Powerlessness
 
 Many stories in novels, comic books, television shows, and movies involve powerful characters losing

@@ -24,6 +24,31 @@ information will influence your choice of skills, traits, story feats, and penal
 ground you in the campaign world.
 
 ::: entry-link
+target = "ref/rule/circumstances-of-birth"
+title = "Circumstances of Birth"
+:::
+
+::: entry-link
+target = "ref/rule/family"
+title = "Family"
+:::
+
+::: entry-link
+target = "ref/rule/region"
+title = "Region"
+:::
+
+::: entry-link
+target = "ref/rule/social-rank-and-education"
+title = "Social Rank and Education"
+:::
+
+::: entry-link
+target = "ref/rule/magic-2"
+title = "Magic"
+:::
+
+::: entry-link
 target = "ref/rule/religion-and-ritual"
 title = "Religion and Ritual"
 :::

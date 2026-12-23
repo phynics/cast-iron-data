@@ -46,65 +46,6 @@ gameplay and interaction with NPCs associated with the organization. Additional 
 to earn affiliation is presented in each group's section, along with a short example encounter GMs
 can use as inspiration for setting up the attempt to affiliate with the group.
 
-### Affiliations for Adventuring Parties
-
-At the GM's discretion, an entire adventuring party can have a group affiliation. In such a case,
-the assumption is that the campaign the GM has chosen to run involves the whole party being agents
-of a specific group. Once the GM assigns a group affiliation, all members of the party are treated
-as if they were affiliated with that group. This affiliation does not take up any individual PC's
-affiliation slots.
-
-Alternatively, a party can use rules for membership in groups, such as those presented in
-[factions](ref/rule/factions), or joining a group could be a significant part of a published
-campaign. In such a case, a character automatically gains affiliation with a group once he
-successfully joins the group in question.
-
-### Afiliations for NPCs
-
-An NPC should typically have only one affiliation (if any), and the GM gets to decide what that
-affiliation is. Yet there is no maximum number of affiliations for NPCs - an NPC can have as many as
-are needed for the GM to tell the story she wishes to tell. It's generally unnecessary to list in an
-NPC's statistics what affiliations he has, since that should be clear from the NPC's background.
-
-### Rivals
-
-Note that certain groups have rivals listed in their group stat blocks, representing long-standing
-conflicts with other groups. The [Aspis Consortium](ref/rule/aff-profiteers) and the Pathfinder
-Society are perennial enemies, and the [Hellknights](ref/rule/aff-lawknights) and the Bellflower
-Network have long been at odds. There's no reason that characters of rival affiliations can't exist
-in the same adventuring party (although such a group will likely be more prone to party strife than
-others), but a single character cannot normally have an affiliation with two rival groups.
-
-### Abandoning Affiliations
-
-A character can abandon an affiliation at any time, but she cannot replace the abandoned affiliation
-with a new affiliation until she has gained at least 1 character level (unless the GM decrees
-otherwise). Once a character has abandoned her affiliation with a group, only exceptional
-circumstances can allow her to regain her affiliation with that group. Abandoning an affiliation may
-have in-game repercussions, as members of the group may not take kindly to learning that a character
-has deserted them.
-
-When a character abandons an affiliation, she cannot gain new options from that group until her
-affiliation with the group is restored. However, she does not lose access to options she already
-has, and can still gain access to affiliation options via alternative means. If a character has a
-prestige class or archetype associated with a group, she can continue to gain levels in that class
-or archetype, regardless of her current affiliation status with that group.
-
-As an alternative way to gain more affiliation slots rather than abandoning one, a character could
-take the [Additional Affiliations](ref/feat/additional-affiliations) feat to expand her set of
-affiliations without having to sacrifice existing affiliations. And of course, if a character's
-Charisma score (and thus her Charisma modifier) permanently increases, she can gain access to new
-affiliation slots as a result.
-
-### Important Notes
-
-**1:** The affiliations listed here were printed in Adventurer's Guide and have been converted into
-generic entities, removing proper names and Pathfinder-specific lore that likely isn't considered
-Open Game Content.
-
-**2:** There was also a separate publication with rules for [Factions](ref/rule/factions) that can
-be used with/instead of these rules.
-
 ::: entry-link
 target = "ref/rule/aff-swordmasters"
 title = "Swordmasters"
@@ -164,3 +105,62 @@ title = "Dwarven Animists"
 target = "ref/rule/aff-storms"
 title = "Storm Seekers"
 :::
+
+### Affiliations for Adventuring Parties
+
+At the GM's discretion, an entire adventuring party can have a group affiliation. In such a case,
+the assumption is that the campaign the GM has chosen to run involves the whole party being agents
+of a specific group. Once the GM assigns a group affiliation, all members of the party are treated
+as if they were affiliated with that group. This affiliation does not take up any individual PC's
+affiliation slots.
+
+Alternatively, a party can use rules for membership in groups, such as those presented in
+[factions](ref/rule/factions), or joining a group could be a significant part of a published
+campaign. In such a case, a character automatically gains affiliation with a group once he
+successfully joins the group in question.
+
+### Afiliations for NPCs
+
+An NPC should typically have only one affiliation (if any), and the GM gets to decide what that
+affiliation is. Yet there is no maximum number of affiliations for NPCs - an NPC can have as many as
+are needed for the GM to tell the story she wishes to tell. It's generally unnecessary to list in an
+NPC's statistics what affiliations he has, since that should be clear from the NPC's background.
+
+### Rivals
+
+Note that certain groups have rivals listed in their group stat blocks, representing long-standing
+conflicts with other groups. The [Aspis Consortium](ref/rule/aff-profiteers) and the Pathfinder
+Society are perennial enemies, and the [Hellknights](ref/rule/aff-lawknights) and the Bellflower
+Network have long been at odds. There's no reason that characters of rival affiliations can't exist
+in the same adventuring party (although such a group will likely be more prone to party strife than
+others), but a single character cannot normally have an affiliation with two rival groups.
+
+### Abandoning Affiliations
+
+A character can abandon an affiliation at any time, but she cannot replace the abandoned affiliation
+with a new affiliation until she has gained at least 1 character level (unless the GM decrees
+otherwise). Once a character has abandoned her affiliation with a group, only exceptional
+circumstances can allow her to regain her affiliation with that group. Abandoning an affiliation may
+have in-game repercussions, as members of the group may not take kindly to learning that a character
+has deserted them.
+
+When a character abandons an affiliation, she cannot gain new options from that group until her
+affiliation with the group is restored. However, she does not lose access to options she already
+has, and can still gain access to affiliation options via alternative means. If a character has a
+prestige class or archetype associated with a group, she can continue to gain levels in that class
+or archetype, regardless of her current affiliation status with that group.
+
+As an alternative way to gain more affiliation slots rather than abandoning one, a character could
+take the [Additional Affiliations](ref/feat/additional-affiliations) feat to expand her set of
+affiliations without having to sacrifice existing affiliations. And of course, if a character's
+Charisma score (and thus her Charisma modifier) permanently increases, she can gain access to new
+affiliation slots as a result.
+
+### Important Notes
+
+**1:** The affiliations listed here were printed in Adventurer's Guide and have been converted into
+generic entities, removing proper names and Pathfinder-specific lore that likely isn't considered
+Open Game Content.
+
+**2:** There was also a separate publication with rules for [Factions](ref/rule/factions) that can
+be used with/instead of these rules.

@@ -41,6 +41,36 @@ likely face.
 
 **Ending:** This describes a few ways the campaign might reach its mythic climax.
 
+::: entry-link
+target = "ref/rule/eldritch-magic"
+title = "Eldritch Magic"
+:::
+
+::: entry-link
+target = "ref/rule/legendary-encounter"
+title = "Legendary Encounter"
+:::
+
+::: entry-link
+target = "ref/rule/lost-inheritance"
+title = "Lost Inheritance"
+:::
+
+::: entry-link
+target = "ref/rule/planar-might"
+title = "Planar Might"
+:::
+
+::: entry-link
+target = "ref/rule/power-of-the-gods"
+title = "Power of the Gods"
+:::
+
+::: entry-link
+target = "ref/rule/stolen-might"
+title = "Stolen Might"
+:::
+
 ### The Monomyth
 
 The structure of a mythic game is drawn from the concept of the "monomyth," outlined in Joseph

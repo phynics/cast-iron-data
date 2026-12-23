@@ -16,3 +16,18 @@ kind = "none"
 
 The following racial traits augment a race's ability to use magic or grant
 [spell-like abilities](ref/umr/spell-like-abilities).
+
+::: entry-link
+target = "ref/rule/standard-magical-traits"
+title = "Standard Magical Traits"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-magical-traits"
+title = "Advanced Magical Traits"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-magical-traits"
+title = "Monstrous Magical Traits"
+:::

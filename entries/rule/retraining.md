@@ -56,3 +56,53 @@ permanent parts of your heritage, such as a sorcerer's bloodline. The cost of re
 things presumably includes magical or alchemical alterations to your body. The GM might rule that
 these changes are unavailable in the campaign, are only available under rare circumstances, take
 longer, are temporary, require some sort of quest, or are more expensive than the listed cost.
+
+::: entry-link
+target = "ref/rule/ability-score-increase"
+title = "Retraining Ability Score Increases"
+:::
+
+::: entry-link
+target = "ref/rule/archetype"
+title = "Retraining Archetypes"
+:::
+
+::: entry-link
+target = "ref/rule/class-feature"
+title = "Retraining Class Features"
+:::
+
+::: entry-link
+target = "ref/rule/class-level"
+title = "Retraining Class Levels"
+:::
+
+::: entry-link
+target = "ref/rule/feat"
+title = "Retraining Feats"
+:::
+
+::: entry-link
+target = "ref/rule/hit-points-ucp"
+title = "Retraining Hit Points"
+:::
+
+::: entry-link
+target = "ref/rule/new-language"
+title = "Retraining a New Language"
+:::
+
+::: entry-link
+target = "ref/rule/racial-trait"
+title = "Retraining Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/skill-ranks"
+title = "Retraining Skill Ranks"
+:::
+
+::: entry-link
+target = "ref/rule/spells-known"
+title = "Retraining Spells Known"
+:::

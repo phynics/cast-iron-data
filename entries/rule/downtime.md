@@ -53,6 +53,11 @@ final judge of what is possible using this system; these rules simply take much 
 from busy GMs, allowing them more time to work on creating adventures and other campaign issues.
 
 ::: entry-link
+target = "ref/rule/downtime-overview"
+title = "Downtime Overview"
+:::
+
+::: entry-link
 target = "ref/rule/downtime-activities"
 title = "Downtime Activities"
 :::

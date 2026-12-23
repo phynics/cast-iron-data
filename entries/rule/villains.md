@@ -33,3 +33,18 @@ campaign being run and the threats therein; brutal villains typically have bruta
 cunning opponents tend toward more subtle plots. In many ways, an adventure is embodied by its main
 villain or villains, and GMs should take the time to prepare accordingly. GMs hoping to run
 effective and memorable villains in their campaigns should consider some of the following advice.
+
+::: entry-link
+target = "ref/rule/villainous-archetypes"
+title = "Villainous Archetypes"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-villainy"
+title = "Advanced Villainy"
+:::
+
+::: entry-link
+target = "ref/rule/playing-villains"
+title = "Playing Villains"
+:::

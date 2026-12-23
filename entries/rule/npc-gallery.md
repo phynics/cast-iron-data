@@ -46,6 +46,11 @@ Ultimately, these characters provide GMs with increased tools and options, remov
 hoc statistics generation and many other game interruptions, and free GMs to focus their time and
 creativity on the most exciting parts of their games: their own adventures.
 
+::: entry-link
+target = "ref/rule/list-of-npcs"
+title = "A List of NPCs"
+:::
+
 ### An NPC by Any Other Name
 
 This section provides statistics for all manner of travelers and shopkeeps, guardsmen and drunkards,

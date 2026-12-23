@@ -29,6 +29,31 @@ tables of honor point adjustments for the various types of codes provide example
 would cause you to gain or lose honor points. The honor point values are guidelines; the GM should
 adjust them as appropriate to the situation and campaign.
 
+::: entry-link
+target = "ref/rule/chivalric-code"
+title = "Chivalric Code"
+:::
+
+::: entry-link
+target = "ref/rule/criminal-code"
+title = "Criminal Code"
+:::
+
+::: entry-link
+target = "ref/rule/political-code"
+title = "Political Code"
+:::
+
+::: entry-link
+target = "ref/rule/samurai-code"
+title = "Samurai Code"
+:::
+
+::: entry-link
+target = "ref/rule/tribal-code"
+title = "Tribal Code"
+:::
+
 ### General Honor Events
 
 These events are appropriate for most honor codes, including the individual codes that follow.
@@ -66,28 +91,3 @@ Per 40,000 gp of the item's price.
 ###### ^4^ {#footnote-4}
 
 Per 40,000 gp of the item's price. Artifacts with no price grant 5 honor points for this purpose
-
-::: entry-link
-target = "ref/rule/chivalric-code"
-title = "Chivalric Code"
-:::
-
-::: entry-link
-target = "ref/rule/criminal-code"
-title = "Criminal Code"
-:::
-
-::: entry-link
-target = "ref/rule/political-code"
-title = "Political Code"
-:::
-
-::: entry-link
-target = "ref/rule/samurai-code"
-title = "Samurai Code"
-:::
-
-::: entry-link
-target = "ref/rule/tribal-code"
-title = "Tribal Code"
-:::

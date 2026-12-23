@@ -20,6 +20,21 @@ group wants to play. Some prefer a fast-paced game, where characters gain levels
 while others prefer a game where advancement occurs less frequently. In the end, it is up to your
 group to decide what rate fits you best. Characters advance in level according to Table 3-1.
 
+::: entry-link
+target = "ref/rule/advancing-your-character"
+title = "Advancing Your Character"
+:::
+
+::: entry-link
+target = "ref/rule/multiclassing"
+title = "Multiclassing"
+:::
+
+::: entry-link
+target = "ref/rule/favored-class"
+title = "Favored Class"
+:::
+
 ### Table 3-1: Character Advancement and Level-Dependent Bonuses
 
 |Character Level|Slow|Medium|Fast|Feats|Ability Score|
@@ -44,18 +59,3 @@ group to decide what rate fits you best. Characters advance in level according t
 |18th|2,700,000|1,800,000|1,200,000|-|-|
 |19th|3,850,000|2,550,000|1,700,000|10th|-|
 |20th|5,350,000|3,600,000|2,400,000|-|5th|
-
-::: entry-link
-target = "ref/rule/advancing-your-character"
-title = "Advancing Your Character"
-:::
-
-::: entry-link
-target = "ref/rule/multiclassing"
-title = "Multiclassing"
-:::
-
-::: entry-link
-target = "ref/rule/favored-class"
-title = "Favored Class"
-:::

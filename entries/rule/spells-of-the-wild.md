@@ -21,17 +21,6 @@ such as druids and rangers receive special attention. Spells that assist in navi
 settled regions of the world and those that manipulate weather or terrain are also explored in
 greater detail.
 
-### Intrigue in the Wild
-
-Applications of several [intrigue-themed spells](ref/rule/spells-of-intrigue) are also appropriate
-for wilderness campaigns. Intrigue-themed spells that are particularly appropriate for
-wilderness-heavy campaigns but were covered in that section include the following:
-
-- **[Low-Level Divinations](ref/rule/divinations):** blood biography, create treasure map, detect
-  poison, speak with animals, speak with plants
-- **[Mid-Level Divinations](ref/rule/divinations-2):** commune with nature, find the path, locate
-  creature, stone tell
-
 ::: entry-link
 target = "ref/rule/low-level-play-levels-1-6"
 title = "Low-Level Play (Levels 1-6)"
@@ -46,3 +35,14 @@ title = "Mid-Level Play (Levels 7-12)"
 target = "ref/rule/high-level-play-level-13"
 title = "High-Level Play (Level 13+)"
 :::
+
+### Intrigue in the Wild
+
+Applications of several [intrigue-themed spells](ref/rule/spells-of-intrigue) are also appropriate
+for wilderness campaigns. Intrigue-themed spells that are particularly appropriate for
+wilderness-heavy campaigns but were covered in that section include the following:
+
+- **[Low-Level Divinations](ref/rule/divinations):** blood biography, create treasure map, detect
+  poison, speak with animals, speak with plants
+- **[Mid-Level Divinations](ref/rule/divinations-2):** commune with nature, find the path, locate
+  creature, stone tell

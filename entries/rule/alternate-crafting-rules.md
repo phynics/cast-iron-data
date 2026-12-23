@@ -29,6 +29,26 @@ conjunction with the [downtime system](ref/rule/downtime).
 With this alternative system, use the following version of the Craft skill instead of the one
 presented in the Core Rulebook.
 
+::: entry-link
+target = "ref/rule/item-crafting-difficulties"
+title = "Item Crafting Difficulties"
+:::
+
+::: entry-link
+target = "ref/rule/supervising-helpers"
+title = "Supervising Helpers"
+:::
+
+::: entry-link
+target = "ref/rule/workshop"
+title = "Workshop"
+:::
+
+::: entry-link
+target = "ref/rule/special-raw-materials"
+title = "Special Raw Materials"
+:::
+
 ### Craft (Int)
 
 You are skilled in the creation of a specific group of items, such as armor or weapons. Like
@@ -102,23 +122,3 @@ intricate items take a day to repair, and all other items take 1d4 days to repai
 |Extremely intricate|DC 35|32 gp|
 |Poisons|DC = the Fortitude DC of the poison|32 gp|
 |Traps|Based on complexity, see text|32 gp|
-
-::: entry-link
-target = "ref/rule/item-crafting-difficulties"
-title = "Item Crafting Difficulties"
-:::
-
-::: entry-link
-target = "ref/rule/supervising-helpers"
-title = "Supervising Helpers"
-:::
-
-::: entry-link
-target = "ref/rule/workshop"
-title = "Workshop"
-:::
-
-::: entry-link
-target = "ref/rule/special-raw-materials"
-title = "Special Raw Materials"
-:::

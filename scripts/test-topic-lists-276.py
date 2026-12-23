@@ -17,7 +17,7 @@ import unittest
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parent / "topic-lists-276.py"
-TOPICS = ["weather", "twin", "linked", "child", "role", "parent", "moved", "lost", "weather", "tail"]
+TOPICS = ["weather", "twin", "linked", "child", "role", "parent", "moved", "lost", "weather", "guest", "tail"]
 
 
 def entry(eid, title, path, record, body):
@@ -45,11 +45,16 @@ class TopicLists(unittest.TestCase):
             ("moved-here", "Moved", "other", "moved_here", "M."),
             ("tail", 'The "Tail"', "rules_x", "tail", "T."),
         ]
+        files.append(("guest", "Guest", "rules_x", "guest", "G."))
+        (self.root / "publications.toml").write_text(
+            '[[publication]]\nid = "a"\n\n[[publication]]\nid = "guest-book"\nthird_party = true\n', encoding="utf-8")
         for name, title, path, record, text in files:
             (self.root / "entries" / "rule" / f"{name}.md").write_text(
                 entry(f"ref/rule/{name}", title, f"json/{path}.json", record, text), encoding="utf-8")
+        guest = self.root / "entries" / "rule" / "guest.md"
+        guest.write_text(guest.read_text(encoding="utf-8").replace('["a"]', '["guest-book"]'), encoding="utf-8")
         child = {"parent_topics": ["parent"]}
-        data = {name: child for name in ("weather", "twin", "linked", "child", "role", "tail")}
+        data = {name: child for name in ("weather", "twin", "linked", "child", "role", "guest", "tail")}
         data["parent"] = {"subtopics": TOPICS}
         (self.ds / "json" / "rules_x.json").write_text(json.dumps(data), encoding="utf-8")
         (self.ds / "json" / "other.json").write_text(
@@ -74,10 +79,12 @@ class TopicLists(unittest.TestCase):
 
     def test_apply_and_check(self):
         self.assertEqual(self.run_script("--apply").returncode, 0)
-        self.assertEqual(self.targets(), ["ref/rule/weather", "ref/rule/twin", "ref/rule/moved-here", "ref/rule/tail"])
+        self.assertEqual(self.targets(), ["ref/rule/weather", "ref/rule/twin", "ref/rule/child", "ref/rule/moved-here", "ref/rule/tail"])
         text = self.parent.read_text(encoding="utf-8")
         self.assertIn('title = "The \\"Tail\\""', text)
-        self.assertLess(text.index("Text."), text.index("::: entry-link"))
+        # after the introduction and before the entry's own first section
+        self.assertLess(text.index("See [Linked]"), text.index("::: entry-link"))
+        self.assertLess(text.rindex("::: entry-link"), text.index("## Role"))
         rows = {r.split("\t")[1]: r.split("\t")[2:5] for r in self.review.read_text(encoding="utf-8").splitlines()[1:]}
         self.assertEqual(rows["twin"], ["collision", "ref/rule/twin ref/rule/twin-two", "ref/rule/twin"])
         self.assertEqual(rows["moved"][0::2], ["no-record", "ref/rule/moved-here"])
@@ -100,10 +107,6 @@ class TopicLists(unittest.TestCase):
         r = self.run_script("--check")
         self.assertEqual(r.returncode, 2, r.stdout)
         self.assertIn("another order", r.stdout)
-
-    def test_include_children(self):
-        self.run_script("--apply", "--include-children")
-        self.assertIn("ref/rule/child", self.targets())
 
 
 if __name__ == "__main__":

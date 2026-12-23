@@ -33,6 +33,31 @@ title = "Steps 1 and 2: Basic Info and Determine Ability Scores"
 :::
 
 ::: entry-link
+target = "ref/rule/step-3-skills"
+title = "Step 3: Skills"
+:::
+
+::: entry-link
+target = "ref/rule/step-4-feats"
+title = "Step 4: Feats"
+:::
+
+::: entry-link
+target = "ref/rule/step-5-class-features"
+title = "Step 5: Class Features"
+:::
+
+::: entry-link
 target = "ref/rule/step-6-gear"
 title = "Step 6: Gear"
+:::
+
+::: entry-link
+target = "ref/rule/step-7-details"
+title = "Step 7: Details"
+:::
+
+::: entry-link
+target = "ref/rule/example-kiramor-the-forest-shadow"
+title = "Example: Kiramor, the Forest Shadow"
 :::

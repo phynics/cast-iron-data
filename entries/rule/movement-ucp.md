@@ -31,6 +31,16 @@ A typical wilderness hex is trackless (see [Table 7-8](ref/rule/overland-movemen
 humanoid-created roads or trails pass through it, trails by game animals might. If a hex contains
 more than one terrain type, treat it as the most prevalent terrain for the purpose of travel times.
 
+::: entry-link
+target = "ref/rule/keep-things-interesting"
+title = "Keep Things Interesting"
+:::
+
+::: entry-link
+target = "ref/rule/getting-lost-ucp"
+title = "Getting Lost"
+:::
+
 ### Table 3-2: Travel Time (1 Hex)
 
 |Party Speed|Plain|All Other Terrain|

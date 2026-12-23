@@ -34,3 +34,18 @@ the gleaming streets, with the old buildings coexisting with or being slowly sup
 A city's architecture is typically reflective of the people who created it, and immigrants
 frequently bring the aesthetics (and cultural practices) of their homelands, making a city's
 buildings and structure a physical record of its history.
+
+::: entry-link
+target = "ref/rule/city-requirements"
+title = "City Requirements"
+:::
+
+::: entry-link
+target = "ref/rule/urban-planning"
+title = "Urban Planning"
+:::
+
+::: entry-link
+target = "ref/rule/questions-about-your-city"
+title = "Questions about Your City"
+:::

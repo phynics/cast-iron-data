@@ -26,3 +26,18 @@ their own.
 [The basic rules for siege engines from the Core Rulebook are found here](ref/rule/siege-engines).
 The following new options for siege engines both supplement and expand upon those rules. If the
 rules ever appear to be in conflict, use the rules below.
+
+::: entry-link
+target = "ref/rule/siege-engine-rules"
+title = "Siege Engine Rules"
+:::
+
+::: entry-link
+target = "ref/rule/siege-engine-qualities"
+title = "Siege Engine Qualities"
+:::
+
+::: entry-link
+target = "ref/rule/structure-hardness-and-hit-points"
+title = "Structure Hardness and Hit Points"
+:::

@@ -53,6 +53,16 @@ details.
 
 **Windy:** Wind speeds are moderate to strong (10 to 30 mph); see [Table 13-10](ref/rule/winds).
 
+::: entry-link
+target = "ref/rule/rain-snow-sleet-and-hail"
+title = "Rain, Snow, Sleet, and Hail"
+:::
+
+::: entry-link
+target = "ref/rule/fog"
+title = "Fog"
+:::
+
 ### Table 13-9: Random Weather
 
 |d%|Weather|Cold Climate|Temperate Climate^[1](ref/rule/weather#footnote-1)^|Desert|
@@ -71,13 +81,3 @@ Temperate includes forests, hills, marshes, mountains, plains, and warm aquatic 
 
 Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer
 in winter.
-
-::: entry-link
-target = "ref/rule/rain-snow-sleet-and-hail"
-title = "Rain, Snow, Sleet, and Hail"
-:::
-
-::: entry-link
-target = "ref/rule/fog"
-title = "Fog"
-:::

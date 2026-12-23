@@ -31,6 +31,16 @@ that eat people are neutral because they lack the capacity for morally right or 
 may be obedient and cats free-spirited, but they do not have the moral capacity to be truly lawful
 or chaotic.
 
+::: entry-link
+target = "ref/rule/the-nine-alignments"
+title = "The Nine Alignments"
+:::
+
+::: entry-link
+target = "ref/rule/changing-alignments"
+title = "Changing Alignments"
+:::
+
 ### Good Versus Evil
 
 Good characters and creatures protect innocent life. Evil characters and creatures debase or destroy
@@ -80,13 +90,3 @@ alignment must be within one step of the alignment of her deity.
 |**Good**|Lawful Good|Neutral Good|Chaotic Good|
 |**Neutral**|Lawful Neutral|Neutral|Chaotic Neutral|
 |**Evil**|Lawful Evil|Neutral Evil|Chaotic Evil|
-
-::: entry-link
-target = "ref/rule/the-nine-alignments"
-title = "The Nine Alignments"
-:::
-
-::: entry-link
-target = "ref/rule/changing-alignments"
-title = "Changing Alignments"
-:::

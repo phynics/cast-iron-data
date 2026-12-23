@@ -39,3 +39,18 @@ can go a long way. Read up on geology, meteorology, astronomy, and other earth s
 documentaries and educational shows on these subjects. Most of all, study maps of the real world,
 not just game products; as any student of geology can tell you, it's shocking just how many
 scientific errors appear in maps from the most beloved fantasy games and novels.
+
+::: entry-link
+target = "ref/rule/creating-a-world-map"
+title = "Creating a World Map"
+:::
+
+::: entry-link
+target = "ref/rule/starting-size"
+title = "Starting Size"
+:::
+
+::: entry-link
+target = "ref/rule/terrain-hierarchy"
+title = "Terrain Hierarchy"
+:::

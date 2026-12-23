@@ -20,6 +20,26 @@ There are three movement scales, as follows:
 - **Local,** for exploring an area, measured in feet per minute.
 - **Overland,** for getting from place to place, measured in miles per hour or miles per day.
 
+::: entry-link
+target = "ref/rule/tactical-movement"
+title = "Tactical Movement"
+:::
+
+::: entry-link
+target = "ref/rule/local-movement"
+title = "Local Movement"
+:::
+
+::: entry-link
+target = "ref/rule/overland-movement"
+title = "Overland Movement"
+:::
+
+::: entry-link
+target = "ref/rule/evasion-and-pursuit"
+title = "Evasion and Pursuit"
+:::
+
 ### Modes of Movement
 
 While moving at the different movement scales, creatures generally _walk, hustle,_ or _run._
@@ -61,23 +81,3 @@ chainmail). See Table 7-6 for details.
 
 Tactical Movement is often measured in squares on the battle grid (1 square = 5 feet) rather than
 feet.
-
-::: entry-link
-target = "ref/rule/tactical-movement"
-title = "Tactical Movement"
-:::
-
-::: entry-link
-target = "ref/rule/local-movement"
-title = "Local Movement"
-:::
-
-::: entry-link
-target = "ref/rule/overland-movement"
-title = "Overland Movement"
-:::
-
-::: entry-link
-target = "ref/rule/evasion-and-pursuit"
-title = "Evasion and Pursuit"
-:::

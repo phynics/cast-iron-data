@@ -35,3 +35,13 @@ small bonuses that reflect skills and knowledge gained from your life experience
 you choose to take one, represents an emotional vulnerability or character flaw that should not only
 provide a slight mechanical disadvantage, but also (more importantly) serve as a roleplaying tool
 for making interesting choices. After all, nobody's perfect!
+
+::: entry-link
+target = "ref/rule/brainstorming-your-background"
+title = "Brainstorming Your Background"
+:::
+
+::: entry-link
+target = "ref/rule/creating-a-unique-character-concept"
+title = "Creating a Unique Character Concept"
+:::

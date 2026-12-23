@@ -27,6 +27,41 @@ and cast their spells, which they call wordspells. Each wordcaster learns a numb
 and, with some restrictions, can combine these words to create any effect he can dream up.
 
 ::: entry-link
+target = "ref/rule/optional"
+title = "Optional"
+:::
+
+::: entry-link
+target = "ref/rule/becoming-a-wordcaster"
+title = "Becoming a Wordcaster"
+:::
+
+::: entry-link
+target = "ref/rule/target-words"
+title = "Target Words"
+:::
+
+::: entry-link
 target = "ref/rule/effect-word-descriptions"
 title = "Effect Word Descriptions"
+:::
+
+::: entry-link
+target = "ref/rule/meta-words"
+title = "Meta Words"
+:::
+
+::: entry-link
+target = "ref/rule/class-word-lists"
+title = "Class Word Lists"
+:::
+
+::: entry-link
+target = "ref/carried/ultimate-magic/rules/words-of-power/words-of-power-in-the-world"
+title = "Words of Power in the World"
+:::
+
+::: entry-link
+target = "ref/rule/introducing-words-of-power"
+title = "Introducing Words of Power"
 :::

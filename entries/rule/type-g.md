@@ -19,6 +19,16 @@ These rewards include coins only if needed to round out the total value to an ea
 The individual items included are determined by referring to other tables in this section. The
 specific table used is specified by the reward.
 
+::: entry-link
+target = "ref/rule/type-g-rods"
+title = "Random Magic Rods"
+:::
+
+::: entry-link
+target = "ref/rule/type-g-staves"
+title = "Random Magic Staves"
+:::
+
 ### Table 7-9: Type G Treasure, Spellcaster Gear
 
 |Value|Reward|
@@ -51,13 +61,3 @@ specific table used is specified by the reward.
 |60,000 gp|Lesser medium staff, greater medium rod, greater medium wondrous item, greater medium potion, two lesser major scrolls, lesser medium wand|
 |75,000 gp|Lesser minor weapon, greater medium staff, greater medium wondrous item, three greater major scrolls, greater major wand|
 |100,000 gp|Lesser major ring, greater medium rod, lesser major staff, lesser major scroll, greater medium wand|
-
-::: entry-link
-target = "ref/rule/type-g-rods"
-title = "Random Magic Rods"
-:::
-
-::: entry-link
-target = "ref/rule/type-g-staves"
-title = "Random Magic Staves"
-:::

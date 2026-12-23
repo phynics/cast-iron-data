@@ -54,13 +54,6 @@ axis). If the player chooses neutral on either axis, then the character starts r
 This method can also make early levels and moral conflicts precarious, but it does make it easier to
 stay on track and gain the rewards allowed later on.
 
-### Tables 3-1: Changing Alignment
-
-|1|2|3|4|5|6|7|8|9|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|Lawful|Lawful|Lawful|Neutral|Neutral|Neutral|Chaotic|Chaotic|Chaotic|
-|Good|Good|Good|Neutral|Neutral|Neutral|Evil|Evil|Evil|
-
 ::: entry-link
 target = "ref/rule/moral-challengers-and-dilemmas"
 title = "Moral Challengers and Dilemmas"
@@ -85,3 +78,10 @@ title = "Going Cosmic"
 target = "ref/rule/alignment-feats"
 title = "Alignment Feats"
 :::
+
+### Tables 3-1: Changing Alignment
+
+|1|2|3|4|5|6|7|8|9|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|Lawful|Lawful|Lawful|Neutral|Neutral|Neutral|Chaotic|Chaotic|Chaotic|
+|Good|Good|Good|Neutral|Neutral|Neutral|Evil|Evil|Evil|

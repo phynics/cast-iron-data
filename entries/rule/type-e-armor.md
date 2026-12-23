@@ -34,6 +34,26 @@ kind = "none"
 
 **Sources:** Ultimate Equipment pg 117
 
+::: entry-link
+target = "ref/rule/tea-armor-special-abilities"
+title = "Random Armor Special Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/tea-shield-special-abilities"
+title = "Random Shield Special Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/tea-armor"
+title = "Random Magic Armor"
+:::
+
+::: entry-link
+target = "ref/rule/tea-shield"
+title = "Random Magic Shields"
+:::
+
 ### Table 3-2: Magic Armor And Shields Table
 
 |d%|Lesser Minor Armor Or Shield|
@@ -96,23 +116,3 @@ kind = "none"
 |75-77|+5 armor or shield with one +4 special ability|
 |78-80|+5 armor or shield with one +5 special ability|
 |81-100|Greater major specific armor or shield|
-
-::: entry-link
-target = "ref/rule/tea-armor-special-abilities"
-title = "Random Armor Special Abilities"
-:::
-
-::: entry-link
-target = "ref/rule/tea-shield-special-abilities"
-title = "Random Shield Special Abilities"
-:::
-
-::: entry-link
-target = "ref/rule/tea-armor"
-title = "Random Magic Armor"
-:::
-
-::: entry-link
-target = "ref/rule/tea-shield"
-title = "Random Magic Shields"
-:::

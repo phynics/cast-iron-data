@@ -30,8 +30,23 @@ throughout the structure.
 Find a list of haunts here.
 
 ::: entry-link
+target = "ref/rule/haunt-rules"
+title = "Haunt Rules"
+:::
+
+::: entry-link
+target = "ref/rule/elements-of-a-haunt"
+title = "Elements of a Haunt"
+:::
+
+::: entry-link
 target = "ref/rule/haunt-templates"
 title = "Haunt Templates"
+:::
+
+::: entry-link
+target = "ref/rule/creating-a-haunt"
+title = "Creating a Haunt"
 :::
 
 ::: entry-link

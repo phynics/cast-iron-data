@@ -27,24 +27,6 @@ reinvent themselves. And ruling over all in this realm are those powerful entiti
 [Eldest](ref/rule/the-eldest). It is from this realm that dread linnorms, fey creatures, the
 original gnomes, and far stranger beings hail.
 
-### First World Planar Traits
-
-The First World has the following planar traits. For more information on planar traits, see
-[Planar Traits](ref/rule/planar-traits).
-
-**Erratic Time:** Time progresses faster in some areas and slower in others, often according to the
-whim of the Eldest or other powerful individuals. For most visitors from other planes, their own
-timestream clings to them like a protective shell, but it's not uncommon for a creature who spends a
-day in the First World to find upon their return home that a year or more has passed.
-
-**Highly Morphic:** The First World can be altered by strong-willed individuals, such as the Eldest.
-
-**Minor Positive Dominant:** The First World grants [fast healing](ref/umr/fast-healing) to
-creatures only in certain areas where life is particularly potent and concentrated.
-
-**Mildly Neutral-Aligned:** The First World does not impart alignment-based Charisma check penalties
-to anyone.
-
 ::: entry-link
 target = "ref/rule/history-of-the-first-world"
 title = "History of the First World"
@@ -64,3 +46,21 @@ title = "Getting to the First World"
 target = "ref/rule/hazards-of-the-first-world"
 title = "Hazards of the First World"
 :::
+
+### First World Planar Traits
+
+The First World has the following planar traits. For more information on planar traits, see
+[Planar Traits](ref/rule/planar-traits).
+
+**Erratic Time:** Time progresses faster in some areas and slower in others, often according to the
+whim of the Eldest or other powerful individuals. For most visitors from other planes, their own
+timestream clings to them like a protective shell, but it's not uncommon for a creature who spends a
+day in the First World to find upon their return home that a year or more has passed.
+
+**Highly Morphic:** The First World can be altered by strong-willed individuals, such as the Eldest.
+
+**Minor Positive Dominant:** The First World grants [fast healing](ref/umr/fast-healing) to
+creatures only in certain areas where life is particularly potent and concentrated.
+
+**Mildly Neutral-Aligned:** The First World does not impart alignment-based Charisma check penalties
+to anyone.

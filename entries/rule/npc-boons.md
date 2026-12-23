@@ -90,3 +90,28 @@ GMs looking for more specific examples should see [the gallery](ref/rule/npc-gal
 therein includes an example boon that might be granted by such a character. Although the boons
 listed here detail some granted by characters with specific NPC classes, any NPC of any class can
 grant a boon.
+
+::: entry-link
+target = "ref/rule/adept"
+title = "Adept"
+:::
+
+::: entry-link
+target = "ref/rule/aristocrat"
+title = "Aristocrat"
+:::
+
+::: entry-link
+target = "ref/rule/commoner"
+title = "Commoner"
+:::
+
+::: entry-link
+target = "ref/rule/expert"
+title = "Expert"
+:::
+
+::: entry-link
+target = "ref/rule/warrior"
+title = "Warrior"
+:::

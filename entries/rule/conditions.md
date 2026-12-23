@@ -64,6 +64,11 @@ title = "Flat-Footed"
 :::
 
 ::: entry-link
+target = "ref/rule/incorporeal"
+title = "Incorporeal"
+:::
+
+::: entry-link
 target = "ref/rule/invisible"
 title = "Invisible"
 :::

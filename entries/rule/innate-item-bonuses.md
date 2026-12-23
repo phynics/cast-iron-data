@@ -27,6 +27,16 @@ innate item bonuses system does in games that include more magic items than is a
 Rulebook. In addition, this system helps those GMs who prefer to emphasize the wonder and power of
 magic items.
 
+::: entry-link
+target = "ref/rule/rings-pu"
+title = "Rings"
+:::
+
+::: entry-link
+target = "ref/rule/arms-and-armor"
+title = "Arms and Armor"
+:::
+
 ### Bonus and Price Overview
 
 In this system, the bonus a magic item grants corresponds to the item's starting market price as it
@@ -52,13 +62,3 @@ and 3,999 gp. If you need treasure at a value in that range, look at items that 
 bonuses.
 
 To use this system, institute the following changes.
-
-::: entry-link
-target = "ref/rule/rings-pu"
-title = "Rings"
-:::
-
-::: entry-link
-target = "ref/rule/arms-and-armor"
-title = "Arms and Armor"
-:::

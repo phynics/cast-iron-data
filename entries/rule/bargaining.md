@@ -21,6 +21,16 @@ goods brought up from a crypt, liberated from a baron's bedchamber, or plundered
 vault. They also enable players to establish contacts with local fences, launderers, antiquarians,
 and obsessive collectors.
 
+::: entry-link
+target = "ref/rule/bargaining-rules"
+title = "Bargaining Rules"
+:::
+
+::: entry-link
+target = "ref/rule/other-elements-of-bargaining"
+title = "Other Elements of Bargaining"
+:::
+
 ### Valuation
 
 The Appraise skill allows a character to accurately value an object. However, the fine arts of the

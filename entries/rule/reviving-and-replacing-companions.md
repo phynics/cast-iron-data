@@ -22,3 +22,13 @@ if forced to travel (such as a polar bear in the desert). A ranger might discove
 a favorite type of creature and want to claim it as his own in order to protect it from poachers.
 Regardless of the cause, when a companion dies or is lost, you need to replace it. This creates an
 opportunity for roleplaying.
+
+::: entry-link
+target = "ref/rule/reviving-a-dead-companion"
+title = "Reviving a Dead Companion"
+:::
+
+::: entry-link
+target = "ref/rule/finding-a-replacement"
+title = "Finding a Replacement"
+:::

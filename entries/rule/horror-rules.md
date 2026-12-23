@@ -20,38 +20,6 @@ tried-and-true elements of horror that need new rules elements to be fully reali
 campaign. Though these rules are a good start for a GM running a horror campaign, it is equally
 important to set the right tone with how they're used.
 
-### Other Horror Rules
-
-_Horror Adventures_ teems with systems, tools, and guidance for running horror-themed games, but
-it's not the first Pathfinder RPG book to touch on that territory. The rules and systems from
-numerous other sources fit well in horror-themed campaigns. The list below points toward relevant
-sections of these sources, and mentions which ones link with other systems when applicable.
-
-- Core Rulebook
-
-  - [Cursed Items](ref/rule/cursed-items)
-  - [Curses and Diseases](ref/rule/afflictions) (related to
-    [Horrific Diseases](ref/rule/horrific-diseases))
-- GameMastery Guide
-
-  - [Planar](ref/rule/planar) (describes many planes suitable for extraplanar horror games)
-  - [Haunts](ref/rule/haunts)
-  - [Sanity and Madness](ref/rule/sanity-and-madness)
-- Occult Adventures
-
-  - [Possession](ref/rule/possession)
-  - [Occult Rituals](ref/rule/occult-rituals)
-  - [Mindscapes](ref/rule/mindscapes) (related to
-    [Nightmare Dreamscapes](ref/rule/nightmare-dreamscapes))
-  - [Esoteric Planes](ref/rule/esoteric-planes) (notably includes the
-    [Dimension of Dreams](ref/rule/dimension-of-dreams-oa))
-- Ultimate Campaign
-
-  - [Alignment](ref/rule/alignment)
-- Ultimate Magic
-
-  - [Binding Outsiders](ref/rule/binding-outsiders)
-
 ::: entry-link
 target = "ref/rule/horror-characters"
 title = "Horror Characters"
@@ -96,3 +64,35 @@ title = "Madness"
 target = "ref/rule/running-horror-adventures"
 title = "Running Horror Adventures"
 :::
+
+### Other Horror Rules
+
+_Horror Adventures_ teems with systems, tools, and guidance for running horror-themed games, but
+it's not the first Pathfinder RPG book to touch on that territory. The rules and systems from
+numerous other sources fit well in horror-themed campaigns. The list below points toward relevant
+sections of these sources, and mentions which ones link with other systems when applicable.
+
+- Core Rulebook
+
+  - [Cursed Items](ref/rule/cursed-items)
+  - [Curses and Diseases](ref/rule/afflictions) (related to
+    [Horrific Diseases](ref/rule/horrific-diseases))
+- GameMastery Guide
+
+  - [Planar](ref/rule/planar) (describes many planes suitable for extraplanar horror games)
+  - [Haunts](ref/rule/haunts)
+  - [Sanity and Madness](ref/rule/sanity-and-madness)
+- Occult Adventures
+
+  - [Possession](ref/rule/possession)
+  - [Occult Rituals](ref/rule/occult-rituals)
+  - [Mindscapes](ref/rule/mindscapes) (related to
+    [Nightmare Dreamscapes](ref/rule/nightmare-dreamscapes))
+  - [Esoteric Planes](ref/rule/esoteric-planes) (notably includes the
+    [Dimension of Dreams](ref/rule/dimension-of-dreams-oa))
+- Ultimate Campaign
+
+  - [Alignment](ref/rule/alignment)
+- Ultimate Magic
+
+  - [Binding Outsiders](ref/rule/binding-outsiders)

@@ -44,6 +44,21 @@ She chooses Natural and Physical. She has one specialty to spend (1/2 her Intell
 rounds down to 0 in this case, so she won't gain bonus specialties unless she increases her
 Intelligence score to 14 or higher). The druid chooses Perception for her skill specialty.
 
+::: entry-link
+target = "ref/rule/calculating-skill-bonuses"
+title = "Calculating Skill Bonuses"
+:::
+
+::: entry-link
+target = "ref/rule/multiclassing-pu"
+title = "Multiclassing"
+:::
+
+::: entry-link
+target = "ref/rule/linguistics"
+title = "Linguistics"
+:::
+
 ### Table 2-3: Skill Specialties and Groups by Level
 
 |Character Level|Skill Specialties^[1](ref/rule/skill-group-rules#footnote-1)^|2+Int^[2](ref/rule/skill-group-rules#footnote-2)^|4+Int^[3](ref/rule/skill-group-rules#footnote-3)^|6+Int^[4](ref/rule/skill-group-rules#footnote-4)^|8+Int^[5](ref/rule/skill-group-rules#footnote-5)^|
@@ -91,18 +106,3 @@ This category includes the bard, cavalier, hunter, inquisitor, investigator, ran
 ###### ^5^ {#footnote-5}
 
 This category includes the rogue.
-
-::: entry-link
-target = "ref/rule/calculating-skill-bonuses"
-title = "Calculating Skill Bonuses"
-:::
-
-::: entry-link
-target = "ref/rule/multiclassing-pu"
-title = "Multiclassing"
-:::
-
-::: entry-link
-target = "ref/rule/linguistics"
-title = "Linguistics"
-:::

@@ -3,13 +3,14 @@
 (phynics/cast-iron-data#276).
 
     python3 scripts/topic-lists-276.py <corpus-dir> --dataset <dir> [--list | --apply | --check]
-        [--review scripts/topic-review-276.tsv] [--include-children]
+        [--review scripts/topic-review-276.tsv]
 
 `<dataset>` is a checkout of the dataset that the corpus pins (`legal.toml`), read only. This
 extends `scripts/hub-topic-lists-461.py`, which did the same for the 14 navigation hubs, and uses
 its functions. It covers every entry whose dataset record has a `subtopics` list. Each topic that
-the entry does not link gets an `::: entry-link` block after the entry's text, in dataset order,
-with the title of the target.
+the entry does not link gets an `::: entry-link` block, in dataset order, with the title of the
+target. The blocks stand after the entry's text; when the entry has sections of its own, they stand
+before the first section heading, so they do not read as a part of the last section.
 
 How a topic name resolves to one entry. The first rule that applies wins:
 
@@ -22,8 +23,9 @@ How a topic name resolves to one entry. The first rule that applies wins:
 A name that none of these settles gets no link and goes to the review file.
 
 Not linked, and counted: the entry itself, a repeated topic, a target that the body links already,
-a direct child of the entry in `books/` (the book's Contents lists it under the entry;
-`--include-children` links these too), and a target whose title is a heading of the entry's body.
+a target whose title is a heading of the entry's body, and a target that only third-party books
+print, when the entry is not one of them (a book setting can hide it). A child of the entry in `books/` is linked
+too, because an entry page does not show the children that the book's Contents lists.
 No `source_ids`, `[[sources]]` or `books/` change. A second run changes nothing.
 
 `--check` writes nothing. It exits 1 when a link is missing, and 2 when a block does not match the
@@ -36,7 +38,7 @@ import importlib.util
 import re
 import sys
 import tomllib
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -61,32 +63,18 @@ def norm(text: str) -> str:
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
-def book_children(root: Path) -> dict[str, set[str]]:
-    kids: dict[str, set[str]] = defaultdict(set)
-
-    def walk(node):
-        for child in node.get("children", []):
-            if "entry" in node and "entry" in child:
-                kids[node["entry"].split("#")[0]].add(child["entry"].split("#")[0])
-            walk(child)
-
-    for p in sorted((root / "books").glob("*.toml")):
-        for book in tomllib.loads(p.read_text(encoding="utf-8")).get("books", []):
-            for chapter in book.get("chapters", []):
-                walk(chapter)
-    return kids
-
-
 class Corpus:
     def __init__(self, root: Path, ds):
         self.root, self.ds = root, ds
         self.ents = hub.load_corpus(root)
         self.by_rec = hub.index_records(self.ents)
-        self.kids = book_children(root)
         aliases = root / "aliases.toml"
         rows = tomllib.loads(aliases.read_text(encoding="utf-8")).get("entries", []) if aliases.exists() else []
         self.aliases = {r["old"]: r["target"] for r in rows if "target" in r}
         self.other: dict[str, tuple] = {}
+        pubs = root / "publications.toml"
+        rows = tomllib.loads(pubs.read_text(encoding="utf-8")).get("publication", []) if pubs.exists() else []
+        self.third = {r["id"] for r in rows if r.get("third_party")}
 
     def entry(self, eid: str):
         """(front matter, body), also for an entry without a provenance record of the dataset."""
@@ -96,6 +84,9 @@ class Corpus:
             path = self.root / "entries" / (eid.removeprefix("ref/") + ".md")
             self.other[eid] = hub.read_entry(path) if path.exists() else None
         return self.other[eid]
+
+    def third_party(self, eid: str) -> bool:
+        return set(self.entry(eid)[0]["source_ids"]) <= self.third
 
     def confirmed(self, target: str, topic: str, record: str) -> bool:
         for pv in self.ents[target][0]["provenance"]:
@@ -132,7 +123,7 @@ class Corpus:
                     break
 
 
-def plan(c: Corpus, include_children: bool):
+def plan(c: Corpus):
     """Per entry with a topic list: the blocks still to write and the mismatches of the blocks it
     has. Also the review rows and the counts of skipped topics."""
     out, review, skipped = [], [], Counter()
@@ -155,6 +146,8 @@ def plan(c: Corpus, include_children: bool):
             title = c.entry(tid)[0]["title"]
             if tid == eid:
                 skipped["the entry itself"] += 1
+            elif c.third_party(tid) and not c.third_party(eid):
+                skipped["third-party only"] += 1
             elif tid in seen:
                 skipped["repeated topic"] += 1
             else:
@@ -165,8 +158,6 @@ def plan(c: Corpus, include_children: bool):
                 elif tid in have:
                     skipped["already a block"] += 1
                     want.append(tid)
-                elif not include_children and tid in c.kids.get(eid, ()):
-                    skipped["child of the entry in books/"] += 1
                 elif norm(title) in headings:
                     skipped["heading of the entry"] += 1
                 else:
@@ -181,7 +172,12 @@ def plan(c: Corpus, include_children: bool):
 
 def render(body: str, blocks) -> str:
     escaped = [(t, title.replace("\\", "\\\\").replace('"', '\\"'), r) for t, title, r in blocks]
-    return hub.render(body, escaped)
+    # a heading that opens the body is the entry's own title, not a section
+    section = next((m for m in HEADING.finditer(body)
+                    if "{#footnote" not in m.group(0) and body[:m.start()].strip()), None)
+    if section is None or BLOCK.search(body):
+        return hub.render(body, escaped)
+    return hub.render(body[:section.start()], escaped) + "\n" + body[section.start():]
 
 
 def review_text(rows) -> str:
@@ -197,10 +193,9 @@ def main() -> int:
     mode.add_argument("--apply", action="store_true")
     mode.add_argument("--check", action="store_true")
     ap.add_argument("--review", type=Path, help="the review file (TSV): written, or compared by --check")
-    ap.add_argument("--include-children", action="store_true")
     a = ap.parse_args()
 
-    entries, review, skipped = plan(Corpus(a.corpus, hub.Dataset(a.dataset)), a.include_children)
+    entries, review, skipped = plan(Corpus(a.corpus, hub.Dataset(a.dataset)))
     changed = [e for e in entries if e[3]]
     links = sum(len(e[3]) for e in changed)
 

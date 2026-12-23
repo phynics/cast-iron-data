@@ -27,6 +27,36 @@ the item possesses. In other words, if you add more power to a magic item, you j
 price to compensate, but if you add too much power to a spell, you have to make it a higher-level
 spell, which means you then have to compare it to a different set of example spells.
 
+::: entry-link
+target = "ref/rule/spell-terminology"
+title = "Spell Terminology and Function - What the Spell Does"
+:::
+
+::: entry-link
+target = "ref/rule/bonus-type"
+title = "Bonus Type"
+:::
+
+::: entry-link
+target = "ref/rule/description-um"
+title = "Description"
+:::
+
+::: entry-link
+target = "ref/rule/hierarchy-of-attack-effects"
+title = "Hierarchy of Attack Effects"
+:::
+
+::: entry-link
+target = "ref/rule/depletable-statistics"
+title = "Depletable Statistics"
+:::
+
+::: entry-link
+target = "ref/rule/multipurpose-spells"
+title = "Multipurpose Spells"
+:::
+
 ### Spell Research
 
 The game rules for what a caster must do to create a new spell are very vague (see

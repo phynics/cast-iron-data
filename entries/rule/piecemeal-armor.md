@@ -24,3 +24,38 @@ themselves.
 
 The following rules allow you to introduce piecemeal armor into your campaign. All of the armors
 presented are separated into three different and distinct sections or pieces: arms, legs, and torso.
+
+::: entry-link
+target = "ref/rule/armor-pieces-and-armor-suits"
+title = "Armor Pieces and Armor Suits"
+:::
+
+::: entry-link
+target = "ref/rule/armor-pieces-and-proficiency"
+title = "Armor Pieces and Proficiency"
+:::
+
+::: entry-link
+target = "ref/rule/masterwork-special-material-and-magic-armor"
+title = "Masterwork, Special Material, and Magic Armor"
+:::
+
+::: entry-link
+target = "ref/rule/getting-into-and-out-of-armor-pieces"
+title = "Getting Into and Out of Armor Pieces"
+:::
+
+::: entry-link
+target = "ref/rule/armor-pieces-for-unusual-creatures"
+title = "Armor Pieces for Unusual Creatures"
+:::
+
+::: entry-link
+target = "ref/rule/armor-and-armor-piece-hit-points-and-hardness"
+title = "Armor and Armor Piece Hit Points and Hardness"
+:::
+
+::: entry-link
+target = "ref/rule/armor-piece-descriptions"
+title = "Armor Piece Descriptions"
+:::

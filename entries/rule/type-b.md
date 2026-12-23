@@ -20,6 +20,21 @@ generated using Table 7-50 (see Generating Gemstones below). Note that you can r
 with a piece of simple jewelry that is one grade lower, or a piece of complex jewelry that is two
 grades lower.
 
+::: entry-link
+target = "ref/rule/generating-gemstones"
+title = "Generating Gemstones"
+:::
+
+::: entry-link
+target = "ref/rule/semi-precious-stones"
+title = "Semi-Precious Stones"
+:::
+
+::: entry-link
+target = "ref/rule/jewelry-and-precious-stones"
+title = "Jewelry and Precious Stones"
+:::
+
 ### Table 7-4: Type B Treasure, Coins and Gems
 
 |Value|Reward|
@@ -62,18 +77,3 @@ unworked gemstone is worth half as much as a worked gemstone of the same type.
 
 Gems and jewelry can be bought or sold at their total value, and are sometimes used as currency. For
 simplicity's sake, assume that 50 gems weigh 1 pound.
-
-::: entry-link
-target = "ref/rule/generating-gemstones"
-title = "Generating Gemstones"
-:::
-
-::: entry-link
-target = "ref/rule/semi-precious-stones"
-title = "Semi-Precious Stones"
-:::
-
-::: entry-link
-target = "ref/rule/jewelry-and-precious-stones"
-title = "Jewelry and Precious Stones"
-:::

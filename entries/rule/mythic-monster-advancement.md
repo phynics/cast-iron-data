@@ -20,6 +20,16 @@ abilities depend on their mythic rank (MR), with a higher rank meaning a creatur
 mythic abilities.
 
 ::: entry-link
+target = "ref/rule/mythic-simple-templates"
+title = "Mythic Simple Templates"
+:::
+
+::: entry-link
+target = "ref/rule/building-a-mythic-creature"
+title = "Building a Mythic Creature"
+:::
+
+::: entry-link
 target = "ref/rule/modify-an-existing-monster"
 title = "Modify an Existing Monster"
 :::

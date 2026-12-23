@@ -21,6 +21,21 @@ operandi that you've chosen for the villain (see [Nemesis Personas](ref/rule/nem
 Occasionally a lesser strategy might make sense for a nemesis after he's endured a lesser setback,
 but he should never employ a stratagem meant for a higher Nemesis Level.
 
+::: entry-link
+target = "ref/rule/simmering-stratagems"
+title = "Simmering Stratagems"
+:::
+
+::: entry-link
+target = "ref/rule/engaged-stratagems"
+title = "Engaged Stratagems"
+:::
+
+::: entry-link
+target = "ref/rule/intense-stratagems"
+title = "Intense Stratagems"
+:::
+
 ### Stratagem Rewards
 
 The PCs receive an XP reward when engaging a nemesis's stratagem, regardless of whether they emerge
@@ -37,18 +52,3 @@ less than the amount they'd receive for defeating a CR 1 encounter.
 **Medium:** The PCs gain XP as if they had defeated an encounter with a CR equal to their APL - 2.
 
 **High:** The PCs gain XP as if they had defeated an encounter with a CR equal to their APL - 1.
-
-::: entry-link
-target = "ref/rule/simmering-stratagems"
-title = "Simmering Stratagems"
-:::
-
-::: entry-link
-target = "ref/rule/engaged-stratagems"
-title = "Engaged Stratagems"
-:::
-
-::: entry-link
-target = "ref/rule/intense-stratagems"
-title = "Intense Stratagems"
-:::

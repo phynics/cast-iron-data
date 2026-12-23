@@ -34,6 +34,41 @@ hold onto their new power.
 This structure isn't set in stone. GMs should improvise details to suit the campaign. The steps
 represent story ideas that might reveal themselves in one or more encounters.
 
+::: entry-link
+target = "ref/rule/contact"
+title = "Contact"
+:::
+
+::: entry-link
+target = "ref/rule/awakening"
+title = "Awakening"
+:::
+
+::: entry-link
+target = "ref/rule/journey"
+title = "Journey"
+:::
+
+::: entry-link
+target = "ref/rule/return"
+title = "Return"
+:::
+
+::: entry-link
+target = "ref/rule/life-afterward"
+title = "Life Afterward"
+:::
+
+::: entry-link
+target = "ref/rule/elements-of-a-mythic-adventure"
+title = "Elements of a Mythic Adventure"
+:::
+
+::: entry-link
+target = "ref/rule/the-worlds-reaction"
+title = "The World's Reaction"
+:::
+
 ### The Importance of Failure
 
 In a mythic game, failure can play an important role in motivating the characters. Failure doesn't
@@ -52,8 +87,3 @@ ordinary life before their ascension. This helps to ground them in the world and
 framework by which they can understand the magnitude of this change within them. That's not to say
 the seed of mythic power couldn't have been a part of them since birth, but such latent power should
 be hidden from them until the appropriate time.
-
-::: entry-link
-target = "ref/rule/the-worlds-reaction"
-title = "The World's Reaction"
-:::

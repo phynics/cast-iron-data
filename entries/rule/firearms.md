@@ -33,6 +33,16 @@ world, in the same way that they changed the face of warfare in the real world. 
 fantasy to be of the more traditional variety, stand clear. Or, better yet, run for cover.
 
 ::: entry-link
+target = "ref/rule/firearms-in-your-campaign"
+title = "Firearms in Your Campaign"
+:::
+
+::: entry-link
+target = "ref/rule/firearm-rules"
+title = "Firearm Rules"
+:::
+
+::: entry-link
 target = "ref/rule/firearm-description"
 title = "Firearm Description"
 :::

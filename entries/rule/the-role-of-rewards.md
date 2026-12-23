@@ -60,3 +60,13 @@ throughout the session.
 |Story-Focused Players|Combat-Focused Players|
 |Characterization-Focused Players|Power-Focused Players|
 |PCs Pivotal to Sweeping Events|PCs as Scroungers, Traders, Crafters|
+
+::: entry-link
+target = "ref/rule/experience"
+title = "Experience"
+:::
+
+::: entry-link
+target = "ref/rule/treasure"
+title = "Treasure"
+:::

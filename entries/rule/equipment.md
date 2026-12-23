@@ -22,6 +22,11 @@ and purchase in most towns and cities, although GMs might wish to restrict the a
 of the more expensive and exotic items. Magic items are much more difficult to purchase.
 
 ::: entry-link
+target = "ref/rule/wealth-and-money"
+title = "Wealth and Money"
+:::
+
+::: entry-link
 target = "ref/rule/weapons"
 title = "Weapons"
 :::

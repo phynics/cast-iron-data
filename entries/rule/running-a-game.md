@@ -39,3 +39,23 @@ title = "Running the Game"
 target = "ref/rule/post-game"
 title = "Post Game"
 :::
+
+::: entry-link
+target = "ref/rule/the-art-of-gming"
+title = "The Art of GMing"
+:::
+
+::: entry-link
+target = "ref/rule/the-science-of-gming"
+title = "The Science of GMing"
+:::
+
+::: entry-link
+target = "ref/rule/gm-considerations"
+title = "GM Considerations"
+:::
+
+::: entry-link
+target = "ref/rule/tools-for-game-masters"
+title = "Tools for Game Masters"
+:::

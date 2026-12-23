@@ -20,6 +20,41 @@ tables create masterwork versions of armor and weapons; if you want to roll up n
 non-masterwork items, simply subtract the masterwork cost from the base prices listed. If generated
 items prove too powerful (or not powerful enough!) for your PCs' levels, simply roll again!
 
+::: entry-link
+target = "ref/rule/random-armor-and-shields"
+title = "Random Armor and Shields"
+:::
+
+::: entry-link
+target = "ref/rule/random-weapons"
+title = "Random Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/random-potions-and-oils"
+title = "Random Potions and Oils"
+:::
+
+::: entry-link
+target = "ref/rule/random-scrolls"
+title = "Random Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/random-arcane-spells"
+title = "Random Arcane Spells"
+:::
+
+::: entry-link
+target = "ref/rule/random-divine-spells"
+title = "Random Divine Spells"
+:::
+
+::: entry-link
+target = "ref/rule/random-wands"
+title = "Random Wands"
+:::
+
 ### Table 5-2: Random Items
 
 |Minor^[1](ref/rule/random-item-generators#footnote-1)^|Medium^[1](ref/rule/random-item-generators#footnote-1)^|Major^[1](ref/rule/random-item-generators#footnote-1)^|Item|Consult Table|

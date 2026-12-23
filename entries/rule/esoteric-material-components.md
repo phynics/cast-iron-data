@@ -52,31 +52,6 @@ the DC increases by 5 + the spell's level. If the caster fails this check by 5 o
 fails and its slot is lost. You can't apply the greater component effect of a single type of
 component more than once on a single casting of a spell.
 
-### Table 4-7: Esoteric Material Component Costs by Spell Level
-
-|CL|0|1|2|3|4|5|6|7|8|9|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|1st|5 sp|1 gp|-|-|-|-|-|-|-|-|
-|2nd|1 gp|2 gp|-|-|-|-|-|-|-|-|
-|3rd|1 gp, 5 sp|3 gp|6 gp|-|-|-|-|-|-|-|
-|4th|2 gp|4 gp|8 gp|-|-|-|-|-|-|-|
-|5th|2 gp, 5 sp|5 gp|10 gp|15 gp|-|-|-|-|-|-|
-|6th|3 gp|6 gp|12 gp|18 gp|-|-|-|-|-|-|
-|7th|3 gp, 5 sp|7 gp|14 gp|21 gp|28 gp|-|-|-|-|-|
-|8th|4 gp|8 gp|16 gp|24 gp|32 gp|-|-|-|-|-|
-|9th|4 gp, 5 sp|9 gp|18 gp|27 gp|36 gp|45 gp|-|-|-|-|
-|10th|5 gp|10 gp|20 gp|30 gp|40 gp|50 gp|-|-|-|-|
-|11th|5 gp, 5 sp|11 gp|22 gp|33 gp|44 gp|55 gp|66 gp|-|-|-|
-|12th|6 gp|12 gp|24 gp|36 gp|48 gp|60 gp|72 gp|-|-|-|
-|13th|6 gp, 5 sp|13 gp|26 gp|39 gp|52 gp|65 gp|78 gp|91 gp|-|-|
-|14th|7 gp|14 gp|28 gp|42 gp|56 gp|70 gp|84 gp|98 gp|-|-|
-|15th|7 gp, 5 sp|15 gp|30 gp|45 gp|60 gp|75 gp|90 gp|105 gp|120 gp|-|
-|16th|8 gp|16 gp|32 gp|48 gp|64 gp|80 gp|96 gp|112 gp|128 gp|-|
-|17th|8 gp, 5 sp|17 gp|34 gp|51 gp|68 gp|85 gp|102 gp|119 gp|136 gp|153 gp|
-|18th|9 gp|18 gp|36 gp|54 gp|72 gp|90 gp|108 gp|126 gp|144 gp|162 gp|
-|19th|9 gp, 5 sp|19 gp|38 gp|57 gp|76 gp|95 gp|114 gp|133 gp|152 gp|171 gp|
-|20th|10 gp|20 gp|40 gp|60 gp|80 gp|100 gp|120 gp|140 gp|160 gp|180 gp|
-
 ::: entry-link
 target = "ref/rule/buying-esoteric-components"
 title = "Buying Esoteric Components"
@@ -101,3 +76,28 @@ title = "Crafting Magic Items"
 target = "ref/rule/feats-ucp"
 title = "Esoteric Feats"
 :::
+
+### Table 4-7: Esoteric Material Component Costs by Spell Level
+
+|CL|0|1|2|3|4|5|6|7|8|9|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|1st|5 sp|1 gp|-|-|-|-|-|-|-|-|
+|2nd|1 gp|2 gp|-|-|-|-|-|-|-|-|
+|3rd|1 gp, 5 sp|3 gp|6 gp|-|-|-|-|-|-|-|
+|4th|2 gp|4 gp|8 gp|-|-|-|-|-|-|-|
+|5th|2 gp, 5 sp|5 gp|10 gp|15 gp|-|-|-|-|-|-|
+|6th|3 gp|6 gp|12 gp|18 gp|-|-|-|-|-|-|
+|7th|3 gp, 5 sp|7 gp|14 gp|21 gp|28 gp|-|-|-|-|-|
+|8th|4 gp|8 gp|16 gp|24 gp|32 gp|-|-|-|-|-|
+|9th|4 gp, 5 sp|9 gp|18 gp|27 gp|36 gp|45 gp|-|-|-|-|
+|10th|5 gp|10 gp|20 gp|30 gp|40 gp|50 gp|-|-|-|-|
+|11th|5 gp, 5 sp|11 gp|22 gp|33 gp|44 gp|55 gp|66 gp|-|-|-|
+|12th|6 gp|12 gp|24 gp|36 gp|48 gp|60 gp|72 gp|-|-|-|
+|13th|6 gp, 5 sp|13 gp|26 gp|39 gp|52 gp|65 gp|78 gp|91 gp|-|-|
+|14th|7 gp|14 gp|28 gp|42 gp|56 gp|70 gp|84 gp|98 gp|-|-|
+|15th|7 gp, 5 sp|15 gp|30 gp|45 gp|60 gp|75 gp|90 gp|105 gp|120 gp|-|
+|16th|8 gp|16 gp|32 gp|48 gp|64 gp|80 gp|96 gp|112 gp|128 gp|-|
+|17th|8 gp, 5 sp|17 gp|34 gp|51 gp|68 gp|85 gp|102 gp|119 gp|136 gp|153 gp|
+|18th|9 gp|18 gp|36 gp|54 gp|72 gp|90 gp|108 gp|126 gp|144 gp|162 gp|
+|19th|9 gp, 5 sp|19 gp|38 gp|57 gp|76 gp|95 gp|114 gp|133 gp|152 gp|171 gp|
+|20th|10 gp|20 gp|40 gp|60 gp|80 gp|100 gp|120 gp|140 gp|160 gp|180 gp|

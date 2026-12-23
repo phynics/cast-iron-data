@@ -12,7 +12,8 @@ difference is a lead for a print check, not a proof of an error. The script chan
 Each name of a row is compared with the trades of the archetype, by the printed name and by the
 feature anchor (and the heading of that anchor in the class entry), ignoring case, ability tags and
 plurals. A name inside a longer trade name ("Startling Shot" in "Startling shot deed") counts, so
-the comparison can miss a gap; it does not for "Bloodline". Differences:
+the comparison can miss a gap. Two cases do not count: a trade of a part of the bloodline ("bloodline
+feat") for "Bloodline", and an "Improved", "Greater" or "Mighty" feature for the plain one. Differences:
 
   missing   the row names a feature that no trade covers
   levels    the trades of the feature state levels, and a level of the row is not among them
@@ -24,7 +25,7 @@ attack bonus, saving throws, Hit Dice and deity in a row (no trade is needed for
 
 `scripts/archetype-matrix-settled-599.tsv` holds the differences that are settled, with a reason
 each. `--check` exits 1 on a difference that is not in it, and on a row of it that is no longer a
-difference. `--write-settled` adds the new differences with the reason `UNREVIEWED_BASELINE` and
+difference. `--write-settled` adds the new differences with the reason `not reviewed` and
 drops the stale rows; rows with another reason are kept.
 """
 from __future__ import annotations
@@ -39,7 +40,7 @@ from pathlib import Path
 
 SETTLED = "archetype-matrix-settled-599.tsv"
 HEADER = "entry\tkind\tname\treason\n"
-UNREVIEWED_BASELINE = "not reviewed: difference present when the comparison was committed"
+UNREVIEWED = "not reviewed"
 NEEDS_FORMAT = "no trade sentence; needs the format change"
 ROW = re.compile(
     r"^\*\*(?P<title>[^*\n]+?)\*\*\n\n\*\*Class:\*\*[^\n]*\n\n\*\*Modifies or Replaces:\*\*"
@@ -47,6 +48,8 @@ ROW = re.compile(
 MATRIX_LINK = re.compile(r"^\|\[([^\]]+)\]\((ref/arc-[^)#]+)\)\|", re.M)
 # a row that names one of these is not covered by a trade of one of its parts ("bloodline feat")
 WHOLE = {"bloodline"}
+# "Improved Uncanny Dodge" is another feature than "Uncanny Dodge"
+STRONGER = ("improved", "greater", "mighty")
 HEADING = re.compile(r"^#{2,6} +(.*?) \{#([^}]+)\}$", re.M)
 ORDINAL = r"\d+-?(?:st|nd|rd|th)?"
 LEVELS = re.compile(
@@ -117,9 +120,11 @@ def compare(row, trades, headings):
         printed = t.get("replaces") or t.get("alters")
         found = {key(printed)}
         found |= {key(n) for n, _l in parse_row(printed)}
+        own = set(found)
         if t.get("feature"):
             found.add(key(t["feature"].replace("-", " ")))
             found.add(key(headings.get(t["feature"], "")))
+            found -= WHOLE - own
         found |= {n.replace(" ", "") for n in found}
         found.discard("")
         return printed, found
@@ -133,7 +138,8 @@ def compare(row, trades, headings):
         if not k:
             continue
         hits = [i for i, (_t, _p, n) in enumerate(named) if k in n or k.replace(" ", "") in n]
-        loose = [i for i, (_t, _p, n) in enumerate(named) if k not in WHOLE and any(f" {k} " in f" {x} " for x in n)]
+        loose = [i for i, (_t, _p, n) in enumerate(named) if k not in WHOLE and any(
+            f" {k} " in f" {x} " and not any(f" {s} {k} " in f" {x} " for s in STRONGER) for x in n)]
         # a longer name ("advanced slayer talent") covers only when no name is exact, or when it
         # states the levels that the exact ones do not
         if not hits:
@@ -209,6 +215,10 @@ def self_test() -> None:
     assert parse_row("9th-level and 15th-level Bloodline Feats") == [("Bloodline Feats", [9, 15])]
     assert key("Spirit Abilities") == key("Spirit Ability")
     assert compare(parse_row("Bloodline (Shadow Only); None"), [{"alters": "bloodline"}], {}) == []
+    feat = [{"replaces": "the bloodline feat gained at 9th level", "feature": "bloodline"}]
+    assert ("missing", "Bloodline") in compare(parse_row("Bloodline"), feat, {"bloodline": "Bloodline"})
+    dodge = [{"replaces": "Improved uncanny dodge", "feature": "improved-uncanny-dodge"}]
+    assert ("missing", "Uncanny Dodge") in compare(parse_row("Uncanny Dodge"), dodge, {})
     assert key("[Damage Reduction](ref/rule/damage-reduction)") == key("damage reduction")
     assert not_a_trade("Key Ability Score") and not_a_trade("Spells") and not not_a_trade("Bonus Spells")
     assert key("Bombs (Su)") == key("bomb") and key("Hexes") == key("hex")
@@ -247,7 +257,7 @@ def run(root: Path, mode: str) -> int:
     stale = [d for d, why in settled.items() if d not in found and why != NEEDS_FORMAT]
     if mode == "write-settled":
         rows = {d: why for d, why in settled.items() if d not in stale}
-        rows.update({d: UNREVIEWED_BASELINE for d in new})
+        rows.update({d: UNREVIEWED for d in new})
         path.write_text(HEADER + "".join("\t".join((*d, why)) + "\n" for d, why in sorted(rows.items())),
                         encoding="utf-8")
         return 0
@@ -259,6 +269,10 @@ def run(root: Path, mode: str) -> int:
             print("new difference: " + "\t".join(d))
         for d in stale:
             print("settled row that is no longer a difference: " + "\t".join(d))
+        if new or stale:
+            print(f"Check each new difference against the book. When the trade is wrong or missing, correct the "
+                  f"archetype. When it is right, add `entry<TAB>kind<TAB>name<TAB>reason` to {path}, in sorted "
+                  f"order. Remove the rows that are no longer a difference.")
     kinds = Counter(d[1] for d in found)
     print(f"{stats['archetypes']} archetypes, {stats['without a row']} without a row; "
           f"{len(found)} differences ({', '.join(f'{k} {n}' for k, n in sorted(kinds.items()))}), "

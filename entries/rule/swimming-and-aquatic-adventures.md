@@ -16,6 +16,11 @@ kind = "none"
 Barring the use of magic, swimming is the main way to travel in an aquatic adventure. However, the
 Swim skill was written from the perspective of a primarily land-based campaign.
 
+::: entry-link
+target = "ref/rule/thinking-in-three-dimensions"
+title = "Thinking in Three Dimensions"
+:::
+
 ### The Basics
 
 The basics of the [Swim skill](ref/skill/swim) are the same in an aquatic campaign. When a creature
@@ -45,8 +50,3 @@ where a creature has a swim speed that's actually slower than one-quarter of its
 instance, a monk using the spell [monkey fish](ref/spell/monkey-fish) to gain a swim speed of 10
 feet). Such a creature can swim at one-quarter of its land speed instead, but it sacrifices the
 benefits of its swim speed on rounds when it isn't using its swim speed.
-
-::: entry-link
-target = "ref/rule/thinking-in-three-dimensions"
-title = "Thinking in Three Dimensions"
-:::

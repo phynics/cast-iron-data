@@ -17,6 +17,26 @@ kind = "none"
 A number of factors and conditions can influence an attack roll. Many of these situations grant a
 bonus or penalty on attack rolls or to a defender's Armor Class.
 
+::: entry-link
+target = "ref/rule/cover"
+title = "Cover"
+:::
+
+::: entry-link
+target = "ref/rule/concealment"
+title = "Concealment"
+:::
+
+::: entry-link
+target = "ref/rule/flanking"
+title = "Flanking"
+:::
+
+::: entry-link
+target = "ref/rule/helpless-defenders"
+title = "Helpless Defenders"
+:::
+
 ### Table 8-5: Attack Roll Modifiers
 
 |Attacker is...|Melee|Ranged|
@@ -68,23 +88,3 @@ The defender loses any Dexterity bonus to AC.
 ###### ^5^ {#footnote-5}
 
 The defender is denied his Dexterity bonus to his Armor Class.
-
-::: entry-link
-target = "ref/rule/cover"
-title = "Cover"
-:::
-
-::: entry-link
-target = "ref/rule/concealment"
-title = "Concealment"
-:::
-
-::: entry-link
-target = "ref/rule/flanking"
-title = "Flanking"
-:::
-
-::: entry-link
-target = "ref/rule/helpless-defenders"
-title = "Helpless Defenders"
-:::

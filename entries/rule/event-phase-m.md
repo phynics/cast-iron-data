@@ -32,43 +32,6 @@ will need to roll on the table twice and run both events. Getting the same event
 roll may have a special effect; such events have a "Twice" subsection in their descriptions. Events
 are resolved in the order in which they began; thus, the oldest persistent event is resolved first.
 
-### Table 6-3: Militia Events
-
-|d%|Result|
-| --- | --- |
-|1-4|Week of Serenity|
-|5-12|War Games|
-|13-16|Night Ops|
-|17-20|Broke the Code|
-|21-24|Found Fire|
-|25-28|High Morale|
-|29-32|Turn Around|
-|33-36|Festival|
-|37-40|Market Day|
-|41-44|Hidden Agenda|
-|45-48|All Is Calm|
-|49-52|Roll Twice|
-|53-56|Calm before the Storm|
-|57-60|Turncoat|
-|61-64|Cache Discovered|
-|65-68|Rivalry|
-|69-72|Missing in Action|
-|73-76|Theft|
-|77-80|Raid|
-|81-84|Invasion|
-|85-88|Low Morale|
-|89-96|Sickness|
-|97-99|Double Agent|
-|100|Week of Pain|
-
-### Persistent Events
-
-Sometimes, an event becomes persistent. In this case, the event does not go away after 1 week, but
-continues to affect the militia week after week. If the PCs can mitigate the event, mitigation lasts
-only 1 week, forcing the militia to attempt new mitigations every week. Once every 4 weeks, the PCs
-can end a persistent event by spending money equal to twice the militia's current minimum
-[treasury](ref/rule/treasury-mt) value. Once this cost is paid, the event ends immediately.
-
 ::: entry-link
 target = "ref/rule/week-of-serenity-war-games-night-ops"
 title = "Week of Serenity, War Games, Night Ops"
@@ -108,3 +71,40 @@ title = "Raid, Invasion, Low Morale"
 target = "ref/rule/sickness-double-agent-week-of-pain"
 title = "Sickness, Double Agent, Week of Pain"
 :::
+
+### Table 6-3: Militia Events
+
+|d%|Result|
+| --- | --- |
+|1-4|Week of Serenity|
+|5-12|War Games|
+|13-16|Night Ops|
+|17-20|Broke the Code|
+|21-24|Found Fire|
+|25-28|High Morale|
+|29-32|Turn Around|
+|33-36|Festival|
+|37-40|Market Day|
+|41-44|Hidden Agenda|
+|45-48|All Is Calm|
+|49-52|Roll Twice|
+|53-56|Calm before the Storm|
+|57-60|Turncoat|
+|61-64|Cache Discovered|
+|65-68|Rivalry|
+|69-72|Missing in Action|
+|73-76|Theft|
+|77-80|Raid|
+|81-84|Invasion|
+|85-88|Low Morale|
+|89-96|Sickness|
+|97-99|Double Agent|
+|100|Week of Pain|
+
+### Persistent Events
+
+Sometimes, an event becomes persistent. In this case, the event does not go away after 1 week, but
+continues to affect the militia week after week. If the PCs can mitigate the event, mitigation lasts
+only 1 week, forcing the militia to attempt new mitigations every week. Once every 4 weeks, the PCs
+can end a persistent event by spending money equal to twice the militia's current minimum
+[treasury](ref/rule/treasury-mt) value. Once this cost is paid, the event ends immediately.

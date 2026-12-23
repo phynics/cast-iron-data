@@ -39,6 +39,16 @@ amount of damage they deal on a glancing blow with each weapon their characters 
 the character sheets. It also helps if the GM notes the monster's AC - 6, AC + 5, AC + 10, and
 AC + 15.
 
+::: entry-link
+target = "ref/rule/attacking-multiple-targets"
+title = "Attacking Multiple Targets"
+:::
+
+::: entry-link
+target = "ref/rule/critical-hits-pu"
+title = "Critical Hits"
+:::
+
 ### Table 3-2: Attack Results
 
 |Attack Roll Result|Type of Hit|Damage Dealt|
@@ -63,13 +73,3 @@ limited by your base attack bonus.
 |+26 to +30\*|6|
 
 \*Typically, only monsters have a base attack bonus this high.
-
-::: entry-link
-target = "ref/rule/attacking-multiple-targets"
-title = "Attacking Multiple Targets"
-:::
-
-::: entry-link
-target = "ref/rule/critical-hits-pu"
-title = "Critical Hits"
-:::

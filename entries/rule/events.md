@@ -47,6 +47,26 @@ Adventurers of levels 1-2 grant a +2 bonus on the check and cost 4 BP; adventure
 grant a +5 bonus on the check and cost 8 BP; adventurers of level 6+ (but never higher than your
 APL) grant a +10 bonus on the check and cost 16 BP.
 
+::: entry-link
+target = "ref/rule/events-beneficial-kingdom"
+title = "Beneficial Events"
+:::
+
+::: entry-link
+target = "ref/rule/events-dangerous-kingdom"
+title = "Dangerous Events"
+:::
+
+::: entry-link
+target = "ref/rule/events-beneficial-settlement"
+title = "Beneficial Settlement Events"
+:::
+
+::: entry-link
+target = "ref/rule/events-dangerous-settlement"
+title = "Dangerous Settlement Events"
+:::
+
 ### Table 4-7: Event Type and Danger Level
 
 |d%|Event|

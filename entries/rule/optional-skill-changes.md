@@ -42,8 +42,3 @@ title = "Grouped Skills"
 target = "ref/rule/skill-unlocks"
 title = "Skill Unlocks"
 :::
-
-::: entry-link
-target = "ref/rule/the-elephant-in-the-room"
-title = "The Elephant in the Room"
-:::

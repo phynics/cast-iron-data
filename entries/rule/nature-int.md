@@ -32,7 +32,7 @@ title = "Handle Animals"
 
 ::: entry-link
 target = "ref/rule/indentify-monsters"
-title = "Indentify Monsters"
+title = "Identify Monsters (Nature)"
 :::
 
 ::: entry-link

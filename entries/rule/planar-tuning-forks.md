@@ -33,18 +33,6 @@ Note that some planes, like the Akashic Record, cannot be traveled to via
 _[plane shift](ref/spell/plane-shift)_ at all, while others, like the Dimension of Time, are
 notoriously difficult to create lasting tuning forks for.
 
-### Table 2-2: Plane Shift Tuning Forks
-
-|Item|Price|
-| --- | --- |
-|Untuned fork|25 gp|
-|Common tuning fork|100 gp|
-|Uncommon tuning fork|2,000 gp|
-|Rare tuning fork|20,000 gp|
-|Unique tuning fork|Priceless|
-
-Planar tuning forks have no notable weight.
-
 ::: entry-link
 target = "ref/rule/untuned-fork"
 title = "Untuned Fork"
@@ -69,3 +57,15 @@ title = "Rare Tuning Fork"
 target = "ref/rule/unique-tuning-fork"
 title = "Unique Tuning Fork"
 :::
+
+### Table 2-2: Plane Shift Tuning Forks
+
+|Item|Price|
+| --- | --- |
+|Untuned fork|25 gp|
+|Common tuning fork|100 gp|
+|Uncommon tuning fork|2,000 gp|
+|Rare tuning fork|20,000 gp|
+|Unique tuning fork|Priceless|
+
+Planar tuning forks have no notable weight.

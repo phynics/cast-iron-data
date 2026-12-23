@@ -27,3 +27,23 @@ mounts do not receive hero points. Unlike other points in the game, hero points 
 time or with rest. Once spent, they are gone forever. Hero points are awarded as a character gains
 levels or whenever a character accomplishes a truly heroic feat. The GM is the final arbiter on the
 award and use of hero points.
+
+::: entry-link
+target = "ref/rule/awarding-hero-points"
+title = "Awarding Hero Points"
+:::
+
+::: entry-link
+target = "ref/rule/using-hero-points"
+title = "Using Hero Points"
+:::
+
+::: entry-link
+target = "ref/rule/hero-points-for-gms"
+title = "Hero Points for GMs"
+:::
+
+::: entry-link
+target = "ref/rule/antiheroes"
+title = "Antiheroes"
+:::

@@ -23,20 +23,6 @@ described below. The monsters are presented in order from simplest to most compl
 monsters that appear early on - particularly combatants - have a high CR but simple abilities, so
 they're still easy to create.
 
-### Unchained Monster Statistics
-
-The monster statistics presented in this section use an alternate format meant to make important
-monster abilities easier to find. It removes the listings of any monster options or abilities that
-only increase existing values. For example, the extra armor option wouldn't be listed because the
-new AC values are already implemented.
-
-In addition, each statistic block is divided into defenses, attacks, and statistics, with options
-and spells that fit into those categories appearing in the appropriate section. For example, instead
-of all a monster's spells appearing in one list, its offensive spells appear under attacks, and its
-defensive spells appear under defenses.
-
-Subtopics are arranged with the most simple creations first and the more complex examples last.
-
 ::: entry-link
 target = "ref/rule/me-worg"
 title = "Worg"
@@ -116,3 +102,17 @@ title = "Ancient Blue Dragon"
 target = "ref/rule/me-pit-fiend"
 title = "Pit Fiend"
 :::
+
+### Unchained Monster Statistics
+
+The monster statistics presented in this section use an alternate format meant to make important
+monster abilities easier to find. It removes the listings of any monster options or abilities that
+only increase existing values. For example, the extra armor option wouldn't be listed because the
+new AC values are already implemented.
+
+In addition, each statistic block is divided into defenses, attacks, and statistics, with options
+and spells that fit into those categories appearing in the appropriate section. For example, instead
+of all a monster's spells appearing in one list, its offensive spells appear under attacks, and its
+defensive spells appear under defenses.
+
+Subtopics are arranged with the most simple creations first and the more complex examples last.

@@ -39,20 +39,6 @@ the law. Even when adventurers encounter an evildoer in the act of perpetrating 
 upon the populace of the city, the law tends to frown on the sort of vigilante justice that leaves
 the evildoer dead or otherwise unable to testify at a trial.
 
-### Weapon and Spell Restrictions
-
-Different cities have different laws about such issues as carrying weapons in public and restricting
-spellcasters.
-
-The city's laws might not affect all characters equally. A monk isn't hampered at all by a law about
-peace-bonding weapons, but a cleric is reduced to a fraction of his power if all holy symbols are
-confiscated at the city's gates.
-
-### Urban Features
-
-Walls, doors, poor lighting, and uneven footing: in many ways a city is much like a dungeon. Some
-special considerations for an urban setting are covered in the subtopics below.
-
 ::: entry-link
 target = "ref/rule/walls-and-gates"
 title = "Walls and Gates"
@@ -87,3 +73,17 @@ title = "City Buildings"
 target = "ref/rule/city-lights"
 title = "City Lights"
 :::
+
+### Weapon and Spell Restrictions
+
+Different cities have different laws about such issues as carrying weapons in public and restricting
+spellcasters.
+
+The city's laws might not affect all characters equally. A monk isn't hampered at all by a law about
+peace-bonding weapons, but a cleric is reduced to a fraction of his power if all holy symbols are
+confiscated at the city's gates.
+
+### Urban Features
+
+Walls, doors, poor lighting, and uneven footing: in many ways a city is much like a dungeon. Some
+special considerations for an urban setting are covered in the subtopics below.

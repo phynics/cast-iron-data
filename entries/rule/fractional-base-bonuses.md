@@ -38,6 +38,21 @@ wizard level. If the rounding was done after adding the fractional values togeth
 before, the character would have a BAB of +1 (rounded down from +1-1/4) - the same as a 2nd-level
 wizard or rogue.
 
+::: entry-link
+target = "ref/rule/base-attack-bonus"
+title = "Base Attack Bonus"
+:::
+
+::: entry-link
+target = "ref/rule/base-save-bonus"
+title = "Base Save Bonus"
+:::
+
+::: entry-link
+target = "ref/rule/bonuses-by-level"
+title = "Bonuses by Level"
+:::
+
 ### Table 1-7: Fractional Bonuses by Class Level
 
 |Class Level|Base Save Bonus (Good)\*|Base Save Bonus (Poor)|Base Attack Bonus (d10 or d12)|Base Attack Bonus (d8)|Base Attack Bonus (d6)|
@@ -65,18 +80,3 @@ wizard or rogue.
 
 \*If at least one of the character's classes has a good saving throw progression for the save in
 question, add 2 to the total save bonus.
-
-::: entry-link
-target = "ref/rule/base-attack-bonus"
-title = "Base Attack Bonus"
-:::
-
-::: entry-link
-target = "ref/rule/base-save-bonus"
-title = "Base Save Bonus"
-:::
-
-::: entry-link
-target = "ref/rule/bonuses-by-level"
-title = "Bonuses by Level"
-:::

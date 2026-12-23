@@ -32,3 +32,23 @@ Score.
 
 A relationship with an NPC can be either friendly or competitive - you get to choose which kind to
 pursue. Various in-game events can spontaneously change a relationship from one type to the other.
+
+::: entry-link
+target = "ref/rule/relationship-levels"
+title = "Relationship Levels"
+:::
+
+::: entry-link
+target = "ref/rule/growing-relationships"
+title = "Growing Relationships"
+:::
+
+::: entry-link
+target = "ref/rule/reversing-relationships"
+title = "Reversing Relationships"
+:::
+
+::: entry-link
+target = "ref/rule/example-relationships"
+title = "Example Relationships"
+:::

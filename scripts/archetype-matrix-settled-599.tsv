@@ -21,6 +21,8 @@ ref/arc-antipaladin/blighted-myrmidon	missing	Smite Good use	same thing in other
 ref/arc-antipaladin/tyrant	extra	Section on ex-antipaladins	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-barbarian/flesheater	extra	Uncanny dodge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-barbarian/flesheater	extra	improved uncanny dodge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-barbarian/hateful-rager	extra	Improved uncanny dodge	the row is wrong: Feed the Rage replaces improved uncanny dodge (Advanced Race Guide)
+ref/arc-barbarian/hateful-rager	missing	Uncanny Dodge	the row is wrong: Feed the Rage replaces improved uncanny dodge (Advanced Race Guide)
 ref/arc-bard/arcane-duelist	extra	Bardic knowledge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-bard/argent-voice	extra	Suggestion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-bard/argent-voice	extra	mass suggestion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
@@ -35,6 +37,7 @@ ref/arc-bard/luring-piper	extra	Bardic performance	stored trade that the row doe
 ref/arc-bard/luring-piper	extra	Fascinate	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-bard/sorrowsoul	extra	Bardic performance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-bard/wit	extra	Countersong	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bloodrager/bloodline-familiars	missing	Bloodline	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
 ref/arc-bloodrager/bloodline-familiars	missing	Bloodline Spells	no trade sentence; needs the format change
 ref/arc-bloodrager/crossblooded-rager	extra	Bloodrage	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-bloodrager/crossblooded-rager	extra	Greater bloodrage	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
@@ -303,8 +306,8 @@ ref/arc-paladin/divine-hunter	extra	Aura of faith	stored trade that the row does
 ref/arc-paladin/divine-hunter	missing	Aura of Righteousness	the row disagrees with the archetype text: it replaces aura of faith
 ref/arc-paladin/gray-paladin	extra	Section on ex-paladins	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-paladin/holy-gun	extra	Holy champion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
-ref/arc-paladin/iroran-paladin	extra	and shields	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-paladin/iroran-paladin	extra	heavy armor	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/iroran-paladin	extra	shields	one trade of a split list: confident defense replaces the proficiency with medium armor, heavy armor and shields
 ref/arc-paladin/pearl-seeker	extra	Channel positive energy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-paladin/pearl-seeker	missing	Channel Energy	same thing in other words: the trade Channel positive energy
 ref/arc-paladin/shining-knight	extra	Divine bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
@@ -360,9 +363,11 @@ ref/arc-skald/serpent-herald	missing	must have Inspired Rage	a prerequisite, not
 ref/arc-slayer/butterfly-blade	extra	Slayer talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-slayer/covenbane	extra	Studied target	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-slayer/spiritslayer	extra	Sneak attack	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/bloodline-familiars	missing	Bloodline	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
 ref/arc-sorcerer/bloodline-familiars	missing	Bloodline Spells	no trade sentence; needs the format change
 ref/arc-sorcerer/crossblooded	extra	Bloodline powers	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-sorcerer/stone-warder	extra	Bloodline	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/umbral-scion	missing	Bloodline (Shadow Only)	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
 ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 13th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 19th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 7th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
@@ -372,7 +377,7 @@ ref/arc-sorcerer/wishcrafter	missing	Bloodline Feats	same thing in other words: 
 ref/arc-spiritualist/exciter	extra	Ability to manifest his phantom	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-spiritualist/exciter	extra	Greater spiritual interference	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-spiritualist/exciter	extra	Use emotional focus abilities that require a manifested phantom	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
-ref/arc-spiritualist/involutionist	levels	uses of Calm Spirit 17	the row disagrees with the archetype text: it replaces the uses of 11th, 15th and 19th level
+ref/arc-spiritualist/involutionist	levels	uses of Calm Spirit 17	print (Adventurer's Guide p. 167) and the row say 17th, a level at which the class gains no use of calm spirit; the entry stores 19th, the level at which it does
 ref/arc-spiritualist/shadow-caller	missing	Emotional Focus	covered by another trade: alters Phantom
 ref/arc-spiritualist/soul-warden	extra	Bonded manifestation increases	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
 ref/arc-summoner/master-summoner	extra	Eidolon	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
