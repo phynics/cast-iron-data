@@ -46,7 +46,7 @@ paladin, or ranger, in that order.
 
 **Format**
 
-**Details:** _At will_-[burning hands](ref/spell/burning-hands) (DC 13)
+**Details:** _At will_—[burning hands](ref/spell/burning-hands) (DC 13)
 
 **Location**
 

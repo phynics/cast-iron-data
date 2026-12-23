@@ -49,7 +49,7 @@ Melee: bite +15 (1d6+5 plus grab), 2 claws +15 (1d3+5)
 Ranged: +1 seeking composite longbow +18/+13 (1d8+6/×3)
 Special Attacks: favored enemy (evil outsiders +6, giants +2, undead +2), pounce, rake (2 claws +15, 1d3+5)
 Spell-like abilities: (CL 10th; concentration +12)\
-At will-_[charm animal](ref/spell/charm-animal)_ (cats only, DC 13)
+At will—_[charm animal](ref/spell/charm-animal)_ (cats only, DC 13)
 Ranger spells prepared: (CL 7th; concentration +11)\
 3rd-_[greater magic fang](ref/spell/magic-fang-greater)_\
 2nd-_[cat's grace](ref/spell/cats-grace)_, _[hold animal](ref/spell/hold-animal)_ (DC 16)\

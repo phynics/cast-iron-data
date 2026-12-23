@@ -53,13 +53,13 @@ Speed: 30 ft.
 Melee: slam +8 (1d4+4 plus energy drain)
 Special Attacks: blood drain, children of the night, create spawn, dominate (DC 22), energy drain (2 levels, DC 22)
 Sorcerer spells known: (CL 8th, +8 ranged touch)\
-4th (5/day)-_[greater invisibility](ref/spell/invisibility-greater)_\
-3rd (5/day)-_[dispel magic](ref/spell/dispel-magic)_, _[fireball](ref/spell/fireball)_ (DC 21), _[vampiric touch](ref/spell/vampiric-touch)_\
-2nd (8/day)-_[false life](ref/spell/false-life)_, _invisibility_, _[scorching ray](ref/spell/scorching-ray)_, _web_ (DC 20)\
-1st (8/day)-_[burning hands](ref/spell/burning-hands)_ (DC 19), _[chill touch](ref/spell/chill-touch)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
+4th (5/day)—_[greater invisibility](ref/spell/invisibility-greater)_\
+3rd (5/day)—_[dispel magic](ref/spell/dispel-magic)_, _[fireball](ref/spell/fireball)_ (DC 21), _[vampiric touch](ref/spell/vampiric-touch)_\
+2nd (8/day)—_[false life](ref/spell/false-life)_, _invisibility_, _[scorching ray](ref/spell/scorching-ray)_, _web_ (DC 20)\
+1st (8/day)—_[burning hands](ref/spell/burning-hands)_ (DC 19), _[chill touch](ref/spell/chill-touch)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
 0-_[acid splash](ref/spell/acid-splash)_, _[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[open/close](ref/spell/open-close)_, _[read magic](ref/spell/read-magic)_\
 **Bloodline** undead
-Bloodline spell-like ability: (CL 8th, +7 touch); 11/day-grave touch
+Bloodline spell-like ability: (CL 8th, +7 touch); 11/day—grave touch
 Ability Scores: Str 16, Dex 18, Con -, Int 14, Wis 16, Cha 26
 Base Atk: +4
 CMB: +7

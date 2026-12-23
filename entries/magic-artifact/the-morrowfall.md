@@ -37,11 +37,11 @@ powers). The Morrowfall constantly emits [daylight](ref/spell/daylight), as per 
 addition, by presenting it strongly and uttering Easivra's name (a standard action), the Morrowfall
 can be used to cast the following spells.
 
-> _At will_ - [detect undead](ref/spell/detect-undead), [disrupt undead](ref/spell/disrupt-undead),
+> _At will_—[detect undead](ref/spell/detect-undead), [disrupt undead](ref/spell/disrupt-undead),
 > [daze monster](ref/spell/daze-monster) (DC 13)\
-> _3/day_ - [blindness](ref/spell/blindness-deafness) (DC 13), _[daylight](ref/spell/daylight),_
+> _3/day_—[blindness](ref/spell/blindness-deafness) (DC 13), _[daylight](ref/spell/daylight),_
 > [searing light](ref/spell/searing-light)\
-> _1/day_ - [sunbeam](ref/spell/sunbeam) (DC 20), [sunburst](ref/spell/sunburst) (DC 22)
+> _1/day_—[sunbeam](ref/spell/sunbeam) (DC 20), [sunburst](ref/spell/sunburst) (DC 22)
 
 ### Destruction
 

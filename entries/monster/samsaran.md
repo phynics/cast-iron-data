@@ -133,7 +133,7 @@ their bodies tend to be frail.\
 **Lifebound (Ex):** Samsarans gain a +2 racial bonus on saving throws against death effects,
 negative energy effects, saves to remove negative levels, and Con checks to stabilize.\
 **Spell-Like Abilities (Sp):** Samsarans with a Charisma score of 11 or higher gain the following:
-1/day-comprehend languages, deathwatch, stabilize. The caster level is equal to the samsaran's
+1/day—comprehend languages, deathwatch, stabilize. The caster level is equal to the samsaran's
 character level.\
 **Shards of the Past (Ex):** A samsaran gains a +2 bonus on any two skills and these become class
 skills.\

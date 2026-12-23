@@ -99,15 +99,15 @@ level gains control (determined randomly if there is a tie). Two fused sections 
 effects of both parts and the following [spell-like abilities](ref/umr/spell-like-abilities) at a
 caster level equal to the bearer's HD:
 
-> _At will_ - [detect undead](ref/spell/detect-undead), [gentle repose](ref/spell/gentle-repose)\
-> _3/day_ - [empowered](ref/feat/empower-spell)
-> [ray of enfeeblement](ref/spell/ray-of-enfeeblement), [false life](ref/spell/false-life)\
-> _1/day_ - [bestow curse](ref/spell/bestow-curse)
+> _At will_—[detect undead](ref/spell/detect-undead), [gentle repose](ref/spell/gentle-repose)\
+> _3/day_—[empowered](ref/feat/empower-spell) [ray of enfeeblement](ref/spell/ray-of-enfeeblement),
+> [false life](ref/spell/false-life)\
+> _1/day_—[bestow curse](ref/spell/bestow-curse)
 
 If all three parts of the Gluttonous Tome are brought together, their bearer is granted the benefits
-noted above as well as the following: 3/day-[maximized](ref/feat/maximize-spell)
+noted above as well as the following: 3/day—[maximized](ref/feat/maximize-spell)
 [vampiric touch](ref/spell/vampiric-touch), [create undead](ref/spell/create-undead)
-1/day-[create greater undead](ref/spell/create-greater-undead),
+1/day—[create greater undead](ref/spell/create-greater-undead),
 [waves of exhaustion](ref/spell/waves-of-exhaustion)
 
 The Gluttonous Tome is Zutha's phylactery, a slow-burning vessel of hate that infests any who read

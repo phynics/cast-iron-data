@@ -38,8 +38,8 @@ As a standard action, the wielder of Winter's Heart can dispel fire effects as a
 [frost brand](ref/magic-weapon/frost-brand). Alternatively, as a standard action, the wielder can
 quench a Huge or smaller nonmagical fire by touching it with the sword.
 
-The sword commands the following spell-like abilities: 3/day-[heroism](ref/spell/heroism) (on its
-wielder only) 1/day-[empowered](ref/feat/empower-spell) [cone of cold](ref/spell/cone-of-cold) (DC
+The sword commands the following spell-like abilities: 3/day—[heroism](ref/spell/heroism) (on its
+wielder only) 1/day—[empowered](ref/feat/empower-spell) [cone of cold](ref/spell/cone-of-cold) (DC
 21), [maximized](ref/feat/maximize-spell) [widened](ref/feat/widen-spell)
 [detonate](ref/spell/detonate) (cold only, DC 20), [word of recall](ref/spell/word-of-recall)
 

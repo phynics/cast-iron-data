@@ -46,7 +46,7 @@ Melee: +1 falchion +15/+10 (2d4+7/18-20), +1 spear +14/+9 (1d8+5/×3)
 Ranged: +1 spear +9 (1d8+5/×3)
 Special Attacks: channel negative energy 7/day (DC 17, 6d6), might of the gods (+11, 11 rounds/day), scythe of evil (5 rounds, 1/day)
 Domain spell-like abilities: (CL 11th; concentration +14)\
-6/day-strength surge (+5), touch of evil (5 rounds)
+6/day—strength surge (+5), touch of evil (5 rounds)
 Cleric spells prepared: (CL 11th; concentration +14)\
 6th-_[stoneskin](ref/spell/stoneskin)_ ^D^, _[summon monster](ref/spell/summon-monster)_ VI\
 5th-_[breath of life](ref/spell/breath-of-life)_, _[righteous might](ref/spell/righteous-might)_ ^D^, _[slay living](ref/spell/slay-living)_ (DC 18)\
@@ -54,7 +54,7 @@ Cleric spells prepared: (CL 11th; concentration +14)\
 3rd-_[bestow curse](ref/spell/bestow-curse)_ (DC 16), _blindness_ (DC 16), _cure serious wounds, magic vestment_ ^D^, _[vision of hell](ref/spell/vision-of-hell)_ (DC 16), _[wind wall](ref/spell/wind-wall)_\
 2nd-_[aid](ref/spell/aid)_, _blinding ra y_ (DC 15), _[bull's strength](ref/spell/bulls-strength)_ ^D^, _[death knell](ref/spell/death-knell)_ (DC 15), _[hold person](ref/spell/hold-person)_ (DC 15), _[sound burst](ref/spell/sound-burst)_ (DC 15)\
 1st-_[cause fear](ref/spell/cause-fear)_ (DC 14), _[enlarge person](ref/spell/enlarge-person)_ (DC 14), _[entropic shield](ref/spell/entropic-shield)_, _[forbid action](ref/spell/forbid-action)_ (DC 14), _[murderous command](ref/spell/murderous-command)_ (DC 14), _[protection from good](ref/spell/protection-from-good)_ ^D^\
-0 (at will)-_bleed_ (DC 13), _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[stabilize](ref/spell/stabilize)_\
+0 (at will)—_bleed_ (DC 13), _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[stabilize](ref/spell/stabilize)_\
 **D** domain spell; **Domains** Evil, Strength
 Ability Scores: Str 18, Dex 8, Con 14, Int 8, Wis 16, Cha 14
 Base Atk: +9

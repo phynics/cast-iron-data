@@ -48,7 +48,7 @@ Speed: 20 ft., swim 10 ft.
 Melee: slam +8 (1d4+3)
 Special Attacks: create spawn, poison spore cloud (DC 20), stunning glance (DC 21)
 Spell-like abilities: (CL 8th; concentration +15)\
-1/day-_[dimension door](ref/spell/dimension-door)_
+1/day—_[dimension door](ref/spell/dimension-door)_
 Druid spells prepared: (CL 7th; concentration +10)\
 4th-_[command plants](ref/spell/command-plants)_ (DC 17)\
 3rd-_[call lightning](ref/spell/call-lightning)_ (DC 16), _[speak with plants](ref/spell/speak-with-plants)_, _[spike growth](ref/spell/spike-growth)_ (DC 16)\

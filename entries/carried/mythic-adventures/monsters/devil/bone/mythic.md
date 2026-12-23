@@ -50,10 +50,10 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: bleed (1d6), bone eruption, mythic power (4/day, surge +1d8), pain blast, pounce, rend (2 claws, 1d8+10)
 Spell-like abilities: (CL 12th; concentration +16)\
-Constant-_[fly](ref/spell/fly)_\
-At will-_[dimensional anchor](ref/spell/dimensional-anchor)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _invisibility_ (self only), _[major image](ref/spell/major-image)_ (DC 17), _[wall of ice](ref/spell/wall-of-ice)_\
-3/day-quickened _invisibility_ (self only)\
-1/day-summon (level 4, 1 bone devil 35%)
+Constant—_[fly](ref/spell/fly)_\
+At will—_[dimensional anchor](ref/spell/dimensional-anchor)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _invisibility_ (self only), _[major image](ref/spell/major-image)_ (DC 17), _[wall of ice](ref/spell/wall-of-ice)_\
+3/day—quickened _invisibility_ (self only)\
+1/day—summon (level 4, 1 bone devil 35%)
 Ability Scores: Str 25, Dex 21, Con 20, Int 16, Wis 15, Cha 18
 Base Atk: +10
 CMB: +18

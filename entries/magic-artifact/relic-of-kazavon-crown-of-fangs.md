@@ -50,5 +50,5 @@ Int: 10
 Wis: 10
 Cha: 12
 Communication: empathy
-Powers: 3/day - [alter self](ref/spell/alter-self), [dominate person](ref/spell/dominate-person) (DC 17), [major image](ref/spell/major-image) (DC 17), [mirror image](ref/spell/mirror-image), [mislead](ref/spell/mislead) (DC 19)
+Powers: 3/day—[alter self](ref/spell/alter-self), [dominate person](ref/spell/dominate-person) (DC 17), [major image](ref/spell/major-image) (DC 17), [mirror image](ref/spell/mirror-image), [mislead](ref/spell/mislead) (DC 19)
 :::

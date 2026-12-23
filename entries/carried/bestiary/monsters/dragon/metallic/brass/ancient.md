@@ -49,16 +49,16 @@ Speed: 60 ft., burrow 30 ft., fly 200 ft. (poor)
 Melee: bite +31 (2d8+16), 2 claws +31 (2d6+11), 2 wings +29 (1d8+5), tail slap +29 (2d6+16)
 Special Attacks: breath weapon (100-ft. line, DC 28, 20d4 fire), crush, desert wind, sandstorm, sleep breath
 Spell-like abilities: (CL 22th)\
-At will-_[control weather](ref/spell/control-weather)_, _[control winds](ref/spell/control-winds)_, _[endure elements](ref/spell/endure-elements)_, _[speak with animals](ref/spell/speak-with-animals)_, _[suggestion](ref/spell/suggestion)_ (DC 18)
+At will—_[control weather](ref/spell/control-weather)_, _[control winds](ref/spell/control-winds)_, _[endure elements](ref/spell/endure-elements)_, _[speak with animals](ref/spell/speak-with-animals)_, _[suggestion](ref/spell/suggestion)_ (DC 18)
 Spells known: (CL 15th)\
-7th (4/day)-_g. teleport, power word blind_\
-6th (6/day)-_forceful hand, geas, greater dispel magic_\
-5th (7/day)-_contact other plane, dominate person_ (DC 22), _[mirage arcana](ref/spell/mirage-arcana)_, _[prying eyes](ref/spell/prying-eyes)_\
-4th (7/day)-_[charm monster](ref/spell/charm-monster)_ (DC 21), _[confusion](ref/spell/confusion)_ (DC 21), _dimensional anchor, locate creature_\
-3rd (7/day)-_displacement, heroism, hold person_ (DC 20), _[tongues](ref/spell/tongues)_\
-2nd (7/day)-_alter self, detect thoughts_ (DC 17)_, locate object, resist energy, see invisibility_\
-1st (8/day)-_alarm, charm person_ (DC 18), _protection from evil, shield, ventriloquism_\
-0 (at will)-_arcane mark, dancing lights, d. magic, d. poison, ghost sound_ (DC 15)_, mage hand, message, prestidigitation, r. magic_
+7th (4/day)—_g. teleport, power word blind_\
+6th (6/day)—_forceful hand, geas, greater dispel magic_\
+5th (7/day)—_contact other plane, dominate person_ (DC 22), _[mirage arcana](ref/spell/mirage-arcana)_, _[prying eyes](ref/spell/prying-eyes)_\
+4th (7/day)—_[charm monster](ref/spell/charm-monster)_ (DC 21), _[confusion](ref/spell/confusion)_ (DC 21), _dimensional anchor, locate creature_\
+3rd (7/day)—_displacement, heroism, hold person_ (DC 20), _[tongues](ref/spell/tongues)_\
+2nd (7/day)—_alter self, detect thoughts_ (DC 17)_, locate object, resist energy, see invisibility_\
+1st (8/day)—_alarm, charm person_ (DC 18), _protection from evil, shield, ventriloquism_\
+0 (at will)—_arcane mark, dancing lights, d. magic, d. poison, ghost sound_ (DC 15)_, mage hand, message, prestidigitation, r. magic_
 Ability Scores: Str 33, Dex 10, Con 25, Int 20, Wis 21, Cha 20
 Base Atk: +22
 CMB: +35

@@ -46,11 +46,11 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, 6d10 electricity, DC 21)
 Spell-like abilities: (CL 11th; concentration +13)\
-Constant-_[detect magic](ref/spell/detect-magic)_\
-At will-_[share memory](ref/spell/share-memory)_
+Constant—_[detect magic](ref/spell/detect-magic)_\
+At will—_[share memory](ref/spell/share-memory)_
 Sorcerer spells known: (CL 1st; concentration +3)\
-1st (4/day)-_[erase](ref/spell/erase)_, _[mage armor](ref/spell/mage-armor)_\
-0 (at will)-_[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_, _resistance_
+1st (4/day)—_[erase](ref/spell/erase)_, _[mage armor](ref/spell/mage-armor)_\
+0 (at will)—_[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_, _resistance_
 Ability Scores: Str 24, Dex 15, Con 20, Int 15, Wis 14, Cha 15
 Base Atk: +13
 CMB: +21

@@ -74,6 +74,6 @@ Communication: speech, telepathy
 Spell-Like Abilities: [(CL 20th)](ref/umr/spell-like-abilities)
 :::
 
-Constant - [endure elements](ref/spell/endure-elements)\
-3/day - [air walk](ref/spell/air-walk), [daylight](ref/spell/daylight),
+Constant—[endure elements](ref/spell/endure-elements)\
+3/day—[air walk](ref/spell/air-walk), [daylight](ref/spell/daylight),
 _[resist energy](ref/spell/resist-energy)_ (cold), [see invisibility](ref/spell/see-invisibility)

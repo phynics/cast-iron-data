@@ -47,19 +47,19 @@ Weaknesses: contract bound
 Speed: 30 ft.
 Melee: dagger +5/+0 (1d4–1/19–20)
 Bloodline spell-like abilities: (CL 13th; concentration +20)\
-10/day-elemental ray (1d6+6 cold)\
-1/day-elemental blast (13d6 cold, DC 23)
+10/day—elemental ray (1d6+6 cold)\
+1/day—elemental blast (13d6 cold, DC 23)
 Devilbound spell-like abilities: (CL 13th; concentration +20)\
-3/day-quickened _[fireball](ref/spell/fireball)_ (DC 20), _invisibility_\
-1/day-_[blasphemy](ref/spell/blasphemy) _(DC 24), summon (level 7, 1 lemure, 1 bearded devil, or 1 erinyes 100%)
+3/day—quickened _[fireball](ref/spell/fireball)_ (DC 20), _invisibility_\
+1/day—_[blasphemy](ref/spell/blasphemy) _(DC 24), summon (level 7, 1 lemure, 1 bearded devil, or 1 erinyes 100%)
 Sorcerer spells known: (CL 13th; concentration +20)\
-6th (5/day)-_[acid fog](ref/spell/acid-fog)_, _[elemental body III](ref/spell/elemental-body-3)_, _[summon monster VI](ref/spell/summon-monster-6)_\
-5th (7/day)-_[cloudkill](ref/spell/cloudkill)_ (DC 23), _[elemental body II](ref/spell/elemental-body-2)_, _[summon monster V](ref/spell/summon-monster-5)_, _[teleport](ref/spell/teleport)_\
-4th (6/day)-_[charm monster](ref/spell/charm-monster)_ (DC 22), _[confusion](ref/spell/confusion)_ (DC 22), _[elemental body I](ref/spell/elemental-body-1)_, _fear_ (DC 21), _[stoneskin](ref/spell/stoneskin)_ (already cast)\
-3rd (8/day)-_[displacement](ref/spell/displacement)_, _[hold person](ref/spell/hold-person) _(DC 21), _[protection from energy](ref/spell/protection-from-energy)_, _[stinking cloud](ref/spell/stinking-cloud)_ (DC 21), _[summon monster III](ref/spell/summon-monster-3)_\
-2nd (8/day)-_[acid arrow](ref/spell/acid-arrow)_, _[darkness](ref/spell/darkness)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[glitterdust](ref/spell/glitterdust)_ (DC 20), _[scorching ray](ref/spell/scorching-ray)_ (cold), _web_ (DC 20)\
-1st (7/day)-_[burning hands](ref/spell/burning-hands)_ (cold) (DC 18), _[charm person](ref/spell/charm-person)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[feather fall](ref/spell/feather-fall)_, _[mage armor](ref/spell/mage-armor)_ (already cast), _[magic missile](ref/spell/magic-missile)_\
-0 (at will)-_[acid splash](ref/spell/acid-splash)_, _[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 17), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_\
+6th (5/day)—_[acid fog](ref/spell/acid-fog)_, _[elemental body III](ref/spell/elemental-body-3)_, _[summon monster VI](ref/spell/summon-monster-6)_\
+5th (7/day)—_[cloudkill](ref/spell/cloudkill)_ (DC 23), _[elemental body II](ref/spell/elemental-body-2)_, _[summon monster V](ref/spell/summon-monster-5)_, _[teleport](ref/spell/teleport)_\
+4th (6/day)—_[charm monster](ref/spell/charm-monster)_ (DC 22), _[confusion](ref/spell/confusion)_ (DC 22), _[elemental body I](ref/spell/elemental-body-1)_, _fear_ (DC 21), _[stoneskin](ref/spell/stoneskin)_ (already cast)\
+3rd (8/day)—_[displacement](ref/spell/displacement)_, _[hold person](ref/spell/hold-person) _(DC 21), _[protection from energy](ref/spell/protection-from-energy)_, _[stinking cloud](ref/spell/stinking-cloud)_ (DC 21), _[summon monster III](ref/spell/summon-monster-3)_\
+2nd (8/day)—_[acid arrow](ref/spell/acid-arrow)_, _[darkness](ref/spell/darkness)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[glitterdust](ref/spell/glitterdust)_ (DC 20), _[scorching ray](ref/spell/scorching-ray)_ (cold), _web_ (DC 20)\
+1st (7/day)—_[burning hands](ref/spell/burning-hands)_ (cold) (DC 18), _[charm person](ref/spell/charm-person)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[feather fall](ref/spell/feather-fall)_, _[mage armor](ref/spell/mage-armor)_ (already cast), _[magic missile](ref/spell/magic-missile)_\
+0 (at will)—_[acid splash](ref/spell/acid-splash)_, _[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 17), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_\
 **Bloodline** elemental (water)
 Ability Scores: Str 8, Dex 10, Con 18, Int 15, Wis 12, Cha 24
 Base Atk: +6

@@ -55,7 +55,7 @@ Witch spells prepared: (CL 5th; concentration +8)\
 3rd-_[dispel magic](ref/spell/dispel-magic)_, _[stinking cloud](ref/spell/stinking-cloud)_ (DC 16)\
 2nd-_[glitterdust](ref/spell/glitterdust)_ (DC 15), _[hold person](ref/spell/hold-person)_ (DC 16), _[see invisibility](ref/spell/see-invisibility)_\
 1st-_[charm person](ref/spell/charm-person)_ (DC 15), _[command](ref/spell/command)_ (DC 15), _[mage armor](ref/spell/mage-armor)_, _[obscuring mist](ref/spell/obscuring-mist)_\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[touch of fatigue](ref/spell/touch-of-fatigue) _(DC 13)\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[touch of fatigue](ref/spell/touch-of-fatigue) _(DC 13)\
 **Patron** Plague
 Ability Scores: Str 18, Dex 18, Con -, Int 17, Wis 16, Cha 16
 Base Atk: +2

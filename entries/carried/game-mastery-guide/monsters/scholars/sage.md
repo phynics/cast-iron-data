@@ -48,7 +48,7 @@ Wizard spells prepared: (CL 5th; concentration +12)\
 3rd-_[magic circle against evil](ref/spell/magic-circle-against-evil)_, _[sepia snake sigil](ref/spell/sepia-snake-sigil) _(DC 20), _[stinking cloud](ref/spell/stinking-cloud)_ (DC 20), _[suggestion](ref/spell/suggestion)_ (DC 20)\
 2nd-_[glitterdust](ref/spell/glitterdust) _(DC 19), _[locate object](ref/spell/locate-object)_, _[protection from arrows](ref/spell/protection-from-arrows)_, _[touch of idiocy](ref/spell/touch-of-idiocy)_, _[whispering wind](ref/spell/whispering-wind)_\
 1st-_[charm person](ref/spell/charm-person) _(DC 18), _[color spray](ref/spell/color-spray)_ (DC 18), _[feather fall](ref/spell/feather-fall)_, _[mage armor](ref/spell/mage-armor)_, _[shield](ref/spell/shield)_, _[unseen servant](ref/spell/unseen-servant)_\
-0 (at will)-_[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_\
+0 (at will)—_[arcane mark](ref/spell/arcane-mark)_, _[detect magic](ref/spell/detect-magic)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_\
 **Prohibited Schools** evocation, necromancy
 Ability Scores: Str 8, Dex 10, Con 12, Int 24, Wis 14, Cha 13
 Base Atk: +7

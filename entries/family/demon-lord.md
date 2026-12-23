@@ -61,12 +61,12 @@ the following pages do not include these abilities):
   power to use the mythic versions of any [spell-like ability](ref/umr/spell-like-abilities) denoted
   with an asterisk (\*) just as if the ability were a mythic spell.
 - Use of the following [spell-like abilities](ref/umr/spell-like-abilities) at
-  will-[demand](ref/spell/demand), [discern location](ref/spell/discern-location),
+  will—[demand](ref/spell/demand), [discern location](ref/spell/discern-location),
   [fabricate](ref/spell/fabricate), [major creation](ref/spell/major-creation), and
   [polymorph any object](ref/spell/polymorph-any-object) (when used on objects or creatures that are
   native to the realm, the polymorph duration factor increases by 6).
 - Use of the following [spell-like abilities](ref/umr/spell-like-abilities) once per
-  day-[binding](ref/spell/binding), [miracle](ref/spell/miracle) (limited to physical effects that
+  day—[binding](ref/spell/binding), [miracle](ref/spell/miracle) (limited to physical effects that
   manipulate the realm or to effects that are relevant to the demon lord's areas of concern)
 - **Heightened Awareness (Ex):** A demon lord gains a +10 insight bonus on
   [Perception](ref/skill/perception) checks and Initiative checks.

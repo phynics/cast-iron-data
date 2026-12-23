@@ -44,10 +44,10 @@ Speed: 20 ft.
 Melee: shortspear +1 (1d6+1)
 Ranged: shortspear +0 (1d6+1)
 Special Attacks: channel positive energy 7/day (DC 12, 1d6)
-Domain spell-like abilities: (CL 1st; concentration +3) 5/day-rebuke death, touch of law
+Domain spell-like abilities: (CL 1st; concentration +3) 5/day—rebuke death, touch of law
 Cleric spells prepared: (CL 1st; concentration +3)\
 1st-_[bless](ref/spell/bless)_, _[command](ref/spell/command) _(DC 13), _[cure light wounds](ref/spell/cure-light-wounds)_D\
-0 (at will)-_[guidance](ref/spell/guidance)_, _resistance_, _[virtue](ref/spell/virtue)_\
+0 (at will)—_[guidance](ref/spell/guidance)_, _resistance_, _[virtue](ref/spell/virtue)_\
 **D **domain spell; **Domains **Healing, Law
 Ability Scores: Str 12, Dex 10, Con 13, Int 10, Wis 15, Cha 14
 Base Atk: +0

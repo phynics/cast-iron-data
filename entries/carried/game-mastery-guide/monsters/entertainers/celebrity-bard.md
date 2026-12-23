@@ -46,11 +46,11 @@ Melee: dagger +10/+5 (1d4-1/19-20)
 Ranged: mwk light crossbow +11 (1d8/19-20)
 Special Attacks: bardic music 30 rounds/day (countersong, dirge of doom, distraction, fascinate, inspire competence +4, inspire courage +3, inspire greatness, suggestion)
 Bard spells known: (CL 11th; concentration +17)\
-4th (3/day)-_[dominate person](ref/spell/dominate-person)_ (DC 20), _[greater invisibility](ref/spell/invisibility-greater)_, _[rainbow pattern](ref/spell/rainbow-pattern)_ (DC 20)\
-3rd (5/day)-_[charm monster](ref/spell/charm-monster)_ (DC 19), _[crushing despair](ref/spell/crushing-despair)_ (DC 19), _[haste](ref/spell/haste)_, _[slow](ref/spell/slow)_ (DC 19)\
-2nd (6/day)-_[cure moderate wounds](ref/spell/cure-moderate-wounds)_, _[hold person](ref/spell/hold-person)_ (DC 18), _[minor image](ref/spell/minor-image)_ (DC 18), _[silence](ref/spell/silence)_ (DC 18), _[tongues](ref/spell/tongues)_\
-1st (7/day)-_[charm person](ref/spell/charm-person)_ (DC 17), _[cure light wounds](ref/spell/cure-light-wounds)_, _[disguise self](ref/spell/disguise-self)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[hideous laughter](ref/spell/hideous-laughter)_ (DC 17), _[identify](ref/spell/identify)_\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
+4th (3/day)—_[dominate person](ref/spell/dominate-person)_ (DC 20), _[greater invisibility](ref/spell/invisibility-greater)_, _[rainbow pattern](ref/spell/rainbow-pattern)_ (DC 20)\
+3rd (5/day)—_[charm monster](ref/spell/charm-monster)_ (DC 19), _[crushing despair](ref/spell/crushing-despair)_ (DC 19), _[haste](ref/spell/haste)_, _[slow](ref/spell/slow)_ (DC 19)\
+2nd (6/day)—_[cure moderate wounds](ref/spell/cure-moderate-wounds)_, _[hold person](ref/spell/hold-person)_ (DC 18), _[minor image](ref/spell/minor-image)_ (DC 18), _[silence](ref/spell/silence)_ (DC 18), _[tongues](ref/spell/tongues)_\
+1st (7/day)—_[charm person](ref/spell/charm-person)_ (DC 17), _[cure light wounds](ref/spell/cure-light-wounds)_, _[disguise self](ref/spell/disguise-self)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[hideous laughter](ref/spell/hideous-laughter)_ (DC 17), _[identify](ref/spell/identify)_\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
 Ability Scores: Str 8, Dex 14, Con 14, Int 12, Wis 10, Cha 22
 Base Atk: +8
 CMB: +7

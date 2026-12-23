@@ -64,10 +64,10 @@ on the following pages do not include these abilities).
   any [spell-like ability](ref/umr/spell-like-abilities) marked in its description just as if the
   ability were a mythic spell.
 - Use of the following [spell-like abilities](ref/umr/spell-like-abilities) at
-  will-[demand](ref/spell/demand), [discern location](ref/spell/discern-location),
+  will—[demand](ref/spell/demand), [discern location](ref/spell/discern-location),
   [fabricate](ref/spell/fabricate), and [major creation](ref/spell/major-creation).
 - Use of the following [spell-like abilities](ref/umr/spell-like-abilities) once per
-  day-[dimensional lock](ref/spell/dimensional-lock)\*, [miracle](ref/spell/miracle) (limited to
+  day—[dimensional lock](ref/spell/dimensional-lock)\*, [miracle](ref/spell/miracle) (limited to
   physical effects that manipulate the realm or to effects that are relevant to the empyreal lord's
   areas of concern), [power word stun](ref/spell/power-word-stun)\*. (Abilities marked with an
   asterisk \[\*\] can be made mythic, as noted above.)

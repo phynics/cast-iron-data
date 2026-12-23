@@ -145,9 +145,9 @@ chieftains are much longer-lived than ordinary lava children, with a lifespan si
 dwarves. Lava children chieftains have the advanced creature template and the following abilities:
 
 > _Spell-Like Abilities (CL 5th; concentration +7):_\
-> _At will_-faerie fire\
-> _3/day_-pyrotechnics (DC 15), stone shape\
-> _1/day_-contact other plane (earth or fire elemental plane only), summon nature's ally III
+> _At will_—faerie fire\
+> _3/day_—pyrotechnics (DC 15), stone shape\
+> _1/day_—contact other plane (earth or fire elemental plane only), summon nature's ally III
 > (creatures with earth or fire subtype only)
 >
 > _Lava Channel (Su):_ Three times per day, a lava child chieftain can channel volcanic energy to

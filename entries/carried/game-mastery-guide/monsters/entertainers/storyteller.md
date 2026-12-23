@@ -48,8 +48,8 @@ Space: 5 ft.
 Reach: 5 ft. (15 ft. with whip)
 Special Attacks: bardic performance 9 rounds/day (countersong, distraction, fascinate \[DC 14\], inspire courage +1)
 Bard spells known: (CL 2nd; concentration +5)\
-1st (3/day)-_[comprehend languages](ref/spell/comprehend-languages)_, _[hideous laughter](ref/spell/hideous-laughter)_ (DC 14), _[ventriloquism](ref/spell/ventriloquism)_\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[daze](ref/spell/daze)_ (DC 13), _[ghost sound](ref/spell/ghost-sound)_ (DC 13), _[message](ref/spell/message)_, _prestigiditation_
+1st (3/day)—_[comprehend languages](ref/spell/comprehend-languages)_, _[hideous laughter](ref/spell/hideous-laughter)_ (DC 14), _[ventriloquism](ref/spell/ventriloquism)_\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[daze](ref/spell/daze)_ (DC 13), _[ghost sound](ref/spell/ghost-sound)_ (DC 13), _[message](ref/spell/message)_, _prestigiditation_
 Ability Scores: Str 10, Dex 14, Con 12, Int 13, Wis 8, Cha 17
 Base Atk: +1
 CMB: +1

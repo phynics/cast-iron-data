@@ -52,7 +52,7 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, DC 31, 22d10 fire and 2 negative levels), crush, manipulate flames, melt stone, soul consumption, soul magic, tail sweep
 Spell-like abilities: (CL 27th, concentration +35)\
-At will-_detect magic, find the path, pyrotechnics_ (DC 20), _[suggestion](ref/spell/suggestion)_ (DC 21), _[wall of fire](ref/spell/wall-of-fire)_
+At will—_detect magic, find the path, pyrotechnics_ (DC 20), _[suggestion](ref/spell/suggestion)_ (DC 21), _[wall of fire](ref/spell/wall-of-fire)_
 Sorcerer spells known: (CL 20th, concentration +28)\
 9th-_energy drain, time stop, wish_\
 8th-_dimensional lock, horrid wilting_ (DC 26)_, maze_\

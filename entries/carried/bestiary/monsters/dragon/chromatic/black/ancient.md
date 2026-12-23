@@ -50,14 +50,14 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: acid pool (50-ft. radius), acidic bite, breath weapon (100-ft. line, DC 28, 20d6 acid), corrupt water, crush
 Spell-like abilities: (CL 22nd)\
-At will-_[darkness](ref/spell/darkness)_ (100-ft. radius), _[insect plague](ref/spell/insect-plague)_, _[plant growth](ref/spell/plant-growth)_
+At will—_[darkness](ref/spell/darkness)_ (100-ft. radius), _[insect plague](ref/spell/insect-plague)_, _[plant growth](ref/spell/plant-growth)_
 Spells known: (CL 11th)\
-5th (4/day)-_[cone of cold](ref/spell/cone-of-cold)_ (DC 19), _[wall of force](ref/spell/wall-of-force)_\
-4th (7/day)-_arcane eye, black tentacles, dimension door_\
-3rd (7/day)-_dispel magic, heroism, hold person_ (DC 17), _[slow](ref/spell/slow)_ (DC 17)\
-2nd (7/day)-_blur, glitterdust_ (DC 16), _invisibility, summon swarm, whispering wind_\
-1st (7/day)-_alarm, mage armor, magic missile, obscuring mist, true strike_\
-0 (at will)-_dancing lights, detect magic, light, mage hand, mending, message, prestidigitation, read magic, resistance_
+5th (4/day)—_[cone of cold](ref/spell/cone-of-cold)_ (DC 19), _[wall of force](ref/spell/wall-of-force)_\
+4th (7/day)—_arcane eye, black tentacles, dimension door_\
+3rd (7/day)—_dispel magic, heroism, hold person_ (DC 17), _[slow](ref/spell/slow)_ (DC 17)\
+2nd (7/day)—_blur, glitterdust_ (DC 16), _invisibility, summon swarm, whispering wind_\
+1st (7/day)—_alarm, mage armor, magic missile, obscuring mist, true strike_\
+0 (at will)—_dancing lights, detect magic, light, mage hand, mending, message, prestidigitation, read magic, resistance_
 Ability Scores: Str 33, Dex 10, Con 25, Int 18, Wis 21, Cha 18
 Base Atk: +22
 CMB: +35

@@ -46,10 +46,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, 6d8 cold, DC 18), obliterate (DC 18), suffocating breath (DC 18)
 Spell-like abilities: (CL 10th; concentration +13)\
-At will-_[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (DC 14)
+At will—_[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (DC 14)
 Sorcerer spells known: (CL 1st; concentration +4)\
-1st (4/day)-_[hypnotism](ref/spell/hypnotism)_ (DC 15), _[mage armor](ref/spell/mage-armor)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_
+1st (4/day)—_[hypnotism](ref/spell/hypnotism)_ (DC 15), _[mage armor](ref/spell/mage-armor)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_
 Ability Scores: Str 21, Dex 14, Con 17, Int 16, Wis 13, Cha 16
 Base Atk: +10
 CMB: +16

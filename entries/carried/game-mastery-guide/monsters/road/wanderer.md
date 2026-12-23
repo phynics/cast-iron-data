@@ -47,8 +47,8 @@ Melee: dagger +2 (1d4+1/19-20)
 Ranged: dagger +3 (1d4+1/19-20)
 Special Attacks: bardic performance 7 rounds/day (countersong, distraction, fascinate \[DC 13\], inspire courage +1), sneak attack +1d6
 Bard spells known: (CL 1st; concentration +4)\
-1st (2/day)-_[silent image](ref/spell/silent-image)_ (DC 14), _[sleep](ref/spell/sleep)_ (DC 14)\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[lullaby](ref/spell/lullaby)_ (DC 13), _[mending](ref/spell/mending)_, _[prestidigitation](ref/spell/prestidigitation)_
+1st (2/day)—_[silent image](ref/spell/silent-image)_ (DC 14), _[sleep](ref/spell/sleep)_ (DC 14)\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[lullaby](ref/spell/lullaby)_ (DC 13), _[mending](ref/spell/mending)_, _[prestidigitation](ref/spell/prestidigitation)_
 Ability Scores: Str 12, Dex 15, Con 13, Int 10, Wis 8, Cha 16
 Base Atk: +1
 CMB: +2

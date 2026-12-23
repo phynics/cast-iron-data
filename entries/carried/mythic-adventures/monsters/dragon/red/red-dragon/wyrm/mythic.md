@@ -52,16 +52,16 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: bleed (2d6), breath weapon (60-ft. cone, 22d10 fire damage, Reflex DC 32 half, usable every 1d4 rounds), crush, dragon fury (2d6 fire), lingering breath (4d6 fire, 10 rounds), manipulate flames, melt stone, mythic power (10/day, surge +1d12), sooty flame, swallow whole (2d6 bludgeoning and 2d6 fire damage, AC 28, 51 hp), tail sweep (DC 32, 2d6+25), wild arcana
 Spell-like abilities: (CL 27th; concentration +34)\
-At will-_[detect magic](ref/spell/detect-magic)_, _[find the path](ref/spell/find-the-path)_, _[pyrotechnics](ref/spell/pyrotechnics)_ (DC 19), _[suggestion](ref/spell/suggestion)_ (DC 20), _[wall of fire](ref/spell/wall-of-fire)_
+At will—_[detect magic](ref/spell/detect-magic)_, _[find the path](ref/spell/find-the-path)_, _[pyrotechnics](ref/spell/pyrotechnics)_ (DC 19), _[suggestion](ref/spell/suggestion)_ (DC 20), _[wall of fire](ref/spell/wall-of-fire)_
 Sorcerer spells known: (CL 17th; concentration +24)\
-8th (4/day)-_[discern location](ref/spell/discern-location)_, _[iron body](ref/spell/iron-body)_\
-7th (7/day)-_[insanity](ref/spell/insanity)_ (DC 24), _[limited wish](ref/spell/limited-wish)_^M^, _[spell turning](ref/spell/spell-turning)_\
-6th (7/day)-_[antimagic field](ref/spell/antimagic-field)_^M^, _[contingency](ref/spell/contingency)_^M^, _[greater dispel magic](ref/spell/dispel-magic-greater)_\
-5th (7/day)-_[polymorph](ref/spell/polymorph)_, _[telekinesis](ref/spell/telekinesis)_, _[teleport](ref/spell/teleport)_, _[wall of force](ref/spell/wall-of-force)_^M^\
-4th (7/day)-_fear_ (DC 21), _[fire shield](ref/spell/fire-shield)_, _[greater invisibility](ref/spell/invisibility-greater)_, _[stoneskin](ref/spell/stoneskin)_^M^\
-3rd (8/day)-_[dispel magic](ref/spell/dispel-magic)_^M^, _[displacement](ref/spell/displacement)_, _[haste](ref/spell/haste)_^M^, _[tongues](ref/spell/tongues)_\
-2nd (8/day)-_[alter self](ref/spell/alter-self)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[misdirection](ref/spell/misdirection)_, _[resist energy](ref/spell/resist-energy)_^M^, _[see invisibility](ref/spell/see-invisibility)_\
-1st (8/day)-_[alarm](ref/spell/alarm)_, _[grease](ref/spell/grease)_, _[magic missile](ref/spell/magic-missile)_^M^, _[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_^M^\
+8th (4/day)—_[discern location](ref/spell/discern-location)_, _[iron body](ref/spell/iron-body)_\
+7th (7/day)—_[insanity](ref/spell/insanity)_ (DC 24), _[limited wish](ref/spell/limited-wish)_^M^, _[spell turning](ref/spell/spell-turning)_\
+6th (7/day)—_[antimagic field](ref/spell/antimagic-field)_^M^, _[contingency](ref/spell/contingency)_^M^, _[greater dispel magic](ref/spell/dispel-magic-greater)_\
+5th (7/day)—_[polymorph](ref/spell/polymorph)_, _[telekinesis](ref/spell/telekinesis)_, _[teleport](ref/spell/teleport)_, _[wall of force](ref/spell/wall-of-force)_^M^\
+4th (7/day)—_fear_ (DC 21), _[fire shield](ref/spell/fire-shield)_, _[greater invisibility](ref/spell/invisibility-greater)_, _[stoneskin](ref/spell/stoneskin)_^M^\
+3rd (8/day)—_[dispel magic](ref/spell/dispel-magic)_^M^, _[displacement](ref/spell/displacement)_, _[haste](ref/spell/haste)_^M^, _[tongues](ref/spell/tongues)_\
+2nd (8/day)—_[alter self](ref/spell/alter-self)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[misdirection](ref/spell/misdirection)_, _[resist energy](ref/spell/resist-energy)_^M^, _[see invisibility](ref/spell/see-invisibility)_\
+1st (8/day)—_[alarm](ref/spell/alarm)_, _[grease](ref/spell/grease)_, _[magic missile](ref/spell/magic-missile)_^M^, _[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_^M^\
 **M **Mythic spell
 Ability Scores: Str 45, Dex 6, Con 29, Int 20, Wis 21, Cha 24
 Base Atk: +27

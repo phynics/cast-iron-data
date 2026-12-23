@@ -50,12 +50,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (100-ft. line, DC 23, 12d6 electricity), crush, repulsion breath
 Spell-like abilities: (CL 16th)\
-At will-_create food and water, fog cloud, speak with animals_
+At will—_create food and water, fog cloud, speak with animals_
 Spells known: (CL 7th)\
-3rd (5/day)-_dispel magic, slow_ (DC 18)\
-2nd (7/day)-_[blur](ref/spell/blur)_, _gust of wind, mirror image_\
-1st (8/day)-_alarm, mage armor, obscuring mist, shield, true strike_\
-0 (at will)-_detect magic, light, message, resistance_, 2 more
+3rd (5/day)—_dispel magic, slow_ (DC 18)\
+2nd (7/day)—_[blur](ref/spell/blur)_, _gust of wind, mirror image_\
+1st (8/day)—_alarm, mage armor, obscuring mist, shield, true strike_\
+0 (at will)—_detect magic, light, message, resistance_, 2 more
 Ability Scores: Str 27, Dex 10, Con 21, Int 20, Wis 21, Cha 20
 Base Atk: +16
 CMB: +26

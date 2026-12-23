@@ -51,7 +51,7 @@ Wis: 10
 Cha: 16
 Communication: empathy, speech, telepathy
 Languages: Aklo, Common, Sylvan
-Powers: 3/day - [barkskin](ref/spell/barkskin) (wielder only), [blight](ref/spell/blight) (as swift action upon a creature it strikes in combat)
+Powers: 3/day—[barkskin](ref/spell/barkskin) (wielder only), [blight](ref/spell/blight) (as swift action upon a creature it strikes in combat)
 :::
 
-1/month - [true resurrection](ref/spell/true-resurrection) (wielder only)
+1/month—[true resurrection](ref/spell/true-resurrection) (wielder only)

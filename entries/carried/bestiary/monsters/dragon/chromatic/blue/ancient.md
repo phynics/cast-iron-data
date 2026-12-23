@@ -50,15 +50,15 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (120-ft. line, DC 29, 20d8 electricity), crush, desert thirst (DC 27), mirage, storm breath (DC 29, 20d8 electricity), tail sweep
 Spell-like abilities: (CL 24th)\
-At will-_[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[hallucinatory terrain](ref/spell/hallucinatory-terrain)_ (DC 19), _[minor image](ref/spell/minor-image)_ (DC 17), _veil, ventriloquism_ (DC 16)
+At will—_[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[hallucinatory terrain](ref/spell/hallucinatory-terrain)_ (DC 19), _[minor image](ref/spell/minor-image)_ (DC 17), _veil, ventriloquism_ (DC 16)
 Spells known: (CL 13th)\
-6th (4/day)-_forceful hand, mislead_\
-5th (7/day)-_dream, persistent image, hold monster_ (DC 20)\
-4th (7/day)-_dimension door, enervation, fire shield, stoneskin_\
-3rd (7/day)-_dispel magic, displacement, haste_, _[vampiric touch](ref/spell/vampiric-touch)_\
-2nd (7/day)-_darkness, false life, invisibility, resist energy, shatter_\
-1st (7/day)-_alarm, mage armor, shield, true strike, unseen servant_\
-0 (at will)-_arcane mark, bleed_ (DC 15), _detect magic, light, mage hand, mending, message, read magic, resistance_
+6th (4/day)—_forceful hand, mislead_\
+5th (7/day)—_dream, persistent image, hold monster_ (DC 20)\
+4th (7/day)—_dimension door, enervation, fire shield, stoneskin_\
+3rd (7/day)—_dispel magic, displacement, haste_, _[vampiric touch](ref/spell/vampiric-touch)_\
+2nd (7/day)—_darkness, false life, invisibility, resist energy, shatter_\
+1st (7/day)—_alarm, mage armor, shield, true strike, unseen servant_\
+0 (at will)—_arcane mark, bleed_ (DC 15), _detect magic, light, mage hand, mending, message, read magic, resistance_
 Ability Scores: Str 35, Dex 8, Con 25, Int 20, Wis 21, Cha 20
 Base Atk: +24
 CMB: +40

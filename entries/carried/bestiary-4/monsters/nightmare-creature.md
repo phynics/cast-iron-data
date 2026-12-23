@@ -46,9 +46,9 @@ Speed: 30 ft., climb 30 ft., fly 10 ft. (perfect)
 Melee: bite +5 (1d6+2 plus poison), 2 claws +5 (1d4+2)
 Special Attacks: night terrors (DC 13), poison, traps, web (+8 ranged, DC 15, 4 hp)
 Spell-like abilities: (CL 4th; concentration +5)\
-Constant-_[protection from good](ref/spell/protection-from-good)_\
-3/day-_[detect thoughts](ref/spell/detect-thoughts)_ (DC 13), _[dream](ref/spell/dream)_ (DC 16), _[nightmare](ref/spell/nightmare)_ (DC 16), _[suggestion](ref/spell/suggestion)_ (DC 14)\
-1/day-_[shadow walk](ref/spell/shadow-walk)_
+Constant—_[protection from good](ref/spell/protection-from-good)_\
+3/day—_[detect thoughts](ref/spell/detect-thoughts)_ (DC 13), _[dream](ref/spell/dream)_ (DC 16), _[nightmare](ref/spell/nightmare)_ (DC 16), _[suggestion](ref/spell/suggestion)_ (DC 14)\
+1/day—_[shadow walk](ref/spell/shadow-walk)_
 Ability Scores: Str 14, Dex 21, Con 17, Int 8, Wis 15, Cha 12
 Base Atk: +3
 CMB: +5

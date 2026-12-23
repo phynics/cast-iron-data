@@ -48,7 +48,7 @@ Speed: 60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.
 Melee: bite +15 (1d8+9), 2 claws +15 (1d6+6), 2 wings +10 (1d4+3)
 Special Attacks: breath weapon (30-ft. cone, 8d4 cold damage, Reflex DC 18 half, usable every 1d4 rounds), dragon fury (1d4 cold), ice slick, mythic power (3/day, surge +1d6), power slide, trample (1d6+9, DC 20)
 Spell-like abilities: (CL 9th; concentration +9)\
-Constant-_[fog cloud](ref/spell/fog-cloud)_
+Constant—_[fog cloud](ref/spell/fog-cloud)_
 Ability Scores: Str 23, Dex 14, Con 19, Int 10, Wis 13, Cha 10
 Base Atk: +9
 CMB: +15

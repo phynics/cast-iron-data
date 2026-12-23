@@ -50,10 +50,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (80-ft. line, DC 22, 12d6 acid), corrupt water
 Spell-like abilities: (CL 14th)\
-At will-_[darkness](ref/spell/darkness)_ (60-ft. radius)
+At will—_[darkness](ref/spell/darkness)_ (60-ft. radius)
 Spells known: (CL 3rd)\
-1st (6/day)-_alarm, mage armor, obscuring mist_\
-0 (at will)-_dancing lights, detect magic, mending, message, read magic_
+1st (6/day)—_alarm, mage armor, obscuring mist_\
+0 (at will)—_dancing lights, detect magic, mending, message, read magic_
 Ability Scores: Str 25, Dex 12, Con 21, Int 14, Wis 17, Cha 14
 Base Atk: +14
 CMB: +22

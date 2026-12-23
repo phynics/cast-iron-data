@@ -45,7 +45,7 @@ Speed: 30 ft.; air walk
 Melee: slam +3 (1d4+3 plus horrifying ooze)
 Special Attacks: horrifying ooze
 Spell-like abilities: (CL 1st; concentration +1)\
-Constant-_[air walk](ref/spell/air-walk)_
+Constant—_[air walk](ref/spell/air-walk)_
 Ability Scores: Str 16, Dex 11, Con -, Int -, Wis 10, Cha 12
 Base Atk: +0
 CMB: +3

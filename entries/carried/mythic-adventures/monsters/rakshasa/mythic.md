@@ -47,11 +47,11 @@ Speed: 40 ft.
 Melee: +1 kukri +16/+11 (1d4+6/15-20), bite +5 (1d6+3), claw +10 (1d4+5)
 Special Attacks: detect thoughts, modify memory, mythic power (5/day, surge +1d8), wild arcana (see page 14)
 Spells known: (CL 7th; concentration +12)\
-4th (5/day)-_[charm monster](ref/spell/charm-monster)_ (DC 19), _[dimension door](ref/spell/dimension-door)_\
-3rd (7/day)-_[lightning bolt](ref/spell/lightning-bolt)_^M^ (DC 18), _[suggestion](ref/spell/suggestion)_^M^ (DC 18), _[vampiric touch](ref/spell/vampiric-touch)_\
-2nd (7/day)-_[acid arrow](ref/spell/acid-arrow)_, _invisibility_^M^, _[minor image](ref/spell/minor-image)_ (DC 17), _[mirror image](ref/spell/mirror-image)_\
-1st (8/day)-_[charm person](ref/spell/charm-person)_ (DC 16), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_^M^, _[shield](ref/spell/shield)_, _[silent image](ref/spell/silent-image)_^M^ (DC 16)\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_\
+4th (5/day)—_[charm monster](ref/spell/charm-monster)_ (DC 19), _[dimension door](ref/spell/dimension-door)_\
+3rd (7/day)—_[lightning bolt](ref/spell/lightning-bolt)_^M^ (DC 18), _[suggestion](ref/spell/suggestion)_^M^ (DC 18), _[vampiric touch](ref/spell/vampiric-touch)_\
+2nd (7/day)—_[acid arrow](ref/spell/acid-arrow)_, _invisibility_^M^, _[minor image](ref/spell/minor-image)_ (DC 17), _[mirror image](ref/spell/mirror-image)_\
+1st (8/day)—_[charm person](ref/spell/charm-person)_ (DC 16), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_^M^, _[shield](ref/spell/shield)_, _[silent image](ref/spell/silent-image)_^M^ (DC 16)\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_\
 **M **Mythic spell
 Ability Scores: Str 16, Dex 20, Con 22, Int 13, Wis 13, Cha 21
 Base Atk: +10

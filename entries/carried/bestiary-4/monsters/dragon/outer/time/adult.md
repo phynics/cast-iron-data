@@ -49,13 +49,13 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, 12d10 electricity, DC 26), crush
 Spell-like abilities: (CL 19th; concentration +23)\
-Constant-_[detect magic](ref/spell/detect-magic)_\
-At will-_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, _[share memory](ref/spell/share-memory)_
+Constant—_[detect magic](ref/spell/detect-magic)_\
+At will—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, _[share memory](ref/spell/share-memory)_
 Sorcerer spells known: (CL 7th; concentration +11)\
-3rd (5/day)-_[dispel magic](ref/spell/dispel-magic)_, _[slow](ref/spell/slow) _(DC 17)\
-2nd (7/day)-_[arcane lock](ref/spell/arcane-lock)_, _[blur](ref/spell/blur)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 16)\
-1st (7/day)-_[erase](ref/spell/erase)_, _[feather fall](ref/spell/feather-fall)_, _[identify](ref/spell/identify)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
-0 (at will)-_[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic), _3 more
+3rd (5/day)—_[dispel magic](ref/spell/dispel-magic)_, _[slow](ref/spell/slow) _(DC 17)\
+2nd (7/day)—_[arcane lock](ref/spell/arcane-lock)_, _[blur](ref/spell/blur)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 16)\
+1st (7/day)—_[erase](ref/spell/erase)_, _[feather fall](ref/spell/feather-fall)_, _[identify](ref/spell/identify)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
+0 (at will)—_[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic), _3 more
 Ability Scores: Str 30, Dex 13, Con 24, Int 19, Wis 18, Cha 19
 Base Atk: +19
 CMB: +31 (+33 sunder)

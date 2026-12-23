@@ -51,11 +51,11 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: bleed (1d4), breath weapon (80-ft. line, 14d6 acid damage, Reflex DC 24 half, usable every 1d4 rounds), corrupt water, dragon fury (1d6 acid). mythic power (6/day, surge +1d8), lingering breath (2d6 acid, 6 rounds), swallow whole (1d6+9 bludgeoning and 1d6 acid damage, AC 23, 26 hp)
 Spell-like abilities: (CL 16th; concentration +19)\
-Constant-_[speak with animals](ref/spell/speak-with-animals)_ (reptiles only)\
-At will-_[darkness](ref/spell/darkness)_ (70-ft. radius)
+Constant—_[speak with animals](ref/spell/speak-with-animals)_ (reptiles only)\
+At will—_[darkness](ref/spell/darkness)_ (70-ft. radius)
 Spells known: (CL 5th; concentration +8)\
-2nd (5/day)-_[blur](ref/spell/blur)_, _invisibility_\
-1st (7/day)-_[alarm](ref/spell/alarm)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_, _[obscuring mist](ref/spell/obscuring-mist)_
+2nd (5/day)—_[blur](ref/spell/blur)_, _invisibility_\
+1st (7/day)—_[alarm](ref/spell/alarm)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_, _[obscuring mist](ref/spell/obscuring-mist)_
 Ability Scores: Str 29, Dex 12, Con 23, Int 14, Wis 17, Cha 16
 Base Atk: +16
 CMB: +26 (+30 grapple)

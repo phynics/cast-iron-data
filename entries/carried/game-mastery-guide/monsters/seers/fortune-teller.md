@@ -45,14 +45,14 @@ Speed: 30 ft.
 Melee: dagger +2 (1d4-1/19-20)
 Ranged: dagger +4 (1d4-1/19-20)
 Special Attacks: bardic performance 18 rounds/day (countersong, distraction, fascinate \[DC 15\], inspire competence +2, inspire courage +1)
-Bloodline spell-like abilities: (CL 3rd; concentration +7) 7/day-laughing touch
+Bloodline spell-like abilities: (CL 3rd; concentration +7) 7/day—laughing touch
 Sorcerer spells known: (CL 3rd; concentration +7)\
-1st (6/day)-_[charm person](ref/spell/charm-person) _(DC 15), _[entangle](ref/spell/entangle) _(DC 15), _[hypnotism](ref/spell/hypnotism) _(DC 17), _[mage armor](ref/spell/mage-armor)_\
-0 (at will)-_[arcane mark](ref/spell/arcane-mark)_, _[daze](ref/spell/daze)_ (DC 16), _[detect magic](ref/spell/detect-magic)_, _[ray of frost](ref/spell/ray-of-frost)_, _[prestidigitation](ref/spell/prestidigitation)_\
+1st (6/day)—_[charm person](ref/spell/charm-person) _(DC 15), _[entangle](ref/spell/entangle) _(DC 15), _[hypnotism](ref/spell/hypnotism) _(DC 17), _[mage armor](ref/spell/mage-armor)_\
+0 (at will)—_[arcane mark](ref/spell/arcane-mark)_, _[daze](ref/spell/daze)_ (DC 16), _[detect magic](ref/spell/detect-magic)_, _[ray of frost](ref/spell/ray-of-frost)_, _[prestidigitation](ref/spell/prestidigitation)_\
 **Bloodline** fey
 Bard spells known: (CL 3rd; concentration +7)\
-1st (4/day)-_[cure light wounds](ref/spell/cure-light-wounds)_, _[hideous laughter](ref/spell/hideous-laughter) _(DC 17), _[silent image](ref/spell/silent-image)_ (DC 15), _[ventriloquism](ref/spell/ventriloquism) _(DC 15)\
-0 (at will)-_[ghost sound](ref/spell/ghost-sound)_ (DC 14), _[know direction](ref/spell/know-direction)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_, _resistance_
+1st (4/day)—_[cure light wounds](ref/spell/cure-light-wounds)_, _[hideous laughter](ref/spell/hideous-laughter) _(DC 17), _[silent image](ref/spell/silent-image)_ (DC 15), _[ventriloquism](ref/spell/ventriloquism) _(DC 15)\
+0 (at will)—_[ghost sound](ref/spell/ghost-sound)_ (DC 14), _[know direction](ref/spell/know-direction)_, _[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic)_, _resistance_
 Ability Scores: Str 8, Dex 13, Con 10, Int 14, Wis 12, Cha 18
 Base Atk: +3
 CMB: +2

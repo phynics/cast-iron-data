@@ -49,7 +49,7 @@ Druid spells prepared: (CL 7th; concentration +11)\
 3rd-_[call lightning](ref/spell/call-lightning)_ (DC 18), _[speak with plants](ref/spell/speak-with-plants)_, _[stone shape](ref/spell/stone-shape)_\
 2nd-_[flaming sphere](ref/spell/flaming-sphere)_ (DC 18), _[hold animal](ref/spell/hold-animal)_ (DC 18), _[resist energy](ref/spell/resist-energy)_, _[tree shape](ref/spell/tree-shape)_\
 1st-_[cure light wounds](ref/spell/cure-light-wounds)_, _[endure elements](ref/spell/endure-elements)_, _[hide from animals](ref/spell/hide-from-animals)_, _[longstrider](ref/spell/longstrider)_, _[produce flame](ref/spell/produce-flame)_\
-0 (at will)-_[create water](ref/spell/create-water)_, _[guidance](ref/spell/guidance)_, _[mending](ref/spell/mending)_, _[purify food and drink](ref/spell/purify-food-and-drink)_
+0 (at will)—_[create water](ref/spell/create-water)_, _[guidance](ref/spell/guidance)_, _[mending](ref/spell/mending)_, _[purify food and drink](ref/spell/purify-food-and-drink)_
 Ability Scores: Str 8, Dex 10, Con 13, Int 14, Wis 18, Cha 12
 Base Atk: +5
 CMB: +4

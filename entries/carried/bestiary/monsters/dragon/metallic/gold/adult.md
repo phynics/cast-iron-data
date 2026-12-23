@@ -51,12 +51,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, DC 25, 12d10 fire), crush, weakening breath
 Spell-like abilities: (CL 18th)\
-At will-_bless, daylight, detect evil_
+At will—_bless, daylight, detect evil_
 Spells known: (CL 7th)\
-3rd (5/day)-_dispel magic, prayer_\
-2nd (7/day)-_aid, cure moderate wounds_ (DC 17)_, resist energy_\
-1st (7/day)-_alarm, divine favor, mage armor, shield, shield of faith_\
-0 (at will)-_detect magic, light, mending, stabilize_, 3 more
+3rd (5/day)—_dispel magic, prayer_\
+2nd (7/day)—_aid, cure moderate wounds_ (DC 17)_, resist energy_\
+1st (7/day)—_alarm, divine favor, mage armor, shield, shield of faith_\
+0 (at will)—_detect magic, light, mending, stabilize_, 3 more
 Ability Scores: Str 31, Dex 10, Con 23, Int 20, Wis 21, Cha 20
 Base Atk: +18
 CMB: +30

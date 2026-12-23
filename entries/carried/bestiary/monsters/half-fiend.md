@@ -50,7 +50,7 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: smite good 1/day, powerful charge (gore +13, 2d6+9)
 Spell-like abilities: (CL 6th)\
-3/day-_[darkness](ref/spell/darkness)_; 1/day-_desecrate, unholy blight_ (DC 14)
+3/day—_[darkness](ref/spell/darkness)_; 1/day—_desecrate, unholy blight_ (DC 14)
 Ability Scores: Str 23, Dex 14, Con 19, Int 9, Wis 12, Cha 10
 Base Atk: +6
 CMB: +13

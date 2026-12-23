@@ -70,20 +70,20 @@ bite and tail slap, 22 per claw, and 13 per wing.
 **AC** 37 (touch 11, flat-footed 35); **Fort** +20, **Ref** +18, **Will** +18; **CMD** 43; **SR**
 29; **Concentration** +23\
 **hp** 330; **DR** 15/magic; **Immune** electricity, paralysis, sleep\
-**Defensive Spells** 1/day-mislead
+**Defensive Spells** 1/day—mislead
 
 #### Attacks
 
 **Melee** bite (reach 20 ft.) +30 (4d6+18/19-20), 2 claws (reach 15 ft.) +30 (3d6+12), 2 wings
 (reach 15 ft.) +25 (2d6+6), tail slap (reach 15 ft.) +25 (3d8+18)\
-**Attack Spells** (DC 17 + spell's level) 1/day-forceful hand; 3/day-enervation, hold monster; at
-will-haste\
+**Attack Spells** (DC 17 + spell's level) 1/day—forceful hand; 3/day—enervation, hold monster; at
+will—haste\
 **Attack Options** (DC 27) breath weapon (120-ft. line, 19d6 electricity), critical striker, defense
 breaker; **CMB** +36
 
 #### Statistics
 
-**Utility Spells** 3/day-dimension door, hallucinatory terrain; at will-invisibility\
+**Utility Spells** 3/day—dimension door, hallucinatory terrain; at will—invisibility\
 **Str** +12, **Dex** -2, **Con** +8, **Int** +6, **Wis** +5, **Cha** +5; Bluff +25, Fly +31,
 Intimidate +31, Knowledge (arcana) +31, Spellcraft +25\
 **XP** 153,600; LE dragon (earth)

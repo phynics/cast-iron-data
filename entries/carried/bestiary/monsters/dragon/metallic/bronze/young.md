@@ -45,10 +45,10 @@ Speed: 40 ft., fly 200 ft. (poor), swim 60 ft.
 Melee: bite +14 (2d6+7), 2 claws +14 (1d8+5), 2 wings +12 (1d6+2), tail +12 (1d8+7)
 Special Attacks: breath weapon (80-ft. line, DC 18, 6d6 electricity), repulsion breath
 Spell-like abilities: (CL 10th)\
-At will-_[speak with animals](ref/spell/speak-with-animals)_
+At will—_[speak with animals](ref/spell/speak-with-animals)_
 Spells known: (CL 1st)\
-1st (4/day)-_alarm, obscuring mist_\
-0 (at will)-_detect magic, light, message, resistance_
+1st (4/day)—_alarm, obscuring mist_\
+0 (at will)—_detect magic, light, message, resistance_
 Ability Scores: Str 21, Dex 12, Con 17, Int 16, Wis 17, Cha 16
 Base Atk: +10
 CMB: +16

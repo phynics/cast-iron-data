@@ -63,8 +63,8 @@ attacks by one step. An alebrije's natural attacks are considered magical for th
 
 **Spell-like Abilities:** An alebrije gains the following
 [spell-like abilities](ref/umr/spell-like-abilities), using its Charisma modifier to determine any
-save DCs: 3/day-[dream](ref/spell/dream), [nightmare](ref/spell/nightmare);
-1/day-[dream council](ref/spell/dream-council), [dream travel](ref/spell/dream-travel),
+save DCs: 3/day—[dream](ref/spell/dream), [nightmare](ref/spell/nightmare);
+1/day—[dream council](ref/spell/dream-council), [dream travel](ref/spell/dream-travel),
 [mind thrust III](ref/spell/mind-thrust-3), [plane shift](ref/spell/plane-shift) (self plus 50 lbs.
 of objects only). The caster level equals the creature's HD (or the caster level of the base
 creature's spell-like abilities, whichever is higher).

@@ -48,11 +48,11 @@ Space: 10 ft.
 Reach: 5 ft.
 Special Attacks: mythic power (4/day, surge +1d8), pounce, rake (2 claws +18, 2d8+7/18-20), riddle, sphinx's curse
 Spell-like abilities: (CL 12th; concentration +17)\
-Constant-_[comprehend languages](ref/spell/comprehend-languages)_, _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[see invisibility](ref/spell/see-invisibility)_, _[tongues](ref/spell/tongues)_\
-At will-_[statue](ref/spell/statue)_ (self only)\
-3/day-_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, _[feeblemind](ref/spell/feeblemind)_ (DC 20)\
-1/day-_[greater dispel magic](ref/spell/dispel-magic-greater)_, _[legend lore](ref/spell/legend-lore)_, _[locate object](ref/spell/locate-object)_, _[remove curse](ref/spell/remove-curse)_\
-1/week-any one of the following (all symbols last for 1 week maximum): _[symbol of fear](ref/spell/symbol-of-fear)_ (DC 21), _[symbol of pain](ref/spell/symbol-of-pain)_ (DC 20), _[symbol of persuasion](ref/spell/symbol-of-persuasion)_ (DC 21), _[symbol of sleep](ref/spell/symbol-of-sleep)_ (DC 20), _[symbol of stunning](ref/spell/symbol-of-stunning)_ (DC 22)
+Constant—_[comprehend languages](ref/spell/comprehend-languages)_, _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[see invisibility](ref/spell/see-invisibility)_, _[tongues](ref/spell/tongues)_\
+At will—_[statue](ref/spell/statue)_ (self only)\
+3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_, _[feeblemind](ref/spell/feeblemind)_ (DC 20)\
+1/day—_[greater dispel magic](ref/spell/dispel-magic-greater)_, _[legend lore](ref/spell/legend-lore)_, _[locate object](ref/spell/locate-object)_, _[remove curse](ref/spell/remove-curse)_\
+1/week—any one of the following (all symbols last for 1 week maximum): _[symbol of fear](ref/spell/symbol-of-fear)_ (DC 21), _[symbol of pain](ref/spell/symbol-of-pain)_ (DC 20), _[symbol of persuasion](ref/spell/symbol-of-persuasion)_ (DC 21), _[symbol of sleep](ref/spell/symbol-of-sleep)_ (DC 20), _[symbol of stunning](ref/spell/symbol-of-stunning)_ (DC 22)
 Ability Scores: Str 24, Dex 13, Con 16, Int 18, Wis 19, Cha 21
 Base Atk: +12
 CMB: +20

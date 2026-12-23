@@ -55,5 +55,5 @@ Int: 10
 Wis: 12
 Cha: 10
 Communication: empathy
-Powers: 3/day - [deeper darkness](ref/spell/deeper-darkness), [shadow walk](ref/spell/shadow-walk) (DC 19), [symbol of pain](ref/spell/symbol-of-pain) (DC 17)
+Powers: 3/day—[deeper darkness](ref/spell/deeper-darkness), [shadow walk](ref/spell/shadow-walk) (DC 19), [symbol of pain](ref/spell/symbol-of-pain) (DC 17)
 :::

@@ -67,7 +67,7 @@ can remain in this form indefinitely.
 
 **Kitsune Magic:** Kitsune add 1 to the DCs of any saving throws to resist enchantment spells that
 they cast. Kitsune with a Charisma score of 11 or higher gain the following spell-like ability:
-3/day-[dancing lights](ref/spell/dancing-lights) (caster level equals the kitsune's level).
+3/day—[dancing lights](ref/spell/dancing-lights) (caster level equals the kitsune's level).
 
 **Natural Weapons:** In her natural form, a kitsune has a bite attack that deals 1d4 points of
 damage.

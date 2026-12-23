@@ -78,8 +78,8 @@ poison; **Resist** acid 10, cold 10
 
 **Melee** 2 claws (reach 10 ft.) +32 (2d8+42), bite (reach 10 ft.) +32 (4d6+30 plus disease and
 poison), tail slap (reach 10 ft.) +32 (2d8+18 plus improved combat maneuver \[grapple\])\
-**Attack Spell-Like Abilities** (DC 17 + spell's level) 1/day-quickened fireball, meteor swarm; at
-will-mass hold monster, wall of fire\
+**Attack Spell-Like Abilities** (DC 17 + spell's level) 1/day—quickened fireball, meteor swarm; at
+will—mass hold monster, wall of fire\
 **Attack Options** (DC 25) constrict (2d8+60), disease (see below), poison (see below); **CMB** +34
 (+38 grapple)
 

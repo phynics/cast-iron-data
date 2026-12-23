@@ -51,10 +51,10 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: bend bolt, breath weapon (100-ft. line of electricity or 50-ft. cone of sand, 14d8 electricity or 14d8 piercing, Reflex DC 25 half, usable every 1d4 rounds), crush, desert thirst, dragon fury (1d8 electricity), mythic power (7/day, surge +1d10), persuasive whisper, wild arcana
 Spell-like abilities: (CL 18th; concentration +10)\
-At will-_[ghost sound](ref/spell/ghost-sound)_, _[minor image](ref/spell/minor-image)_
+At will—_[ghost sound](ref/spell/ghost-sound)_, _[minor image](ref/spell/minor-image)_
 Sorcerer spells known: (CL 5th; concentration +8)\
-2nd (5/day)-_invisibility_, _[resist energy](ref/spell/resist-energy)_\
-1st (5/day)-_[alarm](ref/spell/alarm)_, _[mage armor](ref/spell/mage-armor)_, _[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_
+2nd (5/day)—_invisibility_, _[resist energy](ref/spell/resist-energy)_\
+1st (5/day)—_[alarm](ref/spell/alarm)_, _[mage armor](ref/spell/mage-armor)_, _[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_
 Ability Scores: Str 27, Dex 12, Con 23, Int 16, Wis 17, Cha 16
 Base Atk: +18
 CMB: +28

@@ -75,14 +75,14 @@ immunities; **Resist** cold 10, electricity 10\
 
 **Melee** scythe +20/+15 (2d4+25/×4) or slam +20 (1d4+20 plus energy drain \[2 negative levels\])\
 **Ranged** light crossbow (range 80 ft.) +15 (1d8+22/19-20)\
-**Attack Spells** (DC 17 + spell's level) 1/day-dispel good, slay living; 3/day-bestow curse,
-spiritual weapon; at will-bane, dominate person, inflict light wounds\
+**Attack Spells** (DC 17 + spell's level) 1/day—dispel good, slay living; 3/day—bestow curse,
+spiritual weapon; at will—bane, dominate person, inflict light wounds\
 **Attack Options** blood drain, channel energy (negative energy), spontaneous casting (inflict);
 **CMB** +20
 
 #### Statistics
 
-**Utility Spells** 3/day-darkness, prayer; at will-change shape (dire bat or wolf, beast shape II)\
+**Utility Spells** 3/day—darkness, prayer; at will—change shape (dire bat or wolf, beast shape II)\
 **Utility Options** children of the night, create spawn, gaseous form\
 **Str** +8, **Con** -, **Dex** +2, **Int** +1, **Wis** +9, **Cha** +5; Bluff +19, Disguise +15,
 Knowledge (religion) +19, Sense Motive +19, Stealth +19\

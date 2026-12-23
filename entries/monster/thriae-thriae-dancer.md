@@ -135,7 +135,7 @@ their kind. They are usually 6 feet tall and weigh 180 pounds.
 
 Only terpsichoreans, the most talented and coveted thriae dancers, are permitted to perform alone.
 Terpsichoreans typically have levels in bard, are at least CR 9, and have access to the following
-[spell-like abilities](ref/umr/spell-like-abilities). 3/day-heroism, suggestion 1/day-zone of
+[spell-like abilities](ref/umr/spell-like-abilities). 3/day—heroism, suggestion 1/day—zone of
 silence
 
 **Family:** [Thriae](ref/family/thriae)

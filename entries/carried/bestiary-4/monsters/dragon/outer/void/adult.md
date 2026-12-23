@@ -49,12 +49,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, 12d8 cold, DC 23), crush, obliterate (DC 23), suffocating breath (DC 23), void gaze (DC 23)
 Spell-like abilities: (CL 16th; concentration +21)\
-At will-_[blur](ref/spell/blur)_, _[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (DC 16), _[ray of exhaustion](ref/spell/ray-of-exhaustion)_ (DC 18)
+At will—_[blur](ref/spell/blur)_, _[ray of enfeeblement](ref/spell/ray-of-enfeeblement)_ (DC 16), _[ray of exhaustion](ref/spell/ray-of-exhaustion)_ (DC 18)
 Sorcerer spells known: (CL 7th; concentration +12)\
-3rd (5/day)-_[dispel magic](ref/spell/dispel-magic)_, _[lightning bolt](ref/spell/lightning-bolt)_ (DC 18)\
-2nd (7/day)-_invisibility_, _[resist energy](ref/spell/resist-energy)_, _[touch of idiocy](ref/spell/touch-of-idiocy)_ (DC 17)\
-1st (8/day)-_[alarm](ref/spell/alarm)_, _[cause fear](ref/spell/cause-fear)_ (DC 17), _[hypnotism](ref/spell/hypnotism)_ (DC 17), _[mage armor](ref/spell/mage-armor)_, _[obscuring mist](ref/spell/obscuring-mist)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[mage hand](ref/spell/mage-hand)_, _[read magic](ref/spell/read-magic), _4 more
+3rd (5/day)—_[dispel magic](ref/spell/dispel-magic)_, _[lightning bolt](ref/spell/lightning-bolt)_ (DC 18)\
+2nd (7/day)—_invisibility_, _[resist energy](ref/spell/resist-energy)_, _[touch of idiocy](ref/spell/touch-of-idiocy)_ (DC 17)\
+1st (8/day)—_[alarm](ref/spell/alarm)_, _[cause fear](ref/spell/cause-fear)_ (DC 17), _[hypnotism](ref/spell/hypnotism)_ (DC 17), _[mage armor](ref/spell/mage-armor)_, _[obscuring mist](ref/spell/obscuring-mist)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[mage hand](ref/spell/mage-hand)_, _[read magic](ref/spell/read-magic), _4 more
 Ability Scores: Str 27, Dex 12, Con 21, Int 20, Wis 17, Cha 20
 Base Atk: +16
 CMB: +26

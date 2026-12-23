@@ -48,9 +48,9 @@ Space: 15 ft.
 Reach: 10 ft.
 Special Attacks: pounce
 Spell-like abilities: (CL 5th; concentration +6)\
-At will-_[dimension door](ref/spell/dimension-door)_ (within sacred site only)\
-3/day-_[alarm](ref/spell/alarm)_, _[knock](ref/spell/knock)_\
-1/day-_[arcane lock](ref/spell/arcane-lock)_, _[augury](ref/spell/augury)_, _clairvoyance/clairaudience_, _[hold portal](ref/spell/hold-portal)_
+At will—_[dimension door](ref/spell/dimension-door)_ (within sacred site only)\
+3/day—_[alarm](ref/spell/alarm)_, _[knock](ref/spell/knock)_\
+1/day—_[arcane lock](ref/spell/arcane-lock)_, _[augury](ref/spell/augury)_, _clairvoyance/clairaudience_, _[hold portal](ref/spell/hold-portal)_
 Ability Scores: Str 17, Dex 12, Con 18, Int 6, Wis 15, Cha 13
 Base Atk: +5
 CMB: +10

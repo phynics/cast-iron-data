@@ -50,7 +50,7 @@ Melee: +1 evil outsider bane scimitar +15/+10/+5 (1d6+3/15-20) or light hammer +
 Ranged: light hammer +11 (1d4+2)
 Special Attacks: channel positive energy (DC 21, 6d6), smite evil (+5 attack and AC, +12 damage)
 Spell-like abilities: (CL 12th; concentration +17)\
-At Will-_[detect evil](ref/spell/detect-evil)_
+At Will—_[detect evil](ref/spell/detect-evil)_
 Paladin spells prepared: (CL 9th; concentration +14)\
 3rd-_[dispel magic](ref/spell/dispel-magic)_, _magic circle vs. evil_\
 2nd-_[bull's strength](ref/spell/bulls-strength)_, _[resist energy](ref/spell/resist-energy)_, _[shield other](ref/spell/shield-other)_\

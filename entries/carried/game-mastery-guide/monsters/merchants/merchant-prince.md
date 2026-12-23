@@ -46,7 +46,7 @@ Speed: 30 ft.
 Melee: dagger +10/+5 (1d4-1/19-20)
 Ranged: +1 hand crossbow +11 (1d4+1/19-20) or dagger +10 (1d4-1/19-20)
 Special Attacks: sneak attack +3d6
-Spell-like abilities: (CL 6th, concentration +8); 3/day-detect magic; 2/day-charm person (DC 13)
+Spell-like abilities: (CL 6th, concentration +8); 3/day—detect magic; 2/day—charm person (DC 13)
 Ability Scores: Str 8, Dex 16, Con 12, Int 14, Wis 10, Cha 16
 Base Atk: +7
 CMB: +6

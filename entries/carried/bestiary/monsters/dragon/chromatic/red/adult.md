@@ -50,12 +50,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, DC 24, 12d10 fire), crush
 Spell-like abilities: (CL 17th)\
-At will-_detect magic, pyrotechnics_ (DC 15)_, suggestion_ (DC 16)
+At will—_detect magic, pyrotechnics_ (DC 15)_, suggestion_ (DC 16)
 Spells known: (CL 7th)\
-3rd (5/day)-_dispel magic, haste_\
-2nd (7/day)-_invisibility, resist energy, see invisibility_\
-1st (7/day)-_alarm, grease_ (DC 14),_ magic missile, shield_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_arcane mark, light, mage hand, mending, message, prestidigitation, read magic_
+3rd (5/day)—_dispel magic, haste_\
+2nd (7/day)—_invisibility, resist energy, see invisibility_\
+1st (7/day)—_alarm, grease_ (DC 14),_ magic missile, shield_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_arcane mark, light, mage hand, mending, message, prestidigitation, read magic_
 Ability Scores: Str 31, Dex 10, Con 23, Int 16, Wis 17, Cha 16
 Base Atk: +17
 CMB: +29

@@ -51,9 +51,9 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: entrap (DC 23, 1d10 rounds, [hardness](ref/umr/hardness) 5, hp 10), favored enemy +6, mythic power (6/day, surge +1d8), pounce
 Spell-like abilities: (CL 13th; concentration +20)\
-Constant-_[fly](ref/spell/fly)_\
-At will-_[cone of cold](ref/spell/cone-of-cold)_ (DC 22), _[ice storm](ref/spell/ice-storm)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[persistent image](ref/spell/persistent-image)_ (DC 22), _[wall of ice](ref/spell/wall-of-ice)_ (DC 21)\
-1/day-summon (level 4, 2 bone devils 50%)
+Constant—_[fly](ref/spell/fly)_\
+At will—_[cone of cold](ref/spell/cone-of-cold)_ (DC 22), _[ice storm](ref/spell/ice-storm)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[persistent image](ref/spell/persistent-image)_ (DC 22), _[wall of ice](ref/spell/wall-of-ice)_ (DC 21)\
+1/day—summon (level 4, 2 bone devils 50%)
 Ability Scores: Str 25, Dex 21, Con 22, Int 25, Wis 22, Cha 24
 Base Atk: +14
 CMB: +22

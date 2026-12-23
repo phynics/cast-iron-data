@@ -44,10 +44,10 @@ Space: 10 ft.
 Reach: 5 ft.
 Special Attacks: pounce, rake (2 claws +17, 2d6+6)
 Spell-like abilities: (CL 12th)\
-Constant-_comprehend languages, detect magic, read magic, see invisibility_\
-3/day-_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_\
-1/day-_dispel magic, locate object, remove curse_, _[legend lore](ref/spell/legend-lore)_\
-1/week-any one of the following (all symbols last for 1 week maximum): _[symbol of fear](ref/spell/symbol-of-fear)_ (DC 20)_, symbol of pain _(DC 19)_, symbol of persuasion _(DC 20)_, symbol of sleep _(DC 19)_, symbol of stunning _(DC 21)
+Constant—_comprehend languages, detect magic, read magic, see invisibility_\
+3/day—_[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)_\
+1/day—_dispel magic, locate object, remove curse_, _[legend lore](ref/spell/legend-lore)_\
+1/week—any one of the following (all symbols last for 1 week maximum): _[symbol of fear](ref/spell/symbol-of-fear)_ (DC 20)_, symbol of pain _(DC 19)_, symbol of persuasion _(DC 20)_, symbol of sleep _(DC 19)_, symbol of stunning _(DC 21)
 Ability Scores: Str 22, Dex 13, Con 16, Int 18, Wis 19, Cha 19
 Base Atk: +12
 CMB: +19

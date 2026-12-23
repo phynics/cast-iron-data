@@ -51,12 +51,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, DC 23, 12d8 cold), crush, paralyzing breath
 Spell-like abilities: (CL 17th)\
-At will-_detect evil, feather fall, fog cloud_
+At will—_detect evil, feather fall, fog cloud_
 Spells known: (CL 7th)\
-3rd (5/day)-_dispel magic, wind wall_\
-2nd (7/day)-_augury, cure moderate wounds, web_ (DC 17)\
-1st (7/day)-_[alarm](ref/spell/alarm)_, _bless, divine favor, shield, true strike_\
-0 (at will)-_detect magic, flare_, _light, message, prestidigitation, read magic, stabilize_
+3rd (5/day)—_dispel magic, wind wall_\
+2nd (7/day)—_augury, cure moderate wounds, web_ (DC 17)\
+1st (7/day)—_[alarm](ref/spell/alarm)_, _bless, divine favor, shield, true strike_\
+0 (at will)—_detect magic, flare_, _light, message, prestidigitation, read magic, stabilize_
 Ability Scores: Str 27, Dex 10, Con 21, Int 20, Wis 21, Cha 20
 Base Atk: +17
 CMB: +27

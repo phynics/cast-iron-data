@@ -45,11 +45,11 @@ Melee: mwk falchion +8 (2d4+4/18-20)
 Ranged: javelin +5 (1d6+3)
 Special Attacks: channel negative energy 6/day (DC 15, 2d6)
 Domain spell-like abilities: (CL 4th; concentration +7)\
-6/day-copycat (4 rounds), strength surge (+2)
+6/day—copycat (4 rounds), strength surge (+2)
 Cleric spells prepared: (CL 4th; concentration +7)\
 2nd-_[death knell](ref/spell/death-knell)_ (DC 15), _[dread bolt](ref/spell/dread-bolt)_ (DC 15), _[hold person](ref/spell/hold-person)_ (DC 15), _invisibility_ ^D^\
 1st-_[bane](ref/spell/bane)_ (DC 14), _[doom](ref/spell/doom)_ (DC 14), _[enlarge person](ref/spell/enlarge-person)_ ^D^ (DC 14), _[entropic shield](ref/spell/entropic-shield)_, _[ray of sickening](ref/spell/ray-of-sickening)_ (DC 14)\
-0 (at will)-_bleed_ (DC 13), _[guidance](ref/spell/guidance)_, _resistance_, _[stabilize](ref/spell/stabilize)_\
+0 (at will)—_bleed_ (DC 13), _[guidance](ref/spell/guidance)_, _resistance_, _[stabilize](ref/spell/stabilize)_\
 **D** domain spell; **Domains** Strength, Trickery
 Ability Scores: Str 17, Dex 12, Con 10, Int 8, Wis 16, Cha 12
 Base Atk: +4

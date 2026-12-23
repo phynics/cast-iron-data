@@ -36,13 +36,13 @@ CN Medium humanoid (human, orc)\
 **Ranged** spear +4 (1d8+4/×3)\
 **Special Attacks** wild shape 1/day\
 **[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 4th; concentration +5)\
-_4/day_-wooden fist\
+_4/day_—wooden fist\
 **Druid Spells Prepared** (CL 4th; conc. +5)\
 _2nd_-[barkskin](ref/spell/barkskin)^[1](ref/npc/savage-plant-sage#footnote-d)^,
 [bull's strength](ref/spell/bulls-strength), [summon swarm](ref/spell/summon-swarm)\
 _1st_-[entangle](ref/spell/entangle)^[1](ref/npc/savage-plant-sage#footnote-d)^ (2, DC 12),
 [faerie fire](ref/spell/faerie-fire), [shillelagh](ref/spell/shillelagh) (2)\
-_0 (at will)_-[create water](ref/spell/create-water), [know direction](ref/spell/know-direction),
+_0 (at will)_—[create water](ref/spell/create-water), [know direction](ref/spell/know-direction),
 [light](ref/spell/light), [stabilize](ref/spell/stabilize)\
 **Domain** Plant
 

@@ -62,7 +62,7 @@ healed of damage by negative energy. This ability lasts for 1 minute once activa
 
 **Shadow Magic:** Wayangs add 1 to the DC of any saving throws to resist spells of the shadow
 subschool that they cast. Wayangs with a Charisma score of 11 or higher also gain the following
-spell-like abilities: 1/day-[ghost sound](ref/spell/ghost-sound),
+spell-like abilities: 1/day—[ghost sound](ref/spell/ghost-sound),
 [pass without trace](ref/spell/pass-without-trace), and [ventriloquism](ref/spell/ventriloquism).
 The caster level for these effects is equal to the wayang's character level. The DCs of these spells
 are equal to 10 + the spell's level + the wayang's Charisma modifier.

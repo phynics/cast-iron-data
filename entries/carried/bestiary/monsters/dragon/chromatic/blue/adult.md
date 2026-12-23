@@ -50,11 +50,11 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (100-ft. line, DC 23, 12d8 electricity), crush, desert thirst (DC 21)
 Spell-like abilities: (CL 16th)\
-At will-_[ghost sound](ref/spell/ghost-sound)_ (DC 13), _[minor image](ref/spell/minor-image)_ (DC 15), _[ventriloquism](ref/spell/ventriloquism)_ (DC 14)
+At will—_[ghost sound](ref/spell/ghost-sound)_ (DC 13), _[minor image](ref/spell/minor-image)_ (DC 15), _[ventriloquism](ref/spell/ventriloquism)_ (DC 14)
 Spells known: (CL 5th)\
-2nd (5/day)-_invisibility, resist energy_\
-1st (7/day)-_[alarm](ref/spell/alarm)_, _mage armor, shield, true strike_\
-0 (at will)-_arcane mark, detect magic, mage hand, mending, read magic, resistance_
+2nd (5/day)—_invisibility, resist energy_\
+1st (7/day)—_[alarm](ref/spell/alarm)_, _mage armor, shield, true strike_\
+0 (at will)—_arcane mark, detect magic, mage hand, mending, read magic, resistance_
 Ability Scores: Str 27, Dex 10, Con 21, Int 16, Wis 17, Cha 16
 Base Atk: +16
 CMB: +26
