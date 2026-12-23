@@ -99,8 +99,8 @@ teleport to another body of water without error. This ability functions like tre
 grootslang can exit from any body of water within 1 mile so long as both the entry and exit are wide
 enough for the creature to enter.
 
-**Impaling Bite (Ex)** A grootslang can make a bite attack against any creature it is grappling with
-its tail. If this attack hits, it is automatically treated as a critical threat.
+**Impaling Bite (Ex)** A grootslang can make a bite attack against any creature it is grappling. If
+this attack hits, it is automatically treated as a critical threat.
 
 **Thunderous Stomp (Ex)** As a full-round action, a grootslang can rear up on its serpentine body to
 bring its massive forelimbs down with awesome force. The grootslang chooses two adjacent targets to

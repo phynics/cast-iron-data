@@ -56543,6 +56543,10 @@ path = "ref/rule/less-common-races"
 reason = "duplicate of ref/carried/advanced-race-guide/rules/featured-races"
 
 [[rejected]]
+path = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
+reason = "duplicate of ref/magic-wondrous/bonebreaker-bracers"
+
+[[rejected]]
 path = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
 reason = "duplicate of ref/magic-wondrous/high-elven-bracers"
 

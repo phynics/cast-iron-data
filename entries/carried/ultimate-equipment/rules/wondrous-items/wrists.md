@@ -293,7 +293,7 @@ title = "Arrowmaster's Bracers"
 :::
 
 ::: entry-link
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
+target = "ref/magic-wondrous/bonebreaker-bracers"
 title = "Bonebreaker Bracers"
 :::
 
@@ -380,6 +380,11 @@ title = "Dimensional Shackles"
 ::: entry-link
 target = "ref/magic-wondrous/duelists-vambraces"
 title = "Duelist's Vambraces"
+:::
+
+::: entry-link
+target = "ref/magic-wondrous/high-elven-bracers"
+title = "High Elven Bracers"
 :::
 
 ::: entry-link

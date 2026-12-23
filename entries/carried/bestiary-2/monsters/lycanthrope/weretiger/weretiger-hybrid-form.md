@@ -21,7 +21,7 @@ hp = "37 (4d8+16)"
 fortitude = "+4"
 reflex = "+7"
 will = "+4"
-melee = "bite +8 (2d6+6 plus grab and curse of lycanthropy), 2 claws +8 (1d8+6)"
+melee = "bite +8 (2d6+6 plus grab and curse of lycanthropy), 2 claws +8 (1d8+6 plus grab)"
 ranged = "mwk dagger +6 (1d6+6/19-20)"
 special_attacks = "sneak attack +2d6, pounce, rake (2 claws +8, 1d8+6)"
 special_qualities = "change shape (human, hybrid, and tiger; polymorph), lycanthropic empathy (tigers and dire tigers), rogue talents (bleeding attack +2, fast stealth), trapfinding +2"
@@ -45,7 +45,7 @@ Will: +4
 Defensive Abilities: evasion, trap sense +1, uncanny dodge
 DR: 10/silver
 Speed: 30 ft.
-Melee: bite +8 (2d6+6 plus grab and curse of lycanthropy), 2 claws +8 (1d8+6)
+Melee: bite +8 (2d6+6 plus grab and curse of lycanthropy), 2 claws +8 (1d8+6 plus grab)
 Ranged: mwk dagger +6 (1d6+6/19-20)
 Special Attacks: sneak attack +2d6, pounce, rake (2 claws +8, 1d8+6)
 Ability Scores: Str 23, Dex 16, Con 17, Int 10, Wis 16, Cha 8

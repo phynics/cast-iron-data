@@ -32611,6 +32611,11 @@ target = "ref/eq-armor/adamantine-breastplate"
 basis = "shared"
 
 [[entries]]
+old = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
+target = "ref/magic-wondrous/bonebreaker-bracers"
+basis = "shared"
+
+[[entries]]
 old = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
 target = "ref/magic-wondrous/high-elven-bracers"
 basis = "shared"
@@ -49372,8 +49377,8 @@ basis = "direct"
 
 [[entries]]
 old = "ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-basis = "carried"
+target = "ref/magic-wondrous/bonebreaker-bracers"
+basis = "shared"
 
 [[entries]]
 old = "ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bracelet-of-bargaining"
