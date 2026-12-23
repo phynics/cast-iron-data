@@ -23,6 +23,7 @@ features = [
   { anchor = "eclipse-strike", level = 15 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Stunning fist", feature = "stunning-fist", by = ["idiot-strike"] },
   { replaces = "Improved evasion", feature = "improved-evasion", by = ["mute-hag-stance"] },
   { replaces = "Diamond body", feature = "diamond-body", by = ["big-sky-stance"] },

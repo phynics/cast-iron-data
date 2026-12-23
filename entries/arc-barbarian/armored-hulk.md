@@ -23,6 +23,7 @@ features = [
   { anchor = "improved-armored-swiftness", level = 5 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Fast movement", feature = "fast-movement", by = ["indomitable-stance"] },
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["armored-swiftness"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["resilience-of-steel"] },

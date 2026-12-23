@@ -30,6 +30,7 @@ features = [
   { anchor = "weapon-mastery", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "The bonus feat at 1st level", feature = "bonus-feats", levels = [1], by = ["unarmed-style"] },
   { replaces = "Bravery", feature = "bravery", by = ["harsh-training"] },
   { replaces = "Armor training 1", feature = "armor-training", levels = [3], by = ["tough-guy"] },

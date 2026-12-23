@@ -21,6 +21,7 @@ features = [
   { anchor = "controlled-rage", level = 1 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Fast movement", feature = "fast-movement", by = ["crowd-control"] },
   { alters = "Rage", feature = "rage", by = ["controlled-rage"] },
 ]

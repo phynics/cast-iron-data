@@ -21,6 +21,7 @@ features = [
   { anchor = "swift-powder", level = 4 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Mount", feature = "mount", by = ["gifted-firearm"] },
   { replaces = "Expert trainer", feature = "expert-trainer", by = ["swift-powder"] },
 ]

@@ -26,6 +26,7 @@ features = [
   { anchor = "into-the-wild-blue", level = 13 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["sky-s-embrace"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-storm"] },
   { replaces = "Trackless step", feature = "trackless-step", by = ["skymaster"] },

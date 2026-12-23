@@ -28,6 +28,7 @@ features = [
   { anchor = "extol-glory", level = 10 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Bardic knowledge", feature = "bardic-knowledge", by = ["dragon-voice"] },
   { replaces = "Countersong", feature = "bardic-performance", power = "countersong", by = ["diplomatic-immunity"] },
   { replaces = "fascinate", feature = "bardic-performance", power = "fascinate", by = ["diplomatic-immunity"] },

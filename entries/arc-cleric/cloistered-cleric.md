@@ -24,6 +24,7 @@ features = [
   { anchor = "scribe-scroll", level = 4 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { alters = "Domains", feature = "domains", by = ["diminished-spellcasting"] },
   { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
 ]

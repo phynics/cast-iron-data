@@ -26,6 +26,7 @@ features = [
   { anchor = "divine-focus", level = 1 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies", by = ["faithful"] },
   { replaces = "Knacks", feature = "knacks", by = ["orisons"] },
   { alters = "Spells", feature = "spells", by = ["spells"] },
   { alters = "Focus powers", feature = "focus-powers", by = ["diminished-focus-power"] },

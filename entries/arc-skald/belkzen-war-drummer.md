@@ -17,12 +17,14 @@ page = "19"
 [fields]
 kind = "archetype"
 features = [
+  { anchor = "weapon-proficiency" },
   { anchor = "fearsome-mien", level = 1 },
   { anchor = "deadly-rhythm", level = 1 },
   { anchor = "weapon-master", level = 7 },
   { anchor = "siege-drums", level = 7 },
 ]
 trades = [
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["weapon-proficiency"] },
   { replaces = "Bardic knowledge", feature = "bardic-knowledge", by = ["fearsome-mien"] },
   { replaces = "Scribe Scroll", feature = "scribe-scroll", by = ["deadly-rhythm"] },
   { replaces = "Lore master", feature = "lore-master", by = ["weapon-master"] },

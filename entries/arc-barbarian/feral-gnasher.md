@@ -26,6 +26,7 @@ features = [
   { anchor = "wicked-improvisation", level = 12 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Fast movement", feature = "fast-movement", by = ["savage-bite"] },
   { replaces = "Rage power gained at second level", feature = "rage-powers", levels = [2], by = ["impromptu-armament"] },
   { replaces = "Trap sense +1", feature = "trap-sense", levels = [3], by = ["lockjaw"] },

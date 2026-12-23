@@ -17,11 +17,13 @@ page = "15"
 [fields]
 kind = "archetype"
 features = [
+  { anchor = "weapon-proficiency" },
   { anchor = "improvised-weapons", level = 1 },
   { anchor = "supernatural-improvisation", level = 3 },
   { anchor = "improvised-weapon-mastery", level = 12 },
 ]
 trades = [
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["weapon-proficiency"] },
   { replaces = "Trapfinding", feature = "trapfinding", by = ["improvised-weapons"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["supernatural-improvisation"] },
   { replaces = "Rogue talent gained at 12th level", feature = "rogue-talents", levels = [12], by = ["improvised-weapon-mastery"] },

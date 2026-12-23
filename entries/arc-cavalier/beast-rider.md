@@ -20,6 +20,7 @@ features = [
   { anchor = "exotic-mount", level = 1 },
 ]
 trades = [
+  { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { replaces = "Mount", feature = "mount", by = ["exotic-mount"] },
   { replaces = "expert trainer", feature = "expert-trainer", by = ["exotic-mount"] },
 ]

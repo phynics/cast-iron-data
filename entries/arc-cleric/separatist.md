@@ -20,6 +20,7 @@ features = [
   { anchor = "forbidden-rites", level = 1 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Domains", feature = "domains", by = ["forbidden-rites"] },
 ]
 +++

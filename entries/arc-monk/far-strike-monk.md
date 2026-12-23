@@ -25,6 +25,7 @@ features = [
   { anchor = "trick-throw", level = 11 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Stunning Fist", feature = "stunning-fist", by = ["fast-thrower"] },
   { replaces = "Still mind", feature = "still-mind", by = ["invisible-blade"] },
   { replaces = "Purity of body", feature = "purity-of-body", by = ["ki-missile"] },

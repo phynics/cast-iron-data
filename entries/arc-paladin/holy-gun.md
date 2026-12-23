@@ -25,6 +25,7 @@ features = [
   { anchor = "holy-slinger", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Detect evil", feature = "detect-evil", by = ["have-gun"] },
   { replaces = "Smite evil", feature = "smite-evil", by = ["smiting-shot"] },
   { replaces = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },

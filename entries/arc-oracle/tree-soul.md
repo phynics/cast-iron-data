@@ -23,6 +23,7 @@ features = [
   { anchor = "tree-soul-revelation", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "The class skills granted by the oracle's mystery and class skills", feature = "mystery", power = "class skills" },
   { replaces = "The oracle's mystery bonus spells at these levels", feature = "mystery", levels = [2, 10, 12, 14, 16, 18], power = "bonus spells" },
   { replaces = "Oracle's curse", feature = "oracle-s-curse", by = ["tree-bound-curse"] },
