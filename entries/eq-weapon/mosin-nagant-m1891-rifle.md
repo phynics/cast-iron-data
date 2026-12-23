@@ -16,10 +16,10 @@ category = "Weapons"
 weight = "9 lbs."
 +++
 
-## Maxim M1910 Machine Gun
+## Mosin-Nagant M1891 Rifle
 
 This bolt-action rifle is the mainstay of Russian military forces. It is similar to the advanced
-firearms rifle with the following differences. It uses the same ammunition as the Madsen machine
+firearms rifle with the following differences. It uses the same 7.62×54mmR ammunition as the Madsen machine
 gun, and is fed from a 5-round internal, nondetachable magazine that is typically loaded with
 5-round stripper clips (loading it is a move action). Without stripper clips, you may only reload up
 to 2 rounds of ammunition as a move action. Ammunition is typically sold in groups of 5 rounds. The
