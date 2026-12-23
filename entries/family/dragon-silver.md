@@ -16,10 +16,10 @@ kind = "none"
 
 ## Silver Dragon
 
-|Age Category|Special Abilities|Caster Level|
+|Age Category|Special Abilities|Caster Level\*|
 | --- | --- | --- |
 |Wyrmling|Change shape, cold subtype, immune to acid, paralyzing breath|-|
-|Very young|Cloudwalking detect evil|-|
+|Very young|Cloudwalking, detect evil|-|
 |Young|Graceful flight|1st|
 |Juvenile|Fog vision, feather fall|3rd|
 |Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
@@ -31,11 +31,11 @@ kind = "none"
 |Wyrm|DR 20/magic|17th|
 |Great wyrm|True courage, reverse gravity|19th|
 
+\* A silver dragon can cast cleric spells as arcane spells.
+
 **Family:** [True Dragon](ref/family/dragon-true)
 
 ### Special Abilities
-
-**Arcane** A silver dragon can cast cleric spells as if they were arcane spells.
 
 **Change Shape (Su)** A silver dragon can assume any animal or humanoid form three times per day as
 if using [polymorph](ref/spell/polymorph).

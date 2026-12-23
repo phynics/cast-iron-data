@@ -82,7 +82,7 @@ Skills: Climb +9, Knowledge (dungeoneering, geography, nature) +8, Perception +1
 Languages: Common, Gnoll
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +4, urban +2), hunter's bond (companions), surface sprinter, swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +7, [woodland stride](ref/ability/woodland-stride)
 Combat gear: oil of magic weapon, potion of cure serious wounds
-Other gear: mithral chain shirt, +1 composite longbow (+2 Str) with 20 arrows, +1/ mwk two-bladed sword, cloak of resistance +1, 149 gp
+Other gear: mithral chain shirt, +1 composite longbow (+2 Str) with 20 arrows, +1/mwk two-bladed sword, cloak of resistance +1, 149 gp
 :::
 
 ### Ecology

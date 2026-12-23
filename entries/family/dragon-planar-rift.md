@@ -30,7 +30,7 @@ local humanoid groups into worshiping them as demigods of destruction.
 |Mature adult|DR 10/good|9th|
 |Old|Dissolution|11th|
 |Very old|DR 15/good|13th|
-|Ancient|Flatten (1d6)|15th|
+|Ancient|Flatten|15th|
 |Wyrm|DR 20/good|17th|
 |Great wyrm|Obliterating breath|19th|
 

@@ -21,7 +21,7 @@ multiverse's evil.
 
 |Age Category|Special Abilities|Caster Level|
 | --- | --- | --- |
-|Wyrmling|Graveful flight, resolute|-|
+|Wyrmling|Graceful flight, resolute|-|
 |Very young|Heavenly aid|-|
 |Young|Rebuking breath|1st|
 |Juvenile|Frightful presence, planar infusion|3rd|

@@ -31,7 +31,7 @@ casting_time = "1 standard action"
 components = "V, S, M (a piece of costume jewelry)"
 range = "1 object touched"
 effects = [
-  { label = "Target", value = "one object weighting no more than 1 lb./level" },
+  { label = "Target", value = "one object weighing no more than 1 lb./level" },
 ]
 duration = "1 minute/level"
 saving_throw = "Will disbelief (if interacted with)"
@@ -49,7 +49,7 @@ Range: 1 object touched
 Duration: 1 minute/level
 Saving throw: Will disbelief (if interacted with)
 Spell resistance: no
-Target: one object weighting no more than 1 lb./level
+Target: one object weighing no more than 1 lb./level
 Subschool: figment
 :::
 

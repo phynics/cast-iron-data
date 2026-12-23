@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-99-dance-of-the-damned"
-page = "86"
+page = "87"
 
 [fields]
 kind = "none"

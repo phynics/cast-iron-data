@@ -16,7 +16,7 @@ kind = "none"
 
 ## Gold Dragon
 
-|Age Category|Special Abilities|Caster Level|
+|Age Category|Special Abilities|Caster Level\*|
 | --- | --- | --- |
 |Wyrmling|fire subtype, weakening breath|-|
 |Very young|Change shape, detect evil|-|
@@ -31,11 +31,11 @@ kind = "none"
 |Wyrm|DR 20/magic|17th|
 |Great wyrm|Divine aid, foresight|19th|
 
+\* A gold dragon can cast cleric spells as arcane spells.
+
 **Family:** [True Dragon](ref/family/dragon-true)
 
 ### Special Abilities
-
-**Arcane** A gold dragon can cast cleric spells as if they were arcane spells.
 
 **Change Shape (Su)** A very young or older gold dragon can assume any animal or humanoid form three
 times per day as if using [polymorph](ref/spell/polymorph).
