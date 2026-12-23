@@ -16,12 +16,11 @@ page = "253"
 kind = "none"
 +++
 
-**Type:** Disease
-
-**Onset:** immediate
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease
+Save: DC 25
+Onset: immediate
+Frequency: 1/day
+Effect: Strength damage 1d4
+Cure: 2 consecutive saves
+:::

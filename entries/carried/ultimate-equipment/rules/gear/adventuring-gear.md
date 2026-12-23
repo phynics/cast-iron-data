@@ -229,7 +229,7 @@ body = [
   ],
   [
     { text = "Cauldron, mithral" },
-    { text = "1,251 gp" },
+    { text = "2,501 gp" },
     { text = "2-1/2 lbs." },
   ],
   [
@@ -514,7 +514,7 @@ body = [
   ],
   [
     { text = "Grappling hook, mithral" },
-    { text = "1,001 gp" },
+    { text = "2,001 gp" },
     { text = "2 lbs." },
   ],
   [
@@ -724,7 +724,7 @@ body = [
   ],
   [
     { text = "Manacles, mithral" },
-    { text = "1,000 gp" },
+    { text = "2,015 gp" },
     { text = "2 lbs." },
   ],
   [
@@ -844,7 +844,7 @@ body = [
   ],
   [
     { text = "Pot, mithral" },
-    { text = "1,001 gp" },
+    { text = "2,001 gp" },
     { text = "2 lbs." },
   ],
   [
@@ -1019,7 +1019,7 @@ body = [
   ],
   [
     { text = "Skillet, mithral" },
-    { text = "1,001 gp" },
+    { text = "2,001 gp" },
     { text = "2 lbs." },
   ],
   [
@@ -1159,7 +1159,7 @@ body = [
   ],
   [
     { text = "Troll slayer's kit" },
-    { text = "30 sp" },
+    { text = "30 gp" },
     { text = "17 lbs." },
   ],
   [
@@ -1179,7 +1179,7 @@ body = [
   ],
   [
     { text = "Waffle iron, mithral" },
-    { text = "1,260 gp" },
+    { text = "2,501 gp" },
     { text = "2-1/2 lbs." },
   ],
   [

@@ -49,7 +49,7 @@ creature's land speed (good maneuverability).
 
 > **Smite Evil (Su):** Once per day as a swift action the half-celestial can smite evil as a
 > [paladin](ref/class/paladin) of the same level as its Hit Dice. The smite persists until the
-> target is dead of the half-celestial rests.
+> target is dead or the half-celestial rests.
 
 **Spell-Like Abilities:** A half-celestial with an Int or Wis score of 8 or higher has a cumulative
 number of [spell-like abilities](ref/umr/spell-like-abilities) depending on its Hit Dice. Unless

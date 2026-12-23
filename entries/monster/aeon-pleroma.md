@@ -85,7 +85,7 @@ Per day: 7/day: fabricate, plant growth, sculpt sound, shout (DC 21)\
 ::: statblock
 title = "Prepared Spells"
 Caster level: 20
-Concentration: +27
+Concentration: +30
 9th-level spells: astral projection, gate, implosion (3, DC 29)
 8th-level spells: cloak of chaos (DC 28), holy aura (DC 28), shield of law (DC 28), summon monster VIII, unholy aura (DC 28)
 7th-level spells: blasphemy (DC 27), destruction (DC 27), dictum (DC 27), holy word (DC 27), word of chaos (DC 27)

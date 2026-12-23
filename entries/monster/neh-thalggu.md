@@ -121,7 +121,7 @@ assume a monster with a full collection.
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** Strength damage 1d2 and staggered
+**Effect:** Strength damage 1d2 and staggered for 1 round
 
 **Cure:** 2 consecutive saves
 

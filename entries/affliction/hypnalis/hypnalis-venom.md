@@ -16,14 +16,12 @@ page = "154"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 16
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d3 and effects listed above
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 16
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d3 and effects listed above
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

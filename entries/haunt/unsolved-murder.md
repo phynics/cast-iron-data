@@ -20,19 +20,16 @@ for a hapless grave robber to inadvertently become the pawn of his unfinished bu
 
 **Unsolved Murder**
 
-**Challenge rating:** 6
-
-**XP** 2,400\
-NE latent persistent possessing haunt (up to a 30-ft. radius)\
-**Caster Level** 6th
-
-**Notice:** Perception DC 25 (to notice the corpse's hand twitching)
-
-**Hit points:** 27
-
-**Trigger:** touch
-
-**Reset:** 1 week
+::: statblock
+CR: 6
+XP: 2,400
+Alignment and area: NE latent persistent possessing haunt (up to a 30-ft. radius)
+Caster Level: 6th
+Notice: Perception DC 25 (to notice the corpse's hand twitching)
+hp: 27
+Trigger: touch
+Reset: 1 week
+:::
 
 ### Effect
 

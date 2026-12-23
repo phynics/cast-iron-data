@@ -700,7 +700,7 @@ armor check penalties by 1.
 In addition to an enhancement bonus, armor may have special abilities. Special abilities usually
 count as additional bonuses for determining the market value of an item, but do not improve AC. A
 suit of armor cannot have an effective bonus (enhancement plus special ability bonus equivalents,
-including those from character abilities and spells) higher than +10. A suit of armor with a special
+including from character abilities and spells) higher than +10. A suit of armor with a special
 ability must also have at least a +1 enhancement bonus.
 
 A suit of armor or a shield may be made of an unusual material. Roll d%: 01–95 indicates that the

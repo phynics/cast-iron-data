@@ -64,8 +64,6 @@ level and affecting itself only.
 Intelligence scores can choose from the following bonus languages: Aklo, Draconic, Giant, Goblin,
 Orc, and Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all duergar who have the listed favored class, and unless

@@ -14,19 +14,16 @@ page = "65"
 kind = "none"
 +++
 
-**Challenge rating:** 4
-
-**XP** 1,200\
-N persistent botanical haunt (up to 20-foot radius)\
-**Caster Level** 4th
-
-**Notice:** Perception DC 20 (to spot flytrap heads opening and closing erratically)
-
-**Hit points:** 36
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 4
+XP: 1,200
+Alignment and area: N persistent botanical haunt (up to 20-foot radius)
+Caster Level: 4th
+Notice: Perception DC 20 (to spot flytrap heads opening and closing erratically)
+hp: 36
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

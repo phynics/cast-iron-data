@@ -18,17 +18,14 @@ page = "9"
 kind = "none"
 +++
 
-**Type:** Disease (Contact or injury)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Con damage and 1d4 Cha damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact or injury)
+Save: Fortitude DC 16
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Con damage and 1d4 Cha damage
+Cure: 2 consecutive saves
+:::
 
 The first time ethnically Varisian humanoids, including human, half-elves, and half-orcs with
 Varisian parentage, are exposed to blood veil, each such character has a flat 5% chance that she is

@@ -10,7 +10,7 @@ provenance = [
 
 [fields]
 kind = "item"
-price = "19,000 gp"
+price = "19,500 gp"
 caster_level = "9th"
 attributes = [
   { label = "Construction: Skill", value = "Craft (pottery) or Craft (sculptures) DC 14" },
@@ -21,7 +21,7 @@ attributes = [
 
 ::: statblock
 CL: 9th
-Price: 19,000 gp
+Price: 19,500 gp
 Construction\: Skill: Craft (pottery) or Craft (sculptures) DC 14
 Construction\: Cost: 10,000 gp
 Construction\: Requirements: Craft Construct, animate objects, cat's grace, geas/quest, keen edge, creator must be caster level 9th

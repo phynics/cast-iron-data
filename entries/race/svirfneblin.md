@@ -70,8 +70,6 @@ svirfneblin's character level.
 Intelligence scores can choose from the following bonus languages: Aklo, Common, Draconic, Dwarven,
 Elven, Giant, Goblin, Orc, and Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all svirfneblin who have the listed favored class, and unless

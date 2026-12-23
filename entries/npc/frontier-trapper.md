@@ -40,7 +40,7 @@ Will: +2
 ::: statblock
 Speed: 30 ft.
 Melee: mwk battleaxe +7 (1d8+2/×3) or handaxe +6 (1d6+2/×3)
-Ranged: mwk composite longbow +7 (1d8+2/×3) or throwing axe +6 (1d6+2)
+Ranged: mwk composite longbow +7 (1d8+1/×3) or throwing axe +6 (1d6+2)
 Special Attacks: favored enemy (animals +2)
 :::
 

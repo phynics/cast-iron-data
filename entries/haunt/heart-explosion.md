@@ -20,20 +20,16 @@ explode.
 
 **Heart Explosion**
 
-**Challenge rating:** 13
-
-**XP** 25,600\
-CE fast persistent haunt (60-ft. radius)\
-**Caster Level** 13th
-
-**Notice:** Heal or Perception DC 20 (for affected characters to notice pressure building around
-their hearts)
-
-**Hit points:** 58
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 13
+XP: 25,600
+Alignment and area: CE fast persistent haunt (60-ft. radius)
+Caster Level: 13th
+Notice: Heal or Perception DC 20 (for affected characters to notice pressure building around their hearts)
+hp: 58
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

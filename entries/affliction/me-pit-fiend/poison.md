@@ -16,10 +16,10 @@ page = "253"
 kind = "none"
 +++
 
-**Type:** Poison (Injury)
-
-**Frequency:** 1/round for 10 rounds
-
-**Effect:** Constitution damage 1d6
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Poison (Injury)
+Save: DC 25
+Frequency: 1/round for 10 rounds
+Effect: Constitution damage 1d6
+Cure: 3 consecutive saves
+:::

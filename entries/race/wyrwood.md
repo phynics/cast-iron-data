@@ -63,8 +63,6 @@ bonus on Stealth checks.
 **Languages:** Wyrwoods begin play speaking Common. Wyrwoods with high Intelligence scores can
 choose from the following bonus languages: Draconic, Dwarven, Elven, Gnome, Goblin, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all wyrwoods who have the listed favored class, and unless

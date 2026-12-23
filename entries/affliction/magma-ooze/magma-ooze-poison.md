@@ -16,12 +16,10 @@ page = "184"
 kind = "none"
 +++
 
-**Type:** Poison (Slam-injury)
-
-**Save:** Fortitude DC 19
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d2
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Slam-injury)
+Save: Fortitude DC 19
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d2
+Cure: 2 consecutive saves
+:::

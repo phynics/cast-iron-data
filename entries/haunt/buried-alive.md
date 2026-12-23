@@ -19,19 +19,16 @@ share their fate.
 
 **Buried Alive**
 
-**Challenge rating:** 4
-
-**XP** 1,200\
-NE persistent haunt (15-ft. radius)\
-**Caster Level** 5th
-
-**Notice:** Perception DC 20 (to hear a shovel cleaving through dirt)
-
-**Hit points:** 18
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 4
+XP: 1,200
+Alignment and area: NE persistent haunt (15-ft. radius)
+Caster Level: 5th
+Notice: Perception DC 20 (to hear a shovel cleaving through dirt)
+hp: 18
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

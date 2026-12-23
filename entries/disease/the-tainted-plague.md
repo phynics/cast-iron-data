@@ -15,17 +15,14 @@ page = "149"
 kind = "none"
 +++
 
-**Type:** Disease (Contact)
-
-**Save:** Fortitude DC 15 (see description)
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d6 Con and 1d6 Wis damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact)
+Save: Fortitude DC 15 (see description)
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d6 Con and 1d6 Wis damage
+Cure: 2 consecutive saves
+:::
 
 Even in the absence of ravening abyssal hordes, the Worldwound causes a supernatural disease called
 the tainted plague. Those exposed to the Worldwound or creatures native to it (including creatures

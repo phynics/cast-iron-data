@@ -16,12 +16,10 @@ page = "132"
 kind = "none"
 +++
 
-**Type:** Disease (Bite or claw-injury)
-
-**Save:** Fortitude DC 23
-
-**Frequency:** 2/day
-
-**Effect:** Constitution damage 1d4, Charisma damage 1, and target is [fatigued](ref/misc/fatigued)
-
-**Cure:** -
+::: statblock
+Type: Disease (Bite or claw-injury)
+Save: Fortitude DC 23
+Frequency: 2/day
+Effect: Constitution damage 1d4, Charisma damage 1, and target is [fatigued](ref/misc/fatigued)
+Cure: -
+:::

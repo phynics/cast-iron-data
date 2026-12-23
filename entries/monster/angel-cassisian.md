@@ -120,7 +120,8 @@ Cassisians are the weakest sort of angel, but are absolutely dedicated to the ca
 serve as messengers for more powerful angels, and on the Material Plane they are often bound to good
 mortals to serve as familiars, acting as spiritual guides, reciting platitudes and quoting scripture
 from various benign faiths and philosophies (some forgotten for centuries). A 7th-level lawful good
-with the [Improved Familiar](ref/feat/improved-familiar) feat can select a cassisian as a familiar.
+spellcaster with the [Improved Familiar](ref/feat/improved-familiar) feat can select a cassisian as
+a familiar.
 
 A cassisian's true form is a helmet possessing a pair of bird's wings. The exact style of helmet
 varies by the deity the angel serves - most appear to be steel with angular cheek-plates, though

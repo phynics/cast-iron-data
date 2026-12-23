@@ -77,10 +77,10 @@ damage and are [prone](ref/rule/prone). This usage does not take an action.
 #### Leap
 
 You can get your mount to leap obstacles as part of its movement. If the Ride check to make the leap
-succeeds, make a check using your Ride modifier or the mount's jump modifier, which is lower, to see
-how far the creature can jump. If you fail your Ride check, you fall off the mount when it leaps and
-take the appropriate [falling](ref/rule/falling) damage (at least 1d6 points). This usage does not
-take an action but is part of the mount's movement.
+succeeds, make a check using your Ride modifier or the mount's jump modifier, whichever is lower, to
+see how far the creature can jump. If you fail your Ride check, you fall off the mount when it leaps
+and take the appropriate [falling](ref/rule/falling) damage (at least 1d6 points). This usage does
+not take an action but is part of the mount's movement.
 
 #### Spur Mount
 

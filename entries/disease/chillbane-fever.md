@@ -15,17 +15,14 @@ page = "48"
 kind = "none"
 +++
 
-**Type:** Disease (Inhaled, injury)
-
-**Save:** Fortitude DC 17
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Con damage and target is sickened and fatigued
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Inhaled, injury)
+Save: Fortitude DC 17
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Con damage and target is sickened and fatigued
+Cure: 2 consecutive saves
+:::
 
 Not to be confused with the far more potent earlier strain that swept across Bleakmarch during the
 reign of Queen Velikas, this infectious disease is characterized by the sufferer's constant shaking,

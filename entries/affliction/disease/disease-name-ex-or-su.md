@@ -16,14 +16,11 @@ page = "292"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 15
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 15
+Onset: 1d3 days
+Frequency: 1/day
+Effect: Constitution damage 1
+Cure: 2 consecutive saves
+:::

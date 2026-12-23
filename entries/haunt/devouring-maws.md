@@ -20,19 +20,16 @@ blended with the townsfolk's horrifying memories of death to produce the devouri
 
 **Devouring Maws**
 
-**Challenge rating:** 9
-
-**XP** 6,400\
-CE persistent haunt (30-ft. radius)\
-**Caster Level** 9th
-
-**Notice:** Perception DC 20 (to hear teeth scraping againt bone)
-
-**Hit points:** 40
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 9
+XP: 6,400
+Alignment and area: CE persistent haunt (30-ft. radius)
+Caster Level: 9th
+Notice: Perception DC 20 (to hear teeth scraping againt bone)
+hp: 40
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

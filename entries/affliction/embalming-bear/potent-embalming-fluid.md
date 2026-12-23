@@ -16,12 +16,10 @@ page = "60"
 kind = "none"
 +++
 
-**Type:** Poison (Claw-injury)
-
-**Save:** Fortitude DC 17
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Dexterity damage 1d2 and Constitution damage 1d2
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Claw-injury)
+Save: Fortitude DC 17
+Frequency: 1/round for 6 rounds
+Effect: Dexterity damage 1d2 and Constitution damage 1d2
+Cure: 2 consecutive saves
+:::

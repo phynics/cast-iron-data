@@ -147,8 +147,6 @@ Common, yet their names are as varied as their beliefs and appearances (Core Rul
 - [Skilled](ref/racial-trait/human/skilled)
 - [Languages](ref/racial-trait/human/languages)
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all humans who have the listed favored class, and unless

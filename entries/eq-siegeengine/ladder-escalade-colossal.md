@@ -13,7 +13,6 @@ page = "166"
 [fields]
 kind = "item"
 category = "Siege Engines"
-weight = "-"
 +++
 
 ## Ladder, escalade
@@ -36,14 +35,10 @@ Escalade ladders cannot be armored.
 ::: statblock
 title = "Colossal"
 Cost: 250 gp
-Weight: -
 Damage: -
 Critical: -
-Range: -
 Type: -
 Crew: 8
-Aim: 0
-Load: 0
 Speed: as crew speed
 Category: Close Assault
 Proficiency: Siege Engine

@@ -19,19 +19,16 @@ When the ghost ship's captain boards an enemy vessel, the watery grave haunt dri
 
 **Watery Grave**
 
-**Challenge rating:** 8
-
-**XP** 4,800\
-CE chained free-roaming persistent haunt (one ship, up to a 40-ft. radius)\
-**Caster Level** 9th
-
-**Notice:** Perception DC 20 (to hear bubbles rising to the surface of the water)
-
-**Hit points:** 36
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 8
+XP: 4,800
+Alignment and area: CE chained free-roaming persistent haunt (one ship, up to a 40-ft. radius)
+Caster Level: 9th
+Notice: Perception DC 20 (to hear bubbles rising to the surface of the water)
+hp: 36
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

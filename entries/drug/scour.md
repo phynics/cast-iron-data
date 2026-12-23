@@ -15,14 +15,11 @@ page = "237"
 kind = "none"
 +++
 
-**Type:** Ingested or inhaled
-
-**Addiction:** severe
-
-**Fortitude DC:** 24
-
-**Price:** 45 gp
-
-**Effect:** 3 hours; +1d4 alchemical bonus to Dexterity, -1d4 penalty to Wisdom
-
-**Damage:** Constitution 1d6
+::: statblock
+Type: Ingested or inhaled
+Addiction: severe
+Fortitude DC: 24
+Price: 45 gp
+Effect: 3 hours; +1d4 alchemical bonus to Dexterity, -1d4 penalty to Wisdom
+Damage: Constitution 1d6
+:::

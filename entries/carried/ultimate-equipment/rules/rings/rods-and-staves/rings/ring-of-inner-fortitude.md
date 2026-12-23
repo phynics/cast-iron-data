@@ -55,7 +55,8 @@ reduces ability drain by 2 points.
 
 ::: paragraph statline
 A _greater ring of inner fortitude_ reduces ability damage or temporary penalties by 6 points and
-reduces ability drain by 3 points.
+reduces ability drain by 3 points. If the ring prevents any damage, drain, or penalty that are
+associated with a beneficial effect, it also negates the beneficial effect.
 :::
 
 ::: paragraph statline

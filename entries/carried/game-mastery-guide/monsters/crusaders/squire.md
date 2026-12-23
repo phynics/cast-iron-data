@@ -27,7 +27,7 @@ abilities = ["13", "13", "12", "9", "8", "10"]
 
 ::: statblock
 CR: 1/3
-XP: 100
+XP: 135
 Alignment: neutral
 Size: medium
 Type: Humanoid

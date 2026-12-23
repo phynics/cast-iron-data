@@ -16,12 +16,10 @@ page = "184"
 kind = "none"
 +++
 
-**Type:** Poison (Ink cloud-contact)
-
-**Save:** Fortitude DC 29
-
-**Frequency:** 1/round for 10 rounds
-
-**Effect:** Strength damage 1 and [nausea](ref/misc/nauseated)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Ink cloud-contact)
+Save: Fortitude DC 29
+Frequency: 1/round for 10 rounds
+Effect: Strength damage 1 and [nausea](ref/misc/nauseated)
+Cure: 2 consecutive saves
+:::

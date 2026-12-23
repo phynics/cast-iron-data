@@ -125,8 +125,6 @@ Hit Dice, but the rounds do not need to be consecutive.
 high Intelligence scores can choose from the following bonus languages: Abyssal, Aquan, Auran,
 Celestial, Ignan, Infernal, and Terran.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all aphorites who have the listed favored class, and unless

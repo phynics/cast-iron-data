@@ -107,8 +107,6 @@ treat any weapon with the word "elven" in its name as a martial weapon.
 Intelligence scores can choose from the following bonus languages: Celestial, Draconic, Gnoll,
 Gnome, Goblin, Orc, and Sylvan.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all aquatic elves who have the listed favored class, and

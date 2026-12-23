@@ -15,16 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 5
-
-**Perception DC:** 20
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** Atk +15 melee (6d6); multiple targets (all targets in a 10-ft. square)
-
-**Reset:** manual
+::: statblock
+Type: Mechanical
+CR: 5
+Perception: DC 20
+Disable Device: DC 20
+Trigger: location
+Effect: Atk +15 melee (6d6); multiple targets (all targets in a 10-ft. square)
+Reset: manual
+:::

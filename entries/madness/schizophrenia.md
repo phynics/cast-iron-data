@@ -18,11 +18,13 @@ page = "251"
 kind = "none"
 +++
 
-**Type** greater madness; **Save DC** 22\
-**Onset** 1d6 days\
-**Effect** -4 penalty on Wisdom- and Charisma-based checks; cannot take 10 or take 20 on any check;
-chance of becoming confused (see below)\
-**Dormancy Effect** cannot take 10 or take 20 on any check
+::: statblock
+Type: greater madness
+Save DC: 22
+Onset: 1d6 days
+Effect: -4 penalty on Wisdom- and Charisma-based checks; cannot take 10 or take 20 on any check; chance of becoming confused (see below)
+Dormancy Effect: cannot take 10 or take 20 on any check
+:::
 
 A character afflicted with schizophrenia can no longer function as he once did, dealing with sudden
 deficits in social skills and cognition, and an influx of new, strange behaviors. The character
@@ -33,10 +35,12 @@ throw or become [confused](ref/misc/confused) for 1d6 rounds.
 
 ### Schizophrenia (original rules version)
 
-**Type** insanity; **Save** Will DC 16\
-**Onset** 1d6 days\
-**Effect** -4 penalty on Wisdom- and Charisma-based skill checks; chance of becoming confused (see
-below)
+::: statblock
+Type: insanity
+Save: Will DC 16
+Onset: 1d6 days
+Effect: -4 penalty on Wisdom- and Charisma-based skill checks; chance of becoming confused (see below)
+:::
 
 A schizophrenic character has lost his grip on reality, and can no longer tell the difference
 between what is real and what is not. These constant hallucinations cause the schizophrenic to

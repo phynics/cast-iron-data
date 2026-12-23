@@ -21,19 +21,16 @@ whichever of his soldiers could produce the opposing commander's head.
 
 **Final Soldier**
 
-**Challenge rating:** 15
-
-**XP** 51,200\
-NE belligerent chained fast persistent tenacious vaporous haunt (60-ft. radius)\
-**Caster Level** 15th
-
-**Notice:** Perception DC 20 (to hear the muted sounds of battle)
-
-**Hit points:** 202
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 15
+XP: 51,200
+Alignment and area: NE belligerent chained fast persistent tenacious vaporous haunt (60-ft. radius)
+Caster Level: 15th
+Notice: Perception DC 20 (to hear the muted sounds of battle)
+hp: 202
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

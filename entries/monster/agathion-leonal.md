@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +16
 Constant: speak with animals
-At will: detect thoughts, fireball (DC 15), hold monster (DC 7)
+At will: detect thoughts, fireball (DC 15), hold monster (DC 17)
 Per day: 3/day: cure critical wounds, neutralize poison, remove disease, wall of force\
 1/day: heal
 :::

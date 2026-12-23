@@ -15,17 +15,14 @@ page = "63"
 kind = "none"
 +++
 
-**Type:** Disease (Ingested or inhaled)
-
-**Save:** Fortitude DC 15 (+1 per previous save)
-
-**Onset:** 2d6+1 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d2 Con damage, 1d2 Cha drain
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Ingested or inhaled)
+Save: Fortitude DC 15 (+1 per previous save)
+Onset: 2d6+1 days
+Frequency: 1/day
+Effect: 1d2 Con damage, 1d2 Cha drain
+Cure: 2 consecutive saves
+:::
 
 Anyone who lives with spellscar fever for a week straight without dying becomes immune to the
 disease and to mana fever (see Mana Wastes mutant), but also becomes a

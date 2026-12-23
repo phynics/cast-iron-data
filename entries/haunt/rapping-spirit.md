@@ -32,21 +32,17 @@ rate of 1d10 words per minute with a successful [Linguistics](ref/skill/linguist
 
 **Rapping Spirit**
 
-**Challenge rating:** 1
-
-**XP** 400\
-Alignment varies persistent haunt (5-ft. radius)\
-**Caster Level** 1st
-
-**Notice:** Perception DC 10 (to hear faint knocking on the walls, floor, and furniture)
-
-**Hit points:** 4
-
-**Weakness:** tricked by [hide from undead](ref/spell/hide-from-undead)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 1
+XP: 400
+Alignment and area: Alignment varies persistent haunt (5-ft. radius)
+Caster Level: 1st
+Notice: Perception DC 10 (to hear faint knocking on the walls, floor, and furniture)
+hp: 4
+Weakness: tricked by [hide from undead](ref/spell/hide-from-undead)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

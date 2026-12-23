@@ -15,16 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 4
-
-**Perception DC:** 20
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** Atk +20 melee (2d4+6/×4)
-
-**Reset:** automatic
+::: statblock
+Type: Mechanical
+CR: 4
+Perception: DC 20
+Disable Device: DC 20
+Trigger: location
+Effect: Atk +20 melee (2d4+6/×4)
+Reset: automatic
+:::

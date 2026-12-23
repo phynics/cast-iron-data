@@ -16,12 +16,10 @@ page = "85"
 kind = "none"
 +++
 
-**Type:** Poison (Spines-injury)
-
-**Save:** Fortitude DC 11
-
-**Frequency:** 1/minute for 6 minutes
-
-**Effect:** [sickened](ref/misc/sickened) for 1 minute
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Spines-injury)
+Save: Fortitude DC 11
+Frequency: 1/minute for 6 minutes
+Effect: [sickened](ref/misc/sickened) for 1 minute
+Cure: 1 save
+:::

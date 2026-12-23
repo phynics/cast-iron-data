@@ -15,18 +15,14 @@ page = "29"
 kind = "none"
 +++
 
-**Type:** Disease (Injury or ingested)
-
-**Save:** Fortitude DC 18
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d3 Con damage and 1d6 Wis damage, and victim is fatigued if it takes any ability damage
-from the disease; certain creatures slain by demonplague rise as plagued beasts (see page 56)
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Disease (Injury or ingested)
+Save: Fortitude DC 18
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d3 Con damage and 1d6 Wis damage, and victim is fatigued if it takes any ability damage from the disease; certain creatures slain by demonplague rise as plagued beasts (see page 56)
+Cure: 3 consecutive saves
+:::
 
 Of the afflictions wreaked upon Sarkoris by the Worldwound and Deskari's host, the demonplague is
 perhaps the most insidious. This vile sickness spreads through water, affecting plant and animal

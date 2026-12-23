@@ -15,19 +15,15 @@ page = "19"
 kind = "none"
 +++
 
-**Type:** Ingested or inhaled
-
-**Addiction:** severe
-
-**Fortitude DC:** 24
-
-**Price:** 500 gp
-
-**Effect:** 1 hour; 25 temporary hit points
-
-**Secondary effect:** 1 day; +2 alchemical bonus on saves against sleep and paralysis effects
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: Ingested or inhaled
+Addiction: severe
+Fortitude DC: 24
+Price: 500 gp
+Effect: 1 hour; 25 temporary hit points
+Secondary effect: 1 day; +2 alchemical bonus on saves against sleep and paralysis effects
+Damage: Wisdom 1d2
+:::
 
 This rare and expensive [variant](ref/eq-misc/wyrm-pesh) of standard Garundi [pesh](ref/drug/pesh)
 is produced by introducing a vial of dragon's blood into a dose of pesh during the refining process,

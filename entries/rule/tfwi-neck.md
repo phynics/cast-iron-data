@@ -35,7 +35,7 @@ kind = "none"
 |01-08|[Amulet of elemental strife](ref/magic-wondrous/amulet-of-elemental-strife)|4,000 gp|
 |09-15|[Righteous fist amulet](ref/magic-wondrous/righteous-fist-amulet)|4,000 gp|
 |16-26|[Necklace of fireballs (type III)](ref/magic-wondrous/necklace-of-fireballs-type-3)|4,350 gp|
-|27-36|[Amulet of mighty fists +1](ref/magic-wondrous/amulet-of-mighty-fists-1)|5,000 gp|
+|27-36|[Amulet of mighty fists +1](ref/magic-wondrous/amulet-of-mighty-fists-1)|4,000 gp|
 |37-47|[Necklace of fireballs (type IV)](ref/magic-wondrous/necklace-of-fireballs-type-4)|5,400 gp|
 |48-55|[Stormlure](ref/magic-wondrous/stormlure)|5,400 gp|
 |56-66|[Necklace of fireballs (type V)](ref/magic-wondrous/necklace-of-fireballs-type-5)|5,850 gp|
@@ -75,7 +75,7 @@ kind = "none"
 |01-15|[Amulet of natural armor +3](ref/magic-wondrous/amulet-of-natural-armor-3)|18,000 gp|
 |16-24|[Ampoule of false blood](ref/magic-wondrous/ampoule-of-false-blood)|20,000 gp|
 |25-35|[Amulet of magecraft](ref/magic-wondrous/amulet-of-magecraft)|20,000 gp|
-|36-50|[Amulet of mighty fists +2](ref/magic-wondrous/amulet-of-mighty-fists-2)|20,000 gp|
+|36-50|[Amulet of mighty fists +2](ref/magic-wondrous/amulet-of-mighty-fists-2)|16,000 gp|
 |51-62|[Dragonfoe amulet](ref/magic-wondrous/dragonfoe-amulet)|20,000 gp|
 |63-67|[Amulet of spell mastery](ref/magic-wondrous/amulet-of-spell-mastery)|22,000 gp|
 |68-72|[Amulet of bullet protection +4](ref/magic-wondrous/amulet-of-bullet-protection-4)|24,000 gp|
@@ -89,11 +89,11 @@ kind = "none"
 |36-49|[Amulet of bullet protection +5](ref/magic-wondrous/amulet-of-bullet-protection-5)|37,500 gp|
 |50-67|[Scarab of protection](ref/magic-wondrous/scarab-of-protection)|38,000 gp|
 |68-82|[Necklace of netted stars](ref/magic-wondrous/necklace-of-netted-stars)|42,000 gp|
-|83-100|[Amulet of mighty fists +3](ref/magic-wondrous/amulet-of-mighty-fists-3)|45,000 gp|
+|83-100|[Amulet of mighty fists +3](ref/magic-wondrous/amulet-of-mighty-fists-3)|36,000 gp|
 
 |d%|Greater Major Neck Item|Price|
 | --- | --- | --- |
 |01-35|[Amulet of natural armor +5](ref/magic-wondrous/amulet-of-natural-armor-5)|50,000 gp|
-|36-60|[Amulet of mighty fists +4](ref/magic-wondrous/amulet-of-mighty-fists-4)|80,000 gp|
+|36-60|[Amulet of mighty fists +4](ref/magic-wondrous/amulet-of-mighty-fists-4)|64,000 gp|
 |61-85|[Amulet of the planes](ref/magic-wondrous/amulet-of-the-planes)|120,000 gp|
-|86-100|[Amulet of mighty fists +5](ref/magic-wondrous/amulet-of-mighty-fists-5)|125,000 gp|
+|86-100|[Amulet of mighty fists +5](ref/magic-wondrous/amulet-of-mighty-fists-5)|100,000 gp|

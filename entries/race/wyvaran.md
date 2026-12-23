@@ -61,8 +61,6 @@ modifier.
 **Languages:** Wyvarans begin play speaking Common and Draconic. Wyvarans with high Intelligence
 scores can choose from the following bonus languages: Dwarven, Elven, Gnome, Goblin, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all wyvarans who have the listed favored class, and unless

@@ -15,19 +15,15 @@ page = "21"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** moderate
-
-**Fortitude DC:** 16
-
-**Price:** 75 gp
-
-**Effect:** 1 hour; +1d2 alchemical bonus to Charisma
-
-**Secondary effect:** 1d4 hours; +2 alchemical bonus on saves against mind-affecting effects
-
-**Damage:** Constitution 1d4
+::: statblock
+Type: ingested
+Addiction: moderate
+Fortitude DC: 16
+Price: 75 gp
+Effect: 1 hour; +1d2 alchemical bonus to Charisma
+Secondary effect: 1d4 hours; +2 alchemical bonus on saves against mind-affecting effects
+Damage: Constitution 1d4
+:::
 
 The potent performance enhancer known as silvertongue is a sweet alchemical elixir with a metallic
 aftertaste. A single dose loosens the lips and sharpens the wit. More than one begins to mark the

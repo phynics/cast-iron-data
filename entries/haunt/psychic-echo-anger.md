@@ -35,22 +35,17 @@ against all members of the raiders' ethnic group.
 
 **Psychic Echo (Anger)**
 
-**Challenge rating:** 10
-
-**XP** 9,600\
-N persistent variant haunt (30-ft. radius)\
-**Caster Level** 11th
-
-**Notice:** Sense Motive DC 25 (to sense an internal spark of anger)
-
-**Hit points:** 45
-
-**Weakness:** emotion effects and [calm emotions](ref/spell/calm-emotions) (immune to positive
-energy)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 10
+XP: 9,600
+Alignment and area: N persistent variant haunt (30-ft. radius)
+Caster Level: 11th
+Notice: Sense Motive DC 25 (to sense an internal spark of anger)
+hp: 45
+Weakness: emotion effects and [calm emotions](ref/spell/calm-emotions) (immune to positive energy)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

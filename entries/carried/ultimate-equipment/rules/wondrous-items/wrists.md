@@ -121,7 +121,7 @@ body = [
   ],
   [
     { text = "69–71" },
-    { text = "_Bonebreaker gauntlets_" },
+    { text = "_Bonebreaker bracers_" },
     { text = "6,000 gp" },
   ],
   [
@@ -293,8 +293,8 @@ title = "Arrowmaster's Bracers"
 :::
 
 ::: entry-link
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-title = "Bonebreaker Gauntlets"
+target = "ref/magic-wondrous/bonebreaker-bracers"
+title = "Bonebreaker Bracers"
 :::
 
 ::: entry-link
@@ -383,7 +383,7 @@ title = "Duelist's Vambraces"
 :::
 
 ::: entry-link
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
+target = "ref/magic-wondrous/high-elven-bracers"
 title = "High Elven Bracers"
 :::
 

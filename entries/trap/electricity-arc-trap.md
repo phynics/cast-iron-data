@@ -15,17 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 4
-
-**Perception DC:** 25
-
-**Disable Device DC:** 20
-
-**Trigger:** touch
-
-**Effect:** electricity arc (4d6 electricity damage, DC 20 Reflex save for half damage); multiple
-targets (all targets in a 30-ft. line)
-
-**Reset:** none
+::: statblock
+Type: Mechanical
+CR: 4
+Perception: DC 25
+Disable Device: DC 20
+Trigger: touch
+Effect: electricity arc (4d6 electricity damage, DC 20 Reflex save for half damage); multiple targets (all targets in a 30-ft. line)
+Reset: none
+:::

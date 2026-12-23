@@ -15,20 +15,14 @@ page = "22"
 kind = "none"
 +++
 
-**Type:** Inhaled, ingested, or injury
-
-**Addiction:** severe
-
-**Fortitude DC:** 18
-
-**Price:** 500 gp
-
-**Effect:** 1 hour; +1d8 temporary hit points, +2 alchemical bonus on saving throws made against
-spells and effects with the curse or disease descriptor, [fatigue](ref/misc/fatigued). If the user
-is addicted for more than a week straight, she has a cumulative +5% chance of transforming into a
-[ghoul](ref/monster/ghoul) every week she remains addicted.
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: Inhaled, ingested, or injury
+Addiction: severe
+Fortitude DC: 18
+Price: 500 gp
+Effect: 1 hour; +1d8 temporary hit points, +2 alchemical bonus on saving throws made against spells and effects with the curse or disease descriptor, [fatigue](ref/misc/fatigued). If the user is addicted for more than a week straight, she has a cumulative +5% chance of transforming into a [ghoul](ref/monster/ghoul) every week she remains addicted.
+Damage: Wisdom 1d2
+:::
 
 Perhaps the strangest of the valuables removed from the dusty tombs of Osirion is the flesh of the
 dead itself. During the years of satrapy-dominated Osirion and later under the rule of Keleshite

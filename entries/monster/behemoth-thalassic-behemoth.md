@@ -19,7 +19,7 @@ subtypes = ["aquatic", "behemoth", "water"]
 size = "colossal"
 alignment = "neutral"
 ac = "37/1/37"
-hp = "391~29d10+232"
+hp = "391 (29d10+232); regeneration 20"
 fortitude = "+24"
 reflex = "+17"
 will = "+14"
@@ -53,7 +53,7 @@ Armor class: 37
 Touch: 1
 Flat-footed: 37
 AC modifiers: -1 Dex, +36 natural, -8 size
-Hit points: 391 (29d10+232)
+Hit points: 391 (29d10+232); regeneration 20
 Fort: +24
 Ref: +17
 Will: +14

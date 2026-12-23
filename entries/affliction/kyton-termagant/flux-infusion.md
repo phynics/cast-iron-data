@@ -16,12 +16,10 @@ page = "24"
 kind = "none"
 +++
 
-**Type:** Poison (Injury)
-
-**Save:** Fortitude DC 28
-
-**Frequency:** 1/round for 10 rounds
-
-**Effect:** Strength damage 1d4, Dexterity damage 1d4, and Constitution damage 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Injury)
+Save: Fortitude DC 28
+Frequency: 1/round for 10 rounds
+Effect: Strength damage 1d4, Dexterity damage 1d4, and Constitution damage 1d4
+Cure: 2 consecutive saves
+:::

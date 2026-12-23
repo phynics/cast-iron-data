@@ -19,14 +19,11 @@ page = "84"
 kind = "none"
 +++
 
-**Type:** Disease (Contact)
-
-**Save:** Fortitude DC 17
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Dexterity damage 1d8
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact)
+Save: Fortitude DC 17
+Onset: 1 day
+Frequency: 1/day
+Effect: Dexterity damage 1d8
+Cure: 2 consecutive saves
+:::

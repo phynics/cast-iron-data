@@ -76,8 +76,6 @@ damage.
 can choose from the following bonus languages: any human language, Aklo, Celestial, Elven, Gnome,
 and Tengu.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all kitsune who have the listed favored class, and unless

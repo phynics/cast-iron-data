@@ -118,7 +118,7 @@ gains the following additional special attacks.
 > |16-20|4d6 + 1.5 Str bonus|
 > |21 or more|5d6 + 1.5 Str bonus|
 >
-> **Tenacious (Ex)** A worm that walks gains a +8 racial bonus on CMB checks made to grapple and a
+> **Tenacious (Ex)** A worm that walks gains a +4 racial bonus on CMB checks made to grapple and a
 > +4 racial bonus to its CMD.
 
 **Abilities:** Dex +4, Con +4.

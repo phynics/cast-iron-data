@@ -55,7 +55,7 @@ Hit points: 10 (1d8+2)
 Fort: +2
 Ref: +5
 Will: -1
-Defensive abilities: shadow bending
+Defensive abilities: shadow blending
 Resist: cold 5, electricity 5
 :::
 

@@ -15,15 +15,11 @@ page = "15"
 kind = "none"
 +++
 
-**Type:** Disease (Contact)
-
-**Save:** Fortitude DC 20
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d6 Con damage and 1d6 Cha damage; whenever the character takes Con damage, 1 point is
-permanent drain
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact)
+Save: Fortitude DC 20
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d6 Con damage and 1d6 Cha damage; whenever the character takes Con damage, 1 point is permanent drain
+Cure: 2 consecutive saves
+:::

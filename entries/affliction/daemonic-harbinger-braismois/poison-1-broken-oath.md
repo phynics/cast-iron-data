@@ -16,13 +16,10 @@ page = "58"
 kind = "none"
 +++
 
-**Type:** Poison (Injury)
-
-**Save:** Fortitude DC 32
-
-**Frequency:** 1/minute for 10 minutes
-
-**Effect:** Wisdom damage 1d6 and controlled by Braismosis as per
-[dominate monster](ref/spell/dominate-monster) for the duration of the poison
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Injury)
+Save: Fortitude DC 32
+Frequency: 1/minute for 10 minutes
+Effect: Wisdom damage 1d6 and controlled by Braismosis as per [dominate monster](ref/spell/dominate-monster) for the duration of the poison
+Cure: 2 consecutive saves
+:::

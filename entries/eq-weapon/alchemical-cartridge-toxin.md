@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-weapon/alchemical-cartridge-toxin"
 kind = "item"
-title = "Alchemical cartridge (toxin)"
+title = "Alchemical cartridge (toxic)"
 source_ids = ["ultimate-equipment", "ultimate-combat", "people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "alchemical_cartridge_toxin", path = "json/equipment_weapons2.json" },

@@ -16,14 +16,12 @@ page = "57"
 kind = "none"
 +++
 
-**Type:** Poison (Spray-contact)
-
-**Save:** Fortitude DC 16
-
-**Frequency:** 1/round for 3 rounds
-
-**Effect:** Wisdom damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Spray-contact)
+Save: Fortitude DC 16
+Frequency: 1/round for 3 rounds
+Effect: Wisdom damage 1d2
+Cure: 1 save
+:::
 
 The save DC is Constitution-based.

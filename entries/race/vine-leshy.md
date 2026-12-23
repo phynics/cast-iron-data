@@ -142,8 +142,6 @@ this plant life has no significant effect on movement and withers and dies withi
 scores can choose from the following bonus languages: Aquan, Auran, Aklo, Elven, Gnome, Goblin,
 Terran, and or Undercommon.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all vine leshys who have the listed favored class, and unless

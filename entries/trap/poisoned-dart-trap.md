@@ -15,16 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 1
-
-**Perception DC:** 20
-
-**Disable Device DC:** 20
-
-**Trigger:** touch
-
-**Effect:** Atk +10 ranged (1d3 plus [greenblood oil](ref/eq-poison/greenblood-oil))
-
-**Reset:** none
+::: statblock
+Type: Mechanical
+CR: 1
+Perception: DC 20
+Disable Device: DC 20
+Trigger: touch
+Effect: Atk +10 ranged (1d3 plus [greenblood oil](ref/eq-poison/greenblood-oil))
+Reset: none
+:::

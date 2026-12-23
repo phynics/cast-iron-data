@@ -28,7 +28,7 @@ Senses: Perception +10
 ### Defense
 
 ::: statblock
-AC: 18, touch 14, flat-footed 18 (+4 armor, +4 Dex)
+AC: 18, touch 14, flat-footed 14 (+4 armor, +4 Dex)
 hp: 63 (9 HD; 5d10+4d8+18)
 Fort: +7
 Ref: +10

@@ -16,14 +16,12 @@ page = "127"
 kind = "none"
 +++
 
-**Type:** Poison (Inhaled)
-
-**Save:** Fortitude DC 16
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d3 and Wisdom damage 1d3
-
-**Cure:** 2 saves
+::: statblock
+Type: Poison (Inhaled)
+Save: Fortitude DC 16
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d3 and Wisdom damage 1d3
+Cure: 2 saves
+:::
 
 The save DC is Con-based.

@@ -95,8 +95,6 @@ bonus on Stealth checks.
 **Languages:** Gathlains begin play speaking Common and Sylvan. Gathlains with high Intelligence
 scores can choose from the following bonus languages: Draconic, Elven, Goblin, Halfling, and Orc.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all gathlains who have the listed favored class, and unless

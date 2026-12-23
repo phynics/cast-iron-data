@@ -12,7 +12,7 @@ provenance = [
 [fields]
 kind = "item"
 category = "Mounts and Related Gear"
-price = "10 gp"
+price = "20 gp"
 weight = "4 lbs."
 attributes = [
   { label = "Gear Type", value = "Animal" },
@@ -21,7 +21,7 @@ attributes = [
 +++
 
 ::: statblock
-Price: 10 gp
+Price: 20 gp
 Weight: 4 lbs.
 Gear Type: Animal
 Price: 20 gp

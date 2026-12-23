@@ -349,7 +349,7 @@ Immune: acid, elemental traits
 
 ::: statblock
 Speed: 20 ft., burrow 10 ft., swim 30 ft.
-Entrap: DC 22, 10 minutes, [hardness](ref/umr/hardness) 5, hp 15
+Entrap: DC 22, 10 minutes, [hardness](ref/umr/hardness) 10, hp 15
 Melee: 2 slams +24 (2d10+10/19-20 plus entrap)
 Reach: 15
 Sp Extra: earth glide

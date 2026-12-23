@@ -15,16 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 2
-
-**Perception DC:** 20
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** Atk +15 ranged (1d6+6)
-
-**Reset:** none
+::: statblock
+Type: Mechanical
+CR: 2
+Perception: DC 20
+Disable Device: DC 20
+Trigger: location
+Effect: Atk +15 ranged (1d6+6)
+Reset: none
+:::

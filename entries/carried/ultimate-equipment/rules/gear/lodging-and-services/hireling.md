@@ -12,7 +12,7 @@ provenance = [
 [fields]
 kind = "item"
 category = "Lodging and Services"
-price = "1 gp-3 gp per day"
+price = "1 sp-3 sp per day"
 attributes = [
   { label = "Gear Type", value = "Item" },
   { label = "Untrainted: Price", value = "1 sp per day" },
@@ -21,7 +21,7 @@ attributes = [
 +++
 
 ::: statblock
-Price: 1 gp-3 gp per day
+Price: 1 sp-3 sp per day
 Gear Type: Item
 Untrainted\: Price: 1 sp per day
 Trained\: Price: 3 sp per day

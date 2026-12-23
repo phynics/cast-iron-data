@@ -15,18 +15,14 @@ page = "53"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** moderate
-
-**Fortitude DC:** 20
-
-**Price:** 120 gp
-
-**Effect:** 2d12 minutes; [unconscious](ref/misc/unconscious), gain vivid dreams acting as the
-[augury](ref/spell/augury) spell, but with only a 60% chance of receiving a meaningful reply
-
-**Damage:** Wisdom 1d3
+::: statblock
+Type: ingested
+Addiction: moderate
+Fortitude DC: 20
+Price: 120 gp
+Effect: 2d12 minutes; [unconscious](ref/misc/unconscious), gain vivid dreams acting as the [augury](ref/spell/augury) spell, but with only a 60% chance of receiving a meaningful reply
+Damage: Wisdom 1d3
+:::
 
 This tea carries a complex aroma combining the unlikely mix of citrus and dung. Originally developed
 in Vudra from a mix of rare herbs and flowers, dreamtime tea is gaining popularity in many cities in

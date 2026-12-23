@@ -132,8 +132,6 @@ undead.
 or Infernal. Duskwalkers with high Intelligence scores can choose from the following bonus
 languages: Abyssal, Celestial, Draconic, Dwarven, Elven, Halfling, Infernal, and Protean.
 
-race options
-
 ## Favored Class Options {#favored-class-options}
 
 The following options are available to all duskwalkers who have the listed favored class, and unless

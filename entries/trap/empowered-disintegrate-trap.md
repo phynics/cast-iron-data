@@ -15,18 +15,12 @@ page = "422"
 kind = "none"
 +++
 
-**Type:** Magic
-
-**Challenge rating:** 16
-
-**Perception DC:** 33
-
-**Disable Device DC:** 33
-
-**Trigger:** sight (true seeing)
-
-**Effect:** spell effect ([empowered](ref/feat/empower-spell)
-[disintegrate](ref/spell/disintegrate), +9 ranged touch, 30d6 damage plus 50%, DC 19 Fort save
-reduces the damage to 5d6 plus 50%)
-
-**Reset:** none
+::: statblock
+Type: Magic
+CR: 16
+Perception: DC 33
+Disable Device: DC 33
+Trigger: sight (true seeing)
+Effect: spell effect ([empowered](ref/feat/empower-spell) [disintegrate](ref/spell/disintegrate), +9 ranged touch, 30d6 damage plus 50%, DC 19 Fort save reduces the damage to 5d6 plus 50%)
+Reset: none
+:::

@@ -19,10 +19,9 @@ page = "88"
 kind = "none"
 +++
 
-**Type:** Curse (Touch-contact)
-
-**Save:** Will DC 19
-
-**Frequency:** 1/day
-
-**Effect:** permanent [crushing despair](ref/spell/crushing-despair)
+::: statblock
+Type: Curse (Touch-contact)
+Save: Will DC 19
+Frequency: 1/day
+Effect: permanent [crushing despair](ref/spell/crushing-despair)
+:::

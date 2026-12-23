@@ -16,14 +16,11 @@ page = "74"
 kind = "none"
 +++
 
-**Type:** Disease (Halberd-injury)
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d6
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Halberd-injury)
+Save: Fortitude DC 14
+Onset: 1 day
+Frequency: 1/day
+Effect: Strength damage 1d6
+Cure: 2 consecutive saves
+:::

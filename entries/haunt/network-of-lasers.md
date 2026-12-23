@@ -21,21 +21,17 @@ remnants of their defenses.
 
 **Network of Lasers**
 
-**Challenge rating:** 9
-
-**XP** 6,400\
-N persistent variant haunt (up to 45-ft.-square room)\
-**Caster Level** 9th
-
-**Notice:** Perception DC 30 (to hear a faint humming)
-
-**Hit points:** 40
-
-**Weakness:** harmed by [Disable Device](ref/skill/disable-device) DC 24 (immune to positive energy)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 9
+XP: 6,400
+Alignment and area: N persistent variant haunt (up to 45-ft.-square room)
+Caster Level: 9th
+Notice: Perception DC 30 (to hear a faint humming)
+hp: 40
+Weakness: harmed by [Disable Device](ref/skill/disable-device) DC 24 (immune to positive energy)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

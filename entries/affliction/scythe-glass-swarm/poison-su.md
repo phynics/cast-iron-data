@@ -16,12 +16,10 @@ page = "87"
 kind = "none"
 +++
 
-**Type:** Poison (Swarm-injury)
-
-**Save:** Fortitude DC 20
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1d6
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Swarm-injury)
+Save: Fortitude DC 20
+Frequency: 1/round for 6 rounds
+Effect: Strength damage 1d6
+Cure: 2 consecutive saves
+:::
