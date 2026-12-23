@@ -1,7 +1,7 @@
 +++
 id = "ref/talent/coax-information-unchained-rogue"
 kind = "class_option"
-title = "Coax Information"
+title = "Coax Information (Unchained Rogue)"
 source_ids = ["pathfinder-unchained"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "coax_information_unchained_rogue", path = "json/class_ability_rogue_talents.json" },

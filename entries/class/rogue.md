@@ -146,7 +146,7 @@ than once.
 Talents marked with an asterisk add effects to a rogue's sneak attack. Only one of these talents can
 be applied to an individual attack and the decision must be made before the attack roll is made.
 
-- [Bleeding Attack (Ex)](ref/talent/bleeding-attack)
+- [Bleeding Attack (Ex)](ref/talent/bleeding-attack)\*
 - [Combat Trick](ref/talent/combat-trick)
 - [Fast Stealth (Ex)](ref/talent/fast-stealth)
 - [Finesse Rogue](ref/talent/finesse-rogue)
@@ -156,7 +156,7 @@ be applied to an individual attack and the decision must be made before the atta
 - [Quick Disable (Ex)](ref/talent/quick-disable)
 - [Resiliency (Ex)](ref/talent/resiliency)
 - [Rogue Crawl (Ex)](ref/talent/rogue-crawl)
-- [Slow Reactions (Ex)](ref/talent/slow-reactions)
+- [Slow Reactions (Ex)](ref/talent/slow-reactions)\*
 - [Stand Up (Ex)](ref/talent/stand-up)
 - [Surprise Attack (Ex)](ref/talent/surprise-attack)
 - [Trap Spotter (Ex)](ref/talent/trap-spotter)
@@ -197,9 +197,9 @@ that grant uncanny dodge stack to determine the minimum rogue level required to 
 At 10th level, and every two levels thereafter, a rogue can choose one of the following advanced
 talents in place of a rogue talent.
 
-- [Crippling Strike (Ex)](ref/talent/crippling-strike)
+- [Crippling Strike (Ex)](ref/talent/crippling-strike)\*
 - [Defensive Roll (Ex)](ref/talent/defensive-roll)
-- [Dispelling Attack (Su)](ref/talent/dispelling-attack)
+- [Dispelling Attack (Su)](ref/talent/dispelling-attack)\*
 - [Improved Evasion (Ex)](ref/talent/improved-evasion)
 - [Opportunist (Ex)](ref/talent/opportunist)
 - [Skill Mastery](ref/talent/skill-mastery)
