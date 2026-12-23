@@ -31,6 +31,8 @@ trades = [
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["battle-insight"] },
   { alters = "Proficiency with heavy armor", feature = "weapon-and-armor-proficiencies", power = "heavy armor" },
   { alters = "tower shields", feature = "weapon-and-armor-proficiencies", power = "shields" },
+  { alters = "Class skills", feature = "class-skills", by = ["strategic-training"] },
+  { alters = "Skill ranks per level", feature = "skill-ranks", by = ["strategic-training"] },
 ]
 +++
 

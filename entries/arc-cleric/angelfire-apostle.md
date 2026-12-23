@@ -27,6 +27,7 @@ trades = [
   { alters = "The cleric's armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { alters = "The cleric's spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
   { alters = "Channel energy", feature = "channel-energy", by = ["channel-angelfire"] },
+  { alters = "Alignment", feature = "alignment", by = ["channel-angelfire"] },
 ]
 +++
 

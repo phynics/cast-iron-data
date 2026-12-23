@@ -30,6 +30,7 @@ trades = [
   { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons" },
   { alters = "Nature bond", feature = "nature-bond", by = ["chosen-druid"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Alignment", feature = "alignment", by = ["faithful"] },
 ]
 +++
 

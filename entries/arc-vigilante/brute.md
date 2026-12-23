@@ -30,6 +30,8 @@ trades = [
   { alters = "Base saving throws", feature = "saving-throws", by = ["brutish-fortitude"] },
   { alters = "Armor and weapon proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Vigilante talents", feature = "vigilante-talent", by = ["brute-talents"] },
+  { alters = "Alignment", feature = "alignment", by = ["chaotic-vigilante"] },
+  { alters = "Base attack bonus", feature = "base-attack-bonus", by = ["brute-form"] },
 ]
 +++
 

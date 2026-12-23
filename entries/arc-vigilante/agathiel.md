@@ -25,6 +25,7 @@ trades = [
   { replaces = "Vigilante talents gained at 4th, 8th, 12th, and 16th levels", feature = "vigilante-talent", levels = [4, 8, 12, 16], by = ["bestial-identity"] },
   { replaces = "Vigilante talent gained at 2nd level", feature = "vigilante-talent", levels = [2], by = ["agathion-blessing"] },
   { alters = "Dual identity", feature = "dual-identity", by = ["bestial-identity"] },
+  { alters = "Alignment", feature = "alignment", by = ["immortal-commitment"] },
 ]
 +++
 

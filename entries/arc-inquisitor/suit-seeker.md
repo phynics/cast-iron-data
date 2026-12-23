@@ -32,6 +32,7 @@ trades = [
   { alters = "Judgment", feature = "judgment", by = ["improvised-array"] },
   { alters = "second judgment", feature = "second-judgment", by = ["improvised-array"] },
   { alters = "third judgment", feature = "third-judgment", by = ["improvised-array"] },
+  { alters = "Alignment", feature = "alignment" },
 ]
 +++
 

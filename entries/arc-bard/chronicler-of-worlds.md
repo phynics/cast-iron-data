@@ -30,6 +30,7 @@ trades = [
   { replaces = "Well-versed", feature = "well-versed", by = ["amoral-scholar"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["scrivener-s-versatility"] },
   { alters = "Bardic knowledge", feature = "bardic-knowledge", by = ["planar-lore"] },
+  { alters = "Alignment", feature = "alignment", by = ["wanderer-s-insight"] },
 ]
 +++
 

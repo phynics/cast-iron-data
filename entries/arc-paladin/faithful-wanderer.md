@@ -34,6 +34,7 @@ trades = [
   { alters = "aura of faith", feature = "aura-of-faith", by = ["hidden-aura"] },
   { alters = "aura of righteousness", feature = "aura-of-righteousness", by = ["hidden-aura"] },
   { alters = "Divine bond", feature = "divine-bond", by = ["champion-s-bond"] },
+  { alters = "Skill ranks", feature = "skill-ranks", by = ["wanderer-s-lore"] },
 ]
 +++
 

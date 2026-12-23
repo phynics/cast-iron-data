@@ -22,6 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["devout-spell-knowledge"] },
+  { alters = "Alignment", feature = "alignment", by = ["faithful"] },
 ]
 +++
 

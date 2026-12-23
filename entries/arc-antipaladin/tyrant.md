@@ -25,6 +25,7 @@ trades = [
   { alters = "Section on ex-antipaladins", feature = "sec-ex-antipaladins", by = ["tyrant-s-code"] },
   { alters = "Fiendish boon", feature = "fiendish-boon", by = ["diabolic-boon"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Alignment", feature = "alignment", by = ["tyrant-s-code"] },
 ]
 +++
 

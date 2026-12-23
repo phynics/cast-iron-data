@@ -29,6 +29,8 @@ trades = [
   { replaces = "the fighter bonus feat gained at 2nd level", feature = "bonus-feats", levels = [2], by = ["skill-over-strength"] },
   { replaces = "Armor training", feature = "armor-training", by = ["swords-secret"] },
   { replaces = "armor mastery", feature = "armor-mastery", by = ["swords-secret"] },
+  { alters = "Class skills", feature = "class-skills", by = ["scholastic"] },
+  { alters = "Skill ranks per level", feature = "skill-ranks", by = ["scholastic"] },
 ]
 +++
 

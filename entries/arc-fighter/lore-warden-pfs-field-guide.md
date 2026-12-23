@@ -35,6 +35,8 @@ trades = [
   { replaces = "Armor training 3", feature = "armor-training", levels = [11], by = ["hair-s-breadth"] },
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["swift-lore"] },
   { replaces = "Armor mastery", feature = "armor-mastery", by = ["know-weakness"] },
+  { alters = "Class skills", feature = "class-skills", by = ["scholastic"] },
+  { alters = "Skill ranks per level", feature = "skill-ranks", by = ["scholastic"] },
 ]
 +++
 

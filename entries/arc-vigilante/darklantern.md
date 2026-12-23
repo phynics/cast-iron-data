@@ -25,6 +25,7 @@ trades = [
   { replaces = "Social talent that the darklantern gains at 1st level", feature = "social-talent", levels = [1], by = ["drow-magic"] },
   { replaces = "Vigilante talent gained at 4th level", feature = "vigilante-talent", levels = [4], by = ["drow-paragon"] },
   { alters = "Dual identity", feature = "dual-identity", by = ["dark-identity"] },
+  { alters = "Alignment", feature = "alignment", by = ["dark-identity"] },
 ]
 +++
 

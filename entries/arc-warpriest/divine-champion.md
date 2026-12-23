@@ -26,6 +26,7 @@ trades = [
   { replaces = "Bonus feat gained at 3rd level", feature = "bonus-feats", levels = [3], by = ["obedient-champion"] },
   { replaces = "Bonus feats gained at 6th, 12th, and 18th levels", feature = "bonus-feats", levels = [6, 12, 18], by = ["know-the-infidel"] },
   { replaces = "Bonus feat gained at 9th level", feature = "bonus-feats", levels = [9], by = ["fervent-boon"] },
+  { alters = "Alignment", feature = "alignment", by = ["devotion"] },
 ]
 +++
 

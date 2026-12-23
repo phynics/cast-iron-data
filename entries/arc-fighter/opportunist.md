@@ -28,6 +28,7 @@ trades = [
   { replaces = "Bonus feats gained at 4th, 8th, 12th, 16th, and 20th levels", feature = "bonus-feats", levels = [4, 8, 12, 16, 20], by = ["cunning-edge"] },
   { replaces = "Weapon training 1", feature = "weapon-training", levels = [5], by = ["alchemical-onslaught"] },
   { alters = "Class skills", feature = "class-skills", by = ["duplicitous"] },
+  { alters = "Skill ranks", feature = "skill-ranks", by = ["duplicitous"] },
 ]
 +++
 

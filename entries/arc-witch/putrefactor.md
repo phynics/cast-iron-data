@@ -30,6 +30,7 @@ trades = [
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["disgorge-swarm"] },
   { alters = "Familiar", feature = "witch-s-familiar", by = ["infestation-of-entropy"] },
   { alters = "patron", feature = "patron-spells", power = "patron", by = ["infestation-of-entropy"] },
+  { alters = "Alignment", feature = "alignment", by = ["infestation-of-entropy"] },
 ]
 +++
 

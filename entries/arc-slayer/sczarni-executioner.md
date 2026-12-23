@@ -31,6 +31,7 @@ trades = [
   { alters = "Studied target", feature = "studied-target", by = ["focused-killer"] },
   { alters = "Slayer talent received at 4th level", feature = "slayer-talents", levels = [4], by = ["painful-strike"] },
   { alters = "Slayer talent received at 10th level", feature = "slayer-talents", levels = [10], by = ["assassinate"] },
+  { alters = "Alignment", feature = "alignment", by = ["bloodstained-hands"] },
 ]
 +++
 
