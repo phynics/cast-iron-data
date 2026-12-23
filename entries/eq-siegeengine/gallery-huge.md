@@ -26,7 +26,7 @@ are almost always a single section of movable "wall" plus another section that a
 sections and roof sections.) Because a gallery is partially open, it does not provide the same cover
 as a normal building: a creature inside a gallery gains cover if it is the same size as the gallery,
 improved cover if it is one size smaller, and total cover if it is two or more sizes smaller.
-Galleries are sized like creatures - a Larger gallery protects the same space as a Large creature,
+Galleries are sized like creatures - a Large gallery protects the same space as a Large creature,
 and so on.
 
 Wooden galleries can be moved on rollers at a speed of 10 feet with their full crew, or 5 feet with
@@ -38,22 +38,6 @@ gallery has 30 hit points, a Huge one has 120 hit points, a Gargantuan one has 3
 colossal one has 625 hit points.
 
 ::: statblock
-Large:
-Cost: 250 gp
-Weight: -
-Damage: -
-Critical: -
-Range: -
-Type: -
-Crew: 3
-Aim: 0
-Load: 0
-Speed: 15 ft.
-Category: Close Assault
-Proficiency: Siege Engine
-:::
-
-::: statblock
 title = "Huge"
 Cost: 500 gp
 Weight: -
@@ -62,38 +46,6 @@ Critical: -
 Range: -
 Type: -
 Crew: 6
-Aim: 0
-Load: 0
-Speed: 15 ft.
-Category: Close Assault
-Proficiency: Siege Engine
-:::
-
-::: statblock
-title = "Gargantuan"
-Cost: 1,000 gp
-Weight: -
-Damage: -
-Critical: -
-Range: -
-Type: -
-Crew: 9
-Aim: 0
-Load: 0
-Speed: 15 ft.
-Category: Close Assault
-Proficiency: Siege Engine
-:::
-
-::: statblock
-title = "Colossal"
-Cost: 2,000 gp
-Weight: -
-Damage: -
-Critical: -
-Range: -
-Type: -
-Crew: 18
 Aim: 0
 Load: 0
 Speed: 15 ft.
