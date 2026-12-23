@@ -53,7 +53,7 @@ level NPCs. See the table below for what level of cohort and how many followers 
 |24|17th|110|11|6|3|2|1|
 |25 or higher|17th|135|13|7|4|2|2|
 
-**Leadership Modifiers/:** Several factors can affect your Leadership score, causing it to vary from
+**Leadership Modifiers:** Several factors can affect your Leadership score, causing it to vary from
 the base score (character level + Cha modifier). Your reputation (from the point of view of the
 cohort or follower you are trying to attract) raises or lowers your Leadership score:
 
