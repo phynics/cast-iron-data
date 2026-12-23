@@ -18,3 +18,8 @@ alongsidehandy tables organizing them by monetary value, allowingyou to find gea
 range at a glance. Whether you'rea monk looking for a magic ring to protect you as you
 chargeunarmored into battle, or a spellcaster eager to dominate thebattlefield with a mighty _staff
 of power_, this section is for you.
+
+::: entry-link
+target = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves"
+title = "Rings, Rods & Staves"
+:::
