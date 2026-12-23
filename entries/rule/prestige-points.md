@@ -23,6 +23,36 @@ can't share Prestige Points with other characters; only the character who earned
 them. Most of the time, you spend points on rewards: titles, temporary abilities, or bonuses on
 tasks associated with your interests.
 
+::: entry-link
+target = "ref/rule/fame-1"
+title = "Fame 1"
+:::
+
+::: entry-link
+target = "ref/rule/fame-10"
+title = "Fame 10"
+:::
+
+::: entry-link
+target = "ref/rule/fame-20"
+title = "Fame 20"
+:::
+
+::: entry-link
+target = "ref/rule/fame-30"
+title = "Fame 30"
+:::
+
+::: entry-link
+target = "ref/rule/fame-40"
+title = "Fame 40"
+:::
+
+::: entry-link
+target = "ref/rule/fame-55"
+title = "Fame 55+"
+:::
+
 ### Awards
 
 Spending Prestige Points earns you awards: temporary bonuses or favors. Each time you want to use an

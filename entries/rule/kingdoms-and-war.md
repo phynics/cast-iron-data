@@ -32,3 +32,18 @@ attacks. Likewise, a settlement with more magic shops than houses and businesses
 ghost town as all the normal citizens move elsewhere out of superstitious fear. As with a normal
 campaign, the GM is the final arbiter of the rules, and can make adjustments to events as necessary
 for the campaign.
+
+::: entry-link
+target = "ref/rule/kingdom-building"
+title = "Kingdom Building"
+:::
+
+::: entry-link
+target = "ref/rule/optional-kingdom-rules"
+title = "Optional Kingdom Rules"
+:::
+
+::: entry-link
+target = "ref/rule/mass-combat"
+title = "Mass Combat"
+:::

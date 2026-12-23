@@ -23,3 +23,18 @@ that allow you to aid another at a lower DC, are at the GM's discretion. For mor
 subsystems to replicate crafting and running a business, see
 [Alternate Crafting Rules](ref/rule/alternate-crafting-rules) and
 [Alternate Profession Rules](ref/rule/alternate-profession-rules).
+
+::: entry-link
+target = "ref/rule/expanded-craft"
+title = "Expanded Craft"
+:::
+
+::: entry-link
+target = "ref/rule/expanded-perform"
+title = "Expanded Perform"
+:::
+
+::: entry-link
+target = "ref/rule/expanded-profession"
+title = "Expanded Profession"
+:::

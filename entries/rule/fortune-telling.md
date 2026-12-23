@@ -26,3 +26,23 @@ choose to roll some dice behind a screen and simply tell your players the result
 to use the moment to create dramatic tension and the feeling that the players' characters are
 integral to the fortune-telling. While the second option is likely a lot more fun for all involved,
 it does require some work on your part.
+
+::: entry-link
+target = "ref/rule/basic-fortune-telling-methods"
+title = "Basic Fortune-Telling Methods"
+:::
+
+::: entry-link
+target = "ref/rule/fortune-telling-props"
+title = "Fortune-Telling Props"
+:::
+
+::: entry-link
+target = "ref/rule/fortune-telling-as-theater"
+title = "Fortune-Telling as Theater"
+:::
+
+::: entry-link
+target = "ref/rule/mundane-and-magical-fortune-telling"
+title = "Mundane and Magical Fortune-Telling"
+:::

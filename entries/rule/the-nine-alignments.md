@@ -28,6 +28,51 @@ permission, a player may assign an evil alignment to his PC, but such characters
 of disruption and conflict with good and neutral party members. GMs are encouraged to carefully
 consider how evil PCs might affect the campaign before allowing them.
 
+::: entry-link
+target = "ref/rule/lawful-good"
+title = "Lawful Good"
+:::
+
+::: entry-link
+target = "ref/rule/neutral-good"
+title = "Neutral Good"
+:::
+
+::: entry-link
+target = "ref/rule/chaotic-good"
+title = "Chaotic Good"
+:::
+
+::: entry-link
+target = "ref/rule/lawful-neutral"
+title = "Lawful Neutral"
+:::
+
+::: entry-link
+target = "ref/rule/neutral"
+title = "Neutral"
+:::
+
+::: entry-link
+target = "ref/rule/chaotic-neutral"
+title = "Chaotic Neutral"
+:::
+
+::: entry-link
+target = "ref/rule/lawful-evil"
+title = "Lawful Evil"
+:::
+
+::: entry-link
+target = "ref/rule/neutral-evil"
+title = "Neutral Evil"
+:::
+
+::: entry-link
+target = "ref/rule/chaotic-evil"
+title = "Chaotic Evil"
+:::
+
 ### Choosing an Alignment
 
 Alignment is a curious creature; it summarizes the philosophy and morality of a person, and yet no

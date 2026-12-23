@@ -91,3 +91,18 @@ This category includes the bard, cavalier, hunter, inquisitor, investigator, ran
 ###### ^5^ {#footnote-5}
 
 This category includes the rogue.
+
+::: entry-link
+target = "ref/rule/calculating-skill-bonuses"
+title = "Calculating Skill Bonuses"
+:::
+
+::: entry-link
+target = "ref/rule/multiclassing-pu"
+title = "Multiclassing"
+:::
+
+::: entry-link
+target = "ref/rule/linguistics"
+title = "Linguistics"
+:::

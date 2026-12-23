@@ -23,3 +23,13 @@ significant racial bonus.
 Any skills that don't have a good or master rating default to the monster's appropriate ability
 modifier. Monsters automatically use the good modifier for Perception without needing to spend a
 good skill slot on it, though they can still increase this by taking Perception as a master skill.
+
+::: entry-link
+target = "ref/rule/assigning-skills"
+title = "Assigning Skills"
+:::
+
+::: entry-link
+target = "ref/rule/choosing-skills"
+title = "Choosing Skills"
+:::

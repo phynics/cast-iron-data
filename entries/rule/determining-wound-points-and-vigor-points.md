@@ -18,3 +18,13 @@ Instead of hit points, creatures using this system have a number of wound points
 These two replacement scores are kept track of separately, and represent different ways a character
 handles the damage inflicted on him. The following are descriptions of these scores and how they
 work within the variant system of damage tracking.
+
+::: entry-link
+target = "ref/rule/wound-points"
+title = "Wound Points"
+:::
+
+::: entry-link
+target = "ref/rule/vigor-points"
+title = "Vigor Points"
+:::

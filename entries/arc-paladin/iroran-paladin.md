@@ -30,7 +30,7 @@ features = [
 trades = [
   { replaces = "Proficiency with medium armor", feature = "weapon-and-armor-proficiencies", power = "medium armor", by = ["confident-defense"] },
   { replaces = "heavy armor", feature = "weapon-and-armor-proficiencies", power = "heavy armor", by = ["confident-defense"] },
-  { replaces = "and shields", feature = "weapon-and-armor-proficiencies", power = "shields", by = ["confident-defense"] },
+  { replaces = "shields", feature = "weapon-and-armor-proficiencies", power = "shields", by = ["confident-defense"] },
   { replaces = "Aura of good", feature = "aura-of-good", by = ["aura-of-law"] },
   { replaces = "Detect evil", feature = "detect-evil", by = ["sense-perfection"] },
   { replaces = "Smite evil", feature = "smite-evil", by = ["personal-trial"] },

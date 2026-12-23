@@ -22,3 +22,23 @@ clever improvisation, though experienced players are likely to try and make the 
 by responding receptively to potential common interests. The less handwaving a GM has to do,
 however, the stronger a story feels. To help a group deal with the often-awkward first encounter,
 the following options aid in transforming a group of strangers into a cohesive adventuring party.
+
+::: entry-link
+target = "ref/rule/shared-past"
+title = "Shared Past"
+:::
+
+::: entry-link
+target = "ref/rule/shared-goal"
+title = "Shared Goal"
+:::
+
+::: entry-link
+target = "ref/rule/in-media-res"
+title = "In Media Res"
+:::
+
+::: entry-link
+target = "ref/rule/flash-forward"
+title = "Flash Forward"
+:::

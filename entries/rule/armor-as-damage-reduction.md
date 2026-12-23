@@ -33,3 +33,13 @@ foe's attack roll must meet or exceed to hit the creature. Then any damage is re
 armor bonus the creature has. Furthermore, armor has a chance of reducing all critical hits to
 normal hits, by replacing the confirmation roll for critical hits with a critical defense check made
 by the creature threatened by the critical hit.
+
+::: entry-link
+target = "ref/rule/defense"
+title = "Defense"
+:::
+
+::: entry-link
+target = "ref/rule/armor-as-dr"
+title = "Armor as DR"
+:::

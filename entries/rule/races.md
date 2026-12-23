@@ -61,6 +61,26 @@ The seven core races have wildly different abilities, personalities, and societi
 time, all seven races are quite similar - none of the races here deviate too far from humanity, and
 all of their abilities are roughly equal and balanced.
 
+::: entry-link
+target = "ref/carried/advanced-race-guide/rules/core-races"
+title = "Core Races"
+:::
+
+::: entry-link
+target = "ref/carried/advanced-race-guide/rules/featured-races"
+title = "Featured Races"
+:::
+
+::: entry-link
+target = "ref/rule/uncommon-races"
+title = "Uncommon Races"
+:::
+
+::: entry-link
+target = "ref/rule/rare-races"
+title = "Rare Races"
+:::
+
 ### Favored Class Bonuses
 
 The final section for each racial description describes alternative benefits for members of that

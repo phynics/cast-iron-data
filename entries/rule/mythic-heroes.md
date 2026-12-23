@@ -21,3 +21,33 @@ statistics are comparable to non-mythic characters of an equal level. Where myth
 is in the special abilities they gain from mythic paths - collections of similar abilities that they
 can choose to represent their mythic power. These abilities enhance mythic characters both in and
 out of battle, allowing them to take part in extraordinary, larger-than-life adventures.
+
+::: entry-link
+target = "ref/rule/creating-a-mythic-character"
+title = "Creating a Mythic Character"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-paths"
+title = "Mythic Paths"
+:::
+
+::: entry-link
+target = "ref/rule/base-mythic-abilities"
+title = "Base Mythic Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/gaining-tiers"
+title = "Gaining Tiers"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-hot-spots"
+title = "Mythic Hot Spots"
+:::
+
+::: entry-link
+target = "ref/rule/godlings-of-golarion"
+title = "Godlings of Golarion"
+:::

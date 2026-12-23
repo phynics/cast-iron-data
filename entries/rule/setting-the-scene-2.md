@@ -29,3 +29,23 @@ attempting to convince the crowd to disperse. Crowds often have their own motiva
 predilections, and certain tactics during the duel will have a greater or lesser effect on its
 members, which can affect the results. Determining the nature of such crowd attitudes and how to
 affect them can sometimes grant a powerful advantage.
+
+::: entry-link
+target = "ref/rule/assessing-an-audience"
+title = "Assessing an Audience"
+:::
+
+::: entry-link
+target = "ref/rule/audience-biases"
+title = "Audience Biases"
+:::
+
+::: entry-link
+target = "ref/rule/seeding-an-audience"
+title = "Seeding an Audience"
+:::
+
+::: entry-link
+target = "ref/rule/edges"
+title = "Edges"
+:::

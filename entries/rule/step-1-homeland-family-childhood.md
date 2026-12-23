@@ -29,3 +29,43 @@ following:
 1. Roll on the [Major Childhood Event table](ref/rule/birth-circumstances-and-more) to determine a
   major childhood event.
 1. Proceed to [Step 2-Adolescence and Training](ref/rule/step-2-adolescence-and-training).
+
+::: entry-link
+target = "ref/rule/dwarf-background"
+title = "Dwarf"
+:::
+
+::: entry-link
+target = "ref/rule/elf-background"
+title = "Elf"
+:::
+
+::: entry-link
+target = "ref/rule/gnome-background"
+title = "Gnome"
+:::
+
+::: entry-link
+target = "ref/rule/half-elf-background"
+title = "Half-Elf"
+:::
+
+::: entry-link
+target = "ref/rule/half-orc-background"
+title = "Half-Orc"
+:::
+
+::: entry-link
+target = "ref/rule/halfling-background"
+title = "Halfling"
+:::
+
+::: entry-link
+target = "ref/rule/human-background"
+title = "Human"
+:::
+
+::: entry-link
+target = "ref/rule/unusual-homeland"
+title = "Unusual Homeland"
+:::

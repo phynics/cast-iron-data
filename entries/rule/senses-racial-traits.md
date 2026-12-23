@@ -16,3 +16,18 @@ kind = "none"
 
 All races start with normal vision. The following traits augment their vision or otherwise enhance
 their senses.
+
+::: entry-link
+target = "ref/rule/standard-senses-traits"
+title = "Standard Senses Traits"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-senses-traits"
+title = "Advanced Senses Traits"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-senses-traits"
+title = "Monstrous Senses Traits"
+:::

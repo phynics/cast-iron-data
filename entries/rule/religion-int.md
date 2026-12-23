@@ -22,3 +22,13 @@ The secrets of deities, holy lore, and the extraplanar realms are open to you.
 religions).
 
 **Core Skills:** Knowledge (planes), Knowledge (religion).
+
+::: entry-link
+target = "ref/rule/identify-monsters-religion"
+title = "Identify Monsters (Religion)"
+:::
+
+::: entry-link
+target = "ref/rule/recall-knowledge-religion"
+title = "Recall Knowledge (Religion)"
+:::

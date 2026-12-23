@@ -51,3 +51,123 @@ week's total available actions.
 |Spread Propaganda|Propagandists, Saboteurs, and Spies|
 |Strike Team|Specialists|
 |Upgrade Team|No Team Required|
+
+::: entry-link
+target = "ref/rule/activate-black-market"
+title = "Activate Black Market"
+:::
+
+::: entry-link
+target = "ref/rule/activate-refuge"
+title = "Activate Refuge"
+:::
+
+::: entry-link
+target = "ref/rule/broker-market"
+title = "Broker Market"
+:::
+
+::: entry-link
+target = "ref/rule/change-officer-role"
+title = "Change Officer Role"
+:::
+
+::: entry-link
+target = "ref/rule/covert-action"
+title = "Covert Action"
+:::
+
+::: entry-link
+target = "ref/rule/dismiss-team"
+title = "Dismiss Team"
+:::
+
+::: entry-link
+target = "ref/rule/drill-militia"
+title = "Drill Militia"
+:::
+
+::: entry-link
+target = "ref/rule/earn-gold"
+title = "Earn Gold"
+:::
+
+::: entry-link
+target = "ref/rule/gather-information-map"
+title = "Gather Information"
+:::
+
+::: entry-link
+target = "ref/rule/guarantee-event"
+title = "Guarantee Event"
+:::
+
+::: entry-link
+target = "ref/rule/knowledge-check"
+title = "Knowledge Check"
+:::
+
+::: entry-link
+target = "ref/rule/lie-low"
+title = "Lie Low"
+:::
+
+::: entry-link
+target = "ref/rule/manipulate-events"
+title = "Manipulate Events"
+:::
+
+::: entry-link
+target = "ref/rule/recruit-team"
+title = "Recruit Team"
+:::
+
+::: entry-link
+target = "ref/rule/reduce-danger"
+title = "Reduce Danger"
+:::
+
+::: entry-link
+target = "ref/rule/rescue-character"
+title = "Rescue Character"
+:::
+
+::: entry-link
+target = "ref/rule/restore-character"
+title = "Restore Character"
+:::
+
+::: entry-link
+target = "ref/rule/sabotage"
+title = "Sabotage"
+:::
+
+::: entry-link
+target = "ref/rule/secure-cache"
+title = "Secure Cache"
+:::
+
+::: entry-link
+target = "ref/rule/special"
+title = "Special"
+:::
+
+::: entry-link
+target = "ref/rule/special-order"
+title = "Special Order"
+:::
+
+::: entry-link
+target = "ref/rule/spread-propaganda"
+title = "Spread Propaganda"
+:::
+
+::: entry-link
+target = "ref/rule/strike-team"
+title = "Strike Team"
+:::
+
+::: entry-link
+target = "ref/rule/upgrade-team"
+title = "Upgrade Team"
+:::

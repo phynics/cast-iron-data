@@ -25,3 +25,23 @@ traversable. The party may travel through declivities, valleys, and gorges, but 
 have a wider, broader range for their trek. They will not be constrained by dungeon walls or cavern
 tunnels, and can choose their own pathways to their destination, but with these benefits come a wide
 variety of additional hazards and a potential for adventure.
+
+::: entry-link
+target = "ref/rule/climate-and-weather"
+title = "Climate and Weather"
+:::
+
+::: entry-link
+target = "ref/rule/environment-gg"
+title = "Environment"
+:::
+
+::: entry-link
+target = "ref/rule/encounters-on-a-journey"
+title = "Encounters on a Journey"
+:::
+
+::: entry-link
+target = "ref/rule/wilderness-toolbox"
+title = "Wilderness Toolbox"
+:::

@@ -38,3 +38,23 @@ from innocents, intelligent creatures, or outsiders) should have alignment reper
 
 As with all content that might be uncomfortable for some players, you should make sure to have your
 table's consent before introducing the harvesting of trophies into your game.
+
+::: entry-link
+target = "ref/rule/harvesting-trophies"
+title = "Harvesting Trophies"
+:::
+
+::: entry-link
+target = "ref/rule/trophy-weight"
+title = "Trophy Weight"
+:::
+
+::: entry-link
+target = "ref/rule/selling-trophies"
+title = "Selling Trophies"
+:::
+
+::: entry-link
+target = "ref/rule/magical-affinities-of-trophies"
+title = "Magical Affinities of Trophies"
+:::

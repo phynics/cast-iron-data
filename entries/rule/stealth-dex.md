@@ -22,3 +22,8 @@ position. This skill covers hiding and moving silently.
 **Functions:** Avoid being noticed.
 
 **Core Skills:** Stealth.
+
+::: entry-link
+target = "ref/rule/avoid-being-noticed"
+title = "Avoid Being Noticed"
+:::

@@ -44,3 +44,28 @@ notoriously difficult to create lasting tuning forks for.
 |Unique tuning fork|Priceless|
 
 Planar tuning forks have no notable weight.
+
+::: entry-link
+target = "ref/rule/untuned-fork"
+title = "Untuned Fork"
+:::
+
+::: entry-link
+target = "ref/rule/common-tuning-fork"
+title = "Common Tuning Fork"
+:::
+
+::: entry-link
+target = "ref/rule/uncommon-tuning-fork"
+title = "Uncommon Tuning Fork"
+:::
+
+::: entry-link
+target = "ref/rule/rare-tuning-fork"
+title = "Rare Tuning Fork"
+:::
+
+::: entry-link
+target = "ref/rule/unique-tuning-fork"
+title = "Unique Tuning Fork"
+:::

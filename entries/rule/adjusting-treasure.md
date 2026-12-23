@@ -71,3 +71,13 @@ PCs. Divide this percentage by the number of PCs, and reduce the total value of 
 finds by that percentage before dividing it among the characters. For example, if a group of four
 PCs have between them one bauble, three prizes, and a wonder, their treasure is reduced by 20% (80%
 divided by 4).
+
+::: entry-link
+target = "ref/rule/maximum-level"
+title = "Maximum Level"
+:::
+
+::: entry-link
+target = "ref/rule/mismatched-levels"
+title = "Mismatched Levels"
+:::

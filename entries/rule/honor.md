@@ -44,3 +44,23 @@ person may try to use your honorable code against you, but honor does not equate
 
 This section presents a system for representing honor, as well as examples of various honor codes,
 including the chivalric code, the criminal code, and the samurai code.
+
+::: entry-link
+target = "ref/rule/honor-points"
+title = "Honor Points"
+:::
+
+::: entry-link
+target = "ref/rule/gaining-and-losing-honor"
+title = "Gaining and Losing Honor"
+:::
+
+::: entry-link
+target = "ref/rule/spending-honor"
+title = "Spending Honor"
+:::
+
+::: entry-link
+target = "ref/rule/consequences-of-losing-honor"
+title = "Consequences of Losing Honor"
+:::

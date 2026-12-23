@@ -46,3 +46,13 @@ represent the past, while cards in the right reveal the future. Each card's alig
 its placement in the array, and its meaning might be more or less important, or even inverted, based
 on its position. Finally, any role cards that reappear in the array mean that the indicated
 participant has a vital role to play, and provides some clue to his purpose.
+
+::: entry-link
+target = "ref/rule/the-harrow-on-golarion"
+title = "The Harrow on Golarion"
+:::
+
+::: entry-link
+target = "ref/rule/harrowing-plot-twists"
+title = "Harrowing Plot Twists"
+:::

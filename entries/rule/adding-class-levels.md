@@ -19,3 +19,18 @@ careful comparison. Some classes truly add to the power and abilities of some mo
 others do not. For example, adding levels of barbarian to a hill giant can be a great addition,
 whereas adding levels of sorcerer is less useful. When adding class levels to a creature, take the
 following three steps.
+
+::: entry-link
+target = "ref/rule/step-1-determine-creatures-role"
+title = "Step 1: Determine Creature's Role"
+:::
+
+::: entry-link
+target = "ref/rule/step-2-add-class-levels"
+title = "Step 2: Add Class Levels"
+:::
+
+::: entry-link
+target = "ref/rule/step-3-determine-cr"
+title = "Step 3: Determine CR"
+:::

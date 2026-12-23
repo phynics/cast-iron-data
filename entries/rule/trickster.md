@@ -34,6 +34,21 @@ will also find that the trickster has more than a few interesting options.
 **Bonus Hit Points:** Whenever you gain a trickster tier, you gain 4 bonus hit points. These hit
 points stack with themselves, and don't affect your overall Hit Dice or other statistics.
 
+::: entry-link
+target = "ref/rule/trickster-1"
+title = "1st-Tier Trickster Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/trickster-3"
+title = "3rd-Tier Trickster Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/trickster-6"
+title = "6th-Tier Trickster Path Abilities"
+:::
+
 ### Path Features
 
 As you gain tiers, you gain the following abilities.

@@ -40,3 +40,53 @@ or more sources of healing) for as many hit points of damage as the called shot 
 victim is suffering from multiple wounds of this sort, divide healing equally between them. The
 regenerate spell repairs any and all effects of called shots except for ability damage and ability
 drain.
+
+::: entry-link
+target = "ref/rule/arm"
+title = "Arm"
+:::
+
+::: entry-link
+target = "ref/rule/chest"
+title = "Chest"
+:::
+
+::: entry-link
+target = "ref/rule/ear"
+title = "Ear"
+:::
+
+::: entry-link
+target = "ref/rule/eye"
+title = "Eye"
+:::
+
+::: entry-link
+target = "ref/rule/hand"
+title = "Hand"
+:::
+
+::: entry-link
+target = "ref/rule/head"
+title = "Head"
+:::
+
+::: entry-link
+target = "ref/rule/heart"
+title = "Heart"
+:::
+
+::: entry-link
+target = "ref/rule/leg"
+title = "Leg"
+:::
+
+::: entry-link
+target = "ref/rule/neck"
+title = "Neck"
+:::
+
+::: entry-link
+target = "ref/rule/vitals"
+title = "Vitals"
+:::

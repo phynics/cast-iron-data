@@ -24,6 +24,16 @@ Performing modifications on one's own construct requires the
 requirements and/or costs associated with the modification. Completing a modification requires 1 day
 per 1,000 gp of the modification's base price (minimum 1 day).
 
+::: entry-link
+target = "ref/rule/basic-modifications"
+title = "Basic Construct Modifications"
+:::
+
+::: entry-link
+target = "ref/rule/complex-modifications"
+title = "Complex Construct Modifications"
+:::
+
 ### Modifications
 
 **Basic:** These modifications are used to alter a construct's basic properties, and generally cost

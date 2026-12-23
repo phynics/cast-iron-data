@@ -63,3 +63,23 @@ factors that GMs must keep in mind when creating a flood scenario. Also within t
 rules for rescuing drowning individuals, dealing with the potential cold of floodwater, and what
 sort of damage a flood might do to a structure, particularly when the flood is sudden rather than
 gradual.
+
+::: entry-link
+target = "ref/rule/causing-disasters"
+title = "Causing Disasters"
+:::
+
+::: entry-link
+target = "ref/rule/collapse"
+title = "Collapsing Structures"
+:::
+
+::: entry-link
+target = "ref/rule/fire"
+title = "Fire"
+:::
+
+::: entry-link
+target = "ref/rule/floods-catastrophe"
+title = "Floods"
+:::

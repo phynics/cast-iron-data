@@ -1,0 +1,427 @@
+entry	kind	name	reason
+ref/arc-alchemist/aquachymist	extra	Alchemy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/beastmorph	extra	Poison resistance +2, +4, and +6	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/bramble-brewer	missing	Grand Mutagen	not a class feature: a discovery that the new mutagen forms replace
+ref/arc-alchemist/bramble-brewer	missing	Greater Mutagen	not a class feature: a discovery that the new mutagen forms replace
+ref/arc-alchemist/crimson-chymist	extra	Discovery	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/crypt-breaker	extra	Bombs	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/crypt-breaker	missing	Alchemist Bomb	same thing in other words: the trade Bombs
+ref/arc-alchemist/ectoplasm-master	extra	Extracts	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/ectoplasm-master	extra	The alchemist's bombs and doesn't stack with other discoveries that modify bombs	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/energy-scientist	extra	Bombs	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/energy-scientist	extra	Brew potion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/metamorph	extra	Alchemy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/metamorph	extra	mutagen	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/psychonaut	extra	Increase to bomb damage at this level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/psychonaut	missing	Bomb Damage Increase	same thing in other words: the unresolved trade Increase to bomb damage at this level
+ref/arc-alchemist/reanimator	extra	Increase to bomb damage at this level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-alchemist/reanimator	missing	Bomb Damage Increase	same thing in other words: the unresolved trade Increase to bomb damage at this level
+ref/arc-alchemist/vaultbreaker	extra	Discoveries	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-antipaladin/blighted-myrmidon	missing	Smite Good use	same thing in other words: the trade Use of smite good gained at 10th level
+ref/arc-antipaladin/tyrant	extra	Section on ex-antipaladins	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-barbarian/flesheater	extra	Uncanny dodge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-barbarian/flesheater	extra	improved uncanny dodge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-barbarian/hateful-rager	extra	Improved uncanny dodge	the row is wrong: Feed the Rage replaces improved uncanny dodge (Advanced Race Guide)
+ref/arc-barbarian/hateful-rager	missing	Uncanny Dodge	the row is wrong: Feed the Rage replaces improved uncanny dodge (Advanced Race Guide)
+ref/arc-bard/arcane-duelist	extra	Bardic knowledge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/argent-voice	extra	Suggestion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/argent-voice	extra	mass suggestion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/arrowsong-minstrel	extra	Suggestion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/arrowsong-minstrel	extra	The versatile performance gained at 2nd level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/arrowsong-minstrel	extra	mass suggestion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/arrowsong-minstrel	extra	well-versed	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/dervish-dancer	extra	Bardic performance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/dervish-dancer	extra	Frightening performance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/dervish-dancer	missing	Frightening Tune	same thing in other words: the trade Frightening performance
+ref/arc-bard/luring-piper	extra	Bardic performance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/luring-piper	extra	Fascinate	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/sorrowsoul	extra	Bardic performance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bard/wit	extra	Countersong	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bloodrager/bloodline-familiars	missing	Bloodline	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
+ref/arc-bloodrager/bloodline-familiars	missing	Bloodline Spells	no trade sentence; needs the format change
+ref/arc-bloodrager/crossblooded-rager	extra	Bloodrage	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bloodrager/crossblooded-rager	extra	Greater bloodrage	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bloodrager/crossblooded-rager	extra	Mighty bloodrage	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-bloodrager/crossblooded-rager	missing	Bonus Feats	open: the text describes a change and no trade stores it: the bonus feat lists of two bloodlines are combined
+ref/arc-bloodrager/crossblooded-rager	missing	Bonus Spells	open: the text describes a change and no trade stores it: bonus spells are chosen from two bloodlines
+ref/arc-bloodrager/hag-riven	extra	Bloodline	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-brawler/hinyasi	extra	The bonus combat feat gained at 2nd level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-brawler/hinyasi	missing	Bonus Feat	same thing in other words: the trade The bonus combat feat gained at 2nd level
+ref/arc-brawler/strangler	extra	Unarmed strike	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-brawler/verdant-grappler	extra	The combat feat gained at 11th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-brawler/verdant-grappler	levels	Bonus Feats 11	same thing in other words: the trade The combat feat gained at 11th level
+ref/arc-cavalier/drakerider	extra	Cavalier's charge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cavalier/gendarme	extra	Selection of bonus feats	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cavalier/strategist	extra	Tactician	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cavalier/verdivant	extra	Mount	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cleric/elder-mythos-cultist	missing	Channel Energy increase	same thing in other words: the trade Increases to channel energy
+ref/arc-cleric/iron-priest	extra	Casting	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cleric/scroll-scholar	extra	Channel energy damage boost at 5th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cleric/scroll-scholar	extra	One of the 1st-level granted powers from her domains - the character gets to choose which of her two 1st-level granted powers it replaces	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cleric/scroll-scholar	missing	Channel Energy increase	same thing in other words: the trade Channel energy damage boost at 5th level
+ref/arc-cleric/scroll-scholar	missing	Domain Power	same thing in other words: the trade on one of the 1st-level granted powers
+ref/arc-cleric/varisian-pilgrim	extra	Domains	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-cleric/varisian-pilgrim	missing	Altered Domain Abilities	same thing in other words: the trade Domains
+ref/arc-companion/aberrant-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/ambusher	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/apex-species	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/augmented-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/auspice	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/bodyguard	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/bully	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/charger	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/daredevil	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/deathtouched-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/draconic-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/elemental-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/feytouched-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/precocious-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/racer	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/totem-guide	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/tracker	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/unexpected-intellectual	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/verdant-companion	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-companion/wrecker	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-druid/ape-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/ape-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/ape-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/ape-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/aquatic-druid	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/aquatic-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/arctic-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/ashvawg-tamer	extra	Second daily use of wild shape at level 6	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/ashvawg-tamer	missing	one less Wild Shape/day	same thing in other words: the trade Second daily use of wild shape
+ref/arc-druid/bat-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bat-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bat-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bat-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bear-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bear-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bear-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/bear-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/blight-druid	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/boar-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/boar-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/boar-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/boar-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/cave-druid	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/cave-druid	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/cave-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/death-druid	extra	Nature sense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/death-druid	extra	wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/defender-of-the-true-world	extra	Spontaneous casting	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/desert-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/dragon-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/dragon-shaman	extra	The additional use of wild shape at 8th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/dragon-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/eagle-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/eagle-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/eagle-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/eagle-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/feyspeaker	missing	Spontaneous Casting	covered by another trade: alters Spellcasting; the text has no separate trade sentence for the lost spontaneous casting
+ref/arc-druid/jungle-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/lion-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/lion-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/lion-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/lion-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/mountain-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/naga-aspirant	extra	Wildshape (at will)	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/plains-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/reincarnated-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/saurian-shaman	extra	A thousand faces	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/saurian-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/saurian-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/saurian-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/serpent-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/serpent-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/serpent-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/serpent-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/shark-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/shark-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/shark-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/storm-druid	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/swamp-druid	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/tempest-druid	extra	The druid's normal ability to spontaneously cast summon spells	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/undine-adept	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/undine-adept	missing	Domains	covered by another trade: alters Nature bond, which holds the domain choice
+ref/arc-druid/urban-druid	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/urushiol	extra	Venom immunity	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/wolf-shaman	extra	Nature bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/wolf-shaman	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/wolf-shaman	extra	Wild shape	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-druid/wolf-shaman	extra	Woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-familiar/ambassador	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/animal-exemplar	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/arcane-amplifier	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/decoy	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/egotist	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/elemental-familiar	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/emissary	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/figment	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/infiltrator	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/mascot	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/mauler	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/occult-messenger	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/parasite	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/pilferer	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/prankster	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/protector	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/sage	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/soulbound-familiar	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-familiar/valet	no-row	-	not reviewed: the class entry prints no row for this archetype
+ref/arc-fighter/aquanaut	extra	Bonus feats	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/aquanaut	extra	weapon mastery	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/archer	extra	Weapon mastery	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/cad	extra	Weapon training 3 and 4	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/child-of-acavna-and-amaznen	extra	Bonus feat gained at 2nd level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/child-of-acavna-and-amaznen	extra	bonus feats gained at 8th, 12th, 16th, and 20th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/child-of-acavna-and-amaznen	levels	Combat Feats 2,8,12,16,20	same thing in other words: the trades on the bonus feats at 2nd, 8th, 12th, 16th and 20th level
+ref/arc-fighter/crossbowman	extra	Weapon mastery	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/dragonheir-scion	levels	Bonus Feats 4,6	the row disagrees with the archetype text: it replaces the bonus feats of 1st, 3rd and 5th level
+ref/arc-fighter/gladiator	extra	tower shields	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/lore-warden-pfs-field-guide	extra	and shields	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/polearm-master	extra	Weapon mastery	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/savage-warrior	extra	The normal attack roll bonus and AC penalty for charging	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-fighter/tactician	extra	tower shields	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/bushwhacker	extra	Deeds	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/commando	extra	Nimble	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/experimental-gunsmith	missing	Gunsmithing	same thing in other words: the trade Gunsmith, which the text names with Gunsmithing
+ref/arc-gunslinger/gulch-gunner	extra	The ability to regain grit from a critical hit with a firearm	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/mysterious-stranger	extra	Bleeding wound deed	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/pistolero	extra	Bleeding wound deed	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/pistolero	missing	Menacing Shot Deed	the row disagrees with the archetype text: it replaces the bleeding wound deed
+ref/arc-gunslinger/wyrm-sniper	extra	Gun training	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/wyrm-sniper	extra	Startling shot deed	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-gunslinger/wyrm-sniper	missing	Starling Shot Deed	misspelling in the row: the trade Startling shot deed
+ref/arc-hunter/packmaster	extra	Precise companion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-hunter/packmaster	extra	woodland stride	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-hunter/verminous-hunter	extra	hunter tactics	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/abolisher	extra	Bane	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/cold-iron-warden	extra	Solo tactics	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/cold-iron-warden	extra	Track	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/faith-hunter	extra	Bane	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/faith-hunter	extra	Judgment	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/preacher	extra	Teamwork feats	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/royal-accuser	extra	Teamwork feat granted at 12th	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/royal-accuser	extra	Teamwork feat granted at 18th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/royal-accuser	extra	Teamwork feat granted at 6th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/royal-accuser	extra	teamwork feats gained at 3rd, 9th, and 15th levels	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/royal-accuser	missing	Teamwork Bonus Feats	same thing in other words: the trades on the teamwork feats
+ref/arc-inquisitor/sacred-huntsmaster	extra	Later iterations of the judgment ability	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/sanctified-slayer	extra	Later iterations of the judgment ability	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/umbral-stalker	extra	Exploit weakness	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/umbral-stalker	extra	Stern gaze	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/vampire-hunter	extra	Bane	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/vampire-hunter	extra	Purity	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/vampire-hunter	extra	Smiting judgments	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-inquisitor/vampire-hunter	missing	Altered Bane	same thing in other words: the trade Bane
+ref/arc-inquisitor/vampire-hunter	missing	Altered Judgments (Purity, Smiting)	same thing in other words: the trades Purity and Smiting judgments
+ref/arc-investigator/dread-investigator	missing	Poison Immunity	same thing in other words: the trade immunity (of poison resistance and immunity)
+ref/arc-investigator/gravedigger	extra	Poison lore	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-investigator/gravedigger	extra	investigator talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-investigator/guardian-of-immortality	missing	Poison Immunity	same thing in other words: the trade Immunity to poison
+ref/arc-investigator/questioner	extra	Investigator talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-investigator/star-watcher	extra	Investigator talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-investigator/steel-hound	extra	Investigator talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-investigator/toxin-codexer	extra	Poison lore	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/aquakinetcist	extra	Cold simple blast	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/arakineticist	extra	Elemental focus	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/blightburner	extra	earth's elemental defense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/blightburner	missing	Flesh of Stone	same thing in other words: the trade earth's elemental defense
+ref/arc-kineticist/blighted-defiler	extra	elemental overflow	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/blood-kineticist	extra	Elemental focus	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/elemental-annihilator	extra	2nd-, 8th-, 10th-, 14th-, and 18th-level utility wild talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/elemental-annihilator	extra	4th-level utility wild talent	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/elemental-annihilator	extra	6th-, 12th-, and 16th-level utility wild talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/elemental-annihilator	extra	Omnikinesis and the 20th-level utility wild talent	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/elemental-annihilator	extra	the basic utility wild talent normally granted by selecting an element	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/elemental-annihilator	missing	all utility wild talents	same thing in other words: the trades list the utility wild talents level by level
+ref/arc-kineticist/ioun-kineticist	extra	Expanded element	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/kinetic-chirurgeon	extra	Elemental focus	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-kineticist/kinetic-knight	extra	Elemental defense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/armored-battlemage	extra	Heavy armor	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/armored-battlemage	extra	Medium armor	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/kensai	extra	Greater spell access	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/myrmidarch	extra	Fighter training the magus gains at 10th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/skirnir	extra	Spellstrike	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/soul-forger	extra	Spell combat	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/soul-forger	extra	Spellstrike	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-magus/spell-trapper	extra	Magus arcana	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-medium/outer-channeler	extra	Shared seance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-medium/outer-channeler	extra	spirit power (intermediate)	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-medium/vessel-of-the-failed	extra	Trance of three	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-medium/voice-of-the-void	extra	Spirit surge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-mesmerist/hate-monger	extra	Mesmerist tricks	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-mesmerist/vexing-trickster	extra	Towering ego	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/disciple-of-wholeness	extra	The ability to spend ki to gain an extra attack during a flurry of blows	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 12th level for an unchained monk	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 14th level for an unchained monk	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 4th level for an unchained monk	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/far-strike-monk	missing	Bonus Feats	the text adds feats to the list and grants two feats; adding options is no trade (#173)
+ref/arc-monk/hamatulatsu-master	missing	Bonus Feats	no trade sentence; needs the format change
+ref/arc-monk/hamatulatsu-master	missing	Ki Pool	open: the text describes a change and no trade stores it: ki pool gains another use
+ref/arc-monk/hamatulatsu-master	missing	Stunning Fist	open: the text describes a change and no trade stores it: the conditions of stunning fist are expanded
+ref/arc-monk/invested-regent	extra	Bonus feat the invested regent gives up for the vested power	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/ironskin-monk	extra	AC bonus	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/ironskin-monk	extra	Dodge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/ironskin-monk	extra	Mobility	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/ironskin-monk	extra	The ability to increase speed with ki	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/ironskin-monk	extra	the ability to add his Wisdom bonus to his AC	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/ironskin-monk	missing	Ki Pool	same thing in other words: the trade The ability to increase speed with ki
+ref/arc-monk/ironskin-monk	missing	Monk's AC	same thing in other words: the trade AC bonus
+ref/arc-monk/martial-artist	extra	Quivering palm	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/monk-of-the-empty-hand	extra	Flurry of blows	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/monk-of-the-seven-forms	missing	Bonus Feats	no trade sentence; needs the format change
+ref/arc-monk/qinggong-monk	extra	The monk class ability the qinggong monk gives up for this ki power	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/qinggong-monk	missing	Abundant Step	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Diamond Body	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Diamond Soul	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Empty Body	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	High Jump	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Perfect Self	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Quivering Palm	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Slow Fall	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Timeless Body	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Tongue of the Sun and Moon	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/qinggong-monk	missing	Wholeness of Body	optional swaps for ki powers, stored as one unresolved trade
+ref/arc-monk/sage-counselor	extra	Flurry of blows	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/sage-counselor	extra	The ability to spend ki to increase his speed by 20 feet for 1 round	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/sensei	levels	Bonus Feats 12,18	the row disagrees with the archetype text: it replaces the bonus feats of 2nd, 6th, 10th and 14th level
+ref/arc-monk/windstep-master	extra	The ability to spend ki to increase his base speed	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/zen-archer	extra	Flurry of blows	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-monk/zen-archer	extra	The monk's normal bonus feats	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ninja/frozen-shadow	extra	Ability to treat Acrobatics jump checks as if he had a running start	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ninja/frozen-shadow	extra	ability to reduce Acrobatics jump checks by half	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ninja/mask-of-the-living-god	extra	Spend ki to make an additional attack	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-occultist/curator	extra	Mental focus	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-occultist/panoply-savant	extra	Implements	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-occultist/silksworn	extra	Mental focus	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-oracle/dual-cursed-oracle	missing	Mystery Class Skills	no trade sentence; needs the format change
+ref/arc-oracle/keleshite-prophet	extra	Additional skills gained from the oracle's mystery	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-oracle/keleshite-prophet	missing	Mystery Skills	same thing in other words: the trade on the skills of the oracle's mystery
+ref/arc-oracle/purifier	missing	Bonus Spells	open: the text describes a change and no trade stores it: the archetype has its own list of bonus spells
+ref/arc-paladin/banishing-warden	extra	Aura of justice	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/banishing-warden	extra	Smite evil	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/divine-hunter	extra	Aura of faith	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/divine-hunter	missing	Aura of Righteousness	the row disagrees with the archetype text: it replaces aura of faith
+ref/arc-paladin/gray-paladin	extra	Section on ex-paladins	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/holy-gun	extra	Holy champion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/iroran-paladin	extra	heavy armor	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/iroran-paladin	extra	shields	one trade of a split list: confident defense replaces the proficiency with medium armor, heavy armor and shields
+ref/arc-paladin/pearl-seeker	extra	Channel positive energy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/pearl-seeker	missing	Channel Energy	same thing in other words: the trade Channel positive energy
+ref/arc-paladin/shining-knight	extra	Divine bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/stonelord	extra	Divine health	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/tempered-champion	extra	Divine bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/tortured-crusader	extra	mercy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/virtuous-bravo	extra	Aura of justice	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-paladin/virtuous-bravo	extra	Holy champion	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-psychic/esoteric-starseeker	extra	The bonus spells normally granted by the psychic's discipline	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-psychic/esoteric-starseeker	missing	Discipline Spells	same thing in other words: the trade on the bonus spells of the psychic's discipline
+ref/arc-ranger/blightwarden	extra	Favored terrain	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ranger/bow-nomad	missing	Combat Feat	same thing in other words: the trade on the 6th-level combat style feat
+ref/arc-ranger/horse-lord	extra	Combat style feat	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ranger/nirmathi-irregular	extra	Wild empathy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ranger/planar-scout	extra	The ranger's skills	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ranger/shapeshifter	extra	Combat style feat	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ranger/trophy-hunter	extra	All combat style feats	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-ranger/trophy-hunter	missing	Combat Feat Style	same thing in other words: the trade All combat style feats
+ref/arc-ranger/wild-soul	missing	Code of Conduct	not a ranger class feature: the archetype's own code
+ref/arc-rogue/bandit	extra	Improved uncanny dodge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/desert-raider	extra	Rogue talent gained at 2nd level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/discretion-specialist	extra	Danger sense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/discretion-specialist	extra	Trap sense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/discretion-specialist	missing	Trap Sense/Danger Sense	same thing in other words: the trades Trap sense and Danger sense
+ref/arc-rogue/eldritch-scoundrel	extra	advanced talent	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/gun-smuggler	extra	Trap sense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/phantom-thief	extra	Debilitating injury	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/phantom-thief	extra	Rogue talent	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/phantom-thief	extra	Rogue's edge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/pirate	extra	Trap sense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/skulking-slayer	missing	Advanced Rogue Talent	the text lets the character take a feat in place of a talent; an option is no trade (#173)
+ref/arc-rogue/skulking-slayer	missing	Rogue Talent	the text lets the character take a feat in place of a talent; an option is no trade (#173)
+ref/arc-rogue/swamp-poisoner	extra	Danger sense	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-rogue/swamp-poisoner	missing	Racial Traits	a prerequisite (an alternate racial trait), not a class feature
+ref/arc-rogue/tidal-trickster	extra	Sneak attack	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-samurai/sword-saint	extra	Mount	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-samurai/sword-saint	missing	Samurai's Mount	same thing in other words: the trade Mount
+ref/arc-samurai/warrior-poet	extra	demanding challenge	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-samurai/warrior-poet	missing	Demanding Challange	misspelling in the row: the trade demanding challenge
+ref/arc-shaman/deep-shaman	extra	Elemental form of the true spirit ability	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-shaman/deep-shaman	extra	Hexes	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-shaman/deep-shaman	extra	greater spirit ability	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-shaman/serendipity-shaman	extra	Spirit	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-shaman/serendipity-shaman	missing	Spirit Magic spells	covered by another trade: alters Spirit, as the text words it
+ref/arc-shaman/visionary	missing	Greater Wandering Spirit	same thing in other words: the trades on the greater and true versions of wandering spirit
+ref/arc-shaman/visionary	missing	True Wandering Spirit	same thing in other words: the trades on the greater and true versions of wandering spirit
+ref/arc-shifter/fiendflesh-shifter	extra	Greater chimeric aspect	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-shifter/fiendflesh-shifter	missing	Greater Chimeric Instinct	the row disagrees with the archetype text: it replaces greater chimeric aspect
+ref/arc-shifter/style-shifter	extra	Shifter claws	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-skald/battle-scion	extra	Rage power	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-skald/red-tongue	extra	Raging song	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-skald/serpent-herald	missing	must have Inspired Rage	a prerequisite, not a trade
+ref/arc-slayer/butterfly-blade	extra	Slayer talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-slayer/covenbane	extra	Studied target	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-slayer/spiritslayer	extra	Sneak attack	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/bloodline-familiars	missing	Bloodline	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
+ref/arc-sorcerer/bloodline-familiars	missing	Bloodline Spells	no trade sentence; needs the format change
+ref/arc-sorcerer/crossblooded	extra	Bloodline powers	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/stone-warder	extra	Bloodline	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/umbral-scion	missing	Bloodline (Shadow Only)	the row names the whole bloodline; the archetype replaces only parts of it, and the trades name them
+ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 13th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 19th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 7th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/wishcrafter	extra	Bloodline spells gained by the sorcerer's bloodline	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-sorcerer/wishcrafter	missing	Bloodline Bonus Spells	same thing in other words: the trade on the bloodline spells
+ref/arc-sorcerer/wishcrafter	missing	Bloodline Feats	same thing in other words: the trades on the bloodline bonus feats
+ref/arc-spiritualist/exciter	extra	Ability to manifest his phantom	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-spiritualist/exciter	extra	Greater spiritual interference	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-spiritualist/exciter	extra	Use emotional focus abilities that require a manifested phantom	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-spiritualist/involutionist	levels	uses of Calm Spirit 17	print (Adventurer's Guide p. 167) and the row say 17th, a level at which the class gains no use of calm spirit; the entry stores 19th, the level at which it does
+ref/arc-spiritualist/shadow-caller	missing	Emotional Focus	covered by another trade: alters Phantom
+ref/arc-spiritualist/soul-warden	extra	Bonded manifestation increases	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-summoner/master-summoner	extra	Eidolon	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-summoner/shadow-caller	extra	Magical symbol that identifies the summoner and his eidolon	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-summoner/synthesist	extra	bond senses	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-summoner/synthesist	extra	life bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-swashbuckler/arrow-champion	extra	Superior feint	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-swashbuckler/courser	extra	Bonus feat gained at 4th level	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-swashbuckler/daring-infiltrator	extra	Charmed life	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-swashbuckler/dashing-thief	extra	The swashbuckler's ability to regain panache from a killing blow	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-swashbuckler/guiding-blade	extra	Panache	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-unchained-summoner/construct-caller	extra	Eidolon	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-unchained-summoner/construct-caller	missing	Subtype	covered by another trade: alters Eidolon
+ref/arc-unchained-summoner/devil-binder	extra	Eidolon	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-unchained-summoner/fey-caller	extra	Eidolon	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-unchained-summoner/fey-caller	missing	Eidolon Subtype	covered by another trade: alters Eidolon
+ref/arc-unchained-summoner/soulbound-summoner	extra	Gate spell-like ability	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/agathiel	levels	Vigilante Talent 6	the row disagrees with the archetype text: it replaces the vigilante talents of 2nd, 4th, 8th, 12th and 16th level
+ref/arc-vigilante/agathiel	missing	Social Talent	the row disagrees with the archetype text: the trades are on vigilante talents and dual identity
+ref/arc-vigilante/agathiel	missing	Vigilante Specialization	the row disagrees with the archetype text: no sentence changes the specialization
+ref/arc-vigilante/brute	extra	Dual identity	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/brute	extra	Vigilante talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/gunmaster	extra	Vigilante talents	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/magical-child	extra	Startling appearance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/magical-child	extra	frightening appearance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/magical-child	extra	stunning appearance	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/magical-child	extra	vengeance strike	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/masked-maiden	extra	Vigilante specialization	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/mounted-fury	extra	Dual identity	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-vigilante/psychometrist	extra	Vengeance strike	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-warpriest/champion-of-the-faith	extra	Blessings	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-warpriest/shieldbearer	extra	Channel energy	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/alley-witch	extra	Patron	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/demon-sworn	extra	grand hex	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/demon-sworn	extra	major hex	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/dimensional-occultist	extra	Patron	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/hagbound	extra	Patron	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/havocker	extra	Familiar	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/havocker	extra	Patron	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/havocker	extra	grand hex	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/havocker	extra	major hex	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/nexian-spellspy	extra	Familiar	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-witch/patron-familiars	missing	Familiar	no trade sentence; needs the format change
+ref/arc-witch/patron-familiars	missing	Patron spells	no trade sentence; needs the format change
+ref/arc-wizard/bonded-wizard	extra	Arcane bond	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-wizard/scroll-scholar	extra	Diviner's fortune (if a diviner) or hand of the apprentice (if a universalist)	stored trade that the row does not name, or names in other words; the trade passes corpus-check against the text (not reviewed one by one)
+ref/arc-wizard/scroll-scholar	missing	Diviner's Fortune (diviner) or Hand of the Apprentice (universalist)	same thing in other words: the trade with the same two names

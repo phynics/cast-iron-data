@@ -25,3 +25,23 @@ world are wasted without a dynamic band of players to confront them and aid in d
 exciting story. By sharing a measure of responsibility with the GM for a game's story and the
 group's greater enjoyment, players go beyond the role of mere bystanders, and become both the stars
 and the co-authors of their heroic epic.
+
+::: entry-link
+target = "ref/rule/starting-characters"
+title = "Starting Characters"
+:::
+
+::: entry-link
+target = "ref/rule/new-players"
+title = "New Players"
+:::
+
+::: entry-link
+target = "ref/rule/the-life-of-a-party"
+title = "The Life of a Party"
+:::
+
+::: entry-link
+target = "ref/rule/player-interactions"
+title = "Player Interactions"
+:::

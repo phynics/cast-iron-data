@@ -37,3 +37,53 @@ most severe effect.
 >
 > The **[Sickened Conditions](ref/rule/sickened-conditions)** are [Sickened](ref/misc/sickened) and
 > [Nauseated](ref/misc/nauseated).
+
+::: entry-link
+target = "ref/rule/bleed"
+title = "Bleed"
+:::
+
+::: entry-link
+target = "ref/rule/broken-and-fragile"
+title = "Broken and Fragile"
+:::
+
+::: entry-link
+target = "ref/rule/energy-drained"
+title = "Energy Drained"
+:::
+
+::: entry-link
+target = "ref/rule/entangled"
+title = "Entangled"
+:::
+
+::: entry-link
+target = "ref/rule/flat-footed"
+title = "Flat-Footed"
+:::
+
+::: entry-link
+target = "ref/rule/incorporeal"
+title = "Incorporeal"
+:::
+
+::: entry-link
+target = "ref/rule/invisible"
+title = "Invisible"
+:::
+
+::: entry-link
+target = "ref/rule/paralyzed"
+title = "Paralyzed"
+:::
+
+::: entry-link
+target = "ref/rule/petrified"
+title = "Petrified"
+:::
+
+::: entry-link
+target = "ref/rule/prone"
+title = "Prone"
+:::

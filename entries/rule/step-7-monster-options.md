@@ -23,3 +23,28 @@ attack option, which has the same purpose as the [Power Attack](ref/feat/power-a
 still others grant conditional modifiers (such as combat casting's bonus to
 [concentration](ref/rule/concentration) checks). Unless specified otherwise, saving throw DCs in
 this section use the Ability DC from the monster's array, modified by the monster's grafts.
+
+::: entry-link
+target = "ref/rule/choosing-monster-options"
+title = "Choosing Monster Options"
+:::
+
+::: entry-link
+target = "ref/rule/combat-options"
+title = "Combat Options"
+:::
+
+::: entry-link
+target = "ref/rule/magic-options"
+title = "Magic Options"
+:::
+
+::: entry-link
+target = "ref/rule/social-options"
+title = "Social Options"
+:::
+
+::: entry-link
+target = "ref/rule/universal-options"
+title = "Universal Options"
+:::

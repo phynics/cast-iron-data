@@ -38,3 +38,8 @@ progress.
 Checks attempted to gain an advantage represent an entire hour's worth of checks, so temporary
 modifiers that don't last the entire time cannot be applied. These skills can't be rerolled by an
 effect that would reroll a single check, and the character can't take 10 or 20.
+
+::: entry-link
+target = "ref/rule/sample-advantages"
+title = "Sample Advantages"
+:::

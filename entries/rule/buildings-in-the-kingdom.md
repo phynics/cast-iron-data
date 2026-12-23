@@ -34,3 +34,8 @@ building on that lot, reduce the cost of the new building by 1/4 the cost of the
 split the discount evenly over the new buildings. For example, if you demolish an Academy and
 construct a Mansion and a Luxury Store on top of those lots, each building gets a 6 BP discount (1/4
 of 52 BP is 13, divided evenly between the two).
+
+::: entry-link
+target = "ref/rule/building-descriptions"
+title = "Building Descriptions"
+:::

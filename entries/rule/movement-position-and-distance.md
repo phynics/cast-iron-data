@@ -44,3 +44,23 @@ remember that multiple bonuses of the same type to a character's speed don't sta
 |Human, elf, half-elf, half-orc|30 ft. (6 squares)|20 ft. (4 squares)|
 |Dwarf|20 ft. (4 squares)|20 ft. (4 squares)|
 |Gnome, halfling|20 ft. (4 squares)|15 ft. (3 squares)|
+
+::: entry-link
+target = "ref/rule/measuring-distance"
+title = "Measuring Distance"
+:::
+
+::: entry-link
+target = "ref/rule/moving-through-a-square"
+title = "Moving Through a Square"
+:::
+
+::: entry-link
+target = "ref/rule/terrain-and-obstacles"
+title = "Difficult Terrain and Obstacles"
+:::
+
+::: entry-link
+target = "ref/rule/special-movement-rules"
+title = "Special Movement Rules"
+:::

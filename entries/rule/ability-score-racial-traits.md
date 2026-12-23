@@ -16,3 +16,8 @@ kind = "none"
 
 The following racial traits add to the base ability score modifiers chosen in the ability score
 modifier quality.
+
+::: entry-link
+target = "ref/rule/advanced-ability-score-traits"
+title = "Advanced Ability Score Traits"
+:::

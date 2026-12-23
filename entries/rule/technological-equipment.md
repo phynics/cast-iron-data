@@ -44,6 +44,56 @@ minor gizmos like zipsticks to technological wonders like clonepods.
 
 Technological items can be found here under the **Technological Equipment** section.
 
+::: entry-link
+target = "ref/rule/tech-weapons"
+title = "Tech Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/tech-armor"
+title = "Tech Armor"
+:::
+
+::: entry-link
+target = "ref/rule/cybertech"
+title = "Cybertech"
+:::
+
+::: entry-link
+target = "ref/rule/pharmaceuticals"
+title = "Pharmaceuticals"
+:::
+
+::: entry-link
+target = "ref/rule/tech-misc"
+title = "Miscellaneous Gear"
+:::
+
+::: entry-link
+target = "ref/rule/tech-artifacts"
+title = "Tech Artifacts"
+:::
+
+::: entry-link
+target = "ref/rule/crafting-high-tech-items"
+title = "Feats and Crafting High-Tech Items"
+:::
+
+::: entry-link
+target = "ref/rule/radiation"
+title = "Radiation"
+:::
+
+::: entry-link
+target = "ref/rule/traps-and-technology"
+title = "Traps and Technology"
+:::
+
+::: entry-link
+target = "ref/rule/artificial-intelligence"
+title = "Artificial Intelligence"
+:::
+
 ### Skills
 
 **Sources:** Technology Guide pg 5\

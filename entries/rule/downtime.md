@@ -51,3 +51,33 @@ tasks in the hands of the players. These rules assume the reader is a player mak
 what his character does during downtime. However, the GM is still in charge of the campaign and the
 final judge of what is possible using this system; these rules simply take much of the burden away
 from busy GMs, allowing them more time to work on creating adventures and other campaign issues.
+
+::: entry-link
+target = "ref/rule/downtime-overview"
+title = "Downtime Overview"
+:::
+
+::: entry-link
+target = "ref/rule/downtime-activities"
+title = "Downtime Activities"
+:::
+
+::: entry-link
+target = "ref/rule/managers"
+title = "Managers"
+:::
+
+::: entry-link
+target = "ref/rule/rooms-and-teams"
+title = "Rooms and Teams"
+:::
+
+::: entry-link
+target = "ref/rule/buildings-and-organizations"
+title = "Buildings and Organizations"
+:::
+
+::: entry-link
+target = "ref/rule/downtime-events"
+title = "Downtime Events"
+:::

@@ -48,3 +48,8 @@ may choose not to break the strictures of the summoning, even if it has the oppo
 All gifts, whether or not they are good enough to please the outsider, disappear at the spell's
 conclusion. Only the worst sorts of gifts are rejected; such a rejection indicates that the summoned
 creature feels gravely insulted.
+
+::: entry-link
+target = "ref/rule/anathematic-substances"
+title = "Anathematic Substances"
+:::

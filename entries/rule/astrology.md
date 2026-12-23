@@ -30,6 +30,21 @@ same time, however, funding for astrology is often more easy to come by among th
 powerful than money for pure astronomy, and many savvy astronomers have found it prudent to train in
 both.
 
+::: entry-link
+target = "ref/rule/the-cosmic-caravan"
+title = "The Cosmic Caravan"
+:::
+
+::: entry-link
+target = "ref/rule/astrology-on-golarion"
+title = "Astrology on Golarion"
+:::
+
+::: entry-link
+target = "ref/rule/astrological-events"
+title = "Astrological Events"
+:::
+
 ### Glossary of Astrological Terms
 
 **Apparent Retrograde:** The apparent brief reversal of a celestial body's direction of motion as

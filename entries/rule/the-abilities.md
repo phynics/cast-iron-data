@@ -16,6 +16,36 @@ kind = "none"
 
 Each ability partially describes your character and affects some of his actions.
 
+::: entry-link
+target = "ref/rule/strength"
+title = "Strength"
+:::
+
+::: entry-link
+target = "ref/rule/dexterity"
+title = "Dexterity"
+:::
+
+::: entry-link
+target = "ref/rule/constitution"
+title = "Constitution"
+:::
+
+::: entry-link
+target = "ref/rule/intelligence"
+title = "Intelligence"
+:::
+
+::: entry-link
+target = "ref/rule/wisdom"
+title = "Wisdom"
+:::
+
+::: entry-link
+target = "ref/rule/charisma"
+title = "Charisma"
+:::
+
 ### Abilities and Spellcasting
 
 The ability that governs [bonus spells](ref/rule/determine-bonuses) depends on what type of

@@ -46,3 +46,23 @@ These phases always occur in the above order. Each player may start one new down
 day. Which player goes first usually doesn't matter; you may choose to go in initiative order,
 clockwise from the player to the GM's left, or some other method that works for your group so long
 as everyone gets a turn each day.
+
+::: entry-link
+target = "ref/rule/upkeep-phase"
+title = "Upkeep Phase"
+:::
+
+::: entry-link
+target = "ref/rule/activity-phase"
+title = "Activity Phase"
+:::
+
+::: entry-link
+target = "ref/rule/income-phase"
+title = "Income Phase"
+:::
+
+::: entry-link
+target = "ref/rule/event-phase"
+title = "Event Phase"
+:::

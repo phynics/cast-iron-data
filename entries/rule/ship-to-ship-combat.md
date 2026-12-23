@@ -29,3 +29,23 @@ damage such large vehicles. In addition, a captured ship is usually worth more a
 towed or sailed home than sunk to the bottom of the sea. As a result, most ship-to-ship combat ends
 when the crew of one ship boards another to fight the enemy crew in hand-to-hand combat (see
 [Grappling and Boarding](ref/rule/grappling-and-boarding)).
+
+::: entry-link
+target = "ref/rule/ship-basics"
+title = "Ship Basics"
+:::
+
+::: entry-link
+target = "ref/rule/ships-in-combat"
+title = "Ships in Combat"
+:::
+
+::: entry-link
+target = "ref/rule/ss-fire"
+title = "Fire"
+:::
+
+::: entry-link
+target = "ref/rule/ss-magic"
+title = "Magic"
+:::

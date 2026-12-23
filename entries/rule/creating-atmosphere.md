@@ -19,3 +19,23 @@ laughing in the background, the players still might not be able to feel the mood
 can be a GM's greatest ally in telling a truly effective horror tale, but they might also work
 against her entirely. Consider the game space as a stage. This section includes ways that a GM might
 manipulate that performance space to create an atmosphere perfect for horror adventures.
+
+::: entry-link
+target = "ref/rule/game-space"
+title = "Game Space"
+:::
+
+::: entry-link
+target = "ref/rule/lighting-ha"
+title = "Lighting"
+:::
+
+::: entry-link
+target = "ref/rule/music-ha"
+title = "Music"
+:::
+
+::: entry-link
+target = "ref/rule/house-ruling-distractions"
+title = "House-Ruling Distractions"
+:::

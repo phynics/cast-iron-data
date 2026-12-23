@@ -31,3 +31,8 @@ If the Offense check is a natural 20, but that check is lower than the enemy arm
 attacking army still deals 1 point of damage. If the Offense check is a natural 1, that army can't
 attempt an Offense Check in the next phase, due to some setback: a misheard order, getting stuck in
 mud, and so on.
+
+::: entry-link
+target = "ref/rule/more-than-two-armies"
+title = "More than Two Armies"
+:::

@@ -28,3 +28,18 @@ existence of further locations to be discovered. Discovery Points earned in a gi
 tied to that territory; the PCs cannot apply points earned in one territory to a new territory. The
 party's accumulated Discovery Points remain indefinitely, even if the PCs leave the territory and
 return later.
+
+::: entry-link
+target = "ref/rule/character-actions"
+title = "Character Actions"
+:::
+
+::: entry-link
+target = "ref/rule/additional-factors"
+title = "Additional Factors"
+:::
+
+::: entry-link
+target = "ref/rule/exploration-rewards-uw"
+title = "Exploration Rewards"
+:::

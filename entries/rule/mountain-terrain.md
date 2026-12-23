@@ -81,3 +81,13 @@ point.
 
 It's easier to hear faraway sounds in the mountains. The DC of Perception checks that rely on sound
 increase by 1 per 20 feet between listener and source, not per 10 feet.
+
+::: entry-link
+target = "ref/rule/avalanches"
+title = "Avalanches"
+:::
+
+::: entry-link
+target = "ref/rule/mountain-travel"
+title = "Mountain Travel"
+:::

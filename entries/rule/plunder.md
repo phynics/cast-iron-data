@@ -23,3 +23,13 @@ plunder without getting bogged down by lists of commonplace cargo and their valu
 copper piece. Aside from streamlining the collection of riches, this system also allows characters
 to increase their infamy, paying off crew members and spreading their wealth with more appealing
 dispensations of loot than what was aboard the last merchant ship they robbed.
+
+::: entry-link
+target = "ref/rule/winning-plunder"
+title = "Winning Plunder"
+:::
+
+::: entry-link
+target = "ref/rule/value-of-plunder"
+title = "Value of Plunder"
+:::

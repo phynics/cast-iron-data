@@ -21,3 +21,13 @@ may be irreversible without the use of a [heal](ref/spell/heal) spell, and even 
 [remove disease](ref/spell/remove-disease) only prevents further deterioration. There are two
 different tracks: one for diseases that affect physical ability scores (such as bubonic plague or
 slimy doom) and one for those that affect mental ability scores (such as cackle, fever or mindfire).
+
+::: entry-link
+target = "ref/rule/physical-disease-track"
+title = "Physical Disease Track"
+:::
+
+::: entry-link
+target = "ref/rule/mental-disease-track"
+title = "Mental Disease Track"
+:::

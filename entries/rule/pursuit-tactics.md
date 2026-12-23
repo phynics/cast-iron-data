@@ -22,3 +22,13 @@ can use, but common sense prevents using two contradictory tactics. Characters a
 which tactics they are using for each 1-hour pursuit phase, though some last for multiple phases or
 until the characters using them decide to stop. Some tactics require the group to be either the
 pursuers or the quarries, and can't be used in races.
+
+::: entry-link
+target = "ref/rule/individual-tactics"
+title = "Individual Tactics"
+:::
+
+::: entry-link
+target = "ref/rule/group-tactics"
+title = "Group Tactics"
+:::

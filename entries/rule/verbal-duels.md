@@ -26,3 +26,28 @@ improve their odds by discerning the crowd's biases and playing to them. A verba
 might be an angry mob, the members of a ruling council or senate, the jury during a court
 proceeding, or socialites at a party - anywhere two characters might best each other with wit and
 cutting remarks.
+
+::: entry-link
+target = "ref/rule/setting-the-scene-2"
+title = "Setting the Scene"
+:::
+
+::: entry-link
+target = "ref/rule/dueling-with-words"
+title = "Dueling with Words"
+:::
+
+::: entry-link
+target = "ref/rule/multidirectional-duels"
+title = "Multidirectional Duels"
+:::
+
+::: entry-link
+target = "ref/rule/team-duels"
+title = "Team Duels"
+:::
+
+::: entry-link
+target = "ref/rule/an-example-duel"
+title = "An Example Duel"
+:::

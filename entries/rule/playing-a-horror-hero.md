@@ -20,3 +20,33 @@ consider their characters anew. This section is aimed at the player, and provide
 create suitable characters for horror-themed Pathfinder RPG adventures. It also touches on how you,
 as a player, can participate in horror-themed games in ways that make the story more unnerving for
 everyone at the game table.
+
+::: entry-link
+target = "ref/rule/participating-in-horror-adventures"
+title = "Participating in Horror Adventures"
+:::
+
+::: entry-link
+target = "ref/rule/building-horror-characters"
+title = "Building Horror Characters"
+:::
+
+::: entry-link
+target = "ref/rule/plan-to-be-frightened"
+title = "Plan to Be Frightened"
+:::
+
+::: entry-link
+target = "ref/rule/roleplaying-fear"
+title = "Roleplaying Fear"
+:::
+
+::: entry-link
+target = "ref/rule/conspiring-with-the-gm"
+title = "Conspiring with the GM"
+:::
+
+::: entry-link
+target = "ref/rule/aspects-of-horror-heroes"
+title = "Aspects of Horror Heroes"
+:::

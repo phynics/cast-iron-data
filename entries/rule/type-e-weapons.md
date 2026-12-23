@@ -76,3 +76,23 @@ kind = "none"
 |75-77|+5 weapon with one +4 special ability and one +1 special ability|
 |78-80|+5 weapon with one +3 special ability and one +2 special ability|
 |81-100|Greater major specific weapon|
+
+::: entry-link
+target = "ref/rule/tew-melee"
+title = "Random Melee Weapon Special Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/tew-ranged"
+title = "Random Ranged Weapon Special Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/tew-ammunition"
+title = "Random Ammunition Special Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/tew-magic-weapons"
+title = "Random Specific Magic Weapons"
+:::

@@ -19,3 +19,23 @@ using character abilities and resources gained from their adventures to create e
 armors, tools, and treasures they desire. While mundane items might be created using various Craft
 skills, many PCs set their sights upon more extraordinary goals, such as researching and designing
 new spells and crafting magic items.
+
+::: entry-link
+target = "ref/rule/research-and-designing-spells"
+title = "Research and Designing Spells"
+:::
+
+::: entry-link
+target = "ref/rule/enhanced-components"
+title = "Enhanced Components"
+:::
+
+::: entry-link
+target = "ref/rule/wishes"
+title = "Wishes"
+:::
+
+::: entry-link
+target = "ref/rule/making-magic-items"
+title = "Making Magic Items"
+:::

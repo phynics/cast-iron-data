@@ -20,3 +20,18 @@ manageable chunks. While this section presumes you're creating a fantasy setting
 Pathfinder Roleplaying Game, most of this advice can be applied to any game genre or system. Keep in
 mind that not all of these questions need to be answered ahead of time, and creating as you play
 allows you to keep things fresh and fun for both you and your players.
+
+::: entry-link
+target = "ref/rule/defining-a-setting"
+title = "Defining a Setting"
+:::
+
+::: entry-link
+target = "ref/rule/tools-of-the-trade"
+title = "Tools of the Trade"
+:::
+
+::: entry-link
+target = "ref/rule/building-a-city"
+title = "Building a City"
+:::

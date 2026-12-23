@@ -21,3 +21,8 @@ and detail your chosen pantheon of gods and goddesses, both as individuals and a
 following section summarizes this information for each deity in the core pantheon, to provide
 players of characters (and GMs of NPCs) who worship one of these deities more information for
 roleplaying.
+
+::: entry-link
+target = "ref/rule/reading-a-deity-stat-block"
+title = "Reading a Deity Stat Block"
+:::

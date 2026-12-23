@@ -16,3 +16,18 @@ kind = "none"
 
 There's more than one way to introduce esoteric components to a game. Three variants are detailed
 below.
+
+::: entry-link
+target = "ref/rule/optional-components"
+title = "Optional Components"
+:::
+
+::: entry-link
+target = "ref/rule/mandatory-components"
+title = "Mandatory Components"
+:::
+
+::: entry-link
+target = "ref/rule/with-limited-magic"
+title = "With Limited Magic"
+:::

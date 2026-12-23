@@ -85,3 +85,73 @@ stack with themselves. If a vacant role lists an increase to Unrest, however, th
 go away when the role is filled. For example, if the kingdom doesn't have a ruler for a turn, Unrest
 increases by 4 and doesn't automatically return to its previous level when you eventually fill the
 vacant Ruler role.
+
+::: entry-link
+target = "ref/rule/ruler"
+title = "Ruler"
+:::
+
+::: entry-link
+target = "ref/rule/consort"
+title = "Consort"
+:::
+
+::: entry-link
+target = "ref/rule/councilor"
+title = "Councilor"
+:::
+
+::: entry-link
+target = "ref/rule/general"
+title = "General"
+:::
+
+::: entry-link
+target = "ref/rule/grand-diplomat"
+title = "Grand Diplomat"
+:::
+
+::: entry-link
+target = "ref/rule/heir"
+title = "Heir"
+:::
+
+::: entry-link
+target = "ref/rule/high-priest"
+title = "High Priest"
+:::
+
+::: entry-link
+target = "ref/rule/magister"
+title = "Magister"
+:::
+
+::: entry-link
+target = "ref/rule/marshal"
+title = "Marshal"
+:::
+
+::: entry-link
+target = "ref/rule/royal-enforcer"
+title = "Royal Enforcer"
+:::
+
+::: entry-link
+target = "ref/rule/spymaster"
+title = "Spymaster"
+:::
+
+::: entry-link
+target = "ref/rule/treasurer"
+title = "Treasurer"
+:::
+
+::: entry-link
+target = "ref/rule/viceroy"
+title = "Viceroy"
+:::
+
+::: entry-link
+target = "ref/rule/warden"
+title = "Warden"
+:::

@@ -21,6 +21,21 @@ such as druids and rangers receive special attention. Spells that assist in navi
 settled regions of the world and those that manipulate weather or terrain are also explored in
 greater detail.
 
+::: entry-link
+target = "ref/rule/low-level-play-levels-1-6"
+title = "Low-Level Play (Levels 1-6)"
+:::
+
+::: entry-link
+target = "ref/rule/mid-level-play-levels-7-12"
+title = "Mid-Level Play (Levels 7-12)"
+:::
+
+::: entry-link
+target = "ref/rule/high-level-play-level-13"
+title = "High-Level Play (Level 13+)"
+:::
+
 ### Intrigue in the Wild
 
 Applications of several [intrigue-themed spells](ref/rule/spells-of-intrigue) are also appropriate

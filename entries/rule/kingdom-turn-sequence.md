@@ -33,3 +33,23 @@ are detrimental, such as foul weather, a plague, or a rampaging monster.
 
 These phases are always undertaken in the above order. Many steps allow you to perform an action
 once per kingdom turn; this means once for the entire kingdom, not once per leader.
+
+::: entry-link
+target = "ref/rule/kingdom-upkeep-phase"
+title = "Kingdom Upkeep Phase"
+:::
+
+::: entry-link
+target = "ref/rule/kingdom-edict-phase"
+title = "Kingdom Edict Phase"
+:::
+
+::: entry-link
+target = "ref/rule/kingdom-income-phase"
+title = "Kingdom Income Phase"
+:::
+
+::: entry-link
+target = "ref/rule/kingdom-event-phase"
+title = "Kingdom Event Phase"
+:::

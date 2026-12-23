@@ -23,3 +23,28 @@ cities can provide adventure hooks on literally every street corner.
 This section looks at how settlements are put together, how the PCs move around them, what business
 can be conducted there, and how to craft your own adventures within a city, taking into account both
 real life elements and the incredible possibilities that magic affords to fantasy settings.
+
+::: entry-link
+target = "ref/rule/the-shape-of-civilization"
+title = "The Shape of Civilization"
+:::
+
+::: entry-link
+target = "ref/rule/streets-and-traffic"
+title = "Streets and Traffic"
+:::
+
+::: entry-link
+target = "ref/rule/settlements-in-play"
+title = "Settlements in Play"
+:::
+
+::: entry-link
+target = "ref/rule/sample-settlements"
+title = "Sample Settlements"
+:::
+
+::: entry-link
+target = "ref/rule/urban-toolbox"
+title = "Urban Toolbox"
+:::

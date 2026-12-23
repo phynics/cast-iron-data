@@ -30,3 +30,28 @@ the corrupted creature gains manifestations. Manifestations carry both beneficia
 detrimental stains. Also, as the manifestation level increases, the stains and gifts of previous
 manifestations might grow more powerful. Lastly, as a creature's manifestation level increases, so
 does the possibility of the corruption taking hold entirely, defiling its host forever.
+
+::: entry-link
+target = "ref/rule/corruption-glossary"
+title = "Corruption Glossary"
+:::
+
+::: entry-link
+target = "ref/rule/corruption-progression"
+title = "Corruption Progression"
+:::
+
+::: entry-link
+target = "ref/rule/manifestations"
+title = "Manifestations"
+:::
+
+::: entry-link
+target = "ref/rule/corruptions"
+title = "List of Corruptions"
+:::
+
+::: entry-link
+target = "ref/rule/corruption-variants"
+title = "Corruption Variants"
+:::

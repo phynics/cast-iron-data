@@ -22,3 +22,48 @@ You can manipulate other people through negotiation, deceit, or intimidation.
 information, intimidate, lie, make requests, pass secret messages.
 
 **Core Skills:** Bluff, Diplomacy, Intimidate.
+
+::: entry-link
+target = "ref/rule/change-others-attitudes"
+title = "Change Others' Attitudes"
+:::
+
+::: entry-link
+target = "ref/rule/create-diversions"
+title = "Create Diversions"
+:::
+
+::: entry-link
+target = "ref/rule/demoralize"
+title = "Demoralize"
+:::
+
+::: entry-link
+target = "ref/rule/feint-in-combat"
+title = "Feint in Combat"
+:::
+
+::: entry-link
+target = "ref/rule/gather-information-pu"
+title = "Gather Information"
+:::
+
+::: entry-link
+target = "ref/rule/intimidate"
+title = "Intimidate"
+:::
+
+::: entry-link
+target = "ref/rule/lie"
+title = "Lie"
+:::
+
+::: entry-link
+target = "ref/rule/make-requests"
+title = "Make Requests"
+:::
+
+::: entry-link
+target = "ref/rule/pass-secret-messages"
+title = "Pass Secret Messages"
+:::

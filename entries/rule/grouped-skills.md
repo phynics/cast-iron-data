@@ -27,6 +27,11 @@ level when attempting skill checks for her chosen grouped skills, thereby making
 least somewhat competent in skills she might otherwise neglect. This system makes characters more
 broadly skilled, but gives them fewer skills they truly excel at - at least at low levels.
 
+::: entry-link
+target = "ref/rule/skill-group-rules"
+title = "Skill Group Rules"
+:::
+
 ### Grouped Skills in Other Variants
 
 With a bit of adaptation, skill groups can work alongside the background skills or consolidated

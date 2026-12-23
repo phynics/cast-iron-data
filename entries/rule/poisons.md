@@ -21,3 +21,33 @@ to the poison's DC - 10, divided by 2 (for example, 5 points of poison damage fo
 This is hit point damage, not ability damage. If a victim is exposed to additional doses of the same
 poison, a failed save progresses the poison track by one step and increases the duration by 50%, but
 doesn't increase the DC.
+
+::: entry-link
+target = "ref/rule/strength-poison-track"
+title = "Strength Poison Track"
+:::
+
+::: entry-link
+target = "ref/rule/dexterity-poison-track"
+title = "Dexterity Poison Track"
+:::
+
+::: entry-link
+target = "ref/rule/constitution-poison-track"
+title = "Constitution Poison Track"
+:::
+
+::: entry-link
+target = "ref/rule/intelligence-poison-track"
+title = "Intelligence Poison Track"
+:::
+
+::: entry-link
+target = "ref/rule/wisdom-poison-track"
+title = "Wisdom Poison Track"
+:::
+
+::: entry-link
+target = "ref/rule/charisma-poison-track"
+title = "Charisma Poison Track"
+:::

@@ -29,3 +29,43 @@ as adding the [flaming](ref/magic-enh/flaming) property to a
 [holy avenger](ref/magic-weapon/holy-avenger)), the process is more complex and requires discussion
 and cooperation between you and the GM. The following sections address common concerns and problems
 about magic item creation.
+
+::: entry-link
+target = "ref/rule/pricing-new-items"
+title = "Pricing New Items"
+:::
+
+::: entry-link
+target = "ref/rule/cooperative-crafting"
+title = "Cooperative Crafting"
+:::
+
+::: entry-link
+target = "ref/rule/upgrading-items"
+title = "Upgrading Items"
+:::
+
+::: entry-link
+target = "ref/rule/recharging-charged-items"
+title = "Recharging Charged Items"
+:::
+
+::: entry-link
+target = "ref/rule/altering-existing-items"
+title = "Altering Existing Items"
+:::
+
+::: entry-link
+target = "ref/rule/adjusting-character-wealth-by-level"
+title = "Adjusting Character Wealth by Level"
+:::
+
+::: entry-link
+target = "ref/rule/creating-items-for-profit"
+title = "Creating Items for Profit"
+:::
+
+::: entry-link
+target = "ref/rule/talismanic-components"
+title = "Talismanic Components"
+:::

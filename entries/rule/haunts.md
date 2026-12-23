@@ -28,3 +28,38 @@ classic haunted house isn't a single haunt, but usually a dozen or more haunted 
 throughout the structure.
 
 Find a list of haunts here.
+
+::: entry-link
+target = "ref/rule/haunt-rules"
+title = "Haunt Rules"
+:::
+
+::: entry-link
+target = "ref/rule/elements-of-a-haunt"
+title = "Elements of a Haunt"
+:::
+
+::: entry-link
+target = "ref/rule/haunt-templates"
+title = "Haunt Templates"
+:::
+
+::: entry-link
+target = "ref/rule/creating-a-haunt"
+title = "Creating a Haunt"
+:::
+
+::: entry-link
+target = "ref/rule/seances-and-spirit-communication"
+title = "Seances and Spirit Communication"
+:::
+
+::: entry-link
+target = "ref/rule/echoes-of-the-first-world"
+title = "Echoes of the First World"
+:::
+
+::: entry-link
+target = "ref/rule/botanical-haunts"
+title = "Botanical Haunts"
+:::

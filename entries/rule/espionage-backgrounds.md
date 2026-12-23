@@ -24,3 +24,23 @@ choose a trait of the same type as one of the background's traits (which is norm
 This benefit assumes that your GM allots each player character the option of either two traits or
 three traits and one drawback. Work with your GM to determine the benefit if your game grants
 characters more or fewer traits or drawbacks
+
+::: entry-link
+target = "ref/rule/agent"
+title = "Agent"
+:::
+
+::: entry-link
+target = "ref/rule/mole"
+title = "Mole"
+:::
+
+::: entry-link
+target = "ref/rule/saboteur"
+title = "Saboteur"
+:::
+
+::: entry-link
+target = "ref/rule/spymaster-bg"
+title = "Spymaster"
+:::

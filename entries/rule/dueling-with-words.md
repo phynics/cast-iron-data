@@ -46,3 +46,13 @@ advantage multiplies her determination by 2 and gains 5 edges. A character with 
 advantage multiplies her determination by 1.5 and gains 3 edges. A character at a significant
 disadvantage multiplies her determination by 3/4. Finally, a character at an extreme disadvantage
 multiplies her determination by 1/2 and loses 3 of her starting edges (minimum 0).
+
+::: entry-link
+target = "ref/rule/tactics-2"
+title = "Tactics"
+:::
+
+::: entry-link
+target = "ref/rule/ending-a-duel"
+title = "Ending a Duel"
+:::

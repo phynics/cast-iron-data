@@ -28,3 +28,23 @@ to a particular morality or ethos.
 
 **Magic Traits:** Magic works differently from plane to plane; magic traits set the boundaries for
 what magic can and can't do on each plane.
+
+::: entry-link
+target = "ref/rule/physical-traits"
+title = "Physical Traits"
+:::
+
+::: entry-link
+target = "ref/rule/elemental-and-energy-traits"
+title = "Elemental and Energy Traits"
+:::
+
+::: entry-link
+target = "ref/rule/alignment-traits"
+title = "Alignment Traits"
+:::
+
+::: entry-link
+target = "ref/rule/magic-traits"
+title = "Magic Traits"
+:::

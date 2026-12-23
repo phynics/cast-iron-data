@@ -24,6 +24,36 @@ class. Many of them alter or enhance class abilities or soften class restriction
 might apply bonuses to your statistics or grant you the ability to take actions otherwise prohibited
 to you. By selecting feats, you can customize and adapt your character to be uniquely yours.
 
+::: entry-link
+target = "ref/rule/feats-basic"
+title = "Basic Feat Types"
+:::
+
+::: entry-link
+target = "ref/rule/feats-multiperson"
+title = "Multiperson Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-class"
+title = "Class-Based Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-mastery"
+title = "Mastery Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-roleplaying"
+title = "Roleplaying Feats"
+:::
+
+::: entry-link
+target = "ref/rule/feats-other"
+title = "Other Feats"
+:::
+
 ### Prerequisites
 
 Some feats have prerequisites. Your character must have the indicated ability score, class feature,

@@ -43,3 +43,28 @@ calculating individual statistics, a monster that uses its spells primarily to i
 abilities (so that it can become a strong melee combatant, for instance) should use the array that
 best matches the way it will be used in the game rather than using the spellcaster array just
 because it can cast magic.
+
+::: entry-link
+target = "ref/rule/character-classes"
+title = "Character Classes"
+:::
+
+::: entry-link
+target = "ref/rule/using-an-array"
+title = "Using an Array"
+:::
+
+::: entry-link
+target = "ref/rule/combatant-array"
+title = "Combatant Array"
+:::
+
+::: entry-link
+target = "ref/rule/expert-array"
+title = "Expert Array"
+:::
+
+::: entry-link
+target = "ref/rule/spellcaster-array"
+title = "Spellcaster Array"
+:::

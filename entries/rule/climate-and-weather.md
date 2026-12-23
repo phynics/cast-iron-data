@@ -27,3 +27,13 @@ The GM might consider penalizing PCs for wearing inappropriate attire in various
 terrains: increased DCs on Acrobatics checks or additional movement penalties for heavily armored
 PCs in bogs, for instance, or even Survival checks with increasing DCs as the party moves into
 ever-more inhospitable climes. Suggested encounters are listed with many of these sections.
+
+::: entry-link
+target = "ref/rule/climate"
+title = "Climate"
+:::
+
+::: entry-link
+target = "ref/rule/weather-gg"
+title = "Weather"
+:::

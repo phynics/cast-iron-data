@@ -63,3 +63,38 @@ classes, as well. These are known as **Archetypes.**
 Finally, there are **Prestige Classes**, which cannot be taken at first level. Instead, each class
 has prerequisites that will take you several regular class levels to meet. Once you meet the
 qualifications, you can then proceed to take levels in the prestige class.
+
+::: entry-link
+target = "ref/rule/base-classes"
+title = "Base Classes"
+:::
+
+::: entry-link
+target = "ref/rule/hybrid-classes"
+title = "Hybrid Classes"
+:::
+
+::: entry-link
+target = "ref/rule/alternate-classes"
+title = "Alternate Classes"
+:::
+
+::: entry-link
+target = "ref/rule/unchained-classes"
+title = "Unchained Classes"
+:::
+
+::: entry-link
+target = "ref/rule/occult-classes"
+title = "Occult Classes"
+:::
+
+::: entry-link
+target = "ref/rule/archetypes"
+title = "Archetypes"
+:::
+
+::: entry-link
+target = "ref/rule/prestige-classes"
+title = "Prestige Classes"
+:::

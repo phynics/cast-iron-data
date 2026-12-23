@@ -17,6 +17,26 @@ kind = "none"
 Each of the six volumes of the Jade Regent Adventure Path contain caravan events the PCs can
 randomly encounter. The subtopics here contain some of them.
 
+::: entry-link
+target = "ref/rule/caravan-events-cr-1-2-to-3"
+title = "Caravan Events CR 1/2 to 3"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-4-to-6"
+title = "Caravan Events CR 4 to 6"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-7-to-9"
+title = "Caravan Events CR 7 to 9"
+:::
+
+::: entry-link
+target = "ref/rule/caravan-events-cr-10-to-15"
+title = "Caravan Events CR 10 to 15"
+:::
+
 ### Creating Additional Caravan Encounters
 
 **Sources:** Pathfinder \#49: The Brinewall Legacy pg 81\

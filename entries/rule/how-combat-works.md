@@ -26,3 +26,18 @@ sequence:
 1. Combatants act in initiative order (highest to lowest).
 1. When everyone has had a turn, the next round begins with the combatant with the highest
   initiative, and steps 4 and 5 repeat until combat ends.
+
+::: entry-link
+target = "ref/rule/the-combat-round"
+title = "The Combat Round"
+:::
+
+::: entry-link
+target = "ref/rule/initiative"
+title = "Initiative"
+:::
+
+::: entry-link
+target = "ref/rule/surprise"
+title = "Surprise Round"
+:::

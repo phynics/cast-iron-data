@@ -16,6 +16,11 @@ kind = "none"
 Barring the use of magic, swimming is the main way to travel in an aquatic adventure. However, the
 Swim skill was written from the perspective of a primarily land-based campaign.
 
+::: entry-link
+target = "ref/rule/thinking-in-three-dimensions"
+title = "Thinking in Three Dimensions"
+:::
+
 ### The Basics
 
 The basics of the [Swim skill](ref/skill/swim) are the same in an aquatic campaign. When a creature

@@ -21,6 +21,71 @@ Even between adventures, black markets bustle with intrigue, opportunity, and tr
 guilds, shadowy cabals, and other black market organizations can all make use of the
 [downtime](ref/rule/downtime) rules.
 
+::: entry-link
+target = "ref/rule/downtime-and-teams"
+title = "Downtime and Teams"
+:::
+
+::: entry-link
+target = "ref/rule/alibi"
+title = "Alibi"
+:::
+
+::: entry-link
+target = "ref/rule/blackmail"
+title = "Blackmail"
+:::
+
+::: entry-link
+target = "ref/rule/coerce"
+title = "Coerce"
+:::
+
+::: entry-link
+target = "ref/rule/enforce-order"
+title = "Enforce Order"
+:::
+
+::: entry-link
+target = "ref/rule/heist"
+title = "Heist"
+:::
+
+::: entry-link
+target = "ref/rule/infiltrate"
+title = "Infiltrate"
+:::
+
+::: entry-link
+target = "ref/rule/manipulate-evidence"
+title = "Manipulate Evidence"
+:::
+
+::: entry-link
+target = "ref/rule/prepare-resources"
+title = "Prepare Resources"
+:::
+
+::: entry-link
+target = "ref/rule/recruit-discreetly"
+title = "Recruit Discreetly"
+:::
+
+::: entry-link
+target = "ref/rule/smuggle"
+title = "Smuggle"
+:::
+
+::: entry-link
+target = "ref/rule/street-violence"
+title = "Street Violence"
+:::
+
+::: entry-link
+target = "ref/rule/transport"
+title = "Transport"
+:::
+
 ### Crime in Downtime
 
 **Sources:** Cohorts and Companions pg 26\

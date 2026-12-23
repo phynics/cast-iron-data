@@ -17,6 +17,41 @@ kind = "none"
 While the heart of a roleplaying game is the story cooperatively created by the Game Master and the
 players, the physical tools used to play the game have an effect on the experience.
 
+::: entry-link
+target = "ref/rule/art"
+title = "Art"
+:::
+
+::: entry-link
+target = "ref/rule/grid"
+title = "Combat Grid"
+:::
+
+::: entry-link
+target = "ref/rule/face-cards"
+title = "Face Cards"
+:::
+
+::: entry-link
+target = "ref/rule/miniatures"
+title = "Miniatures"
+:::
+
+::: entry-link
+target = "ref/rule/initiative-tracker"
+title = "Initiative Tracker"
+:::
+
+::: entry-link
+target = "ref/rule/item-cards"
+title = "Item Cards"
+:::
+
+::: entry-link
+target = "ref/rule/without-accessories"
+title = "Without Accessories"
+:::
+
 ### Dice Mechanics
 
 The Pathfinder Roleplaying Game uses dice to resolve events during the course of a game, such as

@@ -51,3 +51,18 @@ of some low-level rewards.
 |50,000 gp|Greater major armor, lesser medium weapon|
 |75,000 gp|Greater minor armor, greater major weapon|
 |100,000 gp|Greater major armor, greater major weapon|
+
+::: entry-link
+target = "ref/rule/type-e-masterwork"
+title = "Random Masterwork Armor and Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/type-e-armor"
+title = "Random Magic Armor and Shields"
+:::
+
+::: entry-link
+target = "ref/rule/type-e-weapons"
+title = "Random Magic Weapons"
+:::

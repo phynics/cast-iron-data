@@ -42,3 +42,28 @@ opportunity.
 ###### ^2^ {#footnote-2}
 
 May be taken as a standard action if you are limited to taking only a single action in a round.
+
+::: entry-link
+target = "ref/rule/full-attack"
+title = "Full Attack"
+:::
+
+::: entry-link
+target = "ref/rule/cast-a-spell-2"
+title = "Cast a Spell (Full-Round Action)"
+:::
+
+::: entry-link
+target = "ref/rule/run"
+title = "Run"
+:::
+
+::: entry-link
+target = "ref/rule/withdraw"
+title = "Withdraw"
+:::
+
+::: entry-link
+target = "ref/rule/other-full-round-actions"
+title = "Other Full-Round Actions"
+:::

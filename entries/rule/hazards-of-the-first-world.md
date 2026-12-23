@@ -18,3 +18,18 @@ In the First World, the terrain itself can be as dangerous as any denizen. The f
 handful of hazards found on the borders of or within this fey realm. These hazards can also manifest
 on the Material Plane in areas where ley lines from the First World cross over and weaken the
 boundaries between realms.
+
+::: entry-link
+target = "ref/rule/phantom-ring"
+title = "Phantom Ring"
+:::
+
+::: entry-link
+target = "ref/rule/pixie-pollen"
+title = "Pixie Pollen"
+:::
+
+::: entry-link
+target = "ref/rule/weeping-waste"
+title = "Weeping Waste"
+:::

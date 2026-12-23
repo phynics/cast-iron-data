@@ -32,6 +32,106 @@ types of outsiders (such as air elementals, angels, or demons) that dwell on a s
 **Petitioners** provides the name of the specific type of petitioner native to the plane in
 question, followed by the unique qualities that petitioner gains.
 
+::: entry-link
+target = "ref/rule/ethereal-plane-pa"
+title = "Ethereal Plane"
+:::
+
+::: entry-link
+target = "ref/rule/first-world-pa"
+title = "First World"
+:::
+
+::: entry-link
+target = "ref/rule/shadow-plane-pa"
+title = "Shadow Plane"
+:::
+
+::: entry-link
+target = "ref/rule/negative-energy-plane-pa"
+title = "Negative Energy Plane"
+:::
+
+::: entry-link
+target = "ref/rule/positive-energy-plane-pa"
+title = "Positive Energy Plane"
+:::
+
+::: entry-link
+target = "ref/rule/plane-of-air-pa"
+title = "Plane of Air"
+:::
+
+::: entry-link
+target = "ref/rule/plane-of-water-pa"
+title = "Plane of Water"
+:::
+
+::: entry-link
+target = "ref/rule/plane-of-earth-pa"
+title = "Plane of Earth"
+:::
+
+::: entry-link
+target = "ref/rule/plane-of-fire-pa"
+title = "Plane of Fire"
+:::
+
+::: entry-link
+target = "ref/rule/astral-plane-pa"
+title = "Astral Plane"
+:::
+
+::: entry-link
+target = "ref/rule/heaven-pa"
+title = "Heaven"
+:::
+
+::: entry-link
+target = "ref/rule/nirvana-pa"
+title = "Nirvana"
+:::
+
+::: entry-link
+target = "ref/rule/elysium-pa"
+title = "Elysium"
+:::
+
+::: entry-link
+target = "ref/rule/axis-pa"
+title = "Axis"
+:::
+
+::: entry-link
+target = "ref/rule/the-boneyard-pa"
+title = "The Boneyard"
+:::
+
+::: entry-link
+target = "ref/rule/maelstrom-pa"
+title = "The Maelstrom"
+:::
+
+::: entry-link
+target = "ref/rule/hell-pa"
+title = "Hell"
+:::
+
+::: entry-link
+target = "ref/rule/abaddon-pa"
+title = "Abaddon"
+:::
+
+::: entry-link
+target = "ref/rule/the-abyss-pa"
+title = "The Abyss"
+:::
+
+::: entry-link
+target = "ref/rule/demiplanes-and-dimensions"
+title = "Demiplanes and Dimensions"
+:::
+
 ### Sample Plane: The Material Plane
 
 **Material Plane**

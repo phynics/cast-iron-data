@@ -104,3 +104,8 @@ check before awarding expensive magic items.
 |20|44,000 gp|67,000 gp|100,000 gp|
 
 \* [Average Party Level](ref/rule/designing-encounters)
+
+::: entry-link
+target = "ref/rule/building-a-treasure-hoard"
+title = "Building a Treasure Hoard"
+:::

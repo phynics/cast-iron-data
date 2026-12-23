@@ -24,3 +24,18 @@ complex battles ship by ship, you can use the following rules for fleet battles 
 results of these mass conflicts. Note that while the rules presented here are specifically tailored
 for individual naval battles that occur in the _Skull & Shackles_ Adventure Path, they can serve to
 resolve large-scale naval battles in other campaigns as well.
+
+::: entry-link
+target = "ref/rule/fleet-basics"
+title = "Fleet Basics"
+:::
+
+::: entry-link
+target = "ref/rule/creating-a-fleet"
+title = "Creating a Fleet"
+:::
+
+::: entry-link
+target = "ref/rule/running-mass-naval-combat"
+title = "Running Mass Naval Combat"
+:::

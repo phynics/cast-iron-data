@@ -15,3 +15,33 @@ kind = "none"
 +++
 
 The following scaling items include several examples of wonders, prizes, and baubles.
+
+::: entry-link
+target = "ref/rule/scaling-magic-armor-and-shields"
+title = "Scaling Magic Armor and Shields"
+:::
+
+::: entry-link
+target = "ref/rule/scaling-magic-weapons"
+title = "Scaling Magic Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/scaling-rings"
+title = "Scaling Rings"
+:::
+
+::: entry-link
+target = "ref/rule/scaling-rods"
+title = "Scaling Rods"
+:::
+
+::: entry-link
+target = "ref/rule/scaling-staves"
+title = "Scaling Staves"
+:::
+
+::: entry-link
+target = "ref/rule/scaling-wondrous-items"
+title = "Scaling Wondrous Items"
+:::

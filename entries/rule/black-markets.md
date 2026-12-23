@@ -23,3 +23,23 @@ In this section, discover the secret workings of underground economies, includin
 the most infamous and wondrous black markets in and around the Inner Sea region. In illicit havens
 like these, adventurers can command a criminal organization or thieves' guild to rule the back
 streets and dark alleys using new [downtime](ref/rule/downtime) activities.
+
+::: entry-link
+target = "ref/rule/black-markets-in-campaigns"
+title = "Black Markets in Campaigns"
+:::
+
+::: entry-link
+target = "ref/rule/black-market-rules"
+title = "Black Market Rules"
+:::
+
+::: entry-link
+target = "ref/rule/example-black-markets"
+title = "Example Black Markets"
+:::
+
+::: entry-link
+target = "ref/rule/criminal-downtime-activities"
+title = "Criminal Downtime Activities"
+:::

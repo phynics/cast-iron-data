@@ -53,3 +53,18 @@ know about them.
 Most skill uses are standard actions, but some might be move actions, full-round actions, free
 actions, or something else entirely. The individual skill descriptions tell you what sorts of
 actions are required to perform skills.
+
+::: entry-link
+target = "ref/rule/ready"
+title = "Ready"
+:::
+
+::: entry-link
+target = "ref/rule/delay"
+title = "Delay"
+:::
+
+::: entry-link
+target = "ref/rule/take-5-foot-step"
+title = "Take 5-Foot Step"
+:::

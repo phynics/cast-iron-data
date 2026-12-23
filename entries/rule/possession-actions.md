@@ -34,3 +34,18 @@ Durations listed as directly tied to HD use the possessing fiend's HD to set the
 **Saving Throw:** This indicates what sort of saving throw the possessed creature, location, object,
 or target of the action can make to negate or reduce the effects of the action. In all cases, the DC
 for this saving throw is DC 10 + the HD of the possessing fiend + the fiend's Cha modifier.
+
+::: entry-link
+target = "ref/rule/bodily-possession"
+title = "Bodily Possession"
+:::
+
+::: entry-link
+target = "ref/rule/object-possession"
+title = "Object Possession"
+:::
+
+::: entry-link
+target = "ref/rule/possesed-locations"
+title = "Possesed Locations"
+:::

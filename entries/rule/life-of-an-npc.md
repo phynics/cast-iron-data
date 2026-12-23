@@ -21,3 +21,28 @@ most challenging and rewarding aspects of any roleplaying game, often being one 
 differences between a mediocre game and an extraordinary one. However, it requires not just a
 measure of acting talent but also fine judgment on the part of the GM to make an NPC feel like an
 active individual while avoiding common traps that such characters can present.
+
+::: entry-link
+target = "ref/rule/building-connections"
+title = "Building Connections"
+:::
+
+::: entry-link
+target = "ref/rule/dead-ends"
+title = "Dead Ends"
+:::
+
+::: entry-link
+target = "ref/rule/whos-in-control"
+title = "Who's in Control?"
+:::
+
+::: entry-link
+target = "ref/rule/beyond-expectations"
+title = "Beyond Expectations"
+:::
+
+::: entry-link
+target = "ref/rule/npc-traps"
+title = "NPC Traps"
+:::

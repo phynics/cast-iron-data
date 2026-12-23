@@ -21,3 +21,38 @@ adjudications, as well as clarifications of skills where the Core Rulebook provi
 The advice in this section is holistic, and GMs are encouraged to read each description in full to
 gain the best grasp of the nuances of each skill. Additionally, this section offers an optional
 variant system for opposed skill checks that reduces randomness and the potential for many rolls.
+
+::: entry-link
+target = "ref/rule/bluff"
+title = "Bluff"
+:::
+
+::: entry-link
+target = "ref/rule/diplomacy"
+title = "Diplomacy"
+:::
+
+::: entry-link
+target = "ref/rule/disguise"
+title = "Disguise"
+:::
+
+::: entry-link
+target = "ref/rule/intimidate-ui"
+title = "Intimidate"
+:::
+
+::: entry-link
+target = "ref/rule/perception-and-stealth"
+title = "Perception and Stealth"
+:::
+
+::: entry-link
+target = "ref/rule/sense-motive-ui"
+title = "Sense Motive"
+:::
+
+::: entry-link
+target = "ref/rule/replacing-opposed-rolls"
+title = "Replacing Opposed Rolls"
+:::

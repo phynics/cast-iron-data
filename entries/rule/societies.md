@@ -15,3 +15,28 @@ kind = "none"
 +++
 
 The following sections outline several types of societies.
+
+::: entry-link
+target = "ref/rule/the-primitive-society"
+title = "The Primitive Society"
+:::
+
+::: entry-link
+target = "ref/rule/the-feudal-society"
+title = "The Feudal Society"
+:::
+
+::: entry-link
+target = "ref/rule/the-rural-agrarian-society"
+title = "The Rural/Agrarian Society"
+:::
+
+::: entry-link
+target = "ref/rule/the-cosmopolitan-society"
+title = "The Cosmopolitan Society"
+:::
+
+::: entry-link
+target = "ref/rule/other-societies"
+title = "Other Societies"
+:::

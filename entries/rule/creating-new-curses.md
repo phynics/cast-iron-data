@@ -39,3 +39,18 @@ group, as possible effects could extend far beyond what game mechanics decree.
 two effects, and should be possible to resolve during play. Avoid the need to reference complicated
 effects during combat. Failing that, prepare an index card with the curse's details that you can use
 as an easy reference.
+
+::: entry-link
+target = "ref/rule/types-of-curses"
+title = "Types of Curses"
+:::
+
+::: entry-link
+target = "ref/rule/breaking-the-curse"
+title = "Breaking the Curse"
+:::
+
+::: entry-link
+target = "ref/rule/alternative-means-of-relief"
+title = "Alternative Means of Relief"
+:::

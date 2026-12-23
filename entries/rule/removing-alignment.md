@@ -27,3 +27,18 @@ make decisions without players feeling constrained by the mechanical consequence
 will suffer if their alignments change. Alignment is replaced by a new character aspect called
 loyalties, and class alignment restrictions are redefined in those terms. Several options for
 handling alignment-dependent spells and effects are presented here.
+
+::: entry-link
+target = "ref/rule/loyalties"
+title = "Loyalties"
+:::
+
+::: entry-link
+target = "ref/rule/classes-pu"
+title = "Classes"
+:::
+
+::: entry-link
+target = "ref/rule/creatures-spells-and-effects"
+title = "Creatures, Spells, and Effects"
+:::

@@ -41,3 +41,13 @@ their midst. Only the rarest of creatures and a few magic items have the ability
 resistance upon another.
 
 Spell resistance does not stack, but rather overlaps.
+
+::: entry-link
+target = "ref/rule/when-spell-resistance-applies"
+title = "When Spell Resistance Applies"
+:::
+
+::: entry-link
+target = "ref/rule/successful-spell-resistance"
+title = "Successful Spell Resistance"
+:::

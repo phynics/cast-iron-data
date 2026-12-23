@@ -37,3 +37,33 @@ are not actions, and usually have detrimental effects if the check is not succes
 
 The following are the standard triggers for making a performance combat check. The triggers are
 organized by the action type required to attempt or to make the performance combat check.
+
+::: entry-link
+target = "ref/rule/swift-action-checks"
+title = "Swift Action Checks"
+:::
+
+::: entry-link
+target = "ref/rule/free-action-or-immediate-action-checks"
+title = "Free Action or Immediate Action Checks"
+:::
+
+::: entry-link
+target = "ref/rule/mandatory-checks"
+title = "Mandatory Checks"
+:::
+
+::: entry-link
+target = "ref/rule/victory-points"
+title = "Victory Points"
+:::
+
+::: entry-link
+target = "ref/rule/determining-a-winner"
+title = "Determining a Winner"
+:::
+
+::: entry-link
+target = "ref/rule/serialized-performance-combat"
+title = "Serialized Performance Combat"
+:::

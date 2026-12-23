@@ -39,3 +39,13 @@ gold for your character to spend.
 Providing a seed amount of BP at the start of kingdom building means your kingdom isn't starving for
 resources in the initial months. Whether you acquire these funds on your own or with the help of an
 influential NPC is decided by the GM, and sets the tone for much of the campaign.
+
+::: entry-link
+target = "ref/rule/wealthy-sponsor"
+title = "Wealthy Sponsor"
+:::
+
+::: entry-link
+target = "ref/rule/starting-from-scratch"
+title = "Starting from Scratch"
+:::

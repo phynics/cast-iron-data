@@ -48,3 +48,18 @@ track of your race's creature type, any subtypes it has, and any planes it has t
 race's type, subtypes, or planar ties serve as prerequisites for some racial traits. For instance,
 you must have the ratfolk subtype to take the rodent empathy racial trait, and you must have ties to
 Abaddon, the Abyss, or Hell in order to take the fiendish sorcery racial trait.
+
+::: entry-link
+target = "ref/rule/low-rp-types"
+title = "Low-RP Types"
+:::
+
+::: entry-link
+target = "ref/rule/mid-rp-types"
+title = "Mid-RP Types"
+:::
+
+::: entry-link
+target = "ref/rule/high-rp-types"
+title = "High-RP Types"
+:::

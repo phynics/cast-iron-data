@@ -111,3 +111,8 @@ a class skill.
 be used on Acrobatics and Athletics checks.
 
 **Witch:** The bonus from the flight hex is a +4 racial bonus on Athletics checks to swim.
+
+::: entry-link
+target = "ref/rule/miscellaneous-abilities"
+title = "Miscellaneous Abilities"
+:::

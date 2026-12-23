@@ -80,3 +80,13 @@ character's speed.
 
 **Weight:** This column gives the weight of the armor sized for a Medium wearer. Armor fitted for
 Small characters weighs half as much, and armor for Large characters weighs twice as much.
+
+::: entry-link
+target = "ref/rule/masterwork-armor"
+title = "Masterwork Armor"
+:::
+
+::: entry-link
+target = "ref/rule/getting-into-and-out-of-armor"
+title = "Getting Into and Out of Armor"
+:::

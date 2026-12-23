@@ -65,3 +65,13 @@ cities and evil temples and nations and dungeons and monsters to his heart's con
 of this section covers a number of different topics to aid you. These topics barely scratch the
 surface of the implications and ideas you'll be facing when creating your own campaign world, but
 they can get you started.
+
+::: entry-link
+target = "ref/rule/cost-of-living"
+title = "Cost of Living"
+:::
+
+::: entry-link
+target = "ref/rule/monstrous-characters"
+title = "Monstrous Characters"
+:::

@@ -46,3 +46,13 @@ their saves.
 
 Boiling water deals 1d6 points of scalding damage, unless the character is fully immersed, in which
 case it deals 10d6 points of damage per round of exposure.
+
+::: entry-link
+target = "ref/rule/catching-on-fire"
+title = "Catching on Fire"
+:::
+
+::: entry-link
+target = "ref/rule/lava-effects"
+title = "Lava Effects"
+:::

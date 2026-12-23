@@ -20,3 +20,13 @@ reservoir, the effects of a powerful storm, or a similar incident. GMs contempla
 their games should consider the basic rules for [floods](ref/rule/floods), as well as those for
 [aquatic terrain](ref/rule/aquatic-terrain), [underwater combat](ref/rule/underwater-combat),
 [swimming](ref/skill/swim), and [drowning](ref/rule/drowning).
+
+::: entry-link
+target = "ref/rule/slow-rise"
+title = "Slow Rise"
+:::
+
+::: entry-link
+target = "ref/rule/flash-floods"
+title = "Flash Floods"
+:::

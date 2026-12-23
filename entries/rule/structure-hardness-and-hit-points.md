@@ -21,3 +21,18 @@ into three different categories: buildings, gates, and walls.
 
 When any of these structures gain the broken condition, their [hardness](ref/umr/hardness) is
 halved, along with any other effects of the broken condition.
+
+::: entry-link
+target = "ref/rule/buildings-uc"
+title = "Buildings"
+:::
+
+::: entry-link
+target = "ref/rule/gates"
+title = "Gates"
+:::
+
+::: entry-link
+target = "ref/rule/walls-uc"
+title = "Walls"
+:::

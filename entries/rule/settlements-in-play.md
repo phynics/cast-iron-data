@@ -28,3 +28,33 @@ Note that for particularly large cities, you can use multiple settlement stat bl
 different districts within a city. This allows you to have neighborhoods with distinct
 characteristics inside one city's walls. GMs should feel free to add other new elements to create
 the cities they desire.
+
+::: entry-link
+target = "ref/rule/the-settlement-stat-block"
+title = "The Settlement Stat Block"
+:::
+
+::: entry-link
+target = "ref/rule/settlement-modifiers"
+title = "Settlement Modifiers"
+:::
+
+::: entry-link
+target = "ref/rule/settlement-alignment"
+title = "Settlement Alignment"
+:::
+
+::: entry-link
+target = "ref/rule/settlement-government"
+title = "Settlement Government"
+:::
+
+::: entry-link
+target = "ref/rule/settlement-qualities"
+title = "Settlement Qualities"
+:::
+
+::: entry-link
+target = "ref/rule/settlement-disadvantages"
+title = "Settlement Disadvantages"
+:::

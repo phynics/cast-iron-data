@@ -27,3 +27,23 @@ In addition, these rules allow you to create powerful races meant to take on mor
 encounters than those typically faced by the core races. You can create new races, model a race
 after an existing monster, or even "power up" core races in order to play those races side-by-side
 with more powerful new races.
+
+::: entry-link
+target = "ref/rule/creating-a-new-race"
+title = "Creating a New Race"
+:::
+
+::: entry-link
+target = "ref/rule/step-1-concept-arg"
+title = "Step 1: Concept"
+:::
+
+::: entry-link
+target = "ref/rule/step-2-racial-qualities"
+title = "Step 2: Racial Qualities"
+:::
+
+::: entry-link
+target = "ref/rule/step-3-racial-traits"
+title = "Step 3: Racial Traits"
+:::

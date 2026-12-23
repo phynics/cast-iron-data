@@ -76,3 +76,28 @@ component more than once on a single casting of a spell.
 |18th|9 gp|18 gp|36 gp|54 gp|72 gp|90 gp|108 gp|126 gp|144 gp|162 gp|
 |19th|9 gp, 5 sp|19 gp|38 gp|57 gp|76 gp|95 gp|114 gp|133 gp|152 gp|171 gp|
 |20th|10 gp|20 gp|40 gp|60 gp|80 gp|100 gp|120 gp|140 gp|160 gp|180 gp|
+
+::: entry-link
+target = "ref/rule/buying-esoteric-components"
+title = "Buying Esoteric Components"
+:::
+
+::: entry-link
+target = "ref/rule/scrounging"
+title = "Scrounging"
+:::
+
+::: entry-link
+target = "ref/rule/esoteric-components"
+title = "Esoteric Components"
+:::
+
+::: entry-link
+target = "ref/rule/crafting-magic-items"
+title = "Crafting Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/feats-ucp"
+title = "Esoteric Feats"
+:::

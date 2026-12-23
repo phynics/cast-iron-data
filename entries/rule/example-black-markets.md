@@ -16,3 +16,33 @@ kind = "none"
 
 Black markets can be found anywhere that has laws to evade. Each black market described here
 includes its stat block and a **trait** for those with ties to that market.
+
+::: entry-link
+target = "ref/rule/dusk-market"
+title = "Dusk Market"
+:::
+
+::: entry-link
+target = "ref/rule/nightstalls"
+title = "Nightstalls"
+:::
+
+::: entry-link
+target = "ref/rule/red-silk-route"
+title = "Red Silk Route"
+:::
+
+::: entry-link
+target = "ref/rule/tarnished-halls"
+title = "Tarnished Halls"
+:::
+
+::: entry-link
+target = "ref/rule/wagons-of-light"
+title = "Wagons of Light"
+:::
+
+::: entry-link
+target = "ref/rule/witchmarket"
+title = "Witchmarket"
+:::

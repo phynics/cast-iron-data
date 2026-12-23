@@ -47,6 +47,21 @@ grades lower.
 |20,000 gp|4d8 × 100 gp, 6d10 × 10 pp, three grade 6 gemstones|
 |50,000 gp|4d4 × 10 pp, ten grade 3 gemstones, four grade 4 gemstones , six grade 5 gemstones , eight grade 6 gemstones|
 
+::: entry-link
+target = "ref/rule/generating-gemstones"
+title = "Generating Gemstones"
+:::
+
+::: entry-link
+target = "ref/rule/semi-precious-stones"
+title = "Semi-Precious Stones"
+:::
+
+::: entry-link
+target = "ref/rule/jewelry-and-precious-stones"
+title = "Jewelry and Precious Stones"
+:::
+
 ### Gems and Jewelry
 
 **Sources:** Ultimate Equipment pg 388\

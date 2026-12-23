@@ -52,3 +52,53 @@ will often want to roleplay their tactics during a verbal duel. For particularly
 heart-felt roleplaying, the GM might award anywhere up to a +2 modifier on a tactic's associated
 skill check. For brilliant roleplaying during a verbal duel, a GM might award an edge, and that edge
 can be general or keyed to a particular tactic.
+
+::: entry-link
+target = "ref/rule/tactics-allegory"
+title = "Allegory"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-baiting"
+title = "Baiting"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-emotional-appeal"
+title = "Emotional Appeal"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-flattery"
+title = "Flattery"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-logic"
+title = "Logic"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-mockery"
+title = "Mockery"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-presence"
+title = "Presence"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-red-herring"
+title = "Red Herring"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-rhetoric"
+title = "Rhetoric"
+:::
+
+::: entry-link
+target = "ref/rule/tactics-wit"
+title = "Wit"
+:::

@@ -56,3 +56,43 @@ source of story hooks. For example:
 - The corpse of a bizarre aberrant creature, if properly preserved and maintained, might fetch a
   pretty penny from the crazy wizard-sage of the Spiral Tower - if his automaton rivals don't swoop
   in and steal the coffin first.
+
+::: entry-link
+target = "ref/rule/magic-items-gg"
+title = "Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/high-or-low-magic"
+title = "High or Low Magic?"
+:::
+
+::: entry-link
+target = "ref/rule/reducing-magic-with-rules-adjustments"
+title = "Reducing Magic with Rules Adjustments"
+:::
+
+::: entry-link
+target = "ref/rule/reducing-magic-with-world-description"
+title = "Reducing Magic with World Description"
+:::
+
+::: entry-link
+target = "ref/rule/magic-shops"
+title = "Magic Shops"
+:::
+
+::: entry-link
+target = "ref/rule/types-of-magic-shops"
+title = "Types of Magic Shops"
+:::
+
+::: entry-link
+target = "ref/rule/story-items"
+title = "Story Items"
+:::
+
+::: entry-link
+target = "ref/rule/trouble-items"
+title = "Trouble Items"
+:::

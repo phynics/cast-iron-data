@@ -83,3 +83,73 @@ subversive or manipulative. Ideally, everyone at the game table is there to have
 GM should make clear her attempts to minimize conflicts and improve the game for everyone. Players
 should also take responsibility - the more they respect and understand each other, the less the GM
 needs these suggestions.
+
+::: entry-link
+target = "ref/rule/antagonist"
+title = "Antagonist"
+:::
+
+::: entry-link
+target = "ref/rule/continuity-expert"
+title = "Continuity Expert"
+:::
+
+::: entry-link
+target = "ref/rule/diva"
+title = "Diva"
+:::
+
+::: entry-link
+target = "ref/rule/entrepreneur"
+title = "Entrepreneur"
+:::
+
+::: entry-link
+target = "ref/rule/flake"
+title = "Flake"
+:::
+
+::: entry-link
+target = "ref/rule/glass-jaw"
+title = "Glass Jaw"
+:::
+
+::: entry-link
+target = "ref/rule/loner"
+title = "Loner"
+:::
+
+::: entry-link
+target = "ref/rule/lump"
+title = "Lump"
+:::
+
+::: entry-link
+target = "ref/rule/one-trick-pony"
+title = "One-Trick Pony"
+:::
+
+::: entry-link
+target = "ref/rule/multitask-master"
+title = "Multitask Master"
+:::
+
+::: entry-link
+target = "ref/rule/power-gamer"
+title = "Power Gamer"
+:::
+
+::: entry-link
+target = "ref/rule/rules-lawyer"
+title = "Rules Lawyer"
+:::
+
+::: entry-link
+target = "ref/rule/tagalong"
+title = "Tagalong"
+:::
+
+::: entry-link
+target = "ref/rule/thespian"
+title = "Thespian"
+:::

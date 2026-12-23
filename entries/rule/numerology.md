@@ -48,3 +48,13 @@ logarithmic spirals (such as those found in nautilus shells) are symbols of eter
 maintains the same shape at every point. Sacred geometry is used extensively in architecture,
 construction, and spellcraft; sacred geometers seek out and manipulate potent shapes and ratios in
 order to design magically conductive temples, pinpoint locations of power, and augment spellcasting.
+
+::: entry-link
+target = "ref/rule/numerology-on-golarion"
+title = "Numerology on Golarion"
+:::
+
+::: entry-link
+target = "ref/rule/mathematical-spellcasting"
+title = "Mathematical Spellcasting"
+:::

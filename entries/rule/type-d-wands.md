@@ -61,3 +61,23 @@ kind = "none"
 |80-86|[Resistance](ref/spell/resistance)|375 gp|
 |87-94|[Spark](ref/spell/spark)|375 gp|
 |95-100|[Virtue](ref/spell/virtue)|375 gp|
+
+::: entry-link
+target = "ref/rule/tdw-1"
+title = "1st-Level Wands"
+:::
+
+::: entry-link
+target = "ref/rule/tdw-2"
+title = "2nd-Level Wands"
+:::
+
+::: entry-link
+target = "ref/rule/tdw-3"
+title = "3rd-Level Wands"
+:::
+
+::: entry-link
+target = "ref/rule/tdw-4"
+title = "4th-Level Wands"
+:::
