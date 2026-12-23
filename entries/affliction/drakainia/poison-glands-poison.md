@@ -16,10 +16,9 @@ page = "77"
 kind = "none"
 +++
 
-**Type:** Poison (Contact-injury)
-
-**Save:** Fortitude 10 + 1/2 the creature's HD + its Con modifier
-
-**Effect:** Constitution damage 1d3
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Contact-injury)
+Save: Fortitude 10 + 1/2 the creature's HD + its Con modifier
+Effect: Constitution damage 1d3
+Cure: 1 save
+:::

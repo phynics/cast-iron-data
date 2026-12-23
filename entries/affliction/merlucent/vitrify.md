@@ -16,16 +16,13 @@ page = "90"
 kind = "none"
 +++
 
-**Type:** Infestation (Implantation)
-
-**Save:** Fortitude DC 12
-
-**Onset:** 12 hours
-
-**Frequency:** 1/day
-
-**Effect:** Intelligence damage 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Infestation (Implantation)
+Save: Fortitude DC 12
+Onset: 12 hours
+Frequency: 1/day
+Effect: Intelligence damage 1d4
+Cure: 2 consecutive saves
+:::
 
 The save DC is Charisma-based.

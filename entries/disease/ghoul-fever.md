@@ -15,17 +15,14 @@ page = "146"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 13
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d3 Con and 1d3 Dex damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 13
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d3 Con and 1d3 Dex damage
+Cure: 2 consecutive saves
+:::
 
 The save DC is Charisma-based. A humanoid who dies of ghoul fever rises as a
 [ghoul](ref/monster/ghoul) at the next midnight. A humanoid who becomes a ghoul in this way retains

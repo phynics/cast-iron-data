@@ -18,17 +18,14 @@ page = "132"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1d6 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Dex damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 14
+Onset: 1d6 days
+Frequency: 1/day
+Effect: 1d4 Dex damage
+Cure: 2 consecutive saves
+:::
 
 Each time someone takes Dexterity damage from tetanus, there's a 50% chance his jaw muscles stiffen,
 preventing speech and the use of spells with verbal components for the next 24 hours.

@@ -15,21 +15,15 @@ page = "27"
 kind = "none"
 +++
 
-**Type:** inhaled
-
-**Addiction:** minor
-
-**Fortitude DC:** 15
-
-**Price:** 15 gp
-
-**Effect:** 1d4 × 10 minutes; the user gains the benefits of a constant
-[detect magic](ref/spell/detect-magic) effect, but she treats illumination in the area as
-[dim light](ref/rule/vision-and-light); areas of dim light and darkness are treated as darkness
-
-**Secondary effect:** 1 hour; the user gains the [dazzled](ref/misc/dazzled) condition
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: inhaled
+Addiction: minor
+Fortitude DC: 15
+Price: 15 gp
+Effect: 1d4 × 10 minutes; the user gains the benefits of a constant [detect magic](ref/spell/detect-magic) effect, but she treats illumination in the area as [dim light](ref/rule/vision-and-light); areas of dim light and darkness are treated as darkness
+Secondary effect: 1 hour; the user gains the [dazzled](ref/misc/dazzled) condition
+Damage: Wisdom 1d2
+:::
 
 Dilettantes pursue the visions from magesight simply for the wonder of the experience, while
 back-alley shopkeeps in Absalom, Katapesh, Katheer, and other major trade cities rely on it to

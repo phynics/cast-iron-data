@@ -20,21 +20,17 @@ recognize they are not entirely real.
 
 **Foreboding Mist**
 
-**Challenge rating:** 3
-
-**XP** 800\
-NE persistent haunt (15-ft. radius)\
-**Caster Level** 3rd
-
-**Notice:** Perception DC 15 (to notice a chill fog forming)
-
-**Hit points:** 13
-
-**Weakness:** [slow](ref/spell/slow)
-
-**Trigger:** proximity
-
-**Reset:** 1 hour
+::: statblock
+CR: 3
+XP: 800
+Alignment and area: NE persistent haunt (15-ft. radius)
+Caster Level: 3rd
+Notice: Perception DC 15 (to notice a chill fog forming)
+hp: 13
+Weakness: [slow](ref/spell/slow)
+Trigger: proximity
+Reset: 1 hour
+:::
 
 ### Effect
 

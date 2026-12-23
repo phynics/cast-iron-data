@@ -34,7 +34,9 @@ HERE = Path(__file__).resolve().parent
 CORPUS = HERE.parent
 TABLE = HERE / 'disease-effects-272.tsv'
 STATUSES = {'matches', 'rewrite', 'tail-in-body', 'no-pdf'}
-EFFECT = re.compile(r'^\*\*(Effect|Initial effect):\*\* (.*?)(?=\n\n)', re.S | re.M)
+# The row is a `::: statblock` line (#601); the paragraph form stays readable.
+EFFECT = re.compile(r'^(?:\*\*(?P<bold>Effect|Initial effect):\*\* (?P<para>(?s:.*?))(?=\n\n)'
+                    r'|(?P<row>Effect|Initial effect): (?P<line>.*)$)', re.M)
 WIDTH = 100
 
 
@@ -57,7 +59,7 @@ def current(text):
     match = EFFECT.search(text)
     if not match:
         return None, None
-    return match, re.sub(r'\s*\n\s*', ' ', match.group(2))
+    return match, re.sub(r'\s*\n\s*', ' ', match['para'] or match['line'])
 
 
 def wrapped(label, value):
@@ -94,8 +96,11 @@ def main():
 
     if args.write:
         for row, path, text, match in pending:
-            label = match.group(1)
-            text = text[:match.start()] + wrapped(label, row['printed_effect']) + text[match.end():]
+            if match['row']:
+                new = f"{match['row']}: {row['printed_effect']}"
+            else:
+                new = wrapped(match['bold'], row['printed_effect'])
+            text = text[:match.start()] + new + text[match.end():]
             path.write_text(text)
         print(f'rewrote {len(pending)} Effect lines')
         pending = []

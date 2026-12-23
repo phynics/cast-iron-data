@@ -19,21 +19,17 @@ around significant areas.
 
 **Cold Spot**
 
-**Challenge rating:** 1
-
-**XP** 400\
-NE haunt (5-ft. radius)\
-**Caster Level** 1st
-
-**Notice:** Perception DC 20 (to feel the temperature dropping)
-
-**Hit points:** 2
-
-**Weakness:** fire (these effects can damage the haunt)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 1
+XP: 400
+Alignment and area: NE haunt (5-ft. radius)
+Caster Level: 1st
+Notice: Perception DC 20 (to feel the temperature dropping)
+hp: 2
+Weakness: fire (these effects can damage the haunt)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

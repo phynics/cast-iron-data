@@ -32,23 +32,18 @@ the duel still rages at the site of their battle, and the charred ground tells t
 
 **Arcane Storm**
 
-**Challenge rating:** 6
-
-**XP** 2,400\
-N persistent variant haunt (30-ft. radius)\
-**Aura** faint evocation\
-**Caster Level** 5th
-
-**Notice:** Perception or Spellcraft DC 20 (to hear the sound of clashing energy or deduce the
-effect from the charred ground)
-
-**Hit points:** 27
-
-**Weakness:** energy damage (immune to positive energy)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 6
+XP: 2,400
+Alignment and area: N persistent variant haunt (30-ft. radius)
+Aura: faint evocation
+Caster Level: 5th
+Notice: Perception or Spellcraft DC 20 (to hear the sound of clashing energy or deduce the effect from the charred ground)
+hp: 27
+Weakness: energy damage (immune to positive energy)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

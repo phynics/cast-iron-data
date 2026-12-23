@@ -18,11 +18,13 @@ page = "251"
 kind = "none"
 +++
 
-**Type** greater madness; **Save DC** 20\
-**Onset** 2d6 days\
-**Effect** -6 penalty on Will saving throws and Wisdom-based checks, and disassociated identities
-(see below)\
-**Dormancy Effect** -2 penalty on Will saving throws and Wisdom-based checks
+::: statblock
+Type: greater madness
+Save DC: 20
+Onset: 2d6 days
+Effect: -6 penalty on Will saving throws and Wisdom-based checks, and disassociated identities (see below)
+Dormancy Effect: -2 penalty on Will saving throws and Wisdom-based checks
+:::
 
 This is a complicated affliction that manifests as two or more distinct and different personalities
 in the same mind. The number of personalities is up to the GM, as is the nature of the
@@ -43,10 +45,12 @@ violently, that the other personalities exist.
 
 ### Multiple Personality Disorder (original rules version)
 
-**Type** insanity; **Save** Will DC 19\
-**Onset** 2d6 days\
-**Effect** -6 penalty on Will saving throws and Wisdom-based skill checks; multiple personalities
-(see below)
+::: statblock
+Type: insanity
+Save: Will DC 19
+Onset: 2d6 days
+Effect: -6 penalty on Will saving throws and Wisdom-based skill checks; multiple personalities (see below)
+:::
 
 This is a complicated disorder that manifests as 1 or more distinct and different personalities
 within the same body and mind. The number of additional personalities the victim manifests equals

@@ -15,18 +15,13 @@ page = "422"
 kind = "none"
 +++
 
-**Type:** Magic
-
-**Challenge rating:** 17
-
-**Perception DC:** 29
-
-**Disable Device DC:** 29
-
-**Trigger:** proximity (alarm)
-
-**Effect:** spell effect ([heightened](ref/feat/heighten-spell)
-[lightning bolt](ref/spell/lightning-bolt), 8d6 electricity damage, DC 16 Reflex save for half);
-multiple targets (all targets in a 60-ft.-square chamber); **Duration:** 1d6 rounds
-
-**Reset:** none
+::: statblock
+Type: Magic
+CR: 17
+Perception: DC 29
+Disable Device: DC 29
+Trigger: proximity (alarm)
+Effect: spell effect ([heightened](ref/feat/heighten-spell) [lightning bolt](ref/spell/lightning-bolt), 8d6 electricity damage, DC 16 Reflex save for half); multiple targets (all targets in a 60-ft.-square chamber)
+Duration: 1d6 rounds
+Reset: none
+:::

@@ -15,17 +15,12 @@ page = "421"
 kind = "none"
 +++
 
-**Type:** Magic
-
-**Challenge rating:** 10
-
-**Perception DC:** 34
-
-**Disable Device DC:** 34
-
-**Trigger:** visual (true seeing)
-
-**Effect:** spell effect ([energy drain](ref/spell/energy-drain), Atk +10 ranged touch, 2d4
-temporary negative levels, DC 23 Fortitude negates after 24 hours)
-
-**Reset:** none
+::: statblock
+Type: Magic
+CR: 10
+Perception: DC 34
+Disable Device: DC 34
+Trigger: visual (true seeing)
+Effect: spell effect ([energy drain](ref/spell/energy-drain), Atk +10 ranged touch, 2d4 temporary negative levels, DC 23 Fortitude negates after 24 hours)
+Reset: none
+:::

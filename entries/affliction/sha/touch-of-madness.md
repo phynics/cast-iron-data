@@ -19,14 +19,11 @@ page = "86"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 15
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** Wisdom damage 1d4 and Charisma damage 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 15
+Onset: 1d3 days
+Frequency: 1/day
+Effect: Wisdom damage 1d4 and Charisma damage 1d4
+Cure: 2 consecutive saves
+:::

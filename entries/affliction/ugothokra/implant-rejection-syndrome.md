@@ -16,17 +16,14 @@ page = "89"
 kind = "none"
 +++
 
-**Type:** Disease (Disease-injury or contact)
-
-**Save:** Fortitude DC 19
-
-**Onset:** 1d4 days
-
-**Frequency:** 1/day
-
-**Effect:** Constitution drain 1d2, Intelligence drain 1d2, and implant rejection
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Disease-injury or contact)
+Save: Fortitude DC 19
+Onset: 1d4 days
+Frequency: 1/day
+Effect: Constitution drain 1d2, Intelligence drain 1d2, and implant rejection
+Cure: 2 consecutive saves
+:::
 
 This insidious sickness is particularly devastating to creatures with cybernetic implants. Such
 creatures take a -2 penalty on all saving throws attempted to resist this disease. Further, each

@@ -15,11 +15,13 @@ page = "185"
 kind = "none"
 +++
 
-**Type** lesser madness; **Save DC** 16\
-**Onset** 1 day\
-**Effect** Each night when the afflicted character sleeps, she must succeed at a saving throw or
-wake up [fatigued](ref/misc/fatigued) (see below).\
-**Dormancy Effect** None
+::: statblock
+Type: lesser madness
+Save DC: 16
+Onset: 1 day
+Effect: Each night when the afflicted character sleeps, she must succeed at a saving throw or wake up [fatigued](ref/misc/fatigued) (see below).
+Dormancy Effect: None
+:::
 
 A character suffering from night terrors is plagued by persistent terrifying dreams, worry, or
 terror that impedes her from getting restful sleep. Each night the afflicted character must succeed

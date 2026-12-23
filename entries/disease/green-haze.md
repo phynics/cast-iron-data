@@ -15,14 +15,11 @@ page = "7"
 kind = "none"
 +++
 
-**Type:** Disease (Contact)
-
-**Save:** Fortitude DC 13
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** -4 on Perception checks, target is permanently blinded if fails 3 saves
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact)
+Save: Fortitude DC 13
+Onset: 1 day
+Frequency: 1/day
+Effect: -4 on Perception checks, target is permanently blinded if fails 3 saves
+Cure: 2 consecutive saves
+:::

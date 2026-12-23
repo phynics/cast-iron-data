@@ -16,10 +16,9 @@ page = "61"
 kind = "none"
 +++
 
-**Type:** Curse (Grapple-injury)
-
-**Save:** Fortitude DC 20
-
-**Frequency:** 1/day
-
-**Effect:** Dexterity damage 1d4 and when Dex reaches 0, target transforms into a tree
+::: statblock
+Type: Curse (Grapple-injury)
+Save: Fortitude DC 20
+Frequency: 1/day
+Effect: Dexterity damage 1d4 and when Dex reaches 0, target transforms into a tree
+:::

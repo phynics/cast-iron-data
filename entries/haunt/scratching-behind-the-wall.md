@@ -20,19 +20,16 @@ awoke the following day, and her desperate attempts to escape infuse the walls t
 
 **Scratching Behind the Wall**
 
-**Challenge rating:** 1/2
-
-**XP** 200\
-CE haunt (5-ft.-by-10-ft. hallway)\
-**Caster Level** 1st
-
-**Notice:** Perception DC 15 (to hear the faint scream behind the wall)
-
-**Hit points:** 1
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 1/2
+XP: 200
+Alignment and area: CE haunt (5-ft.-by-10-ft. hallway)
+Caster Level: 1st
+Notice: Perception DC 15 (to hear the faint scream behind the wall)
+hp: 1
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

@@ -16,14 +16,11 @@ page = "33"
 kind = "none"
 +++
 
-**Type:** Poison (Injury)
-
-**Save:** Fortitude DC 14
-
-**Frequency:** 1/round for 6 rounds
-
-**Initial effect:** Constitution drain 1
-
-**Secondary effect:** Dexterity damage 1d3
-
-**Cure:** 2 saves
+::: statblock
+Type: Poison (Injury)
+Save: Fortitude DC 14
+Frequency: 1/round for 6 rounds
+Initial effect: Constitution drain 1
+Secondary effect: Dexterity damage 1d3
+Cure: 2 saves
+:::

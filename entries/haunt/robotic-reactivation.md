@@ -20,22 +20,17 @@ scattered wreckage, waiting for a signal or a stray surge of power to reactivate
 
 **Robotic Reactivation**
 
-**Challenge rating:** 8
-
-**XP** 4,800\
-N chained persistent variant haunt (20-ft. radius centered on the activated robot)\
-**Caster Level** 8th
-
-**Notice:** Perception DC 20 (to hear whirring mechanisms springing to life)
-
-**Hit points:** 36
-
-**Weakness:** harmed by [Disable Device](ref/skill/disable-device) DC 23 and electricity effects
-(immune to positive energy)
-
-**Trigger:** proximity
-
-**Reset:** 1 hour
+::: statblock
+CR: 8
+XP: 4,800
+Alignment and area: N chained persistent variant haunt (20-ft. radius centered on the activated robot)
+Caster Level: 8th
+Notice: Perception DC 20 (to hear whirring mechanisms springing to life)
+hp: 36
+Weakness: harmed by [Disable Device](ref/skill/disable-device) DC 23 and electricity effects (immune to positive energy)
+Trigger: proximity
+Reset: 1 hour
+:::
 
 ### Effect
 

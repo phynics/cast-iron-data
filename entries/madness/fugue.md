@@ -15,10 +15,13 @@ page = "184"
 kind = "none"
 +++
 
-**Type** lesser madness; **Save DC** 18\
-**Onset** 1d4 days\
-**Effect** -2 penalty on Will saving throws and skill checks, and some memory loss (see below)\
-**Dormancy Effect** -2 penalty on Will saving throws
+::: statblock
+Type: lesser madness
+Save DC: 18
+Onset: 1d4 days
+Effect: -2 penalty on Will saving throws and skill checks, and some memory loss (see below)
+Dormancy Effect: -2 penalty on Will saving throws
+:::
 
 A character suffering from a fugue cannot remember things; her name and her past are all equal
 mysteries. While the character can build new memories, she has trouble accessing those gained before

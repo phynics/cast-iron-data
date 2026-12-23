@@ -16,14 +16,12 @@ page = "12"
 kind = "none"
 +++
 
-**Type:** Poison (Poison-injury)
-
-**Save:** Fortitude DC 15
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1 and abyssal torment
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Poison-injury)
+Save: Fortitude DC 15
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1 and abyssal torment
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

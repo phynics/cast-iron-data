@@ -15,15 +15,11 @@ page = "67"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Dex damage, and any nonlethal damage incurred from being in a cold environment
-becomes lethal damage (though it can still cause hypothermia)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 16
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Dex damage, and any nonlethal damage incurred from being in a cold environment becomes lethal damage (though it can still cause hypothermia)
+Cure: 2 consecutive saves
+:::

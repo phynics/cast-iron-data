@@ -16,12 +16,10 @@ page = "256"
 kind = "none"
 +++
 
-**Type:** Poison (Spray-contact)
-
-**Save:** Fortitude DC 30
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d4 and permanent [blindness](ref/misc/blinded)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Spray-contact)
+Save: Fortitude DC 30
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d4 and permanent [blindness](ref/misc/blinded)
+Cure: 2 consecutive saves
+:::

@@ -16,17 +16,13 @@ page = "50"
 kind = "none"
 +++
 
-**Type:** Curse (Curse and disease)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d8
-
-**Cure:** Successfully casting both [remove curse](ref/spell/remove-curse) and
-[remove disease](ref/spell/remove-disease) within 1 minute of each other.
+::: statblock
+Type: Curse (Curse and disease)
+Save: Fortitude DC 16
+Onset: 1 minute
+Frequency: 1/day
+Effect: Strength damage 1d8
+Cure: Successfully casting both [remove curse](ref/spell/remove-curse) and [remove disease](ref/spell/remove-disease) within 1 minute of each other.
+:::
 
 Upon death, the victim becomes a plague shadow

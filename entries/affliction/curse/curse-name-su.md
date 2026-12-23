@@ -16,10 +16,9 @@ page = "291"
 kind = "none"
 +++
 
-**Type:** Curse (Slam-contact)
-
-**Save:** Will DC 14
-
-**Frequency:** 1/day
-
-**Effect:** Strength drain 1d4
+::: statblock
+Type: Curse (Slam-contact)
+Save: Will DC 14
+Frequency: 1/day
+Effect: Strength drain 1d4
+:::

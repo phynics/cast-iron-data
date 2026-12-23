@@ -19,14 +19,12 @@ page = "86"
 kind = "none"
 +++
 
-**Type:** Poison (Head-fruit-ingested)
-
-**Save:** Fortitude DC 22
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Wisdom damage 1d3 and [confused](ref/misc/confused) for 1 round
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Head-fruit-ingested)
+Save: Fortitude DC 22
+Frequency: 1/round for 6 rounds
+Effect: Wisdom damage 1d3 and [confused](ref/misc/confused) for 1 round
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

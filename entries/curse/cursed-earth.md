@@ -15,8 +15,8 @@ page = "143"
 kind = "none"
 +++
 
-**Type:** Curse (Regional curse)
-
-**Save:** Will DC 23
-
-**Effect:** The area is cursed with famine, living death, or plague, as described in cursed earth.
+::: statblock
+Type: Curse (Regional curse)
+Save: Will DC 23
+Effect: The area is cursed with famine, living death, or plague, as described in cursed earth.
+:::

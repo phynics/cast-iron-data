@@ -15,18 +15,14 @@ page = "23"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** minor
-
-**Fortitude DC:** 14
-
-**Price:** 25 gp
-
-**Effect:** 2 hours; +2 on Knowledge (arcana, planes, or religion) and Spellcraft checks, victim is
-distracted for the purposes of [Perception](ref/skill/perception) checks
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: ingested
+Addiction: minor
+Fortitude DC: 14
+Price: 25 gp
+Effect: 2 hours; +2 on Knowledge (arcana, planes, or religion) and Spellcraft checks, victim is distracted for the purposes of [Perception](ref/skill/perception) checks
+Damage: Wisdom 1d2
+:::
 
 Refined from the thorns of [bloodbrush](ref/monster/bloodbrush), this extract numbs the senses and
 evokes vivid hallucinations, heightened awareness, and altered thought processes. Although repeated

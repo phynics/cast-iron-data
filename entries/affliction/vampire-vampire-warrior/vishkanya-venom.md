@@ -16,12 +16,10 @@ page = "240"
 kind = "none"
 +++
 
-**Type:** Poison (Weapon-injury)
-
-**Save:** Fortitude DC 17
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Dexterity damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Weapon-injury)
+Save: Fortitude DC 17
+Frequency: 1/round for 6 rounds
+Effect: Dexterity damage 1d2
+Cure: 1 save
+:::

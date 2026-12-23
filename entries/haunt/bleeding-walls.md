@@ -14,19 +14,16 @@ page = "243"
 kind = "none"
 +++
 
-**Challenge rating:** 5
-
-**XP** 1,600\
-CE haunt (5ft. by 20 ft. hallway)\
-**Caster Level** 5th
-
-**Notice:** Perception DC 20 (to hear the sound of soft sobbing)
-
-**Hit points:** 10
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 5
+XP: 1,600
+Alignment and area: CE haunt (5ft. by 20 ft. hallway)
+Caster Level: 5th
+Notice: Perception DC 20 (to hear the sound of soft sobbing)
+hp: 10
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

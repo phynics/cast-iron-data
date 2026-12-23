@@ -16,12 +16,10 @@ page = "232"
 kind = "none"
 +++
 
-**Type:** Disease
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** 1 point of damage to any one ability score (chosen when the monster gains this option)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease
+Onset: 1d3 days
+Frequency: 1/day
+Effect: 1 point of damage to any one ability score (chosen when the monster gains this option)
+Cure: 2 consecutive saves
+:::

@@ -15,17 +15,12 @@ page = "421"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 8
-
-**Perception DC:** 25
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** poison gas ([insanity mist](ref/eq-poison/insanity-mist)); never miss; onset delay (1
-round); multiple targets (all targets in a 10-ft.-by-10-ft. room)
-
-**Reset:** repair
+::: statblock
+Type: Mechanical
+CR: 8
+Perception: DC 25
+Disable Device: DC 20
+Trigger: location
+Effect: poison gas ([insanity mist](ref/eq-poison/insanity-mist)); never miss; onset delay (1 round); multiple targets (all targets in a 10-ft.-by-10-ft. room)
+Reset: repair
+:::

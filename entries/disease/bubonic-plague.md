@@ -15,14 +15,11 @@ page = "557"
 kind = "none"
 +++
 
-**Type:** Disease (Injury or inhaled)
-
-**Save:** Fortitude DC 17
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Con damage and 1 Cha damage and target is fatigued
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury or inhaled)
+Save: Fortitude DC 17
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Con damage and 1 Cha damage and target is fatigued
+Cure: 2 consecutive saves
+:::

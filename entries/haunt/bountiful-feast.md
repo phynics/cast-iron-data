@@ -14,19 +14,16 @@ page = "65"
 kind = "none"
 +++
 
-**Challenge rating:** 8
-
-**XP** 4,800\
-N persistent botanical haunt (up to 40-foot radius)\
-**Caster Level** 8th
-
-**Notice:** Knowledge (nature) or Survival DC 25 (to notice abnormalities in its fruits)
-
-**Hit points:** 72
-
-**Trigger:** touch
-
-**Reset:** 1 hour
+::: statblock
+CR: 8
+XP: 4,800
+Alignment and area: N persistent botanical haunt (up to 40-foot radius)
+Caster Level: 8th
+Notice: Knowledge (nature) or Survival DC 25 (to notice abnormalities in its fruits)
+hp: 72
+Trigger: touch
+Reset: 1 hour
+:::
 
 ### Effect
 
@@ -40,15 +37,13 @@ These seeds have two effects. First, the poison is a powerful neurotoxin that pa
 
 **Bountiful Feast**
 
-**Type:** Poison (contact)
-
-**Save:** Fortitude DC 20
-
-**Frequency:** 1/round for 10 rounds
-
-**Effect:** paralysis for 1 round
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (contact)
+Save: Fortitude DC 20
+Frequency: 1/round for 10 rounds
+Effect: paralysis for 1 round
+Cure: 2 consecutive saves
+:::
 
 Second, the seeds quickly feed upon unmoving prey; on each round that an infested creature does not
 spend a move action to move at least 10 feet, it must succeed at a DC 18 Fortitude save or take 1d6

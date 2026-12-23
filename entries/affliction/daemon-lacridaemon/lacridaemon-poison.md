@@ -19,12 +19,10 @@ page = "48"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 14
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Wisdom damage 1 and [staggered](ref/misc/staggered) for 1 round
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 14
+Frequency: 1/round for 6 rounds
+Effect: Wisdom damage 1 and [staggered](ref/misc/staggered) for 1 round
+Cure: 2 consecutive saves
+:::

@@ -15,18 +15,14 @@ page = "53"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** moderate
-
-**Fortitude DC:** 20
-
-**Price:** 150 gp
-
-**Effect:** 30 minutes; +1d4 Str and +1d3 [Dex damage](ref/rule/ability-damage-drain), then slowed
-(as per the spell [slow](ref/spell/slow)) for 3 hours
-
-**Damage:** Constitution 1d4
+::: statblock
+Type: ingested
+Addiction: moderate
+Fortitude DC: 20
+Price: 150 gp
+Effect: 30 minutes; +1d4 Str and +1d3 [Dex damage](ref/rule/ability-damage-drain), then slowed (as per the spell [slow](ref/spell/slow)) for 3 hours
+Damage: Constitution 1d4
+:::
 
 Blood sap is distilled from the crimson sap exuded by a pale green vine native to swamplands in the
 Mwangi Expanse. Users of this deep red syrup justify the negative effects of the drug with their

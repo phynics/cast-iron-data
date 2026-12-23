@@ -19,12 +19,11 @@ page = "90"
 kind = "none"
 +++
 
-**Type:** Curse (Bite-injury)
-
-**Save:** Will DC 23
-
-**Frequency:** 1 day
-
-**Effect:** Charisma damage 1 and permanently [silenced](ref/spell/silence) after 4 Cha damage
+::: statblock
+Type: Curse (Bite-injury)
+Save: Will DC 23
+Frequency: 1 day
+Effect: Charisma damage 1 and permanently [silenced](ref/spell/silence) after 4 Cha damage
+:::
 
 Fully healing the Cha damage cures the silence. The save DC is Charisma-based.

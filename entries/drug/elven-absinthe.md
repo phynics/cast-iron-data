@@ -15,14 +15,11 @@ page = "237"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** moderate
-
-**Fortitude DC:** 16
-
-**Price:** 500 gp
-
-**Effect:** 1 hour; +1d4 Cha
-
-**Damage:** Constitution 1d4
+::: statblock
+Type: ingested
+Addiction: moderate
+Fortitude DC: 16
+Price: 500 gp
+Effect: 1 hour; +1d4 Cha
+Damage: Constitution 1d4
+:::

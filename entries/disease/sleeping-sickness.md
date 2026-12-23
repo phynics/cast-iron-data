@@ -18,17 +18,14 @@ page = "84"
 kind = "none"
 +++
 
-**Type:** Disease (Injury (parasite))
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1d2 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Wis damage and target is fatigued
-
-**Cure:** 2 consecutive saves or arsenic (see text)
+::: statblock
+Type: Disease (Injury (parasite))
+Save: Fortitude DC 14
+Onset: 1d2 days
+Frequency: 1/day
+Effect: 1d4 Wis damage and target is fatigued
+Cure: 2 consecutive saves or arsenic (see text)
+:::
 
 **Sources:** Pathfinder \#38: Racing to Ruin pg 84\
 Endemic throughout the Sodden Lands and the Mwangi Expanse, the parasitic affliction known as

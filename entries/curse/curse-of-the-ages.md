@@ -15,10 +15,9 @@ page = "557"
 kind = "none"
 +++
 
-**Type:** Curse
-
-**Save:** Will DC 17
-
-**Frequency:** 1/day
-
-**Effect:** Age one year
+::: statblock
+Type: Curse
+Save: Will DC 17
+Frequency: 1/day
+Effect: Age one year
+:::

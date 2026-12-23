@@ -33,7 +33,7 @@ Ref: +2
 Will: +9
 Special Attacks: precision targeting
 Ability Scores: Str -, Dex -, Con -, Int 14, Wis 16, Cha 14
-Feats: Alertness, Improved Initiative, Point-Blank Shot, Precise Shot, TechnologistB
+Feats: Alertness, Improved Initiative, Point-Blank Shot, Precise Shot, Technologist^B^
 Skills: Bluff +10, Diplomacy +10, Intimidate +10, Knowledge (engineering, geography) +10, Perception +16, Profession (soldier) +11, Sense Motive +16
 Languages: Androffan, Common, Hallit
 :::

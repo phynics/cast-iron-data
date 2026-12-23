@@ -15,21 +15,15 @@ page = "28"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** minor
-
-**Fortitude DC:** 20
-
-**Price:** 500 gp
-
-**Effect:** 1d4 hours; +1d4 [Wis damage](ref/rule/ability-damage-drain), roll on the _Numerian
-Fluids Side Effects_ table
-
-**Secondary effect:** after the initial 1d4 hours; -5 penalty to Perception and Sense Motive checks,
--2 penalty on saving throws against mind-affecting effects for 2d4 hours
-
-**Damage:** Constitution 1d2
+::: statblock
+Type: ingested
+Addiction: minor
+Fortitude DC: 20
+Price: 500 gp
+Effect: 1d4 hours; +1d4 [Wis damage](ref/rule/ability-damage-drain), roll on the _Numerian Fluids Side Effects_ table
+Secondary effect: after the initial 1d4 hours; -5 penalty to Perception and Sense Motive checks, -2 penalty on saving throws against mind-affecting effects for 2d4 hours
+Damage: Constitution 1d2
+:::
 
 Over the centuries, strange fluids have seeped from the wreckage of Silver Mount and other crash
 sites. Engine fluid, coolant, hydraulic fluids, and stranger substances have mixed together, the
