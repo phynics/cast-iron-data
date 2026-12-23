@@ -55959,6 +55959,10 @@ path = "ref/arc-ranger/sword-devil"
 reason = "no publication with a Section 15 notice or a notice-pending decision (pathfinder-worldscape-1); redistribution cannot be established"
 
 [[rejected]]
+path = "ref/carried/advanced-race-guide/races/drow/new-racial-rules/drow-feats/spider-step"
+reason = "duplicate of ref/feat/spider-climber"
+
+[[rejected]]
 path = "ref/carried/ultimate-combat/rules/mastering-combat/eastern-armor-and-weapons/eastern-armor/stone-coat"
 reason = "duplicate of ref/eq-armor/lamellar-stone"
 
@@ -56537,6 +56541,10 @@ reason = "duplicate of ref/carried/advanced-race-guide/rules/core-races"
 [[rejected]]
 path = "ref/rule/less-common-races"
 reason = "duplicate of ref/carried/advanced-race-guide/rules/featured-races"
+
+[[rejected]]
+path = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
+reason = "duplicate of ref/magic-wondrous/high-elven-bracers"
 
 [[rejected]]
 path = "ref/carried/ultimate-magic/spells/age-resistance/greater"

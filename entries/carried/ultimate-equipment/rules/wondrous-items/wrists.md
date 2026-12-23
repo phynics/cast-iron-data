@@ -383,11 +383,6 @@ title = "Duelist's Vambraces"
 :::
 
 ::: entry-link
-target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/gauntlets-of-skill-at-arms"
-title = "High Elven Bracers"
-:::
-
-::: entry-link
 target = "ref/magic-wondrous/inquisitors-bastion-vambraces"
 title = "Inquisitor's Bastion Vambraces"
 :::
