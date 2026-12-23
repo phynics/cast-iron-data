@@ -15,17 +15,14 @@ page = "293"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** severe
-
-**Fortitude DC:** 18
-
-**Price:** 25 gp
-
-**Effect:** 1 hour; +1 alchemical bonus to Constitution, -2 penalty on Wisdom-based skill checks
-
-**Damage:** Constitution 1d2
+::: statblock
+Type: ingested
+Addiction: severe
+Fortitude DC: 18
+Price: 25 gp
+Effect: 1 hour; +1 alchemical bonus to Constitution, -2 penalty on Wisdom-based skill checks
+Damage: Constitution 1d2
+:::
 
 Razmir's faithful utilize a number of tools to help them control the populace, but few are more
 insidious than the tears of Razmir. This alchemical concoction contains mild narcotics and

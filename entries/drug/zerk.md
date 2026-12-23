@@ -15,15 +15,11 @@ page = "237"
 kind = "none"
 +++
 
-**Type:** injury
-
-**Addiction:** minor
-
-**Fortitude DC:** 18
-
-**Price:** 50 gp
-
-**Effect:** 1 hour; +1 alchemical bonus to initiative. If addicted, the user also gains a +1d4
-alchemical bonus to Strength for as long as he is addicted
-
-**Damage:** Constitution 1d2
+::: statblock
+Type: injury
+Addiction: minor
+Fortitude DC: 18
+Price: 50 gp
+Effect: 1 hour; +1 alchemical bonus to initiative. If addicted, the user also gains a +1d4 alchemical bonus to Strength for as long as he is addicted
+Damage: Constitution 1d2
+:::

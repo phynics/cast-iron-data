@@ -16,12 +16,10 @@ page = "84"
 kind = "none"
 +++
 
-**Type:** Poison (slam-contact)
-
-**Save:** Fortitude DC 18
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution drain 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (slam-contact)
+Save: Fortitude DC 18
+Frequency: 1/round for 6 rounds
+Effect: Constitution drain 1d4
+Cure: 2 consecutive saves
+:::

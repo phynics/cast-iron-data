@@ -22,21 +22,17 @@ alternative.
 
 **Belated Arrival**
 
-**Challenge rating:** 5
-
-**XP** 1,600\
-N chained haunt (25-ft. radius)\
-**Caster Level** 9th
-
-**Notice:** Perception DC 20 (to hear running footsteps)
-
-**Hit points:** 22
-
-**Weakness:** [slow](ref/spell/slow)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 5
+XP: 1,600
+Alignment and area: N chained haunt (25-ft. radius)
+Caster Level: 9th
+Notice: Perception DC 20 (to hear running footsteps)
+hp: 22
+Weakness: [slow](ref/spell/slow)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

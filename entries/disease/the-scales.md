@@ -15,17 +15,14 @@ page = "8"
 kind = "none"
 +++
 
-**Type:** Disease (Contact or injury)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1d4 days
-
-**Frequency:** 1/2 days
-
-**Effect:** 1d2 Dex damage and 1d2 Cha damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact or injury)
+Save: Fortitude DC 16
+Onset: 1d4 days
+Frequency: 1/2 days
+Effect: 1d2 Dex damage and 1d2 Cha damage
+Cure: 2 consecutive saves
+:::
 
 Reptiles and creatures with the reptilian subtype receive a -2 penalty on saving throws and require
 3 consecutive saves to recover.

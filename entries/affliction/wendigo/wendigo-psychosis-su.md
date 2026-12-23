@@ -19,23 +19,13 @@ page = "89"
 kind = "none"
 +++
 
-**Type:** Curse (Curse-Nightmare or wind walk)
-
-**Save:** Will DC 26
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 [Wis drain](ref/rule/ability-damage-drain) (minimum Wis 1). When a victim's Wisdom
-reaches 1, it seeks an individual of its race to kill and devour. After completing this act, the
-victim takes off at a run, and in 1d4 rounds sprints up into the sky at such a speed that its feet
-burn away into jagged stumps. The transformation into a wendigo takes 2d6 minutes as the victim wind
-walks across the sky. Once the transformation is complete, the victim is effectively dead, replaced
-by a new wendigo. [Miracle](ref/spell/miracle), [true resurrection](ref/spell/true-resurrection), or
-[wish](ref/spell/wish) can restore such a victim to life, yet doing so does not harm the new
-wendigo.
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Curse (Curse-Nightmare or wind walk)
+Save: Will DC 26
+Onset: 1 minute
+Frequency: 1/day
+Effect: 1d4 [Wis drain](ref/rule/ability-damage-drain) (minimum Wis 1). When a victim's Wisdom reaches 1, it seeks an individual of its race to kill and devour. After completing this act, the victim takes off at a run, and in 1d4 rounds sprints up into the sky at such a speed that its feet burn away into jagged stumps. The transformation into a wendigo takes 2d6 minutes as the victim wind walks across the sky. Once the transformation is complete, the victim is effectively dead, replaced by a new wendigo. [Miracle](ref/spell/miracle), [true resurrection](ref/spell/true-resurrection), or [wish](ref/spell/wish) can restore such a victim to life, yet doing so does not harm the new wendigo.
+Cure: 3 consecutive saves
+:::
 
 The save DC is Charisma-based.

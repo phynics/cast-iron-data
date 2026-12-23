@@ -16,16 +16,13 @@ page = "84"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d2 and [shaken](ref/misc/shaken)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 16
+Onset: 1 day
+Frequency: 1/day
+Effect: Strength damage 1d2 and [shaken](ref/misc/shaken)
+Cure: 2 consecutive saves
+:::
 
 The DC save is Constitution-based.

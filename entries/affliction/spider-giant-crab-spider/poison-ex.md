@@ -16,14 +16,12 @@ page = "254"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 14
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** Strength damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 14
+Frequency: 1/round for 4 rounds
+Effect: Strength damage 1d2
+Cure: 1 save
+:::
 
 The save DC includes a +2 racial bonus.

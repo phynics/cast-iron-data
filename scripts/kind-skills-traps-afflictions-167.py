@@ -407,8 +407,8 @@ def uncovered(source: Entry, target: Entry) -> list[str]:
 
 
 def type_word(body: str) -> str | None:
-    """The lower-case first word of the `Type` line (`**Type:** Disease (Injury)`, `**Type** ...`)."""
-    match = re.search(r"^\*\*Type:?\*\*:?\s*([A-Za-z]+)", body, re.M)
+    """The lower-case first word of the `Type` line (`**Type:** Disease (Injury)`, `**Type** ...`, or a `Type:` row)."""
+    match = re.search(r"^(?:\*\*Type:?\*\*:?|Type:)\s*([A-Za-z]+)", body, re.M)
     return match.group(1).lower() if match else None
 
 

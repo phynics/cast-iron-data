@@ -15,16 +15,12 @@ page = "421"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 6
-
-**Perception DC:** 20
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** Atk +15 ranged (1d6 plus [wyvern poison](ref/eq-poison/wyvern-poison)/×3)
-
-**Reset:** none
+::: statblock
+Type: Mechanical
+CR: 6
+Perception: DC 20
+Disable Device: DC 20
+Trigger: location
+Effect: Atk +15 ranged (1d6 plus [wyvern poison](ref/eq-poison/wyvern-poison)/×3)
+Reset: none
+:::

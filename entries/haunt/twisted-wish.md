@@ -20,20 +20,16 @@ where people go to make wishes, so it can use its powers frequently.
 
 **Twisted Wish**
 
-**Challenge rating:** 20
-
-**XP** 307,200\
-LE belligerent free-roaming unyielding haunt (up to a 100-ft. radius))\
-**Caster Level** 20th
-
-**Notice:** Perception DC 35 (to notice a slight stutter in time originating from the center of its
-radius)
-
-**Hit points:** 120
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 20
+XP: 307,200
+Alignment and area: LE belligerent free-roaming unyielding haunt (up to a 100-ft. radius)
+Caster Level: 20th
+Notice: Perception DC 35 (to notice a slight stutter in time originating from the center of its radius)
+hp: 120
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

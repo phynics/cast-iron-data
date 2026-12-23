@@ -18,11 +18,13 @@ page = "250"
 kind = "none"
 +++
 
-**Type** greater madness; **Save DC** 22\
-**Onset** immediate\
-**Effect** -4 penalty on Will saving throws and skill checks, and loss of memory (see below)\
-**Dormancy Effect** Unlike other madnesses, the normal effect and the dormancy effect of amnesia are
-the same.
+::: statblock
+Type: greater madness
+Save DC: 22
+Onset: immediate
+Effect: -4 penalty on Will saving throws and skill checks, and loss of memory (see below)
+Dormancy Effect: Unlike other madnesses, the normal effect and the dormancy effect of amnesia are the same.
+:::
 
 A character suffering from amnesia cannot remember things; his name, skills, and past are all equal
 mysteries. While the character can build new memories, he has trouble accessing those gained before
@@ -41,9 +43,12 @@ regains the full abilities of the class; recalculate his level based on his tota
 
 ### Amnesia (original rules version)
 
-**Type** insanity; **Save** Will DC 20\
-**Onset** immediate\
-**Effect** -4 penalty on Will saving throws and all skill checks; loss of memory (see below)
+::: statblock
+Type: insanity
+Save: Will DC 20
+Onset: immediate
+Effect: -4 penalty on Will saving throws and all skill checks; loss of memory (see below)
+:::
 
 A character suffering from amnesia cannot remember things; his name, his skills, and his past are
 all equal mysteries. He can build new memories, but any memories that existed before he became an

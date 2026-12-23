@@ -16,18 +16,14 @@ page = "89"
 kind = "none"
 +++
 
-**Type:** Disease (Disease-injury or contact)
-
-**Save:** Fortitude DC 19
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d2 [Wisdom drain](ref/rule/ability-damage-drain) (can't drain Wisdom below 0) plus
-susceptibility to Aklo
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Disease-injury or contact)
+Save: Fortitude DC 19
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d2 [Wisdom drain](ref/rule/ability-damage-drain) (can't drain Wisdom below 0) plus susceptibility to Aklo
+Cure: 2 consecutive saves
+:::
 
 As long as a creature is infected with this disease (even if the creature isn't currently suffering
 any Wisdom drain from the disease), it becomes unusually compliant and responsive to commands issued

@@ -16,17 +16,14 @@ page = "196"
 kind = "none"
 +++
 
-**Type:** Disease (Inhaled or injury)
-
-**Save:** Fortitude DC 15
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d2 and Wisdom damage 1d2
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Inhaled or injury)
+Save: Fortitude DC 15
+Onset: 1 minute
+Frequency: 1/day
+Effect: Constitution damage 1d2 and Wisdom damage 1d2
+Cure: 2 consecutive saves
+:::
 
 A creature that dies of the purple pox becomes bloated over the course of 24 hours, after which its
 body bursts open, releasing a fully grown myceloid. Additionally, as long as a creature takes at

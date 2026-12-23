@@ -16,12 +16,10 @@ page = "192"
 kind = "none"
 +++
 
-**Type:** Disease (Swarm-injury)
-
-**Save:** Fortitude DC 19
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d4, Charisma damage 1, and target is [fatigued](ref/misc/fatigued)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Swarm-injury)
+Save: Fortitude DC 19
+Frequency: 1/day
+Effect: Strength damage 1d4, Charisma damage 1, and target is [fatigued](ref/misc/fatigued)
+Cure: 2 consecutive saves
+:::

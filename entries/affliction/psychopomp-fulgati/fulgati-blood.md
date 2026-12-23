@@ -16,12 +16,10 @@ page = "60"
 kind = "none"
 +++
 
-**Type:** Poison (Spray-contact)
-
-**Save:** Fortitude DC 29
-
-**Frequency:** 1/minute for 10 minutes
-
-**Effect:** Constitution damage 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Spray-contact)
+Save: Fortitude DC 29
+Frequency: 1/minute for 10 minutes
+Effect: Constitution damage 1d4
+Cure: 2 consecutive saves
+:::

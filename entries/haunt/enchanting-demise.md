@@ -14,21 +14,17 @@ page = "133"
 kind = "none"
 +++
 
-**Challenge rating:** 10
-
-**XP** 9,600\
-CN persistent variant haunt (80-ft. radius)\
-**Aura** moderate enchantment (compulsion) \[mind-affecting\]\
-**Caster Level** 9th
-
-**Notice:** Perception or Knowledge (nature) DC 15 (to notice drifting motes of shimmering pollen in
-the air)
-
-**Hit points:** 45
-
-**Weakness:** negative energy (see [echoes of the first world](ref/rule/echoes-of-the-first-world))
-
-**Trigger:** proximity
+::: statblock
+CR: 10
+XP: 9,600
+Alignment and area: CN persistent variant haunt (80-ft. radius)
+Aura: moderate enchantment (compulsion) \[mind-affecting\]
+Caster Level: 9th
+Notice: Perception or Knowledge (nature) DC 15 (to notice drifting motes of shimmering pollen in the air)
+hp: 45
+Weakness: negative energy (see [echoes of the first world](ref/rule/echoes-of-the-first-world))
+Trigger: proximity
+:::
 
 ### Effect
 

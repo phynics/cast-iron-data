@@ -13,7 +13,6 @@ page = "165"
 [fields]
 kind = "item"
 category = "Siege Engines"
-weight = "-"
 +++
 
 ## Bridge, assault
@@ -36,14 +35,10 @@ have 160 hit points, and Colossal ones have 240 hit points.
 ::: statblock
 title = "Huge"
 Cost: 10 gp
-Weight: -
 Damage: -
 Critical: -
-Range: -
 Type: -
 Crew: -
-Aim: 0
-Load: 0
 Speed: -
 Category: Close Assault
 Proficiency: Siege Engine

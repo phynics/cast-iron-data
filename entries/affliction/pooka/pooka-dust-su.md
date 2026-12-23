@@ -16,12 +16,10 @@ page = "216"
 kind = "none"
 +++
 
-**Type:** Poison (Inhaled)
-
-**Save:** Fortitude DC 13
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Wisdom damage 1d2 Wis, Charisma damage 1d2, (or mild intoxicant)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Inhaled)
+Save: Fortitude DC 13
+Frequency: 1/round for 6 rounds
+Effect: Wisdom damage 1d2 Wis, Charisma damage 1d2, (or mild intoxicant)
+Cure: 2 consecutive saves
+:::

@@ -15,14 +15,11 @@ page = "27"
 kind = "none"
 +++
 
-**Type:** Disease (Contact or ingestion)
-
-**Save:** Fortitude DC 20
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Charisma and 1d4 Constitution damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact or ingestion)
+Save: Fortitude DC 20
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Charisma and 1d4 Constitution damage
+Cure: 2 consecutive saves
+:::

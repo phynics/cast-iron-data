@@ -22,21 +22,17 @@ which in turn heal her.
 
 **Eternal Pyre**
 
-**Challenge rating:** 11
-
-**XP** 12,800\
-CE chained fast free-roaming persistent spiteful tenacious haunt (30-ft. radius)\
-**Caster Level** 11th
-
-**Notice:** Perception DC 20 (to hear the crackling of a fire)
-
-**Hit points:** 49
-
-**Weakness:** water spells and effects (these effects damage the haunt)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 11
+XP: 12,800
+Alignment and area: CE chained fast free-roaming persistent spiteful tenacious haunt (30-ft. radius)
+Caster Level: 11th
+Notice: Perception DC 20 (to hear the crackling of a fire)
+hp: 49
+Weakness: water spells and effects (these effects damage the haunt)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

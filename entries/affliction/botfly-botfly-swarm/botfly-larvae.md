@@ -16,12 +16,10 @@ page = "59"
 kind = "none"
 +++
 
-**Type:** Infestation
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d4
+::: statblock
+Type: Infestation
+Save: Fortitude DC 14
+Onset: 1 day
+Frequency: 1/day
+Effect: Constitution damage 1d4
+:::

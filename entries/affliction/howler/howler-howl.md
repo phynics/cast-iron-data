@@ -16,12 +16,10 @@ page = "159"
 kind = "none"
 +++
 
-**Type:** Curse (Curse-howl)
-
-**Save:** Will DC 12
-
-**Frequency:** 1/hour
-
-**Effect:** Wisdom damage 1
-
-**Cure:** 1 save
+::: statblock
+Type: Curse (Curse-howl)
+Save: Will DC 12
+Frequency: 1/hour
+Effect: Wisdom damage 1
+Cure: 1 save
+:::

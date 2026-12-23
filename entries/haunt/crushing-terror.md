@@ -21,19 +21,16 @@ these unfortunates linger on in the form of a crushing terror haunt.
 
 **Crushing Terror**
 
-**Challenge rating:** 14
-
-**XP** 38,400\
-NE persistent haunt (30-ft. radius)\
-**Caster Level** 13th
-
-**Notice:** Perception DC 20 (to hear the sound of bones snapping)
-
-**Hit points:** 58
-
-**Trigger:** proximity
-
-**Reset:** 1 hour
+::: statblock
+CR: 14
+XP: 38,400
+Alignment and area: NE persistent haunt (30-ft. radius)
+Caster Level: 13th
+Notice: Perception DC 20 (to hear the sound of bones snapping)
+hp: 58
+Trigger: proximity
+Reset: 1 hour
+:::
 
 ### Effect
 

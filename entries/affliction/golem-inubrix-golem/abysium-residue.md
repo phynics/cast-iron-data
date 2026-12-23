@@ -16,14 +16,11 @@ page = "45"
 kind = "none"
 +++
 
-**Type:** Poison (Claw-touch)
-
-**Save:** Fortitude DC 20
-
-**Onset:** 1 minute
-
-**Frequency:** 1/minute for 6 minutes
-
-**Effect:** Constitution damage 1d2 and [nauseated](ref/misc/nauseated)
-
-**Cure:** 2 saves
+::: statblock
+Type: Poison (Claw-touch)
+Save: Fortitude DC 20
+Onset: 1 minute
+Frequency: 1/minute for 6 minutes
+Effect: Constitution damage 1d2 and [nauseated](ref/misc/nauseated)
+Cure: 2 saves
+:::

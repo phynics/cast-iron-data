@@ -13,7 +13,6 @@ page = "166"
 [fields]
 kind = "item"
 category = "Siege Engines"
-weight = "-"
 +++
 
 ## Ram
@@ -55,14 +54,10 @@ a Colossal one has 625 hit points. Improvised rams have half the normal hit poin
 ::: statblock
 title = "Colossal"
 Cost: 5,000 gp
-Weight: -
 Damage: 10d6
 Critical: ×3
-Range: -
 Type: B
 Crew: 40
-Aim: 0
-Load: 0
 Speed: 15 ft.
 Category: Close Assault
 Proficiency: Siege Engine

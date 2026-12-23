@@ -15,14 +15,11 @@ page = "7"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 18
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d3 Str damage and 1d3 Con damage and target is fatigued
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 18
+Onset: 1d3 days
+Frequency: 1/day
+Effect: 1d3 Str damage and 1d3 Con damage and target is fatigued
+Cure: 2 consecutive saves
+:::

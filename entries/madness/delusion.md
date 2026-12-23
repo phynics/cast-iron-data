@@ -15,11 +15,13 @@ page = "183"
 kind = "none"
 +++
 
-**Type** lesser madness; **Save DC** 16\
-**Onset** 2d6 days\
-**Effect** The afflicted character believes something that is not true, and no amount of evidence
-can dissuade him of the belief.\
-**Dormancy Effect** None
+::: statblock
+Type: lesser madness
+Save DC: 16
+Onset: 2d6 days
+Effect: The afflicted character believes something that is not true, and no amount of evidence can dissuade him of the belief.
+Dormancy Effect: None
+:::
 
 A delusion is the persistence of a belief that no amount of evidence to the contrary can dissuade
 the afflicted character from having. The belief is often that another specific person either loves

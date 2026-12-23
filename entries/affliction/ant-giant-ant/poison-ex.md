@@ -16,12 +16,10 @@ page = "16"
 kind = "none"
 +++
 
-**Type:** Poison (Sting-injury)
-
-**Save:** Fortitude DC 14
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** Strength damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Sting-injury)
+Save: Fortitude DC 14
+Frequency: 1/round for 4 rounds
+Effect: Strength damage 1d2
+Cure: 1 save
+:::

@@ -16,14 +16,12 @@ page = "232"
 kind = "none"
 +++
 
-**Type:** Poison (Lash-injury)
-
-**Save:** Fortitude DC 25
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Wisdom damage 1d4 and [confused](ref/misc/confused) for 1 round
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Lash-injury)
+Save: Fortitude DC 25
+Frequency: 1/round for 6 rounds
+Effect: Wisdom damage 1d4 and [confused](ref/misc/confused) for 1 round
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

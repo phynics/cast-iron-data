@@ -19,17 +19,13 @@ page = "63"
 kind = "none"
 +++
 
-**Type:** Infestation (Infestation-ingestion)
-
-**Save:** Fortitude DC 19
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 [Str damage](ref/rule/ability-damage-drain) until host reaches 0, then 3d6 damage as
-parasite bursts free
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Infestation (Infestation-ingestion)
+Save: Fortitude DC 19
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 [Str damage](ref/rule/ability-damage-drain) until host reaches 0, then 3d6 damage as parasite bursts free
+Cure: 3 consecutive saves
+:::
 
 The save DC is Con-based.

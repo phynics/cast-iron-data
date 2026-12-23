@@ -16,16 +16,13 @@ page = "194"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1 minute
-
-**Frequency:** 1/hour for 6 hours
-
-**Effect:** Dexterity damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 14
+Onset: 1 minute
+Frequency: 1/hour for 6 hours
+Effect: Dexterity damage 1d2
+Cure: 1 save
+:::
 
 The save DC is Constitution-based.

@@ -16,14 +16,12 @@ page = "85"
 kind = "none"
 +++
 
-**Type:** Poison (Thorn-injury)
-
-**Save:** Fortitude DC 12
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Dexterity damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Thorn-injury)
+Save: Fortitude DC 12
+Frequency: 1/round for 6 rounds
+Effect: Dexterity damage 1d2
+Cure: 1 save
+:::
 
 The save DC is Con-based.

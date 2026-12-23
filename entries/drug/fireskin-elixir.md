@@ -15,18 +15,14 @@ page = "27"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** severe
-
-**Fortitude DC:** 20
-
-**Price:** 100 gp
-
-**Effect:** 1 day; +10 alchemical bonus on Disguise checks to appear as an efreeti, -1 penalty on
-all saves
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: ingested
+Addiction: severe
+Fortitude DC: 20
+Price: 100 gp
+Effect: 1 day; +10 alchemical bonus on Disguise checks to appear as an efreeti, -1 penalty on all saves
+Damage: Wisdom 1d2
+:::
 
 This elixir turns its imbiber fiery red, making it easier to pass as an
 [efreeti](ref/monster/genie-efreeti). Unscrupulous efreet can sell

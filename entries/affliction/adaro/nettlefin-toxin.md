@@ -19,12 +19,10 @@ page = "80"
 kind = "none"
 +++
 
-**Type:** Poison (Spear-injury)
-
-**Save:** Fortitude DC 15
-
-**Frequency:** 1/minute for 4 minutes
-
-**Effect:** [paralyzed](ref/rule/paralyzed) 1 minute
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Spear-injury)
+Save: Fortitude DC 15
+Frequency: 1/minute for 4 minutes
+Effect: [paralyzed](ref/rule/paralyzed) 1 minute
+Cure: 2 consecutive saves
+:::

@@ -15,18 +15,14 @@ page = "68"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude 10 + 1/2 the pallid vector's HD + its Con modifier
-
-**Onset:** immediate
-
-**Frequency:** 1/day
-
-**Effect:** 1d6 Constitution damage and 1d6 Wisdom damage, the infected creature is fatigued, the
-ability damage can't be healed, and the fatigue can't be removed while the creature is infected
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude 10 + 1/2 the pallid vector's HD + its Con modifier
+Onset: immediate
+Frequency: 1/day
+Effect: 1d6 Constitution damage and 1d6 Wisdom damage, the infected creature is fatigued, the ability damage can't be healed, and the fatigue can't be removed while the creature is infected
+Cure: 2 consecutive saves
+:::
 
 This infection is mainly spread by [pallid vectors](ref/template/pallid-vector). A non-humanoid
 infected creature that dies rises as a [plague zombie](ref/template/zombie) in 2d6 hours, and

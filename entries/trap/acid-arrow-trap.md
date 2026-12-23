@@ -15,17 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Magic
-
-**Challenge rating:** 3
-
-**Perception DC:** 27
-
-**Disable Device DC:** 27
-
-**Trigger:** proximity (alarm)
-
-**Effect:** spell effect ([acid arrow](ref/spell/acid-arrow), Atk +2 ranged touch, 2d4 acid damage
-for 4 rounds)
-
-**Reset:** none
+::: statblock
+Type: Magic
+CR: 3
+Perception: DC 27
+Disable Device: DC 27
+Trigger: proximity (alarm)
+Effect: spell effect ([acid arrow](ref/spell/acid-arrow), Atk +2 ranged touch, 2d4 acid damage for 4 rounds)
+Reset: none
+:::

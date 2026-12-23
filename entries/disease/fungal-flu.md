@@ -15,17 +15,14 @@ page = "81"
 kind = "none"
 +++
 
-**Type:** Disease (Inhaled)
-
-**Save:** Fortitude DC 12
-
-**Onset:** 3d6 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Con damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Inhaled)
+Save: Fortitude DC 12
+Onset: 3d6 days
+Frequency: 1/day
+Effect: 1d4 Con damage
+Cure: 2 consecutive saves
+:::
 
 Rolling a 1 on any Fortitude save to resist taking damage from fungal flu results in blindness. The
 blindness persists - even resisting spells like remove blindness/deafness - until the disease is

@@ -16,16 +16,12 @@ page = "62"
 kind = "none"
 +++
 
-**Type:** Poison (Writhing snakes-injury)
-
-**Save:** Fortitude DC 20
-
-**Frequency:** 1/round for 12 rounds
-
-**Effect:** 1d4 [Wis damage](ref/rule/ability-damage-drain) and on the first failed save the target
-is susceptible to the dorvae's [lesser geas](ref/spell/geas-lesser) no matter its Hit Dice for 24
-hours
-
-**Cure:** 3 saves
+::: statblock
+Type: Poison (Writhing snakes-injury)
+Save: Fortitude DC 20
+Frequency: 1/round for 12 rounds
+Effect: 1d4 [Wis damage](ref/rule/ability-damage-drain) and on the first failed save the target is susceptible to the dorvae's [lesser geas](ref/spell/geas-lesser) no matter its Hit Dice for 24 hours
+Cure: 3 saves
+:::
 
 The save DC is Constitution-based.
