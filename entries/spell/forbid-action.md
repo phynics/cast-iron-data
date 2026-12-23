@@ -15,7 +15,7 @@ page = "220"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Cleric", level = 1 },
   { class = "Inquisitor", level = 1 },
@@ -48,7 +48,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 You forbid the target a single course of action, which it avoids to the best of its ability. You may

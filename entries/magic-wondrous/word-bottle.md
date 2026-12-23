@@ -30,7 +30,7 @@ Weight: 1 lb.
 
 This fragile glass flask encloses a single scrap of worn parchment held in place by a taut metal
 wire threaded through its cork stopper. As a full-round action, a spellcaster can cast a targeted
-language-dependant spell of 3rd level or lower into the flask as a full round action, which covers
+language-dependent spell of 3rd level or lower into the flask as a full round action, which covers
 the parchment with magical writing and charges the flask with power. The flask cannot be used with
 spells that have a casting time longer than 1 full round. Any of the spell's variables that are
 determined by its caster (such as commands given to the spell's target) are decided when the spell

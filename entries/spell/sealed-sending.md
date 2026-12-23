@@ -15,7 +15,7 @@ page = "61"
 kind = "spell"
 school = "conjuration"
 subschools = ["creation"]
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Arcanist", level = 5 },
   { class = "Sorcerer", level = 5 },
@@ -44,7 +44,7 @@ Saving throw: none
 Spell resistance: no (harmless)
 Effect: one nonmagical parchment with a written message
 Subschool: creation
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You create a scroll bearing a message in any language you can speak, with a maximum length of 50

@@ -15,7 +15,7 @@ page = "234"
 kind = "spell"
 school = "conjuration"
 subschools = ["teleportation"]
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Antipaladin", level = 3 },
   { class = "Inquisitor", level = 4 },
@@ -45,7 +45,7 @@ Saving throw: none
 Spell resistance: yes
 Target: one willing creature that is grappled
 Subschool: teleportation
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 With a powerful prayer, you call upon the servants of your god to whisk a friend out of a grapple.

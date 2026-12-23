@@ -15,7 +15,7 @@ page = "23"
 kind = "spell"
 school = "enchantment"
 subschools = ["charm"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Cleric", level = 2 },
   { class = "Oracle", level = 2 },
@@ -44,7 +44,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Area: creatures in a 20-ft.-radius spread
 Subschool: charm
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 > _In order to prepare this spell, the caster must spend an hour performing a ritual in which he

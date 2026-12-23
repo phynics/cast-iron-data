@@ -15,7 +15,7 @@ page = "63"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 1 },
   { class = "Bard", level = 1 },
@@ -50,7 +50,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: creature touched
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 When you cast this spell, you ask the target whether it has a secret about a specific topic that can

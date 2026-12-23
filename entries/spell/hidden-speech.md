@@ -14,7 +14,7 @@ page = "227"
 [fields]
 kind = "spell"
 school = "transmutation"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Bard", level = 2 },
   { class = "Inquisitor", level = 3 },
@@ -47,7 +47,7 @@ Duration: 10 minutes/level (D)
 Saving throw: Will negates (harmless)
 Spell resistance: yes
 Target: you plus one creature/level, no two of which can be more than 30 ft. apart
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You greatly enhance the ability of the subjects to communicate hidden messages to each other. Each

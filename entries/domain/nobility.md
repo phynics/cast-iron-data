@@ -130,7 +130,7 @@ domain.
 The inspiring command affects one ally plus one additional ally
 [for every three](ref/misc/fractions-and-rounding) cleric levels you possess, who must all be within
 30 feet of you. Affected allies gain a +2 insight bonus on attack rolls, AC, combat maneuver
-defense, and skill checks for 1 round. This is a language-dependant mind-affecting effect.
+defense, and skill checks for 1 round. This is a language-dependent mind-affecting effect.
 
 **Replacement Domain Spells:** 1st level—_[bless](ref/spell/bless)_,
 3rd—_[prayer](ref/spell/prayer)_, 6th—_[brilliant inspiration](ref/spell/brilliant-inspiration)_\*.

@@ -15,7 +15,7 @@ page = "256"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Adept", level = 1 },
   { class = "Antipaladin", level = 1 },
@@ -52,7 +52,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one living creature
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 You give the subject a single command, which it obeys to the best of its ability at its earliest

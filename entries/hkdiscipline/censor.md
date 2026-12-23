@@ -19,4 +19,4 @@ ability_type = "Su"
 [Order of the Rack](ref/hkorder/order-of-the-rack). When the Hellknight uses smite chaos on a
 creature, he can strike the creature mute for 1d4 rounds unless it makes a successful Will save. A
 mute creature cannot speak, nor can it cast spells that have verbal components or use
-language-dependant effects.
+language-dependent effects.

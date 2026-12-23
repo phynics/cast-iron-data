@@ -15,7 +15,7 @@ page = "215"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Bard", level = 4 },
   { class = "Inquisitor", level = 4 },
@@ -47,7 +47,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Area: 30-ft.-radius burst
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 You speak out against a single creature within line of sight and turn possible allies against it by

@@ -14,7 +14,7 @@ page = "33"
 [fields]
 kind = "spell"
 school = "divination"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Inquisitor", level = 6 },
   { class = "Paladin", level = 4 },
@@ -42,7 +42,7 @@ Duration: 1 round
 Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 With a tirade against deceit, you strip the target of any illusions cloaking it. Any illusion spells

@@ -58,7 +58,7 @@ per year, and allows the user to manipulate the minds of a huge number of target
 end goal of the manipulation is a tragic or otherwise horrific fate for those being manipulated.
 This functions as [mass charm monster](ref/spell/charm-monster-mass), but with a range of 1 mile,
 and establishes a telepathic link between the caster and all minds in that area. The effects are
-still language-dependant despite this telepathy - creatures without the ability to understand
+still language-dependent despite this telepathy - creatures without the ability to understand
 language (typically, creatures with an Intelligence score of 2 or lower) are unaffected. All other
 creatures are automatically affected unless they have 6 or more HD, in which case they gain a DC 22
 Will save to resist the effects. [Spell resistance](ref/rule/spell-resistance) applies regardless of

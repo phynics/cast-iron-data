@@ -14,7 +14,7 @@ page = "313"
 [fields]
 kind = "spell"
 school = "transmutation"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Arcanist", level = 0 },
   { class = "Bard", level = 0 },
@@ -52,7 +52,7 @@ Duration: 10 minutes/level
 Saving throw: none
 Spell resistance: no
 Targets: one creature/level
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You can whisper messages and receive whispered replies. Those nearby can hear these messages with a

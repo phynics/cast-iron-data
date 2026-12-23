@@ -14,7 +14,7 @@ page = "13"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["language-dependant", "lawful"]
+descriptors = ["language-dependent", "lawful"]
 levels = [
   { class = "Inquisitor", level = 3 },
   { class = "Paladin", level = 2 },
@@ -42,7 +42,7 @@ Duration: 1 round
 Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant, lawful
+Descriptors: language-dependent, lawful
 :::
 
 By shouting a forceful litany of strictures, you make a chaotic creature more susceptible to the

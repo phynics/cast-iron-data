@@ -15,7 +15,7 @@ page = "278"
 kind = "spell"
 school = "enchantment"
 subschools = ["charm"]
-descriptors = ["language-dependant", "mind-affecting", "sonic"]
+descriptors = ["language-dependent", "mind-affecting", "sonic"]
 levels = [
   { class = "Bard", level = 2 },
   { class = "Cleric", level = 2 },
@@ -51,7 +51,7 @@ Saving throw: Will negates; see text
 Spell resistance: yes
 Targets: any number of creatures
 Subschool: charm
-Descriptors: language-dependant, mind-affecting, sonic
+Descriptors: language-dependent, mind-affecting, sonic
 :::
 
 If you have the attention of a group of creatures, you can use this spell to hold them enthralled.

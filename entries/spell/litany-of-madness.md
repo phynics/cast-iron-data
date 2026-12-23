@@ -15,7 +15,7 @@ page = "234"
 kind = "spell"
 school = "enchantment"
 subschools = ["charm"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Antipaladin", level = 4 },
   { class = "Inquisitor", level = 6 },
@@ -44,7 +44,7 @@ Saving throw: no, see below
 Spell resistance: yes
 Target: one creature
 Subschool: charm
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 This litany is a sermon of madness. The target is confused. At the start of each of its turns, it

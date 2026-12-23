@@ -55,7 +55,7 @@ Most of these descriptors have no game effect by themselves, but they govern how
 with other spells, with special abilities, with unusual creatures, with alignment, and so on.
 
 A _language-dependent_ spell uses intelligible language as a medium for communication. If the target
-cannot understand or cannot hear what the caster of a _language-dependant_ spell says, the spell
+cannot understand or cannot hear what the caster of a _language-dependent_ spell says, the spell
 fails.
 
 A _mind-affecting_ spell works only against creatures with an Intelligence score of 1 or higher.

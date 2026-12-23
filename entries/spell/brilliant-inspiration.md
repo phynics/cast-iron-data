@@ -14,7 +14,7 @@ page = "207"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Bard", level = 6 },
   { class = "Psychic", level = 8 },
@@ -43,7 +43,7 @@ Duration: 1 round/level and special (see below)
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Target: one living creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 You open a link between your mind and the subject's mind, giving advice and encouragement for as

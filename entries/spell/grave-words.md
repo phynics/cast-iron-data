@@ -14,7 +14,7 @@ page = "172"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["language-dependant"]
+descriptors = ["language-dependent"]
 levels = [
   { class = "Medium", level = 0 },
   { class = "Occultist", level = 0 },
@@ -43,7 +43,7 @@ Duration: 1 round
 Saving throw: none
 Spell resistance: no
 Target: one dead creature
-Descriptors: language-dependant
+Descriptors: language-dependent
 :::
 
 With this spell and a touch, you can force a corpse talk to you, but you can't ask it specific

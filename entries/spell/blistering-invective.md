@@ -14,7 +14,7 @@ page = "224"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["fire", "language-dependant"]
+descriptors = ["fire", "language-dependent"]
 levels = [
   { class = "Alchemist", level = 2 },
   { class = "Bard", level = 2 },
@@ -45,7 +45,7 @@ Duration: instantaneous
 Saving throw: Reflex partial, see text
 Spell resistance: special, see below
 Area: 30-ft. radius
-Descriptors: fire, language-dependant
+Descriptors: fire, language-dependent
 :::
 
 You unleash an insulting tirade so vicious and spiteful that enemies who hear it are physically

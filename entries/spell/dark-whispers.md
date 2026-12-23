@@ -15,7 +15,7 @@ page = "209"
 kind = "spell"
 school = "illusion"
 subschools = ["shadow"]
-descriptors = ["language-dependant", "shadow"]
+descriptors = ["language-dependent", "shadow"]
 levels = [
   { class = "Antipaladin", level = 1 },
   { class = "Arcanist", level = 2 },
@@ -54,7 +54,7 @@ Saving throw: none
 Spell resistance: yes
 Targets: one creature/level
 Subschool: shadow
-Descriptors: language-dependant, shadow
+Descriptors: language-dependent, shadow
 :::
 
 You communicate through the shadows of one or more targets within range. The shadows have no

@@ -38,7 +38,7 @@ kind = "none"
 
 > Inscribe several of the 23 riddles of the flesh (an interlocked series of conundrums, the answer
 > to which no mortal has achieved) on your own flesh with a tiny bone knife carved from a child's
-> rib. Gain a +4 profane bonus on Will saving throws against sonic and language-dependant effects.
+> rib. Gain a +4 profane bonus on Will saving throws against sonic and language-dependent effects.
 
 ### Boons: [Demonic Obedience](ref/feat/demonic-obedience)
 

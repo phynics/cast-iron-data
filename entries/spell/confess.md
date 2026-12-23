@@ -15,7 +15,7 @@ page = "212"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["language-dependant", "mind-affecting"]
+descriptors = ["language-dependent", "mind-affecting"]
 levels = [
   { class = "Inquisitor", level = 2 },
   { class = "Mesmerist", level = 2 },
@@ -44,7 +44,7 @@ Saving throw: Will partial, see text
 Spell resistance: yes
 Target: one creature
 Subschool: compulsion
-Descriptors: language-dependant, mind-affecting
+Descriptors: language-dependent, mind-affecting
 :::
 
 You ask the target creature a single question. On the subject's next action, it must answer

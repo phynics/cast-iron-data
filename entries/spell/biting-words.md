@@ -14,7 +14,7 @@ page = "9"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["language-dependant", "sonic"]
+descriptors = ["language-dependent", "sonic"]
 levels = [
   { class = "Bloodrager", level = 1 },
   { class = "Bard", level = 1 },
@@ -42,7 +42,7 @@ Duration: 1 minute/level
 Saving throw: Will negates (harmless)
 Spell resistance: no
 Target: you
-Descriptors: language-dependant, sonic
+Descriptors: language-dependent, sonic
 :::
 
 Your voice becomes suffused with magic so that you can harm your opponents with but a word. As a

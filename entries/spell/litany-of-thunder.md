@@ -14,7 +14,7 @@ page = "235"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["language-dependant", "sonic"]
+descriptors = ["language-dependent", "sonic"]
 levels = [
   { class = "Antipaladin", level = 4 },
   { class = "Inquisitor", level = 5 },
@@ -43,7 +43,7 @@ Duration: 1 round
 Saving throw: Fortitude negates
 Spell resistance: yes
 Target: one creature
-Descriptors: language-dependant, sonic
+Descriptors: language-dependent, sonic
 :::
 
 You call down a thunderous boom upon your enemy. The target becomes deafened until the condition is
