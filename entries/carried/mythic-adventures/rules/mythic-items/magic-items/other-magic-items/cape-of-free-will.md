@@ -22,7 +22,7 @@ attributes = [
   { label = "Construction Requirements: +4 bonus/+5 Will", value = "12,000 gp" },
   { label = "Construction Requirements", value = "Cost Varies" },
   { label = "Construction Requirements: +1 bonus/+2 Will", value = "750 gp" },
-  { label = "Construction Requirements: +5 bonus/+6 Will", value = "18,750 gpCraft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability" },
+  { label = "Construction Requirements: +5 bonus/+6 Will", value = "18,750 gp; Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability" },
   { label = "Construction Requirements: +3 bonus/+4 Will", value = "6,750 gp" },
   { label = "Cape of Free Will: +4 bonus/+5 Will", value = "24,000 gp; +5 bonus/+6 Will 37,500 gp" },
   { label = "Cape of Free Will: +1 bonus/+2 Will", value = "1,500 gp" },
@@ -41,7 +41,7 @@ Construction Requirements\: +2 bonus/+3 Will: 3,000 gp
 Construction Requirements\: +4 bonus/+5 Will: 12,000 gp
 Construction Requirements: Cost Varies
 Construction Requirements\: +1 bonus/+2 Will: 750 gp
-Construction Requirements\: +5 bonus/+6 Will: 18,750 gpCraft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability
+Construction Requirements\: +5 bonus/+6 Will: 18,750 gp; Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability
 Construction Requirements\: +3 bonus/+4 Will: 6,750 gp
 Cape of Free Will\: +4 bonus/+5 Will: 24,000 gp; +5 bonus/+6 Will 37,500 gp
 Cape of Free Will\: +1 bonus/+2 Will: 1,500 gp

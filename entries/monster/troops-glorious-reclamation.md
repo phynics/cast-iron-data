@@ -149,7 +149,7 @@ which it can use as a standard action. It does not need to succeed at
 [concentration](ref/rule/concentration) checks to use such abilities in battle and the spells' range
 can be determined from the corner of any square in the troop's space.
 
-At-will-black tentacles, fireball (DC 16), greater dispel magic, magic missile, shout (DC 17), wall
+At will—black tentacles, fireball (DC 16), greater dispel magic, magic missile, shout (DC 17), wall
 of force
 
 _3/day_—[chain lightning](ref/spell/chain-lightning) (CR 19), [dismissal](ref/spell/dismissal) (DC

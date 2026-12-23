@@ -35,5 +35,5 @@ upon a _loadstone, _the item may be discarded normally and no longer haunts the 
 ## Intended Magic Item {#intended-magic-item}
 
 ::: paragraph statline
-ioun stone , stone of alarm , stone of controlling earth elementals, stone of good luck
+ioun stone, stone of alarm, stone of controlling earth elementals, stone of good luck
 :::
