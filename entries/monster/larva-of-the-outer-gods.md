@@ -89,7 +89,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +19
 Combat maneuver defense: 37 (49 vs. trip)
 Feats: Combat Reflexes, Great Fortitude, Improved Initiative, Iron Will, Multiattack, Skill Focus (Perform \[wind\]), Toughness, Weapon Finesse, Weapon Focus (tentacle)
-Skills: Fly +26, Knowledge (planes) +18, Perception +17, Perform (wind) +33, Spellcraft +21
+Skills: Fly +26, Knowledge (planes) +18, Perception +17, Perform (wind instruments) +33, Spellcraft +21
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [no breath](ref/umr/no-breath), starflight, void singer
 :::
