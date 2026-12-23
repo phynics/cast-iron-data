@@ -98,7 +98,7 @@ Special qualities: [amphibious](ref/umr/amphibious), bulwark, celestial soldier,
 ::: statblock
 Environment: any land or water ([Nirvana](ref/rule/nirvana))
 Organization: solitary, pair, phalanx (4-12 chelonidals), or legion (10-20 chelonidals plus 1-2 [avoral](ref/monster/agathion-avoral) lieutenants and 1 [cervinal](ref/monster/agathion-cervinal) commander)
-Treasure: Standard (+2 MC trident); other gear
+Treasure: Standard (+2 cold iron trident, other gear)
 :::
 
 ### Special Abilities

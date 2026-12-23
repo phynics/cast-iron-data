@@ -100,7 +100,7 @@ Skills: Acrobatics +10, Bluff +8, Diplomacy +8, Profession (sailor) +7, Sense Mo
 Languages: Munavri, Undercommon; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: advanced object reading, detect thoughts, emotional bond, swashbuckler finesse
 Combat gear: feather token (swan boat), scroll of blur, scroll of gaseous form, wand of chill touch (10 charges), wand of cure light wounds (20 charges)
-Other gear: +1 studded leather armor, +1 rapier, 3 MS daggers, prismatic crystal
+Other gear: +1 studded leather, +1 rapier, silver daggers (4), prismatic crystal
 :::
 
 ### Description

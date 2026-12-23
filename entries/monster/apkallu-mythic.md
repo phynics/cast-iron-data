@@ -134,7 +134,7 @@ Special qualities: archive, [change shape](ref/umr/change-shape) (1 human form a
 ::: statblock
 Environment: any (lawful planes)
 Organization: solitary
-Treasure: Standard (+2 axiomatic keen potent MB spear); other treasure
+Treasure: Standard (+2 axiomatic keen potent bronze spear, other treasure)
 :::
 
 ### Special Abilities

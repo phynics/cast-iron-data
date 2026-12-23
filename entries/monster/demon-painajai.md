@@ -107,7 +107,7 @@ Special qualities: dreamwalker
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss) or [Dimension of Dreams](ref/rule/dimension-of-dreams))
 Organization: solitary
-Treasure: Standard (+1 MC spear); other treasure
+Treasure: Standard (+1 cold iron spear, other treasure)
 :::
 
 ### Special Abilities

@@ -101,7 +101,7 @@ Special qualities: [change shape](ref/umr/change-shape) (owl or mouse), martyr's
 ::: statblock
 Environment: any land ([Elysium](ref/rule/elysium))
 Organization: solitary
-Treasure: Standard (+4 MD breastplate); other treasure
+Treasure: Standard (+4 darkwood breastplate, other treasure)
 :::
 
 ### Special Abilities
