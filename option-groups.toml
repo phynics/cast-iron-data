@@ -1,7 +1,28 @@
+[groups.advanced-rogue-talent]
+label = "Advanced rogue talents"
+singular = "Advanced rogue talent"
+classes = ["ref/class/rogue", "ref/class/unchained-rogue"]
+feature = "advanced-talents"
+level = 10
+
+[groups.advanced-slayer-talent]
+label = "Advanced slayer talents"
+singular = "Advanced slayer talent"
+classes = ["ref/class/slayer"]
+feature = "advanced-talents"
+level = 10
+
 [groups.alchemist-discovery]
 label = "Alchemist discoveries"
 singular = "Alchemist discovery"
 classes = ["ref/class/alchemist", "ref/class/investigator"]
+
+[groups.alchemist-grand-discovery]
+label = "Alchemist grand discoveries"
+singular = "Alchemist grand discovery"
+classes = ["ref/class/alchemist"]
+feature = "grand-discovery"
+level = 20
 
 [groups.animal-companion]
 label = "Animal companions"
@@ -23,6 +44,13 @@ classes = ["ref/class/wizard"]
 label = "Arcanist exploits"
 singular = "Arcanist exploit"
 classes = ["ref/class/arcanist"]
+
+[groups.arcanist-greater-exploit]
+label = "Arcanist greater exploits"
+singular = "Arcanist greater exploit"
+classes = ["ref/class/arcanist"]
+feature = "greater-exploits"
+level = 11
 
 [groups.bardic-masterpiece]
 label = "Bardic masterpieces"
@@ -100,6 +128,20 @@ label = "Magus arcana"
 singular = "Magus arcana"
 classes = ["ref/class/magus"]
 
+[groups.major-amplification]
+label = "Major amplifications"
+singular = "Major amplification"
+classes = ["ref/class/psychic"]
+feature = "major-amplifications"
+level = 11
+
+[groups.masterful-trick]
+label = "Masterful tricks"
+singular = "Masterful trick"
+classes = ["ref/class/mesmerist"]
+feature = "masterful-tricks"
+level = 12
+
 [groups.medium-spirit]
 label = "Medium spirits"
 singular = "Medium spirit"
@@ -114,6 +156,13 @@ classes = ["ref/class/mesmerist"]
 label = "Mesmerist tricks"
 singular = "Mesmerist trick"
 classes = ["ref/class/mesmerist"]
+
+[groups.ninja-master-trick]
+label = "Ninja master tricks"
+singular = "Ninja master trick"
+classes = ["ref/class/ninja"]
+feature = "master-tricks"
+level = 10
 
 [groups.ninja-trick]
 label = "Ninja tricks"
@@ -237,10 +286,24 @@ label = "Warpriest blessings"
 singular = "Warpriest blessing"
 classes = ["ref/class/warpriest"]
 
+[groups.witch-grand-hex]
+label = "Witch grand hexes"
+singular = "Witch grand hex"
+classes = ["ref/class/witch"]
+feature = "grand-hex"
+level = 18
+
 [groups.witch-hex]
 label = "Witch hexes"
 singular = "Witch hex"
 classes = ["ref/class/witch"]
+
+[groups.witch-major-hex]
+label = "Witch major hexes"
+singular = "Witch major hex"
+classes = ["ref/class/witch"]
+feature = "major-hex"
+level = 10
 
 [groups.witch-patron]
 label = "Witch patrons"

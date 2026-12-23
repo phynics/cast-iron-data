@@ -12,7 +12,7 @@ page = "16"
 
 [fields]
 kind = "class_option"
-group = "ninja-trick"
+group = "ninja-master-trick"
 +++
 
 The ninja can select a rogue talent from the list of Advanced Talents in place of a ninja trick. The

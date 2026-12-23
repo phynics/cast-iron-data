@@ -12,7 +12,7 @@ page = "63"
 
 [fields]
 kind = "class_option"
-group = "phrenic-amplification"
+group = "major-amplification"
 ability_type = "Ex"
 +++
 

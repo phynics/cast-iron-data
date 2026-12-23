@@ -12,7 +12,7 @@ page = "43"
 
 [fields]
 kind = "class_option"
-group = "mesmerist-trick"
+group = "masterful-trick"
 +++
 
 The subject changes shape to elude an attacking enemy. The mesmerist can trigger this trick when the

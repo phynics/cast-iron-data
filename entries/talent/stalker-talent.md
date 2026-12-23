@@ -12,7 +12,7 @@ page = "44"
 
 [fields]
 kind = "class_option"
-group = "rogue-talent"
+group = "advanced-rogue-talent"
 +++
 
 The rogue can select a [vigilante](ref/class/vigilante) talent. For the purposes of selecting and

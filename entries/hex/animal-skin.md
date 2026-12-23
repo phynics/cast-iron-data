@@ -12,7 +12,7 @@ page = "15"
 
 [fields]
 kind = "class_option"
-group = "witch-hex"
+group = "witch-major-hex"
 +++
 
 The following major hexes can be selected by any character capable of using

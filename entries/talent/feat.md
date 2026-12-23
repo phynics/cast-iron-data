@@ -12,7 +12,7 @@ page = "70"
 
 [fields]
 kind = "class_option"
-group = "rogue-talent"
+group = "advanced-rogue-talent"
 +++
 
 A rogue may gain any feat that she qualifies for in place of a rogue talent.

@@ -12,7 +12,7 @@ page = "32"
 
 [fields]
 kind = "class_option"
-group = "alchemist-discovery"
+group = "alchemist-grand-discovery"
 +++
 
 The alchemist gains a poisonous touch, as if under the effects of a _[poison](ref/spell/poison)_

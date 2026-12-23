@@ -12,7 +12,7 @@ page = "31"
 
 [fields]
 kind = "class_option"
-group = "alchemist-discovery"
+group = "alchemist-grand-discovery"
 +++
 
 The alchemist's flesh responds to damage with shocking speed—he gains

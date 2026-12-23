@@ -12,7 +12,7 @@ page = "31"
 
 [fields]
 kind = "class_option"
-group = "alchemist-discovery"
+group = "alchemist-grand-discovery"
 +++
 
 The alchemist learns how to create a _[philosopher's stone](ref/magic-artifact/philosophers-stone)_,

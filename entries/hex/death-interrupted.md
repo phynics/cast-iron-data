@@ -12,7 +12,7 @@ page = "17"
 
 [fields]
 kind = "class_option"
-group = "witch-hex"
+group = "witch-grand-hex"
 ability_type = "Su"
 +++
 

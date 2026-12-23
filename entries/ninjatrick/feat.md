@@ -12,7 +12,7 @@ page = "17"
 
 [fields]
 kind = "class_option"
-group = "ninja-trick"
+group = "ninja-master-trick"
 +++
 
 A ninja may gain any feat that she qualifies for in place of a ninja trick.
