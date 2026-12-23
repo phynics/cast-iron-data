@@ -16,14 +16,11 @@ page = "90"
 kind = "none"
 +++
 
-**Type:** Disease (Puffball-injury)
-
-**Save:** Fortitude DC 18
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** Dexterity damage 1d6
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Puffball-injury)
+Save: Fortitude DC 18
+Onset: 1 minute
+Frequency: 1/day
+Effect: Dexterity damage 1d6
+Cure: 2 consecutive saves
+:::

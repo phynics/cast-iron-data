@@ -15,17 +15,12 @@ page = "420"
 kind = "none"
 +++
 
-**Type:** Magic
-
-**Challenge rating:** 2
-
-**Perception DC:** 26
-
-**Disable Device DC:** 26
-
-**Trigger:** proximity (alarm)
-
-**Effect:** spell effect ([burning hands](ref/spell/burning-hands), 2d4 fire damage, DC 11 Reflex
-save for half damage); multiple targets (all targets in a 15-ft. cone)
-
-**Reset:** none
+::: statblock
+Type: Magic
+CR: 2
+Perception: DC 26
+Disable Device: DC 26
+Trigger: proximity (alarm)
+Effect: spell effect ([burning hands](ref/spell/burning-hands), 2d4 fire damage, DC 11 Reflex save for half damage); multiple targets (all targets in a 15-ft. cone)
+Reset: none
+:::

@@ -16,14 +16,10 @@ page = "413"
 kind = "none"
 +++
 
-**Type:** Poison (Ingested)
-
-**Save:** Fortitude DC 20
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** [confusion](ref/misc/confused) for 1 round and 1d4
-[Wisdom drain](ref/rule/ability-damage-drain) (if this results in the giant's Wisdom being drained
-to 0, the giant immediately transforms into a runeslave)
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Poison (Ingested)
+Save: Fortitude DC 20
+Frequency: 1/round for 6 rounds
+Effect: [confusion](ref/misc/confused) for 1 round and 1d4 [Wisdom drain](ref/rule/ability-damage-drain) (if this results in the giant's Wisdom being drained to 0, the giant immediately transforms into a runeslave)
+Cure: 3 consecutive saves
+:::

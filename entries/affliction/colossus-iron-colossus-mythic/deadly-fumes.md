@@ -16,12 +16,10 @@ page = "36"
 kind = "none"
 +++
 
-**Type:** Poison (Poison-inhaled)
-
-**Save:** Fortitude DC 21
-
-**Frequency:** 1/round for 2 rounds
-
-**Effect:** Constitution damage 1d4 and [sickened](ref/misc/sickened)
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Poison-inhaled)
+Save: Fortitude DC 21
+Frequency: 1/round for 2 rounds
+Effect: Constitution damage 1d4 and [sickened](ref/misc/sickened)
+Cure: 1 save
+:::

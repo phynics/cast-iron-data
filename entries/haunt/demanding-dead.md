@@ -31,21 +31,17 @@ they seek eternal rest.
 
 **Demanding Dead**
 
-**Challenge rating:** 3
-
-**XP** 800\
-Alignment varies persistent haunt (15-ft. radius)\
-**Caster Level** 1st
-
-**Notice:** Perception DC 15 (to hear faint mutterings and feel a cool breeze)
-
-**Hit points:** 13
-
-**Weakness:** tricked by [hide from undead](ref/spell/hide-from-undead)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 3
+XP: 800
+Alignment and area: Alignment varies persistent haunt (15-ft. radius)
+Caster Level: 1st
+Notice: Perception DC 15 (to hear faint mutterings and feel a cool breeze)
+hp: 13
+Weakness: tricked by [hide from undead](ref/spell/hide-from-undead)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

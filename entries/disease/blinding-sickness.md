@@ -15,15 +15,11 @@ page = "557"
 kind = "none"
 +++
 
-**Type:** Disease (Ingested)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Str damage, if more than 2 Str damage, target must make an additional Fort save or
-be permanently blinded
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Ingested)
+Save: Fortitude DC 16
+Onset: 1d3 days
+Frequency: 1/day
+Effect: 1d4 Str damage, if more than 2 Str damage, target must make an additional Fort save or be permanently blinded
+Cure: 2 consecutive saves
+:::

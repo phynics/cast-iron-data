@@ -20,21 +20,17 @@ infestation.
 
 **Spectral Vermin**
 
-**Challenge rating:** 5
-
-**XP** 1,600\
-CE free-roaming persistent vaporous haunt (30-ft.-by-30-ft. room)\
-**Caster Level** 5th
-
-**Notice:** Perception DC 15 (to hear scratching in walls)
-
-**Hit points:** 22
-
-**Weakness:** tricked by [hide from undead](ref/spell/hide-from-undead)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 5
+XP: 1,600
+Alignment and area: CE free-roaming persistent vaporous haunt (30-ft.-by-30-ft. room)
+Caster Level: 5th
+Notice: Perception DC 15 (to hear scratching in walls)
+hp: 22
+Weakness: tricked by [hide from undead](ref/spell/hide-from-undead)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

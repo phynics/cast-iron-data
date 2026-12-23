@@ -14,23 +14,18 @@ page = "133"
 kind = "none"
 +++
 
-**Challenge rating:** 4
-
-**XP** 1,200\
-CN variant haunt (20-ft. radius)\
-**Aura** moderate enchantment (compulsion)\
-**Caster Level** 7th
-
-**Notice:** Perception DC 10 (to notice nearby strange footprints and hear rustling in nearby
-underbrush)
-
-**Hit points:** 8
-
-**Weakness:** negative energy (see [echoes of the first world](ref/rule/echoes-of-the-first-world))
-
-**Trigger:** proximity
-
-**Reset:** 1 week
+::: statblock
+CR: 4
+XP: 1,200
+Alignment and area: CN variant haunt (20-ft. radius)
+Aura: moderate enchantment (compulsion)
+Caster Level: 7th
+Notice: Perception DC 10 (to notice nearby strange footprints and hear rustling in nearby underbrush)
+hp: 8
+Weakness: negative energy (see [echoes of the first world](ref/rule/echoes-of-the-first-world))
+Trigger: proximity
+Reset: 1 week
+:::
 
 ### Effect
 

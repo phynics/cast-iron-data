@@ -20,21 +20,17 @@ depravity required to produce this powerful, disturbing vestige of suffering.
 
 **Flayed Suicide**
 
-**Challenge rating:** 18
-
-**XP** 153,600\
-NE belligerent persistent unyielding haunt (up to a 90-ft. radius)\
-**Caster Level** 20th
-
-**Notice:** Perception DC 20 (for affected characters to notice a prickling sensation in their skin)
-
-**Hit points:** 243
-
-**Weakness:** -
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 18
+XP: 153,600
+Alignment and area: NE belligerent persistent unyielding haunt (up to a 90-ft. radius)
+Caster Level: 20th
+Notice: Perception DC 20 (for affected characters to notice a prickling sensation in their skin)
+hp: 243
+Weakness: -
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

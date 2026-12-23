@@ -19,14 +19,12 @@ page = "89"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 25
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1d4 and good-aligned creatures also take 2d8 points of damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 25
+Frequency: 1/round for 6 rounds
+Effect: Strength damage 1d4 and good-aligned creatures also take 2d8 points of damage
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

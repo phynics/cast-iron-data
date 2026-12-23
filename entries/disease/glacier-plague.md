@@ -15,18 +15,14 @@ page = "48"
 kind = "none"
 +++
 
-**Type:** Disease (Contact or injury)
-
-**Save:** Fortitude DC 15
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d6 points of Dex damage and target is exhausted, its speed is reduced by half, and it
-is unable to speak
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact or injury)
+Save: Fortitude DC 15
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d6 points of Dex damage and target is exhausted, its speed is reduced by half, and it is unable to speak
+Cure: 2 consecutive saves
+:::
 
 Known to take root in places long buried by supernatural cold, this affliction infects ruins and
 deep forests throughout Irrisen. It slowly freezes creatures from the inside out without dealing

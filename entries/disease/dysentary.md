@@ -15,14 +15,11 @@ page = "7"
 kind = "none"
 +++
 
-**Type:** Disease (Contact or injury)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d6 nonlethal damage and target is fatigued and staggered
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Contact or injury)
+Save: Fortitude DC 16
+Onset: 1d3 days
+Frequency: 1/day
+Effect: 1d6 nonlethal damage and target is fatigued and staggered
+Cure: 2 consecutive saves
+:::

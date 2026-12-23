@@ -31,6 +31,91 @@ Dragon.)
 the level indicated in its specific description. Its caster level depends on its age, as shown for
 each type. (This replaces the _Spells_ ability of a True Dragon.)
 
+### Astral Dragon
+
+|Age Category|Special Abilities|Caster Level|
+| --- | --- | --- |
+|Wyrmling|Mental static aura|-|
+|Very young|_[See invisibility](ref/spell/see-invisibility)_|-|
+|Young|Psychic magic|1st|
+|Juvenile|Psychic resilience|3rd|
+|Young adult|DR 5/magic, psychic magic|5th|
+|Adult|Change shape, frightful presence|7th|
+|Mature adult|DR 10/magic, psychic magic|9th|
+|Old|Psychic interference|11th|
+|Very old|DR 15/magic, psychic magic|13th|
+|Ancient|Staggering breath|15th|
+|Wyrm|DR 20/magic, psychic magic|17th|
+|Great wyrm|Thought travel|19th|
+
+### Dream Dragon
+
+|Age Category|Special Abilities|Caster Level|
+| --- | --- | --- |
+|Wyrmling|Sleeping breath 1/day|-|
+|Very young|Dreamsight|-|
+|Young|Psychic magic|1st|
+|Juvenile|Dream fortress|3rd|
+|Young adult|DR 5/magic, psychic magic|5th|
+|Adult|Change shape, frightful presence|7th|
+|Mature adult|DR 10/magic, psychic magic|9th|
+|Old|Join dreamscape|11th|
+|Very old|DR 15/magic, psychic magic|13th|
+|Ancient|Sleeping breath 3/day|15th|
+|Wyrm|DR 20/magic, psychic magic|17th|
+|Great wyrm|Exodus of dreams|19th|
+
+### Etheric Dragon
+
+|Age Category|Special Abilities|Caster Level|
+| --- | --- | --- |
+|Wyrmling|See in darkness, spectral attacks|-|
+|Very young|Compression|-|
+|Young|Spirit eater|-|
+|Juvenile|Frightful presence, psychic magic|1st|
+|Young adult|DR 5/magic|3rd|
+|Adult|Ghost stride|5th|
+|Mature adult|DR 10/magic|7th|
+|Old|Psychic magic, spectral attacks|9th|
+|Very old|DR 15/magic|11th|
+|Ancient|Grave breath|13th|
+|Wyrm|DR 20/magic|15th|
+|Great wyrm|Psychic mastery|17th|
+
+### Nightmare Dragon
+
+|Age Category|Special Abilities|Caster Level|
+| --- | --- | --- |
+|Wyrmling|See in darkness|-|
+|Very young|Dreamsight|-|
+|Young|Immune to mind-affecting effects|-|
+|Juvenile|Frightful presence, psychic magic|1st|
+|Young adult|Change shape, DR 5/magic|3rd|
+|Adult|Nightmare talons|5th|
+|Mature adult|DR 10/magic|7th|
+|Old|Psychic magic, rising nightmare|9th|
+|Very old|DR 15/magic|11th|
+|Ancient|Terrifying presence|13th|
+|Wyrm|DR 20/magic|15th|
+|Great wyrm|Dream terror|17th|
+
+### Occult Dragon
+
+|Age Category|Special Abilities|Caster Level|
+| --- | --- | --- |
+|Wyrmling|Appraising sight|-|
+|Very young|Protective aura|-|
+|Young|Psychic magic|1st|
+|Juvenile|Change shape|3rd|
+|Young adult|DR 5/magic, psychic magic|5th|
+|Adult|Frightful presence|7th|
+|Mature adult|DR 10/magic, psychic magic|9th|
+|Old|Aura sight|11th|
+|Very old|DR 15/magic, psychic magic|13th|
+|Ancient|Item mastery|15th|
+|Wyrm|DR 20/magic, psychic magic|17th|
+|Great wyrm|Undetectable essence|19th|
+
 ### Members of This Family:
 
 - [Adult Astral Dragon](ref/monster/dragon-esoteric-astral-adult-astral-dragon)

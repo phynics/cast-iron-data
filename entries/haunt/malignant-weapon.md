@@ -21,21 +21,17 @@ the malevolence that dwells within the weapon.
 
 **Malignant Weapon**
 
-**Challenge rating:** 7
-
-**XP** 3,200\
-LE persistent item-bound haunt (haunted object affecting up to a 35-ft. radius)\
-**Caster Level** 7th
-
-**Notice:** Perception DC 25 (to hear distant cackling when touching the weapon)
-
-**Hit points:** 36
-
-**Weakness:** tricked by [invisibility](ref/spell/invisibility)
-
-**Trigger:** special (see below)
-
-**Reset:** 1 day
+::: statblock
+CR: 7
+XP: 3,200
+Alignment and area: LE persistent item-bound haunt (haunted object affecting up to a 35-ft. radius)
+Caster Level: 7th
+Notice: Perception DC 25 (to hear distant cackling when touching the weapon)
+hp: 36
+Weakness: tricked by [invisibility](ref/spell/invisibility)
+Trigger: special (see below)
+Reset: 1 day
+:::
 
 ### Effect
 

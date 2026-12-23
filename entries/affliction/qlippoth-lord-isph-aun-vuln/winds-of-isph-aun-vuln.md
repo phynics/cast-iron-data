@@ -16,12 +16,10 @@ page = "235"
 kind = "none"
 +++
 
-**Type:** Poison (Toxic storm-contact)
-
-**Save:** Fortitude DC 38
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** [confused](ref/misc/confused) for 1 round
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Toxic storm-contact)
+Save: Fortitude DC 38
+Frequency: 1/round for 6 rounds
+Effect: [confused](ref/misc/confused) for 1 round
+Cure: 2 consecutive saves
+:::

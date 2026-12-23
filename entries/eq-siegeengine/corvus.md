@@ -13,7 +13,6 @@ page = "165"
 [fields]
 kind = "item"
 category = "Siege Engines"
-weight = "-"
 +++
 
 A corvus is a boarding device that features a hinged counterweight system for mounting a bridge
@@ -35,14 +34,10 @@ corvus cannot be armored.
 
 ::: statblock
 Cost: 100 gp
-Weight: -
 Damage: -
 Critical: -
-Range: -
 Type: -
 Crew: 1
-Aim: 0
-Load: 0
 Speed: Special
 Category: Close Assault
 Proficiency: Siege Engine

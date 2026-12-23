@@ -15,20 +15,15 @@ page = "27"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** minor
-
-**Fortitude DC:** 12
-
-**Price:** 5 gp
-
-**Effect:** 8 hours; user ignores the effects of the [fatigued](ref/misc/fatigued) condition
-
-**Secondary effect:** after 8 hours; the user becomes [exhausted](ref/misc/exhausted), and he
-becomes fatigued only after 8 hours of rest (instead of 1)
-
-**Damage:** Wisdom 1
+::: statblock
+Type: ingested
+Addiction: minor
+Fortitude DC: 12
+Price: 5 gp
+Effect: 8 hours; user ignores the effects of the [fatigued](ref/misc/fatigued) condition
+Secondary effect: after 8 hours; the user becomes [exhausted](ref/misc/exhausted), and he becomes fatigued only after 8 hours of rest (instead of 1)
+Damage: Wisdom 1
+:::
 
 This particularly strong coffee is popular throughout the Padishah Empire of Kelesh, though it also
 has aficionados in Absalom, Oppara, and beyond. A morning cup is a good cure for lack of rest, but

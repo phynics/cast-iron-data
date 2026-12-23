@@ -15,14 +15,11 @@ page = "557"
 kind = "none"
 +++
 
-**Type:** Disease (Inhaled)
-
-**Save:** Fortitude DC 12
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Int damage
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Inhaled)
+Save: Fortitude DC 12
+Onset: 1 day
+Frequency: 1/day
+Effect: 1d4 Int damage
+Cure: 2 consecutive saves
+:::

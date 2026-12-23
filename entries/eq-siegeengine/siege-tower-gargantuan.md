@@ -13,7 +13,6 @@ page = "166"
 [fields]
 kind = "item"
 category = "Siege Engines"
-weight = "-"
 +++
 
 ## Siege Tower
@@ -45,14 +44,10 @@ and a Colossal one has 1,250 hit points.
 ::: statblock
 title = "Gargantuan"
 Cost: 5,000 gp
-Weight: -
 Damage: -
 Critical: -
-Range: -
 Type: -
 Crew: 24
-Aim: 0
-Load: 0
 Speed: 15 ft.
 Category: Close Assault
 Proficiency: Siege Engine

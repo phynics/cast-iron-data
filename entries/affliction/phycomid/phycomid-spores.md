@@ -16,14 +16,12 @@ page = "210"
 kind = "none"
 +++
 
-**Type:** Disease (Disease-injury or ingested)
-
-**Save:** Fortitude DC 15
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Disease (Disease-injury or ingested)
+Save: Fortitude DC 15
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d2
+Cure: 1 save
+:::
 
 The save DC is Constitution-based.

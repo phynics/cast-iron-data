@@ -16,14 +16,12 @@ page = "143"
 kind = "none"
 +++
 
-**Type:** Disease (injury)
-
-**Save:** Fortitude DC 24
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d6 and Charisma damage 1d6
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Disease (injury)
+Save: Fortitude DC 24
+Frequency: 1/day
+Effect: Constitution damage 1d6 and Charisma damage 1d6
+Cure: 3 consecutive saves
+:::
 
 The save DC is Con-based.

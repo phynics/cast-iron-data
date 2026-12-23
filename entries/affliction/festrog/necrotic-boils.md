@@ -19,14 +19,11 @@ page = "30"
 kind = "none"
 +++
 
-**Type:** Disease (Disease-contact)
-
-**Save:** Fortitude DC 11
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d4
-
-**Cure:** 1 save
+::: statblock
+Type: Disease (Disease-contact)
+Save: Fortitude DC 11
+Onset: 1 day
+Frequency: 1/day
+Effect: Constitution damage 1d4
+Cure: 1 save
+:::

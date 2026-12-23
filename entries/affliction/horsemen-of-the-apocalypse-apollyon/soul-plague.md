@@ -16,12 +16,11 @@ page = "160"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 42
-
-**Frequency:** 1/day
-
-**Effect:** Constitution drain 1d8 and [nauseated](ref/misc/nauseated) for 24 hours
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 42
+Frequency: 1/day
+Effect: Constitution drain 1d8 and [nauseated](ref/misc/nauseated) for 24 hours
+:::
 
 The save DC is Constitution-based.

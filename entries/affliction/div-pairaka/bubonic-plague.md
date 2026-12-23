@@ -19,14 +19,11 @@ page = "84"
 kind = "none"
 +++
 
-**Type:** Disease (Claw-injury)
-
-**Save:** Fortitude DC 17
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d4, Charisma damage 1, and target is [fatigued](ref/misc/fatigued)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Claw-injury)
+Save: Fortitude DC 17
+Onset: 1 day
+Frequency: 1/day
+Effect: Strength damage 1d4, Charisma damage 1, and target is [fatigued](ref/misc/fatigued)
+Cure: 2 consecutive saves
+:::

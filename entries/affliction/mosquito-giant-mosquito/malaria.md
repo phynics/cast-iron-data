@@ -16,16 +16,13 @@ page = "193"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 17
-
-**Onset:** 1d3 days
-
-**Frequency:** 1 day
-
-**Effect:** Constitution damage 1d3 and Wisdom damage 1d3
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 17
+Onset: 1d3 days
+Frequency: 1 day
+Effect: Constitution damage 1d3 and Wisdom damage 1d3
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

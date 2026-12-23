@@ -15,14 +15,11 @@ page = "557"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 14
-
-**Onset:** 1d4 days
-
-**Frequency:** 1/day
-
-**Effect:** 1d4 Str damage
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 14
+Onset: 1d4 days
+Frequency: 1/day
+Effect: 1d4 Str damage
+Cure: 3 consecutive saves
+:::

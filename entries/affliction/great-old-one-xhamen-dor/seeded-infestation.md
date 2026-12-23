@@ -16,15 +16,13 @@ page = "87"
 kind = "none"
 +++
 
-**Type:** Infestation
-
-**Save:** Fortitude DC 41
-
-**Frequency:** 1/day
-
-**Effect:** Constitution drain 1d4
-
-**Cure:** None
+::: statblock
+Type: Infestation
+Save: Fortitude DC 41
+Frequency: 1/day
+Effect: Constitution drain 1d4
+Cure: None
+:::
 
 This infestation can be cured only by magic. A creature whose Constitution is reduced to 0 by this
 infestation dies and rises from death in 1d4 rounds as a [seeded](ref/template/seeded) creature.

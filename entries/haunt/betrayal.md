@@ -19,20 +19,16 @@ confused and paranoid spiritual energy that can turn even the closest of allies 
 
 **Betrayal**
 
-**Challenge rating:** 7
-
-**XP** 3,200\
-CE persistent haunt (30-ft. radius)\
-**Caster Level** 7th
-
-**Notice:** Perception or Sense Motive DC 20 (to see the outllines of a dozen cloaked figures begin
-to form or feel a suden sense of suspicion)
-
-**Hit points:** 31
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 7
+XP: 3,200
+Alignment and area: CE persistent haunt (30-ft. radius)
+Caster Level: 7th
+Notice: Perception or Sense Motive DC 20 (to see the outllines of a dozen cloaked figures begin to form or feel a suden sense of suspicion)
+hp: 31
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

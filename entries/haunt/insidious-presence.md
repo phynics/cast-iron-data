@@ -19,19 +19,16 @@ with their presence before ultimately seeking the host's destruction.
 
 **Insidious Presence**
 
-**Challenge rating:** 9
-
-**XP** 6,400\
-NE possessing persistent spiteful haunt (45-ft. radius when not possessing a creature)\
-**Caster Level** 10th
-
-**Notice:** Perception DC 20 (to feel a malignant presence and hear faint mutterings)
-
-**Hit points:** 40
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 9
+XP: 6,400
+Alignment and area: NE possessing persistent spiteful haunt (45-ft. radius when not possessing a creature)
+Caster Level: 10th
+Notice: Perception DC 20 (to feel a malignant presence and hear faint mutterings)
+hp: 40
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

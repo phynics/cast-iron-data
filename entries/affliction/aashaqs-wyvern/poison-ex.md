@@ -16,12 +16,10 @@ page = "42"
 kind = "none"
 +++
 
-**Type:** Poison (Sting-injury)
-
-**Save:** Fortitude DC 19
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d4
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Sting-injury)
+Save: Fortitude DC 19
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d4
+Cure: 2 consecutive saves
+:::

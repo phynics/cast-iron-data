@@ -16,10 +16,8 @@ page = "86"
 kind = "none"
 +++
 
-**Type:** Curse (Slam-contact)
-
-**Save:** Will DC 24
-
-**Effect:** Creature gains [vulnerability](ref/umr/vulnerabilities) to cold. Anytime the cursed
-creature fails a saving throw against a spell or effect with the cold descriptor, it is also
-[slowed](ref/spell/slow) for 1d4 rounds.
+::: statblock
+Type: Curse (Slam-contact)
+Save: Will DC 24
+Effect: Creature gains [vulnerability](ref/umr/vulnerabilities) to cold. Anytime the cursed creature fails a saving throw against a spell or effect with the cold descriptor, it is also [slowed](ref/spell/slow) for 1d4 rounds.
+:::

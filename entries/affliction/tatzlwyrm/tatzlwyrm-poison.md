@@ -22,14 +22,12 @@ page = "15"
 kind = "none"
 +++
 
-**Type:** Poison (Breath-inhaled)
-
-**Save:** Fortitude DC 12
-
-**Frequency:** 1/round for 2 rounds
-
-**Effect:** Strength damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Breath-inhaled)
+Save: Fortitude DC 12
+Frequency: 1/round for 2 rounds
+Effect: Strength damage 1d2
+Cure: 1 save
+:::
 
 The save DC is Constitution-based.

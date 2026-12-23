@@ -16,12 +16,10 @@ page = "177"
 kind = "none"
 +++
 
-**Type:** Curse (Curse and disease-slam)
-
-**Save:** Fortitude 10 + 1/2 the mummy lord's HD + its Cha modifier
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 2d4 and Charisma damage 2d4
+::: statblock
+Type: Curse (Curse and disease-slam)
+Save: Fortitude 10 + 1/2 the mummy lord's HD + its Cha modifier
+Onset: 1 minute
+Frequency: 1/day
+Effect: Constitution damage 2d4 and Charisma damage 2d4
+:::

@@ -14,20 +14,17 @@ page = "133"
 kind = "none"
 +++
 
-**Challenge rating:** 8
-
-**XP** 4,800\
-N persistent variant haunt (30-ft. radius)\
-**Aura** moderate conjuration (calling)\
-**Caster Level** 13th
-
-**Notice:** Perception DC 18 (to see rippling, rainbow-hued distortions in the air)
-
-**Hit points:** 27
-
-**Weakness:** negative energy (see [echoes of the first world](ref/rule/echoes-of-the-first-world))
-
-**Trigger:** proximity
+::: statblock
+CR: 8
+XP: 4,800
+Alignment and area: N persistent variant haunt (30-ft. radius)
+Aura: moderate conjuration (calling)
+Caster Level: 13th
+Notice: Perception DC 18 (to see rippling, rainbow-hued distortions in the air)
+hp: 27
+Weakness: negative energy (see [echoes of the first world](ref/rule/echoes-of-the-first-world))
+Trigger: proximity
+:::
 
 ### Effect
 

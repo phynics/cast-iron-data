@@ -21,21 +21,17 @@ decay haunt arises when an epidemic of such a disease devastates a population.
 
 **Living Decay**
 
-**Challenge rating:** 10
-
-**XP** 9,600\
-NE persistent haunt (50-ft. radius)\
-**Caster Level** 9th
-
-**Notice:** Perception DC 20 (to smell decaying flesh)
-
-**Hit points:** 45
-
-**Weakness:** [remove disease](ref/spell/remove-disease)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 10
+XP: 9,600
+Alignment and area: NE persistent haunt (50-ft. radius)
+Caster Level: 9th
+Notice: Perception DC 20 (to smell decaying flesh)
+hp: 45
+Weakness: [remove disease](ref/spell/remove-disease)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 
@@ -57,18 +53,11 @@ single casting of [mass heal](ref/spell/heal-mass)) prevents this haunt from ret
 
 This haunt uses the [optional Unchained disease rules](ref/rule/diseases-pu).
 
-**Type:** Disease (Disease, contact, inhaled, or injury)
-
-**Save:** Fortitude DC 17
-
-**Frequency:** 1/day
-
-**Track:** physical
-
-**Effect:** In the weakened state, the target also takes a -2 penalty on Strength- and
-Dexterity-based skill checks and ability checks. In the impaired state, the target takes a 50% miss
-chance on attack rolls and the target's speed is reduced by half (minimum 5 feet). All objects
-touched at the impaired state and beyond can transfer the disease.
-
-**Cure:** 2 consecutive saves, penalties from the weakened state and worse are permanent until the
-victim is the target of heal or regenerate
+::: statblock
+Type: Disease (Disease, contact, inhaled, or injury)
+Save: Fortitude DC 17
+Frequency: 1/day
+Track: physical
+Effect: In the weakened state, the target also takes a -2 penalty on Strength- and Dexterity-based skill checks and ability checks. In the impaired state, the target takes a 50% miss chance on attack rolls and the target's speed is reduced by half (minimum 5 feet). All objects touched at the impaired state and beyond can transfer the disease.
+Cure: 2 consecutive saves, penalties from the weakened state and worse are permanent until the victim is the target of heal or regenerate
+:::

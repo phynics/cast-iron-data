@@ -31,23 +31,18 @@ or law at the GM's discretion, such as the extra damage from a [holy](ref/magic-
 
 **Spawn of the Abyss**
 
-**Challenge rating:** 11
-
-**XP** 12,800\
-CN persistent vaporous variant haunt (40-ft. radius)\
-**Aura** Aura strong conjuration\
-**Caster Level** 13th
-
-**Notice:** Perception or Knowledge (arcana) DC 25 (to notice a faint shimmering or recognize the
-significance of the fractured circle)
-
-**Hit points:** 49
-
-**Weakness:** good and lawful effects (immune to positive energy)
-
-**Trigger:** proximity
-
-**Reset:** 1d20 days
+::: statblock
+CR: 11
+XP: 12,800
+Alignment and area: CN persistent vaporous variant haunt (40-ft. radius)
+Aura: strong conjuration
+Caster Level: 13th
+Notice: Perception or Knowledge (arcana) DC 25 (to notice a faint shimmering or recognize the significance of the fractured circle)
+hp: 49
+Weakness: good and lawful effects (immune to positive energy)
+Trigger: proximity
+Reset: 1d20 days
+:::
 
 ### Effect
 

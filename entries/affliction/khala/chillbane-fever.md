@@ -19,14 +19,11 @@ page = "48"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 27
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d4 and [sickened](ref/misc/sickened), [fatigued](ref/misc/fatigued)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 27
+Onset: 1 day
+Frequency: 1/day
+Effect: Constitution damage 1d4 and [sickened](ref/misc/sickened), [fatigued](ref/misc/fatigued)
+Cure: 2 consecutive saves
+:::
