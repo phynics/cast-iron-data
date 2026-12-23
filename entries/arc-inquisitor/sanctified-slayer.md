@@ -23,7 +23,7 @@ features = [
 ]
 trades = [
   { replaces = "Judgment 1/day", feature = "judgment", levels = [1], by = ["studied-target"] },
-  { replaces = "Later iterations of the judgment ability", by = ["sneak-attack"] },
+  { replaces = "Later iterations of the judgment ability", feature = "judgment", levels = [4, 7, 10, 13, 16, 19], by = ["sneak-attack"] },
   { replaces = "Second judgment", feature = "second-judgment", by = ["talented-slayer"] },
   { replaces = "third judgment", feature = "third-judgment", by = ["talented-slayer"] },
   { replaces = "slayer", feature = "slayer", by = ["talented-slayer"] },

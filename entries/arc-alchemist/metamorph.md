@@ -25,7 +25,7 @@ trades = [
   { replaces = "Alchemy", feature = "alchemy", by = ["shapechanger"] },
   { replaces = "bombs", feature = "bomb", by = ["shapechanger"] },
   { replaces = "extracts", feature = "extracts", by = ["shapechanger"] },
-  { replaces = "mutagen", feature = "mutagen", by = ["mutagen"] },
+  { replaces = "mutagen", feature = "mutagen", by = ["shapechanger"] },
   { replaces = "Throw Anything", feature = "throw-anything", by = ["shapechanger"] },
   { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["adaptive-physiology"] },
   { replaces = "swift poisoning", feature = "swift-poisoning", by = ["adaptive-physiology"] },

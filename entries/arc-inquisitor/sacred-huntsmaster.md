@@ -28,7 +28,7 @@ features = [
 trades = [
   { replaces = "Judgment 1/day", feature = "judgment", levels = [1], by = ["animal-companion"] },
   { replaces = "Solo tactics", feature = "solo-tactics", by = ["hunter-tactics"] },
-  { replaces = "Later iterations of the judgment ability", by = ["animal-focus"] },
+  { replaces = "Later iterations of the judgment ability", feature = "judgment", levels = [4, 7, 10, 13, 16, 19], by = ["animal-focus"] },
   { replaces = "Second judgment", feature = "second-judgment", by = ["improved-empathic-link"] },
   { replaces = "Third judgment", feature = "third-judgment", by = ["raise-animal-companion"] },
   { replaces = "Slayer", feature = "slayer", by = ["second-animal-focus"] },

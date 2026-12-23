@@ -24,7 +24,6 @@ features = [
 ]
 trades = [
   { replaces = "Poison use", feature = "poison-use", by = ["undercover-faith"] },
-  { replaces = "Spend ki to make an additional attack", by = ["expurgate"] },
   { replaces = "No trace", feature = "no-trace", by = ["stern-gaze"] },
   { alters = "The mask of the Living God's weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { alters = "Ki pool", feature = "ki-pool", by = ["expurgate"] },
