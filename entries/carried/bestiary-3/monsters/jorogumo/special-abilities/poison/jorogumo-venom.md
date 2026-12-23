@@ -20,7 +20,7 @@ kind = "none"
 Type: disease
 Contracted: injury
 Save: Fortitude DC 23
-Frequency: 1/round fo 6 rounds
+Frequency: 1/round for 6 rounds
 Effect: 1d6 Wisdom damage
 Cure: 3 saves
 :::

@@ -20,7 +20,7 @@ kind = "none"
 Type: poison
 Contracted: inhaled
 Save: Fortitude DC 15
-Frequency: 1/rounds for 6 rounds
+Frequency: 1/round for 6 rounds
 Effect: 1d3 Wis damage
 Cure: 1 save
 :::

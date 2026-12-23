@@ -18,7 +18,7 @@ kind = "none"
 
 **Type:** Disease (Natural or touch attack)
 
-**Save:** Fortitude 10 + 1/2 the the seeded one's HD + their Cha modifier
+**Save:** Fortitude 10 + 1/2 the seeded one's HD + their Cha modifier
 
 **Onset:** 1 month
 

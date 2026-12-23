@@ -17,7 +17,7 @@ kind = "none"
 
 **Type:** Ingested or injury
 
-**Addiction:** special (special (see below))
+**Addiction:** special (see below)
 
 **Fortitude DC:** 15
 

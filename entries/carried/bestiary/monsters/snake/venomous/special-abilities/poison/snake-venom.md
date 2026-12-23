@@ -22,5 +22,5 @@ Contracted: injury
 Save: Fortitude DC 13
 Frequency: 1/round for 6 rounds
 Effect: 1d2 Constitution
-Cure: cure 1 save
+Cure: 1 save
 :::
