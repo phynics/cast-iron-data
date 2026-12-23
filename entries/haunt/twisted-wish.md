@@ -23,7 +23,7 @@ where people go to make wishes, so it can use its powers frequently.
 ::: statblock
 CR: 20
 XP: 307,200
-Alignment and area: LE belligerent free-roaming unyielding haunt (up to a 100-ft. radius))
+Alignment and area: LE belligerent free-roaming unyielding haunt (up to a 100-ft. radius)
 Caster Level: 20th
 Notice: Perception DC 35 (to notice a slight stutter in time originating from the center of its radius)
 hp: 120
