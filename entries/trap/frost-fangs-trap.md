@@ -15,17 +15,13 @@ page = "421"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 7
-
-**Perception DC:** 25
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** jets of freezing water (3d6 cold damage, DC 20 Reflex save for half damage); multiple
-targets (all targets in a 40-ft.-square chamber); **Duration:** 3 rounds
-
-**Reset:** none
+::: statblock
+Type: Mechanical
+CR: 7
+Perception: DC 25
+Disable Device: DC 20
+Trigger: location
+Effect: jets of freezing water (3d6 cold damage, DC 20 Reflex save for half damage); multiple targets (all targets in a 40-ft.-square chamber)
+Duration: 3 rounds
+Reset: none
+:::

@@ -29,20 +29,16 @@ that jealously tries to tear the Book of the Damned from any single owner's grip
 
 **Servants of the Book**
 
-**Challenge rating:** 10
-
-**XP** 9,600\
-NE haunt (20-ft.-radius circle centered on the
-[Book of the Damned](ref/magic-artifact/book-of-the-damned))\
-**Caster Level** 10th
-
-**Notice:** Perception DC 28 (to hear eerie changing and faint screams)
-
-**Hit points:** 20
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 10
+XP: 9,600
+Alignment and area: NE haunt (20-ft.-radius circle centered on the [Book of the Damned](ref/magic-artifact/book-of-the-damned))
+Caster Level: 10th
+Notice: Perception DC 28 (to hear eerie changing and faint screams)
+hp: 20
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

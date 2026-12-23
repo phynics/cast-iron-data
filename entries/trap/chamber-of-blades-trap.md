@@ -15,17 +15,13 @@ page = "421"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 10
-
-**Perception DC:** 25
-
-**Disable Device DC:** 20
-
-**Trigger:** location
-
-**Effect:** Atk +20 melee (3d8+3); multiple targets (all targets in a 20-ft.-square chamber);
-**Duration:** 1d4 rounds
-
-**Reset:** repair
+::: statblock
+Type: Mechanical
+CR: 10
+Perception: DC 25
+Disable Device: DC 20
+Trigger: location
+Effect: Atk +20 melee (3d8+3); multiple targets (all targets in a 20-ft.-square chamber)
+Duration: 1d4 rounds
+Reset: repair
+:::

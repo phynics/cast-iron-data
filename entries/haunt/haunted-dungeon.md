@@ -21,20 +21,16 @@ approaching it.
 
 **Haunted Dungeon**
 
-**Challenge rating:** 17
-
-**XP** 102,400\
-CE belligerent elusive free-roaming increased area persistent tenacious haunt (entire structure, up
-to a 170-ft. radius)\
-**Caster Level** 17th
-
-**Notice:** Perception DC 10 (to notice all of the dungeon's furniture and trapings approaching)
-
-**Hit points:** 229
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 17
+XP: 102,400
+Alignment and area: CE belligerent elusive free-roaming increased area persistent tenacious haunt (entire structure, up to a 170-ft. radius)
+Caster Level: 17th
+Notice: Perception DC 10 (to notice all of the dungeon's furniture and trapings approaching)
+hp: 229
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

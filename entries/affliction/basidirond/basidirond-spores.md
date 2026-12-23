@@ -16,12 +16,10 @@ page = "28"
 kind = "none"
 +++
 
-**Type:** Disease (Disease-inhaled)
-
-**Save:** Fortitude DC 16
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Constitution damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Disease (Disease-inhaled)
+Save: Fortitude DC 16
+Frequency: 1/round for 6 rounds
+Effect: Constitution damage 1d2
+Cure: 1 save
+:::

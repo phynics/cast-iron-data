@@ -20,20 +20,16 @@ well.
 
 **Fallen from the Sky**
 
-**Challenge rating:** 16
-
-**XP** 76,800\
-NE fast increased area persistent unyielding haunt (160-ft.-radius area aong the base and upper edge
-of a 200-ft.-tall cliff)\
-**Caster Level** 16th
-
-**Notice:** Perception DC 20 (to feel a slight tremor in the ground)
-
-**Hit points:** 72
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 16
+XP: 76,800
+Alignment and area: NE fast increased area persistent unyielding haunt (160-ft.-radius area aong the base and upper edge of a 200-ft.-tall cliff)
+Caster Level: 16th
+Notice: Perception DC 20 (to feel a slight tremor in the ground)
+hp: 72
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

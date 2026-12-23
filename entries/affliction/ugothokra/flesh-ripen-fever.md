@@ -16,17 +16,14 @@ page = "89"
 kind = "none"
 +++
 
-**Type:** Disease (Disease-injury or contact)
-
-**Save:** Fortitude DC 19
-
-**Onset:** 1d4 days
-
-**Frequency:** 1/day
-
-**Effect:** Constitution damage 1d3 and stench
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Disease-injury or contact)
+Save: Fortitude DC 19
+Onset: 1d4 days
+Frequency: 1/day
+Effect: Constitution damage 1d3 and stench
+Cure: 2 consecutive saves
+:::
 
 A character suffering from flesh ripen fever exudes a nauseating stench as his skin decays and
 sloughs off, leaving behind reeking pits of stinking flesh. The victim is automatically

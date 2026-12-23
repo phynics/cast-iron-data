@@ -16,14 +16,12 @@ page = "84"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 23
-
-**Frequency:** 1/round for 4 rounds
-
-**Effect:** 1d4 [ability damage](ref/rule/ability-damage-drain)
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 23
+Frequency: 1/round for 4 rounds
+Effect: 1d4 [ability damage](ref/rule/ability-damage-drain)
+Cure: 1 save
+:::
 
 The save DC is Constitution-based.

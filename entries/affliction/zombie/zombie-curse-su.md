@@ -16,10 +16,9 @@ page = "55"
 kind = "none"
 +++
 
-**Type:** Curse (Slam)
-
-**Save:** Will 10 + 1/2 the zombie's HD + its Cha modifier
-
-**Frequency:** -
-
-**Effect:** as [bestow curse](ref/spell/bestow-curse)
+::: statblock
+Type: Curse (Slam)
+Save: Will 10 + 1/2 the zombie's HD + its Cha modifier
+Frequency: -
+Effect: as [bestow curse](ref/spell/bestow-curse)
+:::

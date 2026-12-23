@@ -15,15 +15,11 @@ page = "237"
 kind = "none"
 +++
 
-**Type:** Inhaled, ingested, or injury
-
-**Addiction:** severe
-
-**Fortitude DC:** 20
-
-**Price:** 25 gp
-
-**Effect:** 1 hour; +1d8 temporary hit points, +2 alchemical bonus on Fortitude saves,
-[fatigue](ref/misc/fatigued)
-
-**Damage:** Constitution 1d4, Wisdom 1d4
+::: statblock
+Type: Inhaled, ingested, or injury
+Addiction: severe
+Fortitude DC: 20
+Price: 25 gp
+Effect: 1 hour; +1d8 temporary hit points, +2 alchemical bonus on Fortitude saves, [fatigue](ref/misc/fatigued)
+Damage: Constitution 1d4, Wisdom 1d4
+:::

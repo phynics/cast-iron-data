@@ -16,16 +16,13 @@ page = "225"
 kind = "none"
 +++
 
-**Type:** Disease (Inhaled or bite-injury)
-
-**Save:** Fortitude DC 19
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** Strength damage 1d4, Charisma damage 1, and [fatigued](ref/misc/fatigued)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Inhaled or bite-injury)
+Save: Fortitude DC 19
+Onset: 1d3 days
+Frequency: 1/day
+Effect: Strength damage 1d4, Charisma damage 1, and [fatigued](ref/misc/fatigued)
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based and includes the +2 from the rat king's plaguebringer ability.

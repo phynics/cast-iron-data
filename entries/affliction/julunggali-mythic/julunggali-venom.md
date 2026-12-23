@@ -16,15 +16,12 @@ page = "164"
 kind = "none"
 +++
 
-**Type:** Poison (Bite-injury)
-
-**Save:** Fortitude DC 30
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Dexterity damage 1d6, Constitution damage 1d6, or [age](ref/rule/age) one age category
-(julunggali's choice)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Bite-injury)
+Save: Fortitude DC 30
+Frequency: 1/round for 6 rounds
+Effect: Dexterity damage 1d6, Constitution damage 1d6, or [age](ref/rule/age) one age category (julunggali's choice)
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based.

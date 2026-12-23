@@ -15,18 +15,14 @@ page = "9"
 kind = "none"
 +++
 
-**Type:** Ingested or injury
-
-**Addiction:** moderate
-
-**Fortitude DC:** 14
-
-**Price:** 150 gp
-
-**Effect:** 1 hour; +2 alchemical bonus on saving throws against spells and effects with the curse
-or disease descriptor, fatigue
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: Ingested or injury
+Addiction: moderate
+Fortitude DC: 14
+Price: 150 gp
+Effect: 1 hour; +2 alchemical bonus on saving throws against spells and effects with the curse or disease descriptor, fatigue
+Damage: Wisdom 1d2
+:::
 
 A laboratory-created version of the expensive and infamous Osirian drug [mumia](ref/drug/mumia),
 [synthetic mumia](ref/eq-misc/synthetic-mumia) is a mixture of honey, embalming fluids, and various

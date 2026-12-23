@@ -16,12 +16,10 @@ page = "235"
 kind = "none"
 +++
 
-**Type:** Poison (Injury)
-
-**Save:** Fortitude 10 + 1/2 the user's HD + the user's Con modifier
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Dexterity damage 1d2
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Injury)
+Save: Fortitude 10 + 1/2 the user's HD + the user's Con modifier
+Frequency: 1/round for 6 rounds
+Effect: Dexterity damage 1d2
+Cure: 1 save
+:::

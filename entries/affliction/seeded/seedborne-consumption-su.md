@@ -16,14 +16,11 @@ page = "91"
 kind = "none"
 +++
 
-**Type:** Disease (Natural or touch attack)
-
-**Save:** Fortitude 10 + 1/2 the seeded one's HD + their Cha modifier
-
-**Onset:** 1 month
-
-**Frequency:** 1/month
-
-**Effect:** Charisma damage 1d2 and this damage cannot be healed while the creature is infected
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Disease (Natural or touch attack)
+Save: Fortitude 10 + 1/2 the seeded one's HD + their Cha modifier
+Onset: 1 month
+Frequency: 1/month
+Effect: Charisma damage 1d2 and this damage cannot be healed while the creature is infected
+Cure: 3 consecutive saves
+:::

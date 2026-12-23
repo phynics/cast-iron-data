@@ -15,16 +15,12 @@ page = "422"
 kind = "none"
 +++
 
-**Type:** Mechanical
-
-**Challenge rating:** 18
-
-**Perception DC:** 30
-
-**Disable Device DC:** 30
-
-**Trigger:** sight (true seeing)
-
-**Effect:** Atk +20 ranged (1d8+6 plus black lotus extract)
-
-**Reset:** manual
+::: statblock
+Type: Mechanical
+CR: 18
+Perception: DC 30
+Disable Device: DC 30
+Trigger: sight (true seeing)
+Effect: Atk +20 ranged (1d8+6 plus black lotus extract)
+Reset: manual
+:::

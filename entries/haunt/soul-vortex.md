@@ -21,20 +21,16 @@ protections that even the most experienced adventurers consider unassailable.
 
 **Soul Vortex**
 
-**Challenge rating:** 19
-
-**XP** 204,800\
-NE belligerent fast persistent unyielding haunt (up to a 95-ft.-radius area)\
-**Caster Level** 20th
-
-**Notice:** Perception DC 20 (for affected creatures to notice a fundamental feeling that something
-is wrong within them)
-
-**Hit points:** 256
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 19
+XP: 204,800
+Alignment and area: NE belligerent fast persistent unyielding haunt (up to a 95-ft.-radius area)
+Caster Level: 20th
+Notice: Perception DC 20 (for affected creatures to notice a fundamental feeling that something is wrong within them)
+hp: 256
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

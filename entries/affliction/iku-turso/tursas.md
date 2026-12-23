@@ -16,17 +16,14 @@ page = "153"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 20
-
-**Onset:** 1 minute
-
-**Frequency:** 1/day
-
-**Effect:** Wisdom damage 1d3 and Charisma drain 1d6
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 20
+Onset: 1 minute
+Frequency: 1/day
+Effect: Wisdom damage 1d3 and Charisma drain 1d6
+Cure: 2 consecutive saves
+:::
 
 As long as a victim suffers any ability damage from tursas, it gains the ability to breathe water. A
 creature reduced to 0 Charisma by this disease transforms into a fully grown and healthy iku-turso -

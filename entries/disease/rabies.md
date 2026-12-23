@@ -15,14 +15,11 @@ page = "87"
 kind = "none"
 +++
 
-**Type:** Disease (Injury)
-
-**Save:** Fortitude DC 14
-
-**Onset:** 2d6 weeks
-
-**Frequency:** 1/day
-
-**Effect:** 1 Con damage plus 1d3 Wis damage (minimum reduction to 1 Wis)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Injury)
+Save: Fortitude DC 14
+Onset: 2d6 weeks
+Frequency: 1/day
+Effect: 1 Con damage plus 1d3 Wis damage (minimum reduction to 1 Wis)
+Cure: 2 consecutive saves
+:::

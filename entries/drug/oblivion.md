@@ -15,20 +15,14 @@ page = "27"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** severe
-
-**Fortitude DC:** 26
-
-**Price:** 100 gp
-
-**Effect:** a user under the effect of a [suggestion](ref/spell/suggestion) spell can attempt
-another saving throw (with the effect's original DC) to shake off the spell's effect, but he loses
-all memories from the previous 1d4 hours, as per [modify memory](ref/spell/modify-memory) but
-without the 5-minute limit
-
-**Damage:** 1d4 damage to a random ability score
+::: statblock
+Type: ingested
+Addiction: severe
+Fortitude DC: 26
+Price: 100 gp
+Effect: a user under the effect of a [suggestion](ref/spell/suggestion) spell can attempt another saving throw (with the effect's original DC) to shake off the spell's effect, but he loses all memories from the previous 1d4 hours, as per [modify memory](ref/spell/modify-memory) but without the 5-minute limit
+Damage: 1d4 damage to a random ability score
+:::
 
 A less pure version of refined [cytillesh](ref/eq-poison/cytillesh-extract), oblivion retains the
 unpredictable side effects and highly addictive properties of the source material. Oblivion is

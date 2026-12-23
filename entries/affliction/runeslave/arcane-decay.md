@@ -16,14 +16,12 @@ page = "412"
 kind = "none"
 +++
 
-**Type:** Disease (Inherited-non-contagious)
-
-**Save:** Fortitude DC 15
-
-**Frequency:** 1/week
-
-**Effect:** Gain one runescar
-
-**Cure:** none (but see above)
+::: statblock
+Type: Disease (Inherited-non-contagious)
+Save: Fortitude DC 15
+Frequency: 1/week
+Effect: Gain one runescar
+Cure: none (but see above)
+:::
 
 When a runeslave's number of runescars equals its Hit Dice, it dies.

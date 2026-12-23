@@ -32,7 +32,7 @@ Fort: +4
 Ref: +4
 Will: +11
 Ability Scores: Str -, Dex -, Con -, Int 24, Wis 12, Cha 12
-Feats: Alertness, Combat Expertise, Craft Technological Item, Improved Initiative, Improved Iron Will, Iron Will, TechnologistB
+Feats: Alertness, Combat Expertise, Craft Technological Item, Improved Initiative, Improved Iron Will, Iron Will, Technologist^B^
 Skills: Appraise +19, Craft (mechanical) +19, Diplomacy +13, Disable Device +19, Heal +13, Linguistics +23, Knowledge (engineering, geography, history, nature, religion) +23, Perception +15, Sense Motive +15
 Languages: Abyssal, Aklo, Androffan, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Halfling, Hallit, Kellish, Orc, Osiriani, Polyglot, Skald, Tien, Varisian, Vudrani
 SQ: expert knowledge, multi-core processor, remote consult

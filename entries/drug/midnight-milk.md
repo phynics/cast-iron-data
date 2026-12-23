@@ -15,21 +15,14 @@ page = "12"
 kind = "none"
 +++
 
-**Type:** ingested
-
-**Addiction:** moderate
-
-**Fortitude DC:** 16
-
-**Price:** 50 gp
-
-**Effect:** 1 hour; [fatigued](ref/misc/fatigued), plus the user takes a -4 penalty on all saving
-throws made to resist sleep effects. If the user falls asleep while under the effects of midnight
-milk, he dreams vividly; these dreams last for 1 hour per dose of midnight milk taken in the past
-month (including this one). Upon awakening, the user is revitalized as if he had enjoyed a full 8
-hours of sleep.
-
-**Damage:** Wisdom 1d2
+::: statblock
+Type: ingested
+Addiction: moderate
+Fortitude DC: 16
+Price: 50 gp
+Effect: 1 hour; [fatigued](ref/misc/fatigued), plus the user takes a -4 penalty on all saving throws made to resist sleep effects. If the user falls asleep while under the effects of midnight milk, he dreams vividly; these dreams last for 1 hour per dose of midnight milk taken in the past month (including this one). Upon awakening, the user is revitalized as if he had enjoyed a full 8 hours of sleep.
+Damage: Wisdom 1d2
+:::
 
 While a _dream lens_ is active nearby, there's a 1% chance each time a user takes the drug that he
 ends up in a body already used by an [intellect devourer](ref/monster/intellect-devourer) - this

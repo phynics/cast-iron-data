@@ -16,14 +16,12 @@ page = "20"
 kind = "none"
 +++
 
-**Type:** Poison (Swarm-injury)
-
-**Save:** Fortitude DC 12
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** permanent [blindness](ref/misc/blinded)
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Poison (Swarm-injury)
+Save: Fortitude DC 12
+Frequency: 1/round for 6 rounds
+Effect: permanent [blindness](ref/misc/blinded)
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based (using the carrionstorm's Constitution).

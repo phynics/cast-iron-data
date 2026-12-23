@@ -16,16 +16,13 @@ page = "24"
 kind = "none"
 +++
 
-**Type:** Disease (Bite-injury)
-
-**Save:** Fortitude DC 13
-
-**Onset:** 1d3 days
-
-**Frequency:** 1/day
-
-**Effect:** Dexterity damage 1d3 and Intelligence damage 1d3
-
-**Cure:** 2 consecutive saves
+::: statblock
+Type: Disease (Bite-injury)
+Save: Fortitude DC 13
+Onset: 1d3 days
+Frequency: 1/day
+Effect: Dexterity damage 1d3 and Intelligence damage 1d3
+Cure: 2 consecutive saves
+:::
 
 The save DC is Constitution-based and includes a +2 racial bonus.

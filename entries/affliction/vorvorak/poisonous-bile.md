@@ -16,14 +16,12 @@ page = "90"
 kind = "none"
 +++
 
-**Type:** Poison (Spit-contact)
-
-**Save:** Fortitude DC 20
-
-**Frequency:** 1/round for 6 rounds
-
-**Effect:** Strength damage 1d4 and Dexterity damage 1d4
-
-**Cure:** 1 save
+::: statblock
+Type: Poison (Spit-contact)
+Save: Fortitude DC 20
+Frequency: 1/round for 6 rounds
+Effect: Strength damage 1d4 and Dexterity damage 1d4
+Cure: 1 save
+:::
 
 The save DC is Constitution-based.

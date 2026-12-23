@@ -15,10 +15,9 @@ page = "138"
 kind = "none"
 +++
 
-**Type:** Curse
-
-**Save:** Will DC 22
-
-**Effect:** The victim is hunted by an ankou as described in hunt of the bogeyman.
-
-**Cure:** Only a miracle or wish can free the victim.
+::: statblock
+Type: Curse
+Save: Will DC 22
+Effect: The victim is hunted by an ankou as described in hunt of the bogeyman.
+Cure: Only a miracle or wish can free the victim.
+:::

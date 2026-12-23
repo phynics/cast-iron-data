@@ -25,21 +25,17 @@ haunt.
 
 **Shifting Seasons**
 
-**Challenge rating:** 9
-
-**XP** 6,400\
-CN persistent variant haunt (40-ft. radius)\
-**Caster Level** 9th
-
-**Notice:** Perception DC 20 (to smell a faint floral odor)
-
-**Hit points:** 40
-
-**Weakness:** negative energy (immune to positive energy)
-
-**Trigger:** proximity
-
-**Reset:** 1 day
+::: statblock
+CR: 9
+XP: 6,400
+Alignment and area: CN persistent variant haunt (40-ft. radius)
+Caster Level: 9th
+Notice: Perception DC 20 (to smell a faint floral odor)
+hp: 40
+Weakness: negative energy (immune to positive energy)
+Trigger: proximity
+Reset: 1 day
+:::
 
 ### Effect
 

@@ -16,13 +16,10 @@ page = "29"
 kind = "none"
 +++
 
-**Type:** Curse (incorporeal touch)
-
-**Save:** Will DC 21
-
-**Frequency:** 1/day
-
-**Effect:** Wisdom drain 1d4 and target is [fatigued](ref/misc/fatigued)
-
-**Cure:** 3 consecutive saves or [dispel evil](ref/spell/dispel-evil), [dream](ref/spell/dream), or
-[remove curse](ref/spell/remove-curse)
+::: statblock
+Type: Curse (incorporeal touch)
+Save: Will DC 21
+Frequency: 1/day
+Effect: Wisdom drain 1d4 and target is [fatigued](ref/misc/fatigued)
+Cure: 3 consecutive saves or [dispel evil](ref/spell/dispel-evil), [dream](ref/spell/dream), or [remove curse](ref/spell/remove-curse)
+:::
