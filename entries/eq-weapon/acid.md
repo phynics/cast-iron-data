@@ -32,7 +32,7 @@ Category: Alchemical Weapons
 You can throw a flask of acid as a [splash weapon](ref/rule/throw-splash-weapon). Treat this attack
 as a ranged touch attack with a range increment of 10 feet. A direct hit deals 1d6 points of acid
 damage. Every creature within 5 feet of the point where the acid hits takes 1 point of acid damage
-from the splash.
+from the splash. Crafting this item is a DC 15 Craft (alchemy) check.
 
 ::: statblock
 Spontaneous Alchemy Recipe: [(10 brimstone + 8 salt + 1 saltpeter)/distilation](ref/rule/spontaneous-alchemy)

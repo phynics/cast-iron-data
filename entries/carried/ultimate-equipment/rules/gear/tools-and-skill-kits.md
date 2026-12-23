@@ -234,8 +234,8 @@ body = [
   ],
   [
     { text = "Veterinarian's kit" },
-    { text = "10 gp" },
-    { text = "20 lbs." },
+    { text = "25 gp" },
+    { text = "1 lb." },
   ],
 ]
 foot = [

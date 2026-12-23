@@ -18,7 +18,7 @@ kind = "none"
 
 |d%|Lesser Minor Head Item|Price|
 | --- | --- | --- |
-|01-10|[Mask of stony demeanor](ref/magic-wondrous/mask-of-stony-demeanor)|500 gp|
+|01-10|[Mask of stony demeanor](ref/magic-wondrous/mask-of-stony-demeanor)|8,000 gp|
 |11-22|[Cap of human guise](ref/magic-wondrous/cap-of-human-guise)|800 gp|
 |23-36|[Cap of light](ref/magic-wondrous/cap-of-light)|900 gp|
 |37-56|[Hat of disguise](ref/magic-wondrous/hat-of-disguise)|1,800 gp|
@@ -60,7 +60,7 @@ kind = "none"
 |73-79|[Crown of conquest](ref/magic-wondrous/crown-of-conquest)|24,600 gp|
 |80-85|[Batrachian helm](ref/magic-wondrous/batrachian-helm)|26,000 gp|
 |86-94|[Helm of telepathy](ref/magic-wondrous/helm-of-telepathy)|27,000 gp|
-|95-100|[Plague mask](ref/magic-wondrous/plague-mask)|27,000 gp|
+|95-100|[Plague mask](ref/magic-wondrous/plague-mask)|7,500 gp|
 
 |d%|Lesser Major Head Item|Price|
 | --- | --- | --- |

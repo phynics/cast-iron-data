@@ -38,8 +38,8 @@ Goblin Fire Drum\: Normal: 2,000 gp
 This small crude-looking drum is attached to a strap long enough to loop around the wearer's neck. A
 successful DC 12 Perform (percussion) check activates the drum, which enhances any nearby natural or
 magical fire as long as the bearer spends a move action each round to continue playing. All fires
-(including fire spells and effects) within 30 feet of the bearer deal an additional +1 point of fire
-damage per die (maximum +10).
+(including fire spells and effects) within 30 feet of the player deal an additional 1 point of fire
+damage (or 2 points for the greater version).
 :::
 
 ::: paragraph statline

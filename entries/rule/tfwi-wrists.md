@@ -33,7 +33,7 @@ kind = "none"
 |29-38|[Inquisitor's bastion vambraces](ref/magic-wondrous/inquisitors-bastion-vambraces)|4,000 gp|
 |39-65|[Bracers of archery, lesser](ref/magic-wondrous/bracers-of-archery-lesser)|5,000 gp|
 |66-68|[Spellguard bracers](ref/magic-wondrous/spellguard-bracers)|5,000 gp|
-|69-71|[Bonebreaker gauntlets](ref/magic-wondrous/bonebreaker-gauntlets)|6,000 gp|
+|69-71|[Bonebreaker bracers](ref/magic-wondrous/bonebreaker-bracers)|6,000 gp|
 |72-81|[Vambraces of defense](ref/magic-wondrous/vambraces-of-defense)|6,000 gp|
 |82-98|[Verdant vine](ref/magic-wondrous/verdant-vine)|6,000 gp|
 |99|[Longarm bracers](ref/magic-wondrous/longarm-bracers)|7,200 gp|

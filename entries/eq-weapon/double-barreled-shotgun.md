@@ -19,11 +19,12 @@ category = "Weapons"
 weight = "15 lbs."
 +++
 
-This twin-barreled shotgun can be shot one barrel at a time, or both together as one attack. A
-double shot that fires bullets is inaccurate, and takes a -4 penalty on both attacks. A double shot
-that fires bullets targets only a single creature and increases the damage of each barrel to 2d6
-points (Small) or 2d8 points (Medium) for a total of 4d6 or 4d8 points of damage. A doublebarreled
-shotgun uses [metal cartridges](ref/eq-weapon/metal-cartridge) (loaded with either a
+This twin-barreled shotgun's barrels can be fired independently as separate attacks, or both can be
+fired at once as a standard action (the attack action). A double shot that fires bullets is
+inaccurate, and takes a -4 penalty on both attacks. A double shot that fires bullets targets only a
+single creature and increases the damage of each barrel to 2d6 points (Small) or 2d8 points (Medium)
+for a total of 4d6 or 4d8 points of damage. A doublebarreled shotgun uses
+[metal cartridges](ref/eq-weapon/metal-cartridge) (loaded with either a
 [bullet](ref/eq-weapon/firearm-bullet) or [pellets](ref/eq-weapon/pellets-handful)) as ammunition.
 This is an advanced firearm.
 

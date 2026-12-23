@@ -14,7 +14,7 @@ kind = "item"
 category = "Adventuring Gear"
 attributes = [
   { label = "Gear Type", value = "Item" },
-  { label = "Mithral: Price", value = "1,001 gp" },
+  { label = "Mithral: Price", value = "2,001 gp" },
   { label = "Mithral: Weight", value = "2 lbs." },
   { label = "Common: Price", value = "8 sp" },
   { label = "Common: Weight", value = "4 lbs." },
@@ -23,7 +23,7 @@ attributes = [
 
 ::: statblock
 Gear Type: Item
-Mithral\: Price: 1,001 gp
+Mithral\: Price: 2,001 gp
 Mithral\: Weight: 2 lbs.
 Common\: Price: 8 sp
 Common\: Weight: 4 lbs.
@@ -34,7 +34,7 @@ Common\: Weight: 4 lbs.
 |Type|Price|Weight|
 | --- | --- | --- |
 |Common|8 sp|4 lbs.|
-|Mithral|1,001 gp|2 lbs.|
+|Mithral|2,001 gp|2 lbs.|
 
 ::: paragraph statline
 This 8-inch-diameter iron pot is sturdy and has feet, a lid, and a rounded handle. It can hold

@@ -797,7 +797,7 @@ body = [
   ],
   [
     { text = "Light shield" },
-    { text = "9 gp" },
+    { text = "3 gp/9 gp" },
     { text = "1d2" },
     { text = "1d3" },
     { text = "×2" },
@@ -863,7 +863,7 @@ body = [
   ],
   [
     { text = "Spiked light shield" },
-    { text = "+50 gp" },
+    { text = "13 gp/19 gp" },
     { text = "1d3" },
     { text = "1d4" },
     { text = "×2" },
@@ -1050,7 +1050,7 @@ body = [
   ],
   [
     { text = "Spiked heavy shield" },
-    { text = "57 gp/70 gp" },
+    { text = "17 gp/30 gp" },
     { text = "1d4" },
     { text = "1d6" },
     { text = "×2" },
@@ -1576,8 +1576,8 @@ body = [
   [
     { text = "Aklys" },
     { text = "5 gp" },
+    { text = "1d4" },
     { text = "1d6" },
-    { text = "1d8" },
     { text = "×2" },
     { text = "20 ft." },
     { text = "2 lbs." },
@@ -1939,8 +1939,8 @@ body = [
   [
     { text = "Bo staff" },
     { text = "1 gp" },
-    { text = "1d4" },
-    { text = "1d6" },
+    { text = "1d4/1d4" },
+    { text = "1d6/1d6" },
     { text = "×2" },
     { text = "—" },
     { text = "3 lbs." },
@@ -1956,7 +1956,7 @@ body = [
     { text = "—" },
     { text = "13 lbs." },
     { text = "P and S" },
-    { text = "Trip" },
+    { text = "Double, trip" },
   ],
   [
     { text = "Dire flail" },
@@ -1972,13 +1972,13 @@ body = [
   [
     { text = "Double walking stick katana" },
     { text = "50 gp" },
-    { text = "1d4/1d4" },
-    { text = "1d6/1d6" },
-    { text = "×3" },
+    { text = "1d4" },
+    { text = "1d6" },
+    { text = "19–20/×2" },
     { text = "—" },
     { text = "6 lbs." },
-    { text = "B" },
-    { text = "Double" },
+    { text = "S" },
+    { text = "—" },
   ],
   [
     { text = "Double-chained kama" },
@@ -3481,7 +3481,8 @@ firearm is an early firearm or an advanced firearm.
 > full-round action to load each barrel of a two-handed early firearm.
 >
 > _Advanced Firearms:_ Advanced firearms are chamber-loaded. It is a move action to load a
-> one-handed or two-handed advanced firearm to its full capacity.
+> one-handed or two-handed advanced firearm to its full capacity. The Rapid Reload feat reduces this
+> to a free action.
 
 ### Misfires {#misfires}
 
@@ -4114,8 +4115,8 @@ Composite longbow, composite shortbow, longbow, and shortbow
 
 ::: paragraph statline
 Armor spikes, bayonet, brass knuckles, dan bong, emei piercer, fighting fan, gauntlet, heavy shield,
-iron brush, light shield, madu, mere club, punching dagger, sap, scizore, shield spikes, spiked
-gauntlet, tekko-kagi, tonfa, unarmed strike, wooden stake, and wushu dart
+iron brush, klar, light shield, madu, mere club, punching dagger, sap, scizore, shield spikes,
+spiked gauntlet, tekko-kagi, tonfa, unarmed strike, wooden stake, and wushu dart
 :::
 
 #### Crossbows {#crossbows}
@@ -4129,8 +4130,9 @@ underwater heavy crossbow
 #### Double Weapons {#double-weapons}
 
 ::: paragraph statline
-Bo staff, dire flail, double walking stick katana, double-chained kama, dwarven urgrosh, gnome
-hooked hammer, kusarigama, orc double axe, quarterstaff, and two-bladed sword
+Bo staff, chain spear, dire flail, double walking stick katana, double-chained kama, dwarven
+urgrosh, gnome hooked hammer, kusarigama, monk's spade, orc double axe, quarterstaff, taiaha, and
+two-bladed sword
 :::
 
 #### Firearms {#firearms-3}
@@ -4196,7 +4198,7 @@ fork, and trident
 
 ::: paragraph statline
 Aklys, amentum, atlatl, blowgun, bolas, boomerang, chakram, club, dagger, dart, halfling sling
-staff, harpoon, hunga munga, javelin, lasso, kestros, light hammer, net, poisoned sand tube, rope
-dart, shortspear, shuriken, sling, snag net, spear, starknife, throwing axe, throwing shield,
-trident, and wushu dart
+staff, harpoon, hunga munga, javelin, lasso, kestros, light hammer, net, pilum, poisoned sand tube,
+rope dart, shortspear, shuriken, sibat, sling, snag net, spear, starknife, throwing axe, throwing
+shield, trident, and wushu dart
 :::

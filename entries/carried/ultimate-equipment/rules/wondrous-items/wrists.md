@@ -121,7 +121,7 @@ body = [
   ],
   [
     { text = "69–71" },
-    { text = "_Bonebreaker gauntlets_" },
+    { text = "_Bonebreaker bracers_" },
     { text = "6,000 gp" },
   ],
   [
@@ -294,7 +294,7 @@ title = "Arrowmaster's Bracers"
 
 ::: entry-link
 target = "ref/carried/ultimate-equipment/rules/wondrous-items/wrists/wrists-slot-wondrous-items/bonebreaker-gauntlets"
-title = "Bonebreaker Gauntlets"
+title = "Bonebreaker Bracers"
 :::
 
 ::: entry-link

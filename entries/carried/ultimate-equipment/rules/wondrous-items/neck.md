@@ -132,7 +132,7 @@ body = [
   [
     { text = "27–36" },
     { text = "_Amulet of mighty fists +1_" },
-    { text = "5,000 gp" },
+    { text = "4,000 gp" },
   ],
   [
     { text = "37–47" },
@@ -302,7 +302,7 @@ body = [
   [
     { text = "36–50" },
     { text = "_Amulet of mighty fists +2_" },
-    { text = "20,000 gp" },
+    { text = "16,000 gp" },
   ],
   [
     { text = "51–62" },
@@ -357,7 +357,7 @@ body = [
   [
     { text = "83–100" },
     { text = "_Amulet of mighty fists +3_" },
-    { text = "45,000 gp" },
+    { text = "36,000 gp" },
   ],
   [
     { text = "01–35" },
@@ -367,7 +367,7 @@ body = [
   [
     { text = "36–60" },
     { text = "_Amulet of mighty fists +4_" },
-    { text = "80,000 gp" },
+    { text = "64,000 gp" },
   ],
   [
     { text = "61–85" },
@@ -377,7 +377,7 @@ body = [
   [
     { text = "86–100" },
     { text = "_Amulet of mighty fists +5_" },
-    { text = "125,000 gp" },
+    { text = "100,000 gp" },
   ],
 ]
 :::

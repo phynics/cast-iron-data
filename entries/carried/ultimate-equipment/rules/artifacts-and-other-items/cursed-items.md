@@ -537,12 +537,12 @@ body = [
     { text = "_Unstable musket_" },
   ],
   [
-    { text = "98–99" },
+    { text = "98" },
     { text = "_Unwieldy glaive_" },
   ],
   [
-    { text = "100" },
-    { text = "_Vacuous grimoire_" },
+    { text = "99–100" },
+    { text = "GM's choice" },
   ],
 ]
 :::
