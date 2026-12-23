@@ -239,14 +239,14 @@ def main() -> int:
         return source in third_party
 
     def third_party_only(entry: dict) -> bool:
-        sources = entry["source_ids"]
+        sources = entry.get("source_ids", [])
         return bool(sources) and all(is_third_party_source(source) for source in sources)
 
     def non_third_party(entry: dict) -> bool:
-        return not any(is_third_party_source(source) for source in entry["source_ids"])
+        return not any(is_third_party_source(source) for source in entry.get("source_ids", []))
 
     def mixed(entry: dict) -> bool:
-        sources = entry["source_ids"]
+        sources = entry.get("source_ids", [])
         return any(is_third_party_source(source) for source in sources) and any(
             not is_third_party_source(source) for source in sources
         )
@@ -264,7 +264,7 @@ def main() -> int:
     for entry in entries.values():
         lines = source_lines(entry["body"])
         for publication_id in sorted(third_party):
-            listed = publication_id in entry["source_ids"]
+            listed = publication_id in entry.get("source_ids", [])
             printed = [
                 f"front matter:{line}"
                 for publication, line in entry["source_rows"]
@@ -380,7 +380,7 @@ def main() -> int:
                 entry_id = node.get("entry")
                 if entry_id and entry_id in entries and third_party_only(entries[entry_id]):
                     entry = entries[entry_id]
-                    if book_source not in entry["source_ids"]:
+                    if book_source not in entry.get("source_ids", []):
                         offset = books_text.find(f'entry = "{entry_id}"')
                         line = books_text.count("\n", 0, offset) + 1
                         placements.append((book_source, entry_id, line, node.get("title", "")))
@@ -404,9 +404,9 @@ def main() -> int:
     print("| Publication | Entries with this source | Third-party-only entries |")
     print("|---|---:|---:|")
     for publication_id in sorted(third_party):
-        with_source = sum(publication_id in entry["source_ids"] for entry in entries.values())
+        with_source = sum(publication_id in entry.get("source_ids", []) for entry in entries.values())
         only = sum(
-            entry["source_ids"] == [publication_id] for entry in entries.values()
+            entry.get("source_ids", []) == [publication_id] for entry in entries.values()
         )
         title = by_id[publication_id]["title"]
         print(f"| `{publication_id}` ({markdown_cell(title)}) | {with_source} | {only} |")
@@ -494,7 +494,7 @@ def main() -> int:
         print("\n| Entry | Sources | Holds an add-on/revision edge |")
         print("|---|---|---|")
         for entry in sorted(mixed_entries, key=lambda item: item["id"]):
-            sources = ", ".join(f"`{source}`" for source in entry["source_ids"])
+            sources = ", ".join(f"`{source}`" for source in entry.get("source_ids", []))
             edge = "yes" if has_third_party_edge(entry) else "no"
             print(f"| `{entry['id']}` | {sources} | {edge} |")
 

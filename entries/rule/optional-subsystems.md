@@ -2,7 +2,7 @@
 id = "ref/rule/optional-subsystems"
 kind = "rule"
 title = "Optional Subsystems"
-source_ids = ["adventurers-guide"]
+tags = ["topic-index"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "optional_subsystems", path = "json/rules_subsystems01.json" },
 ]

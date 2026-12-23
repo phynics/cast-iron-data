@@ -8,10 +8,6 @@ review = ["Nested placement follows the printed section headings; entries that s
 title = "Introduction"
 entry = "ref/rule/gamemastery-guide"
 
-[[books.chapters.children]]
-title = "Gamemastery"
-entry = "ref/rule/gamemastery"
-
 [[books.chapters]]
 title = "Getting Started"
 entry = "ref/rule/getting-started"

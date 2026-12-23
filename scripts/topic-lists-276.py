@@ -90,7 +90,8 @@ class Corpus:
         return self.other[eid]
 
     def third_party(self, eid: str) -> bool:
-        return set(self.entry(eid)[0]["source_ids"]) <= self.third
+        books = set(self.entry(eid)[0].get("source_ids", []))
+        return bool(books) and books <= self.third
 
     def confirmed(self, target: str, topic: str, record: str) -> bool:
         for pv in self.ents[target][0]["provenance"]:

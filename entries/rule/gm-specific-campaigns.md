@@ -2,7 +2,7 @@
 id = "ref/rule/gm-specific-campaigns"
 kind = "rule"
 title = "Specific Campaign Types"
-source_ids = ["aquatic-adventures"]
+tags = ["topic-index"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gm_specific_campaigns", path = "json/rules_campaign_types01.json" },
 ]

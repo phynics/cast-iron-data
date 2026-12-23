@@ -2,7 +2,7 @@
 id = "ref/rule/specific-rulesets"
 kind = "rule"
 title = "Specific Rulesets"
-source_ids = ["inner-sea-taverns"]
+tags = ["topic-index"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "specific_rulesets", path = "json/rules_rulesets01.json" },
 ]

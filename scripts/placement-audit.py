@@ -243,13 +243,13 @@ def main() -> int:
     violations: list[dict] = []
     for (src, eid), p in sorted(distinct.items()):
         e = entries[eid]
-        if src in e["source_ids"]:
+        if src in e.get("source_ids", []):
             continue
         in_table = src in e["table_sources"]
         in_body = src in e["body_sources"]
         carried = re.match(r"ref/carried/([^/]+)/", eid)
         id_path = bool(carried and carried.group(1) == src)
-        own = [o for o in partners.get(eid, ()) if src in entries[o]["source_ids"]]
+        own = [o for o in partners.get(eid, ()) if src in entries[o].get("source_ids", [])]
         partner = bool(own)
         partner_placed = any((src, o) in distinct for o in own)
         if src not in pubs:
@@ -273,7 +273,7 @@ def main() -> int:
                 "carried_id_names_book": id_path,
                 "addon_partner_in_book": partner,
                 "addon_partner_placed_in_book": partner_placed,
-                "source_ids": e["source_ids"],
+                "source_ids": e.get("source_ids", []),
             }
         )
     by_group: dict[str, list[dict]] = defaultdict(list)
@@ -311,7 +311,7 @@ def main() -> int:
     def first_book(table: dict[str, list[tuple[int, str]]], eid: str) -> str:
         """graph.rs `BookLookup::place`: the first book in book order that places the entry.
         An entry with no placement falls back to the catalog `source`, which is `source_ids[0]`."""
-        return canonical_book(books, table, eid, False) or entries[eid]["source_ids"][0]
+        return canonical_book(books, table, eid, False) or (entries[eid].get("source_ids") or [""])[0]
 
     canon_changes = [
         (eid, first_book(now, eid), first_book(after_mech, eid))
@@ -323,7 +323,7 @@ def main() -> int:
     canon_outside_now = {
         eid: (first_book(now, eid), min(r[1] for r in now[eid] if books[r[0]]["source"] == first_book(now, eid)) if eid in now else "-")
         for eid, e in entries.items()
-        if first_book(now, eid) not in e["source_ids"]
+        if e.get("source_ids") and first_book(now, eid) not in e["source_ids"]
     }
 
     group_a_set = {(v["book"], v["entry"]) for v in by_group["a"]}
@@ -333,7 +333,7 @@ def main() -> int:
 
     def in_own_book(eid: str, table: dict[str, list[tuple[int, str]]], extra: bool) -> bool:
         """True when some placement is in a book of the entry's own `source_ids`."""
-        ids = set(entries[eid]["source_ids"]) | (a_by_entry.get(eid, set()) if extra else set())
+        ids = set(entries[eid].get("source_ids", [])) | (a_by_entry.get(eid, set()) if extra else set())
         return any(books[o]["source"] in ids for o, _ in table.get(eid, []))
 
     no_own_placement_now = sorted(e for e in entries if not in_own_book(e, now, False))
@@ -349,7 +349,7 @@ def main() -> int:
         # Best duplicate: publication that most of the phantom's entries list in source_ids.
         votes: Counter[str] = Counter()
         for e in placed:
-            for s in entries[e]["source_ids"]:
+            for s in entries[e].get("source_ids", []):
                 votes[s] += 1
         # Title similarity as a tie-breaker.
         import difflib
