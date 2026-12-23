@@ -28,6 +28,7 @@ features = [
   { anchor = "unbreakable-mind", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "The fighter's 1st-level bonus feat", feature = "bonus-feats", levels = [1], by = ["tough-as-nails"] },
   { replaces = "Bravery", feature = "bravery", by = ["unflinching"] },
   { replaces = "Weapon training 1", feature = "weapon-training", levels = [5], by = ["heroic-recovery"] },

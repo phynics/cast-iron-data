@@ -23,6 +23,7 @@ features = [
   { anchor = "armor-training", level = 4 },
 ]
 trades = [
+  { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { replaces = "Gunslinger's dodge deed", feature = "deeds", power = "gunslinger's dodge", by = ["gun-tank-s-resolve"] },
   { replaces = "Evasive deed", feature = "deeds", power = "evasive", by = ["gun-tank-s-resilience"] },
   { replaces = "Nimble", feature = "nimble", by = ["bullet-deflection"] },

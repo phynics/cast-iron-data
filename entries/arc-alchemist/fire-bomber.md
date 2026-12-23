@@ -24,6 +24,7 @@ features = [
   { anchor = "greater-fire-body", level = 14 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "The alchemist's 4th-level discovery", feature = "discovery", levels = [4], by = ["fiery-cocktail"] },
   { replaces = "Poison resistance +6", feature = "poison-resistance", levels = [8], by = ["fire-body"] },
   { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["improved-fire-body"] },

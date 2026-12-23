@@ -30,6 +30,7 @@ features = [
   { anchor = "weapon-mastery", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Spell recall", feature = "spell-recall", by = ["perfect-strike"] },
   { replaces = "Knowledge pool", feature = "knowledge-pool", by = ["fighter-training"] },
   { replaces = "Medium armor", feature = "medium-armor", by = ["iaijutsu"] },

@@ -14,6 +14,7 @@ relations = [
 [fields]
 kind = "archetype"
 features = [
+  { anchor = "weapon-proficiency" },
   { anchor = "gunsmith", level = 1 },
   { anchor = "up-close-and-deadly", level = 1 },
   { anchor = "deadeye", level = 7 },
@@ -21,6 +22,7 @@ features = [
   { anchor = "pistol-training", level = 5 },
 ]
 trades = [
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["weapon-proficiency"] },
   { replaces = "Deadeye deed", feature = "deeds", power = "deadeye", by = ["up-close-and-deadly"] },
   { replaces = "Startling shot deed", feature = "deeds", power = "startling shot", by = ["deadeye"] },
   { replaces = "Bleeding wound deed", feature = "deeds", power = "bleeding wound", by = ["twin-shot-knockdown"] },

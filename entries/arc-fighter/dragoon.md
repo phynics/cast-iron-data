@@ -26,6 +26,7 @@ features = [
   { anchor = "weapon-mastery", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "The 1st-level fighter bonus combat feat", feature = "bonus-feats", levels = [1], by = ["skilled-rider"] },
   { replaces = "Armor training 2", feature = "armor-training", levels = [7], by = ["spinning-lance"] },
   { replaces = "Weapon training 2, 3, and 4", feature = "weapon-training", levels = [9, 13, 17], by = ["banner"] },

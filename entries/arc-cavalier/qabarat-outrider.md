@@ -23,6 +23,7 @@ features = [
   { anchor = "mindlink-pulse", level = 14 },
 ]
 trades = [
+  { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { replaces = "Tactician", feature = "tactician", by = ["maneuver-tactics"] },
   { replaces = "greater tactician", feature = "greater-tactician", by = ["maneuver-tactics"] },
   { replaces = "master tactician", feature = "master-tactician", by = ["maneuver-tactics"] },

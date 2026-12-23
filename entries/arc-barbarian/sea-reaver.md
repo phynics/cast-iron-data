@@ -23,6 +23,7 @@ features = [
   { anchor = "sure-footed", level = 5 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Fast movement", feature = "fast-movement", by = ["marine-terror"] },
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["eyes-of-the-storm"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["savage-sailor"] },

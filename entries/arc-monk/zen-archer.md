@@ -29,6 +29,7 @@ features = [
   { anchor = "ki-focus-bow", level = 17 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "The monk's normal bonus feats", feature = "bonus-feat" },
   { replaces = "Stunning Fist", feature = "stunning-fist", by = ["perfect-strike"] },
   { replaces = "Evasion", feature = "evasion", by = ["way-of-the-bow"] },

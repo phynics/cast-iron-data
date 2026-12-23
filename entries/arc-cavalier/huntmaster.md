@@ -28,6 +28,7 @@ features = [
   { anchor = "improved-quarry", level = 20 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Mount", feature = "mount", by = ["hunting-pack"] },
   { replaces = "Cavalier's charge", feature = "cavalier-s-charge", by = ["takedown"] },
   { replaces = "Banner", feature = "banner", by = ["swift-tracker"] },

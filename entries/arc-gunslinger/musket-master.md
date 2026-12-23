@@ -17,6 +17,7 @@ page = "50"
 [fields]
 kind = "archetype"
 features = [
+  { anchor = "weapon-proficiency" },
   { anchor = "gunsmith", level = 1 },
   { anchor = "steady-aim", level = 1 },
   { anchor = "fast-musket", level = 3 },
@@ -24,6 +25,7 @@ features = [
   { anchor = "musket-training", level = 5 },
 ]
 trades = [
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["weapon-proficiency"] },
   { replaces = "Gunslinger's dodge deed", feature = "deeds", power = "gunslinger's dodge", by = ["steady-aim"] },
   { replaces = "Utility shot deed", feature = "deeds", power = "utility shot", by = ["fast-musket"] },
   { replaces = "Gun training 1, 2, 3, and 4", feature = "gun-training", levels = [5, 9, 13, 17], by = ["musket-training"] },

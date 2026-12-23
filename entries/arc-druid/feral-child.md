@@ -27,6 +27,7 @@ features = [
   { anchor = "native-call", level = 9 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Trackless step", feature = "trackless-step", by = ["favored-terrain"] },
   { replaces = "a thousand faces", feature = "a-thousand-faces", by = ["favored-terrain"] },
   { replaces = "Wild shape", feature = "wild-shape", by = ["native-cunning"] },

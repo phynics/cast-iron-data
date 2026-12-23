@@ -24,6 +24,7 @@ features = [
   { anchor = "erratic-charge", level = 20 },
 ]
 trades = [
+  { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { replaces = "Tactician", feature = "tactician", by = ["in-or-out-of-the-saddle"] },
   { replaces = "Banner", feature = "banner", by = ["battlefield-agility"] },
   { replaces = "Greater tactician", feature = "greater-tactician", by = ["mounted-acrobatics"] },

@@ -23,6 +23,7 @@ features = [
   { anchor = "kapenia-dancer-arcana" },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
 ]
 +++

@@ -22,6 +22,7 @@ features = [
   { anchor = "teamwork-feat", level = 4 },
 ]
 trades = [
+  { alters = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Domain", feature = "domains", by = ["diminished-spellcasting"] },
 ]
 +++
