@@ -85,7 +85,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -1 (+7 grapple)
 Combat maneuver defense: 6 (14 vs. grapple, can't be tripped)
 Feats: Weapon Finesse
-Skills: Climb +2
+Skills: Climb +2, Knowledge (arcana) +6, Perception +6, Stealth +13, Swim +10
 Languages: Aklo (can't speak); [telepathy](ref/umr/telepathy) 10 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [compression](ref/umr/compression)
 :::

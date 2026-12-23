@@ -85,7 +85,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +7
 Combat maneuver defense: 22
 Feats: Combat Expertise, Deadly Aim, Improved Initiative, Point-Blank Shot, Precise Shot
-Skills: Acrobatics +15, Craft (any one, typically alchemy) +15, Fly +24, Knowledge (nature) +10, Perception +17
+Skills: Acrobatics +15, Craft (any one, typically alchemy) +15, Fly +24, Knowledge (nature) +10, Knowledge (planes) +10, Perception +17, Stealth +22, Survival +14
 Languages: Celestial, Common, Sylvan; _[speak with plants](ref/spell/speak-with-plants)_
 Special qualities: [change shape](ref/umr/change-shape) (Small rose bush; [tree shape](ref/spell/tree-shape))
 :::

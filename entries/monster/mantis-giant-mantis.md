@@ -72,7 +72,7 @@ Ability scores: Str 16, Dex 13, Con 16, Int -, Wis 14, Cha 11
 Base attack bonus: +3
 Combat maneuver bonus: +7 (+11 grapple)
 Combat maneuver defense: 18 (22 vs. trip)
-Skills: Climb +11, Perception +6, Stealth +1 (+13 in forests)
+Skills: Climb +11, Fly -5, Perception +6, Stealth +1 (+13 in forests)
 Racial Modifiers: +4 Perception, +4 Stealth (+12 in forests)
 :::
 

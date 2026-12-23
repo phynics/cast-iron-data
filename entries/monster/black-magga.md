@@ -94,7 +94,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +32 (+36 grapple)
 Combat maneuver defense: 42 (can't be tripped)
 Feats: Awesome Blow, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Acrobatics +18, Intimidate +23, Knowledge (arcana, planes) +25, Knowledge (history) +22, Perception +22, Swim +36
+Skills: Acrobatics +18, Intimidate +23, Knowledge (arcana) +25, Knowledge (history) +22, Knowledge (nature) +22, Knowledge (planes) +25, Knowledge (religion) +22, Perception +22, Sense Motive +22, Spellcraft +25, Stealth +6, Survival +19, Swim +36
 Languages: Abyssal, Celestial, Common, Draconic, Infernal, Thassilonian
 Special qualities: transdimensional tentacles, warp dimensions
 :::

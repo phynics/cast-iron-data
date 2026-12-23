@@ -95,7 +95,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +48
 Combat maneuver defense: 57 (61 vs. trip)
 Feats: Cleave, Critical Focus, Exhausting Critical, Improved Critical (bite, tail slap), Improved Initiative, Iron Will, Lightning Reflexes, Lunge, Multiattack, Power Attack, Snatch, Tiring Critical, Wingover
-Skills: Bluff +38, Fly +16, Intimidate +38, Knowledge (arcana, history, planes, religion) +38, Perception +38, Use Magic Device +38
+Skills: Bluff +38, Fly +16, Intimidate +38, Knowledge (arcana, history, planes, religion) +38, Perception +38, Sense Motive +38, Spellcraft +38, Stealth +18, Survival +38, Use Magic Device +38
 Languages: Abyssal, Common, Draconic, Infernal
 Special qualities: planar infusion (300 ft.)
 :::

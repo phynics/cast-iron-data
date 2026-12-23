@@ -82,7 +82,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +7
 Combat maneuver defense: 17
 Feats: Multiattack, Power Attack
-Skills: Acrobatics +10 (+14 when jumping), Perception +6, Swim +18
+Skills: Acrobatics +10 (+14 when jumping), Perception +6, Survival +5, Swim +18
 Languages: Draconic
 Special qualities: fast movement, [hold breath](ref/umr/hold-breath)
 Combat gear: potion of cure moderate wounds

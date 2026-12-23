@@ -86,7 +86,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +55 (+59 bull rush)
 Combat maneuver defense: 76 (78 vs. bull rush, can't be tripped)
 Feats: Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Greater Bull Rush, Greater Vital Strike, Improved Bull Rush, Improved Critical (tentacle), Improved Initiative, Improved Lightning Reflexes, Improved Vital Strike, Iron Will, Lightning Reflexes, Lunge, Mobility, Power Attack, Vital Strike, Weapon Focus (tentacle)
-Skills: Climb +44
+Skills: Climb +44, Perception +32, Swim +47
 Racial Modifiers: +16 Perception
 Languages: Aquan (can't speak)
 Special qualities: massive

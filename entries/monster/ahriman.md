@@ -99,7 +99,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +51 (+53 bull rush, +55 grapple)
 Combat maneuver defense: 74 (76 vs. bull rush)
 Feats: Awesome Blow, Bleeding Critical, Cleave, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (Ahriman's scourge), Improved Critical (bite), Improved Initiative, Improved Natural Attack (bite), Iron Will, Lightning Reflexes, Mobility, Multiattack, Power Attack
-Skills: Bluff +48, Diplomacy +48, Sense Motive +43, Spellcraft +37, Stealth +17
+Skills: Bluff +48, Diplomacy +48, Fly +12, Intimidate +48, Knowledge (arcana, religion) +32, Knowledge (engineering, history, nature) +14, Knowledge (planes) +40, Linguistics +9, Perception +43, Sense Motive +43, Spellcraft +37, Stealth +17
 Languages: Abyssal, Aquan, Auran, Celestial, Common, Draconic, Ignan, Infernal, Terran; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: Ahriman's scourge, Lord of All Divs, slaughtered slave
 Faith: Ahriman

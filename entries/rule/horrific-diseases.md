@@ -28,3 +28,13 @@ diseases brewing in the world. This section contains new options for diseases, i
 collection of templates that can be applied to any disease to make it more frightening in a variety
 of ways, and a selection of new diseases that progress through a series of horrifying symptoms,
 similar to the [diseases rules](ref/rule/diseases-pu).
+
+::: entry-link
+target = "ref/rule/disease-templates"
+title = "Disease Templates"
+:::
+
+::: entry-link
+target = "ref/rule/new-diseases"
+title = "New Diseases"
+:::

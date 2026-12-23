@@ -57,7 +57,7 @@ Base Atk: +2
 CMB: +5
 CMD: 16
 Feats: [Alertness](ref/feat/alertness), [Animal Affinity](ref/feat/animal-affinity), [Improved Initiative](ref/feat/improved-initiative), [Rapid Reload](ref/feat/rapid-reload)
-Skills: Handle Animal +5, Intimidate +3, Perception +4, Profession (driver) +5, Ride +1, Sense Motive +3, Survival +5
+Skills: Handle Animal +5, Intimidate +3, Perception +4, Profession (drover) +5, Ride +1, Sense Motive +3, Survival +5
 Languages: Common
 Gear: [banded mail](ref/eq-armor/banded-mail), [buckler](ref/eq-armor/buckler), [heavy crossbow](ref/eq-weapon/heavy-crossbow) with 10 bolts, [kukri](ref/eq-weapon/kukri), [lance](ref/eq-weapon/lance), [longsword](ref/eq-weapon/longsword), [light horse (combat trained)](ref/eq-misc/light-horse-combat-trained) with [saddle](ref/eq-misc/saddle-riding), 1 gp
 Boon: Caravan guards can arrange for PCs to travel with a caravan to a destination of their choice, either as guests or as guards.

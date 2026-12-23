@@ -75,7 +75,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 20
 Feats: Endurance, Point-Blank Shot, Precise Shot, Toughness, Weapon Focus (composite longbow)
-Skills: Acrobatics +5 (+21 when jumping), Knowledge (nature) +5, Perception +14, Swim +12
+Skills: Acrobatics +5 (+21 when jumping), Knowledge (nature) +5, Perception +14, Stealth +8 (+16 in swamps), Survival +8, Swim +12
 Languages: Boggard
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +2), [hold breath](ref/umr/hold-breath), swamp stride, track +1, [wild empathy](ref/ability/wild-empathy) +2
 Combat gear: potion of cure moderate wounds

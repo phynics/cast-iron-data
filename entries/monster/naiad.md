@@ -86,7 +86,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -2
 Combat maneuver defense: 11
 Feats: Combat Casting
-Skills: Diplomacy +7, Handle Animal +6, Perform (wind) +9, Sense Motive +4, Stealth +7, Swim +7
+Skills: Diplomacy +7, Handle Animal +6, Knowledge (nature) +8, Perception +4, Perform (wind instruments) +9, Sense Motive +4, Stealth +7, Swim +7
 Racial Modifiers: +2 Handle Animal, +2 Knowledge (nature)
 Languages: Aquan, Common, Sylvan
 Special qualities: inspiration, bardic knowledge +1

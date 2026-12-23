@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 40
 Feats: Blind-Fight, Combat Reflexes, Deceitful, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Persuasive
-Skills: Acrobatics +22, Bluff +30, Diplomacy +38, Disguise +30, Perform (oratory) +23, Sense Motive +23, Sleight of Hand +22, Spellcraft +27, Stealth +25
+Skills: Acrobatics +22, Bluff +30, Diplomacy +38, Disguise +30, Fly +14, Intimidate +38, Knowledge (arcana) +24, Knowledge (history, nobility) +16, Knowledge (planes) +27, Perception +23, Perform (oratory) +23, Sense Motive +23, Sleight of Hand +22, Spellcraft +27, Stealth +25
 Racial Modifiers: +8 Diplomacy, +8 Intimidate
 Languages: xA, Aklo, Aquan, Celestial, Common, Draconic, Elven, Giant, Infernal, Undercommon; _[tongues](ref/spell/tongues),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: veil of forms

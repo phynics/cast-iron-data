@@ -76,7 +76,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Self-Sufficient
-Skills: Acrobatics +4, Climb +13, Perception +5
+Skills: Acrobatics +4, Climb +13, Handle Animal +3, Heal +7, Perception +5, Stealth +11 (+15 in forests or marshes), Survival +7
 Racial Modifiers: +4 Stealth in forests or marshes
 Languages: Common, Grippli
 Special qualities: swamp stride, track, [wild empathy](ref/ability/wild-empathy)

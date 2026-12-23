@@ -87,7 +87,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15
 Combat maneuver defense: 30
 Feats: Cleave, Combat Reflexes, Improved Critical (claw), Power Attack
-Skills: Bluff +15, Diplomacy +11, Disguise +11, Sense Motive +13
+Skills: Bluff +15, Diplomacy +11, Disguise +11, Intimidate +15, Knowledge (local) +10, Knowledge (nobility) +13, Knowledge (planes) +13, Perception +13, Sense Motive +13
 Languages: Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), taint bloodline
 :::

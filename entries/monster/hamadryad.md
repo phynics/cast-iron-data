@@ -83,7 +83,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +11
 Combat maneuver defense: 28
 Feats: Alertness, Combat Casting, Dodge, Great Fortitude, Improved Iron Will, Iron Will, Mounted Combat, Stealthy, Toughness, Weapon Finesse
-Skills: Bluff +29, Climb +14, Sense Motive +19, Spellcraft +14, Stealth +19, Survival +14
+Skills: Bluff +29, Climb +14, Craft (wood) +12, Diplomacy +29, Escape Artist +19, Handle Animal +16, Heal +9, Intimidate +16, Knowledge (geography) +17, Knowledge (nature) +27, Knowledge (nobility) +9, Perception +31, Perform (any one) +19, Ride +16, Sense Motive +19, Spellcraft +14, Stealth +19, Survival +14
 Racial Modifiers: +8 Craft (wood)
 Languages: Common, Elven, Sylvan; _speak with animals, speak with plants, tongues_
 Special qualities: druid magic, tree meld, [wild empathy](ref/ability/wild-empathy), woodcraft

@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 23
 Feats: Dodge, Endurance, Mobility, Point-Blank Shot, Precise Shot, Shot on the Run
-Skills: Handle Animal +7, Intimidate +7, Perception +10
+Skills: Handle Animal +7, Intimidate +7, Perception +10, Stealth +12, Survival +10
 Languages: Common, Orc
 Special qualities: [favored terrain](ref/ability/favored-terrain) (mountain +2), hunter's bond (companions), track +3, weapon familiarity, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 2 +1 flaming arrows, potion of cure moderate wounds, 2 tanglefoot bags

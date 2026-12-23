@@ -74,7 +74,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 24
 Feats: Dodge, Point-Blank Shot, Precise Shot, Rapid Shot, Throw Anything
-Skills: Acrobatics +13, Climb +17, Craft (traps) +8, Knowledge (geography) +5, Perception +10
+Skills: Acrobatics +13, Climb +17, Craft (traps) +8, Knowledge (geography) +5, Knowledge (local) +5, Perception +10, Stealth +17, Survival +11
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Polyglot
 Special qualities: shrieking frenzy, slayer talents ([bleeding attack](ref/talent/bleeding-attack) +1, [slowing strike](ref/slayertalent/slowing-strike)), thrown-weapon mastery, track +2

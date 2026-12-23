@@ -18,3 +18,18 @@ At the middle tier of spellcasting, many spells with wilderness themes revolve a
 effects. While most of them have been previously detailed (see
 [Spells of Intrigue](ref/rule/mid-level-play-7-12)) and thus are not covered below, mid-level
 divination spells are plentiful.
+
+::: entry-link
+target = "ref/rule/abjuration-uw"
+title = "Abjuration"
+:::
+
+::: entry-link
+target = "ref/rule/conjuration-uw-2"
+title = "Conjuration"
+:::
+
+::: entry-link
+target = "ref/rule/transmutation-uw-2"
+title = "Transmutation"
+:::

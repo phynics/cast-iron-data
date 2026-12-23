@@ -31,3 +31,18 @@ experiences of your earlier life are a prologue to the character class you've ch
 The following categories explore character conflicts and vulnerability that shape your worldview,
 philosophy, and alignment: the results of your journey to adulthood. As you read through this
 section, consider the amount of life experience you have upon entering the campaign.
+
+::: entry-link
+target = "ref/rule/conflict-and-behavior"
+title = "Conflict and Behavior"
+:::
+
+::: entry-link
+target = "ref/rule/vulnerability"
+title = "Vulnerability"
+:::
+
+::: entry-link
+target = "ref/rule/friends-associates-and-companions"
+title = "Friends, Associates, and Companions"
+:::

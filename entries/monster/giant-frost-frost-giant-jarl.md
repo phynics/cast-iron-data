@@ -96,7 +96,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +31
 Combat maneuver defense: 47
 Feats: Double Slice, Dreadful Carnage, Endurance, Furious Focus, Greater Two-Weapon Fighting, Improved Iron Will, Improved Two-Weapon Fighting, Iron Will, Point-Blank Shot, Power Attack, Precise Shot, Toughness, Two-Weapon Fighting, Two-Weapon Rend, Weapon Focus (warhammer)
-Skills: Acrobatics +8 (+12 when jumping), Climb +23, Intimidate +23, Perception +24
+Skills: Acrobatics +8 (+12 when jumping), Climb +23, Diplomacy +5, Heal +9, Intimidate +23, Perception +24, Perform (sing) +5, Sense Motive +11, Stealth +17 (+21 in snow), Survival +14
 Racial Modifiers: +4 Acrobatics when jumping, +4 Stealth in snow
 Languages: Common, Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (cold +4, forest +2), hunter's bond (companions), swift tracker, track +4, [wild empathy](ref/ability/wild-empathy) +9, [woodland stride](ref/ability/woodland-stride)

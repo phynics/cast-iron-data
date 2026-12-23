@@ -76,7 +76,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +14
 Combat maneuver defense: 23
 Feats: Cleave, Improved Initiative, Improved Overrun, Iron Will, Power Attack
-Skills: Handle Animal +8
+Skills: Handle Animal +8, Perception +12
 Racial Modifiers: +4 on Perception
 Languages: pidgin of Giant, Goblin, and Orc
 :::

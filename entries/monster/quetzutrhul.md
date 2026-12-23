@@ -94,7 +94,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +5
 Combat maneuver defense: 27 (31 vs. trip)
 Feats: Dodge, Improved Initiative, Iron Will, Multiattack^B^, Toughness, Weapon Finesse
-Skills: Acrobatics +22 (+26 when jumping), Bluff +17, Climb +11, Disguise +9, Sense Motive +8, Stealth +34, Use Magic Device +10
+Skills: Acrobatics +22 (+26 when jumping), Bluff +17, Climb +11, Disguise +9, Escape Artist +22, Knowledge (local) +16, Perception +19, Sense Motive +8, Stealth +34, Use Magic Device +10
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Stealth
 Languages: Common, Elven, Orc, Terran, Undercommon, Varisian (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: deformities (poor ability \[Charisma\]), mutations (celerity, extra arm, [fast healing](ref/umr/fast-healing)), prehensile proboscis

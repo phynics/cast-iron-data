@@ -23,3 +23,33 @@ should consider to improve the quality of their parties, make running the game e
 spend more game time roleplaying and less time squabbling. Keeping in mind some of the issues and
 sticking points most commonly faced during roleplaying games can help you steer your party away from
 problems, frustrations, and wasted time.
+
+::: entry-link
+target = "ref/rule/gathering-a-group"
+title = "Gathering A Group"
+:::
+
+::: entry-link
+target = "ref/rule/party-composition"
+title = "Party Composition"
+:::
+
+::: entry-link
+target = "ref/rule/handling-treasure"
+title = "Handling Treasure"
+:::
+
+::: entry-link
+target = "ref/rule/death-of-a-hero"
+title = "Death of a Hero"
+:::
+
+::: entry-link
+target = "ref/rule/alignment-gg"
+title = "Alignment"
+:::
+
+::: entry-link
+target = "ref/rule/evil-characters"
+title = "Evil Characters"
+:::

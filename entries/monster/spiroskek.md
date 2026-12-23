@@ -81,7 +81,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Dodge, Mobility, Nimble Moves, Weapon Focus (bite)
-Skills: Climb +17, Perception +12
+Skills: Climb +17, Perception +12, Stealth +9, Survival +5 (+13 when tracking)
 Racial Modifiers: +4 Perception, +8 Survival when tracking
 Languages: Aklo (can't speak)
 :::

@@ -76,7 +76,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19 (+21 bull rush)
 Combat maneuver defense: 32 (34 vs. bull rush)
 Feats: Awesome Blow, Flyby Attack, Improved Bull Rush, Improved Initiative, Multiattack, Power Attack
-Skills: Climb +21, Intimidate +14, Perception +15, Stealth +13 (+21 submerged in molten rock or metal)
+Skills: Climb +21, Fly +15, Intimidate +14, Perception +15, Stealth +13 (+21 submerged in molten rock or metal)
 Racial Modifiers: +8 Stealth submerged in molten rock or metal
 Languages: Draconic
 Special qualities: [hold breath](ref/umr/hold-breath), speed surge

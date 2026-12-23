@@ -85,7 +85,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17 (+21 grapple)
 Combat maneuver defense: 31 (35 vs. trip)
 Feats: Combat Reflexes, Improved Initiative, Iron Will, Skill Focus (Stealth), Weapon Focus (claw)
-Skills: Acrobatics +14, Climb +11
+Skills: Acrobatics +14, Climb +11, Perception +10, Stealth +15 (+23 in forest terrain), Swim +11
 Racial Modifiers: +4 Perception, +4 Stealth (+12 in forest terrain)
 Languages: Aklo (can't speak)
 Special qualities: creature of the night, focus of hate, jungle stealth

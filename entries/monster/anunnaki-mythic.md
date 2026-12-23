@@ -95,7 +95,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +30 (+32 bull rush)
 Combat maneuver defense: 53 (55 vs. bull rush)
 Feats: Combat Casting, Extra Mythic Power, Great Fortitude, Improved Bull Rush, Improved Critical (primal chisel), Improved Great Fortitude, Improved Initiative, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (baleful polymorph), Weapon Focus (primal chisel)
-Skills: Bluff +18, Diplomacy +23, Sense Motive +19, Spellcraft +28
+Skills: Bluff +18, Diplomacy +23, Fly +25, Heal +28, Intimidate +26, Knowledge (arcana, local, nature) +28, Knowledge (dungeoneering, engineering, history) +16, Knowledge (geography, planes, religion) +13, Linguistics +23, Perception +31, Sense Motive +19, Spellcraft +28
 Languages: Aklo, Common, Draconic, Giant; _truespeech_
 Special qualities: bestow knowledge, lantern of civilization, mimetic memory, morphic body, [mythic immortality](ref/umr/mythic-immortality), uplift
 :::

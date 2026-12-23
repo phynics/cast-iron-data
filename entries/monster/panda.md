@@ -69,7 +69,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 15 (19 vs. trip)
 Feats: Endurance, Skill Focus (Perception)
-Skills: Climb +11, Perception +7
+Skills: Climb +11, Perception +7, Survival +1
 Racial Modifiers: +4 Climb
 Special qualities: powerful bite
 :::

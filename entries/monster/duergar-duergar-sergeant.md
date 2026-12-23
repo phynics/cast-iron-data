@@ -82,7 +82,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 16 (20 vs. bull rush or trip on solid ground)
 Feats: Cleave, Power Attack, Weapon Focus (dwarven waraxe)
-Skills: Handle Animal +1, Perception +2
+Skills: Handle Animal +1, Perception +2, Ride -2, Survival +6
 Languages: Common, Dwarven, Undercommon
 Special qualities: slow and steady, stability
 Combat gear: 2 potion of cure light wounds, 2 alchemist's fire

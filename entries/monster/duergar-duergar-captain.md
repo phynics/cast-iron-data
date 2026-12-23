@@ -84,7 +84,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13 (+15 overrun, +15 sunder)
 Combat maneuver defense: 25 (29 vs. bull rush or trip)
 Feats: Cleave, Great Cleave, Greater Overrun, Greater Sunder, Greater Weapon Focus (dwarven waraxe), Mounted Combat, Power Attack, Vital Strike, Weapon Focus (dwarven waraxe), Weapon Specialization (dwarven waraxe)
-Skills: Climb +6, Survival +8
+Skills: Climb +6, Handle Animal +3, Perception +2, Ride +8, Survival +8
 Languages: Common, Dwarven, Undercommon
 Special qualities: armor training 2, slow and steady, stability
 Combat gear: 2 potion of cure serious wounds, 3 thunderstones

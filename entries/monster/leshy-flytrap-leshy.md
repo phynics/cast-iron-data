@@ -85,7 +85,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Combat Reflexes, Improved Initiative, Weapon Focus (bite)
-Skills: Intimidate +8, Perception +11
+Skills: Intimidate +8, Perception +11, Stealth +6 (+10 in wetlands), Survival +0 (+4 in wetlands)
 Racial Modifiers: +4 Stealth in wetlands, +4 Survival in wetlands
 Languages: Druidic, Sylvan; _plantspeech_ (flytraps)
 Special qualities: amalgam, [change shape](ref/umr/change-shape) (small flytrap; [tree shape](ref/spell/tree-shape)), verdant burst

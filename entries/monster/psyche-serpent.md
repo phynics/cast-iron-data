@@ -78,7 +78,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 12
 Feats: Skill Focus (Diplomacy), Weapon Finesse
-Skills: Diplomacy +12, Sense Motive +4
+Skills: Diplomacy +12, Perception +7, Sense Motive +4
 Racial Modifiers: +4 Diplomacy
 Languages: Common
 Special qualities: hypnotic hood, painless bite

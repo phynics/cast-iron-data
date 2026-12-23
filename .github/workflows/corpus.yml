@@ -33,6 +33,11 @@ name: corpus
 #   9. `scripts/faction-traits-285.py generate --check` (phynics/cast-iron-data#285): the 85 faction
 #      traits of the two Pathfinder Society guild guides are the files that
 #      `scripts/faction-traits-285.tsv` writes, and no faction-trait file lacks a row.
+#   10. `scripts/test-topic-lists-276.py` (phynics/cast-iron-data#276): the self-test of the script that
+#      restored the topic links. Its `--check` needs the dataset, so it runs only by hand.
+#   11. `scripts/archetype-matrix-599.py --self-test` and `--check` (phynics/cast-iron-data#599): every
+#      difference between an archetype's trades and its "Modifies or Replaces" row is in
+#      `scripts/archetype-matrix-settled-599.tsv` with a reason, and no row of it is stale.
 # When Cast Iron `main` changes the corpus format, this workflow fails until a corpus pull
 # request migrates the corpus; that is the point of building from `main`.
 on:
@@ -131,6 +136,12 @@ jobs:
         run: |
           python3 corpus/scripts/typed-field-spellings-287.py --self-test
           python3 corpus/scripts/typed-field-spellings-287.py corpus --check
+      - name: Topic lists of the rule entries (phynics/cast-iron-data#276)
+        run: python3 corpus/scripts/test-topic-lists-276.py
+      - name: Archetype trades against their rows (phynics/cast-iron-data#599)
+        run: |
+          python3 corpus/scripts/archetype-matrix-599.py --self-test
+          python3 corpus/scripts/archetype-matrix-599.py corpus --check
       - name: Check and content build
         run: |
           "$RUNNER_TEMP/checker/bin/cast-iron-compile" \

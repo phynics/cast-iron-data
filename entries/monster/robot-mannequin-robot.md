@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 15
 Feats: Alertness
-Skills: Disguise -4 (+4 to appear human), Sense Motive +6
+Skills: Disguise -4 (+4 to appear human), Knowledge (local) +4, Perception +6, Sense Motive +6
 Racial Modifiers: +8 Disguise to appear human
 Languages: Common, Hallit
 Special qualities: false flesh

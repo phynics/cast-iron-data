@@ -78,7 +78,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12
 Combat maneuver defense: 23
 Feats: Flyby Attack, Improved Initiative, Power Attack
-Skills: Fly +8, Intimidate +9, Perception +10
+Skills: Fly +8, Intimidate +9, Perception +10, Stealth +6, Survival +10
 Languages: Draconic
 Special qualities: speed surge
 :::

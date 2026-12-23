@@ -91,7 +91,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10
 Combat maneuver defense: 21
 Feats: Combat Reflexes, Improved Initiative, Power Attack
-Skills: Bluff +10, Fly +15
+Skills: Bluff +10, Fly +15, Intimidate +10, Perception +10, Sense Motive +10, Stealth +5, Swim +12
 Languages: Abyssal, Protean
 Special qualities: [change shape](ref/umr/change-shape) (humanoid or monstrous humanoid; [polymorph](ref/spell/polymorph))
 :::

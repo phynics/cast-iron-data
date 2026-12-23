@@ -90,7 +90,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +25 (+27 overrun, +27 sunder)
 Combat maneuver defense: 39 (41 vs. overrun, 41 vs. sunder, 43 vs. trip)
 Feats: Combat Reflexes, Dodge, Improved Initiative, Improved Overrun, Improved Sunder, Power Attack, Run, Weapon Focus (bite)
-Skills: Acrobatics +21, Climb +17, Fly +5, Intimidate +23, Knowledge (planes) +19, Knowledge (religion) +11, Perception +21
+Skills: Acrobatics +21, Climb +17, Fly +5, Intimidate +23, Knowledge (planes) +19, Knowledge (religion) +11, Perception +21, Stealth +17, Survival +21 (+29 when following tracks)
 Racial Modifiers: +8 Survival when following tracks
 Languages: Auran, Common, Infernal, Sylvan
 Special qualities: [no breath](ref/umr/no-breath)

@@ -30,3 +30,18 @@ horror-themed game often necessitates a more robust and nuanced system. In the f
 mental resilience of a creature is based on the totality of her mental being and mental strengths,
 rather than her weaknesses, improving her chances to weather and triumph against a vast array of
 sanity-threatening horrors.
+
+::: entry-link
+target = "ref/rule/sanity-score-edge-and-thresholds"
+title = "Sanity Score, Edge, and Thresholds"
+:::
+
+::: entry-link
+target = "ref/rule/effects-of-sanity-damage"
+title = "Effects of Sanity Damage"
+:::
+
+::: entry-link
+target = "ref/rule/reducing-sanity-damage"
+title = "Reducing Sanity Damage"
+:::

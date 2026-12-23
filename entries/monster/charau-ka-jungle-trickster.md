@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Extra Performance, Point-Blank Shot, Skill Focus (Perform \[oratory\]), Skill Focus (Perform \[act\]), Spellsong, Throw Anything^B^
-Skills: Acrobatics +11, Appraise +5, Climb +14, Intimidate +8, Knowledge (geography, history) +8, Linguistics +6, Perception +10, Perform (act) +17, Perform (dance) +10, Sleight of Hand +7, Spellcraft +8, Stealth +13, Use Magic Device +7
+Skills: Acrobatics +11, Appraise +5, Climb +14, Intimidate +8, Knowledge (geography) +8, Knowledge (history) +8, Knowledge (local) +8, Linguistics +6, Perception +10, Perform (act) +17, Perform (dance) +10, Perform (oratory) +17, Sleight of Hand +7, Spellcraft +8, Stealth +13, Use Magic Device +7
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Common, Kelish, Polyglot, Vanaran
 Special qualities: bardic knowledge +3, lore master 1/day, versatile performance (oratory, act)

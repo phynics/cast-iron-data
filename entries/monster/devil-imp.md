@@ -85,7 +85,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +1
 Combat maneuver defense: 15
 Feats: Dodge, Weapon Finesse
-Skills: Acrobatics +9, Bluff +8, Fly +21, Knowledge (arcana) +7, Perception +7, Spellcraft +7
+Skills: Acrobatics +9, Bluff +8, Fly +21, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +7, Spellcraft +7
 Languages: Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (boar, giant spider, rat, or raven; [beast shape I](ref/spell/beast-shape-1))
 :::

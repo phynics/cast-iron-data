@@ -88,7 +88,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Skill Focus (Perception), Toughness
-Skills: Climb +9
+Skills: Climb +9, Perception +12, Stealth +13, Swim +10
 Languages: Common, Polyglot
 :::
 

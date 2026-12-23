@@ -86,7 +86,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +19
 Combat maneuver defense: 38
 Feats: Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Improved Unarmed Strike, Mobility, Skill Focus (Sense Motive), Stunning Fist, Weapon Focus (slam), Wind Stance
-Skills: Acrobatics +23, Bluff +21, Craft (any) +10, Diplomacy +17, Intimidate +24, Knowledge (arcana, planes, religion) +12, Perception +19, Swim +8, Use Magic Device +17
+Skills: Acrobatics +23, Bluff +21, Craft (any) +10, Diplomacy +17, Intimidate +24, Knowledge (arcana, planes, religion) +12, Knowledge (geography, history) +10, Perception +19, Sense Motive +17, Spellcraft +22, Stealth +15, Survival +17, Swim +8, Use Magic Device +17
 Languages: Common, Undercommon; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: eye probe, monk abilities, transfer memories
 :::

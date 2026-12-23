@@ -79,7 +79,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22 (+26 bull rush)
 Combat maneuver defense: 35 (37 vs. bull rush)
 Feats: Awesome Blow, Blind-Fight, Combat Reflexes, Greater Bull Rush, Improved Bull Rush, Lunge, Power Attack, Skill Focus (Intimidate), Skill Focus (Perception)
-Skills: Acrobatics +3 (+11 when jumping), Climb +21, Escape Artist +18, Intimidate +10, Knowledge (dungeoneering) +14, Perception +31
+Skills: Acrobatics +3 (+11 when jumping), Climb +21, Escape Artist +18, Intimidate +10, Knowledge (dungeoneering) +14, Knowledge (religion) +9, Perception +31, Stealth +17, Survival +25
 Racial Modifiers: +4 Escape Artist
 Languages: Aklo, Undercommon
 Special qualities: [compression](ref/umr/compression), fast movement

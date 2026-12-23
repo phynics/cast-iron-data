@@ -86,7 +86,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +25
 Combat maneuver defense: 46
 Feats: Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved Critical (claw), Improved Initiative, Iron Will, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (death knell)
-Skills: Fly +27, Intimidate +29, Knowledge (planes, religion) +22, Perception +27
+Skills: Fly +27, Intimidate +29, Knowledge (planes, religion) +22, Perception +27, Stealth +27, Survival +27
 Languages: Abyssal, Common
 :::
 

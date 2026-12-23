@@ -92,7 +92,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 26
 Feats: Combat Casting, Defensive Combat Training, Dodge, Improved Initiative, Mobility
-Skills: Diplomacy +17, Handle Animal +14, Sense Motive +16, Stealth +16, Swim +22
+Skills: Diplomacy +17, Handle Animal +14, Intimidate +14, Knowledge (nature) +14, Perception +16, Sense Motive +16, Stealth +16, Swim +22
 Languages: Aquan, Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_ (sea creatures only)
 Special qualities: waveglide
 :::

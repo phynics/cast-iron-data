@@ -41,3 +41,18 @@ enemies deal similar damage, but more powerful foes can deal multiple dice of da
 your caravan. If the Attack check was a natural 20, then an additional 1d6 points of damage are
 dealt, regardless of the number or type of damage dice the original attack dealt. Combat continues
 until either the caravan or its foe is reduced to 0 hit points.
+
+::: entry-link
+target = "ref/rule/c-enemy-reduced-to-0-hp"
+title = "Enemy Reduced to 0 Hit Points"
+:::
+
+::: entry-link
+target = "ref/rule/c-pcs-reduced-to-0-hp"
+title = "PCs' Caravan Reduced to 0 Hit Points"
+:::
+
+::: entry-link
+target = "ref/rule/c-escaping"
+title = "Escaping and Avoiding Combat"
+:::

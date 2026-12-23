@@ -34,3 +34,8 @@ the thrower), and 2 through 8 rotating around the target creature or grid inters
 clockwise direction. Then, count a number of squares in the indicated direction equal to the range
 increment of the throw. After you determine where the weapon landed, it deals splash damage to all
 creatures in that square and in all adjacent squares.
+
+::: entry-link
+target = "ref/rule/greater-splash-weapon"
+title = "Greater Splash Weapon"
+:::

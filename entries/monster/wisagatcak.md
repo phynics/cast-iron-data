@@ -86,7 +86,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +20 (+24 trip)
 Combat maneuver defense: 38 (48 vs. trip)
 Feats: Acrobatic Steps, Combat Expertise, Dodge, Greater Trip, Improved Trip, Lunge, Mobility, Nimble Moves
-Skills: Acrobatics +26, Bluff +24, Climb +32, Intimidate +24, Knowledge (arcana) +20, Perception +24
+Skills: Acrobatics +26, Bluff +24, Climb +32, Intimidate +24, Knowledge (arcana) +20, Knowledge (planes) +23, Perception +24, Sense Motive +24, Stealth +30, Survival +24
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

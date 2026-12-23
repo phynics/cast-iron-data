@@ -77,7 +77,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 17
 Feats: Great Fortitude, Power Attack
-Skills: Bluff +5, Intimidate +8, Knowledge (dungeoneering) +1, Knowledge (nature) +2, Perception +8
+Skills: Bluff +5, Intimidate +8, Knowledge (dungeoneering) +1, Knowledge (nature) +2, Knowledge (planes) +1, Perception +8
 Languages: Common, Draconic, Ignan, Terran
 Special qualities: earth glide
 :::

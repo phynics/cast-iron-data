@@ -86,7 +86,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19
 Combat maneuver defense: 38 (42 vs. trip)
 Feats: Blind-Fight, Combat Reflexes, Deadly Aim, Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Run
-Skills: Acrobatics +26 (+30 jump), Climb +33, Disguise +18, Fly +0
+Skills: Acrobatics +26 (+30 jump), Climb +33, Disguise +18, Fly +0, Perception +21, Stealth +22 (+30 in rocky terrain), Survival +21, Swim +25
 Racial Modifiers: +8 Stealth in rocky terrain
 Languages: Aklo, Common, Giant, Terran
 Special qualities: stone step

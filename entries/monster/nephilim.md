@@ -82,7 +82,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19 (+23 sunder)
 Combat maneuver defense: 31 (33 vs. sunder)
 Feats: Endurance^B^, Great Fortitude^B^, Greater Sunder, Improved Critical (longsword), Improved Sunder, Lightning Reflexes, Power Attack, Quick Draw
-Skills: Bluff +12, Climb +13, Diplomacy +17, Intimidate +17, Knowledge (geography, planes) +11, Perception +17
+Skills: Bluff +12, Climb +13, Diplomacy +17, Intimidate +17, Knowledge (geography, planes) +11, Perception +17, Sense Motive +17, Stealth +9, Survival +12
 Languages: Celestial
 :::
 

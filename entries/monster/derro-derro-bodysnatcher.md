@@ -89,7 +89,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +8
 Combat maneuver defense: 22
 Feats: Dazzling Display, Point-Blank Shot, Precise Shot, Rapid Shot, Sap Adept, Sap Master, Weapon Focus (sap)
-Skills: Bluff +14, Climb +11, Disable Device +16, Disguise +13, Stealth +16, Use Magic Device +16
+Skills: Bluff +14, Climb +11, Disable Device +16, Disguise +13, Intimidate +14, Knowledge (local) +7, Perception +11, Stealth +16, Use Magic Device +16
 Languages: Aklo, Undercommon
 Special qualities: madness, [poison use](ref/ability/poison-use), rogue talents ([combat trick](ref/talent/combat-trick), [surprise attack](ref/talent/surprise-attack), [weapon training](ref/talent/weapon-training)), [trapfinding](ref/ability/trapfinding) +3
 Combat gear: +1 merciful bolts (20), potion of invisibility, wand of silence (11 charges), tanglefoot bags (2), medium spider venom (10 doses)

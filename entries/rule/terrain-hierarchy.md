@@ -18,6 +18,36 @@ When it comes to drawing your map, keep in mind that the world's shape follows a
 As you draw your map, it's best to follow the steps below and make your decisions in this order;
 after all, it's tough drawing rivers without knowing where the mountains and coastlines are.
 
+::: entry-link
+target = "ref/rule/coastlines"
+title = "Coastlines"
+:::
+
+::: entry-link
+target = "ref/rule/elevations"
+title = "Elevations"
+:::
+
+::: entry-link
+target = "ref/rule/rivers"
+title = "Rivers"
+:::
+
+::: entry-link
+target = "ref/rule/vegetation"
+title = "Vegetation"
+:::
+
+::: entry-link
+target = "ref/rule/tags"
+title = "Tags"
+:::
+
+::: entry-link
+target = "ref/rule/breaking-the-rules"
+title = "Breaking the Rules"
+:::
+
 ### Geologic Touchstones
 
 Here are several handy bits of trivia about the real world that can help with fantasy map design.

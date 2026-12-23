@@ -97,7 +97,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +26
 Combat maneuver defense: 36 (40 vs. trip)
 Feats: Alertness, Flyby Attack, Hover, Improved Initiative, Lightning Reflexes, Multiattack, Power Attack, Skill Focus (Perception), Weapon Focus (bite)
-Skills: Bluff +26, Diplomacy +26, Fly +12, Intimidate +26, Knowledge (arcana, dungeoneering, planes) +25, Perception +34
+Skills: Bluff +26, Diplomacy +26, Fly +12, Intimidate +26, Knowledge (arcana, dungeoneering, planes) +25, Perception +34, Sense Motive +28, Stealth +12, Survival +24
 Languages: Aklo, Celestial, Common, Draconic, Infernal
 Special qualities: change shape
 :::

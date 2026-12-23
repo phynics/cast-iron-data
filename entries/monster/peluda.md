@@ -82,7 +82,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +20 (+22 bull rush)
 Combat maneuver defense: 31 (33 vs. bull rush, 35 vs. trip)
 Feats: Awesome Blow, Great Fortitude, Improved Bull Rush, Improved Initiative, Iron Will, Power Attack
-Skills: Climb +12
+Skills: Climb +12, Intimidate +15, Perception +16, Stealth +10, Swim +30
 Languages: Draconic
 :::
 

@@ -95,7 +95,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Alertness, Brew Potion, Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Power Attack, Throw Anything, Toughness
-Skills: Bluff +13, Craft (alchemy) +17, Disable Device +15, Heal +2, Knowledge (arcana) +12, Perception +11, Sense Motive +12, Sleight of Hand +15, Spellcraft +21, Stealth +16, Use Magic Device +11
+Skills: Bluff +13, Craft (alchemy) +17, Disable Device +15, Heal +2, Knowledge (arcana) +12, Knowledge (nature) +18, Perception +11, Sense Motive +12, Sleight of Hand +15, Spellcraft +21, Stealth +16, Use Magic Device +11
 Languages: Abyssal, Aklo, Common, Dwarven, Goblin, Undercommon
 Special qualities: alchemy (alchemy crafting +11, identify potions), cruel anatomist, mutagen (+4/-2, +2 natural, 110 minutes), discoveries ([infusion](ref/discovery/infusion), [monstrous graft](ref/discovery/monstrous-graft) \[arm\], monstrous graft \[leg ×2\], [sleeper agent](ref/discovery/sleeper-agent)), madness, [poison use](ref/ability/poison-use), swift alchemy, swift poisoning, torturer's eye, torturous transformation
 Combat gear: potions of cure moderate wounds (3), potions of haste (2), blue whinnis (4 doses), medium spider venom (10 doses)

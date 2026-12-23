@@ -78,7 +78,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 15 (17 vs. trip)
 Feats: Flyby Attack, Multiattack
-Skills: Climb +10, Perception +4
+Skills: Climb +10, Fly +5, Perception +4
 Languages: spore communication
 :::
 

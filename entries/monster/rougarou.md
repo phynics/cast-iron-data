@@ -75,7 +75,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Point-Blank Shot
-Skills: Climb +7, Knowledge (nature) +4, Perception +5
+Skills: Climb +7, Heal +5, Knowledge (nature) +4, Perception +5, Stealth +6, Survival +5
 Languages: Common, Rougarou
 Special qualities: [change shape](ref/umr/change-shape) (wolf; [beast shape I](ref/spell/beast-shape-1)), track +1, [wild empathy](ref/ability/wild-empathy) +0
 :::

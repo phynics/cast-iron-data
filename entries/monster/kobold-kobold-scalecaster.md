@@ -86,7 +86,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -4
 Combat maneuver defense: 9
 Feats: Eschew Materials, Improved Initiative
-Skills: Craft (trapmaking) +2, Stealth +11, Use Magic Device +6
+Skills: Craft (trapmaking) +2, Perception +3, Profession (miner) +3, Stealth +11, Use Magic Device +6
 Languages: Draconic
 Special qualities: bloodline arcana (fire spells deal +1 damage per die), crafty
 Combat gear: scroll of mage armor, scroll of vanish, caltrops, silversheen

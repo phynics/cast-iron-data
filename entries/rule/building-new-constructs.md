@@ -28,3 +28,8 @@ have no favored saves. Lacking a Constitution score, a construct's hit points al
 comparison to creatures with similar CRs. Consider giving any construct that doesn't have either
 [damage reduction](ref/rule/damage-reduction) or [hardness](ref/umr/hardness) a higher AC to
 compensate.
+
+::: entry-link
+target = "ref/rule/pricing-a-new-construct"
+title = "Pricing a New Construct"
+:::

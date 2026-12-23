@@ -83,7 +83,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22 (+24 reposition)
 Combat maneuver defense: 36 (38 vs. reposition, 40 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Hover, Improved Initiative, Improved Reposition, Stand Still, Weapon Focus (wing)
-Skills: Diplomacy +20, Sense Motive +22, Spellcraft +20
+Skills: Diplomacy +20, Fly +11, Knowledge (engineering, local, planes) +20, Linguistics +20, Perception +22, Sense Motive +22, Spellcraft +20
 Languages: Common, Draconic, plus any 14 others; _truespeech_
 :::
 

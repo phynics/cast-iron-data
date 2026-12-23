@@ -94,7 +94,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +23
 Combat maneuver defense: 41
 Feats: Combat Reflexes, Dodge, Flyby Attack, Iron Will, Mobility, Nimble Moves, Power Attack, Spring Attack, Weapon Finesse
-Skills: Acrobatics +24 (+48 jump), Escape Artist +27, Fly +9, Intimidate +27, Knowledge (planes) +22, Perception +22
+Skills: Acrobatics +24 (+48 jump), Escape Artist +27, Fly +9, Intimidate +27, Knowledge (planes) +22, Perception +22, Sense Motive +22, Stealth +23, Survival +22
 Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

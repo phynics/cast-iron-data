@@ -93,7 +93,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Ability Focus (paralysis), Combat Casting, Improved Initiative, Weapon Finesse, Weapon Focus (claw)
-Skills: Bluff +19, Diplomacy +19, Disguise +19, Perform (oratory) +14
+Skills: Bluff +19, Diplomacy +19, Disguise +19, Intimidate +19, Knowledge (arcana) +16, Knowledge (local) +20, Knowledge (religion) +15 (+19 to identify undead creatures and their abilities), Perception +15, Perform (oratory) +14, Perform (percussion) +19
 Racial Modifiers: +4 Knowledge (religion) to identify undead creatures and their abilities
 Languages: Common, Dwarven, Elven, Undercommon
 Special qualities: bardic knowledge +4, haunting refrain (+4 to demoralize, -2 penalty on saves against bard's fear effects), secrets of the grave

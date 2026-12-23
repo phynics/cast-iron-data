@@ -80,7 +80,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +6 (+10 grapple)
 Combat maneuver defense: 16
 Feats: Agile Maneuvers, Improved Initiative, Weapon Finesse
-Skills: Bluff +10, Disable Device +9, Disguise +10, Perception +13
+Skills: Bluff +10, Disable Device +9, Disguise +10, Perception +13, Sense Motive +9, Stealth +12, Survival +6
 Racial Modifiers: +4 Perception
 Languages: Common, Gm, Sylvan
 :::

@@ -77,7 +77,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8
 Combat maneuver defense: 24
 Feats: Combat Reflexes, Dodge, Improved Initiative, Iron Will, Lightning Reflexes, Weapon Finesse
-Skills: Bluff +14, Diplomacy +14, Fly +11
+Skills: Bluff +14, Diplomacy +14, Fly +11, Intimidate +14, Knowledge (geography) +4, Perception +9, Profession (sailor) +10, Sense Motive +10, Stealth +20, Swim +6
 Racial Modifiers: +8 Perception, +8 Stealth
 Languages: Common, Polyglot
 Special qualities: armor training 1, rogue talents ([bleeding attack](ref/talent/bleeding-attack) +2), [trapfinding](ref/ability/trapfinding) +1

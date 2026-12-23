@@ -89,7 +89,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12 (+16 grapple)
 Combat maneuver defense: 26 (can't be tripped)
 Feats: Improved Initiative, Iron Will, Vital Strike, Weapon Focus (tentacles)
-Skills: Acrobatics +15, Climb +22, Perception +12
+Skills: Acrobatics +15, Climb +22, Perception +12, Sleight of Hand +15, Stealth +11, Survival +12
 Languages: Abyssal (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression), stony form, tentacular versatility
 :::

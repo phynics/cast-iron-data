@@ -92,7 +92,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3
 Combat maneuver defense: 13
 Feats: Improved Initiative, Lightning Reflexes
-Skills: Fly +12
+Skills: Fly +12, Knowledge (nature) +6, Perception +9, Survival +9, Swim +15
 Languages: Common, Draconic
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

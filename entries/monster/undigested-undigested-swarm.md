@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Dodge, Improved Iron Will, Iron Will, Lightning Reflexes, Mobility, Skill Focus (Perception)
-Skills: Climb +14
+Skills: Climb +14, Perception +8, Stealth +17, Swim +14
 Languages: Common (can't speak)
 :::
 

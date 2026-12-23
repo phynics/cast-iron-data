@@ -83,7 +83,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +6 (+8 disarm or trip)
 Combat maneuver defense: 18 (20 vs. disarm or trip)
 Feats: Combat Expertise, Improved Disarm, Improved Trip, Sharptooth, Weapon Focus (flail), Weapon Specialization (flail)
-Skills: Climb +8, Use Magic Device +1
+Skills: Climb +8, Craft (alchemy) +4, Handle Animal +4, Intimidate +7, Knowledge (dungeoneering) +7, Knowledge (engineering) +7, Perception +2, Survival +7, Swim +8, Use Magic Device +1
 Languages: Common
 Special qualities: armor training 1
 Combat gear: potion of cure moderate wounds, acid

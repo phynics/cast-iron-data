@@ -76,7 +76,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 23
 Feats: Intimidating Prowess, Lightning Reflexes, Skill Focus (Perception)
-Skills: Intimidate +7, Perception +9
+Skills: Intimidate +7, Perception +9, Survival +4
 Languages: Giant
 :::
 

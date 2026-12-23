@@ -22,3 +22,23 @@ to separate the legend of the hero from the legend of the item.
 Legendary items often start out as simple magic items, but can grow in power to become artifacts in
 their own right. Even long after their creators pass away, they influence events, becoming
 instrumental in the creation of future legends.
+
+::: entry-link
+target = "ref/rule/becoming-legendary"
+title = "Becoming Legendary"
+:::
+
+::: entry-link
+target = "ref/rule/legendary-artifacts"
+title = "Legendary Artifacts"
+:::
+
+::: entry-link
+target = "ref/rule/base-legendary-abilities"
+title = "Base Legendary Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/legendary-item-abilities"
+title = "Legendary Item Abilities"
+:::

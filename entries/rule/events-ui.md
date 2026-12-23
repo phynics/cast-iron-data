@@ -27,3 +27,13 @@ complex social conflicts.
 
 Because events can take on many forms, each of the following sections also present options for using
 discovery and challenge events with subsystems from other sources.
+
+::: entry-link
+target = "ref/rule/discovery-events"
+title = "Discovery Events"
+:::
+
+::: entry-link
+target = "ref/rule/challenge-events"
+title = "Challenge Events"
+:::

@@ -75,7 +75,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Endurance, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow)
-Skills: Climb +11, Knowledge (nature) +4, Perception +9
+Skills: Climb +11, Knowledge (nature) +4, Perception +9, Survival +9
 Languages: Gnoll
 Special qualities: [favored terrain](ref/ability/favored-terrain) (desert +2), track +1, [wild empathy](ref/ability/wild-empathy) +1
 Combat gear: potion of cure moderate wounds, tanglefoot bag

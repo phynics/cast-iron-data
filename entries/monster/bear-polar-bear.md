@@ -73,7 +73,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +11 (+15 grapple)
 Combat maneuver defense: 24 (28 vs. trip)
 Feats: Endurance, Run, Skill Focus (Survival)
-Skills: Perception +8, Swim +19
+Skills: Perception +8, Survival +8, Swim +19
 :::
 
 ### Ecology

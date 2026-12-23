@@ -45,3 +45,18 @@ future so they don't feel punished for success.
 This section also gives advice on using alternatives to taxation as adventure hooks. Instead of
 forcing the PCs to pay taxes, the local authorities can request that the PCs complete appropriate
 services or quests.
+
+::: entry-link
+target = "ref/rule/types-of-taxes"
+title = "Types of Taxes"
+:::
+
+::: entry-link
+target = "ref/rule/types-of-services"
+title = "Types of Services"
+:::
+
+::: entry-link
+target = "ref/rule/compliance"
+title = "Compliance"
+:::

@@ -18,3 +18,23 @@ By definition, a tavern is a business where customers can purchase alcoholic bev
 simple enough, right? But just as with modern bars, a fantasy tavern can be far more than just a
 place to get a flagon of ale. Defining what characters can find within a particular tavern goes a
 long way toward giving the place a unique feel.
+
+::: entry-link
+target = "ref/rule/drinks"
+title = "Drinks"
+:::
+
+::: entry-link
+target = "ref/rule/food"
+title = "Food"
+:::
+
+::: entry-link
+target = "ref/rule/entertainment"
+title = "Entertainment"
+:::
+
+::: entry-link
+target = "ref/rule/bedding"
+title = "Bedding and Other Amenities"
+:::

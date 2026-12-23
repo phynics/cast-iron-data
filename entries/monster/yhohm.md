@@ -92,7 +92,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 18
 Feats: Dodge, Improved Initiative, Weapon Finesse
-Skills: Fly +14, Knowledge (religion) +8, Perception +10, Perform (sing) +10, Stealth +18
+Skills: Fly +14, Heal +10, Knowledge (religion) +8, Perception +10, Perform (sing) +10, Stealth +18
 Languages: Celestial
 :::
 

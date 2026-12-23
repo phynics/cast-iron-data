@@ -84,7 +84,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8
 Combat maneuver defense: 18
 Feats: Cleave, Iron Will, Power Attack
-Skills: Craft (any one) +8, Disable Device +8, Knowledge (dungeoneering, engineering) +8, Perception +9
+Skills: Craft (any one) +8, Disable Device +8, Knowledge (dungeoneering) +8, Knowledge (engineering) +8, Knowledge (religion) +8, Perception +9
 Languages: Celestial, Dwarven, Goblin, Orc
 Special qualities: [change shape](ref/umr/change-shape) (boar; [beast shape I](ref/spell/beast-shape-1)), copper boar form, dwarf blood, shock cestus
 :::

@@ -92,7 +92,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +21 (+25 grapple)
 Combat maneuver defense: 32 (44 vs. trip)
 Feats: Improved Initiative, Improved Natural Armor, Improved Natural Attack (claws), Power Attack, Toughness, Vital Strike
-Skills: Climb +15, Craft (stonemasonry) +6, Knowledge (history) +4, Perception +18
+Skills: Climb +15, Craft (stonemasonry) +6, Knowledge (history) +4, Knowledge (religion) +4, Perception +18, Stealth +9, Survival +14
 Racial Modifiers: +4 Climb, +4 Perception, +4 Stealth
 Languages: Common, Girtablilu
 Special qualities: fast movement, scorpion empathy +11, [undersized weapons](ref/umr/undersized-weapons)

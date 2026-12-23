@@ -19,3 +19,18 @@ the Pathfinder Roleplaying Game, thanks to static movement rates. Since every cr
 has a set movement rate, it might seem like you'd either automatically (or never) catch up to a
 fleeing foe! Obviously, this isn't the case, because there's more to catching a foe or avoiding
 being caught than simple speed.
+
+::: entry-link
+target = "ref/rule/building-a-chase"
+title = "Building a Chase"
+:::
+
+::: entry-link
+target = "ref/rule/chase-obstacles"
+title = "Chase Obstacles"
+:::
+
+::: entry-link
+target = "ref/rule/running-a-chase"
+title = "Running a Chase"
+:::

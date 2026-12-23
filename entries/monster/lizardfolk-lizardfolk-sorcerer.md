@@ -98,7 +98,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 27
 Feats: Combat Casting, Elemental Focus (acid), Eschew Materials, Improved Initiative, Iron Will, Lightning Reflexes, Reach Spell, Toughness, Weapon Focus (claw)
-Skills: Acrobatics +6, Climb +7, Use Magic Device +13
+Skills: Acrobatics +6, Climb +7, Intimidate +9, Knowledge (arcana) +5, Knowledge (nature) +3, Linguistics +1, Perception +4, Spellcraft +8, Swim +13, Use Magic Device +13
 Racial Modifiers: +4 Acrobatics
 Languages: Common, Draconic
 Special qualities: bloodline arcana (spells that deal acid damage deal +1 damage per die), [hold breath](ref/umr/hold-breath)

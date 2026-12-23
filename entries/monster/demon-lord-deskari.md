@@ -91,7 +91,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +54 (+56 bull rush, +58 sunder)
 Combat maneuver defense: 92 (94 vs. bull rush, 94 vs. sunder, 100 vs. trip)
 Feats: Awesome Blow, Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Hover, Improved Bull Rush, Improved Critical (scythe), Improved Initiative, Improved Sunder, Power Attack, Staggering Critical, Toughness
-Skills: Acrobatics +46 (+58 when jumping), Bluff +46, Climb +74, Intimidate +43, Knowledge (arcana, dungeoneering, engineering, planes) +42, Perception +54, Sense Motive +46, Spellcraft +45, Stealth +34, Use Magic Device +46
+Skills: Acrobatics +46 (+58 when jumping), Bluff +46, Climb +74, Disable Device +46, Fly +44, Intimidate +43, Knowledge (arcana, dungeoneering, engineering, planes) +42, Perception +54, Sense Motive +46, Spellcraft +45, Stealth +34, Use Magic Device +46
 Racial Modifiers: +16 Climb, +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic, Terran, Undercommon; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: wall crawler

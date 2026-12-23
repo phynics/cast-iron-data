@@ -72,7 +72,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 17 (21 vs. trip)
 Feats: Toughness, Weapon Finesse
-Skills: Perception +7
+Skills: Perception +7, Stealth +4, Survival +4
 Racial Modifiers: +2 Perception, +2 Stealth, +2 Survival
 Languages: Goblin (can't speak)
 :::

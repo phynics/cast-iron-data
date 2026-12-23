@@ -91,3 +91,68 @@ Marsh. It functions as an additional hex that exists underground, below the surf
 ###### ^8^ {#footnote-8}
 
 Treat this as the adjacent land terrain type for all purposes.
+
+::: entry-link
+target = "ref/rule/aqueduct"
+title = "Aqueduct"
+:::
+
+::: entry-link
+target = "ref/rule/bridge"
+title = "Bridge"
+:::
+
+::: entry-link
+target = "ref/rule/canal"
+title = "Canal"
+:::
+
+::: entry-link
+target = "ref/rule/farm"
+title = "Farm"
+:::
+
+::: entry-link
+target = "ref/rule/fishery"
+title = "Fishery"
+:::
+
+::: entry-link
+target = "ref/rule/fort"
+title = "Fort"
+:::
+
+::: entry-link
+target = "ref/rule/highway"
+title = "Highway"
+:::
+
+::: entry-link
+target = "ref/rule/mine"
+title = "Mine"
+:::
+
+::: entry-link
+target = "ref/rule/quarry"
+title = "Quarry"
+:::
+
+::: entry-link
+target = "ref/rule/road"
+title = "Road"
+:::
+
+::: entry-link
+target = "ref/rule/sawmill"
+title = "Sawmill"
+:::
+
+::: entry-link
+target = "ref/rule/watchtower"
+title = "Watchtower"
+:::
+
+::: entry-link
+target = "ref/rule/special-terrain"
+title = "Special Terrain"
+:::

@@ -66,7 +66,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 5 (9 vs. trip)
 Feats: Weapon Finesse
-Skills: Acrobatics +5 (+1 when jumping), Climb +9, Perception +4
+Skills: Acrobatics +5 (+1 when jumping), Climb +9, Perception +4, Survival +4
 Racial Modifiers: -4 Acrobatics when jumping, +4 Perception, +4 Survival
 :::
 

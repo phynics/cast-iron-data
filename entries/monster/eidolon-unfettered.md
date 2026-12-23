@@ -74,7 +74,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 27 (can't be tripped)
 Feats: Combat Reflexes, Great Fortitude, Iron Will, Multiattack, Toughness, Weapon Finesse
-Skills: Bluff +13, Climb +11, Knowledge (planes) +6, Perception +13, Sense Motive +8, Stealth +12
+Skills: Bluff +13, Climb +11, Fly +16, Knowledge (planes) +6, Perception +13, Sense Motive +8, Stealth +12
 Languages: Common
 Special qualities: evolution points (bite, climb, energy attacks, flight \[2\], gore, improved evasion, improved natural armor \[2\], reach \[bite\], tail, tail slap)
 :::

@@ -20,3 +20,18 @@ fears and opposes their methods (reasonably or not). Freedom fighters rely on bl
 support their efforts to undermine oppressors. Persecuted faithful and isolated cultists hide their
 practices and their relics for fear of confiscation and worse, relying on each other for safety -
 and just as often on the questionable honor of the thieves with whom they must deal.
+
+::: entry-link
+target = "ref/rule/black-markets-as-resources"
+title = "Black Markets as Resources"
+:::
+
+::: entry-link
+target = "ref/rule/black-markets-as-opportunities"
+title = "Black Markets as Adventure Opportunities"
+:::
+
+::: entry-link
+target = "ref/rule/black-market-perceptions"
+title = "Perceptions of Black Markets"
+:::

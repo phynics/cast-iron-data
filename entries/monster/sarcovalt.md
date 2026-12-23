@@ -92,7 +92,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5 (+9 grapple)
 Combat maneuver defense: 18 (26 vs. trip)
 Feats: Great Fortitude, Weapon Finesse
-Skills: Climb +9, Intimidate +5, Knowledge (nature) +7, Perception +8
+Skills: Climb +9, Fly +11, Intimidate +5, Knowledge (nature) +7, Knowledge (religion) +7, Perception +8, Stealth +18, Survival +8
 Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 30 ft.
 Special qualities: disease swarm
 :::

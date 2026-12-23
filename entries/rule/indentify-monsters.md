@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/indentify-monsters"
 kind = "rule"
-title = "Indentify Monsters"
+title = "Identify Monsters (Nature)"
 source_ids = ["pathfinder-unchained"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "indentify_monsters", path = "json/rules_opt_skills01.json" },

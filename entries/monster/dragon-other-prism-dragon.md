@@ -96,7 +96,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +33
 Combat maneuver defense: 44
 Feats: Deceitful, Great Fortitude, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Power Attack, Psychic Combatant, Vital Strike, Weapon Focus (bite)
-Skills: Bluff +35, Climb +31, Intimidate +31, Knowledge (dungeoneering, history, nobility) +28, Perception +28
+Skills: Bluff +35, Climb +31, Diplomacy +22, Disguise +22, Fly +16, Intimidate +31, Knowledge (dungeoneering, history, nobility) +28, Perception +28, Sense Motive +28, Stealth +16, Survival +28
 Languages: Aklo, Auran, Common, Draconic, Elven, Terran
 Special qualities: dazzling presence, razor sharp
 :::

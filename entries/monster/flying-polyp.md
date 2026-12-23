@@ -94,7 +94,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 42 (can't be tripped)
 Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Critical (tentacle), Improved Initiative, Mobility, Power Attack, Vital Strike, Weapon Focus (tentacle)
-Skills: Fly +27, Knowledge (engineering, history) +22, Perception +26, Spellcraft +25, Stealth +15, Use Magic Device +23
+Skills: Fly +27, Knowledge (engineering) +22, Knowledge (history) +22, Knowledge (nature) +22, Perception +26, Spellcraft +25, Stealth +15, Use Magic Device +23
 Languages: Aklo
 :::
 

@@ -109,7 +109,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +14
 Combat maneuver defense: 22
 Feats: Combat Casting, Improved Initiative, Lightning Reflexes, Power Attack, Toughness
-Skills: Diplomacy +7, Intimidate +10, Knowledge (dungeoneering) +2, Perception +12
+Skills: Diplomacy +7, Intimidate +10, Knowledge (dungeoneering) +2, Knowledge (religion) +6, Perception +12, Sense Motive +9, Spellcraft +9, Stealth +3, Survival +5
 Languages: Draconic, Druidic
 Special qualities: fast movement, lightfoot, nature bond (Fire domain), nature sense, tunnelrunner, [wild empathy](ref/ability/wild-empathy) +7 (influence oozes, not magical beasts)
 Combat gear: 2 potion of cure moderate wounds, scroll of meld into stone

@@ -76,7 +76,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 24
 Feats: Dodge, Flyby Attack, Hover
-Skills: Fly +9, Intimidate +9, Perception +10
+Skills: Fly +9, Intimidate +9, Perception +10, Stealth +7 (+15 in fog or mist), Survival +10
 Racial Modifiers: +8 Stealth in fog or mist
 Languages: Draconic
 Special qualities: misty camouflage, speed surge

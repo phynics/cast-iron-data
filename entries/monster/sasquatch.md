@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Self-Sufficient, Skill Focus (Stealth)
-Skills: Heal +2, Perception +5
+Skills: Heal +2, Perception +5, Stealth +10 (+14 in forested areas), Survival +10
 Racial Modifiers: +4 Perception, +4 Stealth (+8 in forested areas), +4 Survival
 Languages: Sasquatch
 Special qualities: pungency, [woodland stride](ref/ability/woodland-stride)

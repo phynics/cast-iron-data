@@ -91,7 +91,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +20
 Combat maneuver defense: 36
 Feats: Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Persuasive, Power Attack, Weapon Focus (slam)
-Skills: Diplomacy +10, Sense Motive +12, Stealth +15
+Skills: Diplomacy +10, Fly +17, Intimidate +17, Knowledge (geography) +7, Knowledge (planes) +12, Perception +19, Sense Motive +12, Stealth +15
 Languages: telepathy 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: [no breath](ref/umr/no-breath)
 :::

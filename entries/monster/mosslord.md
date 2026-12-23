@@ -88,7 +88,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +30 (+34 sunder)
 Combat maneuver defense: 50 (52 vs. sunder)
 Feats: Combat Casting, Combat Reflexes, Critical Focus, Dodge, Greater Sunder, Improved Critical (claw), Improved Initiative, Improved Sunder, Iron Will, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (fungal infestation), Staggering Critical
-Skills: Climb +36, Intimidate +31, Knowledge (arcana, geography, nature) +33, Perception +35
+Skills: Climb +36, Intimidate +31, Knowledge (arcana, geography, nature) +33, Perception +35, Sense Motive +32, Spellcraft +33, Stealth +33, Survival +32
 Languages: Aklo, Common, Sylvan; _[speak with plants](ref/spell/speak-with-plants),_ [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

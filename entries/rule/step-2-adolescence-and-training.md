@@ -22,3 +22,8 @@ determine these aspects of your background, do the following:
   influential associate.
 1. Proceed to
   [Step 3-Moral Conflict, Relationships, and Resolutions](ref/rule/step-3-moral-conflicts-relationships-and-drawbacks).
+
+::: entry-link
+target = "ref/rule/class-background-tables"
+title = "Class Background Tables"
+:::

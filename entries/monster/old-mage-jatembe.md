@@ -102,7 +102,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +12
 Combat maneuver defense: 31
 Feats: Augment Summoning, Extend Spell, Fast Learner, Greater Spell Penetration, Heighten Spell, Improved Initiative, Maximize Spell, Mythic Spell Lore (2), Quicken Spell, Scribe Scroll, Silent Spell, Spell Focus (conjuration), Spell Focus (evocation), Spell Penetration, Still Spell, Toughness
-Skills: Bluff +30, Diplomacy +30, Fly +27, Intimidate +30, Knowledge (arcana, dungeoneering, geography, history, nature, planes, religion) +39, Perception +28, Use Magic Device +30
+Skills: Bluff +30, Diplomacy +30, Fly +27, Handle Animal +30, Heal +28, Intimidate +30, Knowledge (arcana, dungeoneering, geography, history, nature, planes, religion) +39, Perception +28, Perform (oratory) +30, Sense Motive +28, Spellcraft +39, Stealth +5, Survival +28, Use Magic Device +30
 Languages: Abyssal, Aklo, Ancient Osiriani, Azlanti, Celestial, Common, Cyclops, Draconic, Druidic, Elven, Infernal, Polyglot, Protean, Sylvan, Treant, Undercommon
 Special qualities: amazing initiative, arcane bond (ring of continuation), crafting mastery, exceptional wealth, gifts of the teachers, [immortality](ref/arcanedisc/immortality) arcane discovery, Jatembe's divine knowledge, perfect preparation, permanent spells, recuperation
 Combat gear: bag of tricks (tan), beacon of true faith, cloak of etherealness, dryad sandals, greater book of extended summoning (good), robe of gates, staff of the planes, wand of cure critical wounds (CL 20th, 50 charges), wand of restoration (50 charges)

@@ -92,7 +92,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +26
 Combat maneuver defense: 57
 Feats: Combat Reflexes, Deadly Aim, Flyby Attack, Improved Critical (kinetic blast), Improved Critical (spear), Improved Initiative, Improved Iron Will, Improved Precise Shot, Iron Will, Point-Blank Shot, Precise Shot
-Skills: Acrobatics +35, Fly +43, Knowledge (geography, nature) +31, Perception +33, Use Magic Device +35
+Skills: Acrobatics +35, Fly +43, Knowledge (geography) +31, Knowledge (nature) +31, Knowledge (planes) +31, Perception +33, Perform (wind instruments) +37, Sense Motive +33, Spellcraft +28, Stealth +35, Survival +30, Use Magic Device +35
 Languages: Aquan, Auran, Common, Ignan, Sylvan, Terran
 Special qualities: manifest thunderbolt, utility wild talents ([air's reach](ref/kinetic/airs-reach), [greater windsight](ref/kinetic/greater-windsight), [ride the blast](ref/kinetic/ride-the-blast), [windsight](ref/kinetic/windsight)), wind form
 :::

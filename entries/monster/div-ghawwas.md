@@ -93,7 +93,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +22
 Combat maneuver defense: 34
 Feats: Combat Reflexes, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Multiattack, Power Attack, Weapon Focus (bite)
-Skills: Bluff +19, Knowledge (geography, planes) +18, Perception +19, Swim +32
+Skills: Bluff +19, Knowledge (geography, planes) +18, Perception +19, Stealth +15, Survival +19, Swim +32
 Languages: Abyssal, Aquan, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

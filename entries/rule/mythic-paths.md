@@ -59,3 +59,43 @@ accuracy. Characters with high Dexterity and Charisma scores have a lot to gain 
 tricksters. The path of the trickster is suitable for those who rely on subterfuge and cunning.
 
 No matter which path you follow, you always have access to Universal Path Abilities.
+
+::: entry-link
+target = "ref/rule/mythic-occult-classes"
+title = "Mythic Occult Classes"
+:::
+
+::: entry-link
+target = "ref/rule/archmage"
+title = "Archmage"
+:::
+
+::: entry-link
+target = "ref/rule/champion"
+title = "Champion"
+:::
+
+::: entry-link
+target = "ref/rule/guardian"
+title = "Guardian"
+:::
+
+::: entry-link
+target = "ref/carried/mythic-adventures/rules/mythic-heroes/hierophant"
+title = "Hierophant"
+:::
+
+::: entry-link
+target = "ref/rule/marshal-2"
+title = "Marshal"
+:::
+
+::: entry-link
+target = "ref/rule/trickster"
+title = "Trickster"
+:::
+
+::: entry-link
+target = "ref/rule/universal-path-abilities"
+title = "Universal Path Abilities"
+:::

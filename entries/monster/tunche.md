@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +25 (+27 bull rush)
 Combat maneuver defense: 40 (42 vs. bull rush, 42 vs. trip)
 Feats: Awesome Blow, Blind-Fight, Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Power Attack, Vital Strike, Weapon Focus (bite), Weapon Focus (claw)
-Skills: Acrobatics +21 (+29 when jumping), Bluff +22, Climb +19
+Skills: Acrobatics +21 (+29 when jumping), Bluff +22, Climb +19, Intimidate +32, Knowledge (geography) +29, Knowledge (nature) +29, Perception +33, Sense Motive +33, Stealth +25 (+33 in forests), Swim +19
 Racial Modifiers: +8 Acrobatics when jumping, +8 Stealth in forests
 Languages: Aklo, Sylvan; _speak with plants, tongues_
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), sound mimicry (sounds and voices)

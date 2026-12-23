@@ -96,7 +96,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +38
 Combat maneuver defense: 55
 Feats: Combat Reflexes, Critical Focus, Dodge, Greater Vital Strike, Improved Critical (bite, ravenous bite), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Staggering Critical, Vital Strike
-Skills: Climb +37
+Skills: Climb +37, Intimidate +31, Knowledge (nature) +27, Perception +35, Stealth +20 (+28 underwater), Swim +45
 Racial Modifiers: +8 Stealth underwater
 Languages: Aquan, Common, Draconic, Terran
 Special qualities: [amphibious](ref/umr/amphibious), destructive, hibernation

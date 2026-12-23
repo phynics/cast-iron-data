@@ -81,7 +81,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +17 (+21 grapple)
 Combat maneuver defense: 30 (can't be tripped)
 Feats: Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Multiattack, Skill Focus (Stealth), Weapon Focus (sting, tentacle)
-Skills: Escape Artist +20, Perception +20, Swim +31
+Skills: Escape Artist +20, Perception +20, Stealth +22 (+26 when swimming), Survival +20, Swim +31
 Racial Modifiers: +4 Stealth when swimming
 Languages: Aklo, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression)

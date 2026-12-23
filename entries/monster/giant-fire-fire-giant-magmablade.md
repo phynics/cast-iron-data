@@ -103,7 +103,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +35 (+37 overrun, +37 sunder)
 Combat maneuver defense: 46 (48 vs. overrun, 48 vs. sunder)
 Feats: Burning Spell, Cleave, Combat Casting, Critical Focus, Disruptive, Great Cleave, Improved Critical (battleaxe), Improved Overrun, Improved Sunder, Iron Will, Maximize Spell, Power Attack, Quicken Spell, Staggering Critical, Stunning Critical, Weapon Focus (battleaxe), Weapon Specialization (battleaxe)
-Skills: Climb +41, Intimidate +32, Knowledge (arcana) +15, Perception +35, Spellcraft +37, Use Magic Device +32
+Skills: Climb +41, Craft (weapons) +37, Fly +26, Intimidate +32, Knowledge (arcana) +15, Perception +35, Spellcraft +37, Use Magic Device +32
 Languages: Common, Draconic, Giant, Infernal, Orc
 Special qualities: arcane pool (12 points, +4), fighter training (fighter level 7), heavy armor proficiency, improved spell recall, knowledge pool, magus arcana (arcane edge, critical strike, maximized magic, spell shield), medium armor proficiency
 Combat gear: potions of cure serious wounds (2), scroll of bear's endurance, scroll of haste, scrolls of shield (2), wand of true strike (50 charges)

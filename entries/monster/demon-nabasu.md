@@ -84,7 +84,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 29
 Feats: Cleave, Combat Expertise, Dodge, Improved Initiative, Power Attack
-Skills: Acrobatics +15, Fly +15, Knowledge (arcana) +14, Perception +23
+Skills: Acrobatics +15, Fly +15, Knowledge (arcana) +14, Knowledge (planes) +14, Perception +23, Sense Motive +15, Stealth +15 (+23 in shadowy conditions), Survival +15
 Racial Modifiers: +8 Perception, +8 Stealth in shadowy areas
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

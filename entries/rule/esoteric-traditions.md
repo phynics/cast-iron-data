@@ -38,3 +38,28 @@ Rather, allow the PCs to seek out the secrets like those of astrology, numerolog
 through adventure and research, or make mortification a key tenet of a powerful cult the heroes must
 defeat. Using these systems can help increase the impact of the stories with which they are
 interwoven, and exploring their secrets can provide great seeds for entire multi-level campaigns.
+
+::: entry-link
+target = "ref/rule/astrology"
+title = "Astrology"
+:::
+
+::: entry-link
+target = "ref/rule/the-harrow"
+title = "The Harrow"
+:::
+
+::: entry-link
+target = "ref/rule/moritification"
+title = "Motification"
+:::
+
+::: entry-link
+target = "ref/rule/numerology"
+title = "Numerology"
+:::
+
+::: entry-link
+target = "ref/rule/spiritualism"
+title = "Spiritualism"
+:::

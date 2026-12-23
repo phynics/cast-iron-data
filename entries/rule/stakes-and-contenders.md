@@ -63,3 +63,8 @@ quickly become a maze of stakes and contenders. In such cases, it's helpful to r
 stakes and contenders to keep all the details straight. You won't need to pick up every dangling
 thread in your weave of characters and varied agendas, but if you're able to produce the perfect
 threat or call-back from multiple sessions ago, it'll look like you had it planned all the time.
+
+::: entry-link
+target = "ref/rule/measuring-the-stakes"
+title = "Measuring the Stakes"
+:::

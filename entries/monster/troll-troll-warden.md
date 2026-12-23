@@ -77,7 +77,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +13
 Combat maneuver defense: 28
 Feats: Rending Claws, Skill Focus (Perception), Sprinting Troll, Weapon Focus (claw), Weapon Focus (bite)
-Skills: Intimidate +4, Perception +15
+Skills: Intimidate +4, Perception +15, Survival +6
 Languages: Giant
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) -1
 Combat gear: potion of invisibility

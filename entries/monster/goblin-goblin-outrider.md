@@ -80,7 +80,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +2
 Combat maneuver defense: 16
 Feats: Power Attack, Ride-By Attack
-Skills: Acrobatics +3, Handle Animal +3, Ride +10
+Skills: Acrobatics +3, Handle Animal +3, Perception +6, Ride +10, Stealth +14, Swim +3
 Racial Modifiers: +4 Ride, +4 Stealth
 Languages: Goblin
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +0

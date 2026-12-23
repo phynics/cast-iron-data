@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +16
 Combat maneuver defense: 29 (33 vs. trip)
 Feats: Alertness, Dodge, Iron Will, Mobility, Spring Attack, Weapon Focus (bite)
-Skills: Acrobatics +17, Bluff +17, Diplomacy +18, Knowledge (arcana) +13, Perception +26
+Skills: Acrobatics +17, Bluff +17, Diplomacy +18, Knowledge (arcana) +13, Knowledge (planes) +10, Perception +26, Sense Motive +22, Stealth +17, Survival +18 (+22 when tracking by scent)
 Racial Modifiers: +4 Perception, +4 Survival when tracking by scent
 Languages: Celestial (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: lick, plane shift

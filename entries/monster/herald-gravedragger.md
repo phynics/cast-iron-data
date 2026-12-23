@@ -93,7 +93,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +23 (+25 dirty trick, +25 drag)
 Combat maneuver defense: 37 (39 vs. dirty trick, 39 vs. drag)
 Feats: Combat Expertise, Combat Reflexes, Improved Critical (heavy pick), Improved Dirty Trick, Improved Drag, Improved Initiative, Power Attack, Vital Strike, Weapon Focus (heavy pick)
-Skills: Acrobatics +21, Bluff +24, Fly +2, Handle Animal +15, Perform (dance) +12, Sleight of Hand +24, Stealth +20
+Skills: Acrobatics +21, Bluff +24, Fly +2, Handle Animal +15, Intimidate +21, Knowledge (history) +15, Knowledge (planes) +15, Knowledge (religion) +23, Perception +23, Perform (dance) +12, Sleight of Hand +24, Stealth +20
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: [change shape](ref/umr/change-shape) (human; [alter self](ref/spell/alter-self))
 :::

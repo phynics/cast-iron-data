@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +1
 Combat maneuver defense: 15
 Feats: Improved Initiative, Lightning Reflexes, Skill Focus (Craft \[trapmaking\])
-Skills: Acrobatics +11, Appraise +8, Climb +6, Craft (trapmaking) +13, Sleight of Hand +11, Stealth +15
+Skills: Acrobatics +11, Appraise +8, Climb +6, Craft (trapmaking) +13, Disable Device +13, Escape Artist +11, Perception +11, Profession (miner) +3, Sleight of Hand +11, Stealth +15
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
 Languages: Draconic
 Special qualities: crafty, rogue talents ([trap spotter](ref/talent/trap-spotter), [cunning trigger](ref/talent/cunning-trigger)), [trapfinding](ref/ability/trapfinding) +2

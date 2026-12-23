@@ -91,7 +91,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +16
 Combat maneuver defense: 36 (40 vs. trip)
 Feats: Combat Reflexes, Dodge, Flyby Attack, Mobility, Run, Toughness, Weapon Finesse, Wind Stance
-Skills: Acrobatics +28, Fly +34, Knowledge (geography) +21, Perception +24
+Skills: Acrobatics +28, Fly +34, Knowledge (geography) +21, Knowledge (nature) +21, Perception +24, Sense Motive +24, Stealth +24, Survival +21
 Languages: Auran, Common, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (Large humanoid; [alter self](ref/spell/alter-self)), wind resistance
 :::

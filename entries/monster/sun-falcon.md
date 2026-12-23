@@ -80,7 +80,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 17
 Feats: Flyby Attack, Iron Will, Weapon Finesse
-Skills: Fly +15, Perception +15
+Skills: Fly +15, Perception +15, Survival +5
 Racial Modifiers: +8 Perception
 Languages: Celestial (can't speak)
 :::

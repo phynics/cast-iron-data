@@ -83,7 +83,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +29 (+31 bull rush)
 Combat maneuver defense: 43 (45 vs. bull rush)
 Feats: Acrobatic Steps, Awesome Blow, Bristling Bull Rush, Cleave, Combat Reflexes, Great Fortitude, Improved Bull Rush, Iron Will, Nimble Moves, Power Attack
-Skills: Climb +20
+Skills: Climb +20, Craft (any one) +16, Handle Animal +23, Intimidate +16, Knowledge (geography) +13, Knowledge (nature) +26, Perception +27, Stealth +9, Survival +27, Swim +20
 Languages: Common, Giant, Sylvan, Terran
 Special qualities: wilderness walker
 :::

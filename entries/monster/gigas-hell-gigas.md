@@ -92,7 +92,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +31
 Combat maneuver defense: 44
 Feats: Alertness, Awesome Blow, Catch Off-Guard, Combat Reflexes, Improved Bull Rush, Improved Initiative, Improvised Weapon Mastery, Lightning Reflexes, Power Attack, Throw Anything
-Skills: Climb +35, Knowledge (planes) +21, Perception +29
+Skills: Climb +35, Knowledge (planes) +21, Perception +29, Sense Motive +0, Stealth +0, Survival +28
 Languages: Common, Giant, Infernal
 Special qualities: planar empowerment
 :::

@@ -72,7 +72,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -4 (+0 grapple)
 Combat maneuver defense: 7
 Feats: Toughness
-Skills: Climb +9, Perception +4
+Skills: Climb +9, Perception +4, Stealth +12, Survival +4
 Racial Modifiers: +4 Survival
 Languages: Common (can't speak)
 :::

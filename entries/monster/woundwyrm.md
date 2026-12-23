@@ -87,7 +87,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +30
 Combat maneuver defense: 42 (46 vs. trip)
 Feats: Blind-Fight, Critical Focus, Dodge, Flyby Attack, Improved Initiative, Power Attack, Snatch, Staggering Critical, Stunning Critical
-Skills: Acrobatics +19, Bluff +18, Diplomacy +15, Fly +18
+Skills: Acrobatics +19, Bluff +18, Diplomacy +15, Fly +18, Intimidate +26, Knowledge (planes) +23, Perception +22, Spellcraft +23, Survival +22, Swim +22
 Languages: Abyssal, Common, Draconic
 :::
 

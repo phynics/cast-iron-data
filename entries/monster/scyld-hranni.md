@@ -110,7 +110,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +40
 Combat maneuver defense: 54
 Feats: Bashing Finish, Channel Smite, Combat Casting, Critical Focus, Deafening Critical, Improved Critical (trident), Improved Shield Bash, Missile Shield, Point-Blank Shot, Power Attack, Rapid Shot, Shield Master, Shield Slam, Staggering Critical, Two-Weapon Fighting, Weapon Focus (trident)
-Skills: Acrobatics +22 (+26 when jumping), Climb +36
+Skills: Acrobatics +22 (+26 when jumping), Climb +36, Diplomacy +26, Intimidate +26, Knowledge (history) +16, Knowledge (religion) +16, Perception +33, Sense Motive +33, Spellcraft +16, Swim +31
 Languages: Auran, Common, Draconic, Giant
 Special qualities: militant, water breathing
 Combat gear: potion of cure serious wounds, potion of haste, scroll of commune, scroll of invisibility purge

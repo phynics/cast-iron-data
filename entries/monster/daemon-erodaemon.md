@@ -89,7 +89,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +19
 Combat maneuver defense: 35
 Feats: Agile Maneuvers, Combat Reflexes, Deceitful, Dodge, Improved Initiative, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (suggestion), Skill Focus (Bluff)
-Skills: Bluff +33, Diplomacy +23, Disguise +24, Sense Motive +20, Sleight of Hand +22, Stealth +22
+Skills: Bluff +33, Diplomacy +23, Disguise +24, Intimidate +23, Knowledge (local, planes) +21, Perception +20, Sense Motive +20, Sleight of Hand +22, Stealth +22
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 :::
 

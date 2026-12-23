@@ -17,3 +17,28 @@ kind = "none"
 A strong concept is the first step in designing a memorable villain. Several of the most basic
 villainous archetypes are presented here, and with a bit of imagination a GM might create countless
 permutations of such characters.
+
+::: entry-link
+target = "ref/rule/crime-lord"
+title = "Crime Lord"
+:::
+
+::: entry-link
+target = "ref/rule/evil-overlord"
+title = "Evil Overlord"
+:::
+
+::: entry-link
+target = "ref/rule/evil-priest"
+title = "Evil Priest"
+:::
+
+::: entry-link
+target = "ref/rule/mad-wizard"
+title = "Mad Wizard"
+:::
+
+::: entry-link
+target = "ref/rule/scheming-noble"
+title = "Scheming Noble"
+:::

@@ -75,7 +75,7 @@ Ability scores: Str 19, Dex 13, Con 16, Int -, Wis 11, Cha 2
 Base attack bonus: +3
 Combat maneuver bonus: +8 (+12 grapple)
 Combat maneuver defense: 19 (27 vs. trip)
-Skills: Fly +1
+Skills: Fly +1, Stealth +0 (+8 in water), Swim +14
 Racial Modifiers: +8 on Stealth in water
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::

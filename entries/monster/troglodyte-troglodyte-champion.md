@@ -79,7 +79,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11 (+13 bull rush)
 Combat maneuver defense: 22 (24 vs. bull rush)
 Feats: Improved Bull Rush, Mounted Combat, Power Attack, Quick Draw, Ride-By Attack, Spirited Charge, Toughness, Unseat
-Skills: Handle Animal +6, Ride +6, Stealth +3 (+7 in rocky areas)
+Skills: Handle Animal +6, Intimidate +6, Perception +3, Ride +6, Stealth +3 (+7 in rocky areas)
 Languages: Draconic
 Special qualities: armor training 1
 Combat gear: potion of cure moderate wounds

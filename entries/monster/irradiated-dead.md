@@ -72,7 +72,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Combat Reflexes, Dodge, Improved Initiative, Power Attack, Toughness
-Skills: Climb +9
+Skills: Climb +9, Perception +15, Stealth +14, Swim +6
 Languages: Common
 :::
 

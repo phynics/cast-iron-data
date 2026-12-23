@@ -81,7 +81,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 33
 Feats: Agile Maneuvers, Combat Reflexes, Dodge, Improved Initiative, Mobility, Weapon Focus (claw)
-Skills: Acrobatics +18, Bluff +16, Disguise +16, Stealth +21
+Skills: Acrobatics +18, Bluff +16, Disguise +16, Intimidate +19, Perception +18, Stealth +21
 Languages: Abyssal, Common, Infernal
 Special qualities: fiery form, mask evil
 :::

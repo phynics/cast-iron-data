@@ -112,7 +112,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +27 (+31 disarm, +31 trip)
 Combat maneuver defense: 49 (51 vs. disarm, can't be tripped)
 Feats: Combat Expertise, Critical Focus, Eschew Materials, Greater Disarm, Greater Trip, Improved Critical (heavy flail), Improved Disarm, Improved Trip, Multiweapon Defense, Power Attack, Staggering Critical, Toughness, Weapon Focus (heavy flail), Weapon Focus (flail)
-Skills: Acrobatics +32, Bluff +36, Diplomacy +36, Sense Motive +31, Stealth +28
+Skills: Acrobatics +32, Bluff +36, Diplomacy +36, Fly +30, Intimidate +36, Knowledge (engineering) +26, Knowledge (religion) +31, Perception +39, Sense Motive +31, Stealth +28
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: bloodline arcana (corporeal undead affected by humanoid-affecting spells)
 Gear: +4 ghost touch unholy heavy flail, +3 ghost touch flails (4), ring of evasion

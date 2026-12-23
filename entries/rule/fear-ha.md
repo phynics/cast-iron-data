@@ -19,6 +19,26 @@ plague the living, the rules for fear are an important part of play. To help bri
 atmosphere to the table, the following rules broaden the levels of fear and allow fear to have a
 greater impact on your character and the story.
 
+::: entry-link
+target = "ref/rule/lesser-fear-and-greater-fear"
+title = "Lesser Fear and Greater Fear"
+:::
+
+::: entry-link
+target = "ref/rule/fear-duration"
+title = "Fear Duration"
+:::
+
+::: entry-link
+target = "ref/rule/adding-fear"
+title = "Adding Fear"
+:::
+
+::: entry-link
+target = "ref/rule/fear-immunity"
+title = "Fear Immunity"
+:::
+
 ### Levels of Fear
 
 The existing rules for fear offer three levels of fear, each one represented by a condition: shaken,

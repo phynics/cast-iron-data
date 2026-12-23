@@ -22,3 +22,33 @@ section are [afflictions](ref/rule/afflictions) and share certain features as a 
 
 This section includes new curses, as well as several curse variants. It also provides advice for
 using all kinds of curses in your game, including guidelines on creating them.
+
+::: entry-link
+target = "ref/rule/curses-in-your-game"
+title = "Curses in your Game"
+:::
+
+::: entry-link
+target = "ref/rule/curse-spells"
+title = "Curse Spells"
+:::
+
+::: entry-link
+target = "ref/rule/creating-new-curses"
+title = "Creating New Curses"
+:::
+
+::: entry-link
+target = "ref/rule/cursed-items-ha"
+title = "Cursed Items"
+:::
+
+::: entry-link
+target = "ref/rule/cursed-land"
+title = "Cursed Land"
+:::
+
+::: entry-link
+target = "ref/rule/curse-templates"
+title = "Curse Templates"
+:::

@@ -103,7 +103,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 39 (can't be tripped)
 Feats: Alertness, Flyby Attack, Hover, Improved Initiative, Persuasive, Power Attack, Quicken Spell, Wingover
-Skills: Acrobatics +20, Diplomacy +28, Fly +21, Intimidate +8, Knowledge (arcana) +13, Knowledge (geography) +14, Knowledge (local) +24, Perception +29, Use Magic Device +21
+Skills: Acrobatics +20, Diplomacy +28, Fly +21, Intimidate +8, Knowledge (arcana) +13, Knowledge (geography) +14, Knowledge (history) +24, Knowledge (local) +24, Knowledge (religion) +24, Perception +29, Sense Motive +29, Spellcraft +21, Survival +22, Use Magic Device +21
 Languages: Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: instrument of retribution
 :::

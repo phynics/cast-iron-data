@@ -87,7 +87,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Combat Casting, Eschew Materials, Silent Spell, Spell Focus (evocation)
-Skills: Knowledge (arcana) +7, Spellcraft +6, Stealth +9 (+13 in rocky areas)
+Skills: Knowledge (arcana) +7, Knowledge (planes) +4, Spellcraft +6, Stealth +9 (+13 in rocky areas)
 Languages: Draconic
 Special qualities: bloodline arcana (summoned creatures gain DR 2/good)
 Combat gear: potion of cure light wounds, wand of invisibility (10 charges)

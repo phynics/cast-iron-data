@@ -88,7 +88,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19
 Combat maneuver defense: 30
 Feats: Improved Initiative, Lightning Reflexes, Martial Weapon Proficiency (greatclub), Power Attack, Skill Focus (Climb), Skill Focus (Perception), Weapon Focus (rock)
-Skills: Climb +18, Diplomacy +8, Knowledge (geography) +5, Perception +15
+Skills: Climb +18, Diplomacy +8, Handle Animal +11, Knowledge (geography) +5, Knowledge (nature) +11, Perception +15, Survival +12
 Racial Modifiers: +4 Knowledge (geography)
 Languages: Common, Giant, Terran
 Special qualities: earth attunement

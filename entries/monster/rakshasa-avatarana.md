@@ -83,7 +83,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +21 (+29 grapple)
 Combat maneuver defense: 36 (38 vs. grapple)
 Feats: Dodge, Greater Grapple, Heighten Spell, Improved Grapple, Improved Initiative, Improved Unarmed Strike, Lightning Reflexes, Step Up
-Skills: Bluff +26, Diplomacy +22, Disguise +30, Sense Motive +20, Stealth +22
+Skills: Bluff +26, Diplomacy +22, Disguise +30, Knowledge (religion) +19, Perception +20, Sense Motive +20, Stealth +22
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

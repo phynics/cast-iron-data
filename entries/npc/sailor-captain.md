@@ -58,7 +58,7 @@ Base Atk: +11
 CMB: +16
 CMD: 27
 Feats: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Greater Weapon Focus](ref/feat/greater-weapon-focus) (trident), [Master Craftsman](ref/feat/master-craftsman), [Power Attack](ref/feat/power-attack), [Skill Focus](ref/feat/skill-focus) (Profession \[sailor\]), [Step Up](ref/feat/step-up), [Strike Back](ref/feat/strike-back), [Toughness](ref/feat/toughness), [Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (trident), [Weapon Specialization](ref/feat/weapon-specialization) (trident)
-Skills: Acrobatics +10, Climb +10, Craft (ships) +5, Diplomacy +10, Knowledge (engineering) +5, Knowledge (geography) +10, Knowledge (history) +5, Knowledge (local) +5, Knowledge (nature) +10, Knowledge (nobility) +5, Linguistics +5, Perception +10, Perform (keyboard) +5, Profession (merchant) +5, Profession (sailor) +21, Spellcraft +16, Survival +10, Swim +10
+Skills: Acrobatics +10, Climb +10, Craft (ships) +5, Diplomacy +10, Knowledge (engineering) +5, Knowledge (geography) +10, Knowledge (history) +5, Knowledge (local) +5, Knowledge (nature) +10, Knowledge (nobility) +5, Linguistics +5, Perception +10, Perform (keyboard instruments) +5, Profession (merchant) +5, Profession (sailor) +21, Spellcraft +16, Survival +10, Swim +10
 Languages: Aquan, Auran, Common
 SQ: armor training 2
 Combat Gear: [elemental gem](ref/magic-wondrous/elemental-gem) (water)

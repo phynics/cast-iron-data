@@ -73,7 +73,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +1
 Combat maneuver defense: 12
 Feats: Weapon Focus (longspear)
-Skills: Craft (any one) +6, Perception +3, Swim +8
+Skills: Craft (any one) +6, Perception +3, Survival +6, Swim +8
 Languages: Aquan
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

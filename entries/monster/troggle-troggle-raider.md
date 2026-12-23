@@ -81,7 +81,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +13
 Combat maneuver defense: 26 (30 vs. trip)
 Feats: Combat Reflexes, Fleet, Iron Will, Night Stalker, Skill Focus (Stealth), Weapon Focus (claws)
-Skills: Climb +12, Perception +8
+Skills: Climb +12, Perception +8, Stealth +10 (+14 in dim light or darkness), Survival +6
 Languages: Giant
 Special qualities: ogre blood, track +1, [wild empathy](ref/ability/wild-empathy) -2
 Gear: +1 studded leather, composite shortbow with 20 arrows, amulet of mighty fists +1, 49 gp

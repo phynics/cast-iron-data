@@ -93,7 +93,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +31 (+35 overrun, +35 sunder)
 Combat maneuver defense: 43 (45 vs. overrun, 45 vs. sunder)
 Feats: Charge Through, Greater Overrun, Greater Sunder, Improved Critical (slams), Improved Overrun, Improved Sunder, Power Attack, Sundering Strike, Weapon Focus (slams)
-Skills: Climb +28
+Skills: Climb +28, Intimidate +22, Knowledge (engineering) +18, Perception +30, Swim +23
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic
 :::

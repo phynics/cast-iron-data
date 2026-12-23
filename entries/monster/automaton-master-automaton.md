@@ -91,7 +91,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +36
 Combat maneuver defense: 58
 Feats: Alertness, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Critical (arcane hook), Iron Will, Mobility, Power Attack, Spring Attack, Vital Strike, Weapon Focus (arcane hook)
-Skills: Climb +32, Intimidate +23, Knowledge (arcana) +30, Perception +34, Sense Motive +7, Spellcraft +20, Use Magic Device +23
+Skills: Climb +32, Diplomacy +23, Fly +27, Intimidate +23, Knowledge (arcana) +30, Knowledge (planes) +30, Perception +34, Sense Motive +7, Spellcraft +20, Use Magic Device +23
 Languages: Abyssal, Celestial, Common, Ignan, Jistka; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 :::
 

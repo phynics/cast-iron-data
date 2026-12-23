@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +6
 Combat maneuver defense: 15 (can't be tripped)
 Feats: Ability Focus (acid web), Skill Focus (Stealth), Weapon Focus (bite)
-Skills: Climb +9
+Skills: Climb +9, Intimidate +9, Knowledge (planes) +7, Perception +9, Stealth +10, Swim +9
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [compression](ref/umr/compression)
 :::

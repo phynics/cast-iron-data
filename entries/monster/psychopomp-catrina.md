@@ -85,7 +85,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
 Feats: Combat Expertise, Improved Initiative, Iron Will
-Skills: Diplomacy +13, Stealth +12, Use Magic Device +10
+Skills: Diplomacy +13, Heal +8, Knowledge (planes) +10, Knowledge (religion) +10, Perception +11, Stealth +12, Use Magic Device +10
 Languages: Abyssal, Celestial, Common, Infernal; _[tongues](ref/spell/tongues),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: spirit touch
 :::

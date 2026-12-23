@@ -78,7 +78,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 21 (29 vs. trip)
 Feats: Blind-Fight, Dodge, Power Attack
-Skills: Bluff +5, Escape Artist +10, Knowledge (planes) +9, Perception +14, Swim +11
+Skills: Bluff +5, Escape Artist +10, Knowledge (planes) +9, Perception +14, Perform (act) +5, Sense Motive +10, Stealth +7, Survival +7, Swim +11
 Racial Modifiers: +4 Perception
 Languages: Aquan
 :::

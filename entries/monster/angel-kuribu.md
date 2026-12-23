@@ -83,7 +83,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3
 Combat maneuver defense: 16
 Feats: Point-Blank Shot, Precise Shot
-Skills: Acrobatics +10 (+6 when jumping), Fly +16, Knowledge (planes) +7, Perception +8, Stealth +14
+Skills: Acrobatics +10 (+6 when jumping), Fly +16, Knowledge (planes) +7, Knowledge (religion) +7, Perception +8, Stealth +14
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: blessed aspect
 :::

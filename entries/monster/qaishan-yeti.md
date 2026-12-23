@@ -81,7 +81,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +19
 Combat maneuver defense: 33
 Feats: Cleave, Combat Reflexes, Deflect Arrows, Feral Combat Training, Great Fortitude, Improved Critical (claw), Improved Unarmed Strike, Power Attack, Stunning Fist, Weapon Focus (claw)
-Skills: Acrobatics +10 (+23 when jumping), Climb +24, Intimidate +8, Perception +12
+Skills: Acrobatics +10 (+23 when jumping), Climb +24, Intimidate +8, Perception +12, Stealth +10 (+18 in snow), Survival +11
 Racial Modifiers: +13 Acrobatics when jumping, +4 Stealth (+12 in snow)
 Languages: Aklo
 Special qualities: fast movement, high jump, ki pool (5 points, magic), maneuver training, purity of body, slow fall 20 ft.

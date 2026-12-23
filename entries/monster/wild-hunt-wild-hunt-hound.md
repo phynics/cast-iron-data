@@ -88,7 +88,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +14 (+18 trip)
 Combat maneuver defense: 31 (37 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Great Fortitude, Greater Trip, Improved Trip, Weapon Focus (bite, claw)
-Skills: Acrobatics +21, Intimidate +17, Perception +22, Swim +24
+Skills: Acrobatics +21, Intimidate +17, Perception +22, Sense Motive +22, Stealth +21, Survival +19 (+26 when following tracks), Swim +24
 Racial Modifiers: +7 Survival when following tracks
 Languages: Common, Sylvan; _speak with animals, speak with plants_
 Special qualities: planar acclimation, track, wild hunt link

@@ -95,7 +95,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +36 (+38 bull rush)
 Combat maneuver defense: 58 (60 vs. bull rush)
 Feats: Awesome Blow, Deadly Aim, Endurance, Exotic Weapon Proficiency (bastard sword), Improved Bull Rush, Improved Critical (bastard sword), Improved Critical (composite longbow), Improved Initiative, Improved Precise Shot, Iron Will, Leadership, Lightning Reflexes, Pinpoint Targeting, Point-Blank Shot, Power Attack, Precise Shot, Rapid Shot
-Skills: Intimidate +33, Knowledge (geography, nature) +13, Perception +33
+Skills: Intimidate +33, Knowledge (geography, nature) +13, Perception +33, Sense Motive +14, Stealth +25 (+29 in snow), Survival +33
 Racial Modifiers: +4 Stealth in snow
 Languages: Common, Giant, Hallit
 Special qualities: additional order, amazing initiative, camouflage, evasion, exceptional wealth, [favored terrain](ref/ability/favored-terrain) (cold +4, mountain +2), hunter's bond (companions), pierce the darkness, quarry, recuperation, swift tracker, track +6, [wild empathy](ref/ability/wild-empathy) +16, [woodland stride](ref/ability/woodland-stride)

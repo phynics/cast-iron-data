@@ -89,7 +89,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 27
 Feats: Agile Maneuvers, Combat Casting, Dodge, Weapon Finesse
-Skills: Diplomacy +18, Heal +11
+Skills: Diplomacy +18, Escape Artist +16, Handle Animal +15, Heal +11, Knowledge (nature) +14, Perception +14, Sense Motive +14, Stealth +16, Swim +19
 Languages: Common, Sylvan
 Special qualities: inspiration, unearthly grace, [wild empathy](ref/ability/wild-empathy) +21
 :::

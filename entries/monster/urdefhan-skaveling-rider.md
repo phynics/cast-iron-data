@@ -91,7 +91,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 30
 Feats: Dazzling Display, Deadly Aim, Mounted Archery, Mounted Combat, Outflank, Power Attack, Ride-By Attack, Skaveling Companion
-Skills: Climb +11, Sense Motive +6, Stealth +11, Survival +11
+Skills: Climb +11, Handle Animal +16, Intimidate +11, Knowledge (dungeoneering) +5, Knowledge (planes) +5, Knowledge (religion) +5, Perception +15, Ride +15, Sense Motive +6, Stealth +11, Survival +11
 Languages: Aklo, Orvian, Undercommon
 Special qualities: daemonic pact, expert trainer +3, mount (skaveling), order of the cockatrice
 Combat gear: potion of cat's grace
@@ -158,6 +158,6 @@ Base Atk: +4
 CMB: +12
 CMD: 28
 Feats: [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative), [Mobility](ref/feat/mobility)
-Skills: Fly +12\~Perception +7\~Stealth +6
+Skills: Fly +12, Perception +7, Stealth +6
 Gear: [leather](ref/eq-armor/leather) [barding](ref/eq-armor/barding), [military saddle](ref/eq-misc/military-saddle)
 :::

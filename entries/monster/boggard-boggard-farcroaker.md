@@ -82,7 +82,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 14
 Feats: Skill Focus (Perform \[sing\]), Sonic Croak, Throat Pouch
-Skills: Acrobatics +6 (+22 when jumping), Diplomacy +8, Perform (sing) +13, Stealth +5 (+13 in swamps), Swim +9
+Skills: Acrobatics +6 (+22 when jumping), Diplomacy +8, Knowledge (geography, history, nature, nobility) +7, Linguistics +5, Perception +11, Perform (sing) +13, Stealth +5 (+13 in swamps), Swim +9
 Languages: Boggard, Common, Draconic
 Special qualities: bardic knowledge +1, [hold breath](ref/umr/hold-breath), swamp stride, versatile performance (Perform \[sing\])
 Gear: leather armor, mwk shortspear, shortspear, 468 gp

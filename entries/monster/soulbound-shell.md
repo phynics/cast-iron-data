@@ -85,7 +85,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +16
 Combat maneuver defense: 27
 Feats: Combat Casting, Craft Construct, Greater Spell Focus (conjuration), Improved Iron Will, Iron Will, Skill Focus (Spellcraft), Spell Focus (conjuration), Spell Focus (enchantment), Toughness
-Skills: Craft (sculptures) +20, Disguise +16, Spellcraft +26, Use Magic Device +16
+Skills: Craft (sculptures) +20, Disguise +16, Knowledge (arcana) +20, Knowledge (engineering) +20, Perception +15, Spellcraft +26, Use Magic Device +16
 Languages: Aklo, Common, Draconic
 Special qualities: soul focus
 :::

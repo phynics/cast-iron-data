@@ -78,7 +78,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 15
 Feats: Gunsmithing, Point-Blank Shot, Rapid Reload (musket)
-Skills: Acrobatics +9 (+5 when jumping), Climb +5
+Skills: Acrobatics +9 (+5 when jumping), Climb +5, Craft (alchemy) +9, Knowledge (local) +6, Perception +10, Sleight of Hand +9, Swim +5
 Languages: Common, Undercommon
 Special qualities: deeds (deadeye, gunslinger initiative, gunslinger's dodge, pistol-whip, quick clear, utility shot), gunsmith
 Combat gear: oil of silence, potion of cure light wounds, alchemist's fire, 5 [flare cartridges](ref/eq-weapon/alchemical-cartridge-flare), 10 [paper cartridges](ref/eq-weapon/alchemical-cartridge-paper-bullet-or-pellet), 2 [black powder horns](ref/eq-misc/powder-horn) with 20 doses of black powder

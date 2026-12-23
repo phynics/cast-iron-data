@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 29
 Feats: Alertness, Combat Casting, Great Fortitude, Power Attack, Skill Focus (Intimidate)
-Skills: Intimidate +19, Knowledge (planes) +11, Perception +17, Sense Motive +14, Spellcraft +11
+Skills: Intimidate +19, Knowledge (planes) +11, Knowledge (religion) +11, Perception +17, Sense Motive +14, Spellcraft +11
 Languages: Aklo, Common
 :::
 

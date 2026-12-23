@@ -86,7 +86,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +15 (+17 bull rush)
 Combat maneuver defense: 27 (29 vs. bull rush, 31 vs. trip)
 Feats: Improved Bull Rush, Iron Will, Power Attack, Weapon Focus (gore)
-Skills: Acrobatics +9 (+13 when jumping), Handle Animal +11, Intimidate +8, Knowledge (nature) +12, Perception +12
+Skills: Acrobatics +9 (+13 when jumping), Handle Animal +11, Intimidate +8, Knowledge (nature) +12, Perception +12, Sense Motive +12, Stealth +5 (+13 in forests), Survival +12
 Racial Modifiers: +8 Stealth in forests
 Languages: Celestial, Draconic, Druidic, Infernal; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: fertile regeneration

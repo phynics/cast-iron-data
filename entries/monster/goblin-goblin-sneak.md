@@ -79,7 +79,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 14
 Feats: Two-Weapon Fighting, Weapon Finesse
-Skills: Acrobatics +8, Climb +4
+Skills: Acrobatics +8, Climb +4, Disable Device +8, Escape Artist +8, Perception +6, Sleight of Hand +8, Stealth +12, Swim +4
 Languages: Goblin
 Special qualities: rogue talents ([finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +1, weapon familiarity
 Combat gear: potion of cure light wounds, potion of jump, potion of feather fall, alchemist's fire (4), smokesticks (2), thunderstones (4)

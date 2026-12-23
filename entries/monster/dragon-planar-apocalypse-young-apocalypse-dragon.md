@@ -85,7 +85,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +24
 Combat maneuver defense: 35 (39 vs. trip)
 Feats: Cleave, Improved Critical (tail slap), Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Power Attack
-Skills: Bluff +20, Fly +12, Knowledge (planes, religion) +20, Perception +20
+Skills: Bluff +20, Fly +12, Knowledge (planes, religion) +20, Perception +20, Sense Motive +20, Spellcraft +20, Stealth +14, Survival +20
 Languages: Abyssal, Common, Draconic, Infernal
 :::
 

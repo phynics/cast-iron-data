@@ -83,7 +83,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +2
 Combat maneuver defense: 14
 Feats: Improved Initiative, Skill Focus (Bluff), Weapon Finesse
-Skills: Bluff +12, Diplomacy +5, Perception +6
+Skills: Bluff +12, Diplomacy +5, Perception +6, Perform (comedy, oratory, sing) +5, Stealth +10 (+14 in hills and urban areas), Survival +2 (+6 in hills and urban areas)
 Racial Modifiers: +4 Stealth and Survival in hills and urban areas
 Languages: Common, Druidic, Sylvan; _plantspeech_ (snapdragons)
 Special qualities: [change shape](ref/umr/change-shape) (Small flower patch; [tree shape](ref/spell/tree-shape)), greenspeaker, verdant burst

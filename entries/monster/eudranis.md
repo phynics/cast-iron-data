@@ -96,7 +96,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Combat Casting, Extra Channel, Iron Will, Power Attack
-Skills: Acrobatics +8, Climb +18, Knowledge (planes) +4, Perception +8, Sense Motive +8, Stealth -1 (+3 in caverns)
+Skills: Acrobatics +8, Climb +18, Knowledge (planes) +4, Knowledge (religion) +4, Perception +8, Sense Motive +8, Stealth -1 (+3 in caverns)
 Racial Modifiers: +8 Acrobatics, +8 Climb
 Languages: Undercommon
 Special qualities: +4 stealth in caverns, expert climber, leap attack, swarming

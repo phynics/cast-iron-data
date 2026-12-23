@@ -92,7 +92,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +34
 Combat maneuver defense: 50 (can't be tripped)
 Feats: Blind-Fight, Combat Expertise, Combat Reflexes, Greater Bull Rush, Greater Vital Strike, Improved Bull Rush, Improved Disarm, Improved Initiative, Improved Vital Strike, Power Attack, Vital Strike
-Skills: Fly +30, Intimidate +30, Knowledge (arcana, geography) +24, Perception +34, Sense Motive +30, Spellcraft +24
+Skills: Fly +30, Intimidate +30, Knowledge (arcana) +24, Knowledge (geography) +24, Knowledge (planes) +27, Perception +34, Sense Motive +30, Spellcraft +24
 Racial Modifiers: +4 Perception
 Languages: truespeech
 Special qualities: perfect prediction

@@ -86,7 +86,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 25
 Feats: Blind-Fight, Combat Reflexes, Improved Initiative, Lightning Reflexes
-Skills: Acrobatics +14, Bluff +14, Fly +22, Knowledge (local) +12, Perception +20, Sense Motive +12, Stealth +14
+Skills: Acrobatics +14, Bluff +14, Fly +22, Knowledge (local) +12, Knowledge (planes) +12, Perception +20, Sense Motive +12, Stealth +14
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Common; [telepathy](ref/umr/telepathy) 100 ft.
 :::

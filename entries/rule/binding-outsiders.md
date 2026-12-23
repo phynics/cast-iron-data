@@ -22,3 +22,23 @@ their targets, or face doom far worse than any that might be visited upon them i
 Plane. A spellcaster wishing to bind such creatures who cannot play to the desires of his summoned
 captive will surely lose control, and may find himself torn from his reality as a plaything of the
 multiverse's cruelest tormentors.
+
+::: entry-link
+target = "ref/rule/calling-outsiders"
+title = "Calling Outsiders"
+:::
+
+::: entry-link
+target = "ref/rule/true-names"
+title = "True Names"
+:::
+
+::: entry-link
+target = "ref/rule/dealing-with-outsiders"
+title = "Dealing with Outsiders"
+:::
+
+::: entry-link
+target = "ref/rule/outsider-categories"
+title = "Outsider Categories"
+:::

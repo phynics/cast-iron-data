@@ -86,7 +86,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19
 Combat maneuver defense: 49
 Feats: Dodge, Improved Critical (morningstar), Improved Initiative, Mobility, Point-Blank Shot, Power Attack, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater heroism), Rapid Shot, Spring Attack, Weapon Focus (morningstar), Weapon Focus (longbow)
-Skills: Knowledge (arcana, history, religion) +30, Perception +38
+Skills: Knowledge (arcana, history, religion) +30, Knowledge (geography, nature) +33, Perception +38, Perform (act) +35, Perform (comedy) +35, Perform (dance) +35, Perform (oratory) +39, Perform (wind instruments) +37, Stealth +39, Survival +31
 Racial Modifiers: +4 Perception, +4 Perform (oratory), +4 Stealth
 Languages: Common, Elven, Sylvan; _speak with animals, stone tell_
 Special qualities: versatile performance (act, comedy, dance, oratory, wind instruments)

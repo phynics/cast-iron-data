@@ -95,7 +95,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +19
 Combat maneuver defense: 35
 Feats: Combat Casting, Deceitful, Flyby Attack, Improved Critical (bite), Mounted Combat, Trample, Weapon Focus (bite)
-Skills: Bluff +25, Diplomacy +21, Fly -2, Sense Motive +20, Spellcraft +18, Stealth +22
+Skills: Bluff +25, Diplomacy +21, Disguise +25, Fly -2, Intimidate +21, Knowledge (arcana) +21, Knowledge (planes) +21, Perception +20, Ride +19, Sense Motive +20, Spellcraft +18, Stealth +22
 Languages: Abyssal, Aklo, Celestial, Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid or cat; [alter self](ref/spell/alter-self) or [beast shape II](ref/spell/beast-shape-2)), dreamstone
 :::

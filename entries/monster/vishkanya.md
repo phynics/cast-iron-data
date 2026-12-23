@@ -77,7 +77,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Deceitful
-Skills: Acrobatics +7, Bluff +7, Disguise +7, Sense Motive +4, Stealth +9
+Skills: Acrobatics +7, Bluff +7, Disguise +7, Escape Artist +9, Perception +6, Sense Motive +4, Stealth +9
 Racial Modifiers: +2 Escape Artist, +2 Perception, +2 Stealth
 Languages: Common, Vishkanya
 Special qualities: poison use, toxic

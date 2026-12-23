@@ -85,7 +85,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +20 (+24 grapple)
 Combat maneuver defense: 33
 Feats: Agile Maneuvers, Dodge, Flyby Attack, Improved Critical (claw), Mobility, Skill Focus (Perception), Weapon Focus (claw)
-Skills: Acrobatics +21, Bluff +19, Diplomacy +13, Sense Motive +18, Stealth +21
+Skills: Acrobatics +21, Bluff +19, Diplomacy +13, Fly +18, Intimidate +16, Knowledge (planes) +19, Knowledge (religion) +19, Perception +24, Sense Motive +18, Stealth +21
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 50 ft.
 :::
 

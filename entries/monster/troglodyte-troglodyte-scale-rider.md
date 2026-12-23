@@ -79,7 +79,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 21
 Feats: Deadly Aim, Endurance, Mounted Archery, Mounted Combat, Point-Blank Shot, Quick Draw, Toughness
-Skills: Handle Animal +8, Knowledge (dungeoneering) +5, Perception +10
+Skills: Handle Animal +8, Knowledge (dungeoneering) +5, Perception +10, Ride +11, Stealth +12 (+16 in rocky areas), Survival +7
 Languages: Draconic
 Special qualities: [favored terrain](ref/ability/favored-terrain) (underground +2), hunter's bond (companions), track +2, [wild empathy](ref/ability/wild-empathy) +4
 Combat gear: 2 potion of cure moderate wounds, potion of protection from arrows, 2 tanglefoot bags

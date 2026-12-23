@@ -123,7 +123,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +34
 Combat maneuver defense: 52
 Feats: Combat Casting, Combat Reflexes, Craft Wondrous Item, Mythic Divine Interference, Eschew Materials, Flyby Attack, Mythic Improved Initiative, Mythic Lightning Reflexes, Maximize Spell, Mythic Crafter, Mythic Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (order's wrath), Silent Spell
-Skills: Craft (any three) +31, Diplomacy +34, Fly +29, Heal +31
+Skills: Craft (any three) +31, Diplomacy +34, Fly +29, Heal +31, Intimidate +32, Knowledge (engineering, geography, history, planes, religion) +28, Perception +38, Sense Motive +31, Spellcraft +31, Swim +38
 Racial Modifiers: +4 Perception
 Languages: Aquan, Auran, Celestial; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: archive, [change shape](ref/umr/change-shape) (1 human form and 1 merfolk form; [polymorph](ref/spell/polymorph)), [mythic immortality](ref/umr/mythic-immortality), mythic spellcasting, mythic [spell-like abilities](ref/umr/spell-like-abilities), mythic spellpower (2/day)

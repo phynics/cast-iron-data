@@ -85,7 +85,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -2
 Combat maneuver defense: 11
 Feats: Toughness, Mythic Weapon Finesse
-Skills: Acrobatics +9, Bluff +5, Climb +12, Perception +8, Sense Motive +8, Stealth +13 (+17 while in trees)
+Skills: Acrobatics +9, Bluff +5, Climb +12, Fly +3, Perception +8, Sense Motive +8, Stealth +13 (+17 while in trees)
 Racial Modifiers: +4 Stealth while in trees
 Languages: Abyssal, Common, Sylvan
 :::

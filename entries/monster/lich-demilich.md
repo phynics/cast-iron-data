@@ -83,7 +83,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +12
 Combat maneuver defense: 30
 Feats: Ability Focus (devour soul), Alertness, Defensive Combat Training, Dodge, Flyby Attack, Improved Initiative, Iron Will, Lightning Reflexes, Mobility
-Skills: Bluff +20, Fly +23, Knowledge (arcana) +23, Knowledge (dungeoneering) +20, Knowledge (planes) +15, Perception +27, Sense Motive +27, Spellcraft +23, Stealth +24
+Skills: Bluff +20, Fly +23, Knowledge (arcana) +23, Knowledge (dungeoneering) +20, Knowledge (history) +15, Knowledge (planes) +15, Knowledge (religion) +18, Perception +27, Sense Motive +27, Spellcraft +23, Stealth +24
 Languages: Abyssal, Aklo, Common, Draconic, Giant, Infernal
 :::
 

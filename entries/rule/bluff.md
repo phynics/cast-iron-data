@@ -23,3 +23,13 @@ off, but the advantage is that the target is not aware that he is being manipula
 the most successful Diplomacy or Intimidate attempt leaves the target realizing who has convinced
 him to take action. This section includes clarifications and details on several different ways to
 use Bluff - and on several things that don't work.
+
+::: entry-link
+target = "ref/rule/lying"
+title = "Lying"
+:::
+
+::: entry-link
+target = "ref/rule/other-uses-of-bluff"
+title = "Other Uses of Bluff"
+:::

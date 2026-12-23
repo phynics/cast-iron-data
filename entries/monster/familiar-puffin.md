@@ -71,7 +71,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -2
 Combat maneuver defense: 3
 Feats: Skill Focus (Swim)
-Skills: Fly +8
+Skills: Fly +8, Perception +6, Swim +6
 :::
 
 ### Ecology

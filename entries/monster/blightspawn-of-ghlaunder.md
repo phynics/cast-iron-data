@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +10 (+14 to maintain a grapple)
 Combat maneuver defense: 24 (32 vs. trip)
 Feats: Flyby Attack, Improved Initiative, Lightning Reflexes, Power Attack
-Skills: Climb +13, Perception +13
+Skills: Climb +13, Fly +14, Perception +13
 Languages: Aklo (can't speak)
 Special qualities: [no breath](ref/umr/no-breath)
 :::

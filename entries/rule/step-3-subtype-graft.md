@@ -31,3 +31,8 @@ All subtype abilities are added automatically; none are optional. They're meant 
 addition to all the skills and options you can choose for the monster based on its CR and array.
 Likewise, subtype entries might tell you to add particular monster options or skills. These don't
 count against the monster's normal number of options or skills.
+
+::: entry-link
+target = "ref/rule/subtype-entries"
+title = "Subtype Entries"
+:::

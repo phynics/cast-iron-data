@@ -91,7 +91,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +38 (+42 drag or grapple)
 Combat maneuver defense: 58 (60 vs. drag)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Drag, Greater Vital Strike, Improved Critical (chain), Improved Drag, Improved Initiative, Improved Vital Strike, Mobility, Power Attack, Vital Strike
-Skills: Acrobatics +33, Intimidate +37, Knowledge (geography, nobility) +17, Perception +33, Use Magic Device +34
+Skills: Acrobatics +33, Intimidate +37, Knowledge (geography, nobility) +17, Knowledge (local) +29, Perception +33, Sense Motive +30, Stealth +32, Survival +33, Use Magic Device +34
 Languages: Common; _[tongues](ref/spell/tongues)_
 Special qualities: mystical chains, snowstep
 :::

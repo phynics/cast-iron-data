@@ -88,7 +88,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 35 (can't be tripped)
 Feats: Combat Reflexes, Improved Critical (tentacles), Improved Initiative, Lightning Reflexes, Power Attack, Vital Strike, Weapon Focus (tentacles)
-Skills: Knowledge (arcana, nature) +17, Perception +21, Sense Motive +18, Spellcraft +20, Stealth +12 (+20 in forests)
+Skills: Knowledge (arcana) +17, Knowledge (nature) +17, Knowledge (religion) +17, Perception +21, Sense Motive +18, Spellcraft +20, Stealth +12 (+20 in forests)
 Racial Modifiers: +8 Stealth in forests
 Languages: Aklo
 :::

@@ -23,3 +23,33 @@ are lying or otherwise behaving suspiciously.
 sense enchantments, sense motives.
 
 **Core Skills:** Perception, Sense Motive.
+
+::: entry-link
+target = "ref/rule/discern-secret-messages"
+title = "Discern Secret Messages"
+:::
+
+::: entry-link
+target = "ref/rule/get-hunches"
+title = "Get Hunches"
+:::
+
+::: entry-link
+target = "ref/rule/notice-creatures-and-details"
+title = "Notice Creatures and Details"
+:::
+
+::: entry-link
+target = "ref/rule/search-locations"
+title = "Search Locations"
+:::
+
+::: entry-link
+target = "ref/rule/sense-enchantments"
+title = "Sense Enchantments"
+:::
+
+::: entry-link
+target = "ref/rule/sense-motive"
+title = "Sense Motive"
+:::

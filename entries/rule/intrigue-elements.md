@@ -22,3 +22,28 @@ Even a group that's primarily involved in dungeon-delving might get embroiled in
 back in the town where they make their home base, or be stuck between two rivals who attempt to use
 the PCs as cat's-paws. In a campaign that uses just one element for a bit of flavor, it's important
 to incorporate that element on a regular basis - but not necessarily every session.
+
+::: entry-link
+target = "ref/rule/relationships-and-loyalty"
+title = "Relationships and Loyalty"
+:::
+
+::: entry-link
+target = "ref/rule/measure-and-countermeasure"
+title = "Measure and Countermeasure"
+:::
+
+::: entry-link
+target = "ref/rule/the-importance-of-appearances"
+title = "The Importance of Appearances"
+:::
+
+::: entry-link
+target = "ref/rule/bargains-and-compromise"
+title = "Bargains and Compromise"
+:::
+
+::: entry-link
+target = "ref/rule/the-power-of-secrets"
+title = "The Power of Secrets"
+:::

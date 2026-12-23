@@ -80,7 +80,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8 (+12 grapple)
 Combat maneuver defense: 24 (32 vs. trip)
 Feats: Combat Reflexes, Deceitful, Dodge, Weapon Finesse
-Skills: Bluff +18, Disable Device +12, Disguise +18, Spellcraft +14, Stealth +15
+Skills: Bluff +18, Disable Device +12, Disguise +18, Fly +9, Heal +9, Knowledge (arcana, geography) +14, Perception +12, Spellcraft +14, Stealth +15
 Racial Modifiers: +4 Bluff, +4 Disguise
 Languages: Aklo, Common, Mi-Go
 Special qualities: deceptive, item creation, [no breath](ref/umr/no-breath), starflight

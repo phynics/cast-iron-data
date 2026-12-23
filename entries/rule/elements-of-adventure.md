@@ -31,3 +31,13 @@ staple elements of nearly any plot, to helpful new rules elements to enhance cam
 into classic RPG locales, to random encounter tables easily customized for use in nearly any
 setting, this section is designed to be a constant aid to GMs, no matter what types of campaigns
 they decide to run.
+
+::: entry-link
+target = "ref/rule/what-makes-a-great-adventure"
+title = "What Makes a Great Adventure"
+:::
+
+::: entry-link
+target = "ref/rule/choosing-your-adventure"
+title = "Choosing Your Adventure"
+:::

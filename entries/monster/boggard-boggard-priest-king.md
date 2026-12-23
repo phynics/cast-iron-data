@@ -110,7 +110,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 22
 Feats: Brew Potion, Combat Casting, Craft Wand, Improved Initiative, Lightning Reflexes, Toughness, Weapon Focus (morningstar)
-Skills: Acrobatics +0 (+16 when jumping), Diplomacy +8, Sense Motive +13, Spellcraft +8, Stealth +0 (+8 in swamps), Swim +10
+Skills: Acrobatics +0 (+16 when jumping), Diplomacy +8, Knowledge (planes) +8, Knowledge (religion) +8, Perception +9, Sense Motive +13, Spellcraft +8, Stealth +0 (+8 in swamps), Swim +10
 Languages: Boggard
 Special qualities: [hold breath](ref/umr/hold-breath), priest-king, swamp stride
 Combat gear: wand of cure light wounds (35 charges), wand of owl's wisdom (25 charges), wand of prayer (13 charges)

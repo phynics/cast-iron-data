@@ -85,7 +85,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 13 (21 vs. trip)
 Feats: Lightning Reflexes, Weapon Finesse
-Skills: Acrobatics +7 (+11 jump), Fly +15, Knowledge (nature) +6, Perception +5, Stealth +15
+Skills: Acrobatics +7 (+11 jump), Fly +15, Knowledge (nature) +6, Knowledge (planes) +6, Perception +5, Stealth +15
 Languages: Abyssal; [telepathy](ref/umr/telepathy) (touch)
 :::
 

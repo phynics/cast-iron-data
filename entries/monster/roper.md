@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +22
 Combat maneuver defense: 33 (can't be tripped)
 Feats: Improved Critical (bite), Improved Initiative, Iron Will, Skill Focus (Perception, Stealth), Weapon Focus (strand)
-Skills: Climb +27, Knowledge (dungeoneering) +16, Perception +24, Stealth +18 (+26 in stony or icy areas)
+Skills: Climb +27, Knowledge (dungeoneering) +16, Knowledge (religion) +13, Perception +24, Stealth +18 (+26 in stony or icy areas)
 Racial Modifiers: +8 Stealth in stony or icy areas
 Languages: Aklo, Undercommon
 :::

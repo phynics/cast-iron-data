@@ -68,7 +68,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 17
 Feats: Dodge, Mobility
-Skills: Climb +10, Knowledge (history) +3, Perception +8, Stealth +13
+Skills: Climb +10, Knowledge (history) +3, Knowledge (local) +3, Perception +8, Stealth +13
 Languages: Common, plus one other language
 :::
 

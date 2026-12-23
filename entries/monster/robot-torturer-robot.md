@@ -78,7 +78,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +8
 Combat maneuver defense: 24 (can't be tripped)
 Feats: Alertness, Dodge, Mobility, Vital Strike, Weapon Finesse
-Skills: Fly +15, Perception +19, Sense Motive +19
+Skills: Fly +15, Heal +17, Perception +19, Sense Motive +19
 Racial Modifiers: +15 Heal
 Languages: Common, Hallit
 :::

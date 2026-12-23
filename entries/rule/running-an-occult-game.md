@@ -24,3 +24,33 @@ veiled threats as the characters untangle each portentous thread of occult myste
 seldom recognize the patterns beneath events; only the truly initiated, undaunted by the risks to
 mind, body, and soul, dare plumb the depths of the occult in order to protect their world from
 unseen dangers.
+
+::: entry-link
+target = "ref/rule/incorporating-the-occult"
+title = "Incorporating the Occult"
+:::
+
+::: entry-link
+target = "ref/rule/occult-elements"
+title = "Occult Elements"
+:::
+
+::: entry-link
+target = "ref/rule/occult-themes"
+title = "Occult Themes"
+:::
+
+::: entry-link
+target = "ref/rule/occult-adventure-seeds"
+title = "Occult Adventure Seeds"
+:::
+
+::: entry-link
+target = "ref/rule/occult-locations"
+title = "Occult Locations"
+:::
+
+::: entry-link
+target = "ref/rule/esoteric-planes"
+title = "Esoteric Planes"
+:::

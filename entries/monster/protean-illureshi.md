@@ -97,7 +97,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +15
 Combat maneuver defense: 29 (can't be tripped)
 Feats: Combat Casting, Craft Wondrous Item, Improved Initiative, Iron Will, Scribe Scroll, Spell Penetration
-Skills: Acrobatics +16, Bluff +19, Diplomacy +16, Fly +19, Use Magic Device +19
+Skills: Acrobatics +16, Bluff +19, Diplomacy +16, Fly +19, Knowledge (any two) +18, Knowledge (arcana) +21, Knowledge (planes) +21, Perception +18, Spellcraft +21, Swim +23, Use Magic Device +19
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Protean; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))
 :::

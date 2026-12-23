@@ -91,7 +91,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +20
 Combat maneuver defense: 33
 Feats: Agile Maneuvers, Combat Expertise, Combat Reflexes, Deceitful, Improved Feint, Weapon Finesse
-Skills: Acrobatics +23, Bluff +25, Disguise +25, Fly +27, Sense Motive +21, Sleight of Hand +23, Stealth +23
+Skills: Acrobatics +23, Bluff +25, Disguise +25, Fly +27, Knowledge (planes) +13, Knowledge (religion) +10, Perception +21, Ride +23, Sense Motive +21, Sleight of Hand +23, Stealth +23
 Languages: Common, Elven; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (elf; [alter self](ref/spell/alter-self))
 :::

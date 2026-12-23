@@ -40,3 +40,23 @@ certainly use real-world cultures as a starting point or base when creating new 
 game world; after all, these are proven points of history, and provide easy access points for
 players. The other options require significantly greater creative involvement. The following tips
 can help a GM get started.
+
+::: entry-link
+target = "ref/rule/core-elements-of-the-people"
+title = "Core Elements of the People"
+:::
+
+::: entry-link
+target = "ref/rule/government-and-law"
+title = "Government and Law"
+:::
+
+::: entry-link
+target = "ref/rule/economics"
+title = "Economics"
+:::
+
+::: entry-link
+target = "ref/rule/societies"
+title = "Societies"
+:::

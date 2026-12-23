@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Dodge, Weapon Finesse
-Skills: Acrobatics +8 (+4 when jumping), Appraise +4, Bluff +7, Escape Artist +8, Knowledge (arcana) +4, Perception +10, Perform (dance) +5, Spellcraft +4, Stealth +14
+Skills: Acrobatics +8 (+4 when jumping), Appraise +4, Bluff +7, Escape Artist +8, Knowledge (arcana) +4, Knowledge (planes) +7, Perception +10, Perform (dance) +5, Spellcraft +4, Stealth +14
 Racial Modifiers: -4 Acrobatics when jumping, +6 Escape Artist, +4 Perception
 Languages: Common, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (any Small humanoid; [alter self](ref/spell/alter-self)), elusive

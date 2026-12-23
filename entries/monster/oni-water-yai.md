@@ -88,7 +88,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +38 (+40 bull rush, disarm)
 Combat maneuver defense: 51 (53 vs. bull rush, disarm)
 Feats: Awesome Blow, Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Critical Focus, Improved Bull Rush, Improved Critical (spear), Improved Disarm, Improved Initiative, Power Attack
-Skills: Acrobatics +21 (+29 when jumping), Bluff +30, Disguise +30, Fly +24
+Skills: Acrobatics +21 (+29 when jumping), Bluff +30, Disguise +30, Fly +24, Intimidate +30, Knowledge (arcana) +24, Perception +26, Perform (sing) +24, Sense Motive +26, Spellcraft +21, Swim +43
 Languages: Common, Giant
 Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (Medium, Large, or Huge humanoid; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2))
 :::

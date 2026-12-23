@@ -78,7 +78,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +16 (+18 sunder)
 Combat maneuver defense: 29 (31 vs. sunder)
 Feats: Improved Sunder, Lightning Reflexes, Martial Weapon Proficiency (warhammer), Power Attack, Weapon Focus (warhammer)
-Skills: Craft (armor) +12, Intimidate +8, Perception +9
+Skills: Craft (armor) +12, Craft (weapons) +12, Intimidate +8, Perception +9
 Racial Modifiers: +4 Craft (armor), +4 Craft (weapons)
 Languages: Common, Giant
 Special qualities: shattering blow

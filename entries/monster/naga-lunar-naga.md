@@ -82,7 +82,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 24 (can't be tripped)
 Feats: Combat Casting, Dodge, Eschew Materials^B^, Lightning Reflexes, Skill Focus (Stealth)
-Skills: Bluff +7, Diplomacy +7, Spellcraft +8, Stealth +14
+Skills: Bluff +7, Diplomacy +7, Knowledge (arcana) +5, Knowledge (nature) +9, Perception +14, Spellcraft +8, Stealth +14
 Languages: Aklo, Common
 :::
 

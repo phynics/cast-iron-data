@@ -81,7 +81,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +23 (+27 overrun, +25 sunder)
 Combat maneuver defense: 34 (36 vs. overrun, 36 vs. sunder)
 Feats: Cleave, Great Cleave, Greater Overrun, Improved Initiative, Improved Overrun, Improved Sunder, Iron Will, Power Attack, Smoking Boulder, Step Up, Weapon Focus (glaive)
-Skills: Climb +22, Craft (armor) +9
+Skills: Climb +22, Craft (armor) +9, Intimidate +20, Perception +23, Profession (soldier) +9
 Languages: Common, Giant
 Combat gear: 3 potion of cure serious wounds, 3 [tangleburn bags](ref/eq-weapon/tangleburn-bag)
 Other gear: +1 mithral scale mail, +2 glaive, 82 gp

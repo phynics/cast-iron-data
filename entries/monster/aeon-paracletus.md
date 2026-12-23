@@ -83,7 +83,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +1
 Combat maneuver defense: 13 (can't be tripped)
 Feats: Great Fortitude, Iron Will
-Skills: Fly +8, Intimidate +7, Knowledge (arcana) +7, Perception +7, Sense Motive +7, Stealth +12
+Skills: Fly +8, Intimidate +7, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +7, Sense Motive +7, Stealth +12
 Languages: _envisaging_
 Special qualities: extension of all, void form
 :::

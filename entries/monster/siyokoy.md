@@ -80,7 +80,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +18 (+24 grapple)
 Combat maneuver defense: 34 (36 vs. grapple)
 Feats: Alertness, Dodge, Improved Critical (bite), Improved Grapple, Power Attack, Stealthy, Weapon Focus (tail slap)
-Skills: Disable Device +16, Escape Artist +7, Intimidate +9, Knowledge (geography) +10, Perception +22, Swim +25
+Skills: Disable Device +16, Escape Artist +7, Intimidate +9, Knowledge (geography) +10, Perception +22, Sense Motive +4, Stealth +25, Survival +16, Swim +25
 Languages: Aquan
 :::
 

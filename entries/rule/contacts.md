@@ -40,3 +40,33 @@ Two factors influence the effectiveness of a contact: the amount of trust you sh
 and the amount of risk involved with what you ask of the contact. A contact who doesn't fully trust
 you won't risk his neck to help you, though he might still perform some basic risk-free tasks to see
 if you warrant additional trust.
+
+::: entry-link
+target = "ref/rule/trust"
+title = "Trust"
+:::
+
+::: entry-link
+target = "ref/rule/risk"
+title = "Risk"
+:::
+
+::: entry-link
+target = "ref/rule/negotiation-checks"
+title = "Negotiation Checks"
+:::
+
+::: entry-link
+target = "ref/rule/gaining-cultivating-and-losing-contacts"
+title = "Gaining, Cultivating, and Losing Contacts"
+:::
+
+::: entry-link
+target = "ref/rule/types-of-contacts"
+title = "Types of Contacts"
+:::
+
+::: entry-link
+target = "ref/rule/contingency-services"
+title = "Contingency Services"
+:::

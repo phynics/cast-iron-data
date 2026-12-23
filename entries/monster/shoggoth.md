@@ -87,7 +87,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +34 (+39 grapple)
 Combat maneuver defense: 51 (cannot be tripped)
 Feats: Blind-Fight, Cleave, Combat Reflexes, Critical Focus, Great Cleave, Great Fortitude, Improved Critical (slam), Improved Initiative, Improved Sunder, Iron Will, Power Attack, Staggering Critical
-Skills: Climb +23
+Skills: Climb +23, Perception +33, Swim +23
 Racial Modifiers: +4 Perception
 Languages: Aklo
 Special qualities: [amphibious](ref/umr/amphibious)

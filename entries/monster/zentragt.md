@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10 (+14 grapple, +12 sunder)
 Combat maneuver defense: 21 (23 vs. sunder, 25 vs. trip)
 Feats: Improved Initiative, Improved Sunder^B^, Power Attack, Weapon Focus (claws)
-Skills: Climb +12
+Skills: Climb +12, Intimidate +9, Knowledge (planes) +5, Knowledge (religion) +5, Perception +9, Swim +16
 Racial Modifiers: +4 Swim
 Languages: Abyssal, Celestial; _[speak with animals](ref/spell/speak-with-animals)_ (bears only)
 Special qualities: eat metal

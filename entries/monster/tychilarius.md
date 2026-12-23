@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +43
 Combat maneuver defense: 76 (can't be tripped)
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Vital Strike, Multiattack, Point-Blank Shot, Power Attack, Vital Strike
-Skills: Bluff +22, Fly +29
+Skills: Bluff +22, Fly +29, Intimidate +36, Knowledge (arcana, local, planes, religion) +32, Knowledge (dungeoneering, engineering, nature) +21, Knowledge (geography) +35, Perception +37, Sense Motive +34, Spellcraft +35, Survival +37, Swim +52
 Languages: Abyssal, Aklo, Common, Draconic, Infernal, Protean; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [no breath](ref/umr/no-breath), reform flesh, starflight
 :::

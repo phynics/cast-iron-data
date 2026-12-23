@@ -87,7 +87,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 15
 Feats: Deceitful, Great Fortitude
-Skills: Bluff +10, Disguise +10 (+18 when inhabiting a corpse), Sense Motive +8, Use Magic Device +8
+Skills: Bluff +10, Disguise +10 (+18 when inhabiting a corpse), Escape Artist +6 (+14 when not inhabiting a corpse), Knowledge (religion) +8, Perception +8, Sense Motive +8, Use Magic Device +8
 Racial Modifiers: +8 Disguise when inhabiting a corpse, +8 Escape Artist when not inhabiting a corpse
 Languages: Abyssal, Common; [telepathy](ref/umr/telepathy) 100 ft.
 :::

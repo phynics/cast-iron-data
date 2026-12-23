@@ -84,7 +84,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 11
 Feats: Improved Initiative, Weapon Finesse
-Skills: Diplomacy +8, Perform (comedy) +8, Sense Motive +7, Stealth +17
+Skills: Diplomacy +8, Escape Artist +9, Fly +17, Knowledge (local) +8, Perception +7, Perform (comedy) +8, Sense Motive +7, Stealth +17
 Languages: Elven, Common, Sylvan
 Special qualities: versatile performance
 :::

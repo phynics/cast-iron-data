@@ -77,7 +77,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +21 (+25 grapple)
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Blind-Fight, Combat Reflexes, Great Fortitude, Improved Initiative, Skill Focus (Perception), Skill Focus (Stealth), Toughness
-Skills: Climb +18, Knowledge (dungeoneering) +15, Perception +25
+Skills: Climb +18, Knowledge (dungeoneering) +15, Perception +25, Sense Motive +16, Sleight of Hand +14, Stealth +19 (+27 in rocky areas), Survival +15
 Racial Modifiers: +4 Stealth (+12 in rocky areas)
 Languages: Aklo, Common, Undercommon
 :::

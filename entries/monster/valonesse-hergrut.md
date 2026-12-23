@@ -92,7 +92,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +34 (+36 sunder)
 Combat maneuver defense: 46
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Initiative, Improved Overrun, Improved Sunder, Power Attack, Skill Focus (Perception), Vital Strike, Weapon Focus (greataxe), Furious Finish, Raging Brutality
-Skills: Climb +28, Intimidate +27, Perception +29
+Skills: Climb +28, Intimidate +27, Perception +29, Stealth +4 (+8 in snow), Survival +14
 Racial Modifiers: +4 Stealth in snow
 Languages: Common, Giant
 Special qualities: fast movement

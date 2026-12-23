@@ -87,7 +87,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 12
 Feats: Improved Initiative, Weapon Finesse
-Skills: Climb +7, Diplomacy +7, Spellcraft +7, Stealth +8, Use Magic Device +7
+Skills: Climb +7, Diplomacy +7, Knowledge (any one) +8, Perception +6, Spellcraft +7, Stealth +8, Use Magic Device +7
 Languages: Common; [telepathy](ref/umr/telepathy) (touch)
 Special qualities: automaton core, intelligent construct
 :::

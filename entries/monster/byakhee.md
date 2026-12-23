@@ -73,7 +73,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
 Feats: Flyby Attack, Improved Initiative, Weapon Focus (claw)
-Skills: Fly +15, Perception +11
+Skills: Fly +15, Perception +11, Stealth +11, Survival +11
 Languages: Aklo
 Special qualities: low metabolism, [no breath](ref/umr/no-breath), starflight, Yellow Sign affinity
 :::

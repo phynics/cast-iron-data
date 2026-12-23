@@ -88,7 +88,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28
 Combat maneuver defense: 39
 Feats: Diehard, Endurance, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (bite), Weapon Focus (claw), Weapon Focus (rock)
-Skills: Climb +23
+Skills: Climb +23, Perception +17, Swim +30
 Languages: Common
 :::
 

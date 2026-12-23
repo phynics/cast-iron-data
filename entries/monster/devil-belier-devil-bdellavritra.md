@@ -94,7 +94,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +25 (+29 grapple)
 Combat maneuver defense: 41 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Greater Disarm, Greater Trip, Improved Critical (tongue), Improved Disarm, Improved Initiative, Improved Trip, Iron Will
-Skills: Appraise +24, Bluff +27, Diplomacy +27, Sense Motive +28, Spellcraft +24, Stealth +22
+Skills: Appraise +24, Bluff +27, Diplomacy +27, Fly +32, Intimidate +24, Knowledge (arcana, local, nobility, and planes) +27, Perception +28, Sense Motive +28, Spellcraft +24, Stealth +22
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

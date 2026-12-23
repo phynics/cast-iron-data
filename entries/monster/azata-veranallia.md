@@ -112,7 +112,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +34 (+38 disarm)
 Combat maneuver defense: 56 (58 vs. disarm, can't be tripped)
 Feats: Combat Casting, Combat Expertise, Critical Focus, Eschew Materials, Greater Disarm, Improved Critical (sickle), Improved Critical (vine), Improved Disarm, Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (wall of thorns), Sickening Critical
-Skills: Bluff +36, Climb +33, Knowledge (nature, planes) +31, Perception +35, Sense Motive +35, Stealth +31, Use Magic Device +36
+Skills: Bluff +36, Climb +33, Diplomacy +36, Heal +35, Knowledge (nature, planes) +31, Perception +35, Sense Motive +35, Stealth +31, Use Magic Device +36
 Languages: Abyssal, Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: bounteous caster, rebirth
 :::

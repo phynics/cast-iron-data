@@ -73,7 +73,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15
 Combat maneuver defense: 25
 Feats: Duck and Cover, Improved Critical (lance), Improved Natural Attack (claw), Mounted Combat, Power Attack, Ride-By Attack, Shield Wall, Trample, Weapon Focus (lance)
-Skills: Perception +13, Ride +5
+Skills: Perception +13, Ride +5, Swim +11
 Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: expert trainer +4, greater tactician (2/day, 7 rounds, swift action), [hold breath](ref/umr/hold-breath), mount (styracosaurus), order of the dragon (aid allies, strategy)

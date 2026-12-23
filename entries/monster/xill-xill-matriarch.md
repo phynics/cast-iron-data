@@ -76,7 +76,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 32
 Feats: Combat Reflexes, Improved Initiative, Improved Two-Weapon Fighting, Lightning Reflexes, Power Attack, Psychic Sensitivity, Two-Weapon Rend
-Skills: Acrobatics +19 (+23 when jumping), Bluff +20, Intimidate +20, Knowledge (arcana) +18, Perception +20, Sense Motive +20, Stealth +19
+Skills: Acrobatics +19 (+23 when jumping), Bluff +20, Intimidate +20, Knowledge (arcana) +18, Knowledge (planes) +18, Perception +20, Sense Motive +20, Stealth +19
 Languages: Common, Infernal
 Special qualities: matriarch weapon mastery, swift planewalk
 :::

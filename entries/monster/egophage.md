@@ -89,7 +89,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 28
 Feats: Agile Maneuvers, Dodge, Improved Initiative, Iron Will, Mobility, Weapon Finesse, Weapon Focus (claw)
-Skills: Bluff +25, Diplomacy +24, Disguise +25, Sense Motive +15, Stealth +35
+Skills: Bluff +25, Diplomacy +24, Disguise +25, Fly +23, Knowledge (local) +19, Perception +26, Sense Motive +15, Stealth +35
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Stealth
 Languages: Aklo (can't speak), Common (can't speak), Undercommon (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::

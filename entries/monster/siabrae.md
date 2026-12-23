@@ -107,7 +107,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Craft Magic Arms and Armor, Craft Wondrous Item, Defensive Combat Training, Extend Spell, Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Quicken Spell, Toughness
-Skills: Intimidate +16, Knowledge (nature) +20, Knowledge (planes) +11, Perception +32
+Skills: Intimidate +16, Knowledge (nature) +20, Knowledge (planes) +11, Knowledge (religion) +18, Perception +32, Sense Motive +32, Stealth +22, Survival +9
 Racial Modifiers: +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Common, Druidic, Sylvan
 Special qualities: blightbond (Earth domain), nature sense, a thousand faces, trackless step, [wild empathy](ref/ability/wild-empathy) +20, [woodland stride](ref/ability/woodland-stride)

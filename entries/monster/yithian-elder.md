@@ -95,7 +95,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +23
 Combat maneuver defense: 36
 Feats: Alertness, Combat Expertise, Great Fortitude, Improved Great Fortitude, Improved Iron Will, Iron Will, Spell Focus (abjuration, divination, enchantment), Vital Strike
-Skills: Climb +16, Knowledge (arcana, dungeoneering, engineering, geography, history, planes) +31, Linguistics +28, Perception +32, Sense Motive +29, Use Magic Device +25
+Skills: Climb +16, Craft (sculpture) +26, Diplomacy +25, Heal +25, Knowledge (arcana, dungeoneering, engineering, geography, history, planes) +31, Linguistics +28, Perception +32, Sense Motive +29, Use Magic Device +25
 Languages: Aklo, Common, Yithian, 26 other languages; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: mental projection
 :::

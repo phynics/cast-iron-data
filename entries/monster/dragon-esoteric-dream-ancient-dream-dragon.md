@@ -101,7 +101,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +40
 Combat maneuver defense: 49 (53 vs. trip)
 Feats: Alertness, Flyby Attack, Hover, Improved Initiative, Iron Will, Lightning Reflexes, Multiattack, Power Attack, Skill Focus (Perception), Snatch, Vital Strike, Weapon Focus (bite), Wingover
-Skills: Bluff +36, Diplomacy +36, Fly +13, Intimidate +36, Knowledge (arcana, dungeoneering, history, planes, religion) +35, Perception +44
+Skills: Bluff +36, Diplomacy +36, Fly +13, Intimidate +36, Knowledge (arcana, dungeoneering, history, planes, religion) +35, Perception +44, Sense Motive +38, Stealth +15, Survival +34
 Languages: Aklo, Auran, Celestial, Common, Draconic, Infernal
 Special qualities: change shape, join dreamscape
 :::

@@ -20,3 +20,28 @@ the story and involve each character in a way that makes her actions feel meanin
 listening to the players while simultaneously keeping your own preferences in mind. No two gaming
 groups are the same, so groups that discuss their preferences for styles of play, tone, and group
 dynamics are more likely to enjoy long-running, trouble-free games.
+
+::: entry-link
+target = "ref/rule/style-of-play"
+title = "Style of Play"
+:::
+
+::: entry-link
+target = "ref/rule/tone-and-setting"
+title = "Tone and Setting"
+:::
+
+::: entry-link
+target = "ref/rule/group-styles"
+title = "Group Styles"
+:::
+
+::: entry-link
+target = "ref/rule/retaining-interest"
+title = "Retaining Interest"
+:::
+
+::: entry-link
+target = "ref/rule/sensitive-topics"
+title = "Sensitive Topics"
+:::

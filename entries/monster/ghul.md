@@ -84,7 +84,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Great Fortitude, Power Attack, Step Up
-Skills: Bluff +10, Climb +18, Diplomacy +7, Intimidate +11, Perception +15
+Skills: Bluff +10, Climb +18, Diplomacy +7, Disguise +11, Intimidate +11, Perception +15, Stealth +11, Survival +8 (+16 when following tracks)
 Racial Modifiers: +4 Perception, +8 Survival when following tracks
 Languages: Common, one elemental language (Aquan, Auran, Ignan, or Terran), one planar language (Abyssal, Celestial, or Infernal)
 Special qualities: [change shape](ref/umr/change-shape) (hyena; does not detect as undead in this form; [beast shape I](ref/spell/beast-shape-1)), genie-kin

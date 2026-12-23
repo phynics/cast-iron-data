@@ -33,3 +33,13 @@ those high-yield investments carefully. Keep in mind that unscrupulous people ar
 get between the players and their investment income. Whether these people are legitimate (such as
 the tax collectors) or not (such as bandits, swindlers, or thugs wanting protection money), the net
 profit on an investment is frequently less than anticipated.
+
+::: entry-link
+target = "ref/rule/investment-mechanics"
+title = "Investment Mechanics"
+:::
+
+::: entry-link
+target = "ref/rule/example-investments-and-problems"
+title = "Example Investments and Problems"
+:::

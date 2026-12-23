@@ -81,7 +81,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +6
 Combat maneuver defense: 16
 Feats: Improved Initiative, Iron Will, Skill Focus (Stealth)
-Skills: Perception +6
+Skills: Perception +6, Sense Motive +5, Stealth +9, Survival +5
 Racial Modifiers: +4 Sense Motive, +4 Survival
 Languages: Undercommon; [telepathy](ref/umr/telepathy) 60 ft. (myceloids and purple pox sufferers only)
 :::

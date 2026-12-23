@@ -91,7 +91,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 26 (30 vs. trip)
 Feats: Combat Casting, Point-Blank Shot, Quick Draw, Rapid Shot, Spell Focus (enchantment)
-Skills: Appraise +6, Bluff +9, Climb +11, Craft (armor) +9, Diplomacy +14, Sense Motive +8, Spellcraft +6
+Skills: Appraise +6, Bluff +9, Climb +11, Craft (armor) +9, Diplomacy +14, Perception +16 (+20 with hive mind), Sense Motive +8, Spellcraft +6
 Languages: Common; [telepathy](ref/umr/telepathy) 120 ft.
 Special qualities: formian traits, mental motivator (20 rounds/day)
 :::

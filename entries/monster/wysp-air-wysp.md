@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 15 (can't be tripped)
 Feats: Flyby Attack, Weapon Finesse
-Skills: Bluff +7, Fly +20, Knowledge (arcana) +4, Knowledge (planes) +6, Perception +7, Sense Motive +7, Stealth +18
+Skills: Bluff +7, Fly +20, Knowledge (arcana) +4, Knowledge (planes) +6, Knowledge (religion) +4, Perception +7, Sense Motive +7, Stealth +18
 Languages: Auran
 Special qualities: living battery, servitor
 :::

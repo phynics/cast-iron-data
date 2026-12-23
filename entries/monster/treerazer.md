@@ -95,7 +95,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +43
 Combat maneuver defense: 67
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Flyby Attack, Greater Vital Strike, Improved Bull Rush, Improved Critical (greataxe), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater dispel magic), Staggering Critical, Vital Strike
-Skills: Acrobatics +41, Fly +38
+Skills: Acrobatics +41, Fly +38, Intimidate +38, Knowledge (arcana) +36, Knowledge (nature) +36, Knowledge (planes) +36, Perception +38, Sense Motive +38, Spellcraft +33, Stealth +33, Swim +49
 Languages: Abyssal, Common, Elven, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: nascent demon lord traits
 Gear: Blackaxe

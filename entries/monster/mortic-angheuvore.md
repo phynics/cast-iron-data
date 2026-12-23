@@ -76,7 +76,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Blind-Fight, Combat Reflexes
-Skills: Climb +6, Intimidate +6, Perception +5
+Skills: Climb +6, Intimidate +6, Perception +5, Stealth +8, Survival +5
 Languages: Common, Elven
 Special qualities: unliving nature
 :::

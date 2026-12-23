@@ -17,6 +17,21 @@ kind = "none"
 During one turn, there are a wide variety of actions that your character can perform, from swinging
 a sword to casting a spell.
 
+::: entry-link
+target = "ref/rule/free-actions"
+title = "Free Actions"
+:::
+
+::: entry-link
+target = "ref/rule/swift-and-immediate-actions"
+title = "Swift and Immediate Actions"
+:::
+
+::: entry-link
+target = "ref/rule/miscellaneous-actions"
+title = "Miscellaneous Actions"
+:::
+
 ### Action Types
 
 An action's type essentially tells you how long the action takes to perform (within the framework of

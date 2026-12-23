@@ -76,7 +76,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 26
 Feats: Dodge, Mobility, Quick Draw, Weapon Focus (harpoon)
-Skills: Diplomacy +7, Intimidate +10, Knowledge (nature) +6, Perception +11, Swim +20
+Skills: Diplomacy +7, Intimidate +10, Knowledge (nature) +6, Perception +11, Perform (wind instruments) +7, Survival +11, Swim +20
 Languages: Aquan, Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), [undersized weapons](ref/umr/undersized-weapons)
 :::

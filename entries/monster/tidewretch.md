@@ -82,7 +82,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Alertness, Dodge, Improved Initiative, Iron Will, Weapon Focus (claw)
-Skills: Diplomacy +7, Handle Animal +7, Sense Motive +3, Swim +14
+Skills: Diplomacy +7, Handle Animal +7, Intimidate +10, Perception +12, Sense Motive +3, Swim +14
 Languages: Common, Sylvan
 Special qualities: vermin empathy
 :::

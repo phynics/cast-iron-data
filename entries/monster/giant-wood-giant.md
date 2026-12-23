@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Deadly Aim, Iron Will, Point-Blank Shot, Precise Shot, Rapid Shot
-Skills: Acrobatics +11 (+15 when jumping), Climb +14, Knowledge (nature) +8, Perception +11
+Skills: Acrobatics +11 (+15 when jumping), Climb +14, Knowledge (nature) +8, Perception +11, Profession (farmer) +8, Stealth +7 (+11 in forests), Survival +8
 Racial Modifiers: +4 Stealth in forests
 Languages: Common, Giant, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 :::

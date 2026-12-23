@@ -29,3 +29,23 @@ hurl themselves at whichever warm, soft parts of the living they most covet.
 This section presents optional rules for the hunger of undead creatures. Consult your GM if you want
 to use these rules in your game, since the added element of feeding can have a drastic effect on
 vampire-focused campaigns, especially for players running vampire PCs.
+
+::: entry-link
+target = "ref/rule/creatures-and-their-hunger"
+title = "Creatures and Their Hunger"
+:::
+
+::: entry-link
+target = "ref/rule/hunger-rules"
+title = "Hunger Rules"
+:::
+
+::: entry-link
+target = "ref/rule/withdrawal-effects"
+title = "Withdrawl Effects"
+:::
+
+::: entry-link
+target = "ref/rule/feeding-bonuses"
+title = "Feeding Bonuses"
+:::

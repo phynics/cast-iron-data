@@ -69,7 +69,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5 (+9 grapple)
 Combat maneuver defense: 18 (can't be tripped)
 Feats: Skill Focus (Perception), Toughness
-Skills: Acrobatics +15, Climb +11
+Skills: Acrobatics +15, Climb +11, Perception +12, Stealth +11, Swim +11
 Racial Modifiers: +4 Perception, +4 Stealth, +8 Acrobatics
 :::
 

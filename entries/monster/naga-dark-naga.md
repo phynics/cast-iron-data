@@ -80,7 +80,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +10
 Combat maneuver defense: 26 (can't be tripped)
 Feats: Alertness, Combat Casting, Dodge, Eschew Materials^B^, Lightning Reflexes, Stealthy
-Skills: Bluff +13, Diplomacy +9, Disguise +9, Sense Motive +10, Spellcraft +12, Stealth +18
+Skills: Bluff +13, Diplomacy +9, Disguise +9, Escape Artist +13, Intimidate +12, Knowledge (arcana) +13, Perception +19, Sense Motive +10, Spellcraft +12, Stealth +18
 Languages: Common, Infernal
 :::
 

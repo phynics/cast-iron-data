@@ -79,7 +79,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 15
 Feats: Point-Blank Shot
-Skills: Acrobatics +4, Heal +8, Knowledge (nature) +4, Perception +6
+Skills: Acrobatics +4, Heal +8, Knowledge (nature) +4, Knowledge (religion) +3, Perception +6, Survival +6
 Racial Modifiers: +2 Heal, +2 Knowledge (religion)
 Languages: Celestial, Common
 Special qualities: track +1, [wild empathy](ref/ability/wild-empathy) +0

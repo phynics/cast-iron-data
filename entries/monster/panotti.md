@@ -69,7 +69,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Dodge, Hover^B^, Multiattack
-Skills: Fly +3, Perception +2 (+6 listening only)
+Skills: Fly +3, Perception +2 (+6 listening only), Survival +6
 Racial Modifiers: +4 Perception (listening only)
 Languages: Common
 Special qualities: elephantine ears

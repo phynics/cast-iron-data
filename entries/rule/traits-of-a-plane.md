@@ -29,3 +29,38 @@ become warped or physically manifest in such outlandish regions.
 
 There are seven categories of traits that summarize the nature of reality within each realm of
 existence: gravity, time, realm, structural, essence, alignment, and magic.
+
+::: entry-link
+target = "ref/rule/gravity-traits-pa"
+title = "Gravity Traits"
+:::
+
+::: entry-link
+target = "ref/rule/time-traits-pa"
+title = "Time Traits"
+:::
+
+::: entry-link
+target = "ref/rule/realm-traits"
+title = "Realm Traits"
+:::
+
+::: entry-link
+target = "ref/rule/structural-traits"
+title = "Structural Traits"
+:::
+
+::: entry-link
+target = "ref/rule/essence-traits"
+title = "Essence Traits"
+:::
+
+::: entry-link
+target = "ref/rule/alignment-traits-pa"
+title = "Alignment Traits"
+:::
+
+::: entry-link
+target = "ref/rule/magic-traits-pa"
+title = "Magic Traits"
+:::

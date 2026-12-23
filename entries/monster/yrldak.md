@@ -91,7 +91,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +14
 Combat maneuver defense: 30
 Feats: Combat Expertise, Combat Reflexes, Diehard^B^, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Bluff +12, Craft (cloth) +10, Sense Motive +19, Use Magic Device +16
+Skills: Bluff +12, Craft (cloth) +10, Heal +6, Intimidate +17, Knowledge (all) +11, Perception +19, Perform (oratory) +12, Sense Motive +19, Use Magic Device +16
 Languages: Common, Giant, Sylvan; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (humanoid; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2)), sister seeking
 Gear: +2 hide armor, shears

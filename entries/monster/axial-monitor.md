@@ -92,7 +92,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +27 (+29 disarm and trip)
 Combat maneuver defense: 40 (42 vs. disarm and trip)
 Feats: Cleave, Combat Expertise, Great Cleave, Improved Disarm, Improved Initiative, Improved Trip, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Perception)
-Skills: Acrobatics +23, Diplomacy +26, Sense Motive +31, Spellcraft +22
+Skills: Acrobatics +23, Diplomacy +26, Intimidate +26, Knowledge (local) +25, Knowledge (planes) +25, Perception +41, Sense Motive +31, Spellcraft +22
 Racial Modifiers: +8 Perception, +4 Sense Motive
 Languages: Abyssal, Celestial, Common; _truespeech_
 Special qualities: interrogate

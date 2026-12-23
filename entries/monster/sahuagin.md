@@ -79,7 +79,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 15
 Feats: Great Fortitude
-Skills: Handle Animal +1, Ride +6
+Skills: Handle Animal +1, Perception +6, Ride +6, Stealth +6, Survival +6, Swim +15
 Languages: Aquan, Common; speak with sharks
 :::
 

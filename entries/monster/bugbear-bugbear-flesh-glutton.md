@@ -89,7 +89,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +16
 Combat maneuver defense: 27
 Feats: Hurtful, Intimidating Prowess, Pile On, Power Attack
-Skills: Intimidate +23, Perception +14
+Skills: Intimidate +23, Perception +14, Stealth +10, Survival +10
 Special qualities: fast movement, stalker
 Gear: +1 breastplate, +1 falchion, mwk javelins (2), cloak of fangs, 373 gp
 :::

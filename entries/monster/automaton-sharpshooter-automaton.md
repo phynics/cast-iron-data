@@ -92,7 +92,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +24
 Combat maneuver defense: 40
 Feats: Far Shot, Hover, Improved Critical (automated crossbow), Improved Initiative, Improved Precise Shot, Manyshot, Pinpoint Targeting, Point-Blank Shot, Precise Shot, Rapid Shot
-Skills: Diplomacy +27, Spellcraft +26
+Skills: Diplomacy +27, Fly +36, Intimidate +27, Knowledge (geography) +26, Knowledge (local) +26, Perception +27, Spellcraft +26
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: automaton core, intelligent construct
 :::

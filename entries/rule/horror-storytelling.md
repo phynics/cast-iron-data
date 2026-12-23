@@ -35,3 +35,38 @@ Ten Questions to Help You Design a Horror Adventure
 1. What shocking event lets the PCs know that nothing is safe?
 1. What scenes or settings exist to release tension?
 1. Are elements unintentionally predictable, cliched, or similar to well-known horror tales?
+
+::: entry-link
+target = "ref/rule/how-to-scare-heroes"
+title = "How to Scare Heroes"
+:::
+
+::: entry-link
+target = "ref/rule/how-to-scare-players"
+title = "How to Scare Players"
+:::
+
+::: entry-link
+target = "ref/rule/secrets-and-suspicion"
+title = "Secrets and Suspicion"
+:::
+
+::: entry-link
+target = "ref/rule/dice-and-other-deceits"
+title = "Dice and Other Deceits"
+:::
+
+::: entry-link
+target = "ref/rule/stress-and-uncertainty"
+title = "Stress and Uncertainty"
+:::
+
+::: entry-link
+target = "ref/rule/death-and-bargaining"
+title = "Death and Bargaining"
+:::
+
+::: entry-link
+target = "ref/rule/encouraging-horror-roleplaying"
+title = "Encouraging Horror Roleplaying"
+:::

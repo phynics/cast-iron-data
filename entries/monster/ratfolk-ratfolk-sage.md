@@ -111,7 +111,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 12
 Feats: Craft Wondrous Item, Great Fortitude, Improved Initiative, Scribe Scroll, Spell Penetration, Toughness
-Skills: Appraise +15, Climb +6, Craft (alchemy) +7, Knowledge (arcana, history) +12, Linguistics +15, Perception +4, Spellcraft +15, Stealth +13
+Skills: Appraise +15, Climb +6, Craft (alchemy) +7, Knowledge (arcana) +12, Knowledge (geography) +12, Knowledge (history) +12, Knowledge (planes) +12, Linguistics +15, Perception +4, Spellcraft +15, Stealth +13
 Racial Modifiers: +8 Climb, +2 Craft (alchemy), +2 Perception, +2 Use Magic Device
 Languages: Abyssal, Aklo, Common, Dark Folk, Draconic, Dwarven, Giant, Gnoll, Goblin, Infernal, Sylvan, Terran, Undercommon
 Special qualities: arcane bond (staff), forewarned

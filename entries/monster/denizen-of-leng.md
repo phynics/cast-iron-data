@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Deceitful, Dodge, Mobility, Persuasive, Weapon Finesse
-Skills: Bluff +22, Diplomacy +7, Disable Device +14, Disguise +12 (+16 as humanoid), Profession (sailor) +8, Sense Motive +16, Sleight of Hand +17, Spellcraft +12, Stealth +17, Use Magic Device +18
+Skills: Bluff +22, Diplomacy +7, Disable Device +14, Disguise +12 (+16 as humanoid), Intimidate +12, Knowledge (any one) +17, Perception +16, Profession (sailor) +8, Sense Motive +16, Sleight of Hand +17, Spellcraft +12, Stealth +17, Use Magic Device +18
 Racial Modifiers: +4 Disguise when disguised as a Medium humanoid
 Languages: Aklo; _[tongues](ref/spell/tongues)_
 :::

@@ -108,7 +108,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +34
 Combat maneuver defense: 50
 Feats: Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Critical Focus, Improved Critical (slam), Lightning Reflexes, Power Attack, Staggering Critical, Stand Still
-Skills: Diplomacy +25, Heal +27, Intimidate +28, Knowledge (arcana, engineering) +26, Knowledge (planes) +29, Perception +30
+Skills: Diplomacy +25, Heal +27, Intimidate +28, Knowledge (arcana) +26, Knowledge (engineering) +26, Knowledge (geography) +29, Knowledge (planes) +29, Knowledge (religion) +26, Perception +30, Sense Motive +30, Spellcraft +29, Survival +30
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: ultimate sacrifice
 :::

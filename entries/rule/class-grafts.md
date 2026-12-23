@@ -55,3 +55,28 @@ character class options, such as barbarian rage powers or rogue talents (see
 
 **Suggested Spell Lists:** Found only in class grafts for spellcaster monsters, these entries point
 you toward the spell lists that best replicate that class's typical spells.
+
+::: entry-link
+target = "ref/rule/class-grafts-1"
+title = "Alchemist, Barbarian, Bard, Cavalier"
+:::
+
+::: entry-link
+target = "ref/rule/class-grafts-2"
+title = "Cleric, Druid, Fighter, Gunslinger, Inquisitor"
+:::
+
+::: entry-link
+target = "ref/rule/class-grafts-3"
+title = "Magus, Monk, Oracle, Paladin, Ranger"
+:::
+
+::: entry-link
+target = "ref/rule/class-grafts-4"
+title = "Rogue, Sorcerer, Summoner, Witch, Wizard"
+:::
+
+::: entry-link
+target = "ref/rule/class-grafts-5"
+title = "Other Classes and Animal Companions"
+:::

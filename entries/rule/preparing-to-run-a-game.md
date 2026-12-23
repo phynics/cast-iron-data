@@ -21,3 +21,38 @@ spontaneity as events unfold and the characters rise to meet new challenges.
 
 Such magical experiences require plenty of preparation, even a sense of spontaneity - it's tough to
 seem spontaneous when you're shuffling though notes.
+
+::: entry-link
+target = "ref/rule/things-to-have-at-the-table"
+title = "Things to Have at the Table"
+:::
+
+::: entry-link
+target = "ref/rule/seven-essentials-for-good-preparation"
+title = "Seven Essentials for Good Preparation"
+:::
+
+::: entry-link
+target = "ref/rule/published-or-homegrown"
+title = "Published or Homegrown"
+:::
+
+::: entry-link
+target = "ref/rule/sharing-the-load"
+title = "Sharing the Load"
+:::
+
+::: entry-link
+target = "ref/rule/one-shot-games"
+title = "One-Shot Games"
+:::
+
+::: entry-link
+target = "ref/rule/campaigns"
+title = "Campaigns"
+:::
+
+::: entry-link
+target = "ref/rule/winging-it"
+title = "Winging It"
+:::

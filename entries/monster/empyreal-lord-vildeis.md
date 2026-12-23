@@ -105,7 +105,7 @@ Base attack bonus: +33
 Combat maneuver bonus: +46
 Combat maneuver defense: 66
 Feats: Blinding Critical, Combat Casting, Combat Reflexes, Critical Focus, Deadly Aim, Dodge, Flyby Attack, Improved Critical (dagger), Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Power Attack, Spell Penetration, Step Up, Vital Strike, Weapon Focus (dagger)
-Skills: Acrobatics +45, Bluff +41, Fly +26, Intimidate +41, Knowledge (planes) +40, Perception +42, Sense Motive +42, Sleight of Hand +45, Stealth +41
+Skills: Acrobatics +45, Bluff +41, Fly +26, Heal +23, Intimidate +41, Knowledge (planes) +40, Knowledge (religion) +40, Perception +42, Sense Motive +42, Sleight of Hand +45, Stealth +41
 Languages: Celestial, Draconic; _truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (16d6, 25/day), seed of life, [empyreal lord traits](ref/umr/empyreal-lord-traits)
 Faith: Vildeis

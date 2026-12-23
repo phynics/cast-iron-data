@@ -36,6 +36,21 @@ unanticipated characters a little extra flair or resources to provide your favor
 they need to be truly memorable. In addition, an NPC Sheet is included in the back of \[the physical
 book\] for you to record the details of the NPCs you create.
 
+::: entry-link
+target = "ref/rule/designing-npcs"
+title = "Designing NPCs"
+:::
+
+::: entry-link
+target = "ref/rule/npc-roles"
+title = "NPC Roles"
+:::
+
+::: entry-link
+target = "ref/rule/npc-basics"
+title = "NPC Basics"
+:::
+
 ### Good to Read, Good to Play
 
 A good RPG session plays like a piece of good fiction reads. Although it may sound a little

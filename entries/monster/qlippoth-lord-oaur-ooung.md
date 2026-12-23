@@ -97,7 +97,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +51 (+53 bull rush)
 Combat maneuver defense: 73 (75 vs. bull rush, can't be tripped)
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (slam, tentacle), Improved Initiative, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (heal), Staggering Critical, Vital Strike
-Skills: Fly +44
+Skills: Fly +44, Knowledge (arcana, geography, nature, planes, religion) +34, Perception +35, Sense Motive +35, Spellcraft +31, Stealth +21, Swim +54
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [compression](ref/umr/compression), massive, swarm mastery
 Faith: Oaur-Ooung

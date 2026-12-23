@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8 (+10 disarm, +10 trip)
 Combat maneuver defense: 22 (24 vs. disarm, 26 vs. trip)
 Feats: Combat Reflexes, Flyby Attack, Improved Disarm, Improved Trip, Skill Focus (Stealth)
-Skills: Acrobatics +10, Climb +10, Fly +15
+Skills: Acrobatics +10, Climb +10, Fly +15, Knowledge (dungeoneering) +7, Perception +11, Stealth +20, Swim +10
 Languages: Common, Draconic
 :::
 

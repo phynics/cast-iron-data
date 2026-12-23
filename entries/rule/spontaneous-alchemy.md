@@ -26,3 +26,23 @@ by the recipe of the item she wants to make. The reagents, crafting tools, and l
 required are noted in the recipe. Once the necessary time has passed, the creator attempts a Craft
 (alchemy) check against the DC to craft the item. If she succeeds, she completes the item. If the
 creator's check fails, however, she risks a mishap.
+
+::: entry-link
+target = "ref/rule/reading-recipes"
+title = "Reading Recipes"
+:::
+
+::: entry-link
+target = "ref/rule/reagents"
+title = "Reagents"
+:::
+
+::: entry-link
+target = "ref/rule/processes"
+title = "Processes"
+:::
+
+::: entry-link
+target = "ref/rule/crafting-tools-feats-and-mishaps"
+title = "Crafting Tools, Feats, and Mishaps"
+:::

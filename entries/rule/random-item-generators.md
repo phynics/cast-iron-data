@@ -45,3 +45,38 @@ items prove too powerful (or not powerful enough!) for your PCs' levels, simply 
 ###### ^1^ {#footnote-1}
 
 Average values: minor, 1,000 gp; medium, 10,000 gp; major, 40,000 gp.
+
+::: entry-link
+target = "ref/rule/random-armor-and-shields"
+title = "Random Armor and Shields"
+:::
+
+::: entry-link
+target = "ref/rule/random-weapons"
+title = "Random Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/random-potions-and-oils"
+title = "Random Potions and Oils"
+:::
+
+::: entry-link
+target = "ref/rule/random-scrolls"
+title = "Random Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/random-arcane-spells"
+title = "Random Arcane Spells"
+:::
+
+::: entry-link
+target = "ref/rule/random-divine-spells"
+title = "Random Divine Spells"
+:::
+
+::: entry-link
+target = "ref/rule/random-wands"
+title = "Random Wands"
+:::

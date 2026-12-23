@@ -96,7 +96,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 21
 Feats: Blind-Fight, Combat Casting, Dodge, Skill Focus (Perception), Spell Focus (necromancy)
-Skills: Intimidate +18, Knowledge (religion) +7, Perception +14
+Skills: Intimidate +18, Knowledge (religion) +7, Perception +14, Spellcraft +7, Stealth +18, Survival +5
 Languages: Common, Giant, Goblin, Infernal
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues)), revelations (battlefield clarity 1/day, surprising charge 1/day), stalker
 Combat gear: wand of cure moderate wounds (25 charges)

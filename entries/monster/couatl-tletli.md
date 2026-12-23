@@ -100,7 +100,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +29 (+33 grapple)
 Combat maneuver defense: 44 (can't be tripped)
 Feats: Alertness, Dodge, Eschew Materials, Hover, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Vital Strike
-Skills: Bluff +25, Fly +15, Intimidate +25, Knowledge (arcana) +22, Perception +30, Sense Motive +30, Spellcraft +19, Stealth +15
+Skills: Bluff +25, Fly +15, Intimidate +25, Knowledge (arcana) +22, Knowledge (planes) +22, Perception +30, Sense Motive +30, Spellcraft +19, Stealth +15
 Languages: Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: holy fire
 :::

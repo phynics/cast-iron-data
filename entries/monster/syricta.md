@@ -76,7 +76,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23 (+27 overrun)
 Combat maneuver defense: 35 (37 vs. overrun, can't be tripped)
 Feats: Greater Overrun, Improved Critical (bite), Improved Overrun, Intimidating Prowess, Lightning Reflexes, Multiattack, Power Attack, Weapon Focus (bite), Weapon Focus (tentacle)
-Skills: Intimidate +31, Perception +22
+Skills: Intimidate +31, Perception +22, Survival +7
 Languages: Aklo, Draconic, Undercommon
 :::
 

@@ -19,3 +19,18 @@ chaotic brawl. Most times such a fight can be handled with the standard combat r
 when deadly weapons or harmful spells are brought to bear. However, the following system can be used
 to simulate an out-and-out slugfest where battlefield positions are essentially irrelevant and the
 participants are merely trying to knock one another out, not kill each other.
+
+::: entry-link
+target = "ref/rule/setting-up-a-bar-fight"
+title = "Setting Up a Bar Fight"
+:::
+
+::: entry-link
+target = "ref/rule/running-a-bar-fight"
+title = "Running a Bar Fight"
+:::
+
+::: entry-link
+target = "ref/rule/bar-fight-crowds"
+title = "Bar Fight Crowds"
+:::

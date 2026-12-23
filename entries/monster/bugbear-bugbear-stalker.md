@@ -83,7 +83,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +8
 Combat maneuver defense: 21
 Feats: Deadly Aim, Endurance, Far Shot, Point-Blank Shot, Weapon Focus (longbow)
-Skills: Intimidate +11, Perception +11
+Skills: Intimidate +11, Perception +11, Stealth +13, Survival +11
 Languages: Common, Goblin, Sylvan
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), stalker, track +1, [wild empathy](ref/ability/wild-empathy) +1
 Combat gear: 4 potion of cure light wounds

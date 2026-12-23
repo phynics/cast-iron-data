@@ -95,7 +95,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +34
 Combat maneuver defense: 49 (can't be tripped)
 Feats: Combat Casting, Mythic Combat Reflexes, Mythic Great Fortitude, Improved Initiative, Mythic Iron Will, Mythic Lightning Reflexes, Multiattack, Quick Channel, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (cure serious wounds), Selective Channeling, Skill Focus (Perception), Weapon Focus (claw), Weapon Focus (tentacle)
-Skills: Bluff +40, Climb +45, Diplomacy +40, Heal +30, Use Magic Device +40
+Skills: Bluff +40, Climb +45, Diplomacy +40, Handle Animal +20, Heal +30, Intimidate +43, Knowledge (arcana) +34, Knowledge (dungeoneering) +34, Knowledge (nature) +34, Perception +39, Sense Motive +30, Spellcraft +37, Swim +50, Use Magic Device +40
 Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Draconic, Ignan, Infernal, Terran
 Special qualities: birth spawn, invert birth, polymorphism, transfer suffering
 :::

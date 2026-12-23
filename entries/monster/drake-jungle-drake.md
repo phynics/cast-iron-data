@@ -77,7 +77,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 29
 Feats: Dodge, Improved Initiative, Mobility, Spring Attack
-Skills: Fly +11, Perception +11
+Skills: Fly +11, Perception +11, Sense Motive +11, Stealth +9, Survival +11
 Languages: Draconic
 Special qualities: speed surge, [woodland stride](ref/ability/woodland-stride)
 :::

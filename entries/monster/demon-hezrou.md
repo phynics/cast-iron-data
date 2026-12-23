@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +19 (+23 grapple)
 Combat maneuver defense: 29
 Feats: Blind-Fight, Cleave, Great Cleave, Improved Initiative, Power Attack
-Skills: Climb +21
+Skills: Climb +21, Escape Artist +10, Intimidate +14, Knowledge (arcana) +15, Perception +23, Spellcraft +15, Stealth +9, Swim +29
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious)

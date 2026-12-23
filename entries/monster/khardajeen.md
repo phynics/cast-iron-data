@@ -82,7 +82,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +19
 Combat maneuver defense: 36
 Feats: Combat Casting, Combat Expertise, Critical Focus, Greater Spell Penetration, Improved Critical (ray), Improved Initiative, Lightning Reflexes, Point-Blank Shot, Spell Penetration, Weapon Focus (ray)
-Skills: Fly +30, Intimidate +32, Knowledge (arcana) +27, Perception +29, Spellcraft +27, Use Magic Device +29
+Skills: Fly +30, Intimidate +32, Knowledge (arcana) +27, Knowledge (dungeoneering, geography) +24, Perception +29, Spellcraft +27, Use Magic Device +29
 Languages: Aklo (can't speak), Azlanti (can't speak), Terran (can't speak), Undercommon (can't speak)
 Special qualities: manifest gems, [no breath](ref/umr/no-breath)
 :::

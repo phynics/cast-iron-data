@@ -87,7 +87,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +16
 Combat maneuver defense: 25
 Feats: Cleave, Iron Will, Power Attack, Skill Focus (Perception)
-Skills: Climb +12, Perception +13
+Skills: Climb +12, Perception +13, Survival +6
 Languages: Giant
 Special qualities: fast movement
 Combat gear: 4 potion of cure light wounds, potion of cure moderate wounds

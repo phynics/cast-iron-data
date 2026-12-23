@@ -83,7 +83,7 @@ Base attack bonus: +29
 Combat maneuver bonus: +55 (+59 overrun)
 Combat maneuver defense: 75 (77 vs. overrun, can't be tripped)
 Feats: Critical Focus, Dodge, Flyby Attack, Greater Overrun, Improved Critical (bite, slam), Improved Initiative, Improved Iron Will, Improved Overrun, Improved Vital Strike, Iron Will, Power Attack, Staggering Critical, Vital Strike, Wingover
-Skills: Fly +32
+Skills: Fly +32, Perception +28, Swim +26
 Racial Modifiers: +16 Perception
 Languages: Auran (can't speak)
 Special qualities: massive, [no breath](ref/umr/no-breath), powerful blows (bite, slam), starflight

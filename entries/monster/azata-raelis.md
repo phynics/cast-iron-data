@@ -100,7 +100,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19 (+23 grapple)
 Combat maneuver defense: 33 (35 vs. grapple)
 Feats: Greater Grapple, Improved Grapple, Improved Initiative, Improved Unarmed Strike, Power Attack, Weapon Focus (slam)
-Skills: Acrobatics +18, Bluff +18, Disguise +14, Perform (oratory) +18, Spellcraft +18, Stealth +14
+Skills: Acrobatics +18, Bluff +18, Disguise +14, Fly +20, Knowledge (geography, planes) +18, Knowledge (history) +15, Perception +16, Perform (oratory) +18, Spellcraft +18, Stealth +14
 Racial Modifiers: +10 Disguise
 Languages: Celestial, Common, Draconic, Infernal; _truespeech_
 Special qualities: rune mastery, word caller

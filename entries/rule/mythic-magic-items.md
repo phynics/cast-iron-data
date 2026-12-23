@@ -18,3 +18,13 @@ Just as their non-mythic counterparts, mythic characters use magic to aid them i
 quests, but they can utilize some magic items in more powerful ways. In addition, mythic characters
 encounter artifacts somewhat more often, as such legendary items are often intertwined in their
 sagas.
+
+::: entry-link
+target = "ref/rule/magic-items-ma"
+title = "Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/legendary-items"
+title = "Legendary Items"
+:::

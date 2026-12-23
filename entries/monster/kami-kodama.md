@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Great Fortitude, Nimble Moves, Power Attack
-Skills: Climb +11, Escape Artist +10, Perception +11
+Skills: Climb +11, Escape Artist +10, Perception +11, Sense Motive +11, Stealth +14, Survival +11
 Languages: Common; _[speak with plants](ref/spell/speak-with-plants),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, ward (wild trees)
 :::

@@ -19,3 +19,28 @@ get enough time with the player characters. Every GM knows the frustration of sp
 crafting a great villain, only to have him cut down in a few rounds with scarcely a word exchanged.
 Every villain deserves a moment to defy or mock the PC, and there are a number of ways to arrange
 this without fudging dice rolls or railroading the players.
+
+::: entry-link
+target = "ref/rule/hands-on-management"
+title = "Hands-On Management"
+:::
+
+::: entry-link
+target = "ref/rule/secret-villains"
+title = "Secret Villains"
+:::
+
+::: entry-link
+target = "ref/rule/the-disembodied-voice"
+title = "The Disembodied Voice"
+:::
+
+::: entry-link
+target = "ref/rule/a-bolt-hole"
+title = "A Bolt-Hole"
+:::
+
+::: entry-link
+target = "ref/rule/the-villains-escape-kit"
+title = "The Villain's Escape Kit"
+:::

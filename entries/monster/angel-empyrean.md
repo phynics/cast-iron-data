@@ -105,7 +105,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +36
 Combat maneuver defense: 75
 Feats: Combat Reflexes, Dazing Assault, Deadly Aim, Furious Focus, Improved Critical (halberd), Improved Initiative, Lightning Reflexes, Manyshot, Point-Blank Shot, Power Attack, Quicken Spell, Rapid Shot, Weapon Focus (halberd)
-Skills: Craft (any) +34, Sense Motive +38, Spellcraft +31, Stealth +32, Use Magic Device +32
+Skills: Craft (any) +34, Diplomacy +35, Disguise +15, Fly +23, Heal +17, Knowledge (history, planes, religion) +34, Perception +38, Perform (any one) +35, Sense Motive +38, Spellcraft +31, Stealth +32, Use Magic Device +32
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/alter-self)), empyrean insights, lucent arms, lucent body
 :::

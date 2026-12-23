@@ -101,7 +101,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +35
 Combat maneuver defense: 50
 Feats: Awesome Blow, Cleave, Combat Expertise, Dodge, Great Cleave, Improved Bull Rush, Improved Critical (longspear), Iron Will, Lightning Reflexes, Mobility, Power Attack, Silent Spell, Spring Attack, Whirlwind Attack
-Skills: Climb +28, Intimidate +25, Knowledge (history) +17, Perception +31, Perform (string) +22, Sense Motive +19, Spellcraft +17
+Skills: Climb +28, Diplomacy +25, Fly +11, Intimidate +25, Knowledge (history) +17, Knowledge (religion) +17, Perception +31, Perform (string) +22, Sense Motive +19, Spellcraft +17
 Languages: Auran, Common, Draconic, Giant; _[tongues](ref/spell/tongues)_ (understand only)
 Special qualities: oracle's curse ([tongues](ref/oraclecurse/tongues)), oversized weapon, revelations (air barrier, thunderburst, wind sight, wings of air)
 Combat gear: potion of bear's endurance, 2 potion of cure serious wounds

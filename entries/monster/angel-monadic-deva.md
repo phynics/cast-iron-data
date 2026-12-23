@@ -84,7 +84,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +19
 Combat maneuver defense: 33
 Feats: Alertness, Cleave, Great Fortitude, Improved Initiative, Iron Will, Power Attack, Toughness
-Skills: Diplomacy +21, Fly +25
+Skills: Diplomacy +21, Fly +25, Intimidate +21, Knowledge (planes) +21, Knowledge (religion) +21, Perception +29, Sense Motive +25, Stealth +21, Survival +21, Swim +27
 Racial Modifiers: +4 Perception
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [amphibious](ref/umr/amphibious)

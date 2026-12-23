@@ -75,7 +75,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 26
 Feats: Dodge, Great Fortitude, Improved Initiative, Lightning Reflexes, Mobility, Vital Strike
-Skills: Climb +19, Perception +27
+Skills: Climb +19, Perception +27, Sense Motive +16, Stealth +12, Survival +19
 Racial Modifiers: +8 Perception (hearing only)
 Languages: Common (can't speak)
 :::

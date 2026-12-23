@@ -101,7 +101,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +38 (+40 bull rush, +40 overrun, +40 sunder)
 Combat maneuver defense: 47 (49 vs. bull rush, 49 vs. overrun, 49 vs. sunder)
 Feats: Cleave, Endurance, Great Cleave, Improved Bull Rush, Improved Critical (greatsword), Improved Initiative, Improved Natural Armor, Improved Overrun, Improved Sunder, Iron Will, Power Attack, Skill Focus (Perception), Vital Strike, Weapon Focus (greatsword)
-Skills: Climb +28, Craft (armor) +9, Intimidate +30, Knowledge (geography) +14, Perception +38, Spellcraft +17, Stealth +7
+Skills: Climb +28, Craft (armor) +9, Intimidate +30, Knowledge (geography) +14, Knowledge (nobility) +11, Perception +38, Spellcraft +17, Stealth +7
 Languages: Common, Giant
 Special qualities: [favored terrain](ref/ability/favored-terrain) (mountain +4, underground +2), hunter's bond (companions), swift tracker, track +5, [wild empathy](ref/ability/wild-empathy) +12, [woodland stride](ref/ability/woodland-stride)
 Combat gear: boots of speed, potions of cure serious wounds (2)

@@ -82,7 +82,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23
 Combat maneuver defense: 34 (46 vs. trip)
 Feats: Cleave, Improved Critical (claws), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack
-Skills: Acrobatics +16, Climb +32, Perception +16
+Skills: Acrobatics +16, Climb +32, Perception +16, Sense Motive +16, Stealth +16, Survival +16
 Racial Modifiers: +8 Stealth
 Languages: Abyssal (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::

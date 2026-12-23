@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7
 Combat maneuver defense: 19 (31 vs. trip)
 Feats: Improved Initiative, Point-Blank Shot, Weapon Focus (bite)
-Skills: Climb +10, Craft (alchemy) +7, Knowledge (nature) +7, Perception +9, Stealth +14
+Skills: Climb +10, Craft (alchemy) +7, Knowledge (nature) +7, Knowledge (religion) +7, Perception +9, Stealth +14
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (Diminutive spider; [vermin shape II](ref/spell/vermin-shape-2)), deft limbs

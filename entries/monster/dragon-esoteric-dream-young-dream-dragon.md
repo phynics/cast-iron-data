@@ -93,7 +93,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +16
 Combat maneuver defense: 27 (31 vs. trip)
 Feats: Flyby Attack, Improved Initiative, Multiattack, Power Attack, Skill Focus (Perception), Weapon Focus (bite)
-Skills: Bluff +18, Diplomacy +18, Sense Motive +16, Stealth +11
+Skills: Bluff +18, Diplomacy +18, Fly +9, Intimidate +18, Knowledge (arcana) +17, Knowledge (planes) +17, Perception +22, Sense Motive +16, Stealth +11
 Languages: Aklo, Common, Draconic
 :::
 

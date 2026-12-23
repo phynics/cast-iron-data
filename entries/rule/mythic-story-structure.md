@@ -34,6 +34,41 @@ hold onto their new power.
 This structure isn't set in stone. GMs should improvise details to suit the campaign. The steps
 represent story ideas that might reveal themselves in one or more encounters.
 
+::: entry-link
+target = "ref/rule/contact"
+title = "Contact"
+:::
+
+::: entry-link
+target = "ref/rule/awakening"
+title = "Awakening"
+:::
+
+::: entry-link
+target = "ref/rule/journey"
+title = "Journey"
+:::
+
+::: entry-link
+target = "ref/rule/return"
+title = "Return"
+:::
+
+::: entry-link
+target = "ref/rule/life-afterward"
+title = "Life Afterward"
+:::
+
+::: entry-link
+target = "ref/rule/elements-of-a-mythic-adventure"
+title = "Elements of a Mythic Adventure"
+:::
+
+::: entry-link
+target = "ref/rule/the-worlds-reaction"
+title = "The World's Reaction"
+:::
+
 ### The Importance of Failure
 
 In a mythic game, failure can play an important role in motivating the characters. Failure doesn't

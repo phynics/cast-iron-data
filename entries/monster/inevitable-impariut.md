@@ -84,7 +84,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +17 (+19 reposition, steal)
 Combat maneuver defense: 29 (31 vs. reposition or steal)
 Feats: Alertness, Combat Expertise, Improved Reposition, Improved Steal, Lightning Reflexes, Power Attack
-Skills: Diplomacy +20, Disguise +17, Sense Motive +23, Stealth +8
+Skills: Diplomacy +20, Disguise +17, Intimidate +20, Knowledge (history, nobility, planes) +14, Perception +23, Sense Motive +23, Stealth +8
 Languages: truespeech
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), royal gift
 :::

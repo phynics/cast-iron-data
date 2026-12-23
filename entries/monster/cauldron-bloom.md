@@ -84,7 +84,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +40 (+44 bull rush)
 Combat maneuver defense: 52 (54 vs. bull rush)
 Feats: Awesome Blow, Cleave, Combat Expertise, Great Cleave, Greater Bull Rush, Improved Bull Rush, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Perception)
-Skills: Handle Animal +13, Perception +33
+Skills: Handle Animal +13, Perception +33, Perform (percussion) +13, Stealth +11 (+31 while underground), Survival +24
 Racial Modifiers: +20 Stealth while underground
 Languages: Sylvan, Terran (can't speak)
 Special qualities: terraforming teleport

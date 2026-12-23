@@ -77,7 +77,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 15
 Feats: Dodge, Improved Initiative
-Skills: Intimidate +7, Perception +7
+Skills: Intimidate +7, Perception +7, Stealth +7, Survival +7
 Languages: Aklo
 Special qualities: martial proficiency
 :::

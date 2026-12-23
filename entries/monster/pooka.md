@@ -85,7 +85,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 13
 Feats: Improved Initiative, Weapon Finesse
-Skills: Bluff +8, Diplomacy +8, Sense Motive +6, Stealth +18, Use Magic Device +6
+Skills: Bluff +8, Diplomacy +8, Fly +18, Perception +8, Sense Motive +6, Stealth +18, Use Magic Device +6
 Languages: Common, Sylvan; [telepathy](ref/umr/telepathy) (by touch only)
 Special qualities: [change shape](ref/umr/change-shape) (2 of the following forms: cat, goat, rabbit \[use stats for raccoon\], or raven; [polymorph](ref/spell/polymorph))
 :::

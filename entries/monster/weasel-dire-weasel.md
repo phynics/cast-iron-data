@@ -74,7 +74,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +9 (+13 grapple)
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Combat Reflexes, Skill Focus (Perception), Weapon Focus (bite)
-Skills: Climb +9
+Skills: Climb +9, Perception +11, Stealth +10, Swim +11
 Racial Modifiers: +4 Climb, +2 Perception, +6 Stealth, +2 Swim
 Special qualities: [compression](ref/umr/compression)
 :::

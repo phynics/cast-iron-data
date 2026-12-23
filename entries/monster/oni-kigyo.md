@@ -86,7 +86,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 24 (can't be tripped)
 Feats: Dodge, Improved Initiative, Mobility, Spring Attack, Weapon Focus (trident)
-Skills: Bluff +12, Intimidate +12, Perception +11, Swim +22
+Skills: Bluff +12, Intimidate +12, Perception +11, Sense Motive +11, Stealth +12, Survival +11, Swim +22
 Languages: Aquan, Infernal
 Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), trident mastery, underwater grappler
 :::

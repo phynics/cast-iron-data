@@ -100,7 +100,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 24
 Feats: Combat Expertise, Craft Wondrous Item, Extra Channel, Improved Critical (scythe), Improved Trip, Selective Channeling, Weapon Focus (scythe)
-Skills: Knowledge (arcana) +15, Perception +16, Sense Motive +19, Spellcraft +15
+Skills: Knowledge (arcana) +15, Knowledge (religion) +15, Perception +16, Sense Motive +19, Spellcraft +15
 Languages: Common, Necril
 Special qualities: death's embrace
 Gear: +1 breastplate, +1 scythe, ring of protection +1

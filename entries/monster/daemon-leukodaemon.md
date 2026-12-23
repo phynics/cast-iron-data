@@ -92,7 +92,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +18
 Combat maneuver defense: 35
 Feats: Alertness, Hover, Improved Initiative, Point-Blank Shot, Weapon Focus (longbow)
-Skills: Fly +18, Intimidate +16, Knowledge (planes) +16, Perception +22, Use Magic Device +16
+Skills: Fly +18, Heal +18, Intimidate +16, Knowledge (planes) +16, Perception +22, Sense Motive +22, Stealth +16, Survival +15, Use Magic Device +16
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

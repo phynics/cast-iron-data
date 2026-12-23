@@ -85,7 +85,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +11
 Combat maneuver defense: 27
 Feats: Dodge, Iron Will, Silent Spell, Still Spell, Weapon Finesse
-Skills: Acrobatics +14 (+18 when jumping), Bluff +20, Climb +7, Disguise +16, Sense Motive +12, Spellcraft +8
+Skills: Acrobatics +14 (+18 when jumping), Bluff +20, Climb +7, Disguise +16, Knowledge (arcana) +8, Perception +10, Sense Motive +12, Spellcraft +8
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

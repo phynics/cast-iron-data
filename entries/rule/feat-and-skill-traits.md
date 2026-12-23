@@ -15,3 +15,13 @@ kind = "none"
 +++
 
 Feat and skill racial traits typically grant bonuses on particular skills or grant bonus feats.
+
+::: entry-link
+target = "ref/rule/standard-feat-and-skill-traits"
+title = "Standard Feat and Skill Traits"
+:::
+
+::: entry-link
+target = "ref/rule/advanced-feat-and-skill-traits"
+title = "Advanced Feat and Skill Traits"
+:::

@@ -89,7 +89,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +14
 Combat maneuver defense: 29
 Feats: Deadly Aim, Manyshot, Point-Blank Shot, Power Attack, Precise Shot, Rapid Shot, Weapon Finesse
-Skills: Acrobatics +19, Fly +23, Intimidate +21, Perception +20
+Skills: Acrobatics +19, Fly +23, Intimidate +21, Perception +20, Sense Motive +20, Spellcraft +13, Stealth +19, Survival +13
 Racial Modifiers: +4 Intimidate, +4 Perception, +4 Sense Motive
 Languages: Common, Garuda
 :::

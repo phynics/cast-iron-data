@@ -27,3 +27,23 @@ depths of addiction, such elements hold great potential for adventure. Whether o
 a feat of fortitude like the drinking contest between Hercules and Dionysus, have an encounter with
 lotus-eater-like decadents, or recreate the entheogens of religious mysteries, these rules cover the
 highs and lows.
+
+::: entry-link
+target = "ref/rule/drugs"
+title = "Drugs"
+:::
+
+::: entry-link
+target = "ref/rule/addiction"
+title = "Addiction"
+:::
+
+::: entry-link
+target = "ref/rule/curing-addiction"
+title = "Curing Addiction"
+:::
+
+::: entry-link
+target = "ref/rule/drunkenness"
+title = "Drunkenness"
+:::

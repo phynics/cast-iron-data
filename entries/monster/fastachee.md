@@ -105,7 +105,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 21
 Feats: Augment Summoning, Combat Casting, Great Fortitude, Improved Initiative, Skill Focus (Heal), Spell Focus (conjuration), Toughness, Weapon Finesse, Weapon Focus (vines)
-Skills: Acrobatics +27, Craft (alchemy) +25, Escape Artist +27, Heal +30, Knowledge (arcana) +22, Perception +27
+Skills: Acrobatics +27, Craft (alchemy) +25, Escape Artist +27, Heal +30, Knowledge (arcana) +22, Knowledge (nature) +25, Perception +27, Sense Motive +27, Spellcraft +22, Survival +24
 Languages: Common, Sylvan
 Special qualities: bountiful basket, healer's blessing, sow corn
 :::

@@ -108,7 +108,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +25 (+31 sunder)
 Combat maneuver defense: 46 (52 vs. sunder, 50 vs. trip)
 Feats: Ability Focus (crystallization), Combat Reflexes, Dodge, Extra Mythic Power, Improved Critical (claw), Mythic Improved Sunder, Iron Will, Mobility, Power Attack, Mythic Spring Attack, Mythic Weapon Finesse
-Skills: Climb +33, Knowledge (arcana, planes) +39, Perception +26, Sense Motive +26, Spellcraft +31, Stealth +32, Use Magic Device +30
+Skills: Climb +33, Craft (sculpture) +37, Disable Device +27, Heal +23, Knowledge (arcana, planes) +39, Knowledge (dungeoneering, engineering, geography, nature) +28, Perception +26, Sense Motive +26, Spellcraft +31, Stealth +32, Use Magic Device +30
 Racial Modifiers: +8 Craft (sculpture), +8 Knowledge (arcana), +8 Knowledge (planes)
 Languages: Terran; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: item mastery, item shaper, secret of the Vault Seeds

@@ -41,3 +41,13 @@ check for you. If you're absent, either your representative (such as a cohort or
 the check or roll 1d20 with no bonuses to determine the result. The GM can also allow methods other
 than those listed to end harmful events. For example, you might be able to end an ongoing rivalry
 event by befriending the owner of the rival business or driving him out of town.
+
+::: entry-link
+target = "ref/rule/generic-building-events"
+title = "Generic Building Events"
+:::
+
+::: entry-link
+target = "ref/rule/organization-events"
+title = "Organization Events"
+:::

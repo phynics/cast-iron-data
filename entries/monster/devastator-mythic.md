@@ -97,7 +97,7 @@ Base attack bonus: +30
 Combat maneuver bonus: +47
 Combat maneuver defense: 71
 Feats: Awesome Blow, Mythic Blind-Fight, Cleave, Mythic Combat Reflexes, Mythic Critical Focus, Great Cleave, Improved Bull Rush, Improved Critical (vile arm, wing), Power Attack, Staggering Critical, Mythic Toughness, Vital Strike, Weapon Focus (vile arm, wing)
-Skills: Acrobatics +21, Climb +28, Intimidate +36, Knowledge (planes) +17, Perception +34
+Skills: Acrobatics +21, Climb +28, Fly +18, Intimidate +36, Knowledge (planes) +17, Perception +34
 Languages: Abyssal, Celestial
 Special qualities: always a chance, extra mythic power
 :::

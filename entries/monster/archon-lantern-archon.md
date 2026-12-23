@@ -80,7 +80,7 @@ Base attack bonus: +2
 Combat maneuver bonus: -4
 Combat maneuver defense: 6
 Feats: Improved Initiative
-Skills: Diplomacy +5, Sense Motive +5
+Skills: Diplomacy +5, Fly +14, Knowledge (planes) +3, Perception +4, Sense Motive +5
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: gestalt
 :::

@@ -92,7 +92,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 23
 Feats: Alertness, Combat Casting, Point-Blank Shot, Weapon Finesse
-Skills: Diplomacy +13, Perform (sing) +9, Sense Motive +15, Spellcraft +9, Stealth +15, Use Magic Device +15
+Skills: Diplomacy +13, Knowledge (dungeoneering) +9, Knowledge (nature) +12, Linguistics +3, Perception +15, Perform (sing) +9, Sense Motive +15, Spellcraft +9, Stealth +15, Use Magic Device +15
 Languages: Aklo, Common, Undercommon
 Special qualities: guarded
 :::

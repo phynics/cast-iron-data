@@ -95,7 +95,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Combat Casting, Command Undead, Dodge, Great Fortitude, Improved Initiative, Iron Will, Toughness
-Skills: Acrobatics +5 (+1 when jumping), Bluff +15, Diplomacy +15, Disguise +15, Sense Motive +14, Spellcraft +18, Use Magic Device +15
+Skills: Acrobatics +5 (+1 when jumping), Bluff +15, Diplomacy +15, Disguise +15, Escape Artist +10, Heal +11, Intimidate +13, Knowledge (arcana, history, religion) +17, Perception +19, Sense Motive +14, Spellcraft +18, Use Magic Device +15
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: oracle's curse ([lame](ref/oraclecurse/lame)), revelations (bleeding wounds, death's touch, undead servitude \[8/day, DC 18\])

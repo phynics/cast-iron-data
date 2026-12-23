@@ -85,7 +85,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 37 (can't be tripped)
 Feats: Critical Focus, Improved Critical (bite), Iron Will, Power Attack, Staggering Critical, Vital Strike, Weapon Focus (bite)
-Skills: Knowledge (arcana) +17, Perception +19, Spellcraft +17, Stealth +12 (+24 in water), Swim +16
+Skills: Knowledge (arcana) +17, Knowledge (nature) +17, Perception +19, Spellcraft +17, Stealth +12 (+24 in water), Swim +16
 Racial Modifiers: +12 Stealth in water
 Languages: Aquan, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: eldritch gizzard, wave rider

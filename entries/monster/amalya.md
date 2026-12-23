@@ -94,7 +94,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 21
 Feats: Great Fortitude, Self-Sufficient, Stealthy, Toughness, Weapon Finesse
-Skills: Climb +9, Knowledge (nature) +12, Perception +13
+Skills: Climb +9, Craft (wood) +19, Escape Artist +19, Handle Animal +14, Heal +6, Knowledge (nature) +12, Perception +13, Stealth +19, Survival +17
 Racial Modifiers: +6 Craft (wood)
 Languages: Abyssal, Common, Druidic, Elven, Sylvan; _[speak with plants](ref/spell/speak-with-plants)_
 Special qualities: enlarge (7/day), nature bond ([Growth](ref/domain/plant)), nature sense, trackless step, tree meld, [wild empathy](ref/ability/wild-empathy) +14, woodcraft, [woodland stride](ref/ability/woodland-stride)

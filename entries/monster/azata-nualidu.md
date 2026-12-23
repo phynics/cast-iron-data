@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +9
 Combat maneuver defense: 24
 Feats: Agile Maneuvers, Dodge, Mobility
-Skills: Acrobatics +12 (+16 when jumping), Escape Artist +12, Knowledge (nature) +10, Perception +11, Swim +21
+Skills: Acrobatics +12 (+16 when jumping), Escape Artist +12, Knowledge (nature) +10, Perception +11, Sense Motive +11, Survival +8, Swim +21
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Aquan, Celestial, Draconic, Infernal; _truespeech_
 Special qualities: aqueous

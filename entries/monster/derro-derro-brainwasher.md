@@ -96,7 +96,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +2
 Combat maneuver defense: 17
 Feats: Combat Casting, Dodge, Extra Performance
-Skills: Acrobatics +8 (+4 when jumping), Bluff +12, Disguise +10, Perform (oratory) +13, Stealth +12, Use Magic Device +11
+Skills: Acrobatics +8 (+4 when jumping), Bluff +12, Disguise +10, Escape Artist +7, Knowledge (geography) +6, Knowledge (local) +6, Linguistics +5, Perception +2, Perform (oratory) +13, Stealth +12, Use Magic Device +11
 Languages: Aklo, Common, Undercommon
 Special qualities: bardic knowledge +1, madness, [poison use](ref/ability/poison-use), versatile performance (oratory)
 Combat gear: wand of charm person (15 charges), wand of hold person (8 charges), wand of modify memory (12 charges), medium spider venom (5 doses), striped toadstool (5 doses)

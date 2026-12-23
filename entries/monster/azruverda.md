@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +25 (+29 bull rush)
 Combat maneuver defense: 37 (39 vs. bull rush, 45 vs. trip)
 Feats: Awesome Blow, Combat Reflexes, Greater Bull Rush, Improved Bull Rush, Iron Will, Point-Blank Shot, Power Attack, Weapon Focus (acid spit)
-Skills: Climb +26, Handle Animal +17, Intimidate +26, Knowledge (dungeoneering) +12, Perception +22
+Skills: Climb +26, Handle Animal +17, Intimidate +26, Knowledge (dungeoneering) +12, Knowledge (nature) +12, Perception +22, Sense Motive +13, Spellcraft +15, Survival +16
 Languages: Aklo, Common, Undercommon
 Special qualities: vermin master
 :::

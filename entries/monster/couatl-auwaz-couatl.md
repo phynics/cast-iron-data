@@ -84,7 +84,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11 (+15 grapple)
 Combat maneuver defense: 25 (can't be tripped)
 Feats: Alertness, Eschew Materials^B^, Hover, Improved Initiative, Weapon Finesse
-Skills: Bluff +14, Diplomacy +14, Fly +19, Knowledge (geography) +13, Perception +15
+Skills: Bluff +14, Diplomacy +14, Fly +19, Knowledge (geography) +13, Knowledge (local) +13, Perception +15, Sense Motive +15, Survival +13
 Languages: Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: gift of the sea
 :::

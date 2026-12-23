@@ -75,7 +75,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 7 (can't be tripped)
 Feats: Skill Focus (Perception), Weapon Finesse
-Skills: Climb +9
+Skills: Climb +9, Perception +6, Stealth +13, Swim +9
 Languages: Common (can't speak)
 :::
 

@@ -94,7 +94,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +16
 Combat maneuver defense: 27 (31 vs. trip)
 Feats: Blind-Fight, Eschew Materials^B^, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack
-Skills: Diplomacy +11, Sense Motive +12
+Skills: Diplomacy +11, Fly +11, Knowledge (arcana) +12, Perception +15, Sense Motive +12
 Languages: Celestial, Common
 :::
 

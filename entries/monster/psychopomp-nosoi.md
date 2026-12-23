@@ -88,7 +88,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 13
 Feats: Alertness, Weapon Finesse
-Skills: Fly +17, Knowledge (history) +6, Perception +9, Profession (scribe) +7, Sense Motive +3, Stealth +17
+Skills: Fly +17, Knowledge (history) +6, Knowledge (planes) +6, Perception +9, Profession (scribe) +7, Sense Motive +3, Stealth +17
 Languages: Abyssal, Celestial, Infernal
 Special qualities: [change shape](ref/umr/change-shape) (raven or songbird \[same statistics\]; [beast shape II](ref/spell/beast-shape-2)), spirit touch
 :::

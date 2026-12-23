@@ -97,7 +97,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +40 (+44 bull rush, +44 grapple, +44 overrun)
 Combat maneuver defense: 50 (52 vs. bull rush, 52 vs. overrun)
 Feats: Alertness, Cleave, Great Cleave, Great Fortitude, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Improved Lightning Reflexes, Improved Overrun, Iron Will, Lightning Reflexes, Persuasive, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion)
-Skills: Bluff +39, Climb +47, Intimidate +46, Knowledge (arcana) +42, Perception +43, Sense Motive +40, Spellcraft +42
+Skills: Bluff +39, Climb +47, Diplomacy +43, Fly +33, Intimidate +46, Knowledge (arcana) +42, Knowledge (dungeoneering, planes) +39, Perception +43, Sense Motive +40, Spellcraft +42
 Languages: Aboleth, Abyssal, Aklo, Elder Thing, Infernal, Orvian, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: divided consciousness
 :::

@@ -94,7 +94,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +48
 Combat maneuver defense: 86
 Feats: Bleeding Critical, Blind-Fight, Critical Focus, Defensive Combat Training, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (horrid wilting), Improved Critical (slam), Power Attack, Quick Channel, Quicken Spell-Like Ability (circle of death), Sickening Critical, Skill Focus (Perception), Snatch, Thanatopic Spell, Toughness, Weapon Focus (slam)
-Skills: Climb +30
+Skills: Climb +30, Intimidate +36, Knowledge (religion) +10, Perception +49, Swim +20
 Languages: Draconic (can't speak)
 Special qualities: kaiju traits, massive, powerful blows, recovery
 :::

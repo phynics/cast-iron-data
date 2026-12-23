@@ -83,7 +83,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +16
 Combat maneuver defense: 42
 Feats: Combat Expertise, Combat Reflexes, Improved Critical (chain), Improved Initiative, Iron Will, Lightning Reflexes, Skill Focus (Perception), Weapon Focus (incorporeal touch)
-Skills: Bluff +24, Diplomacy +24, Stealth +23
+Skills: Bluff +24, Diplomacy +24, Fly +31, Knowledge (history) +18, Perception +30, Stealth +23
 Languages: Common, Necril
 Special qualities: spectral bindings
 :::

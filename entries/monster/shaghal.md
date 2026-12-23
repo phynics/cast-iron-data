@@ -73,7 +73,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 30 (34 vs. trip)
 Feats: Alertness, Combat Reflexes, Improved Critical (bite), Improved Initiative, Power Attack
-Skills: Acrobatics +16, Perception +19
+Skills: Acrobatics +16, Perception +19, Sense Motive +4, Stealth +16, Survival +15
 Languages: Abyssal (can't speak), Infernal (can't speak)
 :::
 

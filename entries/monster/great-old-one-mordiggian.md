@@ -96,7 +96,7 @@ Base attack bonus: +26
 Combat maneuver bonus: +45 (+49 disarm)
 Combat maneuver defense: 81 (83 vs. disarm)
 Feats: Ability Focus (slay living), Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Disarm, Greater Vital Strike, Improved Critical (tentacle), Improved Disarm, Improved Initiative, Improved Vital Strike, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (deeper darkness, feeblemind, slay living), Vital Strike, Weapon Focus (tentacle)
-Skills: Acrobatics +53, Bluff +48, Diplomacy +48, Sense Motive +47, Spellcraft +49, Stealth +41, Use Magic Device +48
+Skills: Acrobatics +53, Bluff +48, Diplomacy +48, Fly +55, Knowledge (arcana) +46, Knowledge (geography) +46, Knowledge (history) +46, Knowledge (local) +46, Knowledge (nobility) +46, Knowledge (religion) +49, Perception +50, Sense Motive +47, Spellcraft +49, Stealth +41, Use Magic Device +48
 Languages: Aklo, Necril, _[speak with dead](ref/spell/speak-with-dead)_; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [no breath](ref/umr/no-breath)
 Faith: Mordiggian

@@ -77,7 +77,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 23 (can't be tripped)
 Feats: Combat Reflexes, Deceitful, Improved Critical (bite), Improved Initiative
-Skills: Bluff +12, Disguise +10, Sense Motive +4, Stealth +10, Swim +21
+Skills: Bluff +12, Disguise +10, Perception +9, Sense Motive +4, Stealth +10, Swim +21
 Languages: Aquan, Common
 Special qualities: [change shape](ref/umr/change-shape) (any Small or Medium humanoid; [alter self](ref/spell/alter-self)), echo of reason, [hold breath](ref/umr/hold-breath)
 :::

@@ -116,7 +116,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +35 (+39 grapple)
 Combat maneuver defense: 65
 Feats: Combat Reflexes, Critical Focus, Dodge, Improved Critical (bite), Mobility, Multiattack, Power Attack, Selective Channeling, Staggering Critical, Stunning Critical, Vital Strike, Weapon Finesse, Weapon Focus (bite), Weapon Focus (tentacle)
-Skills: Acrobatics +35, Bluff +25, Fly +35, Use Magic Device +29
+Skills: Acrobatics +35, Bluff +25, Fly +35, Knowledge (nature) +22, Knowledge (planes) +25, Perception +34, Sense Motive +30, Spellcraft +31, Stealth +27, Swim +45, Use Magic Device +29
 Languages: Aboleth, Abyssal, Aklo, Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious), aura, [change shape](ref/umr/change-shape) (1 humanoid form; [alter self](ref/spell/alter-self)), [undersized weapons](ref/umr/undersized-weapons)
 Gear: amulet of mighty fists +3, belt of physical perfection +4, ring of protection +5

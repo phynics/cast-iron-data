@@ -26,3 +26,23 @@ flexible than preparing all the spells in advance would be, and allows you to sa
 decision-making for your most important spells. Because this system affects only your 3 highest
 levels of spells, it doesn't change anything for a character who isn't yet able to cast 4th-level
 spells.
+
+::: entry-link
+target = "ref/rule/simplified-spellcasting-rules"
+title = "Simplified Spellcasting Rules"
+:::
+
+::: entry-link
+target = "ref/rule/other-spellcasters"
+title = "Other Spellcasters"
+:::
+
+::: entry-link
+target = "ref/rule/metamagic"
+title = "Metamagic"
+:::
+
+::: entry-link
+target = "ref/rule/pearls-of-power"
+title = "Pearls of Power"
+:::

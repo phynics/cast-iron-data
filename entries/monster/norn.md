@@ -90,7 +90,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +18
 Combat maneuver defense: 40
 Feats: Combat Expertise, Combat Reflexes, Diehard^B^, Great Fortitude, Improved Great Fortitude, Improved Initiative, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (phantasmal killer)
-Skills: Bluff +23, Craft (cloth) +18, Sense Motive +30, Use Magic Device +23
+Skills: Bluff +23, Craft (cloth) +18, Heal +11, Intimidate +30, Knowledge (all) +18, Perception +30, Perform (oratory) +18, Sense Motive +30, Use Magic Device +23
 Languages: Common, Giant, Sylvan; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (humanoid; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2))
 :::

@@ -87,7 +87,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 16
 Feats: Alertness, Improved Initiative
-Skills: Appraise +7, Bluff +9, Diplomacy +9, Sense Motive +12
+Skills: Appraise +7, Bluff +9, Diplomacy +9, Knowledge (nature) +7, Perception +12, Sense Motive +12
 Languages: Common; _[speak with plants](ref/spell/speak-with-plants),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, ward (bonsai trees and small plants)
 :::

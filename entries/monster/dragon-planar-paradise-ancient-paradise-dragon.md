@@ -94,7 +94,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +46
 Combat maneuver defense: 55 (59 vs. trip)
 Feats: Alertness, Blinding Critical, Critical Focus, Extend Spell, Hover, Improved Critical (bite, claw), Improved Initiative, Multiattack, Persuasive, Power Attack, Quicken Spell, Weapon Focus (bite, claw)
-Skills: Diplomacy +42, Fly +20, Intimidate +42, Knowledge (arcana, history, nobility, planes, religion) +38, Perception +42
+Skills: Diplomacy +42, Fly +20, Heal +38, Intimidate +42, Knowledge (arcana, history, nobility, planes, religion) +38, Perception +42, Sense Motive +42, Spellcraft +38, Survival +38
 Languages: Celestial, Common, Draconic
 Special qualities: graceful flight, heavenly aid, planar infusion (300 ft.), sacred space
 :::

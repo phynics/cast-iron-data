@@ -85,7 +85,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 27
 Feats: Improved Critical (claw), Improved Initiative, Iron Will, Power Attack, Weapon Focus (claw)
-Skills: Climb +16
+Skills: Climb +16, Intimidate +15, Knowledge (planes) +13, Perception +14, Stealth +16, Survival +14, Swim +24
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

@@ -86,7 +86,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 18 (can't be tripped)
 Feats: Improved Initiative, Weapon Finesse, Weapon Focus (BIte)
-Skills: Acrobatics +12, Diplomacy +10, Stealth +8, Swim +18, Use Magic Device +8
+Skills: Acrobatics +12, Diplomacy +10, Knowledge (any one) +7, Linguistics +3, Perception +9, Stealth +8, Swim +18, Use Magic Device +8
 Languages: Aquan, Ekekeh, First Speech
 :::
 

@@ -88,7 +88,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Point-Blank Shot, Precise Shot, Rapid Shot
-Skills: Acrobatics +11, Knowledge (nature) +9, Perception +11
+Skills: Acrobatics +11, Knowledge (nature) +9, Knowledge (religion) +9, Perception +11, Stealth +11, Survival +11 (+14 when following tracks)
 Racial Modifiers: +3 Survival when following tracks
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), [change shape](ref/umr/change-shape) (Large [stag](ref/monster/herd-animal-stag); [beast shape II](ref/spell/beast-shape-2))

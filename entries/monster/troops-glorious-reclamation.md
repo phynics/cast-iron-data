@@ -73,7 +73,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +24 (+26 bull rush)
 Combat maneuver defense: 36 (38 vs. bull rush)
 Feats: Dodge, Great Fortitude, Improved Bull Rush, Improved Initiative, Intimidating Prowess, Iron Will, Lightning Reflexes, Persuasive, Power Attack, Shield Focus, Skill Focus (Perception)
-Skills: Climb +6, Diplomacy +5, Intimidate +36, Perception +27
+Skills: Climb +6, Diplomacy +5, Intimidate +36, Perception +27, Survival +14
 Languages: Common
 :::
 

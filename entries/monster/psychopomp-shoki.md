@@ -88,7 +88,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 32
 Feats: Alertness, Combat Casting, Dodge, Iron Will, Persuasive
-Skills: Bluff +16, Diplomacy +20, Sense Motive +22, Spellcraft +17, Stealth +17
+Skills: Bluff +16, Diplomacy +20, Intimidate +20, Knowledge (arcana, planes) +17, Knowledge (religion) +14, Perception +22, Sense Motive +22, Spellcraft +17, Stealth +17
 Languages: Abyssal, Celestial, Common, Infernal
 Special qualities: spirit touch
 :::

@@ -26,6 +26,16 @@ This section looks at ways to add some variety into your campaign's taverns, inn
 making them into memorable experiences that can liven up the phrase "So, you all meet in a
 tavern..."
 
+::: entry-link
+target = "ref/rule/services"
+title = "Services"
+:::
+
+::: entry-link
+target = "ref/rule/staff-and-patrons"
+title = "Staff and Patrons"
+:::
+
 ### Setting and Quality
 
 One of the first aspects to determine is what sort of setting a tavern presents. Is it small and

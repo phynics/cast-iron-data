@@ -89,7 +89,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +17
 Combat maneuver defense: 33
 Feats: Blind-Fight, Combat Reflexes, Great Fortitude, Improved Critical (claws), Improved Initiative, Multiattack
-Skills: Acrobatics +15, Bluff +15, Climb +16, Diplomacy +15, Sense Motive +15, Spellcraft +10, Stealth +20
+Skills: Acrobatics +15, Bluff +15, Climb +16, Diplomacy +15, Intimidate +15, Knowledge (planes, religion) +13, Perception +13, Sense Motive +15, Spellcraft +10, Stealth +20
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: easy to call, emotional focus, skip between
 :::

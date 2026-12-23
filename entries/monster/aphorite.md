@@ -81,7 +81,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +4
 Combat maneuver defense: 13
 Feats: Iron Will, Weapon Focus (warhammer)
-Skills: Craft (armor) +8, Knowledge (engineering) +6, Perception +2
+Skills: Craft (armor) +8, Knowledge (engineering) +6, Knowledge (planes) +3, Perception +2
 Racial Modifiers: +2 Craft (armor)
 Languages: Celestial, Common
 :::

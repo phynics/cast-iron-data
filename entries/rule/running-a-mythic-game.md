@@ -24,3 +24,53 @@ course, there are also splendorous rewards for the bold mythic adventurer (see
 This section gives guidelines for running a mythic campaign, including a discussion of what makes a
 game mythic, types of mythic games, rules for adjudicating the difficulty of encounters, and
 guidelines for advancing play and fulfilling trials.
+
+::: entry-link
+target = "ref/rule/making-a-mythic-atmosphere"
+title = "Making a Mythic Atmosphere"
+:::
+
+::: entry-link
+target = "ref/rule/different-scales-of-mythic-campaigns"
+title = "Different Scales of Mythic Campaigns"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-story-structure"
+title = "Mythic Story Structure"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-themes"
+title = "Mythic Themes"
+:::
+
+::: entry-link
+target = "ref/rule/designing-encounters-ma"
+title = "Designing Encounters"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-trials"
+title = "Mythic Trials"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-boons"
+title = "Mythic Boons"
+:::
+
+::: entry-link
+target = "ref/rule/recurring-mythic-villains"
+title = "Recurring Mythic Villains"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-flaws"
+title = "Mythic Flaws"
+:::
+
+::: entry-link
+target = "ref/rule/ideas-for-mythic-adventures"
+title = "Ideas for Mythic Adventures"
+:::

@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +23
 Combat maneuver defense: 37 (can't be tripped)
 Feats: Ability Focus (horrific appearance), Combat Reflexes, Improved Initiative, Iron Will, Power Attack, Vital Strike
-Skills: Acrobatics +19, Bluff +19, Climb +19
+Skills: Acrobatics +19, Bluff +19, Climb +19, Knowledge (dungeoneering, planes) +17, Perception +20, Sense Motive +20, Stealth +15, Swim +19
 Languages: Abyssal, Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

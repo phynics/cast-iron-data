@@ -78,7 +78,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +24 (+28 grapple)
 Combat maneuver defense: 35
 Feats: Alertness, Improved Disarm, Improved Initiative, Improved Trip, Iron Will, Lightning Reflexes, Lunge, Power Attack, Toughness
-Skills: Fly +0, Perception +12
+Skills: Fly +0, Perception +12, Sense Motive +6, Stealth +0, Survival +4
 Special qualities: treacherous ground, writhing tendrils
 :::
 

@@ -17,3 +17,18 @@ kind = "none"
 To adjust the rest of the system, use the guidelines below. Generally, an ability or effect that
 would normally grant a bonus on multiple types of skill checks instead grants a bonus on half as
 many, rounded down (minimum 1).
+
+::: entry-link
+target = "ref/rule/bonuses-for-function"
+title = "Bonuses for Function"
+:::
+
+::: entry-link
+target = "ref/rule/prerequisites"
+title = "Prerequisites"
+:::
+
+::: entry-link
+target = "ref/rule/monster-skill-bonuses"
+title = "Monster Skill Bonuses"
+:::

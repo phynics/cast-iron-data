@@ -77,7 +77,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28 (+30 bull rush, +32 overrun)
 Combat maneuver defense: 43 (45 vs. bull rush or overrun, 47 vs. trip)
 Feats: Animal Affinity, Charge Through, Combat Reflexes, Endurance, Greater Overrun, Improved Bull Rush, Improved Overrun, Intimidating Prowess, Iron Will, Lightning Reflexes, Mounted Combat, Power Attack
-Skills: Handle Animal +15, Ride +30, Stealth +3
+Skills: Handle Animal +15, Intimidate +36, Perception +16, Ride +30, Stealth +3
 Racial Modifiers: +4 Stealth
 Languages: Common, Giant, Goblin
 :::

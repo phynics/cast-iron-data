@@ -82,7 +82,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 31
 Feats: Alertness, Blind-Fight, Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Power Attack
-Skills: Bluff +10, Intimidate +9, Perception +20
+Skills: Bluff +10, Intimidate +9, Perception +20, Profession (soothsayer) +16, Sense Motive +17, Survival +8
 Racial Modifiers: +8 Perception
 Languages: Common, Cyclops, Giant
 Special qualities: greater flash of insight, protective foresight

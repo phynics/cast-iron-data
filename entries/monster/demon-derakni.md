@@ -86,7 +86,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +20
 Combat maneuver defense: 36 (44 vs. trip)
 Feats: Flyby Attack, Improved Critical (sting), Improved Initiative, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (summon swarm)
-Skills: Acrobatics +20, Fly +22, Perception +25
+Skills: Acrobatics +20, Fly +22, Perception +25, Stealth +16, Survival +17
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

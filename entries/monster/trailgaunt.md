@@ -76,7 +76,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 12
 Feats: Improved Initiative, Step Up
-Skills: Climb +10, Perception +7
+Skills: Climb +10, Perception +7, Stealth +7, Survival +4 (+12 following tracks)
 Racial Modifiers: +4 Stealth, +8 Survival following tracks
 Languages: Common
 Special qualities: sudden lunge, sure stride

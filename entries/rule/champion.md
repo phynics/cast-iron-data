@@ -35,6 +35,21 @@ champion is an excellent way to augment their abilities.
 **Bonus Hit Points:** Whenever you gain a champion tier, you gain 5 bonus hit points. These hit
 points stack with themselves, and don't affect your overall Hit Dice or other statistics.
 
+::: entry-link
+target = "ref/rule/champion-1"
+title = "1st-Tier Champion Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/champion-3"
+title = "3rd-Tier Champion Path Abilities"
+:::
+
+::: entry-link
+target = "ref/rule/champion-6"
+title = "6th-Tier Champion Path Abilities"
+:::
+
 ### Path Features
 
 As you increase in tier, you gain the following abilities.

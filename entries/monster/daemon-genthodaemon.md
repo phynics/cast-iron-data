@@ -89,7 +89,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 21
 Feats: Power Attack, Weapon Focus (bite), Weapon Focus (claws)
-Skills: Fly +7, Intimidate +11, Knowledge (engineering) +9, Perception +10, Stealth +5
+Skills: Fly +7, Intimidate +11, Knowledge (engineering) +9, Knowledge (planes) +9, Perception +10, Stealth +5
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

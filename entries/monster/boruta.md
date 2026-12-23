@@ -91,7 +91,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 26
 Feats: Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Improved Iron Will, Mobility, Natural Spell
-Skills: Perception +20
+Skills: Perception +20, Stealth +19, Survival +17
 Languages: Common, Sylvan
 Special qualities: treespeech, wild shape
 :::

@@ -76,7 +76,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 28 (32 vs. trip)
 Feats: Combat Reflexes, Improved Critical (bite), Improved Initiative, Iron Will, Weapon Finesse
-Skills: Acrobatics +10 (+14 when jumping), Bluff +9, Climb +8, Knowledge (geography) +5, Perception +10
+Skills: Acrobatics +10 (+14 when jumping), Bluff +9, Climb +8, Knowledge (geography) +5, Perception +10, Stealth +15, Survival +8
 Racial Modifiers: +4 Acrobatics when jumping, +4 Bluff, +4 Stealth
 Languages: Common
 Special qualities: far wanderer

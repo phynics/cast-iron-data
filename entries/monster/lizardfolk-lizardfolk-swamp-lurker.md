@@ -74,7 +74,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 23
 Feats: Aquatic Adaption, Dangerous Tail, Endurance, Improved Initiative, Improved Natural Attack (claw), Point-Blank Shot, Swift Swimmer, Weapon Focus (claw)
-Skills: Acrobatics +5, Climb +14, Handle Animal +3, Heal +6
+Skills: Acrobatics +5, Climb +14, Handle Animal +3, Heal +6, Knowledge (nature) +6, Perception +12, Stealth +11, Survival +12, Swim +19
 Racial Modifiers: +4 Acrobatics
 Languages: Draconic
 Special qualities: [favored terrain](ref/ability/favored-terrain) (swamp +2), [hold breath](ref/umr/hold-breath), hunter's bond (companions), track +3, [wild empathy](ref/ability/wild-empathy) +6, [woodland stride](ref/ability/woodland-stride)

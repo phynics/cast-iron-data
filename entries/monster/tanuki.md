@@ -83,7 +83,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Two-Weapon Defense, Two-Weapon Fighting, Weapon Focus (quarterstaff)
-Skills: Bluff +7, Diplomacy +6, Perform (percussion) +8, Sense Motive +4, Spellcraft +4, Stealth +10
+Skills: Bluff +7, Diplomacy +6, Knowledge (nature) +5, Perception +8, Perform (percussion) +8, Sense Motive +4, Spellcraft +4, Stealth +10
 Languages: Common, Tanuki
 Special qualities: [change shape](ref/umr/change-shape) (raccoon; [beast shape II](ref/spell/beast-shape-2)), sake affinity
 :::

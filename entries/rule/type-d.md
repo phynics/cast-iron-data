@@ -53,3 +53,18 @@ used is specified by the reward.
 |25,000 gp|Five greater major scrolls, greater medium wand|
 |30,000 gp|6d6 pp, four greater major potions, three greater major scrolls, greater major wand|
 |50,000 gp|8d4 × 10 pp, four greater major scrolls, two greater major wands|
+
+::: entry-link
+target = "ref/rule/type-d-potions-and-oils"
+title = "Random Potions and Oils"
+:::
+
+::: entry-link
+target = "ref/rule/type-d-scrolls"
+title = "Random Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/type-d-wands"
+title = "Random Wands"
+:::

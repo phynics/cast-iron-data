@@ -98,7 +98,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Arcane Strike, Combat Casting, Eschew Materials, Weapon Finesse
-Skills: Bluff +12, Disguise +12, Sense Motive +12, Spellcraft +15, Stealth +11, Use Magic Device +12
+Skills: Bluff +12, Disguise +12, Fly +11, Intimidate +9, Knowledge (arcana, planes) +15, Knowledge (religion) +12, Perception +12, Sense Motive +12, Spellcraft +15, Stealth +11, Use Magic Device +12
 Languages: Abyssal, Aklo, Aquan, Auran, Common, Draconic, Ignan, Infernal, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

@@ -88,7 +88,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Alertness, Blind-Fight, Improved Initiative, Iron Will
-Skills: Bluff +14, Diplomacy +14, Perform (oratory) +14, Sense Motive +16, Stealth +12
+Skills: Bluff +14, Diplomacy +14, Escape Artist +9, Heal +14, Intimidate +14, Knowledge (planes) +14, Perception +16, Perform (oratory) +14, Sense Motive +16, Stealth +12
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: shadow traveler
 :::

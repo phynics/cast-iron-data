@@ -82,7 +82,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Power Attack
-Skills: Climb +7
+Skills: Climb +7, Handle Animal +5, Perception +6, Survival +6, Swim +7
 Racial Modifiers: +2 Handle Animal
 Languages: Common
 Special qualities: change shape, track +1, [wild empathy](ref/ability/wild-empathy) +2

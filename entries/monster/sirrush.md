@@ -89,7 +89,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +42 (+44 bull rush)
 Combat maneuver defense: 59 (61 vs. bull rush, 67 vs. trip)
 Feats: Awesome Blow, Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Hover, Improved Bull Rush, Improved Critical (bite, claw), Mobility, Power Attack, Wingover
-Skills: Acrobatics +34, Diplomacy +37, Sense Motive +38, Spellcraft +36, Use Magic Device +37
+Skills: Acrobatics +34, Diplomacy +37, Fly +31, Intimidate +37, Knowledge (arcana, planes, religion) +36, Perception +38, Sense Motive +38, Spellcraft +36, Use Magic Device +37
 Languages: Celestial, Common, Draconic
 Special qualities: martyr's blessing
 :::

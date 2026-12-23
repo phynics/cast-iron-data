@@ -43,6 +43,51 @@ while others require that you take other racial traits or qualities before you t
 
 **Special:** This includes additional facts about the racial trait.
 
+::: entry-link
+target = "ref/rule/ability-score-racial-traits"
+title = "Ability Score Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/defense-racial-traits"
+title = "Defense Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/feat-and-skill-traits"
+title = "Feat and Skill Traits"
+:::
+
+::: entry-link
+target = "ref/rule/magical-racial-traits"
+title = "Magical Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/movement-racial-traits"
+title = "Movement Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/offensive-racial-traits"
+title = "Offensive Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/senses-racial-traits"
+title = "Senses Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/weakness-racial-traits"
+title = "Weakness Racial Traits"
+:::
+
+::: entry-link
+target = "ref/rule/other-racial-traits"
+title = "Other Racial Traits"
+:::
+
 ### Humanoid Subtype as Prerequisites
 
 There are a number of racial traits that require a certain humanoid subtype as a prerequisite. This

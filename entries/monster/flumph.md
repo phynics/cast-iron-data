@@ -73,7 +73,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +0
 Combat maneuver defense: 13
 Feats: Weapon Finesse
-Skills: Diplomacy +2, Sense Motive +3, Stealth +11
+Skills: Diplomacy +2, Fly +18, Perception +7, Sense Motive +3, Stealth +11
 Languages: Aklo, Common
 :::
 

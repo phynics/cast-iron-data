@@ -39,3 +39,93 @@ kind = "none"
 |46-60|Uncommon|arcane scroll|
 |61-90|Common|divine scroll|
 |91-100|Uncommon|divine scroll|
+
+::: entry-link
+target = "ref/rule/tds-0-1-arcane"
+title = "0- and 1st-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-2-arcane"
+title = "2nd-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-3-arcane"
+title = "3rd-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-4-arcane"
+title = "4th-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-5-arcane"
+title = "5th-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-6-arcane"
+title = "6th-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-7-arcane"
+title = "7th-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-8-arcane"
+title = "8th-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-9-arcane"
+title = "9th-Level Arcane Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-0-1-divine"
+title = "0- and 1st-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-2-divine"
+title = "2nd-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-3-divine"
+title = "3rd-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-4-divine"
+title = "4th-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-5-divine"
+title = "5th-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-6-divine"
+title = "6th-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-7-divine"
+title = "7th-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-8-divine"
+title = "8th-Level Divine Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/tds-9-divine"
+title = "9th-Level Divine Scrolls"
+:::

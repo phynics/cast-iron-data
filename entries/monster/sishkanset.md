@@ -84,7 +84,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +14
 Combat maneuver defense: 29 (can't be tripped)
 Feats: Dodge, Flyby Attack, Iron Will, Stealthy, Toughness
-Skills: Escape Artist +6, Fly +25, Intimidate +12, Perception +15
+Skills: Escape Artist +6, Fly +25, Intimidate +12, Perception +15, Stealth +21, Survival +15
 Languages: Common
 Special qualities: eavesdropper's veil, insidious winds
 :::

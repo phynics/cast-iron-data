@@ -87,7 +87,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +45
 Combat maneuver defense: 58
 Feats: Awesome Blow, Cleave, Critical Focus, Improved Bull Rush, Improved Critical (longsword), Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, Staggering Critical, Vital Strike
-Skills: Climb +34, Intimidate +45, Perception +32
+Skills: Climb +34, Intimidate +45, Perception +32, Survival +32
 Languages: Abyssal, Common, Giant
 :::
 

@@ -80,7 +80,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +22
 Combat maneuver defense: 34
 Feats: Catch Off-Guard, Cleave, Great Cleave, Point-Blank Shot, Power Attack, Precise Shot, Self-Sufficient
-Skills: Climb +14, Intimidate +6, Perception +8
+Skills: Climb +14, Heal +7, Intimidate +6, Perception +8, Survival +9
 Languages: Common, Giant
 Special qualities: oversized weapon, vermin empathy +14
 :::

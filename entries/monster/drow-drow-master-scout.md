@@ -94,7 +94,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +8
 Combat maneuver defense: 23
 Feats: Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (short sword)
-Skills: Acrobatics +15, Climb +10
+Skills: Acrobatics +15, Climb +10, Disable Device +13, Knowledge (dungeoneering) +9, Knowledge (geography) +2, Knowledge (local) +7, Linguistics +5, Perception +14, Sense Motive +9, Stealth +15, Survival +7, Swim +9
 Languages: Common, Dwarven, Elven, Undercommon
 Special qualities: [poison use](ref/ability/poison-use), rogue talents ([bleeding attack](ref/talent/bleeding-attack) +4, [fast stealth](ref/talent/fast-stealth), [sniper's eye](ref/talent/snipers-eye), [surprise attack](ref/talent/surprise-attack))
 Combat gear: +1 flaming arrows (4), +1 frost arrows (4), +1 shock arrows (4), potion of cat's grace, potion of cure moderate wounds, potion of invisibility, drow poison (4)

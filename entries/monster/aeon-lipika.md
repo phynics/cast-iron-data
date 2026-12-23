@@ -88,7 +88,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +30
 Combat maneuver defense: 53
 Feats: Combat Casting, Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved Critical (force blast), Improved Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Mobility
-Skills: Bluff +33, Diplomacy +30, Sense Motive +34, Spellcraft +20
+Skills: Bluff +33, Diplomacy +30, Fly +41, Intimidate +30, Knowledge (arcana, history, nobility, planes, religion) +45, Knowledge (dungeoneering, engineering, geography, local, nature) +20, Perception +34, Sense Motive +34, Spellcraft +20
 Languages: _envisaging_
 Special qualities: extension of all, void form
 :::

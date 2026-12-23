@@ -88,7 +88,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +34
 Combat maneuver defense: 51
 Feats: Alertness, Cleave, Combat Casting, Combat Reflexes, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cloudkill), Flyby Attack, Great Cleave, Improved Initiative, Intimidating Prowess, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-Like Ability (ray of enfeeblement)
-Skills: Acrobatics +35 (+39 when jumping), Bluff +28, Diplomacy +28, Sense Motive +36, Spellcraft +29, Use Magic Device +30
+Skills: Acrobatics +35 (+39 when jumping), Bluff +28, Diplomacy +28, Fly +35, Intimidate +42, Knowledge (arcana) +23, Knowledge (planes) +15, Knowledge (religion) +15, Perception +36, Sense Motive +36, Spellcraft +29, Use Magic Device +30
 Languages: Abyssal, Celestial, Common
 Special qualities: heretical soul
 :::

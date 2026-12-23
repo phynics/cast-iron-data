@@ -92,7 +92,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +9
 Combat maneuver defense: 24
 Feats: Corpse Companion, Endurance, Improved Natural Attack (claw), Point-Blank Shot, Rapid Shot, Weapon Finesse, Weapon Focus (claw)
-Skills: Acrobatics +13 (+17 when jumping), Climb +13
+Skills: Acrobatics +13 (+17 when jumping), Climb +13, Disable Device +13, Perception +14, Stealth +16, Survival +14, Swim +9
 Languages: Common, Undercommon
 Special qualities: [favored terrain](ref/ability/favored-terrain) (underground +2), hunter's bond (animal), track +3, [wild empathy](ref/ability/wild-empathy) +10
 Combat gear: +1 human-bane arrows (3), +1 seeking arrows (2), potion of inflict moderate wounds, wand of greater magic fang (12 charges)

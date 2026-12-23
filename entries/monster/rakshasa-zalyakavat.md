@@ -89,7 +89,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +21
 Combat maneuver defense: 38
 Feats: Acrobatic Steps, Combat Reflexes, Dodge, Improved Critical (urumi), Improved Initiative, Iron Will, Nimble Moves, Quick Draw, Weapon Focus (urumi)
-Skills: Acrobatics +26 (+30 when jumping), Bluff +26, Disguise +30, Sense Motive +24, Spellcraft +20, Stealth +26
+Skills: Acrobatics +26 (+30 when jumping), Bluff +26, Disguise +30, Knowledge (arcana, local) +23, Perception +24, Sense Motive +24, Spellcraft +20, Stealth +26
 Racial Modifiers: +4 Bluff, +8 Disguise
 Languages: Common, Infernal, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), inconspicuous urumi, urumi affinity

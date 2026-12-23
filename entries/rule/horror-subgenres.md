@@ -36,3 +36,38 @@ her own adventures.
 
 **Advanced Plots:** Advanced plots are more complex, and can serve as the basis for entire
 campaigns. Again, they can be used to inspire unique adventures.
+
+::: entry-link
+target = "ref/rule/body-horror"
+title = "Body Horror"
+:::
+
+::: entry-link
+target = "ref/rule/cosmic-horror"
+title = "Cosmic Horror"
+:::
+
+::: entry-link
+target = "ref/rule/dark-fantasy"
+title = "Dark Fantasy"
+:::
+
+::: entry-link
+target = "ref/rule/ghost-story"
+title = "Ghost Story"
+:::
+
+::: entry-link
+target = "ref/rule/gothic-horror"
+title = "Gothic Horror"
+:::
+
+::: entry-link
+target = "ref/rule/psychological-horror"
+title = "Psychological Horror"
+:::
+
+::: entry-link
+target = "ref/rule/slasher-horror"
+title = "Slasher Horror"
+:::

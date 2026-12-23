@@ -77,7 +77,7 @@ Base attack bonus: +14
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Dodge, Improved Iron Will, Improved Sunder, Iron Will, Mobility, Power Attack, Step Up
-Skills: Acrobatics +20, Fly +35, Intimidate +18, Knowledge (planes) +18, Linguistics +4, Perception +18
+Skills: Acrobatics +20, Fly +35, Intimidate +18, Knowledge (planes) +18, Linguistics +4, Perception +18, Stealth +39 (+47 in sand), Survival +18
 Racial Modifiers: +8 Stealth in sand
 Languages: Aquan, Auran, Common, Ignan, Terran
 Special qualities: [change shape](ref/umr/change-shape) (humanoid form or sandstorm form; [polymorph](ref/spell/polymorph))

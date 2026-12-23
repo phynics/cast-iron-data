@@ -96,7 +96,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +5
 Combat maneuver defense: 17
 Feats: Alertness, Combat Casting, Eschew Materials, Greater Spell Focus (divination), Improved Initiative, Iron Will, Spell Focus (divination), Spell Focus (enchantment)
-Skills: Bluff +18, Intimidate +16, Knowledge (arcana) +15, Perception +9, Sense Motive +1, Spellcraft +15, Swim +7, Use Magic Device +17
+Skills: Bluff +18, Intimidate +16, Knowledge (arcana) +15, Knowledge (dungeoneering) +10, Perception +9, Sense Motive +1, Spellcraft +15, Swim +7, Use Magic Device +17
 Languages: Aboleth, Aklo, Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious), bloodline arcana (+50% duration on polymorphs)
 Combat gear: potion of bull's strength, potion of eagle's splendor, potion of invisibility, potion of nondetection, scroll of mind fog, scroll of teleport, wand of mage armor (12 charges), wand of magic missile (CL 9th, 22 charges), greenblood oil (3 doses)

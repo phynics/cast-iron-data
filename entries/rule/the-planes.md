@@ -25,6 +25,16 @@ Although the number of planes is limited only by imagination, they can all be ca
 general types: the Material Plane, the transitive planes, the Inner Planes, the Outer Planes, and
 the countless demiplanes.
 
+::: entry-link
+target = "ref/rule/layered-planes"
+title = "Layered Planes"
+:::
+
+::: entry-link
+target = "ref/rule/how-planes-interact"
+title = "How Planes Interact"
+:::
+
 ### Material Plane
 
 The Material Plane tends to be the most Earth-like of all planes and operates under the same set of

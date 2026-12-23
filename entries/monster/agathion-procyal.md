@@ -82,7 +82,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +11 (+15 dirty trick)
 Combat maneuver defense: 23 (25 vs. dirty trick)
 Feats: Combat Expertise, Deceitful, Greater Dirty Trick, Improved Dirty Trick, Spell Penetration
-Skills: Bluff +20, Diplomacy +16, Disguise +20, Perform (act) +16, Sense Motive +16, Sleight of Hand +15, Stealth +15
+Skills: Bluff +20, Diplomacy +16, Disguise +20, Knowledge (local) +14, Knowledge (planes) +17, Perception +16, Perform (act) +16, Sense Motive +16, Sleight of Hand +15, Stealth +15
 Languages: Celestial, Common, Draconic, Halfling; _speak with animals, truespeech_
 Special qualities: fabricated forgery, imitator
 :::

@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7
 Combat maneuver defense: 20
 Feats: Iron Will, Point-Blank Shot, Skill Focus (Knowledge \[any one\])
-Skills: Craft (bookbinding) +11, Diplomacy +11, Disable Device +11, Knowledge (any one) +14, Linguistics +11, Perception +10
+Skills: Craft (bookbinding) +11, Diplomacy +11, Disable Device +11, Knowledge (any one) +14, Linguistics +11, Perception +10, Sense Motive +10, Spellcraft +11, Survival +10
 Languages: Celestial, Draconic, Infernal, any 5 others; _truespeech_
 Special qualities: codex
 :::

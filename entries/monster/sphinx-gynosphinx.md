@@ -80,7 +80,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +19
 Combat maneuver defense: 30 (34 vs. trip)
 Feats: Alertness, Combat Casting, Hover, Improved Critical (claw), Improved Initiative, Iron Will
-Skills: Bluff +14, Diplomacy +14, Sense Motive +19, Spellcraft +12
+Skills: Bluff +14, Diplomacy +14, Fly +7, Intimidate +14, Knowledge (any two) +6, Perception +21, Sense Motive +19, Spellcraft +12
 Languages: Common, Draconic, Sphinx
 :::
 

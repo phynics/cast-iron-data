@@ -46,6 +46,66 @@ gameplay and interaction with NPCs associated with the organization. Additional 
 to earn affiliation is presented in each group's section, along with a short example encounter GMs
 can use as inspiration for setting up the attempt to affiliate with the group.
 
+::: entry-link
+target = "ref/rule/aff-swordmasters"
+title = "Swordmasters"
+:::
+
+::: entry-link
+target = "ref/rule/aff-thieves"
+title = "Thieves' Guild"
+:::
+
+::: entry-link
+target = "ref/rule/aff-i-tradition"
+title = "Inheritors of the Ancients"
+:::
+
+::: entry-link
+target = "ref/rule/aff-vangard"
+title = "Vangard of Liberty"
+:::
+
+::: entry-link
+target = "ref/rule/aff-scarred-ladies"
+title = "The Scarred Ladies"
+:::
+
+::: entry-link
+target = "ref/rule/aff-monasteries"
+title = "Elemental Monasteries"
+:::
+
+::: entry-link
+target = "ref/rule/aff-lights"
+title = "Lights in the Dark"
+:::
+
+::: entry-link
+target = "ref/rule/aff-i-school"
+title = "The Ancient School"
+:::
+
+::: entry-link
+target = "ref/rule/aff-beast-riders"
+title = "Beast-Riding Barbarian Tribes"
+:::
+
+::: entry-link
+target = "ref/rule/aff-assassins"
+title = "Cult of the Assassin"
+:::
+
+::: entry-link
+target = "ref/rule/aff-animists"
+title = "Dwarven Animists"
+:::
+
+::: entry-link
+target = "ref/rule/aff-storms"
+title = "Storm Seekers"
+:::
+
 ### Affiliations for Adventuring Parties
 
 At the GM's discretion, an entire adventuring party can have a group affiliation. In such a case,

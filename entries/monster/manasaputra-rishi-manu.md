@@ -92,7 +92,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +22
 Combat maneuver defense: 53
 Feats: Blind-Fight, Combat Reflexes, Dazzling Display, Dodge, Improved Initiative, Mobility, Shatter Defenses, Weapon Focus (rishi scepter), Wind Stance
-Skills: Acrobatics +24, Diplomacy +25, Sense Motive +26
+Skills: Acrobatics +24, Diplomacy +25, Fly +14, Intimidate +22, Knowledge (any one) +24, Knowledge (history, local, planes) +24, Perception +26, Sense Motive +26
 Languages: Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: formless, [no breath](ref/umr/no-breath), planetary bond, positive energy affinity, subjective appearance
 :::

@@ -81,3 +81,53 @@ considered the creator for the purpose of determinations where the creator's lev
 **Cost:** This is the cost in gold pieces to create the item. Generally this cost is equal to half
 the price of an item, but additional material components might increase this number. The cost to
 create includes the costs derived from the base cost plus the costs of the components.
+
+::: entry-link
+target = "ref/rule/extradimensional-spaces"
+title = "Extradimensional Spaces"
+:::
+
+::: entry-link
+target = "ref/rule/magic-armor"
+title = "Magic Armor"
+:::
+
+::: entry-link
+target = "ref/rule/magic-weapons"
+title = "Magic Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/potions"
+title = "Potions"
+:::
+
+::: entry-link
+target = "ref/rule/rings"
+title = "Rings"
+:::
+
+::: entry-link
+target = "ref/rule/rods"
+title = "Rods"
+:::
+
+::: entry-link
+target = "ref/rule/scrolls"
+title = "Scrolls"
+:::
+
+::: entry-link
+target = "ref/rule/staves"
+title = "Staves"
+:::
+
+::: entry-link
+target = "ref/rule/wands"
+title = "Wands"
+:::
+
+::: entry-link
+target = "ref/rule/wondrous-items"
+title = "Wondrous Items"
+:::

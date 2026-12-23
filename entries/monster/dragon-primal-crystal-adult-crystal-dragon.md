@@ -92,7 +92,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +20
 Combat maneuver defense: 31 (35 vs. trip)
 Feats: Deceitful, Great Fortitude, Improved Critical (bite), Lightning Reflexes, Multiattack, Power Attack, Weapon Focus (bite)
-Skills: Bluff +26, Climb +30, Intimidate +22, Knowledge (dungeoneering) +19, Perception +19, Sense Motive +19, Stealth +13
+Skills: Bluff +26, Climb +30, Disguise +23, Fly +11, Intimidate +22, Knowledge (dungeoneering) +19, Perception +19, Sense Motive +19, Stealth +13
 Languages: Common, Draconic, Terran, Undercommon
 Special qualities: razor sharp
 :::

@@ -85,7 +85,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +23
 Combat maneuver defense: 37
 Feats: Cleave, Combat Reflexes, Great Cleave, Great Fortitude, Improved Critical (bite, claw), Improved Initiative, Power Attack
-Skills: Perception +22
+Skills: Perception +22, Sense Motive +19, Stealth +23, Survival +22
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [alter self](ref/spell/alter-self))
 :::

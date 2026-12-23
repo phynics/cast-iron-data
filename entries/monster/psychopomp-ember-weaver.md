@@ -85,7 +85,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +15
 Combat maneuver defense: 30
 Feats: Ability Focus (suggestion), Dodge, Flyby Attack, Mobility, Toughness
-Skills: Acrobatics +19, Fly +23, Knowledge (geography, planes) +18, Perception +19
+Skills: Acrobatics +19, Fly +23, Knowledge (geography) +18, Knowledge (planes) +18, Knowledge (religion) +18, Perception +19, Sense Motive +19, Spellcraft +18, Survival +19
 Languages: Abyssal, Celestial, Infernal
 Special qualities: spirit touch
 :::

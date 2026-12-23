@@ -29,3 +29,33 @@ identify magic, identify monsters (constructs, dragons, and magical beasts), lea
 **Specialist Wizards:** If you're a specialist wizard, you gain a +2 bonus on Spellcraft checks to
 identify, learn, and prepare spells from your chosen school. However, you take a -5 penalty on
 similar checks concerning spells from your opposition schools.
+
+::: entry-link
+target = "ref/rule/activate-magic-items"
+title = "Activate Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/craft-magic-items-pu"
+title = "Craft Magic Items"
+:::
+
+::: entry-link
+target = "ref/rule/identify-magic"
+title = "Identify Magic"
+:::
+
+::: entry-link
+target = "ref/rule/identify-monsters-spellcraft"
+title = "Identify Monsters (Spellcraft)"
+:::
+
+::: entry-link
+target = "ref/rule/learn-or-borrow-spells"
+title = "Learn or Borrow Spells"
+:::
+
+::: entry-link
+target = "ref/rule/recall-knowledge-spellcraft"
+title = "Recall Knowledge (Spellcraft)"
+:::

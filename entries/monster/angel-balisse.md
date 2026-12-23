@@ -89,7 +89,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 26
 Feats: Dodge, Improved Initiative, Lightning Reflexes, Mobility, Power Attack
-Skills: Acrobatics +15, Diplomacy +17, Sense Motive +16
+Skills: Acrobatics +15, Diplomacy +17, Fly +19, Knowledge (planes) +14, Knowledge (religion) +14, Perception +16, Sense Motive +16
 Languages: Celestial, Draconic, Infernal; _truespeech_
 :::
 

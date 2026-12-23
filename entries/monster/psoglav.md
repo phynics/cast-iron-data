@@ -80,7 +80,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +24 (+28 sunder)
 Combat maneuver defense: 43 (45 vs. sunder)
 Feats: Combat Reflexes, Dodge, Greater Sunder, Improved Critical (bite), Improved Sunder, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (blur)
-Skills: Acrobatics +23, Perception +20
+Skills: Acrobatics +23, Perception +20, Stealth +26, Survival +20
 Languages: Common, Undercommon
 :::
 

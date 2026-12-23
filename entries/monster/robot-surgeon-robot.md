@@ -81,7 +81,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +24
 Combat maneuver defense: 41 (45 vs. trip)
 Feats: Bleeding Critical, Blinding Critical, Critical Focus, Improved Critical (integrated surgical laser), Improved Critical (scalpel), Improved Critical (syringe), Improved Initiative, Vital Strike, Weapon Finesse
-Skills: Disable Device +11, Heal +27, Knowledge (engineering, local) +15, Perception +22, Sense Motive +9
+Skills: Disable Device +11, Heal +27, Knowledge (engineering) +15, Knowledge (local) +15, Knowledge (nature) +15, Perception +22, Sense Motive +9
 Racial Modifiers: +8 Heal
 Languages: Androffan, Common, Hallit
 Special qualities: master surgeon, specialized programming

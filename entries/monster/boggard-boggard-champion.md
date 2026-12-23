@@ -79,7 +79,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 23
 Feats: Improved Initiative, Lightning Reflexes, Power Attack, Toughness, Vital Strike, Weapon Focus (terbutje), Weapon Specialization (terbutje)
-Skills: Acrobatics +2 (+18 when jumping), Climb +6
+Skills: Acrobatics +2 (+18 when jumping), Climb +6, Intimidate +6, Perception +5, Stealth +0 (+8 in swamps), Survival +8, Swim +10
 Languages: Boggard
 Special qualities: armor training 1, [hold breath](ref/umr/hold-breath), swamp stride
 Combat gear: potion of bull's strength, potion of cure serious wounds

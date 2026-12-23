@@ -74,7 +74,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 14
 Feats: Point-Blank Shot, Precise Shot, Throw Anything^B^
-Skills: Climb +14, Perception +2, Stealth +10
+Skills: Climb +14, Fly +0, Perception +2, Stealth +10
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Polyglot
 :::

@@ -86,7 +86,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +11
 Combat maneuver defense: 22
 Feats: Agile Maneuvers, Combat Casting, Iron Will, Skill Focus (Stealth), Stealthy, Vital Strike, Weapon Focus (longsword)
-Skills: Acrobatics +21 (+25 when jumping), Bluff +21, Escape Artist +25, Intimidate +18, Knowledge (nature) +20, Perception +18, Sense Motive +18, Sleight of Hand +21, Stealth +31
+Skills: Acrobatics +21 (+25 when jumping), Bluff +21, Escape Artist +25, Intimidate +18, Knowledge (nature) +20, Knowledge (planes) +17, Perception +18, Sense Motive +18, Sleight of Hand +21, Stealth +31
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Aklo, Common, Elven, Sylvan
 :::

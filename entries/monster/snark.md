@@ -71,7 +71,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -3
 Combat maneuver defense: 2
 Feats: Weapon Finesse
-Skills: Acrobatics +0, Climb +13, Perception +5, Stealth +17
+Skills: Acrobatics +0, Climb +13, Fly +3, Perception +5, Stealth +17
 Racial Modifiers: +4 Climb, +4 Stealth
 Special qualities: bioluminescence
 :::

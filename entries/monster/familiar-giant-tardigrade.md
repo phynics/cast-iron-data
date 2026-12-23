@@ -74,7 +74,7 @@ Ability scores: Str 2, Dex 12, Con 17, Int -, Wis 10, Cha 2
 Base attack bonus: +0
 Combat maneuver bonus: -3
 Combat maneuver defense: 3 (15 vs. trip)
-Skills: Climb +9
+Skills: Climb +9, Swim +9
 Special qualities: [amphibious](ref/umr/amphibious)
 :::
 

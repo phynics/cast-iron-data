@@ -68,3 +68,23 @@ The defender loses any Dexterity bonus to AC.
 ###### ^5^ {#footnote-5}
 
 The defender is denied his Dexterity bonus to his Armor Class.
+
+::: entry-link
+target = "ref/rule/cover"
+title = "Cover"
+:::
+
+::: entry-link
+target = "ref/rule/concealment"
+title = "Concealment"
+:::
+
+::: entry-link
+target = "ref/rule/flanking"
+title = "Flanking"
+:::
+
+::: entry-link
+target = "ref/rule/helpless-defenders"
+title = "Helpless Defenders"
+:::

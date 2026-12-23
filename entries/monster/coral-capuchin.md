@@ -79,7 +79,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 11
 Feats: Weapon Finesse
-Skills: Climb +6, Fly +11
+Skills: Climb +6, Fly +11, Sleight of Hand +8, Stealth +15 (+19 in coral reefs), Swim +6
 Racial Modifiers: +4 Sleight of Hand, +4 Stealth in coral reefs
 Languages: Common (generally knows only a dozen or so words)
 Special qualities: [amphibious](ref/umr/amphibious)

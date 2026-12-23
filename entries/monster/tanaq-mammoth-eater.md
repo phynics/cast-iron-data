@@ -99,7 +99,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +32
 Combat maneuver defense: 51 (54 vs. movement effects)
 Feats: Bloody Assault, Combat Reflexes, Divine Interference, Dodge, Improved Bull Rush, Improved Initiative, Lightning Reflexes, Natural Spell, Power Attack, Powerful Shape, Self-Sufficient, Shot on the Run, Vital Strike, Weapon Focus (spear)
-Skills: Climb +28 (+33 in mountains), Knowledge (nature) +16, Perception +23 (+28 in mountains), Use Magic Device +13
+Skills: Climb +28 (+33 in mountains), Heal +27, Knowledge (nature) +16, Knowledge (religion) +14, Perception +23 (+28 in mountains), Stealth +9 (+14 in mountains), Survival +29 (+34 in mountains), Use Magic Device +13
 Languages: Common, Giant
 Special qualities: mountaineer, nature bond (Arctic domain), nature sense, spire walker, spirit summoning, sure-footed, [wild empathy](ref/ability/wild-empathy) +13
 Combat gear: scroll of hide campsite, wand of neutralize poison (5 charges), wand of speak with animals (13 charges)

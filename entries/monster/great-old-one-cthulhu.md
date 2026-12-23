@@ -94,7 +94,7 @@ Base attack bonus: +27
 Combat maneuver bonus: +58 (+60 bull rush, +62 grapple or sunder)
 Combat maneuver defense: 97 (99 vs. bull rush or sunder)
 Feats: Ability Focus (nightmare), Awesome Blow, Combat Reflexes, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Greater Vital Strike, Hover, Improved Bull Rush, Improved Critical (claw), Improved Critical (tentacle), Improved Sunder, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Staggering Critical, Vital Strike
-Skills: Fly +36, Use Magic Device +48
+Skills: Fly +36, Knowledge (arcana) +49, Knowledge (dungeoneering, engineering, geography, history, nature, planes, religion) +46, Perception +52, Sense Motive +49, Spellcraft +49, Swim +70, Use Magic Device +48
 Languages: Aklo; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), greater starflight, otherworldly insight
 Faith: Cthulhu

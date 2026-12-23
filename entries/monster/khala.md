@@ -91,7 +91,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +29 (+33 grapple)
 Combat maneuver defense: 45 (can't be tripped)
 Feats: Alertness, Critical Focus, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (ice storm), Flyby Attack, Improved Critical (bite), Improved Initiative, Multiattack, Power Attack, Staggering Critical, Stunning Critical
-Skills: Appraise +27, Bluff +28, Diplomacy +28, Fly +29, Intimidate +28, Knowledge (geography, local) +27, Perception +30
+Skills: Appraise +27, Bluff +28, Diplomacy +28, Fly +29, Intimidate +28, Knowledge (geography) +27, Knowledge (local) +27, Knowledge (nature) +27, Perception +30, Sense Motive +30, Stealth +23, Survival +26
 Languages: Abyssal, Aquan, Common, Draconic, Giant, Goblin
 :::
 

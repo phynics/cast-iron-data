@@ -78,7 +78,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
 Feats: Dodge, Mobility, Power Attack
-Skills: Acrobatics +9, Perception +5
+Skills: Acrobatics +9, Perception +5, Survival +8
 Languages: Gnoll
 Special qualities: [trapfinding](ref/ability/trapfinding) +1
 Combat gear: 2 potion of cure light wounds, 2 alchemist's fire, 2 tanglefoot bags

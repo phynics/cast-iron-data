@@ -68,7 +68,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5 (+9 grapple)
 Combat maneuver defense: 17 (21 vs. trip)
 Feats: Great Fortitude, Skill Focus (Perception)
-Skills: Climb +7
+Skills: Climb +7, Perception +8, Stealth +10 (+14 in undergrowth), Swim +11
 Racial Modifiers: +4 Stealth (+8 in undergrowth)
 :::
 

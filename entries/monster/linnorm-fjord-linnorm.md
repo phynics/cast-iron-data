@@ -81,7 +81,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +33 (+37 grapple)
 Combat maneuver defense: 49 (can't be tripped)
 Feats: Blind-Fight, Combat Reflexes, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Fly +19
+Skills: Fly +19, Perception +24, Swim +40
 Languages: Aklo, Draconic, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

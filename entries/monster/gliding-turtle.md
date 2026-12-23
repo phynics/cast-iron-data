@@ -71,7 +71,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +5
 Combat maneuver defense: 15
 Feats: Flyby Attack, Toughness
-Skills: Fly -54
+Skills: Fly -4, Swim +10
 Special qualities: glide, shell
 :::
 

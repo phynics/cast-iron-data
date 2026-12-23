@@ -86,7 +86,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +27
 Combat maneuver defense: 42 (46 vs. disarm)
 Feats: Combat Reflexes, Greater Two-Weapon Fighting, Improved Bull Rush, Improved Initiative, Improved Two-Weapon Fighting, Lunge, Power Attack, Two-Weapon Fighting, Weapon Focus (short sword)
-Skills: Bluff +16, Climb +19, Intimidate +24, Knowledge (arcana) +14, Perception +22
+Skills: Bluff +16, Climb +19, Fly +23, Intimidate +24, Knowledge (arcana) +14, Knowledge (planes) +14, Perception +22, Sense Motive +14, Stealth +17, Survival +14
 Languages: Abyssal, Celestial, Common
 Special qualities: heretical soul
 :::

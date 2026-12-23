@@ -81,7 +81,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17 (+19 bull rush)
 Combat maneuver defense: 28 (30 vs. bull rush)
 Feats: Alertness, Cleave, Great Cleave, Improved Bull Rush, Power Attack, Skill Focus (Survival), Weapon Focus (greataxe)
-Skills: Intimidate +7, Perception +21
+Skills: Intimidate +7, Perception +21, Sense Motive +6, Survival +21
 Racial Modifiers: +8 Perception
 Languages: Common, Cyclops, Giant
 Special qualities: flash of insight, track +1, [wild empathy](ref/ability/wild-empathy) +2

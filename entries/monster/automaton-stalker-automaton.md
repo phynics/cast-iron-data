@@ -89,7 +89,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10 (+14 grapple)
 Combat maneuver defense: 23 (27 vs. trip)
 Feats: Combat Reflexes, Improved Initiative, Run
-Skills: Acrobatics +12, Climb +21, Perception +11
+Skills: Acrobatics +12, Climb +21, Perception +11, Stealth +17 (+22 when not moving), Survival +8
 Racial Modifiers: +5 Stealth (+10 when not moving)
 Languages: Common; [telepathy](ref/umr/telepathy) 50 ft.
 Special qualities: adaptive camouflage, automaton core, astral blink, intelligent construct

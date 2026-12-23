@@ -89,7 +89,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19
 Combat maneuver defense: 34
 Feats: Combat Expertise, Combat Reflexes, Improved Critical (longsword), Improved Vital Strike, Stand Still, Step Up, Vital Strike, Weapon Focus (longsword)
-Skills: Fly +13, Intimidate +23, Knowledge (history) +16, Perception +21, Sense Motive +21
+Skills: Fly +13, Intimidate +23, Knowledge (history) +16, Knowledge (religion) +19, Perception +21, Sense Motive +21
 Languages: Aklo, Auran, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: guardian sword and shield
 :::

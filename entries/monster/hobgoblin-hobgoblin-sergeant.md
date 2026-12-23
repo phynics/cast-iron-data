@@ -76,7 +76,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 17
 Feats: Cleave, Iron Will, Motivated March, Power Attack
-Skills: Climb +7, Stealth +7
+Skills: Climb +7, Intimidate +4, Perception +2, Ride +7, Stealth +7
 Languages: Common, Giant, Goblin
 Special qualities: armor training 1
 Combat gear: potion of bull's strength, 2 alchemist's fire, caltrops, smokestick

@@ -84,7 +84,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +19
 Combat maneuver defense: 35 (can't be tripped)
 Feats: Combat Reflexes, Deceitful, Flyby Attack, Improved Vital Strike, Iron Will, Power Attack, Vital Strike
-Skills: Bluff +13, Disguise +7, Fly +19, Perception +16
+Skills: Bluff +13, Disguise +7, Fly +19, Perception +16, Sense Motive +8, Stealth +15, Survival +9
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (Small, Medium, or Large herd animal; [beast shape II](ref/spell/beast-shape-2))
 :::

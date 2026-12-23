@@ -84,7 +84,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +20
 Combat maneuver defense: 35
 Feats: Dodge, Improved Critical (bite), Improved Iron Will, Iron Will, Mobility, Power Attack, Spring Attack
-Skills: Acrobatics +14, Bluff +19, Climb +29 (+37 with spider legs)
+Skills: Acrobatics +14, Bluff +19, Climb +29 (+37 with spider legs), Diplomacy +18, Perception +18, Perform (string) +10, Sense Motive +15, Stealth +19, Swim +14
 Racial Modifiers: +8 Climb with spider legs
 Languages: Aklo, Common, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (giant spider; [vermin shape I](ref/spell/vermin-shape-1)), spider empathy +21, swift shapechanger.

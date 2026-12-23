@@ -90,7 +90,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 15
 Feats: Combat Casting, Command Undead, Improved Initiative^B^, Scribe Scroll, Silent Spell^B^, Spell Focus (necromancy), Toughness, Weapon Finesse
-Skills: Intimidate +8, Knowledge (arcana) +11, Perception +8, Sense Motive +9, Spellcraft +11, Stealth +10
+Skills: Intimidate +8, Knowledge (arcana) +11, Knowledge (religion) +11, Perception +8, Sense Motive +9, Spellcraft +11, Stealth +10
 Languages: Abyssal, Common, Draconic, Undercommon
 Special qualities: arcane bond (skull)
 :::

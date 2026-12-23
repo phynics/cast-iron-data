@@ -84,7 +84,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +16
 Combat maneuver defense: 29
 Feats: Cleave, Improved Initiative, Iron Will, Power Attack, Toughness, Vital Strike
-Skills: Diplomacy +19, Fly +22, Intimidate +19, Knowledge (planes) +18, Perception +26
+Skills: Diplomacy +19, Fly +22, Intimidate +19, Knowledge (planes) +18, Knowledge (religion) +18, Perception +26, Sense Motive +22, Stealth +18, Survival +18
 Racial Modifiers: +4 Perception
 Languages: Celestial, Draconic, Infernal; _truespeech_
 :::

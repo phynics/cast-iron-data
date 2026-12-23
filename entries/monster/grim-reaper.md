@@ -88,7 +88,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +34
 Combat maneuver defense: 62
 Feats: Cleave, Cleaving Finish, Combat Casting, Combat Reflexes, Critical Focus, Dazing Assault, Furious Focus, Great Cleave, Improved Cleaving Finish, Improved Initiative, Power Attack, Staggering Critical, Step Up, Stunning Critical, Tiring Critical, Weapon Focus (scythe)
-Skills: Acrobatics +42, Disguise +43, Fly +18, Stealth +45
+Skills: Acrobatics +42, Disguise +43, Fly +18, Intimidate +43, Knowledge (planes) +18, Knowledge (religion) +21, Ride +42, Stealth +45
 Languages: Celestial, Common, Infernal
 :::
 

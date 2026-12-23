@@ -96,7 +96,7 @@ Base attack bonus: +31
 Combat maneuver bonus: +44 (+48 sunder)
 Combat maneuver defense: 76 (78 vs. sunder)
 Feats: Combat Reflexes, Critical Focus, Dazzling Display, Greater Spell Penetration, Greater Sunder, Improved Critical (bastard sword), Improved Initiative, Improved Sunder, Intimidating Prowess, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (blade barrier), Shatter Defenses, Stand Still, Spell Penetration, Staggering Critical, Weapon Focus (bastard sword)
-Skills: Acrobatics +40, Bluff +43, Fly +43, Sense Motive +40, Stealth +35, Survival +40
+Skills: Acrobatics +40, Bluff +43, Fly +43, Intimidate +54, Knowledge (nobility) +37, Knowledge (planes, religion) +40, Perception +40, Ride +40, Sense Motive +40, Stealth +35, Survival +40
 Languages: Celestial, Infernal; [telepathy](ref/umr/telepathy) 300 ft., _truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (17d6, 10/day), seed of life, [empyreal lord traits](ref/umr/empyreal-lord-traits)
 Faith: Ragathiel

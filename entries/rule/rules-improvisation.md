@@ -40,6 +40,36 @@ customizing rules to meet specific needs, and they should help GMs look beyond t
 certain rules systems and identify precedents and components that might be repurposed in unlimited
 ways.
 
+::: entry-link
+target = "ref/rule/buried-alive"
+title = "Buried Alive"
+:::
+
+::: entry-link
+target = "ref/rule/burned-at-the-stake"
+title = "Burned at the Stake"
+:::
+
+::: entry-link
+target = "ref/rule/burning-buildings-and-crumbling-structures"
+title = "Burning Buildings and Crumbling Structures"
+:::
+
+::: entry-link
+target = "ref/rule/guillotine"
+title = "Guillotine"
+:::
+
+::: entry-link
+target = "ref/rule/hanging"
+title = "Hanging"
+:::
+
+::: entry-link
+target = "ref/rule/thematic-creepiness"
+title = "Thematic Creepiness"
+:::
+
 ### Improvisation Benchmarks
 
 While encyclopedic knowledge of existing rules certainly helps with improvising new ones, it's not

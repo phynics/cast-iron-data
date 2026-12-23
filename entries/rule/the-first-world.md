@@ -27,6 +27,26 @@ reinvent themselves. And ruling over all in this realm are those powerful entiti
 [Eldest](ref/rule/the-eldest). It is from this realm that dread linnorms, fey creatures, the
 original gnomes, and far stranger beings hail.
 
+::: entry-link
+target = "ref/rule/history-of-the-first-world"
+title = "History of the First World"
+:::
+
+::: entry-link
+target = "ref/rule/features-and-inhabitants"
+title = "Features and Inhabitants"
+:::
+
+::: entry-link
+target = "ref/rule/getting-to-the-first-world"
+title = "Getting to the First World"
+:::
+
+::: entry-link
+target = "ref/rule/hazards-of-the-first-world"
+title = "Hazards of the First World"
+:::
+
 ### First World Planar Traits
 
 The First World has the following planar traits. For more information on planar traits, see

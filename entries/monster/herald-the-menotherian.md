@@ -88,7 +88,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +25
 Combat maneuver defense: 40 (48 vs. trip)
 Feats: Combat Reflexes, Hover, Improved Initiative, Lightning Reflexes, Power Attack, Step Up, Weapon Focus (bite), Weapon Focus (sting)
-Skills: Acrobatics +20, Bluff +23, Climb +17, Diplomacy +23, Perform (dance) +12, Sense Motive +22, Spellcraft +14, Stealth +19
+Skills: Acrobatics +20, Bluff +23, Climb +17, Diplomacy +23, Fly -1, Heal +11, Intimidate +23, Knowledge (history, planes) +15, Knowledge (nature) +12, Perception +22, Perform (dance) +12, Sense Motive +22, Spellcraft +14, Stealth +19
 Languages: Abyssal, Common, Elven; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (elf, wasp, or giant wasp; [alter self](ref/spell/alter-self) or [vermin shape II](ref/spell/vermin-shape-2))
 :::

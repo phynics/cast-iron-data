@@ -91,7 +91,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +19 (+23 trip)
 Combat maneuver defense: 35 (37 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Greater Trip, Improved Initiative, Improved Trip, Lightning Reflexes
-Skills: Fly +20, Knowledge (dungeoneering) +15, Perception +25
+Skills: Fly +20, Knowledge (dungeoneering) +15, Knowledge (planes) +15, Perception +25, Sense Motive +17, Stealth +14, Survival +17
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: tumors

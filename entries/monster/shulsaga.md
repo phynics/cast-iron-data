@@ -82,7 +82,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +5
 Combat maneuver defense: 19
 Feats: Improved Initiative, Point Blank Shot
-Skills: Acrobatics +11, Fly +19, Stealth +11, Survival +10
+Skills: Acrobatics +11, Fly +19, Knowledge (planes) +8, Perception +10, Ride +11, Stealth +11, Survival +10
 Languages: Auran
 Special qualities: disk rider, sense rift
 :::

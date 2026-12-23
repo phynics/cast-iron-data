@@ -76,7 +76,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Improved Initiative, Iron Will, Power Attack
-Skills: Perception +10
+Skills: Perception +10, Stealth +11, Survival +10
 Languages: Common (can't speak)
 :::
 

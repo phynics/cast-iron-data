@@ -77,7 +77,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +4
 Combat maneuver defense: 16
 Feats: Power Attack, Weapon Focus (naginata)
-Skills: Handle Animal +3, Perception +4
+Skills: Handle Animal +3, Perception +4, Survival +5
 Racial Modifiers: +2 Handle Animal, +2 Perception
 Languages: Common, Draconic
 :::

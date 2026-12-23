@@ -86,7 +86,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 35 (39 vs. trip)
 Feats: Dodge, Improved Initiative, Mobility, Quick Draw, Spring Attack, Vital Strike
-Skills: Climb +20, Diplomacy +15, Sense Motive +15, Spellcraft +15, Stealth +15
+Skills: Climb +20, Diplomacy +15, Knowledge (arcana) +15, Perception +18 (+22 with hive mind), Sense Motive +15, Spellcraft +15, Stealth +15
 Languages: Common, telepathy 150 ft.
 Special qualities: formian traits, inspire hive, [undersized weapons](ref/umr/undersized-weapons)
 :::

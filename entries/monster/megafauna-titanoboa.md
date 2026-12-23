@@ -72,7 +72,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +37
 Combat maneuver defense: 49 (can't be tripped)
 Feats: Combat Reflexes, Improved Critical (bite), Improved Initiative, Improved Iron Will, Iron Will, Lunge, Skill Focus (Perception), Weapon Focus (bite)
-Skills: Climb +25
+Skills: Climb +25, Perception +17, Stealth -7 (+17 in swamps), Swim +32
 Racial Modifiers: +24 Stealth in swamps
 :::
 

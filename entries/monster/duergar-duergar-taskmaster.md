@@ -93,7 +93,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +8
 Combat maneuver defense: 23 (27 vs. bull rush or trip)
 Feats: Combat Reflexes, Dodge, Exotic Weapon Proficiency (slaver's crossbow), Improved Initiative, Mobility, Point-Blank Shot, Weapon Finesse
-Skills: Acrobatics +15 (+11 when jumping), Climb +9, Disable Device +12, Escape Artist +15, Knowledge (dungeoneering) +10, Perception +16
+Skills: Acrobatics +15 (+11 when jumping), Climb +9, Disable Device +12, Escape Artist +15, Knowledge (dungeoneering) +10, Perception +16, Perform (dance) +2, Sense Motive +16, Sleight of Hand +15, Stealth +15, Survival +4
 Languages: Common, Dwarven, Undercommon
 Special qualities: hide in plain sight, ironskinned, rogue talents ([combat trick](ref/talent/combat-trick), [fast stealth](ref/talent/fast-stealth), [finesse rogue](ref/talent/finesse-rogue), [stand up](ref/talent/stand-up)), shadow jump (40 ft./day), slow and steady, stability, summon shadow, [trapfinding](ref/ability/trapfinding) +3
 Combat gear: 2 potion of cure moderate wounds, 2 tanglefoot bags

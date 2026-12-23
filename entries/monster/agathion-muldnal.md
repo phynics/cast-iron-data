@@ -94,7 +94,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +3
 Combat maneuver defense: 12
 Feats: Bludgeoner, Vermin Heart
-Skills: Craft (traps) +11, Knowledge (engineering) +11, Perception +12
+Skills: Craft (traps) +11, Knowledge (engineering) +11, Knowledge (nature) +7, Perception +12, Stealth +10 (+14 underground), Survival +12
 Racial Modifiers: +4 Craft (traps), +4 Knowledge (engineering), +4 Stealth underground
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: dust child, [hold breath](ref/umr/hold-breath), [lay on hands](ref/ability/lay-on-hands) (2d6, 3/day), [wild empathy](ref/ability/wild-empathy) +1

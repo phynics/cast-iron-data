@@ -91,7 +91,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +28 (+32 trip)
 Combat maneuver defense: 42 (44 vs. trip)
 Feats: Combat Expertise, Combat Reflexes, Great Fortitude, Greater Trip, Improved Initiative, Improved Trip, Intimidating Prowess, Lightning Reflexes, Power Attack
-Skills: Bluff +26, Diplomacy +26, Sense Motive +27, Spellcraft +15, Stealth +21, Use Magic Device +17
+Skills: Bluff +26, Diplomacy +26, Intimidate +35, Knowledge (arcana) +12, Knowledge (planes) +24, Knowledge (religion) +15, Perception +27, Sense Motive +27, Spellcraft +15, Stealth +21, Use Magic Device +17
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: easy to call, emotional focus, skip between
 :::

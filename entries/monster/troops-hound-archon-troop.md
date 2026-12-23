@@ -74,7 +74,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +27
 Combat maneuver defense: 43
 Feats: Alertness, Dodge, Great Fortitude, Improved Great Fortitude, Improved Initiative, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Persuasive, Skill Focus (Intimidate), Skill Focus (Perception)
-Skills: Acrobatics +28, Climb +29
+Skills: Acrobatics +28, Climb +29, Diplomacy +32, Intimidate +35, Knowledge (planes) +28, Perception +39, Sense Motive +33, Stealth +32, Survival +33, Swim +26
 Languages: Celestial, Common, Draconic, Infernal; _truespeech_
 Special qualities: coordinated teleport
 :::

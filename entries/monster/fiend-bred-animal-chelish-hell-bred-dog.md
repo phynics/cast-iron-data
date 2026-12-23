@@ -69,7 +69,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 16 (20 vs. trip)
 Feats: Improved Initiative, Skill Focus (Survival)
-Skills: Acrobatics +6 (+10 when jumping), Perception +4
+Skills: Acrobatics +6 (+10 when jumping), Perception +4, Stealth +6, Survival +3 (+7 tracking by scent)
 Racial Modifiers: +4 Acrobatics when jumping, +4 Survival when tracking by scent
 Special qualities: hot climate adaptation
 :::

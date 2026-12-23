@@ -86,7 +86,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 17
 Feats: Improved Initiative, Toughness, Weapon Focus (club)
-Skills: Acrobatics +4 (+20 when jumping), Handle Animal +7, Heal +8
+Skills: Acrobatics +4 (+20 when jumping), Handle Animal +7, Heal +8, Knowledge (nature) +8, Perception +12, Stealth +0 (+8 in swamps), Survival +10, Swim +10
 Languages: Boggard, Druidic
 Special qualities: [hold breath](ref/umr/hold-breath), nature bond (Swamp domain), nature sense, swamp stride, trackless step, [wild empathy](ref/ability/wild-empathy) +4, [woodland stride](ref/ability/woodland-stride)
 Combat gear: scroll of barkskin, scroll of fog cloud, wand of cure light wounds (30 charges)

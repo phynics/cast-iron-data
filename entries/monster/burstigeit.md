@@ -83,7 +83,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +9
 Combat maneuver defense: 21 (25 vs. trip)
 Feats: Acrobatic Steps, Nimble Moves
-Skills: Climb +12, Perception +8
+Skills: Climb +12, Perception +8, Survival +0 (+4 to find food)
 Racial Modifiers: +4 Survival to find food
 :::
 

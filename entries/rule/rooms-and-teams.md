@@ -115,3 +115,28 @@ Acolytes in that settlement, you can have the Acolytes work at your temple. If t
 place for the Acolytes to sleep, they can even live there. If you later want the Acolytes to go
 somewhere else or disperse, you still have the Temple and can use it for whatever purpose you see
 fit.
+
+::: entry-link
+target = "ref/rule/construction-examples"
+title = "Construction Examples"
+:::
+
+::: entry-link
+target = "ref/rule/reading-a-unit-statblock"
+title = "Reading a Unit Statblock"
+:::
+
+::: entry-link
+target = "ref/rule/restrictions-on-earnings"
+title = "Restrictions on Earnings"
+:::
+
+::: entry-link
+target = "ref/rule/construction-and-recruitment-delays"
+title = "Construction and Recruitment Delays"
+:::
+
+::: entry-link
+target = "ref/rule/moving-an-organization"
+title = "Moving an Organization"
+:::

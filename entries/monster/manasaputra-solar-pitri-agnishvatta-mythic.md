@@ -103,7 +103,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +37
 Combat maneuver defense: 79
 Feats: Mythic Blind-Fight, Blinding Critical, Mythic Combat Expertise, Mythic Critical Focus, Mythic Dodge, Improved Critical (slam), Improved Initiative, Mobility, Power Attack, Spring Attack, Whirlwind Attack, Wind Stance
-Skills: Acrobatics +30, Bluff +34, Diplomacy +34, Sense Motive +35, Use Magic Device +31
+Skills: Acrobatics +30, Bluff +34, Diplomacy +34, Fly +39, Intimidate +34, Knowledge (any one) +30, Knowledge (arcana) +27, Knowledge (history, planes) +33, Knowledge (local) +29, Knowledge (religion) +30, Perception +35, Sense Motive +35, Use Magic Device +31
 Languages: Aklo, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: formless, mythic [spell-like abilities](ref/umr/spell-like-abilities), positive energy affinity, subjective appearance, unending
 :::

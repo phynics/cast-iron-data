@@ -89,7 +89,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +13
 Combat maneuver defense: 24
 Feats: Alertness, Blind-Fight, Combat Casting, Deceitful, Great Fortitude
-Skills: Bluff +18, Craft (alchemy) +11, Diplomacy +9, Disguise +11, Ride +9, Sense Motive +8, Spellcraft +8, Stealth +9 (+13 in snow)
+Skills: Bluff +18, Craft (alchemy) +11, Diplomacy +9, Disguise +11, Intimidate +17, Knowledge (arcana) +8, Perception +18, Ride +9, Sense Motive +8, Spellcraft +8, Stealth +9 (+13 in snow)
 Racial Modifiers: +4 Stealth in snow
 Languages: Aklo, Common, Giant
 Special qualities: ice staff, icewalking

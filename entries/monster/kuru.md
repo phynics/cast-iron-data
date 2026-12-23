@@ -82,7 +82,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +5
 Combat maneuver defense: 13
 Feats: Lightning Reflexes
-Skills: Climb +5, Intimidate +5, Perception +6
+Skills: Climb +5, Intimidate +5, Perception +6, Survival +6
 Special qualities: fast movement, kuru courage
 :::
 

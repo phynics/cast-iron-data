@@ -86,7 +86,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +27
 Combat maneuver defense: 38 (54 vs. trip)
 Feats: Critical Focus, Improved Critical (claws), Improved Vital Strike, Iron Will, Power Attack, Staggering Critical, Vital Strike, Weapon Focus (claws)
-Skills: Bluff +18, Climb +22
+Skills: Bluff +18, Climb +22, Perception +18, Stealth +11 (+19 in ice or snow), Swim +22
 Racial Modifiers: +8 Stealth in ice or snow
 Languages: Aquan, Common
 Special qualities: ice walker, penetrating sight, sound imitation

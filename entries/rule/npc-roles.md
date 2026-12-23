@@ -20,3 +20,28 @@ as it may be. A character might constantly perform a single function, which make
 functions, which makes for a complex role (the official that initially helps the heroes, but at some
 point turns against them after being bribed). These functions easily apply to prominent NPCs in
 Pathfinder adventures, and translate into the game as follows.
+
+::: entry-link
+target = "ref/rule/the-villain"
+title = "The Villain"
+:::
+
+::: entry-link
+target = "ref/rule/the-donor"
+title = "The Donor"
+:::
+
+::: entry-link
+target = "ref/rule/the-helper"
+title = "The Helper"
+:::
+
+::: entry-link
+target = "ref/rule/the-patron"
+title = "The Patron"
+:::
+
+::: entry-link
+target = "ref/rule/the-victim"
+title = "The Victim"
+:::

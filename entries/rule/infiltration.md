@@ -23,3 +23,23 @@ long-term espionage that requires living a double life and has a less specific g
 ranges from breaking and entering to using social skills to get inside a location. Infiltration
 usually requires the Stealth and Disguise skills, and often social skills and Sleight of Hand as
 well.
+
+::: entry-link
+target = "ref/rule/alternate-goals"
+title = "Alternate Goals"
+:::
+
+::: entry-link
+target = "ref/rule/scope"
+title = "Scope"
+:::
+
+::: entry-link
+target = "ref/rule/covers-and-personas"
+title = "Covers and Personas"
+:::
+
+::: entry-link
+target = "ref/rule/maintaining-the-charade"
+title = "Maintaining the Charade"
+:::

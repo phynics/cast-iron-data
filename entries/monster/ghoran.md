@@ -93,7 +93,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 10
 Feats: Weapon Finesse
-Skills: Bluff +7, Knowledge (history) +4, Perception +5, Perform (sing) +7
+Skills: Bluff +7, Knowledge (history) +4, Knowledge (local) +4, Perception +5, Perform (sing) +7
 Languages: Common, Sylvan
 Special qualities: bardic knowledge +1, ghorus seed, past-life knowledge
 :::

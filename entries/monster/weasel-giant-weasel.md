@@ -74,7 +74,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +3 (+7 grapple)
 Combat maneuver defense: 17 (21 vs. trip)
 Feats: Weapon Finesse
-Skills: Climb +6
+Skills: Climb +6, Perception +7, Stealth +10, Swim +8
 Racial Modifiers: +4 Climb, +2 Perception, +6 Stealth, +2 Swim
 Special qualities: [compression](ref/umr/compression)
 :::

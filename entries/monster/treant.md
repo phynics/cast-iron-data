@@ -78,7 +78,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +20
 Combat maneuver defense: 29
 Feats: Alertness, Improved Critical (slam), Improved Sunder, Iron Will, Power Attack, Weapon Focus (slam)
-Skills: Diplomacy +9, Sense Motive +9, Stealth -9 (+7 in forests)
+Skills: Diplomacy +9, Intimidate +9, Knowledge (nature) +9, Perception +12, Sense Motive +9, Stealth -9 (+7 in forests)
 Racial Modifiers: +16 Stealth in forests
 Languages: Common, Sylvan, Treant
 Special qualities: animate trees, double damage against objects, treespeech

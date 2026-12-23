@@ -91,7 +91,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +33 (+35 bull rush)
 Combat maneuver defense: 53 (55 vs. bull rush)
 Feats: Awesome Blow, Cleave, Combat Reflexes, Dodge, Improved Bull Rush, Improved Initiative, Power Attack, Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (slam)
-Skills: Climb +22, Diplomacy +20, Heal +16
+Skills: Climb +22, Diplomacy +20, Heal +16, Intimidate +10, Knowledge (arcana, geography, history, religion) +14, Knowledge (local, planes) +17, Knowledge (nature) +26, Perception +34, Sense Motive +19, Spellcraft +14, Stealth +17, Survival +28, Swim +22
 Languages: Celestial, Common, Sylvan; _[speak with animals](ref/spell/speak-with-animals)_
 Special qualities: token of fortune
 :::

@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +20
 Combat maneuver defense: 34
 Feats: Combat Reflexes, Deceitful, Dodge, Great Fortitude, Improved Critical (bite), Power Attack
-Skills: Bluff +20, Disguise +6, Perception +18
+Skills: Bluff +20, Disguise +6, Perception +18, Sense Motive +9, Stealth +14, Survival +12
 Languages: Common, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), powerful blows (hooves), sound mimicry (sounds and voices)
 :::

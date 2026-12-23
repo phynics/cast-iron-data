@@ -16,3 +16,18 @@ kind = "none"
 
 The following pieces of armor make up the piecemeal armor system, and are split into three armor
 groups.
+
+::: entry-link
+target = "ref/rule/arms"
+title = "Arms"
+:::
+
+::: entry-link
+target = "ref/rule/legs"
+title = "Legs"
+:::
+
+::: entry-link
+target = "ref/rule/torso"
+title = "Torso"
+:::

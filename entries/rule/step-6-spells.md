@@ -40,3 +40,13 @@ those spells are already in the monster's base numbers.
 listed in the spell DC column of the monster's array. Use the spell's cleric or sorcerer/wizard
 level if multiple classes can cast it. If neither of those classes has the spell, use the highest
 spell level listed in the spell's description.
+
+::: entry-link
+target = "ref/rule/choosing-spells"
+title = "Choosing Spells"
+:::
+
+::: entry-link
+target = "ref/rule/spell-lists"
+title = "Spell Lists"
+:::

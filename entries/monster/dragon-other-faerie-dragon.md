@@ -90,7 +90,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +4
 Combat maneuver defense: 14 (18 vs. trip)
 Feats: Acrobatic, Dodge
-Skills: Acrobatics +8 (+0 when jumping), Bluff +9, Diplomacy +9, Fly +23, Use Magic Device +9
+Skills: Acrobatics +8 (+0 when jumping), Bluff +9, Diplomacy +9, Fly +23, Perception +8, Sense Motive +8, Stealth +17, Swim +17, Use Magic Device +9
 Languages: Common, Draconic, Elven, Sylvan; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

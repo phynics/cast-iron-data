@@ -79,7 +79,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 24
 Feats: Alertness, Blind-Fight, Combat Casting, Deceitful, Great Fortitude
-Skills: Bluff +13, Disguise +13, Sense Motive +9, Stealth +13, Swim +18
+Skills: Bluff +13, Disguise +13, Knowledge (arcana) +11, Perception +15, Sense Motive +9, Stealth +13, Swim +18
 Languages: Aklo, Common, Giant
 Special qualities: mimicry
 :::

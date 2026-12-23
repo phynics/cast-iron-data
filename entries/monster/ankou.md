@@ -89,7 +89,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +16
 Combat maneuver defense: 36
 Feats: Blind-Fight, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Lightning Stance, Wind Stance
-Skills: Bluff +24, Escape Artist +26, Fly +32, Intimidate +21, Knowledge (nature) +20, Perception +21, Sense Motive +21, Stealth +22
+Skills: Bluff +24, Escape Artist +26, Fly +32, Intimidate +21, Knowledge (nature) +20, Knowledge (planes) +17, Perception +21, Sense Motive +21, Stealth +22
 Languages: Common (can't speak), Sylvan (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

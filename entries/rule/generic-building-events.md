@@ -105,3 +105,108 @@ chance of losing 1d2 points of Labor.
 value of your building) or attempt a DC 20 Bluff check to talk your way out of the taxes. If you
 succeed, you don't have to pay these taxes. If you fail, the tax owed doubles and you can't talk
 your way out of it.
+
+::: entry-link
+target = "ref/rule/alchemist-events"
+title = "Alchemist Events"
+:::
+
+::: entry-link
+target = "ref/rule/bardic-college-events"
+title = "Bardic College Events"
+:::
+
+::: entry-link
+target = "ref/rule/casters-tower-events"
+title = "Caster's Tower Events"
+:::
+
+::: entry-link
+target = "ref/rule/castle-events"
+title = "Castle Events"
+:::
+
+::: entry-link
+target = "ref/rule/dance-hall-events"
+title = "Dance Hall Events"
+:::
+
+::: entry-link
+target = "ref/rule/guildhall-events"
+title = "Guildhall Events"
+:::
+
+::: entry-link
+target = "ref/rule/herbalist-events"
+title = "Herbalist Events"
+:::
+
+::: entry-link
+target = "ref/rule/house-events"
+title = "House Events"
+:::
+
+::: entry-link
+target = "ref/rule/inn-events"
+title = "Inn Events"
+:::
+
+::: entry-link
+target = "ref/rule/library-events"
+title = "Library Events"
+:::
+
+::: entry-link
+target = "ref/rule/magic-shop-events"
+title = "Magic Shop Events"
+:::
+
+::: entry-link
+target = "ref/rule/magical-academy-events"
+title = "Magical Academy Events"
+:::
+
+::: entry-link
+target = "ref/rule/menagerie-events"
+title = "Menagerie Events"
+:::
+
+::: entry-link
+target = "ref/rule/military-academy-events"
+title = "Military Academy Events"
+:::
+
+::: entry-link
+target = "ref/rule/monastery-events"
+title = "Monastery Events"
+:::
+
+::: entry-link
+target = "ref/rule/shop-events"
+title = "Shop Events"
+:::
+
+::: entry-link
+target = "ref/rule/smithy-events"
+title = "Smithy Events"
+:::
+
+::: entry-link
+target = "ref/rule/stable-events"
+title = "Stable Events"
+:::
+
+::: entry-link
+target = "ref/rule/tavern-events"
+title = "Tavern Events"
+:::
+
+::: entry-link
+target = "ref/rule/temple-events"
+title = "Temple Events"
+:::
+
+::: entry-link
+target = "ref/rule/theater-events"
+title = "Theater Events"
+:::

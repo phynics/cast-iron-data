@@ -89,7 +89,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +22
 Combat maneuver defense: 39 (can't be tripped)
 Feats: Blind-Fight, Combat Reflexes, Dodge, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Mobility
-Skills: Bluff +20, Fly +15, Intimidate +21, Knowledge (planes) +21, Perception +23, Use Magic Device +21
+Skills: Bluff +20, Fly +15, Intimidate +21, Knowledge (planes) +21, Perception +23, Spellcraft +18, Stealth +21, Survival +20, Use Magic Device +21
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: swarmlike
 :::

@@ -94,7 +94,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +23 (+27 grapple)
 Combat maneuver defense: 40 (can't be tripped)
 Feats: Combat Reflexes, Dodge, Improved Critical (bite), Improved Initiative, Mobility, Power Attack, Weapon Focus (bite)
-Skills: Acrobatics +22, Fly +26
+Skills: Acrobatics +22, Fly +26, Intimidate +19, Knowledge (planes) +17, Perception +19, Survival +19, Swim +29
 Languages: Protean
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))
 :::

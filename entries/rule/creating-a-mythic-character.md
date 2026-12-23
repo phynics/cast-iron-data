@@ -49,3 +49,13 @@ of the story is called the **moment of ascension**. Depending on the style of th
 could occur very early in the story or much later in your character's career, as part of larger
 plotline. From this moment onward, your character is mythic, and gains a mythic path and a variety
 of mythic abilities.
+
+::: entry-link
+target = "ref/rule/mythic-ascension"
+title = "Mythic Ascension"
+:::
+
+::: entry-link
+target = "ref/rule/selecting-a-path"
+title = "Selecting a Path"
+:::

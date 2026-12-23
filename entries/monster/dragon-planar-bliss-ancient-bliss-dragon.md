@@ -94,7 +94,7 @@ Base attack bonus: +28
 Combat maneuver bonus: +45 (+49 disarm)
 Combat maneuver defense: 54 (56 vs. disarm, 58 vs. trip)
 Feats: Alertness, Combat Expertise, Critical Focus, Disarming Strike, Greater Disarm, Greater Spell Focus (enchantment), Improved Critical (claw), Improved Disarm, Improved Initiative, Lightning Reflexes, Self-Sufficient, Sickening Critical, Spell Focus (enchantment), Weapon Focus (claw)
-Skills: Diplomacy +40, Fly +16, Intimidate +40, Knowledge (geography, nature, planes, religion) +38, Perception +42
+Skills: Diplomacy +40, Fly +16, Heal +42, Intimidate +40, Knowledge (geography, nature, planes, religion) +38, Perception +42, Sense Motive +42, Spellcraft +38, Stealth +18, Survival +42
 Languages: Celestial, Common, Draconic
 Special qualities: change shape, [lay on hands](ref/ability/lay-on-hands) (14d6, 23/day), merciful, planar infusion (300 ft.)
 :::

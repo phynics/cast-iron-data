@@ -88,7 +88,7 @@ Base attack bonus: +21
 Combat maneuver bonus: +24
 Combat maneuver defense: 50 (can't be tripped)
 Feats: Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Critical Focus, Great Cleave, Greater Weapon Focus (scythe), Improved Critical (scythe), Improved Disarm, Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (destruction), Vital Strike, Weapon Focus (scythe)
-Skills: Diplomacy +37, Disguise +40, Sense Motive +35, Stealth +29
+Skills: Diplomacy +37, Disguise +40, Fly +39, Knowledge (planes) +31, Perception +35, Sense Motive +35, Stealth +29
 Languages: Common, Celestial, Infernal; _truespeech_
 :::
 

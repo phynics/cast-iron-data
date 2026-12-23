@@ -86,7 +86,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +30 (+34 grapple)
 Combat maneuver defense: 49
 Feats: Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Improved Critical (claws), Improved Initiative, Iron Will, Lightning Reflexes, Skill Focus (Perception), Spell Penetration
-Skills: Bluff +34, Diplomacy +34, Sense Motive +28, Spellcraft +29, Stealth +31, Use Magic Device +31
+Skills: Bluff +34, Diplomacy +34, Fly +12, Heal +28, Intimidate +34, Knowledge (arcana) +16, Knowledge (dungeoneering) +16, Knowledge (nature) +16, Knowledge (planes) +29, Knowledge (religion) +16, Perception +34, Sense Motive +28, Spellcraft +29, Stealth +31, Use Magic Device +31
 Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: graft flesh, shadow traveler
 :::

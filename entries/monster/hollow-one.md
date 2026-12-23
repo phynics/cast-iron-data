@@ -73,7 +73,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +22
 Combat maneuver defense: 38
 Feats: Combat Expertise, Combat Reflexes, Deceitful, Dodge, Improved Critical (slam), Improved Feint, Improved Initiative, Toughness
-Skills: Bluff +21, Disguise +4, Sense Motive +15, Stealth +20
+Skills: Bluff +21, Disguise +4, Intimidate +17, Perception +15, Sense Motive +15, Stealth +20
 Languages: Aklo, Common, Kelish
 :::
 

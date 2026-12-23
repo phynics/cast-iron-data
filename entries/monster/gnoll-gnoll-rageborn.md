@@ -81,7 +81,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +9
 Combat maneuver defense: 18
 Feats: Coordinated Reposition, Snapping Jaws, Step Up
-Skills: Acrobatics +3, Climb +8, Perception +6
+Skills: Acrobatics +3, Climb +8, Perception +6, Survival +6
 Languages: Gnoll
 Special qualities: fast movement
 Combat gear: potion of cure moderate wounds, 3 alchemist's fire

@@ -87,7 +87,7 @@ Base attack bonus: +20
 Combat maneuver bonus: +33
 Combat maneuver defense: 43 (can't be tripped)
 Feats: Cleave, Combat Reflexes, Critical Focus, Great Fortitude, Improved Initiative, Power Attack, Sickening Critical, Vital Strike, Weapon Focus (bite), Weapon Focus (claw)
-Skills: Bluff +28, Fly -12, Intimidate +28, Knowledge (arcana) +27, Perception +26, Sense Motive +26, Spellcraft +27, Stealth +15, Use Magic Device +28
+Skills: Bluff +28, Fly -12, Heal +26, Intimidate +28, Knowledge (arcana) +27, Knowledge (religion) +27, Perception +26, Sense Motive +26, Spellcraft +27, Stealth +15, Use Magic Device +28
 Languages: Common, Draconic, Undercommon
 :::
 

@@ -86,7 +86,7 @@ Base attack bonus: +2
 Combat maneuver bonus: +3
 Combat maneuver defense: 13
 Feats: Flyby Attack, Weapon Finesse^B^
-Skills: Diplomacy +7, Sense Motive +5, Stealth +16
+Skills: Diplomacy +7, Fly +12, Knowledge (planes) +5, Perception +5, Sense Motive +5, Stealth +16
 Languages: truespeech
 Special qualities: locate inevitable
 :::

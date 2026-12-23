@@ -92,7 +92,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +13
 Combat maneuver defense: 26 (can't be tripped)
 Feats: Combat Casting, Hover, Iron Will, Lightning Reflexes
-Skills: Bluff +14, Diplomacy +14, Fly +11, Knowledge (nature) +9, Perception +13
+Skills: Bluff +14, Diplomacy +14, Fly +11, Knowledge (nature) +9, Perception +13, Perform (stringed instruments) +16, Sense Motive +13, Survival +14
 Racial Modifiers: +4 Survival
 Languages: Celestial, Draconic, Infernal; _truespeech_
 :::

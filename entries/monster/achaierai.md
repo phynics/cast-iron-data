@@ -76,7 +76,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 24 (28 vs. trip)
 Feats: Combat Reflexes, Dodge, Mobility, Spring Attack
-Skills: Acrobatics +11 (+19 jump), Climb +14
+Skills: Acrobatics +11 (+19 jump), Climb +14, Perception +12, Sense Motive +12, Stealth +7, Swim +14
 :::
 
 ### Ecology

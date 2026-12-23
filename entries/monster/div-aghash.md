@@ -83,7 +83,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +7
 Combat maneuver defense: 19
 Feats: Alertness, Iron Will, Weapon Focus (claw)
-Skills: Bluff +10, Disguise +12, Sense Motive +9, Spellcraft +9, Stealth +10
+Skills: Bluff +10, Disguise +12, Intimidate +10, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +11, Sense Motive +9, Spellcraft +9, Stealth +10
 Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

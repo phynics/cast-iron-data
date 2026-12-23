@@ -76,7 +76,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +12
 Combat maneuver defense: 17 (can't be tripped)
 Feats: Cleave, Great Cleave, Improved Critical (slam), Power Attack, Skill Focus (Perception), Weapon Focus (slam)
-Skills: Climb +12
+Skills: Climb +12, Perception +7, Swim +5
 Special qualities: suction
 :::
 

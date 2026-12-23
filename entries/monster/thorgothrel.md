@@ -78,7 +78,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +13
 Combat maneuver defense: 23 (25 vs. trip)
 Feats: Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes
-Skills: Disable Device +8, Heal +10, Knowledge (arcana, engineering) +10, Perception +11
+Skills: Disable Device +8, Heal +10, Knowledge (arcana) +10, Knowledge (engineering) +10, Knowledge (nature) +10, Perception +11
 Racial Modifiers: +4 Heal
 Languages: Aklo, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [no breath](ref/umr/no-breath), poisonous sublimation

@@ -86,7 +86,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 33 (35 vs. grapple)
 Feats: Gluttonous Gobbler, Greater Grapple, Improved Grapple, Improved Unarmed Strike, Iron Will, Toughness
-Skills: Perception +14
+Skills: Perception +14, Survival +6
 Languages: Giant
 Special qualities: fast movement
 Combat gear: potions of cure moderate wounds (3), potion of neutralize poison, shirt of immolation

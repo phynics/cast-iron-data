@@ -72,7 +72,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 21 (can't be tripped)
 Feats: Dodge, Skill Focus (Perception), Weapon Finesse
-Skills: Climb +9
+Skills: Climb +9, Diplomacy +0 (+4 when influencing rats), Knowledge (local) -2, Perception +11, Stealth +13, Swim +9
 Racial Modifiers: +4 Diplomacy when influencing rats
 Special qualities: [compression](ref/umr/compression), speak with rats
 :::

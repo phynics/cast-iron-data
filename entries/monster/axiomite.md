@@ -87,7 +87,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +15
 Combat maneuver defense: 30
 Feats: Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (order's wrath), Improved Initiative, Iron Will, Mobility
-Skills: Craft (any one) +18, Diplomacy +18, Fly +8, Knowledge (any three) +15, Perception +18
+Skills: Craft (any one) +18, Diplomacy +18, Fly +8, Knowledge (any three) +15, Knowledge (planes) +18, Perception +18, Sense Motive +18, Spellcraft +18, Stealth +17, Survival +18
 Languages: Abyssal, Celestial, Common, Draconic, Infernal
 Special qualities: crystalline dust form
 :::

@@ -34,3 +34,8 @@ targeted by a [remove curse](ref/spell/remove-curse) or similar magic. The DC of
 check to undo the curse is equal to 10 + the item's caster level. If the spell is successful, the
 item can be discarded on the following round, but the curse reasserts itself if the item is used
 again.
+
+::: entry-link
+target = "ref/rule/common-cursed-item-effects"
+title = "Common Cursed Item Effects"
+:::

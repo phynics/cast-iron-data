@@ -100,7 +100,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +38
 Combat maneuver defense: 47 (51 vs. trip)
 Feats: Flyby Attack, Hover, Improved Critical (bite), Improved Critical (claws), Improved Initiative, Intimidating Prowess, Multiattack, Power Attack, Skill Focus (Perception), Vital Strike, Weapon Focus (claw)
-Skills: Appraise +31, Bluff +30, Fly +16, Intimidate +44, Knowledge (arcana, geography, planes, religion) +31, Perception +36
+Skills: Appraise +31, Bluff +30, Fly +16, Intimidate +44, Knowledge (arcana, geography, planes, religion) +31, Perception +36, Sense Motive +30, Stealth +16, Survival +30
 Languages: Abyssal, Aklo, Common, Draconic, Infernal
 Special qualities: [compression](ref/umr/compression)
 :::

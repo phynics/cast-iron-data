@@ -65,3 +65,58 @@ demiplanes at all, and insist that other Transitive Planes like the Astral Plane
 Plane, and the Shadow Plane are, in fact, dimensions.
 
 The following sections present a number of the most prominent and best-known demiplanes.
+
+::: entry-link
+target = "ref/rule/eleven-minor-demiplanes"
+title = "Eleven Minor Demiplanes"
+:::
+
+::: entry-link
+target = "ref/rule/akashic-record"
+title = "Akashic Record"
+:::
+
+::: entry-link
+target = "ref/rule/cynosure"
+title = "Cynosure"
+:::
+
+::: entry-link
+target = "ref/rule/dead-vault"
+title = "Dead Vault"
+:::
+
+::: entry-link
+target = "ref/rule/dimension-of-dreams"
+title = "Dimension of Dreams / Dreamlands"
+:::
+
+::: entry-link
+target = "ref/rule/dimension-of-time"
+title = "Dimension of Time"
+:::
+
+::: entry-link
+target = "ref/rule/hao-jin-tapestry"
+title = "Hao Jin Tapestry"
+:::
+
+::: entry-link
+target = "ref/rule/harrowed-realm"
+title = "Harrowed Realm"
+:::
+
+::: entry-link
+target = "ref/rule/jandelay"
+title = "Jandelay"
+:::
+
+::: entry-link
+target = "ref/rule/leng"
+title = "Leng"
+:::
+
+::: entry-link
+target = "ref/rule/xibalba"
+title = "Xibalba"
+:::

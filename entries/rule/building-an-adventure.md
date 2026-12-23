@@ -32,3 +32,18 @@ more capable of reacting to the unexpected when the PCs do their thing.
 Whatever you decide to do in your adventure, there are three elements that, if you prepare them
 beforehand, will save you a lot of time and anguish in the end: stat blocks, encounters, and
 treasure.
+
+::: entry-link
+target = "ref/rule/stat-blocks"
+title = "Stat Blocks"
+:::
+
+::: entry-link
+target = "ref/rule/designing-encounters"
+title = "Designing Encounters"
+:::
+
+::: entry-link
+target = "ref/rule/placing-treasure"
+title = "Placing Treasure"
+:::

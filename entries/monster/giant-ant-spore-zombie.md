@@ -73,7 +73,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7 (+11 grapple)
 Combat maneuver defense: 18 (26 vs. trip)
 Feats: Improved Initiative, Lightning Reflexes, Toughness
-Skills: Climb +19, Perception +12
+Skills: Climb +19, Perception +12, Stealth +7, Survival +9
 Racial Modifiers: +4 Perception, +4 Survival
 Languages: Abyssal (can't speak)
 :::

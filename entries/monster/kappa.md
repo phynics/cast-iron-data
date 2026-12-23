@@ -75,7 +75,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3 (+7 grapple)
 Combat maneuver defense: 16
 Feats: Great Fortitude, Nimble Moves
-Skills: Escape Artist +10, Heal +5
+Skills: Escape Artist +10, Heal +5, Sense Motive +5, Swim +9
 Racial Modifiers: +4 Escape Artist
 Languages: Aquan, Common
 Special qualities: [amphibious](ref/umr/amphibious)

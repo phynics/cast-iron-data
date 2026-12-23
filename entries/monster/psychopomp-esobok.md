@@ -87,7 +87,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
 Feats: Combat Reflexes, Power Attack
-Skills: Climb +8, Intimidate +8, Perception +2
+Skills: Climb +8, Intimidate +8, Perception +2, Stealth +9, Survival +8
 Languages: Abyssal, Celestial, Infernal
 Special qualities: spirit touch
 :::

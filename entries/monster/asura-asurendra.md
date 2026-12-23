@@ -90,7 +90,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +37 (+41 grapple)
 Combat maneuver defense: 64
 Feats: Awesome Blow, Cleave, Combat Reflexes^B^, Critical Focus, Deflect Arrows^B^, Dodge^B^, Great Cleave, Improved Bull Rush, Improved Initiative, Lightning Reflexes, Mobility^B^, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (baleful polymorph, blade barrier, death knell), Snatch Arrows^B^, Spring Attack
-Skills: Acrobatics +31 (+39 when jumping), Bluff +33, Climb +21, Diplomacy +30, Escape Artist +14, Fly +35, Use Magic Device +30
+Skills: Acrobatics +31 (+39 when jumping), Bluff +33, Climb +21, Diplomacy +30, Escape Artist +14, Fly +35, Intimidate +33, Knowledge (arcana) +27, Knowledge (history) +13, Knowledge (planes) +30, Knowledge (religion) +27, Perception +34, Perform (dance) +33, Sense Motive +30, Spellcraft +27, Stealth +23, Swim +21, Use Magic Device +30
 Racial Modifiers: +6 Escape Artist, +4 Perception
 Languages: Common, Infernal; _[tongues](ref/spell/tongues),_ [telepathy](ref/umr/telepathy) 100 ft.
 :::

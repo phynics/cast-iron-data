@@ -77,7 +77,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Blind-Fight, Improved Initiative, Iron Will, Skill Focus (Intimidate), Weapon Focus (incorporeal touch)
-Skills: Fly +25, Intimidate +24, Perception +15
+Skills: Fly +25, Intimidate +24, Perception +15, Stealth +17, Survival +12
 Languages: Common
 :::
 

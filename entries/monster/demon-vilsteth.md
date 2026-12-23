@@ -88,7 +88,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +24
 Combat maneuver defense: 38
 Feats: Alertness, Combat Casting, Deceitful, Greater Vital Strike, Improved Initiative, Improved Vital Strike, Persuasive, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person), Vital Strike
-Skills: Bluff +31, Craft (sculpture, stonemasonry) +18, Sense Motive +28, Spellcraft +16, Stealth +25, Use Magic Device +14
+Skills: Bluff +31, Craft (sculpture, stonemasonry) +18, Diplomacy +31, Disguise +31, Intimidate +31, Knowledge (engineering, history, local, nobility, religion) +15, Perception +36, Perform (oratory) +15, Sense Motive +28, Spellcraft +16, Stealth +25, Use Magic Device +14
 Racial Modifiers: +8 Perception
 Languages: Abyssal (can't speak), Celestial (can't speak), Draconic (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [polymorph](ref/spell/polymorph)), [no breath](ref/umr/no-breath)

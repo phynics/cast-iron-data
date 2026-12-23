@@ -90,7 +90,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +9
 Combat maneuver defense: 25
 Feats: Alertness, Combat Casting, Flyby Attack, Great Fortitude, Improved Initiative
-Skills: Bluff +14, Diplomacy +14, Sense Motive +14, Spellcraft +17, Stealth +13
+Skills: Bluff +14, Diplomacy +14, Fly +21, Knowledge (arcana, geography, history, planes) +17, Linguistics +17, Perception +17, Sense Motive +14, Spellcraft +17, Stealth +13
 Languages: telepathy 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: thought form
 :::

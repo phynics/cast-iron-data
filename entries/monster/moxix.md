@@ -91,7 +91,7 @@ Base attack bonus: +23
 Combat maneuver bonus: +37 (+41 grapple)
 Combat maneuver defense: 50
 Feats: Bleeding Critical, Blind-Fight, Cleave, Combat Reflexes, Critical Focus, Dazing Assault, Improved Critical (bite), Improved Critical (slam), Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mind fog), Vital Strike
-Skills: Bluff +33, Climb +28, Diplomacy +25, Sense Motive +33, Spellcraft +25
+Skills: Bluff +33, Climb +28, Diplomacy +25, Intimidate +33, Knowledge (planes) +28, Knowledge (religion) +21, Perception +33, Sense Motive +33, Spellcraft +25
 Languages: Abyssal, Aklo, Common; [telepathy](ref/umr/telepathy) 300 ft.
 :::
 

@@ -37,3 +37,13 @@ standard item, it is probably too cheap. And if you'd never consider taking a 10
 might just be overpriced. However, it is safer to price items too high rather than too low. After
 all, the PC gets a new, custom magic item out of the arrangement, and that's worth paying a bit
 extra.
+
+::: entry-link
+target = "ref/rule/ad-hoc-pricing"
+title = "Ad-Hoc Pricing"
+:::
+
+::: entry-link
+target = "ref/rule/keeping-the-balance"
+title = "Keeping the Balance"
+:::

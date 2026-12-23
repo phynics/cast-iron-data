@@ -88,7 +88,7 @@ Base attack bonus: +9
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Combat Casting, Improved Initiative, Lightning Reflexes, Skill Focus (Perception), Toughness
-Skills: Acrobatics +14, Climb +14
+Skills: Acrobatics +14, Climb +14, Knowledge (arcana) +15, Perception +16, Stealth +22 (+32 when hiding the nexus), Swim +10
 Racial Modifiers: +10 Stealth when hiding the nexus
 Languages: Aklo, Common, Goblin, Halfling; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: hivemind nexus

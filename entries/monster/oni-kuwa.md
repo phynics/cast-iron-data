@@ -82,7 +82,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 22
 Feats: Cleave, Combat Reflexes, Power Attack
-Skills: Bluff +11, Disguise +7, Sense Motive +10, Spellcraft +5, Stealth +4, Use Magic Device +11
+Skills: Bluff +11, Disguise +7, Intimidate +11, Knowledge (arcana) +8, Perception +10, Sense Motive +10, Spellcraft +5, Stealth +4, Use Magic Device +11
 Languages: Common
 Special qualities: [change shape](ref/umr/change-shape) (any human; [alter self](ref/spell/alter-self))
 :::

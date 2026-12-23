@@ -25,3 +25,23 @@ rather than slaying opponents outright and taking their treasure.
 
 The following section offers advice on certain spells particularly likely to see use in an
 intrigue-focused game, organized by level of play and spell school.
+
+::: entry-link
+target = "ref/rule/low-level-play-1-6"
+title = "Low-Level Play (1-6)"
+:::
+
+::: entry-link
+target = "ref/rule/mid-level-play-7-12"
+title = "Mid-Level Play (7-12)"
+:::
+
+::: entry-link
+target = "ref/rule/high-level-play-13"
+title = "High-Level Play (13+)"
+:::
+
+::: entry-link
+target = "ref/rule/example-of-intrigue-spells"
+title = "Example of Intrigue Spells"
+:::

@@ -94,7 +94,7 @@ Base attack bonus: +40
 Combat maneuver bonus: +65 (+69 grapple or sunder)
 Combat maneuver defense: 103 (105 vs. sunder, 107 vs. grapple or trip)
 Feats: Ability Focus (greater shout), Cleave, Combat Expertise, Critical Focus, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (greater shout), Great Cleave, Great Fortitude, Greater Sunder, Improved Critical (bite), Improved Critical (gore), Improved Critical (slam), Improved Sunder, Iron Will, Multiattack, Power Attack, Run, Skill Focus (Perception), Staggering Critical, Stunning Critical, Weapon Focus (slam)
-Skills: Climb +37
+Skills: Climb +37, Diplomacy +51, Intimidate +54, Knowledge (arcana, religion) +25, Knowledge (planes) +45, Perception +52, Sense Motive +46, Spellcraft +45, Swim +37
 Languages: Celestial, Jandelayan
 Special qualities: massive
 :::

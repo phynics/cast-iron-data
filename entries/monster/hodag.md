@@ -77,7 +77,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +13
 Combat maneuver defense: 25 (29 vs. trip)
 Feats: Improved Iron Will, Iron Will, Power Attack, Vital Strike
-Skills: Climb +10
+Skills: Climb +10, Perception +7, Stealth +2, Swim +8
 Languages: Common (can't speak)
 Special qualities: trackless
 :::

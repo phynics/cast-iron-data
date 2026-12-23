@@ -83,7 +83,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 11
 Feats: Alertness, Skill Focus (Sense Motive)
-Skills: Fly +10, Perception +9
+Skills: Fly +10, Perception +9, Sense Motive +10, Survival +5
 Languages: Common; [telepathy](ref/umr/telepathy) 30 ft.
 :::
 

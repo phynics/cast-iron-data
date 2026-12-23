@@ -20,3 +20,13 @@ the situation - can say a lot about your game. In most cases, the focus of all p
 changes to making sure the recently deceased character can get back into the action as soon as
 possible. But should the circumstances of the character's death render him beyond the party's reach,
 it might be time to create a new character.
+
+::: entry-link
+target = "ref/rule/when-to-resurrect"
+title = "When to Resurrect"
+:::
+
+::: entry-link
+target = "ref/rule/back-from-the-grave"
+title = "Back from the Grave"
+:::

@@ -56,3 +56,8 @@ they were 2 levels higher. The table extends to 22nd level to account for games 
 |20th|5 legendary gifts (8 total)|
 |21st|7 legendary gifts (15 total)|
 |22nd|8 legendary gifts (23 total)|
+
+::: entry-link
+target = "ref/rule/bonuses"
+title = "Bonuses"
+:::

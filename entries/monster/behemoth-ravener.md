@@ -84,7 +84,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +49
 Combat maneuver defense: 57 (61 vs. trip)
 Feats: Awesome Blow, Cleave, Great Cleave, Greater Bull Rush, Greater Overrun, Greater Sunder, Improved Bull Rush, Improved Overrun, Improved Sunder, Iron Will, Lunge, Power Attack, Snatch
-Skills: Perception +17, Swim +28
+Skills: Perception +17, Survival +14, Swim +28
 Special qualities: camouflage
 :::
 

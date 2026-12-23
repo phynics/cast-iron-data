@@ -83,7 +83,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +6
 Combat maneuver defense: 17
 Feats: Cleave, Great Fortitude, Power Attack
-Skills: Climb +13, Craft (stonemasonry) +14, Stealth +14
+Skills: Climb +13, Craft (stonemasonry) +14, Knowledge (dungeoneering) +10, Knowledge (engineering) +10, Perception +10, Profession (miner) +14, Stealth +14
 Racial Modifiers: +4 Craft (stonemasonry), +4 Profession (miner)
 Languages: Terran, Undercommon
 :::

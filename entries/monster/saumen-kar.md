@@ -83,7 +83,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22
 Combat maneuver defense: 38
 Feats: Alertness, Diehard, Endurance, Great Fortitude, Improved Critical (greataxe), Self-Sufficient, Weapon Focus (greataxe)
-Skills: Heal +3, Knowledge (nature) +13, Perception +21
+Skills: Heal +3, Knowledge (nature) +13, Perception +21, Sense Motive +3, Stealth +14 (+18 in ice and snow), Survival +21
 Racial Modifiers: +4 Stealth in ice and snow
 Languages: Giant
 :::

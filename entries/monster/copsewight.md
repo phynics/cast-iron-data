@@ -82,7 +82,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +20 (+24 grapple)
 Combat maneuver defense: 34 (can't be tripped)
 Feats: Cleave, Improved Initiative, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Weapon Focus (slam, fruit bomb)
-Skills: Disguise +13 (+17 to appear as a dead tree), Stealth -1
+Skills: Disguise +13 (+17 to appear as a dead tree), Perception +12, Stealth -1
 Racial Modifiers: +4 Disguise to appear as a dead tree
 Languages: Sylvan (can't speak)
 Special qualities: blight wrath, infectious blight

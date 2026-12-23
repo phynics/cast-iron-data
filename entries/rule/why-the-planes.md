@@ -21,3 +21,23 @@ corner of the cosmic backyard? The possibilities are limitless, yet most goals f
 categories: access, acquisition, confrontation, or rescue. Each of these can be the ultimate aim for
 a campaign or merely a step toward a bigger task, and an effective planar campaign uses several of
 these goals to create a compelling sequence of events.
+
+::: entry-link
+target = "ref/rule/access"
+title = "Access"
+:::
+
+::: entry-link
+target = "ref/rule/acquisition"
+title = "Acquisition"
+:::
+
+::: entry-link
+target = "ref/rule/confrontation"
+title = "Confrontation"
+:::
+
+::: entry-link
+target = "ref/rule/rescue"
+title = "Rescue"
+:::

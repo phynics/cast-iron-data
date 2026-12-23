@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +17 (+21 grapple)
 Combat maneuver defense: 32 (can't be tripped)
 Feats: Improved Initiative, Lightning Reflexes, Lunge, Skill Focus (Stealth), Stealthy, Weapon Focus (tendrils)
-Skills: Climb +15
+Skills: Climb +15, Escape Artist +7, Perception +10, Stealth +15, Swim +15
 Special qualities: [freeze](ref/umr/freeze), water dependency
 :::
 

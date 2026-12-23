@@ -91,7 +91,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +22
 Combat maneuver defense: 48 (can't be tripped)
 Feats: Combat Casting, Combat Reflexes, Dodge, Flyby Attack, Improved Critical (touch), Improved Initiative, Iron Will, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (confusion, greater dispel magic), Skill Focus (Perception)
-Skills: Bluff +34, Disable Device +32, Fly +41, Knowledge (arcana, planes, religion) +29, Perception +37
+Skills: Bluff +34, Disable Device +32, Fly +41, Knowledge (arcana, planes, religion) +29, Knowledge (geography, nature) +32, Perception +37, Sense Motive +31, Spellcraft +29, Stealth +31, Survival +28
 Languages: Aklo, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: primeval landscape, unsuspected
 :::

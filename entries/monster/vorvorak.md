@@ -85,7 +85,7 @@ Base attack bonus: +13
 Combat maneuver bonus: +22
 Combat maneuver defense: 34 (38 vs. trip)
 Feats: Combat Casting, Flanking Foil, Improved Initiative, Intimidating Prowess, Iron Will, Lightning Reflexes, Multiattack
-Skills: Climb +25
+Skills: Climb +25, Intimidate +16, Perception +13, Stealth +10 (+18 in mud or water), Swim +25
 Racial Modifiers: +8 Stealth in mud or water
 Languages: Common (can't speak)
 Special qualities: canal walker, [hold breath](ref/umr/hold-breath)

@@ -53,3 +53,13 @@ It's hard to find cover or concealment to hide underwater (except along the sea 
 **Invisibility:** An invisible creature displaces water and leaves a visible, body-shaped "bubble"
 where the water was displaced. The creature still has concealment (20% miss chance), but not total
 concealment (50% miss chance).
+
+::: entry-link
+target = "ref/rule/underwater-combat"
+title = "Underwater Combat"
+:::
+
+::: entry-link
+target = "ref/rule/floods"
+title = "Floods"
+:::

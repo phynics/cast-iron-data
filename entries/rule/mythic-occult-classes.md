@@ -24,3 +24,33 @@ arcane or divine for the purposes of any mythic abilities she gains.** This does
 actual nature of her spellcasting, but it allows her to make use of certain mythic abilities she
 would otherwise be unable to use. Once this choice between arcane and divine is made, it cannot be
 changed.
+
+::: entry-link
+target = "ref/rule/mythic-kineticists"
+title = "Mythic Occult Classes"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-mediums"
+title = "Mythic Mediums"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-mesmerists"
+title = "Mythic Mesmerists"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-occultists"
+title = "Mythic Occultists"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-psychics"
+title = "Mythic Psychics"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-spiritualists"
+title = "Mythic Spiritualists"
+:::

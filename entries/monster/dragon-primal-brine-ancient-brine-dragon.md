@@ -101,7 +101,7 @@ Base attack bonus: +22
 Combat maneuver bonus: +38
 Combat maneuver defense: 47 (51 vs. trip)
 Feats: Awesome Blow, Greater Vital Strike, Hover, Improved Bull Rush, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Skill Focus (Swim), Vital Strike, Wingover
-Skills: Bluff +30, Diplomacy +30, Fly +16, Heal +30, Use Magic Device +30
+Skills: Bluff +30, Diplomacy +30, Fly +16, Heal +30, Knowledge (arcana, geography, nature) +31, Perception +30, Sense Motive +30, Survival +30, Swim +53, Use Magic Device +30
 Languages: Aquan, Common, Draconic, Dwarven, Elven, Gm, Halfling
 Special qualities: water breathing
 :::

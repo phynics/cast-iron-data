@@ -77,7 +77,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +12 (+16 grapple)
 Combat maneuver defense: 26
 Feats: Combat Reflexes, Improved Initiative, Iron Will, Weapon Focus (claw, short sword)
-Skills: Acrobatics +16, Bluff +12, Intimidate +12, Knowledge (arcana) +14, Perception +13, Sense Motive +13, Stealth +14
+Skills: Acrobatics +16, Bluff +12, Intimidate +12, Knowledge (arcana) +14, Knowledge (planes) +14, Perception +13, Sense Motive +13, Stealth +14
 Languages: Common, Infernal
 Special qualities: multiweapon mastery, planewalk
 :::

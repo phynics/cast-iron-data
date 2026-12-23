@@ -79,7 +79,7 @@ Base attack bonus: +24
 Combat maneuver bonus: +50 (+54 grapple)
 Combat maneuver defense: 70 (can't be tripped)
 Feats: Awesome Blow, Blind-Fight, Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
-Skills: Climb +26, Fly +29
+Skills: Climb +26, Fly +29, Perception +34, Stealth +21, Swim +53
 Languages: Aklo, Draconic, Sylvan
 Special qualities: lava affinity
 :::

@@ -53,3 +53,18 @@ The rules herein give players and GMs the tools they need to run mythic adventur
 add to the base rules of the Pathfinder Roleplaying Game, either as part of an adventure in which
 the PCs attain mythic power for a limited time, or as the backbone of an entire campaign charting
 the legend of a group of mythic characters.
+
+::: entry-link
+target = "ref/rule/what-makes-mythic-adventures-different"
+title = "What Makes Mythic Adventures Different"
+:::
+
+::: entry-link
+target = "ref/rule/mythic-versus-non-mythic"
+title = "Mythic versus Non-Mythic"
+:::
+
+::: entry-link
+target = "ref/rule/glossary"
+title = "Glossary"
+:::

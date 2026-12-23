@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +15
 Combat maneuver defense: 30
 Feats: Alertness, Combat Reflexes, Improved Initiative, Lightning Reflexes, Stealthy, Weapon Finesse
-Skills: Escape Artist +7, Fly +28, Intimidate +19, Knowledge (history) +16, Perception +24, Sense Motive +24, Stealth +24
+Skills: Escape Artist +7, Fly +28, Intimidate +19, Knowledge (history) +16, Knowledge (religion) +16, Perception +24, Sense Motive +24, Stealth +24
 Languages: Abyssal, Celestial, Common, Infernal
 Special qualities: grave dependent, grave meld
 :::

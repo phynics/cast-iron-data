@@ -87,7 +87,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +6
 Combat maneuver defense: 22
 Feats: Great Fortitude, Improved Initiative, Weapon Finesse
-Skills: Acrobatics +15, Bluff +13, Diplomacy +13, Disable Device +11, Disguise +15, Sense Motive +10, Sleight of Hand +10, Spellcraft +9, Stealth +10, Use Magic Device +20
+Skills: Acrobatics +15, Bluff +13, Diplomacy +13, Disable Device +11, Disguise +15, Escape Artist +22, Intimidate +13, Knowledge (arcana) +9, Knowledge (local) +8, Perception +10, Sense Motive +10, Sleight of Hand +10, Spellcraft +9, Stealth +10, Use Magic Device +20
 Racial Modifiers: +8 Escape Artist, +4 Use Magic Device
 Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [trapfinding](ref/ability/trapfinding) +1

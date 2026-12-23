@@ -86,7 +86,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -2
 Combat maneuver defense: 11
 Feats: Weapon Finesse
-Skills: Bluff +9, Craft (any one) +5, Sense Motive +5, Stealth +12, Swim +10
+Skills: Bluff +9, Craft (any one) +5, Escape Artist +8, Handle Animal +6, Perception +6, Perform (sing) +8, Sense Motive +5, Stealth +12, Swim +10
 Languages: Aquan, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), [wild empathy](ref/ability/wild-empathy) +14
 :::

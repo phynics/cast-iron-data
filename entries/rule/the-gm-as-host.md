@@ -26,3 +26,43 @@ movies, or poker. And like any party, there's work to be done both before and af
 
 Some of the following issues can be delegated to a willing player, but ultimately, all of them are
 the GM's responsibility.
+
+::: entry-link
+target = "ref/rule/number-of-players"
+title = "Number of Players"
+:::
+
+::: entry-link
+target = "ref/rule/small-groups"
+title = "Small Groups"
+:::
+
+::: entry-link
+target = "ref/rule/large-groups"
+title = "Large Groups"
+:::
+
+::: entry-link
+target = "ref/rule/finding-players"
+title = "Finding Players"
+:::
+
+::: entry-link
+target = "ref/rule/where-to-play"
+title = "Where to Play"
+:::
+
+::: entry-link
+target = "ref/rule/the-building"
+title = "The Building"
+:::
+
+::: entry-link
+target = "ref/rule/the-room"
+title = "The Room"
+:::
+
+::: entry-link
+target = "ref/rule/when-to-play"
+title = "When to Play"
+:::

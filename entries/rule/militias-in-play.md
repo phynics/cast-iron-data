@@ -31,3 +31,23 @@ events.
 
 **Phase 3 - Event:** The GM checks whether any events occurred this week; if so, the PCs resolve
 them.
+
+::: entry-link
+target = "ref/rule/upkeep-phase-m"
+title = "Upkeep Phase"
+:::
+
+::: entry-link
+target = "ref/rule/activity-phase-m"
+title = "Activity Phase"
+:::
+
+::: entry-link
+target = "ref/rule/event-phase-m"
+title = "Event Phase"
+:::
+
+::: entry-link
+target = "ref/rule/caches"
+title = "Caches"
+:::

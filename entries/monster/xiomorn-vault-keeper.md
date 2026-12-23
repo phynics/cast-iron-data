@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +22 (+24 sunder)
 Combat maneuver defense: 41 (43 vs. sunder)
 Feats: Combat Reflexes, Dodge, Improved Critical (claw), Improved Sunder, Mobility, Power Attack, Spring Attack, Weapon Finesse
-Skills: Acrobatics +20, Climb +30, Knowledge (arcana) +27, Knowledge (dungeoneering, nature) +24, Perception +23, Sense Motive +23, Spellcraft +27, Stealth +27, Use Magic Device +26
+Skills: Acrobatics +20, Climb +30, Craft (sculpture) +13, Disable Device +22, Heal +20, Knowledge (arcana) +27, Knowledge (dungeoneering) +24, Knowledge (geography) +24, Knowledge (nature) +24, Knowledge (planes) +27, Perception +23, Sense Motive +23, Spellcraft +27, Stealth +27, Use Magic Device +26
 Languages: Terran; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: item mastery
 :::

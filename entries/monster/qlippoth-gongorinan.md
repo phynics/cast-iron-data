@@ -93,7 +93,7 @@ Base attack bonus: +11
 Combat maneuver bonus: +17
 Combat maneuver defense: 34 (42 vs. trip)
 Feats: Combat Reflexes, Dodge, Improved Critical (scimitar), Improved Initiative, Multiattack, Power Attack
-Skills: Acrobatics +20, Climb +28
+Skills: Acrobatics +20, Climb +28, Disguise +19 (+27 as a boulder while in statue form), Knowledge (arcana) +15, Perception +18, Stealth +20 (+28 among rocks), Swim +17
 Racial Modifiers: +8 Disguise as a boulder while in statue form, +8 Stealth among rocks
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

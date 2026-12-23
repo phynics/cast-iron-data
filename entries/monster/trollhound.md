@@ -72,7 +72,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +8
 Combat maneuver defense: 19 (23 vs. trip)
 Feats: Improved Initiative, Skill Focus (Perception)
-Skills: Perception +8
+Skills: Perception +8, Stealth +5, Survival +1 (+5 scent tracking)
 Racial Modifiers: +4 Survival while scent tracking
 :::
 

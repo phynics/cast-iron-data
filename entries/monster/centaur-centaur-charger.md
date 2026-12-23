@@ -77,7 +77,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +21
 Combat maneuver defense: 35 (39 vs. trip)
 Feats: Acrobatic Steps, Cavalry Formation, Dazzling Display^B^, Lookout, Nimble Moves, Power Attack, Quick Draw, Ride-By Attack, Spirited Charge, Weapon Focus (lance), Weapon Focus (hooves)
-Skills: Acrobatics +13 (+25 when jumping), Bluff +10, Intimidate +13, Knowledge (nature) +3, Perception +10
+Skills: Acrobatics +13 (+25 when jumping), Bluff +10, Intimidate +13, Knowledge (nature) +3, Perception +10, Sense Motive +11, Survival +11
 Languages: Common, Elven, Sylvan
 Special qualities: courser, greater tactician (3/day, 8 rounds, swift action), natural mount, order of the cockatrice (braggart, steal glory), [undersized weapons](ref/umr/undersized-weapons)
 Combat gear: potion of cure serious wounds, potion of heroism, potion of spider climb

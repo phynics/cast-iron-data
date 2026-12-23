@@ -41,3 +41,23 @@ Various spells can detect aspects of a creature's or object's aura. The
 [analyze aura](ref/spell/analyze-aura) spell and the
 [read aura occult skill unlock](ref/skill/perception) are the most comprehensive ways to assess a
 creature's entire aura.
+
+::: entry-link
+target = "ref/rule/alignment-aura"
+title = "Alignment Aura"
+:::
+
+::: entry-link
+target = "ref/rule/emotion-aura"
+title = "Emotion Aura"
+:::
+
+::: entry-link
+target = "ref/rule/health-aura"
+title = "Health Aura"
+:::
+
+::: entry-link
+target = "ref/rule/magic-aura"
+title = "Magic Aura"
+:::

@@ -85,7 +85,7 @@ Base attack bonus: +14
 Combat maneuver bonus: +30
 Combat maneuver defense: 42
 Feats: Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Critical (greatsword), Improved Sunder, Improved Vital Strike, Iron Will, Power Attack, Vital Strike
-Skills: Acrobatics +18, Climb +17
+Skills: Acrobatics +18, Climb +17, Craft (any one) +13, Intimidate +20, Perception +27, Perform (sing) +12, Sense Motive +24, Swim +22
 Languages: Auran, Common, Draconic, Giant
 Special qualities: militant, water breathing
 :::

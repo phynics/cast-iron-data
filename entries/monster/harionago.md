@@ -86,7 +86,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +14
 Combat maneuver defense: 29
 Feats: Combat Reflexes, Improved Critical (claw), Improved Critical (hair barb), Improved Initiative, Improved Natural Attack (hair barb), Multiattack, Weapon Finesse
-Skills: Bluff +20, Disguise +23, Perform (sing) +10, Sense Motive +20, Stealth +22
+Skills: Bluff +20, Disguise +23, Intimidate +16, Knowledge (nobility) +5, Perception +20, Perform (sing) +10, Sense Motive +20, Stealth +22
 Languages: Common, Elven, Sylvan
 :::
 

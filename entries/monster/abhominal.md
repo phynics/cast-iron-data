@@ -77,7 +77,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10 (+14 grapple)
 Combat maneuver defense: 23
 Feats: Combat Reflexes, Improved Initiative, Skill Focus (Perception), Step Up, Weapon Focus (barbed tentacles)
-Skills: Acrobatics +7 (+11 when jumping), Climb +16
+Skills: Acrobatics +7 (+11 when jumping), Climb +16, Perception +13, Stealth +14, Swim +13
 Languages: Aboleth; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: grip, hive hunt
 :::

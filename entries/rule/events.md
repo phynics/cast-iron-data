@@ -134,3 +134,23 @@ If the reroll indicates the same event, ignore the duplicate event and do not re
 ###### ^2^ {#footnote-2}
 
 If the reroll indicates the same event, the second event occurs elsewhere in the kingdom.
+
+::: entry-link
+target = "ref/rule/events-beneficial-kingdom"
+title = "Beneficial Events"
+:::
+
+::: entry-link
+target = "ref/rule/events-dangerous-kingdom"
+title = "Dangerous Events"
+:::
+
+::: entry-link
+target = "ref/rule/events-beneficial-settlement"
+title = "Beneficial Settlement Events"
+:::
+
+::: entry-link
+target = "ref/rule/events-dangerous-settlement"
+title = "Dangerous Settlement Events"
+:::

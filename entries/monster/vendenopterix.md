@@ -84,7 +84,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 21
 Feats: Dodge, Iron Will, Weapon Finesse
-Skills: Bluff +11 (+19 when passing hidden messages), Diplomacy +11, Knowledge (planes) +6, Perception +9
+Skills: Bluff +11 (+19 when passing hidden messages), Diplomacy +11, Disguise +11, Knowledge (planes) +6, Perception +9, Perform (dance) +8, Survival +9 (+13 when tracking)
 Racial Modifiers: +8 Bluff when passing hidden messages, +4 Survival when following tracks
 Languages: Abyssal, Celestial, Common, Draconic, Elven; [telepathy](ref/umr/telepathy) 10 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), swift tracker

@@ -94,7 +94,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +14
 Combat maneuver defense: 27 (31 vs. bull rush and trip)
 Feats: Combat Reflexes, Improved Initiative, Power Attack, Toughness
-Skills: Acrobatics +14, Bluff +13, Climb +17, Craft (weapons) +9, Intimidate +13, Knowledge (dungeoneering, engineering) +9, Perception +16, Stealth +12 (+18 among metal objects or debris)
+Skills: Acrobatics +14, Bluff +13, Climb +17, Craft (weapons) +9, Intimidate +13, Knowledge (dungeoneering, engineering) +9, Knowledge (planes) +13, Perception +16, Stealth +12 (+18 among metal objects or debris)
 Racial Modifiers: +2 Perception, +2 Stealth (+8 Stealth among metal objects or debris)
 Languages: Celestial, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: hellstrider, phalanx, stability

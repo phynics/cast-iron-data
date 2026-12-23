@@ -88,7 +88,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +23
 Combat maneuver defense: 40
 Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Feint, Improved Feint, Improved Initiative, Mobility, Skill Focus (Stealth)
-Skills: Acrobatics +22, Bluff +21, Intimidate +24, Knowledge (local, religion) +12, Perception +24
+Skills: Acrobatics +22, Bluff +21, Intimidate +24, Knowledge (local, religion) +12, Perception +24, Sense Motive +21, Stealth +31, Survival +24
 Languages: Abyssal, Aklo, Common, Infernal
 Special qualities: bloody bones mastery, hidden terror
 :::

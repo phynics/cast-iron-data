@@ -77,7 +77,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +31
 Combat maneuver defense: 40
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Initiative, Power Attack, Stand Still, Throw Anything, Toughness
-Skills: Knowledge (dungeoneering, history, nature) +11, Perception +20
+Skills: Knowledge (dungeoneering) +11, Knowledge (engineering) +11, Knowledge (history) +11, Knowledge (local) +11, Knowledge (nature) +11, Knowledge (religion) +11, Perception +20
 Special qualities: ablative adaptation, defender's shield, dwarf traits
 :::
 

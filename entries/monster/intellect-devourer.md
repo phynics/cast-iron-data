@@ -85,7 +85,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +6
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Improved Initiative, Iron Will, Toughness, Weapon Finesse
-Skills: Bluff +19, Disguise +11, Sense Motive +8, Stealth +29, Use Magic Device +11
+Skills: Bluff +19, Disguise +11, Knowledge (local) +14, Perception +19, Sense Motive +8, Stealth +29, Use Magic Device +11
 Racial Modifiers: +8 Bluff, +8 Perception, +8 Stealth
 Languages: Undercommon (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::

@@ -78,7 +78,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 29
 Feats: Acrobatic Steps, Great Fortitude, Improved Great Fortitude, Nimble Moves, Weapon Focus (drill)
-Skills: Acrobatics +6, Climb +13, Fly +3
+Skills: Acrobatics +6, Climb +13, Fly +3, Knowledge (engineering) +19, Knowledge (nature) +19, Perception +13, Swim +13
 Racial Modifiers: +4 Knowledge (engineering), +4 Knowledge (nature)
 Languages: Common
 Special qualities: reprogram terrain, technological wonders, terraform

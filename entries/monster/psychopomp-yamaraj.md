@@ -94,7 +94,7 @@ Base attack bonus: +25
 Combat maneuver bonus: +36 (+38 bull rush, +40 grapple)
 Combat maneuver defense: 59 (61 vs. bull rush, 63 vs. trip)
 Feats: Combat Reflexes, Dodge, Hover, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Mobility, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (lightning bolt), Spell Penetration, Wind Stance
-Skills: Acrobatics +37 (+41 when jumping), Bluff +38, Diplomacy +35, Fly +40
+Skills: Acrobatics +37 (+41 when jumping), Bluff +38, Diplomacy +35, Fly +40, Intimidate +35, Knowledge (arcana) +32, Knowledge (planes) +35, Knowledge (religion) +32, Perception +37, Sense Motive +37, Spellcraft +32, Stealth +32, Swim +42
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Infernal
 Special qualities: final judgment, spirit touch

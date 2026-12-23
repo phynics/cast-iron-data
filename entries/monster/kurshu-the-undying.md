@@ -90,7 +90,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +23 (+27 grapple)
 Combat maneuver defense: 41 (can't be tripped)
 Feats: Combat Casting, Combat Reflexes, Craft Wondrous Item, Great Fortitude, Hover, Improved Initiative, Improved Iron Will, Iron Will, Scribe Scroll
-Skills: Diplomacy +24, Escape Artist +23, Fly +21, Heal +22, Use Magic Device +27
+Skills: Diplomacy +24, Escape Artist +23, Fly +21, Heal +22, Intimidate +24, Knowledge (arcana) +30, Knowledge (dungeoneering) +27, Knowledge (history) +27, Knowledge (planes) +30, Knowledge (religion) +27, Perception +25, Sense Motive +25, Spellcraft +30, Stealth +22, Swim +22, Use Magic Device +27
 Languages: Aklo, Azlanti, Draconic, Infernal, Terran, Thassilonian; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (human; [alter self](ref/spell/alter-self)), feed, spell-like crafting
 :::

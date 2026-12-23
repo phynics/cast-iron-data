@@ -43,3 +43,178 @@ arranging wordspells. If this is the case, the specific target words are noted h
 
 **Boost:** If the effect word can be boosted by the boost meta word, the effects are listed here.
 See the meta word section for more details.
+
+::: entry-link
+target = "ref/rule/acid-words"
+title = "Acid Words"
+:::
+
+::: entry-link
+target = "ref/rule/alignment-words"
+title = "Alignment Words"
+:::
+
+::: entry-link
+target = "ref/rule/animal-words"
+title = "Animal Words"
+:::
+
+::: entry-link
+target = "ref/rule/armor-words"
+title = "Armor Words"
+:::
+
+::: entry-link
+target = "ref/rule/binding-words"
+title = "Binding Words"
+:::
+
+::: entry-link
+target = "ref/rule/body-words"
+title = "Body Words"
+:::
+
+::: entry-link
+target = "ref/rule/change-words"
+title = "Change Words"
+:::
+
+::: entry-link
+target = "ref/rule/cold-words"
+title = "Cold Words"
+:::
+
+::: entry-link
+target = "ref/rule/command-words"
+title = "Command Words"
+:::
+
+::: entry-link
+target = "ref/rule/concealing-words"
+title = "Concealing Words"
+:::
+
+::: entry-link
+target = "ref/rule/death-words"
+title = "Death Words"
+:::
+
+::: entry-link
+target = "ref/rule/destruction-words"
+title = "Destruction Words"
+:::
+
+::: entry-link
+target = "ref/rule/detection-words"
+title = "Detection Words"
+:::
+
+::: entry-link
+target = "ref/rule/dispelling-words"
+title = "Dispelling Words"
+:::
+
+::: entry-link
+target = "ref/rule/divination-words"
+title = "Divination Words"
+:::
+
+::: entry-link
+target = "ref/rule/electricity-words"
+title = "Electricity Words"
+:::
+
+::: entry-link
+target = "ref/rule/fear-words"
+title = "Fear Words"
+:::
+
+::: entry-link
+target = "ref/rule/fire-words"
+title = "Fire Words"
+:::
+
+::: entry-link
+target = "ref/rule/flight-words"
+title = "Flight Words"
+:::
+
+::: entry-link
+target = "ref/rule/force-words"
+title = "Force Words"
+:::
+
+::: entry-link
+target = "ref/rule/gravity-words"
+title = "Gravity Words"
+:::
+
+::: entry-link
+target = "ref/rule/healing-words"
+title = "Healing Words"
+:::
+
+::: entry-link
+target = "ref/rule/illusion-words"
+title = "Illusion Words"
+:::
+
+::: entry-link
+target = "ref/rule/illumination-words"
+title = "Illumination Words"
+:::
+
+::: entry-link
+target = "ref/rule/language-words"
+title = "Language Words"
+:::
+
+::: entry-link
+target = "ref/rule/life-words"
+title = "Life Words"
+:::
+
+::: entry-link
+target = "ref/rule/pain-words"
+title = "Pain Words"
+:::
+
+::: entry-link
+target = "ref/rule/power-words"
+title = "Power Words"
+:::
+
+::: entry-link
+target = "ref/rule/sonic-words"
+title = "Sonic Words"
+:::
+
+::: entry-link
+target = "ref/rule/summoning-words"
+title = "Summoning Words"
+:::
+
+::: entry-link
+target = "ref/rule/teleportation-words"
+title = "Teleportation Words"
+:::
+
+::: entry-link
+target = "ref/rule/time-words"
+title = "Time Words"
+:::
+
+::: entry-link
+target = "ref/rule/wall-words"
+title = "Wall Words"
+:::
+
+::: entry-link
+target = "ref/rule/weather-words"
+title = "Weather Words"
+:::
+
+::: entry-link
+target = "ref/rule/wounding-words"
+title = "Wounding Words"
+:::

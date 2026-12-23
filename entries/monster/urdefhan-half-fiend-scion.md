@@ -101,7 +101,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 31
 Feats: Augment Summoning, Combat Casting, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Siphoning Blade, Spell Focus (conjuration), Step Up, Toughness, Vital Strike, Voracious Blade, Weapon Focus (rhoka sword)
-Skills: Acrobatics -1 (-5 when jumping), Bluff +14, Fly +7, Intimidate +19, Knowledge (dungeoneering) +7, Knowledge (planes) +17, Perception +20, Sense Motive +16, Spellcraft +16
+Skills: Acrobatics -1 (-5 when jumping), Bluff +14, Fly +7, Intimidate +19, Knowledge (dungeoneering) +7, Knowledge (planes) +17, Knowledge (religion) +17, Perception +20, Sense Motive +16, Spellcraft +16
 Languages: Aklo, Elven, Infernal, Orvian, Undercommon
 Special qualities: blessings (evil: battle companion, unholy strike; war: battle lust,\_war\_mind), daemonic pact
 Combat gear: potion of barkskin (CL 9th), potion of bear's endurance, potion of cat's grace, potion of haste

@@ -40,3 +40,33 @@ kind = "none"
 
 You have toggled _Elephant_-related information off on the settings page. You may want to toggle it
 back on to see _Elephant_-related notes and reminders on other pages.
+
+::: entry-link
+target = "ref/rule/elephant-overview"
+title = "Overview"
+:::
+
+::: entry-link
+target = "ref/rule/new-feats"
+title = "New Feats"
+:::
+
+::: entry-link
+target = "ref/rule/combat-errata"
+title = "Combat Errata"
+:::
+
+::: entry-link
+target = "ref/rule/class-errata"
+title = "Class Errata"
+:::
+
+::: entry-link
+target = "ref/rule/equipment-errata"
+title = "Equipment Errata"
+:::
+
+::: entry-link
+target = "ref/rule/bestiary-errata"
+title = "Bestiary Errata"
+:::

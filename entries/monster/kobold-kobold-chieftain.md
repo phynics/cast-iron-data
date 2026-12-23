@@ -79,7 +79,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +6
 Combat maneuver defense: 20
 Feats: Combat Expertise, Diehard, Endurance, Greater Feint, Improved Feint, Toughness, Vital Strike, Weapon Finesse, Weapon Focus (rapier)
-Skills: Bluff +11, Craft (trapmaking) +3, Sense Motive +6, Sleight of Hand +7, Stealth +17, Use Magic Device +5
+Skills: Bluff +11, Craft (trapmaking) +3, Disable Device +2, Disguise +6, Intimidate +6, Linguistics +7, Perception +14, Profession (miner) +2, Sense Motive +6, Sleight of Hand +7, Stealth +17, Use Magic Device +5
 Languages: Common, Dark Folk, Draconic, Dwarven, Undercommon
 Special qualities: armor training 1, crafty, [poison use](ref/ability/poison-use), rogue talents ([finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +1
 Gear: +1 breastplate, +1 heavy wooden shield, +1 rapier, belt of mighty constitution +2, 1,223 gp

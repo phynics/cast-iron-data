@@ -87,7 +87,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +10
 Combat maneuver defense: 22
 Feats: Agile Maneuvers, Improved Initiative, Self-Sufficient, Weapon Finesse
-Skills: Bluff +9, Heal +5
+Skills: Bluff +9, Heal +5, Intimidate +6, Knowledge (geography) +7, Knowledge (nature) +7, Knowledge (planes) +12, Perception +11, Sense Motive +13, Stealth +12, Survival +12, Swim +10
 Languages: Celestial, Common, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [amphibious](ref/umr/amphibious), [lay on hands](ref/ability/lay-on-hands) (3d6, 2/day, as a 7th-level paladin)
 :::

@@ -86,7 +86,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +4
 Combat maneuver defense: 17
 Feats: Combat Casting, Improved Initiative, Lightning Reflexes
-Skills: Handle Animal +9, Ride +11, Stealth +15
+Skills: Handle Animal +9, Intimidate +9, Knowledge (arcana) +9, Knowledge (planes) +9, Perception +8, Ride +11, Stealth +15
 Languages: Abyssal, Goblin, Gnoll, Orc; _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: eyeless, witchcraft
 :::

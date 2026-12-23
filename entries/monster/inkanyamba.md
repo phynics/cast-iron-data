@@ -81,7 +81,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +33 (+37)
 Combat maneuver defense: 47
 Feats: Awesome Blow, Dodge, Improved Bull Rush, Improved Initiative, Iron Will, Lightning Reflexes, Lunge, Mobility, Power Attack, Spring Attack
-Skills: Climb +23
+Skills: Climb +23, Intimidate +12, Perception +16, Sense Motive +12, Stealth +0, Swim +33
 Languages: Aquan, Common, Draconic
 Special qualities: [hold breath](ref/umr/hold-breath)
 :::

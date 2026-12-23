@@ -76,7 +76,7 @@ Base attack bonus: +0
 Combat maneuver bonus: -3
 Combat maneuver defense: 9
 Feats: Skill Focus (Perception)
-Skills: Appraise +6, Craft (alchemy) +8, Diplomacy +3, Perception +9, Use Magic Device +5
+Skills: Appraise +6, Craft (alchemy) +8, Diplomacy +3, Handle Animal +3 (+7 with rodents), Perception +9, Sense Motive +4, Survival +4, Use Magic Device +5
 Racial Modifiers: +2 Craft (alchemy), +4 Handle Animal to influence rodents, +2 Perception, +2 Use Magic Device
 Languages: Common
 :::

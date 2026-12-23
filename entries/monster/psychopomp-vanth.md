@@ -86,7 +86,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +13
 Combat maneuver defense: 26
 Feats: Cleave, Great Fortitude, Hover, Power Attack, Vital Strike
-Skills: Acrobatics +9, Fly +11, Intimidate +11, Knowledge (history) +9, Knowledge (planes) +13, Perception +16, Sense Motive +16, Stealth +15
+Skills: Acrobatics +9, Fly +11, Intimidate +11, Knowledge (history) +9, Knowledge (planes) +13, Knowledge (religion) +13, Perception +16, Sense Motive +16, Stealth +15
 Languages: Abyssal, Celestial, Infernal
 Special qualities: reaper's scythe, spirit touch
 :::

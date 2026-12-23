@@ -81,7 +81,7 @@ Base attack bonus: +1
 Combat maneuver bonus: -2
 Combat maneuver defense: 11
 Feats: Voice of the Sibyl
-Skills: Acrobatics +3 (-1 to jump), Diplomacy +3
+Skills: Acrobatics +3 (-1 to jump), Diplomacy +3, Sense Motive +1, Stealth +7 (+11 in plains and hills), Survival +0 (+4 in plains and hills)
 Racial Modifiers: +4 Stealth and Survival in plains and hills
 Languages: Druidic, Sylvan; _plantspeech_ (flowers)
 Special qualities: [change shape](ref/umr/change-shape) (Small flower; [tree shape](ref/spell/tree-shape)), verdant burst

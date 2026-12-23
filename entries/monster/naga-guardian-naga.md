@@ -82,7 +82,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 31 (can't be tripped)
 Feats: Alertness, Blind-Fight, Combat Casting, Combat Expertise, Eschew Materials, Improved Trip, Lightning Reflexes
-Skills: Bluff +16, Diplomacy +16, Sense Motive +20, Spellcraft +18, Stealth +17
+Skills: Bluff +16, Diplomacy +16, Knowledge (arcana) +18, Perception +23, Sense Motive +20, Spellcraft +18, Stealth +17
 Languages: Celestial, Common
 :::
 

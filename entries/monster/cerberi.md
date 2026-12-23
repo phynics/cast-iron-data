@@ -74,7 +74,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +11
 Combat maneuver defense: 23 (27 vs. trip)
 Feats: Alertness, Combat Reflexes, Improved Initiative, Stand Still
-Skills: Acrobatics +13 (+17 when jumping), Perception +15
+Skills: Acrobatics +13 (+17 when jumping), Perception +15, Sense Motive +4, Stealth +13, Survival +10 (+14 when tracking undead)
 Racial Modifiers: +4 Survival when tracking undead
 Languages: Infernal (can't speak)
 :::

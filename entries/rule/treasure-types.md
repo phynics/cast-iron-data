@@ -62,3 +62,48 @@ magic items, coins, and other valuables.
 **Type I, Treasure Hoard:** Truly the greatest of the treasure types, this can contain virtually any
 type of item. It usually serves as the reward for many challenging encounters, saved up and placed
 in one location.
+
+::: entry-link
+target = "ref/rule/type-a"
+title = "Type A: Coins"
+:::
+
+::: entry-link
+target = "ref/rule/type-b"
+title = "Type B: Coins and Gems"
+:::
+
+::: entry-link
+target = "ref/rule/type-c"
+title = "Type C: Art Objects"
+:::
+
+::: entry-link
+target = "ref/rule/type-d"
+title = "Type D: Coins and Small Objects"
+:::
+
+::: entry-link
+target = "ref/rule/type-e"
+title = "Type E: Armor and Weapons"
+:::
+
+::: entry-link
+target = "ref/rule/type-f"
+title = "Type F: Combatant Gear"
+:::
+
+::: entry-link
+target = "ref/rule/type-g"
+title = "Type G: Spellcaster Gear"
+:::
+
+::: entry-link
+target = "ref/rule/type-h"
+title = "Type H: Lair Treasure"
+:::
+
+::: entry-link
+target = "ref/rule/type-i"
+title = "Type I: Treasure Hoard"
+:::

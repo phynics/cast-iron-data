@@ -92,7 +92,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14 (+18 grapple)
 Combat maneuver defense: 27 (can't be tripped)
 Feats: Combat Expertise, Combat Reflexes, Improved Initiative, Multiattack, Power Attack, Skill Focus (Disguise)
-Skills: Bluff +22, Disguise +28, Sense Motive +18, Use Magic Device +22
+Skills: Bluff +22, Disguise +28, Knowledge (dungeoneering, planes) +10, Perception +18, Sense Motive +18, Use Magic Device +22
 Languages: Abyssal, Aklo, Common, Undercommon; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: plant empathy +23
 :::

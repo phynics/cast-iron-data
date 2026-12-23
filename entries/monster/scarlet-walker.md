@@ -92,7 +92,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +25
 Combat maneuver defense: 45 (53 vs. trip)
 Feats: Combat Reflexes, Dodge, Improved Critical (claws), Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (lesser confusion), Spring Attack, Weapon Finesse
-Skills: Acrobatics +28 (+32 when jumping), Climb +15, Intimidate +24, Knowledge (arcana, nature) +21, Perception +24, Sense Motive +24, Stealth +20
+Skills: Acrobatics +28 (+32 when jumping), Climb +15, Intimidate +24, Knowledge (arcana) +21, Knowledge (nature) +21, Knowledge (planes) +21, Perception +24, Sense Motive +24, Stealth +20
 Languages: Aklo, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), [no breath](ref/umr/no-breath)
 :::

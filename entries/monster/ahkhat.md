@@ -87,7 +87,7 @@ Base attack bonus: +4
 Combat maneuver bonus: +6
 Combat maneuver defense: 17
 Feats: Improved Initiative, Throw Anything
-Skills: Craft (carpentry) +6, Knowledge (engineering) +10, Perception +8, Stealth +12
+Skills: Craft (carpentry) +6, Craft (stonemasonry) +6, Knowledge (engineering) +10, Perception +8, Stealth +12
 Racial Modifiers: +4 Knowledge (engineering)
 Languages: Terran
 Special qualities: integrated body

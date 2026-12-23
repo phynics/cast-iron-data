@@ -87,7 +87,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +3
 Combat maneuver defense: 12 (16 vs. trip)
 Feats: Dodge, Mobility
-Skills: Climb +6
+Skills: Climb +6, Knowledge (planes) +4, Perception +6, Stealth +16, Swim +6
 Languages: Aklo; _[speak with animals](ref/spell/speak-with-animals)_ (rodents only), _[tongues](ref/spell/tongues)_
 Special qualities: scroll use
 :::

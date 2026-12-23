@@ -90,7 +90,7 @@ Base attack bonus: +18
 Combat maneuver bonus: +26
 Combat maneuver defense: 41
 Feats: Cleave, Improved Initiative, Improved Shield Bash, Power Attack, Shield Master, Shield Slam, Two-Weapon Fighting, Weapon Focus (longsword), Weapon Focus (heavy shield)
-Skills: Craft (weapons) +27, Diplomacy +15, Fly +6, Heal +16
+Skills: Craft (weapons) +27, Diplomacy +15, Fly +6, Heal +16, Intimidate +27, Knowledge (arcana) +24, Knowledge (history) +24, Knowledge (nobility) +27, Knowledge (planes) +27, Knowledge (religion) +27, Perception +28, Sense Motive +28, Spellcraft +27, Swim +24
 Languages: Celestial, Common, Draconic, Infernal; _truespeech_
 Special qualities: divine trigger, [lay on hands](ref/ability/lay-on-hands) (15/day, 9d6 hit points, as an 18th-level paladin)
 :::

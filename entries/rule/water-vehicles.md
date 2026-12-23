@@ -27,3 +27,33 @@ characters can purchase in the Core Rulebook.
 |Rowboat|Large, 3 Squares|50gp|9|5|
 |Sailing Ship|Colossal, 60 Squares|10,000gp|2|5|
 |Warship|Colossal, 80 Squares|25,000gp|2|10|
+
+::: entry-link
+target = "ref/rule/wv-galley"
+title = "Galley"
+:::
+
+::: entry-link
+target = "ref/rule/wv-keelboat"
+title = "Keelboat"
+:::
+
+::: entry-link
+target = "ref/rule/wv-longship"
+title = "Longship"
+:::
+
+::: entry-link
+target = "ref/rule/wv-rowboat"
+title = "Rowboat"
+:::
+
+::: entry-link
+target = "ref/rule/wv-sailing-ship"
+title = "Sailing Ship"
+:::
+
+::: entry-link
+target = "ref/rule/wv-warship"
+title = "Warship"
+:::

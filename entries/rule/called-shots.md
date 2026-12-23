@@ -21,3 +21,18 @@ devastating effect.
 
 These rules are an optional addition to any campaign, and should be approached with care by the Game
 Master.
+
+::: entry-link
+target = "ref/rule/making-called-shots"
+title = "Making Called Shots"
+:::
+
+::: entry-link
+target = "ref/rule/additional-rules"
+title = "Additional Rules"
+:::
+
+::: entry-link
+target = "ref/rule/called-shot-effects"
+title = "Called Shot Effects"
+:::

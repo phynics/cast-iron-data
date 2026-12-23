@@ -101,7 +101,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +26
 Combat maneuver defense: 40
 Feats: Blind-Fight, Cleave, Great Fortitude, Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack, Toughness
-Skills: Acrobatics +24, Craft (any one) +26, Diplomacy +27, Sense Motive +27, Stealth +20
+Skills: Acrobatics +24, Craft (any one) +26, Diplomacy +27, Fly +26, Heal +24, Intimidate +27, Knowledge (history) +23, Knowledge (planes) +26, Knowledge (religion) +26, Perception +27, Sense Motive +27, Stealth +20
 Languages: Celestial, Draconic, Infernal; _truespeech_
 Special qualities: [change shape](ref/umr/change-shape) ([alter self](ref/spell/alter-self))
 :::

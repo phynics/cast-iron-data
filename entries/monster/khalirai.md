@@ -104,7 +104,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 37
 Feats: Agile Maneuvers, Combat Casting, Command Undead, Dodge, Extra Revelation, Improved Channel, Skill Focus (Heal), Toughness, Weapon Finesse
-Skills: Climb +7, Diplomacy +29, Heal +30
+Skills: Climb +7, Diplomacy +29, Escape Artist +26, Handle Animal +26, Heal +30, Knowledge (nature) +23, Perception +24, Sense Motive +24, Stealth +26, Swim +18
 Languages: Aklo, Celestial, Common, Elven, Polyglot, Sylvan
 Special qualities: inspiration, oracle's curse ([clouded vision](ref/oraclecurse/clouded-vision)), revelations (armor of bones, near death, undead servitude, voice of the grave), unearthly grace, [wild empathy](ref/ability/wild-empathy) +24
 Gear: +2 disruption light mace, amulet of natural armor +1, 495 gp

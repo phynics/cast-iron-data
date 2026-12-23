@@ -94,7 +94,7 @@ Base attack bonus: +17
 Combat maneuver bonus: +25
 Combat maneuver defense: 51
 Feats: Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Initiative, Iron Will, Lightning Reflexes, Mobility
-Skills: Acrobatics +28, Bluff +27, Diplomacy +24, Disguise +17, Perform (dance) +24, Sense Motive +24, Sleight of Hand +28, Stealth +24
+Skills: Acrobatics +28, Bluff +27, Diplomacy +24, Disguise +17, Fly +10, Heal +11, Intimidate +18, Knowledge (local, religion) +12, Knowledge (planes) +15, Perception +24, Perform (dance) +24, Profession (courtesan) +12, Sense Motive +24, Sleight of Hand +28, Stealth +24
 Languages: Auran, Celestial, Common, Draconic, Infernal; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (female elf, half-elf, or human from Medium to Huge size; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2))
 :::

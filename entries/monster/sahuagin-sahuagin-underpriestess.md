@@ -100,7 +100,7 @@ Base attack bonus: +5
 Combat maneuver bonus: +9
 Combat maneuver defense: 19
 Feats: Brew Potion, Combat Casting, Toughness
-Skills: Handle Animal +3, Ride +4
+Skills: Handle Animal +3, Knowledge (religion) +11, Perception +13, Ride +4, Sense Motive +13, Spellcraft +11, Swim +16
 Languages: Aklo, Aquan, Common; speak with sharks
 Combat gear: potion of lesser restoration, wand of cure moderate wounds (11 charges)
 Other gear: +1 studded leather, dagger, mwk trident, mwk underwater heavy crossbow with 10 bolts, gold unholy symbol (worth 100 gp), 317 gp

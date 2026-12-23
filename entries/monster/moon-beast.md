@@ -88,7 +88,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 31
 Feats: Combat Casting, Dodge, Improved Initiative, Iron Will, Lightning Reflexes, Mobility, Weapon Focus (tentacle)
-Skills: Climb +14, Diplomacy +14, Sense Motive +18, Spellcraft +21, Stealth +24, Use Magic Device +21
+Skills: Climb +14, Diplomacy +14, Intimidate +24, Knowledge (arcana) +11, Knowledge (planes) +18, Perception +21, Sense Motive +18, Spellcraft +21, Stealth +24, Use Magic Device +21
 Racial Modifiers: +8 Stealth
 Languages: Aklo (can't speak); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), [no breath](ref/umr/no-breath)

@@ -72,7 +72,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +7 (+9 bull rush, +11 grapple)
 Combat maneuver defense: 19 (21 vs. bull rush)
 Feats: Improved Bull Rush, Power Attack, Step Up, Weapon Focus (claw)
-Skills: Acrobatics +5, Bluff +13, Craft (alchemy) +12, Disguise +13 (+17 to appear human), Spellcraft +9, Use Magic Device +13
+Skills: Acrobatics +5, Bluff +13, Craft (alchemy) +12, Disguise +13 (+17 to appear human), Knowledge (local) +12, Knowledge (nature) +12, Perception +11, Spellcraft +9, Use Magic Device +13
 Racial Modifiers: +4 Disguise to appear human
 Languages: Common, Sylvan
 Special qualities: fat extractor

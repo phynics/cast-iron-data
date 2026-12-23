@@ -84,7 +84,7 @@ Base attack bonus: +19
 Combat maneuver bonus: +31 (+35 grapple)
 Combat maneuver defense: 47 (59 vs. trip)
 Feats: Alertness, Combat Reflexes, Dodge, Improved Initiative, Improved Vital Strike, Iron Will, Mobility, Point-Blank Shot, Skill Focus (Stealth), Vital Strike
-Skills: Acrobatics +14 (+18 when jumping), Climb +18, Intimidate +22, Perception +30
+Skills: Acrobatics +14 (+18 when jumping), Climb +18, Intimidate +22, Perception +30, Sense Motive +12, Stealth +25 (+33 in forests), Survival +11
 Racial Modifiers: +8 Stealth in forests
 Languages: Common, Sylvan
 Special qualities: plantlike

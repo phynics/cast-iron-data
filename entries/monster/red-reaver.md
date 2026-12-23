@@ -79,7 +79,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +26 (+28 bull rush)
 Combat maneuver defense: 34 (36 vs. bull rush)
 Feats: Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Iron Will, Iron Will, Power Attack, Skill Focus (Survival), Vital Strike
-Skills: Fly -1, Perception +8 (+16 in territory)
+Skills: Fly -1, Perception +8 (+16 in territory), Survival +8 (+16 in territory)
 Racial Modifiers: +8 Perception in territory, +8 Survival in territory
 Languages: Giant (can't speak)
 Special qualities: flight, territorial

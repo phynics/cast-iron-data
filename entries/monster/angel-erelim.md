@@ -88,7 +88,7 @@ Base attack bonus: +8
 Combat maneuver bonus: +10
 Combat maneuver defense: 23
 Feats: Cavalry Formation, Mounted Combat, Ride-By Attack, Spirited Charge
-Skills: Fly +7, Handle Animal +12, Heal +11, Sense Motive +11
+Skills: Fly +7, Handle Animal +12, Heal +11, Knowledge (planes) +7, Perception +13, Profession (soldier) +13, Ride +14, Sense Motive +11
 Languages: Celestial, Common, Infernal; _truespeech_
 Special qualities: inspiring presence, shining mount
 :::

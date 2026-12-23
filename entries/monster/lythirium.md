@@ -88,7 +88,7 @@ Base attack bonus: +12
 Combat maneuver bonus: +22
 Combat maneuver defense: 37
 Feats: Combat Reflexes, Dodge, Lightning Reflexes, Mobility, Power Attack, Spring Attack, Weapon Focus (bite), Weapon Focus (gore)
-Skills: Acrobatics +8 (+12 when jumping), Diplomacy +10, Intimidate +10, Knowledge (nature) +5, Perception +22
+Skills: Acrobatics +8 (+12 when jumping), Diplomacy +10, Intimidate +10, Knowledge (nature) +5, Perception +22, Sense Motive +7, Stealth +5, Survival +5
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Common, Sylvan
 Special qualities: thorny body, verdant glide

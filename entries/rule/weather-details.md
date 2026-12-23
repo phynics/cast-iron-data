@@ -17,3 +17,18 @@ kind = "none"
 While temperature and precipitation are important aspects of weather, other details can add further
 danger and drama. Powerful winds can complicate weather, cloud cover can obscure vision, and
 special, often destructive weather events can cause incredible mayhem and widespread devastation.
+
+::: entry-link
+target = "ref/rule/wind-uw"
+title = "Wind"
+:::
+
+::: entry-link
+target = "ref/rule/cloud-cover"
+title = "Cloud Cover"
+:::
+
+::: entry-link
+target = "ref/rule/severe-events"
+title = "Severe Events"
+:::

@@ -88,7 +88,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +11
 Combat maneuver defense: 23
 Feats: Combat Reflexes, Iron Will, Lightning Reflexes, Vital Strike, Weapon Focus (bite)
-Skills: Diplomacy +15, Heal +14
+Skills: Diplomacy +15, Heal +14, Intimidate +15, Knowledge (nature, planes) +13, Perception +14, Sense Motive +14, Swim +10
 Languages: Abyssal, Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [amphibious](ref/umr/amphibious), bulwark, celestial soldier, [lay on hands](ref/ability/lay-on-hands) (4d6, 7/day), mercies ([exhausted](ref/mercy/exhausted), [fatigued](ref/mercy/fatigued))
 :::

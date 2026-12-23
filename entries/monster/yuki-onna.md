@@ -85,7 +85,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +10
 Combat maneuver defense: 27
 Feats: Combat Casting, Dodge, Improved Initiative, Mobility, Spring Attack
-Skills: Bluff +15, Fly +12, Intimidate +18, Perception +17
+Skills: Bluff +15, Fly +12, Intimidate +18, Perception +17, Sense Motive +17, Spellcraft +15, Stealth +16, Survival +14
 Languages: Common
 :::
 

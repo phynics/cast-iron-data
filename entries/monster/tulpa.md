@@ -84,7 +84,7 @@ Base attack bonus: +3
 Combat maneuver bonus: +8
 Combat maneuver defense: 26
 Feats: Dodge, Improved Initiative, Improved Unarmed Strike, Power Attack, Stunning Fist, Toughness, Weapon Focus (unarmed strike)
-Skills: Acrobatics +11, Bluff +0 (+8 vs. its creator), Diplomacy +0 (+8 vs. its creator), Sense Motive +11 (+19 vs. its creator), Stealth +11
+Skills: Acrobatics +11, Bluff +0 (+8 vs. its creator), Diplomacy +0 (+8 vs. its creator), Intimidate +7 (+15 vs. its creator), Perception +11, Sense Motive +11 (+19 vs. its creator), Stealth +11
 Racial Modifiers: +8 Bluff, Diplomacy, Intimidate, and Sense Motive vs. its creator
 Languages: Common
 Special qualities: creator link, fast movement, high jump, ki pool (5 points, magic), maneuver training, mental form (DC 12), slow fall 20 ft., sustained by thought

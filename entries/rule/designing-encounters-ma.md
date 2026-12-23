@@ -57,6 +57,11 @@ the remaining encounters should be CR 13 or 14. That means some of their encount
 truly push them to their limits. The challenging encounters should be against other mythic foes,
 forcing the PCs to confront enemies with similar power.
 
+::: entry-link
+target = "ref/rule/rewarding-mythic-characters"
+title = "Rewarding Mythic Characters"
+:::
+
 ### Adjusting CR and Level
 
 Having mythic tiers changes the effective level of the character for the purposes of determining

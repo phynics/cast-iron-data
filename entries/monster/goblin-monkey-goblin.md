@@ -80,7 +80,7 @@ Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 16
 Feats: Exotic Weapon Proficiency (net)
-Skills: Acrobatics +10, Climb +14, Perception +4
+Skills: Acrobatics +10, Climb +14, Perception +4, Stealth +11, Survival +4
 Racial Modifiers: +2 Acrobatics, +2 Stealth
 Languages: Goblin
 Special qualities: fast movement, prehensile tail

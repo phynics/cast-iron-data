@@ -86,7 +86,7 @@ Base attack bonus: +7
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 26
 Feats: Alertness, Blind-Fight, Great Fortitude, Intimidating Prowess
-Skills: Bluff +7, Diplomacy +7, Sense Motive +3, Stealth +7
+Skills: Bluff +7, Diplomacy +7, Intimidate +17, Perception +13, Sense Motive +3, Stealth +7
 Languages: Common, Giant
 :::
 

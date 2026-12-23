@@ -46,3 +46,28 @@ Some broad agrarian settings include:
 - A pastoral paradise far from urban society, where the citizens want for nothing.
 - A walled farm town, perched high on a peninsular bluff, defending its goods and lifestyle against
   pirates and raiders alike.
+
+::: entry-link
+target = "ref/rule/life-in-an-agrarian-society"
+title = "Life in an Agrarian Society"
+:::
+
+::: entry-link
+target = "ref/rule/the-religion-of-farmers"
+title = "The Religion of Farmers"
+:::
+
+::: entry-link
+target = "ref/rule/social-structure-and-economy"
+title = "Social Structure and Economy"
+:::
+
+::: entry-link
+target = "ref/rule/challenges"
+title = "Challenges"
+:::
+
+::: entry-link
+target = "ref/rule/questions-about-your-rural-agrarian-society"
+title = "Questions about Your Rural/Agrarian Society"
+:::

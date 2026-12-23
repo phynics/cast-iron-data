@@ -85,6 +85,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +29 (+33 grapple)
 Combat maneuver defense: 37 (can't be tripped)
 Feats: Cleave, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Improved Overrun, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (suggestion)
+Skills: Bluff +25, Climb +33, Diplomacy +25, Fly -4, Intimidate +28, Knowledge (arcana) +26, Perception +25, Spellcraft +26
 Languages: Aklo, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 :::
 

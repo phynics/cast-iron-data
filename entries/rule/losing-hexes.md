@@ -43,3 +43,8 @@ another kingdom, or other circumstances - you are at risk of losing the kingdom.
 you must claim a new hex and found or claim a new settlement, or your kingdom is destroyed and you
 must start over if you want to found a new kingdom. At the GM's discretion, you may be able to keep
 some BP from your destroyed kingdom's Treasury for a time; otherwise, those assets are lost.
+
+::: entry-link
+target = "ref/rule/capital-city"
+title = "Capital City"
+:::

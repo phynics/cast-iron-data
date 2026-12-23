@@ -94,7 +94,7 @@ Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 28 (32 vs. trip)
 Feats: Flyby Attack, Improved Initiative, Multiattack, Power Attack, Weapon Focus (bite)
-Skills: Appraise +16, Diplomacy +14, Sense Motive +16
+Skills: Appraise +16, Diplomacy +14, Fly +9, Intimidate +14, Knowledge (arcana, history, planes) +16, Perception +16, Sense Motive +16
 Languages: Celestial, Common, Draconic
 :::
 

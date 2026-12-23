@@ -76,7 +76,7 @@ Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 23
 Feats: Dodge, Gunsmithing, Mobility, Point-Blank Shot, Precise Shot, Shot on the Run, Throw Anything^B^
-Skills: Acrobatics +10, Bluff +4, Climb +13, Intimidate +4, Perception +11
+Skills: Acrobatics +10, Bluff +4, Climb +13, Intimidate +4, Perception +11, Sleight of Hand +8, Stealth +12, Survival +11
 Racial Modifiers: +4 Stealth
 Languages: Abyssal, Polyglot
 Special qualities: deeds (deadeye, gunslinger initiative, gunslinger's dodge, pistol-whip, quick clear, utility shot), gunsmith

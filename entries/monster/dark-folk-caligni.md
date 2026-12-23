@@ -76,7 +76,7 @@ Base attack bonus: +0
 Combat maneuver bonus: +1
 Combat maneuver defense: 14
 Feats: Improved Initiative
-Skills: Acrobatics +7, Bluff +4, Climb +5, Disguise +4, Stealth +7
+Skills: Acrobatics +7, Bluff +4, Climb +5, Disguise +4, Escape Artist +7, Knowledge (dungeoneering) +4, Perception +3, Stealth +7
 Languages: Common, Dark Folk
 Special qualities: [trapfinding](ref/ability/trapfinding) +1
 :::

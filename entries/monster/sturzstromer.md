@@ -92,7 +92,7 @@ Base attack bonus: +24
 Combat maneuver bonus: -
 Combat maneuver defense: -
 Feats: Blind-Fight, Dodge, Greater Blind-Fight, Improved Blind-Fight, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quick Draw, Run, Weapon Focus (rock)
-Skills: Appraise +27, Climb +31, Knowledge (geography) +27, Perception +33, Stealth +36
+Skills: Appraise +27, Climb +31, Knowledge (geography) +27, Knowledge (planes) +27, Perception +33, Stealth +36
 Languages: Terran; _[stone tell](ref/spell/stone-tell)_
 Special qualities: mountaineer
 :::

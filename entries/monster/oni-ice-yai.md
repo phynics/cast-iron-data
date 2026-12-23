@@ -90,7 +90,7 @@ Base attack bonus: +16
 Combat maneuver bonus: +26
 Combat maneuver defense: 39
 Feats: Cleave, Combat Reflexes, Dodge, Great Cleave, Mobility, Power Attack, Spring Attack, Vital Strike
-Skills: Bluff +23, Disguise +14, Sense Motive +13, Spellcraft +8, Stealth +17 (+21 in snow), Use Magic Device +14
+Skills: Bluff +23, Disguise +14, Fly +25, Intimidate +23, Knowledge (arcana) +11, Perception +22, Sense Motive +13, Spellcraft +8, Stealth +17 (+21 in snow), Use Magic Device +14
 Racial Modifiers: +4 Stealth in snow
 Languages: Common, Giant
 Special qualities: [change shape](ref/umr/change-shape) (Medium or Large humanoid; [alter self](ref/spell/alter-self) or [giant form I](ref/spell/giant-form-1))

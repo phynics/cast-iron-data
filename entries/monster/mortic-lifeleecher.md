@@ -84,7 +84,7 @@ Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 26
 Feats: Combat Reflexes, Grudge Fighter, Improved Initiative, Iron Will, Lunge, Weapon Focus (falchion)
-Skills: Intimidate +13, Perception +13
+Skills: Intimidate +13, Perception +13, Stealth +11, Survival +9
 Languages: Common, Orc
 Special qualities: create spawn, unliving nature
 :::

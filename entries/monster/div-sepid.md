@@ -89,7 +89,7 @@ Base attack bonus: +15
 Combat maneuver bonus: +23
 Combat maneuver defense: 38
 Feats: Cleave, Combat Reflexes, Deflect Arrows^B^, Improved Critical (falchion), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (falchion)
-Skills: Bluff +24, Fly +15, Intimidate +24, Knowledge (arcana) +22, Perception +22, Sense Motive +20, Spellcraft +22, Stealth +19, Use Magic Device +24
+Skills: Bluff +24, Fly +15, Intimidate +24, Knowledge (arcana) +19, Knowledge (planes) +22, Knowledge (religion) +15, Perception +22, Sense Motive +20, Spellcraft +22, Stealth +19, Use Magic Device +24
 Languages: Abyssal, Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: deflect rays
 :::
