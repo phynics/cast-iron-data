@@ -61,9 +61,5 @@ it.
 ## Intended Magic Item {#intended-magic-item}
 
 ::: paragraph statline
-**descriptor **mirror of life trapping, mirror of opposition
-:::
-
-::: paragraph statline
-**descriptor**
+mirror of life trapping, mirror of opposition
 :::

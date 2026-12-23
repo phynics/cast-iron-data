@@ -49,7 +49,7 @@ Melee: mwk lance +12/+7 (1d8+4/×3) or +1 longsword +12/+7 (1d8+5/19-20) or dagg
 Ranged: dagger +8 (1d4+4/19-20)
 Special Attacks: channel positive energy (DC 15, 3d6), smite evil 2/day (+2 attack and AC, +6 damage)
 Spell-like abilities: (CL 6th; concentration +8)\
-At will-_[detect evil](ref/spell/detect-evil)_
+At will—_[detect evil](ref/spell/detect-evil)_
 Spells prepared: (CL 3rd; concentration +5)\
 1st-_[cure light wounds](ref/spell/cure-light-wounds)_, _[divine favor](ref/spell/divine-favor)_
 Ability Scores: Str 18, Dex 12, Con 14, Int 10, Wis 8, Cha 14

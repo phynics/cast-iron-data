@@ -69,7 +69,7 @@ a well-rounded set of good skills.
 
 #### Statistics
 
-**Utility Spells** 1/day-beast shape IV (animal only), summon nature's ally VII\
+**Utility Spells** 1/day—beast shape IV (animal only), summon nature's ally VII\
 **Utility Options** powerful summons\
 **Str** +8, **Con** +4, **Wis** +5; Climb +16, Intimidate +16, Knowledge (nature) +20, Survival +16\
 **XP** 19,200; CE humanoid (cold, giant)

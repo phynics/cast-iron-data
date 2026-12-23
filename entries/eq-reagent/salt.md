@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 Salt is a vital mineral commodity. It is most commonly used as a desiccant and as a catalyst.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

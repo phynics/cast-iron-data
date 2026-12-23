@@ -15,17 +15,14 @@ price = "20,000 gp"
 weight = "—"
 aura = "faint evocation"
 caster_level = "5th"
-attributes = [
-  { label = "Construction Requirements: descriptor", value = "" },
-]
 +++
 
 ::: statblock
+title = "Stone of Good Luck (Luckstone)"
 Aura: faint evocation
 CL: 5th
 Price: 20,000 gp
 Weight: —
-Abbrev: Luckstone
 :::
 
 ::: paragraph statline

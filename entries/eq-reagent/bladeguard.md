@@ -21,8 +21,8 @@ category = "Alchemical Reagents"
 
 Weapons and armor aren't the only things bladeguard protects.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
 
 |Doses|Spells|Effects|
 | --- | --- | --- |
-|1 (40 gp)|_wall of iron (M)_|For each pot of bladeguard used as a power component, you may designate one 10-foot square of iron wall that has acid resistance 10 and immunity to rusting attacks.|
+|1 (40 gp)|_wall of iron (M)_|For each pot of bladeguard used as a [power component](ref/rule/alchemical-power-components), you may designate one 10-foot square of iron wall that has acid resistance 10 and immunity to rusting attacks.|

@@ -36,9 +36,9 @@ NG Medium humanoid (human)\
 **Ranged** mwk heavy crossbow +6 (1d10/19-20)\
 **Special Attacks** channel positive energy 6/day (DC 12 \[DC 14 against undead\], 2d6)\
 **[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 4th; concentration +5)\
-_4/day_-heavenly fire (1d4+2)\
+_4/day_—heavenly fire (1d4+2)\
 **Domain Spell-Like Abilities** (CL 3rd; concentration +5)\
-_5/day_-rebuke death, touch of glory\
+_5/day_—rebuke death, touch of glory\
 **Cleric Spells Prepared** (CL 5th; concentration +7)\
 _3rd_-[prayer](ref/spell/prayer),
 [searing light](ref/spell/searing-light)^[1](ref/npc/celestial-theurge#footnote-d)^\
@@ -48,17 +48,17 @@ _2nd_-[bless weapon](ref/spell/bless-weapon)^[1](ref/npc/celestial-theurge#footn
 _1st_-[cure light wounds](ref/spell/cure-light-wounds)^[1](ref/npc/celestial-theurge#footnote-d)^,
 [divine favor](ref/spell/divine-favor) (2), [protection from evil](ref/spell/protection-from-evil),
 [remove fear](ref/spell/remove-fear)\
-_0 (at will)_-[create water](ref/spell/create-water), [guidance](ref/spell/guidance),
+_0 (at will)_—[create water](ref/spell/create-water), [guidance](ref/spell/guidance),
 [purify food and drink](ref/spell/purify-food-and-drink), [stabilize](ref/spell/stabilize)\
 **Domains** Glory, [Healing](ref/domain/healing)\
 **Sorcerer Spells Known** (CL 6th; concentration +7; 25% spell failure)\
-_3rd (3/day)_-[haste](ref/spell/haste)\
-_2nd (5/day)_-[bull's strength](ref/spell/bulls-strength),
+_3rd (3/day)_—[haste](ref/spell/haste)\
+_2nd (5/day)_—[bull's strength](ref/spell/bulls-strength),
 [protection from arrows](ref/spell/protection-from-arrows)\
-_1st (7/day)_-[bless](ref/spell/bless), [burning hands](ref/spell/burning-hands) (DC 12),
+_1st (7/day)_—[bless](ref/spell/bless), [burning hands](ref/spell/burning-hands) (DC 12),
 [enlarge person](ref/spell/enlarge-person), [shield](ref/spell/shield),
 [true strike](ref/spell/true-strike)\
-_0 (at will)_-[dancing lights](ref/spell/dancing-lights), [detect magic](ref/spell/detect-magic),
+_0 (at will)_—[dancing lights](ref/spell/dancing-lights), [detect magic](ref/spell/detect-magic),
 [detect poison](ref/spell/detect-poison), [mage hand](ref/spell/mage-hand),
 [mending](ref/spell/mending), [message](ref/spell/message), [read magic](ref/spell/read-magic)\
 **Bloodline** [celestial](ref/sorcbloodline/celestial)

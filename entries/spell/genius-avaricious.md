@@ -59,7 +59,7 @@ _Corrupted Coin:_ Making a sacrifice worth 1,500 gp corrupts the focus into a "l
 coin as per the caster's will for 1 month. Any creature that bears the coin gains a bonus or penalty
 (decided by the caster at the time of casting) on all Appraise, Bluff, Craft, and Profession checks.
 This bonus or penalty is equal to 1 per 3 caster levels (maximum +5 at 15th level). In addition, the
-coin can produce an effect similar to the spell augury once per day-its flip producing a weal
+coin can produce an effect similar to the spell augury once per day—its flip producing a weal
 (heads), woe (tails), or nothing result (landing on the edge). Potentially unknown to the bearer (if
 different from the caster), the caster can telepathically hear any question asked of the coin and,
 as a free action, influence the result as he chooses.

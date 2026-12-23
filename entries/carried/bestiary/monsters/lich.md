@@ -114,7 +114,7 @@ Other forms of phylacteries can exist, such as rings, amulets, or similar items.
 ### Lich {#lich}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Lich” is an acquired template that can be added to any living creature (referred to hereafter as
@@ -154,7 +154,7 @@ immunity to cold and electricity (in addition to those granted by its undead tra
 gains the following defensive ability.
 
 ::: paragraph indented
-_Rejuvenation (Su)_When a lich is destroyed, its phylactery (which is generally hidden by the lich
+_Rejuvenation (Su):_ When a lich is destroyed, its phylactery (which is generally hidden by the lich
 in a safe place far from where it chooses to dwell) immediately begins to rebuild the undead
 spellcaster's body nearby. This process takes 1d10 days—if the body is destroyed before that time
 passes, the phylactery merely starts the process anew. After this time passes, the lich wakens fully

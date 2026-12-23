@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Hive animals\
 **Sacred Color(s)** White
 
-## \[Fey Obedience\](ref/feat/fey-obedience)
+## Fey Obedience
 
+> **Rules:** [Fey Obedience](ref/feat/fey-obedience)
+>
 > Build something small and fragile - such as a house of cards, an ice sculpture, or a sand castle -
 > while contemplating the fleeting nature of existence and the inevitability of entropy. Leave your
 > creation to decay at its own pace. You gain a +2 sacred bonus on initiative checks.

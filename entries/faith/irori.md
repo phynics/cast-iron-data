@@ -54,13 +54,17 @@ Thought\
 **Centers of Worship** Absalom, Jalmeray, Katapesh, Mana Wastes, Nex, Osirion, Qadira\
 **Nationality** Vudrani
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 78\
 > Irori grants a permanent +1 untyped bonus to Constitution.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Over the course of 1 hour, spend an equal amount of time practicing with a weapon or your unarmed
 > strikes, reading any text that you have never read before, and braiding a length of hair while
 > contemplating the mysteries of the multiverse. Hang the length of hair around your neck when your
@@ -137,7 +141,9 @@ Thought\
 >   [negative levels](ref/rule/energy-drain-and-negative-levels). You also become immune to
 >   nonmagical diseases.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Irori's Perfected Fist](ref/feat/divine-fighting-technique#sec-irori-s-perfected-fist)
 

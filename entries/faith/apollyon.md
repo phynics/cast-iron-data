@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Horse, rat\
 **Sacred Color(s)** White
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Induce the spread of disease into a population, either by befouling a well, encouraging the
 > fecundity of disease-carrying pests, handing out contaminated clothing, or directly spreading a
 > disease you carry to others. Gain a +4 profane bonus on saving throws against diseases and

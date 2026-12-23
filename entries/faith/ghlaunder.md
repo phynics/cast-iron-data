@@ -36,8 +36,10 @@ Plague (Evil), [Rage](ref/domain/destruction), [Wind](ref/domain/air)\
 **Centers of Worship** Mwangi Expanse, Sodden Lands, Varisia\
 **Nationality** monster
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Craft a small poppet in the shape of a flea, tick, stirge, or other such plague-carrying creature,
 > using natural materials such as straw, and mixing your blood with foul-smelling mud or dung to
 > bind the poppet together. As it dries over the course of an hour, recite verses invoking

@@ -2,13 +2,9 @@
 source = "ultimate-equipment"
 title = "Ultimate Equipment"
 basis = "The main chapter titles, their order, and their first pages are checked against the printed contents page of Ultimate Equipment. Each chapter holds its printed section headings and entries in page order. See docs/research/book-order-evidence.md. Canonical ids were substituted through the reviewed alias map; chapters and order are unchanged."
-review = ["Each chapter holds its printed sections and page order; entries that share a printed page keep the dataset order.", "Magic item variants sit under their base item: parenthetical rows, the ioun stones, the cube of force variants, and the metamagic-rod rows.", "The printed Appendix 2: Gems and Jewelry has its own heading inside the Appendices chapter. Appendix 3: Art Objects has no corpus entries and no group.", "The residual New entries (page order) chapter keeps only the two cross-book hubs with no Ultimate Equipment page: Advanced GM Topics and Savage Breaker.", "Canonical ids were substituted through sources/canonical/id-map.toml. A legacy entry with no installed target is omitted and listed in coverage."]
+review = ["Each chapter holds its printed sections and page order; entries that share a printed page keep the dataset order.", "Magic item variants sit under their base item: parenthetical rows, the ioun stones, the cube of force variants, and the metamagic-rod rows.", "The printed Appendix 2: Gems and Jewelry has its own heading inside the Appendices chapter. Appendix 3: Art Objects has no corpus entries and no group.", "The residual New entries (page order) chapter keeps only four hubs: Advanced GM Topics and Savage Breaker, which have no Ultimate Equipment page, and the section lists of Arms and Armor and of Rings, Rods, and Staves, which the introduction of each chapter links.", "Canonical ids were substituted through sources/canonical/id-map.toml. A legacy entry with no installed target is omitted and listed in coverage."]
 
 [[books.chapters]]
-title = "Arms and Armor"
-entry = "ref/carried/ultimate-equipment/rules/arms-and-armor"
-
-[[books.chapters.children]]
 title = "Arms and Armor"
 entry = "ref/carried/ultimate-equipment/rules/arms-and-armor/arms-and-armor"
 
@@ -5730,1504 +5726,1497 @@ entry = "ref/magic-weapon/warbringer"
 
 [[books.chapters]]
 title = "Rings, Rods, and Staves"
-
-[[books.chapters.children]]
-title = "Rings, Rods & Staves"
-entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves"
-
-[[books.chapters.children.children]]
-title = "Rings, Rods, and Staves"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rings/rods/and-staves"
 
-[[books.chapters.children.children]]
+[[books.chapters.children]]
 title = "Rings"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rings"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Decoy Ring"
 entry = "ref/magic-ring/decoy-ring"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Dungeon Ring"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rings/dungeon-ring"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Dungeon Ring (jailer's)"
 entry = "ref/magic-ring/dungeon-ring-jailers"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Dungeon Ring (prisoner's)"
 entry = "ref/magic-ring/dungeon-ring-prisoners"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Animal Friendship"
 entry = "ref/magic-ring/ring-of-animal-friendship"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Random Magic Rings"
 entry = "ref/rule/type-f-rings"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Arcane Mastery"
 entry = "ref/magic-ring/ring-of-arcane-mastery"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Arcane Signets"
 entry = "ref/magic-ring/ring-of-arcane-signets"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Blinking"
 entry = "ref/magic-ring/ring-of-blinking"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Chameleon Power"
 entry = "ref/magic-ring/ring-of-chameleon-power"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Climbing"
 entry = "ref/magic-ring/ring-of-climbing"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Climbing, Improved"
 entry = "ref/magic-ring/ring-of-climbing-improved"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Continuation"
 entry = "ref/magic-ring/ring-of-continuation"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Counterspells"
 entry = "ref/magic-ring/ring-of-counterspells"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Craft Magic"
 entry = "ref/magic-ring/ring-of-craft-magic"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Curing"
 entry = "ref/magic-ring/ring-of-curing"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Delayed Doom"
 entry = "ref/magic-ring/ring-of-delayed-doom"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (1 stone)"
 entry = "ref/magic-ring/ring-of-delayed-doom-1-stone"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (2 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-2-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (3 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-3-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (4 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-4-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (5 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-5-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (6 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-6-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (7 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-7-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (8 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-8-stones"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Delayed Doom (9 stones)"
 entry = "ref/magic-ring/ring-of-delayed-doom-9-stones"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Djinni Calling"
 entry = "ref/magic-ring/ring-of-djinni-calling"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Ectoplasmic Invigoration"
 entry = "ref/magic-ring/ring-of-ectoplasmic-invigoration"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Elemental Command"
 entry = "ref/magic-ring/ring-of-elemental-command"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Energy Resistance"
 entry = "ref/magic-ring/ring-of-energy-resistance"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Energy Resistance (greater)"
 entry = "ref/magic-ring/ring-of-energy-resistance-greater"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Energy Resistance (major)"
 entry = "ref/magic-ring/ring-of-energy-resistance-major"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Energy Resistance (minor)"
 entry = "ref/magic-ring/ring-of-energy-resistance-minor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Energy Shroud"
 entry = "ref/magic-ring/ring-of-energy-shroud"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Evasion"
 entry = "ref/magic-ring/ring-of-evasion"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Feather Falling"
 entry = "ref/magic-ring/ring-of-feather-falling"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Ferocious Action"
 entry = "ref/magic-ring/ring-of-ferocious-action"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Foe Focus"
 entry = "ref/magic-ring/ring-of-foe-focus"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Force Shield"
 entry = "ref/magic-ring/ring-of-force-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Forcefangs"
 entry = "ref/magic-ring/ring-of-forcefangs"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Freedom of Movement"
 entry = "ref/magic-ring/ring-of-freedom-of-movement"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Friend Shield"
 entry = "ref/magic-ring/ring-of-friend-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Grit Mastery"
 entry = "ref/magic-ring/ring-of-grit-mastery"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Inner Fortitude"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rings/ring-of-inner-fortitude"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Inner Fortitude (greater)"
 entry = "ref/magic-ring/ring-of-inner-fortitude-greater"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Inner Fortitude (major)"
 entry = "ref/magic-ring/ring-of-inner-fortitude-major"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Inner Fortitude (minor)"
 entry = "ref/magic-ring/ring-of-inner-fortitude-minor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Invisibility"
 entry = "ref/magic-ring/ring-of-invisibility"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Jumping"
 entry = "ref/magic-ring/ring-of-jumping"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Jumping, Improved"
 entry = "ref/magic-ring/ring-of-jumping-improved"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Ki Mastery"
 entry = "ref/magic-ring/ring-of-ki-mastery"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Maniacal Devices"
 entry = "ref/magic-ring/ring-of-maniacal-devices"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Mind Shielding"
 entry = "ref/magic-ring/ring-of-mind-shielding"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Protection"
 entry = "ref/magic-ring/ring-of-protection"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Protection (+1)"
 entry = "ref/magic-ring/ring-of-protection-1"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Protection (+2)"
 entry = "ref/magic-ring/ring-of-protection-2"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Protection (+3)"
 entry = "ref/magic-ring/ring-of-protection-3"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Protection (+4)"
 entry = "ref/magic-ring/ring-of-protection-4"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Protection (+5)"
 entry = "ref/magic-ring/ring-of-protection-5"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Rat Fangs"
 entry = "ref/magic-ring/ring-of-rat-fangs"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Regeneration"
 entry = "ref/magic-ring/ring-of-regeneration"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Retribution"
 entry = "ref/magic-ring/ring-of-retribution"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Return"
 entry = "ref/magic-ring/ring-of-return"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Revelation"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rings/ring-of-revelation"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Revelation (greater)"
 entry = "ref/magic-ring/ring-of-revelation-greater"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Revelation (lesser)"
 entry = "ref/magic-ring/ring-of-revelation-lesser"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Revelation (superior)"
 entry = "ref/magic-ring/ring-of-revelation-superior"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Sacred Mistletoe"
 entry = "ref/magic-ring/ring-of-sacred-mistletoe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Shooting Stars"
 entry = "ref/magic-ring/ring-of-shooting-stars"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Spell Knowledge"
 entry = "ref/magic-ring/ring-of-spell-knowledge"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Spell Knowledge (type I)"
 entry = "ref/magic-ring/ring-of-spell-knowledge-type-1"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Spell Knowledge (type II)"
 entry = "ref/magic-ring/ring-of-spell-knowledge-type-2"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Spell Knowledge (type III)"
 entry = "ref/magic-ring/ring-of-spell-knowledge-type-3"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Spell Knowledge (type IV)"
 entry = "ref/magic-ring/ring-of-spell-knowledge-type-4"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Spell Storing"
 entry = "ref/magic-ring/ring-of-spell-storing"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Spell Storing, Major"
 entry = "ref/magic-ring/ring-of-spell-storing-major"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Spell Storing, minor"
 entry = "ref/magic-ring/ring-of-spell-storing-minor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of SPELL TURNING"
 entry = "ref/magic-ring/ring-of-spell-turning"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Strength Sapping"
 entry = "ref/magic-ring/ring-of-strength-sapping"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Sustenance"
 entry = "ref/magic-ring/ring-of-sustenance"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Swarming Stabs"
 entry = "ref/magic-ring/ring-of-swarming-stabs"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Swimming"
 entry = "ref/magic-ring/ring-of-swimming"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Swimming, Improved"
 entry = "ref/magic-ring/ring-of-swimming-improved"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Tactical Precision"
 entry = "ref/magic-ring/ring-of-tactical-precision"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Telekinesis"
 entry = "ref/magic-ring/ring-of-telekinesis"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of the Ecclesiarch"
 entry = "ref/magic-ring/ring-of-the-ecclesiarch"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of the Grasping Grave"
 entry = "ref/magic-ring/ring-of-the-grasping-grave"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of the Ram"
 entry = "ref/magic-ring/ring-of-the-ram"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of the Sea Strider"
 entry = "ref/magic-ring/ring-of-the-sea-strider"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of the Sophisticate"
 entry = "ref/magic-ring/ring-of-the-sophisticate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of the Troglodyte"
 entry = "ref/magic-ring/ring-of-the-troglodyte"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Three Wishes"
 entry = "ref/magic-ring/ring-of-three-wishes"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Transposition"
 entry = "ref/magic-ring/ring-of-transposition"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Water Walking"
 entry = "ref/magic-ring/ring-of-water-walking"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of Wizardry"
 entry = "ref/magic-ring/ring-of-wizardry"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Wizardry (type I)"
 entry = "ref/magic-ring/ring-of-wizardry-type-1"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Wizardry (type II)"
 entry = "ref/magic-ring/ring-of-wizardry-type-2"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Wizardry (type III)"
 entry = "ref/magic-ring/ring-of-wizardry-type-3"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ring of Wizardry (type IV)"
 entry = "ref/magic-ring/ring-of-wizardry-type-4"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Ring of X-Ray Vision"
 entry = "ref/magic-ring/ring-of-x-ray-vision"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Scholar's Ring"
 entry = "ref/magic-ring/scholars-ring"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Spiritualist Rings"
 entry = "ref/magic-ring/spiritualist-rings"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Steelhand Circle"
 entry = "ref/magic-ring/steelhand-circle"
 
-[[books.chapters.children.children]]
+[[books.chapters.children]]
 title = "Rods"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Rods"
 anchor = "rods"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Conduit Rod"
 entry = "ref/magic-rod/conduit-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Earthbind Rod"
 entry = "ref/magic-rod/earthbind-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Fiery Nimbus Rod"
 entry = "ref/magic-rod/fiery-nimbus-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Grounding Rod"
 entry = "ref/magic-rod/grounding-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Immovable Rod"
 entry = "ref/magic-rod/immovable-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Liberator's Rod"
 entry = "ref/magic-rod/liberators-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Absorption"
 entry = "ref/magic-rod/rod-of-absorption"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Random Magic Rods"
 entry = "ref/rule/type-g-rods"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Alertness"
 entry = "ref/magic-rod/rod-of-alertness"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Balance"
 entry = "ref/magic-rod/rod-of-balance"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Beguiling"
 entry = "ref/magic-rod/rod-of-beguiling"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Cancellation"
 entry = "ref/magic-rod/rod-of-cancellation"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Dwarven Might"
 entry = "ref/magic-rod/rod-of-dwarven-might"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Enemy Detection"
 entry = "ref/magic-rod/rod-of-enemy-detection"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Escape"
 entry = "ref/magic-rod/rod-of-escape"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Flailing"
 entry = "ref/magic-rod/rod-of-flailing"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Flame Extinguishing"
 entry = "ref/magic-rod/rod-of-flame-extinguishing"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Ice"
 entry = "ref/magic-rod/rod-of-ice"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Lordly Might"
 entry = "ref/magic-rod/rod-of-lordly-might"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Metal and Mineral Detection"
 entry = "ref/magic-rod/rod-of-metal-and-mineral-detection"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Mind Mastery"
 entry = "ref/magic-rod/rod-of-mind-mastery"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Negation"
 entry = "ref/magic-rod/rod-of-negation"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Nettles"
 entry = "ref/magic-rod/rod-of-nettles"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Ruin"
 entry = "ref/magic-rod/rod-of-ruin"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Rulership"
 entry = "ref/magic-rod/rod-of-rulership"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Security"
 entry = "ref/magic-rod/rod-of-security"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Shadows"
 entry = "ref/magic-rod/rod-of-shadows"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Splendor"
 entry = "ref/magic-rod/rod-of-splendor"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Steadfast Resolve"
 entry = "ref/magic-rod/rod-of-steadfast-resolve"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of the Aboleth"
 entry = "ref/magic-rod/rod-of-the-aboleth"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of The Python"
 entry = "ref/magic-rod/rod-of-the-python"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of the Viper"
 entry = "ref/magic-rod/rod-of-the-viper"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of the Wayang"
 entry = "ref/magic-rod/rod-of-the-wayang"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Thunder And Lightning"
 entry = "ref/magic-rod/rod-of-thunder-and-lightning"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Thunderous Force"
 entry = "ref/magic-rod/rod-of-thunderous-force"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Withering"
 entry = "ref/magic-rod/rod-of-withering"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod Of Wonder"
 entry = "ref/magic-rod/rod-of-wonder"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Sapling Rod"
 entry = "ref/magic-rod/sapling-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Scepter of Heaven"
 entry = "ref/magic-rod/scepter-of-heaven"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Suzerain Scepter"
 entry = "ref/magic-rod/suzerain-scepter"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Metamagic Rods"
 anchor = "metamagic-rods-2"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rod of Metamagic, Widen"
 entry = "ref/magic-rod/widen"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Widen (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-widen-greater"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Widen (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-widen-lesser"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Widen (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-widen-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Trap-Stealer's Rod"
 entry = "ref/magic-rod/trap-stealers-rod"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Bouncing Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/bouncing-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Bouncing"
 entry = "ref/magic-rod/bouncing"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Bouncing (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-bouncing-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Bouncing (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-bouncing-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Bouncing (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-bouncing-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Burning Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/burning-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Burning"
 entry = "ref/magic-rod/burning"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Burning (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-burning-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Burning (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-burning-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Burning (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-burning-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Concussive Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/concussive-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Concussive"
 entry = "ref/magic-rod/concussive"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Concussive (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-concussive-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Concussive (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-concussive-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Concussive (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-concussive-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Dazing Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/dazing-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Dazing"
 entry = "ref/magic-rod/dazing"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Dazing (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-dazing-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Dazing (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-dazing-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Dazing (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-dazing-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Disruptive Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/disruptive-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Disruptive"
 entry = "ref/magic-rod/disruptive"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Disruptive (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-disruptive-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Disruptive (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-disruptive-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Disruptive (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-disruptive-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Echoing Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/echoing-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Echoing"
 entry = "ref/magic-rod/echoing"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Echoing (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-echoing-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Echoing (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-echoing-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Echoing (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-echoing-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Ectoplasmic Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/ectoplasmic-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Ectoplasmic"
 entry = "ref/magic-rod/ectoplasmic"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Ectoplasmic (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-ectoplasmic-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Ectoplasmic (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-ectoplasmic-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Ectoplasmic (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-ectoplasmic-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Elemental Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/elemental-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Elemental"
 entry = "ref/magic-rod/elemental"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Elemental (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-elemental-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Elemental (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-elemental-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Elemental (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-elemental-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Empower Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/empower-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Empower"
 entry = "ref/magic-rod/empower"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Empower (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-empower-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Empower (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-empower-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Empower (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-empower-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Enlarge Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/enlarge-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Enlarge"
 entry = "ref/magic-rod/enlarge"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Enlarge (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-enlarge-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Enlarge (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-enlarge-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Enlarge (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-enlarge-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Extend Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/extend-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Extend"
 entry = "ref/magic-rod/extend"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Extend (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-extend-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Extend (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-extend-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Extend (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-extend-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Flaring Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/flaring-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Flaring"
 entry = "ref/magic-rod/flaring"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Flaring (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-flaring-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Flaring (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-flaring-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Flaring (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-flaring-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Focused Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/focused-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Focused"
 entry = "ref/magic-rod/focused"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Focused (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-focused-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Focused (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-focused-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Focused (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-focused-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "intensified Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/intensified-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Intensified"
 entry = "ref/magic-rod/intensified"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Intensified (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-intensified-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Intensified (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-intensified-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Intensified (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-intensified-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "lingering Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/lingering-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Lingering"
 entry = "ref/magic-rod/lingering"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Lingering (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-lingering-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Lingering (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-lingering-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Lingering (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-lingering-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Maximize Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/maximize-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Maximize"
 entry = "ref/magic-rod/maximize"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Maximize (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-maximize-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Maximize (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-maximize-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Maximize (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-maximize-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Merciful Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/merciful-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Merciful"
 entry = "ref/magic-rod/merciful"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Merciful (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-merciful-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Merciful (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-merciful-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Merciful (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-merciful-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Persistent Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/persistent-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Persistent"
 entry = "ref/magic-rod/persistent"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Persistent (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-persistent-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Persistent (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-persistent-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Persistent (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-persistent-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Piercing Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/piercing-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Piercing"
 entry = "ref/magic-rod/piercing"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Piercing (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-piercing-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Piercing (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-piercing-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Piercing (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-piercing-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Quicken Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/quicken-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Quicken"
 entry = "ref/magic-rod/quicken"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Quicken (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-quicken-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Quicken (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-quicken-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Quicken (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-quicken-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Reach Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/reach-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Reach"
 entry = "ref/magic-rod/reach"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Reach (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-reach-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Reach (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-reach-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Reach (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-reach-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Rime Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/rime-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Rime"
 entry = "ref/magic-rod/rime"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Rime (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-rime-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Rime (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-rime-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Rime (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-rime-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Selective Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/selective-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Selective"
 entry = "ref/magic-rod/selective"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Selective (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-selective-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Selective (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-selective-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Selective (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-selective-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Sickening Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/sickening-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Sickening"
 entry = "ref/magic-rod/sickening"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Sickening (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-sickening-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Sickening (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-sickening-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Sickening (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-sickening-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Silent Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/silent-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Silent"
 entry = "ref/magic-rod/silent"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Silent (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-silent-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Silent (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-silent-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Silent (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-silent-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Thanatopic Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/thanatopic-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Thanatopic"
 entry = "ref/magic-rod/thanatopic"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Thanatopic (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-thanatopic-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Thanatopic (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-thanatopic-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Thanatopic (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-thanatopic-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Threnodic Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/threnodic-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Threnodic"
 entry = "ref/magic-rod/threnodic"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Threnodic (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-threnodic-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Threnodic (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-threnodic-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Threnodic (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-threnodic-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Thundering Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/thundering-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Thundering"
 entry = "ref/magic-rod/thundering"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Thundering (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-thundering-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Thundering (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-thundering-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Thundering (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-thundering-normal"
 
-[[books.chapters.children.children.children.children]]
+[[books.chapters.children.children.children]]
 title = "Toppling Metamagic Rod"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/rods/metamagic-rods/toppling-metamagic-rod"
 
-[[books.chapters.children.children.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metamagic, Toppling"
 entry = "ref/magic-rod/toppling"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Toppling (greater)"
 entry = "ref/magic-rod/rod-of-metamagic-toppling-greater"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Toppling (lesser)"
 entry = "ref/magic-rod/rod-of-metamagic-toppling-lesser"
 
-[[books.chapters.children.children.children.children.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Rod of Metamagic, Toppling (normal)"
 entry = "ref/magic-rod/rod-of-metamagic-toppling-normal"
 
-[[books.chapters.children.children]]
+[[books.chapters.children]]
 title = "Staves"
 entry = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves/staves"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Animate Staff"
 entry = "ref/magic-staff/animate-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Chaotic Staff"
 entry = "ref/magic-staff/chaotic-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Dragon Staff"
 entry = "ref/magic-staff/dragon-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Heretic's Bane"
 entry = "ref/magic-staff/heretics-bane"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Holy Staff"
 entry = "ref/magic-staff/holy-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Random Magic Staves"
 entry = "ref/rule/type-g-staves"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Lawful Staff"
 entry = "ref/magic-staff/lawful-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Musical Staff"
 entry = "ref/magic-staff/musical-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Abjuration"
 entry = "ref/magic-staff/staff-of-abjuration"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Accompaniment"
 entry = "ref/magic-staff/staff-of-accompaniment"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Acid"
 entry = "ref/magic-staff/staff-of-acid"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Aspects"
 entry = "ref/magic-staff/staff-of-aspects"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Authority"
 entry = "ref/magic-staff/staff-of-authority"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Belittling"
 entry = "ref/magic-staff/staff-of-belittling"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Blessed Relief"
 entry = "ref/magic-staff/staff-of-blessed-relief"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Bolstering"
 entry = "ref/magic-staff/staff-of-bolstering"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Cackling Wrath"
 entry = "ref/magic-staff/staff-of-cackling-wrath"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Charming"
 entry = "ref/magic-staff/staff-of-charming"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Conjuration"
 entry = "ref/magic-staff/staff-of-conjuration"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Courage"
 entry = "ref/magic-staff/staff-of-courage"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Curses"
 entry = "ref/magic-staff/staff-of-curses"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Dark Flame"
 entry = "ref/magic-staff/staff-of-dark-flame"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Defense"
 entry = "ref/magic-staff/staff-of-defense"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Divination"
 entry = "ref/magic-staff/staff-of-divination"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Earth and Stone"
 entry = "ref/magic-staff/staff-of-earth-and-stone"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Eidolons"
 entry = "ref/magic-staff/staff-of-eidolons"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Electricity"
 entry = "ref/magic-staff/staff-of-electricity"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Enchantment"
 entry = "ref/magic-staff/staff-of-enchantment"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Evocation"
 entry = "ref/magic-staff/staff-of-evocation"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of feast and famine"
 entry = "ref/magic-staff/staff-of-feast-and-famine"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Fire"
 entry = "ref/magic-staff/staff-of-fire"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Frost"
 entry = "ref/magic-staff/staff-of-frost"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Healing"
 entry = "ref/magic-staff/staff-of-healing"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Heaven and Earth"
 entry = "ref/magic-staff/staff-of-heaven-and-earth"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Hoarding"
 entry = "ref/magic-staff/staff-of-hoarding"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Hungry Shadows"
 entry = "ref/magic-staff/staff-of-hungry-shadows"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Illumination"
 entry = "ref/magic-staff/staff-of-illumination"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Illusion"
 entry = "ref/magic-staff/staff-of-illusion"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Journeys"
 entry = "ref/magic-staff/staff-of-journeys"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Life"
 entry = "ref/magic-staff/staff-of-life"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Many Rays"
 entry = "ref/magic-staff/staff-of-many-rays"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Minor Arcana"
 entry = "ref/magic-staff/staff-of-minor-arcana"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Mithral Might"
 entry = "ref/magic-staff/staff-of-mithral-might"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Necromancy"
 entry = "ref/magic-staff/staff-of-necromancy"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Obstacles"
 entry = "ref/magic-staff/staff-of-obstacles"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of one hundred hands"
 entry = "ref/magic-staff/staff-of-one-hundred-hands"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Passage"
 entry = "ref/magic-staff/staff-of-passage"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Performance"
 entry = "ref/magic-staff/staff-of-performance"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Power"
 entry = "ref/magic-staff/staff-of-power"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Radiance"
 entry = "ref/magic-staff/staff-of-radiance"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Revelations"
 entry = "ref/magic-staff/staff-of-revelations"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Rigor"
 entry = "ref/magic-staff/staff-of-rigor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Shrieking"
 entry = "ref/magic-staff/staff-of-shrieking"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Size Alteration"
 entry = "ref/magic-staff/staff-of-size-alteration"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Slumber"
 entry = "ref/magic-staff/staff-of-slumber"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Souls"
 entry = "ref/magic-staff/staff-of-souls"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Speaking"
 entry = "ref/magic-staff/staff-of-speaking"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Spiders"
 entry = "ref/magic-staff/staff-of-spiders"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Stealth"
 entry = "ref/magic-staff/staff-of-stealth"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Swarming Insects"
 entry = "ref/magic-staff/staff-of-swarming-insects"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of the Avenger"
 entry = "ref/magic-staff/staff-of-the-avenger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of the Hierophant"
 entry = "ref/magic-staff/staff-of-the-hierophant"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of the Master"
 entry = "ref/magic-staff/staff-of-the-master"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of the Planes"
 entry = "ref/magic-staff/staff-of-the-planes"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of the Scout"
 entry = "ref/magic-staff/staff-of-the-scout"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of the Woodlands"
 entry = "ref/magic-staff/staff-of-the-woodlands"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Toxins"
 entry = "ref/magic-staff/staff-of-toxins"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Transmutation"
 entry = "ref/magic-staff/staff-of-transmutation"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Traps"
 entry = "ref/magic-staff/staff-of-traps"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Travel"
 entry = "ref/magic-staff/staff-of-travel"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Tricks"
 entry = "ref/magic-staff/staff-of-tricks"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Understanding"
 entry = "ref/magic-staff/staff-of-understanding"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Vision"
 entry = "ref/magic-staff/staff-of-vision"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Staff of Weather"
 entry = "ref/magic-staff/staff-of-weather"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children]]
 title = "Unholy Staff"
 entry = "ref/magic-staff/unholy-staff"
 

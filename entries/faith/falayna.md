@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Cat\
 **Sacred Color(s)** Silver, white
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Don a jeweled ring on each finger and strike a practice dummy bare-handed until the impression of
 > the rings is left in your skin. Gain a +4 sacred bonus on grapple checks and to CMD.
 >

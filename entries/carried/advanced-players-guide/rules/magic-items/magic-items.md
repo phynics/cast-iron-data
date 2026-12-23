@@ -44,11 +44,7 @@ Most of the time, a _[detect magic](ref/spell/detect-magic)_ spell reveals the s
 associated with the magic item and the strength of the aura that the item emits. See the
 _[detect magic](ref/spell/detect-magic)_ spell description for details.
 
-### Caster Level {#caster-level}
-
-::: statblock
-Abbrev: CL
-:::
+### Caster Level (CL) {#caster-level}
 
 An item's caster level indicates its relative power. It also determines the item's saving throw
 bonus, as well as range or other level-dependent aspects of the item's powers (if variable). It also

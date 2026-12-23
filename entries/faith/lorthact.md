@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Chameleon\
 **Sacred Color(s)** Blue, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Work on a never-ending compendium of promises of pain to your enemies. Gain a +4 profane bonus on
 > Knowledge and Spellcraft checks.
 >

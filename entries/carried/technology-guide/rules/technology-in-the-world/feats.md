@@ -240,11 +240,7 @@ mean that you cannot attempt certain skill checks, even if you possess ranks in 
 question.
 :::
 
-## Technology Adept {#technology-adept}
-
-::: statblock
-Abbrev: Combat
-:::
+## Technology Adept (Combat) {#technology-adept}
 
 You utilize high-tech firearms to maximum effect.
 

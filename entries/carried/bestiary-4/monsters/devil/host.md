@@ -49,9 +49,9 @@ Melee: mwk ranseur +12/+7 (2d4+6/×3) or\
 2 claws +11 (1d6+4 plus 2 bleed)
 Special Attacks: noxious breath, rend (2 claws, 1d6+6 plus 2 bleed)
 Spell-like abilities: (CL 12th; concentration +12)\
-Constant-_[detect magic](ref/spell/detect-magic)_\
-At will-_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only)\
-1/day-summon (CL 3rd, 1 magaav 40%)
+Constant—_[detect magic](ref/spell/detect-magic)_\
+At will—_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only)\
+1/day—summon (CL 3rd, 1 magaav 40%)
 Ability Scores: Str 18, Dex 19, Con 16, Int 10, Wis 12, Cha 11
 Base Atk: +7
 CMB: +11

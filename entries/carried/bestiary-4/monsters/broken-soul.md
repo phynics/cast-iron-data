@@ -49,13 +49,13 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: agonized wail (DC 18), baleful gaze (DC 18), bardic performance (21 rounds/day), constrict (2d6+5)
 Spell-like abilities: (CL 7th; concentration +2)\
-3/day-_[darkness](ref/spell/darkness)_, _[hallucinatory terrain](ref/spell/hallucinatory-terrain)_ (DC 19), _[knock](ref/spell/knock)_, _[light](ref/spell/light)_\
-1/day-_[charm person](ref/spell/charm-person)_ (DC 16), _[speak with animals](ref/spell/speak-with-animals)_, _[speak with plants](ref/spell/speak-with-plants)_
+3/day—_[darkness](ref/spell/darkness)_, _[hallucinatory terrain](ref/spell/hallucinatory-terrain)_ (DC 19), _[knock](ref/spell/knock)_, _[light](ref/spell/light)_\
+1/day—_[charm person](ref/spell/charm-person)_ (DC 16), _[speak with animals](ref/spell/speak-with-animals)_, _[speak with plants](ref/spell/speak-with-plants)_
 Bard spells known: (CL 7th; concentration +2)\
-3rd (2/day)-_[crushing despair](ref/spell/crushing-despair) _(DC 18), _[terrible remorse](ref/spell/terrible-remorse)_ (DC 18)\
-2nd (4/day)-_[blindness/deafness](ref/spell/blindness-deafness)_ (DC 17), _[piercing shriek](ref/spell/piercing-shriek)_ (DC 17), _rage_, _[suggestion](ref/spell/suggestion)_ (DC 17)\
-1st (6/day)-_[cause fear](ref/spell/cause-fear) _(DC 16), _[charm person](ref/spell/charm-person) _(DC 16), _[ear-piercing scream](ref/spell/ear-piercing-scream)_ (DC 16), _hideous_ _laughter_ (DC 16), _[lesser confusion](ref/spell/confusion-lesser)_ (DC 16)\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[daze](ref/spell/daze)_ (DC 15), _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[read magic](ref/spell/read-magic)_, _resistance_
+3rd (2/day)—_[crushing despair](ref/spell/crushing-despair) _(DC 18), _[terrible remorse](ref/spell/terrible-remorse)_ (DC 18)\
+2nd (4/day)—_[blindness/deafness](ref/spell/blindness-deafness)_ (DC 17), _[piercing shriek](ref/spell/piercing-shriek)_ (DC 17), _rage_, _[suggestion](ref/spell/suggestion)_ (DC 17)\
+1st (6/day)—_[cause fear](ref/spell/cause-fear) _(DC 16), _[charm person](ref/spell/charm-person) _(DC 16), _[ear-piercing scream](ref/spell/ear-piercing-scream)_ (DC 16), _hideous_ _laughter_ (DC 16), _[lesser confusion](ref/spell/confusion-lesser)_ (DC 16)\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[daze](ref/spell/daze)_ (DC 15), _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 15), _[read magic](ref/spell/read-magic)_, _resistance_
 Ability Scores: Str 20, Dex 17, Con 27, Int 14, Wis 8, Cha 21
 Base Atk: +7
 CMB: +13 (+17 grapple)
@@ -149,17 +149,17 @@ Ability Type: Supernatural
 A broken soul gains the following special attacks. Save DCs are equal to 10 + 1/2 the broken soul's
 Hit Dice + the broken soul's Charisma modifier unless otherwise noted.
 
-_Agonized Wail _As a standard action, a broken soul can emit an agonized wail that inspires terror
+_Agonized Wail:_ As a standard action, a broken soul can emit an agonized wail that inspires terror
 in those who hear it. All creatures within 120 feet must succeed at a Will save or become shaken for
 as long as they remain within 120 feet of the broken soul. A successful save renders a creature
 immune to that broken soul's agonized wail for 24 hours. This is a sonic mind-affecting fear effect.
 
-_Baleful Gaze (Su)_Any creature within 60 feet of a broken soul must succeed at a Fortitude save or
-take 1d4 points of Strength, Constitution, and Charisma drain. Whatever the result of the saving
+_Baleful Gaze (Su):_ Any creature within 60 feet of a broken soul must succeed at a Fortitude save
+or take 1d4 points of Strength, Constitution, and Charisma drain. Whatever the result of the saving
 throw, the creature cannot be affected by the same broken soul's baleful gaze again for 1 minute.
 
-_Torturous Touch (Su)_A broken soul can make a touch attack to cause hideous, painful wounds to rip
-open in the target's body. This touch deals 2d6 points of slashing damage and 1d6 points of
+_Torturous Touch (Su):_ A broken soul can make a touch attack to cause hideous, painful wounds to
+rip open in the target's body. This touch deals 2d6 points of slashing damage and 1d6 points of
 Dexterity damage, and causes the touched creature to fall prone in a fit of convulsions and be dazed
 for 1d4 rounds. A successful Fortitude save negates the Dexterity damage and the convulsive fit.
 

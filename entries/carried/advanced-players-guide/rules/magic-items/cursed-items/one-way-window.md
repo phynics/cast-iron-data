@@ -51,5 +51,5 @@ continue using it).
 ## Creation {#creation}
 
 ::: paragraph statline
-**Requirements **mirror of life trapping, mirror of opposition
+**Requirements** mirror of life trapping, mirror of opposition
 :::

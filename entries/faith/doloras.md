@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Panther\
 **Sacred Color(s)** Gray, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Take a small, humanoid-shaped doll and slowly insert needles, small daggers, or other sharp
 > implements into its pressure points. Throughout the process, dispassionately narrate what you're
 > doing, detailing the steps you take to maximize the physical pain you're symbolically causing.

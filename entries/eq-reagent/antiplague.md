@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 Certain healing spells have greater effects when used with this substance.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

@@ -57,16 +57,20 @@ Spring)\
 **Centers of Worship** Belkzen, Darklands, Katapesh, Realm of the Mammoth Lords, Osirion, Qadira\
 **Nationality** monster
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 79\
 > The recipient gains the ability to bring destruction by casting one of the following spells as a
 > [spell-like ability](ref/umr/spell-like-abilities) (CL 20th): [implosion](ref/spell/implosion),
 > [meteor swarm](ref/spell/meteor-swarm), [storm of vengeance](ref/spell/storm-of-vengeance), or
 > [tsunami](ref/spell/tsunami).
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Smash an assortment of items worth at least 10 gp, preferably something fragile, aesthetically
 > beautiful, or with significance to a good-aligned deity (particularly Sarenrae). The more devout
 > servants of Rovagug seek out and hoard particularly expensive, artistic, or rare items, such as
@@ -147,7 +151,9 @@ Spring)\
 > - Torture is needless delay. I give the gift of a quick death.
 > - I will die standing.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Rovagug's Thunder](ref/feat/divine-fighting-technique#sec-rovagug-s-thunder)
 

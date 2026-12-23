@@ -33,9 +33,5 @@ target the creature that threw it.
 ## Intended Magic Item {#intended-magic-item}
 
 ::: paragraph statline
-**descriptor **+3 net
-:::
-
-::: paragraph statline
-**descriptor**
++3 net
 :::

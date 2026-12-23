@@ -32,8 +32,10 @@ Loyalty, [Purity](ref/domain/protection)\
 **Sacred Animal(s)** Egret\
 **Sacred Color(s)** Green, silver
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Enact a complex ritual of standing, kneeling, and lying prone at different intervals combined with
 > chanting and recitations from at least three different holy texts. Gain a +4 sacred bonus on
 > saving throws against language-dependent effects.

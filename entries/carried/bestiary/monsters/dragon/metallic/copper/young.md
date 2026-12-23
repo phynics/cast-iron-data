@@ -47,10 +47,10 @@ Space: 5 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (60-ft. line, DC 17, 6d6 acid), slow breath (30-ft. cone, DC 17, slowed for 1d6+3 rounds)
 Spell-like abilities: (CL 9th)\
-At will-_[grease](ref/spell/grease)_ (DC 13)
+At will—_[grease](ref/spell/grease)_ (DC 13)
 Spells known: (CL 1st)\
-1st (4/day)-_alarm, silent image_ (DC 13)\
-0 (at will)-_detect magic, ghost sound_ (DC 12)_, light, message_
+1st (4/day)—_alarm, silent image_ (DC 13)\
+0 (at will)—_detect magic, ghost sound_ (DC 12)_, light, message_
 Ability Scores: Str 19, Dex 14, Con 17, Int 14, Wis 15, Cha 14
 Base Atk: +9
 CMB: +13

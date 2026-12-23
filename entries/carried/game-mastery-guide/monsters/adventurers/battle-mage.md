@@ -45,12 +45,12 @@ Speed: 30 ft.
 Melee: dagger +2 (1d4-1/19-20) or wand of shocking grasp +2 touch (1d6 electricity)
 Ranged: dagger +5 (1d4-1/19-20)
 Special Attacks: intense spells +3
-Arcane school spell-like abilities: (CL 6th; concentration +9); 6/day-force missile (1d4+3)
+Arcane school spell-like abilities: (CL 6th; concentration +9); 6/day—force missile (1d4+3)
 Wizard spells prepared: (CL 6th; concentration +9)\
 3rd-_[dispel magic](ref/spell/dispel-magic)_, _[fly](ref/spell/fly)_, _[haste](ref/spell/haste)_, _[fireball](ref/spell/fireball) _(2) (DC 17)\
 2nd-_[flaming sphere](ref/spell/flaming-sphere) _(DC 16), _[glitterdust](ref/spell/glitterdust) _(DC 15), _[mirror image](ref/spell/mirror-image)_, _[protection from arrows](ref/spell/protection-from-arrows)_, _[scorching ray](ref/spell/scorching-ray) _(DC 16)\
 1st-_[burning hands](ref/spell/burning-hands) _(DC 15), _[color spray](ref/spell/color-spray) _(DC 14), _[expeditious retreat](ref/spell/expeditious-retreat)_, _[mage armor](ref/spell/mage-armor)_ (already cast), _[shocking grasp](ref/spell/shocking-grasp)_\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[message](ref/spell/message)_
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[message](ref/spell/message)_
 Ability Scores: Str 9, Dex 14, Con 12, Int 17, Wis 10, Cha 13
 Base Atk: +3
 CMB: +2

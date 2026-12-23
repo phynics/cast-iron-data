@@ -22,14 +22,14 @@ Price: 300,000 gp
 ## CONSTRUCTION {#construction}
 
 ::: paragraph statline
-**Requirements **Craft Construct, Gunsmithing (Ultimate Combat 103), animate objects, geas/quest,
+**Requirements** Craft Construct, Gunsmithing (Ultimate Combat 103), animate objects, geas/quest,
 and limited wish, creator must be at least caster level 18th
 :::
 
 ::: paragraph statline
-**Skill **Craft (clockwork) DC 25
+**Skill** Craft (clockwork) DC 25
 :::
 
 ::: paragraph statline
-**Cost **160,000 gp
+**Cost** 160,000 gp
 :::

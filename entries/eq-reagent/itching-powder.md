@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 This powder can make an otherwise innocuous spell especially irritating.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

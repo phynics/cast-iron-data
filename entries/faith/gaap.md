@@ -32,8 +32,10 @@ Wards\
 **Sacred Animal(s)** Shark\
 **Sacred Color(s)** Gray, white
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Drown a living creature in any amount of fetid water. Gain a +4 profane bonus on saving throws
 > against divinations.
 >

@@ -26,8 +26,10 @@ kind = "none"
 **Favored Weapon** [Dagger](ref/eq-weapon/dagger)\
 **Symbol** Six overlapping lines arranged in a hexagon
 
-## \[Monitor Obedience\](ref/feat/monitor-obedience)
+## Monitor Obedience
 
+> **Rules:** [Monitor Obedience](ref/feat/monitor-obedience)
+>
 > Assemble a careful list of each activity you will undertake in the day to come and keep a careful
 > accounting of what you fail to accomplish and why. As part of this, select three different
 > specific checks you expect to perform that day, such as "a Perception check to find a hidden

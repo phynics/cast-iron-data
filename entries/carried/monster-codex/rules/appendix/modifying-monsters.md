@@ -43,10 +43,6 @@ given spell level.
 
 ### Barbarian Creature (CR +2 or +3) {#barbarian-creature-cr-2-or-3}
 
-::: statblock
-Abbrev: CR +2 or +3
-:::
-
 A barbarian creature can fly into a rage, granting it numerous bonuses in combat. It also gains
 additional hit points and a few valuable defensive abilities. A barbarian creature's CR increases by
 3 if the creature has 10 or more HD. A barbarian creature must be chaotic.
@@ -60,15 +56,11 @@ uncanny dodge^†^ (DR 3/— and improved uncanny dodge^†^ if the creature has
 #### Rebuild Rules {#rebuild-rules}
 
 **Defensive Abilities **uncanny dodge^†^ (improved uncanny dodge^†^ if the creature has 10 or more
-HD; **DR **1/— (3/— if the creature has 10 or more HD); **Special Attacks **rage^†^ (can be used a
+HD; **DR** 1/— (3/— if the creature has 10 or more HD); **Special Attacks **rage^†^ (can be used a
 number of rounds per day equal to 4 + its HD + its Con modifier, functions as the greater rage^†^
 class feature if the creature has 10 or more HD); **Ability Scores** +4 Strength.
 
 ### Bard Creature (CR +1 or +2) {#bard-creature-cr-1-or-2}
-
-::: statblock
-Abbrev: CR +1 or +2
-:::
 
 Capable of inspiring its companions to accomplish great things, a bard creature is most effective
 when surrounded by allies. It also gains some limited spellcasting. A bard creature's CR increases
@@ -170,10 +162,6 @@ body = [
 :::
 
 ### Cleric Creature (CR +1, +2, or +3) {#cleric-creature-cr-1-2-or-3}
-
-::: statblock
-Abbrev: CR +1, +2, or +3
-:::
 
 As a conduit of divine power, a cleric creature is often viewed with great respect by its community.
 A cleric creature's CR increases by 2 if the creature has 7 or more HD, and it increases by 3 if the
@@ -337,10 +325,6 @@ body = [
 
 ### Druid Creature (CR +1, +2, or +3) {#druid-creature-cr-1-2-or-3}
 
-::: statblock
-Abbrev: CR +1, +2, or +3
-:::
-
 Drawn to the raw might and power of nature, a druid creature gains the ability to change shape and
 cast druid spells. A druid creature's CR increases by 2 if the creature has 7 or more HD, and it
 increases by 3 if the creature has 13 or more HD.
@@ -368,10 +352,6 @@ companion.
 
 ### Fighter Creature (CR +1 or +2) {#fighter-creature-cr-1-or-2}
 
-::: statblock
-Abbrev: CR +1 or +2
-:::
-
 A fighter creature gains bonus combat feats, and both armor and weapon training. A fighter
 creature's CR increases by 2 if the creature has 10 or more HD.
 
@@ -395,10 +375,6 @@ normal maximums); **Ability Scores** +4 Strength; **Feats** The creature gains a
 and an additional combat feat for every 4 HD (to a maximum of 10 feats from this ability).
 
 ### Monk Creature (CR +2 or +3) {#monk-creature-cr-2-or-3}
-
-::: statblock
-Abbrev: CR +2 or +3
-:::
 
 A monk creature gains extra attacks with unarmed strikes or natural attacks, an increase in damage
 with those attacks, and defensive abilities. A monk creature's CR increases by 3 if the creature has
@@ -428,10 +404,6 @@ Scores** +4 Dexterity and Wisdom; **Feats** Improved Unarmed Strike.
 
 ### Paladin Creature (CR +2 or +3) {#paladin-creature-cr-2-or-3}
 
-::: statblock
-Abbrev: CR +2 or +3
-:::
-
 Paladin creatures can battle evil using smite evil and heal using lay on hands, and they possesses
 some defensive abilities as well. A paladin creature's CR increases by 3 if the creature has 10 or
 more HD. A paladin creature must be lawful good.
@@ -445,17 +417,13 @@ grace^†^ (if the creature has 10 or more HD, it also gains aura of resolve^†
 
 #### Rebuild Rules {#rebuild-rules-7}
 
-**Defensive **divine grace^†^ (if the creature has 10 or more HD, it also gains aura of resolve^†^);
+**Defensive** divine grace^†^ (if the creature has 10 or more HD, it also gains aura of resolve^†^);
 **Special Attacks **smite evil^†^ ability once per day (treating its HD as its paladin level for the
 purposes of damage); **Special Qualities** detect evil^†^ as the paladin class feature, lay on
 hands^†^ once per day (healing 1d6 hit points for every 2 HD the creature possesses instead of using
 its paladin level); **Ability Scores** +4 Strength and Charisma.
 
 ### Ranger Creature (CR +1 or +2) {#ranger-creature-cr-1-or-2}
-
-::: statblock
-Abbrev: CR +1 or +2
-:::
 
 A ranger creature gains a favored enemy. It also gains a basic combat style, tracking, and some
 defensive abilities. A ranger creature's CR increases by 2 if the creature has 10 or more HD.
@@ -483,10 +451,6 @@ combat if the creature took Two-Weapon Fighting).
 
 ### Rogue Creature (CR +1 or +2) {#rogue-creature-cr-1-or-2}
 
-::: statblock
-Abbrev: CR +1 or +2
-:::
-
 A rogue creature gains sneak attack. It also gains defensive abilities and rogue talents if it has
 10 or more Hit Dice. A rogue creature's CR increases by 2 if the creature has 10 or more HD.
 
@@ -506,10 +470,6 @@ more HD, it gains two rogue talents^†^, one of which can be an advanced talent
 Scores** +4 Dexterity.
 
 ### Sorcerer Creature (CR +1, +2, or +3) {#sorcerer-creature-cr-1-2-or-3}
-
-::: statblock
-Abbrev: CR +1, +2, or +3
-:::
 
 Sorcerer creatures can use a variety of powerful spells and abilities to devastate their foes.
 Select a sorcerer creature's bloodline when the template is added. A sorcerer creature's CR
@@ -671,10 +631,6 @@ body = [
 :::
 
 ### Wizard Creature (CR +1, +2, or +3) {#wizard-creature-cr-1-2-or-3}
-
-::: statblock
-Abbrev: CR +1, +2, or +3
-:::
 
 A wizard creature is skilled in the ways of arcane magic, and its spellcasting ability is unmatched.
 Beyond casting damaging spells, a wizard creature can call upon mighty forces to serve the will of

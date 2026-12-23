@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Black stork\
 **Sacred Color(s)** Black, blue
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Stalk a child and make him witness or endure a horrifically brutal event. Promise him that you
 > will return, and then release him with that haunting thought. Gain a +2 profane bonus on
 > Charisma-based skill checks.

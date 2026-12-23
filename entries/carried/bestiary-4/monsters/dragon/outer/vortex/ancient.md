@@ -51,16 +51,16 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, 20d8 fire, DC 29), collapsing breath (DC 29), crush, fragmented strike, tail sweep
 Spell-like abilities: (CL 25th; concentration +32)\
-At will-_[anticipate peril](ref/spell/anticipate-peril)_, _[dimension door](ref/spell/dimension-door)_, _[entropic shield](ref/spell/entropic-shield)_, _[greater teleport](ref/spell/teleport-greater)_
+At will—_[anticipate peril](ref/spell/anticipate-peril)_, _[dimension door](ref/spell/dimension-door)_, _[entropic shield](ref/spell/entropic-shield)_, _[greater teleport](ref/spell/teleport-greater)_
 Sorcerer spells known: (CL 15th; concentration +22)\
-7th (5/day)-_[forcecage](ref/spell/forcecage)_ (DC 24), _[spell turning](ref/spell/spell-turning)_\
-6th (7/day)-_[forceful hand](ref/spell/forceful-hand)_, _[shadow walk](ref/spell/shadow-walk)_ (DC 23), _[true seeing](ref/spell/true-seeing)_\
-5th (7/day)-_[dream](ref/spell/dream),_ _[passwall](ref/spell/passwall)_, _[telekinesis](ref/spell/telekinesis)_, _[wall of force](ref/spell/wall-of-force)_\
-4th (7/day)-_fear_ (DC 21), _[scrying](ref/spell/scrying)_ (DC 21), _[solid fog](ref/spell/solid-fog)_, _[stoneskin](ref/spell/stoneskin)_\
-3rd (8/day)-_[dispel magic](ref/spell/dispel-magic)_, _[haste](ref/spell/haste)_, _nondetection, tongues_\
-2nd (8/day)-_[cat's grace](ref/spell/cats-grace)_, _[mirror image](ref/spell/mirror-image)_, _[obscure object](ref/spell/obscure-object)_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_\
-1st (8/day)-_[feather fall](ref/spell/feather-fall)_, _[identify](ref/spell/identify)_, _mage armor, magic missile_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic), _5 more
+7th (5/day)—_[forcecage](ref/spell/forcecage)_ (DC 24), _[spell turning](ref/spell/spell-turning)_\
+6th (7/day)—_[forceful hand](ref/spell/forceful-hand)_, _[shadow walk](ref/spell/shadow-walk)_ (DC 23), _[true seeing](ref/spell/true-seeing)_\
+5th (7/day)—_[dream](ref/spell/dream),_ _[passwall](ref/spell/passwall)_, _[telekinesis](ref/spell/telekinesis)_, _[wall of force](ref/spell/wall-of-force)_\
+4th (7/day)—_fear_ (DC 21), _[scrying](ref/spell/scrying)_ (DC 21), _[solid fog](ref/spell/solid-fog)_, _[stoneskin](ref/spell/stoneskin)_\
+3rd (8/day)—_[dispel magic](ref/spell/dispel-magic)_, _[haste](ref/spell/haste)_, _nondetection, tongues_\
+2nd (8/day)—_[cat's grace](ref/spell/cats-grace)_, _[mirror image](ref/spell/mirror-image)_, _[obscure object](ref/spell/obscure-object)_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_\
+1st (8/day)—_[feather fall](ref/spell/feather-fall)_, _[identify](ref/spell/identify)_, _mage armor, magic missile_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic), _5 more
 Ability Scores: Str 35, Dex 10, Con 25, Int 24, Wis 23, Cha 24
 Base Atk: +25
 CMB: +41

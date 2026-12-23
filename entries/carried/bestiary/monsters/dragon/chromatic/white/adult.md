@@ -51,10 +51,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, DC 21, 12d4 cold)
 Spell-like abilities: (CL 13th)\
-At will-_[fog cloud](ref/spell/fog-cloud)_, _[gust of wind](ref/spell/gust-of-wind)_
+At will—_[fog cloud](ref/spell/fog-cloud)_, _[gust of wind](ref/spell/gust-of-wind)_
 Spells known: (CL 1st)\
-1st (4/day)-_shield, true strike_\
-0 (at will)-_dancing lights, detect magic, ray of frost, mending_
+1st (4/day)—_shield, true strike_\
+0 (at will)—_dancing lights, detect magic, ray of frost, mending_
 Ability Scores: Str 25, Dex 12, Con 21, Int 12, Wis 15, Cha 12
 Base Atk: +13
 CMB: +21

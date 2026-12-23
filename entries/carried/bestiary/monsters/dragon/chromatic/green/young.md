@@ -47,7 +47,7 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, DC 17, 6d6 acid)
 Spell-like abilities: (CL 9th)\
-At will-_[entangle](ref/spell/entangle)_ (DC 12)
+At will—_[entangle](ref/spell/entangle)_ (DC 12)
 Ability Scores: Str 21, Dex 12, Con 17, Int 12, Wis 13, Cha 12
 Base Atk: +9
 CMB: +15

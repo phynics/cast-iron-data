@@ -34,8 +34,10 @@ kind = "none"
 **Sacred Animal(s)** Raven\
 **Sacred Color(s)** Gray, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Build a small, tree-shaped shrine to Barbatos out of broken branches, moss-covered stones, viscous
 > mud, or any other sort of naturally occurring material. While pacing around the shrine, spatter it
 > with fresh blood - either your own or that of a companion or an enemy - and speak 21 words of

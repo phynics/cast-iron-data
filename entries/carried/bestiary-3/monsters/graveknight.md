@@ -83,7 +83,7 @@ a monstrous second skin over the husk of desiccated flesh and scarred bone locke
 ### Graveknight {#graveknight}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Graveknight” is an acquired template that can be added to any living creature with 5 or more Hit
@@ -176,14 +176,14 @@ energy type determined by the ruinous revivification special quality.
 :::
 
 ::: paragraph indented
-_Devastating Blast (Su)_Three times per day, the graveknight may unleash a 30-foot cone of energy as
-a standard action. This blast deals 2d6 points of damage for every 3 Hit Dice a graveknight has
+_Devastating Blast (Su):_ Three times per day, the graveknight may unleash a 30-foot cone of energy
+as a standard action. This blast deals 2d6 points of damage for every 3 Hit Dice a graveknight has
 (Reflex for half). This damage is of the energy type determined by the graveknight's ruinous
 revivification special quality.
 :::
 
 ::: paragraph indented
-_Undead Mastery (Su)_As a standard action, a graveknight can attempt to bend any undead creature
+_Undead Mastery (Su):_ As a standard action, a graveknight can attempt to bend any undead creature
 within 50 feet to its will. The targeted undead must succeed at a Will save or fall under the
 graveknight's control. This control is permanent for unintelligent undead; an undead with an
 Intelligence score is allowed an additional save every day to break free from the graveknight's
@@ -213,7 +213,7 @@ be summoned again with full hit points 1 hour later.
 :::
 
 ::: paragraph indented
-_Ruinous Revivification (Su)_At the time of its creation, the graveknight chooses one of the
+_Ruinous Revivification (Su):_ At the time of its creation, the graveknight chooses one of the
 following energy types: acid, cold, electricity, or fire. This energy type should be relevant to the
 graveknight's life or death, defaulting to fire if none are especially appropriate. This energy type
 influences the effects of several of a graveknight's special abilities.

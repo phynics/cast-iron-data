@@ -21,7 +21,9 @@ category = "Alchemical Reagents"
 
 Like antiplague, this substance can augment certain healing spells.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

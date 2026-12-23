@@ -56,5 +56,5 @@ SQ: tricks (attack \[all creatures\], come, fetch, guard, seek, stay, track)
 :::
 
 ::: paragraph statline
-**Melee **bite +9 (1d4+1 plus trip), 2 claws +10 (1d2+1).
+**Melee** bite +9 (1d4+1 plus trip), 2 claws +10 (1d2+1).
 :::

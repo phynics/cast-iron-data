@@ -25,51 +25,6 @@ for direct fire, they take a -4 penalty on attack rolls and have their range inc
 do not have a minimum range. Like all firearms, bombards do not suffer mishaps, but instead have a
 misfire chance.
 
-**Light:** These bombards resemble cauldrons attached to swivels. Often they are mounted into the
-ground or into the stone of castle walls because of the mighty power of their recoil. The targeting
-DC of a light bombard is 15. A light bombard has a base misfire range of 1-2 (10 feet). Light
-bombards have a [hardness](ref/umr/hardness) of 10 and 70 hit points. Light bombard balls cost 30 gp
-each and weigh 25 pounds.
-
-::: statblock
-title = "Light"
-Cost: 6,000 gp
-Weight: -
-Damage: 5d6
-Critical: ×4
-Range: 100 ft. (50 ft. min.)
-Type: B and P
-Crew: 2
-Aim: 1
-Load: 3
-Speed: 10 ft.
-Category: Indirect-Fire (Large)
-Proficiency: Siege Engine
-:::
-
-**Standard:** These bombards feature the greatest diversity of forms. Many take the cauldron shape
-of the light bombard, but they may also take the forms of more traditional cannons, albeit featuring
-stabilizing mechanisms that allow them to fire at a much steeper incline. The targeting DC of a
-standard bombard is 20. A standard bombard has a misfire range of 1-2 (20 feet). Standard bombards
-have a [hardness](ref/umr/hardness) of 10 and 140 hit points. Standard bombard balls cost 35 gp each
-and weigh 30 pounds.
-
-::: statblock
-title = "Standard"
-Cost: 8,000 gp
-Weight: -
-Damage: 7d6
-Critical: ×4
-Range: 150 ft. (100 ft. min.)
-Type: B and P
-Crew: 2
-Aim: 1
-Load: 3
-Speed: 10 ft.
-Category: Indirect-Fire (Huge)
-Proficiency: Siege Engine
-:::
-
 **Heavy:** These massive siege engines are often fixed to positions on high hilltops or atop massive
 keeps, raining death down on a valley or strait. Often these firearms come in two pieces connected
 by a screw mechanism. The bombard is unscrewed to be loaded, and then the main part of the muzzle is

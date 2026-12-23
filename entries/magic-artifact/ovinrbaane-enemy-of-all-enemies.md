@@ -60,5 +60,5 @@ Special Purpose: [defeat/slay all](ref/rule/special-purpose-items)
 Spell-Like Abilities: [(CL 17th, concentration +19)](ref/umr/spell-like-abilities)
 :::
 
-3/day - [aid](ref/spell/aid)\
-1/day - [modify memory](ref/spell/modify-memory)
+3/day—[aid](ref/spell/aid)\
+1/day—[modify memory](ref/spell/modify-memory)

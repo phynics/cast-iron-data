@@ -51,12 +51,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (100-ft. line, 12d10 fire, DC 23), channel life (8/day), crush, primal fire
 Spell-like abilities: (CL 7th; concentration +12)\
-At will-_[cup of dust](ref/spell/cup-of-dust)_, _[detect magic](ref/spell/detect-magic)_, _[searing light](ref/spell/searing-light)_
+At will—_[cup of dust](ref/spell/cup-of-dust)_, _[detect magic](ref/spell/detect-magic)_, _[searing light](ref/spell/searing-light)_
 Sorcerer spells known: (CL 7th; concentration +12)\
-3rd (5/day)-_[dispel magic](ref/spell/dispel-magic)_, _[tongues](ref/spell/tongues)_\
-2nd (7/day)-_invisibility_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_\
-1st (8/day)-_[charm person](ref/spell/charm-person)_ (DC 16), _[color spray](ref/spell/color-spray)_ (DC 16), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_, _[shield](ref/spell/shield)_\
-0 (at will)-_bleed_ (DC 15), _detect poison, flare_ (DC 15), _[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
+3rd (5/day)—_[dispel magic](ref/spell/dispel-magic)_, _[tongues](ref/spell/tongues)_\
+2nd (7/day)—_invisibility_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_\
+1st (8/day)—_[charm person](ref/spell/charm-person)_ (DC 16), _[color spray](ref/spell/color-spray)_ (DC 16), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_, _[shield](ref/spell/shield)_\
+0 (at will)—_bleed_ (DC 15), _detect poison, flare_ (DC 15), _[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
 Ability Scores: Str 28, Dex 13, Con 20, Int 19, Wis 16, Cha 21
 Base Atk: +17
 CMB: +28

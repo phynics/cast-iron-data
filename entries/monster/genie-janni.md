@@ -134,7 +134,7 @@ not actively enemies, jann dislike the proud and aloof marids. Jann have a disti
 efreet, who often try to enslave them or conscript them into their armies.
 
 A small percentage of jann are noble. Noble jann, often called sheikhs or amirs, have 9 Hit Dice,
-Strength 19, and Intelligence 18, and gain the following spell-like abilities: 3/day-augury, detect
+Strength 19, and Intelligence 18, and gain the following spell-like abilities: 3/day—augury, detect
 magic, and divination. A noble janni's caster level for its
 [spell-like abilities](ref/umr/spell-like-abilities) is 12th. Noble jann are CR 7.
 

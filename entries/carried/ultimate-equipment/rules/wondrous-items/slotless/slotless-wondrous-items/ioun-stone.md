@@ -15,9 +15,6 @@ price = "varies"
 weight = "—"
 aura = "strong varied"
 caster_level = "12th"
-attributes = [
-  { label = "Construction Requirements: descriptor", value = "" },
-]
 +++
 
 ::: statblock

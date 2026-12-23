@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Raven\
 **Sacred Color(s)** Black, orange
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Sharpen a blade with 603 strokes - one for each year the Erinyes Queen wandered existence,
 > building glorious hatred in her heart - repeating prayers to Eiseth for the duration. Gain a +1
 > profane bonus to attacks against a single type of creature, chosen each time you perform this

@@ -27,10 +27,6 @@ ogres in a clan.
 
 ### Pickin (CR +0) {#pickin-cr-0}
 
-::: statblock
-Abbrev: CR +0
-:::
-
 These tall, bone-thin ogres have thick, bark-like skin and spiked growths all over their bodies, and
 their hands end in sharp, thorn-like claws.
 
@@ -46,10 +42,6 @@ their hands end in sharp, thorn-like claws.
 
 ### Thicken (CR +0) {#thicken-cr-0}
 
-::: statblock
-Abbrev: CR +0
-:::
-
 Ogres with the thicken template have huge, oversized heads and razor-sharp teeth.
 
 #### Quick Rules {#quick-rules-2}
@@ -61,10 +53,6 @@ Ogres with the thicken template have huge, oversized heads and razor-sharp teeth
 **Ability Scores** –2 Dexterity; **Attacks** gains a bite attack (1d8) .
 
 ### Shaggra (CR +1) {#shaggra-cr-1}
-
-::: statblock
-Abbrev: CR +1
-:::
 
 Ogres with the shaggra template are covered in long, matted fur, and have stunted legs and massive
 oversized arms, similar to apes. They move on all fours and smash enemies with their giant fists.
@@ -87,10 +75,6 @@ populations of giants, interbreeding can be so common that entire ogre clans con
 giantkin.
 
 ### Giantkin (CR +1) {#giantkin-cr-1}
-
-::: statblock
-Abbrev: CR +1
-:::
 
 Blessed with the blood of greater giants, giantkin ogres are larger and stronger than their normal
 ogre relatives and gain abilities from their giant progenitors.

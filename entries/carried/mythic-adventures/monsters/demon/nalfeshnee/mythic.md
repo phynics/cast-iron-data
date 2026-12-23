@@ -50,10 +50,10 @@ Space: 15 ft.
 Reach: 15 ft.
 Special Attacks: demonic knowledge, mythic power (7/day, surge +1d10), touch of chaos, unholy nimbus
 Spell-like abilities: (CL 12th; concentration +19)\
-Constant-_[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[true seeing](ref/spell/true-seeing)_, _[unholy aura](ref/spell/unholy-aura)_ (DC 25)\
-At will-_[call lightning](ref/spell/call-lightning)_ (DC 20), _[feeblemind](ref/spell/feeblemind)_ (DC 22), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[move earth](ref/spell/move-earth)_, _[slow](ref/spell/slow)_ (DC 20), _[stone shape](ref/spell/stone-shape)_, _[stone tell](ref/spell/stone-tell)_\
-3/day-_[scrying](ref/spell/scrying)_\
-1/day-_[contact other plane](ref/spell/contact-other-plane)_, summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrocks 50%)
+Constant—_[detect thoughts](ref/spell/detect-thoughts)_ (DC 19), _[true seeing](ref/spell/true-seeing)_, _[unholy aura](ref/spell/unholy-aura)_ (DC 25)\
+At will—_[call lightning](ref/spell/call-lightning)_ (DC 20), _[feeblemind](ref/spell/feeblemind)_ (DC 22), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[move earth](ref/spell/move-earth)_, _[slow](ref/spell/slow)_ (DC 20), _[stone shape](ref/spell/stone-shape)_, _[stone tell](ref/spell/stone-tell)_\
+3/day—_[scrying](ref/spell/scrying)_\
+1/day—_[contact other plane](ref/spell/contact-other-plane)_, summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrocks 50%)
 Ability Scores: Str 40, Dex 13, Con 29, Int 23, Wis 22, Cha 24
 Base Atk: +15
 CMB: +32 (+34 bull rush)

@@ -74,7 +74,7 @@ retains the skills and abilities it possessed in life.
 ### Juju Zombie {#juju-zombie}
 
 ::: statblock
-Abbrev: CR +1
+CR: +1
 :::
 
 “Juju zombie” is an acquired template that can be added to any living corporeal creature, referred

@@ -56,16 +56,20 @@ Merrymead (sharing of stories and drinks around a fire or during pub crawls, Feb
 **Centers of Worship** Absalom, Andoran, Galt, River Kingdoms, The Shackles, Taldor, Varisia\
 **Nationality** Taldan
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 75\
 > When the character is affected by an effect that [freedom](ref/spell/freedom) can prevent, he can
 > immediately avoid that effect. He must choose to use this gift the instant the effect occurs; if
 > he opts not to use the gift to avoid such a fate, he can save it for use against a future
 > immobilization effect, but he cannot use it to escape the ongoing effect he chose not to avoid.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Sing a song in praise of freedom, bravery, and your god's glory (and good looks). The song must be
 > audible to those nearby - friend or foe. Between stanzas, you must pause to drink from a full mug
 > of ale, wine, or other spirits. When the song is done, drink the remaining alcohol while mentally
@@ -139,7 +143,9 @@ Merrymead (sharing of stories and drinks around a fire or during pub crawls, Feb
 >   roll, you can trade in one of your tallied natural 1s to automatically confirm the critical hit.
 >   This tally resets to 0 every day, and any tallied natural 1s from the day before are lost.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Cayden Cailean's Blade and Tankard](ref/feat/divine-fighting-technique#sec-cayden-cailean-s-blade-and-tankard)
 

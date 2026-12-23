@@ -48,14 +48,14 @@ Space: 10 ft.
 Reach: 5 ft.
 Special Attacks: mythic power (3/day, surge +1d6), pounce, Wisdom drain
 Spell-like abilities: (CL 9th; concentration +11)\
-At will-_[disguise self](ref/spell/disguise-self)_, _[ventriloquism](ref/spell/ventriloquism)_\
-3/day-_[charm monster](ref/spell/charm-monster)_ (DC 16), _[major image](ref/spell/major-image)_ (DC 15), _[mirror image](ref/spell/mirror-image)_, _[suggestion](ref/spell/suggestion)_ (DC 15)\
-1/day-_[deep slumber](ref/spell/deep-slumber)_ (DC 15)
+At will—_[disguise self](ref/spell/disguise-self)_, _[ventriloquism](ref/spell/ventriloquism)_\
+3/day—_[charm monster](ref/spell/charm-monster)_ (DC 16), _[major image](ref/spell/major-image)_ (DC 15), _[mirror image](ref/spell/mirror-image)_, _[suggestion](ref/spell/suggestion)_ (DC 15)\
+1/day—_[deep slumber](ref/spell/deep-slumber)_ (DC 15)
 Sorcerer spells known: (CL 6th; concentration +8)\
-3rd (3/day)-_[haste](ref/spell/haste)_\
-2nd (6/day)-_[death knell](ref/spell/death-knell)_ (DC 14), _invisibility_\
-1st (7/day)-_[cure light wounds](ref/spell/cure-light-wounds)_, _[divine favor](ref/spell/divine-favor)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
-0 (at will)-_[dancing lights](ref/spell/dancing-lights)_, _[daze](ref/spell/daze)_ (DC 12), _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 12), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[prestidigitation](ref/spell/prestidigitation)_
+3rd (3/day)—_[haste](ref/spell/haste)_\
+2nd (6/day)—_[death knell](ref/spell/death-knell)_ (DC 14), _invisibility_\
+1st (7/day)—_[cure light wounds](ref/spell/cure-light-wounds)_, _[divine favor](ref/spell/divine-favor)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
+0 (at will)—_[dancing lights](ref/spell/dancing-lights)_, _[daze](ref/spell/daze)_ (DC 12), _[detect magic](ref/spell/detect-magic)_, _[ghost sound](ref/spell/ghost-sound)_ (DC 12), _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[prestidigitation](ref/spell/prestidigitation)_
 Ability Scores: Str 18, Dex 16, Con 14, Int 13, Wis 17, Cha 15
 Base Atk: +9
 CMB: +14

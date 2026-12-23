@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Cobra\
 **Sacred Color(s)** White, yellow
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Weave a fabric of lies glorifying yourself and your malebranche liege, but never name him, instead
 > hinting at glorious truths your faith reveals. Gain a +4 profane bonus on saving throws against
 > language-dependent effects.

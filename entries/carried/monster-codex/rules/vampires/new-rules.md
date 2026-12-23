@@ -49,10 +49,6 @@ indicative of such phenomena, and are available to creatures associated with or 
 
 ### Addle-Minded (CR +0) {#addle-minded-cr-0}
 
-::: statblock
-Abbrev: CR +0
-:::
-
 A creature that remains dominated by vampires for long stretches begins to lose touch with his sense
 of identity. The creature no longer knows exactly what his own desires are anymore and he becomes
 easily confused. Should that mortal ever be the target of a mind-affecting spell, that mortal is
@@ -80,7 +76,7 @@ affected by the spell or effect that round.
 ### Repeatedly Drained {#repeatedly-drained}
 
 ::: statblock
-Abbrev: CR -1
+CR: -1
 :::
 
 A creature from which a vampire routinely drinks blood usually adapts to the rapid and repeated

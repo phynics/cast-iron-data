@@ -51,13 +51,13 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: blizzard, breath weapon (50-ft. cone, DC 27, 20d4 cold), crush, freezing fog (3/day, DC 19)
 Spell-like abilities: (CL 21st)\
-At will-_fog cloud, gust of wind, wall of ice_ (DC 17)
+At will—_fog cloud, gust of wind, wall of ice_ (DC 17)
 Spells known: (CL 9th)\
-4th (4/day)-_[charm monster](ref/spell/charm-monster)_ (DC 17), _[dimension door](ref/spell/dimension-door)_\
-3rd (7/day)-_dispel magic, displacement, lightning bolt_ (DC 16)\
-2nd (7/day)-_invisibility, fog cloud, resist energy, see invisibility_\
-1st (7/day)-_alarm, grease_ (DC 14)_, magic aura, shield, true strike_\
-0 (at will)-_acid splash, dancing lights, detect magic, ghost sound, mage hand, mending, message, ray of frost_
+4th (4/day)—_[charm monster](ref/spell/charm-monster)_ (DC 17), _[dimension door](ref/spell/dimension-door)_\
+3rd (7/day)—_dispel magic, displacement, lightning bolt_ (DC 16)\
+2nd (7/day)—_invisibility, fog cloud, resist energy, see invisibility_\
+1st (7/day)—_alarm, grease_ (DC 14)_, magic aura, shield, true strike_\
+0 (at will)—_acid splash, dancing lights, detect magic, ghost sound, mage hand, mending, message, ray of frost_
 Ability Scores: Str 33, Dex 10, Con 25, Int 16, Wis 19, Cha 16
 Base Atk: +21
 CMB: +34

@@ -47,10 +47,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: bewildering breath, breath weapon (80-ft. line, 6d8 cold, DC 18), moonsilver
 Spell-like abilities: (CL 10th; concentration +13)\
-At will-_[dancing lights](ref/spell/dancing-lights)_
+At will—_[dancing lights](ref/spell/dancing-lights)_
 Sorcerer spells known: (CL 1st; concentration +4)\
-1st (4/day)-_[comprehend languages](ref/spell/comprehend-languages)_, _[mage armor](ref/spell/mage-armor)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _mage hand, read magic_
+1st (4/day)—_[comprehend languages](ref/spell/comprehend-languages)_, _[mage armor](ref/spell/mage-armor)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _mage hand, read magic_
 Ability Scores: Str 21, Dex 11, Con 16, Int 16, Wis 18, Cha 17
 Base Atk: +10
 CMB: +16

@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 This shard seems to absorb the light around it, demonstrating the annihilatory power of the
 [Negative Energy Plane](ref/rule/negative-energy-plane).
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

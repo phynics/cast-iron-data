@@ -184,11 +184,7 @@ as his opposition element (so a metal elementalist must select fire as his oppos
 fire overcomes metal). He does not need to select a second opposition school. He must expend two
 spell slots to prepare a spell from his opposed elemental school as normal.
 
-### Metal {#metal}
-
-::: statblock
-Abbrev: Elemental School
-:::
+### Metal (Elemental School) {#metal}
 
 Metal represents firmness, rigidity, persistence, strength, determination, and electricity. It is
 commonly represented by gold and silver as its purest forms, though lower magic relating to iron and
@@ -264,11 +260,7 @@ _[iron body](ref/spell/iron-body)_, _shout (greater)_, _[stormbolts](ref/spell/s
 _[repel metal or stone](ref/spell/repel-metal-or-stone)_,
 _[ride the lightning](ref/spell/ride-the-lightning)_.
 
-### Wood {#wood}
-
-::: statblock
-Abbrev: Elemental School
-:::
+### Wood (Elemental School) {#wood}
 
 Wood represents flexibility, warmth, wind, generosity, cooperation, and idealism. Practitioners of
 this elemental magic often resemble druids in character and in the use of their magic.

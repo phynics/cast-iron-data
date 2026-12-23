@@ -40,8 +40,10 @@ Trickery\
 **Centers of Worship** Darklands, the Shackles, Thuvia\
 **Nationality** dragon
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Remain entirely silent for 1 hour while you pray to Dahak, ruminating over the glories of wanton
 > destruction committed as the culmination of waiting and planning. While you pray, let hate and
 > anger fill you until you must lash out. Following your prayer, destroy an item worth at least 1 gp

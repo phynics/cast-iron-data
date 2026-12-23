@@ -21,7 +21,7 @@ troglodyte itself.
 ## Hunting Party {#hunting-party}
 
 ::: statblock
-Abbrev: CR 5
+CR: 5
 :::
 
 This type of small hunting party scouts the subterranean wilderness, typically venturing several
@@ -30,99 +30,87 @@ days' travel from the troglodyte lair.
 ### Troglodyte Beast-Speaker {#troglodyte-beast-speaker}
 
 ::: paragraph statline
-**CR **CR 3
+**CR** 3
 :::
 
 ::: paragraph statline
-**XP **800
+**XP** 800
 :::
 
 ::: paragraph statline
-**hp **35
+**hp** 35
 :::
 
-### Troglodyte Skulkers {#troglodyte-skulkers}
+### Troglodyte Skulkers (2) {#troglodyte-skulkers}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 2
 :::
 
 ::: paragraph statline
-**CR **CR 2
+**XP** 600 each
 :::
 
 ::: paragraph statline
-**XP **600 each
-:::
-
-::: paragraph statline
-**hp **30 each
+**hp** 30 each
 :::
 
 ## Squad {#squad}
 
 ::: statblock
-Abbrev: CR 8
+CR: 8
 :::
 
 This group of troglodytes represents a larger raiding party or a typical small clan or individual
 family unit, encountered on its own in the wilderness or in an isolated cave within a larger
 troglodyte lair.
 
-### Monitor Lizards {#monitor-lizards}
+### Monitor Lizards (2) {#monitor-lizards}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 2
 :::
 
 ::: paragraph statline
-**CR **CR 2
+**XP** 600 each
 :::
 
 ::: paragraph statline
-**XP **600 each
-:::
-
-::: paragraph statline
-**hp **22 each
+**hp** 22 each
 :::
 
 ### Troglodyte Priest {#troglodyte-priest}
 
 ::: paragraph statline
-**CR **CR 3
+**CR** 3
 :::
 
 ::: paragraph statline
-**XP **800
+**XP** 800
 :::
 
 ::: paragraph statline
-**hp **30
+**hp** 30
 :::
 
-### Troglodytes {#troglodytes}
+### Troglodytes (7) {#troglodytes}
 
-::: statblock
-Abbrev: 7
+::: paragraph statline
+**CR** 1
 :::
 
 ::: paragraph statline
-**CR **CR 1
+**XP** 400 each
 :::
 
 ::: paragraph statline
-**XP **400 each
-:::
-
-::: paragraph statline
-**hp **13 each
+**hp** 13 each
 :::
 
 ## Chieftain's Entourage {#chieftains-entourage}
 
 ::: statblock
-Abbrev: CR 10
+CR: 10
 :::
 
 This encounter can represent the occupants of a troglodyte chieftain's audience cave or a chieftain
@@ -131,104 +119,92 @@ and his bodyguards found traveling between troglodyte settlements in the subterr
 ### Troglodyte Chieftain {#troglodyte-chieftain}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **100
+**hp** 100
 :::
 
 ### Troglodyte Priest {#troglodyte-priest-2}
 
 ::: paragraph statline
-**CR **CR 3
+**CR** 3
 :::
 
 ::: paragraph statline
-**XP **800
+**XP** 800
 :::
 
 ::: paragraph statline
-**hp **30
+**hp** 30
 :::
 
-### Troglodytes {#troglodytes-2}
+### Troglodytes (10) {#troglodytes-2}
 
-::: statblock
-Abbrev: 10
+::: paragraph statline
+**CR** 1
 :::
 
 ::: paragraph statline
-**CR **CR 1
+**XP** 400 each
 :::
 
 ::: paragraph statline
-**XP **400 each
-:::
-
-::: paragraph statline
-**hp **13 each
+**hp** 13 each
 :::
 
 ## Outriders {#outriders}
 
 ::: statblock
-Abbrev: CR 11
+CR: 11
 :::
 
 Found patrolling the fringes of troglodyte territory or leading the charge of a troglodyte attack,
 these outriders represent the devastating heavy cavalry of a troglodyte tribe.
 
-### Giant Monitor Lizards {#giant-monitor-lizards}
+### Giant Monitor Lizards (4) {#giant-monitor-lizards}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 3
 :::
 
 ::: paragraph statline
-**CR **CR 3
+**XP** 800 each
 :::
 
 ::: paragraph statline
-**XP **800 each
-:::
-
-::: paragraph statline
-**hp **28 each
+**hp** 28 each
 :::
 
 ### Troglodyte Champion {#troglodyte-champion}
 
 ::: paragraph statline
-**CR **CR 7
+**CR** 7
 :::
 
 ::: paragraph statline
-**XP **3,200
+**XP** 3,200
 :::
 
 ::: paragraph statline
-**hp **82
+**hp** 82
 :::
 
-### Troglodyte Scale-Riders {#troglodyte-scale-riders}
+### Troglodyte Scale-Riders (3) {#troglodyte-scale-riders}
 
-::: statblock
-Abbrev: 3
+::: paragraph statline
+**CR** 6
 :::
 
 ::: paragraph statline
-**CR **CR 6
+**XP** 2,400 each
 :::
 
 ::: paragraph statline
-**XP **2,400 each
-:::
-
-::: paragraph statline
-**hp **69 each
+**hp** 69 each
 :::

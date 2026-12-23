@@ -65,48 +65,48 @@ Boon: Gladiators can provide free access to the arena even after hours and can h
 :::
 
 ::: paragraph statline
-**AC **23, touch 14, flat-footed 19 (+7 armor, +3 Dex, +1 dodge, +2 shield)
+**AC** 23, touch 14, flat-footed 19 (+7 armor, +3 Dex, +1 dodge, +2 shield)
 :::
 
 ::: paragraph statline
-**hp **45
+**hp** 45
 :::
 
 ::: paragraph statline
-**Fort **+7
+**Fort** +7
 :::
 
 ::: paragraph statline
-**Will **+3
+**Will** +3
 :::
 
 ::: paragraph statline
-**Melee **mwk trident +11/+6 (1d8+3) or mwk trident +9/+4 (1d8+3) and +1 light steel shield with mwk
+**Melee** mwk trident +11/+6 (1d8+3) or mwk trident +9/+4 (1d8+3) and +1 light steel shield with mwk
 shield spikes +8 (1d6+3)
 :::
 
 ::: paragraph statline
-**Ranged **mwk trident +11 (1d8+3) or javelin +9 (1d6+3)
+**Ranged** mwk trident +11 (1d8+3) or javelin +9 (1d6+3)
 :::
 
 ::: paragraph statline
-**Str **16
+**Str** 16
 :::
 
 ::: paragraph statline
-**Con **13
+**Con** 13
 :::
 
 ::: paragraph statline
-**CMB **+9
+**CMB** +9
 :::
 
 ::: paragraph statline
-**CMD **23
+**CMD** 23
 :::
 
 ::: paragraph statline
-**Skills **Climb +6, Swim +6
+**Skills** Climb +6, Swim +6
 :::
 
 Gladiators are as varied in their combat styles as are the nations of their birth, but all seek to

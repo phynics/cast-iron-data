@@ -125,11 +125,7 @@ A monk with this vow increases his _ki_ pool by 1 _ki_ point for every 5 monk le
 
 ## Monk Archetypes {#monk-archetypes}
 
-### Qinggong Monk {#qinggong-monk}
-
-::: statblock
-Abbrev: Archetype
-:::
+### Qinggong Monk (Archetype) {#qinggong-monk}
 
 The qinggong monk is a master of her _ki_, using it to perform superhuman stunts or even blast
 opponents with supernatural energy. Some achieve their power over _ki_ through extreme discipline,

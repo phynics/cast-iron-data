@@ -81,11 +81,7 @@ the same level as the minimum level needed to select the masterpiece (a masterpi
 ranks in Perform requires a 7th-level bard, and thus should not be more powerful than a 4th-level
 cleric or sorcerer/wizard spell).
 
-### At the Heart of It All {#at-the-heart-of-it-all}
-
-::: statblock
-Abbrev: String, Wind
-:::
+### At the Heart of It All (String, Wind) {#at-the-heart-of-it-all}
 
 Your song pierces to the heart of a creature's identity, weakening it against you.
 
@@ -116,11 +112,7 @@ researching the creature or by observing it directly from no farther than 100 fe
 
 5 full rounds.
 
-### The Cat-Step {#the-cat-step}
-
-::: statblock
-Abbrev: Dance
-:::
+### The Cat-Step (Dance) {#the-cat-step}
 
 Your agile dancing allows you and others to fall safely and land gracefully.
 
@@ -149,11 +141,7 @@ duration.
 
 4 full rounds.
 
-### The Dance of 23 Steps {#the-dance-of-23-steps}
-
-::: statblock
-Abbrev: Dance
-:::
+### The Dance of 23 Steps (Dance) {#the-dance-of-23-steps}
 
 This complex dance makes you difficult to strike.
 
@@ -186,11 +174,7 @@ its benefit (and its penalties) at the cost of only 1 round of bardic performanc
 
 1 free action.
 
-### The Depths of the Mountain {#the-depths-of-the-mountain}
-
-::: statblock
-Abbrev: Percussion, Wind
-:::
+### The Depths of the Mountain (Percussion, Wind) {#the-depths-of-the-mountain}
 
 Your drumming skills can break solid rock.
 
@@ -255,11 +239,7 @@ pinned beneath the rubble.
 
 10 full rounds.
 
-### The Dumbshow of Gorroc {#the-dumbshow-of-gorroc}
-
-::: statblock
-Abbrev: Act, Comedy
-:::
+### The Dumbshow of Gorroc (Act, Comedy) {#the-dumbshow-of-gorroc}
 
 Your acting conjures hellfire and salt to destroy plants.
 
@@ -289,11 +269,7 @@ Creatures other than plants or oozes take half damage, or no damage on a success
 
 1 full round.
 
-### The House of the Imaginary Walls {#the-house-of-the-imaginary-walls}
-
-::: statblock
-Abbrev: Act
-:::
+### The House of the Imaginary Walls (Act) {#the-house-of-the-imaginary-walls}
 
 You can trap opponents with the power of your acting.
 
@@ -336,11 +312,7 @@ duration of a bardic performance (such as Lingering Performance) affect this mas
 
 1 standard action per 10-foot square.
 
-### Legato Piece on the Infernal Bargain {#legato-piece-on-the-infernal-bargain}
-
-::: statblock
-Abbrev: String
-:::
+### Legato Piece on the Infernal Bargain (String) {#legato-piece-on-the-infernal-bargain}
 
 Your skilled playing can conjure up supernatural servants.
 
@@ -374,11 +346,7 @@ and arrangements of this masterpiece may have different names but otherwise iden
 
 10 minutes.
 
-### The Lullaby of Ember the Ancient {#the-lullaby-of-ember-the-ancient}
-
-::: statblock
-Abbrev: Sing
-:::
+### The Lullaby of Ember the Ancient (Sing) {#the-lullaby-of-ember-the-ancient}
 
 You can put powerful creatures to sleep with the power of your song.
 
@@ -405,11 +373,7 @@ your choice. Although this lullaby does have words, it is not a language-depende
 
 1 round.
 
-### Minuet of the Midnight Ivy {#minuet-of-the-midnight-ivy}
-
-::: statblock
-Abbrev: Dance
-:::
+### Minuet of the Midnight Ivy (Dance) {#minuet-of-the-midnight-ivy}
 
 Your winding, twisting dance is helpful in dodging obstacles and climbing.
 
@@ -440,11 +404,7 @@ masterpiece as long as you maintain the performance.
 
 1 full round.
 
-### The Quickening Pulse {#the-quickening-pulse}
-
-::: statblock
-Abbrev: Percussion, Wind
-:::
+### The Quickening Pulse (Percussion, Wind) {#the-quickening-pulse}
 
 Your driving notes cause unnatural heart rates in your opponents.
 
@@ -474,11 +434,7 @@ extend the duration of a bardic performance (such as Lingering Performance) affe
 
 1 standard action.
 
-### The Requiem of the Fallen Priest-King {#the-requiem-of-the-fallen-priest-king}
-
-::: statblock
-Abbrev: Oratory, Sing
-:::
+### The Requiem of the Fallen Priest-King (Oratory, Sing) {#the-requiem-of-the-fallen-priest-king}
 
 Your performance reveals ways to cheat time itself.
 
@@ -518,11 +474,7 @@ performance). This is a language-dependent effect.
 
 1 minute.
 
-### Stone Face {#stone-face}
-
-::: statblock
-Abbrev: Comedy, Oratory
-:::
+### Stone Face (Comedy, Oratory) {#stone-face}
 
 Your antics can soften even the hardest visage.
 
@@ -549,11 +501,7 @@ target is affected by _[stone to flesh](ref/spell/stone-to-flesh)_.
 
 1 minute.
 
-### Toccata and Fugue of the Danse Macabre {#toccata-and-fugue-of-the-danse-macabre}
-
-::: statblock
-Abbrev: Keyboard, Wind
-:::
+### Toccata and Fugue of the Danse Macabre (Keyboard, Wind) {#toccata-and-fugue-of-the-danse-macabre}
 
 Your spooky music blurs the boundaries between life and death, confusing the senses of undead
 creatures.
@@ -592,11 +540,7 @@ dedicated refrain.
 
 1 minute.
 
-### Triple Time {#triple-time}
-
-::: statblock
-Abbrev: Percussion, String, Wind
-:::
+### Triple Time (Percussion, String, Wind) {#triple-time}
 
 Your lively cadence puts a spring in the step of weary marchers.
 
@@ -625,11 +569,7 @@ affects your jumping distance (see the Acrobatics skill).
 
 1 minute.
 
-### The Winds of the Five Heavens {#the-winds-of-the-five-heavens}
-
-::: statblock
-Abbrev: Act, Oratory
-:::
+### The Winds of the Five Heavens (Act, Oratory) {#the-winds-of-the-five-heavens}
 
 You control the wind by telling a tale demonstrating the hubris of mortals.
 

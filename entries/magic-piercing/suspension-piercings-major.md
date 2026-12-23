@@ -31,7 +31,7 @@ Weight: —
 
 These piercings are popular among suspensionists, who hang from hooks attached to their skin.
 
-**Minor:** The wearer gains _feather fal_l as a continuous effect.
+**Minor:** The wearer gains _feather fall_ as a continuous effect.
 
 **Major:** The wearer may use _[levitate](ref/spell/levitate)_ twice per day.
 

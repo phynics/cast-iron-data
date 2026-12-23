@@ -34,8 +34,10 @@ kind = "none"
 **Sacred Animal(s)** Eagle\
 **Sacred Color(s)** Red, white
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Cut a holy design into your flesh or the flesh of a willing participant. Rub ashes into the wound
 > while praying aloud to Vildeis. Bind the wound in red cloth but show the scar to anyone who asks.
 > Gain a +4 sacred bonus on saving throws against effects that damage, drain, or penalize ability

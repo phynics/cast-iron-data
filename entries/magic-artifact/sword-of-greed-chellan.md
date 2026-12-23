@@ -71,5 +71,5 @@ Int: 18
 Wis: 10
 Cha: 10
 Communication: telepathy (Common, Thassilonian)
-Powers: 3/day - [create food and water](ref/spell/create-food-and-water), [cure serious wounds](ref/spell/cure-serious-wounds), [endure elements](ref/spell/endure-elements)
+Powers: 3/day—[create food and water](ref/spell/create-food-and-water), [cure serious wounds](ref/spell/cure-serious-wounds), [endure elements](ref/spell/endure-elements)
 :::

@@ -36,9 +36,9 @@ NE Medium humanoid (elf, human)\
 **Special Attacks** channel negative energy 4/day (DC 11, 3d6), hand of the acolyte (8/day), intense
 spells (+2 damage)\
 **[Spell-Like Abilities](ref/umr/spell-like-abilities)** (CL 5th; concentration +10)\
-_8/day_-bleeding touch (2 rounds)\
+_8/day_—bleeding touch (2 rounds)\
 **Evoker Spell-Like Abilities** (CL 5th; concentration +8)\
-_6/day_-force missile (1d4+2)\
+_6/day_—force missile (1d4+2)\
 **Cleric Spells Prepared** (CL 12th; concentration +17)\
 _6th_-[antimagic field](ref/spell/antimagic-field)^[1](ref/npc/death-master#footnote-d)^,
 [heal](ref/spell/heal), [word of recall](ref/spell/word-of-recall)\
@@ -60,7 +60,7 @@ _2nd_-[cure moderate wounds](ref/spell/cure-moderate-wounds) (2),
 _1st_-[cause fear](ref/spell/cause-fear)^[1](ref/npc/death-master#footnote-d)^ (DC 16),
 [cure light wounds](ref/spell/cure-light-wounds) (3), [deathwatch](ref/spell/deathwatch),
 [entropic shield](ref/spell/entropic-shield), [obscuring mist](ref/spell/obscuring-mist)\
-_0 (at will)_-[bleed](ref/spell/bleed) (DC 15), [detect poison](ref/spell/detect-poison),
+_0 (at will)_—[bleed](ref/spell/bleed) (DC 15), [detect poison](ref/spell/detect-poison),
 [mending](ref/spell/mending), [stabilize](ref/spell/stabilize)\
 **Domains** Death, Magic\
 **Evoker Spells Prepared** (CL 12th; concentration +15; 15% spell failure)\
@@ -79,7 +79,7 @@ _2nd_-[false life](ref/spell/false-life), [flaming sphere](ref/spell/flaming-sph
 _1st_-[comprehend languages](ref/spell/comprehend-languages),
 [expeditious retreat](ref/spell/expeditious-retreat), [feather fall](ref/spell/feather-fall),
 [magic missile](ref/spell/magic-missile) (2), [unseen servant](ref/spell/unseen-servant)\
-_0 (at will)_-[dancing lights](ref/spell/dancing-lights), [detect magic](ref/spell/detect-magic),
+_0 (at will)_—[dancing lights](ref/spell/dancing-lights), [detect magic](ref/spell/detect-magic),
 [mage hand](ref/spell/mage-hand), [read magic](ref/spell/read-magic)\
 **Opposition Schools** abjuration, enchantment
 

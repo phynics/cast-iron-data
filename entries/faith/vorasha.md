@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Viper\
 **Sacred Color(s)** Green, yellow
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Consume a diluted dose of poison. Gain a +4 profane bonus on saving throws against poison.
 >
 > **Sources:** Book of the Damned pg 115\

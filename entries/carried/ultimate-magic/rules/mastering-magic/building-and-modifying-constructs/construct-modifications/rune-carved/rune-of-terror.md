@@ -30,9 +30,9 @@ shaken for 1 round.
 ## Modification {#modification}
 
 ::: paragraph statline
-**Requirements **fear
+**Requirements** fear
 :::
 
 ::: paragraph statline
-**Cost **11,200 gp
+**Cost** 11,200 gp
 :::

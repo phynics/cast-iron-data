@@ -48,7 +48,7 @@ Special Attacks: hand of the apprentice (7/day)
 Wizard spells prepared: (CL 3rd; concentration +7)\
 2nd-_[blindness/deafness](ref/spell/blindness-deafness)_ (DC 16), _[glitterdust](ref/spell/glitterdust)_ (DC 16)\
 1st-_[charm person](ref/spell/charm-person)_ (DC 15), _[color spray](ref/spell/color-spray)_ (DC 15), _[unseen servant](ref/spell/unseen-servant)_\
-0 (at will)-_[arcane mark](ref/spell/arcane-mark)_, _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[prestidigitation](ref/spell/prestidigitation)_
+0 (at will)—_[arcane mark](ref/spell/arcane-mark)_, _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[prestidigitation](ref/spell/prestidigitation)_
 Ability Scores: Str 10, Dex 13, Con 12, Int 18, Wis 14, Cha 8
 Base Atk: +2
 CMB: +2

@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Hound\
 **Sacred Color(s)** Black, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Swear a lengthy blood oath against an enemy. Gain a +4 profane bonus on saving throws against fear
 > effects.
 >

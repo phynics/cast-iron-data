@@ -50,16 +50,16 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. w/bite)
 Special Attacks: br. weapon (120-ft. line, DC 29, 20d6 elect.), crush, repul. breath, tail sweep, vortex
 Spell-like abilities: (CL 24th)\
-At will-_control water, create food and water, detect thoughts_ (DC 19), _fog cloud, speak with animals_
+At will—_control water, create food and water, detect thoughts_ (DC 19), _fog cloud, speak with animals_
 Spells known: (CL 15th)\
-7th (5/day)-_spell turning, statue_\
-6th (7/day)-_greater dispel magic, mass suggestion_ (DC 23), _[mislead](ref/spell/mislead)_\
-5th (7/day)-_dismissal, interposing hand, mind fog, teleport_\
-4th (7/day)-_dimension door, ice storm, solid fog_, _[stoneskin](ref/spell/stoneskin)_\
-3rd (7/day)-_dispel magic, heroism, slow_ (DC 20), _[suggestion](ref/spell/suggestion)_\
-2nd (8/day)-_[blur](ref/spell/blur)_, _gust of wind, invisibility, mirror image, web_\
-1st (8/day)-_alarm, mage armor, obscuring mist, shield, true strike_\
-0 (at will)-_detect magic, light, message, resistance_, 2 more
+7th (5/day)—_spell turning, statue_\
+6th (7/day)—_greater dispel magic, mass suggestion_ (DC 23), _[mislead](ref/spell/mislead)_\
+5th (7/day)—_dismissal, interposing hand, mind fog, teleport_\
+4th (7/day)—_dimension door, ice storm, solid fog_, _[stoneskin](ref/spell/stoneskin)_\
+3rd (7/day)—_dispel magic, heroism, slow_ (DC 20), _[suggestion](ref/spell/suggestion)_\
+2nd (8/day)—_[blur](ref/spell/blur)_, _gust of wind, invisibility, mirror image, web_\
+1st (8/day)—_alarm, mage armor, obscuring mist, shield, true strike_\
+0 (at will)—_detect magic, light, message, resistance_, 2 more
 Ability Scores: Str 35, Dex 8, Con 25, Int 24, Wis 25, Cha 24
 Base Atk: +24
 CMB: +40

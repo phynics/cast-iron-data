@@ -32,8 +32,10 @@ Thought\
 **Sacred Animal(s)** Elephant\
 **Sacred Color(s)** Blue, red
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Perform the motions of your preferred method of creation while letting your mind center on the
 > teachings of Bharnarol. Follow any creative thoughts that arise to their conclusion. Gain a +4
 > sacred bonus to AC against attacks made by constructs and a +4 sacred bonus on saves against

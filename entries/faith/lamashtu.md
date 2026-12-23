@@ -59,8 +59,10 @@ kind = "none"
 **Centers of Worship** Belkzen, Irrisen, Katapesh, Nex, Osirion, River Kingdoms, Varisia, Worldwound\
 **Nationality** demon
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 78\
 > The recipient can disgorge a servitor monster from her body as a full-round action. The monster
 > views the character as its mother and follows her general commands, although it can't be directly
@@ -68,8 +70,10 @@ kind = "none"
 > is equal to the character's level (or in the case of an NPC, the character's own CR). The monster
 > lives for 9 days, after which it dies in a spectacular shower of gore.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Sacrifice an unwilling living creature in the name of the Mother of Monsters. Draw the process out
 > to inspire the maximum terror and suffering in your victim. The death blow you deal should be
 > savage and destructive - do not grant your sacrifice a clean death. Once the creature is dead,
@@ -223,7 +227,9 @@ kind = "none"
 >   world.
 > - I will spread the Mother's seed. If the blind cannot be taught to see, their children can.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Lamashtu's Carving](ref/feat/divine-fighting-technique#sec-lamashtu-s-carving)
 

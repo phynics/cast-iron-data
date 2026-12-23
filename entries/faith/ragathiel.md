@@ -33,8 +33,10 @@ kind = "none"
 **Sacred Animal(s)** Mastiff\
 **Sacred Color(s)** Crimson, gold
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Slay a proven wrongdoer in Ragathiel's name. It is not enough for the sacrifice to have an evil
 > heart or evil intentions; the sacrifice must have committed evil or unlawful deeds. Gain a +4
 > sacred bonus on saving throws against spells and effects cast by evil creatures.

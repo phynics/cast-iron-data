@@ -46,9 +46,9 @@ Melee: mwk rapier +6 (1d6+1/18-20)
 Ranged: +1 light crossbow +7 (1d8+1/19-20)
 Special Attacks: bardic performance 24 rounds/day (countersong, distraction, fascinate \[DC 17\], inspire competence +2, inspire courage +2, suggestion \[DC 17\])
 Bard spells known: (CL 6th; concentration +10)\
-2nd (4/day)-_[calm emotions](ref/spell/calm-emotions)_, _[enthrall](ref/spell/enthrall)_ (DC 16), _[sound burst](ref/spell/sound-burst)_ (DC 16), _[tongues](ref/spell/tongues)_\
-1st (5/day)-_[charm person](ref/spell/charm-person)_ (DC 15), _[cure light wounds](ref/spell/cure-light-wounds)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[grease](ref/spell/grease)_ (DC 15)\
-0 (at will)-_[ghost sound](ref/spell/ghost-sound)_ (DC 14), _[light](ref/spell/light)_, _[lullaby](ref/spell/lullaby)_, _[mage hand](ref/spell/mage-hand)_, _resistance_, _[summon instrument](ref/spell/summon-instrument)_
+2nd (4/day)—_[calm emotions](ref/spell/calm-emotions)_, _[enthrall](ref/spell/enthrall)_ (DC 16), _[sound burst](ref/spell/sound-burst)_ (DC 16), _[tongues](ref/spell/tongues)_\
+1st (5/day)—_[charm person](ref/spell/charm-person)_ (DC 15), _[cure light wounds](ref/spell/cure-light-wounds)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[grease](ref/spell/grease)_ (DC 15)\
+0 (at will)—_[ghost sound](ref/spell/ghost-sound)_ (DC 14), _[light](ref/spell/light)_, _[lullaby](ref/spell/lullaby)_, _[mage hand](ref/spell/mage-hand)_, _resistance_, _[summon instrument](ref/spell/summon-instrument)_
 Ability Scores: Str 12, Dex 14, Con 10, Int 13, Wis 8, Cha 18
 Base Atk: +4
 CMB: +5

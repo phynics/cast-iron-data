@@ -21,223 +21,195 @@ attack dwarves who settle above a duergar stronghold.
 ## Duergar Slave Hunters {#duergar-slave-hunters}
 
 ::: statblock
-Abbrev: CR 11
+CR: 11
 :::
 
 Searching on the surface after twilight or hidden away from the accursed sky, these slavers move
 through the shadows quickly and with relative stealth until they find their prey.
 
-### Dark Spitter Beetles {#dark-spitter-beetles}
+### Dark Spitter Beetles (2) {#dark-spitter-beetles}
 
-::: statblock
-Abbrev: 2
+::: paragraph statline
+**CR** 3
 :::
 
 ::: paragraph statline
-**CR **CR 3
+**XP** 800 each
 :::
 
 ::: paragraph statline
-**XP **800 each
+**hp** 26 each
+:::
+
+### Duergar Lieutenants (3) {#duergar-lieutenants}
+
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**hp **26 each
-:::
-
-### Duergar Lieutenants {#duergar-lieutenants}
-
-::: statblock
-Abbrev: 3
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**CR **CR 5
-:::
-
-::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **61 each
+**hp** 61 each
 :::
 
 ### Duergar Taskmaster {#duergar-taskmaster}
 
 ::: paragraph statline
-**CR **CR 9
+**CR** 9
 :::
 
 ::: paragraph statline
-**XP **6,400
+**XP** 6,400
 :::
 
 ::: paragraph statline
-**hp **64
+**hp** 64
 :::
 
 ## Duergar Mining Caravan {#duergar-mining-caravan}
 
 ::: statblock
-Abbrev: CR 13
+CR: 13
 :::
 
 Duergar are very protective of their mineral resources, and they travel in force when journeying to
 or from a remote mine.
 
-### Dark Spitter Beetles {#dark-spitter-beetles-2}
+### Dark Spitter Beetles (14) {#dark-spitter-beetles-2}
 
-::: statblock
-Abbrev: 14
+::: paragraph statline
+**CR** 3
 :::
 
 ::: paragraph statline
-**CR **CR 3
+**XP** 800 each
 :::
 
 ::: paragraph statline
-**XP **800 each
+**hp** 26 each
+:::
+
+### Duergar (8) {#duergar}
+
+::: paragraph statline
+**CR** 1/3
 :::
 
 ::: paragraph statline
-**hp **26 each
-:::
-
-### Duergar {#duergar}
-
-::: statblock
-Abbrev: 8
+**XP** 135 each
 :::
 
 ::: paragraph statline
-**CR **CR 1/3
-:::
-
-::: paragraph statline
-**XP **135 each
-:::
-
-::: paragraph statline
-**hp **8 each
+**hp** 8 each
 :::
 
 ### Duergar Captain {#duergar-captain}
 
 ::: paragraph statline
-**CR **CR 8
+**CR** 8
 :::
 
 ::: paragraph statline
-**XP **4,800
+**XP** 4,800
 :::
 
 ::: paragraph statline
-**hp **90
+**hp** 90
 :::
 
-### Duergar Lieutenants {#duergar-lieutenants-2}
+### Duergar Lieutenants (4) {#duergar-lieutenants-2}
 
-::: statblock
-Abbrev: 4
+::: paragraph statline
+**CR** 5
 :::
 
 ::: paragraph statline
-**CR **CR 5
+**XP** 1,600 each
 :::
 
 ::: paragraph statline
-**XP **1,600 each
-:::
-
-::: paragraph statline
-**hp **61 each
+**hp** 61 each
 :::
 
 ### Duergar Taskmaster {#duergar-taskmaster-2}
 
 ::: paragraph statline
-**CR **CR 9
+**CR** 9
 :::
 
 ::: paragraph statline
-**XP **6,400
+**XP** 6,400
 :::
 
 ::: paragraph statline
-**hp **64
+**hp** 64
 :::
 
 ## Duergar Dark Pilgrimage {#duergar-dark-pilgrimage}
 
 ::: statblock
-Abbrev: CR 16
+CR: 16
 :::
 
 Duergar religious pilgrimages are usually provided with a juggernaut beetle to help defend the
 faithful and to carry large reliquaries. High priests often lead pilgrimages to rich caverns and
 bring back precious gems and ingots.
 
-### Duergar {#duergar-2}
+### Duergar (6) {#duergar-2}
 
-::: statblock
-Abbrev: 6
+::: paragraph statline
+**CR** 1/3
 :::
 
 ::: paragraph statline
-**CR **CR 1/3
+**XP** 135 each
 :::
 
 ::: paragraph statline
-**XP **135 each
+**hp** 8 each
+:::
+
+### Duergar Hammers (2) {#duergar-hammers}
+
+::: paragraph statline
+**CR** 11
 :::
 
 ::: paragraph statline
-**hp **8 each
-:::
-
-### Duergar Hammers {#duergar-hammers}
-
-::: statblock
-Abbrev: 2
+**XP** 12,800 each
 :::
 
 ::: paragraph statline
-**CR **CR 11
-:::
-
-::: paragraph statline
-**XP **12,800 each
-:::
-
-::: paragraph statline
-**hp **93 each
+**hp** 93 each
 :::
 
 ### Duergar High Priest {#duergar-high-priest}
 
 ::: paragraph statline
-**CR **CR 12
+**CR** 12
 :::
 
 ::: paragraph statline
-**XP **19,200
+**XP** 19,200
 :::
 
 ::: paragraph statline
-**hp **101
+**hp** 101
 :::
 
 ### Juggernaut Beetle {#juggernaut-beetle}
 
 ::: paragraph statline
-**CR **CR 14
+**CR** 14
 :::
 
 ::: paragraph statline
-**XP **38,400
+**XP** 38,400
 :::
 
 ::: paragraph statline
-**XP **hp 210
+**XP** hp 210
 :::

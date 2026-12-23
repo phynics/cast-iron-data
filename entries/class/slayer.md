@@ -137,7 +137,7 @@ attack roll is made.
 - [Poison Use (Ex)](ref/slayertalent/poison-use)
 - [Ranger Combat Style (Ex)](ref/slayertalent/ranger-combat-style)
 - [Rogue Talent](ref/slayertalent/rogue-talent)
-- [Slowing Strike (Ex)](ref/slayertalent/slowing-strike)
+- [Slowing Strike (Ex)](ref/slayertalent/slowing-strike)\*
 - [Trapfinding](ref/slayertalent/trapfinding)
 
 #### Sneak Attack {#sneak-attack}

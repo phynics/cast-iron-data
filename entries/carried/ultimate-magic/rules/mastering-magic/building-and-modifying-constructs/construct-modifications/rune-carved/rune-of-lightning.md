@@ -29,9 +29,9 @@ the burst. A successful DC 12 Reflex saving throw halves the damage.
 ## Modification {#modification}
 
 ::: paragraph statline
-**Requirements **shocking grasp
+**Requirements** shocking grasp
 :::
 
 ::: paragraph statline
-**Cost **2,000 gp
+**Cost** 2,000 gp
 :::

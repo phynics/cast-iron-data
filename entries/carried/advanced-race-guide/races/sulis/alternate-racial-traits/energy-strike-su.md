@@ -26,7 +26,7 @@ assault ability can only deal energy damage of this type. The suli has resistanc
 type and no racial resistance to the other three types. While her elemental assault is active, the
 suli gains an additional ability based on the chosen energy type.
 
-> _Earthfoot (acid)_Whenever the suli moves through difficult terrain related to earth and stone
+> _Earthfoot (acid):_ Whenever the suli moves through difficult terrain related to earth and stone
 > (rubble, mud, sand, and so on), she may move through 5 feet of that difficult terrain each round
 > as if it were normal terrain. This allows the suli to take a 5-foot step into that difficult
 > terrain. Other kinds of difficult terrain (ice, caltrops, foliage, and so on) affect the suli

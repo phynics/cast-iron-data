@@ -21,11 +21,7 @@ hobgoblins.
 The following archetype is common among hobgoblin alchemists, who wish to maximize their
 destruction.
 
-### Grenadier {#grenadier}
-
-::: statblock
-Abbrev: Alchemist
-:::
+### Grenadier (Alchemist) {#grenadier}
 
 Grenadiers train to exercise their talents in the thick of battle, even when not under the influence
 of their mutagens. They learn methods of combining weapon attacks with their alchemical magic, and
@@ -173,11 +169,7 @@ Charisma modifier (minimum 1). A creature that delays this effect becomes exhaus
 fatigued when the condition takes effect.
 :::
 
-### Spirit of the Corps {#spirit-of-the-corps}
-
-::: statblock
-Abbrev: Combat, Teamwork
-:::
+### Spirit of the Corps (Combat, Teamwork) {#spirit-of-the-corps}
 
 You find inspiration in your fellow soldiers, trusting that your shared training and dedication will
 bring you victory on the battlefield.

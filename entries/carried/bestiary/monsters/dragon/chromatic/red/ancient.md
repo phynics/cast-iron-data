@@ -50,16 +50,16 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, DC 30, 20d10 fire), crush, manipulate flames, melt stone, tail sweep
 Spell-like abilities: (CL 25th)\
-At will-_detect magic, find the path, pyrotechnics_ (DC 17)_, suggestion_ (DC 18), _[wall of fire](ref/spell/wall-of-fire)_
+At will—_detect magic, find the path, pyrotechnics_ (DC 17)_, suggestion_ (DC 18), _[wall of fire](ref/spell/wall-of-fire)_
 Spells known: (CL 15th)\
-7th (4/day)-_limited wish, spell turning_\
-6th (6/day)-_antimagic field, contingency, greater dispel magic_\
-5th (7/day)-_polymorph, telekinesis_ (DC 20), _teleport, wall of force_\
-4th (7/day)-_fear_ (DC 19)_, fire shield, greater invisibility, stoneskin_\
-3rd (7/day)-_dispel magic, displacement, haste, tongues_\
-2nd (7/day)-_alter self, detect thoughts (DC 17), misdirection (DC 17), resist energy, see invisibility_\
-1st (8/day)-_alarm, grease_ (DC 16), _magic missile, shield_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_arcane mark, bleed, light, mage hand, mending, message, open/close, prestidigitation, read magic_
+7th (4/day)—_limited wish, spell turning_\
+6th (6/day)—_antimagic field, contingency, greater dispel magic_\
+5th (7/day)—_polymorph, telekinesis_ (DC 20), _teleport, wall of force_\
+4th (7/day)—_fear_ (DC 19)_, fire shield, greater invisibility, stoneskin_\
+3rd (7/day)—_dispel magic, displacement, haste, tongues_\
+2nd (7/day)—_alter self, detect thoughts (DC 17), misdirection (DC 17), resist energy, see invisibility_\
+1st (8/day)—_alarm, grease_ (DC 16), _magic missile, shield_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_arcane mark, bleed, light, mage hand, mending, message, open/close, prestidigitation, read magic_
 Ability Scores: Str 39, Dex 8, Con 27, Int 20, Wis 21, Cha 20
 Base Atk: +25
 CMB: +43

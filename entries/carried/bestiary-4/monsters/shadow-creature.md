@@ -141,11 +141,11 @@ the following table.
 Ability Type: Supernatural
 :::
 
-_Shadow Blend _In any illumination other than bright light, a shadow creature blends into the
+_Shadow Blend:_ In any illumination other than bright light, a shadow creature blends into the
 shadows, giving it concealment (20% miss chance). A shadow creature can suspend or resume this
 ability as a free action.
 
-_Spell Resistance (Ex)_A shadow creature gains [spell resistance](ref/rule/spell-resistance) equal
+_Spell Resistance (Ex):_ A shadow creature gains [spell resistance](ref/rule/spell-resistance) equal
 to the base creature's CR + 6.
 
 ## Creating a Shadow Lord {#creating-a-shadow-lord}
@@ -179,7 +179,7 @@ Ability Type: Supernatural
 
 A shadow lord gains the following defensive abilities.
 
-_Energy Resistance and Damage Reduction _A shadow lord gains
+_Energy Resistance and Damage Reduction:_ A shadow lord gains
 [damage reduction](ref/rule/damage-reduction) and resistance to cold and electricity based on its
 Hit Dice, as noted on the table below. This replaces the energy resistance and damage reduction
 granted by the shadow creature template.
@@ -215,7 +215,7 @@ A shadow lord gains the following special attacks. Their saving throw DCs for th
 equal to 10 + 1/2 the shadow lord's Hit Dice + the shadow lord's Charisma modifier, unless otherwise
 noted.
 
-_Cloying Gloom Blast _Three times per day, the shadow lord can unleash a 30-foot cone of cloying
+_Cloying Gloom Blast:_ Three times per day, the shadow lord can unleash a 30-foot cone of cloying
 gloom. On a failed Fortitude saving throw, creatures in the cone are affected by a
 _[slow](ref/spell/slow)_ spell (caster level equal to the shadow lord's Hit Dice) and are blinded
 for the duration of the _[slow](ref/spell/slow)_ effect.
@@ -240,7 +240,7 @@ Ability Type: Supernatural
 
 A shadow lord gains the following special quality.
 
-_Planar Thinning _Once per day as a full-round action, a shadow lord can thin the barriers between
+_Planar Thinning:_ Once per day as a full-round action, a shadow lord can thin the barriers between
 the Material Plane and Shadow Plane, making it considerably easier for creatures to cross between
 the two. This functions like the planar travel aspect of the _[gate](ref/spell/gate)_ spell (caster
 level equal to the shadow lord's Hit Dice). This planar thinning is immediately dispelled if in an

@@ -20,11 +20,7 @@ savage nature.
 
 The following archetypes are common among gnolls.
 
-### Bouda {#bouda}
-
-::: statblock
-Abbrev: Witch
-:::
+### Bouda (Witch) {#bouda}
 
 These strange and often solitary witches have a strong connection to curses, the evil eye, and
 hyenas.
@@ -91,11 +87,7 @@ does not meet the prerequisites.
 
 This ability replaces the major hex granted at 10th level.
 
-### Pack Rager {#pack-rager}
-
-::: statblock
-Abbrev: Barbarian
-:::
+### Pack Rager (Barbarian) {#pack-rager}
 
 Barbarian rages can be a thing of savage beauty, exhibiting a lethal grace. While such uncontrolled
 displays of carnage often disregard group tactics, there are those barbarians whose rages inspire
@@ -130,11 +122,7 @@ This ability replaces the [damage reduction](ref/rule/damage-reduction) class fe
 
 Gnolls have access to the following feats, some of which enhance the tactics of gnoll packs.
 
-### Coordinated Reposition {#coordinated-reposition}
-
-::: statblock
-Abbrev: Teamwork
-:::
+### Coordinated Reposition (Teamwork) {#coordinated-reposition}
 
 You are skilled in coordinating combat positioning with your allies.
 
@@ -152,11 +140,7 @@ step, you can move 5 feet as an immediate action. This movement does not provoke
 opportunity.
 :::
 
-### Disarm Partner {#disarm-partner}
-
-::: statblock
-Abbrev: Combat, Teamwork
-:::
+### Disarm Partner (Combat, Teamwork) {#disarm-partner}
 
 When your ally fails to disarm an opponent within your reach, you can try to disarm that same foe.
 
@@ -174,11 +158,7 @@ opponent within your melee reach, as an immediate action you can attempt a disar
 check against that foe.
 :::
 
-### Improved Disarm Partner {#improved-disarm-partner}
-
-::: statblock
-Abbrev: Combat, Teamwork
-:::
+### Improved Disarm Partner (Combat, Teamwork) {#improved-disarm-partner}
 
 You are ever the opportunist.
 
@@ -197,11 +177,7 @@ attack of opportunity hits the foe, you can also attempt a disarm combat maneuve
 opponent as part of that attack of opportunity.
 :::
 
-### Snapping Flank {#snapping-flank}
-
-::: statblock
-Abbrev: Combat, Teamwork
-:::
+### Snapping Flank (Combat, Teamwork) {#snapping-flank}
 
 You can make a swift bite attack against a flanked foe.
 
@@ -218,11 +194,7 @@ Whenever you are flanking with an ally who also has this feat, as a swift action
 attack against the opponent you and your ally are flanking.
 :::
 
-### Snapping Jaws {#snapping-jaws}
-
-::: statblock
-Abbrev: Combat
-:::
+### Snapping Jaws (Combat) {#snapping-jaws}
 
 When enemies get too close, your jaws tear flesh and bone.
 

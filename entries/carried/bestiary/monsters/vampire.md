@@ -53,13 +53,13 @@ Speed: 30 ft.
 Melee: slam +8 (1d4+4 plus energy drain)
 Special Attacks: blood drain, children of the night, create spawn, dominate (DC 22), energy drain (2 levels, DC 22)
 Sorcerer spells known: (CL 8th, +8 ranged touch)\
-4th (5/day)-_[greater invisibility](ref/spell/invisibility-greater)_\
-3rd (5/day)-_[dispel magic](ref/spell/dispel-magic)_, _[fireball](ref/spell/fireball)_ (DC 21), _[vampiric touch](ref/spell/vampiric-touch)_\
-2nd (8/day)-_[false life](ref/spell/false-life)_, _invisibility_, _[scorching ray](ref/spell/scorching-ray)_, _web_ (DC 20)\
-1st (8/day)-_[burning hands](ref/spell/burning-hands)_ (DC 19), _[chill touch](ref/spell/chill-touch)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
+4th (5/day)—_[greater invisibility](ref/spell/invisibility-greater)_\
+3rd (5/day)—_[dispel magic](ref/spell/dispel-magic)_, _[fireball](ref/spell/fireball)_ (DC 21), _[vampiric touch](ref/spell/vampiric-touch)_\
+2nd (8/day)—_[false life](ref/spell/false-life)_, _invisibility_, _[scorching ray](ref/spell/scorching-ray)_, _web_ (DC 20)\
+1st (8/day)—_[burning hands](ref/spell/burning-hands)_ (DC 19), _[chill touch](ref/spell/chill-touch)_ (DC 19), _[disguise self](ref/spell/disguise-self)_, _[expeditious retreat](ref/spell/expeditious-retreat)_, _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_\
 0-_[acid splash](ref/spell/acid-splash)_, _[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[mage hand](ref/spell/mage-hand)_, _[mending](ref/spell/mending)_, _[message](ref/spell/message)_, _[open/close](ref/spell/open-close)_, _[read magic](ref/spell/read-magic)_\
 **Bloodline** undead
-Bloodline spell-like ability: (CL 8th, +7 touch); 11/day-grave touch
+Bloodline spell-like ability: (CL 8th, +7 touch); 11/day—grave touch
 Ability Scores: Str 16, Dex 18, Con -, Int 14, Wis 16, Cha 26
 Base Atk: +4
 CMB: +7
@@ -85,7 +85,7 @@ did in life, often becoming more attractive, though some have a hardened, feral 
 ### Vampire {#vampire}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Vampire” is an acquired template that can be added to any living creature with 5 or more Hit Dice
@@ -179,14 +179,14 @@ points) each round it drains blood.
 :::
 
 ::: paragraph indented
-_Children of the Night (Su)_Once per day, a vampire can call forth 1d6+1 rat swarms, 1d4+1 bat
+_Children of the Night (Su):_ Once per day, a vampire can call forth 1d6+1 rat swarms, 1d4+1 bat
 swarms, or 2d6 wolves as a standard action. (If the base creature is not terrestrial, this power
 might summon other creatures of similar power.) These creatures arrive in 2d6 rounds and serve the
 vampire for up to 1 hour.
 :::
 
 ::: paragraph indented
-_Create Spawn (Su)_A vampire can create spawn out of those it slays with blood drain or energy
+_Create Spawn (Su):_ A vampire can create spawn out of those it slays with blood drain or energy
 drain, provided that the slain creature is of the same creature type as the vampire's base creature
 type. The victim rises from death as a vampire in 1d4 days. This vampire is under the command of the
 vampire that created it, and remains enslaved until its master's destruction. A vampire may have
@@ -196,7 +196,7 @@ spawn, but once freed, a vampire or vampire spawn cannot be enslaved again.
 :::
 
 ::: paragraph indented
-_Dominate (Su)_A vampire can crush a humanoid opponent's will as a standard action. Anyone the
+_Dominate (Su):_ A vampire can crush a humanoid opponent's will as a standard action. Anyone the
 vampire targets must succeed on a Will save or fall instantly under the vampire's influence, as
 though by a _[dominate person](ref/spell/dominate-person)_ spell (caster level 12th). The ability
 has a range of 30 feet. At the GM's discretion, some vampires might be able to affect different
@@ -204,7 +204,7 @@ creature types with this power.
 :::
 
 ::: paragraph indented
-_Energy Drain (Su)_A creature hit by a vampire's slam (or other natural weapon) gains two negative
+_Energy Drain (Su):_ A creature hit by a vampire's slam (or other natural weapon) gains two negative
 levels. This ability only triggers once per round, regardless of the number of attacks a vampire
 makes.
 :::
@@ -224,17 +224,17 @@ _[beast shape II](ref/spell/beast-shape-2)_.
 :::
 
 ::: paragraph indented
-_Gaseous Form (Su)_As a standard action, a vampire can assume
+_Gaseous Form (Su):_ As a standard action, a vampire can assume
 _[gaseous form](ref/spell/gaseous-form)_ at will (caster level 5th), but it can remain gaseous
 indefinitely and has a fly speed of 20 feet with perfect maneuverability.
 :::
 
 ::: paragraph indented
-_Shadowless (Ex)_A vampire casts no shadows and shows no reflection in a mirror.
+_Shadowless (Ex):_ A vampire casts no shadows and shows no reflection in a mirror.
 :::
 
 ::: paragraph indented
-_Spider Climb (Ex)_A vampire can climb sheer surfaces as though under the effects of a
+_Spider Climb (Ex):_ A vampire can climb sheer surfaces as though under the effects of a
 _[spider climb](ref/spell/spider-climb)_ spell.
 :::
 

@@ -48,10 +48,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (80-ft. line, 6d10 fire, DC 18), channel life (6/day), primal fire
 Spell-like abilities: (CL 1st; concentration +4)\
-At will-_[detect magic](ref/spell/detect-magic)_
+At will—_[detect magic](ref/spell/detect-magic)_
 Sorcerer spells known: (CL 1st; concentration +4)\
-1st (4/day)-_[color spray](ref/spell/color-spray)_ (DC 14), _[mage armor](ref/spell/mage-armor)_\
-0 (at will)-_bleed_ (DC 13), _[detect poison](ref/spell/detect-poison)_, _[flare](ref/spell/flare)_ (DC 13), _[read magic](ref/spell/read-magic)_
+1st (4/day)—_[color spray](ref/spell/color-spray)_ (DC 14), _[mage armor](ref/spell/mage-armor)_\
+0 (at will)—_bleed_ (DC 13), _[detect poison](ref/spell/detect-poison)_, _[flare](ref/spell/flare)_ (DC 13), _[read magic](ref/spell/read-magic)_
 Ability Scores: Str 22, Dex 15, Con 16, Int 15, Wis 12, Cha 17
 Base Atk: +11
 CMB: +18

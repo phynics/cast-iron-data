@@ -50,10 +50,10 @@ Space: 10 ft.
 Reach: 5 ft. (10 ft. with bite)
 Special Attacks: breath weapon (40-ft. cone, 6d10 fire, Reflex DC 19 half, usable every 1d4 rounds), lingering breath (2d6 fire, 5 rounds), mythic power (5/day, surge +1d8), swallow whole (1d6 bludgeoning and 1d6 fire damage, AC 18, 16 hp)
 Spell-like abilities: (CL 11th; concentration +13)\
-At will-_[detect magic](ref/spell/detect-magic)_
+At will—_[detect magic](ref/spell/detect-magic)_
 Sorcerer spells known: (CL 1st; concentration +3)\
-1st (3/day)-_[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
+1st (3/day)—_[shield](ref/spell/shield)_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_[mage hand](ref/spell/mage-hand)_, _[message](ref/spell/message)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
 Ability Scores: Str 27, Dex 12, Con 19, Int 12, Wis 13, Cha 14
 Base Atk: +11
 CMB: +20 (+24 grapple)

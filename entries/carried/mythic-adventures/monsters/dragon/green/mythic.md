@@ -51,13 +51,13 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (60-ft. cone, 18d6 acid damage, Reflex DC 26 half, usable every 1d4 rounds), crush, delirious breath, dragon fury (2d6 acid), mythic power (8/day, surge +1d10), swallow whole (2d6 bludgeoning and 2d6 acid damage, AC 24, 34 hp), tail sweep (DC 26, 2d6+19)
 Spell-like abilities: (CL 21st; concentration +27)\
-At will-_[arcane eye](ref/spell/arcane-eye)_, _[charm person](ref/spell/charm-person)_ (DC 17), _[entangle](ref/spell/entangle)_ (DC 17), _[plant growth](ref/spell/plant-growth)_, _[suggestion](ref/spell/suggestion)_ (DC 19)
+At will—_[arcane eye](ref/spell/arcane-eye)_, _[charm person](ref/spell/charm-person)_ (DC 17), _[entangle](ref/spell/entangle)_ (DC 17), _[plant growth](ref/spell/plant-growth)_, _[suggestion](ref/spell/suggestion)_ (DC 19)
 Sorcerer spells known: (CL 11th; concentration +17)\
-5th (5/day)-_[polymorph](ref/spell/polymorph)_, _[teleport](ref/spell/teleport)_\
-4th (7/day)-_[dimension door](ref/spell/dimension-door)_, _[ice storm](ref/spell/ice-storm)_, _[scrying](ref/spell/scrying)_ (DC 20)\
-3rd (7/day)-_[dispel magic](ref/spell/dispel-magic)_, _[displacement](ref/spell/displacement)_, _[haste](ref/spell/haste)_\
-2nd (8/day)-_[alter self](ref/spell/alter-self)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 18), _[locate object](ref/spell/locate-object)_, _[mirror image](ref/spell/mirror-image)_, _[see invisibility](ref/spell/see-invisibility)_\
-1st (8/day)-_[magic missile](ref/spell/magic-missile)_, _[shield](ref/spell/shield)_, _[silent image](ref/spell/silent-image)_ (DC 17), _[summon monster I](ref/spell/summon-monster-1)_, _[ventriloquism](ref/spell/ventriloquism)_ (DC 17)
+5th (5/day)—_[polymorph](ref/spell/polymorph)_, _[teleport](ref/spell/teleport)_\
+4th (7/day)—_[dimension door](ref/spell/dimension-door)_, _[ice storm](ref/spell/ice-storm)_, _[scrying](ref/spell/scrying)_ (DC 20)\
+3rd (7/day)—_[dispel magic](ref/spell/dispel-magic)_, _[displacement](ref/spell/displacement)_, _[haste](ref/spell/haste)_\
+2nd (8/day)—_[alter self](ref/spell/alter-self)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 18), _[locate object](ref/spell/locate-object)_, _[mirror image](ref/spell/mirror-image)_, _[see invisibility](ref/spell/see-invisibility)_\
+1st (8/day)—_[magic missile](ref/spell/magic-missile)_, _[shield](ref/spell/shield)_, _[silent image](ref/spell/silent-image)_ (DC 17), _[summon monster I](ref/spell/summon-monster-1)_, _[ventriloquism](ref/spell/ventriloquism)_ (DC 17)
 Ability Scores: Str 37, Dex 8, Con 23, Int 18, Wis 19, Cha 22
 Base Atk: +21
 CMB: +38 (+42 grapple)

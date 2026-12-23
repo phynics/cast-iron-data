@@ -49,7 +49,7 @@ Melee: bite +15 (1d6+5 plus grab), 2 claws +15 (1d3+5)
 Ranged: +1 seeking composite longbow +18/+13 (1d8+6/×3)
 Special Attacks: favored enemy (evil outsiders +6, giants +2, undead +2), pounce, rake (2 claws +15, 1d3+5)
 Spell-like abilities: (CL 10th; concentration +12)\
-At will-_[charm animal](ref/spell/charm-animal)_ (cats only, DC 13)
+At will—_[charm animal](ref/spell/charm-animal)_ (cats only, DC 13)
 Ranger spells prepared: (CL 7th; concentration +11)\
 3rd-_[greater magic fang](ref/spell/magic-fang-greater)_\
 2nd-_[cat's grace](ref/spell/cats-grace)_, _[hold animal](ref/spell/hold-animal)_ (DC 16)\
@@ -92,7 +92,7 @@ created animal lord. The longer an animal lord exists, the higher its level shou
 ### Animal Lord {#animal-lord}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Animal Lord” is an inherited template that can be added to any humanoid of 10 Hit Dice or more,
@@ -171,7 +171,7 @@ instantaneously changes as appropriate to allow the use of that ability, growing
 fangs as necessary. The animal lord can use this ability to take the shape of the base animal (as
 _[shapechange](ref/spell/shapechange)_) as a move action.
 
-_Dominion (Su)_In both forms, an animal lord is treated as if constantly under the effects of a
+_Dominion (Su):_ In both forms, an animal lord is treated as if constantly under the effects of a
 _[speak with animals](ref/spell/speak-with-animals)_ spell, but this only applies to creatures of
 the animal lord's species affinity (see below). In addition, an animal lord can cast
 _[charm animal](ref/spell/charm-animal)_ on any animal of its affinity as a

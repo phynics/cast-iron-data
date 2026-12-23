@@ -30,9 +30,9 @@ saving throw, the creature takes the penalties imposed by the rune for 1 round.
 ## Modification {#modification}
 
 ::: paragraph statline
-**Requirements **symbol of pain
+**Requirements** symbol of pain
 :::
 
 ::: paragraph statline
-**Cost **18,000 gp
+**Cost** 18,000 gp
 :::

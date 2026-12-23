@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Black tiger\
 **Sacred Color(s)** Brown, green
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Mark your arms and legs with white chalk, drawing patterns that mirror the flow of spiritual
 > energy you experience as you meditate on the teachings of Jaidz. Trace over these lines once again
 > with a tiger's fang, but do not break the skin. Gain a +4 sacred bonus to AC against attacks of

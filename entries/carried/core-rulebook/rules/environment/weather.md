@@ -190,7 +190,7 @@ such a storm. Storms are divided into the following three types.
 ### Duststorm {#duststorm}
 
 ::: statblock
-Abbrev: CR 3
+CR: 3
 :::
 
 These desert storms differ from other storms in that they have no precipitation. Instead, a
@@ -377,7 +377,7 @@ hear is the roaring of the wind. Hurricane-force winds often fell trees.
 ### Tornado {#tornado-2}
 
 ::: statblock
-Abbrev: CR 10
+CR: 10
 :::
 
 All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are

@@ -65,9 +65,9 @@ modifier, unless otherwise noted.
 
 **Spell-Like Abilities:** A shadow lord gains the following
 [spell-like abilities](ref/umr/spell-like-abilities), with a caster level equal to its Hit Dice: at
-will-[ray of sickening](ref/spell/ray-of-sickening);
-3/day-[shadow conjuration](ref/spell/shadow-conjuration), [shadow step](ref/spell/shadow-step);
-1/day-[greater shadow conjuration](ref/spell/shadow-conjuration-greater) (if the shadow lord has 11
+will—[ray of sickening](ref/spell/ray-of-sickening);
+3/day—[shadow conjuration](ref/spell/shadow-conjuration), [shadow step](ref/spell/shadow-step);
+1/day—[greater shadow conjuration](ref/spell/shadow-conjuration-greater) (if the shadow lord has 11
 or more Hit Dice), [shadow walk](ref/spell/shadow-walk).
 
 A creature created with _[shadow conjuration](ref/spell/shadow-conjuration)_ or

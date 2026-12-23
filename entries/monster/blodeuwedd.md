@@ -154,7 +154,7 @@ which are considered favored classes for a blodeuwedd queens.
 - **Additional Spell-Like Abilities (Sp):**
 
   - _Always active_ - endure elements, nondetection
-  - _At will_ - create water, detect animals or plants
-  - _3/day_ - command plants, move earth, summon nature's ally IV
-  - _1/day_ - fire seeds, plant shape II.
+  - _At will_—create water, detect animals or plants
+  - _3/day_—command plants, move earth, summon nature's ally IV
+  - _1/day_—fire seeds, plant shape II.
   - These [spell-like abilities](ref/umr/spell-like-abilities) and all others function at CL 11th.

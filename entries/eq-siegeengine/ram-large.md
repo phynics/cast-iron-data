@@ -56,7 +56,7 @@ Large ram has 30 hit points, a Huge one has 120 hit points, a Gargantuan one has
 a Colossal one has 625 hit points. Improvised rams have half the normal hit points.
 
 ::: statblock
-Large:
+title = "Large"
 Cost: 500 gp
 Weight: -
 Damage: 2d6
@@ -64,54 +64,6 @@ Critical: ×3
 Range: -
 Type: B
 Crew: 5
-Aim: 0
-Load: 0
-Speed: 15 ft.
-Category: Close Assault
-Proficiency: Siege Engine
-:::
-
-::: statblock
-title = "Huge"
-Cost: 1,000 gp
-Weight: -
-Damage: 3d6
-Critical: ×3
-Range: -
-Type: B
-Crew: 10
-Aim: 0
-Load: 0
-Speed: 15 ft.
-Category: Close Assault
-Proficiency: Siege Engine
-:::
-
-::: statblock
-title = "Gargantuan"
-Cost: 2,000 gp
-Weight: -
-Damage: 6d6
-Critical: ×3
-Range: -
-Type: B
-Crew: 20
-Aim: 0
-Load: 0
-Speed: 15 ft.
-Category: Close Assault
-Proficiency: Siege Engine
-:::
-
-::: statblock
-title = "Colossal"
-Cost: 5,000 gp
-Weight: -
-Damage: 10d6
-Critical: ×3
-Range: -
-Type: B
-Crew: 40
 Aim: 0
 Load: 0
 Speed: 15 ft.

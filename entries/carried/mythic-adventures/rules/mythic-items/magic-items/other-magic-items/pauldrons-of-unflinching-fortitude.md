@@ -20,7 +20,7 @@ caster_level = "7th"
 attributes = [
   { label = "Construction Requirements: +5 bonus/+6 Fortitude", value = "18,750 gp Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability" },
   { label = "Construction Requirements: +2 bonus/+3 Fortitude", value = "3,000 gp" },
-  { label = "Construction Requirements: descriptor", value = "Cost Varies" },
+  { label = "Construction Requirements", value = "Cost Varies" },
   { label = "Construction Requirements: +4 bonus/+5 Fortitude", value = "12,000 gp" },
   { label = "Construction Requirements: +1 bonus/+2 Fortitude", value = "750 gp" },
   { label = "Construction Requirements: +3 bonus/+4 Fortitude", value = "6,750 gp" },
@@ -39,7 +39,7 @@ Price: Varies
 Weight: 1 lb.
 Construction Requirements\: +5 bonus/+6 Fortitude: 18,750 gp Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability
 Construction Requirements\: +2 bonus/+3 Fortitude: 3,000 gp
-Construction Requirements\: descriptor: Cost Varies
+Construction Requirements: Cost Varies
 Construction Requirements\: +4 bonus/+5 Fortitude: 12,000 gp
 Construction Requirements\: +1 bonus/+2 Fortitude: 750 gp
 Construction Requirements\: +3 bonus/+4 Fortitude: 6,750 gp

@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Firefly\
 **Sacred Color(s)** Midnight blue
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Sit on the ground with your head tilted back to study the stars. Maintain the position for an hour
 > and identify 12 constellations. If you cannot see the stars, draw the patterns of 12
 > constellations on a semi-permanent surface, such as a wall or hard floor. The light radius of any

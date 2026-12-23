@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Crocodile\
 **Sacred Color(s)** Black, green
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Smash a crystal goblet and fling shards upon anyone who steps into your way. Gain a +4 profane
 > bonus to CMD against disarm, sunder, and trip combat maneuvers.
 >

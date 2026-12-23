@@ -56,8 +56,8 @@ value).
 
 **Melee** horns +6 (1d6+13)\
 **Ranged** shortbow (range 60 ft.) +6 (1d6+10/×3) Attack
-[Spell-Like Abilities](ref/umr/spell-like-abilities) (DC 14 + spell's level) 1/day-fear; at
-will-charm person, sleep, suggestion\
+[Spell-Like Abilities](ref/umr/spell-like-abilities) (DC 14 + spell's level) 1/day—fear; at
+will—charm person, sleep, suggestion\
 **Attack Options** (DC 15) pipes; **CMB** +6
 
 #### Statistics

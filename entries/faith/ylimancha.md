@@ -32,8 +32,10 @@ kind = "none"
 **Sacred Animal(s)** Seagull\
 **Sacred Color(s)** Blue, gold
 
-## \[Celestial Obedience\](ref/feat/celestial-obedience)
+## Celestial Obedience
 
+> **Rules:** [Celestial Obedience](ref/feat/celestial-obedience)
+>
 > Wrap yourself in a robe of feathers and immerse yourself in saltwater, holding your breath for as
 > long as possible. Climb out of the water, kneel down, and pray until the robe dries. Gain a +4
 > sacred bonus on saving throws against effects with the water descriptor and effects from flying

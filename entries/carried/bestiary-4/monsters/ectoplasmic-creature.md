@@ -45,7 +45,7 @@ Speed: 30 ft.; air walk
 Melee: slam +3 (1d4+3 plus horrifying ooze)
 Special Attacks: horrifying ooze
 Spell-like abilities: (CL 1st; concentration +1)\
-Constant-_[air walk](ref/spell/air-walk)_
+Constant—_[air walk](ref/spell/air-walk)_
 Ability Scores: Str 16, Dex 11, Con -, Int -, Wis 10, Cha 12
 Base Atk: +0
 CMB: +3
@@ -200,7 +200,7 @@ Ability Type: Supernatural
 An ectoplasmic creature retains all of the special attacks of the base creature. In addition, an
 ectoplasmic creature gains the following special attack.
 
-_Horrifying Ooze _Any creature struck by an ectoplasmic creature's slam attack must succeed at a
+_Horrifying Ooze:_ Any creature struck by an ectoplasmic creature's slam attack must succeed at a
 Will save (DC = 10 + 1/2 the ectoplasmic creature's Hit Dice + the ectoplasmic creature's Charisma
 modifier) or be shaken for 1d4 rounds.
 
@@ -228,7 +228,7 @@ An ectoplasmic creature loses most special qualities of the base creature. It re
 extraordinary special qualities that improve its melee or ranged attacks. An ectoplasmic creature
 gains the following special ability:
 
-_Phase Lurch _An ectoplasmic creature has the ability to pass through walls or material obstacles.
+_Phase Lurch:_ An ectoplasmic creature has the ability to pass through walls or material obstacles.
 In order to use this ability, the ectoplasmic creature must begin and end its turn outside of
 whatever wall or obstacle it's moving through. An ectoplasmic creature cannot move through corporeal
 creatures with this ability, and its movement speed is halved while moving through a wall or

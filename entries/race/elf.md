@@ -487,7 +487,7 @@ instead choose to increase the companion's Strength and Constitution by 2.
 #### 4th-Level Advancement {#4th-level-advancement}
 
 ::: paragraph indented
-**Size **Medium; **Attack **bite (2d6); **Ability Scores **Str +4, Dex –2, Con +2; **Special Attacks
+**Size** Medium; **Attack** bite (2d6); **Ability Scores **Str +4, Dex –2, Con +2; **Special Attacks
 **rage (1/day, as the barbarian class feature for 6 rounds).
 :::
 
@@ -504,7 +504,7 @@ Qualities** [low-light vision](ref/rule/low-light-vision), scent.
 #### 4th-Level Advancement {#4th-level-advancement-2}
 
 ::: paragraph indented
-**Size **Large; **AC** +1 natural armor; **Attack** slam (1d6); **Ability Scores **Str +8, Dex –2,
+**Size** Large; **AC** +1 natural armor; **Attack** slam (1d6); **Ability Scores **Str +8, Dex –2,
 Con +4; **Special Attacks** constrict 1d6.
 :::
 
@@ -538,6 +538,6 @@ damage against objects, [low-light vision](ref/rule/low-light-vision).
 #### 4th-Level Advancement {#4th-level-advancement-4}
 
 ::: paragraph indented
-**Size **Large; **AC **+2 natural armor; **Attack** 2 slams (1d8); **Ability Scores **Str +8, Dex
+**Size** Large; **AC** +2 natural armor; **Attack** 2 slams (1d8); **Ability Scores **Str +8, Dex
 –2, Con +4.
 :::

@@ -18,11 +18,7 @@ technology—rather, existing skills are expanded to allow for such interaction.
 how skills interact with technology are listed below. Without the Technologist feat, a character is
 treated as untrained in the skill in question when using it on technology.
 
-## Craft {#craft}
-
-::: statblock
-Abbrev: Int
-:::
+## Craft (Int) {#craft}
 
 Those who wish to construct or repair technological items use the Craft (mechanical) skill in
 conjunction with the technological item crafting feats. Without the Technologist feat, Craft
@@ -31,11 +27,7 @@ pulleys. Note that in the campaign setting, NPCs with the means of crafting tech
 extremely rare, and it is not assumed that PCs have access to such resources. GMs are encouraged to
 discuss such considerations with their players before allowing technological crafting into the game.
 
-## Disable Device {#disable-device}
-
-::: statblock
-Abbrev: Dex; AC Penalty; Trained Only
-:::
+## Disable Device (Dex; AC Penalty; Trained Only) {#disable-device}
 
 With the Technologist feat, you can use Disable Device to arm or disarm high-tech explosives or
 disable electronic triggers or locks. The Technologist feat is not required to disable a high-tech
@@ -71,11 +63,7 @@ A character can take 10 when using Disable Device to arm or disarm explosives, b
 Arming an explosive device takes 1 minute or more, depending on the scope of the job. Disarming an
 explosive is treated as if the explosive were a complex trap, and takes 2d4 rounds to attempt.
 
-## Linguistics {#linguistics}
-
-::: statblock
-Abbrev: Int; Trained Only
-:::
+## Linguistics (Int; Trained Only) {#linguistics}
 
 A character with the Technologist feat can attempt a Linguistics check to decipher certain complex
 messages that appear in ruins. Note that many of these messages are written in Androffan. This

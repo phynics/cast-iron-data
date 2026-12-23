@@ -115,13 +115,13 @@ its elemental font. [Dimensional anchor](ref/spell/dimensional-anchor) and
 using the additional spell-like abilities. The save DCs are Charisma-based, and the spell-like
 abilities are cast at caster level 7th.
 
-- **Air:** 2/day-[fly](ref/spell/fly), [gust of wind](ref/spell/gust-of-wind) (DC 15),
+- **Air:** 2/day—[fly](ref/spell/fly), [gust of wind](ref/spell/gust-of-wind) (DC 15),
   [shocking grasp](ref/spell/shocking-grasp)
-- **Earth:** 2/day-[grease](ref/spell/grease) (DC 14), [spiked pit](ref/spell/spiked-pit) (DC 16),
+- **Earth:** 2/day—[grease](ref/spell/grease) (DC 14), [spiked pit](ref/spell/spiked-pit) (DC 16),
   [stone call](ref/spell/stone-call)
-- **Fire:** 2/day-[burning hands](ref/spell/burning-hands) (DC 14), [fireball](ref/spell/fireball)
+- **Fire:** 2/day—[burning hands](ref/spell/burning-hands) (DC 14), [fireball](ref/spell/fireball)
   (DC 16), [pyrotechnics](ref/spell/pyrotechnics) (DC 15)
-- **Water:** 2/day-[aqueous orb](ref/spell/aqueous-orb) (DC 16),
+- **Water:** 2/day—[aqueous orb](ref/spell/aqueous-orb) (DC 16),
   [hydraulic push](ref/spell/hydraulic-push), [slipstream](ref/spell/slipstream)
 
 **Terrible Beauty (Su)** As a standard action, a dawn piper can surround itself in an intense aura

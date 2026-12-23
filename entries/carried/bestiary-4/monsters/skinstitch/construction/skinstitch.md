@@ -12,9 +12,6 @@ provenance = [
 kind = "item"
 price = "6,500 gp"
 caster_level = "8th"
-attributes = [
-  { label = "Construction: descriptor", value = "" },
-]
 +++
 
 ::: statblock

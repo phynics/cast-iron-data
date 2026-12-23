@@ -21,7 +21,7 @@ category = "Alchemical Reagents"
 
 This substance is good for augmenting spells affecting or creating surfaces.
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
 
 |Doses|Spells|Effects|
 | --- | --- | --- |
@@ -32,8 +32,9 @@ Escape Artist bonus for greased armor by 1.
 
 [Sleet Storm](ref/spell/sleet-storm) **(M):** Increase the Acrobatics DC by 1.
 
-[Wall of Iron](ref/spell/wall-of-iron) **(M):** For each pot of grease used as a power component,
-you may designate one 10-foot square of iron wall as being slippery (+5 to Climb DCs).
+[Wall of Iron](ref/spell/wall-of-iron) **(M):** For each pot of grease used as a
+[power component](ref/rule/alchemical-power-components), you may designate one 10-foot square of
+iron wall as being slippery (+5 to Climb DCs).
 
 [Wall of Stone](ref/spell/wall-of-stone) **(M):** For each pot of grease used as a power component,
 you may designate one 10-foot square of the spell's stone wall as being slippery (+5 to Climb DCs).

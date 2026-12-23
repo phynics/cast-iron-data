@@ -93,6 +93,6 @@ Special Purpose: [slay all non-Angazhan worshipers](ref/rule/special-purpose-ite
 Spell-Like Abilities: [(CL 20th; concentration +21)](ref/umr/spell-like-abilities)
 :::
 
-_At will_-[weird](ref/spell/weird) (DC 20)\
-_1/day_-[reincarnate](ref/spell/reincarnate) (charau-ka; see description)\
-_1/year_-_[reincarnate](ref/spell/reincarnate)_ (dire ape; see description)
+_At will_—[weird](ref/spell/weird) (DC 20)\
+_1/day_—[reincarnate](ref/spell/reincarnate) (charau-ka; see description)\
+_1/year_—_[reincarnate](ref/spell/reincarnate)_ (dire ape; see description)

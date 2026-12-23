@@ -47,8 +47,8 @@ Space: 10 ft.
 Reach: 10 ft.
 Special Attacks: burn (1d6, DC 18), goblin king, improved bite, mythic power (2/day, surge +1d6), vorpal bite
 Spell-like abilities: (CL 9th; concentration +13)\
-At will-_[blink](ref/spell/blink)_, _[invisibility sphere](ref/spell/invisibility-sphere)_, _[levitate](ref/spell/levitate)_, _[misdirection](ref/spell/misdirection)_\
-1/day-_[charm monster](ref/spell/charm-monster)_ (DC 18), _[crushing despair](ref/spell/crushing-despair)_ (DC 18), _[dimension door](ref/spell/dimension-door)_, _[mass bull's strength](ref/spell/bulls-strength-mass)_, _mass enlarge_
+At will—_[blink](ref/spell/blink)_, _[invisibility sphere](ref/spell/invisibility-sphere)_, _[levitate](ref/spell/levitate)_, _[misdirection](ref/spell/misdirection)_\
+1/day—_[charm monster](ref/spell/charm-monster)_ (DC 18), _[crushing despair](ref/spell/crushing-despair)_ (DC 18), _[dimension door](ref/spell/dimension-door)_, _[mass bull's strength](ref/spell/bulls-strength-mass)_, _mass enlarge_
 Ability Scores: Str 25, Dex 15, Con 19, Int 18, Wis 18, Cha 18
 Base Atk: +9
 CMB: +17

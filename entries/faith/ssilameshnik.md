@@ -26,8 +26,10 @@ kind = "none"
 **Favored Weapon** [Light hammer](ref/eq-weapon/light-hammer)\
 **Symbol** Triquetra over a white keketar head
 
-## \[Monitor Obedience\](ref/feat/monitor-obedience)
+## Monitor Obedience
 
+> **Rules:** [Monitor Obedience](ref/feat/monitor-obedience)
+>
 > Ritually bleach your hair and whisper prayers in protean song for an hour, naked, in public view.
 > Gain a +4 sacred bonus on saves against the spells,
 > [spell-like abilities](ref/umr/spell-like-abilities), and supernatural abilities of creatures with

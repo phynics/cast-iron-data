@@ -22,13 +22,13 @@ Price: 4,500 gp
 ## Ritual {#ritual}
 
 ::: paragraph statline
-**Requirements **Knowledge (nature) 5 ranks, plant growth, summon nature's ally III, water breathing
+**Requirements** Knowledge (nature) 5 ranks, plant growth, summon nature's ally III, water breathing
 :::
 
 ::: paragraph statline
-**Skill **Knowledge (nature) DC 16
+**Skill** Knowledge (nature) DC 16
 :::
 
 ::: paragraph statline
-**Cost **2,250 gp
+**Cost** 2,250 gp
 :::

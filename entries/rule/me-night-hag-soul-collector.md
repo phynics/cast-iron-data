@@ -87,14 +87,14 @@ value for two primary attacks (22) to get 44 points of damage, then divides by 4
 #### Attacks
 
 **Melee** 2 claws +14 (1d4+9), bite +14 (1d6+9)\
-**Attack Spell-Like Abilities** (DC 16 + spell's level) 1/day-deep slumber; at will-magic missile,
+**Attack Spell-Like Abilities** (DC 16 + spell's level) 1/day—deep slumber; at will—magic missile,
 ray of enfeeblement, soul bind\
 **Attack Options** dream haunting, spontaneous casting (summon monster); **CMB** +14
 
 #### Statistics
 
-**Utility Spell-Like Abilities** 1/day-dimension door; 3/day-darkness, dispel magic, haste,
-invisibility; constant-detect chaos, detect evil, detect good, detect law, detect magic; double the
+**Utility Spell-Like Abilities** 1/day—dimension door; 3/day—darkness, dispel magic, haste,
+invisibility; constant—detect chaos, detect evil, detect good, detect law, detect magic; double the
 duration of all conjuration (summoning) spells\
 **Utility Options** change shape, soul broker\
 **Str** +6, **Dex** +4, **Con** +6, **Int** +4, **Wis** +3, **Cha** +3; Bluff +17, Diplomacy +14,

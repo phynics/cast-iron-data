@@ -72,7 +72,7 @@ good-natured ogrekin are not entirely unheard of, they are far and few between.
 ### Ogrekin {#ogrekin}
 
 ::: statblock
-Abbrev: CR +1 (minimum 2)
+CR: +1 (minimum 2)
 :::
 
 “Ogrekin” is an inherited template that can be added to any Medium humanoid (referred to hereafter

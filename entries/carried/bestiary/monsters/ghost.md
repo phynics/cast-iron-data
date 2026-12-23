@@ -97,7 +97,7 @@ stops at nothing to return the item to its original resting place (and thus rega
 ### Ghost {#ghost}
 
 ::: statblock
-Abbrev: CR +2
+CR: +2
 :::
 
 “Ghost” is an acquired template that can be added to any living creature that has a Charisma score
@@ -164,13 +164,13 @@ against a ghost's special attack is equal to 10 + 1/2 ghost's HD + ghost's Chari
 otherwise noted. Additional ghost abilities beyond these can be designed at the GM's discretion.
 
 ::: paragraph indented
-_Corrupting Gaze (Su)_The ghost is disfigured through age or violence, and has a gaze attack with a
-range of 30 feet that causes 2d10 damage and 1d4 Charisma damage (Fortitude save negates Charisma
+_Corrupting Gaze (Su):_ The ghost is disfigured through age or violence, and has a gaze attack with
+a range of 30 feet that causes 2d10 damage and 1d4 Charisma damage (Fortitude save negates Charisma
 damage but not physical damage).
 :::
 
 ::: paragraph indented
-_Corrupting Touch (Su)_All ghosts gain this incorporeal touch attack. By passing part of its
+_Corrupting Touch (Su):_ All ghosts gain this incorporeal touch attack. By passing part of its
 incorporeal body through a foe's body as a standard action, the ghost inflicts a number of d6s equal
 to its CR in damage. This damage is not negative energy—it manifests in the form of physical wounds
 and aches from supernatural aging. Creatures immune to magical aging are immune to this damage, but
@@ -179,21 +179,21 @@ Fortitude save halves the damage inflicted.
 :::
 
 ::: paragraph indented
-_Draining Touch (Su)_The ghost died while insane or diseased. It gains a touch attack that drains
+_Draining Touch (Su):_ The ghost died while insane or diseased. It gains a touch attack that drains
 1d4 points from any one ability score it selects on a hit. On each such successful attack, the ghost
 heals 5 points of damage to itself. When a ghost makes a draining touch attack, it cannot use its
 standard ghostly touch attack.
 :::
 
 ::: paragraph indented
-_Frightful Moan (Su)_The ghost died in the throes of crippling terror. It can emit a frightful moan
-as a standard action. All living creatures within a 30-foot spread must succeed on a Will save or
-become panicked for 2d4 rounds. This is a sonic mind-affecting fear effect. A creature that
+_Frightful Moan (Su):_ The ghost died in the throes of crippling terror. It can emit a frightful
+moan as a standard action. All living creatures within a 30-foot spread must succeed on a Will save
+or become panicked for 2d4 rounds. This is a sonic mind-affecting fear effect. A creature that
 successfully saves against the moan cannot be affected by the same ghost's moan for 24 hours.
 :::
 
 ::: paragraph indented
-_Malevolence (Su)_The ghost's jealousy of the living is particularly potent. Once per round, the
+_Malevolence (Su):_ The ghost's jealousy of the living is particularly potent. Once per round, the
 ghost can merge its body with a creature on the Material Plane. This ability is similar to a
 _[magic jar](ref/spell/magic-jar)_ spell (caster level 10th or the ghost's Hit Dice, whichever is
 higher), except that it does not require a receptacle. To use this ability, the ghost must be
@@ -202,7 +202,7 @@ that successfully saves is immune to that same ghost's malevolence for 24 hours.
 :::
 
 ::: paragraph indented
-_Telekinesis (Su)_The ghost's death involved great physical trauma. The ghost can use
+_Telekinesis (Su):_ The ghost's death involved great physical trauma. The ghost can use
 _[telekinesis](ref/spell/telekinesis)_ as a standard action once every 1d4 rounds (caster level 12th
 or equal to the ghost's HD, whichever is higher).
 :::

@@ -46,14 +46,14 @@ Speed: 30 ft.
 Melee: +1 human bane morningstar +10/+5 (1d8+2)
 Ranged: dagger +10 (1d4+1/19-20)
 Special Attacks: channel negative energy 5/day (DC 15, 5d6), scythe of evil (5 rounds, 1/day), sneak attack +1d6
-Domain spell-like abilities: (CL 10th; concentration +15); 8/day-rebuke death (1d4+5), touch of evil (5 rounds)
+Domain spell-like abilities: (CL 10th; concentration +15); 8/day—rebuke death (1d4+5), touch of evil (5 rounds)
 Cleric spells prepared: (CL 10th; concentration +15)\
 5th-_[breath of life](ref/spell/breath-of-life)_D, _[mass cure light wounds](ref/spell/cure-light-wounds-mass)_, _[righteous might](ref/spell/righteous-might)_, _[summon monster V](ref/spell/summon-monster-5)_\
 4th-_[air walk](ref/spell/air-walk)_, _[cure critical wounds](ref/spell/cure-critical-wounds)_, _[dismissal](ref/spell/dismissal) _(DC 19), _[divine power](ref/spell/divine-power)_, _[unholy blight](ref/spell/unholy-blight)_D (DC 19)\
 3rd-_[cure serious wounds](ref/spell/cure-serious-wounds)_ (2), _[dispel magic](ref/spell/dispel-magic)_, _[magic circle against good](ref/spell/magic-circle-against-good)_D, _[prayer](ref/spell/prayer)_\
 2nd-_[aid](ref/spell/aid)_, _[cure moderate wounds](ref/spell/cure-moderate-wounds)_D, _[death knell](ref/spell/death-knell) _(DC 17), _[silence](ref/spell/silence)_ (DC 17), _[spiritual weapon](ref/spell/spiritual-weapon)_, _[undetectable alignment](ref/spell/undetectable-alignment)_\
 1st-_[command](ref/spell/command)_ (DC 16), _[cure light wounds](ref/spell/cure-light-wounds)_D, _[deathwatch](ref/spell/deathwatch)_, _[divine favor](ref/spell/divine-favor)_, _[obscuring mist](ref/spell/obscuring-mist)_, _[remove fear](ref/spell/remove-fear)_, _[shield of faith](ref/spell/shield-of-faith)_\
-0 (at will)-_[create water](ref/spell/create-water)_, _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _purify food & drink_\
+0 (at will)—_[create water](ref/spell/create-water)_, _[guidance](ref/spell/guidance)_, _[light](ref/spell/light)_, _purify food & drink_\
 **D** domain spell; **Domains** Evil, Healing
 Ability Scores: Str 12, Dex 14, Con 14, Int 8, Wis 21, Cha 10
 Base Atk: +8

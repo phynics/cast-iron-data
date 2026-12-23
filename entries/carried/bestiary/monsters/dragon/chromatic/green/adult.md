@@ -50,11 +50,11 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, DC 22, 12d6 acid), crush (Small creatures, DC 22, 2d8+12)
 Spell-like abilities: (CL 15th)\
-At will-_[charm person](ref/spell/charm-person)_ (DC 14), _[entangle](ref/spell/entangle)_ (DC 14), _[suggestion](ref/spell/suggestion)_ (DC 16)
+At will—_[charm person](ref/spell/charm-person)_ (DC 14), _[entangle](ref/spell/entangle)_ (DC 14), _[suggestion](ref/spell/suggestion)_ (DC 16)
 Spells known: (CL 5th)\
-2nd (5/day)-_alter self, mirror image_\
-1st (7/day)-_shield, silent image_ (DC 14)_, summon monster I, ventriloquism_ (DC 14)\
-0 (at will)-_dancing lights, detect magic, ghost sound, mage hand, message, prestidigitation_
+2nd (5/day)—_alter self, mirror image_\
+1st (7/day)—_shield, silent image_ (DC 14)_, summon monster I, ventriloquism_ (DC 14)\
+0 (at will)—_dancing lights, detect magic, ghost sound, mage hand, message, prestidigitation_
 Ability Scores: Str 27, Dex 10, Con 21, Int 16, Wis 17, Cha 16
 Base Atk: +15
 CMB: +25

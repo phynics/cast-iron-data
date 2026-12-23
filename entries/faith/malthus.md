@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Parrot\
 **Sacred Color(s)** Blue, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Shoot or throw 26 flaming projectiles into the sky. Gain a +4 profane bonus on Reflex saving
 > throws to avoid physical dangers.
 >

@@ -121,8 +121,8 @@ hold an equally strong enmity for marids, and view the jann as frail and weak. E
 closely with shaitans, yet even then alliances are temporary at best.
 
 A small percentage of efreet are noble. Noble efreet, often called maliks, have 13 Hit Dice and gain
-the following spell-like abilities: 3/day-[fireball](ref/spell/fireball),
-[heat metal](ref/spell/heat-metal); 1/day-[greater invisibility](ref/spell/invisibility-greater),
+the following spell-like abilities: 3/day—[fireball](ref/spell/fireball),
+[heat metal](ref/spell/heat-metal); 1/day—[greater invisibility](ref/spell/invisibility-greater),
 pyroclastic storm (as [ice storm](ref/spell/ice-storm), with fire instead of cold damage). A noble
 efreeti's caster level for its [spell-like abilities](ref/umr/spell-like-abilities) is 15th. Noble
 efreet are CR 10.

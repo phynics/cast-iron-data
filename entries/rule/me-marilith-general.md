@@ -64,18 +64,18 @@ the marilith's overall damage, but not enough to necessitate increasing the rest
 grapple, can't be tripped); **SR** 28; **Concentration** +25\
 **hp** 297; **DR** 10/cold iron and good; **Immune** electricity, poison; **Resist** acid 10, cold
 10, fire 10; unholy aura\
-**Defensive Spell-Like Abilities** at will-project image
+**Defensive Spell-Like Abilities** at will—project image
 
 #### Attacks
 
 **Melee** +1 longsword (reach 10 ft.) +29/+24/+19/+14 (2d6+9/17-20), 5 +1 longswords (reach 10 ft.)
 +29 (2d6+9/17-20), tail slap +24 (2d6+3 plus improved combat maneuver \[grapple\])\
-**Attack Spell-Like Abilities** (DC 18 + spell's level) 3/day-blade barrier; at will-telekinesis\
+**Attack Spell-Like Abilities** (DC 18 + spell's level) 3/day—blade barrier; at will—telekinesis\
 **Attack Options** critical striker; **CMB** +31 (+35 grapple)
 
 #### Statistics
 
-**Utility Spell-Like Abilities** 3/day-fly\
+**Utility Spell-Like Abilities** 3/day—fly\
 **Utility Options** heroic recovery, inspire courage, summon allies (marilith 20%, nalfeshnee 35%,
 or 1d4 hezrous 60%)\
 **Str** +8, **Dex** +5, **Con** +11, **Int** +5, **Wis** +5, **Cha** +8; Bluff +29, Diplomacy +29,

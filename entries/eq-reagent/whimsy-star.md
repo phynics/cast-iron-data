@@ -22,7 +22,9 @@ category = "Alchemical Reagents"
 The shimmering, multicolored whimsy star captures the mutability of
 [the First World](ref/rule/the-first-world).
 
-### \[Power Component\](ref/rule/alchemical-power-components)
+### Power Component
+
+**Rules:** [Power Component](ref/rule/alchemical-power-components)
 
 |Doses|Spells|Effects|
 | --- | --- | --- |

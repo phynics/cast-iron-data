@@ -22,13 +22,13 @@ Price: 37,000 gp
 ## CONSTRUCTION {#construction}
 
 ::: paragraph statline
-**Requirements **Craft Construct, geas/quest and heroism, creator must be at least caster level 12th
+**Requirements** Craft Construct, geas/quest and heroism, creator must be at least caster level 12th
 :::
 
 ::: paragraph statline
-**Skill **Craft (clockwork) DC 20
+**Skill** Craft (clockwork) DC 20
 :::
 
 ::: paragraph statline
-**Cost **19,000 gp
+**Cost** 19,000 gp
 :::

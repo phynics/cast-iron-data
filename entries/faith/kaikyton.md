@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** Family, Fear, [Metal](ref/domain/earth), Tyranny\
 **Favored Weapon** [Spiked chain](ref/eq-weapon/spiked-chain)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Spend an hour stitching mortal flesh. The creature you stitch gains a number of
 > [temporary hit points](ref/rule/temporary-hit-points) equal to half its Hit Dice (lasting 24 hours
 > or until lost). You know when any of these hit points are lost.

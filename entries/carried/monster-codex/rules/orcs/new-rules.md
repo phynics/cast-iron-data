@@ -20,11 +20,7 @@ orcs.
 
 The following feats are common among orcs, but they can be taken by other races as well.
 
-### Horn Rider {#horn-rider}
-
-::: statblock
-Abbrev: Combat
-:::
+### Horn Rider (Combat) {#horn-rider}
 
 You can defend yourself using the horn or tusk of a creature you're lashed to.
 
@@ -47,11 +43,7 @@ A creature with this feat can take the Mounted Archery feat without possessing 1
 skill or the Mounted Combat feat.
 :::
 
-### Horn Rider's Charge {#horn-riders-charge}
-
-::: statblock
-Abbrev: Combat
-:::
+### Horn Rider's Charge (Combat) {#horn-riders-charge}
 
 When the animal you're lashed to charges, you use its momentum in your own attack.
 
@@ -70,11 +62,7 @@ and your attack deals double damage (or triple damage with a lance). This benefi
 with the benefit of Spirited Charge.
 :::
 
-### Mutual Hatred {#mutual-hatred}
-
-::: statblock
-Abbrev: Combat
-:::
+### Mutual Hatred (Combat) {#mutual-hatred}
 
 Others hate you, and their hatred feeds your own.
 
@@ -86,11 +74,7 @@ favored enemy class feature applies to you. For instance, an orc would gain this
 dwarves and against rangers who chose humanoid (orc) as a favored enemy.
 :::
 
-### Scarred Legion {#scarred-legion}
-
-::: statblock
-Abbrev: Teamwork
-:::
+### Scarred Legion (Teamwork) {#scarred-legion}
 
 Your ritual scars make you more fearsome, and allies with similar scars grow bolder when they're
 near you.

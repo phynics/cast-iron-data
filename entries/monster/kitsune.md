@@ -119,7 +119,7 @@ kitsune does not adjust her ability scores.
 
 **Kitsune Magic (Ex, Sp)** Kitsune add 1 to the DC of any saving throws of enchantment spells they
 cast. Kitsune with a Charisma score of 11 or higher gain the following spell-like ability:
-3/day-dancing lights.
+3/day—dancing lights.
 
 ### Description
 

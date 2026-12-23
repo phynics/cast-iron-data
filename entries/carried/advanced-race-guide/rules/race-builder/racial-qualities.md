@@ -50,11 +50,7 @@ race's type, subtypes, or planar ties serve as prerequisites for some racial tra
 you must have the ratfolk subtype to take the rodent empathy racial trait, and you must have ties to
 Abaddon, the Abyss, or Hell in order to take the fiendish sorcery racial trait.
 
-### Aberration {#aberration}
-
-::: statblock
-Abbrev: 3 RP
-:::
+### Aberration (3 RP) {#aberration}
 
 Aberrations have bizarre anatomies, strange abilities, alien mindsets, or any combination of the
 three. An aberration has the following features.
@@ -62,11 +58,7 @@ three. An aberration has the following features.
 - Aberrations have the [darkvision](ref/rule/darkvision) 60 feet racial trait.
 - Aberrations breathe, eat, and sleep.
 
-### Construct {#construct}
-
-::: statblock
-Abbrev: 20 RP
-:::
+### Construct (20 RP) {#construct}
 
 A construct race is a group of animated objects or artificially created creatures. A construct race
 has the following features.
@@ -106,11 +98,7 @@ has the following features.
   and can sleep in order to regain spells, but neither of these activities is required to survive or
   stay in good health.
 
-### Dragon {#dragon}
-
-::: statblock
-Abbrev: 10 RP
-:::
+### Dragon (10 RP) {#dragon}
 
 A dragon is a reptilian creature with magical or unusual abilities. A dragon race has the following
 features.
@@ -120,11 +108,7 @@ features.
 - Dragons are immune to magical sleep effects and paralysis effects.
 - Dragons breathe, eat, and sleep.
 
-### Fey {#fey}
-
-::: statblock
-Abbrev: 2 RP
-:::
+### Fey (2 RP) {#fey}
 
 A fey is a creature with supernatural abilities and connections to nature or to some other force or
 place. A fey race has the following features.
@@ -132,11 +116,7 @@ place. A fey race has the following features.
 - Fey have the [low-light vision](ref/rule/low-light-vision) racial trait.
 - Fey breathe, eat, and sleep.
 
-### Humanoid {#humanoid}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Humanoid (0 RP) {#humanoid}
 
 Humanoid races have few or no supernatural or [spell-like abilities](ref/umr/spell-like-abilities),
 but most can speak and have well-developed societies. Humanoids are usually Small or Medium, unless
@@ -151,11 +131,7 @@ has the following features.
 
 - Humanoids breathe, eat, and sleep.
 
-### Monstrous Humanoid {#monstrous-humanoid}
-
-::: statblock
-Abbrev: 3 RP
-:::
+### Monstrous Humanoid (3 RP) {#monstrous-humanoid}
 
 Monstrous humanoids are similar to humanoids, but have monstrous or animalistic features. They often
 have magical abilities as well. A monstrous humanoid race has the following features.
@@ -163,11 +139,7 @@ have magical abilities as well. A monstrous humanoid race has the following feat
 - Monstrous humanoids have the [darkvision](ref/rule/darkvision) 60 feet racial trait.
 - Monstrous humanoids breathe, eat, and sleep.
 
-### Outsider (3 RP) {#outsider-3-rp}
-
-::: statblock
-Abbrev: native
-:::
+### Outsider (native) (3 RP) {#outsider-3-rp}
 
 A native outsider is at least partially composed of the essence (but not necessarily the matter) of
 some plane other than the Material Plane. Some creatures start out as some other type and become
@@ -180,11 +152,7 @@ another plane. A native outsider race has the followings features.
 - Native outsiders have the [darkvision](ref/rule/darkvision) 60 feet racial trait.
 - Native outsiders breathe, eat, and sleep.
 
-### Plant {#plant}
-
-::: statblock
-Abbrev: 10 RP
-:::
+### Plant (10 RP) {#plant}
 
 This type encompasses humanoid-shaped vegetable creatures. Note that regular plants, such as those
 found in ordinary gardens and fields, lack Wisdom and Charisma scores and are not creatures, but
@@ -198,11 +166,7 @@ objects, even though they are alive. A plant race has the following features.
   this activity. This means that a plant creature can sleep in order to regain spells, but sleep is
   not required to survive or stay in good health.
 
-### Undead {#undead}
-
-::: statblock
-Abbrev: 16 RP
-:::
+### Undead (16 RP) {#undead}
 
 Undead races are once-living creatures animated by spiritual or supernatural forces. An undead race
 has the following features.
@@ -245,11 +209,7 @@ subtypes can be added to any of the race types except for construct and undead. 
 subtypes to the humanoid type, choose another subtype as the creature's other half. For example, you
 could make a creature that is humanoid (half-construct, human).
 
-### Half-Construct {#half-construct}
-
-::: statblock
-Abbrev: 7 RP
-:::
+### Half-Construct (7 RP) {#half-construct}
 
 A half-construct race is a group of creatures that are artificially enhanced or have parts replaced
 by constructed mechanisms, be they magical or mechanical. A half-construct race has the following
@@ -292,11 +252,7 @@ The next step is to pick a size quality for your race. Most races are Medium or 
 prerequisites, but you can also elect to make your race either Large or Tiny with the following
 modifications at the listed point cost.
 
-### Large {#large}
-
-::: statblock
-Abbrev: 7 RP
-:::
+### Large (7 RP) {#large}
 
 _Prerequisite_: Humanoids taking this quality must have the giant subtype; _Benefit_: Large
 creatures gain a +2 size bonus to Strength and a –2 size penalty to Dexterity. Large races take a –1
@@ -304,30 +260,18 @@ size penalty to their AC, a –1 size penalty on attack rolls, a +1 bonus on com
 and to their CMD, and a –4 size penalty on Stealth checks. A Large creature takes up a space that is
 10 feet by 10 feet and has a reach of 5 feet.
 
-### Medium {#medium}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Medium (0 RP) {#medium}
 
 Medium races have no bonuses or penalties due to their size. A Medium creature has a space of 5 feet
 by 5 feet and a reach of 5 feet.
 
-### Small {#small}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Small (0 RP) {#small}
 
 Small races gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a –1 penalty on
 combat maneuver checks and to their CMD, and a +4 size bonus on Stealth checks. Small races have a
 space of 5 feet by 5 feet and a reach of 5 feet.
 
-### Tiny {#tiny}
-
-::: statblock
-Abbrev: 4 RP
-:::
+### Tiny (4 RP) {#tiny}
 
 _Prerequisites_: Aberration, construct, dragon, fey, outsider (native), or plant type; _Benefit_:
 Tiny creatures gain a +2 size bonus to Dexterity and a –2 size penalty to Strength. Tiny races gain
@@ -346,19 +290,11 @@ The next step is to pick the base speed quality for your race. Some racial trait
 or grant other movement types, but these traits usually require the normal speed quality as a
 prerequisite. You have the following options.
 
-### Normal Speed {#normal-speed}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Normal Speed (0 RP) {#normal-speed}
 
 The race has a base speed of 30 feet.
 
-### Slow Speed {#slow-speed}
-
-::: statblock
-Abbrev: -1 RP
-:::
+### Slow Speed (-1 RP) {#slow-speed}
 
 The race has a base speed of 20 feet. If the race is Medium, its members' speed is never modified by
 armor or encumbrance.
@@ -382,95 +318,55 @@ With the exception of the human heritage modifier quality, bonuses granted to ab
 one of these qualities count as racial bonuses for the purpose of qualifying for racial trait
 prerequisites.
 
-### Advanced {#advanced}
-
-::: statblock
-Abbrev: 4 RP
-:::
+### Advanced (4 RP) {#advanced}
 
 _Prerequisites_: Advanced or monstrous power level; _Modifiers_: Pick either mental or physical
 ability scores. Members of this race gain a +2 bonus to all of those scores, a +4 bonus to one score
 of the other type, and a –2 penalty to one other ability score of the other type.
 
-### Flexible {#flexible}
-
-::: statblock
-Abbrev: 2 RP
-:::
+### Flexible (2 RP) {#flexible}
 
 Members of this race gain a +2 bonus to any two ability scores.
 
-### Greater Paragon {#greater-paragon}
-
-::: statblock
-Abbrev: 2 RP
-:::
+### Greater Paragon (2 RP) {#greater-paragon}
 
 Members of this race gain a +4 bonus to one ability score, a –2 penalty to one physical ability
 score, and a –2 penalty to one mental ability score.
 
-### Greater Weakness {#greater-weakness}
-
-::: statblock
-Abbrev: -3 RP
-:::
+### Greater Weakness (-3 RP) {#greater-weakness}
 
 Pick either mental or physical ability scores. Members of this race take a –4 penalty to one of
 those ability scores, a –2 penalty to another of those ability scores, and a +2 bonus to the other
 ability score.
 
-### Human Heritage {#human-heritage}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Human Heritage (0 RP) {#human-heritage}
 
 _Prerequisites_: Human subtype; _Modifiers_: Members of this race gain a +2 to any single ability
 score of your choice during character creation.
 
-### Mixed Weakness {#mixed-weakness}
-
-::: statblock
-Abbrev: -2 RP
-:::
+### Mixed Weakness (-2 RP) {#mixed-weakness}
 
 Pick either mental or physical ability scores. Members of this race gain a +2 bonus to one ability
 score of that type and a –2 penalty to another ability score of that type. They also gain a +2 bonus
 to one ability score of the other type and a –4 penalty to another ability score of the other type.
 
-### Paragon {#paragon}
-
-::: statblock
-Abbrev: 1 RP
-:::
+### Paragon (1 RP) {#paragon}
 
 Members of this race gain a +4 bonus to a single ability score, and a –2 penalty to either all
 physical or all mental ability scores. If the bonus is to a single physical ability score, the
 penalties apply to all mental ability scores, and vice versa.
 
-### Specialized {#specialized}
-
-::: statblock
-Abbrev: 1 RP
-:::
+### Specialized (1 RP) {#specialized}
 
 Pick either mental or physical ability scores. Members of this race gain a +2 bonus to two ability
 scores of the chosen type, and a –2 penalty to one ability score of the other type.
 
-### Standard {#standard}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Standard (0 RP) {#standard}
 
 Members of this race gain a +2 bonus to one physical ability score, a +2 bonus to one mental ability
 score, and a –2 penalty to any other ability score.
 
-### Weakness {#weakness}
-
-::: statblock
-Abbrev: -1 RP
-:::
+### Weakness (-1 RP) {#weakness}
 
 Members of this race gain a +2 bonus to one physical ability score, a +2 bonus to one mental ability
 score, and a –4 penalty to any other ability score.
@@ -488,31 +384,19 @@ is native to the Darklands, you can replace Common with Undercommon.
 
 Construct and undead races usually have the racial language of the race that created them.
 
-### Linguist {#linguist}
-
-::: statblock
-Abbrev: 1 RP
-:::
+### Linguist (1 RP) {#linguist}
 
 Members of this race start with Common plus their racial language (if any). Furthermore, members of
 this race with high Intelligence scores can learn any languages they want (except Druidic and other
 secret languages).
 
-### Standard {#standard-2}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Standard (0 RP) {#standard-2}
 
 Members of this race start with Common plus their racial language (if any). Furthermore, choose up
 to seven languages (except for Druidic or other secret languages). Members of this race with high
 Intelligence scores can choose from any of these additional languages.
 
-### Xenophobic {#xenophobic}
-
-::: statblock
-Abbrev: 0 RP
-:::
+### Xenophobic (0 RP) {#xenophobic}
 
 Members of this race start with their racial language only. Races without a racial language cannot
 take this array. Furthermore, choose up to four languages (except for Druidic or other secret

@@ -116,6 +116,6 @@ marsh giants are known as "brineborn." They are advanced marsh giants with the a
 swim speed of 40 feet, the amphibious special quality, and the following additional spell-like
 abilities:
 
-_Constant_-[speak with animals](ref/spell/speak-with-animals)\
-_3/day_-[contagion](ref/spell/contagion) (DC 15), [confusion](ref/spell/confusion) (DC 14), quench
+_Constant_—[speak with animals](ref/spell/speak-with-animals)\
+_3/day_—[contagion](ref/spell/contagion) (DC 15), [confusion](ref/spell/confusion) (DC 14), quench
 (DC 14).

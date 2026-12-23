@@ -22,14 +22,14 @@ Price: 80,500 gp
 ## Ritual {#ritual}
 
 ::: paragraph statline
-**Requirements **Knowledge (nature) 15 ranks, plant growth, entangle, ironwood, summon nature's ally
+**Requirements** Knowledge (nature) 15 ranks, plant growth, entangle, ironwood, summon nature's ally
 VII
 :::
 
 ::: paragraph statline
-**Skill **Knowledge (nature) DC 25
+**Skill** Knowledge (nature) DC 25
 :::
 
 ::: paragraph statline
-**Cost **: 40,200 gp
+**Cost** : 40,200 gp
 :::

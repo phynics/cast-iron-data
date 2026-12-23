@@ -22,12 +22,12 @@ attributes = [
 +++
 
 ::: statblock
+title = "Griffon (Combat Trained)"
 Price: 8,000 gp
 Weight: 500 lbs.
 Combat Trained\: Gear Type: Animal
 Combat Trained\: Price: 5,000 gp
 Combat Trained\: Weight: 500 lbs.
-Abbrev: Combat Trained
 :::
 
 ::: paragraph statline

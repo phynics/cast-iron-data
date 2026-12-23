@@ -49,7 +49,7 @@ Melee: +1 greatsword +10/+5 (2d6+4/19-20) or lance +9/+4 (1d8+3/×3) or dagger +
 Ranged: +1 composite longbow +11/+11/+6 (1d8+3/×3) or dagger +10 (1d4+2/19-20)
 Special Attacks: smite evil (3/day, +2 attack and AC, +7 damage)
 Spell-like abilities: (CL 7th; concentration +9)\
-At Will-_[detect evil](ref/spell/detect-evil)_
+At Will—_[detect evil](ref/spell/detect-evil)_
 Paladin spells prepared: (CL 4th; concentration +6)\
 2nd-_[eagle's splendor](ref/spell/eagles-splendor)_\
 1st-_[bless weapon](ref/spell/bless-weapon)_, _[divine favor](ref/spell/divine-favor)_

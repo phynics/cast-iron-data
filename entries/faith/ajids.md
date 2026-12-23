@@ -31,8 +31,10 @@ kind = "none"
 **Sacred Animal(s)** Ape\
 **Sacred Color(s)** Brown, red
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Mutilate the corpse of a defeated enemy. Gain a +4 profane bonus on saving throws against effects
 > that cause fatigue or exhaustion.
 >

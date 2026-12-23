@@ -53,8 +53,10 @@ kind = "none"
 **Centers of Worship** Druma, Five Kings Mountains, Lands of the Linnorm Kings, Mana Wastes\
 **Nationality** dwarf
 
-## \[Divine Gift\](ref/rule/divine-gifts)
+## Divine Gift
 
+> **Rules:** [Divine Gift](ref/rule/divine-gifts)
+>
 > **Sources:** Planar Adventures pg 80\
 > The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare
 > spells) to gain divine insight into defense and strategic situations for the next 24 hours. During
@@ -64,8 +66,10 @@ kind = "none"
 > can reallocate these points as a standard action any point during these 24 hours, but each time
 > she does so, the total pool of defense points available for the next allocation is reduced by 5.
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > After reciting a traditional prayer to Torag, either work at a forge or strike a small replica of
 > an anvil or a sizable flat stone with a hammer for at least 10 minutes. If the sound of your
 > hammer draws a creature near, encourage it to join in your worship of the Father of Creation. If
@@ -150,7 +154,9 @@ kind = "none"
 >   strategy warrants. I will defeat them, yet even in the direst struggle, I will act in a way that
 >   brings honor to Torag.
 
-## \[Divine Fighting Technique\](ref/feat/divine-fighting-technique)
+## Divine Fighting Technique
+
+**Rules:** [Divine Fighting Technique](ref/feat/divine-fighting-technique)
 
 [Torag's Patient Strikes](ref/feat/divine-fighting-technique#sec-torag-s-patient-strikes)
 

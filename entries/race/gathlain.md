@@ -89,7 +89,7 @@ bonus on Stealth checks.
 
 **Natural Armor:** Gathlains have a +1 natural armor bonus.
 
-**Spell-Like Abilities:** 1/day-[entangle](ref/spell/entangle),
+**Spell-Like Abilities:** 1/day—[entangle](ref/spell/entangle),
 [feather step](ref/spell/feather-step) (caster level equals the gathlain's character level).
 
 **Languages:** Gathlains begin play speaking Common and Sylvan. Gathlains with high Intelligence

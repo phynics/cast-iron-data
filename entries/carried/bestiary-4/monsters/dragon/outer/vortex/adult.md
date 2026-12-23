@@ -51,12 +51,12 @@ Space: 15 ft.
 Reach: 10 ft. (15 ft. with bite)
 Special Attacks: breath weapon (50-ft. cone, 12d8 fire, DC 23), crush, fragmented strike
 Spell-like abilities: (CL 17th; concentration +22)\
-At will-_[anticipate peril](ref/spell/anticipate-peril)_, _[entropic shield](ref/spell/entropic-shield)_
+At will—_[anticipate peril](ref/spell/anticipate-peril)_, _[entropic shield](ref/spell/entropic-shield)_
 Sorcerer spells known: (CL 7th; concentration +12)\
-3rd (5/day)-_[displacement](ref/spell/displacement)_, _[protection from energy](ref/spell/protection-from-energy)_\
-2nd (7/day)-_[mirror image](ref/spell/mirror-image)_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_\
-1st (8/day)-_[comprehend languages](ref/spell/comprehend-languages)_, _[feather fall](ref/spell/feather-fall)_, _[magic missile](ref/spell/magic-missile)_, _[obscuring mist](ref/spell/obscuring-mist)_, _[true strike](ref/spell/true-strike)_\
-0 (at will)-_[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic), _3 more
+3rd (5/day)—_[displacement](ref/spell/displacement)_, _[protection from energy](ref/spell/protection-from-energy)_\
+2nd (7/day)—_[mirror image](ref/spell/mirror-image)_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_\
+1st (8/day)—_[comprehend languages](ref/spell/comprehend-languages)_, _[feather fall](ref/spell/feather-fall)_, _[magic missile](ref/spell/magic-missile)_, _[obscuring mist](ref/spell/obscuring-mist)_, _[true strike](ref/spell/true-strike)_\
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[light](ref/spell/light)_, _[message](ref/spell/message)_, _[read magic](ref/spell/read-magic), _3 more
 Ability Scores: Str 27, Dex 12, Con 21, Int 20, Wis 19, Cha 20
 Base Atk: +17
 CMB: +27

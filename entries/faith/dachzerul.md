@@ -25,8 +25,10 @@ kind = "none"
 **Subdomains** [Curse](ref/domain/luck), Deception, Fear, Sahkil\
 **Favored Weapon** [Rapier](ref/eq-weapon/rapier)
 
-## \[Fiendish Obedience\](ref/feat/fiendish-obedience)
+## Fiendish Obedience
 
+> **Rules:** [Fiendish Obedience](ref/feat/fiendish-obedience)
+>
 > Obsess on revenge against one who wronged you. Gain a +2 profane bonus on Bluff and Stealth
 > checks.
 >

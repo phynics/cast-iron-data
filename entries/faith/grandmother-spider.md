@@ -31,8 +31,10 @@ kind = "none"
 **Centers of Worship** Droon, Nurvatchta, the Shackles, The Sodden Lands\
 **Nationality** Anadi
 
-## \[Deific Obedience\](ref/feat/deific-obedience)
+## Deific Obedience
 
+> **Rules:** [Deific Obedience](ref/feat/deific-obedience)
+>
 > Spend an hour weaving something clever and useful that you will use to better your community,
 > incorporating the stories or symbolism of Grandmother Spider. Kindhearted souls often interpret
 > this to mean weaving blankets, clothing, or tapestries for those in need, while duplicitous

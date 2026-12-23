@@ -26,8 +26,10 @@ kind = "none"
 **Favored Weapon** [Guisarme](ref/eq-weapon/guisarme)\
 **Symbol** Equilateral triangle set inside a circle
 
-## \[Monitor Obedience\](ref/feat/monitor-obedience)
+## Monitor Obedience
 
+> **Rules:** [Monitor Obedience](ref/feat/monitor-obedience)
+>
 > Spend at least 1 hour observing a crowded public place and help the first person you see fail or
 > err. This may be mundane, such as assisting a shopkeep in her accounting, or dire, as in helping a
 > failed pickpocket escape the town guard. Gain 5 temporary ranks in a skill you do not currently

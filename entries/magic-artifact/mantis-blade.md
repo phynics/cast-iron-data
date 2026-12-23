@@ -71,8 +71,8 @@ Special Purpose: [slay all](ref/rule/special-purpose-items)
 Spell-Like Abilities: [(CL 20th, concentration +22)](ref/umr/spell-like-abilities)
 :::
 
-3/day-[alter self](ref/spell/alter-self), [darkness](ref/spell/darkness),
+3/day—[alter self](ref/spell/alter-self), [darkness](ref/spell/darkness),
 [spider climb](ref/spell/spider-climb), [true strike](ref/spell/true-strike)\
-1/day-[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance),
+1/day—[clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance),
 [deeper darkness](ref/spell/deeper-darkness), [dimension door](ref/spell/dimension-door),
 [greater invisibility](ref/spell/invisibility-greater)

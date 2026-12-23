@@ -51,9 +51,9 @@ Space: 10 ft.
 Reach: 5 ft.
 Special Attacks: smite evil 1/day (+7 attack, +4 damage), powerful charge (gore, 2d8+12)
 Spell-like abilities: (CL 9th)\
-At will-_[detect evil](ref/spell/detect-evil)_, _[light](ref/spell/light)_\
-3/day-_cure light wounds, protection from evil_\
-1/day-_aid, bless_, _cure moderate wounds, greater teleport_ (within its territory\*), _[neutralize poison](ref/spell/neutralize-poison)_
+At will—_[detect evil](ref/spell/detect-evil)_, _[light](ref/spell/light)_\
+3/day—_cure light wounds, protection from evil_\
+1/day—_aid, bless_, _cure moderate wounds, greater teleport_ (within its territory\*), _[neutralize poison](ref/spell/neutralize-poison)_
 Ability Scores: Str 22, Dex 19, Con 20, Int 13, Wis 25, Cha 26
 Base Atk: +4
 CMB: +11
@@ -78,7 +78,7 @@ also create one.
 ### Half-Celestial {#half-celestial}
 
 ::: statblock
-Abbrev: CR varies
+CR: varies
 :::
 
 “Half-celestial” is an inherited or acquired template that can be added to any living, corporeal
