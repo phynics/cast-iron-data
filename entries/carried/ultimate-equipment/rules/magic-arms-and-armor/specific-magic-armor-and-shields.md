@@ -30,31 +30,6 @@ head = [
     { text = "Lesser Minor Armor", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Armor", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Armor", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Armor", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Armor", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Armor", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -66,6 +41,11 @@ body = [
     { text = "51–100" },
     { text = "Masterwork armor or nonmagicalarmor made with special material" },
     { text = "varies" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Armor", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–33" },
@@ -83,6 +63,11 @@ body = [
     { text = "3,300 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Armor", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–33" },
     { text = "Elven chain" },
     { text = "5,150 gp" },
@@ -96,6 +81,11 @@ body = [
     { text = "67–100" },
     { text = "_Morlock hide_" },
     { text = "8,910 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Medium Armor", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–15" },
@@ -138,6 +128,11 @@ body = [
     { text = "15,200 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Armor", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–13" },
     { text = "_Armor of insults_" },
     { text = "16,175 gp" },
@@ -171,6 +166,11 @@ body = [
     { text = "85–100" },
     { text = "_Plate armor of the deep_" },
     { text = "24,650 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Armor", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–10" },
@@ -442,31 +442,6 @@ head = [
     { text = "Lesser Minor Shield", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Shield", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Shield", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Shield", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Shield", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Shield", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -490,6 +465,11 @@ body = [
     { text = "1,020 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Shield", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–30" },
     { text = "_Zombie skin shield_" },
     { text = "2,159 gp" },
@@ -503,6 +483,11 @@ body = [
     { text = "76–100" },
     { text = "_Burglar's buckler_" },
     { text = "4,655 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Shield", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–35" },
@@ -523,6 +508,11 @@ body = [
     { text = "66–100" },
     { text = "_Lion's shield_" },
     { text = "9,170 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Medium Shield", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–20" },
@@ -550,6 +540,11 @@ body = [
     { text = "15,170 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Shield", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–20" },
     { text = "_Battlement shield_" },
     { text = "16,180 gp" },
@@ -573,6 +568,11 @@ body = [
     { text = "81–100" },
     { text = "_Wyrmslayer's shield_" },
     { text = "20,170 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Shield", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–20" },

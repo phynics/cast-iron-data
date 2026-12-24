@@ -36,36 +36,6 @@ head = [
     { text = "Least Minor Slotless Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Minor Slotless Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Slotless Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Slotless Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Slotless Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Slotless Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Slotless Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -297,6 +267,11 @@ body = [
     { text = "98–100" },
     { text = "_Dust of dryness_" },
     { text = "850 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Minor Slotless Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–03" },
@@ -599,6 +574,11 @@ body = [
     { text = "3,800 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Slotless Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01" },
     { text = "_Boro bead (2nd)_" },
     { text = "4,000 gp" },
@@ -882,6 +862,11 @@ body = [
     { text = "98–100" },
     { text = "_Manual of war_" },
     { text = "7,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Slotless Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01" },
@@ -1264,6 +1249,11 @@ body = [
     { text = "17,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Slotless Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–03" },
     { text = "_Ioun stone (iridescent spindle)_" },
     { text = "18,000 gp" },
@@ -1419,6 +1409,11 @@ body = [
     { text = "27,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Slotless Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–04" },
     { text = "_Figurine of wondrous power (obsidian steed)_" },
     { text = "28,500 gp" },
@@ -1557,6 +1552,11 @@ body = [
     { text = "97–100" },
     { text = "_Pearl of Power (7th)_" },
     { text = "49,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Slotless Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–03" },

@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Headband Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Headband Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Headband Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Headband Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Headband Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Headband Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -68,6 +43,11 @@ body = [
     { text = "61–100" },
     { text = "_Dead man's headband_" },
     { text = "3,600 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Headband Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–09" },
@@ -133,6 +113,11 @@ body = [
     { text = "92–100" },
     { text = "_Headband of fortune's favor_" },
     { text = "7,700 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Headband Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–06" },
@@ -205,6 +190,11 @@ body = [
     { text = "17,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Headband Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–30" },
     { text = "_Headband of arcane energy_" },
     { text = "20,000 gp" },
@@ -218,6 +208,11 @@ body = [
     { text = "71–100" },
     { text = "_Headband of knucklebones_" },
     { text = "27,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Major Headband Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–09" },
@@ -263,6 +258,11 @@ body = [
     { text = "91–100" },
     { text = "_Headband of aerial agility +4_" },
     { text = "42,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Headband Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–20" },

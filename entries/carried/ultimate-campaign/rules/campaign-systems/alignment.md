@@ -312,6 +312,13 @@ head = [
     { text = "8", header = true },
     { text = "9", header = true },
   ],
+]
+body = [
+  [
+    { text = "Lawful", colspan = 3 },
+    { text = "Neutral", colspan = 3 },
+    { text = "Chaotic", colspan = 3 },
+  ],
   [
     { text = "1", header = true },
     { text = "2", header = true },
@@ -322,13 +329,6 @@ head = [
     { text = "7", header = true },
     { text = "8", header = true },
     { text = "9", header = true },
-  ],
-]
-body = [
-  [
-    { text = "Lawful", colspan = 3 },
-    { text = "Neutral", colspan = 3 },
-    { text = "Chaotic", colspan = 3 },
   ],
   [
     { text = "Good", colspan = 3 },

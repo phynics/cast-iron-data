@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Head Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Head Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Head Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Head Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Head Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Head Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -93,6 +68,11 @@ body = [
     { text = "86–100" },
     { text = "_Stalker's mask_" },
     { text = "3,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Head Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–12" },
@@ -135,6 +115,11 @@ body = [
     { text = "7,200 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Head Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–16" },
     { text = "_Helm of the mammoth lord_" },
     { text = "8,500 gp" },
@@ -163,6 +148,11 @@ body = [
     { text = "81–100" },
     { text = "_Halo of inner calm_" },
     { text = "16,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Medium Head Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–06" },
@@ -230,6 +220,11 @@ body = [
     { text = "7,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Head Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–14" },
     { text = "_Iron circlet of guarded souls_" },
     { text = "30,000 gp" },
@@ -258,6 +253,11 @@ body = [
     { text = "79–100" },
     { text = "_Helm of brilliance, lesser_" },
     { text = "36,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Head Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–14" },

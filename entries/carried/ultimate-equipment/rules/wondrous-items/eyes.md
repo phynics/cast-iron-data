@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Eye Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Eye Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Eye Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Eye Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Eye Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Eye Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -90,6 +65,11 @@ body = [
     { text = "3,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Eye Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–20" },
     { text = "_Eyes of the owl_" },
     { text = "4,000 gp" },
@@ -113,6 +93,11 @@ body = [
     { text = "85–100" },
     { text = "_Kinsight goggles_" },
     { text = "7,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Eye Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–16" },
@@ -145,6 +130,11 @@ body = [
     { text = "15,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Eye Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–21" },
     { text = "_Darklands goggles_" },
     { text = "20,000 gp" },
@@ -170,6 +160,11 @@ body = [
     { text = "25,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Eye Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–60" },
     { text = "_Eyes of eyebite_" },
     { text = "30,000 gp" },
@@ -178,6 +173,11 @@ body = [
     { text = "61–100" },
     { text = "_Sniper goggles, greater_" },
     { text = "50,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Eye Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–18" },

@@ -48,31 +48,6 @@ head = [
     { text = "Lesser Minor Ring", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Ring", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Ring", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Ring", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Ring", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Ring", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -131,6 +106,11 @@ body = [
     { text = "3,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Ring", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–15" },
     { text = "_Ring of counterspells_" },
     { text = "4,000 gp" },
@@ -164,6 +144,11 @@ body = [
     { text = "87–100" },
     { text = "_Ring of grit mastery_" },
     { text = "6,840 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Ring", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–02" },
@@ -321,6 +306,11 @@ body = [
     { text = "16,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Ring", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–04" },
     { text = "_Ring of inner fortitude, minor_" },
     { text = "18,000 gp" },
@@ -381,6 +371,11 @@ body = [
     { text = "27,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Ring", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–09" },
     { text = "_Ring of energy resistance, major_" },
     { text = "28,000 gp" },
@@ -424,6 +419,11 @@ body = [
     { text = "93–100" },
     { text = "_Ring of delayed doom_" },
     { text = "45,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Ring", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–06" },

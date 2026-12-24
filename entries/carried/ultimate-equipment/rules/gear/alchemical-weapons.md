@@ -31,12 +31,6 @@ head = [
     { text = "Type", header = true },
     { text = "Special", header = true },
   ],
-  [
-    { text = "One-handed Melee Weapons", header = true, colspan = 8 },
-  ],
-  [
-    { text = "Ranged Weapons", header = true, colspan = 8 },
-  ],
 ]
 body = [
   [
@@ -50,6 +44,9 @@ body = [
     { text = "Fragile, see text" },
   ],
   [
+    { text = "One-handed Melee Weapons", header = true, colspan = 8 },
+  ],
+  [
     { text = "Flame fountain firework" },
     { text = "100 gp" },
     { text = "1d8" },
@@ -58,6 +55,9 @@ body = [
     { text = "—" },
     { text = "Fire" },
     { text = "See text" },
+  ],
+  [
+    { text = "Ranged Weapons", header = true, colspan = 8 },
   ],
   [
     { text = "Acid" },

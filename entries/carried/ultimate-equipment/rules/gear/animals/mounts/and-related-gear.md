@@ -922,11 +922,6 @@ head = [
     { text = "Price", header = true },
     { text = "Price of Passage (Per Mile)", header = true },
   ],
-  [
-    { text = "Sea Transport", header = true },
-    { text = "Price", header = true },
-    { text = "Price of Passage (Per Mile)", header = true },
-  ],
 ]
 body = [
   [
@@ -984,6 +979,11 @@ body = [
     { text = "Wagon, heavy" },
     { text = "100 gp" },
     { text = "3 cp" },
+  ],
+  [
+    { text = "Sea Transport", header = true },
+    { text = "Price", header = true },
+    { text = "Price of Passage (Per Mile)", header = true },
   ],
   [
     { text = "Galley" },
