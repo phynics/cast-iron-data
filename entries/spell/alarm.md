@@ -35,7 +35,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Area", value = "20-ft.-radius emanation centered on a point in space" },
 ]
-duration = "2 hours/level"
+duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -47,7 +47,7 @@ Level: 1: Arcanist, Bard, Hunter, Inquisitor, Occultist, Psychic, Ranger, Skald,
 Casting time: 1 standard action
 Components: V, S, F/DF (a tiny bell and a piece of very fine silver wire)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: 2 hours/level
+Duration: 2 hours/level (D)
 Saving throw: none
 Spell resistance: no
 Area: 20-ft.-radius emanation centered on a point in space

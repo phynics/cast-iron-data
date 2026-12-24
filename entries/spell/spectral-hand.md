@@ -30,7 +30,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "one spectral hand" },
 ]
-duration = "1 minute/level"
+duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -42,7 +42,7 @@ Level: 2: Arcanist, Medium, Occultist, Psychic, Sorcerer, Spiritualist, Witch, W
 Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
-Duration: 1 minute/level
+Duration: 1 minute/level (D)
 Saving throw: none
 Spell resistance: no
 Effect: one spectral hand

@@ -26,7 +26,7 @@ levels = [
 ]
 casting_time = "1 standard action"
 components = "V, S"
-range = "close (25 ft. + 5 ft./2 levels)"
+range = "close (25 ft. + 5 ft./2 levels) or touch; see text"
 effects = [
   { label = "Target", value = "one creature or one object up to 5 lbs./level" },
 ]
@@ -42,7 +42,7 @@ Level: 2: Bard, Skald\
 3: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
-Range: close (25 ft. + 5 ft./2 levels)
+Range: close (25 ft. + 5 ft./2 levels) or touch; see text
 Duration: 1 round/level or permanent; see text
 Saving throw: Will negates or none
 Spell resistance: yes
