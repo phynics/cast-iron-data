@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 28
 Concentration: +38
 Constant: air walk, true seeing
-At will: control weather, as druid, control winds, dimension door, dream, gust of wind (DC 22), ice storm, nightmare (DC 25), whispering wind, wind walk (DC 36)
+At will: control weather (as druid), control winds, dimension door, dream, gust of wind (DC 22), ice storm, nightmare (DC 25), whispering wind, wind walk (DC 36)
 Per day: 3/day: demand (DC 28), quickened feeblemind (DC 25), quickened gust of wind (DC 22), summon (level 9, 2d4 wendigos 100%)\
 1/day: interplanetary teleport (arctic regions only), storm of vengeance (DC 29), whirlwind (DC 28)
 :::

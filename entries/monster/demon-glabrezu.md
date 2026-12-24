@@ -75,7 +75,7 @@ Caster level: 14
 Constant: true seeing
 At will: chaos hammer (DC 19), confusion (DC 19), dispel magic, mirror image, reverse gravity (DC 22), greater teleport (self plus 50 lbs. of objects only), veil (self only), unholy blight
 Per day: 1/day: power word stun, summon (level 4, 1 glabrezu 20% or 1d2 vrocks 50%)
-Per month: wish, granted to a mortal humanoid only
+Per month: wish (granted to a mortal humanoid only)
 :::
 
 ### Statistics

@@ -89,8 +89,11 @@ Per day: 3/day: summon plants\
 title = "Prepared Spells"
 Caster level: 20
 Concentration: +31
-9th-level spells: antipathy (DC 30), quickened cure serious wounds
-8th-level spells: control plants (DC 29), quickened dispel magic, heal (2), greater scrying, quickened quench (DC 24), death ward, tree stride, wall of thorns
+9th-level spells: antipathy (DC 30), quickened cure serious wounds, foresight, greater siege of trees, quickened wall of thorns
+8th-level spells: control plants (DC 29), quickened dispel magic, mass cure serious wounds, reverse gravity, sunburst (DC 29)
+7th-level spells: animate plants, quickened cure moderate wounds, heal (2), greater scrying, quickened quench (DC 24)
+6th-level spells: antilife shell, quickened barkskin, greater dispel magic (4)
+5th-level spells: quickened cure light wounds (3), death ward, tree stride, wall of thorns
 4th-level spells: arboreal hammer, command plants (2, DC 25), dispel magic, freedom of movement, grove of respite
 3rd-level spells: call lightning (DC 24), cure moderate wounds (3), quench (2, DC 24), spike growth (DC 24)
 2nd-level spells: barkskin, fog cloud (2), resist energy (2), warp wood, wilderness soldiers

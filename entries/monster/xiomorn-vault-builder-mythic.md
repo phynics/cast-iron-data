@@ -88,10 +88,14 @@ Per day: 3/day: command stone (DC 27), flesh to stone (DC 24), spike stones (DC 
 title = "Prepared Spells"
 Caster level: 19
 Concentration: +28
-8th-level spells: earthquake, maze, repel metal or stone
-6th-level spells: disintegrate (DC 24), flesh to stone (DC 24)
-3rd-level spells: fly
+8th-level spells: earthquake^M^, maze, repel metal or stone
+6th-level spells: disintegrate^M^ (DC 24), flesh to stone^M^ (DC 24)
+3rd-level spells: fly^M^
 :::
+
+###### M {#footnote-m}
+
+Mythic spell
 
 ### Statistics
 

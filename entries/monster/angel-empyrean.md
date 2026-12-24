@@ -87,7 +87,10 @@ title = "Prepared Spells"
 Caster level: 20
 Concentration: +30
 9th-level spells: gate, mass heal (DC 29), miracle, overwhelming presence (DC 29), quickened righteous might
-8th-level spells: antimagic field, discern location, quickened divine power, fickle winds, greater command (DC 25), plane shift (DC 25), serenity (DC 25)
+8th-level spells: antimagic field, discern location, quickened divine power, greater spell immunity, holy aura (DC 28)
+7th-level spells: control weather, holy word (DC 27), greater scrying (DC 27), repulsion (DC 27), waves of ecstasy (DC 27)
+6th-level spells: heal (DC 26), heroes' feast, joyful rapture, quickened silence (DC 22), wind walk, word of recall
+5th-level spells: breath of life, quickened divine favor, fickle winds, greater command (DC 25), plane shift (DC 25), serenity (DC 25)
 4th-level spells: death ward, dismissal (DC 24), divine power, freedom of movement, greater magic weapon (2)
 3rd-level spells: daylight, invisibility purge, locate object, prayer, stone shape, wind wall
 2nd-level spells: consecrate, find traps, grace (2), make whole, remove paralysis, silence (DC 22)

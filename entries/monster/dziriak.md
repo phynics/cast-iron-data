@@ -69,7 +69,7 @@ Spec Att: dazzling burst
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +6
-Per day: 1/day: plane shift (self only); to Plane of Shadow only
+Per day: 1/day: plane shift (self only, to Plane of Shadow only)
 :::
 
 ### Statistics

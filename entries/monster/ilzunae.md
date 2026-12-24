@@ -84,7 +84,7 @@ Per day: 3/day: quickened blindness/deafness (DC 20), charm person (DC 19)\
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +20
-At will: (15 rounds, DC 17)
+At will: charming smile (15 rounds, DC 17)
 Per day: 8/day: dazing touch, touch of darkness (7 rounds)
 :::
 
@@ -101,8 +101,8 @@ Per day: 3/day: shadow conjuration (DC 22), shadow evocation (DC 23)\
 title = "Prepared Spells"
 Caster level: 15
 Concentration: +20
-8th-level spells: demand^D^ (23), rift of ruin (DC 23)
-7th-level spells: quickened cure critical wounds, desctruction (DC 22), power word blind^D^
+8th-level spells: demand^D^ (DC 23), rift of ruin (DC 23)
+7th-level spells: quickened cure critical wounds, destruction (DC 22), power word blind^D^
 6th-level spells: blade barrier (DC 21), quickened death knell (DC 17), geas/quest^D^, heal
 5th-level spells: breath of life, quickened command (DC 16), flame strike (DC 20), greater command (DC 20), slay living (DC 20), summon monster V^D^ (summons 1d3 shadows)
 4th-level spells: cure critical wounds, discern lies (DC 19), poison (DC 19), sending, shadow conjuration^D^ (DC 19), unholy blight (DC 19)

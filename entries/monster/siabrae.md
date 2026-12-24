@@ -85,8 +85,12 @@ Per day: 10/day: acid dart (1d6+7 acid)
 title = "Prepared Spells"
 Caster level: 14
 Concentration: +21
-7th-level spells: quickened contagion (DC 20), transmute rock to mud, wall of stone^D^
-4th-level spells: blight (DC 21), dispel magic, freedom of movement, extended greater magic fang, call lightning (DC 20), contagion (DC 20), meld into stone, poison (DC 20), extended spider climb, soften earth and stone^D^, tree shape
+7th-level spells: quickened contagion (DC 20), creeping doom (DC 24), elemental body IV^D^ (earth only), fire storm (DC 24)
+6th-level spells: antilife shell, quickened barkskin, greater dispel magic, stone tell, stoneskin^D^
+5th-level spells: animal growth (DC 22), baleful polymorph (DC 22), quickened entangle (DC 18), transmute rock to mud, wall of stone^D^
+4th-level spells: blight (DC 21), dispel magic, freedom of movement, extended greater magic fang, rusting grasp, spike stones^D^ (DC 21)
+3rd-level spells: extended bull's strength, call lightning (DC 20), contagion (DC 20), meld into stone, poison (DC 20), extended spider climb, stone shape^D^
+2nd-level spells: flaming sphere (2, DC 19), fog cloud, heat metal (DC 19), extended longstrider, soften earth and stone^D^, tree shape
 1st-level spells: entangle (2, DC 18), faerie fire, magic stone^D^, obscuring mist, produce flame (2)
 Cantrips: detect magic, flare (DC 17), guidance, light
 Domain: [Earth](ref/domain/earth)

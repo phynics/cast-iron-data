@@ -78,8 +78,9 @@ Spec Att: abundant casting, arcane metamastery (2 spell slots), archmage arcana 
 title = "Prepared Spells"
 Caster level: 20
 Concentration: +34
-9th-level spells: gate, overwhelming presence (DC 36), power word kill^M^ (2), time stop^M^, wish
-8th-level spells: quickened charm monster, mass fly, power word blind, spell turning, waves of ecstasy (DC 34)
+9th-level spells: gate, overwhelming presence^M^ (DC 36), power word kill^M^ (2), time stop^M^, wish
+8th-level spells: quickened charm monster, horrid wilting (2, DC 32), mass charm monster (2, DC 34), prediction of failure^M^ (DC 32)
+7th-level spells: finger of death^M^ (DC 32), quickened invisibility sphere, mass fly, power word blind, spell turning, waves of ecstasy (DC 34)
 6th-level spells: antimagic field^M^, circle of death (DC 31), disintegrate (DC 30), greater dispel magic, greater heroism, mass eagle's splendor, mass suggestion (DC 33)
 5th-level spells: dominate person (2, DC 32), feeblemind (DC 32), overland flight (already cast), quickened true strike (3)
 4th-level spells: detect scrying (already cast), dimension door, fear (DC 29), greater invisibility, phantasmal killer (2, DC 29), terrible remorse (DC 31)

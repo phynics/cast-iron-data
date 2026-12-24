@@ -77,13 +77,22 @@ Spec Att: animate touch, channel negative energy (DC 29, 16/day), immediate coun
 title = "Prepared Spells"
 Caster level: 20
 Concentration: +39
-9th-level spells: energy drain (DC 36), foresight, mage's disjunction, meteor swarm (DC 32), time stop, wail of the banshee (DC 36), wish
-8th-level spells: empowered disintegrate, spell turning
-6th-level spells: acid fog, disintegrate (DC 29), greater dispel magic (2), repulsion (DC 29), true seeing, empowered vampiric touch, dismissal (DC 28), dominate person (DC 28), quickened magic missile (2)
+9th-level spells: energy drain (DC 36), foresight, mage's disjunction^M^, meteor swarm^M^ (DC 32), time stop^M^, wail of the banshee (DC 36), wish^M^
+8th-level spells: empowered disintegrate^M^, horrid wilting (DC 35), maze^M^, moment of prescience, power word stun, protection from spells, trap the soul
+7th-level spells: finger of death^M^ (2, DC 34), forcecage, greater scrying (DC 30), limited wish, quickened fireball^M^, spell turning
+6th-level spells: acid fog, disintegrate^M^ (DC 29), greater dispel magic (2), repulsion (DC 29), true seeing, empowered vampiric touch^M^
+5th-level spells: cone of cold (DC 28), silent dimension door, dismissal (DC 28), dominate person (DC 28), quickened magic missile (2), wall of force^M^, waves of fatigue
+4th-level spells: black tentacles, detect scrying, dimension door, enervation (2), greater invisibility, empowered scorching ray, stoneskin
+3rd-level spells: dispel magic (2), displacement, fireball^M^ (DC 26), fly, haste, vampiric touch^M^ (2)
+2nd-level spells: detect thoughts (DC 25), false life (2), resist energy (3), extended shield (2)
 1st-level spells: expeditious retreat, grease, magic missile (3), ray of enfeeblement (2, DC 28), true strike (2)
 Cantrips: detect magic, mage hand, message, read magic
 Opposition Schools: enchantment, illusion
 :::
+
+###### M {#footnote-m}
+
+Mythic spell
 
 ### Statistics
 

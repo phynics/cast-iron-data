@@ -86,7 +86,9 @@ Concentration: +16
 6th-level spells: eyebite (DC 23), globe of invulnerability
 5th-level spells: cloudkill (DC 20), magic jar (DC 22), suffocation (DC 22), teleport
 4th-level spells: bestow curse (DC 21), enervation (2), shadow projection, reach vampiric touch
-3rd-level spells: dispel magic, reach ghoul touch (DC 19)
+3rd-level spells: dispel magic, reach ghoul touch (DC 19), ray of exhaustion (DC 20), slow (DC 18), vampiric touch (2)
+2nd-level spells: command undead (DC 19), false life (2), ghoul touch (DC 19), shatter (DC 17), web (DC 17)
+1st-level spells: cause fear (DC 18), detect undead, expeditious excavation, expeditious retreat, protection from good, shield, reach touch of fatigue (DC 17)
 Cantrips: bleed (DC 17), detect magic, read magic, touch of fatigue (DC 17)
 Opposition Schools: Enchantment, Illusion
 :::

@@ -3,13 +3,16 @@ id = "ref/spell/planetary-adaptation"
 kind = "spell"
 title = "Planetary Adaptation"
 aon = "SpellDisplay.aspx?ItemName=Planetary%20Adaptation"
-source_ids = ["distant-worlds"]
+source_ids = ["people-of-the-stars", "distant-worlds"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "planetary_adaptation", path = "json/spells7.json" },
 ]
 relations = [
   { kind = "variant", target = "ref/spell/planar-adaptation" },
 ]
+[[sources]]
+publication = "people-of-the-stars"
+page = "29"
 [[sources]]
 publication = "distant-worlds"
 page = "55"

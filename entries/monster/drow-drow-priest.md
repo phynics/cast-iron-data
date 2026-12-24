@@ -89,7 +89,7 @@ title = "Prepared Spells"
 Caster level: 5
 Concentration: +9
 3rd-level spells: chain of perdition, dispel magic^D^, protection from energy
-2nd-level spells: align weapon^D^, evil only, dread bolt (DC 16), hold person (DC 16), spiritual weapon
+2nd-level spells: align weapon^D^ (evil only), dread bolt (DC 16), hold person (DC 16), spiritual weapon
 1st-level spells: cure light wounds, entropic shield, murderous command (DC 15), protection from good^D^, shield of faith
 Cantrips: bleed (DC 14), detect magic, detect poison, read magic
 Domains: Evil, Magic

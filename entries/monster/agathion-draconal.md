@@ -86,7 +86,9 @@ title = "Prepared Spells"
 Caster level: 17
 Concentration: +23
 9th-level spells: implosion (DC 26), storm of vengeance^D^ (DC 26)
-8th-level spells: demand^D^, earthquake, quickened holy smite (DC 21), holy word (DC 24), quickened invisibility purge
+8th-level spells: demand^D^, earthquake, quickened holy smite (DC 21)
+7th-level spells: empowered breath of life, empowered flame strike (DC 22), holy word (DC 24), quickened invisibility purge, repulsion^D^ (DC 24)
+6th-level spells: animate objects, blade barrier^D^ (DC 23), find the path, heal, heroes' feast, quickened remove paralysis
 5th-level spells: breath of life, dispel evil^D^, flame strike (DC 22), greater command (DC 22), [spell resistance](ref/rule/spell-resistance), true seeing
 4th-level spells: cure critical wounds (3), freedom of movement, holy smite^D^ (DC 21), repel vermin (DC 21)
 3rd-level spells: bestow curse (DC 20), daylight, dispel magic, helping hand, magic vestment^D^, prayer, protection from energy
